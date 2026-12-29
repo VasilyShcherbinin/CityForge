@@ -1,0 +1,88 @@
+{
+  "glb_sha256": "777931f9036d74b344c903e2f8e217ae140112dfcd1cf1b64c4d4b89cb97ecc8",
+  "cameras_sha256": "6200c7514639bd074cafa28bc36c950a1f5a3afbfa9504ebff890a74440c0b36",
+  "photos": {
+    "relation/366200": "2d25ca44a875be678c39f080116acfce36751e729e3625eb17b799c43fec8bdf",
+    "way/184359510": "dac0bb0037cfa37c95d56b1d7e658baea5f2be46c1d856c3f1fce72566ecaea5",
+    "way/184356095": "5382b55d9a0ace103268aac9bb9b8c35ad4cf6198ba6362b630b9d088ebf9ba9",
+    "way/184356108": "ba0a1e969f762cd737e9f16e2f6f42e23f8f5a2ff38e251b720fb2e1c502b1b9",
+    "way/217642288": "c0bb5fdcf3e341a969b7258aea636bece12293195e3ff4083b7176d465bef7bc",
+    "way/508688901": "177925a21912a3af561080d314ce631279a4d66888b2ed308019d70f7eb68e3e",
+    "way/509291786": "36f9718845effcd3b5193c6d40b00bc1c77298179fec07ddde82f1085de69659",
+    "way/31861783": "c3f19fd7011c1e19d6af6d4f75af9656fceb494c6785461bdadda187e7a52b4e",
+    "way/516805504": "bec105a3a37423869dc19dcd13769b7998fdd2a715921947dbde67419dc21fbc",
+    "way/53669936": "8ec8eb56d0d24cf04b89778749260602af078d0370c908de4cd0ce109e1fbef3"
+  },
+  "grades": {
+    "way/184359510": {
+      "silhouette": "match",
+      "openings": "match",
+      "materials": "match",
+      "finding": "The rust wing stops near mid-height. Pale ribbon-window bays, a dark balcony stack and the raised glazed edge follow the landward photo.",
+      "action": "Add the small projecting roof lips above the glazing and pale bays."
+    },
+    "way/509291786": {
+      "silhouette": "match",
+      "openings": "partial",
+      "materials": "match",
+      "finding": "The narrow glazed crown steps down towards the orange return. The right balcony stack reads as dark bands with little of the visible window grid.",
+      "action": "Bring out the vertical glazing divisions behind the balcony rails."
+    },
+    "way/508688901": {
+      "silhouette": "match",
+      "openings": "partial",
+      "materials": "match",
+      "finding": "Rounded pale decks step down over a dark glazed base. The long upper elevations have fewer visible vertical divisions than the photo.",
+      "action": "Add finer mullions and varied panels behind the upper deck rails."
+    },
+    "way/516805504": {
+      "silhouette": "unseen",
+      "openings": "partial",
+      "materials": "match",
+      "finding": "The photo crops off the roof. Pale frames surround dark inset balconies, but the centre balcony bay is narrow and the Co-op frontage lacks the broad display windows.",
+      "action": "Widen the balcony recess and model the glazed shop entrance and display bays below."
+    },
+    "way/184356108": {
+      "silhouette": "match",
+      "openings": "match",
+      "materials": "partial",
+      "finding": "The curved gable, dormer, paired windows and arched ground-floor bays now line up with the reference. The stone trim and brickwork look too uniform.",
+      "action": "Check the chimney position and add the front railings and carved stone details."
+    },
+    "way/184356095": {
+      "silhouette": "match",
+      "openings": "match",
+      "materials": "partial",
+      "finding": "The raised entrance, three sash bays, sign and railings follow the historic frontage. The pale brickwork looks too even.",
+      "action": "Continue the lower masonry courses around the corner and check the present-day signage."
+    },
+    "way/217642288": {
+      "silhouette": "partial",
+      "openings": "partial",
+      "materials": "partial",
+      "finding": "The paired arches, pilasters, sign wing and spiral escape are visible. The roof end is too steep and the side wall too light.",
+      "action": "Check the service opening next to the main block, the roof hip and the stair landings from the south."
+    },
+    "way/31861783": {
+      "silhouette": "match",
+      "openings": "match",
+      "materials": "partial",
+      "finding": "The round-headed central glazing, radial bars and curved wings align well. The upper panes look opaque and the silver siding runs right up to the wing.",
+      "action": "Give the upper vault translucent panes and add the smooth metal panel between the wing and ribbed siding."
+    },
+    "way/53669936": {
+      "silhouette": "match",
+      "openings": "partial",
+      "materials": "partial",
+      "finding": "The sloping timber edge, three shade bays and tilted glazing are clear. A solid pale strip separates the entrance from the curved stair glass, and the stairs disappear behind dark panes.",
+      "action": "Continue glazing towards the stair, show the flights through lighter glass and weather the timber to a cooler grey."
+    },
+    "relation/366200": {
+      "silhouette": "match",
+      "openings": "partial",
+      "materials": "partial",
+      "finding": "The paired flue cages, pale caps and three arched bays line up with the long view. The low quay structures obscure some ground-floor detail.",
+      "action": "Check the quay structures against a closer view and verify the roof over the left return."
+    }
+  }
+}

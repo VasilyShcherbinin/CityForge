@@ -1,0 +1,39 @@
+{
+  "attempt_id": "example",
+  "checks": [
+    {
+      "expected": 1,
+      "id": "example",
+      "measured": 1,
+      "message": "synthetic",
+      "node_ids": [],
+      "passed": true,
+      "severity": "error"
+    }
+  ],
+  "duration_ms": 1.0,
+  "error": null,
+  "inputs": [
+    {
+      "digest": "8fa217a0e46850c214524d480e1258542f7411caee77ea93427090e87203f0c7",
+      "id": "record"
+    }
+  ],
+  "metrics": [
+    {
+      "id": "volume",
+      "value": 101.49
+    }
+  ],
+  "outputs": [],
+  "record_hash": "8fa217a0e46850c214524d480e1258542f7411caee77ea93427090e87203f0c7",
+  "schema_version": "1.0",
+  "stage": "verify",
+  "status": "pass",
+  "tools": [
+    {
+      "id": "example",
+      "version": "1"
+    }
+  ]
+}

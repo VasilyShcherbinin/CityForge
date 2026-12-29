@@ -1,0 +1,124 @@
+{
+  "area_m2": 1103.2938112988868,
+  "cells_sha256": "5ec8b35b539278559e81562a8d3f96fbe6d0e09555aa163c73c5ef1a1b2fe5d6",
+  "credit": "\u00a9 OpenStreetMap contributors (ODbL 1.0). Contains Environment Agency data \u00a9 Environment Agency copyright and/or database right 2022 (OGL v3.0).",
+  "crs": "EPSG:27700",
+  "errors": 0,
+  "glb_sha256": "36aa3948b3c9d2e8fb0fc1f31e41eec48cc53ee844a6ba88242e2d15469bf7bd",
+  "map": {
+    "credit": "\u00a9 OpenStreetMap contributors, ODbL 1.0",
+    "license": "https://www.openstreetmap.org/copyright",
+    "source": "https://www.openstreetmap.org/way/185281223",
+    "version": "8"
+  },
+  "method": "triangulated-roof-v1",
+  "model_height_m": 53.23212814331055,
+  "observed_peak_m": 53.279998779296875,
+  "origin_EN_m": [
+    442580,
+    111690
+  ],
+  "scores": {
+    "all": {
+      "flat": {
+        "bias_m": 0.24001688331500437,
+        "count": 1105,
+        "mae_m": 5.679882784450755,
+        "p90_abs_m": 10.917800235748292,
+        "rmse_m": 8.287889824137185
+      },
+      "surface": {
+        "bias_m": 0.9525535395644424,
+        "count": 1105,
+        "mae_m": 1.763063890978696,
+        "p90_abs_m": 3.5947265088498983,
+        "rmse_m": 5.582748729617814
+      }
+    },
+    "core": {
+      "flat": {
+        "bias_m": -0.8092814659250194,
+        "count": 870,
+        "mae_m": 5.013882712112076,
+        "p90_abs_m": 9.963849973678588,
+        "rmse_m": 7.820970744796628
+      },
+      "surface": {
+        "bias_m": 0.2881165442998933,
+        "count": 870,
+        "mae_m": 1.2112353832759526,
+        "p90_abs_m": 2.276948763283686,
+        "rmse_m": 4.068872522735535
+      }
+    },
+    "edge": {
+      "flat": {
+        "bias_m": 4.124653325182326,
+        "count": 235,
+        "mae_m": 8.145500073534377,
+        "p90_abs_m": 13.990000247955322,
+        "rmse_m": 9.825212368293583
+      },
+      "surface": {
+        "bias_m": 3.4123841177778784,
+        "count": 235,
+        "mae_m": 3.8060034726867245,
+        "p90_abs_m": 8.106768929217218,
+        "rmse_m": 9.2336451379257
+      }
+    }
+  },
+  "sha256": {
+    "dsm.tif": "39b6ce1407500437455fcd77f42845aa0ce76fb83e0302292002bca49a4156b1",
+    "dtm.tif": "3b73f1af4576d174a307900786bfebbcdee3f3bee7e661d6fc1e24bf88ae4e99",
+    "footprint.geojson": "56cbfcd98c180d5bb4d44d56d5f6c7ddcdb333360d1dbb1fde94800e0d8e6095",
+    "uk_os_OSTN15_NTv2_OSGBtoETRS.tif": "5d6ed64d2119952c4c559fa1fccbc594b6520fc3ec3ef2fc10be13202c4384fa"
+  },
+  "shift_check": [
+    {
+      "below_2m": 30,
+      "count": 1105,
+      "east_m": 0,
+      "median_m": 13.970999717712402,
+      "north_m": 0,
+      "peak_m": 53.279998779296875
+    },
+    {
+      "below_2m": 27,
+      "count": 1105,
+      "east_m": -1,
+      "median_m": 14.069999694824219,
+      "north_m": 0,
+      "peak_m": 53.279998779296875
+    },
+    {
+      "below_2m": 52,
+      "count": 1105,
+      "east_m": 1,
+      "median_m": 13.70799970626831,
+      "north_m": 0,
+      "peak_m": 53.279998779296875
+    },
+    {
+      "below_2m": 57,
+      "count": 1105,
+      "east_m": 0,
+      "median_m": 13.965999603271484,
+      "north_m": -1,
+      "peak_m": 53.279998779296875
+    },
+    {
+      "below_2m": 44,
+      "count": 1105,
+      "east_m": 0,
+      "median_m": 13.968999862670898,
+      "north_m": 1,
+      "peak_m": 53.279998779296875
+    }
+  ],
+  "site": "st_marys",
+  "status": "draft",
+  "triangles": 4660,
+  "vertical": "EA composite 2022 metres ODN, surface minus terrain",
+  "warnings": 0
+}

@@ -1,0 +1,335 @@
+{
+  "$defs": {
+    "Frame": {
+      "additionalProperties": false,
+      "properties": {
+        "crs": {
+          "const": "LOCAL",
+          "title": "Crs",
+          "type": "string"
+        },
+        "local_to_world": {
+          "maxItems": 4,
+          "minItems": 4,
+          "prefixItems": [
+            {
+              "maxItems": 4,
+              "minItems": 4,
+              "prefixItems": [
+                {
+                  "type": "number"
+                },
+                {
+                  "type": "number"
+                },
+                {
+                  "type": "number"
+                },
+                {
+                  "type": "number"
+                }
+              ],
+              "type": "array"
+            },
+            {
+              "maxItems": 4,
+              "minItems": 4,
+              "prefixItems": [
+                {
+                  "type": "number"
+                },
+                {
+                  "type": "number"
+                },
+                {
+                  "type": "number"
+                },
+                {
+                  "type": "number"
+                }
+              ],
+              "type": "array"
+            },
+            {
+              "maxItems": 4,
+              "minItems": 4,
+              "prefixItems": [
+                {
+                  "type": "number"
+                },
+                {
+                  "type": "number"
+                },
+                {
+                  "type": "number"
+                },
+                {
+                  "type": "number"
+                }
+              ],
+              "type": "array"
+            },
+            {
+              "maxItems": 4,
+              "minItems": 4,
+              "prefixItems": [
+                {
+                  "type": "number"
+                },
+                {
+                  "type": "number"
+                },
+                {
+                  "type": "number"
+                },
+                {
+                  "type": "number"
+                }
+              ],
+              "type": "array"
+            }
+          ],
+          "title": "Local To World",
+          "type": "array"
+        },
+        "origin": {
+          "maxItems": 3,
+          "minItems": 3,
+          "prefixItems": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "number"
+            },
+            {
+              "type": "number"
+            }
+          ],
+          "title": "Origin",
+          "type": "array"
+        },
+        "vertical_datum": {
+          "const": "LOCAL",
+          "title": "Vertical Datum",
+          "type": "string"
+        }
+      },
+      "required": [
+        "crs",
+        "vertical_datum",
+        "origin",
+        "local_to_world"
+      ],
+      "title": "Frame",
+      "type": "object"
+    },
+    "MassZone": {
+      "additionalProperties": false,
+      "properties": {
+        "base_z": {
+          "title": "Base Z",
+          "type": "number"
+        },
+        "id": {
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "title": "Id",
+          "type": "string"
+        },
+        "polygon": {
+          "$ref": "#/$defs/Polygon"
+        },
+        "roof_type": {
+          "const": "flat",
+          "title": "Roof Type",
+          "type": "string"
+        },
+        "roof_z": {
+          "title": "Roof Z",
+          "type": "number"
+        }
+      },
+      "required": [
+        "id",
+        "polygon",
+        "base_z",
+        "roof_z",
+        "roof_type"
+      ],
+      "title": "MassZone",
+      "type": "object"
+    },
+    "Polygon": {
+      "additionalProperties": false,
+      "properties": {
+        "exterior": {
+          "items": {
+            "maxItems": 2,
+            "minItems": 2,
+            "prefixItems": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "number"
+              }
+            ],
+            "type": "array"
+          },
+          "minItems": 3,
+          "title": "Exterior",
+          "type": "array"
+        },
+        "holes": {
+          "items": {
+            "items": {
+              "maxItems": 2,
+              "minItems": 2,
+              "prefixItems": [
+                {
+                  "type": "number"
+                },
+                {
+                  "type": "number"
+                }
+              ],
+              "type": "array"
+            },
+            "minItems": 3,
+            "type": "array"
+          },
+          "title": "Holes",
+          "type": "array"
+        }
+      },
+      "required": [
+        "exterior",
+        "holes"
+      ],
+      "title": "Polygon",
+      "type": "object"
+    },
+    "Site": {
+      "additionalProperties": false,
+      "properties": {
+        "frame": {
+          "$ref": "#/$defs/Frame"
+        },
+        "id": {
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "title": "Id",
+          "type": "string"
+        },
+        "polygon": {
+          "$ref": "#/$defs/Polygon"
+        }
+      },
+      "required": [
+        "id",
+        "frame",
+        "polygon"
+      ],
+      "title": "Site",
+      "type": "object"
+    },
+    "Storey": {
+      "additionalProperties": false,
+      "properties": {
+        "base_z": {
+          "title": "Base Z",
+          "type": "number"
+        },
+        "id": {
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "title": "Id",
+          "type": "string"
+        },
+        "index": {
+          "minimum": 0,
+          "title": "Index",
+          "type": "integer"
+        },
+        "top_z": {
+          "title": "Top Z",
+          "type": "number"
+        },
+        "zone_id": {
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "title": "Zone Id",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "zone_id",
+        "index",
+        "base_z",
+        "top_z"
+      ],
+      "title": "Storey",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "building_id": {
+      "pattern": "^[A-Za-z0-9_-]+$",
+      "title": "Building Id",
+      "type": "string"
+    },
+    "revision": {
+      "exclusiveMinimum": 0,
+      "title": "Revision",
+      "type": "integer"
+    },
+    "roof_thickness_m": {
+      "exclusiveMinimum": 0,
+      "title": "Roof Thickness M",
+      "type": "number"
+    },
+    "schema_version": {
+      "const": "1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "site": {
+      "$ref": "#/$defs/Site"
+    },
+    "storeys": {
+      "items": {
+        "$ref": "#/$defs/Storey"
+      },
+      "minItems": 1,
+      "title": "Storeys",
+      "type": "array"
+    },
+    "wall_thickness_m": {
+      "exclusiveMinimum": 0,
+      "title": "Wall Thickness M",
+      "type": "number"
+    },
+    "zones": {
+      "maxItems": 1,
+      "minItems": 1,
+      "prefixItems": [
+        {
+          "$ref": "#/$defs/MassZone"
+        }
+      ],
+      "title": "Zones",
+      "type": "array"
+    }
+  },
+  "required": [
+    "schema_version",
+    "building_id",
+    "revision",
+    "site",
+    "zones",
+    "storeys",
+    "wall_thickness_m",
+    "roof_thickness_m"
+  ],
+  "title": "BuildingSpec",
+  "type": "object"
+}

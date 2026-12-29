@@ -1,0 +1,459 @@
+{
+  "$defs": {
+    "Box": {
+      "additionalProperties": false,
+      "properties": {
+        "max": {
+          "maxItems": 3,
+          "minItems": 3,
+          "prefixItems": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "number"
+            },
+            {
+              "type": "number"
+            }
+          ],
+          "title": "Max",
+          "type": "array"
+        },
+        "min": {
+          "maxItems": 3,
+          "minItems": 3,
+          "prefixItems": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "number"
+            },
+            {
+              "type": "number"
+            }
+          ],
+          "title": "Min",
+          "type": "array"
+        }
+      },
+      "required": [
+        "min",
+        "max"
+      ],
+      "title": "Box",
+      "type": "object"
+    },
+    "Frame": {
+      "additionalProperties": false,
+      "properties": {
+        "crs": {
+          "const": "LOCAL",
+          "title": "Crs",
+          "type": "string"
+        },
+        "local_to_world": {
+          "maxItems": 4,
+          "minItems": 4,
+          "prefixItems": [
+            {
+              "maxItems": 4,
+              "minItems": 4,
+              "prefixItems": [
+                {
+                  "type": "number"
+                },
+                {
+                  "type": "number"
+                },
+                {
+                  "type": "number"
+                },
+                {
+                  "type": "number"
+                }
+              ],
+              "type": "array"
+            },
+            {
+              "maxItems": 4,
+              "minItems": 4,
+              "prefixItems": [
+                {
+                  "type": "number"
+                },
+                {
+                  "type": "number"
+                },
+                {
+                  "type": "number"
+                },
+                {
+                  "type": "number"
+                }
+              ],
+              "type": "array"
+            },
+            {
+              "maxItems": 4,
+              "minItems": 4,
+              "prefixItems": [
+                {
+                  "type": "number"
+                },
+                {
+                  "type": "number"
+                },
+                {
+                  "type": "number"
+                },
+                {
+                  "type": "number"
+                }
+              ],
+              "type": "array"
+            },
+            {
+              "maxItems": 4,
+              "minItems": 4,
+              "prefixItems": [
+                {
+                  "type": "number"
+                },
+                {
+                  "type": "number"
+                },
+                {
+                  "type": "number"
+                },
+                {
+                  "type": "number"
+                }
+              ],
+              "type": "array"
+            }
+          ],
+          "title": "Local To World",
+          "type": "array"
+        },
+        "origin": {
+          "maxItems": 3,
+          "minItems": 3,
+          "prefixItems": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "number"
+            },
+            {
+              "type": "number"
+            }
+          ],
+          "title": "Origin",
+          "type": "array"
+        },
+        "vertical_datum": {
+          "const": "LOCAL",
+          "title": "Vertical Datum",
+          "type": "string"
+        }
+      },
+      "required": [
+        "crs",
+        "vertical_datum",
+        "origin",
+        "local_to_world"
+      ],
+      "title": "Frame",
+      "type": "object"
+    },
+    "Mapping": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "title": "Id",
+          "type": "string"
+        },
+        "primitives": {
+          "items": {
+            "maxItems": 3,
+            "minItems": 3,
+            "prefixItems": [
+              {
+                "pattern": "^[A-Za-z0-9_-]+$",
+                "type": "string"
+              },
+              {
+                "minimum": 0,
+                "type": "integer"
+              },
+              {
+                "minimum": 0,
+                "type": "integer"
+              }
+            ],
+            "type": "array"
+          },
+          "title": "Primitives",
+          "type": "array"
+        },
+        "slot_bounds": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Box"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "primitives",
+        "slot_bounds"
+      ],
+      "title": "Mapping",
+      "type": "object"
+    },
+    "Records_Mapping_": {
+      "items": {
+        "$ref": "#/$defs/Mapping"
+      },
+      "type": "array"
+    },
+    "Records_SemanticNode_": {
+      "items": {
+        "$ref": "#/$defs/SemanticNode"
+      },
+      "type": "array"
+    },
+    "SemanticNode": {
+      "additionalProperties": false,
+      "properties": {
+        "edge_id": {
+          "anyOf": [
+            {
+              "pattern": "^[A-Za-z0-9_-]+$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Edge Id"
+        },
+        "id": {
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "title": "Id",
+          "type": "string"
+        },
+        "kind": {
+          "enum": [
+            "site",
+            "zone",
+            "storey",
+            "facade",
+            "roof_system",
+            "wall",
+            "window",
+            "door",
+            "roof",
+            "solid",
+            "cutter"
+          ],
+          "title": "Kind",
+          "type": "string"
+        },
+        "level": {
+          "maximum": 5,
+          "minimum": 0,
+          "title": "Level",
+          "type": "integer"
+        },
+        "mesh_ids": {
+          "items": {
+            "pattern": "^[A-Za-z0-9_-]+$",
+            "type": "string"
+          },
+          "title": "Mesh Ids",
+          "type": "array"
+        },
+        "parent_id": {
+          "anyOf": [
+            {
+              "pattern": "^[A-Za-z0-9_-]+$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Parent Id"
+        }
+      },
+      "required": [
+        "id",
+        "parent_id",
+        "level",
+        "kind",
+        "mesh_ids"
+      ],
+      "title": "SemanticNode",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "axis_transform": {
+      "maxItems": 4,
+      "minItems": 4,
+      "prefixItems": [
+        {
+          "maxItems": 4,
+          "minItems": 4,
+          "prefixItems": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "number"
+            },
+            {
+              "type": "number"
+            },
+            {
+              "type": "number"
+            }
+          ],
+          "type": "array"
+        },
+        {
+          "maxItems": 4,
+          "minItems": 4,
+          "prefixItems": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "number"
+            },
+            {
+              "type": "number"
+            },
+            {
+              "type": "number"
+            }
+          ],
+          "type": "array"
+        },
+        {
+          "maxItems": 4,
+          "minItems": 4,
+          "prefixItems": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "number"
+            },
+            {
+              "type": "number"
+            },
+            {
+              "type": "number"
+            }
+          ],
+          "type": "array"
+        },
+        {
+          "maxItems": 4,
+          "minItems": 4,
+          "prefixItems": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "number"
+            },
+            {
+              "type": "number"
+            },
+            {
+              "type": "number"
+            }
+          ],
+          "type": "array"
+        }
+      ],
+      "title": "Axis Transform",
+      "type": "array"
+    },
+    "bounds": {
+      "$ref": "#/$defs/Box"
+    },
+    "building_id": {
+      "pattern": "^[A-Za-z0-9_-]+$",
+      "title": "Building Id",
+      "type": "string"
+    },
+    "compiler_version": {
+      "title": "Compiler Version",
+      "type": "string"
+    },
+    "frame": {
+      "$ref": "#/$defs/Frame"
+    },
+    "glb_hash": {
+      "pattern": "^[a-f0-9]{64}$",
+      "title": "Glb Hash",
+      "type": "string"
+    },
+    "glb_path": {
+      "const": "asset.glb",
+      "title": "Glb Path",
+      "type": "string"
+    },
+    "model_hash": {
+      "pattern": "^[a-f0-9]{64}$",
+      "title": "Model Hash",
+      "type": "string"
+    },
+    "node_mapping": {
+      "$ref": "#/$defs/Records_Mapping_"
+    },
+    "nodes": {
+      "$ref": "#/$defs/Records_SemanticNode_"
+    },
+    "schema_version": {
+      "const": "1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "spec_hash": {
+      "pattern": "^[a-f0-9]{64}$",
+      "title": "Spec Hash",
+      "type": "string"
+    }
+  },
+  "required": [
+    "schema_version",
+    "spec_hash",
+    "nodes",
+    "building_id",
+    "frame",
+    "model_hash",
+    "glb_path",
+    "glb_hash",
+    "axis_transform",
+    "bounds",
+    "compiler_version",
+    "node_mapping"
+  ],
+  "title": "AssetManifest",
+  "type": "object"
+}

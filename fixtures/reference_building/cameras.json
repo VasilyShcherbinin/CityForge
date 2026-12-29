@@ -1,0 +1,104 @@
+{
+  "building_id": "reference_building",
+  "cameras": [
+    {
+      "eye": [
+        6.0,
+        4.0,
+        30.0
+      ],
+      "horizontal_span_m": 20.0,
+      "id": "overhead",
+      "projection": "orthographic",
+      "resolution": [
+        1024,
+        768
+      ],
+      "target": [
+        6.0,
+        4.0,
+        4.5
+      ],
+      "up": [
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "eye": [
+        6.0,
+        -22.0,
+        4.5
+      ],
+      "horizontal_span_m": 20.0,
+      "id": "south",
+      "projection": "orthographic",
+      "resolution": [
+        1024,
+        768
+      ],
+      "target": [
+        6.0,
+        4.0,
+        4.5
+      ],
+      "up": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "eye": [
+        24.0,
+        -18.0,
+        13.0
+      ],
+      "horizontal_span_m": 20.0,
+      "id": "southeast",
+      "projection": "orthographic",
+      "resolution": [
+        1024,
+        768
+      ],
+      "target": [
+        6.0,
+        4.0,
+        4.5
+      ],
+      "up": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "eye": [
+        -12.0,
+        -18.0,
+        13.0
+      ],
+      "horizontal_span_m": 20.0,
+      "id": "southwest",
+      "projection": "orthographic",
+      "resolution": [
+        1024,
+        768
+      ],
+      "target": [
+        6.0,
+        4.0,
+        4.5
+      ],
+      "up": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "schema_version": "1.0",
+  "settings_id": "cycles_cpu_v1",
+  "spec_hash": "fd47f5dccd5e10737ae35d17cfe60f8495611316a0870b986b1d83a090e479dc"
+}

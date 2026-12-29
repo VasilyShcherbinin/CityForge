@@ -1,0 +1,169 @@
+{
+  "building_id": "reference_building",
+  "facts": [
+    {
+      "authority": "synthetic",
+      "expected": 8.0,
+      "id": "depth",
+      "metric": "depth",
+      "severity": "error",
+      "target_id": "reference_building",
+      "tolerance": 0.001,
+      "unit": "m"
+    },
+    {
+      "authority": "synthetic",
+      "expected": 1,
+      "id": "doors",
+      "metric": "doors",
+      "severity": "error",
+      "target_id": "reference_building",
+      "tolerance": 0.0,
+      "unit": "count"
+    },
+    {
+      "authority": "synthetic",
+      "expected": 9.0,
+      "id": "height",
+      "metric": "height",
+      "severity": "error",
+      "target_id": "reference_building",
+      "tolerance": 0.001,
+      "unit": "m"
+    },
+    {
+      "authority": "synthetic",
+      "expected": 3,
+      "id": "storeys",
+      "metric": "storeys",
+      "severity": "error",
+      "target_id": "reference_building",
+      "tolerance": 0.0,
+      "unit": "count"
+    },
+    {
+      "authority": "synthetic",
+      "expected": 101.49,
+      "id": "volume",
+      "metric": "volume",
+      "severity": "error",
+      "target_id": "reference_building",
+      "tolerance": 0.001,
+      "unit": "m3"
+    },
+    {
+      "authority": "synthetic",
+      "expected": 12.0,
+      "id": "width",
+      "metric": "width",
+      "severity": "error",
+      "target_id": "reference_building",
+      "tolerance": 0.001,
+      "unit": "m"
+    },
+    {
+      "authority": "synthetic",
+      "expected": 8,
+      "id": "windows",
+      "metric": "windows",
+      "severity": "error",
+      "target_id": "reference_building",
+      "tolerance": 0.0,
+      "unit": "count"
+    }
+  ],
+  "openings": [
+    {
+      "edge_id": "zone0_0_0",
+      "height_m": 2.1,
+      "id": "s0_door_6",
+      "kind": "door",
+      "storey_id": "s0",
+      "u_m": 6.0,
+      "width_m": 1.2,
+      "z_m": 0.0
+    },
+    {
+      "edge_id": "zone0_0_0",
+      "height_m": 1.2,
+      "id": "s0_window_10",
+      "kind": "window",
+      "storey_id": "s0",
+      "u_m": 10.0,
+      "width_m": 1.2,
+      "z_m": 0.9
+    },
+    {
+      "edge_id": "zone0_0_0",
+      "height_m": 1.2,
+      "id": "s0_window_2",
+      "kind": "window",
+      "storey_id": "s0",
+      "u_m": 2.0,
+      "width_m": 1.2,
+      "z_m": 0.9
+    },
+    {
+      "edge_id": "zone0_0_0",
+      "height_m": 1.2,
+      "id": "s1_window_10",
+      "kind": "window",
+      "storey_id": "s1",
+      "u_m": 10.0,
+      "width_m": 1.2,
+      "z_m": 0.9
+    },
+    {
+      "edge_id": "zone0_0_0",
+      "height_m": 1.2,
+      "id": "s1_window_2",
+      "kind": "window",
+      "storey_id": "s1",
+      "u_m": 2.0,
+      "width_m": 1.2,
+      "z_m": 0.9
+    },
+    {
+      "edge_id": "zone0_0_0",
+      "height_m": 1.2,
+      "id": "s1_window_6",
+      "kind": "window",
+      "storey_id": "s1",
+      "u_m": 6.0,
+      "width_m": 1.2,
+      "z_m": 0.9
+    },
+    {
+      "edge_id": "zone0_0_0",
+      "height_m": 1.2,
+      "id": "s2_window_10",
+      "kind": "window",
+      "storey_id": "s2",
+      "u_m": 10.0,
+      "width_m": 1.2,
+      "z_m": 0.9
+    },
+    {
+      "edge_id": "zone0_0_0",
+      "height_m": 1.2,
+      "id": "s2_window_2",
+      "kind": "window",
+      "storey_id": "s2",
+      "u_m": 2.0,
+      "width_m": 1.2,
+      "z_m": 0.9
+    },
+    {
+      "edge_id": "zone0_0_0",
+      "height_m": 1.2,
+      "id": "s2_window_6",
+      "kind": "window",
+      "storey_id": "s2",
+      "u_m": 6.0,
+      "width_m": 1.2,
+      "z_m": 0.9
+    }
+  ],
+  "schema_version": "1.0",
+  "spec_hash": "fd47f5dccd5e10737ae35d17cfe60f8495611316a0870b986b1d83a090e479dc"
+}

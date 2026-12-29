@@ -1,0 +1,49 @@
+{
+  "glb": "4b96d4d3a2fc599b139fa8d80aeb30c0ab3a017b85c155d77fb67698bc69c124",
+  "blender": "5.3.1",
+  "build": "6dba84d904e6",
+  "engine": "CYCLES",
+  "device": "CPU",
+  "samples": 32,
+  "seed": 0,
+  "adaptive": false,
+  "denoise": false,
+  "view": "Standard",
+  "look": "None",
+  "exposure": 0.0,
+  "gamma": 1.0,
+  "display": "sRGB",
+  "world": [
+    0.02500000037252903,
+    0.02500000037252903,
+    0.02500000037252903
+  ],
+  "light": [
+    6,
+    -8,
+    1.5,
+    "+Y",
+    10.0,
+    1800.0
+  ],
+  "base_rgb": [
+    0.72,
+    0.72,
+    0.72
+  ],
+  "eye": [
+    6,
+    -22,
+    1.5
+  ],
+  "target": [
+    6,
+    0,
+    1.5
+  ],
+  "span": 20,
+  "resolution": [
+    1024,
+    768
+  ]
+}

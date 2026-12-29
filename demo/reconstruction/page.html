@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Southampton · CityForge field studies</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:15px/1.5 system-ui;color:#172e34;background:#fcfbf6}
+header,nav,footer,.tools,.line{display:flex;align-items:center;flex-wrap:wrap;gap:6px}
+header,footer,.line{justify-content:space-between}header{padding:16px 3%;border-bottom:1px solid #d6ddd6}
+strong{font:bold 27px Georgia;letter-spacing:-1px}small{font:600 11px monospace;text-transform:uppercase;letter-spacing:1.3px;color:#ad562b}
+header small{margin-left:13px}button,a{font:600 14px system-ui;cursor:pointer;color:inherit;padding:10px 15px;border-radius:24px;background:none;border:1px solid transparent;text-decoration:none}
+button:hover,a:hover{background:#d9e8e2}button.on{background:#173d42;color:white}
+main{display:grid;grid-template-columns:minmax(0,1fr) 358px;min-height:calc(100svh - 78px)}
+section{position:relative;background:radial-gradient(ellipse at 48% 42%,#f7faf6,#d1e0de)}#stage{position:absolute;inset:0}canvas{display:block}
+.tools,footer{position:absolute;left:3%;right:3%;justify-content:space-between}.tools{top:18px}footer{bottom:20px;font:12px monospace}.tools nav,#reset{background:#fcfbf6;border-radius:30px;padding:4px}#reset{padding:12px 17px}
+aside{padding:5vh 30px 22px;border-left:1px solid #d6ddd6}h1{font:44px/1 Georgia;letter-spacing:-1.6px;margin:16px 0}
+p{color:#41595a}#caption{min-height:66px}.line{font-size:14px;border-top:1px solid #d6ddd6;padding:9px 0}
+b{font-variant-numeric:tabular-nums}#bars{margin:18px 0 15px}.bar{height:6px;border-radius:4px;background:#176873;margin:0 0 9px}
+#flatbar{background:#b88153}#note{font-size:13px}#credit{font-size:11px;color:#536b6c}a{display:inline-block;border-color:#c4d3d0}
+#key{display:flex;align-items:center;gap:9px}i{display:inline-block;width:105px;height:9px;border-radius:5px}
+@media(max-width:900px){main{display:block}section{height:62svh;min-height:410px}aside{padding:25px}header{padding:10px 4%}button,#reset{font-size:12px;padding:9px}footer{font-size:11px}header small{font-size:10px}#caption{min-height:0}h1{font-size:36px}}
+</style>
+<header><div><strong>CityForge</strong><small>Southampton / 03</small></div><nav><button id="st_marys">St Mary’s Church</button><button id="bargate">Bargate</button></nav></header>
+<main><section><div id="stage"></div><div class="tools"><nav><button id="roof">3D draft</button><button id="samples">LiDAR</button><button id="error">Error map</button></nav><button id="reset">Reset</button></div>
+<footer><span id="key"></span><span id="hint"></span></footer></section>
+<aside><small id="type">Automatic reconstruction</small><h1 id="name"></h1><p id="caption"></p>
+<div class="line">Footprint <b id="area"></b></div><div class="line">Model peak <b id="height"></b></div><div class="line">Sampled peak <b id="peak"></b></div>
+<div id="bars"><small>Mean absolute error</small><div class="line">Reconstructed <b id="fit"></b></div><div class="bar" id="fitbar"></div><div class="line">Flat roof <b id="flat"></b></div><div class="bar" id="flatbar"></div></div>
+<p id="note"></p><a id="save">Download draft GLB ↓</a><p id="credit"></p></aside></main>
+<script>window.DATA=__DATA__</script><script>__APP__</script></html>

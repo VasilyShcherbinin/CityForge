@@ -1,0 +1,128 @@
+{
+  "params": {
+    "ridge": 19.062,
+    "eaves": 12.807,
+    "aisle_height": 8.383,
+    "tower_height": 35.524,
+    "peak": 53.28,
+    "width": 11.97,
+    "length": 48.847,
+    "tower_width": 8.762,
+    "lancet_pitch_fraction": 0.1845,
+    "central_rise_fraction": 1.009,
+    "outer_rise_fraction": 0.8671
+  },
+  "diagnostics": {
+    "origin_xy_m": [
+      16.037128,
+      -31.666386
+    ],
+    "axis_xy": [
+      0.99671722,
+      -0.08096159
+    ],
+    "cells_sha256": "5ec8b35b539278559e81562a8d3f96fbe6d0e09555aa163c73c5ef1a1b2fe5d6",
+    "footprint_sha256": "56cbfcd98c180d5bb4d44d56d5f6c7ddcdb333360d1dbb1fde94800e0d8e6095",
+    "cell_count": 1105,
+    "samples": {
+      "ridge": {
+        "count": 11,
+        "p10_p90_m": [
+          18.98,
+          19.25
+        ]
+      },
+      "aisle_height": {
+        "count": 88,
+        "p10_p90_m": [
+          8.224,
+          8.472
+        ]
+      },
+      "slope_heights": {
+        "count": 178,
+        "p10_p90_m": [
+          14.492,
+          18.066
+        ]
+      },
+      "tower_height": {
+        "count": 17,
+        "p10_p90_m": [
+          23.559,
+          42.143
+        ]
+      },
+      "tower_all": {
+        "count": 79,
+        "p10_p90_m": [
+          0,
+          47.481
+        ]
+      }
+    },
+    "slope_rise_per_m": 1.09,
+    "tower_top_pair_m": [
+      53.165,
+      53.28
+    ],
+    "uncertainty": [
+      "Eaves extrapolate interior slopes to the mapped west-front width.",
+      "Tower shoulder is a weak proxy from side strips with mixed returns.",
+      "The highest supported cell can miss a narrow finial."
+    ],
+    "lancets_sha256": "d1f11decae4e6ddf82a0fb561de4504a0dfde36bf5eac0702fc3192af11cbd86"
+  },
+  "site": "st_marys",
+  "status": "study",
+  "controls": {
+    "version": 1,
+    "site": "st_marys",
+    "source": "5ec8b35b539278559e81562a8d3f96fbe6d0e09555aa163c73c5ef1a1b2fe5d6",
+    "values": {
+      "peak": 53.28,
+      "tower_height": 35.524,
+      "ridge": 19.062
+    }
+  },
+  "limits": {
+    "peak": [
+      "Finial",
+      49,
+      63
+    ],
+    "tower_height": [
+      "Tower shoulder",
+      31,
+      39
+    ],
+    "ridge": [
+      "Nave ridge",
+      17,
+      21
+    ]
+  },
+  "glb_sha256": "6f8edf34f2af19c106e3cec655266e14fdf4c90910c4d76c984b4c0a54441319",
+  "triangles": {
+    "Aisles": 53640,
+    "Baptistery": 3200,
+    "EastLancets": 3228,
+    "Nave": 31522,
+    "NaveRoof": 572,
+    "SouthDoor": 3420,
+    "Spire": 7704,
+    "Stair": 268,
+    "Tower": 42646,
+    "Transepts": 17310,
+    "Vestries": 13116
+  },
+  "errors": 0,
+  "warnings": 0,
+  "in_sample": {
+    "count": 1105,
+    "uncovered": 1,
+    "mae_m": 2.2586622187775838,
+    "bias_m": 1.2035906509578913,
+    "p90_m": 3.800081716857148
+  }
+}

@@ -1,0 +1,1791 @@
+{
+  "relation/11488577": {
+    "building:levels": "5"
+  },
+  "relation/13044431": {
+    "office": "estate_agent"
+  },
+  "relation/13044432": {
+    "amenity": "school"
+  },
+  "relation/3367404": {
+    "amenity": "parking"
+  },
+  "relation/3369797": {
+    "amenity": "townhall",
+    "historic": "yes"
+  },
+  "relation/366200": {
+    "building:levels": "5"
+  },
+  "relation/7299940": {
+    "building:levels": "10"
+  },
+  "way/100024764": {
+    "tourism": "hotel"
+  },
+  "way/1043468564": {
+    "office": "security"
+  },
+  "way/10522631": {
+    "shop": "supermarket"
+  },
+  "way/10759077": {
+    "building:levels": "9"
+  },
+  "way/1116357734": {
+    "tourism": "hotel"
+  },
+  "way/115678552": {
+    "tourism": "hotel"
+  },
+  "way/1187552918": {
+    "building:levels": "4"
+  },
+  "way/1208480917": {
+    "building:levels": "6"
+  },
+  "way/1237518610": {
+    "office": "security"
+  },
+  "way/128360612": {
+    "office": "yes"
+  },
+  "way/128360613": {
+    "office": "yes"
+  },
+  "way/128360615": {
+    "amenity": "ferry_terminal",
+    "shop": "travel_agency"
+  },
+  "way/128360617": {
+    "office": "yes"
+  },
+  "way/128360618": {
+    "building:levels": "3",
+    "office": "company",
+    "roof:levels": "0",
+    "roof:shape": "gabled"
+  },
+  "way/129851881": {
+    "amenity": "cafe"
+  },
+  "way/129851884": {
+    "amenity": "toilets"
+  },
+  "way/1351664650": {
+    "building:levels": "27"
+  },
+  "way/1352983980": {
+    "amenity": "shelter"
+  },
+  "way/1354212906": {
+    "house": "terraced"
+  },
+  "way/1354212907": {
+    "house": "terraced"
+  },
+  "way/1354212908": {
+    "house": "terraced"
+  },
+  "way/1354212909": {
+    "house": "terraced"
+  },
+  "way/1354212910": {
+    "house": "terraced"
+  },
+  "way/1354212911": {
+    "house": "terraced"
+  },
+  "way/1354212912": {
+    "house": "terraced"
+  },
+  "way/1354212913": {
+    "house": "terraced"
+  },
+  "way/1354212914": {
+    "house": "terraced"
+  },
+  "way/1354212915": {
+    "house": "terraced"
+  },
+  "way/1354212916": {
+    "house": "terraced"
+  },
+  "way/1354212917": {
+    "house": "terraced"
+  },
+  "way/1354212918": {
+    "house": "terraced"
+  },
+  "way/1354212919": {
+    "house": "terraced"
+  },
+  "way/1354212920": {
+    "house": "terraced"
+  },
+  "way/1354212921": {
+    "house": "terraced"
+  },
+  "way/1354229757": {
+    "building:levels": "4"
+  },
+  "way/1359088680": {
+    "building:levels": "4"
+  },
+  "way/1359091476": {
+    "building:levels": "4"
+  },
+  "way/142235663": {
+    "shop": "vacant"
+  },
+  "way/142345181": {
+    "office": "estate_agent"
+  },
+  "way/142345182": {
+    "shop": "massage"
+  },
+  "way/142797406": {
+    "amenity": "pub"
+  },
+  "way/143044794": {
+    "disused:shop": "newsagent"
+  },
+  "way/143044797": {
+    "building:levels": "3",
+    "shop": "clothes"
+  },
+  "way/143064779": {
+    "tourism": "hotel"
+  },
+  "way/143105854": {
+    "tourism": "hotel"
+  },
+  "way/1453003109": {
+    "amenity": "bus_station"
+  },
+  "way/145965269": {
+    "building:levels": "2",
+    "shop": "sports"
+  },
+  "way/146617555": {
+    "amenity": "post_depot"
+  },
+  "way/146617569": {
+    "amenity": "bank"
+  },
+  "way/146618372": {
+    "amenity": "pharmacy"
+  },
+  "way/146620408": {
+    "building:levels": "7",
+    "tourism": "apartment"
+  },
+  "way/146620412": {
+    "building:levels": "12"
+  },
+  "way/146620418": {
+    "building:levels": "4"
+  },
+  "way/146620419": {
+    "building:levels": "5"
+  },
+  "way/1508655782": {
+    "house": "terraced"
+  },
+  "way/1508655795": {
+    "house": "terraced"
+  },
+  "way/1508655796": {
+    "house": "terraced"
+  },
+  "way/1508655797": {
+    "house": "terraced"
+  },
+  "way/1522865803": {
+    "house": "terraced"
+  },
+  "way/1522865804": {
+    "house": "terraced"
+  },
+  "way/1522865805": {
+    "house": "terraced"
+  },
+  "way/1522865806": {
+    "house": "terraced"
+  },
+  "way/1522865807": {
+    "house": "terraced"
+  },
+  "way/1522865808": {
+    "house": "terraced"
+  },
+  "way/1522867693": {
+    "house": "terraced"
+  },
+  "way/1522867694": {
+    "house": "terraced"
+  },
+  "way/1522867695": {
+    "house": "terraced"
+  },
+  "way/1522867696": {
+    "house": "terraced"
+  },
+  "way/1522867698": {
+    "house": "terraced"
+  },
+  "way/1522867699": {
+    "house": "terraced"
+  },
+  "way/1522869246": {
+    "house": "terraced"
+  },
+  "way/1522869247": {
+    "house": "terraced"
+  },
+  "way/1522869250": {
+    "house": "terraced"
+  },
+  "way/1522869251": {
+    "house": "terraced"
+  },
+  "way/1522869252": {
+    "house": "terraced"
+  },
+  "way/1522869253": {
+    "house": "terraced"
+  },
+  "way/1522869254": {
+    "house": "terraced"
+  },
+  "way/1522869255": {
+    "house": "terraced"
+  },
+  "way/153481042": {
+    "shop": "variety_store"
+  },
+  "way/153481052": {
+    "building:levels": "3",
+    "disused:shop": "yes",
+    "roof:levels": "0"
+  },
+  "way/153482296": {
+    "building:levels": "3",
+    "roof:shape": "flat"
+  },
+  "way/153482298": {
+    "building:levels": "3",
+    "roof:levels": "0",
+    "roof:shape": "flat"
+  },
+  "way/153482301": {
+    "building:levels": "3",
+    "roof:levels": "0",
+    "roof:shape": "flat"
+  },
+  "way/153482304": {
+    "building:levels": "3",
+    "roof:levels": "0",
+    "roof:shape": "flat"
+  },
+  "way/153482311": {
+    "building:levels": "3",
+    "roof:levels": "0",
+    "roof:shape": "flat"
+  },
+  "way/153482312": {
+    "building:levels": "3",
+    "roof:levels": "0",
+    "roof:shape": "flat"
+  },
+  "way/153483425": {
+    "building:levels": "3"
+  },
+  "way/153484861": {
+    "shop": "supermarket"
+  },
+  "way/153725122": {
+    "building:levels": "4",
+    "roof:levels": "0",
+    "roof:shape": "flat"
+  },
+  "way/168318587": {
+    "amenity": "fast_food"
+  },
+  "way/168318588": {
+    "amenity": "restaurant"
+  },
+  "way/168802129": {
+    "amenity": "bar"
+  },
+  "way/168802130": {
+    "shop": "clothes"
+  },
+  "way/168802132": {
+    "amenity": "nightclub"
+  },
+  "way/168802134": {
+    "amenity": "fast_food"
+  },
+  "way/168802136": {
+    "amenity": "restaurant"
+  },
+  "way/171622998": {
+    "shop": "convenience"
+  },
+  "way/183433983": {
+    "building:levels": "4"
+  },
+  "way/183433985": {
+    "amenity": "restaurant"
+  },
+  "way/183434003": {
+    "amenity": "restaurant"
+  },
+  "way/183440539": {
+    "amenity": "pub"
+  },
+  "way/183440541": {
+    "amenity": "restaurant"
+  },
+  "way/183440543": {
+    "amenity": "pub"
+  },
+  "way/183440556": {
+    "building:levels": "3"
+  },
+  "way/183440559": {
+    "amenity": "restaurant"
+  },
+  "way/183440561": {
+    "amenity": "dentist"
+  },
+  "way/183440565": {
+    "amenity": "fast_food"
+  },
+  "way/183440566": {
+    "amenity": "restaurant"
+  },
+  "way/183440570": {
+    "amenity": "cafe"
+  },
+  "way/183445882": {
+    "amenity": "bar"
+  },
+  "way/183445883": {
+    "amenity": "bar"
+  },
+  "way/183445885": {
+    "amenity": "restaurant"
+  },
+  "way/183445904": {
+    "building:levels": "3"
+  },
+  "way/183445905": {
+    "amenity": "pub"
+  },
+  "way/183446604": {
+    "amenity": "restaurant"
+  },
+  "way/183446605": {
+    "amenity": "bar"
+  },
+  "way/183446606": {
+    "amenity": "pub"
+  },
+  "way/183446610": {
+    "building:levels": "3"
+  },
+  "way/183446612": {
+    "building:levels": "3"
+  },
+  "way/183446614": {
+    "building:levels": "3"
+  },
+  "way/183446617": {
+    "building:levels": "3"
+  },
+  "way/183446621": {
+    "building:levels": "3"
+  },
+  "way/183446623": {
+    "building:levels": "3"
+  },
+  "way/183446625": {
+    "building:levels": "3"
+  },
+  "way/183446628": {
+    "building:levels": "3"
+  },
+  "way/183447688": {
+    "amenity": "bar"
+  },
+  "way/183447693": {
+    "building:levels": "3"
+  },
+  "way/183447700": {
+    "building:levels": "3"
+  },
+  "way/183447703": {
+    "building:levels": "3"
+  },
+  "way/183447708": {
+    "office": "lawyer"
+  },
+  "way/183447713": {
+    "building:levels": "3"
+  },
+  "way/183447717": {
+    "building:levels": "2",
+    "roof:levels": "1"
+  },
+  "way/183447723": {
+    "building:levels": "2",
+    "roof:levels": "1"
+  },
+  "way/183447733": {
+    "amenity": "bar"
+  },
+  "way/183447742": {
+    "shop": "hairdresser"
+  },
+  "way/183492583": {
+    "building:levels": "2"
+  },
+  "way/183492586": {
+    "amenity": "events_venue"
+  },
+  "way/183497586": {
+    "shop": "vacant"
+  },
+  "way/183497594": {
+    "amenity": "pub"
+  },
+  "way/183497597": {
+    "amenity": "restaurant"
+  },
+  "way/183497601": {
+    "amenity": "pub"
+  },
+  "way/183497612": {
+    "amenity": "restaurant"
+  },
+  "way/183497615": {
+    "shop": "vacant"
+  },
+  "way/183691393": {
+    "building:levels": "4"
+  },
+  "way/183691403": {
+    "amenity": "restaurant"
+  },
+  "way/183691405": {
+    "amenity": "pub"
+  },
+  "way/183691407": {
+    "amenity": "restaurant"
+  },
+  "way/183691509": {
+    "building:levels": "4"
+  },
+  "way/183691877": {
+    "amenity": "restaurant"
+  },
+  "way/183692905": {
+    "amenity": "bar"
+  },
+  "way/183692906": {
+    "amenity": "restaurant"
+  },
+  "way/183692909": {
+    "shop": "convenience"
+  },
+  "way/183692910": {
+    "amenity": "restaurant",
+    "building:levels": "3"
+  },
+  "way/183692911": {
+    "amenity": "restaurant"
+  },
+  "way/183692914": {
+    "amenity": "stripclub"
+  },
+  "way/183760347": {
+    "building:levels": "2"
+  },
+  "way/183772279": {
+    "amenity": "pub"
+  },
+  "way/183772288": {
+    "tourism": "hotel"
+  },
+  "way/183772294": {
+    "amenity": "restaurant"
+  },
+  "way/183772303": {
+    "office": "employment_agency"
+  },
+  "way/184065024": {
+    "building:levels": "5"
+  },
+  "way/184117625": {
+    "amenity": "pub"
+  },
+  "way/184117628": {
+    "amenity": "place_of_worship",
+    "religion": "christian"
+  },
+  "way/184117630": {
+    "building:levels": "3"
+  },
+  "way/184117645": {
+    "building:use": "museum",
+    "tourism": "museum"
+  },
+  "way/184117666": {
+    "building:levels": "3"
+  },
+  "way/184117986": {
+    "amenity": "pub"
+  },
+  "way/184117987": {
+    "building:levels": "13"
+  },
+  "way/184117994": {
+    "building:levels": "3"
+  },
+  "way/184118517": {
+    "building:material": "brick"
+  },
+  "way/184118527": {
+    "building:material": "brick"
+  },
+  "way/184118530": {
+    "building:material": "brick"
+  },
+  "way/184118531": {
+    "building:material": "brick"
+  },
+  "way/184118533": {
+    "building:material": "brick"
+  },
+  "way/184120200": {
+    "tourism": "hotel"
+  },
+  "way/184120201": {
+    "tourism": "museum"
+  },
+  "way/184120205": {
+    "building:levels": "4"
+  },
+  "way/184120222": {
+    "amenity": "bar"
+  },
+  "way/184122066": {
+    "shop": "car"
+  },
+  "way/184122073": {
+    "shop": "car"
+  },
+  "way/184122094": {
+    "shop": "motorcycle"
+  },
+  "way/184266761": {
+    "amenity": "restaurant"
+  },
+  "way/184266765": {
+    "amenity": "restaurant",
+    "building:levels": "1-4"
+  },
+  "way/184267129": {
+    "amenity": "childcare"
+  },
+  "way/184267130": {
+    "shop": "convenience"
+  },
+  "way/184267132": {
+    "amenity": "pub"
+  },
+  "way/184267146": {
+    "shop": "convenience"
+  },
+  "way/184267150": {
+    "building:levels": "5"
+  },
+  "way/184282213": {
+    "building:levels": "4"
+  },
+  "way/184282214": {
+    "building:levels": "9"
+  },
+  "way/184282216": {
+    "building:levels": "4"
+  },
+  "way/184282217": {
+    "building:levels": "4"
+  },
+  "way/184342424": {
+    "building:levels": "7"
+  },
+  "way/184342425": {
+    "building:levels": "5"
+  },
+  "way/184342426": {
+    "building:levels": "5"
+  },
+  "way/184354980": {
+    "building:levels": "4"
+  },
+  "way/184354990": {
+    "amenity": "restaurant",
+    "building:levels": "3"
+  },
+  "way/184354993": {
+    "building:levels": "4"
+  },
+  "way/184354994": {
+    "building:levels": "4"
+  },
+  "way/184356095": {
+    "amenity": "pub"
+  },
+  "way/184356105": {
+    "building:levels": "9"
+  },
+  "way/184356108": {
+    "building:material": "brick"
+  },
+  "way/184359496": {
+    "building:levels": "9"
+  },
+  "way/184359498": {
+    "building:levels": "5"
+  },
+  "way/184359499": {
+    "building:levels": "4"
+  },
+  "way/184359502": {
+    "building:levels": "3"
+  },
+  "way/184359504": {
+    "building:levels": "6"
+  },
+  "way/184359507": {
+    "building:levels": "5"
+  },
+  "way/184359508": {
+    "building:levels": "2"
+  },
+  "way/184359510": {
+    "building:levels": "26",
+    "height": "80",
+    "roof:shape": "flat"
+  },
+  "way/184359516": {
+    "building:levels": "1"
+  },
+  "way/184894178": {
+    "building:levels": "3",
+    "roof:levels": "1",
+    "roof:shape": "double_saltbox"
+  },
+  "way/185004142": {
+    "amenity": "pub"
+  },
+  "way/185004147": {
+    "building:levels": "3"
+  },
+  "way/185010580": {
+    "amenity": "pub"
+  },
+  "way/185278384": {
+    "building:levels": "3"
+  },
+  "way/185281223": {
+    "amenity": "place_of_worship",
+    "religion": "christian"
+  },
+  "way/185281233": {
+    "building:levels": "3"
+  },
+  "way/185299947": {
+    "building:levels": "3"
+  },
+  "way/185305550": {
+    "amenity": "place_of_worship",
+    "religion": "christian"
+  },
+  "way/185317826": {
+    "amenity": "pub"
+  },
+  "way/185318669": {
+    "amenity": "restaurant"
+  },
+  "way/185765681": {
+    "house": "terraced"
+  },
+  "way/185765683": {
+    "house": "terraced"
+  },
+  "way/187160767": {
+    "shop": "alcohol"
+  },
+  "way/187420295": {
+    "amenity": "place_of_worship",
+    "religion": "christian"
+  },
+  "way/187709514": {
+    "shop": "convenience"
+  },
+  "way/188728637": {
+    "building:levels": "3",
+    "roof:levels": "1",
+    "roof:shape": "double_saltbox"
+  },
+  "way/188728641": {
+    "building:levels": "2",
+    "roof:levels": "2",
+    "roof:shape": "half-hipped"
+  },
+  "way/188728667": {
+    "building:levels": "2",
+    "roof:levels": "2",
+    "roof:shape": "gabled"
+  },
+  "way/188728668": {
+    "building:levels": "2",
+    "roof:levels": "2",
+    "roof:shape": "gabled"
+  },
+  "way/188728672": {
+    "building:levels": "2",
+    "roof:levels": "2",
+    "roof:shape": "gabled"
+  },
+  "way/188728698": {
+    "building:levels": "2",
+    "roof:levels": "1",
+    "roof:shape": "gabled"
+  },
+  "way/190117928": {
+    "building:use": "school"
+  },
+  "way/190131443": {
+    "building:levels": "2"
+  },
+  "way/190131447": {
+    "office": "company"
+  },
+  "way/190393731": {
+    "shop": "dry_cleaning"
+  },
+  "way/190393734": {
+    "shop": "hairdresser"
+  },
+  "way/190393740": {
+    "shop": "bakery"
+  },
+  "way/190393745": {
+    "shop": "greengrocer"
+  },
+  "way/190393749": {
+    "amenity": "cafe"
+  },
+  "way/190393752": {
+    "shop": "convenience"
+  },
+  "way/190393756": {
+    "amenity": "pub"
+  },
+  "way/190393760": {
+    "shop": "bookmaker"
+  },
+  "way/190393762": {
+    "amenity": "fast_food"
+  },
+  "way/190393767": {
+    "amenity": "pub"
+  },
+  "way/190393770": {
+    "shop": "funeral_directors"
+  },
+  "way/190393774": {
+    "shop": "clothes"
+  },
+  "way/190393777": {
+    "amenity": "fast_food"
+  },
+  "way/190393781": {
+    "amenity": "fast_food"
+  },
+  "way/190393789": {
+    "amenity": "fast_food"
+  },
+  "way/190393815": {
+    "amenity": "pub"
+  },
+  "way/190393829": {
+    "shop": "greengrocer"
+  },
+  "way/190710068": {
+    "amenity": "police"
+  },
+  "way/191972361": {
+    "shop": "charity"
+  },
+  "way/191972362": {
+    "disused:shop": "variety_store"
+  },
+  "way/191972363": {
+    "shop": "electronics"
+  },
+  "way/191972364": {
+    "shop": "furniture"
+  },
+  "way/191972365": {
+    "shop": "toys"
+  },
+  "way/191972366": {
+    "shop": "sports"
+  },
+  "way/191972367": {
+    "shop": "outdoor"
+  },
+  "way/191972368": {
+    "shop": "sports"
+  },
+  "way/191972369": {
+    "building:levels": "2",
+    "shop": "supermarket"
+  },
+  "way/191972370": {
+    "shop": "baby_goods"
+  },
+  "way/191972371": {
+    "shop": "clothes"
+  },
+  "way/191972372": {
+    "amenity": "pharmacy"
+  },
+  "way/191972373": {
+    "shop": "catalogue"
+  },
+  "way/191973284": {
+    "shop": "kitchen"
+  },
+  "way/191973285": {
+    "shop": "bed"
+  },
+  "way/191973287": {
+    "shop": "interior_decoration"
+  },
+  "way/191973289": {
+    "shop": "alcohol"
+  },
+  "way/194171542": {
+    "amenity": "bar"
+  },
+  "way/194171544": {
+    "amenity": "restaurant"
+  },
+  "way/194171548": {
+    "shop": "vacant"
+  },
+  "way/194171550": {
+    "tourism": "guest_house"
+  },
+  "way/194171554": {
+    "amenity": "fast_food"
+  },
+  "way/194171560": {
+    "tourism": "guest_house"
+  },
+  "way/194171561": {
+    "amenity": "restaurant"
+  },
+  "way/194171563": {
+    "tourism": "guest_house"
+  },
+  "way/194171570": {
+    "shop": "yes"
+  },
+  "way/194171571": {
+    "tourism": "guest_house"
+  },
+  "way/194171576": {
+    "amenity": "restaurant"
+  },
+  "way/194171577": {
+    "amenity": "restaurant"
+  },
+  "way/194171578": {
+    "shop": "convenience"
+  },
+  "way/194171579": {
+    "amenity": "restaurant"
+  },
+  "way/194218344": {
+    "tourism": "guest_house"
+  },
+  "way/194218345": {
+    "tourism": "guest_house"
+  },
+  "way/194218355": {
+    "tourism": "guest_house"
+  },
+  "way/211747577": {
+    "amenity": "restaurant",
+    "building:levels": "3"
+  },
+  "way/211762731": {
+    "office": "company"
+  },
+  "way/217749398": {
+    "building:levels": "5"
+  },
+  "way/217749937": {
+    "building:levels": "5"
+  },
+  "way/217751346": {
+    "amenity": "restaurant"
+  },
+  "way/217754455": {
+    "building:levels": "5"
+  },
+  "way/217780214": {
+    "building:levels": "4",
+    "shop": "convenience"
+  },
+  "way/218436321": {
+    "building:levels": "4"
+  },
+  "way/218458856": {
+    "building:levels": "7"
+  },
+  "way/218461028": {
+    "building:levels": "5"
+  },
+  "way/218461147": {
+    "building:levels": "7"
+  },
+  "way/218462038": {
+    "building:levels": "8"
+  },
+  "way/218462039": {
+    "building:levels": "8"
+  },
+  "way/218462091": {
+    "building:levels": "6"
+  },
+  "way/220308565": {
+    "shop": "convenience"
+  },
+  "way/226706902": {
+    "amenity": "social_facility"
+  },
+  "way/23230406": {
+    "shop": "supermarket"
+  },
+  "way/235477874": {
+    "building:levels": "4"
+  },
+  "way/235660297": {
+    "amenity": "place_of_worship",
+    "religion": "christian"
+  },
+  "way/236552633": {
+    "office": "yes"
+  },
+  "way/236552634": {
+    "shop": "car_repair"
+  },
+  "way/250756944": {
+    "shop": "mall"
+  },
+  "way/251061517": {
+    "tourism": "museum"
+  },
+  "way/251421571": {
+    "shop": "mall"
+  },
+  "way/251428038": {
+    "amenity": "pub"
+  },
+  "way/251428042": {
+    "amenity": "theatre"
+  },
+  "way/251430771": {
+    "height": "47.5"
+  },
+  "way/251430776": {
+    "amenity": "studio"
+  },
+  "way/251431802": {
+    "amenity": "parking"
+  },
+  "way/251744539": {
+    "amenity": "ice_cream",
+    "shop": "ice_cream"
+  },
+  "way/251744543": {
+    "amenity": "pub"
+  },
+  "way/254490069": {
+    "tourism": "guest_house"
+  },
+  "way/257972425": {
+    "office": "yes"
+  },
+  "way/262730624": {
+    "historic": "ruins"
+  },
+  "way/262730631": {
+    "historic": "building"
+  },
+  "way/27047528": {
+    "amenity": "library",
+    "building:levels": "3"
+  },
+  "way/27047683": {
+    "building:levels": "3"
+  },
+  "way/27050359": {
+    "historic": "yes"
+  },
+  "way/27143730": {
+    "amenity": "parking"
+  },
+  "way/27143799": {
+    "amenity": "parking"
+  },
+  "way/27236416": {
+    "amenity": "parking"
+  },
+  "way/27334243": {
+    "amenity": "place_of_worship",
+    "religion": "christian"
+  },
+  "way/27343029": {
+    "amenity": "cafe"
+  },
+  "way/27896451": {
+    "building:levels": "7",
+    "roof:levels": "0",
+    "roof:shape": "flat"
+  },
+  "way/284137301": {
+    "office": "yes"
+  },
+  "way/284716570": {
+    "building:levels": "3"
+  },
+  "way/284716572": {
+    "building:levels": "3"
+  },
+  "way/30063400": {
+    "tourism": "hotel"
+  },
+  "way/30073931": {
+    "building:levels": "3"
+  },
+  "way/30074273": {
+    "tourism": "hotel"
+  },
+  "way/303443891": {
+    "office": "estate_agent"
+  },
+  "way/30556258": {
+    "amenity": "community_centre"
+  },
+  "way/30914400": {
+    "shop": "furniture"
+  },
+  "way/30914416": {
+    "building:levels": "5"
+  },
+  "way/30914539": {
+    "amenity": "restaurant"
+  },
+  "way/31119323": {
+    "building:levels": "3"
+  },
+  "way/31119357": {
+    "building:levels": "13",
+    "height": "46"
+  },
+  "way/31119372": {
+    "building:levels": "5"
+  },
+  "way/31119377": {
+    "building:levels": "17",
+    "height": "52"
+  },
+  "way/31861773": {
+    "amenity": "parking"
+  },
+  "way/31861783": {
+    "tourism": "museum"
+  },
+  "way/338771745": {
+    "building:levels": "2"
+  },
+  "way/338771748": {
+    "building:levels": "2"
+  },
+  "way/345727074": {
+    "amenity": "place_of_worship",
+    "religion": "christian"
+  },
+  "way/345727075": {
+    "shop": "car_repair"
+  },
+  "way/358516162": {
+    "amenity": "restaurant"
+  },
+  "way/358519431": {
+    "amenity": "restaurant"
+  },
+  "way/358525250": {
+    "tourism": "hotel"
+  },
+  "way/360082163": {
+    "amenity": "restaurant"
+  },
+  "way/360168469": {
+    "amenity": "restaurant"
+  },
+  "way/360168476": {
+    "amenity": "pub"
+  },
+  "way/365057061": {
+    "amenity": "bank"
+  },
+  "way/365057062": {
+    "amenity": "gambling"
+  },
+  "way/365061654": {
+    "amenity": "cafe"
+  },
+  "way/365064450": {
+    "shop": "bookmaker"
+  },
+  "way/365064451": {
+    "amenity": "restaurant"
+  },
+  "way/365064454": {
+    "shop": "beauty"
+  },
+  "way/365064455": {
+    "shop": "hairdresser"
+  },
+  "way/365067953": {
+    "shop": "bookmaker"
+  },
+  "way/365067955": {
+    "amenity": "bank"
+  },
+  "way/367779305": {
+    "building:levels": "4"
+  },
+  "way/368692183": {
+    "building:levels": "6",
+    "roof:levels": "0"
+  },
+  "way/368693693": {
+    "amenity": "childcare"
+  },
+  "way/368694255": {
+    "amenity": "pub"
+  },
+  "way/368695143": {
+    "shop": "convenience"
+  },
+  "way/368697853": {
+    "building:levels": "3"
+  },
+  "way/368699160": {
+    "building:levels": "3"
+  },
+  "way/372642125": {
+    "building:levels": "5",
+    "office": "yes"
+  },
+  "way/37375880": {
+    "amenity": "ferry_terminal"
+  },
+  "way/374166447": {
+    "office": "company"
+  },
+  "way/374166448": {
+    "office": "company"
+  },
+  "way/380000345": {
+    "shop": "supermarket"
+  },
+  "way/382215627": {
+    "shop": "convenience"
+  },
+  "way/382216375": {
+    "office": "yes"
+  },
+  "way/392486985": {
+    "amenity": "community_centre"
+  },
+  "way/395874324": {
+    "amenity": "restaurant",
+    "building:levels": "8"
+  },
+  "way/396966966": {
+    "amenity": "restaurant"
+  },
+  "way/396967722": {
+    "amenity": "restaurant"
+  },
+  "way/396968976": {
+    "amenity": "restaurant"
+  },
+  "way/396968978": {
+    "shop": "games"
+  },
+  "way/396969423": {
+    "tourism": "gallery"
+  },
+  "way/396969917": {
+    "amenity": "bar"
+  },
+  "way/396970757": {
+    "shop": "hairdresser"
+  },
+  "way/396970862": {
+    "amenity": "pub"
+  },
+  "way/397547291": {
+    "amenity": "nightclub"
+  },
+  "way/398543872": {
+    "amenity": "place_of_worship",
+    "religion": "christian"
+  },
+  "way/399380293": {
+    "building:levels": "7",
+    "tourism": "apartment"
+  },
+  "way/445594426": {
+    "historic": "building"
+  },
+  "way/460175487": {
+    "building:levels": "4"
+  },
+  "way/48197567": {
+    "office": "Maritime & Coastguard Agency"
+  },
+  "way/48775316": {
+    "amenity": "public_building"
+  },
+  "way/50402670": {
+    "shop": "baby_goods"
+  },
+  "way/508688901": {
+    "building:levels": "10",
+    "tourism": "hotel"
+  },
+  "way/508718281": {
+    "building:levels": "3"
+  },
+  "way/508718282": {
+    "building:levels": "3"
+  },
+  "way/508718283": {
+    "building:levels": "3"
+  },
+  "way/508718284": {
+    "building:levels": "3"
+  },
+  "way/508718285": {
+    "building:levels": "3"
+  },
+  "way/509285795": {
+    "building:levels": "7"
+  },
+  "way/509286281": {
+    "building:levels": "3"
+  },
+  "way/509291786": {
+    "building:levels": "16",
+    "height": "43",
+    "roof:shape": "flat"
+  },
+  "way/509291787": {
+    "amenity": "bar"
+  },
+  "way/509291788": {
+    "building:levels": "8"
+  },
+  "way/509295082": {
+    "building:levels": "3",
+    "shop": "hairdresser"
+  },
+  "way/516805504": {
+    "building:levels": "11"
+  },
+  "way/519433062": {
+    "building:levels": "3",
+    "roof:levels": "0",
+    "roof:shape": "flat"
+  },
+  "way/519439070": {
+    "tourism": "yes"
+  },
+  "way/53541760": {
+    "building:levels": "8"
+  },
+  "way/53669889": {
+    "building:levels": "3"
+  },
+  "way/53669900": {
+    "building:levels": "3"
+  },
+  "way/53669904": {
+    "building:levels": "4"
+  },
+  "way/53669908": {
+    "building:levels": "4",
+    "roof:shape": "flat"
+  },
+  "way/53669914": {
+    "building:levels": "5"
+  },
+  "way/53669936": {
+    "amenity": "cinema",
+    "building:levels": "2"
+  },
+  "way/53669937": {
+    "building:levels": "3",
+    "roof:shape": "gabled"
+  },
+  "way/587470495": {
+    "building:levels": "3"
+  },
+  "way/587470496": {
+    "building:levels": "1"
+  },
+  "way/587470497": {
+    "building:levels": "3"
+  },
+  "way/587470498": {
+    "building:levels": "2"
+  },
+  "way/587470499": {
+    "building:levels": "3"
+  },
+  "way/587470501": {
+    "building:levels": "3"
+  },
+  "way/587470502": {
+    "building:levels": "3"
+  },
+  "way/587470503": {
+    "building:levels": "3"
+  },
+  "way/59097312": {
+    "building:levels": "6",
+    "roof:levels": "0",
+    "roof:shape": "gabled",
+    "tourism": "hotel"
+  },
+  "way/66084295": {
+    "amenity": "place_of_worship",
+    "religion": "christian"
+  },
+  "way/688572746": {
+    "building:levels": "4",
+    "roof:shape": "flat"
+  },
+  "way/690061533": {
+    "craft": "signmaker"
+  },
+  "way/704358239": {
+    "amenity": "theatre"
+  },
+  "way/734764927": {
+    "amenity": "bar"
+  },
+  "way/734773348": {
+    "shop": "e-cigarette"
+  },
+  "way/734773356": {
+    "amenity": "restaurant"
+  },
+  "way/760026636": {
+    "amenity": "place_of_worship",
+    "religion": "christian"
+  },
+  "way/760245176": {
+    "shop": "convenience"
+  },
+  "way/760258615": {
+    "office": "yes"
+  },
+  "way/760501791": {
+    "shop": "funeral_directors"
+  },
+  "way/761569145": {
+    "amenity": "social_facility"
+  },
+  "way/772929891": {
+    "building:levels": "2"
+  },
+  "way/772929893": {
+    "building:levels": "2"
+  },
+  "way/772935488": {
+    "building:levels": "2"
+  },
+  "way/772944396": {
+    "amenity": "place_of_worship",
+    "religion": "christian"
+  },
+  "way/772944397": {
+    "amenity": "community_centre"
+  },
+  "way/772944633": {
+    "building:levels": "2"
+  },
+  "way/774629949": {
+    "amenity": "community_centre"
+  },
+  "way/774631938": {
+    "building:levels": "2"
+  },
+  "way/774631939": {
+    "building:levels": "2"
+  },
+  "way/774631940": {
+    "building:levels": "2"
+  },
+  "way/774631941": {
+    "building:levels": "2"
+  },
+  "way/774633302": {
+    "building:levels": "2"
+  },
+  "way/774633303": {
+    "building:levels": "2"
+  },
+  "way/774633304": {
+    "building:levels": "2"
+  },
+  "way/774633305": {
+    "building:levels": "2"
+  },
+  "way/774637969": {
+    "building:levels": "2"
+  },
+  "way/774637970": {
+    "building:levels": "2"
+  },
+  "way/774637971": {
+    "building:levels": "2"
+  },
+  "way/774637972": {
+    "building:levels": "2"
+  },
+  "way/774651788": {
+    "building:levels": "2"
+  },
+  "way/774651789": {
+    "building:levels": "2"
+  },
+  "way/774651790": {
+    "building:levels": "2"
+  },
+  "way/774651791": {
+    "building:levels": "2"
+  },
+  "way/774651792": {
+    "building:levels": "2"
+  },
+  "way/774651793": {
+    "building:levels": "2"
+  },
+  "way/774651794": {
+    "building:levels": "2"
+  },
+  "way/774651795": {
+    "building:levels": "2"
+  },
+  "way/774651796": {
+    "building:levels": "2"
+  },
+  "way/774651797": {
+    "building:levels": "2"
+  },
+  "way/78306579": {
+    "amenity": "nightclub"
+  },
+  "way/78342749": {
+    "amenity": "casino",
+    "building:levels": "4"
+  },
+  "way/794937653": {
+    "amenity": "cafe"
+  },
+  "way/794937654": {
+    "shop": "vacant"
+  },
+  "way/794937655": {
+    "amenity": "post_office"
+  },
+  "way/794937656": {
+    "office": "surveyor"
+  },
+  "way/794937657": {
+    "shop": "hairdresser"
+  },
+  "way/794937658": {
+    "shop": "hairdresser"
+  },
+  "way/794937659": {
+    "shop": "e-cigarette"
+  },
+  "way/794937660": {
+    "shop": "vacant"
+  },
+  "way/808509736": {
+    "amenity": "place_of_worship",
+    "religion": "christian"
+  },
+  "way/808901158": {
+    "shop": "car_repair"
+  },
+  "way/808901163": {
+    "amenity": "place_of_worship",
+    "religion": "christian"
+  },
+  "way/810714491": {
+    "shop": "convenience"
+  },
+  "way/813436802": {
+    "building:use": "apartments"
+  },
+  "way/814926726": {
+    "shop": "variety_store"
+  },
+  "way/814926727": {
+    "amenity": "fast_food"
+  },
+  "way/814926728": {
+    "amenity": "cafe"
+  },
+  "way/814926730": {
+    "shop": "beauty"
+  },
+  "way/814926731": {
+    "shop": "optician"
+  },
+  "way/814926732": {
+    "shop": "beauty"
+  },
+  "way/814926734": {
+    "office": "estate_agent"
+  },
+  "way/814926735": {
+    "shop": "hairdresser"
+  },
+  "way/814926736": {
+    "office": "estate_agent"
+  },
+  "way/814926737": {
+    "amenity": "fast_food"
+  },
+  "way/814926738": {
+    "amenity": "fast_food"
+  },
+  "way/814926739": {
+    "shop": "doityourself"
+  },
+  "way/814982175": {
+    "shop": "convenience"
+  },
+  "way/814982176": {
+    "amenity": "cafe"
+  },
+  "way/814982177": {
+    "amenity": "pub"
+  },
+  "way/814982180": {
+    "amenity": "cafe"
+  },
+  "way/814982181": {
+    "amenity": "fast_food"
+  },
+  "way/814982182": {
+    "amenity": "fast_food"
+  },
+  "way/814982183": {
+    "amenity": "dentist"
+  },
+  "way/815018153": {
+    "shop": "pet"
+  },
+  "way/815018154": {
+    "shop": "bookmaker"
+  },
+  "way/815018157": {
+    "amenity": "restaurant"
+  },
+  "way/815018158": {
+    "shop": "charity"
+  },
+  "way/815018159": {
+    "shop": "beauty"
+  },
+  "way/815018161": {
+    "shop": "vacant"
+  },
+  "way/815018162": {
+    "shop": "vacant"
+  },
+  "way/815018164": {
+    "amenity": "pharmacy",
+    "shop": "chemist"
+  },
+  "way/815054449": {
+    "amenity": "fast_food"
+  },
+  "way/815054450": {
+    "shop": "beauty"
+  },
+  "way/815054451": {
+    "amenity": "cafe"
+  },
+  "way/815054453": {
+    "shop": "charity"
+  },
+  "way/815054454": {
+    "amenity": "fast_food"
+  },
+  "way/815054456": {
+    "craft": "electronics_repair"
+  },
+  "way/815054457": {
+    "shop": "bookmaker"
+  },
+  "way/815054458": {
+    "shop": "pet"
+  },
+  "way/815054459": {
+    "shop": "electronics"
+  },
+  "way/815054460": {
+    "amenity": "restaurant"
+  },
+  "way/815259845": {
+    "amenity": "fast_food",
+    "shop": "bakery"
+  },
+  "way/815259846": {
+    "shop": "charity"
+  },
+  "way/815259847": {
+    "amenity": "fast_food"
+  },
+  "way/815259848": {
+    "shop": "beauty"
+  },
+  "way/815259849": {
+    "amenity": "restaurant"
+  },
+  "way/815259850": {
+    "amenity": "social_facility"
+  },
+  "way/815259851": {
+    "shop": "hairdresser"
+  },
+  "way/815259853": {
+    "shop": "charity"
+  },
+  "way/815259854": {
+    "shop": "sewing"
+  },
+  "way/815259855": {
+    "amenity": "restaurant"
+  },
+  "way/815259856": {
+    "shop": "beauty"
+  },
+  "way/815259857": {
+    "shop": "massage"
+  },
+  "way/815259858": {
+    "amenity": "fast_food"
+  },
+  "way/815259859": {
+    "shop": "hairdresser"
+  },
+  "way/815454486": {
+    "shop": "craft"
+  },
+  "way/815454487": {
+    "shop": "florist"
+  },
+  "way/815454488": {
+    "amenity": "restaurant"
+  },
+  "way/815454490": {
+    "shop": "bakery"
+  },
+  "way/815454492": {
+    "shop": "hairdresser"
+  },
+  "way/815454493": {
+    "shop": "carpet"
+  },
+  "way/815454494": {
+    "amenity": "social_club"
+  },
+  "way/835817594": {
+    "building:levels": "1"
+  },
+  "way/869749087": {
+    "shop": "supermarket"
+  },
+  "way/87354468": {
+    "amenity": "parking"
+  },
+  "way/88272970": {
+    "amenity": "pub"
+  },
+  "way/89935280": {
+    "amenity": "parking",
+    "building:levels": "6",
+    "height": "20"
+  },
+  "way/94182524": {
+    "tourism": "information"
+  },
+  "way/966292227": {
+    "amenity": "car_wash"
+  },
+  "way/96923106": {
+    "building:levels": "6"
+  },
+  "way/96995842": {
+    "building:levels": "15",
+    "height": "55"
+  },
+  "way/96995867": {
+    "building:levels": "4"
+  },
+  "way/98281103": {
+    "amenity": "place_of_worship",
+    "religion": "muslim"
+  },
+  "way/98935883": {
+    "amenity": "pub"
+  },
+  "way/98935884": {
+    "shop": "car_repair"
+  }
+}

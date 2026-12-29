@@ -1,0 +1,6 @@
+{
+  "dsm.tif": "https://environment.data.gov.uk/spatialdata/lidar-composite-digital-surface-model-last-return-dsm-1m/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageId=9ba4d5ac-d596-445a-9056-dae3ddec0178__Lidar_Composite_Elevation_LZ_DSM_1m&format=image/tiff&subset=E(442550,443400)&subset=N(110450,111250)",
+  "dtm.tif": "https://environment.data.gov.uk/spatialdata/lidar-composite-digital-terrain-model-dtm-1m/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageId=13787b9a-26a4-4775-8523-806d13af58fc__Lidar_Composite_Elevation_DTM_1m&format=image/tiff&subset=E(442550,443400)&subset=N(110450,111250)",
+  "credit": "Contains Environment Agency data © Environment Agency copyright and/or database right 2022. All rights reserved.",
+  "license": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+}

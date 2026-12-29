@@ -1,0 +1,37 @@
+{
+  "count": {
+    "diagnostic": "array descriptor",
+    "exit": 1,
+    "publishable": false
+  },
+  "filled": {
+    "diagnostic": "s0_window_2",
+    "exit": 1,
+    "publishable": false
+  },
+  "missing_blender": {
+    "diagnostic": "renderer_missing",
+    "exit": 1,
+    "publishable": false
+  },
+  "missing_buffer": {
+    "diagnostic": "buffer",
+    "exit": 1,
+    "publishable": false
+  },
+  "oversized": {
+    "diagnostic": "array size",
+    "exit": 1,
+    "publishable": false
+  },
+  "primitive": {
+    "diagnostic": "primitive",
+    "exit": 1,
+    "publishable": false
+  },
+  "timeout": {
+    "diagnostic": "timeout",
+    "exit": 124,
+    "publishable": false
+  }
+}

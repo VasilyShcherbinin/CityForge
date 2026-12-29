@@ -1,0 +1,365 @@
+{
+  "$defs": {
+    "CheckResult": {
+      "additionalProperties": false,
+      "properties": {
+        "expected": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "integer"
+            },
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Expected"
+        },
+        "id": {
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "title": "Id",
+          "type": "string"
+        },
+        "measured": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "integer"
+            },
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Measured"
+        },
+        "message": {
+          "title": "Message",
+          "type": "string"
+        },
+        "node_ids": {
+          "items": {
+            "pattern": "^[A-Za-z0-9_-]+$",
+            "type": "string"
+          },
+          "title": "Node Ids",
+          "type": "array"
+        },
+        "passed": {
+          "title": "Passed",
+          "type": "boolean"
+        },
+        "severity": {
+          "enum": [
+            "error",
+            "warning"
+          ],
+          "title": "Severity",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "severity",
+        "passed",
+        "measured",
+        "expected",
+        "message",
+        "node_ids"
+      ],
+      "title": "CheckResult",
+      "type": "object"
+    },
+    "Error": {
+      "additionalProperties": false,
+      "properties": {
+        "code": {
+          "enum": [
+            "invalid_input",
+            "trust",
+            "execution",
+            "geometry",
+            "check_failed",
+            "export",
+            "reload",
+            "renderer_missing",
+            "render",
+            "timeout",
+            "conflict",
+            "io"
+          ],
+          "title": "Code",
+          "type": "string"
+        },
+        "message": {
+          "minLength": 1,
+          "title": "Message",
+          "type": "string"
+        }
+      },
+      "required": [
+        "code",
+        "message"
+      ],
+      "title": "Error",
+      "type": "object"
+    },
+    "HashEntry": {
+      "additionalProperties": false,
+      "properties": {
+        "digest": {
+          "pattern": "^[a-f0-9]{64}$",
+          "title": "Digest",
+          "type": "string"
+        },
+        "id": {
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "title": "Id",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "digest"
+      ],
+      "title": "HashEntry",
+      "type": "object"
+    },
+    "Records_CheckResult_": {
+      "items": {
+        "$ref": "#/$defs/CheckResult"
+      },
+      "type": "array"
+    },
+    "Records_HashEntry_": {
+      "items": {
+        "$ref": "#/$defs/HashEntry"
+      },
+      "type": "array"
+    },
+    "Records_Version_": {
+      "items": {
+        "$ref": "#/$defs/Version"
+      },
+      "type": "array"
+    },
+    "Records_View_": {
+      "items": {
+        "$ref": "#/$defs/View"
+      },
+      "type": "array"
+    },
+    "Version": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "title": "Id",
+          "type": "string"
+        },
+        "version": {
+          "minLength": 1,
+          "title": "Version",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "version"
+      ],
+      "title": "Version",
+      "type": "object"
+    },
+    "View": {
+      "additionalProperties": false,
+      "properties": {
+        "digest": {
+          "pattern": "^[a-f0-9]{64}$",
+          "title": "Digest",
+          "type": "string"
+        },
+        "id": {
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "title": "Id",
+          "type": "string"
+        },
+        "path": {
+          "title": "Path",
+          "type": "string"
+        },
+        "resolution": {
+          "maxItems": 2,
+          "minItems": 2,
+          "prefixItems": [
+            {
+              "exclusiveMinimum": 0,
+              "type": "integer"
+            },
+            {
+              "exclusiveMinimum": 0,
+              "type": "integer"
+            }
+          ],
+          "title": "Resolution",
+          "type": "array"
+        }
+      },
+      "required": [
+        "id",
+        "path",
+        "digest",
+        "resolution"
+      ],
+      "title": "View",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "attempt_id": {
+      "pattern": "^[A-Za-z0-9_-]+$",
+      "title": "Attempt Id",
+      "type": "string"
+    },
+    "cameras_hash": {
+      "anyOf": [
+        {
+          "pattern": "^[a-f0-9]{64}$",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Cameras Hash"
+    },
+    "checks": {
+      "$ref": "#/$defs/Records_CheckResult_"
+    },
+    "duration_ms": {
+      "minimum": 0,
+      "title": "Duration Ms",
+      "type": "number"
+    },
+    "error": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/Error"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "glb_hash": {
+      "anyOf": [
+        {
+          "pattern": "^[a-f0-9]{64}$",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Glb Hash"
+    },
+    "inputs": {
+      "$ref": "#/$defs/Records_HashEntry_"
+    },
+    "outputs": {
+      "$ref": "#/$defs/Records_HashEntry_"
+    },
+    "schema_version": {
+      "const": "1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "settings_hash": {
+      "anyOf": [
+        {
+          "pattern": "^[a-f0-9]{64}$",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Settings Hash"
+    },
+    "stage": {
+      "enum": [
+        "input",
+        "execute",
+        "geometry",
+        "verify",
+        "export",
+        "reload",
+        "render",
+        "publish"
+      ],
+      "title": "Stage",
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "pass",
+        "fail",
+        "timeout"
+      ],
+      "title": "Status",
+      "type": "string"
+    },
+    "tools": {
+      "$ref": "#/$defs/Records_Version_"
+    },
+    "verification_hash": {
+      "anyOf": [
+        {
+          "pattern": "^[a-f0-9]{64}$",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Verification Hash"
+    },
+    "views": {
+      "$ref": "#/$defs/Records_View_"
+    }
+  },
+  "required": [
+    "schema_version",
+    "attempt_id",
+    "stage",
+    "status",
+    "checks",
+    "inputs",
+    "outputs",
+    "tools",
+    "duration_ms",
+    "error",
+    "verification_hash",
+    "glb_hash",
+    "cameras_hash",
+    "settings_hash",
+    "views"
+  ],
+  "title": "RenderReport",
+  "type": "object"
+}

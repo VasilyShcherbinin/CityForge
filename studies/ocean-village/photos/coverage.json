@@ -1,0 +1,2760 @@
+{
+  "previous": "4731a561c5675cef97d3de53b81418a109aaac1e45e3b46bf7d9e8e0bc6e2beb",
+  "revision": "777931f9036d74b344c903e2f8e217ae140112dfcd1cf1b64c4d4b89cb97ecc8",
+  "buildings": {
+    "way/31861783": {
+      "before": {
+        "cells": 1130,
+        "hits": 1130,
+        "median": 0.13,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/509285795": {
+      "before": {
+        "cells": 581,
+        "hits": 581,
+        "median": 0.32,
+        "large": 144
+      },
+      "updated": true
+    },
+    "way/97466152": {
+      "before": {
+        "cells": 295,
+        "hits": 295,
+        "median": 0.79,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/31861773": {
+      "before": {
+        "cells": 2702,
+        "hits": 2702,
+        "median": 0.1,
+        "large": 16
+      },
+      "updated": false
+    },
+    "way/184354988": {
+      "before": {
+        "cells": 1008,
+        "hits": 1008,
+        "median": 1.64,
+        "large": 43
+      },
+      "updated": false
+    },
+    "way/184354996": {
+      "before": {
+        "cells": 349,
+        "hits": 349,
+        "median": 1.12,
+        "large": 15
+      },
+      "updated": true
+    },
+    "way/509285794": {
+      "before": {
+        "cells": 335,
+        "hits": 335,
+        "median": 0.72,
+        "large": 65
+      },
+      "updated": true
+    },
+    "way/185004154": {
+      "before": {
+        "cells": 24,
+        "hits": 24,
+        "median": 0.46,
+        "large": 0
+      },
+      "updated": false
+    },
+    "way/185004153": {
+      "before": {
+        "cells": 12,
+        "hits": 12,
+        "median": 0.82,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/185004156": {
+      "before": {
+        "cells": 199,
+        "hits": 199,
+        "median": 0.24,
+        "large": 1
+      },
+      "updated": true
+    },
+    "way/1285063345": {
+      "before": {
+        "cells": 77,
+        "hits": 77,
+        "median": 0.19,
+        "large": 2
+      },
+      "updated": true
+    },
+    "way/185004166": {
+      "before": {
+        "cells": 78,
+        "hits": 78,
+        "median": 0.77,
+        "large": 1
+      },
+      "updated": false
+    },
+    "way/185004155": {
+      "before": {
+        "cells": 225,
+        "hits": 225,
+        "median": 0.52,
+        "large": 0
+      },
+      "updated": false
+    },
+    "way/185004152": {
+      "before": {
+        "cells": 49,
+        "hits": 49,
+        "median": 0.46,
+        "large": 18
+      },
+      "updated": false
+    },
+    "way/185004161": {
+      "before": {
+        "cells": 199,
+        "hits": 199,
+        "median": 1.11,
+        "large": 1
+      },
+      "updated": false
+    },
+    "way/185004144": {
+      "before": {
+        "cells": 174,
+        "hits": 174,
+        "median": 0.76,
+        "large": 14
+      },
+      "updated": false
+    },
+    "way/217642288": {
+      "before": {
+        "cells": 39,
+        "hits": 39,
+        "median": 0.26,
+        "large": 0
+      },
+      "updated": false
+    },
+    "way/185004160": {
+      "before": {
+        "cells": 13,
+        "hits": 13,
+        "median": 0.28,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/185004150": {
+      "before": {
+        "cells": 11,
+        "hits": 11,
+        "median": 0.44,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/185004163": {
+      "before": {
+        "cells": 9,
+        "hits": 9,
+        "median": 0.46,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/185004158": {
+      "before": {
+        "cells": 9,
+        "hits": 9,
+        "median": 0.45,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/185004165": {
+      "before": {
+        "cells": 29,
+        "hits": 29,
+        "median": 0.66,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/184939109": {
+      "before": {
+        "cells": 21,
+        "hits": 21,
+        "median": 0.4,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/184939124": {
+      "before": {
+        "cells": 22,
+        "hits": 22,
+        "median": 0.67,
+        "large": 1
+      },
+      "updated": true
+    },
+    "way/184939117": {
+      "before": {
+        "cells": 19,
+        "hits": 19,
+        "median": 0.56,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/184939105": {
+      "before": {
+        "cells": 23,
+        "hits": 23,
+        "median": 0.47,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/184939120": {
+      "before": {
+        "cells": 21,
+        "hits": 21,
+        "median": 0.46,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/184939110": {
+      "before": {
+        "cells": 23,
+        "hits": 23,
+        "median": 0.56,
+        "large": 1
+      },
+      "updated": true
+    },
+    "way/184939100": {
+      "before": {
+        "cells": 18,
+        "hits": 18,
+        "median": 0.54,
+        "large": 1
+      },
+      "updated": true
+    },
+    "way/184939115": {
+      "before": {
+        "cells": 22,
+        "hits": 22,
+        "median": 0.25,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/217853899": {
+      "before": {
+        "cells": 130,
+        "hits": 130,
+        "median": 0.29,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/184939121": {
+      "before": {
+        "cells": 22,
+        "hits": 22,
+        "median": 0.61,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/184939104": {
+      "before": {
+        "cells": 19,
+        "hits": 19,
+        "median": 0.83,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/184939114": {
+      "before": {
+        "cells": 22,
+        "hits": 22,
+        "median": 0.75,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/184939123": {
+      "before": {
+        "cells": 20,
+        "hits": 20,
+        "median": 0.5,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/184996730": {
+      "before": {
+        "cells": 24,
+        "hits": 24,
+        "median": 0.42,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/184996740": {
+      "before": {
+        "cells": 20,
+        "hits": 20,
+        "median": 0.33,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/184996720": {
+      "before": {
+        "cells": 23,
+        "hits": 23,
+        "median": 0.65,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/184996733": {
+      "before": {
+        "cells": 22,
+        "hits": 22,
+        "median": 0.79,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/184996744": {
+      "before": {
+        "cells": 24,
+        "hits": 24,
+        "median": 0.43,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/184996745": {
+      "before": {
+        "cells": 20,
+        "hits": 20,
+        "median": 0.39,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/184996726": {
+      "before": {
+        "cells": 20,
+        "hits": 20,
+        "median": 0.54,
+        "large": 1
+      },
+      "updated": true
+    },
+    "way/184996732": {
+      "before": {
+        "cells": 18,
+        "hits": 18,
+        "median": 0.66,
+        "large": 2
+      },
+      "updated": true
+    },
+    "way/184996743": {
+      "before": {
+        "cells": 20,
+        "hits": 20,
+        "median": 0.53,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/184996721": {
+      "before": {
+        "cells": 21,
+        "hits": 21,
+        "median": 0.5,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/184996742": {
+      "before": {
+        "cells": 21,
+        "hits": 21,
+        "median": 0.88,
+        "large": 2
+      },
+      "updated": true
+    },
+    "way/184996731": {
+      "before": {
+        "cells": 20,
+        "hits": 20,
+        "median": 0.71,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/184996723": {
+      "before": {
+        "cells": 20,
+        "hits": 20,
+        "median": 0.42,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/188728638": {
+      "before": {
+        "cells": 198,
+        "hits": 198,
+        "median": 0.71,
+        "large": 1
+      },
+      "updated": true
+    },
+    "way/188728651": {
+      "before": {
+        "cells": 8,
+        "hits": 8,
+        "median": 0.68,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/188728679": {
+      "before": {
+        "cells": 20,
+        "hits": 20,
+        "median": 0.4,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/188728662": {
+      "before": {
+        "cells": 40,
+        "hits": 40,
+        "median": 0.5,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/188728663": {
+      "before": {
+        "cells": 8,
+        "hits": 8,
+        "median": 0.75,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/188728655": {
+      "before": {
+        "cells": 40,
+        "hits": 40,
+        "median": 0.98,
+        "large": 2
+      },
+      "updated": true
+    },
+    "way/188728682": {
+      "before": {
+        "cells": 14,
+        "hits": 14,
+        "median": 0.78,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/188728647": {
+      "before": {
+        "cells": 40,
+        "hits": 40,
+        "median": 0.98,
+        "large": 3
+      },
+      "updated": true
+    },
+    "way/188728656": {
+      "before": {
+        "cells": 40,
+        "hits": 40,
+        "median": 0.85,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/188728650": {
+      "before": {
+        "cells": 40,
+        "hits": 40,
+        "median": 0.97,
+        "large": 6
+      },
+      "updated": true
+    },
+    "way/188728699": {
+      "before": {
+        "cells": 34,
+        "hits": 34,
+        "median": 0.52,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/188728687": {
+      "before": {
+        "cells": 15,
+        "hits": 15,
+        "median": 0.69,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/188728670": {
+      "before": {
+        "cells": 17,
+        "hits": 17,
+        "median": 1.05,
+        "large": 1
+      },
+      "updated": true
+    },
+    "way/188728694": {
+      "before": {
+        "cells": 16,
+        "hits": 16,
+        "median": 0.45,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/188728698": {
+      "before": {
+        "cells": 38,
+        "hits": 38,
+        "median": 0.63,
+        "large": 1
+      },
+      "updated": false
+    },
+    "way/188728637": {
+      "before": {
+        "cells": 220,
+        "hits": 220,
+        "median": 0.6,
+        "large": 7
+      },
+      "updated": true
+    },
+    "way/188728642": {
+      "before": {
+        "cells": 214,
+        "hits": 214,
+        "median": 0.71,
+        "large": 9
+      },
+      "updated": true
+    },
+    "way/188728668": {
+      "before": {
+        "cells": 18,
+        "hits": 18,
+        "median": 0.18,
+        "large": 0
+      },
+      "updated": false
+    },
+    "way/188728665": {
+      "before": {
+        "cells": 60,
+        "hits": 60,
+        "median": 0.4,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/188728676": {
+      "before": {
+        "cells": 61,
+        "hits": 61,
+        "median": 0.52,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/184997498": {
+      "before": {
+        "cells": 52,
+        "hits": 52,
+        "median": 0.28,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/184997496": {
+      "before": {
+        "cells": 27,
+        "hits": 27,
+        "median": 0.28,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/184997497": {
+      "before": {
+        "cells": 55,
+        "hits": 55,
+        "median": 0.08,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/184997490": {
+      "before": {
+        "cells": 65,
+        "hits": 65,
+        "median": 0.14,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/185004145": {
+      "before": {
+        "cells": 69,
+        "hits": 69,
+        "median": 0.75,
+        "large": 16
+      },
+      "updated": false
+    },
+    "way/185004148": {
+      "before": {
+        "cells": 294,
+        "hits": 294,
+        "median": 0.91,
+        "large": 26
+      },
+      "updated": true
+    },
+    "way/185004164": {
+      "before": {
+        "cells": 113,
+        "hits": 113,
+        "median": 0.81,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/184359504": {
+      "before": {
+        "cells": 809,
+        "hits": 809,
+        "median": 1.07,
+        "large": 201
+      },
+      "updated": true
+    },
+    "way/185004149": {
+      "before": {
+        "cells": 42,
+        "hits": 42,
+        "median": 5.07,
+        "large": 42
+      },
+      "updated": false
+    },
+    "way/185004157": {
+      "before": {
+        "cells": 516,
+        "hits": 516,
+        "median": 5.25,
+        "large": 514
+      },
+      "updated": false
+    },
+    "way/185004142": {
+      "before": {
+        "cells": 34,
+        "hits": 34,
+        "median": 0.96,
+        "large": 6
+      },
+      "updated": true
+    },
+    "way/185004167": {
+      "before": {
+        "cells": 193,
+        "hits": 193,
+        "median": 0.61,
+        "large": 1
+      },
+      "updated": true
+    },
+    "way/217751346": {
+      "before": {
+        "cells": 184,
+        "hits": 184,
+        "median": 1.29,
+        "large": 1
+      },
+      "updated": true
+    },
+    "way/185004151": {
+      "before": {
+        "cells": 333,
+        "hits": 333,
+        "median": 0.58,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/217751059": {
+      "before": {
+        "cells": 197,
+        "hits": 197,
+        "median": 1.47,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/185004147": {
+      "before": {
+        "cells": 128,
+        "hits": 128,
+        "median": 1.06,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/184359508": {
+      "before": {
+        "cells": 63,
+        "hits": 63,
+        "median": 0.31,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/184354994": {
+      "before": {
+        "cells": 131,
+        "hits": 131,
+        "median": 0.5,
+        "large": 14
+      },
+      "updated": false
+    },
+    "way/184356095": {
+      "before": {
+        "cells": 509,
+        "hits": 509,
+        "median": 0.4,
+        "large": 12
+      },
+      "updated": false
+    },
+    "way/509295082": {
+      "before": {
+        "cells": 14,
+        "hits": 14,
+        "median": 0.77,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/184354990": {
+      "before": {
+        "cells": 14,
+        "hits": 14,
+        "median": 0.43,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/184354980": {
+      "before": {
+        "cells": 337,
+        "hits": 337,
+        "median": 0.23,
+        "large": 15
+      },
+      "updated": true
+    },
+    "way/184356108": {
+      "before": {
+        "cells": 232,
+        "hits": 232,
+        "median": 0.82,
+        "large": 10
+      },
+      "updated": false
+    },
+    "way/368697853": {
+      "before": {
+        "cells": 29,
+        "hits": 29,
+        "median": 0.99,
+        "large": 9
+      },
+      "updated": true
+    },
+    "way/368699160": {
+      "before": {
+        "cells": 30,
+        "hits": 30,
+        "median": 1.54,
+        "large": 14
+      },
+      "updated": true
+    },
+    "way/184354993": {
+      "before": {
+        "cells": 116,
+        "hits": 116,
+        "median": 0.89,
+        "large": 12
+      },
+      "updated": false
+    },
+    "way/184356109": {
+      "before": {
+        "cells": 345,
+        "hits": 345,
+        "median": 1.45,
+        "large": 9
+      },
+      "updated": true
+    },
+    "way/184354998": {
+      "before": {
+        "cells": 60,
+        "hits": 60,
+        "median": 0.88,
+        "large": 12
+      },
+      "updated": true
+    },
+    "way/184356097": {
+      "before": {
+        "cells": 65,
+        "hits": 65,
+        "median": 0.94,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/184342426": {
+      "before": {
+        "cells": 130,
+        "hits": 130,
+        "median": 0.63,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/184342424": {
+      "before": {
+        "cells": 279,
+        "hits": 279,
+        "median": 0.05,
+        "large": 12
+      },
+      "updated": false
+    },
+    "way/368687299": {
+      "before": {
+        "cells": 17,
+        "hits": 17,
+        "median": 0.26,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/368686463": {
+      "before": {
+        "cells": 9,
+        "hits": 9,
+        "median": 0.51,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/368687241": {
+      "before": {
+        "cells": 11,
+        "hits": 11,
+        "median": 0.34,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/184340968": {
+      "before": {
+        "cells": 13,
+        "hits": 13,
+        "median": 0.48,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/184340998": {
+      "before": {
+        "cells": 14,
+        "hits": 14,
+        "median": 0.44,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/368687066": {
+      "before": {
+        "cells": 11,
+        "hits": 11,
+        "median": 0.39,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/184340975": {
+      "before": {
+        "cells": 12,
+        "hits": 12,
+        "median": 0.42,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/368686529": {
+      "before": {
+        "cells": 9,
+        "hits": 9,
+        "median": 0.46,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/184340976": {
+      "before": {
+        "cells": 17,
+        "hits": 17,
+        "median": 0.55,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/184340962": {
+      "before": {
+        "cells": 11,
+        "hits": 11,
+        "median": 0.36,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/184340955": {
+      "before": {
+        "cells": 11,
+        "hits": 11,
+        "median": 0.53,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/184341003": {
+      "before": {
+        "cells": 15,
+        "hits": 15,
+        "median": 0.54,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/184340958": {
+      "before": {
+        "cells": 14,
+        "hits": 14,
+        "median": 0.51,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/184340950": {
+      "before": {
+        "cells": 10,
+        "hits": 10,
+        "median": 0.35,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/184340974": {
+      "before": {
+        "cells": 11,
+        "hits": 11,
+        "median": 0.37,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/184340967": {
+      "before": {
+        "cells": 10,
+        "hits": 10,
+        "median": 0.17,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/368686703": {
+      "before": {
+        "cells": 9,
+        "hits": 9,
+        "median": 0.56,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/184340959": {
+      "before": {
+        "cells": 8,
+        "hits": 8,
+        "median": 0.44,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/184340964": {
+      "before": {
+        "cells": 38,
+        "hits": 38,
+        "median": 0.68,
+        "large": 3
+      },
+      "updated": true
+    },
+    "way/184340957": {
+      "before": {
+        "cells": 14,
+        "hits": 14,
+        "median": 0.37,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/184307277": {
+      "before": {
+        "cells": 540,
+        "hits": 540,
+        "median": 0.8,
+        "large": 12
+      },
+      "updated": true
+    },
+    "way/184340963": {
+      "before": {
+        "cells": 15,
+        "hits": 15,
+        "median": 1.04,
+        "large": 1
+      },
+      "updated": true
+    },
+    "way/184340953": {
+      "before": {
+        "cells": 14,
+        "hits": 14,
+        "median": 0.5,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/184340960": {
+      "before": {
+        "cells": 12,
+        "hits": 12,
+        "median": 0.46,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/184340946": {
+      "before": {
+        "cells": 96,
+        "hits": 96,
+        "median": 0.52,
+        "large": 1
+      },
+      "updated": true
+    },
+    "way/184340956": {
+      "before": {
+        "cells": 12,
+        "hits": 12,
+        "median": 0.36,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/184341005": {
+      "before": {
+        "cells": 14,
+        "hits": 14,
+        "median": 0.38,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/184340977": {
+      "before": {
+        "cells": 11,
+        "hits": 11,
+        "median": 0.43,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/184340996": {
+      "before": {
+        "cells": 12,
+        "hits": 12,
+        "median": 0.25,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/184341001": {
+      "before": {
+        "cells": 13,
+        "hits": 13,
+        "median": 0.56,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/184341010": {
+      "before": {
+        "cells": 11,
+        "hits": 11,
+        "median": 0.33,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/184340979": {
+      "before": {
+        "cells": 14,
+        "hits": 14,
+        "median": 0.39,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/184341000": {
+      "before": {
+        "cells": 11,
+        "hits": 11,
+        "median": 0.47,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/184340988": {
+      "before": {
+        "cells": 12,
+        "hits": 12,
+        "median": 0.27,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/184340991": {
+      "before": {
+        "cells": 14,
+        "hits": 14,
+        "median": 0.26,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/184341013": {
+      "before": {
+        "cells": 19,
+        "hits": 19,
+        "median": 0.61,
+        "large": 1
+      },
+      "updated": true
+    },
+    "way/184340984": {
+      "before": {
+        "cells": 12,
+        "hits": 12,
+        "median": 0.47,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/184341009": {
+      "before": {
+        "cells": 10,
+        "hits": 10,
+        "median": 0.27,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/184340986": {
+      "before": {
+        "cells": 10,
+        "hits": 10,
+        "median": 0.49,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/184341008": {
+      "before": {
+        "cells": 12,
+        "hits": 12,
+        "median": 0.4,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/368684024": {
+      "before": {
+        "cells": 111,
+        "hits": 111,
+        "median": 0.44,
+        "large": 6
+      },
+      "updated": true
+    },
+    "way/368684124": {
+      "before": {
+        "cells": 83,
+        "hits": 83,
+        "median": 0.66,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/185005943": {
+      "before": {
+        "cells": 869,
+        "hits": 869,
+        "median": 1.05,
+        "large": 28
+      },
+      "updated": false
+    },
+    "way/217853978": {
+      "before": {
+        "cells": 133,
+        "hits": 133,
+        "median": 0.32,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/217853998": {
+      "before": {
+        "cells": 132,
+        "hits": 132,
+        "median": 0.42,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/217749937": {
+      "before": {
+        "cells": 395,
+        "hits": 395,
+        "median": 0.61,
+        "large": 1
+      },
+      "updated": true
+    },
+    "way/217854039": {
+      "before": {
+        "cells": 127,
+        "hits": 127,
+        "median": 0.49,
+        "large": 2
+      },
+      "updated": true
+    },
+    "way/217749398": {
+      "before": {
+        "cells": 372,
+        "hits": 372,
+        "median": 0.32,
+        "large": 1
+      },
+      "updated": true
+    },
+    "way/184939101": {
+      "before": {
+        "cells": 24,
+        "hits": 24,
+        "median": 0.39,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/184939108": {
+      "before": {
+        "cells": 22,
+        "hits": 22,
+        "median": 0.84,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/184939118": {
+      "before": {
+        "cells": 23,
+        "hits": 23,
+        "median": 0.76,
+        "large": 1
+      },
+      "updated": true
+    },
+    "way/184359499": {
+      "before": {
+        "cells": 554,
+        "hits": 554,
+        "median": 0.97,
+        "large": 14
+      },
+      "updated": true
+    },
+    "way/184939103": {
+      "before": {
+        "cells": 21,
+        "hits": 21,
+        "median": 0.38,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/176646926": {
+      "before": {
+        "cells": 19,
+        "hits": 19,
+        "median": 0.44,
+        "large": 0
+      },
+      "updated": false
+    },
+    "way/184997494": {
+      "before": {
+        "cells": 26,
+        "hits": 26,
+        "median": 0.2,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/217857387": {
+      "before": {
+        "cells": 46,
+        "hits": 46,
+        "median": 0.28,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/217857842": {
+      "before": {
+        "cells": 49,
+        "hits": 49,
+        "median": 0.22,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/184997481": {
+      "before": {
+        "cells": 148,
+        "hits": 148,
+        "median": 0.56,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/184997484": {
+      "before": {
+        "cells": 178,
+        "hits": 178,
+        "median": 0.19,
+        "large": 0
+      },
+      "updated": false
+    },
+    "way/184997487": {
+      "before": {
+        "cells": 204,
+        "hits": 204,
+        "median": 0.23,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/184997476": {
+      "before": {
+        "cells": 41,
+        "hits": 41,
+        "median": 1.85,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/184997478": {
+      "before": {
+        "cells": 255,
+        "hits": 255,
+        "median": 0.48,
+        "large": 1
+      },
+      "updated": true
+    },
+    "way/184997485": {
+      "before": {
+        "cells": 67,
+        "hits": 67,
+        "median": 0.55,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/516805504": {
+      "before": {
+        "cells": 1627,
+        "hits": 1627,
+        "median": 0.63,
+        "large": 348
+      },
+      "updated": true
+    },
+    "way/53669936": {
+      "before": {
+        "cells": 651,
+        "hits": 597,
+        "median": 0.15,
+        "large": 24
+      },
+      "updated": true
+    },
+    "way/53669908": {
+      "before": {
+        "cells": 682,
+        "hits": 682,
+        "median": 0.35,
+        "large": 44
+      },
+      "updated": false
+    },
+    "way/218460965": {
+      "before": {
+        "cells": 155,
+        "hits": 155,
+        "median": 0.37,
+        "large": 7
+      },
+      "updated": true
+    },
+    "way/53669914": {
+      "before": {
+        "cells": 494,
+        "hits": 494,
+        "median": 1.39,
+        "large": 8
+      },
+      "updated": true
+    },
+    "way/30073931": {
+      "before": {
+        "cells": 2661,
+        "hits": 2661,
+        "median": 0.69,
+        "large": 60
+      },
+      "updated": true
+    },
+    "way/184356099": {
+      "before": {
+        "cells": 92,
+        "hits": 92,
+        "median": 0.44,
+        "large": 25
+      },
+      "updated": false
+    },
+    "way/184356105": {
+      "before": {
+        "cells": 947,
+        "hits": 947,
+        "median": 0.32,
+        "large": 48
+      },
+      "updated": false
+    },
+    "way/184356096": {
+      "before": {
+        "cells": 407,
+        "hits": 407,
+        "median": 1.03,
+        "large": 96
+      },
+      "updated": false
+    },
+    "way/1465356954": {
+      "before": {
+        "cells": 24,
+        "hits": 24,
+        "median": 0.04,
+        "large": 0
+      },
+      "updated": false
+    },
+    "way/188728640": {
+      "before": {
+        "cells": 329,
+        "hits": 329,
+        "median": 0.88,
+        "large": 5
+      },
+      "updated": true
+    },
+    "way/188728700": {
+      "before": {
+        "cells": 179,
+        "hits": 179,
+        "median": 0.8,
+        "large": 1
+      },
+      "updated": true
+    },
+    "way/188728664": {
+      "before": {
+        "cells": 8,
+        "hits": 8,
+        "median": 0.88,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/188728659": {
+      "before": {
+        "cells": 8,
+        "hits": 8,
+        "median": 0.89,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/188728653": {
+      "before": {
+        "cells": 7,
+        "hits": 7,
+        "median": 0.87,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/188728669": {
+      "before": {
+        "cells": 7,
+        "hits": 7,
+        "median": 1.06,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/188728661": {
+      "before": {
+        "cells": 7,
+        "hits": 7,
+        "median": 1.09,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/188728657": {
+      "before": {
+        "cells": 8,
+        "hits": 8,
+        "median": 0.8,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/218462038": {
+      "before": {
+        "cells": 320,
+        "hits": 320,
+        "median": 0.32,
+        "large": 54
+      },
+      "updated": true
+    },
+    "way/218462039": {
+      "before": {
+        "cells": 245,
+        "hits": 245,
+        "median": 0.14,
+        "large": 42
+      },
+      "updated": true
+    },
+    "way/218461147": {
+      "before": {
+        "cells": 91,
+        "hits": 91,
+        "median": 1.57,
+        "large": 26
+      },
+      "updated": true
+    },
+    "way/218461028": {
+      "before": {
+        "cells": 531,
+        "hits": 531,
+        "median": 0.46,
+        "large": 65
+      },
+      "updated": true
+    },
+    "way/53669904": {
+      "before": {
+        "cells": 520,
+        "hits": 520,
+        "median": 1.83,
+        "large": 130
+      },
+      "updated": true
+    },
+    "way/89935280": {
+      "before": {
+        "cells": 3778,
+        "hits": 3778,
+        "median": 0.86,
+        "large": 293
+      },
+      "updated": false
+    },
+    "way/53669900": {
+      "before": {
+        "cells": 473,
+        "hits": 473,
+        "median": 1.1,
+        "large": 18
+      },
+      "updated": true
+    },
+    "way/53669889": {
+      "before": {
+        "cells": 230,
+        "hits": 230,
+        "median": 1.35,
+        "large": 5
+      },
+      "updated": true
+    },
+    "way/509286281": {
+      "before": {
+        "cells": 252,
+        "hits": 252,
+        "median": 1.2,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/53669937": {
+      "before": {
+        "cells": 993,
+        "hits": 993,
+        "median": 0.89,
+        "large": 51
+      },
+      "updated": false
+    },
+    "way/509291787": {
+      "before": {
+        "cells": 16,
+        "hits": 16,
+        "median": 39.85,
+        "large": 15
+      },
+      "updated": false
+    },
+    "way/184359510": {
+      "before": {
+        "cells": 441,
+        "hits": 441,
+        "median": 2.66,
+        "large": 204
+      },
+      "updated": true
+    },
+    "way/217780214": {
+      "before": {
+        "cells": 152,
+        "hits": 152,
+        "median": 0.16,
+        "large": 6
+      },
+      "updated": true
+    },
+    "way/218436321": {
+      "before": {
+        "cells": 177,
+        "hits": 177,
+        "median": 1.48,
+        "large": 10
+      },
+      "updated": true
+    },
+    "way/1285063344": {
+      "before": {
+        "cells": 73,
+        "hits": 73,
+        "median": 0.58,
+        "large": 0
+      },
+      "updated": false
+    },
+    "way/218458856": {
+      "before": {
+        "cells": 151,
+        "hits": 151,
+        "median": 0.16,
+        "large": 7
+      },
+      "updated": true
+    },
+    "way/188728667": {
+      "before": {
+        "cells": 159,
+        "hits": 159,
+        "median": 0.23,
+        "large": 4
+      },
+      "updated": false
+    },
+    "way/218462091": {
+      "before": {
+        "cells": 189,
+        "hits": 189,
+        "median": 0.05,
+        "large": 6
+      },
+      "updated": true
+    },
+    "way/184340978": {
+      "before": {
+        "cells": 14,
+        "hits": 14,
+        "median": 0.51,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/184359516": {
+      "before": {
+        "cells": 192,
+        "hits": 192,
+        "median": 0.4,
+        "large": 5
+      },
+      "updated": false
+    },
+    "way/509291788": {
+      "before": {
+        "cells": 653,
+        "hits": 653,
+        "median": 0.68,
+        "large": 51
+      },
+      "updated": true
+    },
+    "way/509291786": {
+      "before": {
+        "cells": 274,
+        "hits": 274,
+        "median": 1.23,
+        "large": 89
+      },
+      "updated": true
+    },
+    "way/184894178": {
+      "before": {
+        "cells": 307,
+        "hits": 307,
+        "median": 0.67,
+        "large": 7
+      },
+      "updated": true
+    },
+    "way/184894173": {
+      "before": {
+        "cells": 44,
+        "hits": 44,
+        "median": 0.3,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/508688901": {
+      "before": {
+        "cells": 1757,
+        "hits": 1678,
+        "median": 1.83,
+        "large": 555
+      },
+      "updated": true
+    },
+    "way/188728646": {
+      "before": {
+        "cells": 212,
+        "hits": 212,
+        "median": 0.35,
+        "large": 5
+      },
+      "updated": true
+    },
+    "way/188728641": {
+      "before": {
+        "cells": 218,
+        "hits": 218,
+        "median": 0.74,
+        "large": 4
+      },
+      "updated": true
+    },
+    "way/188728639": {
+      "before": {
+        "cells": 657,
+        "hits": 657,
+        "median": 0.98,
+        "large": 44
+      },
+      "updated": true
+    },
+    "way/188728671": {
+      "before": {
+        "cells": 42,
+        "hits": 42,
+        "median": 1.08,
+        "large": 9
+      },
+      "updated": true
+    },
+    "way/188728673": {
+      "before": {
+        "cells": 42,
+        "hits": 42,
+        "median": 0.97,
+        "large": 8
+      },
+      "updated": true
+    },
+    "way/188728674": {
+      "before": {
+        "cells": 17,
+        "hits": 17,
+        "median": 0.62,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/188728680": {
+      "before": {
+        "cells": 13,
+        "hits": 13,
+        "median": 0.64,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/188728685": {
+      "before": {
+        "cells": 15,
+        "hits": 15,
+        "median": 0.75,
+        "large": 1
+      },
+      "updated": true
+    },
+    "way/188728692": {
+      "before": {
+        "cells": 11,
+        "hits": 11,
+        "median": 0.68,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/184894241": {
+      "before": {
+        "cells": 36,
+        "hits": 36,
+        "median": 0.96,
+        "large": 5
+      },
+      "updated": true
+    },
+    "way/188728695": {
+      "before": {
+        "cells": 46,
+        "hits": 46,
+        "median": 0.47,
+        "large": 1
+      },
+      "updated": true
+    },
+    "way/188728643": {
+      "before": {
+        "cells": 367,
+        "hits": 367,
+        "median": 0.83,
+        "large": 23
+      },
+      "updated": true
+    },
+    "way/188728648": {
+      "before": {
+        "cells": 38,
+        "hits": 38,
+        "median": 1.06,
+        "large": 5
+      },
+      "updated": true
+    },
+    "way/188728654": {
+      "before": {
+        "cells": 45,
+        "hits": 45,
+        "median": 0.56,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/188728658": {
+      "before": {
+        "cells": 42,
+        "hits": 42,
+        "median": 1.19,
+        "large": 4
+      },
+      "updated": true
+    },
+    "way/188728660": {
+      "before": {
+        "cells": 10,
+        "hits": 10,
+        "median": 0.37,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/188728675": {
+      "before": {
+        "cells": 11,
+        "hits": 11,
+        "median": 1.13,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/188728677": {
+      "before": {
+        "cells": 7,
+        "hits": 7,
+        "median": 0.58,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/188728678": {
+      "before": {
+        "cells": 40,
+        "hits": 40,
+        "median": 0.87,
+        "large": 3
+      },
+      "updated": true
+    },
+    "way/188728681": {
+      "before": {
+        "cells": 43,
+        "hits": 43,
+        "median": 1.19,
+        "large": 5
+      },
+      "updated": true
+    },
+    "way/188728683": {
+      "before": {
+        "cells": 12,
+        "hits": 12,
+        "median": 0.59,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/188728684": {
+      "before": {
+        "cells": 13,
+        "hits": 13,
+        "median": 0.8,
+        "large": 2
+      },
+      "updated": true
+    },
+    "way/188728688": {
+      "before": {
+        "cells": 10,
+        "hits": 10,
+        "median": 0.97,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/188728689": {
+      "before": {
+        "cells": 14,
+        "hits": 14,
+        "median": 0.87,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/188728690": {
+      "before": {
+        "cells": 12,
+        "hits": 12,
+        "median": 0.74,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/188728691": {
+      "before": {
+        "cells": 26,
+        "hits": 26,
+        "median": 0.87,
+        "large": 3
+      },
+      "updated": true
+    },
+    "way/188728693": {
+      "before": {
+        "cells": 12,
+        "hits": 12,
+        "median": 0.42,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/188728696": {
+      "before": {
+        "cells": 41,
+        "hits": 41,
+        "median": 1.03,
+        "large": 5
+      },
+      "updated": true
+    },
+    "way/188728697": {
+      "before": {
+        "cells": 42,
+        "hits": 42,
+        "median": 1.05,
+        "large": 4
+      },
+      "updated": true
+    },
+    "way/184894230": {
+      "before": {
+        "cells": 38,
+        "hits": 38,
+        "median": 0.94,
+        "large": 1
+      },
+      "updated": true
+    },
+    "way/184894222": {
+      "before": {
+        "cells": 32,
+        "hits": 32,
+        "median": 0.96,
+        "large": 1
+      },
+      "updated": true
+    },
+    "way/184894169": {
+      "before": {
+        "cells": 43,
+        "hits": 43,
+        "median": 0.55,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/184894220": {
+      "before": {
+        "cells": 24,
+        "hits": 24,
+        "median": 0.55,
+        "large": 2
+      },
+      "updated": true
+    },
+    "way/184894183": {
+      "before": {
+        "cells": 20,
+        "hits": 20,
+        "median": 0.63,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/184894201": {
+      "before": {
+        "cells": 177,
+        "hits": 177,
+        "median": 0.79,
+        "large": 16
+      },
+      "updated": true
+    },
+    "way/217755436": {
+      "before": {
+        "cells": 113,
+        "hits": 113,
+        "median": 0.73,
+        "large": 5
+      },
+      "updated": true
+    },
+    "way/184894204": {
+      "before": {
+        "cells": 41,
+        "hits": 41,
+        "median": 0.63,
+        "large": 1
+      },
+      "updated": true
+    },
+    "way/184894171": {
+      "before": {
+        "cells": 157,
+        "hits": 157,
+        "median": 0.88,
+        "large": 2
+      },
+      "updated": true
+    },
+    "way/184894209": {
+      "before": {
+        "cells": 54,
+        "hits": 54,
+        "median": 0.7,
+        "large": 1
+      },
+      "updated": true
+    },
+    "way/184413650": {
+      "before": {
+        "cells": 146,
+        "hits": 146,
+        "median": 0.25,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/184413644": {
+      "before": {
+        "cells": 49,
+        "hits": 49,
+        "median": 0.3,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/184413646": {
+      "before": {
+        "cells": 86,
+        "hits": 86,
+        "median": 0.59,
+        "large": 9
+      },
+      "updated": true
+    },
+    "way/217855363": {
+      "before": {
+        "cells": 175,
+        "hits": 175,
+        "median": 1.09,
+        "large": 6
+      },
+      "updated": true
+    },
+    "way/184996722": {
+      "before": {
+        "cells": 22,
+        "hits": 22,
+        "median": 0.27,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/184996729": {
+      "before": {
+        "cells": 21,
+        "hits": 21,
+        "median": 0.36,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/184996739": {
+      "before": {
+        "cells": 24,
+        "hits": 24,
+        "median": 0.79,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/184996746": {
+      "before": {
+        "cells": 20,
+        "hits": 20,
+        "median": 0.52,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/184996727": {
+      "before": {
+        "cells": 22,
+        "hits": 22,
+        "median": 0.38,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/217855046": {
+      "before": {
+        "cells": 164,
+        "hits": 164,
+        "median": 0.97,
+        "large": 3
+      },
+      "updated": true
+    },
+    "way/184939116": {
+      "before": {
+        "cells": 20,
+        "hits": 20,
+        "median": 0.4,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/184939111": {
+      "before": {
+        "cells": 19,
+        "hits": 19,
+        "median": 0.44,
+        "large": 1
+      },
+      "updated": true
+    },
+    "way/184939113": {
+      "before": {
+        "cells": 24,
+        "hits": 24,
+        "median": 0.53,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/184939107": {
+      "before": {
+        "cells": 20,
+        "hits": 20,
+        "median": 0.32,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/184996734": {
+      "before": {
+        "cells": 22,
+        "hits": 22,
+        "median": 0.53,
+        "large": 1
+      },
+      "updated": true
+    },
+    "way/184996738": {
+      "before": {
+        "cells": 19,
+        "hits": 19,
+        "median": 0.22,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/184996728": {
+      "before": {
+        "cells": 21,
+        "hits": 21,
+        "median": 0.32,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/217854930": {
+      "before": {
+        "cells": 172,
+        "hits": 172,
+        "median": 1.13,
+        "large": 4
+      },
+      "updated": true
+    },
+    "way/184939112": {
+      "before": {
+        "cells": 514,
+        "hits": 514,
+        "median": 0.71,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/217854874": {
+      "before": {
+        "cells": 174,
+        "hits": 174,
+        "median": 1.19,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/217853766": {
+      "before": {
+        "cells": 120,
+        "hits": 120,
+        "median": 0.33,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/184939125": {
+      "before": {
+        "cells": 22,
+        "hits": 22,
+        "median": 0.29,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/184939122": {
+      "before": {
+        "cells": 22,
+        "hits": 22,
+        "median": 0.42,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/184939102": {
+      "before": {
+        "cells": 23,
+        "hits": 23,
+        "median": 0.26,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/184939119": {
+      "before": {
+        "cells": 23,
+        "hits": 23,
+        "median": 0.22,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/184996725": {
+      "before": {
+        "cells": 19,
+        "hits": 19,
+        "median": 0.26,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/184996736": {
+      "before": {
+        "cells": 23,
+        "hits": 23,
+        "median": 0.35,
+        "large": 1
+      },
+      "updated": true
+    },
+    "way/184996724": {
+      "before": {
+        "cells": 20,
+        "hits": 20,
+        "median": 0.43,
+        "large": 0
+      },
+      "updated": true
+    },
+    "relation/3522567": {
+      "before": {
+        "cells": 549,
+        "hits": 549,
+        "median": 0.44,
+        "large": 59
+      },
+      "updated": false
+    },
+    "way/184359496": {
+      "before": {
+        "cells": 561,
+        "hits": 561,
+        "median": 1.01,
+        "large": 109
+      },
+      "updated": true
+    },
+    "way/395874324": {
+      "before": {
+        "cells": 353,
+        "hits": 353,
+        "median": 1.52,
+        "large": 44
+      },
+      "updated": true
+    },
+    "way/184359507": {
+      "before": {
+        "cells": 225,
+        "hits": 225,
+        "median": 1.25,
+        "large": 6
+      },
+      "updated": true
+    },
+    "way/509291790": {
+      "before": {
+        "cells": 1312,
+        "hits": 1312,
+        "median": 0.25,
+        "large": 149
+      },
+      "updated": false
+    },
+    "way/410661848": {
+      "before": {
+        "cells": 11,
+        "hits": 11,
+        "median": 16.58,
+        "large": 10
+      },
+      "updated": false
+    },
+    "way/519433062": {
+      "before": {
+        "cells": 175,
+        "hits": 175,
+        "median": 1.86,
+        "large": 40
+      },
+      "updated": false
+    },
+    "way/188728672": {
+      "before": {
+        "cells": 8,
+        "hits": 8,
+        "median": 0.64,
+        "large": 0
+      },
+      "updated": false
+    },
+    "relation/366200": {
+      "before": {
+        "cells": 10026,
+        "hits": 10026,
+        "median": 0.23,
+        "large": 566
+      },
+      "updated": true
+    },
+    "way/184340989": {
+      "before": {
+        "cells": 14,
+        "hits": 14,
+        "median": 0.29,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/184340990": {
+      "before": {
+        "cells": 12,
+        "hits": 12,
+        "median": 0.25,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/184340994": {
+      "before": {
+        "cells": 10,
+        "hits": 10,
+        "median": 0.3,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/184341007": {
+      "before": {
+        "cells": 13,
+        "hits": 13,
+        "median": 0.44,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/184341011": {
+      "before": {
+        "cells": 8,
+        "hits": 8,
+        "median": 0.67,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/184341012": {
+      "before": {
+        "cells": 10,
+        "hits": 10,
+        "median": 0.38,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/184342425": {
+      "before": {
+        "cells": 1167,
+        "hits": 1167,
+        "median": 0.56,
+        "large": 65
+      },
+      "updated": false
+    },
+    "way/184354982": {
+      "before": {
+        "cells": 194,
+        "hits": 194,
+        "median": 0.58,
+        "large": 0
+      },
+      "updated": false
+    },
+    "way/184354984": {
+      "before": {
+        "cells": 606,
+        "hits": 606,
+        "median": 1.55,
+        "large": 50
+      },
+      "updated": true
+    },
+    "way/184354986": {
+      "before": {
+        "cells": 194,
+        "hits": 194,
+        "median": 0.73,
+        "large": 2
+      },
+      "updated": false
+    },
+    "way/184359498": {
+      "before": {
+        "cells": 393,
+        "hits": 393,
+        "median": 0.67,
+        "large": 7
+      },
+      "updated": true
+    },
+    "way/217857608": {
+      "before": {
+        "cells": 42,
+        "hits": 42,
+        "median": 0.31,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/217857718": {
+      "before": {
+        "cells": 149,
+        "hits": 149,
+        "median": 0.4,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/217854782": {
+      "before": {
+        "cells": 145,
+        "hits": 145,
+        "median": 0.83,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/184360461": {
+      "before": {
+        "cells": 317,
+        "hits": 317,
+        "median": 0.86,
+        "large": 22
+      },
+      "updated": false
+    },
+    "way/188728645": {
+      "before": {
+        "cells": 338,
+        "hits": 338,
+        "median": 1.19,
+        "large": 33
+      },
+      "updated": true
+    },
+    "way/188728652": {
+      "before": {
+        "cells": 52,
+        "hits": 52,
+        "median": 0.39,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/217754000": {
+      "before": {
+        "cells": 113,
+        "hits": 113,
+        "median": 0.7,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/217754455": {
+      "before": {
+        "cells": 751,
+        "hits": 751,
+        "median": 2.42,
+        "large": 229
+      },
+      "updated": true
+    },
+    "way/188728666": {
+      "before": {
+        "cells": 14,
+        "hits": 14,
+        "median": 0.89,
+        "large": 0
+      },
+      "updated": true
+    },
+    "way/188728644": {
+      "before": {
+        "cells": 348,
+        "hits": 348,
+        "median": 0.98,
+        "large": 11
+      },
+      "updated": true
+    },
+    "way/188728649": {
+      "before": {
+        "cells": 12,
+        "hits": 12,
+        "median": 0.45,
+        "large": 2
+      },
+      "updated": true
+    },
+    "way/188728686": {
+      "before": {
+        "cells": 63,
+        "hits": 63,
+        "median": 0.48,
+        "large": 1
+      },
+      "updated": true
+    },
+    "way/45421725": {
+      "before": {
+        "cells": 514,
+        "hits": 514,
+        "median": 0.19,
+        "large": 33
+      },
+      "updated": true
+    },
+    "way/45421726": {
+      "before": {
+        "cells": 195,
+        "hits": 195,
+        "median": 0.49,
+        "large": 9
+      },
+      "updated": true
+    }
+  }
+}

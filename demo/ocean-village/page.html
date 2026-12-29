@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Southampton · CityForge</title>
+<style>
+*{box-sizing:border-box}
+:root{font:15px/1.4 system-ui,sans-serif;background:#f7f7f1;color:#123843;--sea:#0d5862;--line:#cad9d6}
+body{margin:0;display:flex;flex-direction:column;min-height:100svh}
+header,footer,nav,.brand,.actions,.tools,.key,.counts,a,button{display:flex;align-items:center}
+header,footer{justify-content:space-between;gap:12px;padding:16px clamp(16px,3vw,45px)}
+h1{margin:0;font:normal clamp(25px,2.6vw,36px)/1.1 Georgia,serif;letter-spacing:-1px}
+header{border-bottom:1px solid var(--line)}
+.brand{gap:13px}
+.brand svg{color:#127883;width:40px;height:42px}
+small{display:block;letter-spacing:1.7px;text-transform:uppercase;font:650 10px ui-monospace,monospace;color:var(--sea);margin-bottom:5px}
+.counts{gap:20px;font-size:13px;color:#426167}
+.counts b{font:600 15px/1.4 system-ui;color:#143e46;font-variant-numeric:tabular-nums;margin-right:5px}
+.actions{gap:8px}
+button,a{font:600 13px/1.35 system-ui;color:inherit;gap:8px;text-decoration:none;border:0;background:none;cursor:pointer;white-space:nowrap}
+a[hidden],[hidden]{display:none!important}
+button,a#export{padding:11px 16px;border-radius:8px;justify-content:center}
+button{background:#fafbf6e8}
+button:hover{background:white;color:var(--sea)}
+button:focus-visible,a:focus-visible{outline:3px solid #da7935;outline-offset:2px}
+#boats{border:1px solid var(--line);min-width:122px}
+#boats[aria-pressed=false]{background:#dcebe7}
+a#export{background:var(--sea);color:white;border:1px solid var(--sea)}
+a#export:hover{background:#083c42}
+svg{width:17px;height:17px;stroke:currentColor;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round;fill:none}
+main{position:relative;flex:1;min-height:440px;background:linear-gradient(#bad9e7,#eae8d7);isolation:isolate}
+#stage{position:absolute;inset:0}
+#stage canvas{display:block;cursor:grab}
+#stage canvas:active{cursor:grabbing}
+#loader{position:absolute;inset:0;display:grid;place-content:center;text-align:center;background:#eaf2ef;padding:8vw;z-index:4}
+.tools{position:absolute;top:20px;right:22px;flex-direction:column;gap:10px}
+.tools button,.key,nav{box-shadow:0 3px 14px #08273838;backdrop-filter:blur(12px)}
+.tools button{width:42px;height:42px;padding:0}
+#north{height:54px;flex-direction:column;gap:2px;font:700 11px system-ui}
+#north svg{width:27px;height:27px;stroke:none;fill:var(--sea)}
+.key{position:absolute;left:clamp(16px,3vw,45px);bottom:22px;right:clamp(16px,3vw,45px);background:#102f37ea;color:#fff;border:1px solid #ffffff29;border-radius:12px;padding:12px 15px 12px 22px;justify-content:space-between;gap:16px}
+#caption{font:normal 21px/1.25 Georgia;letter-spacing:-.3px}
+#note{font-size:12px;color:#cee1df;margin-top:4px;max-width:620px}
+nav{gap:2px;flex-shrink:0;background:#f7faf51a;border-radius:9px;padding:4px;box-shadow:none}
+nav button{background:none;padding:10px 14px}
+nav button:hover{background:#ffffff1e;color:white}
+nav button[aria-pressed=true]{color:#113d45;background:#f5f7ef}
+footer{padding-top:12px;padding-bottom:12px;color:#506567;font-size:12px;flex-wrap:wrap}
+footer a{display:inline;color:inherit;font-size:inherit;font-weight:500;text-decoration:underline;text-underline-offset:3px}
+@media(min-width:1151px){nav:has(#centre:not([hidden])){display:grid;grid-template-columns:repeat(6,1fr)}nav button{padding:9px 10px}}
+@media(max-width:1024px){.counts{gap:10px}.counts b{display:block}.key{padding:12px}nav button{padding:9px 10px}}
+@media(min-width:801px) and (max-width:1150px){nav{display:grid;grid-template-columns:repeat(4,1fr)}}
+@media(max-width:800px){
+ header{padding:13px 15px;flex-wrap:wrap;gap:9px}.counts{order:3;width:100%;font-size:12px;gap:16px;justify-content:center}.counts b{display:inline;font-size:13px}
+ .brand{gap:8px}.brand svg{display:none}
+ small{font-size:9px;letter-spacing:1.25px}
+ header button,a#export{font-size:12px;gap:4px;padding:9px}
+ #boats{min-width:auto}.actions{gap:5px}
+ .tools{right:12px;top:12px;gap:7px}.tools button{width:36px;height:36px}
+ #north{height:43px}
+ .key{bottom:12px;left:10px;right:10px;flex-direction:column-reverse;align-items:stretch;padding:7px;gap:6px}
+ nav{width:100%;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}nav button{padding:8px 1px;font-size:clamp(10px,3vw,12px);flex:auto}
+ #caption{font-size:17px;margin:0 8px}#note{font-size:11px;margin:3px 8px 5px}
+ footer{font-size:11px;gap:6px;padding:10px 15px}
+}
+@media(max-width:450px){.actions svg{display:none}h1{font-size:23px}.counts{justify-content:space-between;gap:4px}#caption{display:none}}
+@media(max-height:550px){main{min-height:360px}.key{bottom:8px}#caption,#note{display:none}}
+#inspect{background:#dfede8;color:#104f55;border:1px solid #bfd8d0}
+#inspect[aria-pressed=true],#review button[aria-pressed=true]{background:var(--sea);color:white}
+#review{position:absolute;inset:0 auto 0 0;width:318px;padding:14px 18px;overflow:auto;background:#f8faf6;color:#193f45;font-size:13px;border-right:1px solid #cad9d6;scrollbar-width:thin}
+#review h2{font:26px/1.12 Georgia;margin:14px 0 6px}
+#review .row{display:flex;align-items:center;justify-content:space-between;gap:7px;margin:6px 0}
+#review p{font-size:12px;color:#466268;margin:5px 0}
+#leadLinks a{display:block;margin:.7em 0;overflow-wrap:anywhere}
+#review a{color:#006575;text-decoration:underline;text-underline-offset:3px}
+#review select,#review input,#review textarea{display:block;width:100%;font:inherit;border:1px solid #c7d8d3;background:white;color:inherit;padding:8px;border-radius:6px;min-width:0}
+#review textarea{resize:vertical;margin:6px 0}
+#review label{display:block;font-weight:600;margin-bottom:5px}
+#review button{padding:7px 10px;background:#e2edea;flex:1}
+#review #dismiss{flex:none;font-size:20px;padding:0 9px}
+#review #filter{width:65%}
+#review #progress{font-variant-numeric:tabular-nums}
+#review .modes{margin:14px 0}#review .modes button{padding:8px 4px}#photo{margin:10px 0}
+#review .evidence{background:#eaf0ec;padding:12px;border-radius:8px;margin:12px 0}
+#reasons{color:#98471c}
+#reasons div{margin-top:4px}
+#review #download{width:100%;margin-top:4px}
+.reviewing #stage{left:318px}
+.reviewing .key{display:none}
+@media(max-width:980px){.counts{display:none}}
+@media(max-width:720px){
+ .reviewing #stage{left:0;bottom:46%}
+ #review{width:100%;top:54%;border-top:1px solid #bacdc8;padding:8px 16px}
+ .reviewing .tools{display:none}
+ header{flex-wrap:wrap;gap:6px}.brand small{display:none}.actions{flex-wrap:wrap}
+ header button,a#export{padding:7px;font-size:12px}
+}
+#history{border-top:1px solid #c7d8d3;padding-top:8px;margin-top:8px}
+#reference{margin:8px 0}#facades,#compare{width:100%;margin-top:6px!important;background:#14525d!important;color:white}
+#comparison{width:min(1100px,94vw);padding:14px;border:none;border-radius:12px;background:#f7f7f1;color:#123843}
+#comparison::backdrop{background:#072027bf}
+#comparison h2{margin:0;font:24px Georgia}
+.compareTitle{display:flex;align-items:center;justify-content:space-between}
+#comparison p{margin:8px 0 0;font-size:13px}
+#done{font:24px/1 system-ui}
+.pair{position:relative;--split:50%;margin-top:8px}
+.pair img{display:block;width:100%;aspect-ratio:1600/928}
+#oldView,.pair input{position:absolute;inset:0;margin:0}
+#oldView{clip-path:inset(0 calc(100% - var(--split)) 0 0)}
+.pair span{position:absolute;top:10px;left:10px;padding:5px 10px;background:#123843e3;color:white;border-radius:5px;font-size:13px}
+.pair span+span{left:auto;right:10px}
+.pair:after{content:"";position:absolute;inset:0 auto 0 var(--split);width:2px;background:white;pointer-events:none}
+.pair input{width:100%;height:100%;cursor:ew-resize;appearance:none;background:transparent;z-index:1}
+.pair input::-webkit-slider-thumb{appearance:none;background:#15535e;border:3px solid white;width:26px;height:26px;border-radius:100%}
+
+#showChecks{position:absolute;left:16px;top:16px;box-shadow:0 3px 14px #08273838}
+.reviewing #showChecks{display:none}
+#bench{width:min(1150px,95vw);max-height:94dvh;padding:20px;background:#faf9f3;color:#123843;border:0;border-radius:14px;font:14px/1.45 system-ui}
+#bench::backdrop{background:#082735ce}
+#bench p{margin:5px 0}
+#bench .strip,#grades{display:flex;align-items:center;gap:9px}
+#bench button{background:#deebe7}
+#bench #toModel,#review #paired{background:#135765;color:white}
+#paired{margin:10px 0}
+#bench #leave{margin-left:auto;font-size:20px;padding:4px 12px}
+#sample{background:transparent;border:0;color:inherit;min-width:0;width:auto;flex:1;font:clamp(19px,2.3vw,30px) Georgia}
+#position{white-space:nowrap;font-variant-numeric:tabular-nums}
+#bench .panes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:14px 0}
+#bench figure{margin:0}
+@media(min-width:701px){#bench .trio{grid-template-columns:repeat(3,minmax(0,1fr))}}
+#bench .secondary{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:center;margin:12px 0;padding:14px;background:#e8eeea;border-radius:6px}
+#bench .secondary img{height:auto}
+#bench #more{margin:12px 0}
+#bench #more summary{font-weight:650;color:#14525d}
+#bench #altLink{color:#125763;font-size:14px}
+@media(max-width:700px){#bench .secondary{grid-template-columns:1fr}#priorPane{order:3}}
+#bench img{display:block;width:100%;height:min(34vh,32vw);object-fit:contain;background:#15323c;border-radius:6px}
+#bench figcaption,#distance{font-size:12px;color:#506569;margin-top:6px}
+#bench a{display:inline;white-space:normal;font-size:12px;text-decoration:underline;overflow-wrap:anywhere}
+#bench small{display:block;margin-bottom:6px;color:#226472}
+#bench details{margin-top:4px;cursor:pointer}
+#grades{flex-wrap:wrap;margin-bottom:10px}
+#grades span{padding:4px 10px;border-radius:6px;font-size:12px;font-weight:600;background:#dfe5e7}
+#grades span:first-letter{text-transform:uppercase}
+#grades .mismatch{background:#fae0d8;color:#923518}
+#grades .partial{background:#faedc9;color:#774e0e}
+#grades .match{background:#d5ebe1;color:#0b5b44}
+#bench .end{justify-content:space-between;margin-top:14px;border-top:1px solid #d6dedb;padding-top:12px}
+@media(max-width:700px){
+ #bench{padding:12px}#bench .panes{grid-template-columns:1fr}#bench img{height:52vw}
+ #bench .strip{flex-wrap:wrap;gap:5px}#sample{flex-basis:100%;order:2}
+ #bench button{padding:7px 12px}
+}
+#altitude{position:absolute;left:16px;top:70px;background:#fbfcf6f2;border-radius:9px;padding:12px 15px;width:215px;box-shadow:0 3px 14px #08273538;font:12px system-ui}
+#altitude strong{display:block;font:18px Georgia}
+#altitude i{display:block;margin:9px 0 4px;height:8px;background:linear-gradient(90deg,#528f86,#a5c494,#e1db9e,#d99564,#935357);border-radius:4px}
+#altitude div{display:flex;justify-content:space-between;font-variant-numeric:tabular-nums}
+#altitude p{margin:6px 0 0;color:#446365}
+#relief[aria-pressed=true]{background:#125963;color:white}
+#relief svg{width:24px;height:24px}
+.reviewing #relief{display:none}
+#boats:disabled{opacity:.45;cursor:default}
+@media(max-width:600px){#altitude{top:64px;left:12px;padding:9px;width:185px;font-size:11px}}
+</style>
+</head>
+<body>
+<header>
+<div class="brand">
+<svg viewBox="0 0 40 42" aria-hidden="true"><path d="M4 27h17V3L4 27Zm22 0h10L26 10v17ZM2 32q5 5 10 0 5 5 10 0 5 5 10 0 3 2 6 1m-36 4q5 5 10 0 5 5 10 0 5 5 10 0 3 2 6 1"/></svg>
+<div><small>CityForge / Southampton</small><h1>Ocean Village</h1></div>
+</div>
+<div class="counts"><span><b id="count"></b>buildings</span><span><b id="piers"></b>piers</span><span><b id="craft"></b>boats</span></div>
+<div class="actions">
+<button id="inspect" aria-pressed="false">Review buildings</button>
+<button id="boats" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 15h18l-4 5H7l-4-5Zm9 0V3l-7 9h7m3-7 4 7h-4V5Z"/></svg><span>Hide boats</span></button>
+<a id="export" download="ocean-village.glb" hidden title="Download the complete model"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></svg>Save GLB</a>
+</div>
+</header>
+<dialog id="comparison">
+<div class="compareTitle"><h2 id="compareName"></h2><button id="done" aria-label="Close comparison">×</button></div>
+<div class="pair">
+<img id="newView" alt="Revised model">
+<img id="oldView" alt="Original model">
+<span>Before</span><span>After</span>
+<input id="divider" type="range" min="0" max="100" value="50" aria-label="Original image percentage">
+</div>
+<p>Move the divider to compare the two models from the same camera.</p>
+</dialog>
+<dialog id="bench" aria-label="Ocean Village rebuild tour">
+<div class="strip"><button id="back" aria-label="Previous photo">←</button><span id="position"></span><button id="forward" aria-label="Next photo">→</button>
+<select id="sample" aria-label="Photo location"></select><button id="leave" aria-label="Close photo checks">×</button></div>
+<div class="panes">
+<figure id="primary"><small id="origin"></small><img id="real" alt=""><figcaption><a id="credit" target="_blank" rel="noopener"></a> · <a id="licence" target="_blank" rel="noopener"></a>
+<details><summary>View notes</summary><p id="context"></p></details></figcaption></figure>
+<figure id="priorPane" hidden><small>Before / previous model</small><img id="priorImage" alt=""><figcaption id="priorCaption"></figcaption></figure>
+<figure><small id="currentView">CityForge / approximate viewpoint</small><img id="synthetic" alt=""><figcaption>Procedural gardens hidden · Map © OpenStreetMap contributors · Elevation © Environment Agency 2022</figcaption></figure>
+</div>
+<div id="grades"></div><a id="tourSource" target="_blank" rel="noopener noreferrer" hidden>Open exterior source ↗</a><p id="finding"></p><p id="followup"><b>Next step</b> · <span id="action"></span></p>
+<details id="earliest" hidden><summary>Show the original city model</summary><img id="firstImage" alt="Original model before both revisions"></details>
+<details id="more" hidden><summary>Check a second angle</summary>
+<div class="secondary"><img id="altImage" alt=""><div><small>Independent check · second viewpoint</small><p id="altNote"></p><a id="altLink" target="_blank" rel="noopener noreferrer"></a></div></div></details>
+<div class="strip end"><span id="distance"></span><button id="toModel">Review in 3D →</button></div>
+</dialog>
+<main>
+<aside id="review" hidden aria-label="Building review">
+<div class="row"><small>Building review</small><button id="dismiss" aria-label="Close review">×</button></div>
+<input id="find" type="search" placeholder="Search name, street or OSM ID" aria-label="Search buildings">
+<div class="row">
+<select id="filter" aria-label="Review queue">
+<option value="all">All buildings</option><option value="updated">Rebuilt models</option><option value="city">Across Southampton</option><option value="regression">Roof error up &gt; 0.5 m</option><option value="unresolved">Unresolved exteriors</option><option value="samples">Marina photo checks</option><option value="reviewed">New photo checks</option><option value="worse">Photo revisions · error up &gt; 0.5 m</option><option value="deferred">Deferred photo checks</option><option value="leads">Possible photo matches</option><option value="occupant">Mapped occupants</option><option value="proposals">Roof proposals</option><option value="batch">Original 49</option><option value="fronts">Waterfront façades</option><option value="views">Before and after</option><option value="flags">Automated flags</option><option value="open">Unreviewed</option><option value="fix">Needs work</option><option value="ok">Looks right</option><option value="unknown">Unsure</option>
+</select><span id="progress"></span>
+</div>
+<select id="pick" aria-label="Choose building"></select>
+<div class="row"><button id="prev">← Previous</button><button id="next">Next →</button></div>
+<section id="record">
+<h2 id="subject"></h2>
+<div id="address"></div><button id="paired" hidden>Compare photograph</button>
+<div class="row"><a id="osm" target="_blank" rel="noopener"></a><span id="usage"></span></div>
+<div class="row modes"><button id="outside">Overview</button><button id="street">Street level</button><button id="ship">Lightship</button></div>
+<button id="facades" hidden>Compare façades</button>
+<a hidden id="reference" target="_blank" rel="noopener noreferrer">Architect’s photographs ↗</a>
+<button id="compare" style="margin-bottom:10px">Compare renders</button>
+<a id="google" target="_blank" rel="noopener noreferrer">Open Google Street View ↗</a>
+<p id="coverage"></p>
+<a id="photo" target="_blank" rel="noopener" href="https://commons.wikimedia.org/wiki/File:Solent_Sky_Aviation_Museum_-_geograph.org.uk_-_1723503.jpg">Saltmarsh Road photo ↗</a>
+<div class="evidence">
+<small>Model &amp; evidence</small>
+<strong id="kind"></strong><p id="roof"></p>
+<p id="triage"></p><div id="mappedUse"></div><details id="leads" hidden><summary>Possible photographs</summary><p>Nearby camera and matching name or street. Direction and subject are unverified.</p><div id="leadLinks"></div></details><div id="reasons"></div>
+<div id="history" hidden><small>Previous model</small><p id="delta"></p><p id="check"></p></div>
+<p id="previous"></p>
+</div>
+<label for="decision">Your assessment</label>
+<select id="decision"><option value="open">Unreviewed</option><option value="fix">Needs work</option><option value="unknown">Unsure</option><option value="ok">Looks right</option></select>
+<textarea id="notes" placeholder="What needs changing? Add a source or observation…" aria-label="Review notes" rows="3"></textarea>
+</section>
+<p id="saved" role="status"></p>
+<a id="audit" hidden href="audit.html" target="_blank" rel="noopener">Search the building audit ↗</a><button id="download">Export reviews ↓</button>
+</aside>
+<div id="stage"></div><button id="showChecks" hidden>Rebuild tour ↗</button>
+<div id="loader" role="status">Loading the waterfront…</div>
+<aside id="altitude" hidden><strong>Ground elevation</strong><i></i><div><span>0</span><span>8</span><span>16</span><span>24</span><span>32+ m</span></div><p>5 m contours · ODN</p><p id="reading" aria-live="polite">Select land to read its height</p></aside>
+<div class="tools" aria-label="Camera tools">
+<button id="north" title="View north-up plan" aria-label="North-up plan">N<svg viewBox="0 0 26 26" aria-hidden="true"><path d="M13 1 19 13H7Z"/><path d="M7 13h12L13 25Z" opacity=".26"/></svg></button>
+<button id="closer" aria-label="Zoom in" title="Zoom in"><svg viewBox="0 0 20 20"><path d="M2 10h16M10 2v16"/></svg></button>
+<button id="further" aria-label="Zoom out" title="Zoom out"><svg viewBox="0 0 20 20"><path d="M2 10h16"/></svg></button>
+<button hidden id="relief" aria-pressed="false" aria-label="Ground elevation" title="Show or hide ground elevation"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 19 10 5l5 9 3-5 5 10H2ZM7 11l3 2 2-3"/></svg></button>
+<button id="reset" title="Reset to marina" aria-label="Reset to marina"><svg viewBox="0 0 20 20"><path d="M3 8a7 7 0 1 1 1 6M3 3v5h5"/></svg></button>
+</div>
+<div class="key">
+<div aria-live="polite"><div id="caption"></div><div id="note"></div></div>
+<nav aria-label="Camera presets"><button id="marina">Marina</button><button id="marys" hidden>St Mary’s</button><button id="stadium" hidden>Stadium</button><button id="bridge" hidden>Itchen Bridge</button><button hidden id="centre">City centre</button><button hidden id="bargate">Bargate</button><button hidden id="westquay">Westquay</button><button hidden id="ikea">IKEA</button><button id="hotel">Hotel</button><button id="tower">Moresby</button><button id="waterline">Waterline</button><button id="plan">Plan</button></nav>
+</div>
+</main>
+<footer>
+<span>Click a building to inspect · Drag to orbit · Scroll to zoom</span>
+<span>Map © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a> (ODbL) · Elevation © Environment Agency 2022 (<a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/" target="_blank" rel="noopener">OGL v3.0</a>)</span>
+</footer>
+<script>window.DATA=__DATA__</script><script>__APP__</script>
+</body></html>

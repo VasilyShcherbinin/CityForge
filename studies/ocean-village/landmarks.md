@@ -1,0 +1,25 @@
+# Southampton landmark checks
+
+See the [subsequent façade review](photos/facade-review.md) for the current model, photo evidence and replay commands. The figures and model descriptions below refer to the earlier study.
+
+These eleven models in `src/cityforge/ocean/landmarks.py` use the Itchen OSM way boundaries and local surface minus terrain heights from `runs/dsm.tif` and `runs/dtm.tif`. Coordinates are suggested camera positions in local metres east and north from BNG (442960, 110840). Aim at the indicated frontage from street height. Check obstructions and adjust the camera in the viewer before using it for comparison.
+
+The references guide the silhouettes, materials and entrance treatments. Window positions, profiles, decorative work, rear elevations and business signs are approximations. The positions below have not been checked in Street View. No reference image is embedded in the mesh.
+
+| OSM way and building | Eye (E, N) | Evidence and comparison priorities |
+|---|---|---|
+| 235660297 St Nicholas Greek Orthodox Church | −583, 401 | [Council local list](https://www.southampton.gov.uk/media/dyvibtd4/local-list-with-descriptions_tcm63-367456.pdf#page=3) and [entrance description](https://www.gpsmycity.com/attractions/st-nicholas-greek-orthodox-church-39118.html). Look north for red brick, the tall white cross and slim west tower. The surface peak at (−586, 425) is 19.7 m above terrain while the main roof is about 9.6 m. A shallow pitch approximates the vaults. |
+| 808901163 St Mark’s, Woolston | 870, −281 | [Historic England 1091989](https://historicengland.org.uk/listing/the-list/list-entry/1091989). Check four clerestory bays, slate gables and lower stone aisles. The planned spire was never realised. The chapel and porch are simplified into the lower mass. |
+| 772944396 St Patrick’s, Woolston | 1129, 274 | [Taking Stock](https://taking-stock.org.uk/building/southampton-st-patrick/). Southern tower peak near (1130, 297), polygonal turrets, projecting porch and rectangular light. Check the tall square-headed windows from the west. The side aisles are simplified. |
+| 98281103 Medina Mosque | −638, 1502 | [Dome fabricator](https://www.design-and-display.co.uk/projects/dome-southampton-medina-mosque). Check the verdigris dome on the southeast part of the roof. Its measured peak is 18.2 m near (−650, 1539), with a main roof near 9.6 m. The finial and arched openings are inferred. Minaret details remain uncertain. |
+| 143097883 Woolston Railway Station | 950, 368 | [Historic England 1178812](https://historicengland.org.uk/listing/the-list/list-entry/1178812). Check the hipped slate roof, eaves brackets, projecting return, rendered walls, quoins and entrance canopy. Bays follow the stepped footprint. Cambered heads and platform fittings remain simplified. |
+| 184359514 Wilts and Dorset Bank | −430, 174 | [Historic England 1092068](https://historicengland.org.uk/listing/the-list/list-entry/1092068). North elevation with two sash openings, four engaged columns, central pediment and raised parapet. The capitals and balusters use simple profiles. |
+| 190393815 The Joiners | −445, 1008 | [Venue photograph](https://commons.wikimedia.org/wiki/File:The_joiners.jpg) and [CAMRA](https://camra.org.uk/pubs/joiners-southampton-188709). Approach from St Mary Street to the west to see the brick gable and gold lettering on black. The low rear venue is incorporated under a continuous ridge. |
+| 183440543 The Grapes | −514, 287 | [Historic England 1092029](https://historicengland.org.uk/listing/the-list/list-entry/1092029). Check yellow brick, three bays with blind centre, attic and dark pub front. The wrought ironwork is schematic. |
+| 183445905 The London Hotel | −444, 281 | [Council appraisal](https://www.southampton.gov.uk/media/xngbo1og/oxford_street_conservation_area_appraisal_af.pdf#page=22) and [CAMRA](https://camra.org.uk/pubs/london-hotel-southampton-188725). Green glazed ground-floor tilework wraps the corner. Narrow bands suggest the decoration. |
+| 183446606 The White Star | −543, 289 | [Southampton venue guide, p. 72](https://assets.simpleviewinc.com/simpleview/image/upload/v1/clients/southampton/WEB_Southampton_Business_Events_Guide_0_4_pages_a3be6439-0bb2-420d-bf73-309217fb5cb8.pdf#page=72). Look northeast for three yellow awnings, dark blue frontage and red brick upper floors. Return bay omitted. |
+| 185010580 Chapel Arms | −40, 599 | [Pub site](https://thechapelarmssouthampton.com/) and [exterior reference](https://thebestpubs.co.uk/pub/chapel-arms). Check two-storey brick corner, red pitched roof, dark fascia and pale frames. Confirm the current paint scheme on site. |
+
+## Rechecking geometry
+
+For each ID, take the exterior from `runs/wide/waterfront/report.json` → `extension`, orient it counterclockwise and call `build` on a fresh Assembly. Compare the returned height against the scene's maximum Y minus the district base. All eleven built successfully and matched to floating-point precision in the isolated check. This tests mesh construction and height reporting. Street-level visual accuracy still requires independent review.

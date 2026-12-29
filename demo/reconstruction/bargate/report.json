@@ -1,0 +1,125 @@
+{
+  "area_m2": 213.69680323714027,
+  "cells_sha256": "7b838f72e5ed19159abcdff97029ee5ead6529098202c6f53bda751ac44cf42a",
+  "credit": "\u00a9 OpenStreetMap contributors (ODbL 1.0). Contains Environment Agency data \u00a9 Environment Agency copyright and/or database right 2022 (OGL v3.0).",
+  "crs": "EPSG:27700",
+  "errors": 0,
+  "glb_sha256": "ce523d3e30031050793de25648a5b6d3d7fbc5948add2cd036b233fbb5483e51",
+  "map": {
+    "credit": "\u00a9 OpenStreetMap contributors, ODbL 1.0",
+    "license": "https://www.openstreetmap.org/copyright",
+    "name": "The Bargate",
+    "source": "https://www.openstreetmap.org/way/27050359",
+    "version": "14"
+  },
+  "method": "triangulated-roof-v1",
+  "model_height_m": 12.915631294250488,
+  "observed_peak_m": 13.320000648498535,
+  "origin_EN_m": [
+    441975,
+    111660
+  ],
+  "scores": {
+    "all": {
+      "flat": {
+        "bias_m": 1.6521720642267272,
+        "count": 215,
+        "mae_m": 2.160330189106076,
+        "p90_abs_m": 10.11740036010742,
+        "rmse_m": 4.082289008162395
+      },
+      "surface": {
+        "bias_m": 0.9202936470722746,
+        "count": 215,
+        "mae_m": 1.8525919682150538,
+        "p90_abs_m": 6.6840286100655675,
+        "rmse_m": 3.3219486663037463
+      }
+    },
+    "core": {
+      "flat": {
+        "bias_m": 0.6387196743127072,
+        "count": 132,
+        "mae_m": 1.1216742486664744,
+        "p90_abs_m": 4.108600854873665,
+        "rmse_m": 2.495234648051042
+      },
+      "surface": {
+        "bias_m": -0.023736919791707424,
+        "count": 132,
+        "mae_m": 1.2582133600702323,
+        "p90_abs_m": 4.318753109132614,
+        "rmse_m": 2.4668538996964706
+      }
+    },
+    "edge": {
+      "flat": {
+        "bias_m": 3.263927672282759,
+        "count": 83,
+        "mae_m": 3.8121685522148407,
+        "p90_abs_m": 10.511800003051757,
+        "rmse_m": 5.767728141809339
+      },
+      "surface": {
+        "bias_m": 2.421643464253547,
+        "count": 83,
+        "mae_m": 2.797868790806818,
+        "p90_abs_m": 7.593282595674338,
+        "rmse_m": 4.348286097746093
+      }
+    }
+  },
+  "sha256": {
+    "dsm.tif": "2b9e01a5132e9a109f6e5f88b412b2763c51928b1b4a5fab5ebde6bcb440d3b8",
+    "dtm.tif": "d2a912f55f7ffdd17118f7fc95c7f5ada2e74938e3f8a6d2ede188d59915a747",
+    "footprint.geojson": "057bc782e94f15358178d48b0acd74292c0ef0932e15be5a22dc1d7bb4e54d6b",
+    "uk_os_OSTN15_NTv2_OSGBtoETRS.tif": "5d6ed64d2119952c4c559fa1fccbc594b6520fc3ec3ef2fc10be13202c4384fa"
+  },
+  "shift_check": [
+    {
+      "below_2m": 26,
+      "count": 215,
+      "east_m": 0,
+      "median_m": 10.51099967956543,
+      "north_m": 0,
+      "peak_m": 13.320000648498535
+    },
+    {
+      "below_2m": 37,
+      "count": 215,
+      "east_m": -1,
+      "median_m": 10.474000930786133,
+      "north_m": 0,
+      "peak_m": 13.142001152038574
+    },
+    {
+      "below_2m": 22,
+      "count": 215,
+      "east_m": 1,
+      "median_m": 10.519000053405762,
+      "north_m": 0,
+      "peak_m": 13.320000648498535
+    },
+    {
+      "below_2m": 15,
+      "count": 215,
+      "east_m": 0,
+      "median_m": 10.58799934387207,
+      "north_m": -1,
+      "peak_m": 13.142001152038574
+    },
+    {
+      "below_2m": 42,
+      "count": 215,
+      "east_m": 0,
+      "median_m": 10.451000213623047,
+      "north_m": 1,
+      "peak_m": 13.320000648498535
+    }
+  ],
+  "site": "bargate",
+  "status": "draft",
+  "triangles": 880,
+  "vertical": "EA composite 2022 metres ODN, surface minus terrain",
+  "warnings": 0
+}

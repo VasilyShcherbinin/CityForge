@@ -1,0 +1,31 @@
+{
+  "sha256": {
+    "footprint.geojson": "56cbfcd98c180d5bb4d44d56d5f6c7ddcdb333360d1dbb1fde94800e0d8e6095",
+    "dsm.tif": "39b6ce1407500437455fcd77f42845aa0ce76fb83e0302292002bca49a4156b1",
+    "dtm.tif": "3b73f1af4576d174a307900786bfebbcdee3f3bee7e661d6fc1e24bf88ae4e99"
+  },
+  "tower_cells": 79,
+  "peak_EN_m": [
+    442600.5,
+    111649.5
+  ],
+  "surface_ODN_m": 58.162,
+  "terrain_ODN_m": 4.882,
+  "peak_AGL_m": 53.28,
+  "ridge_strip_maxima_AGL_m": [
+    19.014,
+    19.199,
+    19.35,
+    19.25,
+    19.134,
+    19.048,
+    18.98,
+    19.175,
+    19.058,
+    19.062,
+    19.001,
+    19.06,
+    19.343
+  ],
+  "median_ridge_AGL_m": 19.062
+}

@@ -1,0 +1,17 @@
+{
+  "sha256": {
+    "footprint.geojson": "057bc782e94f15358178d48b0acd74292c0ef0932e15be5a22dc1d7bb4e54d6b",
+    "dsm.tif": "2b9e01a5132e9a109f6e5f88b412b2763c51928b1b4a5fab5ebde6bcb440d3b8",
+    "dtm.tif": "d2a912f55f7ffdd17118f7fc95c7f5ada2e74938e3f8a6d2ede188d59915a747"
+  },
+  "footprint_area_m2": 213.697,
+  "footprint_cells": 215,
+  "peak_EN_m": [
+    442001.5,
+    111643.5
+  ],
+  "surface_ODN_m": 23.964,
+  "terrain_ODN_m": 10.644,
+  "peak_AGL_m": 13.32,
+  "median_AGL_m": 10.511
+}

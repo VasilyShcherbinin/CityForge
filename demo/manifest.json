@@ -1,0 +1,1095 @@
+{
+  "axis_transform": [
+    [
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      -1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      1
+    ]
+  ],
+  "bounds": {
+    "max": [
+      12,
+      8,
+      9
+    ],
+    "min": [
+      0,
+      0,
+      0
+    ]
+  },
+  "building_id": "reference_building",
+  "compiler_version": "0.1",
+  "frame": {
+    "crs": "LOCAL",
+    "local_to_world": [
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "origin": [
+      0,
+      0,
+      0
+    ],
+    "vertical_datum": "LOCAL"
+  },
+  "glb_hash": "64ee7d8d8b3057c246bb24e9e37cbf052a24201d1026adaf9e19e44438bc6519",
+  "glb_path": "asset.glb",
+  "model_hash": "3f3ee4d2fdbd6cde9295b93759f3cc93917254e1a2886cfe976bdcfee1625af8",
+  "node_mapping": [
+    {
+      "id": "cut_s0_door_6",
+      "primitives": [],
+      "slot_bounds": null
+    },
+    {
+      "id": "cut_s0_window_10",
+      "primitives": [],
+      "slot_bounds": null
+    },
+    {
+      "id": "cut_s0_window_2",
+      "primitives": [],
+      "slot_bounds": null
+    },
+    {
+      "id": "cut_s1_window_10",
+      "primitives": [],
+      "slot_bounds": null
+    },
+    {
+      "id": "cut_s1_window_2",
+      "primitives": [],
+      "slot_bounds": null
+    },
+    {
+      "id": "cut_s1_window_6",
+      "primitives": [],
+      "slot_bounds": null
+    },
+    {
+      "id": "cut_s2_window_10",
+      "primitives": [],
+      "slot_bounds": null
+    },
+    {
+      "id": "cut_s2_window_2",
+      "primitives": [],
+      "slot_bounds": null
+    },
+    {
+      "id": "cut_s2_window_6",
+      "primitives": [],
+      "slot_bounds": null
+    },
+    {
+      "id": "facade_s0_zone0_0_0",
+      "primitives": [],
+      "slot_bounds": null
+    },
+    {
+      "id": "facade_s0_zone0_0_1",
+      "primitives": [],
+      "slot_bounds": null
+    },
+    {
+      "id": "facade_s0_zone0_0_2",
+      "primitives": [],
+      "slot_bounds": null
+    },
+    {
+      "id": "facade_s0_zone0_0_3",
+      "primitives": [],
+      "slot_bounds": null
+    },
+    {
+      "id": "facade_s1_zone0_0_0",
+      "primitives": [],
+      "slot_bounds": null
+    },
+    {
+      "id": "facade_s1_zone0_0_1",
+      "primitives": [],
+      "slot_bounds": null
+    },
+    {
+      "id": "facade_s1_zone0_0_2",
+      "primitives": [],
+      "slot_bounds": null
+    },
+    {
+      "id": "facade_s1_zone0_0_3",
+      "primitives": [],
+      "slot_bounds": null
+    },
+    {
+      "id": "facade_s2_zone0_0_0",
+      "primitives": [],
+      "slot_bounds": null
+    },
+    {
+      "id": "facade_s2_zone0_0_1",
+      "primitives": [],
+      "slot_bounds": null
+    },
+    {
+      "id": "facade_s2_zone0_0_2",
+      "primitives": [],
+      "slot_bounds": null
+    },
+    {
+      "id": "facade_s2_zone0_0_3",
+      "primitives": [],
+      "slot_bounds": null
+    },
+    {
+      "id": "roof",
+      "primitives": [],
+      "slot_bounds": null
+    },
+    {
+      "id": "s0",
+      "primitives": [],
+      "slot_bounds": null
+    },
+    {
+      "id": "s0_door_6",
+      "primitives": [],
+      "slot_bounds": {
+        "max": [
+          6.6,
+          0.25,
+          2.1
+        ],
+        "min": [
+          5.4,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "s0_window_10",
+      "primitives": [],
+      "slot_bounds": {
+        "max": [
+          10.6,
+          0.25,
+          2.1
+        ],
+        "min": [
+          9.4,
+          0,
+          0.9
+        ]
+      }
+    },
+    {
+      "id": "s0_window_2",
+      "primitives": [],
+      "slot_bounds": {
+        "max": [
+          2.6,
+          0.25,
+          2.1
+        ],
+        "min": [
+          1.4,
+          0,
+          0.9
+        ]
+      }
+    },
+    {
+      "id": "s1",
+      "primitives": [],
+      "slot_bounds": null
+    },
+    {
+      "id": "s1_window_10",
+      "primitives": [],
+      "slot_bounds": {
+        "max": [
+          10.6,
+          0.25,
+          5.1
+        ],
+        "min": [
+          9.4,
+          0,
+          3.9
+        ]
+      }
+    },
+    {
+      "id": "s1_window_2",
+      "primitives": [],
+      "slot_bounds": {
+        "max": [
+          2.6,
+          0.25,
+          5.1
+        ],
+        "min": [
+          1.4,
+          0,
+          3.9
+        ]
+      }
+    },
+    {
+      "id": "s1_window_6",
+      "primitives": [],
+      "slot_bounds": {
+        "max": [
+          6.6,
+          0.25,
+          5.1
+        ],
+        "min": [
+          5.4,
+          0,
+          3.9
+        ]
+      }
+    },
+    {
+      "id": "s2",
+      "primitives": [],
+      "slot_bounds": null
+    },
+    {
+      "id": "s2_window_10",
+      "primitives": [],
+      "slot_bounds": {
+        "max": [
+          10.6,
+          0.25,
+          8.1
+        ],
+        "min": [
+          9.4,
+          0,
+          6.9
+        ]
+      }
+    },
+    {
+      "id": "s2_window_2",
+      "primitives": [],
+      "slot_bounds": {
+        "max": [
+          2.6,
+          0.25,
+          8.1
+        ],
+        "min": [
+          1.4,
+          0,
+          6.9
+        ]
+      }
+    },
+    {
+      "id": "s2_window_6",
+      "primitives": [],
+      "slot_bounds": {
+        "max": [
+          6.6,
+          0.25,
+          8.1
+        ],
+        "min": [
+          5.4,
+          0,
+          6.9
+        ]
+      }
+    },
+    {
+      "id": "site",
+      "primitives": [],
+      "slot_bounds": null
+    },
+    {
+      "id": "solid_roof",
+      "primitives": [
+        [
+          "mesh_roof",
+          0,
+          0
+        ]
+      ],
+      "slot_bounds": null
+    },
+    {
+      "id": "solid_wall_s0_zone0_0_0",
+      "primitives": [
+        [
+          "mesh_wall_s0_zone0_0_0",
+          1,
+          0
+        ]
+      ],
+      "slot_bounds": null
+    },
+    {
+      "id": "solid_wall_s0_zone0_0_1",
+      "primitives": [
+        [
+          "mesh_wall_s0_zone0_0_1",
+          2,
+          0
+        ]
+      ],
+      "slot_bounds": null
+    },
+    {
+      "id": "solid_wall_s0_zone0_0_2",
+      "primitives": [
+        [
+          "mesh_wall_s0_zone0_0_2",
+          3,
+          0
+        ]
+      ],
+      "slot_bounds": null
+    },
+    {
+      "id": "solid_wall_s0_zone0_0_3",
+      "primitives": [
+        [
+          "mesh_wall_s0_zone0_0_3",
+          4,
+          0
+        ]
+      ],
+      "slot_bounds": null
+    },
+    {
+      "id": "solid_wall_s1_zone0_0_0",
+      "primitives": [
+        [
+          "mesh_wall_s1_zone0_0_0",
+          5,
+          0
+        ]
+      ],
+      "slot_bounds": null
+    },
+    {
+      "id": "solid_wall_s1_zone0_0_1",
+      "primitives": [
+        [
+          "mesh_wall_s1_zone0_0_1",
+          6,
+          0
+        ]
+      ],
+      "slot_bounds": null
+    },
+    {
+      "id": "solid_wall_s1_zone0_0_2",
+      "primitives": [
+        [
+          "mesh_wall_s1_zone0_0_2",
+          7,
+          0
+        ]
+      ],
+      "slot_bounds": null
+    },
+    {
+      "id": "solid_wall_s1_zone0_0_3",
+      "primitives": [
+        [
+          "mesh_wall_s1_zone0_0_3",
+          8,
+          0
+        ]
+      ],
+      "slot_bounds": null
+    },
+    {
+      "id": "solid_wall_s2_zone0_0_0",
+      "primitives": [
+        [
+          "mesh_wall_s2_zone0_0_0",
+          9,
+          0
+        ]
+      ],
+      "slot_bounds": null
+    },
+    {
+      "id": "solid_wall_s2_zone0_0_1",
+      "primitives": [
+        [
+          "mesh_wall_s2_zone0_0_1",
+          10,
+          0
+        ]
+      ],
+      "slot_bounds": null
+    },
+    {
+      "id": "solid_wall_s2_zone0_0_2",
+      "primitives": [
+        [
+          "mesh_wall_s2_zone0_0_2",
+          11,
+          0
+        ]
+      ],
+      "slot_bounds": null
+    },
+    {
+      "id": "solid_wall_s2_zone0_0_3",
+      "primitives": [
+        [
+          "mesh_wall_s2_zone0_0_3",
+          12,
+          0
+        ]
+      ],
+      "slot_bounds": null
+    },
+    {
+      "id": "top",
+      "primitives": [],
+      "slot_bounds": null
+    },
+    {
+      "id": "wall_s0_zone0_0_0",
+      "primitives": [],
+      "slot_bounds": null
+    },
+    {
+      "id": "wall_s0_zone0_0_1",
+      "primitives": [],
+      "slot_bounds": null
+    },
+    {
+      "id": "wall_s0_zone0_0_2",
+      "primitives": [],
+      "slot_bounds": null
+    },
+    {
+      "id": "wall_s0_zone0_0_3",
+      "primitives": [],
+      "slot_bounds": null
+    },
+    {
+      "id": "wall_s1_zone0_0_0",
+      "primitives": [],
+      "slot_bounds": null
+    },
+    {
+      "id": "wall_s1_zone0_0_1",
+      "primitives": [],
+      "slot_bounds": null
+    },
+    {
+      "id": "wall_s1_zone0_0_2",
+      "primitives": [],
+      "slot_bounds": null
+    },
+    {
+      "id": "wall_s1_zone0_0_3",
+      "primitives": [],
+      "slot_bounds": null
+    },
+    {
+      "id": "wall_s2_zone0_0_0",
+      "primitives": [],
+      "slot_bounds": null
+    },
+    {
+      "id": "wall_s2_zone0_0_1",
+      "primitives": [],
+      "slot_bounds": null
+    },
+    {
+      "id": "wall_s2_zone0_0_2",
+      "primitives": [],
+      "slot_bounds": null
+    },
+    {
+      "id": "wall_s2_zone0_0_3",
+      "primitives": [],
+      "slot_bounds": null
+    },
+    {
+      "id": "zone0",
+      "primitives": [],
+      "slot_bounds": null
+    }
+  ],
+  "nodes": [
+    {
+      "edge_id": null,
+      "id": "cut_s0_door_6",
+      "kind": "cutter",
+      "level": 5,
+      "mesh_ids": [],
+      "parent_id": "s0_door_6"
+    },
+    {
+      "edge_id": null,
+      "id": "cut_s0_window_10",
+      "kind": "cutter",
+      "level": 5,
+      "mesh_ids": [],
+      "parent_id": "s0_window_10"
+    },
+    {
+      "edge_id": null,
+      "id": "cut_s0_window_2",
+      "kind": "cutter",
+      "level": 5,
+      "mesh_ids": [],
+      "parent_id": "s0_window_2"
+    },
+    {
+      "edge_id": null,
+      "id": "cut_s1_window_10",
+      "kind": "cutter",
+      "level": 5,
+      "mesh_ids": [],
+      "parent_id": "s1_window_10"
+    },
+    {
+      "edge_id": null,
+      "id": "cut_s1_window_2",
+      "kind": "cutter",
+      "level": 5,
+      "mesh_ids": [],
+      "parent_id": "s1_window_2"
+    },
+    {
+      "edge_id": null,
+      "id": "cut_s1_window_6",
+      "kind": "cutter",
+      "level": 5,
+      "mesh_ids": [],
+      "parent_id": "s1_window_6"
+    },
+    {
+      "edge_id": null,
+      "id": "cut_s2_window_10",
+      "kind": "cutter",
+      "level": 5,
+      "mesh_ids": [],
+      "parent_id": "s2_window_10"
+    },
+    {
+      "edge_id": null,
+      "id": "cut_s2_window_2",
+      "kind": "cutter",
+      "level": 5,
+      "mesh_ids": [],
+      "parent_id": "s2_window_2"
+    },
+    {
+      "edge_id": null,
+      "id": "cut_s2_window_6",
+      "kind": "cutter",
+      "level": 5,
+      "mesh_ids": [],
+      "parent_id": "s2_window_6"
+    },
+    {
+      "edge_id": "zone0_0_0",
+      "id": "facade_s0_zone0_0_0",
+      "kind": "facade",
+      "level": 3,
+      "mesh_ids": [],
+      "parent_id": "s0"
+    },
+    {
+      "edge_id": "zone0_0_1",
+      "id": "facade_s0_zone0_0_1",
+      "kind": "facade",
+      "level": 3,
+      "mesh_ids": [],
+      "parent_id": "s0"
+    },
+    {
+      "edge_id": "zone0_0_2",
+      "id": "facade_s0_zone0_0_2",
+      "kind": "facade",
+      "level": 3,
+      "mesh_ids": [],
+      "parent_id": "s0"
+    },
+    {
+      "edge_id": "zone0_0_3",
+      "id": "facade_s0_zone0_0_3",
+      "kind": "facade",
+      "level": 3,
+      "mesh_ids": [],
+      "parent_id": "s0"
+    },
+    {
+      "edge_id": "zone0_0_0",
+      "id": "facade_s1_zone0_0_0",
+      "kind": "facade",
+      "level": 3,
+      "mesh_ids": [],
+      "parent_id": "s1"
+    },
+    {
+      "edge_id": "zone0_0_1",
+      "id": "facade_s1_zone0_0_1",
+      "kind": "facade",
+      "level": 3,
+      "mesh_ids": [],
+      "parent_id": "s1"
+    },
+    {
+      "edge_id": "zone0_0_2",
+      "id": "facade_s1_zone0_0_2",
+      "kind": "facade",
+      "level": 3,
+      "mesh_ids": [],
+      "parent_id": "s1"
+    },
+    {
+      "edge_id": "zone0_0_3",
+      "id": "facade_s1_zone0_0_3",
+      "kind": "facade",
+      "level": 3,
+      "mesh_ids": [],
+      "parent_id": "s1"
+    },
+    {
+      "edge_id": "zone0_0_0",
+      "id": "facade_s2_zone0_0_0",
+      "kind": "facade",
+      "level": 3,
+      "mesh_ids": [],
+      "parent_id": "s2"
+    },
+    {
+      "edge_id": "zone0_0_1",
+      "id": "facade_s2_zone0_0_1",
+      "kind": "facade",
+      "level": 3,
+      "mesh_ids": [],
+      "parent_id": "s2"
+    },
+    {
+      "edge_id": "zone0_0_2",
+      "id": "facade_s2_zone0_0_2",
+      "kind": "facade",
+      "level": 3,
+      "mesh_ids": [],
+      "parent_id": "s2"
+    },
+    {
+      "edge_id": "zone0_0_3",
+      "id": "facade_s2_zone0_0_3",
+      "kind": "facade",
+      "level": 3,
+      "mesh_ids": [],
+      "parent_id": "s2"
+    },
+    {
+      "edge_id": null,
+      "id": "roof",
+      "kind": "roof",
+      "level": 4,
+      "mesh_ids": [],
+      "parent_id": "top"
+    },
+    {
+      "edge_id": null,
+      "id": "s0",
+      "kind": "storey",
+      "level": 2,
+      "mesh_ids": [],
+      "parent_id": "zone0"
+    },
+    {
+      "edge_id": null,
+      "id": "s0_door_6",
+      "kind": "door",
+      "level": 4,
+      "mesh_ids": [],
+      "parent_id": "facade_s0_zone0_0_0"
+    },
+    {
+      "edge_id": null,
+      "id": "s0_window_10",
+      "kind": "window",
+      "level": 4,
+      "mesh_ids": [],
+      "parent_id": "facade_s0_zone0_0_0"
+    },
+    {
+      "edge_id": null,
+      "id": "s0_window_2",
+      "kind": "window",
+      "level": 4,
+      "mesh_ids": [],
+      "parent_id": "facade_s0_zone0_0_0"
+    },
+    {
+      "edge_id": null,
+      "id": "s1",
+      "kind": "storey",
+      "level": 2,
+      "mesh_ids": [],
+      "parent_id": "zone0"
+    },
+    {
+      "edge_id": null,
+      "id": "s1_window_10",
+      "kind": "window",
+      "level": 4,
+      "mesh_ids": [],
+      "parent_id": "facade_s1_zone0_0_0"
+    },
+    {
+      "edge_id": null,
+      "id": "s1_window_2",
+      "kind": "window",
+      "level": 4,
+      "mesh_ids": [],
+      "parent_id": "facade_s1_zone0_0_0"
+    },
+    {
+      "edge_id": null,
+      "id": "s1_window_6",
+      "kind": "window",
+      "level": 4,
+      "mesh_ids": [],
+      "parent_id": "facade_s1_zone0_0_0"
+    },
+    {
+      "edge_id": null,
+      "id": "s2",
+      "kind": "storey",
+      "level": 2,
+      "mesh_ids": [],
+      "parent_id": "zone0"
+    },
+    {
+      "edge_id": null,
+      "id": "s2_window_10",
+      "kind": "window",
+      "level": 4,
+      "mesh_ids": [],
+      "parent_id": "facade_s2_zone0_0_0"
+    },
+    {
+      "edge_id": null,
+      "id": "s2_window_2",
+      "kind": "window",
+      "level": 4,
+      "mesh_ids": [],
+      "parent_id": "facade_s2_zone0_0_0"
+    },
+    {
+      "edge_id": null,
+      "id": "s2_window_6",
+      "kind": "window",
+      "level": 4,
+      "mesh_ids": [],
+      "parent_id": "facade_s2_zone0_0_0"
+    },
+    {
+      "edge_id": null,
+      "id": "site",
+      "kind": "site",
+      "level": 0,
+      "mesh_ids": [],
+      "parent_id": null
+    },
+    {
+      "edge_id": null,
+      "id": "solid_roof",
+      "kind": "solid",
+      "level": 5,
+      "mesh_ids": [
+        "mesh_roof"
+      ],
+      "parent_id": "roof"
+    },
+    {
+      "edge_id": null,
+      "id": "solid_wall_s0_zone0_0_0",
+      "kind": "solid",
+      "level": 5,
+      "mesh_ids": [
+        "mesh_wall_s0_zone0_0_0"
+      ],
+      "parent_id": "wall_s0_zone0_0_0"
+    },
+    {
+      "edge_id": null,
+      "id": "solid_wall_s0_zone0_0_1",
+      "kind": "solid",
+      "level": 5,
+      "mesh_ids": [
+        "mesh_wall_s0_zone0_0_1"
+      ],
+      "parent_id": "wall_s0_zone0_0_1"
+    },
+    {
+      "edge_id": null,
+      "id": "solid_wall_s0_zone0_0_2",
+      "kind": "solid",
+      "level": 5,
+      "mesh_ids": [
+        "mesh_wall_s0_zone0_0_2"
+      ],
+      "parent_id": "wall_s0_zone0_0_2"
+    },
+    {
+      "edge_id": null,
+      "id": "solid_wall_s0_zone0_0_3",
+      "kind": "solid",
+      "level": 5,
+      "mesh_ids": [
+        "mesh_wall_s0_zone0_0_3"
+      ],
+      "parent_id": "wall_s0_zone0_0_3"
+    },
+    {
+      "edge_id": null,
+      "id": "solid_wall_s1_zone0_0_0",
+      "kind": "solid",
+      "level": 5,
+      "mesh_ids": [
+        "mesh_wall_s1_zone0_0_0"
+      ],
+      "parent_id": "wall_s1_zone0_0_0"
+    },
+    {
+      "edge_id": null,
+      "id": "solid_wall_s1_zone0_0_1",
+      "kind": "solid",
+      "level": 5,
+      "mesh_ids": [
+        "mesh_wall_s1_zone0_0_1"
+      ],
+      "parent_id": "wall_s1_zone0_0_1"
+    },
+    {
+      "edge_id": null,
+      "id": "solid_wall_s1_zone0_0_2",
+      "kind": "solid",
+      "level": 5,
+      "mesh_ids": [
+        "mesh_wall_s1_zone0_0_2"
+      ],
+      "parent_id": "wall_s1_zone0_0_2"
+    },
+    {
+      "edge_id": null,
+      "id": "solid_wall_s1_zone0_0_3",
+      "kind": "solid",
+      "level": 5,
+      "mesh_ids": [
+        "mesh_wall_s1_zone0_0_3"
+      ],
+      "parent_id": "wall_s1_zone0_0_3"
+    },
+    {
+      "edge_id": null,
+      "id": "solid_wall_s2_zone0_0_0",
+      "kind": "solid",
+      "level": 5,
+      "mesh_ids": [
+        "mesh_wall_s2_zone0_0_0"
+      ],
+      "parent_id": "wall_s2_zone0_0_0"
+    },
+    {
+      "edge_id": null,
+      "id": "solid_wall_s2_zone0_0_1",
+      "kind": "solid",
+      "level": 5,
+      "mesh_ids": [
+        "mesh_wall_s2_zone0_0_1"
+      ],
+      "parent_id": "wall_s2_zone0_0_1"
+    },
+    {
+      "edge_id": null,
+      "id": "solid_wall_s2_zone0_0_2",
+      "kind": "solid",
+      "level": 5,
+      "mesh_ids": [
+        "mesh_wall_s2_zone0_0_2"
+      ],
+      "parent_id": "wall_s2_zone0_0_2"
+    },
+    {
+      "edge_id": null,
+      "id": "solid_wall_s2_zone0_0_3",
+      "kind": "solid",
+      "level": 5,
+      "mesh_ids": [
+        "mesh_wall_s2_zone0_0_3"
+      ],
+      "parent_id": "wall_s2_zone0_0_3"
+    },
+    {
+      "edge_id": null,
+      "id": "top",
+      "kind": "roof_system",
+      "level": 3,
+      "mesh_ids": [],
+      "parent_id": "s2"
+    },
+    {
+      "edge_id": null,
+      "id": "wall_s0_zone0_0_0",
+      "kind": "wall",
+      "level": 4,
+      "mesh_ids": [],
+      "parent_id": "facade_s0_zone0_0_0"
+    },
+    {
+      "edge_id": null,
+      "id": "wall_s0_zone0_0_1",
+      "kind": "wall",
+      "level": 4,
+      "mesh_ids": [],
+      "parent_id": "facade_s0_zone0_0_1"
+    },
+    {
+      "edge_id": null,
+      "id": "wall_s0_zone0_0_2",
+      "kind": "wall",
+      "level": 4,
+      "mesh_ids": [],
+      "parent_id": "facade_s0_zone0_0_2"
+    },
+    {
+      "edge_id": null,
+      "id": "wall_s0_zone0_0_3",
+      "kind": "wall",
+      "level": 4,
+      "mesh_ids": [],
+      "parent_id": "facade_s0_zone0_0_3"
+    },
+    {
+      "edge_id": null,
+      "id": "wall_s1_zone0_0_0",
+      "kind": "wall",
+      "level": 4,
+      "mesh_ids": [],
+      "parent_id": "facade_s1_zone0_0_0"
+    },
+    {
+      "edge_id": null,
+      "id": "wall_s1_zone0_0_1",
+      "kind": "wall",
+      "level": 4,
+      "mesh_ids": [],
+      "parent_id": "facade_s1_zone0_0_1"
+    },
+    {
+      "edge_id": null,
+      "id": "wall_s1_zone0_0_2",
+      "kind": "wall",
+      "level": 4,
+      "mesh_ids": [],
+      "parent_id": "facade_s1_zone0_0_2"
+    },
+    {
+      "edge_id": null,
+      "id": "wall_s1_zone0_0_3",
+      "kind": "wall",
+      "level": 4,
+      "mesh_ids": [],
+      "parent_id": "facade_s1_zone0_0_3"
+    },
+    {
+      "edge_id": null,
+      "id": "wall_s2_zone0_0_0",
+      "kind": "wall",
+      "level": 4,
+      "mesh_ids": [],
+      "parent_id": "facade_s2_zone0_0_0"
+    },
+    {
+      "edge_id": null,
+      "id": "wall_s2_zone0_0_1",
+      "kind": "wall",
+      "level": 4,
+      "mesh_ids": [],
+      "parent_id": "facade_s2_zone0_0_1"
+    },
+    {
+      "edge_id": null,
+      "id": "wall_s2_zone0_0_2",
+      "kind": "wall",
+      "level": 4,
+      "mesh_ids": [],
+      "parent_id": "facade_s2_zone0_0_2"
+    },
+    {
+      "edge_id": null,
+      "id": "wall_s2_zone0_0_3",
+      "kind": "wall",
+      "level": 4,
+      "mesh_ids": [],
+      "parent_id": "facade_s2_zone0_0_3"
+    },
+    {
+      "edge_id": null,
+      "id": "zone0",
+      "kind": "zone",
+      "level": 1,
+      "mesh_ids": [],
+      "parent_id": "site"
+    }
+  ],
+  "schema_version": "1.0",
+  "spec_hash": "fd47f5dccd5e10737ae35d17cfe60f8495611316a0870b986b1d83a090e479dc"
+}

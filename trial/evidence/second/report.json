@@ -1,0 +1,963 @@
+{
+  "artifacts": {
+    "blender.log": {
+      "bytes": 562,
+      "sha256": "93c473bcad0348b1a1b8f661002f2ac4cef4eac5d8aa15cbeb54e717375d6361"
+    },
+    "manifest.json": {
+      "bytes": 207,
+      "sha256": "354140e2249523aa2c2bbdb785ec6d5ae17dd9b491e2bc1023f6117e8385503a"
+    },
+    "meshes.npz": {
+      "bytes": 2260,
+      "sha256": "02c1973d9c33057dc51eabd38c5bc3f559a668cb9ae990e9b884ba03032f3e5b"
+    },
+    "missing.glb": {
+      "bytes": 632,
+      "sha256": "b89fc01dba604c7176c6892fecacf0b889a8cec153fd9d84aab83cf28a59d1a5"
+    },
+    "oversized.npz": {
+      "bytes": 364,
+      "sha256": "f1e294ff989332808784018a8c9bb9328783189fa5aca92c79e18b55fc973d9f"
+    },
+    "schema.json": {
+      "bytes": 708,
+      "sha256": "7b695d7b9860b2ddb40c7597765ab7906626a04c918b0c261ba075308d780d1d"
+    },
+    "settings.json": {
+      "bytes": 687,
+      "sha256": "48fabee4bfc6db817ecd1e1f6a2ab09f93f7bd5ebf6e2c7e1cf528d863d8e00a"
+    },
+    "south.png": {
+      "bytes": 294445,
+      "sha256": "3fc7a76078ad86b63bd26c0afd74edb91804f06315a198b5bb54c037707021ef"
+    },
+    "validator.json": {
+      "bytes": 1287,
+      "sha256": "f4d2b296abee8edd5e88740067d152f6dfe18afc53c16d56a2fc4c3f19bcc445"
+    },
+    "wall.glb": {
+      "bytes": 1504,
+      "sha256": "4b96d4d3a2fc599b139fa8d80aeb30c0ab3a017b85c155d77fb67698bc69c124"
+    }
+  },
+  "cases": [
+    {
+      "angle": 0,
+      "bodies": 1,
+      "consistent": true,
+      "expected_volume": 8.01,
+      "margin": 0.0001,
+      "precision": "float64",
+      "sections": [
+        {
+          "error_m": 2.220446049250313e-16,
+          "expected": [
+            [
+              0,
+              5.4
+            ],
+            [
+              6.6,
+              12
+            ]
+          ],
+          "observed": [
+            [
+              0.0,
+              0.0,
+              5.4,
+              0.25
+            ],
+            [
+              6.6,
+              0.0,
+              12.0,
+              0.25
+            ]
+          ],
+          "z": 0.45
+        },
+        {
+          "error_m": 0.0,
+          "expected": [
+            [
+              0,
+              1.4
+            ],
+            [
+              2.6,
+              5.4
+            ],
+            [
+              6.6,
+              12
+            ]
+          ],
+          "observed": [
+            [
+              0.0,
+              0.0,
+              1.4,
+              0.25
+            ],
+            [
+              2.6,
+              0.0,
+              5.4,
+              0.25
+            ],
+            [
+              6.6,
+              0.0,
+              12.0,
+              0.25
+            ]
+          ],
+          "z": 1.5
+        },
+        {
+          "error_m": 2.4424906541753444e-15,
+          "expected": [
+            [
+              0,
+              12
+            ]
+          ],
+          "observed": [
+            [
+              0.0,
+              0.0,
+              12.0,
+              0.25
+            ]
+          ],
+          "z": 2.55
+        }
+      ],
+      "status": "NoError",
+      "volume": 8.01,
+      "watertight": true
+    },
+    {
+      "angle": 0,
+      "bodies": 1,
+      "consistent": true,
+      "expected_volume": 8.01,
+      "margin": 0,
+      "precision": "float64",
+      "sections": [
+        {
+          "error_m": 2.220446049250313e-16,
+          "expected": [
+            [
+              0,
+              5.4
+            ],
+            [
+              6.6,
+              12
+            ]
+          ],
+          "observed": [
+            [
+              0.0,
+              0.0,
+              5.4,
+              0.25
+            ],
+            [
+              6.6,
+              0.0,
+              12.0,
+              0.25
+            ]
+          ],
+          "z": 0.45
+        },
+        {
+          "error_m": 0.0,
+          "expected": [
+            [
+              0,
+              1.4
+            ],
+            [
+              2.6,
+              5.4
+            ],
+            [
+              6.6,
+              12
+            ]
+          ],
+          "observed": [
+            [
+              0.0,
+              0.0,
+              1.4,
+              0.25
+            ],
+            [
+              2.6,
+              0.0,
+              5.4,
+              0.25
+            ],
+            [
+              6.6,
+              0.0,
+              12.0,
+              0.25
+            ]
+          ],
+          "z": 1.5
+        },
+        {
+          "error_m": 2.4424906541753444e-15,
+          "expected": [
+            [
+              0,
+              12
+            ]
+          ],
+          "observed": [
+            [
+              0.0,
+              0.0,
+              12.0,
+              0.25
+            ]
+          ],
+          "z": 2.55
+        }
+      ],
+      "status": "NoError",
+      "volume": 8.01,
+      "watertight": true
+    },
+    {
+      "angle": 0,
+      "bodies": 1,
+      "consistent": true,
+      "expected_volume": 8.01,
+      "margin": 1e-05,
+      "precision": "float64",
+      "sections": [
+        {
+          "error_m": 2.220446049250313e-16,
+          "expected": [
+            [
+              0,
+              5.4
+            ],
+            [
+              6.6,
+              12
+            ]
+          ],
+          "observed": [
+            [
+              0.0,
+              0.0,
+              5.4,
+              0.25
+            ],
+            [
+              6.6,
+              0.0,
+              12.0,
+              0.25
+            ]
+          ],
+          "z": 0.45
+        },
+        {
+          "error_m": 0.0,
+          "expected": [
+            [
+              0,
+              1.4
+            ],
+            [
+              2.6,
+              5.4
+            ],
+            [
+              6.6,
+              12
+            ]
+          ],
+          "observed": [
+            [
+              0.0,
+              0.0,
+              1.4,
+              0.25
+            ],
+            [
+              2.6,
+              0.0,
+              5.4,
+              0.25
+            ],
+            [
+              6.6,
+              0.0,
+              12.0,
+              0.25
+            ]
+          ],
+          "z": 1.5
+        },
+        {
+          "error_m": 2.4424906541753444e-15,
+          "expected": [
+            [
+              0,
+              12
+            ]
+          ],
+          "observed": [
+            [
+              0.0,
+              0.0,
+              12.0,
+              0.25
+            ]
+          ],
+          "z": 2.55
+        }
+      ],
+      "status": "NoError",
+      "volume": 8.01,
+      "watertight": true
+    },
+    {
+      "angle": 0,
+      "bodies": 1,
+      "consistent": true,
+      "expected_volume": 8.01,
+      "margin": 0.001,
+      "precision": "float64",
+      "sections": [
+        {
+          "error_m": 2.220446049250313e-16,
+          "expected": [
+            [
+              0,
+              5.4
+            ],
+            [
+              6.6,
+              12
+            ]
+          ],
+          "observed": [
+            [
+              0.0,
+              0.0,
+              5.4,
+              0.25
+            ],
+            [
+              6.6,
+              0.0,
+              12.0,
+              0.25
+            ]
+          ],
+          "z": 0.45
+        },
+        {
+          "error_m": 0.0,
+          "expected": [
+            [
+              0,
+              1.4
+            ],
+            [
+              2.6,
+              5.4
+            ],
+            [
+              6.6,
+              12
+            ]
+          ],
+          "observed": [
+            [
+              0.0,
+              0.0,
+              1.4,
+              0.25
+            ],
+            [
+              2.6,
+              0.0,
+              5.4,
+              0.25
+            ],
+            [
+              6.6,
+              0.0,
+              12.0,
+              0.25
+            ]
+          ],
+          "z": 1.5
+        },
+        {
+          "error_m": 2.4424906541753444e-15,
+          "expected": [
+            [
+              0,
+              12
+            ]
+          ],
+          "observed": [
+            [
+              0.0,
+              0.0,
+              12.0,
+              0.25
+            ]
+          ],
+          "z": 2.55
+        }
+      ],
+      "status": "NoError",
+      "volume": 8.01,
+      "watertight": true
+    },
+    {
+      "angle": 30,
+      "bodies": 1,
+      "consistent": true,
+      "expected_volume": 8.01,
+      "margin": 0.0001,
+      "precision": "float64",
+      "sections": [
+        {
+          "error_m": 2.220446049250313e-16,
+          "expected": [
+            [
+              0,
+              5.4
+            ],
+            [
+              6.6,
+              12
+            ]
+          ],
+          "observed": [
+            [
+              0.0,
+              0.0,
+              5.4,
+              0.25
+            ],
+            [
+              6.6,
+              0.0,
+              12.0,
+              0.25
+            ]
+          ],
+          "z": 0.45
+        },
+        {
+          "error_m": 0.0,
+          "expected": [
+            [
+              0,
+              1.4
+            ],
+            [
+              2.6,
+              5.4
+            ],
+            [
+              6.6,
+              12
+            ]
+          ],
+          "observed": [
+            [
+              0.0,
+              0.0,
+              1.4,
+              0.25
+            ],
+            [
+              2.6,
+              0.0,
+              5.4,
+              0.25
+            ],
+            [
+              6.6,
+              0.0,
+              12.0,
+              0.25
+            ]
+          ],
+          "z": 1.5
+        },
+        {
+          "error_m": 2.4424906541753444e-15,
+          "expected": [
+            [
+              0,
+              12
+            ]
+          ],
+          "observed": [
+            [
+              0.0,
+              0.0,
+              12.0,
+              0.25
+            ]
+          ],
+          "z": 2.55
+        }
+      ],
+      "status": "NoError",
+      "volume": 8.009999999999998,
+      "watertight": true
+    },
+    {
+      "angle": 30,
+      "bodies": 1,
+      "consistent": true,
+      "expected_volume": 8.01,
+      "margin": 0,
+      "precision": "float64",
+      "sections": [
+        {
+          "error_m": 2.220446049250313e-16,
+          "expected": [
+            [
+              0,
+              5.4
+            ],
+            [
+              6.6,
+              12
+            ]
+          ],
+          "observed": [
+            [
+              0.0,
+              -0.0,
+              5.4,
+              0.25
+            ],
+            [
+              6.6,
+              0.0,
+              12.0,
+              0.25
+            ]
+          ],
+          "z": 0.45
+        },
+        {
+          "error_m": 0.0,
+          "expected": [
+            [
+              0,
+              1.4
+            ],
+            [
+              2.6,
+              5.4
+            ],
+            [
+              6.6,
+              12
+            ]
+          ],
+          "observed": [
+            [
+              0.0,
+              -0.0,
+              1.4,
+              0.25
+            ],
+            [
+              2.6,
+              0.0,
+              5.4,
+              0.25
+            ],
+            [
+              6.6,
+              0.0,
+              12.0,
+              0.25
+            ]
+          ],
+          "z": 1.5
+        },
+        {
+          "error_m": 2.4424906541753444e-15,
+          "expected": [
+            [
+              0,
+              12
+            ]
+          ],
+          "observed": [
+            [
+              0.0,
+              0.0,
+              12.0,
+              0.25
+            ]
+          ],
+          "z": 2.55
+        }
+      ],
+      "status": "NoError",
+      "volume": 8.009999999999993,
+      "watertight": true
+    },
+    {
+      "angle": 30,
+      "bodies": 1,
+      "consistent": true,
+      "expected_volume": 8.01,
+      "margin": 1e-05,
+      "precision": "float64",
+      "sections": [
+        {
+          "error_m": 2.220446049250313e-16,
+          "expected": [
+            [
+              0,
+              5.4
+            ],
+            [
+              6.6,
+              12
+            ]
+          ],
+          "observed": [
+            [
+              0.0,
+              0.0,
+              5.4,
+              0.25
+            ],
+            [
+              6.6,
+              0.0,
+              12.0,
+              0.25
+            ]
+          ],
+          "z": 0.45
+        },
+        {
+          "error_m": 0.0,
+          "expected": [
+            [
+              0,
+              1.4
+            ],
+            [
+              2.6,
+              5.4
+            ],
+            [
+              6.6,
+              12
+            ]
+          ],
+          "observed": [
+            [
+              0.0,
+              0.0,
+              1.4,
+              0.25
+            ],
+            [
+              2.6,
+              0.0,
+              5.4,
+              0.25
+            ],
+            [
+              6.6,
+              0.0,
+              12.0,
+              0.25
+            ]
+          ],
+          "z": 1.5
+        },
+        {
+          "error_m": 2.4424906541753444e-15,
+          "expected": [
+            [
+              0,
+              12
+            ]
+          ],
+          "observed": [
+            [
+              0.0,
+              0.0,
+              12.0,
+              0.25
+            ]
+          ],
+          "z": 2.55
+        }
+      ],
+      "status": "NoError",
+      "volume": 8.009999999999996,
+      "watertight": true
+    },
+    {
+      "angle": 30,
+      "bodies": 1,
+      "consistent": true,
+      "expected_volume": 8.01,
+      "margin": 0.001,
+      "precision": "float64",
+      "sections": [
+        {
+          "error_m": 2.220446049250313e-16,
+          "expected": [
+            [
+              0,
+              5.4
+            ],
+            [
+              6.6,
+              12
+            ]
+          ],
+          "observed": [
+            [
+              0.0,
+              -0.0,
+              5.4,
+              0.25
+            ],
+            [
+              6.6,
+              0.0,
+              12.0,
+              0.25
+            ]
+          ],
+          "z": 0.45
+        },
+        {
+          "error_m": 0.0,
+          "expected": [
+            [
+              0,
+              1.4
+            ],
+            [
+              2.6,
+              5.4
+            ],
+            [
+              6.6,
+              12
+            ]
+          ],
+          "observed": [
+            [
+              0.0,
+              -0.0,
+              1.4,
+              0.25
+            ],
+            [
+              2.6,
+              0.0,
+              5.4,
+              0.25
+            ],
+            [
+              6.6,
+              0.0,
+              12.0,
+              0.25
+            ]
+          ],
+          "z": 1.5
+        },
+        {
+          "error_m": 2.4424906541753444e-15,
+          "expected": [
+            [
+              0,
+              12
+            ]
+          ],
+          "observed": [
+            [
+              0.0,
+              0.0,
+              12.0,
+              0.25
+            ]
+          ],
+          "z": 2.55
+        }
+      ],
+      "status": "NoError",
+      "volume": 8.009999999999993,
+      "watertight": true
+    }
+  ],
+  "contacts": [
+    {
+      "contact": true,
+      "gap": 0.0009,
+      "measured": 0.0008999999999999009
+    },
+    {
+      "contact": false,
+      "gap": 0.0011,
+      "measured": 0.001100000000000101
+    },
+    {
+      "case": "cube",
+      "empty": true,
+      "expected": 0,
+      "measured": 0.0,
+      "reject": false,
+      "status": "NoError"
+    },
+    {
+      "case": "cube",
+      "empty": false,
+      "expected": 5e-07,
+      "measured": 4.99999999940363e-07,
+      "reject": false,
+      "status": "NoError"
+    },
+    {
+      "case": "cube",
+      "empty": false,
+      "expected": 2e-06,
+      "measured": 1.999999999946489e-06,
+      "reject": true,
+      "status": "NoError"
+    },
+    {
+      "case": "roof",
+      "empty": true,
+      "expected": 0,
+      "measured": 0.0,
+      "reject": false,
+      "status": "NoError"
+    }
+  ],
+  "edges": [
+    {
+      "expected": [
+        276.48,
+        337.92,
+        353.28,
+        414.72
+      ],
+      "observed": [
+        277,
+        337,
+        354,
+        414
+      ]
+    },
+    {
+      "expected": [
+        481.28,
+        542.72,
+        353.28,
+        460.8
+      ],
+      "observed": [
+        482,
+        542,
+        354,
+        461
+      ]
+    }
+  ],
+  "elapsed_s": 0.9951147500032675,
+  "exit": 0,
+  "failures": {
+    "buffer": {
+      "code": "buffer",
+      "mapped_exit": 1
+    },
+    "counts": {
+      "code": "array descriptor",
+      "mapped_exit": 1
+    },
+    "digest": {
+      "code": "digest",
+      "mapped_exit": 1
+    },
+    "filled": {
+      "code": "s0_window_2",
+      "mapped_exit": 1
+    },
+    "interior": {
+      "code": "surface",
+      "mapped_exit": 1
+    },
+    "mapping": {
+      "code": "primitive",
+      "mapped_exit": 1
+    },
+    "mirror": {
+      "code": "surface",
+      "mapped_exit": 1
+    },
+    "missing Blender": {
+      "code": "renderer_missing",
+      "mapped_exit": 1
+    },
+    "oversized": {
+      "code": "array size",
+      "mapped_exit": 1
+    },
+    "timeout": {
+      "code": "timeout",
+      "mapped_exit": 124
+    }
+  },
+  "fixture": "trial_wall",
+  "geos": "3.14.1",
+  "inputs": {
+    "07-validation-plan.md": "39225948d49b3f8c64cd1dba41da325d093c36bef4832629648c1bb0896d7a84",
+    "package-lock.json": "8f349b15d065a9a3649f3ce25f53b19a246ce28c2be8ffb767192bb6d4eae67f",
+    "render.py": "fc40cecce50f6f549969c7cb9dff49ed1974c45128757c2223792ebf824be5a7",
+    "uv.lock": "09fc7431053e66e793c8b6859712e260848cc73d33d6fbace08c6622ab0678de",
+    "validate.cjs": "2dccc06b4db93c1fe4cb5d927c514dc61011fe1784e9fbd73d3d54edeb87bc2f",
+    "wall.py": "528591514f33c2322c256efdffa3f309be9411b96a0dc7b10fc3cc47e59364b9"
+  },
+  "peak_bytes_macos": {
+    "host": 115621888,
+    "largest_child": 311246848
+  },
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "policy": "trial_only",
+  "publishable": false,
+  "python": "3.12.13 (main, Jun 23 2026, 15:44:24) [Clang 22.1.3 ]",
+  "reload": {
+    "max_m": 1.3486991567448678e-07,
+    "volume": 8.010000171661371
+  },
+  "seam_m": 1.3486991567448678e-07
+}

@@ -1,0 +1,404 @@
+{
+  "$defs": {
+    "Material": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "title": "Id",
+          "type": "string"
+        },
+        "rgb": {
+          "maxItems": 3,
+          "minItems": 3,
+          "prefixItems": [
+            {
+              "maximum": 1,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "maximum": 1,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "maximum": 1,
+              "minimum": 0,
+              "type": "number"
+            }
+          ],
+          "title": "Rgb",
+          "type": "array"
+        }
+      },
+      "required": [
+        "id",
+        "rgb"
+      ],
+      "title": "Material",
+      "type": "object"
+    },
+    "MeshDescriptor": {
+      "additionalProperties": false,
+      "properties": {
+        "face_count": {
+          "exclusiveMinimum": 0,
+          "title": "Face Count",
+          "type": "integer"
+        },
+        "faces_hash": {
+          "pattern": "^[a-f0-9]{64}$",
+          "title": "Faces Hash",
+          "type": "string"
+        },
+        "id": {
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "title": "Id",
+          "type": "string"
+        },
+        "material_id": {
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "title": "Material Id",
+          "type": "string"
+        },
+        "node_id": {
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "title": "Node Id",
+          "type": "string"
+        },
+        "vertex_count": {
+          "exclusiveMinimum": 0,
+          "title": "Vertex Count",
+          "type": "integer"
+        },
+        "vertices_hash": {
+          "pattern": "^[a-f0-9]{64}$",
+          "title": "Vertices Hash",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "node_id",
+        "material_id",
+        "vertex_count",
+        "face_count",
+        "vertices_hash",
+        "faces_hash"
+      ],
+      "title": "MeshDescriptor",
+      "type": "object"
+    },
+    "Opening": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "title": "Id",
+          "type": "string"
+        },
+        "kind": {
+          "enum": [
+            "window",
+            "door"
+          ],
+          "title": "Kind",
+          "type": "string"
+        },
+        "slot": {
+          "$ref": "#/$defs/Slot"
+        },
+        "wall_id": {
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "title": "Wall Id",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "wall_id",
+        "kind",
+        "slot"
+      ],
+      "title": "Opening",
+      "type": "object"
+    },
+    "Records_Material_": {
+      "items": {
+        "$ref": "#/$defs/Material"
+      },
+      "type": "array"
+    },
+    "Records_MeshDescriptor_": {
+      "items": {
+        "$ref": "#/$defs/MeshDescriptor"
+      },
+      "type": "array"
+    },
+    "Records_Opening_": {
+      "items": {
+        "$ref": "#/$defs/Opening"
+      },
+      "type": "array"
+    },
+    "Records_SemanticNode_": {
+      "items": {
+        "$ref": "#/$defs/SemanticNode"
+      },
+      "type": "array"
+    },
+    "SemanticNode": {
+      "additionalProperties": false,
+      "properties": {
+        "edge_id": {
+          "anyOf": [
+            {
+              "pattern": "^[A-Za-z0-9_-]+$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Edge Id"
+        },
+        "id": {
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "title": "Id",
+          "type": "string"
+        },
+        "kind": {
+          "enum": [
+            "site",
+            "zone",
+            "storey",
+            "facade",
+            "roof_system",
+            "wall",
+            "window",
+            "door",
+            "roof",
+            "solid",
+            "cutter"
+          ],
+          "title": "Kind",
+          "type": "string"
+        },
+        "level": {
+          "maximum": 5,
+          "minimum": 0,
+          "title": "Level",
+          "type": "integer"
+        },
+        "mesh_ids": {
+          "items": {
+            "pattern": "^[A-Za-z0-9_-]+$",
+            "type": "string"
+          },
+          "title": "Mesh Ids",
+          "type": "array"
+        },
+        "parent_id": {
+          "anyOf": [
+            {
+              "pattern": "^[A-Za-z0-9_-]+$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Parent Id"
+        }
+      },
+      "required": [
+        "id",
+        "parent_id",
+        "level",
+        "kind",
+        "mesh_ids"
+      ],
+      "title": "SemanticNode",
+      "type": "object"
+    },
+    "Slot": {
+      "additionalProperties": false,
+      "properties": {
+        "depth_m": {
+          "exclusiveMinimum": 0,
+          "title": "Depth M",
+          "type": "number"
+        },
+        "edge_id": {
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "title": "Edge Id",
+          "type": "string"
+        },
+        "height_m": {
+          "exclusiveMinimum": 0,
+          "title": "Height M",
+          "type": "number"
+        },
+        "id": {
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "title": "Id",
+          "type": "string"
+        },
+        "local_to_building": {
+          "maxItems": 4,
+          "minItems": 4,
+          "prefixItems": [
+            {
+              "maxItems": 4,
+              "minItems": 4,
+              "prefixItems": [
+                {
+                  "type": "number"
+                },
+                {
+                  "type": "number"
+                },
+                {
+                  "type": "number"
+                },
+                {
+                  "type": "number"
+                }
+              ],
+              "type": "array"
+            },
+            {
+              "maxItems": 4,
+              "minItems": 4,
+              "prefixItems": [
+                {
+                  "type": "number"
+                },
+                {
+                  "type": "number"
+                },
+                {
+                  "type": "number"
+                },
+                {
+                  "type": "number"
+                }
+              ],
+              "type": "array"
+            },
+            {
+              "maxItems": 4,
+              "minItems": 4,
+              "prefixItems": [
+                {
+                  "type": "number"
+                },
+                {
+                  "type": "number"
+                },
+                {
+                  "type": "number"
+                },
+                {
+                  "type": "number"
+                }
+              ],
+              "type": "array"
+            },
+            {
+              "maxItems": 4,
+              "minItems": 4,
+              "prefixItems": [
+                {
+                  "type": "number"
+                },
+                {
+                  "type": "number"
+                },
+                {
+                  "type": "number"
+                },
+                {
+                  "type": "number"
+                }
+              ],
+              "type": "array"
+            }
+          ],
+          "title": "Local To Building",
+          "type": "array"
+        },
+        "storey_id": {
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "title": "Storey Id",
+          "type": "string"
+        },
+        "u_m": {
+          "exclusiveMinimum": 0,
+          "title": "U M",
+          "type": "number"
+        },
+        "width_m": {
+          "exclusiveMinimum": 0,
+          "title": "Width M",
+          "type": "number"
+        },
+        "z_m": {
+          "minimum": 0,
+          "title": "Z M",
+          "type": "number"
+        }
+      },
+      "required": [
+        "id",
+        "storey_id",
+        "edge_id",
+        "u_m",
+        "z_m",
+        "width_m",
+        "height_m",
+        "depth_m",
+        "local_to_building"
+      ],
+      "title": "Slot",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "materials": {
+      "$ref": "#/$defs/Records_Material_"
+    },
+    "meshes": {
+      "$ref": "#/$defs/Records_MeshDescriptor_"
+    },
+    "nodes": {
+      "$ref": "#/$defs/Records_SemanticNode_"
+    },
+    "openings": {
+      "$ref": "#/$defs/Records_Opening_"
+    },
+    "schema_version": {
+      "const": "1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "spec_hash": {
+      "pattern": "^[a-f0-9]{64}$",
+      "title": "Spec Hash",
+      "type": "string"
+    }
+  },
+  "required": [
+    "schema_version",
+    "spec_hash",
+    "nodes",
+    "materials",
+    "openings",
+    "meshes"
+  ],
+  "title": "BuildingModel",
+  "type": "object"
+}

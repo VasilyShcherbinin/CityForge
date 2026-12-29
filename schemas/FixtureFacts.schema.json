@@ -1,0 +1,187 @@
+{
+  "$defs": {
+    "ExpectedOpening": {
+      "additionalProperties": false,
+      "properties": {
+        "edge_id": {
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "title": "Edge Id",
+          "type": "string"
+        },
+        "height_m": {
+          "exclusiveMinimum": 0,
+          "title": "Height M",
+          "type": "number"
+        },
+        "id": {
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "title": "Id",
+          "type": "string"
+        },
+        "kind": {
+          "enum": [
+            "window",
+            "door"
+          ],
+          "title": "Kind",
+          "type": "string"
+        },
+        "storey_id": {
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "title": "Storey Id",
+          "type": "string"
+        },
+        "u_m": {
+          "exclusiveMinimum": 0,
+          "title": "U M",
+          "type": "number"
+        },
+        "width_m": {
+          "exclusiveMinimum": 0,
+          "title": "Width M",
+          "type": "number"
+        },
+        "z_m": {
+          "minimum": 0,
+          "title": "Z M",
+          "type": "number"
+        }
+      },
+      "required": [
+        "id",
+        "storey_id",
+        "edge_id",
+        "u_m",
+        "z_m",
+        "width_m",
+        "height_m",
+        "kind"
+      ],
+      "title": "ExpectedOpening",
+      "type": "object"
+    },
+    "Fact": {
+      "additionalProperties": false,
+      "properties": {
+        "authority": {
+          "const": "synthetic",
+          "title": "Authority",
+          "type": "string"
+        },
+        "expected": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "number"
+            }
+          ],
+          "title": "Expected"
+        },
+        "id": {
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "title": "Id",
+          "type": "string"
+        },
+        "metric": {
+          "enum": [
+            "width",
+            "depth",
+            "height",
+            "storeys",
+            "windows",
+            "doors",
+            "volume"
+          ],
+          "title": "Metric",
+          "type": "string"
+        },
+        "severity": {
+          "enum": [
+            "error",
+            "warning"
+          ],
+          "title": "Severity",
+          "type": "string"
+        },
+        "target_id": {
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "title": "Target Id",
+          "type": "string"
+        },
+        "tolerance": {
+          "minimum": 0,
+          "title": "Tolerance",
+          "type": "number"
+        },
+        "unit": {
+          "enum": [
+            "m",
+            "m3",
+            "count"
+          ],
+          "title": "Unit",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "target_id",
+        "metric",
+        "unit",
+        "expected",
+        "tolerance",
+        "authority",
+        "severity"
+      ],
+      "title": "Fact",
+      "type": "object"
+    },
+    "Records_ExpectedOpening_": {
+      "items": {
+        "$ref": "#/$defs/ExpectedOpening"
+      },
+      "type": "array"
+    },
+    "Records_Fact_": {
+      "items": {
+        "$ref": "#/$defs/Fact"
+      },
+      "type": "array"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "building_id": {
+      "pattern": "^[A-Za-z0-9_-]+$",
+      "title": "Building Id",
+      "type": "string"
+    },
+    "facts": {
+      "$ref": "#/$defs/Records_Fact_"
+    },
+    "openings": {
+      "$ref": "#/$defs/Records_ExpectedOpening_"
+    },
+    "schema_version": {
+      "const": "1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "spec_hash": {
+      "pattern": "^[a-f0-9]{64}$",
+      "title": "Spec Hash",
+      "type": "string"
+    }
+  },
+  "required": [
+    "schema_version",
+    "building_id",
+    "spec_hash",
+    "facts",
+    "openings"
+  ],
+  "title": "FixtureFacts",
+  "type": "object"
+}

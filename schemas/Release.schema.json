@@ -1,0 +1,39 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "attempt_id": {
+      "pattern": "^[A-Za-z0-9_-]+$",
+      "title": "Attempt Id",
+      "type": "string"
+    },
+    "record_hash": {
+      "pattern": "^[a-f0-9]{64}$",
+      "title": "Record Hash",
+      "type": "string"
+    },
+    "render_hash": {
+      "pattern": "^[a-f0-9]{64}$",
+      "title": "Render Hash",
+      "type": "string"
+    },
+    "schema_version": {
+      "const": "1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "verification_hash": {
+      "pattern": "^[a-f0-9]{64}$",
+      "title": "Verification Hash",
+      "type": "string"
+    }
+  },
+  "required": [
+    "schema_version",
+    "attempt_id",
+    "record_hash",
+    "verification_hash",
+    "render_hash"
+  ],
+  "title": "Release",
+  "type": "object"
+}

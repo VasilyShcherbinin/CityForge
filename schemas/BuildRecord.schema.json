@@ -1,0 +1,101 @@
+{
+  "$defs": {
+    "HashEntry": {
+      "additionalProperties": false,
+      "properties": {
+        "digest": {
+          "pattern": "^[a-f0-9]{64}$",
+          "title": "Digest",
+          "type": "string"
+        },
+        "id": {
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "title": "Id",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "digest"
+      ],
+      "title": "HashEntry",
+      "type": "object"
+    },
+    "Records_HashEntry_": {
+      "items": {
+        "$ref": "#/$defs/HashEntry"
+      },
+      "type": "array"
+    },
+    "Records_Version_": {
+      "items": {
+        "$ref": "#/$defs/Version"
+      },
+      "type": "array"
+    },
+    "Version": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "title": "Id",
+          "type": "string"
+        },
+        "version": {
+          "minLength": 1,
+          "title": "Version",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "version"
+      ],
+      "title": "Version",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "attempt_id": {
+      "pattern": "^[A-Za-z0-9_-]+$",
+      "title": "Attempt Id",
+      "type": "string"
+    },
+    "fixture_id": {
+      "pattern": "^[A-Za-z0-9_-]+$",
+      "title": "Fixture Id",
+      "type": "string"
+    },
+    "inputs": {
+      "$ref": "#/$defs/Records_HashEntry_"
+    },
+    "outputs": {
+      "$ref": "#/$defs/Records_HashEntry_"
+    },
+    "policy_hash": {
+      "pattern": "^[a-f0-9]{64}$",
+      "title": "Policy Hash",
+      "type": "string"
+    },
+    "schema_version": {
+      "const": "1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "tools": {
+      "$ref": "#/$defs/Records_Version_"
+    }
+  },
+  "required": [
+    "schema_version",
+    "attempt_id",
+    "fixture_id",
+    "policy_hash",
+    "tools",
+    "inputs",
+    "outputs"
+  ],
+  "title": "BuildRecord",
+  "type": "object"
+}

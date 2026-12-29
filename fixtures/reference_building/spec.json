@@ -1,0 +1,118 @@
+{
+  "building_id": "reference_building",
+  "revision": 1,
+  "roof_thickness_m": 0.2,
+  "schema_version": "1.0",
+  "site": {
+    "frame": {
+      "crs": "LOCAL",
+      "local_to_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertical_datum": "LOCAL"
+    },
+    "id": "site",
+    "polygon": {
+      "exterior": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          12.0,
+          0.0
+        ],
+        [
+          12.0,
+          8.0
+        ],
+        [
+          0.0,
+          8.0
+        ]
+      ],
+      "holes": []
+    }
+  },
+  "storeys": [
+    {
+      "base_z": 0.0,
+      "id": "s0",
+      "index": 0,
+      "top_z": 3.0,
+      "zone_id": "zone0"
+    },
+    {
+      "base_z": 3.0,
+      "id": "s1",
+      "index": 1,
+      "top_z": 6.0,
+      "zone_id": "zone0"
+    },
+    {
+      "base_z": 6.0,
+      "id": "s2",
+      "index": 2,
+      "top_z": 9.0,
+      "zone_id": "zone0"
+    }
+  ],
+  "wall_thickness_m": 0.25,
+  "zones": [
+    {
+      "base_z": 0.0,
+      "id": "zone0",
+      "polygon": {
+        "exterior": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            12.0,
+            0.0
+          ],
+          [
+            12.0,
+            8.0
+          ],
+          [
+            0.0,
+            8.0
+          ]
+        ],
+        "holes": []
+      },
+      "roof_type": "flat",
+      "roof_z": 9.0
+    }
+  ]
+}

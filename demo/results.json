@@ -1,0 +1,80 @@
+{
+  "attempts": [
+    "42eb8cea97124b21ae6a98d714e437d3",
+    "b6c6945f69654d33a5af72cb90175355"
+  ],
+  "measurements": [
+    {
+      "id": "contacts",
+      "value": 40
+    },
+    {
+      "id": "depth",
+      "value": 8.0
+    },
+    {
+      "id": "doors",
+      "value": 1
+    },
+    {
+      "id": "footprint_iou",
+      "value": 1.0
+    },
+    {
+      "id": "height",
+      "value": 9.0
+    },
+    {
+      "id": "solids",
+      "value": 13
+    },
+    {
+      "id": "storeys",
+      "value": 3
+    },
+    {
+      "id": "volume",
+      "value": 101.48999999999994
+    },
+    {
+      "id": "width",
+      "value": 12.0
+    },
+    {
+      "id": "windows",
+      "value": 8
+    }
+  ],
+  "files": {
+    "model.json": "3f3ee4d2fdbd6cde9295b93759f3cc93917254e1a2886cfe976bdcfee1625af8",
+    "manifest.json": "ab39f146a9e8e5c0d1557ac25465b4af580e58a5699f7f4322f88df275017090",
+    "asset.glb": "64ee7d8d8b3057c246bb24e9e37cbf052a24201d1026adaf9e19e44438bc6519",
+    "meshes.npz": "4490d376adf691f7f9f7a5dd658bf87a57c337642d8c8eaff66647fb30da0117"
+  },
+  "views": {
+    "overhead": {
+      "silhouette_error_px": 1.2999999999999545,
+      "repeat_rgb_mae": 0.0
+    },
+    "south": {
+      "silhouette_error_px": 1.2999999999999545,
+      "repeat_rgb_mae": 0.0
+    },
+    "southeast": {
+      "silhouette_error_px": 1.1358126687897239,
+      "repeat_rgb_mae": 0.0
+    },
+    "southwest": {
+      "silhouette_error_px": 1.1804418792995568,
+      "repeat_rgb_mae": 0.0
+    }
+  },
+  "validator": {
+    "numErrors": 0,
+    "numWarnings": 0,
+    "numHints": 16,
+    "codes": [
+      "BUFFER_VIEW_TARGET_MISSING"
+    ]
+  }
+}

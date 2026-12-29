@@ -1,0 +1,6 @@
+{
+  "dsm.tif": "https://environment.data.gov.uk/spatialdata/lidar-composite-digital-surface-model-last-return-dsm-1m/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageId=9ba4d5ac-d596-445a-9056-dae3ddec0178__Lidar_Composite_Elevation_LZ_DSM_1m&format=image/tiff&subset=E(441975,442015)&subset=N(111620,111660)",
+  "dtm.tif": "https://environment.data.gov.uk/spatialdata/lidar-composite-digital-terrain-model-dtm-1m/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageId=13787b9a-26a4-4775-8523-806d13af58fc__Lidar_Composite_Elevation_DTM_1m&format=image/tiff&subset=E(441975,442015)&subset=N(111620,111660)",
+  "footprint.geojson": "https://www.openstreetmap.org/way/27050359/history/14",
+  "osm_bbox": "https://api.openstreetmap.org/api/0.6/map?bbox=-1.4058,50.8995,-1.4015,50.9035"
+}

@@ -1,0 +1,208 @@
+{
+  "bounds_EN_m": [
+    442550,
+    110450,
+    443400,
+    111250
+  ],
+  "buildings": {
+    "way/184359507": {
+      "all": {
+        "below_2m": 0,
+        "count": 321,
+        "max_m": 30.107,
+        "p10_p50_p90_m": [
+          23.954,
+          27.993,
+          29.515
+        ]
+      },
+      "core": {
+        "below_2m": 0,
+        "count": 225,
+        "max_m": 29.867,
+        "p10_p50_p90_m": [
+          27.103,
+          28.35,
+          29.523
+        ]
+      },
+      "name": "Sirocco Court"
+    },
+    "way/184359510": {
+      "all": {
+        "below_2m": 4,
+        "count": 591,
+        "max_m": 82.041,
+        "p10_p50_p90_m": [
+          22.594,
+          67.512,
+          78.95
+        ]
+      },
+      "core": {
+        "below_2m": 2,
+        "count": 441,
+        "max_m": 82.041,
+        "p10_p50_p90_m": [
+          29.753,
+          70.911,
+          79.108
+        ]
+      },
+      "name": "Moresby Tower"
+    },
+    "way/395874324": {
+      "all": {
+        "below_2m": 0,
+        "count": 479,
+        "max_m": 30.134,
+        "p10_p50_p90_m": [
+          25.061,
+          27.705,
+          29.473
+        ]
+      },
+      "core": {
+        "below_2m": 0,
+        "count": 353,
+        "max_m": 29.993,
+        "p10_p50_p90_m": [
+          26.334,
+          27.865,
+          29.356
+        ]
+      },
+      "name": "Banana Wharf"
+    },
+    "way/508688901": {
+      "all": {
+        "below_2m": 299,
+        "count": 2121,
+        "max_m": 24.133,
+        "p10_p50_p90_m": [
+          0.602,
+          19.549,
+          22.897
+        ]
+      },
+      "core": {
+        "below_2m": 141,
+        "count": 1757,
+        "max_m": 24.133,
+        "p10_p50_p90_m": [
+          3.964,
+          19.929,
+          22.973
+        ]
+      },
+      "name": "Southampton Harbour Hotel and Spa"
+    },
+    "way/509291786": {
+      "all": {
+        "below_2m": 6,
+        "count": 413,
+        "max_m": 46.766,
+        "p10_p50_p90_m": [
+          19.117,
+          38.412,
+          44.441
+        ]
+      },
+      "core": {
+        "below_2m": 1,
+        "count": 274,
+        "max_m": 45.446,
+        "p10_p50_p90_m": [
+          24.023,
+          39.598,
+          44.567
+        ]
+      },
+      "name": "Hawkins Tower"
+    },
+    "way/516805504": {
+      "all": {
+        "below_2m": 243,
+        "count": 1999,
+        "max_m": 38.491,
+        "p10_p50_p90_m": [
+          0.461,
+          25.306,
+          35.731
+        ]
+      },
+      "core": {
+        "below_2m": 114,
+        "count": 1627,
+        "max_m": 38.491,
+        "p10_p50_p90_m": [
+          5.812,
+          25.6,
+          35.881
+        ]
+      },
+      "name": "Alexandra Quay"
+    },
+    "way/53669936": {
+      "all": {
+        "below_2m": 58,
+        "count": 816,
+        "max_m": 11.987,
+        "p10_p50_p90_m": [
+          3.251,
+          9.579,
+          9.795
+        ]
+      },
+      "core": {
+        "below_2m": 38,
+        "count": 651,
+        "max_m": 11.987,
+        "p10_p50_p90_m": [
+          5.646,
+          9.577,
+          9.803
+        ]
+      },
+      "name": "Harbour Lights Picturehouse"
+    },
+    "way/89935280": {
+      "all": {
+        "below_2m": 368,
+        "count": 4365,
+        "max_m": 18.979,
+        "p10_p50_p90_m": [
+          5.109,
+          14.656,
+          14.848
+        ]
+      },
+      "core": {
+        "below_2m": 158,
+        "count": 3778,
+        "max_m": 18.138,
+        "p10_p50_p90_m": [
+          13.953,
+          14.663,
+          14.846
+        ]
+      },
+      "name": "Ocean Village Multi Storey"
+    }
+  },
+  "cell_size_m": 1,
+  "core_inset_m": 1.5,
+  "crs": "EPSG:27700",
+  "sha256": {
+    "dsm.tif": "424c807f0100b8765c3030fbbc001ba7c9e10acd8d77ef003d4acb6d786a556b",
+    "dtm.tif": "9c9429d48b7cc80fcb8784e9586fd6eafbaa71bffa25a99af4b516eb41b51bba",
+    "ocean.geojson": "d1bc4b6f6636921f8276a64220b9b40fbe19204e110b72406dc8775cfb929419"
+  },
+  "shape": [
+    800,
+    850
+  ],
+  "valid_pairs": 680000,
+  "values": "DSM minus DTM, metres above modelled terrain"
+}

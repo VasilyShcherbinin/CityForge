@@ -1,0 +1,7 @@
+# Saltmarsh Road and Harbour Lights · façade corrections
+
+[Solent Sky](museum.md) now has two horizontally ribbed service leaves in a slim frame to the right of its projecting bay, following [Stanley Howe’s Saltmarsh Road view](https://commons.wikimedia.org/wiki/File:Solent_Sky_Aviation_Museum_-_geograph.org.uk_-_1723503.jpg). A pale crown and panel ribs distinguish the upper vault from the darker lower panes. The materials approximate the appearance of translucent glazing with opaque colours. Door position and dimensions are estimated. The photograph does not establish the Albert Road South entrance or its signage.
+
+[Harbour Lights](cinema.md) now has a weathered grey timber screen whose lower edge descends from the north canopy to ground level. [Hugh Venables’s car park view](https://commons.wikimedia.org/wiki/File:Cinema,_Ocean_Village_-_geograph.org.uk_-_6740275.jpg) also informed the dark support posts and glazed double doors on the foyer return. Glazing, door spacing, the pale wall behind the screen and individual boards remain simplified. The ramp and car park are outside the building study.
+
+Both photographs are modelling references. The two Blender previews were checked from the benchmark cameras. In isolated mesh checks the museum retained 1,130 of 1,130 roof hits with a 0.13 m median absolute difference. The cinema retained 597 of 651 hits with a 0.15 m median. These figures compare with the same elevation grid used for modelling.

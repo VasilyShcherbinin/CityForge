@@ -1,0 +1,53 @@
+{
+  "type": "Feature",
+  "properties": {
+    "name": "The Bargate",
+    "source": "https://www.openstreetmap.org/way/27050359",
+    "version": "14",
+    "credit": "\u00a9 OpenStreetMap contributors, ODbL 1.0",
+    "license": "https://www.openstreetmap.org/copyright"
+  },
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -1.4042128,
+          50.9027635
+        ],
+        [
+          -1.4042643,
+          50.9027147
+        ],
+        [
+          -1.4042679,
+          50.9026345
+        ],
+        [
+          -1.4041497,
+          50.9026348
+        ],
+        [
+          -1.4040355,
+          50.9026351
+        ],
+        [
+          -1.404037,
+          50.902726
+        ],
+        [
+          -1.404084,
+          50.9027635
+        ],
+        [
+          -1.404149,
+          50.9027635
+        ],
+        [
+          -1.4042128,
+          50.9027635
+        ]
+      ]
+    ]
+  }
+}

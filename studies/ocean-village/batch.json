@@ -1,0 +1,1162 @@
+{
+  "baseline": "d05126da5c986792ff2c124655c6967ea88584d4430730bc3b125901633bd8f3",
+  "revision": "777931f9036d74b344c903e2f8e217ae140112dfcd1cf1b64c4d4b89cb97ecc8",
+  "inputs": {
+    "osm/ocean.geojson": "d1bc4b6f6636921f8276a64220b9b40fbe19204e110b72406dc8775cfb929419",
+    "elevation/dsm.tif": "424c807f0100b8765c3030fbbc001ba7c9e10acd8d77ef003d4acb6d786a556b",
+    "elevation/dtm.tif": "9c9429d48b7cc80fcb8784e9586fd6eafbaa71bffa25a99af4b516eb41b51bba"
+  },
+  "buildings": {
+    "way/31861783": {
+      "name": "Solent Sky",
+      "model": "Museum study",
+      "before": {
+        "cells": 1130,
+        "hits": 1130,
+        "median": 0.13,
+        "large": 0
+      },
+      "after": {
+        "cells": 1130,
+        "hits": 1130,
+        "median": 0.13,
+        "large": 0
+      },
+      "original": [
+        "Entrance sign and window layout need a current photo"
+      ],
+      "remaining": [
+        "Entrance sign and window layout need a current photo"
+      ],
+      "check": "See the photo comparison for revised findings and unresolved details."
+    },
+    "way/31861773": {
+      "name": "Lucia Foster Welch Student residence",
+      "model": "Covered parking",
+      "before": {
+        "cells": 2702,
+        "hits": 2702,
+        "median": 0.77,
+        "large": 38
+      },
+      "after": {
+        "cells": 2702,
+        "hits": 2702,
+        "median": 0.1,
+        "large": 16
+      },
+      "original": [
+        "Special use with a generic exterior"
+      ],
+      "remaining": [],
+      "check": "Confirm the use and cladding of the repeated roof bays and low annex."
+    },
+    "way/185004166": {
+      "name": "Albert Road South",
+      "model": "Stepped wings",
+      "before": {
+        "cells": 78,
+        "hits": 78,
+        "median": 4.24,
+        "large": 48
+      },
+      "after": {
+        "cells": 78,
+        "hits": 78,
+        "median": 0.77,
+        "large": 1
+      },
+      "original": [
+        "Over 25% of roof samples differ by more than 3 m"
+      ],
+      "remaining": [],
+      "check": "Check the fitted roof break and inferred window rows against an oblique photograph."
+    },
+    "way/185004152": {
+      "name": "Albert Road South",
+      "model": "Generic",
+      "before": {
+        "cells": 49,
+        "hits": 49,
+        "median": 0.46,
+        "large": 18
+      },
+      "after": {
+        "cells": 49,
+        "hits": 49,
+        "median": 0.46,
+        "large": 18
+      },
+      "original": [
+        "Over 25% of roof samples differ by more than 3 m"
+      ],
+      "remaining": [
+        "Over 25% of roof samples differ by more than 3 m"
+      ],
+      "check": "Sparse or mixed heights do not establish a separate wing. Check adjoining roof boundaries before changing the mass."
+    },
+    "way/185004144": {
+      "name": "Albert Road South",
+      "model": "Albert Road block",
+      "before": {
+        "cells": 263,
+        "hits": 263,
+        "median": 4.29,
+        "large": 180
+      },
+      "after": {
+        "cells": 174,
+        "hits": 174,
+        "median": 0.76,
+        "large": 14
+      },
+      "original": [
+        "Over 25% of roof samples differ by more than 3 m"
+      ],
+      "remaining": [],
+      "check": "Verify the wing depth and shared boundary on Albert Road South."
+    },
+    "way/217642288": {
+      "name": "The Royal Albert Hotel",
+      "model": "Royal Albert study",
+      "before": {
+        "cells": 39,
+        "hits": 39,
+        "median": 0.45,
+        "large": 0
+      },
+      "after": {
+        "cells": 39,
+        "hits": 39,
+        "median": 0.26,
+        "large": 0
+      },
+      "original": [
+        "Street sightline uncertain"
+      ],
+      "remaining": [],
+      "check": "Verify the wing depth and shared boundary on Albert Road South."
+    },
+    "way/188728698": {
+      "name": "56 Atlantic Close",
+      "model": "Gabled",
+      "before": {
+        "cells": 38,
+        "hits": 38,
+        "median": 0.69,
+        "large": 1
+      },
+      "after": {
+        "cells": 38,
+        "hits": 38,
+        "median": 0.63,
+        "large": 1
+      },
+      "original": [
+        "Mapped gable absent from generic roof"
+      ],
+      "remaining": [],
+      "check": "The two principal ridge directions were tested. Confirm the chosen orientation and loft height."
+    },
+    "way/188728668": {
+      "name": "54 Atlantic Close",
+      "model": "Gabled",
+      "before": {
+        "cells": 18,
+        "hits": 18,
+        "median": 0.31,
+        "large": 0
+      },
+      "after": {
+        "cells": 18,
+        "hits": 18,
+        "median": 0.18,
+        "large": 0
+      },
+      "original": [
+        "Mapped gable absent from generic roof",
+        "Height exceeds 5 m per mapped level"
+      ],
+      "remaining": [],
+      "check": "The two principal ridge directions were tested. Confirm the chosen orientation and loft height."
+    },
+    "way/185004145": {
+      "name": "42 Canute Road",
+      "model": "Stepped wings",
+      "before": {
+        "cells": 69,
+        "hits": 69,
+        "median": 1.81,
+        "large": 31
+      },
+      "after": {
+        "cells": 69,
+        "hits": 69,
+        "median": 0.75,
+        "large": 16
+      },
+      "original": [
+        "Over 25% of roof samples differ by more than 3 m"
+      ],
+      "remaining": [],
+      "check": "Check the fitted roof break and inferred window rows against an oblique photograph."
+    },
+    "way/185004149": {
+      "name": "Canute Road",
+      "model": "Generic",
+      "before": {
+        "cells": 42,
+        "hits": 42,
+        "median": 5.07,
+        "large": 42
+      },
+      "after": {
+        "cells": 42,
+        "hits": 42,
+        "median": 5.07,
+        "large": 42
+      },
+      "original": [
+        "Height estimated manually",
+        "Over 25% of roof samples differ by more than 3 m"
+      ],
+      "remaining": [
+        "Height estimated manually",
+        "Over 25% of roof samples differ by more than 3 m"
+      ],
+      "check": "Near-ground returns provide no reliable height. Confirm existence and construction date before replacing the 6 m estimate."
+    },
+    "way/185004157": {
+      "name": "Canute Road",
+      "model": "Generic",
+      "before": {
+        "cells": 516,
+        "hits": 516,
+        "median": 5.25,
+        "large": 514
+      },
+      "after": {
+        "cells": 516,
+        "hits": 516,
+        "median": 5.25,
+        "large": 514
+      },
+      "original": [
+        "Height estimated manually",
+        "Over 25% of roof samples differ by more than 3 m"
+      ],
+      "remaining": [
+        "Height estimated manually",
+        "Over 25% of roof samples differ by more than 3 m"
+      ],
+      "check": "Near-ground returns provide no reliable height. Confirm existence and construction date before replacing the 6 m estimate."
+    },
+    "way/184354994": {
+      "name": "Leaders",
+      "model": "Stepped wings",
+      "before": {
+        "cells": 131,
+        "hits": 131,
+        "median": 3.35,
+        "large": 66
+      },
+      "after": {
+        "cells": 131,
+        "hits": 131,
+        "median": 0.5,
+        "large": 14
+      },
+      "original": [
+        "Over 25% of roof samples differ by more than 3 m"
+      ],
+      "remaining": [],
+      "check": "Check the fitted roof break and inferred window rows against an oblique photograph."
+    },
+    "way/368697853": {
+      "name": "5 Canute Road",
+      "model": "Street study",
+      "before": {
+        "cells": 29,
+        "hits": 29,
+        "median": 0.99,
+        "large": 9
+      },
+      "after": {
+        "cells": 29,
+        "hits": 29,
+        "median": 0.99,
+        "large": 9
+      },
+      "original": [
+        "Over 25% of roof samples differ by more than 3 m"
+      ],
+      "remaining": [
+        "Over 25% of roof samples differ by more than 3 m"
+      ],
+      "check": "Sparse or mixed heights do not establish a separate wing. Check adjoining roof boundaries before changing the mass."
+    },
+    "way/368699160": {
+      "name": "4 Canute Road",
+      "model": "Street study",
+      "before": {
+        "cells": 30,
+        "hits": 30,
+        "median": 1.54,
+        "large": 14
+      },
+      "after": {
+        "cells": 30,
+        "hits": 30,
+        "median": 1.54,
+        "large": 14
+      },
+      "original": [
+        "Over 25% of roof samples differ by more than 3 m"
+      ],
+      "remaining": [
+        "Over 25% of roof samples differ by more than 3 m"
+      ],
+      "check": "Sparse or mixed heights do not establish a separate wing. Check adjoining roof boundaries before changing the mass."
+    },
+    "way/184354993": {
+      "name": "Canute Road",
+      "model": "Stepped wings",
+      "before": {
+        "cells": 116,
+        "hits": 116,
+        "median": 1.62,
+        "large": 37
+      },
+      "after": {
+        "cells": 116,
+        "hits": 116,
+        "median": 0.89,
+        "large": 12
+      },
+      "original": [
+        "Over 25% of roof samples differ by more than 3 m"
+      ],
+      "remaining": [],
+      "check": "Check the fitted roof break and inferred window rows against an oblique photograph."
+    },
+    "way/184342424": {
+      "name": "Canute Road",
+      "model": "Stepped wings",
+      "before": {
+        "cells": 279,
+        "hits": 279,
+        "median": 0.21,
+        "large": 82
+      },
+      "after": {
+        "cells": 279,
+        "hits": 279,
+        "median": 0.05,
+        "large": 12
+      },
+      "original": [
+        "Over 25% of roof samples differ by more than 3 m"
+      ],
+      "remaining": [],
+      "check": "Check the fitted roof break and inferred window rows against an oblique photograph."
+    },
+    "way/185005943": {
+      "name": "Central Bridge",
+      "model": "Generic",
+      "before": {
+        "cells": 869,
+        "hits": 869,
+        "median": 1.05,
+        "large": 28
+      },
+      "after": {
+        "cells": 869,
+        "hits": 869,
+        "median": 1.05,
+        "large": 28
+      },
+      "original": [
+        "Footprint extends outside elevation data"
+      ],
+      "remaining": [
+        "Footprint extends outside elevation data"
+      ],
+      "check": "Extend the elevation survey across the clipped edge before revising the roof."
+    },
+    "way/516805504": {
+      "name": "Alexandra Quay",
+      "model": "Tower study",
+      "before": {
+        "cells": 1627,
+        "hits": 1627,
+        "median": 4.02,
+        "large": 883
+      },
+      "after": {
+        "cells": 1627,
+        "hits": 1627,
+        "median": 0.63,
+        "large": 347
+      },
+      "original": [
+        "Over 25% of roof samples differ by more than 3 m"
+      ],
+      "remaining": [],
+      "check": "See the photo comparison for revised findings and unresolved details.",
+      "view": "towers",
+      "frontage": "quay",
+      "priorFit": {
+        "cells": 1627,
+        "hits": 1627,
+        "median": 0.63,
+        "large": 350
+      }
+    },
+    "way/53669936": {
+      "name": "Harbour Lights Picturehouse",
+      "model": "Cinema study",
+      "before": {
+        "cells": 651,
+        "hits": 651,
+        "median": 1.15,
+        "large": 64
+      },
+      "after": {
+        "cells": 651,
+        "hits": 597,
+        "median": 0.15,
+        "large": 24
+      },
+      "original": [
+        "Special use with a generic exterior"
+      ],
+      "remaining": [],
+      "check": "See the photo comparison for revised findings and unresolved details.",
+      "view": "cinema"
+    },
+    "way/53669908": {
+      "name": "Arcadia House",
+      "model": "Stepped wings",
+      "before": {
+        "cells": 682,
+        "hits": 682,
+        "median": 3.14,
+        "large": 360
+      },
+      "after": {
+        "cells": 682,
+        "hits": 682,
+        "median": 0.35,
+        "large": 44
+      },
+      "original": [
+        "Over 25% of roof samples differ by more than 3 m"
+      ],
+      "remaining": [],
+      "check": "Check the fitted roof break and inferred window rows against an oblique photograph."
+    },
+    "way/184356099": {
+      "name": "Neptune Way",
+      "model": "Stepped wings",
+      "before": {
+        "cells": 92,
+        "hits": 92,
+        "median": 1.4,
+        "large": 34
+      },
+      "after": {
+        "cells": 92,
+        "hits": 92,
+        "median": 0.44,
+        "large": 25
+      },
+      "original": [
+        "Over 25% of roof samples differ by more than 3 m"
+      ],
+      "remaining": [
+        "Over 25% of roof samples differ by more than 3 m"
+      ],
+      "check": "Check the fitted roof break and inferred window rows against an oblique photograph."
+    },
+    "way/184356105": {
+      "name": "85 Canute Road",
+      "model": "Stepped wings",
+      "before": {
+        "cells": 947,
+        "hits": 947,
+        "median": 2.61,
+        "large": 453
+      },
+      "after": {
+        "cells": 947,
+        "hits": 947,
+        "median": 0.32,
+        "large": 48
+      },
+      "original": [
+        "Over 25% of roof samples differ by more than 3 m"
+      ],
+      "remaining": [],
+      "check": "Check the fitted roof break and inferred window rows against an oblique photograph."
+    },
+    "way/188728653": {
+      "name": "4 Atlantic Close",
+      "model": "Terrace study",
+      "before": {
+        "cells": 7,
+        "hits": 7,
+        "median": 0.87,
+        "large": 0
+      },
+      "after": {
+        "cells": 7,
+        "hits": 7,
+        "median": 0.79,
+        "large": 0
+      },
+      "original": [
+        "Limited roof coverage"
+      ],
+      "remaining": [
+        "Limited roof coverage"
+      ],
+      "check": "Too few interior cells for a stable fit. Check this roof together with its neighbours."
+    },
+    "way/188728669": {
+      "name": "5 Atlantic Close",
+      "model": "Terrace study",
+      "before": {
+        "cells": 7,
+        "hits": 7,
+        "median": 1.06,
+        "large": 0
+      },
+      "after": {
+        "cells": 7,
+        "hits": 7,
+        "median": 0.62,
+        "large": 0
+      },
+      "original": [
+        "Limited roof coverage"
+      ],
+      "remaining": [
+        "Limited roof coverage"
+      ],
+      "check": "Too few interior cells for a stable fit. Check this roof together with its neighbours."
+    },
+    "way/188728661": {
+      "name": "6 Atlantic Close",
+      "model": "Terrace study",
+      "before": {
+        "cells": 7,
+        "hits": 7,
+        "median": 1.09,
+        "large": 0
+      },
+      "after": {
+        "cells": 7,
+        "hits": 7,
+        "median": 0.58,
+        "large": 0
+      },
+      "original": [
+        "Limited roof coverage"
+      ],
+      "remaining": [
+        "Limited roof coverage"
+      ],
+      "check": "Too few interior cells for a stable fit. Check this roof together with its neighbours."
+    },
+    "way/218462038": {
+      "name": "36-70 Ocean Way",
+      "model": "Sapphire and Cobalt",
+      "before": {
+        "cells": 320,
+        "hits": 320,
+        "median": 2.86,
+        "large": 159
+      },
+      "after": {
+        "cells": 320,
+        "hits": 320,
+        "median": 0.32,
+        "large": 52
+      },
+      "original": [
+        "Over 25% of roof samples differ by more than 3 m"
+      ],
+      "remaining": [],
+      "check": "Check the fitted roof break and inferred window rows against an oblique photograph."
+    },
+    "way/218461147": {
+      "name": "88-100 Ocean Way",
+      "model": "Sapphire and Cobalt",
+      "before": {
+        "cells": 91,
+        "hits": 91,
+        "median": 1.57,
+        "large": 26
+      },
+      "after": {
+        "cells": 91,
+        "hits": 91,
+        "median": 1.57,
+        "large": 26
+      },
+      "original": [
+        "Over 25% of roof samples differ by more than 3 m"
+      ],
+      "remaining": [
+        "Over 25% of roof samples differ by more than 3 m"
+      ],
+      "check": "Sparse or mixed heights do not establish a separate wing. Check adjoining roof boundaries before changing the mass."
+    },
+    "way/89935280": {
+      "name": "Ocean Village Multi Storey",
+      "model": "Parking decks",
+      "before": {
+        "cells": 3778,
+        "hits": 3778,
+        "median": 0.86,
+        "large": 293
+      },
+      "after": {
+        "cells": 3778,
+        "hits": 3778,
+        "median": 0.86,
+        "large": 293
+      },
+      "original": [
+        "Mapped height differs from model by over 3 m"
+      ],
+      "remaining": [
+        "Mapped height differs from model by over 3 m"
+      ],
+      "check": "Check parapets and plant. The 20 m tag exceeds most observed roof returns by about 5 m."
+    },
+    "way/53669937": {
+      "name": "Savannah House",
+      "model": "Gabled",
+      "before": {
+        "cells": 993,
+        "hits": 993,
+        "median": 3.62,
+        "large": 633
+      },
+      "after": {
+        "cells": 993,
+        "hits": 993,
+        "median": 0.89,
+        "large": 51
+      },
+      "original": [
+        "Over 25% of roof samples differ by more than 3 m",
+        "Mapped gable absent from generic roof",
+        "Height exceeds 5 m per mapped level"
+      ],
+      "remaining": [
+        "Height exceeds 5 m per mapped level"
+      ],
+      "check": "Compare the raised corner and twin ridges with a dated photograph. The three-level tag may exclude roof space.",
+      "view": "savannah"
+    },
+    "way/509291787": {
+      "name": "Maritimo Lounge",
+      "model": "Quayside retail",
+      "before": {
+        "cells": 16,
+        "hits": 16,
+        "median": 39.85,
+        "large": 15
+      },
+      "after": {
+        "cells": 16,
+        "hits": 16,
+        "median": 39.85,
+        "large": 15
+      },
+      "original": [
+        "Height estimated manually",
+        "Over 25% of roof samples differ by more than 3 m"
+      ],
+      "remaining": [
+        "Height estimated manually",
+        "Over 25% of roof samples differ by more than 3 m"
+      ],
+      "check": "Adjacent tower returns contaminate this small podium. Confirm height from a ground-level photograph.",
+      "frontage": "admirals",
+      "priorFit": {
+        "cells": 16,
+        "hits": 16,
+        "median": 39.85,
+        "large": 15
+      }
+    },
+    "way/184359510": {
+      "name": "Moresby Tower",
+      "model": "Tower study",
+      "before": {
+        "cells": 441,
+        "hits": 441,
+        "median": 11.1,
+        "large": 407
+      },
+      "after": {
+        "cells": 441,
+        "hits": 441,
+        "median": 2.51,
+        "large": 197
+      },
+      "original": [
+        "Over 25% of roof samples differ by more than 3 m"
+      ],
+      "remaining": [
+        "Over 25% of roof samples differ by more than 3 m"
+      ],
+      "check": "See the photo comparison for revised findings and unresolved details.",
+      "view": "towers",
+      "frontage": "admirals",
+      "priorFit": {
+        "cells": 441,
+        "hits": 441,
+        "median": 2.66,
+        "large": 202
+      }
+    },
+    "way/188728667": {
+      "name": "34-54 Tasman Close",
+      "model": "Gabled",
+      "before": {
+        "cells": 159,
+        "hits": 159,
+        "median": 0.38,
+        "large": 4
+      },
+      "after": {
+        "cells": 159,
+        "hits": 159,
+        "median": 0.23,
+        "large": 4
+      },
+      "original": [
+        "Mapped gable absent from generic roof",
+        "Height exceeds 5 m per mapped level"
+      ],
+      "remaining": [
+        "Height exceeds 5 m per mapped level"
+      ],
+      "check": "The two principal ridge directions were tested. Confirm the chosen orientation and loft height."
+    },
+    "way/218462091": {
+      "name": "8-35 Tasman Close",
+      "model": "Sapphire and Cobalt",
+      "before": {
+        "cells": 189,
+        "hits": 189,
+        "median": 0.63,
+        "large": 48
+      },
+      "after": {
+        "cells": 189,
+        "hits": 189,
+        "median": 0.05,
+        "large": 7
+      },
+      "original": [
+        "Over 25% of roof samples differ by more than 3 m"
+      ],
+      "remaining": [],
+      "check": "Check the fitted roof break and inferred window rows against an oblique photograph."
+    },
+    "way/184359516": {
+      "name": "1-40 Channel Way",
+      "model": "Stepped wings",
+      "before": {
+        "cells": 192,
+        "hits": 192,
+        "median": 12.7,
+        "large": 138
+      },
+      "after": {
+        "cells": 192,
+        "hits": 192,
+        "median": 0.4,
+        "large": 5
+      },
+      "original": [
+        "Over 25% of roof samples differ by more than 3 m",
+        "Height exceeds 5 m per mapped level"
+      ],
+      "remaining": [
+        "Height exceeds 5 m per mapped level"
+      ],
+      "check": "Check whether the high southern return belongs to an adjoining block. The northern roof is only about 5.5 m high."
+    },
+    "way/509291786": {
+      "name": "Hawkins Tower",
+      "model": "Tower study",
+      "before": {
+        "cells": 274,
+        "hits": 274,
+        "median": 4.86,
+        "large": 196
+      },
+      "after": {
+        "cells": 274,
+        "hits": 274,
+        "median": 1.18,
+        "large": 90
+      },
+      "original": [
+        "Over 25% of roof samples differ by more than 3 m"
+      ],
+      "remaining": [
+        "Over 25% of roof samples differ by more than 3 m"
+      ],
+      "check": "See the photo comparison for revised findings and unresolved details.",
+      "view": "towers",
+      "frontage": "admirals",
+      "priorFit": {
+        "cells": 274,
+        "hits": 274,
+        "median": 1.2,
+        "large": 90
+      }
+    },
+    "way/508688901": {
+      "name": "Southampton Harbour Hotel and Spa",
+      "model": "Hotel study",
+      "before": {
+        "cells": 1757,
+        "hits": 1678,
+        "median": 1.83,
+        "large": 555
+      },
+      "after": {
+        "cells": 1757,
+        "hits": 1678,
+        "median": 1.83,
+        "large": 555
+      },
+      "original": [
+        "Over 25% of roof samples differ by more than 3 m"
+      ],
+      "remaining": [
+        "Over 25% of roof samples differ by more than 3 m"
+      ],
+      "check": "See the photo comparison for revised findings and unresolved details."
+    },
+    "way/188728641": {
+      "name": "14-28 Atlantic Close",
+      "model": "Quay apartments",
+      "before": {
+        "cells": 218,
+        "hits": 218,
+        "median": 0.74,
+        "large": 4
+      },
+      "after": {
+        "cells": 218,
+        "hits": 218,
+        "median": 0.74,
+        "large": 4
+      },
+      "original": [
+        "Height exceeds 5 m per mapped level"
+      ],
+      "remaining": [
+        "Height exceeds 5 m per mapped level"
+      ],
+      "check": "Check the half-hip and attic. Two mapped floors do not explain the full roof height."
+    },
+    "way/188728677": {
+      "name": "Unnamed footway",
+      "model": "Quayside row",
+      "before": {
+        "cells": 7,
+        "hits": 7,
+        "median": 0.58,
+        "large": 0
+      },
+      "after": {
+        "cells": 7,
+        "hits": 7,
+        "median": 0.43,
+        "large": 0
+      },
+      "original": [
+        "Limited roof coverage"
+      ],
+      "remaining": [
+        "Limited roof coverage"
+      ],
+      "check": "Too few interior cells for a stable fit. Check this roof together with its neighbours."
+    },
+    "relation/3522567": {
+      "name": "1 Channel Way",
+      "model": "Stepped wings",
+      "before": {
+        "cells": 549,
+        "hits": 549,
+        "median": 2.39,
+        "large": 267
+      },
+      "after": {
+        "cells": 549,
+        "hits": 549,
+        "median": 0.44,
+        "large": 59
+      },
+      "original": [
+        "Over 25% of roof samples differ by more than 3 m"
+      ],
+      "remaining": [],
+      "check": "Check the fitted roof break and inferred window rows against an oblique photograph."
+    },
+    "way/184359507": {
+      "name": "Sirocco Court",
+      "model": "Channel study",
+      "before": {
+        "cells": 225,
+        "hits": 225,
+        "median": 1.25,
+        "large": 6
+      },
+      "after": {
+        "cells": 225,
+        "hits": 225,
+        "median": 0.04,
+        "large": 5
+      },
+      "original": [
+        "Height exceeds 5 m per mapped level"
+      ],
+      "remaining": [
+        "Height exceeds 5 m per mapped level"
+      ],
+      "check": "Confirm the floor count. The mapped five levels and roughly 29 m roof height disagree."
+    },
+    "way/509291790": {
+      "name": "Unnamed pedestrian",
+      "model": "Stepped wings",
+      "before": {
+        "cells": 1312,
+        "hits": 1312,
+        "median": 5.43,
+        "large": 816
+      },
+      "after": {
+        "cells": 1312,
+        "hits": 1312,
+        "median": 0.25,
+        "large": 149
+      },
+      "original": [
+        "Over 25% of roof samples differ by more than 3 m"
+      ],
+      "remaining": [],
+      "check": "Check the fitted roof break and inferred window rows against an oblique photograph."
+    },
+    "way/410661848": {
+      "name": "Unnamed pedestrian",
+      "model": "Quayside retail",
+      "before": {
+        "cells": 11,
+        "hits": 11,
+        "median": 16.58,
+        "large": 10
+      },
+      "after": {
+        "cells": 11,
+        "hits": 11,
+        "median": 16.58,
+        "large": 10
+      },
+      "original": [
+        "Height estimated manually",
+        "Over 25% of roof samples differ by more than 3 m"
+      ],
+      "remaining": [
+        "Height estimated manually",
+        "Over 25% of roof samples differ by more than 3 m"
+      ],
+      "check": "Adjacent tower returns contaminate this small podium. Confirm height from a ground-level photograph.",
+      "frontage": "admirals",
+      "priorFit": {
+        "cells": 11,
+        "hits": 11,
+        "median": 16.58,
+        "large": 10
+      }
+    },
+    "way/519433062": {
+      "name": "Unnamed pedestrian",
+      "model": "Quayside retail",
+      "before": {
+        "cells": 175,
+        "hits": 175,
+        "median": 1.87,
+        "large": 40
+      },
+      "after": {
+        "cells": 175,
+        "hits": 175,
+        "median": 1.86,
+        "large": 40
+      },
+      "original": [
+        "Height estimated manually"
+      ],
+      "remaining": [
+        "Height estimated manually"
+      ],
+      "check": "Adjacent tower returns contaminate this small podium. Confirm height from a ground-level photograph.",
+      "frontage": "admirals",
+      "priorFit": {
+        "cells": 175,
+        "hits": 175,
+        "median": 1.87,
+        "large": 40
+      }
+    },
+    "way/188728672": {
+      "name": "55 Atlantic Close",
+      "model": "Gabled",
+      "before": {
+        "cells": 8,
+        "hits": 8,
+        "median": 0.82,
+        "large": 0
+      },
+      "after": {
+        "cells": 8,
+        "hits": 8,
+        "median": 0.64,
+        "large": 0
+      },
+      "original": [
+        "Mapped gable absent from generic roof",
+        "Height exceeds 5 m per mapped level"
+      ],
+      "remaining": [],
+      "check": "The two principal ridge directions were tested. Confirm the chosen orientation and loft height."
+    },
+    "relation/366200": {
+      "name": "National Oceanography Centre",
+      "model": "Campus study",
+      "before": {
+        "cells": 10026,
+        "hits": 10026,
+        "median": 6.33,
+        "large": 9116
+      },
+      "after": {
+        "cells": 10026,
+        "hits": 10026,
+        "median": 0.21,
+        "large": 524
+      },
+      "original": [
+        "Over 25% of roof samples differ by more than 3 m",
+        "Footprint extends outside elevation data"
+      ],
+      "remaining": [
+        "Footprint extends outside elevation data"
+      ],
+      "check": "See the photo comparison for revised findings and unresolved details.",
+      "view": "campus"
+    },
+    "way/184342425": {
+      "name": "Lucia Foster Welch Student Residence",
+      "model": "Stepped wings",
+      "before": {
+        "cells": 1167,
+        "hits": 1167,
+        "median": 6.93,
+        "large": 662
+      },
+      "after": {
+        "cells": 1167,
+        "hits": 1167,
+        "median": 0.56,
+        "large": 65
+      },
+      "original": [
+        "Over 25% of roof samples differ by more than 3 m"
+      ],
+      "remaining": [],
+      "check": "Check the fitted roof break and inferred window rows against an oblique photograph."
+    },
+    "way/184360461": {
+      "name": "1-15 Channel Way",
+      "model": "Stepped wings",
+      "before": {
+        "cells": 317,
+        "hits": 317,
+        "median": 1.27,
+        "large": 82
+      },
+      "after": {
+        "cells": 317,
+        "hits": 317,
+        "median": 0.86,
+        "large": 22
+      },
+      "original": [
+        "Over 25% of roof samples differ by more than 3 m"
+      ],
+      "remaining": [],
+      "check": "Check the fitted roof break and inferred window rows against an oblique photograph."
+    },
+    "way/217754455": {
+      "name": "Channel Way",
+      "model": "Quay apartments",
+      "before": {
+        "cells": 751,
+        "hits": 751,
+        "median": 2.42,
+        "large": 229
+      },
+      "after": {
+        "cells": 751,
+        "hits": 751,
+        "median": 2.42,
+        "large": 229
+      },
+      "original": [
+        "Over 25% of roof samples differ by more than 3 m"
+      ],
+      "remaining": [
+        "Over 25% of roof samples differ by more than 3 m"
+      ],
+      "check": "The roof varies along the quay. No stable rectangular terrace split emerged. Check the ridge pattern."
+    },
+    "way/45421726": {
+      "name": "Unnamed service",
+      "model": "Quay shed",
+      "before": {
+        "cells": 195,
+        "hits": 195,
+        "median": 0.49,
+        "large": 9
+      },
+      "after": {
+        "cells": 195,
+        "hits": 195,
+        "median": 0.29,
+        "large": 8
+      },
+      "original": [
+        "Footprint extends outside elevation data"
+      ],
+      "remaining": [
+        "Footprint extends outside elevation data"
+      ],
+      "check": "Extend the elevation survey across the clipped edge before revising the roof."
+    }
+  },
+  "previous": "4731a561c5675cef97d3de53b81418a109aaac1e45e3b46bf7d9e8e0bc6e2beb",
+  "earlier": "f163d60c36c588459aedfa5b79d76e0c6e5e13a7e7086ecfe9d4a2dbb80e2afc",
+  "historic": "5acacc424ed5977ebcee8a8c75a0d1d12664dd4cedab24861efb0cbe9c4510b6"
+}

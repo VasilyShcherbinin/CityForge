@@ -1,0 +1,17 @@
+.DS_Store
+.uv-cache/
+.uv-python/
+.venv/
+node_modules/
+__pycache__/
+runs/
+.npm-cache/
+docs/research/*.pdf
+unreal/CityForge/Data/
+unreal/CityForge/Content/CityForge/
+unreal/CityForge/Binaries/
+unreal/CityForge/DerivedDataCache/
+unreal/CityForge/Intermediate/
+unreal/CityForge/Saved/
+unreal/CityForge/.vs/
+demo/ocean-village/index.html

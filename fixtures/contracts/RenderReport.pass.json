@@ -1,0 +1,91 @@
+{
+  "attempt_id": "example",
+  "cameras_hash": "11b93c785fdc3a2e6956c5ea5efadeeaa201bbb83ad78867c822fc902227e9ac",
+  "checks": [
+    {
+      "expected": 1,
+      "id": "example",
+      "measured": 1,
+      "message": "synthetic",
+      "node_ids": [],
+      "passed": true,
+      "severity": "error"
+    }
+  ],
+  "duration_ms": 1.0,
+  "error": null,
+  "glb_hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "inputs": [
+    {
+      "digest": "e4abe6d3c21171b60f72e8e38510da90280e4ef56c523b351f92add87abf7c9c",
+      "id": "verification"
+    }
+  ],
+  "outputs": [
+    {
+      "digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "id": "overhead"
+    },
+    {
+      "digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "id": "south"
+    },
+    {
+      "digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "id": "southeast"
+    },
+    {
+      "digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "id": "southwest"
+    }
+  ],
+  "schema_version": "1.0",
+  "settings_hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "stage": "render",
+  "status": "pass",
+  "tools": [
+    {
+      "id": "example",
+      "version": "1"
+    }
+  ],
+  "verification_hash": "e4abe6d3c21171b60f72e8e38510da90280e4ef56c523b351f92add87abf7c9c",
+  "views": [
+    {
+      "digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "id": "overhead",
+      "path": "overhead.png",
+      "resolution": [
+        1024,
+        768
+      ]
+    },
+    {
+      "digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "id": "south",
+      "path": "south.png",
+      "resolution": [
+        1024,
+        768
+      ]
+    },
+    {
+      "digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "id": "southeast",
+      "path": "southeast.png",
+      "resolution": [
+        1024,
+        768
+      ]
+    },
+    {
+      "digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "id": "southwest",
+      "path": "southwest.png",
+      "resolution": [
+        1024,
+        768
+      ]
+    }
+  ]
+}

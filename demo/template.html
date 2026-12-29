@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CityForge · Reference 01</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#eeeee9;color:#202d32;font:15px system-ui,sans-serif}header,footer,.row,nav{display:flex;align-items:center;justify-content:space-between;gap:12px}header{padding:20px 4vw;border-bottom:1px solid #cccfc9}header strong{font-size:22px;letter-spacing:-1px}header strong:before{content:'◩';color:#bb502b;margin-right:9px}small,.label,footer{font:11px ui-monospace,monospace;text-transform:uppercase;letter-spacing:1.2px}header small{color:#196752}main{display:grid;grid-template-columns:minmax(0,1fr) 320px;max-width:1580px;margin:auto;padding:3vw 4vw;gap:3vw}section{position:relative;height:clamp(510px,74vh,950px);min-width:0;background:radial-gradient(ellipse,#fafbf7,#e1e3df);border:1px solid #cfd2ca;overflow:hidden;border-radius:8px}#stage,canvas,#photo{width:100%;height:100%;display:block;touch-action:none}canvas{cursor:grab}canvas:active{cursor:grabbing}#photo{object-fit:contain;background:#404040;position:absolute;inset:0}#caption{position:absolute;bottom:16px;left:20px;color:#596862;pointer-events:none}nav{position:absolute;left:14px;top:14px;gap:4px;flex-wrap:wrap}button,a{border:1px solid #c4cac3;border-radius:5px;background:#fafaf7;color:inherit;font:500 13px system-ui;padding:9px 12px;text-decoration:none;cursor:pointer}button:hover,a:hover{border-color:#b7542d}button.active{background:#243538;color:white;border-color:#243538}aside{align-self:center}h1{font-size:38px;line-height:1.05;letter-spacing:-1.8px;margin:12px 0}p{color:#51605e;line-height:1.5;margin:0 0 22px}.label{color:#ab4927}dl{display:grid;grid-template-columns:1fr 1fr;gap:18px 10px;margin:22px 0}dt{color:#51605e;font-size:13px}dd{margin:2px 0;font-size:24px;letter-spacing:-.7px}fieldset{border:none;border-block:1px solid #ccd0c8;padding:18px 0;margin:0 0 20px}input{accent-color:#ac4a28}input[type=range]{width:100%;margin:14px 0}label{cursor:pointer}#renders{display:grid;grid-template-columns:repeat(2,1fr);gap:6px;margin:9px 0 18px}footer{padding:0 4vw 20px;color:#536460}output{font-variant-numeric:tabular-nums}#photo[hidden]{display:none}@media(max-width:840px){main{grid-template-columns:1fr}section{height:54vh;min-height:360px}aside{padding:10px 0}h1{font-size:32px}header{padding:12px 4vw}footer{font-size:9px}nav button{padding:7px}#caption{font-size:10px}}
+</style>
+<header><strong>CityForge</strong><small>● Verified fixture</small></header>
+<main>
+<section><div id="stage"></div><img id="photo" alt="Blender render" hidden>
+<nav><button class="active" id="home">3D view</button><button id="front">South</button><button id="top">Plan</button><button id="reset">Reset</button></nav>
+<small id="caption">Drag to orbit · Scroll to zoom</small></section>
+<aside><span class="label">01 / Synthetic building</span>
+<h1>Reference shell</h1><p>Three storeys under a flat roof. Inspect the eight window openings and the ground-level doorway on the south wall.</p>
+<dl><div><dt>Footprint</dt><dd>12 × 8 m</dd></div><div><dt>Height</dt><dd>9 m</dd></div><div><dt>Wall thickness</dt><dd>25 cm</dd></div><div><dt>Solid volume</dt><dd>101.49 m³</dd></div></dl>
+<fieldset id="tools"><div class="row"><label for="gap">Separate storeys</label><output id="amount">0.0 m</output></div>
+<input type="range" min="0" max="3" step=".1" value="0" id="gap">
+<div class="row"><label><input type="checkbox" id="roof" checked> Show roof</label><button id="cut">Look inside</button></div></fieldset>
+<small>Blender renders</small><div id="renders"></div>
+<div class="row"><a id="download" download="CityForge.glb">Download GLB ↓</a><small>13 solids</small></div></aside>
+</main><footer><span>CityForge / v0.1</span><span>Static geometry · metres</span></footer>
+<script>window.DATA=__DATA__;</script><script>__APP__</script>
+</html>

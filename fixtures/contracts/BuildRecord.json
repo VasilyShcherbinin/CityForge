@@ -1,0 +1,52 @@
+{
+  "attempt_id": "example",
+  "fixture_id": "reference_building",
+  "inputs": [
+    {
+      "digest": "11b93c785fdc3a2e6956c5ea5efadeeaa201bbb83ad78867c822fc902227e9ac",
+      "id": "cameras"
+    },
+    {
+      "digest": "b3777cb0e564c16a1776457c1a8cbea202f03978e82c468f9fbd309dfbcacc05",
+      "id": "facts"
+    },
+    {
+      "digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "id": "source"
+    },
+    {
+      "digest": "fd47f5dccd5e10737ae35d17cfe60f8495611316a0870b986b1d83a090e479dc",
+      "id": "spec"
+    }
+  ],
+  "outputs": [
+    {
+      "digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "id": "asset"
+    },
+    {
+      "digest": "f743e5e9e0bfd55ecd6857742570d09f05111fd6b76657ef1623d2b3287f9cf2",
+      "id": "compile"
+    },
+    {
+      "digest": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+      "id": "manifest"
+    },
+    {
+      "digest": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "id": "meshes"
+    },
+    {
+      "digest": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "id": "model"
+    }
+  ],
+  "policy_hash": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+  "schema_version": "1.0",
+  "tools": [
+    {
+      "id": "example",
+      "version": "1"
+    }
+  ]
+}

@@ -1,0 +1,2348 @@
+{
+  "glb_sha256": "777931f9036d74b344c903e2f8e217ae140112dfcd1cf1b64c4d4b89cb97ecc8",
+  "cameras_sha256": "6200c7514639bd074cafa28bc36c950a1f5a3afbfa9504ebff890a74440c0b36",
+  "checks": {
+    "way/508688901": {
+      "route": "Evidence conflict",
+      "evidence": "Building photograph",
+      "updated": true,
+      "before": 1.83,
+      "proposal": "preserve",
+      "photo": {
+        "id": "way/508688901",
+        "file": "west/harbour-hotel.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Ocean_Village,_Southampton_-_geograph.org.uk_-_6740289.jpg",
+        "author": "Hugh Venables",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "title": "Ocean Village, Southampton - geograph.org.uk - 6740289.jpg",
+        "independent": false,
+        "note": "Looking northwest from the opposite quay, the hotel sits on the left. White curved deck edges step down to the right above dark glazing, with a sweeping stair and roofline. Commons thumbnail.",
+        "camera": "harbour_hotel",
+        "sha256": "177925a21912a3af561080d314ce631279a4d66888b2ed308019d70f7eb68e3e"
+      },
+      "visual": {
+        "silhouette": "match",
+        "openings": "partial",
+        "materials": "match",
+        "finding": "Rounded pale decks step down over a dark glazed base. The long upper elevations have fewer visible vertical divisions than the photo.",
+        "action": "Add finer mullions and varied panels behind the upper deck rails."
+      }
+    },
+    "relation/366200": {
+      "route": "Evidence conflict",
+      "evidence": "Building photograph",
+      "updated": true,
+      "before": 0.23,
+      "proposal": "preserve",
+      "photo": {
+        "id": "relation/366200",
+        "file": "south/national-oceanography-centre.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:National_Oceanography_Centre,_Southampton_-_geograph.org.uk_-_1984159.jpg",
+        "author": "Rob Candlish",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "title": "National Oceanography Centre, Southampton",
+        "independent": false,
+        "note": "Long view looking west across water. Buff brick towers have paired steel flue cages around pale pyramidal caps. Tall arched recesses and projecting windows interrupt long, dark pitched roof runs.",
+        "camera": "national_oceanography_centre",
+        "sha256": "2d25ca44a875be678c39f080116acfce36751e729e3625eb17b799c43fec8bdf"
+      },
+      "visual": {
+        "silhouette": "match",
+        "openings": "partial",
+        "materials": "partial",
+        "finding": "The paired flue cages, pale caps and three arched bays line up with the long view. The low quay structures obscure some ground-floor detail.",
+        "action": "Check the quay structures against a closer view and verify the roof over the left return."
+      }
+    },
+    "way/185004157": {
+      "route": "Evidence conflict",
+      "evidence": "Unresolved exterior",
+      "updated": false,
+      "before": 5.25,
+      "proposal": "preserve"
+    },
+    "way/89935280": {
+      "route": "Evidence conflict",
+      "evidence": "Map and elevation",
+      "updated": false,
+      "before": 0.86,
+      "proposal": "preserve"
+    },
+    "way/217754455": {
+      "route": "Evidence conflict",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 2.42,
+      "proposal": "defer"
+    },
+    "way/184359510": {
+      "route": "Evidence conflict",
+      "evidence": "Building photograph",
+      "updated": true,
+      "before": 2.66,
+      "proposal": "preserve",
+      "photo": {
+        "id": "way/184359510",
+        "file": "west/moresby.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Moresby,_Hawkins_towers.jpg",
+        "author": "Subtlemammoth",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "title": "Moresby, Hawkins towers.jpg",
+        "independent": false,
+        "note": "From the landward side, Moresby is on the right. The low rust-coloured wing rises about halfway up the pale central block, beside a dark balcony stack and taller glazed edge. Original photo.",
+        "camera": "moresby",
+        "sha256": "dac0bb0037cfa37c95d56b1d7e658baea5f2be46c1d856c3f1fce72566ecaea5"
+      },
+      "visual": {
+        "silhouette": "match",
+        "openings": "match",
+        "materials": "match",
+        "finding": "The rust wing stops near mid-height. Pale ribbon-window bays, a dark balcony stack and the raised glazed edge follow the landward photo.",
+        "action": "Add the small projecting roof lips above the glazing and pale bays."
+      }
+    },
+    "way/509291786": {
+      "route": "Evidence conflict",
+      "evidence": "Building photograph",
+      "updated": true,
+      "before": 1.23,
+      "proposal": "preserve",
+      "photo": {
+        "id": "way/509291786",
+        "file": "west/hawkins.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Ocean_village_2021.JPG",
+        "author": "Geni",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "title": "Ocean village 2021.JPG",
+        "independent": false,
+        "note": "Across the basin, Hawkins is the shorter glass tower immediately right of Moresby. Look for the raised narrow glazed crown, stepped roofline and orange return on its right. Commons thumbnail.",
+        "camera": "hawkins",
+        "sha256": "36f9718845effcd3b5193c6d40b00bc1c77298179fec07ddde82f1085de69659"
+      },
+      "visual": {
+        "silhouette": "match",
+        "openings": "partial",
+        "materials": "match",
+        "finding": "The narrow glazed crown steps down towards the orange return. The right balcony stack reads as dark bands with little of the visible window grid.",
+        "action": "Bring out the vertical glazing divisions behind the balcony rails."
+      }
+    },
+    "way/53669937": {
+      "route": "Evidence conflict",
+      "evidence": "Map and elevation",
+      "updated": false,
+      "before": 0.89,
+      "proposal": "preserve"
+    },
+    "way/185004149": {
+      "route": "Evidence conflict",
+      "evidence": "Unresolved exterior",
+      "updated": false,
+      "before": 5.07,
+      "proposal": "preserve"
+    },
+    "way/519433062": {
+      "route": "Evidence conflict",
+      "evidence": "Map and elevation",
+      "updated": false,
+      "before": 1.86,
+      "proposal": "preserve"
+    },
+    "way/185005943": {
+      "route": "Evidence conflict",
+      "evidence": "Unresolved exterior",
+      "updated": false,
+      "before": 1.05,
+      "proposal": "defer"
+    },
+    "way/218461147": {
+      "route": "Evidence conflict",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 1.57,
+      "proposal": "preserve"
+    },
+    "way/184356099": {
+      "route": "Evidence conflict",
+      "evidence": "Map and elevation",
+      "updated": false,
+      "before": 0.44,
+      "proposal": "preserve"
+    },
+    "way/185004152": {
+      "route": "Evidence conflict",
+      "evidence": "Unresolved exterior",
+      "updated": false,
+      "before": 0.46,
+      "proposal": "reject"
+    },
+    "way/509291787": {
+      "route": "Evidence conflict",
+      "evidence": "Map and elevation",
+      "updated": false,
+      "before": 39.85,
+      "proposal": "preserve"
+    },
+    "way/368699160": {
+      "route": "Evidence conflict",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 1.54,
+      "proposal": "defer"
+    },
+    "way/410661848": {
+      "route": "Evidence conflict",
+      "evidence": "Map and elevation",
+      "updated": false,
+      "before": 16.58,
+      "proposal": "preserve"
+    },
+    "way/368697853": {
+      "route": "Evidence conflict",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 0.99,
+      "proposal": "defer"
+    },
+    "way/45421726": {
+      "route": "Evidence conflict",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 0.49,
+      "proposal": "preserve"
+    },
+    "way/184359507": {
+      "route": "Evidence conflict",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 1.25,
+      "proposal": "preserve"
+    },
+    "way/184359516": {
+      "route": "Evidence conflict",
+      "evidence": "Map and elevation",
+      "updated": false,
+      "before": 0.4,
+      "proposal": "preserve"
+    },
+    "way/188728641": {
+      "route": "Evidence conflict",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 0.74,
+      "proposal": "defer"
+    },
+    "way/188728667": {
+      "route": "Evidence conflict",
+      "evidence": "Map and elevation",
+      "updated": false,
+      "before": 0.23,
+      "proposal": "preserve"
+    },
+    "way/188728653": {
+      "route": "Evidence conflict",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.87,
+      "proposal": "preserve"
+    },
+    "way/188728661": {
+      "route": "Evidence conflict",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 1.09,
+      "proposal": "preserve"
+    },
+    "way/188728669": {
+      "route": "Evidence conflict",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 1.06,
+      "proposal": "preserve"
+    },
+    "way/188728677": {
+      "route": "Evidence conflict",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.58,
+      "proposal": "preserve"
+    },
+    "way/31861783": {
+      "route": "Evidence conflict",
+      "evidence": "Building photograph",
+      "updated": true,
+      "before": 0.13,
+      "proposal": "preserve",
+      "photo": {
+        "id": "way/31861783",
+        "file": "south/solent-sky.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Solent_Sky_Aviation_Museum_-_geograph.org.uk_-_1723503.jpg",
+        "author": "Stanley Howe",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "title": "Solent Sky Aviation Museum",
+        "independent": false,
+        "note": "Saltmarsh Road looking east. The tall barrel-vaulted glazed projection has green semicircular framing and quarter-round wings against horizontal silver siding. This reference was used for modelling. The Albert Road South doorway is outside the frame.",
+        "camera": "solent_sky",
+        "sha256": "c3f19fd7011c1e19d6af6d4f75af9656fceb494c6785461bdadda187e7a52b4e"
+      },
+      "visual": {
+        "silhouette": "match",
+        "openings": "match",
+        "materials": "partial",
+        "finding": "The round-headed central glazing, radial bars and curved wings align well. The upper panes look opaque and the silver siding runs right up to the wing.",
+        "action": "Give the upper vault translucent panes and add the smooth metal panel between the wing and ribbed siding."
+      }
+    },
+    "way/53669904": {
+      "route": "Evidence conflict",
+      "evidence": "Building photograph",
+      "updated": true,
+      "before": 1.83,
+      "proposal": "preserve"
+    },
+    "way/184354984": {
+      "route": "Roof proposal",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 1.55,
+      "proposal": "review"
+    },
+    "way/184354996": {
+      "route": "Roof proposal",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 1.12,
+      "proposal": "review"
+    },
+    "way/218436321": {
+      "route": "Roof proposal",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 1.48,
+      "proposal": "review"
+    },
+    "way/368684024": {
+      "route": "Roof proposal",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 0.44,
+      "proposal": "review"
+    },
+    "way/185004147": {
+      "route": "Roof proposal",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 1.06,
+      "proposal": "review"
+    },
+    "way/217854874": {
+      "route": "Roof proposal",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 1.19,
+      "proposal": "review"
+    },
+    "way/516805504": {
+      "route": "Visual follow-up",
+      "evidence": "Building photograph",
+      "updated": true,
+      "before": 0.63,
+      "proposal": "preserve",
+      "photo": {
+        "id": "way/516805504",
+        "file": "west/alexandra.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Ocean_Village_Marina_-_geograph.org.uk_-_6172961.jpg",
+        "author": "David Martin",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "title": "Ocean Village Marina - geograph.org.uk - 6172961.jpg",
+        "independent": false,
+        "note": "Looking north from the pontoons, the lower left of the photo shows pale vertical frames and inset balconies over the Co-op shopfront. The upper floors are outside the frame. Original photo.",
+        "camera": "alexandra",
+        "sha256": "bec105a3a37423869dc19dcd13769b7998fdd2a715921947dbde67419dc21fbc"
+      },
+      "visual": {
+        "silhouette": "unseen",
+        "openings": "partial",
+        "materials": "match",
+        "finding": "The photo crops off the roof. Pale frames surround dark inset balconies, but the centre balcony bay is narrow and the Co-op frontage lacks the broad display windows.",
+        "action": "Widen the balcony recess and model the glazed shop entrance and display bays below."
+      }
+    },
+    "way/53669936": {
+      "route": "Visual follow-up",
+      "evidence": "Building photograph",
+      "updated": true,
+      "before": 0.15,
+      "proposal": "preserve",
+      "photo": {
+        "id": "way/53669936",
+        "file": "south/harbour-lights.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Cinema,_Ocean_Village_-_geograph.org.uk_-_6740275.jpg",
+        "author": "Hugh Venables",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "title": "Cinema, Ocean Village",
+        "independent": false,
+        "note": "Oblique view from the car park on the north side. The curved stair glazing is on the left beside three open shade bays. Weathered grey vertical timber slopes down to the right above angled glazing, dark posts and entrance doors. Wikimedia 960 px thumbnail.",
+        "camera": "harbour_lights",
+        "sha256": "8ec8eb56d0d24cf04b89778749260602af078d0370c908de4cd0ce109e1fbef3"
+      },
+      "visual": {
+        "silhouette": "match",
+        "openings": "partial",
+        "materials": "partial",
+        "finding": "The sloping timber edge, three shade bays and tilted glazing are clear. A solid pale strip separates the entrance from the curved stair glass, and the stairs disappear behind dark panes.",
+        "action": "Continue glazing towards the stair, show the flights through lighter glass and weather the timber to a cooler grey."
+      }
+    },
+    "way/184356095": {
+      "route": "Visual follow-up",
+      "evidence": "Building photograph",
+      "updated": false,
+      "before": 0.4,
+      "proposal": "preserve",
+      "photo": {
+        "id": "way/184356095",
+        "file": "east/curtis.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:%27The_Admiral_Sir_Lucius_Curtis%27_pub_-_geograph.org.uk_-_1722584.jpg",
+        "author": "Stanley Howe",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "title": "'The Admiral Sir Lucius Curtis' pub",
+        "independent": false,
+        "note": "2010 southward view across Canute Road. Pale brick, tall sash windows in two rows, a raised entrance left of the three main bays and a dark sign band.",
+        "camera": "curtis",
+        "sha256": "5382b55d9a0ace103268aac9bb9b8c35ad4cf6198ba6362b630b9d088ebf9ba9"
+      },
+      "visual": {
+        "silhouette": "match",
+        "openings": "match",
+        "materials": "partial",
+        "finding": "The raised entrance, three sash bays, sign and railings follow the historic frontage. The pale brickwork looks too even.",
+        "action": "Continue the lower masonry courses around the corner and check the present-day signage."
+      }
+    },
+    "way/184356108": {
+      "route": "Visual follow-up",
+      "evidence": "Building photograph",
+      "updated": false,
+      "before": 0.82,
+      "proposal": "preserve",
+      "photo": {
+        "id": "way/184356108",
+        "file": "east/canute.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Canute_Chambers.jpg",
+        "author": "Murgatroyd49",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "title": "Canute Chambers",
+        "independent": false,
+        "note": "2014 view from Canute Road. Red brick, a curved Dutch gable, two broad arched ground-floor windows, a left doorway and a small dormer.",
+        "camera": "canute",
+        "sha256": "ba0a1e969f762cd737e9f16e2f6f42e23f8f5a2ff38e251b720fb2e1c502b1b9"
+      },
+      "visual": {
+        "silhouette": "match",
+        "openings": "match",
+        "materials": "partial",
+        "finding": "The curved gable, dormer, paired windows and arched ground-floor bays now line up with the reference. The stone trim and brickwork look too uniform.",
+        "action": "Check the chimney position and add the front railings and carved stone details."
+      }
+    },
+    "way/217642288": {
+      "route": "Visual follow-up",
+      "evidence": "Building photograph",
+      "updated": false,
+      "before": 0.26,
+      "proposal": "preserve",
+      "photo": {
+        "id": "way/217642288",
+        "file": "east/royal-albert.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:The_Royal_Albert_Hotel_-_geograph.org.uk_-_5887951.jpg",
+        "author": "Des Blenkinsopp",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "title": "The Royal Albert Hotel",
+        "independent": false,
+        "note": "2018 oblique view of the Albert Road South frontage. Paired central arches, tall pale pilasters, a hipped roof and a low wing on the right. Historic England entry 1092079 confirms identity. The photo geotag is offset, so do not use it for camera placement.",
+        "camera": "royal_albert",
+        "sha256": "c0bb5fdcf3e341a969b7258aea636bece12293195e3ff4083b7176d465bef7bc"
+      },
+      "visual": {
+        "silhouette": "partial",
+        "openings": "partial",
+        "materials": "partial",
+        "finding": "The paired arches, pilasters, sign wing and spiral escape are visible. The roof end is too steep and the side wall too light.",
+        "action": "Check the service opening next to the main block, the roof hip and the stair landings from the south."
+      }
+    },
+    "way/184359504": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 1.07,
+      "proposal": "reject"
+    },
+    "way/509291790": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": false,
+      "before": 0.25,
+      "proposal": "preserve"
+    },
+    "way/509285795": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 0.32,
+      "proposal": "defer"
+    },
+    "way/184356096": {
+      "route": "No photo check",
+      "evidence": "Unresolved exterior",
+      "updated": false,
+      "before": 1.03,
+      "proposal": "defer"
+    },
+    "way/184359496": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 1.01,
+      "proposal": "preserve"
+    },
+    "way/30073931": {
+      "route": "No photo check",
+      "evidence": "Building photograph",
+      "updated": true,
+      "before": 0.69,
+      "proposal": "preserve"
+    },
+    "way/184342425": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": false,
+      "before": 0.56,
+      "proposal": "preserve"
+    },
+    "way/509285794": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 0.72,
+      "proposal": "reject"
+    },
+    "way/218461028": {
+      "route": "No photo check",
+      "evidence": "Building photograph",
+      "updated": true,
+      "before": 0.46,
+      "proposal": "preserve"
+    },
+    "relation/3522567": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": false,
+      "before": 0.44,
+      "proposal": "preserve"
+    },
+    "way/218462038": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.32,
+      "proposal": "preserve"
+    },
+    "way/509291788": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 0.68,
+      "proposal": "reject"
+    },
+    "way/184356105": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": false,
+      "before": 0.32,
+      "proposal": "preserve"
+    },
+    "way/188728639": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 0.98,
+      "proposal": "defer"
+    },
+    "way/53669908": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": false,
+      "before": 0.35,
+      "proposal": "preserve"
+    },
+    "way/184354988": {
+      "route": "No photo check",
+      "evidence": "Unresolved exterior",
+      "updated": false,
+      "before": 1.64,
+      "proposal": "reject"
+    },
+    "way/218462039": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.14,
+      "proposal": "preserve"
+    },
+    "way/188728645": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 1.19,
+      "proposal": "defer"
+    },
+    "way/45421725": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 0.19,
+      "proposal": "preserve"
+    },
+    "way/185004148": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 0.91,
+      "proposal": "reject"
+    },
+    "way/188728643": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 0.83,
+      "proposal": "defer"
+    },
+    "way/184360461": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": false,
+      "before": 0.86,
+      "proposal": "preserve"
+    },
+    "way/53669900": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 1.1,
+      "proposal": "preserve"
+    },
+    "way/184894201": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 0.79,
+      "proposal": "reject"
+    },
+    "way/185004145": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": false,
+      "before": 0.75,
+      "proposal": "preserve"
+    },
+    "way/31861773": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": false,
+      "before": 0.1,
+      "proposal": "preserve"
+    },
+    "way/184354980": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 0.23,
+      "proposal": "reject"
+    },
+    "way/184359499": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 0.97,
+      "proposal": "defer"
+    },
+    "way/184354994": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": false,
+      "before": 0.5,
+      "proposal": "preserve"
+    },
+    "way/185004144": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": false,
+      "before": 0.76,
+      "proposal": "preserve"
+    },
+    "way/184307277": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 0.8,
+      "proposal": "reject"
+    },
+    "way/184342424": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": false,
+      "before": 0.05,
+      "proposal": "preserve"
+    },
+    "way/184354993": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": false,
+      "before": 0.89,
+      "proposal": "preserve"
+    },
+    "way/184354998": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 0.88,
+      "proposal": "reject"
+    },
+    "way/188728644": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 0.98,
+      "proposal": "defer"
+    },
+    "way/184413646": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 0.59,
+      "proposal": "reject"
+    },
+    "way/188728642": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 0.71,
+      "proposal": "defer"
+    },
+    "way/188728671": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 1.08,
+      "proposal": "preserve"
+    },
+    "way/188728673": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.97,
+      "proposal": "preserve"
+    },
+    "way/218460965": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.37,
+      "proposal": "preserve"
+    },
+    "way/184894178": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 0.67,
+      "proposal": "reject"
+    },
+    "way/188728637": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 0.6,
+      "proposal": "reject"
+    },
+    "way/218458856": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.16,
+      "proposal": "preserve"
+    },
+    "way/218462091": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.05,
+      "proposal": "preserve"
+    },
+    "way/188728650": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.97,
+      "proposal": "preserve"
+    },
+    "way/217780214": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 0.16,
+      "proposal": "reject"
+    },
+    "way/217855363": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 1.09,
+      "proposal": "reject"
+    },
+    "way/53669914": {
+      "route": "No photo check",
+      "evidence": "Building photograph",
+      "updated": true,
+      "before": 1.39,
+      "proposal": "preserve"
+    },
+    "way/184359498": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.67,
+      "proposal": "preserve"
+    },
+    "way/184894241": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 0.96,
+      "proposal": "defer"
+    },
+    "way/188728640": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 0.88,
+      "proposal": "reject"
+    },
+    "way/188728646": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 0.35,
+      "proposal": "reject"
+    },
+    "way/188728696": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 1.03,
+      "proposal": "preserve"
+    },
+    "way/217755436": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 0.73,
+      "proposal": "defer"
+    },
+    "way/188728681": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 1.19,
+      "proposal": "preserve"
+    },
+    "way/188728697": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 1.05,
+      "proposal": "preserve"
+    },
+    "way/217854930": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 1.13,
+      "proposal": "reject"
+    },
+    "way/184340964": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.68,
+      "proposal": "preserve"
+    },
+    "way/188728648": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 1.06,
+      "proposal": "preserve"
+    },
+    "way/188728658": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 1.19,
+      "proposal": "preserve"
+    },
+    "way/188728678": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.87,
+      "proposal": "preserve"
+    },
+    "way/188728691": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.87,
+      "proposal": "preserve"
+    },
+    "way/217855046": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 0.97,
+      "proposal": "reject"
+    },
+    "way/395874324": {
+      "route": "No photo check",
+      "evidence": "Building photograph",
+      "updated": true,
+      "before": 1.52,
+      "proposal": "preserve"
+    },
+    "way/1285063345": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 0.19,
+      "proposal": "reject"
+    },
+    "way/184354986": {
+      "route": "No photo check",
+      "evidence": "Unresolved exterior",
+      "updated": false,
+      "before": 0.73,
+      "proposal": "defer"
+    },
+    "way/184894171": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 0.88,
+      "proposal": "reject"
+    },
+    "way/184894220": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 0.55,
+      "proposal": "defer"
+    },
+    "way/184996742": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.88,
+      "proposal": "preserve"
+    },
+    "way/188728649": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.45,
+      "proposal": "preserve"
+    },
+    "way/188728684": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.8,
+      "proposal": "preserve"
+    },
+    "way/217854039": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 0.49,
+      "proposal": "reject"
+    },
+    "way/184340946": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 0.52,
+      "proposal": "reject"
+    },
+    "way/184340963": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 1.04,
+      "proposal": "defer"
+    },
+    "way/184341013": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.61,
+      "proposal": "preserve"
+    },
+    "way/184356109": {
+      "route": "No photo check",
+      "evidence": "Building photograph",
+      "updated": true,
+      "before": 1.45,
+      "proposal": "preserve"
+    },
+    "way/184894204": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 0.63,
+      "proposal": "defer"
+    },
+    "way/184894209": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 0.7,
+      "proposal": "reject"
+    },
+    "way/184894222": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 0.96,
+      "proposal": "defer"
+    },
+    "way/184894230": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 0.94,
+      "proposal": "defer"
+    },
+    "way/184939100": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.54,
+      "proposal": "preserve"
+    },
+    "way/184939110": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.56,
+      "proposal": "preserve"
+    },
+    "way/184939111": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.44,
+      "proposal": "preserve"
+    },
+    "way/184939118": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.76,
+      "proposal": "preserve"
+    },
+    "way/184939124": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.67,
+      "proposal": "preserve"
+    },
+    "way/184996726": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.54,
+      "proposal": "preserve"
+    },
+    "way/184996732": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.66,
+      "proposal": "preserve"
+    },
+    "way/184996734": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.53,
+      "proposal": "preserve"
+    },
+    "way/184996736": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.35,
+      "proposal": "preserve"
+    },
+    "way/184997478": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 0.48,
+      "proposal": "reject"
+    },
+    "way/185004156": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 0.24,
+      "proposal": "reject"
+    },
+    "way/185004161": {
+      "route": "No photo check",
+      "evidence": "Unresolved exterior",
+      "updated": false,
+      "before": 1.11,
+      "proposal": "reject"
+    },
+    "way/185004166": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": false,
+      "before": 0.77,
+      "proposal": "preserve"
+    },
+    "way/185004167": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 0.61,
+      "proposal": "reject"
+    },
+    "way/188728638": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 0.71,
+      "proposal": "defer"
+    },
+    "way/188728686": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 0.48,
+      "proposal": "reject"
+    },
+    "way/188728695": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 0.47,
+      "proposal": "reject"
+    },
+    "way/188728698": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": false,
+      "before": 0.63,
+      "proposal": "preserve"
+    },
+    "way/188728700": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 0.8,
+      "proposal": "reject"
+    },
+    "way/217749398": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.32,
+      "proposal": "preserve"
+    },
+    "way/217749937": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.61,
+      "proposal": "preserve"
+    },
+    "way/53669889": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 1.35,
+      "proposal": "preserve"
+    },
+    "way/1285063344": {
+      "route": "No photo check",
+      "evidence": "Unresolved exterior",
+      "updated": false,
+      "before": 0.58,
+      "proposal": "defer"
+    },
+    "way/1465356954": {
+      "route": "No photo check",
+      "evidence": "Unresolved exterior",
+      "updated": false,
+      "before": 0.04,
+      "proposal": "defer"
+    },
+    "way/176646926": {
+      "route": "No photo check",
+      "evidence": "Unresolved exterior",
+      "updated": false,
+      "before": 0.44,
+      "proposal": "defer"
+    },
+    "way/184340950": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.35,
+      "proposal": "preserve"
+    },
+    "way/184340953": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.5,
+      "proposal": "preserve"
+    },
+    "way/184340955": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.53,
+      "proposal": "preserve"
+    },
+    "way/184340956": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.36,
+      "proposal": "preserve"
+    },
+    "way/184340957": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.37,
+      "proposal": "preserve"
+    },
+    "way/184340958": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.51,
+      "proposal": "preserve"
+    },
+    "way/184340959": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.44,
+      "proposal": "preserve"
+    },
+    "way/184340960": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.46,
+      "proposal": "preserve"
+    },
+    "way/184340962": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.36,
+      "proposal": "preserve"
+    },
+    "way/184340967": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.17,
+      "proposal": "preserve"
+    },
+    "way/184340968": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.48,
+      "proposal": "preserve"
+    },
+    "way/184340974": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.37,
+      "proposal": "preserve"
+    },
+    "way/184340975": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.42,
+      "proposal": "preserve"
+    },
+    "way/184340976": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.55,
+      "proposal": "preserve"
+    },
+    "way/184340977": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.43,
+      "proposal": "preserve"
+    },
+    "way/184340978": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.51,
+      "proposal": "preserve"
+    },
+    "way/184340979": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.39,
+      "proposal": "preserve"
+    },
+    "way/184340984": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.47,
+      "proposal": "preserve"
+    },
+    "way/184340986": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.49,
+      "proposal": "preserve"
+    },
+    "way/184340988": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.27,
+      "proposal": "preserve"
+    },
+    "way/184340989": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.29,
+      "proposal": "preserve"
+    },
+    "way/184340990": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.25,
+      "proposal": "preserve"
+    },
+    "way/184340991": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.26,
+      "proposal": "preserve"
+    },
+    "way/184340994": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.3,
+      "proposal": "preserve"
+    },
+    "way/184340996": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.25,
+      "proposal": "preserve"
+    },
+    "way/184340998": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.44,
+      "proposal": "preserve"
+    },
+    "way/184341000": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.47,
+      "proposal": "preserve"
+    },
+    "way/184341001": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.56,
+      "proposal": "preserve"
+    },
+    "way/184341003": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.54,
+      "proposal": "preserve"
+    },
+    "way/184341005": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.38,
+      "proposal": "preserve"
+    },
+    "way/184341007": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.44,
+      "proposal": "preserve"
+    },
+    "way/184341008": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.4,
+      "proposal": "preserve"
+    },
+    "way/184341009": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.27,
+      "proposal": "preserve"
+    },
+    "way/184341010": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.33,
+      "proposal": "preserve"
+    },
+    "way/184341011": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.67,
+      "proposal": "preserve"
+    },
+    "way/184341012": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.38,
+      "proposal": "preserve"
+    },
+    "way/184342426": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 0.63,
+      "proposal": "reject"
+    },
+    "way/184354982": {
+      "route": "No photo check",
+      "evidence": "Unresolved exterior",
+      "updated": false,
+      "before": 0.58,
+      "proposal": "reject"
+    },
+    "way/184354990": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 0.43,
+      "proposal": "defer"
+    },
+    "way/184356097": {
+      "route": "No photo check",
+      "evidence": "Building photograph",
+      "updated": true,
+      "before": 0.94,
+      "proposal": "preserve"
+    },
+    "way/184359508": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 0.31,
+      "proposal": "reject"
+    },
+    "way/184413644": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 0.3,
+      "proposal": "reject"
+    },
+    "way/184413650": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 0.25,
+      "proposal": "reject"
+    },
+    "way/184894169": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 0.55,
+      "proposal": "reject"
+    },
+    "way/184894173": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 0.3,
+      "proposal": "reject"
+    },
+    "way/184894183": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 0.63,
+      "proposal": "defer"
+    },
+    "way/184939101": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.39,
+      "proposal": "preserve"
+    },
+    "way/184939102": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.26,
+      "proposal": "preserve"
+    },
+    "way/184939103": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.38,
+      "proposal": "preserve"
+    },
+    "way/184939104": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.83,
+      "proposal": "preserve"
+    },
+    "way/184939105": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.47,
+      "proposal": "preserve"
+    },
+    "way/184939107": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.32,
+      "proposal": "preserve"
+    },
+    "way/184939108": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.84,
+      "proposal": "preserve"
+    },
+    "way/184939109": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.4,
+      "proposal": "preserve"
+    },
+    "way/184939112": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 0.71,
+      "proposal": "reject"
+    },
+    "way/184939113": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.53,
+      "proposal": "preserve"
+    },
+    "way/184939114": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.75,
+      "proposal": "preserve"
+    },
+    "way/184939115": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.25,
+      "proposal": "preserve"
+    },
+    "way/184939116": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.4,
+      "proposal": "preserve"
+    },
+    "way/184939117": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.56,
+      "proposal": "preserve"
+    },
+    "way/184939119": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.22,
+      "proposal": "preserve"
+    },
+    "way/184939120": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.46,
+      "proposal": "preserve"
+    },
+    "way/184939121": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.61,
+      "proposal": "preserve"
+    },
+    "way/184939122": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.42,
+      "proposal": "preserve"
+    },
+    "way/184939123": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.5,
+      "proposal": "preserve"
+    },
+    "way/184939125": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.29,
+      "proposal": "preserve"
+    },
+    "way/184996720": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.65,
+      "proposal": "preserve"
+    },
+    "way/184996721": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.5,
+      "proposal": "preserve"
+    },
+    "way/184996722": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.27,
+      "proposal": "preserve"
+    },
+    "way/184996723": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.42,
+      "proposal": "preserve"
+    },
+    "way/184996724": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.43,
+      "proposal": "preserve"
+    },
+    "way/184996725": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.26,
+      "proposal": "preserve"
+    },
+    "way/184996727": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.38,
+      "proposal": "preserve"
+    },
+    "way/184996728": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.32,
+      "proposal": "preserve"
+    },
+    "way/184996729": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.36,
+      "proposal": "preserve"
+    },
+    "way/184996730": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.42,
+      "proposal": "preserve"
+    },
+    "way/184996731": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.71,
+      "proposal": "preserve"
+    },
+    "way/184996733": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.79,
+      "proposal": "preserve"
+    },
+    "way/184996738": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.22,
+      "proposal": "preserve"
+    },
+    "way/184996739": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.79,
+      "proposal": "preserve"
+    },
+    "way/184996740": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.33,
+      "proposal": "preserve"
+    },
+    "way/184996743": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.53,
+      "proposal": "preserve"
+    },
+    "way/184996744": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.43,
+      "proposal": "preserve"
+    },
+    "way/184996745": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.39,
+      "proposal": "preserve"
+    },
+    "way/184996746": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.52,
+      "proposal": "preserve"
+    },
+    "way/184997476": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 1.85,
+      "proposal": "defer"
+    },
+    "way/184997481": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 0.56,
+      "proposal": "reject"
+    },
+    "way/184997484": {
+      "route": "No photo check",
+      "evidence": "Unresolved exterior",
+      "updated": false,
+      "before": 0.19,
+      "proposal": "reject"
+    },
+    "way/184997485": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 0.55,
+      "proposal": "reject"
+    },
+    "way/184997487": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 0.23,
+      "proposal": "reject"
+    },
+    "way/184997490": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 0.14,
+      "proposal": "reject"
+    },
+    "way/184997494": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 0.2,
+      "proposal": "defer"
+    },
+    "way/184997496": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 0.28,
+      "proposal": "defer"
+    },
+    "way/184997497": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 0.08,
+      "proposal": "reject"
+    },
+    "way/184997498": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 0.28,
+      "proposal": "reject"
+    },
+    "way/185004142": {
+      "route": "No photo check",
+      "evidence": "Building photograph",
+      "updated": true,
+      "before": 0.96,
+      "proposal": "preserve"
+    },
+    "way/185004150": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 0.44,
+      "proposal": "defer"
+    },
+    "way/185004151": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 0.58,
+      "proposal": "reject"
+    },
+    "way/185004153": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 0.82,
+      "proposal": "defer"
+    },
+    "way/185004154": {
+      "route": "No photo check",
+      "evidence": "Unresolved exterior",
+      "updated": false,
+      "before": 0.46,
+      "proposal": "defer"
+    },
+    "way/185004155": {
+      "route": "No photo check",
+      "evidence": "Unresolved exterior",
+      "updated": false,
+      "before": 0.52,
+      "proposal": "reject"
+    },
+    "way/185004158": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 0.45,
+      "proposal": "defer"
+    },
+    "way/185004160": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 0.28,
+      "proposal": "defer"
+    },
+    "way/185004163": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 0.46,
+      "proposal": "defer"
+    },
+    "way/185004164": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 0.81,
+      "proposal": "reject"
+    },
+    "way/185004165": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 0.66,
+      "proposal": "defer"
+    },
+    "way/188728647": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.98,
+      "proposal": "preserve"
+    },
+    "way/188728651": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.68,
+      "proposal": "preserve"
+    },
+    "way/188728652": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 0.39,
+      "proposal": "reject"
+    },
+    "way/188728654": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 0.56,
+      "proposal": "reject"
+    },
+    "way/188728655": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.98,
+      "proposal": "preserve"
+    },
+    "way/188728656": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.85,
+      "proposal": "preserve"
+    },
+    "way/188728657": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.8,
+      "proposal": "preserve"
+    },
+    "way/188728659": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.89,
+      "proposal": "preserve"
+    },
+    "way/188728660": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.37,
+      "proposal": "preserve"
+    },
+    "way/188728662": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.5,
+      "proposal": "preserve"
+    },
+    "way/188728663": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.75,
+      "proposal": "preserve"
+    },
+    "way/188728664": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.88,
+      "proposal": "preserve"
+    },
+    "way/188728665": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 0.4,
+      "proposal": "reject"
+    },
+    "way/188728666": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.89,
+      "proposal": "preserve"
+    },
+    "way/188728668": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": false,
+      "before": 0.18,
+      "proposal": "preserve"
+    },
+    "way/188728670": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 1.05,
+      "proposal": "preserve"
+    },
+    "way/188728672": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": false,
+      "before": 0.64,
+      "proposal": "preserve"
+    },
+    "way/188728674": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.62,
+      "proposal": "preserve"
+    },
+    "way/188728675": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 1.13,
+      "proposal": "preserve"
+    },
+    "way/188728676": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 0.52,
+      "proposal": "reject"
+    },
+    "way/188728679": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.4,
+      "proposal": "preserve"
+    },
+    "way/188728680": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.64,
+      "proposal": "preserve"
+    },
+    "way/188728682": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.78,
+      "proposal": "preserve"
+    },
+    "way/188728683": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.59,
+      "proposal": "preserve"
+    },
+    "way/188728685": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.75,
+      "proposal": "preserve"
+    },
+    "way/188728687": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.69,
+      "proposal": "preserve"
+    },
+    "way/188728688": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.97,
+      "proposal": "preserve"
+    },
+    "way/188728689": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.87,
+      "proposal": "preserve"
+    },
+    "way/188728690": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.74,
+      "proposal": "preserve"
+    },
+    "way/188728692": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.68,
+      "proposal": "preserve"
+    },
+    "way/188728693": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.42,
+      "proposal": "preserve"
+    },
+    "way/188728694": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.45,
+      "proposal": "preserve"
+    },
+    "way/188728699": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 0.52,
+      "proposal": "defer"
+    },
+    "way/217751059": {
+      "route": "No photo check",
+      "evidence": "Building photograph",
+      "updated": true,
+      "before": 1.47,
+      "proposal": "preserve"
+    },
+    "way/217751346": {
+      "route": "No photo check",
+      "evidence": "Building photograph",
+      "updated": true,
+      "before": 1.29,
+      "proposal": "preserve"
+    },
+    "way/217754000": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 0.7,
+      "proposal": "defer"
+    },
+    "way/217853766": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 0.33,
+      "proposal": "reject"
+    },
+    "way/217853899": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 0.29,
+      "proposal": "reject"
+    },
+    "way/217853978": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 0.32,
+      "proposal": "reject"
+    },
+    "way/217853998": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 0.42,
+      "proposal": "reject"
+    },
+    "way/217854782": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 0.83,
+      "proposal": "reject"
+    },
+    "way/217857387": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 0.28,
+      "proposal": "reject"
+    },
+    "way/217857608": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 0.31,
+      "proposal": "reject"
+    },
+    "way/217857718": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 0.4,
+      "proposal": "reject"
+    },
+    "way/217857842": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 0.22,
+      "proposal": "reject"
+    },
+    "way/368684124": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 0.66,
+      "proposal": "defer"
+    },
+    "way/368686463": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.51,
+      "proposal": "preserve"
+    },
+    "way/368686529": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.46,
+      "proposal": "preserve"
+    },
+    "way/368686703": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.56,
+      "proposal": "preserve"
+    },
+    "way/368687066": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.39,
+      "proposal": "preserve"
+    },
+    "way/368687241": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.34,
+      "proposal": "preserve"
+    },
+    "way/368687299": {
+      "route": "No photo check",
+      "evidence": "Area reference",
+      "updated": true,
+      "before": 0.26,
+      "proposal": "preserve"
+    },
+    "way/509286281": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 1.2,
+      "proposal": "preserve"
+    },
+    "way/509295082": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 0.77,
+      "proposal": "defer"
+    },
+    "way/97466152": {
+      "route": "No photo check",
+      "evidence": "Map and elevation",
+      "updated": true,
+      "before": 0.79,
+      "proposal": "reject"
+    }
+  }
+}

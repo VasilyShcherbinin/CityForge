@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CityForge · Building studies</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#203530;font:15px/1.55 system-ui;background:#f8f7f1}header,nav,footer,.actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+header{justify-content:space-between;padding:20px 4vw;border-bottom:1px solid #d5d9cb}strong{font: bold 27px Georgia;letter-spacing:-1px}small,em{font:600 11px monospace;letter-spacing:1.4px;text-transform:uppercase;color:#996040}
+strong small{margin-left:12px}button,a{font:600 14px system-ui;color:inherit;border:1px solid transparent;padding:10px 14px;border-radius:30px;background:transparent;cursor:pointer;text-decoration:none}button:hover,a:hover{background:#dce4db}button.on,.actions button.on{background:#1d443b;color:white}
+main{display:grid;grid-template-columns:minmax(0,1fr) 350px;min-height:calc(100svh - 85px)}
+section{position:relative;background:radial-gradient(ellipse at 47% 42%,#fffef7,#d8e1dc)}#stage{position:absolute;inset:0}canvas{display:block}aside{padding:9vh 34px 24px;border-left:1px solid #d5d9cb}
+h1{font:42px/1.05 Georgia;margin:16px 0;letter-spacing:-1.4px}p{color:#485854;margin-bottom:25px}footer,.actions{position:absolute;left:4%;right:4%;justify-content:space-between}
+footer{bottom:20px;font:12px monospace;color:#455e57}.actions{top:20px;justify-content:start}.actions button,a{background:#fffdf7;border-color:#ced7cf}dl{margin:24px 0}dl div{display:flex;justify-content:space-between;border-top:1px solid #d6ddd3;padding:10px 0}dd{font-weight:600;margin:0;font-variant-numeric:tabular-nums}#note{font-size:13px}a{display:inline-block}a[hidden]{display:none}
+@media(max-width:900px){main{display:block}section{height:65svh;min-height:400px}aside{padding:30px}header{padding:12px 4%}button{padding:8px 10px;font-size:13px}nav{gap:0}footer{font-size:11px}h1{font-size:36px}}
+</style>
+<header><strong>CityForge <small>Study collection / 02</small></strong><nav>
+<button id="guildhall">Guildhall</button><button id="st_marys">St Mary’s</button><button id="lidar">LiDAR</button><button id="reference_building">Shell</button>
+</nav></header>
+<main><section><div id="stage"></div><div class="actions"><button id="home">Oblique</button><button id="plan">Plan</button><button id="front">South</button><button id="detail">Details</button></div><footer><span>Drag to orbit · Scroll to zoom</span><span id="scale"></span></footer></section>
+<aside><em id="type"></em><h1 id="title"></h1><p id="desc"></p><dl id="metrics"></dl><p id="note"></p><a id="download">Download GLB ↓</a></aside></main>
+<script>window.DATA=__DATA__</script><script>__APP__</script></html>

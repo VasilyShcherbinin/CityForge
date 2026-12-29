@@ -1,0 +1,11 @@
+import fs from 'node:fs';
+import {build} from '../../demo/node_modules/esbuild/lib/main.js';
+import {fileURLToPath} from 'node:url';
+process.chdir(fileURLToPath(new URL('.',import.meta.url)));
+const read=f=>fs.readFileSync(f,'utf8');
+const b64=f=>fs.readFileSync(f).toString('base64');
+const js=(await build({absWorkingDir:process.cwd(),entryPoints:['view.js'],nodePaths:[process.cwd()+'/../../demo/node_modules'],bundle:true,write:false,minify:true,legalComments:'inline'})).outputFiles[0].text;
+const views=Object.fromEntries(['south','west','east','belfry'].map(id=>[id,b64(id+'.png')]));
+const data={views,glb:b64('st-marys.glb'),plan:JSON.parse(read('measurements.json')).mapped_local_m};
+const html=read('page.html').replace('__DATA__',()=>JSON.stringify(data)).replace('__APP__',()=>js.replaceAll('</script','<\\/script'));
+fs.writeFileSync('index.html',html+'\n<!-- '+read('../../demo/node_modules/three/LICENSE')+' -->\n');

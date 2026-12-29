@@ -1,0 +1,95 @@
+{
+  "previous": "5acacc424ed5977ebcee8a8c75a0d1d12664dd4cedab24861efb0cbe9c4510b6",
+  "revision": "777931f9036d74b344c903e2f8e217ae140112dfcd1cf1b64c4d4b89cb97ecc8",
+  "buildings": {
+    "way/184356108": {
+      "angle": "portal",
+      "source": "Titanic Memorials · doorway",
+      "url": "https://www.titanic.memorial/memorial-24/2/",
+      "original": {
+        "silhouette": "mismatch",
+        "openings": "mismatch",
+        "materials": "mismatch",
+        "finding": "A plain tan block with repeated square windows replaces the red brick frontage, curved Dutch gable, dormer, left doorway and two large arched windows.",
+        "action": "Locate the historic frontage within the mapped block, then model the stepped curved gable, dormer, brickwork and arched ground-floor bays."
+      },
+      "before": {
+        "cells": 232,
+        "hits": 232,
+        "median": 1.56,
+        "large": 40
+      },
+      "after": {
+        "cells": 232,
+        "hits": 232,
+        "median": 0.82,
+        "large": 10
+      },
+      "check": "The close-up confirms the three arched lights and name panel. The model simplifies the scrolls, keystones and depth of the stone reveals."
+    },
+    "way/184356095": {
+      "angle": "ferry_front",
+      "source": "Pubs Galore · Aqualung",
+      "url": "https://www.pubsgalore.co.uk/images/display/13501_14000/13874_1464ae63.jpg?w=2",
+      "original": {
+        "silhouette": "partial",
+        "openings": "mismatch",
+        "materials": "mismatch",
+        "finding": "The frontage steps in plan, but the model shows three rows of square windows on orange walls. The photo shows two rows of tall sashes in pale brick with a raised doorway.",
+        "action": "Rebuild the street face as two levels with a projecting entrance left of three bays, pale brick courses and a dark sign band."
+      },
+      "before": {
+        "cells": 509,
+        "hits": 509,
+        "median": 1.28,
+        "large": 65
+      },
+      "after": {
+        "cells": 509,
+        "hits": 509,
+        "median": 0.4,
+        "large": 12
+      },
+      "check": "The oblique view confirms the stepped wings, entrance and railing. The side wall lacks the horizontal courses visible in the photograph."
+    },
+    "way/217642288": {
+      "angle": "albert_base",
+      "source": "Reelstreets · comparison 22",
+      "url": "https://www.reelstreets.com/wp-content/uploads/Films/stranger_in_the_house/strho021n.jpg",
+      "original": {
+        "silhouette": "partial",
+        "openings": "mismatch",
+        "materials": "mismatch",
+        "finding": "The hipped main roof is present. The right wing is too tall and the plain red walls lack the pale ground floor, pilasters, paired arches and attic windows.",
+        "action": "Lower the right wing to one storey and divide the main front into three bays with paired central arches, pale trim and an attic row."
+      },
+      "before": {
+        "cells": 39,
+        "hits": 39,
+        "median": 0.45,
+        "large": 0
+      },
+      "after": {
+        "cells": 39,
+        "hits": 39,
+        "median": 0.26,
+        "large": 0
+      },
+      "check": "Inconclusive. The photo looks toward trees and the render faces the sign wing. The white courses and red band agree, but the same sequence of arches cannot be identified."
+    },
+    "way/185004144": {
+      "before": {
+        "cells": 174,
+        "hits": 174,
+        "median": 1.36,
+        "large": 36
+      },
+      "after": {
+        "cells": 174,
+        "hits": 174,
+        "median": 0.76,
+        "large": 14
+      }
+    }
+  }
+}

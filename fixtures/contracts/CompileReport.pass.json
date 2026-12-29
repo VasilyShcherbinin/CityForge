@@ -1,0 +1,69 @@
+{
+  "attempt_id": "example",
+  "checks": [
+    {
+      "expected": 1,
+      "id": "example",
+      "measured": 1,
+      "message": "synthetic",
+      "node_ids": [],
+      "passed": true,
+      "severity": "error"
+    }
+  ],
+  "duration_ms": 1.0,
+  "error": null,
+  "inputs": [
+    {
+      "digest": "11b93c785fdc3a2e6956c5ea5efadeeaa201bbb83ad78867c822fc902227e9ac",
+      "id": "cameras"
+    },
+    {
+      "digest": "b3777cb0e564c16a1776457c1a8cbea202f03978e82c468f9fbd309dfbcacc05",
+      "id": "facts"
+    },
+    {
+      "digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "id": "source"
+    },
+    {
+      "digest": "fd47f5dccd5e10737ae35d17cfe60f8495611316a0870b986b1d83a090e479dc",
+      "id": "spec"
+    }
+  ],
+  "metrics": [
+    {
+      "id": "volume",
+      "value": 101.49
+    }
+  ],
+  "outputs": [
+    {
+      "digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "id": "asset"
+    },
+    {
+      "digest": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+      "id": "manifest"
+    },
+    {
+      "digest": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "id": "meshes"
+    },
+    {
+      "digest": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "id": "model"
+    }
+  ],
+  "schema_version": "1.0",
+  "source_hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "spec_hash": "fd47f5dccd5e10737ae35d17cfe60f8495611316a0870b986b1d83a090e479dc",
+  "stage": "reload",
+  "status": "pass",
+  "tools": [
+    {
+      "id": "example",
+      "version": "1"
+    }
+  ]
+}

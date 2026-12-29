@@ -1,0 +1,143 @@
+{
+  "$defs": {
+    "Camera": {
+      "additionalProperties": false,
+      "properties": {
+        "eye": {
+          "maxItems": 3,
+          "minItems": 3,
+          "prefixItems": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "number"
+            },
+            {
+              "type": "number"
+            }
+          ],
+          "title": "Eye",
+          "type": "array"
+        },
+        "horizontal_span_m": {
+          "exclusiveMinimum": 0,
+          "title": "Horizontal Span M",
+          "type": "number"
+        },
+        "id": {
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "title": "Id",
+          "type": "string"
+        },
+        "projection": {
+          "const": "orthographic",
+          "title": "Projection",
+          "type": "string"
+        },
+        "resolution": {
+          "maxItems": 2,
+          "minItems": 2,
+          "prefixItems": [
+            {
+              "exclusiveMinimum": 0,
+              "type": "integer"
+            },
+            {
+              "exclusiveMinimum": 0,
+              "type": "integer"
+            }
+          ],
+          "title": "Resolution",
+          "type": "array"
+        },
+        "target": {
+          "maxItems": 3,
+          "minItems": 3,
+          "prefixItems": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "number"
+            },
+            {
+              "type": "number"
+            }
+          ],
+          "title": "Target",
+          "type": "array"
+        },
+        "up": {
+          "maxItems": 3,
+          "minItems": 3,
+          "prefixItems": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "number"
+            },
+            {
+              "type": "number"
+            }
+          ],
+          "title": "Up",
+          "type": "array"
+        }
+      },
+      "required": [
+        "id",
+        "eye",
+        "target",
+        "up",
+        "projection",
+        "horizontal_span_m",
+        "resolution"
+      ],
+      "title": "Camera",
+      "type": "object"
+    },
+    "Records_Camera_": {
+      "items": {
+        "$ref": "#/$defs/Camera"
+      },
+      "type": "array"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "building_id": {
+      "pattern": "^[A-Za-z0-9_-]+$",
+      "title": "Building Id",
+      "type": "string"
+    },
+    "cameras": {
+      "$ref": "#/$defs/Records_Camera_"
+    },
+    "schema_version": {
+      "const": "1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "settings_id": {
+      "pattern": "^[A-Za-z0-9_-]+$",
+      "title": "Settings Id",
+      "type": "string"
+    },
+    "spec_hash": {
+      "pattern": "^[a-f0-9]{64}$",
+      "title": "Spec Hash",
+      "type": "string"
+    }
+  },
+  "required": [
+    "schema_version",
+    "building_id",
+    "spec_hash",
+    "cameras",
+    "settings_id"
+  ],
+  "title": "CameraSet",
+  "type": "object"
+}

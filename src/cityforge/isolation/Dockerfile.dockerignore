@@ -1,0 +1,8 @@
+**
+!pyproject.toml
+!uv.lock
+!src/cityforge/__init__.py
+!src/cityforge/contracts/*.py
+!src/cityforge/geometry/*.py
+!src/cityforge/sdk/*.py
+!src/cityforge/isolation/*.py

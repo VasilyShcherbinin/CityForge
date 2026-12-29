@@ -1,0 +1,40 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "fixture_id": {
+      "default": "trial_wall",
+      "title": "Fixture Id",
+      "type": "string"
+    },
+    "glb_hash": {
+      "title": "Glb Hash",
+      "type": "string"
+    },
+    "openings": {
+      "default": [
+        "s0_window_2",
+        "s0_door_6"
+      ],
+      "items": {
+        "type": "string"
+      },
+      "title": "Openings",
+      "type": "array"
+    },
+    "primitive": {
+      "title": "Primitive",
+      "type": "integer"
+    },
+    "wall_node": {
+      "title": "Wall Node",
+      "type": "integer"
+    }
+  },
+  "required": [
+    "glb_hash",
+    "wall_node",
+    "primitive"
+  ],
+  "title": "Manifest",
+  "type": "object"
+}

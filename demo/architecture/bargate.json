@@ -1,0 +1,93 @@
+{
+  "params": {
+    "width": 16.342,
+    "depth": 14.33,
+    "wall_height": 10.694,
+    "peak": 12.079,
+    "arch_width": 3.6,
+    "arch_height": 4.6
+  },
+  "diagnostics": {
+    "origin_xy_m": [
+      11.557781,
+      -27.914332
+    ],
+    "axis_xy": [
+      0.99992614,
+      0.01215358
+    ],
+    "cells_sha256": "7b838f72e5ed19159abcdff97029ee5ead6529098202c6f53bda751ac44cf42a",
+    "footprint_sha256": "057bc782e94f15358178d48b0acd74292c0ef0932e15be5a22dc1d7bb4e54d6b",
+    "cell_count": 215,
+    "samples": {
+      "wall_height": {
+        "count": 104,
+        "p10_p90_m": [
+          10.377,
+          10.98
+        ]
+      },
+      "all": {
+        "count": 215,
+        "p10_p90_m": [
+          0.371,
+          11.01
+        ]
+      }
+    },
+    "observed_max_m": 13.32,
+    "uncertainty": [
+      "The main roof median approximates wall height.",
+      "The 98th percentile suppresses isolated high cells and may miss battlements.",
+      "Overhead cells do not constrain passage openings."
+    ]
+  },
+  "site": "bargate",
+  "status": "study",
+  "controls": {
+    "version": 1,
+    "site": "bargate",
+    "source": "7b838f72e5ed19159abcdff97029ee5ead6529098202c6f53bda751ac44cf42a",
+    "values": {
+      "arch_width": 3.6,
+      "arch_height": 4.6,
+      "peak": 12.079
+    }
+  },
+  "limits": {
+    "arch_width": [
+      "Passage width",
+      3.4,
+      4.5
+    ],
+    "arch_height": [
+      "Passage crown",
+      4.2,
+      5.6
+    ],
+    "peak": [
+      "Battlements",
+      11.9,
+      14
+    ]
+  },
+  "glb_sha256": "9076e7155160a58e9c01b27cfe159ddd94e8d135479fcff0486ad0ad671ed451",
+  "triangles": {
+    "Arches": 7072,
+    "Battlements": 3024,
+    "Gatehouse": 652,
+    "Heraldry": 1916,
+    "Masonry": 12004,
+    "Towers": 9424,
+    "Windows": 8960
+  },
+  "errors": 0,
+  "warnings": 0,
+  "in_sample": {
+    "count": 215,
+    "uncovered": 1,
+    "mae_m": 2.2704867349545568,
+    "bias_m": 1.9669892310085626,
+    "p90_m": 10.40780033569336
+  }
+}

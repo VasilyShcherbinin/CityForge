@@ -1,0 +1,55 @@
+{
+  "modules": {
+    "brick":  {"width":0.225, "height":0.075, "joint":0.010},
+    "buff":   {"width":0.225, "height":0.092, "joint":0.010},
+    "tile":   {"width":0.265, "height":0.205, "joint":0.009},
+    "ashlar": {"width":0.610, "height":0.305, "joint":0.012}
+  },
+  "solid": {
+    "ashlar": ["Town_Walls","Stone"],
+    "brick": ["Brick","Masonry","*_brick"],
+    "stone": ["Stonework","*_stone","Paths","Promenade"],
+    "asphalt": ["Roads","Car_Parks"],
+    "glass": ["Glass","Rails","Balustrades","*_glazing"],
+    "tile": ["Roof_tiles"],
+    "paint": ["Joinery","Frames","Cladding","Terracotta","Curtis_joinery","Albert_ironwork","Campus_steel","Curtis_railings","Balconies"]
+  },
+  "mixed": [
+    {"names":["Quays"], "stone":[[169,161,145],[91,83,76],[206,196,178]]},
+    {
+      "names":["Walls"],
+      "brick":[[188,134,87],[182,112,79],[202,157,106],[171,88,53],[192,168,135],[156,86,62]],
+      "paint":[[229,225,215],[216,200,170]]
+    },
+    {
+      "names":["Curtis_masonry","Curtis_entry","Curtis_shell"],
+      "buff":[[196,178,136]],
+      "stone":[[167,155,125],[234,229,208]]
+    },
+    {
+      "names":["Canute_front","Canute_wings","Canute_roofs"],
+      "stone":[[209,195,173],[158,147,135]],
+      "glass":[[42,55,62],[85,101,99]],
+      "mortar":[[155,64,47]],
+      "clay":[[132,49,37],[142,61,45],[150,65,50],[134,56,44],[139,60,47]]
+    },
+    {
+      "names":["Albert_house","Albert_wings","Albert_roof"],
+      "brick":[[157,130,86]],
+      "stone":[[231,222,207],[247,242,229],[175,165,149]],
+      "glass":[[44,54,66]]
+    },
+    {
+      "names":["Hotel_glazing","Hotel_plant"],
+      "glass":[[64,92,111],[90,120,138]]
+    },
+    {
+      "names":["Harbour_Lights_stair","Harbour_Lights_foyer","Harbour_Lights_timber","Harbour_Lights_auditoria"],
+      "glass":[[61,99,120],[105,149,168]]
+    },
+    {
+      "names":["Solent_Sky_Albert_Road","Solent_Sky_Saltmarsh_Road"],
+      "glass":[[66,84,91]]
+    }
+  ]
+}
