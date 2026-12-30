@@ -1,5 +1,7 @@
 # Southampton building evidence
 
+For the citywide A–E map, grade definitions, checks and local review exports, see [Building quality](../../docs/BUILDING_QUALITY.md). It runs independently of the private photo register below.
+
 From the project root use the Python 3.12 environment created by uv. The archived local working folder is runs/building-audit. Photographs remain local to their individual research folders. Public redistribution rights vary. Keep the report private.
 
 1. Run `.venv/bin/python scripts/audit/candidates.py runs/terminus/final/report.json runs/building-audit` to split the 4,978 distinct IDs into ten longitudinal bands. The camera positions use the local survey transform and a 2D clear segment to the mapped exterior. The first 12 leads per ID are ranked by exact title phrase and distance. A sightline does not establish camera orientation, date, correct building identity or visibility.

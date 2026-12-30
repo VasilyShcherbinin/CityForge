@@ -54,12 +54,16 @@ slider.oninput=()=>{
  document.querySelector('#top').style.clipPath='inset(0 '+(100-slider.value)+'% 0 0)';
  document.querySelector('i').style.left=slider.value+'%';
 };
-if(location.hash==='#detail'){
+const [phase,camera]=location.hash.slice(1).split('/');
+if(phase==='detail'){
  result.value='CityDetail';
-}else if(location.hash==='#street'){
+}else if(phase==='street'){
  result.value='StreetLife';
 }
 selectResult();
+if(camera && Array.from(view.options).some(o=>o.value===camera)){
+ view.value=camera;show();
+}
 if(location.hash==='#street'){view.value='Terminus';show()}
 </script>
 </html>

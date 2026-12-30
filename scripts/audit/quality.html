@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Southampton · Building quality | CityForge</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#182c3e;--dim:#52687a;--line:#dce3e8;--accent:#095c68;--paper:#fff}
+body{margin:0;color:var(--ink);background:#f3f6f7;font:14px/1.45 "Segoe UI",sans-serif;display:flex;flex-direction:column;height:100dvh}
+h1,h2,p{margin:0}h1{font-size:19px;letter-spacing:-.4px}h2{font-size:21px;line-height:1.2;letter-spacing:-.5px}
+button,input,select,textarea{font:inherit;color:inherit;border-radius:7px;border:1px solid #c8d4dc;background:white;padding:8px 11px;min-width:0}
+button,select{cursor:pointer}button{font-weight:600}button:hover,select:hover{background:#f1f7f8;border-color:#9bb3c0}
+button:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible,canvas:focus-visible{outline:3px solid #22a1b6;outline-offset:-2px}
+a{color:var(--accent);font-weight:600}small,.sub{font-size:12px;color:var(--dim)}
+header,.line,nav,.tools{display:flex;align-items:center;gap:10px}header{background:#13293a;color:white;padding:14px 22px}
+header svg{width:31px}header b{font-size:16px;letter-spacing:.25px}header span{color:#a8bfcd}
+header button{background:#243f52;border-color:#436075;font-size:13px}header button:hover{background:#355668}
+header .brand{margin-right:8px;border-right:1px solid #486070;padding-right:20px}
+.push{margin-left:auto}#version{color:#a4ded1;font-size:12px;font-weight:600}
+nav{padding:12px 20px;gap:9px;background:white;border-bottom:1px solid var(--line);overflow:auto;flex-shrink:0}
+nav button{display:flex;align-items:center;gap:10px;flex:1;white-space:nowrap;font-weight:500;border-color:var(--line)}
+nav strong{font-weight:700;font-size:18px;margin-left:auto;font-variant-numeric:tabular-nums}
+nav button[aria-pressed=true]{background:#eef5f6;box-shadow:inset 0 0 0 1px var(--accent);border-color:var(--accent)}
+.badge{display:inline-grid;place-items:center;border-radius:6px;min-width:26px;height:26px;font-size:14px;font-weight:700;background:var(--chip);color:white}
+main{display:grid;grid-template-columns:clamp(320px,27vw,408px) 1fr;flex:1;min-height:0}
+aside{background:white;border-right:1px solid var(--line);min-height:0;display:flex;flex-direction:column}
+.tools{padding:17px;flex-direction:column;align-items:stretch;border-bottom:1px solid var(--line)}
+.tools .line{gap:6px}#search{background:#f5f7f9}#filter{flex:1;width:100%}.minor{font-size:12px;padding:6px 9px}
+#results{overflow:auto;min-height:0;flex:1}#results button{display:flex;width:100%;border:0;border-bottom:1px solid #e8edf1;border-radius:0;text-align:left;gap:12px;align-items:center;padding:13px 17px}
+#results small,#results strong{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#results small{font-weight:400;margin-top:3px}.item{min-width:0}
+#results .more{justify-content:center;color:var(--accent)}.empty{padding:22px}
+#detail{padding:17px;overflow:auto;flex:1}#detail p{margin:9px 0}#detail .top{margin:18px 0 6px}
+#detail section{border-top:1px solid var(--line);padding:14px 0 5px;margin-top:12px;font-size:13px}
+#detail .line{flex-wrap:wrap;gap:7px}#detail .links{display:flex;flex-wrap:wrap;gap:10px;font-size:13px;margin:13px 0}
+.eyebrow{text-transform:uppercase;font-size:11px;letter-spacing:1.1px;color:var(--dim);font-weight:700}
+ul{padding-left:18px;margin:8px 0}li{margin-bottom:4px}
+.note{background:#f2f6f7;border-radius:8px;padding:11px;font-size:13px}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin-top:10px}.stats div{border:1px solid var(--line);border-radius:6px;padding:8px}
+.stats b{display:block;font-size:17px;font-variant-numeric:tabular-nums}
+#map{position:relative;overflow:hidden}canvas{width:100%;height:100%;display:block;touch-action:none;cursor:grab}
+#controls{position:absolute;right:15px;top:16px;display:grid;gap:5px}#controls button{width:39px;height:39px;padding:0;font-size:21px;box-shadow:0 2px 5px #132a4014}
+#areas{position:absolute;top:16px;left:16px;box-shadow:0 2px 5px #132a4014;max-width:65%}
+#tip,#hint{position:absolute;background:#122939ed;color:white;padding:7px 12px;border-radius:6px;pointer-events:none;font-size:12px;max-width:85%}
+#hint{left:50%;transform:translateX(-50%);bottom:17px;width:max-content}
+footer{background:white;color:var(--dim);font-size:11px;padding:7px 16px;border-top:1px solid var(--line);display:flex;gap:16px;flex-wrap:wrap}
+dialog{border:none;border-radius:13px;padding:24px;width:min(490px,94vw);color:var(--ink)}dialog::backdrop{background:#10253677}
+dialog p{margin:12px 0}dialog label{display:grid;gap:5px;font-weight:600;margin:14px 0}textarea{resize:vertical}dialog input,textarea{font-weight:400}
+.primary{background:var(--accent);color:white;border-color:var(--accent)}.primary:hover{background:#06444d}
+#notice{position:fixed;bottom:45px;left:50%;transform:translateX(-50%);background:#102635;color:white;padding:10px 16px;border-radius:8px;z-index:4}
+[hidden]{display:none!important}
+@media(max-width:1050px){nav button{gap:6px;font-size:12px;padding:7px}nav strong{font-size:15px}header .brand{display:none}nav{padding:10px}#hint{display:none}}
+@media(max-width:760px){header{padding:10px;gap:6px}h1{font-size:15px}header button{font-size:12px;padding:6px}header svg,#version,header span,footer{display:none}
+main{display:flex;flex-direction:column-reverse}aside{height:50%}#map{flex:1}.tools{padding:9px;gap:6px}.tools input,.tools select{padding:5px}
+#detail{padding:11px}#controls{top:10px;right:10px}#areas{top:10px;left:10px}#controls button{width:33px;height:33px}}
+</style>
+<header>
+<svg viewBox="0 0 36 36" fill="none" stroke="#97e2d2" stroke-width="2.7"><path d="m3 11 15-8 15 8-15 8zM3 18l15 8 15-8M3 25l15 8 15-8"/></svg>
+<b class="brand">CityForge</b><h1>Southampton <span> / </span> Building quality</h1><b id="version"></b>
+<button class="push" id="help">Grading guide</button><button id="backup">Reviews</button>
+</header>
+<nav id="grades" aria-label="Filter by grade"></nav>
+<main>
+<aside>
+<div class="tools" id="tools">
+<input id="search" type="search" placeholder="Search name, street or OSM ID" aria-label="Search buildings">
+<div class="line"><select id="filter" aria-label="Filter by evidence"></select><button id="clear" class="minor">Clear</button></div>
+<div class="line"><strong id="count" aria-live="polite"></strong><button id="fit" class="minor push">Show on map</button></div>
+<small id="progress"></small>
+</div>
+<div id="results"></div>
+<div id="detail" hidden></div>
+</aside>
+<div id="map">
+<canvas id="plan" tabindex="0" aria-label="Building footprints. Use arrow keys to pan and plus or minus to zoom. Choose buildings in the list or on the map."></canvas>
+<select id="areas" aria-label="Map location">
+<option value="all">Southampton</option><option value="start">Drive start · Canute Road</option><option value="ocean">Ocean Village</option>
+<option value="centre">City centre</option><option value="stadium">St Mary’s Stadium</option><option value="woolston">Woolston</option>
+</select>
+<div id="controls"><button id="plus" aria-label="Zoom in">+</button><button id="minus" aria-label="Zoom out">−</button><button id="home" title="Full extent" aria-label="Show full city">⛶</button></div>
+<div id="tip" hidden></div><div id="hint">Select a footprint · Drag to pan · Scroll to zoom</div>
+</div>
+</main>
+<footer><span>Provisional grades · v2 roof data · Local reviews</span><span class="push">© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a> · ODbL</span><span>© Environment Agency 2022 · OGL v3.0</span></footer>
+<dialog id="guide"><h2>Reading the map</h2>
+<p>These are screening grades. They use v2 geometry, roof measurements and study notes. An indexed model can still render incorrectly in Unreal.</p>
+<p><b>A · Photorealistic</b> requires a manual check against current references, including materials and street-level detail.</p>
+<p><b>B · Recognisable</b> suggests a photo-guided design with adequate roof agreement, or a documented replacement. Check unseen elevations.</p>
+<p><b>C · Approximate</b> includes generic buildings, limited evidence and unresolved survey conflicts.</p>
+<p><b>D · Suspect</b> calls for inspection. A strong height mismatch, position anomaly or documented error can trigger this grade. A mismatch alone cannot prove a defect.</p>
+<p><b>E · Missing</b> marks an absent non-foundation mesh or a manual finding of missing or broken geometry.</p>
+<p>Roof differences are absolute errors against the original modelling data. The terrain check uses the nearest footprint edge to the survey camera. Street View links request an approximate pose. Coverage and dates vary.</p>
+<form method="dialog"><button class="primary">Close</button></form></dialog>
+<dialog id="editor"><form id="review"><h2 id="subject"></h2>
+<label>Grade<select id="choice"></select></label>
+<label>What did you observe?<textarea id="comment" maxlength="1500" required rows="4"></textarea></label>
+<label>Evidence or view<input id="source" maxlength="500" required placeholder="Photo URL, Unreal camera or screenshot"></label>
+<div class="line"><button type="button" id="undo">Use estimate</button><button type="button" class="push" id="cancel">Cancel</button><button class="primary">Save</button></div>
+</form></dialog>
+<dialog id="io"><h2>Local reviews</h2><p id="saved"></p><p>Export a backup before moving this file or clearing browser storage. Import adds new reviews for the same build and preserves existing notes.</p>
+<div class="line"><button id="export" class="primary">Export JSON</button><button id="import">Import JSON</button><input type="file" accept=".json" id="file" hidden></div>
+<p><button id="csv">Download filtered CSV</button></p><form method="dialog"><button>Close</button></form></dialog>
+<div id="notice" hidden role="status"></div>
+<script type="application/json" id="data">__DATA__</script>
+<script>
+__APP__
+</script></html>
