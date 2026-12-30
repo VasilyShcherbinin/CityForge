@@ -36,6 +36,8 @@ arg = ue.SystemLibrary.get_command_line().split()
 level = next(v.split("=")[1] for v in arg if v.startswith("-CFLevel="))
 family = "Quay" if "-CFStudy=quay" in arg else "Empress"
 template = "Empress03" if family == "Quay" else "Drive"
+if "-CFStudy=suspects" in arg:
+    family, template = "Survey", "Quay03"
 if not re.fullmatch(rf"{family}[A-Za-z0-9]*", level):
     raise ValueError(level)
 root = "/Game/CityForge/" + level
@@ -57,10 +59,21 @@ for folder in [family + "Base", family]:
         if hashlib.sha256(f.read_bytes()).hexdigest() != item["sha256"]:
             raise ValueError(f)
         mesh = cf.load_asset(ue, root + "/Meshes", item, True, f.parent)
-        if mesh.get_num_triangles(0) != item[
-            "triangles"
-        ] or not street.api.has_vertex_colors(mesh):
-            raise ValueError(item)
+        expected = item["triangles"]
+        if "actor" in item:
+            parent = actors[item["actor"]].static_mesh_component.static_mesh
+            inherited = expected + item["removed"] - parent.get_num_triangles(0)
+            if not 0 <= inherited <= 10:
+                raise ValueError(f"Unexpected parent triangle count for {f}")
+            if inherited:
+                ue.log(f"{family} inherited {inherited} culled triangles on {f.name}")
+            expected -= inherited
+        if mesh.get_num_triangles(0) != expected or not street.api.has_vertex_colors(
+            mesh
+        ):
+            raise ValueError(
+                f"{f.name} expected {expected}, got {mesh.get_num_triangles(0)}, check colours and geometry"
+            )
         if "actor" in item:
             actor = actors[item["actor"]]
             component = actor.static_mesh_component
@@ -79,6 +92,10 @@ for folder in [family + "Base", family]:
             )
             if family == "Quay" and item["role"] == "tile":
                 material = slate(root)
+            if family == "Survey" and item["role"] == "tile":
+                material = street.db.load_asset(
+                    "/Game/CityForge/Quay03/Materials/M_CF_slate"
+                )
         if not material:
             raise ValueError(item["role"])
         component.set_material(0, material)

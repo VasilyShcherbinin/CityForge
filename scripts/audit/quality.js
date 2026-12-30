@@ -12,6 +12,7 @@ const options = {
   roof:"Over 25% of hits off by >3 m", conflict:"Conflicting evidence", sparse:"Sparse roof data",
   edge:"Street edge off by >1 m", estimate:"Assumed height or podium", blocked:"Uncertain sightline",
   reference:"Study reference", changed:"CityDetail additions", comparison:"Unreal comparison views",
+  cohort:"Quay03 suspects (64)", unresolved:"Survey follow-up",
   reviewed:"Manually graded",pending:"Awaiting manual review"
 }
 function element(tag, text, cls) {
@@ -66,7 +67,7 @@ const byRisk = (a,b) => grade(b).localeCompare(grade(a)) ||
 let chosen = "all", results = [], selected = null, visible = 0, savedScroll = 0
 $("version").textContent = city.version
 for (const [key,value] of Object.entries(options)) {
-  if (["comparison","changed"].includes(key) && !rows.some(r=>r.tags.includes(key))) continue
+  if (["comparison","changed","cohort","unresolved"].includes(key) && !rows.some(r=>r.tags.includes(key))) continue
   $("filter").add(new Option(value,key))
 }
 for (const [g,name] of Object.entries(labels)) $("choice").add(new Option(g+" · "+name,g))
@@ -385,11 +386,11 @@ function select(r,focus=true) {
   if(r.comparison) links.append(link("Compare Unreal renders",r.comparison))
   if(r.revision) links.append(link("Original Drive audit","../drive/index.html#"+r.id))
   if(city.viewer) links.append(link("3D viewer · v2",city.viewer+"#"+r.id))
-  if(!r.revision && !r.quay) links.append(link("Street View","https://www.google.com/maps/@?api=1&map_action=pano&viewpoint="+
+  if(!r.revision && !r.quay && !r.survey) links.append(link("Street View","https://www.google.com/maps/@?api=1&map_action=pano&viewpoint="+
     r.lat+","+r.lon+"&heading="+r.heading+"&pitch=4&fov=75"))
   links.append(link("OSM","https://www.openstreetmap.org/"+r.id))
   d.append(links,button(manual?"Edit review":"Record review",edit,"primary"))
-  if(r.extras.length) section((r.revision||r.quay)?city.version:"CityDetail / Drive").append(element("p",r.extras.join(" ")))
+  if(r.extras.length) section((r.revision||r.quay||r.survey)?city.version:"CityDetail / Drive").append(element("p",r.extras.join(" ")))
   if(r.reference) {
     const ref=r.reference,s=section("Study evidence")
     s.append(element("p",ref.observed))

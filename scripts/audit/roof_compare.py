@@ -89,7 +89,10 @@ def samples(area, heights, terrain):
 
 
 def baseline(model, row):
-    scene = trimesh.load_scene(model, process=False)
+    return indexed(trimesh.load_scene(model, process=False), row)
+
+
+def indexed(scene, row):
     parts = []
     for name, (start, end) in row["faces"].items():
         if name == "Foundations":

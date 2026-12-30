@@ -1,6 +1,6 @@
 # Compare an Empress revision against Drive or a Quay revision against Empress03.
 param(
-    [ValidatePattern('^(Empress|Quay)[A-Za-z0-9]*$')][string]$Level='Empress03',
+    [ValidatePattern('^(Empress|Quay|Survey)[A-Za-z0-9]*$')][string]$Level='Empress03',
     [string]$Editor='D:\UE_5.9\Engine\Binaries\Win64\UnrealEditor.exe',
     [switch]$Fetch,
     [switch]$Recapture
@@ -27,6 +27,12 @@ if ($Level.StartsWith('Quay')) {
     $geo='unreal/CityForge/Saved/Quay/pilgrim.npz'
     $id='way/96921758'
 }
+if ($Level.StartsWith('Survey')) {
+    $study='suspects'
+    $family='Survey'
+    $parent='Quay03'
+    $out='runs/suspects'
+}
 function Invoke-EmpressEditor($Script,$Name,$Marker) {
     $log="$project\Saved\Logs\$family$Name.log"
     $start=Get-Date
@@ -44,6 +50,27 @@ function Invoke-EmpressEditor($Script,$Name,$Marker) {
             if ($file.LastWriteTime -lt $start -or !$file.Length) {throw "Stale capture $file"}
         }
     }
+}
+if ($study -eq 'suspects') {
+    & $py scripts/audit/suspects.py
+    if ($LASTEXITCODE) {throw 'Check Quay03 and v2 inputs'}
+    & $py scripts/audit/survey_views.py
+    if ($LASTEXITCODE) {throw 'Check camera selection'}
+    if (!$Recapture) {
+        if (Test-Path "$project/Content/CityForge/$Level") {throw 'Use a fresh revision'}
+        & $bpy scripts/unreal/survey_export.py
+        if ($LASTEXITCODE) {throw 'Survey export failed'}
+        Invoke-EmpressEditor empress_level $Level "Survey level saved $Level"
+    }
+    & $py scripts/unreal/survey_ground.py $Level
+    if ($LASTEXITCODE) {throw 'Ground revision failed'}
+    & $py scripts/audit/suspects.py --revised
+    if ($LASTEXITCODE) {throw 'Roof test failed'}
+    Invoke-EmpressEditor compare_building $parent 'Building capture complete'
+    Invoke-EmpressEditor compare_building $Level 'Building capture complete'
+    & $py scripts/audit/survey_review.py $Level
+    if ($LASTEXITCODE) {throw 'Review generation failed'}
+    return
 }
 $extra=@()
 if ($Fetch) { $extra+='--fetch' }

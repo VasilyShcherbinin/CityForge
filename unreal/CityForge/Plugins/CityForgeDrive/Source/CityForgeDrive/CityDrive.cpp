@@ -66,7 +66,11 @@ void ACityDrivePawn::BeginPlay()
     const TCHAR* Pool = TEXT("r.RayTracing.ResidentGeometryMemoryPoolSizeInMB");
     if (auto* Size = IConsoleManager::Get().FindConsoleVariable(Pool))
         if (Size->GetInt() < 1536) SetDriveCVar(Pool,TEXT("1536"));
-    const FString File = FPaths::ProjectContentDir() / TEXT("CityForge/Drive/ground.bin");
+    // Read the revised collision mask only for the survey maps. Keep existing levels unchanged.
+    const FString MapDir = FPaths::GetPath(GetWorld()->GetOutermost()->GetName());
+    const bool bSurvey = MapDir.StartsWith(TEXT("/Game/CityForge/Survey"));
+    const FString File = FPaths::ProjectContentDir() /
+        (bSurvey ? MapDir.RightChop(6) : FString(TEXT("CityForge/Drive"))) / TEXT("ground.bin");
     if (!FFileHelper::LoadFileToArray(Grid, *File) || Grid.Num() != Cells + ElevationCount * sizeof(float))
     {
         UE_LOG(LogTemp, Error, TEXT("Drive: bad or missing ground.bin: %s"), *File);
@@ -123,6 +127,20 @@ void ACityDrivePawn::BeginPlay()
     }
     bReady = Parts == 13 && !Blocked(Start, InitialYaw);
     bTest = FParse::Param(FCommandLine::Get(), TEXT("CFDriveCheck"));
+    if (bTest && bSurvey)
+    {
+        // Sweep the full car footprint across the link in both lanes of Harbour Parade.
+        bool bClear = true;
+        const FVector2D Road(0.265, 0.964);
+        for (int StepIndex = -24; StepIndex <= 24; ++StepIndex)
+        {
+            const FVector2D P = FVector2D(-1232.91, -781.891) + Road * (StepIndex * .25);
+            for (double Lane : {-1.25, 1.25})
+                bClear &= !Blocked(P + FVector2D(-Road.Y, Road.X) * Lane, 74.63);
+        }
+        bPassed &= bClear;
+        UE_LOG(LogTemp, Display, TEXT("CityForge Harbour Parade clearance=%d"), bClear);
+    }
     RestartDrive();
     if (bReady && GetWorld()->AllowAudioPlayback())
     {

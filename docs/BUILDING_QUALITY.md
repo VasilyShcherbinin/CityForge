@@ -1,5 +1,7 @@
 # Southampton building quality
 
+The [64-site follow-up](SURVEY.md) retains the original selection in [Survey03](../runs/quality/Survey03/index.html). [Compare 39 views](../runs/suspects/index.html) or choose **Survey follow-up** in the map to inspect the ten unresolved sites.
+
 The [Canute Road and waterfront revision](QUAY.md) includes [11 paired views](../runs/quay/index.html) and a [Quay03 audit](../runs/quality/Quay03/index.html#way/96921758) that retains the Empress Heights pilot.
 
 The [Empress Heights pilot](EMPRESS_HEIGHTS.md) adds a [separate revised map](../runs/quality/Empress03/index.html#way/31119372). The counts below describe the earlier versions.

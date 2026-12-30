@@ -29,11 +29,17 @@ dest = cf.DATA.parents[2] / "runs" / study
 out = dest / level
 out.mkdir(exist_ok=True)
 specs = json.loads((dest / "poses.json").read_bytes())
+selection = arg("Cameras", "All")
+if selection != "All":
+    names = set(selection.split("_"))
+    specs = [s for s in specs if s["name"] in names]
+    if len(specs) != len(names):
+        raise ValueError(selection)
 if not street.level.load_level(f"/Game/CityForge/{level}/L_{level}"):
     raise RuntimeError(level)
 editor = ue.get_editor_subsystem(ue.UnrealEditorSubsystem)
 world = editor.get_editor_world()
-family = {"empress": "Empress", "quay": "Quay"}.get(study)
+family = {"empress": "Empress", "quay": "Quay", "suspects": "Survey"}.get(study)
 if family and level.startswith(family):
     actual = {a.get_actor_label(): a for a in street.actors.get_all_level_actors()}
     for item in json.loads(
@@ -49,7 +55,7 @@ if family and level.startswith(family):
         component = actual[key].static_mesh_component
         mesh = component.static_mesh
         if (
-            family == "Quay"
+            family in ("Quay", "Survey")
             and item["role"] == "tile"
             and component.get_material(0).get_name() != "M_CF_slate"
         ):
@@ -110,7 +116,7 @@ def tick(dt):
             )
             since = time.monotonic()
             return
-        if elapsed < 3:
+        if elapsed < (1.65 if study == "suspects" else 3):
             return
         scale = 2 if w < 1000 else 1
         ue.log("Building capture " + label)

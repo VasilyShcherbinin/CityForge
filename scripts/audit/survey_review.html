@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Southampton · 64 building checks</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#0e1d26;color:#f1f6f9;font:15px/1.48 "Segoe UI",sans-serif}
+main{max-width:1660px;margin:auto;padding:24px 3vw}
+header,.row,nav{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header{justify-content:space-between;margin-bottom:22px}
+h1,h2,p{margin:0}h1{font-size:clamp(24px,3vw,36px);line-height:1.2;letter-spacing:-.8px}h2{font-size:21px}
+small,.muted{color:#aec4cf}small{font-size:12px;font-weight:600;letter-spacing:1.3px}
+button,select,input{font:inherit;color:inherit;accent-color:#7edbc7}
+button,select{background:#203744;border:1px solid #405a68;cursor:pointer;padding:8px 13px;border-radius:7px;max-width:100%}
+button:hover,select:hover{border-color:#86cfca}
+button[aria-pressed=true]{background:#99e1cf;color:#092e2b;border-color:#99e1cf}
+a{color:#9de6dc}nav{margin:15px 0 19px}#site{flex:1;min-width:0}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) 326px;gap:22px}
+section{min-width:0}aside{background:#192f3c;padding:21px;border-radius:12px;align-self:start}
+aside>*{display:block;margin-bottom:14px}aside h2{line-height:1.24}
+#stats{padding:16px 0;border-block:1px solid #3d5664}
+b{color:#97e5d1;font-size:24px;display:block;margin-top:4px}aside a{overflow-wrap:anywhere}
+figure{margin:0 auto;position:relative;overflow:hidden;border-radius:9px;background:#0b1115}
+img{display:block;position:absolute;width:100%;height:100%;inset:0}
+#before{clip-path:inset(0 50% 0 0)}
+#line{position:absolute;height:100%;left:50%;border-left:2px solid white;filter:drop-shadow(0 0 2px black)}
+#amount{width:100%;margin:15px 0;cursor:ew-resize}
+.controls{display:flex;justify-content:space-between;gap:8px}
+#angles{margin-top:18px}footer{margin-top:24px;color:#aec4cf;font-size:13px}
+[hidden]{display:none!important}
+@media(max-width:900px){.grid{grid-template-columns:1fr}nav #site{flex-basis:100%;order:4}button,select{font-size:14px;padding:8px}main{padding:18px 3vw}}
+</style>
+<main>
+<header><div><small>CITYFORGE &nbsp; / &nbsp; SOUTHAMPTON &nbsp; / &nbsp; UNREAL ENGINE</small>
+<h1>64 suspect buildings</h1></div><a id="audit">Open building audit ↗</a></header>
+<div class="row" id="groups"></div>
+<nav><button id="prev" aria-label="Previous site">←</button><span id="count"></span><button id="next" aria-label="Next site">→</button><select id="site" aria-label="Building"></select></nav>
+<div class="grid">
+<section>
+<figure id="frame"><img id="after" alt="Revised Unreal level"><img id="before" alt="Original Quay03 view"><div id="line"></div></figure>
+<div id="tools"><input type="range" id="amount" min="0" max="100" value="50" aria-label="Original image coverage">
+<div class="controls"><button id="old">Quay03 only</button><button id="half">Split view</button><button id="new">Revision only</button></div></div>
+<div id="angles" class="row"></div></section>
+<aside><small id="key"></small><h2 id="title"></h2><p id="reason"></p><div id="stats"></div><p class="muted" id="notes"></p><a target="_blank" rel="noreferrer" id="source"></a></aside></div>
+<footer>Paired Unreal captures use identical camera poses. Roof differences measure agreement with the survey used to build the model. The five adjoining homes are excluded from the 64. Map © OpenStreetMap contributors · ODbL. Environment Agency © 2022 · OGL v3.0.</footer>
+</main>
+<script id="payload" type="application/json">__DATA__</script>
+<script>
+const $=id=>document.getElementById(id),data=JSON.parse($("payload").textContent)
+const views=new Map(data.views.map(v=>[v.name,v]))
+const names={all:"All",homes:"Townhouses",special:"Distinctive structures",plates:"Stepped roofs",pending:"Unresolved",extra:"Adjacent homes"}
+let group="all",rows,current
+const matches=(e,g)=>g==="extra"?!e.suspect:e.suspect&&(g==="all"||g===e.group)
+function button(text,fn) {
+ const b=document.createElement("button")
+ b.textContent=text;b.onclick=fn
+ return b
+}
+function split(n){
+ $("amount").value=n
+ $("before").style.clipPath="inset(0 "+(100-n)+"% 0 0)"
+ $("line").style.left=n+"%"
+ $("line").hidden=n==0||n==100
+}
+function resize(){
+ const img=$("after"),r=img.naturalWidth/img.naturalHeight||1.6
+ $("frame").style.aspectRatio=r
+ $("frame").style.width=Math.min($("frame").parentElement.clientWidth,innerHeight*.64*r)+"px"
+}
+function camera(key){
+ const view=views.get(key)
+ $("after").onload=resize
+ $("before").src=view.before
+ $("after").src=view.after
+ for(const b of $("angles").children)b.setAttribute("aria-pressed",b.textContent===key)
+ split(50)
+}
+function show(e){
+ current=e
+ $("site").value=e.id
+ $("count").textContent=(rows.indexOf(e)+1)+" / "+rows.length
+ $("key").textContent=e.id+"   /   "+(e.group==="pending"?"RETAINED":"REVISED")
+ $("title").textContent=e.name
+ $("reason").textContent=e.reason
+ $("notes").textContent=e.ref.observed
+ $("audit").href="../quality/"+data.level+"/index.html#"+e.id
+ $("source").hidden=!e.ref.url
+ $("source").href=e.ref.url
+ $("source").textContent=e.ref.title+" ↗"
+ $("stats").replaceChildren()
+ const add=(label,value)=>{
+   const s=document.createElement("div"),v=document.createElement("b")
+   s.textContent=label;v.textContent=value;$("stats").append(s,v)
+ }
+ if(e.stats){
+   const {baseline:a,revised:b}=e.stats
+   add("Median absolute roof difference",a.median_abs_m+" → "+b.median_abs_m+" m")
+   add("Over 3 m · "+a.hits+" shared samples",a.over_3m+" → "+b.over_3m)
+ }else{
+   add("Archived returns below 1 m",e.low+" / "+e.cells)
+   add("Survey height · 10th–90th percentile",e.percentiles[0]+"–"+e.percentiles[4]+" m")
+ }
+ $("angles").replaceChildren(...[e.view,...e.more].map(v=>button(v,()=>camera(v))))
+ camera(e.view)
+}
+function select(g,focus){
+ group=g
+ rows=data.entries.filter(e=>matches(e,g))
+ $("site").replaceChildren(...rows.map(e=>new Option(e.name+" · "+e.id,e.id)))
+ for(const b of $("groups").children)b.setAttribute("aria-pressed",b.dataset.group===g)
+ show(focus||rows[0])
+}
+for(const [g,name] of Object.entries(names)){
+ const b=button(name+"  "+data.entries.filter(e=>matches(e,g)).length,()=>select(g))
+ b.dataset.group=g;$("groups").append(b)
+}
+$("prev").onclick=()=>show(rows[(rows.indexOf(current)+rows.length-1)%rows.length])
+$("next").onclick=()=>show(rows[(rows.indexOf(current)+1)%rows.length])
+$("site").onchange=()=>show(rows[$("site").selectedIndex])
+$("amount").oninput=e=>split(e.target.value)
+$("new").textContent=data.level+" only"
+$("new").onclick=()=>split(0)
+$("old").onclick=()=>split(100)
+$("half").onclick=()=>split(50)
+window.onresize=resize
+function start(){
+ if(location.hash==="#pending"){select("pending");return}
+ const e=data.entries.find(r=>r.id===location.hash.slice(1))||data.entries.find(r=>r.view==="Holyrood")
+ select(e.suspect?"all":"extra",e)
+}
+window.onhashchange=start
+start()
+</script></html>

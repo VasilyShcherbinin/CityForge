@@ -1,5 +1,7 @@
 # Drive Southampton
 
+The [Survey03 map](SURVEY.md) includes the Quay03 work plus the suspect-site revisions. Use `/Game/CityForge/Survey03/L_Survey03` with its own ground file and the updated plugin to drive under the Westquay footbridge.
+
 The [Quay03 revision](QUAY.md) uses the same controls. Its level is `/Game/CityForge/Quay03/L_Quay03` and includes the earlier Empress Heights work.
 
 The [Empress Heights study](EMPRESS_HEIGHTS.md) uses these controls in a separate level with the corrected College Street block. The desktop shortcut can point to that revision.
