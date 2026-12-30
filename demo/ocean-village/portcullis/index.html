@@ -1,0 +1,28 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Portcullis Apartments · CityForge</title>
+<style>
+body{background:#121d25;color:#f6f3eb;max-width:1120px;margin:4vh auto;padding:0 3vw;font:16px/1.5 system-ui}
+a,small{color:#96dad2}h1{font:normal clamp(31px,5vw,54px) Georgia;margin:.3em 0}
+nav,footer{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin:18px 0}
+button{background:none;border:1px solid #638482;padding:8px 14px;color:inherit;border-radius:20px;cursor:pointer}button[aria-pressed=true]{background:#96dad2;color:#102223}
+figure{margin:0;position:relative;overflow:hidden}img{width:100%;display:block}#old{position:absolute;inset:0;clip-path:inset(0 65% 0 0)}#line{position:absolute;top:0;bottom:0;left:35%;border-left:2px solid white}
+label{display:flex;gap:15px;margin-top:8px}input{flex:1;accent-color:#96dad2}p{max-width:82ch}
+</style>
+<small>CITYFORGE　/　SOUTHAMPTON　/　PLATFORM ROAD</small>
+<h1>Portcullis Apartments</h1>
+<nav><button data-view="road" aria-pressed="true">Street photograph angle</button><button data-view="platform">Front elevation</button><button data-view="east">East end</button></nav>
+<figure><img id="newer" src="after/road.jpg" alt="Reconstructed elevation"><img id="old" src="before/road.jpg" alt="Previous generic brick block"><div id="line"></div></figure>
+<label>Before <input title="Move left for the full reconstruction" aria-label="Before and after divider" type="range" value="35"> After</label>
+<p>Move the slider left to see the complete reconstruction. The retained office grid has three rows of 40 windows above a dark screen. The side and rear elevations, material finishes and rooftop dimensions remain estimates.</p>
+<footer><a href="https://www.rightmove.co.uk/properties/95693115">Reference photograph ↗</a><a href="../index.html#way/367779305">Inspect in city</a><a href="after/road.jpg">Full render</a></footer>
+<small>Blender Cycles · Map © OpenStreetMap contributors · Elevation © Environment Agency 2022, OGL v3</small>
+<script>
+const slider=document.querySelector('input'),oldImage=document.querySelector('#old');
+slider.oninput=()=>{oldImage.style.clipPath='inset(0 '+(100-slider.value)+'% 0 0)';document.querySelector('#line').style.left=slider.value+'%'};
+for(const btn of document.querySelectorAll('button')) btn.onclick=()=>{
+ for(const b of document.querySelectorAll('button'))b.setAttribute('aria-pressed',String(b===btn));
+ oldImage.src='before/'+btn.dataset.view+'.jpg';
+ document.querySelector('#newer').src='after/'+btn.dataset.view+'.jpg';
+ document.querySelector('footer a:last-child').href='after/'+btn.dataset.view+'.jpg';
+};
+</script></html>

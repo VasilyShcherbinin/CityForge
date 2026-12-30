@@ -1,5 +1,7 @@
 """Facade studies of Southampton hotels, shops and transport buildings."""
 
+import numpy as np
+
 from .streets import BASE, DARK, GLASS, WHITE, drawing, panel
 
 CITY = "way/10522950"
@@ -21,13 +23,132 @@ PALETTE = {
     IBIS: WHITE,
     HANOVER: (123, 74, 60),
 }
-IDS = set(PALETTE)
+# Both shops occupy only the base of the residential slab. Ground offsets
+# relative to the court are from the pinned Southampton terrain report.
+COURT_SHOPS = {"way/734773348": 0.96, "way/734773356": 1.75}
+IDS = set(PALETTE) | COURT_SHOPS.keys()
+SOFFIT = 4.55
+BOARD = (172, 171, 161)
+PALE = (203, 202, 192)
+
+
+def _tenant(m, p, key):
+    from .district import edges, sheet
+
+    h = SOFFIT - COURT_SHOPS[key]
+    m.group = "Roofs"
+    sheet(m, p, BASE + h - 0.015, DARK)
+    for a, u, w in edges(p.exterior):
+        f = drawing(m, a, u)
+        panel(f, w / 2, BASE, w, h, 0, BOARD, "Stonework")
+        if w < 2 or (u[0] > -0.75 and u[1] > -0.75):
+            continue
+        panel(f, w / 2, BASE + 0.12, w - 0.18, h - 0.73, 0.045, GLASS[0], "Glass")
+        panel(f, w / 2, BASE + h - 0.54, w - 0.08, 0.5, 0.085, DARK)
+        n = max(2, round(w / 1.65))
+        for i in range(1, n):
+            panel(f, w * i / n, BASE + 0.1, 0.085, h - 0.63, 0.08, WHITE)
+    return h
+
+
+def _court(m, p, h):
+    """Board-marked concrete, pilotis, two access decks and a raised court."""
+    from cityforge.scene.details import unit
+
+    from .district import edges, sheet
+
+    # Use original vertices for horizontal caps and merge nearly collinear
+    # boundaries only for the façade rhythm.
+    m.group = "Roofs"
+    sheet(m, p, BASE + h, (111, 112, 107))
+    m.group = "Stonework"
+    start = len(m.parts[m.group])
+    sheet(m, p, BASE + SOFFIT, BOARD)
+    for i in range(start, len(m.parts[m.group])):
+        vertices, triangles, c = m.parts[m.group][i]
+        m.parts[m.group][i] = (vertices, triangles[:, ::-1], c)
+    step = (h - SOFFIT - 0.2) / 6
+    for a, u, w in edges(p.exterior):
+        f = drawing(m, a, u)
+        panel(f, w / 2, BASE + SOFFIT, w, h - SOFFIT, 0, BOARD, "Stonework")
+        if w < 1.2:
+            continue
+        m.group = "Stonework"
+        for x in (
+            np.linspace(0.5, w - 0.5, max(1, round(w / 5.9)), endpoint=False) + 0.35
+        ):
+            center = a + u * x
+            if center[1] > 1440 and (center[0] < -1540 or -1524 < center[0] < -1516):
+                continue
+            f.rect(x, BASE - 3.4, 0.59, SOFFIT + 3.4, -1.55, 1.26, BOARD)
+        bays = max(1, round(w / 1.5))
+        dx = w / bays
+        for level in range(6):
+            z = BASE + SOFFIT + 0.2 + step * level
+            for j in range(bays):
+                x = (j + 0.5) * dx
+                panel(
+                    f,
+                    x,
+                    z + 0.76,
+                    dx * 0.92,
+                    step - 0.99,
+                    0.045,
+                    m.rng.choice(GLASS),
+                    "Glass",
+                )
+                panel(f, x, z + 0.76, 0.04, step - 0.99, 0.066, WHITE)
+            if level < 2:
+                continue
+            # Open slots in the access parapets alternate with solid fronts.
+            access = level in (2, 4)
+            depth = 1.55 if access else 1.25
+            m.group = "Stonework"
+            f.rect(w / 2, z - 0.16, w, 0.19, 0, depth, BOARD)
+            f.rect(w / 2, z, w, 0.45 if access else 1, depth - 0.13, 0.13, PALE)
+            if access:
+                f.rect(w / 2, z + 0.94, w, 0.11, depth - 0.13, 0.13, PALE)
+                for j in range(bays):
+                    f.rect(
+                        (j + 0.5) * dx, z + 0.45, 0.08, 0.49, depth - 0.1, 0.08, BOARD
+                    )
+            else:
+                for j in range(0, bays, 3):
+                    f.rect(j * dx + 0.07, z, 0.13, step, 0, depth, BOARD)
+    m.group = "Stonework"
+    # Approximate core positions from the high cells of the local DSM.
+    for x, y, rise in [
+        (-1545, 1451, 6.6),
+        (-1549, 1406, 6.2),
+        (-1499, 1403, 5.4),
+        (-1461, 1448, 5.3),
+        (-1460, 1386, 6),
+    ]:
+        m.box((x, y, BASE + h + rise / 2), (4.8, 5.4, rise), BOARD)
+        m.box((x, y, BASE + h + rise), (5.05, 5.65, 0.23), PALE)
+    # Courtyard platform and sloping return to ground. Inferred dimensions.
+    m.block(-1541.6, -1502.4, 1407.2, 1445.3, BASE - 3, BASE + 2.12, BOARD)
+    m.block(-1502.5, -1492.4, 1429.6, 1436, BASE - 3, BASE + 2.12, BOARD)
+    for y, width, extra in [(1432.8, 4, 0), (1430.8, 0.16, 0.86), (1434.8, 0.16, 0.86)]:
+        v = unit.vertices * [16, width, 0.2 + extra]
+        v[:, 2] -= v[:, 0] * 0.13
+        m.put(v + [-1484.4, y, BASE + 0.98 + extra / 2], unit.faces, PALE)
+    m.group = "Joinery"
+    m.box((-1537, 1444.5, BASE + 3.32), (4, 1.1, 2.4), BOARD)
+    m.box((-1537, 1443.91, BASE + 3.28), (2.2, 0.10, 2.32), (22, 113, 179))
+    for x in (-1537.53, -1536.47):
+        m.box((x, 1443.84, BASE + 3.49), (0.82, 0.048, 1.3), GLASS[1])
+    return h + 6.715
 
 
 def build(m, p, h, tags, eye):
     from .district import edges, sheet
 
     k = tags["osm_id"]
+    if k in COURT_SHOPS:
+        return _tenant(m, p, k)
+    if k == COURT:
+        return _court(m, p, h)
     peak = h
     wall = PALETTE[k]
     shed = k in (CITY, SHOP)
@@ -99,7 +220,7 @@ def build(m, p, h, tags, eye):
                         "Masonry",
                     )
             continue
-        n = {IBIS: 5, INN: 8, HANOVER: 4, COURT: 7, STATION: 5}[k]
+        n = {IBIS: 5, INN: 8, HANOVER: 4, STATION: 5}[k]
         pitch = h / n
         if k == IBIS:
             panel(
@@ -134,18 +255,14 @@ def build(m, p, h, tags, eye):
                         GLASS[2],
                         "Glass",
                     )
-        if k == COURT and w > 30:
-            m.group = "Stonework"
-            f.rect(w * 0.81, BASE + h, 4, 4, -4, 4, CONCRETE)
-            peak = max(peak, h + 4)
         if w < 3:
             continue
-        bays = max(1, round(w / (1.65 if k in (COURT, STATION) else 3.35)))
+        bays = max(1, round(w / (1.65 if k == STATION else 3.35)))
         dx = w / bays
         for level in range(n):
             z = BASE + level * pitch
-            shop = level == 0 and k != COURT
-            ribbon = k in (HANOVER, COURT, STATION) or shop
+            shop = level == 0
+            ribbon = k in (HANOVER, STATION) or shop
             for j in range(bays):
                 x = (j + 0.5) * dx
                 width = dx * (0.93 if ribbon else 0.4)
@@ -169,12 +286,6 @@ def build(m, p, h, tags, eye):
                     2 if k == STATION else 1.2,
                     DARK if k == IBIS else WHITE,
                 )
-            if k == COURT and level in (3, 5) and w > 5:
-                m.group = "Stonework"
-                f.rect(mid, z, w, 0.23, 0, 1.42, wall)
-                f.rect(mid, z, w, 1, 1.28, 0.14, wall)
-                for j in range(1, bays, 3):
-                    f.rect(dx * j, z, 0.14, pitch, 0, 1.37, wall)
             if k == HANOVER and level in (2, 3) and w > 15 and abs(u[0]) > 0.8:
                 m.group = "Masonry"
                 x = w * (0.33 if level == 2 else 0.68)

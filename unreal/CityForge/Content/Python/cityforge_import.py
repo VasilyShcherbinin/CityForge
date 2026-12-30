@@ -193,8 +193,16 @@ def build(full=False, name=None):
         ("Hotel", (-24, 112, 25), (-102, 37, 14)),
         ("Basin", (42, 5, 4), (-89, 13, 12)),
     ]
+    views += [
+        ("Terminus", (-444, -299, 4.2), (-420, -364, 6.7)),
+        ("SouthWestern", (-500, -160, 4.7), (-459, -197, 15)),
+    ]
     if full:
         views += [
+            ("Tudor", (-1072, -449, 11), (-1090, -445, 13)),
+            ("Victoria", (760.68, -211.24, 14.23), (749.29, -219.36, 14.11)),
+            ("PearTree", (1100, -940, 31), (1134, -961, 32)),
+            ("Portcullis", (-536, -176, 4.6), (-543, -144, 7.7)),
             ("StMarys", (-243, -666, 124), (-338, -826, 20)),
             ("Centre", (-712, -387, 524), (-1185, -892, 10)),
         ]
@@ -208,6 +216,10 @@ def build(full=False, name=None):
         )
         camera = actors.spawn_actor_from_class(ue.CameraActor, pos, rot)
         camera.set_actor_label("View_" + label)
+        if label in {"Portcullis", "Terminus", "SouthWestern"}:
+            camera.get_component_by_class(ue.CameraComponent).set_field_of_view(
+                {"Terminus": 62.0, "SouthWestern": 74.0, "Portcullis": 84.0}[label]
+            )
     actors.select_nothing()
     ue.get_editor_subsystem(ue.UnrealEditorSubsystem).set_level_viewport_camera_info(
         pos, rot

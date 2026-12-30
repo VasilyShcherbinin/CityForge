@@ -1,0 +1,28 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Terminus Terrace · CityForge</title>
+<style>
+body{background:#121d25;color:#f6f3eb;max-width:1120px;margin:4vh auto;padding:0 3vw;font:16px/1.5 system-ui}
+a,small{color:#96dad2}h1{font:normal clamp(31px,5vw,54px) Georgia;margin:.3em 0}
+nav,footer{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin:18px 0}
+button{background:none;border:1px solid #638482;padding:8px 14px;color:inherit;border-radius:20px;cursor:pointer}button[aria-pressed=true]{background:#96dad2;color:#102223}
+figure{margin:0;position:relative;overflow:hidden}img{width:100%;display:block}#old{position:absolute;inset:0;clip-path:inset(0 65% 0 0)}#line{position:absolute;top:0;bottom:0;left:35%;border-left:2px solid white}
+label{display:flex;gap:15px;margin-top:8px}input{flex:1;accent-color:#96dad2}p{max-width:82ch}
+</style>
+<small>CITYFORGE　/　SOUTHAMPTON　/　TERMINUS TERRACE</small>
+<h1>Terminus Terrace</h1>
+<nav><button data-view="north" aria-pressed="true">Looking north</button><button data-view="keep">College Keep</button><button data-view="houses">Nos. 50–61</button><button data-view="hotel">South Western House</button><button data-view="cafe">Grand Café corner</button></nav><figure><img id="newer" src="after/north.jpg" alt="Reconstructed elevation"><img id="old" src="before/north.jpg" alt="Previous generic brick block"><div id="line"></div></figure>
+<label>Before <input title="Move left for the full reconstruction" aria-label="Before and after divider" type="range" value="35"> After</label>
+<p>Move the slider left to see the complete reconstruction. Compare the arched glazing and brick terrace at the north end, then check the stone arches, red brick and mansard roof on South Western House. These are model renders from identical before and after cameras. Bay counts, roof details and hidden elevations are estimates.</p>
+<footer><a href="https://commons.wikimedia.org/?curid=127367566">North reference ↗</a><a href="https://commons.wikimedia.org/?curid=155185581">South reference ↗</a><a href="../index.html#way/183445904">Inspect in city</a><a href="after/north.jpg">Full render</a></footer>
+<small>Blender Cycles · Map © OpenStreetMap contributors · Elevation © Environment Agency 2022, OGL v3</small>
+<script>
+const slider=document.querySelector('input'),oldImage=document.querySelector('#old');
+slider.oninput=()=>{oldImage.style.clipPath='inset(0 '+(100-slider.value)+'% 0 0)';document.querySelector('#line').style.left=slider.value+'%'};
+for(const btn of document.querySelectorAll('button')) btn.onclick=()=>{
+ for(const b of document.querySelectorAll('button'))b.setAttribute('aria-pressed',String(b===btn));
+ document.querySelector('footer a:nth-child(3)').href='../index.html#'+({hotel:'relation/2848473',cafe:'way/360082163',houses:'way/368688905'}[btn.dataset.view]||'way/183445904');
+ oldImage.src='before/'+btn.dataset.view+'.jpg';
+ document.querySelector('#newer').src='after/'+btn.dataset.view+'.jpg';
+ document.querySelector('footer a:last-child').href='after/'+btn.dataset.view+'.jpg';
+};
+</script></html>

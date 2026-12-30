@@ -1,12 +1,18 @@
 # CityForge
 
-[Start on the Unreal PC](docs/UNREAL_HANDOVER.md) · [Download the projects and model](https://github.com/VasilyShcherbinin/CityForge/releases/tag/southampton-ue-v1)
+[Compare 15 street repairs](demo/ocean-village/repairs/index.html) · [Evidence and height checks](studies/ocean-village/repairs.md) · [Local photo audit workflow](scripts/audit/README.md)
 
-CityForge builds an evidence-guided model of Southampton. To activate the local map links below, download [Southampton-GLB.zip](https://github.com/VasilyShcherbinin/CityForge/releases/download/southampton-ue-v1/Southampton-GLB.zip), extract it under `runs/preview` in the clone, then run `npm ci --prefix demo --ignore-scripts` and `node demo/ocean-village/bundle.mjs runs/preview/CityForge` from the repository root. Open the generated `demo/ocean-village/index.html` locally for the map and 96 comparisons. The Unreal project generates its assets and levels in the editor on first use.
+Download the [offline Southampton viewer](https://github.com/VasilyShcherbinin/CityForge/releases/download/southampton-ue-v2/Southampton-Viewer.zip), extract it and open `CityForge/index.html` in a WebGL browser. Open `repairs/index.html` for the latest before-and-after comparisons.
+
+[Start on the Unreal PC](docs/UNREAL_HANDOVER.md) · [Download the projects and model](https://github.com/VasilyShcherbinin/CityForge/releases/tag/southampton-ue-v2)
+
+CityForge builds an evidence-guided model of Southampton. To activate the local map links below, download [Southampton-GLB.zip](https://github.com/VasilyShcherbinin/CityForge/releases/download/southampton-ue-v2/Southampton-GLB.zip), extract it under `runs/preview` in the clone, then run `npm ci --prefix demo --ignore-scripts` and `node demo/ocean-village/bundle.mjs runs/preview/CityForge` from the repository root. Open the generated `demo/ocean-village/index.html` locally for the map and 96 comparisons. The Unreal project generates its assets and levels in the editor on first use.
 
 [Window details](studies/ocean-village/home-details.md) · [Landmark changes](studies/ocean-village/landmark-details.md) · [Materials](studies/ocean-village/material-pass.md)
 
 ## Southampton · City centre, Ocean Village and St Mary’s
+
+[Terminus Terrace · five comparisons](demo/ocean-village/terminus/index.html) · [Study notes](studies/ocean-village/terminus.md) · [Portcullis Apartments](demo/ocean-village/portcullis/index.html)
 
 [Explore ground elevation](demo/ocean-village/index.html#terrain) · [Terrain data and method](studies/ocean-village/elevation/README.md#city-terrain)
 

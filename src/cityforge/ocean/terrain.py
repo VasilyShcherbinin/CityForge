@@ -185,6 +185,15 @@ def furniture(mesh, ground, name):
     v[:, 1] += shift
 
 
+def site_datum(site, ground):
+    rings = [
+        np.array(r.segmentize(2).coords)
+        for p in polygons(site)
+        for r in (p.exterior, *p.interiors)
+    ]
+    return round(float(np.median(ground(np.vstack(rings)))), 2)
+
+
 def place(scene, report, ground, by_id):
     """Translate building meshes rigidly, after relative roof-height checks."""
     from cityforge.scene.details import Assembly
@@ -213,7 +222,7 @@ def place(scene, report, ground, by_id):
         for name, (lo, hi) in row["faces"].items():
             offsets[name][scene.geometry[name].faces[lo:hi]] = z - BASE
         # A solid plinth would seal the Bargate passages. Keep those open.
-        if row["model"] == "Bargate":
+        if row["model"] in {"Bargate", "Wyndham Court"}:
             continue
         start = count
         for ring in rings:

@@ -15,7 +15,7 @@ from shapely.affinity import translate
 from cityforge.compiler.artifacts import validate_glb
 from cityforge.scene.details import Assembly, unit
 
-from . import centre, citywide, profiles, terrain
+from . import centre, citywide, commercial, profiles, repairs, terminus, terrain
 from .district import (
     BASE,
     QUAD,
@@ -174,6 +174,9 @@ def stadium(m, ring, pitch, h):
             m.put(
                 surface(a + 0.12 * normal, u, w, BASE + z, 0.115), QUAD, (102, 108, 110)
             )
+        if w > 90 and abs(u[1]) > 0.9:
+            repairs.reception(m, a, u, w, h)
+            m.group = "St_Marys_Stadium"
         for t in np.arange(0, w, 7):
             pt = a + t * u
             m.beam(
@@ -266,6 +269,7 @@ def extend(scene, report, *, comparison=None):
         )
         for f in json.loads(MAP.read_text())["features"]
     }
+    terminus.partition(by_id)
     water = sh.union_all(
         [g for g, t in by_id.values() if t.get("natural") == "water"]
     ).intersection(FRAME)
@@ -342,7 +346,7 @@ def extend(scene, report, *, comparison=None):
                     source = "Estimated roof zones"
             else:
                 height, model, source, evidence = citywide.build(
-                    m, g, t, route[key], grid, index
+                    m, g, t, route[key], grid, index, ground
                 )
             faces = {"District_" + k: v for k, v in face_ranges(m, offsets).items()}
         records.append(
@@ -351,6 +355,7 @@ def extend(scene, report, *, comparison=None):
                 "name": t.get("name") or (occupant or {}).get("name"),
                 **({"occupant": occupant} if occupant else {}),
                 "height": height,
+                **({"street_lift": t["street_lift"]} if t.get("street_lift") else {}),
                 "source": source,
                 "model": model,
                 "faces": faces,
@@ -393,6 +398,10 @@ def extend(scene, report, *, comparison=None):
             row["flags"].append("Tower study conflicts with older surface data")
         obs = profiles.samples(by_id[row["id"]][0], grid)
         fit = row["fit"] = roof_check(scene, row["faces"], obs, BASE)
+        if row["id"] in commercial.COURT_SHOPS:
+            row["source"] = "Ground-floor unit beneath Wyndham Court"
+            row["fit"] = {"median": None, "large": 0, "hits": 0, "cells": 0}
+            continue
         if fit["hits"] < 4:
             row["flags"].append("Sparse roof samples")
         elif fit["median"] > 2:

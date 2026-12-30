@@ -1,13 +1,27 @@
 # CityForge · Southampton to Unreal
 
+[Download the full Unreal project](https://github.com/VasilyShcherbinin/CityForge/releases/download/southampton-ue-v2/Southampton-UE.zip) · [Offline viewer](https://github.com/VasilyShcherbinin/CityForge/releases/download/southampton-ue-v2/Southampton-Viewer.zip)
+
+## Southampton street repairs · v2
+
+The full project adds View_Tudor, View_Victoria and View_PearTree. Inspect shop thresholds and the church silhouette. The smaller marina package excludes these locations. The 78 adjusted façades retain the building datum. Steep slopes still need visual checks.
+
+## Terminus Terrace and Portcullis · v2
+
+Use the v2 archive for these revisions. The original GitHub v1 download does not include them. Both v2 projects have View_Terminus and View_SouthWestern. Use the full city for the surrounding streets. Check the eight glazed arches opposite the brick terrace, then the curved South Western House corner. Existing maps are unchanged. Import into a fresh folder using the command below.
+
+### Platform Road
+
+This archive supersedes the v1 model for Platform Road. The v1 download contains the earlier brick building. Use this extracted Southampton-UE project directly, or copy its Data folder to a fresh project. Run `import cityforge_import as cf; cf.build(full=True, name="PortcullisCheck")` in the Python console. The small Marina trial excludes this building. Pilot View_Portcullis to check the three glazed rows and screened base. Use the matching v2 source for regeneration.
+
 ## First run on Windows
 
-Use the [release downloads](https://github.com/VasilyShcherbinin/CityForge/releases/tag/southampton-ue-v1). The automatic GitHub source ZIP omits the generated Data folder. Each UE archive contains the project, Python importer, meshes and textures. No Blender, compiler or separate Python installation is needed for the editor path.
+Use the [release downloads](https://github.com/VasilyShcherbinin/CityForge/releases/tag/southampton-ue-v2). The automatic GitHub source ZIP omits the generated Data folder. Each UE archive contains the project, Python importer, meshes and textures. No Blender, compiler or separate Python installation is needed for the editor path.
 
 | Download | Contents | Command after opening |
 |---|---|---|
-| OceanVillage-UE.zip | 377 building targets, 20 meshes, 951,494 triangles | `import cityforge_import as cf; cf.build()` |
-| Southampton-UE.zip | 4,978 building IDs, 49 meshes, 4,194,444 triangles | `import cityforge_import as cf; cf.build(full=True)` |
+| OceanVillage-UE.zip | 377 building targets, 20 meshes, 987,568 triangles | `import cityforge_import as cf; cf.build()` |
+| Southampton-UE.zip | 4,978 building IDs, 49 meshes, 4,284,898 triangles | `import cityforge_import as cf; cf.build(full=True)` |
 | Southampton-GLB.zip | Terrain model and per-building report for Blender or inspection | Import model.glb as glTF 2.0 |
 
 The full archive also supports the small build. Start with the small command in that project if you want to keep both levels together. The full command creates a separate level that already includes the marina.
@@ -42,7 +56,7 @@ Clone the [repository](https://github.com/VasilyShcherbinin/CityForge) for sourc
 ```powershell
 git clone https://github.com/VasilyShcherbinin/CityForge.git
 cd CityForge
-git switch -c unreal-first-run southampton-ue-v1
+git switch -c unreal-first-run southampton-ue-v2
 uv sync --locked --python 3.12
 npm ci --prefix trial --ignore-scripts
 npm ci --prefix demo --ignore-scripts
@@ -61,12 +75,12 @@ blender -b --factory-startup --offline-mode --python-exit-code 1 --python script
 & $python scripts/unreal/package.py runs/city $data runs/release
 ```
 
-Stop on the first failed command. Use fresh output directories. The terrain GLB SHA-256 is `46038355623b54db7d5823b147f88e0ac6b79585b6819ad8791b535c379e21b6`. FBX and ZIP metadata can change across exports. Compare the geometric checks and manifests. Browser comparisons are pinned to their source model. Follow the [photo replay procedure](https://github.com/VasilyShcherbinin/CityForge/blob/main/studies/ocean-village/photos/facade-review.md) when geometry changes.
+Stop on the first failed command. Use fresh output directories. The terrain GLB SHA-256 is `3a28ec39b4096795c4d3469f0e3c01ca8d326fe71f323958e55da01eee8199ea`. FBX and ZIP metadata can change across exports. Compare the geometric checks and manifests. Browser comparisons are pinned to their source model. Follow the [photo replay procedure](https://github.com/VasilyShcherbinin/CityForge/blob/main/studies/ocean-village/photos/facade-review.md) when geometry changes.
 
 Commit importer, configuration, generator and documentation changes on the working branch. Data, generated Content/CityForge, Saved and caches are ignored. Back up bespoke editor work separately before changing builds. Agree on binary storage before adding .uasset and .umap files. The next priorities after import sign-off are exposure and colour calibration, normal and roughness maps, water and glazing shaders, then spatial chunking and collision after profiling.
 
 ## Evidence and limits
 
-This is an interpreted reconstruction. The 377 pilot targets use a rectangular cut around the marina, distinct from the original 306-building study. The full city contains many inferred details. Only 61 buildings have photo-guided revisions in the review. The 96 comparisons include repeated subjects and earlier revisions. Recess depths, material modules, illustrative boats and most window patterns are estimates. The importer uses opaque two-sided materials. Browser and Cycles shading differ. No Street View imagery is distributed.
+This is an interpreted reconstruction. The 377 pilot targets use a rectangular cut around the marina, distinct from the original 306-building study. The full city contains many inferred details. The original review covers 61 photo-guided revisions. Portcullis and Terminus Terrace are subsequent studies. The 96 comparisons include repeated subjects and earlier revisions. Recess depths, material modules, illustrative boats and most window patterns are estimates. The importer uses opaque two-sided materials. Browser and Cycles shading differ. No Street View imagery is distributed.
 
 Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), ODbL. Elevation © Environment Agency 2022 under the [Open Government Licence v3](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). See the [source study](https://github.com/VasilyShcherbinin/CityForge/tree/main/studies/ocean-village) for elevation provenance, methods, photo credits and individual licences. Retain attribution with redistributed work.

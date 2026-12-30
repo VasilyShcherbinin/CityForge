@@ -1,0 +1,67 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CityForge · Southampton photo audit</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f5ef;color:#162829;font:15px/1.45 system-ui}
+header{background:#122d31;padding:24px 4vw;color:white}h1,h2{font-family:Georgia,serif;font-weight:normal;margin:.2em 0}h1{font-size:clamp(28px,4vw,46px)}h2{font-size:29px}
+small{color:#43706a}header small,header a{color:#9be2d4}nav{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}input,select,button{font:inherit;padding:9px 12px;border-radius:4px;border:1px solid #c2cdca;background:white;color:inherit}nav>*{color:#162829}input{flex:1;min-width:200px}
+main{display:grid;grid-template-columns:32% 1fr;gap:3vw;padding:24px 4vw}#list{overflow:auto;max-height:68vh;margin:10px 0}button{width:100%;text-align:left;cursor:pointer;border:0;border-bottom:1px solid #ddd;border-radius:0}button.active{background:#d0ede6}button b{float:right;color:#0b7168}a{color:#0f6664}
+#photos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:12px}article{background:white;padding:12px;border-radius:6px}img{width:100%;height:184px;object-fit:contain;background:#eef0ed}section{min-width:0}details{margin:18px 0}summary{cursor:pointer}p{max-width:80ch}footer{margin:0 4vw 28px} @media(max-width:750px){main{display:block}#list{max-height:24vh}select{max-width:100%}}
+</style>
+<header><small>CITYFORGE　 /　 SOUTHAMPTON　 /　 LOCAL EVIDENCE</small><h1>Building photo audit</h1>
+<div id="stats"></div><nav><input id="q" type="search" placeholder="Address, building, model or OSM ID" aria-label="Search"><select id="status" aria-label="Coverage"><option value="all">All buildings</option><option value="five">5+ matched photos</option><option value="some">1–4 matched photos</option><option value="none">No matched photos</option><option value="ground">Terrain over 1 m above base</option><option value="adjusted">Adjusted shops</option><option value="open">Unadjusted over 1 m</option><option value="flagged">Needs correction</option><option value="leads">Unverified leads</option></select><select id="sector" aria-label="Sector"><option value="">All ten sectors</option></select><button id="export" style="width:auto">Export notes</button></nav></header>
+<main><aside><small id="total"></small><div id="list"></div></aside><section id="detail"></section></main>
+<footer>Matching a building in five photos does not certify the façade. Views can be partial, historical or from the same direction. Photographs belong to their credited sources. Local review only. Map © OpenStreetMap contributors. Elevation © Environment Agency 2022.</footer>
+<script>
+const rows=/*RECORDS*/;
+const $=s=>document.getElementById(s), esc=x=>String(x??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const name=r=>r.name||r.address||r.street||r.id;
+const link=(url,title)=>'<a href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">'+esc(title)+'</a>';
+for(let i=1;i<=10;i++)$('sector').add(new Option('Sector '+i,i));
+rows.sort((a,b)=>b.photos.length-a.photos.length||b.candidates.length-a.candidates.length||name(a).localeCompare(name(b)));
+$('stats').textContent=rows.length.toLocaleString()+' buildings · '+rows.filter(r=>r.photos.length>=5).length+' with five or more · '+rows.filter(r=>!r.photos.length).length.toLocaleString()+' without a confirmed photo';
+const storeKey='cityforge.southampton.street.v1';
+let notes={};
+try{notes=JSON.parse(localStorage.getItem(storeKey)||'{}')}catch{}
+$('export').onclick=()=>{
+ const a=document.createElement('a');
+ a.href=URL.createObjectURL(new Blob([JSON.stringify(notes,null,2)],{type:'application/json'}));
+ a.download='southampton-field-notes.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);
+};
+function review(r){
+ if(!r.views)return;
+ const pane=$('street');
+ const cameras=r.views.map(([lat,lon,heading],i)=>link('https://www.google.com/maps/@?api=1&map_action=pano&viewpoint='+lat+','+lon+'&heading='+heading+'&pitch=6&fov=85',i?'Road '+i+' ↗':'Survey ↗'));
+ pane.innerHTML='<h3>Street View</h3>'+cameras.join('　')+
+ '<p>Check the address and capture date. Google may open the same panorama twice or show a neighbouring building. These links add no photos.</p>'+
+ '<select id="decision" aria-label="Street check"><option>Unchecked</option><option>Looks consistent</option><option>Needs correction</option><option>Obstructed</option><option>No coverage</option></select> <input id="note" style="max-width:100%" aria-label="Observation" placeholder="View, date and observation"> <small id="saved"></small>';
+ $('decision').value=notes[r.id]?.decision||'Unchecked';
+ $('note').value=notes[r.id]?.note||'';
+ $('decision').onchange=$('note').oninput=()=>{
+  notes[r.id]={decision:$('decision').value,note:$('note').value,updated:new Date().toISOString()};
+  if(notes[r.id].decision==='Unchecked'&&!notes[r.id].note)delete notes[r.id];
+  try{localStorage.setItem(storeKey,JSON.stringify(notes));$('saved').textContent='Saved locally'}
+  catch{$('saved').textContent='Export before closing this page'}
+ };
+}
+function show(r,btn){
+ document.querySelector('.active')?.classList.remove('active');btn?.classList.add('active');
+ const risks=Array.isArray(r.risks)?r.risks.join(' · '):JSON.stringify(r.risks);
+ $('detail').innerHTML='<small>SECTOR '+r.sector+'　 /　 '+link('https://www.openstreetmap.org/'+r.id,r.id)+'</small><h2>'+esc(name(r))+'</h2>'+
+ esc([r.address||r.street,r.model].filter(Boolean).join('　·　'))+'　'+link('../../demo/ocean-village/index.html#'+r.id,'City view ↗')+
+ '<p>Terrain minus building base at nearest edge　'+r.terrain.street+' m'+(r.lift?' · Shopfront raised '+r.lift+' m':'')+'</p><div id="street"></div>'+(r.preview?'<a href="'+r.preview+'"><img style="height:240px" alt="Model render" src="'+r.preview+'"></a><small>'+(r.revised?'Revised model':'Audit model')+' · viewpoint may differ</small>':'')+
+ '<p>Initial screening · '+esc(risks||'No automatic flags. Visual review still required.')+'</p><h3>'+r.photos.length+' matched photos　·　'+Math.max(0,5-r.photos.length)+' still needed</h3><div id="photos">'+r.photos.map(p=>'<article><a href="../../'+esc(p.file)+'"><img alt="Reference photograph" loading="lazy" src="thumbs/'+p.pixel_hash+'.jpg"></a><p>'+esc(p.note)+'</p>'+link(p.url,'Source ↗')+' · '+(p.source==='prior'?'Earlier study':'Current audit')+'</article>').join('')+'</div>'+
+ '<details><summary>'+r.candidates.length+' candidate views · excluded from count</summary><p>Distance and title are leads only. A source may already appear above.</p>'+r.candidates.map(c=>'<p>'+link('https://commons.wikimedia.org/?curid='+c.page,c.title)+' · '+c.metres+' m · '+c.match+'</p>').join('')+'</details>';
+ review(r);
+}
+function filter(){
+ const term=$('q').value.toLowerCase(),s=$('sector').value;
+ const result=rows.filter(r=>{
+ const n=r.photos.length;
+ return (!s||r.sector==s)&&[r.name,r.address,r.street,r.id,r.model].join(' ').toLowerCase().includes(term)&&({all:true,five:n>=5,some:n>0&&n<5,none:n===0,ground:r.terrain.street>1,adjusted:r.lift>0,open:r.terrain.street>1&&!r.lift,flagged:notes[r.id]?.decision==="Needs correction",leads:r.candidates.length>0}[$('status').value]);});
+ $('list').replaceChildren();$('total').textContent=result.length+' RESULTS';$('detail').textContent='No matches';
+ for(const r of result){
+ const b=document.createElement('button');b.innerHTML='<b>'+r.photos.length+' / 5</b>'+esc(name(r))+'<br><small>'+r.id+'</small>';b.onclick=()=>show(r,b);$('list').append(b);}
+ $('list').scrollTop=0;if(result.length)show(result[0],$('list').firstChild);
+}
+for(const id of ['status','q','sector'])$(id).oninput=filter;
+filter();
+</script></html>

@@ -2,6 +2,10 @@
 
 [Compare the Civic Centre clock tower](../../../demo/ocean-village/index.html#benchmark/clocktower) · [Horizon Cruise Terminal](../../../demo/ocean-village/index.html#benchmark/horizon) · [St Mary’s Stadium](../../../demo/ocean-village/index.html#benchmark/site164654552) · [Open the audit](../../../demo/ocean-village/audit.html)
 
+See the [additional Portcullis study](../portcullis.md) for the subsequent Platform Road revision outside the 96-view tour.
+
+See the [Terminus Terrace revision](../terminus.md) for the following 16 local building updates.
+
 ## Results
 
 The map still contains 4,978 distinct OSM building IDs. Every footprint was screened. **61 buildings received photo-guided revisions**. This includes nine subjects already in the tour and 52 new views. The 96 comparisons include the 27 marina views, 17 earlier city views and 52 additions. The inspector supports photo checks, deferred checks, possible matches, mapped occupants and roof regressions.
@@ -48,4 +52,4 @@ node demo/ocean-village/bundle.mjs runs/itchen
 .venv/bin/pytest -q tests/ocean
 ```
 
-The published terrain GLB digest is 46038355623b54db7d5823b147f88e0ac6b79585b6819ad8791b535c379e21b6. The flat comparison digest is acbe150b4ededbad63c7c1843add39ea1fff5aa2c6b17ec90337a45f279a27a3. Site data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright). Elevation © Environment Agency 2022 under the [Open Government Licence](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/).
+The current local terrain GLB digest is 3a28ec39b4096795c4d3469f0e3c01ca8d326fe71f323958e55da01eee8199ea. The flat comparison digest is 8bd4b632d0fdc335980f6cb9cfece4044d62c8c64dd8242f0cc06f98f668ce8b. Site data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright). Elevation © Environment Agency 2022 under the [Open Government Licence](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/).

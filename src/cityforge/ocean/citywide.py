@@ -7,13 +7,19 @@ from . import (
     blocks,
     civic,
     commercial,
+    conversions,
     fronts,
     historic,
     homes,
     inns,
     landmarks,
     modern,
+    peartree,
+    repairs,
     shops,
+    terminus,
+    terrain,
+    tudor,
 )
 from .district import BASE, edges, polygons, sheet
 from .profiles import samples
@@ -109,7 +115,7 @@ def profile(p, t, obs):
     return h, roof, "EA ridge fit" if roof else "EA median"
 
 
-def frontage(m, p, t, eye, shared, h):
+def frontage(m, p, t, eye, shared, h, ground=None):
     road = t.get("addr:street") or t["survey_street"]
     use = t.get("amenity", t["building"])
     trade = use in SHOPS or t.get("shop") not in (None, "no", "vacant")
@@ -181,6 +187,13 @@ def frontage(m, p, t, eye, shared, h):
         step = h / n
         shop = j == 0 and trade and w >= 2.7
         if shop:
+            if ground is not None:
+                lift = repairs.threshold(f, w, h, ground, terrain.site_datum(p, ground))
+                if lift:
+                    t["street_lift"] = lift
+                    n = max(1, min(n, int((h - lift) / 2.45)))
+                    step = (h - lift) / n
+                    f.origin[2] += lift
             panel(f, w / 2, BASE, w, step, 0.04, trim)
             panel(
                 f,
@@ -240,7 +253,7 @@ def frontage(m, p, t, eye, shared, h):
     )
 
 
-def build(m, g, t, view, grid, index):
+def build(m, g, t, view, grid, index, ground=None):
     key = t["osm_id"]
     eye = np.asarray(view["eye"])
     t["survey_street"] = view["street"]
@@ -271,7 +284,32 @@ def build(m, g, t, view, grid, index):
             ),
             None,
         )
-        if study:
+        if key in repairs.IDS:
+            if key == repairs.CHAPEL:
+                h, model = repairs.chapel(m, p), "Peartree Green United Reformed Church"
+            elif key == repairs.BEESTONS:
+                h, model = repairs.beestons(m, p, h), "Beestons Funeral Directors"
+            else:
+                datum = terrain.site_datum(g, ground) if ground is not None else 0
+                if roof and len(obs[2]):
+                    h = float(np.median(obs[2][obs[2] >= 1.8]))
+                repairs.shop(m, p, key, h, eye, ground, datum, t)
+                model = "Woolston shopfront"
+            source, evidence = "Photo and height study", "Individual study"
+        elif key in tudor.IDS or key in peartree.IDS:
+            module = tudor if key in tudor.IDS else peartree
+            h, model = module.build(m, p, t, h, roof)
+            source, evidence = "Photo and height study", "Individual study"
+        elif key in terminus.IDS:
+            h, model = terminus.build(m, p, t, h, roof)
+            source, evidence = "EA and street study", "Individual study"
+        elif key in conversions.PROFILES:
+            if roof:
+                h = float(np.median(obs[2][obs[2] >= 1.8]))
+                source = "EA median"
+            conversions.build(m, p, h, eye, conversions.PROFILES[key])
+            model, evidence = "Converted office · retained grid", "Individual study"
+        elif study:
             h = study.build(m, p, h, t, eye)
             model = t.get("name") or "Landmark"
             source = "Architectural estimate"
@@ -303,7 +341,7 @@ def build(m, g, t, view, grid, index):
                 )
             else:
                 color, model, evidence = frontage(
-                    m, p, t, eye, shared, roof["eave"] if roof else h
+                    m, p, t, eye, shared, roof["eave"] if roof else h, ground
                 )
             if roof:
                 _pitch(
