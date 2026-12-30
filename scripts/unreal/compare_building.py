@@ -26,6 +26,8 @@ def arg(key, default):
 level = arg("Level", "Drive")
 study = arg("Study", "empress")
 dest = cf.DATA.parents[2] / "runs" / study
+if study == "centre" and "-CFAngles" in cmd:
+    dest = dest / "angles"
 out = dest / level
 if study == "finish" and "-CFShadowDetail" in cmd:
     out = out / "detail"

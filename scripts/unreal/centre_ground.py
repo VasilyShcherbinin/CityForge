@@ -1,4 +1,4 @@
-"""Limit changes to the bridge, retail entrance and new Guildhall steps."""
+"""Limit changes to the bridge, loading drive, retail entrance and new Guildhall steps."""
 
 import json
 from pathlib import Path
@@ -22,6 +22,7 @@ def build():
         for f in json.loads(drive.MAP.read_bytes())["features"]
     }
     link, _ = features.pop("way/250766284")
+    loading, _ = features.pop("way/146617573")
     water = sh.union_all(
         [g for g, t in features.values() if t.get("natural") == "water"]
     ).intersection(drive.FRAME)
@@ -60,6 +61,19 @@ def build():
     if roads < 20:
         raise ValueError("Check Westquay road " + str(roads))
     print(int(update.sum()), "cells reopened,", roads, "road cells")
+    region.fill(0)
+    drive.stamp(region, loading, 1)
+    y, x = np.nonzero(region)
+    across = (x / 2 + 0.25 - 2240 + 909.235) * (-0.079) + (
+        1600 - y / 2 - 0.25 - 1021.465
+    ) * 0.997
+    open_drive = (
+        (np.abs(across) < 2.24)
+        & (grid[y, x] == drive.SOLID)
+        & (revised[y, x] != drive.SOLID)
+    )
+    grid[y[open_drive], x[open_drive]] = revised[y[open_drive], x[open_drive]]
+    print(int(open_drive.sum()), "Vincents Walk cells reopened")
     region.fill(0)
     for beam in beams[gate]:
         drive.stamp(

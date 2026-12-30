@@ -14,6 +14,14 @@ import shapely as sh
 import trimesh
 from centre_cut import FLAT, OVERHEAD, cut, overhead
 from centre_details import cylinder, details, guildhall
+from centre_kiosk import kiosk
+from centre_large import plates, shopping
+from centre_link import link, ogle, thai
+from centre_newroad import newroad
+from centre_parade import parade
+from centre_pavilion import pavilion
+from centre_sections import SECTIONS, hanover, stepped
+from centre_terrace import terrace
 from finish_windows import openings
 from frontages import MODEL, REPORT
 from photo_mirror import flat_normals
@@ -204,9 +212,13 @@ def facade(m, r, e, wall, terrain, j):
     levels = max(1, min(int(e["floors"]), round(h / 2.55)))
     if j in (98, 109, 163, 164, 161, 89, 91, 16):
         levels = 3
-    if j in (26, 241):
+    if j == 174:
+        levels = 4
+    if j in (228, 229):
+        levels = 3
+    if j == 26:
         levels = 2
-    if j in (44, 68, 116, 210):
+    if j in (44, 68, 116, 210, 228, 157, 147, 149, 150, 152, 71, 87, 166):
         levels = 3
     if j in (169, 175):
         levels = 1
@@ -220,6 +232,8 @@ def facade(m, r, e, wall, terrain, j):
     frame = TRIM if classic or (shop and ident % 2) else METAL
     sill = STONE if classic else SLATE
     floor = min(h - 0.12, min(4.7, max(2.75, h / levels + 0.29))) if shop else 0
+    if j in (223, 224):
+        floor = 6.78
     if levels == 1 and shop:
         floor = min(h - 0.12, 4.4)
     thickness = max(0, min(0.96, z - terrain))
@@ -250,6 +264,12 @@ def facade(m, r, e, wall, terrain, j):
                 hue,
             )
         hue = {
+            50: (34, 31, 31),
+            174: (36, 37, 38),
+            181: (52, 60, 63),
+            182: (26, 26, 28),
+            197: (22, 48, 137),
+            229: (31, 35, 37),
             226: (28, 32, 34),
             68: (104, 101, 90),
             44: (47, 84, 126),
@@ -274,6 +294,8 @@ def facade(m, r, e, wall, terrain, j):
             145: "",
             175: "National Express",
             207: "Sharkeys",
+            204: "",
+            181: "Slug & Lettuce",
         }.get(j, name)
         if e.get("secondary"):
             signtext = ""
@@ -323,13 +345,108 @@ def facade(m, r, e, wall, terrain, j):
         if forward > 0.4:
             bar(0, 0.54, top, w, 0.65, fh, hue)
         letters(m, signtext, min(w, 14), z + top + fh * 0.57, fh * 0.78, forward)
-    count = levels - int(shop)
+    if j == 169:
+        # Service side on Portland Terrace. A single entrance interrupts
+        # the broad pale fascia rather than a continuous glazed shop.
+        for sign in (-1, 1):
+            span = (w - 11.6) / 2
+            bar(
+                sign * (5.8 + span / 2),
+                0.47,
+                -thickness,
+                span,
+                0.18,
+                4.69 + thickness,
+                TRIM,
+                "plain",
+            )
+            for dx in np.arange(6.4, w / 2, 3.05):
+                bar(sign * dx, 0.58, 0, 0.058, 0.05, 4.68, STONE)
+        bar(0, 0.51, 4.72, w, 0.26, 1.57, TRIM, "plain")
+        bar(0, 0.689, 4.75, 8.16, 0.14, 1.49, (71, 133, 46))
+        letters(m, "ASDA", 7.5, z + 5.49, 1.42, 0.79)
+    tailored = j in (161, 164, 166, 167, 171, 174, 181, 182, 204, 223, 224, 228, 229)
+    if tailored:
+        # Ribbon windows and panel spacing from the Above Bar research images.
+        panel = {
+            161: (159, 64, 54),
+            164: (71, 91, 128),
+            174: (185, 155, 122),
+            181: SLATE,
+            204: METAL,
+            223: (152, 143, 134),
+            224: (152, 143, 134),
+            229: (148, 72, 49),
+        }.get(j, TRIM)
+        if j == 171 and centre[1] < 1157:
+            panel = (141, 178, 187)
+        bar(
+            0,
+            0.179,
+            floor,
+            w - 0.02,
+            0.115,
+            h - floor - 0.16,
+            panel,
+            "brick" if j == 229 else "plain",
+        )
+        narrow = j in (174, 223, 224)
+        rows = levels - 1
+        for i in range(rows):
+            pitch = (h - floor) / rows
+            strip = (
+                j in (161, 164, 181, 182, 228)
+                or (j == 229 and i == 0)
+                or (j == 171 and centre[1] < 1157)
+            )
+            bays = 1 if strip else 3 if j in (174, 229) else 2 if narrow else 1
+            unit = w / bays
+            for k in range(bays):
+                x = (k - (bays - 1) / 2) * unit
+                span = unit * (
+                    0.92 if strip else 0.48 if narrow else 0.62 if bays > 1 else 0.72
+                )
+                bottom = floor + i * pitch + pitch * (0.12 if j == 182 else 0.23)
+                height = pitch * (0.79 if j == 182 else 0.60)
+                bar(x, 0.25, bottom, span, 0.052, height, (64, 82, 94), "glass")
+                n = (
+                    2
+                    if narrow
+                    else max(1, round(span / (0.69 if j in (166, 171) else 1.14)))
+                )
+                trim = METAL if j in (167, 204, 223, 224, 228) else TRIM
+                for u in np.linspace(x - span / 2, x + span / 2, n + 1):
+                    bar(u, 0.29, bottom, 0.067, 0.061, height, trim)
+                for v in (0, 0.74, 1):
+                    bar(x, 0.29, bottom + height * v, span + 0.07, 0.061, 0.067, trim)
+            if j in (181, 182) and (i == 0 or j == 182):
+                bar(0, 0.45, floor + i * pitch + 1.1, w, 0.064, 0.06, TRIM)
+                for x in np.linspace(-w / 2, w / 2, round(w / 0.15)):
+                    bar(x, 0.45, floor + i * pitch + 0.13, 0.027, 0.03, 0.97, TRIM)
+        for x in np.linspace(
+            -w / 2 + 0.063, w / 2 - 0.063, 5 if j in (161, 164, 167, 171) else 2
+        ):
+            bar(
+                x,
+                0.315,
+                floor,
+                0.085,
+                0.077,
+                h - floor,
+                METAL if j == 171 and centre[1] < 1157 else TRIM,
+            )
+        bar(0, 0.272, floor, w, 0.28, 0.126, SLATE)
+        bar(0, 0.272, h - 0.18, w, 0.28, 0.164, TRIM)
+        if j == 229:
+            for x in (-w / 2 + 0.19, w / 2 - 0.19):
+                bar(x, 0.288, 0, 0.29, 0.16, h * 0.65, TRIM)
+    count = 0 if tailored else levels - int(shop)
     if count > 0:
         pitch = (h - floor) / count
         n = max(1, round(w / (1.85 if ribbon else 2.42 if classic else 2.72)))
-        if j in (53, 16):
+        if j in (53, 16, 174):
             n = 3
-        if j == 21:
+        if j in (21, 76, 80):
             n = 2
         unit = (w - 0.22) / n
         for i in range(count):
@@ -426,23 +543,19 @@ def facade(m, r, e, wall, terrain, j):
 
 # Street end height and depth, in metres, from cross-sections of the EA grid.
 RISES = {
+    166: (10.49, 6.7),
     116: (10.15, 9.4),
     26: (6.7, 9),
-    89: (11.15, 8),
-    91: (11.1, 8),
-    161: (10.5, 7),
     35: (7.9, 7),
     37: (7.85, 7.8),
     38: (7.82, 8),
     41: (7.76, 12),
     51: (10.94, 8.6),
-    53: (11.12, 8.4),
     64: (13, 6.8),
     65: (12.75, 6.8),
     66: (12.86, 7),
     69: (10.98, 6.4),
     70: (11, 6.4),
-    71: (10.94, 12),
     98: (11.4, 14.7),
     100: (10.89, 12),
     109: (9.82, 9),
@@ -543,7 +656,38 @@ def main():
             e = dict(e, style="office", wall="white")
         if j == 57:
             e = dict(e, style="service")
-        if j == 216:
+        if j in (237, 196, 238):
+            e = dict(e, wall="red")
+        if j in (80, 161, 164, 166, 167, 171, 174, 181, 182, 193, 197, 224, 228, 229):
+            finish = {
+                80: "grey",
+                174: "red",
+                193: "red",
+                197: "red",
+                224: "grey",
+                228: "cream",
+                229: "red",
+            }
+            e = dict(e, wall=finish.get(j, "white"))
+        if j in (170, 176):
+            e = dict(e, wall="red")
+        if j == 14:
+            thai(m, r, letters)
+        elif j == 142:
+            ogle(m, r)
+        elif j in (49, 103):
+            shopping(m, r, j, letters)
+            record["replace"] = True
+        elif j == 188:
+            link(m, r)
+            record["replace"] = True
+        elif j == 52:
+            kiosk(m, r, letters)
+            record["replace"] = True
+        elif j == 209:
+            pavilion(m, r)
+            record["replace"] = True
+        elif j == 216:
             guildhall(m)
         elif j == 226:
             record.update(
@@ -570,7 +714,9 @@ def main():
         elif j in OVERHEAD:
             overhead(m, r, j)
             record["replace"] = True
-        elif e["style"] == "keep" or row["grade"] == "B" or j in (156, 160):
+        elif j not in SECTIONS and (
+            e["style"] == "keep" or row["grade"] == "B" or j in (156, 160)
+        ):
             record["retained"] = True
             continue
         else:
@@ -594,7 +740,35 @@ def main():
                     {54: 10.98, 67: 12.66, 174: 13.46, 210: 12.34, 206: 20.76}[j],
                     wall[5],
                 )
-            if j in FLAT:
+            if j in (186, 210):
+                plates(m, r, j)
+                record["replace"] = True
+                record["survey"] = True
+            if j in SECTIONS:
+                if j in (61, 160):
+                    a, b = np.array(r["outline"][0])[([0, 1] if j == 61 else [6, 7])]
+                    length = np.linalg.norm(b - a)
+                    wall = (
+                        1,
+                        (a + b) / 2,
+                        (b - a) / length,
+                        length,
+                        wall[4],
+                        r["ground"],
+                    )
+                wall = stepped(
+                    m,
+                    j,
+                    r,
+                    wall,
+                    COLOURS[e["wall"]],
+                    "brick" if e["wall"] in ("red", "brown", "buff") else "plain",
+                )
+                record["replace"] = True
+                record["section"] = SECTIONS[j]
+                if j == 61:
+                    hanover(m, r, scene, wall)
+            elif j in FLAT:
                 poly = sh.Polygon(r["outline"][0])
                 for tri in sh.get_parts(sh.constrained_delaunay_triangles(poly)):
                     m.poly(
@@ -605,7 +779,7 @@ def main():
                         SLATE,
                         "plain",
                     )
-            if j in RISES:
+            if j in RISES and j not in SECTIONS:
                 wall = rise(m, r, wall, j, e)
                 record["rise"] = RISES[j]
 
@@ -619,12 +793,19 @@ def main():
                     m, r, profile, (score, c, t, w, h - delta, z + delta), pavement, j
                 )
 
-            record.update(apply(wall, e))
+            if j in (170, 176):
+                parade(m, r, j, letters)
+            elif j in (235, 236, 238, 239, 240, 241):
+                terrace(m, r, j, letters)
+            elif j in (193, 194, 195, 196, 197):
+                newroad(m, r, j, letters)
+            elif j not in (61, 160):
+                record.update(apply(wall, e))
             if j in (0, 15):
                 for other in walls[1:]:
                     if other[2][1] < -0.64 and other[3] > 3.8:
                         apply(other, dict(e, secondary=True))
-            if j in (44, 54, 68, 94, 99, 106, 132, 145, 152, 163, 175, 199, 245):
+            if j in (171, 44, 54, 68, 94, 99, 106, 132, 145, 152, 163, 175, 199, 245):
                 for other in walls[1:]:
                     if (
                         other[2] @ wall[2] > 0.93

@@ -42,12 +42,12 @@ def scan():
         if row["fit"]["hits"] < 8:
             margin = 0.35
             inner = site.buffer(-margin)
-        xy, _, obs = rc.samples(inner, heights, terrain)
+        xy, absolute, obs = rc.samples(inner, heights, terrain)
         # Eight survey replacements supersede their original release meshes.
         if (k in survey) != (j in {17, 54, 55, 67, 174, 186, 206, 210}):
             raise ValueError("Unexpected Survey03 coverage " + k)
         pts = []
-        if k in survey:
+        if k in survey and not edits[k].get("survey"):
             pts.append(survey[k])
         elif not edits[k].get("replace"):
             for name, (start, end) in r["faces"].items():
@@ -55,10 +55,7 @@ def scan():
                     "Foundations",
                     "District_Balconies",
                     "District_Balustrades",
-                ) or (
-                    j in (14, 16, 26, 73, 89, 91, 116, 161)
-                    and name == "District_Roof_tiles"
-                ):
+                ) or (j in (26, 116) and name == "District_Roof_tiles"):
                     continue
                 mesh = scene.geometry[name]
                 pts.append(
@@ -70,6 +67,8 @@ def scan():
         m = rc.metrics(top - r["ground"], obs)
         stats[k] = {
             "inset": margin,
+            "absolute": rc.metrics(top, absolute),
+            "terrain_span_m": round(float(np.ptp(absolute - obs)), 2),
             **m,
             "pass": bool(
                 m["hits"] >= 8

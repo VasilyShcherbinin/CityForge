@@ -85,8 +85,12 @@ def build():
         c = a.static_mesh_component
         original = c.static_mesh
         mat = c.get_material(0)
-        # Existing UE5.9 import dropped four degenerate faces across these two chunks.
-        loss = {"CF_Outer_plain_01": 1, "CF_Outer_plain_02": 3}.get(label, 0)
+        # Existing UE5.9 import dropped five faces across these three parent chunks.
+        loss = {
+            "CF_Outer_plain_01": 1,
+            "CF_Outer_plain_02": 3,
+            "CF_Outer_stone_00": 1,
+        }.get(label, 0)
         if (
             original.get_name() != item["replaces"]
             or original.get_num_triangles(0)

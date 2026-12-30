@@ -7,11 +7,12 @@ from pathlib import Path
 
 import export
 import numpy as np
+from centre_sections import SECTIONS
 from exclude_union import DATA, array, face_keys, matching
 from photo_mirror import SAVED, read, rewrite
 
-OVERHEAD = {82, 143, 154, 168}
-FLAT = {14, 16, 26, 73, 89, 91, 116, 161}
+OVERHEAD = {82, 127, 143, 154, 168}
+FLAT = {26, 116}
 
 
 def cut(scene, rows, originals, out):
@@ -20,6 +21,10 @@ def cut(scene, rows, originals, out):
         for role, (i, k) in originals[row["id"]]["faces"].items():
             if (
                 j not in OVERHEAD
+                and not (
+                    (j in SECTIONS or j in (49, 52, 103, 188, 209))
+                    and role != "Foundations"
+                )
                 and role not in ("District_Balconies", "District_Balustrades")
                 and not (j in FLAT and role == "District_Roof_tiles")
             ):
@@ -31,6 +36,29 @@ def cut(scene, rows, originals, out):
     boundary = np.load(SAVED / "Urban/boundary.npz")["tri"]
     mask = np.load(Path("runs/centre/entrance.npy"))
     desired.append(boundary[mask].astype("f") * 100)
+    # The old horizontal plant slabs protrude through the new heights.
+    relief = np.load(SAVED / "Urban/relief.npz")["tri"]
+    blocks = read(SAVED / "Urban/relief.json")
+    offset = 0
+    retired = {rows[j]["id"] for j in (123, 166, 170, 209)}
+    if not retired <= blocks.keys():
+        raise ValueError("Roof inventory changed")
+    for key, slabs in blocks.items():
+        size = 30 * len(slabs)
+        if key in retired:
+            pts = relief[offset : offset + size]
+            for slab, tri in zip(slabs, pts.reshape(-1, 30, 3, 3), strict=True):
+                if not np.allclose(
+                    tri[:2, :, :2].mean(axis=(0, 1)),
+                    np.mean(slab["xy"], axis=0),
+                    rtol=0,
+                    atol=0.002,
+                ):
+                    raise ValueError(key)
+            desired.append(pts * 100)
+        offset += size
+    if offset != len(relief):
+        raise ValueError("Relief count")
     target = np.concatenate(desired)
     lo, hi = target.min((0, 1)), target.max((0, 1))
     expected = face_keys(target)
@@ -48,7 +76,7 @@ def cut(scene, rows, originals, out):
     removed = Counter()
     changes = []
     for actor, (name, _, _) in active.items():
-        if not actor.startswith("SM_CF_Boundary_") and (
+        if not actor.startswith(("SM_CF_Boundary_", "SM_CF_Relief_")) and (
             not actor.startswith("CF_Outer_")
             or actor.split("_")[2]
             not in {
@@ -79,14 +107,64 @@ def cut(scene, rows, originals, out):
             changes.append(change)
     if expected != removed:
         raise ValueError((expected.total(), removed.total()))
+    # Survey03 separately replaced two IDs. Its FBXs have per-ID face ranges.
+    folder = SAVED / "Survey"
+    spans = read(folder / "index.json")
+    prior = np.load(folder / "sites.npz")
+    for item in read(folder / "manifest.json")["files"]:
+        indices = []
+        path = folder / item["file"]
+        if export.digest(path) != item["sha256"]:
+            raise ValueError(path)
+        raw = path.read_bytes()
+        xyz = array(raw, "Vertices").reshape(-1, 3, 3)
+        for j in (186, 210):
+            key = rows[j]["id"]
+            faces = spans[key]["faces"]
+            if item["role"] not in faces:
+                continue
+            a, b = faces[item["role"]]
+            start = 0
+            for role, (lo, hi) in faces.items():
+                if role == item["role"]:
+                    break
+                start += hi - lo
+            if not np.allclose(
+                xyz[a:b] / 100, prior[key][start : start + b - a], rtol=0, atol=0.00015
+            ):
+                raise ValueError((j, item["role"]))
+            indices.extend(range(a, b))
+        if indices:
+            result = rewrite(
+                folder, item, raw, xyz, indices, out, retire=True, windows=windows
+            )
+            if active[result["actor"]][0] != result["replaces"]:
+                raise ValueError(item["file"])
+            changes.append(result)
     (out / "replaced.json").write_text(json.dumps(changes, indent=1))
 
 
 def overhead(m, r, j):
     z = r["ground"]
+    if j == 127:
+        # The east road elevation spans a loading entrance on Vincents Walk.
+        a, b = np.array(r["outline"][0][:2])
+        t = b - a
+        m.angles.append((math.atan2(t[1], t[0]), *((a + b) / 2)))
+        m.box(0, 3.14, z + 3.67, 5.22, 6.29, 4.14, (127, 80, 59), "brick")
+        m.box(0, 3.14, z + 3.56, 5.28, 6.32, 0.13, (167, 162, 150), "plain")
+        m.box(0, 3.14, z + 7.8, 5.29, 6.4, 0.11, (86, 84, 80), "paint")
+        for x in (-1.18, 1.18):
+            m.box(x, 0, z + 4.68, 1.56, 0.16, 1.98, (218, 210, 181), "paint")
+            m.box(x, -0.09, z + 4.82, 1.33, 0.063, 1.71, (54, 79, 91), "glass")
+            m.box(x, -0.125, z + 4.82, 0.073, 0.03, 1.71, (218, 210, 181), "paint")
+        for x in (-2.45, 2.45):
+            m.box(x, 3.14, z - 0.51, 0.33, 6.29, 4.16, (128, 78, 57), "brick")
+        m.angles.pop()
+        return
     if j == 143:
         m.angles.append((0.159, -1143.6, 1068))
-        m.box(0, 0, z + 4.12, 16, 12.4, 0.54, (39, 93, 155), "paint")
+        m.box(0, 0, z + 4.12, 16.5, 13.4, 0.54, (39, 93, 155), "paint")
         m.box(-4, 0, z - 0.2, 3.8, 5.2, 4.34, (69, 98, 114), "glass")
         for x in (-7.25, 0, 7.25):
             for y in (-4.6, 4.6):
@@ -118,6 +196,6 @@ def overhead(m, r, j):
         for u in np.linspace(0.32 - width / 2, width / 2 - 0.32, round(width / 3) + 1):
             m.box(u, 0.16, z - 0.8, 0.095, 0.1, height + 0.8, (61, 70, 71), "paint")
         if j == 168:
-            m.box(0, 0.09, z + 0.46, 6.7, 0.34, 0.13, (86, 99, 110), "paint")
+            m.box(0, 0.09, z + 0.46, 6.7, 0.34, 0.13, (148, 49, 45), "paint")
             m.box(-4, 0, z + 0.31, 0.09, 1.61, 1.81, (91, 110, 119), "glass")
         m.angles.pop()

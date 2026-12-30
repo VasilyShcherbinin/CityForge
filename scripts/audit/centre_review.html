@@ -7,17 +7,18 @@ main{display:grid;grid-template-columns:minmax(0,2fr) minmax(280px,1fr);gap:2vw}
 article{background:#18262c;padding:20px;border-top:3px solid #72d2bd}article p{margin:12px 0 19px}label,#status{font-size:12px;text-transform:uppercase;letter-spacing:1.6px;color:#7addc2}figure{position:relative;margin:0;aspect-ratio:4/3}img{display:block;position:absolute;width:100%;height:100%}#cut{position:absolute;top:0;bottom:0;width:2px;background:white}figure span{position:absolute;top:12px;background:#12191cd9;padding:5px 11px;left:10px}figure span+span{left:auto;right:10px}#slider{width:100%;accent-color:#7addc2;padding:0;margin:14px 0}footer{justify-content:space-between}details{margin:18px 0}summary{cursor:pointer}
 @media(max-width:850px){main{display:block}}
 </style>
-<header><div><label>CityForge &nbsp; / &nbsp; Southampton</label><h1>City Centre</h1></div><div id="totals"></div><a id="audit">Full building audit</a></header>
+<header><div><label>CityForge &nbsp; / &nbsp; Southampton</label><h1>City Centre</h1></div><div id="totals"></div><a href="index.html">All 246</a><a href="followup.html">Follow-up 90</a><a href="angles.html">Additional views</a><a id="audit">Full building audit</a></header>
 <nav><input type="search" id="search" placeholder="Address, street or ID" aria-label="Search">
 <select id="grade" aria-label="Grade"><option value="">All grades</option><option value="C">Approximate</option><option value="B">Recognisable</option></select>
 <select id="scope" aria-label="Photo coverage"><option value="">All photos</option><option>direct</option><option>group</option><option>aerial</option></select>
+<select id="issue" aria-label="Roof status"><option value="">All roofs</option><option value="flag">Roof review</option><option value="fixed">Now passing</option></select>
 <select id="site" aria-label="Building"></select><button id="prev">Previous</button><button id="next">Next</button></nav>
 <main><div><figure><img id="after" alt="Revised Unreal view"><img id="before" alt="Previous Unreal view"><div id="cut"></div><span>Before</span><span>After</span></figure>
 <input id="slider" aria-label="Reveal earlier view" type="range" min="0" max="100" value="38"><footer><a id="old">Open before</a><small id="camera"></small><a id="new">Open after</a></footer></div>
 <article><div id="status"></div><h2 id="title"></h2><small id="identity"></small><p id="reason"></p>
 <label id="basis"></label><p id="description"></p>
 <a target="_blank" rel="noopener" id="ref">View photographic evidence</a><p><small id="credit"></small></p>
-<label>Limits of evidence</label><p id="limits"></p><details><summary>Survey and first trial</summary><p id="roof"></p><p id="first"></p></details>
+<label>Limits of evidence</label><p id="limits"></p><p id="roof"></p><details><summary>Earlier reviews</summary><p id="first"></p></details>
 <a id="map">Locate in the quality map</a></article></main>
 <script id="data" type="application/json">__DATA__</script>
 <script>
@@ -41,12 +42,12 @@ function show(){
 }
 function update(){
  const selected=location.hash.slice(1),term=$('search').value.toLowerCase()
- const matches=rows.filter(r=>(!$('grade').value||r.grade===$('grade').value)&&(!$('scope').value||r.evidence.scope===$('scope').value)&&[r.title,r.id,r.street,r.address].join(' ').toLowerCase().includes(term))
+ const matches=rows.filter(r=>(!$('grade').value||r.grade===$('grade').value)&&(!$('scope').value||r.evidence.scope===$('scope').value)&&(!$('issue').value||r.roofStatus===$('issue').value)&&[r.camera,r.title,r.id,r.street,r.address].join(' ').toLowerCase().includes(term))
  $('site').replaceChildren(...matches.map(r=>new Option(r.camera+' / '+r.title,r.id,false,r.id===selected)))
  if(!matches.length)$('site').add(new Option('No results',''))
  show()
 }
-for(const id of ['search','grade','scope'])$(id).oninput=update
+for(const id of ['search','grade','scope','issue'])$(id).oninput=update
 $('site').onchange=show
 function move(d){const s=$('site');s.selectedIndex=(s.selectedIndex+d+s.length)%s.length;show()}
 $('next').onclick=()=>move(1)

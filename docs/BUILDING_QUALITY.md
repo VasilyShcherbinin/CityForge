@@ -1,6 +1,6 @@
 # Southampton building quality
 
-The [City Centre study](../studies/city-centre/README.md) records 246 provisional Recognisable grades. Open [246 paired views](../runs/centre/index.html) or the [citywide map](../runs/quality/SurveyCentre06/index.html). Use the City Centre filters to find all 246 sites, 43 aerial assessments or 50 roof checks that need follow-up.
+The [City Centre study](../studies/city-centre/README.md) records 246 provisional Recognisable grades. Open [246 paired views](../runs/centre/index.html) or the [citywide map](../runs/quality/SurveyCentre10/index.html). Use the City Centre filters to find all 246 sites, 10 aerial assessments or 9 outstanding roof checks. The [90 follow-up comparisons](../runs/centre/followup.html) and [additional views](../runs/centre/angles.html) use the previous City Centre build as their baseline.
 
 [Ocean Village](OCEAN_VILLAGE.md) covers the original marina and its approaches in [SurveyVillage03](../runs/quality/SurveyVillage03/index.html#way/185004148). [Compare 78 views](../runs/village/index.html) and inspect the aerial references and eight additional roof judgements separately.
 

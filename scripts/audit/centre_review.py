@@ -12,6 +12,7 @@ import quality
 from realm_review import captures
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "unreal"))
+from centre_followup import measure, publish_followup, research
 from centre_roofs import SAVED
 from centre_views import AUDIT, BASE, OUT, STUDY, read, sites
 
@@ -81,6 +82,8 @@ def verify(level):
         },
     }
     (dest / "verified.json").write_text(json.dumps(report, indent=1))
+    for f in ("roofs.json", "poses.json"):
+        (dest / f).write_bytes((OUT / f).read_bytes())
     print(
         "Verified",
         len(views),
@@ -109,6 +112,13 @@ def publish(level, views):
     if selected != read(OUT / "selection.json"):
         raise ValueError("Selection changed")
     refs = merge("")
+    studies = research(refs)
+    prior = read(STUDY / "screen06.json")
+    revised = read(STUDY / "revision.json")
+    if set(prior) != set(revised) or set(studies) | {
+        k for k, d in prior.items() if not d["passed"]
+    } != set(prior):
+        raise ValueError("Review coverage")
     first = merge("-check")
     decisions = merge("-final")
     notes = STUDY / "followup.json"
@@ -129,7 +139,9 @@ def publish(level, views):
         trial = first[k]
         r = city[k]
         g = decisions[k]["grade"]
-        reason = decisions[k]["note"]
+        reason = revised.get(k, decisions[k]["note"])
+        if k in studies:
+            trial += " SurveyCentre06. " + studies[k]["review"]
         if (
             g not in ("B", "C")
             or not reason.strip()
@@ -145,6 +157,15 @@ def publish(level, views):
             measurement += " Roof screen unresolved."
         if g == "B" and not roof.get("pass"):
             measurement += " Recognition based on the visible form."
+        if k in prior:
+            measurement = measure(prior[k], roof)
+        status = (
+            "flag"
+            if not roof["pass"]
+            else "fixed"
+            if k in prior and not prior[k]["passed"]
+            else "stable"
+        )
         updated = {"comparison", "reference", "centre"}
         if g == "C":
             updated.add("centreOpen")
@@ -164,7 +185,15 @@ def publish(level, views):
         items.append(
             dict(
                 id=k,
-                title=r["name"] or r["address"] or r["street"],
+                title={
+                    "C014": "11 Castle Way (former Taste of Thailand)",
+                    "C052": "Bluestar travel shop",
+                    "C127": "Vincents Walk loading entrance",
+                    "C176": "Prudential Assurance Buildings",
+                    "C188": "Emily Davies halls connector",
+                    "C209": "East Park Pavilion",
+                    "C214": "Civic Centre tower footprint",
+                }.get(pose["name"], r["name"] or r["address"] or r["street"]),
                 address=r["address"],
                 street=r["street"],
                 grade=g,
@@ -172,6 +201,7 @@ def publish(level, views):
                 first=trial,
                 evidence=ref,
                 roof=measurement,
+                roofStatus=status,
                 camera=pose["name"],
                 **view,
             )
@@ -183,6 +213,7 @@ def publish(level, views):
     payload = json.dumps({"level": level, "rows": items}, allow_nan=False)
     (OUT / "comparison.json").write_text(payload)
     template = Path(__file__).with_name("centre_review.html").read_text(encoding="utf8")
+    publish_followup(level, items, template, roofs)
     (OUT / "index.html").write_text(
         template.replace("__DATA__", payload.replace("<", r"\u003c")), encoding="utf8"
     )
