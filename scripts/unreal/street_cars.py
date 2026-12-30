@@ -14,8 +14,12 @@ WHITE = (229, 235, 236)
 RED = (157, 12, 18)
 
 
-def make_car(index):
-    """Return role -> (triangle soup, per-face sRGB colours) for variants 0-5."""
+def make_car(index, *, split_wheels=False):
+    """Build a street vehicle, optionally keeping the drivetrain groups separate.
+
+    The split version leaves wheel positions in chassis space, and the plates
+    blank for the detailed drive car registration.
+    """
     kind = index % 3
     paint = [
         (161, 28, 36),
@@ -248,7 +252,7 @@ def make_car(index):
             (sign * (length / 2 + 0.029), 0, plate_z),
             (0.012, 0.52, 0.111),
         )
-        for j in range(7):
+        for j in range(0 if split_wheels else 7):
             y = (j - 3) * 0.063 + (0.021 if j > 3 else 0)
             for offset in (-0.016, 0.016):
                 box(
@@ -397,9 +401,14 @@ def make_car(index):
             (0.012, 0.159, 0.067),
         )
 
+    groups = {"Chassis": (panels, colours)}
     # Tyres have an elliptical shoulder, separate rim lip, hub, spokes and brake.
     for cx in wheel_x:
         for side in (-1, 1):
+            if split_wheels:
+                panels, colours = defaultdict(list), defaultdict(list)
+                key = ("F" if cx > 0 else "R") + ("L" if side > 0 else "R")
+                groups[key] = (panels, colours)
             edge = half - 0.023
 
             def torus(role, color, section, count=32, edge=edge, side=side, cx=cx):
@@ -479,6 +488,12 @@ def make_car(index):
                     (0.012, 0.008, 0.012),
                     t,
                 )
+    if split_wheels:
+        return {name: _assemble(*parts) for name, parts in groups.items()}
+    return _assemble(panels, colours)
+
+
+def _assemble(panels, colours):
     result = {}
     for role, faces in panels.items():
         xyz = np.concatenate(faces)

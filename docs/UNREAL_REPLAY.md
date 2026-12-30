@@ -2,6 +2,8 @@
 
 Use this branch with the generated data in the [v2 release](https://github.com/VasilyShcherbinin/CityForge/releases/tag/southampton-ue-v2). Run PowerShell from a clean checkout of the integration commit. The installer refuses to overwrite existing destinations. Keep the CityForge editor closed during batch jobs. The separate SouthamptonMap editor can stay open. Batch jobs disable their own MCP listener.
 
+On this branch, [build the CityForgeDrive module](UNREAL_DRIVE.md#rebuild) before the first editor launch. The optional driving map comes after CityDetail.
+
 ## Stage and verify
 
 ```powershell

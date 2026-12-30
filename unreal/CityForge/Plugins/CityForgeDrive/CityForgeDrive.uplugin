@@ -1,0 +1,13 @@
+{
+    "FileVersion": 3,
+    "Version": 1,
+    "VersionName": "1.0",
+    "FriendlyName": "CityForge Drive",
+    "Description": "Drive the Southampton street survey in Play or standalone.",
+    "Category": "Gameplay",
+    "EnabledByDefault": true,
+    "CanContainContent": false,
+    "Modules": [
+        { "Name": "CityForgeDrive", "Type": "Runtime", "LoadingPhase": "Default" }
+    ]
+}
