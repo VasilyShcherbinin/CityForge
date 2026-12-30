@@ -1,5 +1,7 @@
 # Southampton City Centre
 
+See the [Civic Centre tower correction](tower.md) for the revised silhouette and Havelock Road entrance, [paired renders](../../runs/tower/index.html) and [updated city audit](../../runs/quality/SurveyTower02/index.html).
+
 The [Westquay and City Centre landmark study](precinct.md) includes [photograph comparisons](../../runs/precinct/photos.html), [24 pairs of Unreal captures](../../runs/precinct/index.html) and an [updated building audit](../../runs/quality/SurveyPrecinct03/index.html).
 
 [Building comparisons](../../runs/centre/index.html) | [District CSV](../../runs/centre/buildings.csv) | [City audit](../../runs/quality/SurveyCentre10/index.html) | [Verification record](../../runs/centre/SurveyCentre10/verified.json)

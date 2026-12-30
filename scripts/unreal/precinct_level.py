@@ -1,4 +1,4 @@
-"""Apply the precinct layer to a fresh copy of SurveyGrove04 in UE."""
+"""Apply a precinct or Civic Centre tower layer to a fresh UE map."""
 
 import json
 import re
@@ -15,15 +15,17 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from surface_graph import Graph, mp, props, verified
 
 project = cf.DATA.parent
-out = project.parents[1] / "runs/precinct"
-src = project / "Saved/Precinct"
-base = "SurveyGrove04"
+tower = "-CFStudy=tower" in ue.SystemLibrary.get_command_line().split()
+study = "Tower" if tower else "Precinct"
+out = project.parents[1] / "runs" / study.lower()
+src = project / "Saved" / study
+base = "SurveyPrecinct03" if tower else "SurveyGrove04"
 level = next(
     x.split("=")[1]
     for x in ue.SystemLibrary.get_command_line().split()
     if x.startswith("-CFLevel=")
 )
-if not re.fullmatch("SurveyPrecinct[A-Za-z0-9]+", level):
+if not re.fullmatch(rf"Survey{study}[A-Za-z0-9]+", level):
     raise ValueError(level)
 root = "/Game/CityForge/" + level
 
@@ -132,13 +134,16 @@ def build():
     if not street.level.save_current_level():
         raise RuntimeError(level)
     content = project / "Content/CityForge"
-    shutil.copyfile(out / "ground.bin", content / level / "ground.bin")
+    shutil.copyfile(
+        (src if tower else out) / "ground.bin", content / level / "ground.bin"
+    )
     dest = out / level
     dest.mkdir(exist_ok=True)
     (dest / "expected.json").write_text(json.dumps(changes, indent=2))
     shutil.copyfile(src / "manifest.json", dest / "manifest.json")
-    shutil.copyfile(src / "obstacles.json", dest / "obstacles.json")
-    ue.log("Precinct saved " + level)
+    if not tower:
+        shutil.copyfile(src / "obstacles.json", dest / "obstacles.json")
+    ue.log(study + " saved " + level)
 
 
 build()

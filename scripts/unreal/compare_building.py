@@ -29,7 +29,7 @@ dest = cf.DATA.parents[2] / "runs" / study
 if study in ("centre", "portrait") and "-CFAngles" in cmd:
     dest = dest / "angles"
 out = dest / level
-if study in ("portrait", "grove", "precinct"):
+if study in ("portrait", "grove", "precinct", "tower"):
     study = "benchmark"  # Share exposure, capture timing and scene inventory.
 if study == "finish" and "-CFShadowDetail" in cmd:
     out = out / "detail"
@@ -45,6 +45,8 @@ if not street.level.load_level(f"/Game/CityForge/{level}/L_{level}"):
     raise RuntimeError(level)
 editor = ue.get_editor_subsystem(ue.UnrealEditorSubsystem)
 world = editor.get_editor_world()
+if world.get_name() != "L_" + level:
+    raise RuntimeError(f"Unexpected world {world.get_name()} for {level}")
 if study in (
     "finish",
     "realm",

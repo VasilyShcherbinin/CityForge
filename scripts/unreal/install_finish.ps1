@@ -1,7 +1,7 @@
 # Verify the installed parent, deploy a new level, and optionally switch the existing shortcut.
 param(
     [Parameter(Mandatory)][string]$Project,
-    [ValidatePattern('^Survey(Finish|Realm|Tide|Photo|Fronts|Autumn|Areas|Centre|Benchmark|Portrait|Grove|Precinct)[A-Za-z0-9]+$')][string]$Level='SurveyFinish03',
+    [ValidatePattern('^Survey(Finish|Realm|Tide|Photo|Fronts|Autumn|Areas|Centre|Benchmark|Portrait|Grove|Precinct|Tower)[A-Za-z0-9]+$')][string]$Level='SurveyFinish03',
     [switch]$CheckDrive,
     [switch]$UpdateShortcut
 )
@@ -15,11 +15,17 @@ $study='finish'
 $expected=34
 $views=20
 $parents=@('SurveyVillage03','Survey03','Quay03')
-if($Level -like 'SurveyPrecinct*'){
+if($Level -like 'SurveyPrecinct*' -or $Level -like 'SurveyTower*'){
     $study='precinct'
     $parents+=@('SurveyFinish03','SurveyRealm03','SurveyTide03','SurveyFronts01','SurveyAutumn03','SurveyAreas03','SurveyCentre10','SurveyBenchmark04','SurveyPortrait02','SurveyGrove04')
     $expected=19
     $views=24
+    if($Level -like 'SurveyTower*'){
+        $study='tower'
+        $parents+='SurveyPrecinct03'
+        $expected=9
+        $views=8
+    }
 }
 if($Level -like 'SurveyGrove*'){
     $study='grove'
@@ -95,7 +101,7 @@ $dest="$target/$maps/$Level"
 $existing=Test-Path -LiteralPath $dest
 foreach ($entry in $report.files){
     $rel=$entry.name
-    if($rel -notmatch '^(?:ground\.bin|L_Survey(?:Finish|Realm|Tide|Photo|Fronts|Autumn|Areas|Centre|Benchmark|Portrait|Grove|Precinct)[a-zA-Z0-9]+\.umap|(?:Meshes|Materials|Textures)/[a-zA-Z0-9_]+\.uasset)$'){throw "Unexpected path $rel"}
+    if($rel -notmatch '^(?:ground\.bin|L_Survey(?:Finish|Realm|Tide|Photo|Fronts|Autumn|Areas|Centre|Benchmark|Portrait|Grove|Precinct|Tower)[a-zA-Z0-9]+\.umap|(?:Meshes|Materials|Textures)/[a-zA-Z0-9_]+\.uasset)$'){throw "Unexpected path $rel"}
     if ((Get-FileHash "$source/$maps/$Level/$rel").Hash -ne $entry.sha256){throw "Stale source $rel"}
     if ($existing -and (Get-FileHash "$dest/$rel").Hash -ne $entry.sha256){throw "Existing target differs $rel"}
 }
@@ -115,7 +121,7 @@ if ($CheckDrive -or $UpdateShortcut) {
     $prefix='"'+$projectFile+'" '
     if (!$link.Arguments.StartsWith($prefix)){throw 'Unexpected target project'}
     $current=$link.Arguments.Substring($prefix.Length)
-    if ($current -notmatch '^(/Game/CityForge/(SurveyVillage03|Survey(?:Finish|Realm|Tide|Photo|Fronts|Autumn|Areas|Centre|Benchmark|Portrait|Grove|Precinct)[A-Za-z0-9]+)/L_\2) -game '){throw 'Unexpected current shortcut'}
+    if ($current -notmatch '^(/Game/CityForge/(SurveyVillage03|Survey(?:Finish|Realm|Tide|Photo|Fronts|Autumn|Areas|Centre|Benchmark|Portrait|Grove|Precinct|Tower)[A-Za-z0-9]+)/L_\2) -game '){throw 'Unexpected current shortcut'}
     $from=$Matches[1]
     $to="/Game/CityForge/$Level/L_$Level"
     $options=$link.Arguments.Replace($from,$to)
