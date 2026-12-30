@@ -10,7 +10,7 @@ DEMO = ROOT.parents[1] / "demo/ocean-village"
 
 
 def read(path):
-    return json.loads(path.read_text())
+    return json.loads(path.read_bytes())
 
 
 def digest(path):

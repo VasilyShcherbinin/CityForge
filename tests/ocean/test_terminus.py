@@ -17,7 +17,7 @@ def test_terminus():
             translate(sh.geometry.shape(f["geometry"]), -442960, -110840),
             dict(f["properties"], osm_id=f["id"]),
         )
-        for f in json.loads((profiles.DATA / "itchen.geojson").read_text())["features"]
+        for f in json.loads((profiles.DATA / "itchen.geojson").read_bytes())["features"]
         if f["id"] in terminus.IDS
     }
     assert sites.keys() == terminus.IDS

@@ -13,7 +13,7 @@ from cityforge.scene.details import Assembly
 
 
 def test_peartree_elevations():
-    features = json.loads((profiles.DATA / "itchen.geojson").read_text())["features"]
+    features = json.loads((profiles.DATA / "itchen.geojson").read_bytes())["features"]
     grid = np.load(profiles.DATA / "profiles.npz")["heights"]
     sites = {
         f["id"]: translate(sh.geometry.shape(f["geometry"]), -442960, -110840)

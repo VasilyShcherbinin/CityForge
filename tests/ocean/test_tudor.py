@@ -12,7 +12,7 @@ from cityforge.scene.details import Assembly
 def test_museum_frontage():
     row = next(
         f
-        for f in json.loads((profiles.DATA / "itchen.geojson").read_text())["features"]
+        for f in json.loads((profiles.DATA / "itchen.geojson").read_bytes())["features"]
         if f["id"] in tudor.IDS
     )
     (p,) = polygons(translate(sh.geometry.shape(row["geometry"]), -442960, -110840))

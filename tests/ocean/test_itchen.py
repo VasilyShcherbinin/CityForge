@@ -28,7 +28,7 @@ def features():
             translate(sh.geometry.shape(f["geometry"]), -442960, -110840),
             f["properties"],
         )
-        for f in json.loads(MAP.read_text())["features"]
+        for f in json.loads(MAP.read_bytes())["features"]
     }
 
 
