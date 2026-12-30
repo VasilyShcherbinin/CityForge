@@ -57,8 +57,8 @@ def set_props(obj, **options):
     return obj
 
 
-def load_asset(ue, path, item, mesh=False):
-    source = DATA / item["file"]
+def load_asset(ue, path, item, mesh=False, folder=DATA):
+    source = folder / item["file"]
     task = set_props(
         ue.AssetImportTask(),
         filename=str(source),

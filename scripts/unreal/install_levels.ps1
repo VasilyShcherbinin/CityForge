@@ -1,13 +1,20 @@
-# Copy only the three reviewed levels and their generated assets, preserving package paths.
-param([Parameter(Mandatory)][string]$Project)
+# Copy reviewed levels and their generated assets, preserving package paths.
+param([Parameter(Mandatory)][string]$Project, [switch]$StreetOnly)
 $ErrorActionPreference = "Stop"
 $target = Get-Item -LiteralPath $Project
 if ($target.Extension -ne ".uproject") { throw "Expected a .uproject file" }
 $source = (Resolve-Path "$PSScriptRoot\..\..\unreal\CityForge\Content\CityForge").Path
 $dest = Join-Path $target.DirectoryName "Content\CityForge"
-if (Test-Path -LiteralPath $dest) { throw "Existing CityForge folder in target project" }
-$files = foreach ($level in "Marina","Southampton","ClearDay") {
-    if (!(Test-Path "$source\$level\L_$level.umap")) { throw "Missing map $level" }
+$folders = "Marina","Southampton","ClearDay"
+if ($StreetOnly) {
+    $folders = "StreetAssets","StreetLife"
+    foreach ($base in "Southampton","ClearDay") {
+        if (!(Test-Path "$dest\$base\L_$base.umap")) { throw "Install $base first" }
+    }
+} elseif (Test-Path -LiteralPath $dest) { throw "Existing CityForge folder in target project" }
+$files = foreach ($level in $folders) {
+    if (Test-Path -LiteralPath "$dest\$level") { throw "Existing destination $level" }
+    if ($level -ne "StreetAssets" -and !(Test-Path "$source\$level\L_$level.umap")) { throw "Missing map $level" }
     Get-ChildItem "$source\$level" -Recurse -File | Where-Object { $_.Extension -in ".uasset",".umap" }
 }
 foreach ($file in $files) {

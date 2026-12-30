@@ -20,25 +20,43 @@ a{color:#86d9cb}nav{margin-top:16px}
 <header><div><small>CITYFORGE &nbsp; / &nbsp; SOUTHAMPTON V2</small><h1>Architectural review</h1></div>
 <select id="view" aria-label="Viewpoint"></select></header>
 <nav><select id="source" aria-label="Left image"><option value="Southampton">Unreal baseline</option><option value="browser">Browser reference</option></select>
-<small>Drag to compare · Use arrow keys on the slider</small><b>ClearDay · UE 5.9</b></nav>
+<small>Drag to compare · Use arrow keys on the slider</small>
+<select id="result" aria-label="Right image"><option value="ClearDay">ClearDay · UE 5.9</option><option value="StreetLife">StreetLife · UE 5.9</option></select></nav>
 <figure><img id="after" alt="ClearDay"><img id="top" alt="Reference"><i></i></figure>
 <input aria-label="Reference image coverage" type="range" min="0" max="100" value="50">
 <footer><span>Map © OpenStreetMap contributors · ODbL &nbsp; / &nbsp; Elevation © Environment Agency 2022 · OGL v3</span>
-<a href="UNREAL_REPORT.md">Review notes</a></footer>
+<a href="UNREAL_STREETS.md">StreetLife notes</a><a href="UNREAL_REPORT.md">Baseline report</a></footer>
 <script>
 const view=document.querySelector('#view'), source=document.querySelector('#source'), slider=document.querySelector('input');
+const result=document.querySelector('#result');
 const names='Hotel Marina Basin Centre SouthWestern Terminus Portcullis SolentSky StMarys Stadium StadiumEast Tudor Wyndham Victoria PearTree'.split(' ');
 for(const name of names)view.add(new Option(name.replace(/([a-z])([A-Z])/g,'$1 $2'),name));
 function show(){
  const root='../unreal/CityForge/Saved/Review/', file=view.value+'.png';
- document.querySelector('#after').src=root+'ClearDay/'+file;
- document.querySelector('#top').src=(source.value==='browser'?'../runs/v2/browser/View_':root+'Southampton/')+file;
+ document.querySelector('#after').src=root+result.value+'/'+file;
+ document.querySelector('#after').alt=result.value;
+ document.querySelector('#top').src=(source.value==='browser'?'../runs/v2/browser/View_':root+source.value+'/')+file;
 }
+function selectResult(){
+ if(result.value==='StreetLife'){
+   if(source.options.length===2)source.add(new Option('ClearDay','ClearDay'));
+   source.value='ClearDay';
+ }else if(source.options.length===3){
+   source.remove(2);
+   source.value='Southampton';
+ }
+ show();
+}
+result.onchange=selectResult;
 view.onchange=source.onchange=show;
 slider.oninput=()=>{
  document.querySelector('#top').style.clipPath='inset(0 '+(100-slider.value)+'% 0 0)';
  document.querySelector('i').style.left=slider.value+'%';
 };
-show();
+if(location.hash==='#street'){
+ result.value='StreetLife';
+ view.value='Terminus';
+}
+selectResult();
 </script>
 </html>

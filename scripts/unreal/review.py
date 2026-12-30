@@ -14,6 +14,7 @@ day = next((arg.split("=", 1)[1] for arg in args if arg.startswith("-CFDay=")), 
 if day is not None and not re.fullmatch("[A-Za-z][A-Za-z0-9_]*", day):
     raise ValueError(day)
 full = bool(day) or "-CFFull" in args
+street = "-CFStreet" in args
 name = day or ("Southampton" if full else "Marina")
 root = "/Game/CityForge/" + name
 out = cf.DATA.parent / "Saved" / "Review" / name
@@ -25,6 +26,12 @@ def audit():
     files, maps = cf.check(full=full)
     items = ue.get_editor_subsystem(ue.EditorActorSubsystem).get_all_level_actors()
     meshes = {a.get_actor_label(): a for a in items if isinstance(a, ue.StaticMeshActor)}
+    if street:
+        import cityforge_street
+
+        cityforge_street.audit(items, out)
+        files = [f for f in files if f["role"] != "garden"]
+        meshes = {k: a for k, a in meshes.items() if k.startswith("CF_")}
     if len(meshes) != len(files):
         raise ValueError("Unexpected mesh count")
     api = ue.get_editor_subsystem(ue.StaticMeshEditorSubsystem)
@@ -111,7 +118,11 @@ def tick(dt):
         finish()
 
 
-if "-CFBuild" in args and day:
+if "-CFBuild" in args and street and day:
+    import cityforge_street
+    cityforge_street.prepare()
+    cityforge_street.build(day)
+elif "-CFBuild" in args and day:
     import cityforge_daylight
     cityforge_daylight.build(day)
 elif "-CFBuild" in args:
@@ -124,6 +135,11 @@ else:
     queue = ["Marina", "Hotel", "Basin"]
     if full:
         queue += sorted(set(cameras) - set(queue))
+    for option in args:
+        if option.startswith("-CFViews="):
+            queue = option.split("=", 1)[1].split(",")
+            if not set(queue).issubset(cameras):
+                raise ValueError(queue)
     started = time.monotonic() + 6
     current = task = None
     samples = []
