@@ -1,0 +1,44 @@
+﻿<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CityForge · Southampton review</title>
+<style>
+body{margin:auto;max-width:1440px;padding:2vw;background:#0b171e;color:#ecf4f6;font:16px/1.5 system-ui}
+header,footer,nav{display:flex;align-items:center;justify-content:space-between;gap:1em;flex-wrap:wrap}
+h1{font-size:clamp(20px,3vw,35px);letter-spacing:-.035em;margin:0}
+small,footer{color:#9ab2ba;font-size:14px}
+select,button{background:#19333f;color:white;border:1px solid #446371;border-radius:6px;padding:8px;font:inherit}
+button,select,input{cursor:pointer}
+figure{position:relative;margin:1em 0;aspect-ratio:16/9;background:#142631}
+img{width:100%;position:absolute;inset:0}
+#top{clip-path:inset(0 50% 0 0)}
+i{position:absolute;left:50%;top:0;bottom:0;width:2px;background:white;box-shadow:0 0 4px #0009}
+input{width:100%;accent-color:#6cdec9;margin:0 0 12px}
+a{color:#86d9cb}nav{margin-top:16px}
+</style>
+<header><div><small>CITYFORGE &nbsp; / &nbsp; SOUTHAMPTON V2</small><h1>Architectural review</h1></div>
+<select id="view" aria-label="Viewpoint"></select></header>
+<nav><select id="source" aria-label="Left image"><option value="Southampton">Unreal baseline</option><option value="browser">Browser reference</option></select>
+<small>Drag to compare · Use arrow keys on the slider</small><b>ClearDay · UE 5.9</b></nav>
+<figure><img id="after" alt="ClearDay"><img id="top" alt="Reference"><i></i></figure>
+<input aria-label="Reference image coverage" type="range" min="0" max="100" value="50">
+<footer><span>Map © OpenStreetMap contributors · ODbL &nbsp; / &nbsp; Elevation © Environment Agency 2022 · OGL v3</span>
+<a href="UNREAL_REPORT.md">Review notes</a></footer>
+<script>
+const view=document.querySelector('#view'), source=document.querySelector('#source'), slider=document.querySelector('input');
+const names='Hotel Marina Basin Centre SouthWestern Terminus Portcullis SolentSky StMarys Stadium StadiumEast Tudor Wyndham Victoria PearTree'.split(' ');
+for(const name of names)view.add(new Option(name.replace(/([a-z])([A-Z])/g,'$1 $2'),name));
+function show(){
+ const root='../unreal/CityForge/Saved/Review/', file=view.value+'.png';
+ document.querySelector('#after').src=root+'ClearDay/'+file;
+ document.querySelector('#top').src=(source.value==='browser'?'../runs/v2/browser/View_':root+'Southampton/')+file;
+}
+view.onchange=source.onchange=show;
+slider.oninput=()=>{
+ document.querySelector('#top').style.clipPath='inset(0 '+(100-slider.value)+'% 0 0)';
+ document.querySelector('i').style.left=slider.value+'%';
+};
+show();
+</script>
+</html>
