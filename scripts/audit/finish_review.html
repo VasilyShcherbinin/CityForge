@@ -39,9 +39,9 @@ td:first-child,th:first-child{text-align:left}th{color:#82dfd7;font-weight:500}t
 <script>
 const data=__DATA__;
 const el=id=>document.getElementById(id), cam=el('cam'), split=el('split'), detail=el('detail');
-const names={Approach:'Canute Road / approach',Parade:'Canute Road / east',Frontage:'Canute Road / pavement',Corner:'Ocean Way junction',Ocean:'Ocean Way',Promenade:'Admirals promenade',Seating:'Quayside benches',Basin:'Alexandra Quay',Parking:'Ocean Way / parking',Gardens:'Ocean Way / courtyard',ChannelRoad:'Channel Way',Close:'Atlantic Close / road',PacificRoad:'Pacific Close / road',Shore:'Ocean Way / south',Canute:'Canute Road',CanuteAngle:'Canute • oblique',CanuteClose:'Canute • windows',Atlantic:'Atlantic Close',Pacific:'Pacific Close',Admirals:'Admirals Quay',Harbour:'Harbour Hotel',Channel:'Channel Way',OceanWay:'Ocean Way',Aerial:'Ocean Village • aerial',Roofs:'Marina • roofs',Doors:'Atlantic • entrances',HotelCorner:'Hotel corner'};
+const names={Itchen:'Itchen panorama',Waterline:'Waterline / Admirals Quay',HarbourFront:'Harbour Hotel / east',Pontoon:'Sheltered berth',Marina:'Ocean Village / high view',Trees:'Pacific Close / trees',Edge:'Ocean Way / lawn',Verge:'Ocean Way / verge',Canopy:'Canute Road / tree canopy',Approach:'Canute Road / approach',Parade:'Canute Road / east',Frontage:'Canute Road / pavement',Corner:'Ocean Way junction',Ocean:'Ocean Way',Promenade:'Admirals promenade',Seating:'Quayside benches',Basin:'Alexandra Quay',Parking:'Ocean Way / parking',Gardens:'Ocean Way / courtyard',ChannelRoad:'Channel Way',Close:'Atlantic Close / road',PacificRoad:'Pacific Close / road',Shore:'Ocean Way / south',Canute:'Canute Road',CanuteAngle:'Canute • oblique',CanuteClose:'Canute • windows',Atlantic:'Atlantic Close',Pacific:'Pacific Close',Admirals:'Admirals Quay',Harbour:'Harbour Hotel',Channel:'Channel Way',OceanWay:'Ocean Way',Aerial:'Ocean Village • aerial',Roofs:'Marina • roofs',Doors:'Atlantic • entrances',HotelCorner:'Hotel corner'};
 for(const v of data.views)cam.add(new Option(names[v.name]||v.name,v.name));
-cam.value=data.street?'Promenade':'CanuteAngle';
+cam.value=data.plants?'HarbourFront':data.street?'Promenade':'CanuteAngle';
 function show(){
  const i=cam.selectedIndex, v=data.views[i], sharp=detail.checked;
  el('count').textContent=(i+1)+' / '+data.views.length;
@@ -53,14 +53,21 @@ function show(){
 cam.onchange=detail.onchange=show;
 for(const [id,d] of [['prev',-1],['next',1]])el(id).onclick=()=>{cam.selectedIndex=(cam.selectedIndex+d+cam.length)%cam.length;show()};
 split.oninput=()=>{el('left').style.clipPath='inset(0 '+(100-split.value)+'% 0 0)';el('boundary').style.left=split.value+'%'};
-if(data.street){
+if(data.plants){
+ document.title='Ocean Village / Light, water and planting';
+ el('pass').textContent='Pass 3 / Light, water and planting';
+ detail.parentElement.hidden=true;
+ el('left').alt='Pass 2';el('right').alt='Pass 3';
+ const p=data.plants;
+ el('changes').textContent='The water responds to shelter near boats, pontoons and quays. Cloud shadows and height fog affect distant contrast. The new planting includes '+p.Tussock+' grass clumps, '+p.Border+' perennial groups and '+p.Shrub+' shrubs. Positions are illustrative. Water heights, traffic and building shapes are unchanged.';
+}else if(data.street){
  document.title='Ocean Village / Street study';
  el('pass').textContent='Pass 2 / Streets and waterfront';
  detail.parentElement.hidden=true;
  el('left').alt='Pass 1';el('right').alt='Pass 2';
  el('changes').textContent='The new layout adds '+data.street.Car+' parked cars, '+data.street.Person+' pedestrians, '+data.street.Tree+' trees and '+data.street.Planter+' planted containers. Look for new quay seating, grilles, dropped kerbs, paving and road markings. People and cars are static. Individual placements and markings are inferred.';
 }else el('panels').textContent=data.panels.toLocaleString('en-GB');
-const b=data.bench.Streets||data.bench.Materials;
+const b=data.bench.Waterfront||data.bench.Streets||data.bench.Materials;
 el('platform').textContent=b.hardware.gpu+' · '+b.views.Canute.viewport_px.join(' × ')+' viewport · '+data.level;
 for(const name of Object.keys(b.views))for(const [label,bench] of Object.entries(data.bench)){
  const v=bench.views[name], row=el('rows').insertRow();

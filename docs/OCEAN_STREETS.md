@@ -1,6 +1,6 @@
 # Ocean Village streets and waterfront
 
-**Drive Southampton** opens `/Game/CityForge/SurveyRealm03/L_SurveyRealm03` in SouthamptonMap. The driving route starts on Canute Road. Head east towards the Ocean Way junction and turn right to approach the marina. Use the comparison viewer for pedestrian-only quays.
+**Drive Southampton** now opens [Pass 3](OCEAN_TIDE.md). Pass 2 remains available at `/Game/CityForge/SurveyRealm03/L_SurveyRealm03` in SouthamptonMap. The driving route starts on Canute Road. Head east towards the Ocean Way junction and turn right to approach the marina. Use the comparison viewer for pedestrian-only quays.
 
 [Compare 22 Unreal views](../runs/realm/index.html) · [Three street comparisons](../runs/realm/before-after.png) · [Placements and source IDs](../runs/realm/placements.json) · [Verified packages](../runs/realm/SurveyRealm03/verified.json)
 
@@ -75,4 +75,4 @@ $project = "$HOME/Documents/Unreal Projects/SouthamptonMap/SouthamptonMap.uproje
 powershell.exe -ExecutionPolicy Bypass -File scripts/unreal/install_finish.ps1 -Project $project -Level SurveyRealm04 -CheckDrive
 ```
 
-Use `-UpdateShortcut` to verify the drive and switch the link. The [saved Pass 1 shortcut](../runs/realm/SurveyRealm03/Original%20Drive%20Southampton.lnk) opens the previous map. Copy it back to the desktop as **Drive Southampton.lnk** to revert. Generated editor packages, local photographs, renders, profiles and caches stay outside Git.
+Use `-UpdateShortcut` to verify the drive and switch the link. The [saved Pass 1 shortcut](../runs/realm/SurveyRealm03/Original%20Drive%20Southampton.lnk) opens the previous map. Copy it back to the desktop as **Drive Southampton.lnk** to return to Pass 1. Generated editor packages, local photographs, renders, profiles and caches stay outside Git.

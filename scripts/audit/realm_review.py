@@ -15,6 +15,28 @@ BASE = "SurveyFinish03"
 CONTENT = PROJECT / "Content/CityForge"
 
 
+def captures(out, base, level):
+    views = []
+    for cam in read(out / "poses.json"):
+        v = {"name": cam["name"]}
+        for key, rev in [("before", base), ("after", level)]:
+            path = out / rev / (cam["name"] + ".png")
+            with Image.open(path) as im:
+                if (
+                    im.size != tuple(cam["size"])
+                    or im.convert("L").getextrema()[1] < 65
+                ):
+                    raise ValueError(path)
+            v[key] = path.relative_to(out).as_posix()
+            v[key + "_hash"] = digest(path)
+        if v["before_hash"] == v["after_hash"]:
+            raise ValueError("Duplicate capture")
+        views.append(v)
+    if len(views) != 22:
+        raise ValueError("Camera count")
+    return views
+
+
 def check(level):
     if not re.fullmatch("SurveyRealm[A-Za-z0-9]+", level):
         raise ValueError(level)
@@ -87,24 +109,7 @@ def check(level):
         or not np.isin(a[:n][changed], [0, 3]).all()
     ):
         raise ValueError("Road or terrain altered")
-    views = []
-    for cam in read(OUT / "poses.json"):
-        v = {"name": cam["name"]}
-        for key, rev in [("before", BASE), ("after", level)]:
-            path = OUT / rev / (cam["name"] + ".png")
-            with Image.open(path) as im:
-                if (
-                    im.size != tuple(cam["size"])
-                    or im.convert("L").getextrema()[1] < 65
-                ):
-                    raise ValueError(path)
-            v[key] = path.relative_to(OUT).as_posix()
-            v[key + "_hash"] = digest(path)
-        if v["before_hash"] == v["after_hash"]:
-            raise ValueError("Duplicate capture")
-        views.append(v)
-    if len(views) != 22:
-        raise ValueError("Camera count")
+    views = captures(OUT, BASE, level)
     summary = {
         "level": level,
         "views": views,

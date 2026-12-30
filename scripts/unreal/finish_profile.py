@@ -19,7 +19,9 @@ FRAMES = 180
 SAVED = cf.DATA.parent / "Saved"
 CSV = SAVED / "Profiling/CSV"
 ROOT = cf.DATA.parents[2] / (
-    "runs/realm"
+    "runs/tide"
+    if "-CFStudy=tide" in ue.SystemLibrary.get_command_line().split()
+    else "runs/realm"
     if "-CFStudy=realm" in ue.SystemLibrary.get_command_line().split()
     else "runs/finish"
 )

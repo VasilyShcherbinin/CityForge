@@ -1,6 +1,6 @@
 # Ocean Village materials and glazing
 
-**Drive Southampton** now opens [Pass 2](OCEAN_STREETS.md). Pass 1 remains available at `/Game/CityForge/SurveyFinish03/L_SurveyFinish03` in SouthamptonMap. The [building register](OCEAN_VILLAGE.md) stays on SurveyVillage03. Building grades, vehicle controls and starting location are unchanged.
+**Drive Southampton** now opens [Pass 3](OCEAN_TIDE.md), built on [Pass 2](OCEAN_STREETS.md). Pass 1 remains available at `/Game/CityForge/SurveyFinish03/L_SurveyFinish03` in SouthamptonMap. The [building register](OCEAN_VILLAGE.md) stays on SurveyVillage03. Building grades, vehicle controls and starting location are unchanged.
 
 [Compare 20 camera positions](../runs/finish/index.html) · [Three paired street views](../runs/finish/before-after.png) · [Inspect the verified files](../runs/finish/SurveyFinish03/verified.json)
 
@@ -54,4 +54,4 @@ $project = "$HOME/Documents/Unreal Projects/SouthamptonMap/SouthamptonMap.uproje
 powershell.exe -ExecutionPolicy Bypass -File scripts/unreal/install_finish.ps1 -Project $project -Level SurveyFinish04 -CheckDrive
 ```
 
-Review the images first. Use `-UpdateShortcut` to repeat the standalone check, back up the existing drive link and select the new revision. To go back two revisions, open [the saved SurveyVillage03 shortcut](../runs/finish/SurveyFinish03/Original%20Drive%20Southampton.lnk) or copy it back to the desktop as **Drive Southampton.lnk**. Generated content, FBXs, captures and logs stay local.
+Review the images first. Use `-UpdateShortcut` to repeat the standalone check, back up the existing drive link and select the new revision. To return to SurveyVillage03, open [the saved SurveyVillage03 shortcut](../runs/finish/SurveyFinish03/Original%20Drive%20Southampton.lnk) or copy it back to the desktop as **Drive Southampton.lnk**. Generated content, FBXs, captures and logs stay local.

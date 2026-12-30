@@ -41,7 +41,7 @@ if not street.level.load_level(f"/Game/CityForge/{level}/L_{level}"):
     raise RuntimeError(level)
 editor = ue.get_editor_subsystem(ue.UnrealEditorSubsystem)
 world = editor.get_editor_world()
-if study in ("finish", "realm"):
+if study in ("finish", "realm", "tide"):
     inventory = {}
     for actor in street.actors.get_all_level_actors():
         if not isinstance(actor, ue.StaticMeshActor):
@@ -54,7 +54,16 @@ if study in ("finish", "realm"):
             c.get_material(0).get_path_name(),
             c.static_mesh.get_num_triangles(0),
         ]
-    if study == "realm":
+    if study == "tide":
+        import sys
+
+        sys.path.insert(0, str(Path(__file__).resolve().parent))
+        import tide_sky
+
+        (out / "sky.json").write_text(
+            json.dumps(tide_sky.state(street.actors), indent=2)
+        )
+    if study in ("realm", "tide"):
         inst = {}
         for a in street.actors.get_all_level_actors():
             h = a.get_component_by_class(ue.HierarchicalInstancedStaticMeshComponent)
@@ -151,7 +160,7 @@ def tick(dt):
             return
         if elapsed < (
             1.3
-            if study in ("village", "finish", "realm")
+            if study in ("village", "finish", "realm", "tide")
             else 1.65
             if study == "suspects"
             else 3

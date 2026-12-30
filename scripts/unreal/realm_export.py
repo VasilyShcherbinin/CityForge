@@ -9,15 +9,12 @@ import numpy as np
 import realm_props
 
 
-def main():
+def export_assets(assets, out, *, wind=False):
     bpy.ops.wm.read_factory_settings(use_empty=True)
     bpy.context.scene.unit_settings.system = "METRIC"
     bpy.context.scene.unit_settings.scale_length = 0.01
-    out = Path("unreal/CityForge/Saved/Realm").resolve()
     out.mkdir(exist_ok=True)
-    assets = realm_props.assets()
-    with np.load("runs/realm/street.npz") as data:
-        assets["Street"] = {r: (data[r], data[r + "_rgb"]) for r in ["cast", "paving"]}
+    prefix = "SM_T" if out.name == "Tide" else "SM_R"
     manifest = []
     for group, parts in assets.items():
         for role, (tri, rgb) in parts.items():
@@ -28,7 +25,10 @@ def main():
             rgba[:, :, :3] = np.where(
                 col <= 0.04045, col / 12.92, ((col + 0.055) / 1.055) ** 2.4
             )[:, None, :]
-            file = out / f"SM_R_{group}_{role}.fbx"
+            if wind:
+                # Per-vertex root weighting for the plant wind material.
+                rgba[:, :, 3] = np.clip(tri[:, :, 2] / 0.85, 0, 1)
+            file = out / f"{prefix}_{group}_{role}.fbx"
             # Paving samples world coordinates. Local UVs only define a
             # consistent tangent frame, including on narrow terrain cuts.
             uv = None
@@ -39,7 +39,15 @@ def main():
             )
             manifest.append(dict(record, group=group))
     (out / "manifest.json").write_text(json.dumps(manifest, indent=2))
-    print("Realm assets", len(manifest))
+    print(out.name, "assets", len(manifest))
+
+
+def main():
+    out = Path("unreal/CityForge/Saved/Realm").resolve()
+    assets = realm_props.assets()
+    with np.load("runs/realm/street.npz") as data:
+        assets["Street"] = {r: (data[r], data[r + "_rgb"]) for r in ["cast", "paving"]}
+    export_assets(assets, out)
 
 
 if __name__ == "__main__":

@@ -66,9 +66,9 @@ class Graph:
             **kw,
         )
 
-    def custom(self, name, params):
+    def custom(self, name, params, *, family="finish"):
         inputs = [props(ue.CustomInput(), input_name=k) for k in params]
-        code = (shaders / ("finish_" + name + ".hlsl")).read_text(encoding="utf8")
+        code = (shaders / (family + "_" + name + ".hlsl")).read_text(encoding="utf8")
         n = self.node(
             "Custom", -395, 0, description=name.title(), code=code, inputs=inputs
         )

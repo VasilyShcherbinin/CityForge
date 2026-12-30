@@ -4,8 +4,9 @@ import {readFileSync} from "node:fs"
 import {pathToFileURL} from "node:url"
 import {chromium} from "../../runs/v2/node_modules/playwright-core/index.mjs"
 
-const realm=process.argv.includes("--realm")
-const root=realm?"runs/realm/":"runs/finish/"
+const tide=process.argv.includes("--tide")
+const realm=tide||process.argv.includes("--realm")
+const root=tide?"runs/tide/":realm?"runs/realm/":"runs/finish/"
 const url=pathToFileURL(root+"index.html").href
 const browser=await chromium.launch({channel:"chrome",headless:true})
 try {
@@ -38,17 +39,17 @@ try {
   await page.keyboard.press("Home")
   assert.equal(await page.locator("#boundary").evaluate(e=>e.style.left),"0%")
   assert.deepEqual(errors,[])
-  await page.evaluate(async realm=>{
+  await page.evaluate(async ({realm,tide})=>{
     const section=document.createElement("section")
     section.style.cssText="width:1600px;padding:20px 22px;display:grid;grid-template-columns:1fr 1fr;gap:8px;font:600 24px system-ui"
     document.body.replaceChildren(section)
-    for(const text of (realm?["Ocean Village   /   Pass 1","Pass 2   /   Streets and waterfront"]:["Ocean Village   /   Before","After   /   Materials and glazing"])){
+    for(const text of (tide?["Ocean Village   /   Pass 2","Pass 3   /   Light, water and planting"]:realm?["Ocean Village   /   Pass 1","Pass 2   /   Streets and waterfront"]:["Ocean Village   /   Before","After   /   Materials and glazing"])){
       const h=document.createElement("div")
       h.textContent=text
       h.style.cssText="color:#82dfd7;padding:4px 0 12px"
       section.append(h)
     }
-    for(const [id,label] of (realm?[["Approach","Canute Road"],["Promenade","Admirals Quay"],["Parking","Ocean Way"]]:[["CanuteAngle","Canute Road"],["Masonry","Brick and mortar"],["Atlantic","Atlantic Close"]])){
+    for(const [id,label] of (tide?[["HarbourFront","Harbour Hotel"],["Edge","Ocean Way"],["Waterline","Admirals Quay"]]:realm?[["Approach","Canute Road"],["Promenade","Admirals Quay"],["Parking","Ocean Way"]]:[["CanuteAngle","Canute Road"],["Masonry","Brick and mortar"],["Atlantic","Atlantic Close"]])){
       const view=data.views.find(v=>v.name===id)
       for(const phase of ["before","after"]){
         const box=document.createElement("div"), img=new Image()
@@ -67,7 +68,7 @@ try {
         section.append(box)
       }
     }
-  },realm)
+  },{realm,tide})
   await page.locator("section").screenshot({path:root+"before-after.png"})
   console.log("Verified",realm?44:60,"images, slider, camera navigation and performance rows")
 } finally {await browser.close()}
