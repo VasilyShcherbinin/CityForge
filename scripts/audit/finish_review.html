@@ -21,7 +21,7 @@ td:first-child,th:first-child{text-align:left}th{color:#82dfd7;font-weight:500}t
 @media(max-width:630px){.bar{gap:5px}button,select{padding:6px}nav{gap:8px}.badge{font-size:11px;top:6px}#hint{display:none}}
 </style>
 <main>
-<header><div><small>CityForge / Southampton</small><h1>Ocean Village</h1></div><p>Materials &amp; glazing &nbsp; / &nbsp; Unreal Engine 5.9</p></header>
+<header><div><small>CityForge / Southampton</small><h1>Ocean Village</h1></div><p><span id="pass">Materials &amp; glazing</span> &nbsp; / &nbsp; Unreal Engine 5.9</p></header>
 <nav><div class="bar"><button id="prev" aria-label="Previous camera">←</button><select id="cam" aria-label="Camera"></select><button id="next" aria-label="Next camera">→</button><span class="num" id="count"></span></div>
 <label><input type="checkbox" id="detail"> Preview finer shadows</label></nav>
 <div id="stage">
@@ -31,17 +31,17 @@ td:first-child,th:first-child{text-align:left}th{color:#82dfd7;font-weight:500}t
 </div>
 <div class="links"><a target="_blank" id="before">Open original ↗</a><p id="hint">Drag across the image to compare</p><a target="_blank" id="after">Open revision ↗</a></div>
 <p id="note"></p>
-<article><h2>What changed</h2><p>Brick, stone, painted walls and roof finishes use new surface shading. <span id="panels"></span> glazing panels have opening coordinates for simulated rooms, blinds and curtains. The interiors are inferred. The underlying building shapes, road network and survey grades are unchanged.</p></article>
+<article><h2>What changed</h2><p id="changes">Brick, stone, painted walls and roof finishes use new surface shading. <span id="panels"></span> glazing panels have opening coordinates for simulated rooms, blinds and curtains. The interiors are inferred. The underlying building shapes, road network and survey grades are unchanged.</p></article>
 <article><h2>Frame timings</h2><p id="platform"></p>
 <div style="overflow:auto"><table><thead><tr><th>Camera</th><th>Pass</th><th>Median ms</th><th>95th % ms</th><th>GPU ms</th><th>Peak local MB</th></tr></thead><tbody id="rows"></tbody></table></div>
-<p>UE editor game view, 180 frames of gentle camera movement per sample. Results describe these warm samples only. See the project report for the slower initial run and measurement limits. Driving, startup and full-screen performance may differ.</p></article>
+<p>UE editor game view, 180 frames of gentle camera movement per sample. Results describe these warm samples only. See the project report for measurement limits. Driving, startup and full-screen performance may differ.</p></article>
 </main>
 <script>
 const data=__DATA__;
 const el=id=>document.getElementById(id), cam=el('cam'), split=el('split'), detail=el('detail');
-const names={Canute:'Canute Road',CanuteAngle:'Canute • oblique',CanuteClose:'Canute • windows',Atlantic:'Atlantic Close',Pacific:'Pacific Close',Admirals:'Admirals Quay',Harbour:'Harbour Hotel',Channel:'Channel Way',OceanWay:'Ocean Way',Aerial:'Ocean Village • aerial',Roofs:'Marina • roofs',Doors:'Atlantic • entrances',HotelCorner:'Hotel corner'};
+const names={Approach:'Canute Road / approach',Parade:'Canute Road / east',Frontage:'Canute Road / pavement',Corner:'Ocean Way junction',Ocean:'Ocean Way',Promenade:'Admirals promenade',Seating:'Quayside benches',Basin:'Alexandra Quay',Parking:'Ocean Way / parking',Gardens:'Ocean Way / courtyard',ChannelRoad:'Channel Way',Close:'Atlantic Close / road',PacificRoad:'Pacific Close / road',Shore:'Ocean Way / south',Canute:'Canute Road',CanuteAngle:'Canute • oblique',CanuteClose:'Canute • windows',Atlantic:'Atlantic Close',Pacific:'Pacific Close',Admirals:'Admirals Quay',Harbour:'Harbour Hotel',Channel:'Channel Way',OceanWay:'Ocean Way',Aerial:'Ocean Village • aerial',Roofs:'Marina • roofs',Doors:'Atlantic • entrances',HotelCorner:'Hotel corner'};
 for(const v of data.views)cam.add(new Option(names[v.name]||v.name,v.name));
-cam.value='CanuteAngle';
+cam.value=data.street?'Promenade':'CanuteAngle';
 function show(){
  const i=cam.selectedIndex, v=data.views[i], sharp=detail.checked;
  el('count').textContent=(i+1)+' / '+data.views.length;
@@ -53,8 +53,14 @@ function show(){
 cam.onchange=detail.onchange=show;
 for(const [id,d] of [['prev',-1],['next',1]])el(id).onclick=()=>{cam.selectedIndex=(cam.selectedIndex+d+cam.length)%cam.length;show()};
 split.oninput=()=>{el('left').style.clipPath='inset(0 '+(100-split.value)+'% 0 0)';el('boundary').style.left=split.value+'%'};
-el('panels').textContent=data.panels.toLocaleString('en-GB');
-const b=data.bench.Materials;
+if(data.street){
+ document.title='Ocean Village / Street study';
+ el('pass').textContent='Pass 2 / Streets and waterfront';
+ detail.parentElement.hidden=true;
+ el('left').alt='Pass 1';el('right').alt='Pass 2';
+ el('changes').textContent='The new layout adds '+data.street.Car+' parked cars, '+data.street.Person+' pedestrians, '+data.street.Tree+' trees and '+data.street.Planter+' planted containers. Look for new quay seating, grilles, dropped kerbs, paving and road markings. People and cars are static. Individual placements and markings are inferred.';
+}else el('panels').textContent=data.panels.toLocaleString('en-GB');
+const b=data.bench.Streets||data.bench.Materials;
 el('platform').textContent=b.hardware.gpu+' · '+b.views.Canute.viewport_px.join(' × ')+' viewport · '+data.level;
 for(const name of Object.keys(b.views))for(const [label,bench] of Object.entries(data.bench)){
  const v=bench.views[name], row=el('rows').insertRow();

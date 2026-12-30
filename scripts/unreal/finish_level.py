@@ -1,19 +1,18 @@
 """UE 5.9 editor. Isolate the material pass from the source driving map."""
 
-import hashlib
 import json
 import re
 import shutil
+import sys
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 import cityforge_import as cf
 import cityforge_street as street
+from surface_graph import Graph, textures, verified
 
 import unreal as ue
 
-lib = ue.MaterialEditingLibrary
-tools = ue.AssetToolsHelpers.get_asset_tools()
-props = cf.set_props
 db = street.db
 mp = ue.MaterialProperty
 parent = "SurveyVillage03"
@@ -30,85 +29,10 @@ out = project.parents[1] / "runs/finish"
 folder = out / level
 folder.mkdir(exist_ok=True)
 sources = project / "Saved/Finish"
-shaders = Path(__file__).parent
-
-
-def verified(path, record):
-    file = path / record["file"]
-    if hashlib.sha256(file.read_bytes()).hexdigest() != record["sha256"]:
-        raise ValueError(file)
-
-
-def textures():
-    maps = out / "maps"
-    manifest = json.loads((maps / "manifest.json").read_bytes())
-    result = {}
-    for item in manifest["files"]:
-        verified(maps, item)
-        kind = item["kind"]
-        tex = cf.load_asset(ue, root + "/Textures", item, folder=maps)
-        mode = {"Normal": "TC_NORMALMAP", "Mask": "TC_MASKS", "Color": "TC_DEFAULT"}[
-            kind
-        ]
-        props(
-            tex,
-            srgb=kind == "Color",
-            compression_settings=getattr(ue.TextureCompressionSettings, mode),
-        )
-        if not db.save_loaded_asset(tex, False):
-            raise RuntimeError(item["file"])
-        result[item["role"], kind] = tex
-    if len(result) != 18:
-        raise ValueError("Incomplete PBR set")
-    return result
-
-
-class Graph:
-    def __init__(self, role):
-        self.mat = tools.create_asset(
-            "M_F_" + role, root + "/Materials", ue.Material, ue.MaterialFactoryNew()
-        )
-        props(self.mat, two_sided=True)
-        self.row = 0
-
-    def node(self, kind, x=-1040, y=None, **kw):
-        if y is None:
-            y = self.row
-            self.row += 260
-        return props(
-            lib.create_material_expression(
-                self.mat, getattr(ue, "MaterialExpression" + kind), x, y
-            ),
-            **kw,
-        )
-
-    def custom(self, name, params):
-        inputs = [props(ue.CustomInput(), input_name=k) for k in params]
-        code = (shaders / ("finish_" + name + ".hlsl")).read_text(encoding="utf8")
-        n = self.node(
-            "Custom", -395, 0, description=name.title(), code=code, inputs=inputs
-        )
-        for key, (src, pin) in params.items():
-            if not lib.connect_material_expressions(src, pin, n, key):
-                raise ValueError("Custom input " + key)
-        return n
-
-    def output(self, prop, node, pin=""):
-        if not lib.connect_material_property(node, pin, prop):
-            raise RuntimeError(str(prop))
-
-    def scalar(self, prop, value):
-        self.output(prop, self.node("Constant", -380, r=value))
-
-    def done(self):
-        lib.recompile_material(self.mat)
-        if not db.save_loaded_asset(self.mat, False):
-            raise ValueError(self.mat.get_name())
-        return self.mat
 
 
 def glass():
-    m = Graph("glass")
+    m = Graph(root, "glass")
     params = {
         "Tint": (m.node("VertexColor"), ""),
         "Eye": (m.node("CameraVectorWS"), ""),
@@ -124,7 +48,7 @@ def glass():
 
 
 def solid(role, maps):
-    m = Graph(role)
+    m = Graph(root, role)
     key = {"plain": "stone", "paint": "stone", "slate": "tile"}.get(role, role)
 
     def sample(kind, stype):
@@ -175,7 +99,7 @@ def build():
     manifest = json.loads((sources / "manifest.json").read_bytes())
     replacements = {f["actor"]: f for f in manifest["files"]}
     materials = {"glass": glass()}
-    maps = textures()
+    maps = textures(root, out, 18)
     changes = {}
     for a in street.actors.get_all_level_actors():
         if not isinstance(a, ue.StaticMeshActor):

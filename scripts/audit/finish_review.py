@@ -115,18 +115,18 @@ def check(level):
     return summary
 
 
-def publish(summary):
-    dest = OUT / summary["level"]
+def publish(summary, out=OUT, profiles=None):
+    dest = out / summary["level"]
     runs = {}
-    for label, path in [
+    for label, path in profiles or [
         ("Original", OUT / BASE / "perf-repeat.json"),
         ("Materials", dest / "perf-street.json"),
         ("Detailed shadows", dest / "perf-detail.json"),
     ]:
         bench = read(path)
-        if bench["poses_sha256"] != digest(OUT / "poses.json"):
+        if bench["poses_sha256"] != digest(out / "poses.json"):
             raise ValueError("Different viewpoints")
-        reference = runs.get("Original", bench)
+        reference = next(iter(runs.values()), bench)
         if (
             bench["level"] != path.parent.name
             or bench["hardware"] != reference["hardware"]
@@ -149,7 +149,7 @@ def publish(summary):
         runs[label] = bench
     template = Path(__file__).with_name("finish_review.html").read_text(encoding="utf8")
     data = json.dumps({**summary, "bench": runs}, ensure_ascii=False, allow_nan=False)
-    (OUT / "index.html").write_text(
+    (out / "index.html").write_text(
         template.replace("__DATA__", data.replace("<", r"\u003c")), encoding="utf8"
     )
 

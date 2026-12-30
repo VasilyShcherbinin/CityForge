@@ -4,7 +4,8 @@ import {readFileSync} from "node:fs"
 import {pathToFileURL} from "node:url"
 import {chromium} from "../../runs/v2/node_modules/playwright-core/index.mjs"
 
-const root="runs/finish/"
+const realm=process.argv.includes("--realm")
+const root=realm?"runs/realm/":"runs/finish/"
 const url=pathToFileURL(root+"index.html").href
 const browser=await chromium.launch({channel:"chrome",headless:true})
 try {
@@ -14,12 +15,12 @@ try {
   await page.goto(url)
   const level=await page.evaluate(()=>data.level)
   const report=JSON.parse(readFileSync(root+level+"/verified.json","utf8"))
-  assert.equal(await page.locator("#cam option").count(),20)
-  assert.equal(await page.locator("tbody tr").count(),12)
+  assert.equal(await page.locator("#cam option").count(),realm?22:20)
+  assert.equal(await page.locator("tbody tr").count(),realm?8:12)
   for(const v of report.views){
     await page.selectOption("#cam",v.name)
-    for(const d of [false,true]){
-      await page.setChecked("#detail",d)
+    for(const d of (realm?[false]:[false,true])){
+      if(!realm)await page.setChecked("#detail",d)
       const paths=await page.evaluate(async()=>Promise.all(["left","right"].map(async id=>{
         const img=document.getElementById(id)
         await img.decode()
@@ -37,17 +38,17 @@ try {
   await page.keyboard.press("Home")
   assert.equal(await page.locator("#boundary").evaluate(e=>e.style.left),"0%")
   assert.deepEqual(errors,[])
-  await page.evaluate(async()=>{
+  await page.evaluate(async realm=>{
     const section=document.createElement("section")
     section.style.cssText="width:1600px;padding:20px 22px;display:grid;grid-template-columns:1fr 1fr;gap:8px;font:600 24px system-ui"
     document.body.replaceChildren(section)
-    for(const text of ["Ocean Village   /   Before","After   /   Materials and glazing"]){
+    for(const text of (realm?["Ocean Village   /   Pass 1","Pass 2   /   Streets and waterfront"]:["Ocean Village   /   Before","After   /   Materials and glazing"])){
       const h=document.createElement("div")
       h.textContent=text
       h.style.cssText="color:#82dfd7;padding:4px 0 12px"
       section.append(h)
     }
-    for(const [id,label] of [["CanuteAngle","Canute Road"],["Masonry","Brick and mortar"],["Atlantic","Atlantic Close"]]){
+    for(const [id,label] of (realm?[["Approach","Canute Road"],["Promenade","Admirals Quay"],["Parking","Ocean Way"]]:[["CanuteAngle","Canute Road"],["Masonry","Brick and mortar"],["Atlantic","Atlantic Close"]])){
       const view=data.views.find(v=>v.name===id)
       for(const phase of ["before","after"]){
         const box=document.createElement("div"), img=new Image()
@@ -66,7 +67,7 @@ try {
         section.append(box)
       }
     }
-  })
+  },realm)
   await page.locator("section").screenshot({path:root+"before-after.png"})
-  console.log("Verified 60 images, slider, camera navigation and 12 performance rows")
+  console.log("Verified",realm?44:60,"images, slider, camera navigation and performance rows")
 } finally {await browser.close()}

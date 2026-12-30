@@ -109,7 +109,7 @@ def vehicle(p, forward, ground, variant):
     return [*p, z.mean() + PAVEMENT, yaw, pitch, roll, 1.0]
 
 
-def layout():
+def layout(*, inspect_bays=None):
     import shapely as sh
     from shapely.affinity import translate
 
@@ -166,6 +166,8 @@ def layout():
     marks, records = [], {}
     cars = {f"Car{i}": [] for i in range(6)}
     for key, lot in sorted(lots.items()):
+        if inspect_bays and not lot.intersects(sh.box(-460, -300, 215, 300)):
+            continue
         if lot.area < 60:
             continue
         access = exclude(lot, static)
@@ -176,6 +178,9 @@ def layout():
         occupancy = rng.uniform(0.17, 0.47)
         bays = parked = 0
         for centres, along, outward in rows(lot, free, access):
+            if inspect_bays:
+                inspect_bays(key, centres, outward)
+                continue
             marks.extend(paint(centres, along, outward))
             bays += len(centres)
             for p in centres:
@@ -191,6 +196,8 @@ def layout():
                     parked += 1
         if bays:
             records[key] = {"bays": int(bays), "cars": parked}
+    if inspect_bays:
+        return
     xy = cut(np.array(marks)[:, [0, 1, 2, 0, 2, 3]].reshape(-1, 3, 2))
     xyz = np.concatenate(
         [xy, ground(xy)[..., None] + PAVEMENT + 0.009], axis=-1

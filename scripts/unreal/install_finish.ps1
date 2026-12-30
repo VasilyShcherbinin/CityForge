@@ -1,7 +1,7 @@
 # Verify the installed parent, deploy a new level, and optionally switch the existing shortcut.
 param(
     [Parameter(Mandatory)][string]$Project,
-    [ValidatePattern('^SurveyFinish[A-Za-z0-9]+$')][string]$Level='SurveyFinish03',
+    [ValidatePattern('^Survey(Finish|Realm)[A-Za-z0-9]+$')][string]$Level='SurveyFinish03',
     [switch]$CheckDrive,
     [switch]$UpdateShortcut
 )
@@ -11,9 +11,19 @@ $projectFile=(Resolve-Path -LiteralPath $Project).Path
 $target=Split-Path $projectFile
 $source="$repo/unreal/CityForge"
 $maps="Content/CityForge"
-$report=Get-Content "$repo/runs/finish/$Level/verified.json" -Raw -Encoding UTF8 | ConvertFrom-Json
-if ($report.level -ne $Level -or $report.views.Count -ne 20 -or $report.files.Count -ne 34){throw 'Check the material review first'}
-foreach ($name in 'SurveyVillage03','Survey03','Quay03') {
+$study='finish'
+$expected=34
+$views=20
+$parents=@('SurveyVillage03','Survey03','Quay03')
+if($Level -like 'SurveyRealm*'){
+    $study='realm'
+    $parents+='SurveyFinish03'
+    $expected=28
+    $views=22
+}
+$report=Get-Content "$repo/runs/$study/$Level/verified.json" -Raw -Encoding UTF8 | ConvertFrom-Json
+if ($report.level -ne $Level -or $report.views.Count -ne $views -or $report.files.Count -ne $expected){throw 'Check the material review first'}
+foreach ($name in $parents) {
     foreach ($p in (Get-ChildItem "$source/$maps/$name" -File -Recurse)){
         $rel=$p.FullName.Substring($source.Length+1)
         if ((Get-FileHash -LiteralPath $p.FullName).Hash -ne (Get-FileHash -LiteralPath "$target/$rel").Hash){throw "Parent mismatch $rel"}
@@ -25,7 +35,7 @@ $dest="$target/$maps/$Level"
 $existing=Test-Path -LiteralPath $dest
 foreach ($entry in $report.files){
     $rel=$entry.name
-    if($rel -notmatch '^(?:ground\.bin|L_SurveyFinish[a-zA-Z0-9]+\.umap|(?:Meshes|Materials|Textures)/[a-zA-Z0-9_]+\.uasset)$'){throw "Unexpected path $rel"}
+    if($rel -notmatch '^(?:ground\.bin|L_Survey(?:Finish|Realm)[a-zA-Z0-9]+\.umap|(?:Meshes|Materials|Textures)/[a-zA-Z0-9_]+\.uasset)$'){throw "Unexpected path $rel"}
     if ((Get-FileHash "$source/$maps/$Level/$rel").Hash -ne $entry.sha256){throw "Stale source $rel"}
     if ($existing -and (Get-FileHash "$dest/$rel").Hash -ne $entry.sha256){throw "Existing target differs $rel"}
 }
@@ -45,7 +55,7 @@ if ($CheckDrive -or $UpdateShortcut) {
     $prefix='"'+$projectFile+'" '
     if (!$link.Arguments.StartsWith($prefix)){throw 'Unexpected target project'}
     $current=$link.Arguments.Substring($prefix.Length)
-    if ($current -notmatch '^(/Game/CityForge/(SurveyVillage03|SurveyFinish[A-Za-z0-9]+)/L_\2) -game '){throw 'Unexpected current shortcut'}
+    if ($current -notmatch '^(/Game/CityForge/(SurveyVillage03|Survey(?:Finish|Realm)[A-Za-z0-9]+)/L_\2) -game '){throw 'Unexpected current shortcut'}
     $from=$Matches[1]
     $to="/Game/CityForge/$Level/L_$Level"
     $options=$link.Arguments.Replace($from,$to)
@@ -60,7 +70,7 @@ if ($CheckDrive -or $UpdateShortcut) {
     Write-Output "Passed all 16 drive checks on $Level"
     if (!$UpdateShortcut -or $from -eq $to){return}
     if ($shell.CreateShortcut($path).Arguments -ne $link.Arguments){throw 'Shortcut changed during test'}
-    $backup="$repo/runs/finish/$Level/Original Drive Southampton.lnk"
+    $backup="$repo/runs/$study/$Level/Original Drive Southampton.lnk"
     [IO.File]::Copy($path,$backup,$false)
     $link.Arguments=$options
     $link.Save()

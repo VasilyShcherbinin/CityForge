@@ -18,7 +18,11 @@ NAMES = ("Canute", "Atlantic", "Admirals", "Aerial")
 FRAMES = 180
 SAVED = cf.DATA.parent / "Saved"
 CSV = SAVED / "Profiling/CSV"
-ROOT = cf.DATA.parents[2] / "runs/finish"
+ROOT = cf.DATA.parents[2] / (
+    "runs/realm"
+    if "-CFStudy=realm" in ue.SystemLibrary.get_command_line().split()
+    else "runs/finish"
+)
 level = next(
     v.split("=", 1)[1]
     for v in ue.SystemLibrary.get_command_line().split()
