@@ -399,6 +399,61 @@ def build(source, drive):
     )
 
 
+def apply_revision(data, folder):
+    """Publish a separate audited drive revision. Preserve all historical fit data."""
+    result = read(folder / "comparison.json")
+    roof = read(folder / "roof.json")
+    if (
+        not data["overlays"]
+        or result["geometry"] != roof["revised_sha256"]
+        or roof["id"] != result["id"]
+        or roof["glb_sha256"] != data["model"]
+        or not (folder / "index.html").is_file()
+    ):
+        raise ValueError("Wrong model or incomplete comparison")
+    (row,) = [r for r in data["buildings"] if r["id"] == result["id"]]
+    for view in result["views"]:
+        for key in ("before", "after"):
+            if digest(folder / view[key]) != view[key + "_sha256"]:
+                raise ValueError("Capture changed since comparison")
+    traces = [v["skyline"] for v in result["views"] if "skyline" in v]
+    photos = [v for v in result["views"] if "photo" in v]
+    revised = roof["inset"]["revised"]
+    original = row["grade"]
+    if (
+        not traces
+        or len({v["photo"] for v in photos}) < 2
+        or (revised["coverage"] or 0) < 0.9
+        or revised["median_abs_m"] > 2
+        or revised["fraction_over_3m"] > 0.25
+        or any(t["after"]["median_px"] >= t["before"]["median_px"] for t in traces)
+    ):
+        raise ValueError("Revision needs further inspection before regrading")
+    data["overlays"]["revision"] = result["geometry"]
+    data["version"] = result["level"]
+    row.update(
+        grade="B",
+        reason=f"Rebuilt from two street photographs and LiDAR. Previously {original}. Check the unobserved elevations.",
+        comparison=(folder.resolve() / "index.html").as_uri(),
+        reference={
+            "title": photos[0]["credit"],
+            "url": photos[0]["url"],
+            "observed": "Reference photos guided the reconstruction. Original v2 measurements are retained below.",
+        },
+        extras=[
+            f"Revised median roof error {revised['median_abs_m']} m. {revised['over_3m']} of {revised['hits']} hits differ by more than 3 m."
+        ],
+        revision=result["metrics"],
+    )
+    row["tags"] = sorted(
+        (
+            set(row["tags"])
+            - {"generic", "unknown", "roof", "conflict", "sparse", "estimate"}
+        )
+        | {"reference", "comparison", "changed"}
+    )
+
+
 def write(data, output):
     output.mkdir(parents=True, exist_ok=True)
     rows = data["buildings"]
@@ -438,6 +493,8 @@ def write(data, output):
                 "flags",
                 "changes",
                 "reference",
+                "revised_odn_median_m",
+                "revised_over_3m",
             ]
         )
         for row in rows:
@@ -449,6 +506,8 @@ def write(data, output):
                     "|".join(row["flags"]),
                     " ".join(row["extras"]),
                     (row["reference"] or {}).get("url"),
+                    row.get("revision", {}).get("revised", {}).get("median_abs_m"),
+                    row.get("revision", {}).get("revised", {}).get("over_3m"),
                 ]
             )
     print(data["version"], len(rows), Counter(r["grade"] for r in rows))
@@ -460,9 +519,14 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--source", type=Path, default=ROOT / "runs/v2/glb/CityForge")
     parser.add_argument("--drive", action="store_true")
+    parser.add_argument("--revision", type=Path)
     parser.add_argument("--output", type=Path)
     args = parser.parse_args()
-    write(
-        build(args.source, args.drive),
-        args.output or ROOT / "runs/quality" / ("drive" if args.drive else "v2"),
-    )
+    data = build(args.source, args.drive)
+    name = "drive" if args.drive else "v2"
+    if args.revision:
+        apply_revision(data, args.revision)
+        name = data["version"]
+        if not name.isalnum():
+            raise ValueError(name)
+    write(data, args.output or ROOT / "runs/quality" / name)

@@ -1,5 +1,7 @@
 # Drive Southampton
 
+The [Empress Heights study](EMPRESS_HEIGHTS.md) uses these controls in a separate level with the corrected College Street block. The desktop shortcut can point to that revision.
+
 Open **Drive Southampton** on the desktop to start on Canute Road facing east toward Ocean Village. Click in the window and hold W. The shortcut runs UE 5.9 in standalone game mode and leaves any editor session open. To use Play in Editor instead, restart the editor after installing the plugin and open `/Game/CityForge/Drive/L_Drive`.
 
 | Input | Action |

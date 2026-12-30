@@ -53,13 +53,13 @@ def matching(xyz, target, lo, hi):
     return [int(i) for i in candidates if xyz[i].astype("<f4").tobytes() in target]
 
 
-def subtract(item, xyz, data, matched):
+def subtract(item, xyz, data, matched, *, destination=None):
     import export
 
     keep = np.ones(len(xyz), dtype=bool)
     keep[matched] = False
     original = Path(item["file"]).stem
-    path = OUT / f"SM_CF_Clean_{original}.fbx"
+    path = destination or OUT / f"SM_CF_Clean_{original}.fbx"
     points, uv, rgba = [a[keep] for a in (xyz, *attributes(data))]
     # Reprojection after centimetre quantisation can move UV seams. Supply the
     # original corner UVs to this one export without changing the base exporter.

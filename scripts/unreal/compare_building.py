@@ -1,0 +1,120 @@
+"""Unreal -ExecutePythonScript. Capture an independent pass of each survey camera."""
+
+import json
+import re
+import time
+import traceback
+from pathlib import Path
+
+import cityforge_import as cf
+import cityforge_street as street
+
+import unreal as ue
+
+cmd = ue.SystemLibrary.get_command_line().split()
+
+
+def arg(key, default):
+    value = next(
+        (s.split("=", 1)[1] for s in cmd if s.startswith("-CF" + key + "=")), default
+    )
+    if not re.fullmatch("[A-Za-z0-9_]+", value):
+        raise ValueError(value)
+    return value
+
+
+level = arg("Level", "Drive")
+study = arg("Study", "empress")
+dest = cf.DATA.parents[2] / "runs" / study
+out = dest / level
+out.mkdir(exist_ok=True)
+specs = json.loads((dest / "poses.json").read_bytes())
+if not street.level.load_level(f"/Game/CityForge/{level}/L_{level}"):
+    raise RuntimeError(level)
+editor = ue.get_editor_subsystem(ue.UnrealEditorSubsystem)
+world = editor.get_editor_world()
+if level != "Drive" and study == "empress":
+    actual = {a.get_actor_label(): a for a in street.actors.get_all_level_actors()}
+    for item in json.loads(
+        (cf.DATA.parent / "Saved/EmpressBase/manifest.json").read_bytes()
+    )["files"]:
+        mesh = actual[item["actor"]].static_mesh_component.static_mesh
+        if mesh.get_name() != Path(item["file"]).stem:
+            raise ValueError(item["actor"])
+    for item in json.loads(
+        (cf.DATA.parent / "Saved/Empress/manifest.json").read_bytes()
+    )["files"]:
+        key = Path(item["file"]).stem
+        mesh = actual[key].static_mesh_component.static_mesh
+        if mesh.get_num_triangles(0) != item[
+            "triangles"
+        ] or not street.api.has_vertex_colors(mesh):
+            raise ValueError(key)
+    ue.log("Empress mesh persistence verified")
+
+for value in [
+    "r.EyeAdaptation.CachedLightingPreExposure 8",
+    "r.Shadow.Virtual.Clipmap.FirstLevel 13",
+    "r.Shadow.Virtual.Clipmap.LastLevel 14",
+    "r.Shadow.Virtual.NormalBias 1.25",
+    "r.RayTracing.ResidentGeometryMemoryPoolSizeInMB 1536",
+]:
+    ue.SystemLibrary.execute_console_command(world, value)
+
+
+def enu(v):
+    return v[0], -v[1], v[2]
+
+
+def finish():
+    ue.unregister_slate_post_tick_callback(handle)
+    ue.EditorPythonScripting.set_keep_python_script_alive(False)
+
+
+def tick(dt):
+    global camera, task, since
+    try:
+        elapsed = time.monotonic() - since
+        if elapsed > 160:
+            raise TimeoutError()
+        if task:
+            if task.is_task_done():
+                task = camera = None
+                specs.pop(0)
+                since = time.monotonic()
+            return
+        if not specs:
+            ue.log("Building capture complete")
+            finish()
+            return
+        spec = specs[0]
+        label = spec["name"]
+        w, h = spec["size"]
+        if camera is None:
+            camera = street.camera(
+                "Check" + label, enu(spec["eye"]), enu(spec["target"]), spec["fov"]
+            )
+            component = camera.get_component_by_class(ue.CameraComponent)
+            component.set_aspect_ratio(w / h)
+            component.set_editor_property("constrain_aspect_ratio", True)
+            editor.set_level_viewport_camera_info(
+                camera.get_actor_location(), camera.get_actor_rotation()
+            )
+            since = time.monotonic()
+            return
+        if elapsed < 3:
+            return
+        scale = 2 if w < 1000 else 1
+        ue.log("Building capture " + label)
+        task = ue.AutomationLibrary.take_high_res_screenshot(
+            w * scale, h * scale, (out / (label + ".png")).as_posix(), camera, delay=1.0
+        )
+    except Exception:  # noqa: BLE001 - release the editor's tick handler on any failure
+        ue.log_error(traceback.format_exc())
+        finish()
+
+
+since = time.monotonic()
+task = camera = None
+handle = ue.register_slate_post_tick_callback(tick)
+ue.EditorPythonScripting.set_keep_python_script_alive(True)

@@ -383,11 +383,13 @@ function select(r,focus=true) {
   d.append(element("p",(manual?"Estimate "+r.grade+" · ":"")+r.reason,manual?"sub":"note"))
   const links=element("div",null,"links")
   if(r.comparison) links.append(link("Compare Unreal renders",r.comparison))
+  if(r.revision) links.append(link("Original Drive audit","../drive/index.html#"+r.id))
   if(city.viewer) links.append(link("3D viewer · v2",city.viewer+"#"+r.id))
-  links.append(link("Street View","https://www.google.com/maps/@?api=1&map_action=pano&viewpoint="+
-    r.lat+","+r.lon+"&heading="+r.heading+"&pitch=4&fov=75"),link("OSM","https://www.openstreetmap.org/"+r.id))
+  if(!r.revision) links.append(link("Street View","https://www.google.com/maps/@?api=1&map_action=pano&viewpoint="+
+    r.lat+","+r.lon+"&heading="+r.heading+"&pitch=4&fov=75"))
+  links.append(link("OSM","https://www.openstreetmap.org/"+r.id))
   d.append(links,button(manual?"Edit review":"Record review",edit,"primary"))
-  if(r.extras.length) section("CityDetail / Drive").append(element("p",r.extras.join(" ")))
+  if(r.extras.length) section(r.revision?city.version:"CityDetail / Drive").append(element("p",r.extras.join(" ")))
   if(r.reference) {
     const ref=r.reference,s=section("Study evidence")
     s.append(element("p",ref.observed))
@@ -477,11 +479,11 @@ $("file").onchange=async()=>{
   $("file").value=""
 }
 $("csv").onclick=()=>{
-  const table=[["id","title","street","grade","provisional","reason","model","median_m","hits","cells","over_3m","edge_m","tags","notes","evidence","date"]]
+  const table=[["id","title","street","grade","provisional","reason","model","v2_median_m","hits","cells","v2_over_3m","edge_m","tags","notes","evidence","date","revised_odn_median_m","revised_over_3m"]]
   for(const r of results) {
     const m=reviews.get(r.id)
     table.push([r.id,title(r),r.street,grade(r),r.grade,r.reason,r.model,r.fit.median,r.fit.hits,r.fit.cells,
-      r.fit.large,r.edge,r.tags.join("|"),m?.note,m?.source,m?.date])
+      r.fit.large,r.edge,r.tags.join("|"),m?.note,m?.source,m?.date,r.revision?.revised.median_abs_m,r.revision?.revised.over_3m])
   }
   const cell=x=>{
     let v=String(x??"")
