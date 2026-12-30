@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ocean Village • Material study</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#101a20;color:#f2f3e9;font:15px/1.5 system-ui,sans-serif}
+main{max-width:1320px;margin:auto;padding:22px 4% 64px}header,nav,.links,.bar{display:flex;gap:12px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+header{border-bottom:1px solid #425059;padding-bottom:15px}h1,h2,p{margin:0}h1{font-size:clamp(22px,3.6vw,38px);font-weight:550;letter-spacing:-.04em}
+small,.tag{color:#82dfd7;text-transform:uppercase;letter-spacing:.14em;font-size:11px;font-weight:650}
+p,.num{color:#b8c7ca}nav{padding:16px 0}button,select{background:#1c2b32;color:inherit;font:inherit;padding:8px 12px;border:1px solid #45545c;border-radius:6px}
+button{cursor:pointer}button:hover,select:hover{border-color:#82dfd7}input{accent-color:#77e0d2}
+#stage{position:relative;aspect-ratio:8/5;overflow:hidden;border-radius:6px;background:#19272f}
+#stage img,#split{position:absolute;inset:0;width:100%;height:100%;margin:0}
+#split{opacity:0;cursor:ew-resize;touch-action:pan-y}#stage:focus-within{outline:3px solid #82dfd7}
+#left{clip-path:inset(0 50% 0 0)}#boundary{position:absolute;height:100%;width:2px;background:white;left:50%;pointer-events:none}
+#boundary:after{content:"‹  ›";position:absolute;top:50%;left:1px;transform:translate(-50%,-50%);background:white;color:#112430;border-radius:100%;width:38px;text-align:center;font:bold 22px/38px system-ui}
+.badge{position:absolute;top:12px;left:12px;padding:5px 10px;border-radius:4px;background:#091319db;font-size:13px;pointer-events:none}
+#new{left:auto;right:12px}.links{padding:12px 0 21px}a{color:#87dfd4}
+article{border-top:1px solid #425059;margin-top:20px;padding-top:20px}h2{font-size:20px;font-weight:600;margin-bottom:6px}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;margin:12px 0}td,th{text-align:right;padding:7px 10px;white-space:nowrap}
+td:first-child,th:first-child{text-align:left}th{color:#82dfd7;font-weight:500}tr:nth-child(even){background:#1c2b32}
+@media(max-width:630px){.bar{gap:5px}button,select{padding:6px}nav{gap:8px}.badge{font-size:11px;top:6px}#hint{display:none}}
+</style>
+<main>
+<header><div><small>CityForge / Southampton</small><h1>Ocean Village</h1></div><p>Materials &amp; glazing &nbsp; / &nbsp; Unreal Engine 5.9</p></header>
+<nav><div class="bar"><button id="prev" aria-label="Previous camera">←</button><select id="cam" aria-label="Camera"></select><button id="next" aria-label="Next camera">→</button><span class="num" id="count"></span></div>
+<label><input type="checkbox" id="detail"> Preview finer shadows</label></nav>
+<div id="stage">
+<img id="right" alt="Revised materials"><img id="left" alt="Original materials">
+<div id="boundary"></div><span class="badge">Before</span><span class="badge" id="new">After</span>
+<input id="split" aria-label="Percentage of original image" type="range" min="0" max="100" value="50">
+</div>
+<div class="links"><a target="_blank" id="before">Open original ↗</a><p id="hint">Drag across the image to compare</p><a target="_blank" id="after">Open revision ↗</a></div>
+<p id="note"></p>
+<article><h2>What changed</h2><p>Brick, stone, painted walls and roof finishes use new surface shading. <span id="panels"></span> glazing panels have opening coordinates for simulated rooms, blinds and curtains. The interiors are inferred. The underlying building shapes, road network and survey grades are unchanged.</p></article>
+<article><h2>Frame timings</h2><p id="platform"></p>
+<div style="overflow:auto"><table><thead><tr><th>Camera</th><th>Pass</th><th>Median ms</th><th>95th % ms</th><th>GPU ms</th><th>Peak local MB</th></tr></thead><tbody id="rows"></tbody></table></div>
+<p>UE editor game view, 180 frames of gentle camera movement per sample. Results describe these warm samples only. See the project report for the slower initial run and measurement limits. Driving, startup and full-screen performance may differ.</p></article>
+</main>
+<script>
+const data=__DATA__;
+const el=id=>document.getElementById(id), cam=el('cam'), split=el('split'), detail=el('detail');
+const names={Canute:'Canute Road',CanuteAngle:'Canute • oblique',CanuteClose:'Canute • windows',Atlantic:'Atlantic Close',Pacific:'Pacific Close',Admirals:'Admirals Quay',Harbour:'Harbour Hotel',Channel:'Channel Way',OceanWay:'Ocean Way',Aerial:'Ocean Village • aerial',Roofs:'Marina • roofs',Doors:'Atlantic • entrances',HotelCorner:'Hotel corner'};
+for(const v of data.views)cam.add(new Option(names[v.name]||v.name,v.name));
+cam.value='CanuteAngle';
+function show(){
+ const i=cam.selectedIndex, v=data.views[i], sharp=detail.checked;
+ el('count').textContent=(i+1)+' / '+data.views.length;
+ el('left').src=el('before').href=v.before;
+ el('right').src=el('after').href=sharp?v.detail:v.after;
+ el('new').textContent=sharp?'After + shadows':'After';
+ el('note').textContent=sharp?'Experimental capture only. Closer virtual shadow maps triggered a non-Nanite queue overflow on load. The driving map keeps the original setting.':'Both captures use the same camera and driving shadow settings. Open either image at 1600 × 1000 to inspect fine detail.';
+}
+cam.onchange=detail.onchange=show;
+for(const [id,d] of [['prev',-1],['next',1]])el(id).onclick=()=>{cam.selectedIndex=(cam.selectedIndex+d+cam.length)%cam.length;show()};
+split.oninput=()=>{el('left').style.clipPath='inset(0 '+(100-split.value)+'% 0 0)';el('boundary').style.left=split.value+'%'};
+el('panels').textContent=data.panels.toLocaleString('en-GB');
+const b=data.bench.Materials;
+el('platform').textContent=b.hardware.gpu+' · '+b.views.Canute.viewport_px.join(' × ')+' viewport · '+data.level;
+for(const name of Object.keys(b.views))for(const [label,bench] of Object.entries(data.bench)){
+ const v=bench.views[name], row=el('rows').insertRow();
+ for(const s of [names[name]||name,label,v.median_ms.toFixed(3),v.p95_ms.toFixed(3),v.gpu_ms.toFixed(3),v.local_peak_mb.toFixed(1)])row.insertCell().textContent=s;
+}
+show();
+</script></html>

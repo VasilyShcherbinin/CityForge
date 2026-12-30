@@ -2,7 +2,7 @@
 
 [Browse the paired Unreal views](../runs/village/index.html) · [Quality map](../runs/quality/SurveyVillage03/index.html#way/185004148) · [Review CSV](../runs/village/review.csv)
 
-**Drive Southampton** opens `/Game/CityForge/SurveyVillage03/L_SurveyVillage03`. This map inherits the vehicle, road network and ground grid from [Survey03](SURVEY.md). The survey remains a reconstruction of several dates. For instance, the former play centre behind Canute Road appears in [older aerial photography](https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/1049/19/175756/260114) but appears to be gone in [a later edition](https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/41468/19/175756/260114). The map preserves the four sawtooth spans supported by the archived survey.
+**Drive Southampton** now opens the [materials and glazing revision](OCEAN_FINISH.md). Its parent `/Game/CityForge/SurveyVillage03/L_SurveyVillage03` remains the geometry and grading baseline. This map inherits the vehicle, road network and ground grid from [Survey03](SURVEY.md). The survey remains a reconstruction of several dates. For instance, the former play centre behind Canute Road appears in [older aerial photography](https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/1049/19/175756/260114) but appears to be gone in [a later edition](https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/41468/19/175756/260114). The map preserves the four sawtooth spans supported by the archived survey.
 
 ## What B means here
 
@@ -45,7 +45,7 @@ The eight exception records retain their roof warnings. Moresby, Hawkins and the
 
 ## Verification on this PC
 
-UE 5.9 saved and reopened SurveyVillage03. The persistence check found the expected replacement mesh names, triangle counts and vertex colours. The installer verified 21 local files in SouthamptonMap. The standalone drive ran with `-CFDriveCheck -RenderOffscreen`, recorded Harbour Parade clearance and passed all 16 checks. Both desktop shortcuts now target this revision. Their previous versions are in runs/village.
+UE 5.9 saved and reopened SurveyVillage03. The persistence check found the expected replacement mesh names, triangle counts and vertex colours. The installer verified 21 local files in SouthamptonMap. The standalone drive ran with `-CFDriveCheck -RenderOffscreen`, recorded Harbour Parade clearance and passed all 16 checks. The quality shortcut still targets this revision. Both original Survey03 shortcut backups are in runs/village.
 
 All 92 Ocean Village tests passed. The Chrome test exercised all 326 selections, decoded all 78 pairs, checked the quality map and confirmed that the 4,652 records outside the selection were unchanged. This tests navigation and data integrity. Some of the 134 terrace assessments share a group reference, and the local images do not cover every facade at street level. No new frame-time benchmark was taken.
 

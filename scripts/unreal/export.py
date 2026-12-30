@@ -84,7 +84,7 @@ def texture_coordinates(tri, role):
     return uv.astype(np.float32)
 
 
-def export_piece(path, tri, rgba, role):
+def export_piece(path, tri, rgba, role, *, surface_uv=None, extra_uvs=None):
     mesh = bpy.data.meshes.new(path.stem)
     obj = bpy.data.objects.new(path.stem, mesh)
     bpy.context.collection.objects.link(obj)
@@ -99,7 +99,16 @@ def export_piece(path, tri, rgba, role):
     mesh.polygons.foreach_set("loop_start", np.arange(0, count, 3, dtype=np.int32))
     mesh.update(calc_edges=True)
     uv = mesh.uv_layers.new(name="Surface", do_init=False)
-    uv.data.foreach_set("uv", texture_coordinates(tri, role).ravel())
+    if surface_uv is None:
+        surface_uv = texture_coordinates(tri, role)
+    elif surface_uv.size != count * 2 or not np.isfinite(surface_uv).all():
+        raise ValueError("Invalid surface coordinates")
+    uv.data.foreach_set("uv", surface_uv.astype(np.float32, copy=False).ravel())
+    for label, coords in (extra_uvs or {}).items():
+        if coords.shape != (len(tri), 3, 2) or not np.isfinite(coords).all():
+            raise ValueError(label)
+        layer = mesh.uv_layers.new(name=label, do_init=False)
+        layer.data.foreach_set("uv", coords.astype(np.float32).ravel())
     color = mesh.color_attributes.new(name="Color", type="FLOAT_COLOR", domain="POINT")
     color.data.foreach_set("color", rgba.ravel())
     mesh.update()

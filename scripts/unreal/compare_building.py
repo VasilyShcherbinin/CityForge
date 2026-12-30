@@ -27,7 +27,9 @@ level = arg("Level", "Drive")
 study = arg("Study", "empress")
 dest = cf.DATA.parents[2] / "runs" / study
 out = dest / level
-out.mkdir(exist_ok=True)
+if study == "finish" and "-CFShadowDetail" in cmd:
+    out = out / "detail"
+out.mkdir(exist_ok=True, parents=True)
 specs = json.loads((dest / "poses.json").read_bytes())
 selection = arg("Cameras", "All")
 if selection != "All":
@@ -39,6 +41,20 @@ if not street.level.load_level(f"/Game/CityForge/{level}/L_{level}"):
     raise RuntimeError(level)
 editor = ue.get_editor_subsystem(ue.UnrealEditorSubsystem)
 world = editor.get_editor_world()
+if study == "finish":
+    inventory = {}
+    for actor in street.actors.get_all_level_actors():
+        if not isinstance(actor, ue.StaticMeshActor):
+            continue
+        c = actor.static_mesh_component
+        if not c.static_mesh or not c.get_material(0):
+            continue
+        inventory[actor.get_actor_label()] = [
+            c.static_mesh.get_name(),
+            c.get_material(0).get_path_name(),
+            c.static_mesh.get_num_triangles(0),
+        ]
+    (out / "surfaces.json").write_text(json.dumps(inventory, indent=2))
 family = {
     "empress": "Empress",
     "quay": "Quay",
@@ -73,7 +89,8 @@ if family and level.startswith(family):
 
 for value in [
     "r.EyeAdaptation.CachedLightingPreExposure 8",
-    "r.Shadow.Virtual.Clipmap.FirstLevel 13",
+    "r.Shadow.Virtual.Clipmap.FirstLevel "
+    + ("9" if "-CFShadowDetail" in cmd else "13"),
     "r.Shadow.Virtual.Clipmap.LastLevel 14",
     "r.Shadow.Virtual.NormalBias 1.25",
     "r.RayTracing.ResidentGeometryMemoryPoolSizeInMB 1536",
@@ -122,7 +139,11 @@ def tick(dt):
             since = time.monotonic()
             return
         if elapsed < (
-            1.3 if study == "village" else 1.65 if study == "suspects" else 3
+            1.3
+            if study in ("village", "finish")
+            else 1.65
+            if study == "suspects"
+            else 3
         ):
             return
         scale = 2 if w < 1000 else 1
