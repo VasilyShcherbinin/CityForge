@@ -75,7 +75,7 @@ def plates(m, r, j):
         m.parts[role].extend(faces)
 
 
-def shopping(m, r, j, letters):
+def shopping(m, r, j, letters, *, elevation=None):
     # ODN values read across flat spans, separate from gutter returns,
     # projecting atrium, service enclosures and the plaza below.
     south = j == 49
@@ -110,6 +110,21 @@ def shopping(m, r, j, letters):
         wing(sh.box(-1173, 899, -1146, 910), 28.57)
         wing(sh.box(-1049, 923, -1020, 938), 28.94)
         wing(sh.box(-1095, 914, -1068, 931), 28.74)
+    if elevation:
+        # Higher roof at the rounded John Lewis corner and the enclosed
+        # connection above Portland Terrace, identified in the 1 m DSM.
+        wing(sh.box(-1275, 990, -1254.4, 1016), 36.58)
+        wing(sh.box(-1254.35, 1000, -1226, 1017), 28.55)
+        wing(sh.box(-1257, 936, -1213, 945), 29.05)
+        wing(sh.box(-1211, 978, -1174, 995), 28.31)
+        wing(sh.box(-1237, 985, -1211, 996), 33.21)
+        wing(sh.box(-1241, 960, -1214, 978), 36.48)
+        wing(sh.box(-1217, 848, -1172, 856), 27.94)
+        wing(sh.box(-1195, 919, -1168, 926), 36.64)
+        wing(sh.box(-1186, 930, -1169, 947), 32.15)
+        wing(sh.box(-1174, 866, -1166, 913), 36.98)
+        wing(sh.box(-1166, 885, -1158, 908), 29.22)
+        wing(sh.box(-1099, 907, -1083, 930), 30.74)
     pieces = [
         (sh.orient_polygons(g), h)
         for a, h in faces
@@ -135,6 +150,9 @@ def shopping(m, r, j, letters):
                 outer = (
                     poly.boundary.distance(sh.Point(np.mean([a, b], axis=0))) < 0.001
                 )
+                if outer and elevation:
+                    elevation(m, a, b, h)
+                    continue
                 start = z + 10.98
                 m.poly(
                     [(*a, start), (*b, start), (*b, h), (*a, h)],
@@ -179,7 +197,8 @@ def shopping(m, r, j, letters):
     if not south:
         # Continue the original west wall sign across the subdivision.
         m.angles.append((math.atan2(-65.53, 16.81), -1246.39, 883.48))
-        letters(m, "WESTQUAY", 31, 27.2, 4.06, 0.29)
+        if not elevation:
+            letters(m, "WESTQUAY", 31, 27.2, 4.06, 0.29)
         m.angles.pop()
         # Barrel roof and transverse glazing bars over the central concourse.
         for x in np.arange(-1257, -1185, 3):

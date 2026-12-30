@@ -15,6 +15,7 @@ const options = {
   reference:"Study reference", changed:"CityDetail additions", comparison:"Unreal comparison views",
   ...(photoStudy?{photoMatched:"Matched public elevations",photoPending:"Photographic follow-up",photoDetail:"Pass 4 geometry",photoRef:"Local photo comparison"}:{}),
   ...(rows.some(r=>r.tags.includes("centre"))?{centre:"City Centre buildings",centreOpen:"City Centre follow-up",centreRoof:"City Centre roof review",centreAir:"City Centre aerial reference"}:{}),
+  ...(rows.some(r=>r.tags.includes("precinct"))?{precinct:"City Centre landmark review"}:{}),
   village:"Ocean Village buildings", villagePending:"Ocean Village follow-up", villageSite:"Ocean Village historic plots", villageAir:"Ocean Village aerial evidence", villageReview:"Ocean Village roof review",
   cohort:"Quay03 suspects (64)", unresolved:"Survey follow-up",
   reviewed:"Manually graded",pending:"Awaiting manual review"
@@ -388,7 +389,7 @@ function select(r,focus=true) {
   }
   d.append(element("p",(manual?"Estimate "+r.grade+" · ":"")+r.reason,manual?"sub":"note"))
   const links=element("div",null,"links")
-  if(r.comparison) links.append(link("Compare Unreal renders",r.comparison))
+  if(r.comparison) links.append(link(r.tags.includes("precinct")?"Compare photos and renders":"Compare Unreal renders",r.comparison))
   if(r.revision) links.append(link("Original Drive audit","../drive/index.html#"+r.id))
   if(city.viewer) links.append(link("3D viewer · v2",city.viewer+"#"+r.id))
   if(!r.village && !r.revision && !r.quay && !r.survey) links.append(link("Street View","https://www.google.com/maps/@?api=1&map_action=pano&viewpoint="+

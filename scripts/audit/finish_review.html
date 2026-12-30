@@ -122,7 +122,17 @@ if(data.grove){
   el('left').alt='Phase 2';
   el('right').alt='Phase 3';
 }
-const b=data.bench['Phase 3']||data.bench['Phase 2']||data.bench.Benchmark||data.bench.Districts||data.bench.Autumn||data.bench.Waterfront||data.bench.Streets||data.bench.Materials;
+if(data.precinct){
+  el('platform').parentElement.querySelector('h2').textContent='Frame timings at a 50 fps cap';
+  document.title='CityForge / Westquay and City Centre landmarks';
+  document.querySelector('h1').textContent='Westquay and City Centre landmarks';
+  el('pass').textContent='Photographic study';
+  el('changes').textContent='Compare entrances, high-level links, signs, paths and steps. The new study keeps the same light and camera positions. Tenants span multiple dates. The underpass is open to traffic. The pedestrian decks are visual reconstructions.';
+  el('left').alt='SurveyGrove04';
+  el('right').alt=data.level;
+  if(data.views.some(v=>v.name===location.hash.slice(1)))cam.value=location.hash.slice(1);
+}
+const b=data.bench.Precinct||data.bench['Phase 3']||data.bench['Phase 2']||data.bench.Benchmark||data.bench.Districts||data.bench.Autumn||data.bench.Waterfront||data.bench.Streets||data.bench.Materials;
 el('platform').textContent=b.hardware.gpu+' · '+Object.values(b.views)[0].viewport_px.join(' × ')+' viewport · '+data.level;
 if(data.grove && Object.entries(b.views).some(([name,v])=>v.median_ms>1.8*data.bench['Phase 2'].views[name].median_ms)){
   el('platform').textContent+=' | Large frame time variation. Check for competing GPU workloads before comparing passes.';
