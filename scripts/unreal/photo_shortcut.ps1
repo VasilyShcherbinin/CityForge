@@ -1,17 +1,18 @@
 # Update only the existing local Building Quality shortcut after reviewing the new map.
-param([Parameter(Mandatory)][ValidatePattern('^SurveyPhoto[A-Za-z0-9]+$')][string]$Level)
+param([Parameter(Mandatory)][ValidatePattern('^Survey(?:Photo|Fronts)[A-Za-z0-9]+$')][string]$Level)
 $ErrorActionPreference='Stop'
 $repo=(Resolve-Path "$PSScriptRoot/../..").Path
-$folder="$repo/runs/photo/$Level"
+$study=if($Level -like 'SurveyFronts*'){'fronts'}else{'photo'}
+$folder="$repo/runs/$study/$Level"
 $report=Get-Content "$folder/verified.json" -Raw -Encoding UTF8 | ConvertFrom-Json
-$review=Get-Content "$repo/runs/photo/comparison.json" -Raw -Encoding UTF8 | ConvertFrom-Json
+$review=Get-Content "$repo/runs/$study/comparison.json" -Raw -Encoding UTF8 | ConvertFrom-Json
 if($report.level -ne $Level -or $report.views.Count -ne 357 -or $review.level -ne $Level -or $review.records.Count -ne 324){throw 'Verify the review first'}
 $path=Join-Path ([Environment]::GetFolderPath('Desktop')) 'Southampton Building Quality.lnk'
 $shell=New-Object -ComObject WScript.Shell
 $link=$shell.CreateShortcut($path)
 $to=(Resolve-Path "$repo/runs/quality/$Level/index.html").Path
 if ($link.TargetPath -eq $to){return}
-$pattern='^'+[regex]::Escape($repo)+'\\runs\\quality\\(SurveyVillage03|SurveyPhoto[A-Za-z0-9]+)\\index\.html$'
+$pattern='^'+[regex]::Escape($repo)+'\\runs\\quality\\(SurveyVillage03|Survey(?:Photo|Fronts)[A-Za-z0-9]+)\\index\.html$'
 if ($link.TargetPath -notmatch $pattern -or $link.Arguments){throw 'Unexpected quality shortcut'}
 [IO.File]::Copy($path,"$folder/Original Southampton Building Quality.lnk",$false)
 $link.TargetPath=$to

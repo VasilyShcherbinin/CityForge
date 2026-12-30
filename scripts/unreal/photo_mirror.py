@@ -78,7 +78,7 @@ def overlay(ident, m):
     return m
 
 
-def rewrite(folder, row, raw, xyz, idx, out):
+def rewrite(folder, row, raw, xyz, idx, out, *, retire=False):
     actor = row.get("actor", Path(row["file"]).stem)
     parent = row["replaces"] if folder == out else Path(row["file"]).stem
     uv, rgba = attributes(raw)
@@ -95,12 +95,23 @@ def rewrite(folder, row, raw, xyz, idx, out):
         extra, _, count = openings(xyz / 100)
         if count != finish["panels"]:
             raise ValueError("Lost window UVs")
-    points = xyz.copy()
-    points[idx] = (reflect(points[idx] / 100) * 100).astype("f")
-    # Preserve corner attributes, including all three Finish layers.
-    for attr in (uv, rgba, *extra.values()):
-        attr[idx] = attr[idx][:, [0, 2, 1]]
-    path = out / f"SM_CF_Hand_{actor}.fbx"
+    untouched = np.ones(len(xyz), dtype=bool)
+    untouched[idx] = False
+    orig = array(raw, "Normals").reshape(-1, 3, 3)
+    if retire:
+        if len(idx) != len(xyz) - untouched.sum():
+            raise ValueError("Duplicate face selection")
+        points, uv, rgba, orig = (x[untouched] for x in (xyz, uv, rgba, orig))
+        extra = {k: v[untouched] for k, v in extra.items()}
+        untouched = np.ones(len(points), dtype=bool)
+        path = out / f"SM_CF_Retained_{actor}.fbx"
+    else:
+        points = xyz.copy()
+        points[idx] = (reflect(points[idx] / 100) * 100).astype("f")
+        # Preserve corner attributes, including all three Finish layers.
+        for attr in (uv, rgba, *extra.values()):
+            attr[idx] = attr[idx][:, [0, 2, 1]]
+        path = out / f"SM_CF_Hand_{actor}.fbx"
     # The Blender exporter can emit one zero split normal on a thin
     # triangle. Copy the valid flat face direction to that corner only.
     from io_scene_fbx import encode_bin
@@ -137,9 +148,6 @@ def rewrite(folder, row, raw, xyz, idx, out):
     ):
         if not np.array_equal(before, after):
             raise ValueError(f"{actor} attribute mismatch")
-    untouched = np.ones(len(xyz), dtype=bool)
-    untouched[idx] = False
-    orig = array(raw, "Normals").reshape(-1, 3, 3)
     new = array(check, "Normals").reshape(-1, 3, 3)
     keep = (np.linalg.norm(orig, axis=2) > 0.0001) & untouched[:, None]
     if not np.allclose(np.linalg.norm(new, axis=2), 1, atol=0.0001):
@@ -161,8 +169,12 @@ def rewrite(folder, row, raw, xyz, idx, out):
     return result | {
         "actor": actor,
         "replaces": parent,
-        "removed": row.get("removed", 0) if folder == out else 0,
-        "mirrored": len(idx),
+        "removed": len(idx)
+        if retire
+        else row.get("removed", 0)
+        if folder == out
+        else 0,
+        "mirrored": 0 if retire else len(idx),
         "source_sha256": (
             finish["sha256"]
             if extra

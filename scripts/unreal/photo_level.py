@@ -15,13 +15,16 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from surface_graph import verified
 
 project = cf.DATA.parent
-inputs = project / "Saved/Photo"
+fronts = "-CFStudy=fronts" in ue.SystemLibrary.get_command_line().split()
+inputs = project / ("Saved/Fronts" if fronts else "Saved/Photo")
 level = next(
     s.split("=")[1]
     for s in ue.SystemLibrary.get_command_line().split()
     if s.startswith("-CFLevel=")
 )
-if not re.fullmatch("SurveyPhoto[A-Za-z0-9]+", level):
+if not re.fullmatch(
+    ("SurveyFronts" if fronts else "SurveyPhoto") + "[A-Za-z0-9]+", level
+):
     raise ValueError(level)
 base = "SurveyTide03"
 root = "/Game/CityForge/" + level
@@ -37,7 +40,7 @@ def build():
         root + "/L_" + level, "/Game/CityForge/" + base + "/L_" + base
     ):
         raise RuntimeError(root)
-    folder = project.parents[1] / "runs/photo" / level
+    folder = project.parents[1] / ("runs/fronts" if fronts else "runs/photo") / level
     folder.mkdir(exist_ok=True)
     changes = {}
     for item in json.loads((inputs / "manifest.json").read_bytes())["files"]:

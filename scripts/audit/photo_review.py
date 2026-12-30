@@ -5,6 +5,7 @@ import hashlib
 import json
 import os
 import re
+import sys
 from pathlib import Path
 
 from photo_views import OUT, STUDY, key
@@ -12,6 +13,8 @@ from PIL import Image
 from quality import read, write
 
 BASE = "SurveyTide03"
+FRONTS = False
+BEFORE = BASE
 UE = Path("unreal/CityForge")
 MODEL = UE / "Saved/Photo"
 
@@ -19,6 +22,28 @@ MODEL = UE / "Saved/Photo"
 def digest(p):
     with p.open("rb") as stream:
         return hashlib.file_digest(stream, "sha256").hexdigest()
+
+
+def retained_digest(folder):
+    # FBX export timestamps change. Bind reviews to the ordered mesh data.
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "unreal"))
+    try:
+        from exclude_union import array
+    finally:
+        sys.path.pop(0)
+    h = hashlib.sha256()
+    for item in sorted(read(folder / "replaced.json"), key=lambda x: x["actor"]):
+        h.update(item["actor"].encode())
+        raw = (folder / item["file"]).read_bytes()
+        for name in ("Vertices", "Normals", "Colors", "ColorIndex"):
+            h.update(array(raw, name, indices=name.endswith("Index")))
+        pos = 0
+        for _ in range(4 if item["role"] == "glass" else 1):
+            layer = raw.index(b"\x02UVd", pos)
+            pos = raw.index(b"\x07UVIndexi", layer) + 9
+            h.update(array(raw[layer:], "UV"))
+            h.update(array(raw[layer:], "UVIndex", indices=True))
+    return h.hexdigest()
 
 
 def require(ok, what):
@@ -31,7 +56,7 @@ def relative(p):
 
 
 def verify(level):
-    before = OUT / BASE
+    before = Path("runs/photo") / BASE if FRONTS else OUT / BASE
     after = OUT / level
     content = UE / "Content/CityForge"
     assets = content / level
@@ -51,13 +76,19 @@ def verify(level):
     models = read(MODEL / "manifest.json")["files"]
     replacements = read(MODEL / "replaced.json")
     require(
-        sum(x["removed"] for x in replacements) == 184
-        and sum(x.get("mirrored", 0) for x in replacements) == 1162,
+        sum(x["removed"] for x in replacements) == (54982 if FRONTS else 184)
+        and sum(x.get("mirrored", 0) for x in replacements) == (0 if FRONTS else 1162),
         "Stock edits",
     )
-    require(len(models + replacements) == len(changes) == 17, "Photo manifest")
+    require(
+        len(models + replacements) == len(changes) == (19 if FRONTS else 17),
+        "Photo manifest",
+    )
     index = read(after / "index.json")
-    require(index == read(MODEL / "index.json") and len(index) == 161, "Address index")
+    require(
+        index == read(MODEL / "index.json") and len(index) == (165 if FRONTS else 161),
+        "Address index",
+    )
     for rec in models + replacements:
         f = MODEL / rec["file"]
         name = rec.get("actor", f.stem)
@@ -86,6 +117,7 @@ def verify(level):
                 require(start == cursor and count > 0, name)
                 cursor += count
             require(cursor == rec["triangles"], name)
+    before = OUT / BEFORE
     views = {}
     for pose in read(OUT / "poses.json"):
         name = pose["name"]
@@ -106,11 +138,14 @@ def verify(level):
         for f in sorted(assets.rglob("*"))
         if f.is_file()
     ]
-    require(len(files) == 19 and (assets / f"L_{level}.umap").is_file(), "Level files")
+    require(
+        len(files) == len(changes) + 2 and (assets / f"L_{level}.umap").is_file(),
+        "Level files",
+    )
     return views, index, files
 
 
-def evidence(items):
+def evidence(items, shared=False):
     photos = {}
 
     def add(ident, path, cam, url, caption, sha=None):
@@ -200,28 +235,62 @@ def evidence(items):
                 source["title"],
                 p["sha256"],
             )
+    if shared:
+        # Some listings show the garden. Prefer a clear street view of the
+        # same plot in the adjoining listing for the street-facing camera.
+        for target, source in read(STUDY / "fronts-shared.json").items():
+            p = refs[source]
+            require(
+                target in items and target != source and p["view"] == "street", target
+            )
+            if target in photos:
+                require(refs[target]["view"] == "garden", target)
+                del photos[target]
+            add(
+                target,
+                p["path"],
+                key(target),
+                p["source"],
+                "Rightmove / shared street view from " + p["address"],
+                p["sha256"],
+            )
     return photos, refs, term
 
 
 def main(level):
-    require(re.fullmatch("SurveyPhoto[A-Za-z0-9]+", level), level)
+    global OUT, MODEL, FRONTS, BEFORE
+    require(re.fullmatch("Survey(?:Photo|Fronts)[A-Za-z0-9]+", level), level)
+    FRONTS = level.startswith("SurveyFronts")
+    study = "fronts" if FRONTS else "photo"
+    BEFORE = "SurveyPhoto05" if FRONTS else BASE
+    MODEL = UE / "Saved" / study.capitalize()
+    OUT = Path("runs") / study
     views, index, files = verify(level)
     rows = read(Path("runs/village/comparison.json"))["entries"]
     items = {r["id"]: r for r in rows if r["group"] != "Historic plot"}
     require(len(items) == 324 and set(index) <= items.keys(), "Footprints")
-    photos, refs, term = evidence(items)
+    photos, refs, term = evidence(items, FRONTS)
     review = read(STUDY / "photo-review.json")
-    inputs = read(STUDY / "photo-inputs.json")
-    same_study = inputs == {
+    if FRONTS:
+        review.update(read(STUDY / "fronts-review.json"))
+    inputs = read(STUDY / f"{study}-inputs.json")
+    current = {
         "additions": digest(MODEL / "geometry.npz"),
         "addressIndex": digest(MODEL / "index.json"),
         "cameras": digest(OUT / "poses.json"),
     }
+    if FRONTS:
+        current["retained"] = retained_digest(MODEL)
+        current["shared"] = digest(STUDY / "fronts-shared.json")
+    same_study = inputs == current
     previous = read(STUDY / "photo-terrace-review.json")
     city = read(Path("runs/quality/SurveyVillage03/audit.json"))
     city["version"] = level
-    city["overlays"]["Photo/index.json"] = digest(MODEL / "index.json")
+    city["overlays"][study.capitalize() + "/index.json"] = digest(MODEL / "index.json")
     city["overlays"]["Photo/review.json"] = digest(STUDY / "photo-review.json")
+    if FRONTS:
+        city["overlays"]["Fronts/review.json"] = digest(STUDY / "fronts-review.json")
+        city["overlays"]["Fronts/shared.json"] = digest(STUDY / "fronts-shared.json")
     lookup = {r["id"]: r for r in city["buildings"]}
     require(
         len(lookup) == 4978 and review.keys() <= items.keys(), "Unexpected review scope"
@@ -277,7 +346,7 @@ def main(level):
         }
         records.append(record)
         row["grade"] = status
-        row["comparison"] = "../../photo/index.html#" + ident
+        row["comparison"] = f"../../{study}/index.html#" + ident
         row["tags"] = sorted(
             set(row["tags"])
             | {"comparison", "photoMatched" if passed else "photoPending"}
@@ -308,6 +377,8 @@ def main(level):
         "<", r"\u003c"
     )
     template = Path(__file__).with_name("photo_review.html").read_text(encoding="utf8")
+    if FRONTS:
+        template = template.replace("SurveyTide03", BEFORE).replace("PASS 4", "PASS 4B")
     (OUT / "index.html").write_text(
         template.replace("__DATA__", payload), encoding="utf8"
     )

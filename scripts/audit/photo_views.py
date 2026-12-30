@@ -1,5 +1,6 @@
 """One named street inspection per active footprint plus the source-photo cameras."""
 
+import argparse
 import json
 import math
 from pathlib import Path
@@ -92,8 +93,9 @@ def framing(row, scene, tree):
     return [*eye, z], [*mid, z + d * math.tan(pitch)], min(111, max(51, fov))
 
 
-def main():
-    OUT.mkdir(exist_ok=True, parents=True)
+def main(fronts=False):
+    out = Path("runs/fronts") if fronts else OUT
+    out.mkdir(exist_ok=True, parents=True)
     src = read(Path("runs/v2/glb/CityForge/report.json"))
     rows = {r["id"]: r for r in src["buildings"] + src["extension"]}
     items = [
@@ -208,6 +210,20 @@ def main():
             eye = [(x + y) / 2 for x, y in zip(eye, target)]
             eye[2] = 12.6
             fov = 86
+        if fronts:
+            if r["id"] == "way/184356099":
+                eye, target, fov = [-329, 178, 5.5], [-329, 160.7, 10.5], 72
+            if r["id"] == "way/184354998":
+                eye, target, fov = [-310, 166, 5.5], [-296, 180, 9.2], 54
+            if r["address"] in {
+                "43 Alcantara Crescent",
+                "44 Alcantara Crescent",
+                "45 Alcantara Crescent",
+                "46 Alcantara Crescent",
+            }:
+                eye[1] += 4
+                eye[2] = 8.4
+                fov = 101
         poses.append(
             {
                 "name": key(r["id"]),
@@ -220,9 +236,11 @@ def main():
         )
     if len(items) != 324 or len({p["name"] for p in poses}) != len(poses):
         raise ValueError("Incomplete register or duplicate view")
-    (OUT / "poses.json").write_text(json.dumps(poses, indent=2))
+    (out / "poses.json").write_text(json.dumps(poses, indent=2))
     print(len(poses), "views")
 
 
 if __name__ == "__main__":
-    main()
+    cli = argparse.ArgumentParser()
+    cli.add_argument("--fronts", action="store_true")
+    main(cli.parse_args().fronts)

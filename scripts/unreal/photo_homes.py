@@ -82,7 +82,7 @@ def captains(m, no, z, w, step):
     m.box(x, -0.238, z + 0.77, 0.148, 0.038, 0.035, ZINC, "paint")
 
 
-def detail(scene, row):
+def detail(scene, row, fronts=False):
     m = Geometry()
 
     def panels(key):
@@ -164,7 +164,7 @@ def detail(scene, row):
                 )
             m.poly(points, DARK, "paint")
         m.box(0.107, -0.161, z + h - 0.208, 0.119, 0.211, 0.088, DARK, "paint")
-        if small and frontage(m, int(row["address"].split()[0]), w, z, h):
+        if small and frontage(m, int(row["address"].split()[0]), w, z, h, fronts):
             continue
         if small and row["height"] >= 8.8:
             captains(m, int(row["address"].split()[0]), z, w, step)
@@ -214,7 +214,7 @@ def detail(scene, row):
     return m
 
 
-def build():
+def build(fronts=False):
     for name, digest in [("model.glb", MODEL), ("report.json", REPORT)]:
         with (V2 / name).open("rb") as f:
             if hashlib.file_digest(f, "sha256").hexdigest() != digest:
@@ -222,7 +222,7 @@ def build():
     scene = trimesh.load_scene(V2 / "model.glb", process=False)
     rows = json.loads((V2 / "report.json").read_bytes())["buildings"]
     return {
-        b["id"]: detail(scene, b)
+        b["id"]: detail(scene, b, fronts)
         for b in rows
         if b["model"] in {"Terrace study", "Quayside row"}
     }

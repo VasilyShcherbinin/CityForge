@@ -87,7 +87,7 @@ def door(m, x, z, d, tint):
     m.box(x, -d - 0.079, z - 0.055, 1.104, 0.3, 0.084, (152, 144, 135), "stone")
 
 
-def frontage(m, no, w, z, h):
+def frontage(m, no, w, z, h, fronts=False):
     # Split OSM bays and the 108+ group require different sections.
     if w < 4.3 or no in {87, 90, 91, 92, 93} or no > 102:
         return False
@@ -95,7 +95,7 @@ def frontage(m, no, w, z, h):
     if low and no not in {86, 88, 89, 94, 95, 96, 97, 98, 99, 100, 101, 102}:
         return False
     # Locations where the full-width panel must clear the old entrance hood.
-    left = no in {65, 67, 69, 71, 75, 77, 86, 88, 99}
+    left = no in {65, 69, 71, 75, 77, 86, 88, 99} or no == (72 if fronts else 67)
     face = 0.594 if left else 0.255
     m.box(w / 2, -face / 2, z - 0.18, w - 0.008, face, h + 0.15, BRICK, "brick")
     m.box(w / 2, -face - 0.051, z + h - 0.133, w, 0.155, 0.121, IVORY, "paint")
@@ -104,6 +104,11 @@ def frontage(m, no, w, z, h):
     other = w - x
     d = face + 0.036
     for a in (w * 0.26, w * 0.74):
+        if fronts and no == 98 and a < w / 2:
+            # Flat off-white infill with small dark vent in the listing.
+            strip(m, a, z + h - 1.38, 1.26, 1.20, d, IVORY)
+            strip(m, a + 0.36, z + h - 1.24, 0.16, 0.22, d + 0.01, DARK)
+            continue
         lights(m, a, z + h - 1.374, 1.23, 1.11, d)
     if low:
         m.box(x, -face - 0.536, z - 0.12, 2.406, 1.132, 2.435, (227, 222, 204), "plain")
@@ -113,10 +118,25 @@ def frontage(m, no, w, z, h):
             95: (110, 66, 48),
             97: WHITE,
             98: (35, 58, 117),
-            100: RED,
-            101: WHITE,
+            100: WHITE if fronts else RED,
+            101: (104, 64, 53) if fronts else WHITE,
         }.get(no, (95, 66, 53))
         door(m, x + (-0.291 if left else 0.291), z, face + 1.132, tint)
+        if fronts and no == 100:
+            centre = x + 0.291
+            strip(m, centre, z + 1.125, 0.812, 0.849, face + 1.211, WHITE)
+            m.poly(
+                [
+                    (
+                        centre + 0.234 * math.cos(j * math.pi / 16),
+                        -face - 1.221,
+                        z + 1.623 + 0.209 * math.sin(j * math.pi / 16),
+                    )
+                    for j in range(17)
+                ],
+                DARK,
+                "glass",
+            )
         m.box(
             x + (0.488 if left else -0.488),
             -face - 1.172,
@@ -130,9 +150,16 @@ def frontage(m, no, w, z, h):
         lights(m, other, z + 0.709, 1.27, 1.322, d, True)
     else:
         for a in (w * 0.26, w * 0.74):
-            lights(m, a, z + 3.08, 1.27, 1.273, d, True)
-        door(m, x, z, face + 0.093, RED if no in (70, 71, 78) else (76, 57, 53))
-        canopy(m, x, z + 2.275, 2.01, face + 1.117)
+            if fronts and no == 65 and a < w / 2:
+                lights(m, a, z + 2.944, 1.27, 1.895, d, True)
+            else:
+                lights(m, a, z + 3.08, 1.27, 1.273, d, True)
+        tint = RED if no in (70, 71, 78) else (76, 57, 53)
+        if fronts:
+            tint = {72: (89, 65, 52), 78: (105, 45, 84)}.get(no, tint)
+        door(m, x, z, face + 0.093, tint)
+        if not fronts or no != 65:
+            canopy(m, x, z + 2.275, 2.01, face + 1.117)
         for dx in [-0.934, 0.934]:
             m.box(x + dx, -face - 0.907, z, 0.104, 0.102, 2.295, IVORY, "paint")
         if no == 65:
@@ -172,7 +199,7 @@ def frontage(m, no, w, z, h):
             69: BLUE,
             70: RED,
             71: RED,
-            72: RED,
+            72: (123, 55, 53) if fronts else RED,
             74: (108, 165, 180),
             75: BLUE,
             76: DARK,
@@ -193,6 +220,12 @@ def frontage(m, no, w, z, h):
                     tuple(int(t * 0.65) for t in garage[no]),
                 )
             m.box(other, -d - 0.033, z + 0.88, 0.158, 0.039, 0.038, DARK, "metal")
+        elif fronts and no in (73, 78):
+            if no == 73:
+                strip(m, other, z + 0.06, 2.05, 0.55, d, IVORY)
+            lights(m, other, z + 0.786, 1.89, 1.162, d)
+            for dx in (-0.31, 0.31):
+                strip(m, other + dx, z + 0.818, 0.05, 1.15, d + 0.06, WHITE)
         else:
             lights(m, other, z + 0.751, 1.544, 1.311, d)
     return True

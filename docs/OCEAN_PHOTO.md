@@ -1,12 +1,12 @@
 # Ocean Village photographic review
 
-Pass 4 runs in SouthamptonMap at `/Game/CityForge/SurveyPhoto05/L_SurveyPhoto05`. Launch **Drive Southampton** or open the level in Unreal Editor 5.9. The [Tide03 parent](OCEAN_TIDE.md) remains available.
+The driving shortcut now selects [Pass 4B](OCEAN_FRONTS.md). For the earlier Pass 4 comparison, open `/Game/CityForge/SurveyPhoto05/L_SurveyPhoto05` in SouthamptonMap using Unreal Editor 5.9. The [Tide03 parent](OCEAN_TIDE.md) remains available.
 
 [Compare a building](../runs/photo/index.html) · [Before and after](../runs/photo/before-after.png) · [Quality map](../runs/quality/SurveyPhoto05/index.html) · [Package and image hashes](../runs/photo/SurveyPhoto05/verified.json)
 
 ## Scope and decisions
 
-The installed revision has 23 matched public elevations and 301 open reviews. Of the open reviews, 93 have local pictures with discrepancies, partial coverage or uncertain address identification. The other 208 need local photographs. Use the comparison browser filters to separate them.
+SurveyPhoto05 has 23 matched public elevations and 301 open reviews. Of the open reviews, 93 have local pictures with discrepancies, partial coverage or uncertain address identification. The other 208 need local photographs. Use the comparison browser filters to separate them.
 
 The register contains 324 standing buildings including the approaches. Two historic plots stay outside the grading pass. The city audit retains all 4,978 IDs. A local image is available for 116 buildings. Some photographs show several buildings or an older condition. The other 208 have source links or study notes, often an aerial or a street sample. Those cannot establish an address match.
 
