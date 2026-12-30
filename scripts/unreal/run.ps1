@@ -1,5 +1,5 @@
 param(
-    [ValidateSet("Marina", "Southampton", "ClearDay", "StreetLife", "Flight")]
+    [ValidateSet("Marina", "Southampton", "ClearDay", "StreetLife", "CityDetail", "Flight")]
     [string]$Map = "Marina",
     [switch]$Build,
     [string]$Editor = "D:\UE_5.9\Engine\Binaries\Win64\UnrealEditor.exe"
@@ -11,7 +11,8 @@ $script = "$PSScriptRoot\review.py"
 $flags = switch ($Map) {
     Southampton { "-CFFull" }
     ClearDay { "-CFDay=ClearDay" }
-    StreetLife { "-CFStreet -CFDay=StreetLife" }
+    StreetLife { "-CFStreet -CFDay=StreetLife -CFSurvey" }
+    CityDetail { "-CFStreet -CFUrban -CFDay=CityDetail" }
     Flight { $script = "$PSScriptRoot\flight.py" }
 }
 if ($Build) {
@@ -30,6 +31,7 @@ $process.WaitForExit()
 $log = Get-Item "$project\Saved\Logs\CityForge.log"
 $marker = if ($Build) {
     if ($Map -eq "StreetLife") { "Street saved StreetLife" }
+    elseif ($Map -eq "CityDetail") { "Urban saved CityDetail" }
     elseif ($Map -eq "ClearDay") { "CF daylight complete ClearDay" } else { "CityForge complete /Game/CityForge/$Map" }
 } elseif ($Map -eq "Flight") { "CF flight complete" } else { "CF capture complete" }
 if ($process.ExitCode -ne 0 -or $log.LastWriteTime -lt $start -or
@@ -38,7 +40,7 @@ if ($process.ExitCode -ne 0 -or $log.LastWriteTime -lt $start -or
 }
 if (!$Build) {
     $output = "$project\Saved\Review\$Map"
-    $expected = switch ($Map) { Marina {3} Flight {192} StreetLife {18} default {15} }
+    $expected = switch ($Map) { Marina {3} Flight {192} StreetLife {25} CityDetail {25} default {15} }
     $images = @(Get-ChildItem "$output\*.png" | Where-Object { $_.LastWriteTime -ge $start -and $_.Length -gt 0 })
     if ($images.Count -ne $expected) { throw "Expected $expected new frames in $output" }
     Write-Output $output

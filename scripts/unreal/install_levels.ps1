@@ -1,12 +1,19 @@
 # Copy reviewed levels and their generated assets, preserving package paths.
-param([Parameter(Mandatory)][string]$Project, [switch]$StreetOnly)
+param([Parameter(Mandatory)][string]$Project, [switch]$StreetOnly, [switch]$CityDetailOnly)
 $ErrorActionPreference = "Stop"
 $target = Get-Item -LiteralPath $Project
 if ($target.Extension -ne ".uproject") { throw "Expected a .uproject file" }
 $source = (Resolve-Path "$PSScriptRoot\..\..\unreal\CityForge\Content\CityForge").Path
 $dest = Join-Path $target.DirectoryName "Content\CityForge"
 $folders = "Marina","Southampton","ClearDay"
-if ($StreetOnly) {
+if ($CityDetailOnly) {
+    if ($StreetOnly) { throw "Install each layer separately" }
+    $folders = @("CityDetail")
+    foreach ($base in "Southampton","ClearDay","StreetLife") {
+        if (!(Test-Path "$dest\$base\L_$base.umap")) { throw "Install $base first" }
+    }
+    if (!(Test-Path "$dest\StreetAssets\Meshes")) { throw "Missing StreetAssets" }
+} elseif ($StreetOnly) {
     $folders = "StreetAssets","StreetLife"
     foreach ($base in "Southampton","ClearDay") {
         if (!(Test-Path "$dest\$base\L_$base.umap")) { throw "Install $base first" }

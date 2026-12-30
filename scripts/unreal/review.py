@@ -26,10 +26,16 @@ def audit():
     files, maps = cf.check(full=full)
     items = ue.get_editor_subsystem(ue.EditorActorSubsystem).get_all_level_actors()
     meshes = {a.get_actor_label(): a for a in items if isinstance(a, ue.StaticMeshActor)}
+    replacements = {}
     if street:
         import cityforge_street
 
-        cityforge_street.audit(items, out)
+        if "-CFUrban" in args:
+            import cityforge_urban
+            cityforge_urban.audit(items, out, root)
+            replacements = {item["replaces"]: item for _, item in cityforge_urban.additions() if "replaces" in item}
+        else:
+            cityforge_street.audit(items, out)
         files = [f for f in files if f["role"] != "garden"]
         meshes = {k: a for k, a in meshes.items() if k.startswith("CF_")}
     if len(meshes) != len(files):
@@ -38,6 +44,7 @@ def audit():
     rows = []
     for f in files:
         key = Path(f["file"]).stem
+        f = replacements.get(key, f)
         a = meshes[key]
         c = a.static_mesh_component
         m = c.static_mesh
@@ -45,7 +52,7 @@ def audit():
         if (a.get_actor_location() != ue.Vector(0, 0, 0)
                 or a.get_actor_scale3d() != ue.Vector(1, 1, 1)
                 or a.get_actor_rotation() != ue.Rotator()
-                or m.get_name() != key or c.get_material(0).get_name() != "M_CF_" + role):
+                or m.get_name() != Path(f["file"]).stem or c.get_material(0).get_name() != "M_CF_" + role):
             raise ValueError(key)
         rows.append(dict(mesh=key, triangles=m.get_num_triangles(0),
                          source=f["triangles"], colors=api.has_vertex_colors(m),
@@ -118,7 +125,10 @@ def tick(dt):
         finish()
 
 
-if "-CFBuild" in args and street and day:
+if "-CFBuild" in args and "-CFUrban" in args and street and day:
+    import cityforge_urban
+    cityforge_urban.build(day)
+elif "-CFBuild" in args and street and day:
     import cityforge_street
     cityforge_street.prepare()
     cityforge_street.build(day)
@@ -132,6 +142,9 @@ else:
         raise RuntimeError(root)
     out.mkdir(exist_ok=True, parents=True)
     cameras = audit()
+    if "-CFSurvey" in args and "-CFUrban" not in args:
+        import cityforge_urban
+        cameras.update(cityforge_urban.cameras())
     queue = ["Marina", "Hotel", "Basin"]
     if full:
         queue += sorted(set(cameras) - set(queue))

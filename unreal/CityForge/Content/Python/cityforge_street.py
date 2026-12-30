@@ -151,6 +151,7 @@ def camera(label, eye, target, fov):
     a = actors.spawn_actor_from_class(ue.CameraActor, pos, rot)
     a.set_actor_label("View_" + label)
     a.get_component_by_class(ue.CameraComponent).set_field_of_view(fov)
+    return a
 
 
 def build(name="StreetLife"):
@@ -180,8 +181,9 @@ def finish_scene(root):
     surfaces(root)
 
 
-def audit(items, out):
-    layout = json.loads((inputs / "layout.json").read_text())
+def audit(items, out, layout=None):
+    if layout is None:
+        layout = json.loads((inputs / "layout.json").read_text())
     by_label = {a.get_actor_label(): a for a in items}
     counts = {}
     for f in read_files():
@@ -205,8 +207,8 @@ def audit(items, out):
     ue.log(f"Street verified {sum(counts.values())} placements")
 
 
-def texture(root, name):
-    file = inputs / (name + ".png")
+def texture(root, name, folder=inputs):
+    file = folder / (name + ".png")
     task = props(
         ue.AssetImportTask(),
         filename=str(file),
@@ -216,7 +218,7 @@ def texture(root, name):
     )
     ue.AssetToolsHelpers.get_asset_tools().import_asset_tasks([task])
     (tex,) = task.get_objects()
-    if name == "T_AfterRain":
+    if name in {"T_AfterRain", "T_LandUse"}:
         props(
             tex, srgb=False, compression_settings=ue.TextureCompressionSettings.TC_MASKS
         )

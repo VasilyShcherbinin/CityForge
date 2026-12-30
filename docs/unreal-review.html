@@ -21,30 +21,31 @@ a{color:#86d9cb}nav{margin-top:16px}
 <select id="view" aria-label="Viewpoint"></select></header>
 <nav><select id="source" aria-label="Left image"><option value="Southampton">Unreal baseline</option><option value="browser">Browser reference</option></select>
 <small>Drag to compare · Use arrow keys on the slider</small>
-<select id="result" aria-label="Right image"><option value="ClearDay">ClearDay · UE 5.9</option><option value="StreetLife">StreetLife · UE 5.9</option></select></nav>
+<select id="result" aria-label="Right image"><option value="ClearDay">ClearDay · UE 5.9</option><option value="StreetLife">StreetLife · UE 5.9</option><option value="CityDetail">CityDetail · UE 5.9</option></select></nav>
 <figure><img id="after" alt="ClearDay"><img id="top" alt="Reference"><i></i></figure>
 <input aria-label="Reference image coverage" type="range" min="0" max="100" value="50">
 <footer><span>Map © OpenStreetMap contributors · ODbL &nbsp; / &nbsp; Elevation © Environment Agency 2022 · OGL v3</span>
-<a href="UNREAL_STREETS.md">StreetLife notes</a><a href="UNREAL_REPORT.md">Baseline report</a></footer>
+<a href="UNREAL_DISTRICT.md">CityDetail notes</a><a href="UNREAL_STREETS.md">StreetLife notes</a><a href="UNREAL_REPORT.md">Baseline report</a></footer>
+<p id="references" hidden>100 Canute Road · <a href="https://commons.wikimedia.org/wiki/File:Union_Castle_House,_Southampton_-_geograph.org.uk_-_2775012.jpg">Street photograph</a> · <a href="https://historicengland.org.uk/listing/the-list/list-entry/1092067">Historic England</a> · <a href="https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=50.8970304,-1.3971094&amp;heading=218&amp;pitch=5&amp;fov=75">Open Street View near the Canute Road camera</a></p>
 <script>
 const view=document.querySelector('#view'), source=document.querySelector('#source'), slider=document.querySelector('input');
 const result=document.querySelector('#result');
 const names='Hotel Marina Basin Centre SouthWestern Terminus Portcullis SolentSky StMarys Stadium StadiumEast Tudor Wyndham Victoria PearTree'.split(' ');
-for(const name of names)view.add(new Option(name.replace(/([a-z])([A-Z])/g,'$1 $2'),name));
+const survey='UnionCastle CustomHouse CanuteRoad PlatformRoad GroveStreet RoyalCrescent RailYard OceanWay Canute Terrace'.split(' ');
 function show(){
  const root='../unreal/CityForge/Saved/Review/', file=view.value+'.png';
  document.querySelector('#after').src=root+result.value+'/'+file;
  document.querySelector('#after').alt=result.value;
  document.querySelector('#top').src=(source.value==='browser'?'../runs/v2/browser/View_':root+source.value+'/')+file;
+ document.querySelector('#references').hidden=!survey.slice(0,4).includes(view.value);
 }
 function selectResult(){
- if(result.value==='StreetLife'){
-   if(source.options.length===2)source.add(new Option('ClearDay','ClearDay'));
-   source.value='ClearDay';
- }else if(source.options.length===3){
-   source.remove(2);
-   source.value='Southampton';
- }
+ const detail=result.value==='CityDetail', selected=view.value;
+ const available=detail?[...survey,...names]:names;
+ view.replaceChildren(...available.map(name=>new Option(name.replace(/([a-z])([A-Z])/g,'$1 $2'),name)));
+ if(available.includes(selected))view.value=selected;
+ const choices=detail?['StreetLife']:result.value==='StreetLife'?['ClearDay','Southampton','browser']:['Southampton','browser'];
+ source.replaceChildren(...choices.map(name=>new Option(name==='browser'?'Browser reference':name,name)));
  show();
 }
 result.onchange=selectResult;
@@ -53,10 +54,12 @@ slider.oninput=()=>{
  document.querySelector('#top').style.clipPath='inset(0 '+(100-slider.value)+'% 0 0)';
  document.querySelector('i').style.left=slider.value+'%';
 };
-if(location.hash==='#street'){
+if(location.hash==='#detail'){
+ result.value='CityDetail';
+}else if(location.hash==='#street'){
  result.value='StreetLife';
- view.value='Terminus';
 }
 selectResult();
+if(location.hash==='#street'){view.value='Terminus';show()}
 </script>
 </html>

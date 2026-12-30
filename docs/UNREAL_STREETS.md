@@ -2,6 +2,8 @@
 
 Open **/Game/CityForge/StreetLife/L_StreetLife** in SouthamptonMap. Pilot **View_Terminus** for the reflective street, **View_OceanWay** for oncoming cars, **View_PearTree** for foliage or **View_Basin** for water. [Compare 15 shared poses locally](unreal-review.html#street). Three new views are OceanWay, Canute and Terrace.
 
+For the later Canute Road reconstruction, land-cover corrections and 25 matched viewpoints, see [CityDetail](UNREAL_DISTRICT.md). The current StreetLife review command adds seven temporary survey cameras to the original eighteen without resaving this map.
+
 ## What changed
 
 The new level derives from ClearDay and keeps its buildings, terrain, water geometry and cameras. In this level only, the five garden chunks are replaced with hierarchical instances at all 7,008 original trunk locations. Four variants combine tapered branching with 15,120 individual leaf faces per tree. Only the new tree geometry uses Nanite with area preservation. The new foliage material uses two-sided subsurface shading.
