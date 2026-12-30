@@ -2,6 +2,8 @@
 
 [Building comparisons](../../runs/centre/index.html) | [District CSV](../../runs/centre/buildings.csv) | [City audit](../../runs/quality/SurveyCentre10/index.html) | [Verification record](../../runs/centre/SurveyCentre10/verified.json)
 
+See the [Above Bar Street and Guildhall Square benchmark](benchmark.md) for the subsequent lighting, surface and street furniture study.
+
 ## Scope
 
 This study uses the existing Centre group from [area_views.py](../../scripts/unreal/area_views.py). The centroid of the recorded outline must have east coordinate from -1315 inclusive to -720 exclusive and north coordinate at least 680 metres. The extent ends at the v2 data boundary. The study includes East Street, Bargate, Above Bar, Westquay, the Civic Centre, the Solent campus and the northern shop terraces. The boundaries are production choices. Nearby Old Town, Central Station, Chapel and St Mary's have separate groups.

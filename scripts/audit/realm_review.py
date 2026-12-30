@@ -15,7 +15,7 @@ BASE = "SurveyFinish03"
 CONTENT = PROJECT / "Content/CityForge"
 
 
-def captures(out, base, level, count=22):
+def captures(out, base, level, count=22, *, scale=1):
     views = []
     for cam in read(out / "poses.json"):
         v = {"name": cam["name"]}
@@ -23,7 +23,7 @@ def captures(out, base, level, count=22):
             path = out / rev / (cam["name"] + ".png")
             with Image.open(path) as im:
                 if (
-                    im.size != tuple(cam["size"])
+                    im.size != tuple(scale * axis for axis in cam["size"])
                     or im.convert("L").getextrema()[1] < 65
                 ):
                     raise ValueError(path)
