@@ -115,8 +115,18 @@ if(data.portrait){
   el('left').alt='Phase 1';
   el('right').alt='Phase 2';
 }
-const b=data.bench['Phase 2']||data.bench.Benchmark||data.bench.Districts||data.bench.Autumn||data.bench.Waterfront||data.bench.Streets||data.bench.Materials;
+if(data.grove){
+  document.title='CityForge / Above Bar and Guildhall planting';
+  el('pass').textContent='Phase 3';
+  el('changes').textContent='Compare '+data.replaced+' rebuilt trees, the two new rows at Guildhall Square, tree grilles and autumn ground cover. Planting positions are estimates. B01 to B05, B11 and B12 include performance samples.';
+  el('left').alt='Phase 2';
+  el('right').alt='Phase 3';
+}
+const b=data.bench['Phase 3']||data.bench['Phase 2']||data.bench.Benchmark||data.bench.Districts||data.bench.Autumn||data.bench.Waterfront||data.bench.Streets||data.bench.Materials;
 el('platform').textContent=b.hardware.gpu+' · '+Object.values(b.views)[0].viewport_px.join(' × ')+' viewport · '+data.level;
+if(data.grove && Object.entries(b.views).some(([name,v])=>v.median_ms>1.8*data.bench['Phase 2'].views[name].median_ms)){
+  el('platform').textContent+=' | Large frame time variation. Check for competing GPU workloads before comparing passes.';
+}
 for(const name of Object.keys(b.views))for(const [label,bench] of Object.entries(data.bench)){
  const v=bench.views[name], row=el('rows').insertRow();
  for(const s of [names[name]||name,label,v.median_ms.toFixed(3),v.p95_ms.toFixed(3),v.gpu_ms.toFixed(3),v.local_peak_mb.toFixed(1)])row.insertCell().textContent=s;

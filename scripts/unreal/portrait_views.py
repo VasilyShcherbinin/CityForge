@@ -18,10 +18,10 @@ VIEWS = [
 ]
 
 
-def main():
+def main(views=VIEWS, out=OUT):
     terrain = heights()
     poses = []
-    for j, (label, x, y, u, v, rise, fov) in enumerate(VIEWS, 1):
+    for j, (label, x, y, u, v, rise, fov) in enumerate(views, 1):
         z = float(terrain([x, y])) + 1.65
         poses.append(
             {
@@ -33,8 +33,8 @@ def main():
                 "fov": fov,
             }
         )
-    OUT.mkdir(exist_ok=True, parents=True)
-    (OUT / "poses.json").write_text(json.dumps(poses, indent=2))
+    out.mkdir(exist_ok=True, parents=True)
+    (out / "poses.json").write_text(json.dumps(poses, indent=2))
 
 
 if __name__ == "__main__":

@@ -30,13 +30,18 @@ if AREAS:
     )
 BENCHMARK = "-CFStudy=benchmark" in ue.SystemLibrary.get_command_line().split()
 PORTRAIT = "-CFStudy=portrait" in ue.SystemLibrary.get_command_line().split()
-if BENCHMARK or PORTRAIT:
+GROVE = "-CFStudy=grove" in ue.SystemLibrary.get_command_line().split()
+if BENCHMARK or PORTRAIT or GROVE:
     NAMES = tuple(f"B{i:02}" for i in range(1, 6))
+if GROVE:
+    NAMES += ("B11", "B12")
 FRAMES = 180
 SAVED = cf.DATA.parent / "Saved"
 CSV = SAVED / "Profiling/CSV"
 ROOT = cf.DATA.parents[2] / (
-    "runs/portrait"
+    "runs/grove"
+    if GROVE
+    else "runs/portrait"
     if PORTRAIT
     else "runs/benchmark"
     if BENCHMARK
@@ -83,7 +88,7 @@ commands = (
     "r.Shadow.Virtual.NormalBias 1.25",
     "r.RayTracing.ResidentGeometryMemoryPoolSizeInMB 1536",
     # Leave the rendering thread headroom for each offscreen district sample.
-    "t.MaxFPS 72" if AREAS or BENCHMARK or PORTRAIT else "t.MaxFPS 0",
+    "t.MaxFPS 72" if AREAS or BENCHMARK or PORTRAIT or GROVE else "t.MaxFPS 0",
     "r.VSyncEditor 0",
     "r.ScreenPercentage 100",
 )

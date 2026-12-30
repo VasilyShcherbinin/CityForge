@@ -4,7 +4,8 @@ import {pathToFileURL} from 'node:url'
 import {chromium} from '../../runs/v2/node_modules/playwright-core/index.mjs'
 
 const portrait=process.argv.includes('--portrait')
-const root = portrait?'runs/portrait/':'runs/benchmark/'
+const grove=process.argv.includes('--grove')
+const root = grove?'runs/grove/':portrait?'runs/portrait/':'runs/benchmark/'
 const browser = await chromium.launch({channel:'chrome', headless:true})
 try {
   const page = await browser.newPage({viewport:{width:1440,height:960}})
@@ -12,9 +13,9 @@ try {
   page.on('pageerror',e=>errors.push(e.message))
   page.setDefaultTimeout(6000)
   await page.goto(pathToFileURL(root+'index.html').href)
-  assert.equal(await page.locator('#rows tr').count(),10)
+  assert.equal(await page.locator('#rows tr').count(),grove?14:10)
   const pairs = []
-  for (let i=1;i<=(portrait?10:5);i++) {
+  for (let i=1;i<=(grove?12:portrait?10:5);i++) {
     assert.equal(await page.inputValue('#cam'),'B'+String(i).padStart(2,'0'))
     pairs.push(await page.evaluate(async()=>{
       const src = await Promise.all(['left','right'].map(async id=>{
@@ -52,8 +53,11 @@ try {
   },pairs)
   await page.screenshot({path:root+'before-after.jpg',quality:94})
   await page.screenshot({path:root+'prudential.jpg',quality:94,clip:{x:0,y:0,width:1600,height:648}})
-  if(portrait) {
-    for(const [name,row] of [['guildhall',2],['shops',6],['elevation',8],['park',1]]){
+  if(portrait || grove) {
+    const picks = grove
+      ? [['guildhall',2],['east-park',10],['avenue',4],['canopy',11]]
+      : [['guildhall',2],['shops',6],['elevation',8],['park',1]]
+    for(const [name,row] of picks){
       await page.screenshot({path:root+name+'.jpg',quality:94,clip:{x:0,y:648*row,width:1600,height:648}})
     }
   }

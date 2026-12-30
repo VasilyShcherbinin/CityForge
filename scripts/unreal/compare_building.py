@@ -29,7 +29,7 @@ dest = cf.DATA.parents[2] / "runs" / study
 if study in ("centre", "portrait") and "-CFAngles" in cmd:
     dest = dest / "angles"
 out = dest / level
-if study == "portrait":
+if study in ("portrait", "grove"):
     study = "benchmark"  # Share exposure, capture timing and scene inventory.
 if study == "finish" and "-CFShadowDetail" in cmd:
     out = out / "detail"
@@ -68,7 +68,7 @@ if study in (
             c.get_material(0).get_path_name(),
             c.static_mesh.get_num_triangles(0),
         ]
-    if level.startswith("SurveyPortrait"):
+    if level.startswith(("SurveyPortrait", "SurveyGrove")):
         volumes = [
             a
             for a in street.actors.get_all_level_actors()
