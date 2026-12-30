@@ -1,6 +1,6 @@
 # Ocean Village frontage review, Pass 4B
 
-Open **Drive Southampton** to drive SurveyFronts01. In SouthamptonMap on UE 5.9 the level is `/Game/CityForge/SurveyFronts01/L_SurveyFronts01`. **Southampton Building Quality** opens the city map. Select an Ocean Village building and follow its comparison link.
+The driving shortcut now opens [October afternoon](OCEAN_AUTUMN.md). SurveyFronts01 remains the building review baseline. In SouthamptonMap on UE 5.9 the level is `/Game/CityForge/SurveyFronts01/L_SurveyFronts01`. **Southampton Building Quality** opens the city map. Select an Ocean Village building and follow its comparison link.
 
 [Before and after](../runs/fronts/before-after.png) · [Photograph and both Unreal levels](../runs/fronts/index.html) · [Quality map](../runs/quality/SurveyFronts01/index.html) · [Files and capture hashes](../runs/fronts/SurveyFronts01/verified.json)
 

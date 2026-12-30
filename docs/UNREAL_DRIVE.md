@@ -1,6 +1,6 @@
 # Drive Southampton
 
-The desktop shortcut now selects [Pass 4B](OCEAN_FRONTS.md), `/Game/CityForge/SurveyFronts01/L_SurveyFronts01`. The earlier maps remain available.
+The desktop shortcut now selects [October afternoon](OCEAN_AUTUMN.md), `/Game/CityForge/SurveyAutumn03/L_SurveyAutumn03`. The [Pass 4B](OCEAN_FRONTS.md) photographic review map and earlier levels remain available.
 
 The [Survey03 map](SURVEY.md) includes the Quay03 work plus the suspect-site revisions. Use `/Game/CityForge/Survey03/L_Survey03` with its own ground file and the updated plugin to drive under the Westquay footbridge.
 

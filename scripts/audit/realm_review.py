@@ -15,7 +15,7 @@ BASE = "SurveyFinish03"
 CONTENT = PROJECT / "Content/CityForge"
 
 
-def captures(out, base, level):
+def captures(out, base, level, count=22):
     views = []
     for cam in read(out / "poses.json"):
         v = {"name": cam["name"]}
@@ -32,7 +32,7 @@ def captures(out, base, level):
         if v["before_hash"] == v["after_hash"]:
             raise ValueError("Duplicate capture")
         views.append(v)
-    if len(views) != 22:
+    if len(views) != count:
         raise ValueError("Camera count")
     return views
 
