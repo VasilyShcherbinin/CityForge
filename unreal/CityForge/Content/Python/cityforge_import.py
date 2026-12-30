@@ -57,8 +57,8 @@ def set_props(obj, **options):
     return obj
 
 
-def load_asset(ue, path, item, mesh=False):
-    source = DATA / item["file"]
+def load_asset(ue, path, item, mesh=False, folder=DATA):
+    source = folder / item["file"]
     task = set_props(
         ue.AssetImportTask(),
         filename=str(source),
@@ -199,6 +199,10 @@ def build(full=False, name=None):
     ]
     if full:
         views += [
+            ("SolentSky", (-214, -300, 4.4), (-198, -277, 9)),
+            ("Wyndham", (-1573, -1378, 11), (-1533, -1410, 16)),
+            ("Stadium", (134, -993, 231), (-38, -1150, 8)),
+            ("StadiumEast", (84, -1157, 6), (45, -1157, 12)),
             ("Tudor", (-1072, -449, 11), (-1090, -445, 13)),
             ("Victoria", (760.68, -211.24, 14.23), (749.29, -219.36, 14.11)),
             ("PearTree", (1100, -940, 31), (1134, -961, 32)),
@@ -216,9 +220,10 @@ def build(full=False, name=None):
         )
         camera = actors.spawn_actor_from_class(ue.CameraActor, pos, rot)
         camera.set_actor_label("View_" + label)
-        if label in {"Portcullis", "Terminus", "SouthWestern"}:
+        fovs = {"Terminus": 62, "SouthWestern": 74, "Portcullis": 84, "SolentSky": 57}
+        if label in fovs:
             camera.get_component_by_class(ue.CameraComponent).set_field_of_view(
-                {"Terminus": 62.0, "SouthWestern": 74.0, "Portcullis": 84.0}[label]
+                fovs[label]
             )
     actors.select_nothing()
     ue.get_editor_subsystem(ue.UnrealEditorSubsystem).set_level_viewport_camera_info(

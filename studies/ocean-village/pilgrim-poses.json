@@ -1,0 +1,38 @@
+{
+  "id":"way/96921758","name":"Pilgrim House","datum":3.3,
+  "page":"https://www.pathfinderpersonnel.com/pathfinder-parent-completes-restoration-of-19th-century-southampton-port-building/",
+  "credit":"Pathfinder Personnel / SCH · restoration announcement · private reference",
+  "observed":"2026-12-30",
+  "references":[
+    {
+      "name":"Pilgrim","url":"https://www.pathfinderpersonnel.com/wp-content/uploads/2019/11/pilgrimnov19.jpg",
+      "sha256":"fae7771ab861895fc474f49d14be2bb570de12a15e6bec11d2a2532e5ebf5556",
+      "size":[736,437],"seed":[-478,176,5.0,-40,11,62],
+      "controls":[
+        [-464.18,162.20,0,436,394],[-464.18,162.20,8.65,436,99],
+        [-464.24,147.56,0,718,381],[-464.24,147.56,8.65,719,159],
+        [-442.86,162.1,8.65,73,163],[-442.86,162.1,0,72,376],
+        [-453.52,162.16,0,216,380],[-453.52,162.16,8.65,219,137],
+        [-461.25,162.2,5.47,366,210],[-464.2,158.4,5.47,526,216]
+      ],
+      "skyline":[[75,159],[148,133],[214,114],[436,62],[539,86],[655,124],[719,149]]
+    },
+    {
+      "name":"NorthFace","url":"https://upload.wikimedia.org/wikipedia/commons/1/10/Pilgrim_House_-_geograph.org.uk_-_1722383.jpg",
+      "page":"https://commons.wikimedia.org/wiki/File:Pilgrim_House_-_geograph.org.uk_-_1722383.jpg",
+      "credit":"Stanley Howe · Geograph 1722383 · 18 February 2010 · CC BY-SA 2.0 · historical use",
+      "sha256":"cdd3f7b7d4b468331ab642886008bd1a63567a40ad72b215ae0b2f50d8523ecc",
+      "size":[509,382],"seed":[-471,182,5,-60,7,56],
+      "position_margin":[6,1],
+      "controls":[[-464.18,162.2,0,392,255],[-464.18,162.2,8.65,391,71],
+                  [-464.24,147.56,8.65,445,129],[-464.24,147.56,0,445,249],
+                  [-442.86,162.1,8.65,66,109],[-442.86,162.1,0,60,240],
+                  [-453.52,162.16,0,196,245],[-453.52,162.16,8.65,201,95]]
+    }
+  ],
+  "survey":[
+    {"name":"CanuteWest","eye":[-477,175.3,5.02],"target":[-444,159,7.15],"fov":81,"size":[1512,850]},
+    {"name":"CanuteEast","eye":[-97.5,231,5.02],"target":[-107,250,7.4],"fov":99,"size":[1512,850]},
+    {"name":"EastAbove","eye":[-51,221,46],"target":[-102,259,5],"fov":57,"size":[1440,900]}
+  ]
+}

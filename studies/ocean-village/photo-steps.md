@@ -1,0 +1,9 @@
+# Raised entrances on Andes Close and Alcantara Crescent
+
+The [listing index](photo-homes.json) contains the original pages, image links and checksums. Read the [shared view index](fronts-shared.json) from target way to source way. Compare the [individual decisions](fronts-review.json) with the [street renders](../../runs/fronts/index.html). Each decision concerns only what is visible from the street.
+
+The alternating flights and party walls in the views of 3, 6, 7, 10, 11, 12, 70, 72, 75 and 79 Andes help locate the gables. The street sequence runs from higher to lower house numbers across each six-house group. The opposite sequence is visible in the red brick groups at 1, 3, 5, 6, 8, 9, 11, 43, 47, 49 and 51–54 Alcantara. The second and fifth fronts of a group carry the round light and arched pair. Repetition guides the model. Approval requires visible evidence for the actual house. For example, the view at 72 Andes crops much of 73, which stays open.
+
+[fronts_cut.py](../../scripts/unreal/fronts_cut.py) uses the v2 door pane and outward wall normal to locate 47 fronts. It leaves 69 Andes alone because the original door is on an inconsistent side. The export matches 20,574 original faces by all three ordered positions in centimetres and 34,408 previous detail faces by address range and distance from the wall. The main wall backing and rear geometry remain. The replacement FBX copies retain the surviving triangle attributes and the four glass UV channels.
+
+[photo_steps.py](../../scripts/unreal/photo_steps.py) builds in local metres with the original wall endpoints and storey heights. It adds alternating flights, handrails, planting, ribbed garage panels, upper strip glazing, sashes, round lights and gable returns. Stair dimensions, door tints, planting and blind positions are estimates. The ground file is unchanged. The review does not certify pedestrian collision on the new stairs.

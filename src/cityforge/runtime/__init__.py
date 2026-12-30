@@ -1,6 +1,6 @@
 """Single-writer attempts. Each directory and pointer is committed by rename."""
 
-import fcntl
+import os
 from contextlib import contextmanager
 from pathlib import Path
 from uuid import uuid4
@@ -40,7 +40,15 @@ def exclusive(run):
     run.mkdir(parents=True, exist_ok=True)
     require(not (run / ".lock").is_symlink(), "unsafe lock")
     with (run / ".lock").open("a") as lock:
-        fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+        if os.name == "nt":
+            import msvcrt
+
+            lock.seek(0)
+            msvcrt.locking(lock.fileno(), msvcrt.LK_NBLCK, 1)
+        else:
+            import fcntl
+
+            fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
         regular_tree(run)
         yield
 

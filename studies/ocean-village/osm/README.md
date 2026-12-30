@@ -1,5 +1,18 @@
 # Ocean Village map extract
 
+## CityDetail land cover
+
+[Supplementary features](landcover.geojson) © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), distributed under [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). This is the redistributable input to CityDetail. Keep the attribution and the database available with derived public work. Coordinates, area boundaries and projection are the same as the extended map below. The source requests on 30 December 2026 reused its three OSM URLs. Raw response metadata changes, so the release replay reads the checked-in projected file.
+
+| File under runs/ground | SHA-256 |
+| --- | --- |
+| centre.osm | 6db01cf403bbbf4c70e467ccec73e50079d1e58e2b2c7b833bf6eff7f4556554 |
+| west.osm | 2b84f33fdcf6dd20e8546b76d5eb43dc967e3012bbb8a1782fb03e675f127aef |
+| extended.osm | 2d8f996170153173dbe31ed4b7fecaf2738d3bcbd0b9beb2e5f04b23e2463baf |
+| landcover.geojson (here) | 5a9b9dfb62c6bed3b2e4cebd1a94a0d86fa9a70e0af38c565c344bc22d5e9134 |
+
+To refresh deliberately, use the projection environment and OSTN15 grid documented in [the evidence study](../../../docs/architecture/11-southampton-evidence.md). Save the three raw responses in runs/ground and run `python studies/ocean-village/osm/landcover.py` from the repository root. The converter takes the highest version per OSM ID, retains holes in complete rings and skips incomplete rings. It excludes user metadata. The initial run matched 4,965 building ways to the archived outlines within 5 mm across the study, a projection consistency check. It does not measure ground survey accuracy. Review newer data before replacing the tracked file.
+
 © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright). The [archived map](ocean.osm.gz) and [derived database](ocean.geojson) are distributed under [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). Retain the map attribution and licence link with public outputs, and keep the derived database available under that licence. The raw XML includes public edit metadata. The projected file omits editor account fields.
 
 ## Inputs and coordinate system

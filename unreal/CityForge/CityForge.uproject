@@ -3,6 +3,8 @@
   "EngineAssociation": "",
   "Category": "Visualization",
   "Plugins": [
+    {"Name": "CityForgeDrive", "Enabled": true},
+    {"Name": "AndroidFileServer", "Enabled": false},
     {"Name": "PythonScriptPlugin", "Enabled": true},
     {"Name": "EditorScriptingUtilities", "Enabled": true}
   ]

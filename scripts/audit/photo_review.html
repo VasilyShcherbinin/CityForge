@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ocean Village · Elevation review</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#183336;background:#f2f3ef;font:16px/1.5 system-ui,sans-serif}
+header{background:#123538;color:white;padding:18px 4%;display:flex;gap:20px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+header b{letter-spacing:.12em;font-size:13px}header a{color:#b6e5d9}
+main{width:92%;max-width:1920px;margin:24px auto}h1{font-size:clamp(25px,2.3vw,44px);letter-spacing:-.04em;margin:0}
+nav,.line{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+nav{margin-bottom:22px}select,button,input{font:inherit;color:#233c3b;border-radius:6px;border:1px solid #b5c4c1;background:white;padding:8px 13px;max-width:100%}
+button{cursor:pointer}button:hover{background:#dfebe7}#site{flex:1;min-width:min(260px,90vw)}#count{font-size:13px}
+#status{background:#e7dabe;color:#62400c;font-size:14px;padding:5px 12px;border-radius:22px}#status.pass{background:#d2e9e1;color:#145846}
+#meta{color:#476665;margin:4px 0 18px}#panels{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(355px,100%),1fr));gap:12px}
+figure{margin:0;background:#16282b;color:white;border-radius:8px;overflow:hidden}
+figcaption{padding:10px 15px;font-weight:600;font-size:14px;display:flex;justify-content:space-between}
+figure img{display:block;width:100%;height:clamp(268px,25vw,530px);object-fit:contain;background:#0c1b1d}
+[hidden]{display:none!important}.notes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(340px,100%),1fr));gap:28px}
+h2{font-size:13px;letter-spacing:.1em;text-transform:uppercase;margin:18px 0 6px;color:#356962}p{margin:0 0 12px;max-width:84ch}
+footer{border-top:1px solid #c5d0cc;padding:12px 0;color:#53706e;font-size:14px;margin-top:15px}
+a{color:#006f63;text-underline-offset:3px}#source{overflow-wrap:anywhere}#camera{margin:12px 0 0}
+</style></head><body>
+<header><b>CITYFORGE &nbsp; / &nbsp; OCEAN VILLAGE &nbsp; / &nbsp; PASS 4</b><span id="summary"></span><a id="map">Building quality map ↗</a></header>
+<main><nav><select aria-label="Review status" id="filter"><option value="all">All buildings</option><option value="P">Photographically Matched</option><option value="B">Open reviews</option><option value="inspect">Open with photographs</option><option value="local">With local photographs</option><option value="need">Need local photographs</option><option value="changed">Geometry updated</option></select>
+<input id="query" type="search" placeholder="Street, building or ID" aria-label="Search"><select id="site" aria-label="Building"></select>
+<button id="prev" aria-label="Previous building">←</button><span id="count"></span><button id="next" aria-label="Next building">→</button></nav>
+<section id="record"><div class="line"><h1 id="name"></h1><span id="status"></span></div><div id="meta"></div>
+<div id="panels"><figure id="ref"><figcaption>Photograph</figcaption><a target="_blank"><img alt="Study photograph" id="photo"></a></figure>
+<figure><figcaption>Before · SurveyTide03</figcaption><a target="_blank"><img id="before" alt="Previous Unreal level"></a></figure>
+<figure><figcaption id="afterTitle"></figcaption><a target="_blank"><img id="after" alt="New Unreal level"></a></figure></div>
+<div class="line"><select aria-label="View" id="camera"></select><a target="_blank" rel="noopener" id="source"></a></div>
+<div class="notes"><div><h2 id="heading">Study notes</h2><p id="notes"></p></div><div><h2>Open checks</h2><p id="limits"></p></div></div>
+</section><footer>Grades describe the visible building elevation. Lighting, vehicles and adjacent plots can differ. A listing may show several houses or a different side. Click an image for its full resolution. Photographs remain with their credited owners. &nbsp; · &nbsp; <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a> &nbsp; · &nbsp; Environment Agency 2022, OGL v3.0</footer></main>
+<script type="application/json" id="data">__DATA__</script>
+<script>
+const $=id=>document.getElementById(id)
+const data=JSON.parse($("data").textContent), {records,views,stats}=data
+$("summary").textContent=stats.matched+" matched · "+(stats.buildings-stats.matched)+" open · "+stats.revised+" revised"
+$("map").href="../quality/"+data.level+"/index.html"
+$("afterTitle").textContent="After · "+data.level
+let choices=[],row
+function show(id,path){const img=$(id);img.src=path;img.parentElement.href=path}
+function view(){
+ const cam=$("camera").value, v=views[cam], photo=row.photos.find(x=>x.camera===cam)||row.photos[0]
+ $("ref").hidden=!photo
+ if(photo) show("photo",photo.path)
+ show("before",v.before);show("after",v.after)
+ const a=$("source")
+ a.hidden=!photo&&!row.ref
+ a.href=photo?.source||row.ref||"#"
+ a.textContent=photo?.credit||row.title||"Source"
+}
+function select(id){
+ row=choices.find(r=>r.id===id)||choices[0]
+ $("record").hidden=!row
+ $("prev").disabled=$("next").disabled=!row
+ $("count").textContent=(choices.indexOf(row)+1)+" / "+choices.length
+ if(!row)return
+ $("site").value=row.id
+ history.replaceState(null,"","#"+row.id)
+ $("name").textContent=row.name
+ $("meta").textContent=[row.id,row.street,row.changed?"Geometry updated":"Inherited geometry",row.photos.length?"Local reference":"Source link only"].filter(Boolean).join("  ·  ")
+ $("status").textContent=row.grade==="P"?"Photographically Matched":"Recognisable · review open"
+ $("status").className=row.grade==="P"?"pass":""
+ $("heading").textContent=row.grade==="P"?"Matched features":"Study notes"
+ $("notes").textContent=row.notes
+ $("limits").textContent=row.limits
+ const cam=$("camera");cam.replaceChildren()
+ for(const p of row.photos)cam.add(new Option("Photo study · "+p.camera,p.camera))
+ if(!row.photos.some(p=>p.camera===row.camera))cam.add(new Option("Address inspection",row.camera))
+ view()
+}
+function filter(){
+ const f=$("filter").value,q=$("query").value.toLowerCase()
+ choices=records.filter(r=>(f==="all"||r.grade===f||(f==="changed"&&r.changed)||(f==="inspect"&&r.grade==="B"&&r.photos.length)||(f==="local"&&r.photos.length)||(f==="need"&&!r.photos.length))&&[r.id,r.name,r.street].join(" ").toLowerCase().includes(q))
+ $("site").replaceChildren(...choices.map(r=>new Option(r.name+" · "+r.id,r.id)))
+ select(location.hash.slice(1))
+}
+$("query").oninput=$("filter").onchange=filter
+$("site").onchange=()=>select($("site").value)
+$("camera").onchange=view
+for(const [id,step] of [["next",1],["prev",-1]])$(id).onclick=()=>select(choices[(choices.indexOf(row)+step+choices.length)%choices.length].id)
+window.addEventListener("hashchange",filter)
+filter()
+</script></body></html>

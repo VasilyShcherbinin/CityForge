@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ocean Village • Material study</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#101a20;color:#f2f3e9;font:15px/1.5 system-ui,sans-serif}
+main{max-width:1320px;margin:auto;padding:22px 4% 64px}header,nav,.links,.bar{display:flex;gap:12px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+header{border-bottom:1px solid #425059;padding-bottom:15px}h1,h2,p{margin:0}h1{font-size:clamp(22px,3.6vw,38px);font-weight:550;letter-spacing:-.04em}
+small,.tag{color:#82dfd7;text-transform:uppercase;letter-spacing:.14em;font-size:11px;font-weight:650}
+p,.num{color:#b8c7ca}nav{padding:16px 0}button,select{background:#1c2b32;color:inherit;font:inherit;padding:8px 12px;border:1px solid #45545c;border-radius:6px}
+button{cursor:pointer}button:hover,select:hover{border-color:#82dfd7}input{accent-color:#77e0d2}
+#stage{position:relative;aspect-ratio:8/5;overflow:hidden;border-radius:6px;background:#19272f}
+#stage img,#split{position:absolute;inset:0;width:100%;height:100%;margin:0}
+#split{opacity:0;cursor:ew-resize;touch-action:pan-y}#stage:focus-within{outline:3px solid #82dfd7}
+#left{clip-path:inset(0 50% 0 0)}#boundary{position:absolute;height:100%;width:2px;background:white;left:50%;pointer-events:none}
+#boundary:after{content:"‹  ›";position:absolute;top:50%;left:1px;transform:translate(-50%,-50%);background:white;color:#112430;border-radius:100%;width:38px;text-align:center;font:bold 22px/38px system-ui}
+.badge{position:absolute;top:12px;left:12px;padding:5px 10px;border-radius:4px;background:#091319db;font-size:13px;pointer-events:none}
+#new{left:auto;right:12px}.links{padding:12px 0 21px}a{color:#87dfd4}
+article{border-top:1px solid #425059;margin-top:20px;padding-top:20px}h2{font-size:20px;font-weight:600;margin-bottom:6px}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;margin:12px 0}td,th{text-align:right;padding:7px 10px;white-space:nowrap}
+td:first-child,th:first-child{text-align:left}th{color:#82dfd7;font-weight:500}tr:nth-child(even){background:#1c2b32}
+@media(max-width:630px){.bar{gap:5px}button,select{padding:6px}nav{gap:8px}.badge{font-size:11px;top:6px}#hint{display:none}}
+</style>
+<main>
+<header><div><small>CityForge / Southampton</small><h1>Ocean Village</h1></div><p><span id="pass">Materials &amp; glazing</span> &nbsp; / &nbsp; Unreal Engine 5.9</p></header>
+<nav><div class="bar"><button id="prev" aria-label="Previous camera">←</button><select id="cam" aria-label="Camera"></select><button id="next" aria-label="Next camera">→</button><span class="num" id="count"></span></div>
+<label><input type="checkbox" id="detail"> Preview finer shadows</label></nav>
+<div id="stage">
+<img id="right" alt="Revised materials"><img id="left" alt="Original materials">
+<div id="boundary"></div><span class="badge">Before</span><span class="badge" id="new">After</span>
+<input id="split" aria-label="Percentage of original image" type="range" min="0" max="100" value="50">
+</div>
+<div class="links"><a target="_blank" id="before">Open original ↗</a><p id="hint">Drag across the image to compare</p><a target="_blank" id="after">Open revision ↗</a></div>
+<p id="note"></p>
+<article><h2>What changed</h2><p id="changes">Brick, stone, painted walls and roof finishes use new surface shading. <span id="panels"></span> glazing panels have opening coordinates for simulated rooms, blinds and curtains. The interiors are inferred. The underlying building shapes, road network and survey grades are unchanged.</p></article>
+<article><h2>Frame timings</h2><p id="platform"></p>
+<div style="overflow:auto"><table><thead><tr><th>Camera</th><th>Pass</th><th>Median ms</th><th>95th % ms</th><th>GPU ms</th><th>Peak local MB</th></tr></thead><tbody id="rows"></tbody></table></div>
+<p>UE editor game view, 180 frames of gentle camera movement per sample. Results describe these warm samples only. See the project report for measurement limits. Driving, startup and full-screen performance may differ.</p></article>
+</main>
+<script>
+const data=__DATA__;
+const el=id=>document.getElementById(id), cam=el('cam'), split=el('split'), detail=el('detail');
+const names={Itchen:'Itchen panorama',Waterline:'Waterline / Admirals Quay',HarbourFront:'Harbour Hotel / east',Pontoon:'Sheltered berth',Marina:'Ocean Village / high view',Trees:'Pacific Close / trees',Edge:'Ocean Way / lawn',Verge:'Ocean Way / verge',Canopy:'Canute Road / tree canopy',Approach:'Canute Road / approach',Parade:'Canute Road / east',Frontage:'Canute Road / pavement',Corner:'Ocean Way junction',Ocean:'Ocean Way',Promenade:'Admirals promenade',Seating:'Quayside benches',Basin:'Alexandra Quay',Parking:'Ocean Way / parking',Gardens:'Ocean Way / courtyard',ChannelRoad:'Channel Way',Close:'Atlantic Close / road',PacificRoad:'Pacific Close / road',Shore:'Ocean Way / south',Canute:'Canute Road',CanuteAngle:'Canute • oblique',CanuteClose:'Canute • windows',Atlantic:'Atlantic Close',Pacific:'Pacific Close',Admirals:'Admirals Quay',Harbour:'Harbour Hotel',Channel:'Channel Way',OceanWay:'Ocean Way',Aerial:'Ocean Village • aerial',Roofs:'Marina • roofs',Doors:'Atlantic • entrances',HotelCorner:'Hotel corner'};
+if(data.districts)Object.assign(names,{Terminus:"Terminus Terrace",Oxford:"Oxford Street",Queens:"Queen's Terrace",Platform:"Platform Road",High:"High Street",Bugle:"Bugle Street",QuayRoad:"Town Quay",French:"French Street",Tudor:"Tudor House",AboveBar:"Above Bar Street",Civic:"Havelock Road",Portland:"Portland Terrace",East:"East Street",Station:"Blechynden Terrace",WestQuay:"West Quay Road",Esplanade:"Western Esplanade",Millbrook:"Millbrook Road East",Wyndham:"Wyndham Court",Albert:"Albert Road North",Floating:"Floating Bridge Road",Endle:"Endle Street",Bridge:"Central Bridge",StMary:"St Mary Street",NewRoad:"New Road",Northam:"Northam Road",Melbourne:"Melbourne Street",Stadium:"St Mary's Stadium",Victoria:"Victoria Road",Johns:"John's Road",BridgeRoad:"Bridge Road",Peartree:"Peartree Road",Sea:"Sea Road",Church:"Pear Tree Church",Aerial:"Southampton skyline"});
+if(data.autumn)Object.assign(names,{HighStreet:'Canute Road / looking east',West:'Canute Road / looking west',Corner:'1?2 Canute Road / corner',Parade:'Canute Road / west approach',Crossing:'Canute Road / junction'});
+for(const v of data.views)cam.add(new Option(names[v.name]||v.name,v.name));
+if(data.districts){
+ const district=document.createElement('select');
+ district.id="district";district.setAttribute('aria-label','District');
+ district.style.maxWidth="min(84vw,420px)";
+ for(const [key,d] of Object.entries(data.districts))district.add(new Option(d.title,key));
+ district.onchange=()=>{cam.value=data.views.find(v=>v.area===district.value).name;show()};
+ document.querySelector('nav').prepend(district);
+ window.addEventListener('hashchange',()=>{
+    const name=location.hash.slice(1);
+    if(cam.value!==name&&data.views.some(v=>v.name===name)){cam.value=name;show()}
+ });
+}
+cam.value=data.districts?(data.views.some(v=>v.name===location.hash.slice(1))?location.hash.slice(1):'Terminus'):data.autumn?'Approach':data.plants?'HarbourFront':data.street?'Promenade':'CanuteAngle';
+function show(){
+ const i=cam.selectedIndex, v=data.views[i], sharp=detail.checked;
+ if(data.districts){
+   const d=data.districts[v.area];
+   el('district').value=v.area;
+   el('pass').textContent=d.title;
+   el('changes').textContent=v.area==="Marina"?"Control view of the earlier Ocean Village study.":v.area==="City"?"Overview of all eight work areas.":d.title+" / "+d.Tree+" additional trees, "+d.Person+" static pedestrians, "+d.furniture+" pieces of street furniture, "+d.plants+" plant groups and "+d.kerbs.toLocaleString("en-GB")+" kerb stones. Planting and street furniture are illustrative.";
+ }
+ el('count').textContent=(i+1)+' / '+data.views.length;
+ el('left').src=el('before').href=v.before;
+ el('right').src=el('after').href=sharp?v.detail:v.after;
+ el('new').textContent=sharp?'After + shadows':'After';
+ el('note').textContent=sharp?'Experimental capture only. Closer virtual shadow maps triggered a non-Nanite queue overflow on load. The driving map keeps the original setting.':'Both captures use the same camera and driving shadow settings. Open either image at 1600 × 1000 to inspect fine detail.';
+}
+cam.onchange=detail.onchange=show;
+for(const [id,d] of [['prev',-1],['next',1]])el(id).onclick=()=>{cam.selectedIndex=(cam.selectedIndex+d+cam.length)%cam.length;show()};
+split.oninput=()=>{el('left').style.clipPath='inset(0 '+(100-split.value)+'% 0 0)';el('boundary').style.left=split.value+'%'};
+if(data.districts){
+ document.title='Southampton / District comparisons';
+ document.querySelector('h1').textContent='Southampton';
+ detail.parentElement.hidden=true;
+ el('left').alt='October baseline';el('right').alt=data.level;
+}else if(data.autumn){
+ document.title='Southampton / October afternoon';
+ el('pass').textContent='Ocean Village / October afternoon';
+ detail.parentElement.hidden=true;
+ el('left').alt='SurveyFronts01';el('right').alt=data.level;
+ el('changes').textContent='Compare the lower afternoon sun, blue sky, autumn canopy, dry asphalt and worn lane markings. The '+data.autumn+' additional street trees and fallen leaves are illustrative. Building geometry and water levels are unchanged.';
+}else if(data.plants){
+ document.title='Ocean Village / Light, water and planting';
+ el('pass').textContent='Pass 3 / Light, water and planting';
+ detail.parentElement.hidden=true;
+ el('left').alt='Pass 2';el('right').alt='Pass 3';
+ const p=data.plants;
+ el('changes').textContent='The water responds to shelter near boats, pontoons and quays. Cloud shadows and height fog affect distant contrast. The new planting includes '+p.Tussock+' grass clumps, '+p.Border+' perennial groups and '+p.Shrub+' shrubs. Positions are illustrative. Water heights, traffic and building shapes are unchanged.';
+}else if(data.street){
+ document.title='Ocean Village / Street study';
+ el('pass').textContent='Pass 2 / Streets and waterfront';
+ detail.parentElement.hidden=true;
+ el('left').alt='Pass 1';el('right').alt='Pass 2';
+ el('changes').textContent='The new layout adds '+data.street.Car+' parked cars, '+data.street.Person+' pedestrians, '+data.street.Tree+' trees and '+data.street.Planter+' planted containers. Look for new quay seating, grilles, dropped kerbs, paving and road markings. People and cars are static. Individual placements and markings are inferred.';
+}else el('panels').textContent=data.panels.toLocaleString('en-GB');
+const b=data.bench.Districts||data.bench.Autumn||data.bench.Waterfront||data.bench.Streets||data.bench.Materials;
+el('platform').textContent=b.hardware.gpu+' · '+Object.values(b.views)[0].viewport_px.join(' × ')+' viewport · '+data.level;
+for(const name of Object.keys(b.views))for(const [label,bench] of Object.entries(data.bench)){
+ const v=bench.views[name], row=el('rows').insertRow();
+ for(const s of [names[name]||name,label,v.median_ms.toFixed(3),v.p95_ms.toFixed(3),v.gpu_ms.toFixed(3),v.local_peak_mb.toFixed(1)])row.insertCell().textContent=s;
+}
+show();
+</script></html>

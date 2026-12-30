@@ -68,7 +68,7 @@ def sources(ids, folder=PHOTOS):
             result[key] = {
                 **ref,
                 "camera": name,
-                "file": str(file.relative_to(folder)),
+                "file": file.relative_to(folder).as_posix(),
                 "sha256": digest(file),
             }
     if set(cameras) != {r["camera"] for r in result.values()} or len(cameras) != len(

@@ -1,0 +1,34 @@
+{
+  "survey": [
+    {
+      "name": "MoresbyBasin",
+      "eye": [85.03, -69.26, 3.0],
+      "target": [64.49, -55.44, 6.48],
+      "fov": 12.72,
+      "size": [1080, 1764],
+      "photo": "moresby-basin.jpg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Moresby_Tower_across_the_marina.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Moresby_Tower_across_the_marina.JPG",
+      "credit": "Geni · April 2015 · CC BY-SA 4.0",
+      "sha256": "ed3e4f18061b50caaeaa0d28cb4024d218cd4530315d1bded5eeab1fea105c8a"
+    },
+    {
+      "name": "TowersWest",
+      "eye": [-206.0, 117.0, 4.5],
+      "target": [-148.0, 101.0, 39.0],
+      "fov": 65.47,
+      "size": [1280, 1110],
+      "photo": "moresby.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Moresby,_Hawkins_towers.jpg",
+      "credit": "Subtlemammoth · CC BY-SA 4.0",
+      "sha256": "dac0bb0037cfa37c95d56b1d7e658baea5f2be46c1d856c3f1fce72566ecaea5"
+    },
+    {
+      "name": "TowerCrowns",
+      "eye": [-203, 40, 80],
+      "target": [-145, 90, 56],
+      "fov": 46,
+      "size": [1280, 1100]
+    }
+  ]
+}

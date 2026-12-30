@@ -10,7 +10,7 @@ from cityforge.scene.details import Assembly
 
 def test_wyndham_units_and_pilotis():
     seen = set()
-    for record in json.loads((profiles.DATA / "itchen.geojson").read_text())[
+    for record in json.loads((profiles.DATA / "itchen.geojson").read_bytes())[
         "features"
     ]:
         key = record["id"]

@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CityForge · Architectural comparison</title>
+<style>
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{background:#102233;color:#edf6fa;margin:0 auto;max-width:1650px;padding:20px 3vw;font:15px/1.5 "Segoe UI",sans-serif}
+h1,h2,p{margin:0}h1{letter-spacing:-1px;font-size:30px}h2{font-size:17px}
+header,nav,section{display:flex;align-items:center;flex-wrap:wrap;gap:12px;margin:10px 0 16px}
+header{justify-content:space-between}small,#credit,#notes{color:#b4c9da;font-size:13px}
+button,select{font:inherit;color:inherit;background:#203c54;border:1px solid #416077;padding:8px 13px;border-radius:7px;cursor:pointer}
+button[aria-pressed=true]{color:#0a3438;background:#88dbcf;border-color:#88dbcf}
+a{color:#85dace}main{display:grid;grid-template-columns:1fr 326px;gap:24px}
+figure{position:relative;margin:0 auto;max-height:72vh;background:#07121b;overflow:hidden;border-radius:9px}
+img,svg{position:absolute;inset:0;width:100%;height:100%}
+#top{clip-path:inset(0 50% 0 0)}#bar{position:absolute;height:100%;left:50%;border-left:2px solid #fff;filter:drop-shadow(0 0 2px #122)}
+label{display:flex;gap:6px;align-items:center}
+input{accent-color:#75d9cc;cursor:pointer}input[type=range]{width:100%;margin:15px 0 0}
+aside{background:#192f44;padding:20px;border-radius:12px;align-self:start}
+aside section{display:block;padding-top:14px;border-top:1px solid #365167}
+aside b{display:block;font-size:25px;color:#91e6d6;margin:4px 0;font-weight:600}
+aside p{margin:8px 0;overflow-wrap:anywhere}#left{margin-left:auto}
+#plot{pointer-events:none}#compare{min-width:0}#sliderBox{margin:auto}#credit{margin:9px 0}
+@media(max-width:930px){main{grid-template-columns:1fr}#left{margin:0}body{padding:10px}figure{max-height:65vh}}
+</style>
+<header><div><small id="kicker"></small><h1 id="title"></h1></div>
+<a href="../quality/drive/index.html#way/31119372" id="audit">Open building audit ↗</a></header>
+<nav id="tabs"></nav>
+<main><div id="compare">
+<figure id="frame">
+<img id="bottom" alt="Revised Unreal scene"><img id="top" alt="Comparison view">
+<div id="bar"></div><svg id="plot"></svg></figure>
+<div id="sliderBox"><input aria-label="Left image coverage" type="range" min="0" max="100" value="50" id="split"></div>
+<section><select id="mode" aria-label="Left image"><option value="before">Original Unreal</option>
+<option value="photo">Reference photograph</option></select>
+<span>vs. revised Unreal</span><button id="only">Revised only</button>
+<label id="overlay"><input type="checkbox" id="lines">Roof traces</label></section>
+<p id="credit"></p></div>
+<aside>
+<h2>Roof fit · LiDAR</h2><p id="roof"></p>
+<section id="pose"></section><section id="trace"></section>
+<section id="notes">The two Unreal captures use the same camera. Photograph poses are estimates. Differences in lighting, lens distortion, vegetation and survey date remain. Roof fit uses the source elevation grid. A closer fit alone does not establish façade accuracy.</section>
+<small>Map © OpenStreetMap contributors · ODbL<br>© Environment Agency 2022 · OGL v3.0</small>
+</aside></main>
+<script type="application/json" id="payload">__DATA__</script>
+<script>
+const $=id=>document.getElementById(id), data=JSON.parse($("payload").textContent)
+$("title").textContent=data.name
+$("audit").href="../quality/"+data.level+"/index.html#"+data.id
+$("kicker").textContent="CITYFORGE    /    SOUTHAMPTON    /    "+data.id
+let current
+function stat(group,caption,value,description) {
+  const node=$(group)
+  node.replaceChildren()
+  for(const [tag,text] of [["h2",caption],["b",value],["small",description]]){
+    const el=document.createElement(tag)
+    el.textContent=text
+    node.append(el)
+  }
+}
+const {baseline:old,revised:rev}=data.metrics
+stat("roof","Median absolute difference",old.median_abs_m+" → "+rev.median_abs_m+" m",
+  old.hits.toLocaleString("en-GB")+" shared samples · "+old.over_3m+" → "+rev.over_3m+" over 3 m")
+function split(){
+  const value=$("split").value
+  $("top").style.clipPath="inset(0 "+(100-value)+"% 0 0)"
+  $("bar").style.left=value+"%"
+  $("bar").hidden=value==0||value==100
+}
+function resize(){
+  const [w,h]=current.size
+  $("frame").style.aspectRatio=w+"/"+h
+  const width=Math.min($("compare").clientWidth,innerHeight*(innerWidth<=930?.65:.72)*w/h)
+  $("frame").style.width=$("sliderBox").style.width=width+"px"
+}
+function show(item){
+  current=item
+  const id=item.id||data.id
+  $("title").textContent=item.subject||data.name
+  $("audit").href="../quality/"+data.level+"/index.html#"+id
+  $("kicker").textContent="CITYFORGE    /    SOUTHAMPTON    /    "+id
+  $("roof").hidden=$("roof").previousElementSibling.hidden=id!==data.id
+  if(item.notes)$("notes").textContent=item.notes
+  for(const b of $("tabs").children)b.setAttribute("aria-pressed",b.textContent===item.name)
+  $("mode").options[1].disabled=!item.photo
+  if(!item.photo)$("mode").value="before"
+  $("bottom").src=item.after
+  $("top").src=item[$("mode").value]
+  $("split").value=50
+  $("credit").replaceChildren()
+  $("pose").hidden=!item.photo
+  if(item.photo){
+    const a=document.createElement("a")
+    a.href=item.url
+    a.textContent=item.credit+" ↗"
+    a.target="_blank"
+    a.rel="noreferrer"
+    $("credit").append(a)
+    if(item.camera_rmse==null)stat("pose","Reference view","Approximate","The perspective and framing may differ from the photograph.")
+    else stat("pose","Camera fit",item.camera_rmse+" px","Root mean square control-point error at "+item.size.join(" × ")+" pixels.")
+  }
+  $("trace").hidden=$("overlay").hidden=!item.skyline
+  const plot=$("plot")
+  plot.replaceChildren()
+  if(item.skyline){
+    const s=item.skyline
+    stat("trace","Median skyline error",s.before.median_px+" → "+s.after.median_px+" px",
+      s.shared_columns+" columns along a hand-traced skyline. Yellow shows the reference, red the original mesh and cyan the revision. The estimate uses the fitted pose.")
+    plot.setAttribute("viewBox","0 0 "+item.size.join(" "))
+    for(const [i,colour] of ["#ffe069","#ff625b","#43ffe5"].entries()){
+      const line=document.createElementNS("http://www.w3.org/2000/svg","polyline")
+      line.setAttribute("points",s.profile.map(r=>r[0]+","+r[i+1]).join(" "))
+      line.setAttribute("stroke",colour)
+      line.setAttribute("stroke-width",3)
+      line.setAttribute("fill","none")
+      plot.append(line)
+    }
+  }
+  split();resize()
+}
+for(const item of data.views) {
+  const b=document.createElement("button")
+  b.textContent=item.name
+  b.onclick=()=>show(item)
+  $("tabs").append(b)
+}
+$("mode").onchange=()=>show(current)
+$("split").oninput=split
+$("only").onclick=()=>{$("split").value=0;split()}
+$("lines").onchange=()=>$("plot").style.display=$("lines").checked?"block":"none"
+$("lines").onchange()
+window.onresize=resize
+show(data.views.find(v=>v.name===location.hash.slice(1))||data.views[0])
+</script>
+</html>

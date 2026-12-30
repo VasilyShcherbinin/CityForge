@@ -9,3 +9,10 @@ demo/reconstruction/index.html -diff linguist-generated=true
 demo/architecture/index.html -diff linguist-generated=true
 
 demo/ocean-village/index.html -diff linguist-generated=true
+
+# Evidence and camera checks compare the original file bytes on Windows too.
+studies/*/footprint.geojson text eol=lf
+demo/reconstruction/*/cells.json text eol=lf
+studies/ocean-village/photos/*.json text eol=lf
+studies/ocean-village/fronts-shared.json text eol=lf
+studies/ocean-village/osm/landcover.geojson text eol=lf
