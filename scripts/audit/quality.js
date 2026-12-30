@@ -385,11 +385,11 @@ function select(r,focus=true) {
   if(r.comparison) links.append(link("Compare Unreal renders",r.comparison))
   if(r.revision) links.append(link("Original Drive audit","../drive/index.html#"+r.id))
   if(city.viewer) links.append(link("3D viewer · v2",city.viewer+"#"+r.id))
-  if(!r.revision) links.append(link("Street View","https://www.google.com/maps/@?api=1&map_action=pano&viewpoint="+
+  if(!r.revision && !r.quay) links.append(link("Street View","https://www.google.com/maps/@?api=1&map_action=pano&viewpoint="+
     r.lat+","+r.lon+"&heading="+r.heading+"&pitch=4&fov=75"))
   links.append(link("OSM","https://www.openstreetmap.org/"+r.id))
   d.append(links,button(manual?"Edit review":"Record review",edit,"primary"))
-  if(r.extras.length) section(r.revision?city.version:"CityDetail / Drive").append(element("p",r.extras.join(" ")))
+  if(r.extras.length) section((r.revision||r.quay)?city.version:"CityDetail / Drive").append(element("p",r.extras.join(" ")))
   if(r.reference) {
     const ref=r.reference,s=section("Study evidence")
     s.append(element("p",ref.observed))

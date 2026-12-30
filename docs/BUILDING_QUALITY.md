@@ -1,5 +1,7 @@
 # Southampton building quality
 
+The [Canute Road and waterfront revision](QUAY.md) includes [11 paired views](../runs/quay/index.html) and a [Quay03 audit](../runs/quality/Quay03/index.html#way/96921758) that retains the Empress Heights pilot.
+
 The [Empress Heights pilot](EMPRESS_HEIGHTS.md) adds a [separate revised map](../runs/quality/Empress03/index.html#way/31119372). The counts below describe the earlier versions.
 
 Open the [driving map](../runs/quality/drive/index.html) or the [original v2 map](../runs/quality/v2/index.html) locally after generating them. The map works offline. The 3D viewer and paired Unreal renders use existing local files. Street View, OpenStreetMap and external study links require internet access. No street imagery is downloaded by the generator.

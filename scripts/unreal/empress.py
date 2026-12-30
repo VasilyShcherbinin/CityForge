@@ -453,19 +453,19 @@ def build():
     return m
 
 
-def export_block(m):
+def export_block(m, out=OUT, prefix="Empress", base=BASE):
     import bpy
     from export import export_piece
 
     bpy.ops.wm.read_factory_settings(use_empty=True)
     bpy.context.scene.unit_settings.system = "METRIC"
     bpy.context.scene.unit_settings.scale_length = 0.01
-    OUT.mkdir(exist_ok=True, parents=True)
+    out.mkdir(exist_ok=True, parents=True)
     items = []
     model = []
     for role, parts in m.parts.items():
         xyz, rgb = map(np.array, zip(*parts))
-        xyz[:, :, 2] += BASE
+        xyz[:, :, 2] += base
         xyz = xyz.astype("f")
         model.append(xyz)
         srgb = rgb.astype("f") / 255
@@ -473,9 +473,9 @@ def export_block(m):
         rgba[:, :, :3] = np.where(
             srgb <= 0.04045, srgb / 12.92, ((srgb + 0.055) / 1.055) ** 2.4
         )[:, None, :]
-        items.append(export_piece(OUT / f"SM_CF_Empress_{role}.fbx", xyz, rgba, role))
-    np.savez_compressed(OUT / "geometry.npz", triangles=np.concatenate(model))
-    (OUT / "manifest.json").write_text(json.dumps({"files": items}, indent=2))
+        items.append(export_piece(out / f"SM_CF_{prefix}_{role}.fbx", xyz, rgba, role))
+    np.savez_compressed(out / "geometry.npz", triangles=np.concatenate(model))
+    (out / "manifest.json").write_text(json.dumps({"files": items}, indent=2))
     print("Exported", sum(x["triangles"] for x in items), "triangles")
 
 

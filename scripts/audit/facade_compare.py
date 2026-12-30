@@ -64,7 +64,7 @@ def compare_profile(trace, camera, models):
     }
 
 
-def build(spec_path, folder, mesh, level):
+def build(spec_path, folder, mesh, level, previous="Drive", annotate=None):
     study = json.loads(spec_path.read_bytes())
     report = verified(SOURCE)
     (row,) = [
@@ -80,7 +80,7 @@ def build(spec_path, folder, mesh, level):
     for camera in json.loads((folder / "poses.json").read_bytes()):
         name = camera["name"]
         item = {"name": name, "size": camera["size"]}
-        for stage, k in [("Drive", "before"), (level, "after")]:
+        for stage, k in [(previous, "before"), (level, "after")]:
             path = folder / stage / (name + ".png")
             with Image.open(path) as im:
                 w, h = camera["size"]
@@ -103,6 +103,8 @@ def build(spec_path, folder, mesh, level):
                 print(
                     name, {k: v for k, v in item["skyline"].items() if k != "profile"}
                 )
+        if annotate:
+            annotate(camera, item)
         views.append(item)
     result = {
         "name": study["name"],

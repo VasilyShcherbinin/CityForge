@@ -39,7 +39,9 @@ def active_base(release, union):
         raise ValueError(f"Unknown UnionBase actors: {list(changed)}")
 
 
-def subtract_group(inputs, triangles, foundations):
+def subtract_group(
+    inputs, triangles, foundations, destination=OUT, prefix="EmpressBase"
+):
     """Require exact identity, winding and multiplicity across every source chunk."""
     from export import digest
 
@@ -62,8 +64,8 @@ def subtract_group(inputs, triangles, foundations):
         hits = matching(xyz, target, lo, hi)
         if hits:
             removed.update(face_keys(xyz[hits]))
-            actor = item.get("replaces", path.stem)
-            dest = OUT / f"SM_CF_EmpressBase_{actor}.fbx"
+            actor = item.get("actor", item.get("replaces", path.stem))
+            dest = destination / f"SM_CF_{prefix}_{actor}.fbx"
             result = subtract(item, xyz, data, hits, destination=dest)
             files.append(result | {"actor": actor, "source_sha256": item["sha256"]})
     if removed != target or retained != base:

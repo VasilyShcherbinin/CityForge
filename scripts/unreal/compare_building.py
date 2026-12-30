@@ -33,24 +33,32 @@ if not street.level.load_level(f"/Game/CityForge/{level}/L_{level}"):
     raise RuntimeError(level)
 editor = ue.get_editor_subsystem(ue.UnrealEditorSubsystem)
 world = editor.get_editor_world()
-if level != "Drive" and study == "empress":
+family = {"empress": "Empress", "quay": "Quay"}.get(study)
+if family and level.startswith(family):
     actual = {a.get_actor_label(): a for a in street.actors.get_all_level_actors()}
     for item in json.loads(
-        (cf.DATA.parent / "Saved/EmpressBase/manifest.json").read_bytes()
+        (cf.DATA.parent / f"Saved/{family}Base/manifest.json").read_bytes()
     )["files"]:
         mesh = actual[item["actor"]].static_mesh_component.static_mesh
         if mesh.get_name() != Path(item["file"]).stem:
             raise ValueError(item["actor"])
     for item in json.loads(
-        (cf.DATA.parent / "Saved/Empress/manifest.json").read_bytes()
+        (cf.DATA.parent / f"Saved/{family}/manifest.json").read_bytes()
     )["files"]:
         key = Path(item["file"]).stem
-        mesh = actual[key].static_mesh_component.static_mesh
+        component = actual[key].static_mesh_component
+        mesh = component.static_mesh
+        if (
+            family == "Quay"
+            and item["role"] == "tile"
+            and component.get_material(0).get_name() != "M_CF_slate"
+        ):
+            raise ValueError("Wrong slate material")
         if mesh.get_num_triangles(0) != item[
             "triangles"
         ] or not street.api.has_vertex_colors(mesh):
             raise ValueError(key)
-    ue.log("Empress mesh persistence verified")
+    ue.log(f"{family} mesh persistence verified")
 
 for value in [
     "r.EyeAdaptation.CachedLightingPreExposure 8",

@@ -5,7 +5,7 @@ import hashlib
 import json
 import math
 from pathlib import Path
-from urllib.request import urlopen
+from urllib.request import Request, urlopen
 
 import numpy as np
 import shapely as sh
@@ -64,11 +64,16 @@ def solve(ref, datum):
     }
 
 
+def photograph(url):
+    agent = "CityForge/1.0 (https://github.com/VasilyShcherbinin/CityForge)"
+    with urlopen(Request(url, headers={"User-Agent": agent}), timeout=45) as response:
+        return response.read()
+
+
 def verify(ref, out, fetch):
     path = out / Path(ref["url"]).name
     if not path.exists() and fetch:
-        with urlopen(ref["url"], timeout=30) as response:
-            body = response.read()
+        body = photograph(ref["url"])
         if hashlib.sha256(body).hexdigest() != ref["sha256"]:
             raise ValueError("Changed image, check controls before reuse")
         path.write_bytes(body)

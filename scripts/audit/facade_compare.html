@@ -76,6 +76,12 @@ function resize(){
 }
 function show(item){
   current=item
+  const id=item.id||data.id
+  $("title").textContent=item.subject||data.name
+  $("audit").href="../quality/"+data.level+"/index.html#"+id
+  $("kicker").textContent="CITYFORGE    /    SOUTHAMPTON    /    "+id
+  $("roof").hidden=$("roof").previousElementSibling.hidden=id!==data.id
+  if(item.notes)$("notes").textContent=item.notes
   for(const b of $("tabs").children)b.setAttribute("aria-pressed",b.textContent===item.name)
   $("mode").options[1].disabled=!item.photo
   if(!item.photo)$("mode").value="before"
@@ -91,7 +97,8 @@ function show(item){
     a.target="_blank"
     a.rel="noreferrer"
     $("credit").append(a)
-    stat("pose","Camera fit",item.camera_rmse+" px","Root mean square control-point error at "+item.size.join(" × ")+" pixels.")
+    if(item.camera_rmse==null)stat("pose","Reference view","Approximate","The perspective and framing may differ from the photograph.")
+    else stat("pose","Camera fit",item.camera_rmse+" px","Root mean square control-point error at "+item.size.join(" × ")+" pixels.")
   }
   $("trace").hidden=$("overlay").hidden=!item.skyline
   const plot=$("plot")
@@ -124,6 +131,6 @@ $("only").onclick=()=>{$("split").value=0;split()}
 $("lines").onchange=()=>$("plot").style.display=$("lines").checked?"block":"none"
 $("lines").onchange()
 window.onresize=resize
-show(data.views[0])
+show(data.views.find(v=>v.name===location.hash.slice(1))||data.views[0])
 </script>
 </html>

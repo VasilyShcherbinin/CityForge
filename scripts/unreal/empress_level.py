@@ -1,4 +1,4 @@
-"""Build a fresh driving level with the Empress Heights study, leaving Drive intact."""
+"""Build a fresh driving level for a Canute Road study, leaving Drive intact."""
 
 import hashlib
 import json
@@ -9,9 +9,34 @@ import cityforge_street as street
 
 import unreal as ue
 
+
+def slate(root):
+    texture = street.db.load_asset("/Game/CityForge/Southampton/Textures/T_CF_tile")
+    if not texture:
+        raise ValueError("Missing slate texture")
+    mat = cf.material(ue, root + "/Materials", "slate", texture)
+    lib = ue.MaterialEditingLibrary
+    for prop, value, y in [
+        (ue.MaterialProperty.MP_ROUGHNESS, 0.94, 650),
+        (ue.MaterialProperty.MP_SPECULAR, 0.085, 850),
+    ]:
+        node = lib.create_material_expression(
+            mat, ue.MaterialExpressionConstant, -300, y
+        )
+        cf.set_props(node, r=value)
+        if not lib.connect_material_property(node, "", prop):
+            raise ValueError("Slate parameter")
+    lib.recompile_material(mat)
+    if not street.db.save_loaded_asset(mat, False):
+        raise RuntimeError("Failed to save roof material")
+    return mat
+
+
 arg = ue.SystemLibrary.get_command_line().split()
 level = next(v.split("=")[1] for v in arg if v.startswith("-CFLevel="))
-if not re.fullmatch(r"Empress[A-Za-z0-9]*", level):
+family = "Quay" if "-CFStudy=quay" in arg else "Empress"
+template = "Empress03" if family == "Quay" else "Drive"
+if not re.fullmatch(rf"{family}[A-Za-z0-9]*", level):
     raise ValueError(level)
 root = "/Game/CityForge/" + level
 if (
@@ -21,11 +46,11 @@ if (
     raise RuntimeError("Use a fresh destination and save open maps first")
 src = cf.DATA.parent / "Saved"
 if not street.level.new_level_from_template(
-    root + "/L_" + level, "/Game/CityForge/Drive/L_Drive"
+    root + "/L_" + level, f"/Game/CityForge/{template}/L_{template}"
 ):
     raise RuntimeError(root)
 actors = {a.get_actor_label(): a for a in street.actors.get_all_level_actors()}
-for folder in ["EmpressBase", "Empress"]:
+for folder in [family + "Base", family]:
     manifest = json.loads((src / folder / "manifest.json").read_bytes())
     for item in manifest["files"]:
         f = src / folder / item["file"]
@@ -52,10 +77,12 @@ for folder in ["EmpressBase", "Empress"]:
             material = street.db.load_asset(
                 "/Game/CityForge/Southampton/Materials/M_CF_" + item["role"]
             )
+            if family == "Quay" and item["role"] == "tile":
+                material = slate(root)
         if not material:
             raise ValueError(item["role"])
         component.set_material(0, material)
 street.actors.select_nothing()
 if not street.level.save_current_level():
     raise RuntimeError(root)
-ue.log("Empress level saved " + level)
+ue.log(f"{family} level saved " + level)

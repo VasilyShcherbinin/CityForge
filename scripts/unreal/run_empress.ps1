@@ -1,6 +1,6 @@
-# Build and compare an Empress Heights revision from an existing Drive level.
+# Compare an Empress revision against Drive or a Quay revision against Empress03.
 param(
-    [ValidatePattern('^Empress[A-Za-z0-9]*$')][string]$Level='Empress03',
+    [ValidatePattern('^(Empress|Quay)[A-Za-z0-9]*$')][string]$Level='Empress03',
     [string]$Editor='D:\UE_5.9\Engine\Binaries\Win64\UnrealEditor.exe',
     [switch]$Fetch,
     [switch]$Recapture
@@ -15,13 +15,25 @@ $bpy='runs/street-venv/Scripts/python.exe'
 $spec='studies/ocean-village/empress.json'
 $geo='unreal/CityForge/Saved/Empress/geometry.npz'
 $out='runs/empress'
+$study='empress'
+$family='Empress'
+$parent='Drive'
+$id='way/31119372'
+if ($Level.StartsWith('Quay')) {
+    $family='Quay'
+    $study='quay'
+    $parent='Empress03'
+    $out='runs/quay'
+    $geo='unreal/CityForge/Saved/Quay/pilgrim.npz'
+    $id='way/96921758'
+}
 function Invoke-EmpressEditor($Script,$Name,$Marker) {
-    $log="$project\Saved\Logs\Empress$Name.log"
+    $log="$project\Saved\Logs\$family$Name.log"
     $start=Get-Date
     $arguments=@(
         ('"{0}\CityForge.uproject"' -f $project),
         ('-ExecutePythonScript="{0}\{1}.py"' -f $PSScriptRoot,$Script),
-        "-CFLevel=$Name -Unattended -NoSplash -NoSound -NoSourceControl -RenderOffscreen -NoThrottle -ResX=1600 -ResY=1000 -ini:EditorPerProjectUserSettings:[/Script/ModelContextProtocol.ModelContextProtocolSettings]:bAutoStartServer=False -log=Empress$Name.log"
+        "-CFLevel=$Name -CFStudy=$study -Unattended -NoSplash -NoSound -NoSourceControl -RenderOffscreen -NoThrottle -ResX=1600 -ResY=1000 -ini:EditorPerProjectUserSettings:[/Script/ModelContextProtocol.ModelContextProtocolSettings]:bAutoStartServer=False -log=$family$Name.log"
     )
     $proc=Start-Process -FilePath $Editor -ArgumentList $arguments -Wait -PassThru -WindowStyle Hidden
     if ($proc.ExitCode -ne 0 -or (Get-Item $log).LastWriteTime -lt $start -or
@@ -35,20 +47,29 @@ function Invoke-EmpressEditor($Script,$Name,$Marker) {
 }
 $extra=@()
 if ($Fetch) { $extra+='--fetch' }
-& $py scripts/audit/photo_pose.py $spec $out @extra
+if ($study -eq 'quay') { & $py scripts/audit/quay.py @extra }
+else { & $py scripts/audit/photo_pose.py $spec $out @extra }
 if ($LASTEXITCODE) {throw 'Check source images and camera controls'}
 if (!$Recapture) {
     if (Test-Path "$project/Content/CityForge/$Level") {throw 'Build into a fresh revision'}
-    & $bpy scripts/unreal/exclude_empress.py runs/v2/glb/CityForge
+    if ($study -eq 'quay') { & $bpy scripts/unreal/exclude_quay.py }
+    else { & $bpy scripts/unreal/exclude_empress.py runs/v2/glb/CityForge }
     if ($LASTEXITCODE) {throw 'Envelope subtraction failed'}
-    & $bpy scripts/unreal/empress.py
+    if ($study -eq 'quay') { & $bpy scripts/unreal/quay_export.py }
+    else { & $bpy scripts/unreal/empress.py }
     if ($LASTEXITCODE) {throw 'New mesh export failed'}
-    Invoke-EmpressEditor empress_level $Level "Empress level saved $Level"
+    Invoke-EmpressEditor empress_level $Level "$family level saved $Level"
 }
-& $py scripts/audit/roof_compare.py way/31119372 $geo "$out/roof.json"
+& $py scripts/audit/roof_compare.py $id $geo "$out/roof.json"
 if ($LASTEXITCODE) {throw 'Roof test failed'}
-Invoke-EmpressEditor compare_building Drive 'Building capture complete'
+Invoke-EmpressEditor compare_building $parent 'Building capture complete'
 Invoke-EmpressEditor compare_building $Level 'Building capture complete'
+if ($study -eq 'quay') {
+    & $py scripts/audit/quay.py --compare $Level
+    if ($LASTEXITCODE) {throw 'Review Quay views before regrading'}
+    Write-Output "$repo\runs\quay\index.html"
+    return
+}
 & $py scripts/audit/facade_compare.py $spec $out $geo $Level
 if ($LASTEXITCODE) {throw 'Profile comparison failed'}
 & $py scripts/audit/quality.py --drive --revision $out
