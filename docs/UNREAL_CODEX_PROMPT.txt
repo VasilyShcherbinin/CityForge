@@ -1,0 +1,158 @@
+You are taking over development of CityForge, a procedural reconstruction
+of Southampton, UK.
+
+Act as the principal Unreal Engine engineer and technical artist
+responsible for bringing this project to photorealistic quality.
+
+Repository:
+https://github.com/VasilyShcherbinin/CityForge
+
+Latest release:
+https://github.com/VasilyShcherbinin/CityForge/releases/tag/southampton-ue-v2
+
+## Project context
+
+CityForge was developed on a Mac using Python, procedural geometry,
+OpenStreetMap, Environment Agency LiDAR, photographic evidence and
+Blender.
+
+The current Southampton reconstruction contains:
+- 4,978 building IDs
+- 4,284,898 triangles
+- 49 Unreal mesh assets
+- Terrain, roads, water, marinas and boats
+- Reconstructed architectural landmarks
+- Procedural façades and materials
+- Building-level photographic validation tools
+
+The Unreal Engine integration has been prepared and packaged but has
+never been tested inside Unreal Editor.
+
+This PC has Unreal Engine installed.
+
+## Phase 1 — Understand and prepare
+
+1. Clone the repository and check out southampton-ue-v2 on a new
+   development branch named unreal-integration.
+2. Read AGENTS.md if present, README.md,
+   .agents/skills/cityforge-district/SKILL.md,
+   docs/UNREAL_HANDOVER.md, the architecture specifications and
+   relevant Southampton study documentation.
+3. Inspect the local hardware, GPU, VRAM, RAM, available disk space,
+   installed Unreal Engine versions and development tools.
+4. Download Southampton-UE.zip, Southampton-Viewer.zip and
+   SHA256SUMS.txt from the GitHub release.
+5. Verify checksums and extract into suitable working directories.
+6. Review the Unreal Python importer and project configuration.
+
+## Phase 2 — Get the city running
+
+Take responsibility for completing the Unreal integration.
+
+- Enable required Unreal plugins.
+- Resolve engine-version and Python API compatibility issues.
+- Start with the smaller marina import using the full archive.
+- Once successful, import the complete Southampton reconstruction.
+- Automate the process using Unreal Python, command-line tools and
+  editor scripting wherever possible.
+- Diagnose errors using Unreal logs and fix their underlying causes.
+- Preserve the original generated geometry and geographical alignment.
+- Make all fixes reproducible from source.
+- Save and reopen the generated levels to confirm persistence.
+
+The documented import commands are:
+
+import cityforge_import as cf; cf.build()
+
+import cityforge_import as cf; cf.build(full=True)
+
+Do not stop after writing instructions for me. Execute as much of
+the workflow as you can yourself.
+
+## Phase 3 — Validate the reconstruction
+
+Compare Unreal renders against the existing browser viewer and
+reference material.
+
+Pay particular attention to:
+
+- Ocean Village Marina
+- Southampton Harbour Hotel
+- Portcullis Apartments
+- Terminus Terrace
+- South Western House
+- Solent Sky Museum
+- St Mary's Church
+- St Mary's Stadium
+- Tudor House
+- Wyndham Court
+- Woolston and Victoria Road
+- Pear Tree Church
+
+Check geometry, scale, terrain alignment, building orientation,
+missing meshes, façade details, texture coordinates, vertex colours,
+material assignments, water levels and lighting.
+
+Capture screenshots from the existing named cameras.
+
+Measure performance, GPU memory usage, frame times and rendering
+quality at street level and from aerial viewpoints.
+
+Document discrepancies and distinguish confirmed defects from
+architectural approximations.
+
+## Phase 4 — Improve visual realism
+
+Once the baseline import is working and documented, progressively
+improve the visual quality.
+
+Evaluate and implement where appropriate:
+
+- Lumen global illumination and reflections
+- Nanite for suitable static geometry
+- Virtual Shadow Maps
+- Physically based architectural materials
+- Realistic brickwork, mortar, concrete and stone
+- Reflective glazing with believable interior depth
+- Roof materials, weathering and surface variation
+- Realistic marina water, reflections and waves
+- Roads, pavements, kerbs and road markings
+- Vegetation and street furniture
+- Physically plausible Southampton daylight
+- Sky atmosphere, clouds and subtle atmospheric haze
+- Cinematic cameras and Movie Render Queue
+
+Prioritise architectural accuracy and physically plausible materials.
+Avoid excessive cinematic effects that conceal modelling defects.
+
+Preserve the procedural regeneration pipeline. Keep Unreal-specific
+enhancements separate from generated source assets wherever practical.
+
+## Phase 5 — Demonstrate the results
+
+Produce:
+
+1. Before-and-after screenshots.
+2. Aerial views of Southampton and Ocean Village.
+3. Street-level architectural views.
+4. A cinematic flythrough if feasible.
+5. A performance and visual quality report.
+6. Updated documentation explaining how to reproduce everything.
+
+## Working instructions
+
+- Work autonomously and use parallel agents where useful.
+- Inspect actual rendered results before declaring success.
+- Keep me informed of meaningful progress.
+- Show me visual results as soon as they are available.
+- Ask for my assistance only when genuinely blocked.
+- Do not purchase assets or introduce paid dependencies without
+  approval.
+- Do not commit generated Unreal caches, intermediate files or
+  third-party assets without redistribution rights.
+- Keep changes under version control on the development branch.
+- Do not overwrite the existing GitHub release.
+
+Begin immediately with environment inspection and repository setup.
+Continue through the first successful Unreal render and show me the
+result before undertaking major artistic changes.
