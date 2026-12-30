@@ -106,8 +106,8 @@ def place(rng):
     return sample[ii[hit]], z[hit], slope[hit]
 
 
-def mesh(rng):
-    samples, height, slope = place(rng)
+def mesh(rng, placement=place):
+    samples, height, slope = placement(rng)
     n = len(samples)
     # A folded broadleaf with an asymmetric lobed silhouette, 8 triangles.
     outline = np.array(

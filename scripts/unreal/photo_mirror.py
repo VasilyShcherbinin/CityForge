@@ -78,6 +78,30 @@ def overlay(ident, m):
     return m
 
 
+def flat_normals():
+    # The Blender exporter can emit one zero split normal on a thin
+    # triangle. Copy the valid flat face direction to that corner only.
+    from io_scene_fbx import encode_bin
+
+    store = encode_bin.FBXElem.add_float64_array
+
+    def write_array(element, values):
+        if element.id == b"Normals":
+            shape = np.shape(values)
+            values = np.asarray(values).copy().reshape(-1, 3, 3)
+            missing = np.linalg.norm(values, axis=2) < 0.0001
+            ids, corners = np.nonzero(missing)
+            direction = values[ids].sum(axis=1)
+            norms = np.linalg.norm(direction, axis=1)
+            if np.any(norms < 0.9):
+                raise ValueError("No valid flat normal")
+            values[ids, corners] = direction / norms[:, None]
+            values = values.reshape(shape)
+        return store(element, values)
+
+    return patch.object(encode_bin.FBXElem, "add_float64_array", write_array)
+
+
 def rewrite(folder, row, raw, xyz, idx, out, *, retire=False):
     actor = row.get("actor", Path(row["file"]).stem)
     parent = row["replaces"] if folder == out else Path(row["file"]).stem
@@ -112,27 +136,7 @@ def rewrite(folder, row, raw, xyz, idx, out, *, retire=False):
         for attr in (uv, rgba, *extra.values()):
             attr[idx] = attr[idx][:, [0, 2, 1]]
         path = out / f"SM_CF_Hand_{actor}.fbx"
-    # The Blender exporter can emit one zero split normal on a thin
-    # triangle. Copy the valid flat face direction to that corner only.
-    from io_scene_fbx import encode_bin
-
-    store = encode_bin.FBXElem.add_float64_array
-
-    def write_array(element, values):
-        if element.id == b"Normals":
-            shape = np.shape(values)
-            values = np.asarray(values).copy().reshape(-1, 3, 3)
-            missing = np.linalg.norm(values, axis=2) < 0.0001
-            ids, corners = np.nonzero(missing)
-            direction = values[ids].sum(axis=1)
-            norms = np.linalg.norm(direction, axis=1)
-            if np.any(norms < 0.9):
-                raise ValueError("No valid flat normal")
-            values[ids, corners] = direction / norms[:, None]
-            values = values.reshape(shape)
-        return store(element, values)
-
-    with patch.object(encode_bin.FBXElem, "add_float64_array", write_array):
+    with flat_normals():
         result = export.export_piece(
             path,
             points / 100,

@@ -115,7 +115,12 @@ def check(level):
     return summary
 
 
-def publish(summary, out=OUT, profiles=None):
+def publish(
+    summary,
+    out=OUT,
+    profiles=None,
+    cameras=("Canute", "Atlantic", "Admirals", "Aerial"),
+):
     dest = out / summary["level"]
     runs = {}
     for label, path in profiles or [
@@ -130,7 +135,8 @@ def publish(summary, out=OUT, profiles=None):
         if (
             bench["level"] != path.parent.name
             or bench["hardware"] != reference["hardware"]
-            or set(bench["views"]) != {"Canute", "Atlantic", "Admirals", "Aerial"}
+            or (label == "Districts" and bench["commands"] != reference["commands"])
+            or set(bench["views"]) != set(cameras)
             or "r.Shadow.Virtual.Clipmap.FirstLevel "
             + ("9" if label == "Detailed shadows" else "13")
             not in bench["commands"]

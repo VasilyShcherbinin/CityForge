@@ -61,13 +61,14 @@ def openings(xyz):
     )
 
 
-def build():
+def build(sources=SOURCE, out=OUT):
     bpy.ops.wm.read_factory_settings(use_empty=True)
     bpy.context.scene.unit_settings.system = "METRIC"
     bpy.context.scene.unit_settings.scale_length = 0.01
-    OUT.mkdir(parents=True, exist_ok=True)
+    out.mkdir(parents=True, exist_ok=True)
     files = []
-    for group, mesh in SOURCE.items():
+    for label, mesh in sources.items():
+        group = label.partition("_")[0]
         folder = SAVED / group
         items = json.loads((folder / "manifest.json").read_bytes())["files"]
         (item,) = [f for f in items if Path(f["file"]).stem == mesh]
@@ -78,7 +79,7 @@ def build():
         xyz = array(raw, "Vertices").reshape(-1, 3, 3)
         uv, rgba = attributes(raw)
         extra, local, all_count = openings(xyz / 100)
-        path = OUT / ("SM_F_" + group + "_glass.fbx")
+        path = out / ("SM_F_" + label + "_glass.fbx")
         revised = export.export_piece(
             path, xyz / 100, rgba.astype("f"), "glass", surface_uv=uv, extra_uvs=extra
         )
@@ -100,7 +101,7 @@ def build():
             }
         )
         print(mesh, local, all_count)
-    (OUT / "manifest.json").write_text(json.dumps({"files": files}, indent=2))
+    (out / "manifest.json").write_text(json.dumps({"files": files}, indent=2))
 
 
 if __name__ == "__main__":

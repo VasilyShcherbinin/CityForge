@@ -1,6 +1,6 @@
 # October afternoon in Southampton
 
-**Drive Southampton** opens `/Game/CityForge/SurveyAutumn03/L_SurveyAutumn03` in SouthamptonMap. [SurveyFronts01](OCEAN_FRONTS.md) remains the baseline for the Building Quality shortcut. This lighting experiment leaves architectural grades unchanged.
+**Drive Southampton** now opens the [district build](SOUTHAMPTON_AREAS.md). To view the earlier October experiment in SouthamptonMap, open `/Game/CityForge/SurveyAutumn03/L_SurveyAutumn03`. [SurveyFronts01](OCEAN_FRONTS.md) remains the baseline for the Building Quality shortcut. This lighting experiment leaves architectural grades unchanged.
 
 [Compare 27 cameras](../runs/autumn/index.html) · [Before and after](../runs/autumn/before-after.png) · [Driving view](../runs/autumn/SurveyAutumn03/DriveStart.png) · [Verification record](../runs/autumn/SurveyAutumn03/verified.json)
 

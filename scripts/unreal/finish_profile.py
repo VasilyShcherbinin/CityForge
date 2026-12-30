@@ -15,11 +15,26 @@ import cityforge_street as street
 import unreal as ue
 
 NAMES = ("Canute", "Atlantic", "Admirals", "Aerial")
+AREAS = "-CFStudy=areas" in ue.SystemLibrary.get_command_line().split()
+if AREAS:
+    NAMES = (
+        "Terminus",
+        "High",
+        "AboveBar",
+        "Station",
+        "Albert",
+        "StMary",
+        "Victoria",
+        "Peartree",
+        "Aerial",
+    )
 FRAMES = 180
 SAVED = cf.DATA.parent / "Saved"
 CSV = SAVED / "Profiling/CSV"
 ROOT = cf.DATA.parents[2] / (
-    "runs/autumn"
+    "runs/areas"
+    if AREAS
+    else "runs/autumn"
     if "-CFStudy=autumn" in ue.SystemLibrary.get_command_line().split()
     else "runs/tide"
     if "-CFStudy=tide" in ue.SystemLibrary.get_command_line().split()
@@ -59,7 +74,8 @@ commands = (
     "r.Shadow.Virtual.Clipmap.LastLevel 14",
     "r.Shadow.Virtual.NormalBias 1.25",
     "r.RayTracing.ResidentGeometryMemoryPoolSizeInMB 1536",
-    "t.MaxFPS 0",
+    # Leave the rendering thread headroom for each offscreen district sample.
+    "t.MaxFPS 72" if AREAS else "t.MaxFPS 0",
     "r.VSyncEditor 0",
     "r.ScreenPercentage 100",
 )
