@@ -14,6 +14,7 @@ const options = {
   edge:"Street edge off by >1 m", estimate:"Assumed height or podium", blocked:"Uncertain sightline",
   reference:"Study reference", changed:"CityDetail additions", comparison:"Unreal comparison views",
   ...(photoStudy?{photoMatched:"Matched public elevations",photoPending:"Photographic follow-up",photoDetail:"Pass 4 geometry",photoRef:"Local photo comparison"}:{}),
+  ...(rows.some(r=>r.tags.includes("centre"))?{centre:"City Centre buildings",centreOpen:"City Centre follow-up",centreRoof:"City Centre roof review",centreAir:"City Centre aerial reference"}:{}),
   village:"Ocean Village buildings", villagePending:"Ocean Village follow-up", villageSite:"Ocean Village historic plots", villageAir:"Ocean Village aerial evidence", villageReview:"Ocean Village roof review",
   cohort:"Quay03 suspects (64)", unresolved:"Survey follow-up",
   reviewed:"Manually graded",pending:"Awaiting manual review"
@@ -394,7 +395,7 @@ function select(r,focus=true) {
     r.lat+","+r.lon+"&heading="+r.heading+"&pitch=4&fov=75"))
   links.append(link("OSM","https://www.openstreetmap.org/"+r.id))
   d.append(links,button(manual?"Edit review":"Record review",edit,"primary"))
-  if(r.extras.length) section((r.village||r.revision||r.quay||r.survey)?city.version:"CityDetail / Drive").append(element("p",r.extras.join(" ")))
+  if(r.extras.length) section((r.centre||r.village||r.revision||r.quay||r.survey)?city.version:"CityDetail / Drive").append(element("p",r.extras.join(" ")))
   if(r.reference) {
     const ref=r.reference,s=section("Study evidence")
     s.append(element("p",ref.observed))

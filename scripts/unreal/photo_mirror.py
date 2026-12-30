@@ -102,7 +102,7 @@ def flat_normals():
     return patch.object(encode_bin.FBXElem, "add_float64_array", write_array)
 
 
-def rewrite(folder, row, raw, xyz, idx, out, *, retire=False):
+def rewrite(folder, row, raw, xyz, idx, out, *, retire=False, windows=None):
     actor = row.get("actor", Path(row["file"]).stem)
     parent = row["replaces"] if folder == out else Path(row["file"]).stem
     uv, rgba = attributes(raw)
@@ -110,7 +110,7 @@ def rewrite(folder, row, raw, xyz, idx, out, *, retire=False):
     if row["role"] == "glass":
         finish = next(
             f
-            for f in read(SAVED / "Finish/manifest.json")["files"]
+            for f in read(windows or SAVED / "Finish/manifest.json")["files"]
             if f["actor"] == actor
         )
         if finish["parent_sha256"] != row["sha256"]:

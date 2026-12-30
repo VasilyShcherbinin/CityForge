@@ -1,0 +1,58 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<title>City Centre | CityForge</title>
+<style>
+*{box-sizing:border-box}body{background:#10191d;color:#e2eceb;font:15px/1.45 "Segoe UI",sans-serif;margin:0 auto;max-width:1680px;padding:2vw}
+header,nav,footer{display:flex;flex-wrap:wrap;align-items:center;gap:12px}header{justify-content:space-between;border-bottom:1px solid #476062;padding-bottom:16px}h1,h2,p{margin:4px 0}h1{font:32px Georgia}h2{font-weight:500;font-size:22px}small,summary{color:#a0b8bb}a{color:#82ddc6}button,select,input{background:#1b2b32;color:inherit;font:inherit;padding:8px;border:1px solid #476062;border-radius:4px;max-width:100%}button,select{cursor:pointer}nav{margin:18px 0}select#site{flex:1;min-width:170px}
+main{display:grid;grid-template-columns:minmax(0,2fr) minmax(280px,1fr);gap:2vw}
+article{background:#18262c;padding:20px;border-top:3px solid #72d2bd}article p{margin:12px 0 19px}label,#status{font-size:12px;text-transform:uppercase;letter-spacing:1.6px;color:#7addc2}figure{position:relative;margin:0;aspect-ratio:4/3}img{display:block;position:absolute;width:100%;height:100%}#cut{position:absolute;top:0;bottom:0;width:2px;background:white}figure span{position:absolute;top:12px;background:#12191cd9;padding:5px 11px;left:10px}figure span+span{left:auto;right:10px}#slider{width:100%;accent-color:#7addc2;padding:0;margin:14px 0}footer{justify-content:space-between}details{margin:18px 0}summary{cursor:pointer}
+@media(max-width:850px){main{display:block}}
+</style>
+<header><div><label>CityForge &nbsp; / &nbsp; Southampton</label><h1>City Centre</h1></div><div id="totals"></div><a id="audit">Full building audit</a></header>
+<nav><input type="search" id="search" placeholder="Address, street or ID" aria-label="Search">
+<select id="grade" aria-label="Grade"><option value="">All grades</option><option value="C">Approximate</option><option value="B">Recognisable</option></select>
+<select id="scope" aria-label="Photo coverage"><option value="">All photos</option><option>direct</option><option>group</option><option>aerial</option></select>
+<select id="site" aria-label="Building"></select><button id="prev">Previous</button><button id="next">Next</button></nav>
+<main><div><figure><img id="after" alt="Revised Unreal view"><img id="before" alt="Previous Unreal view"><div id="cut"></div><span>Before</span><span>After</span></figure>
+<input id="slider" aria-label="Reveal earlier view" type="range" min="0" max="100" value="38"><footer><a id="old">Open before</a><small id="camera"></small><a id="new">Open after</a></footer></div>
+<article><div id="status"></div><h2 id="title"></h2><small id="identity"></small><p id="reason"></p>
+<label id="basis"></label><p id="description"></p>
+<a target="_blank" rel="noopener" id="ref">View photographic evidence</a><p><small id="credit"></small></p>
+<label>Limits of evidence</label><p id="limits"></p><details><summary>Survey and first trial</summary><p id="roof"></p><p id="first"></p></details>
+<a id="map">Locate in the quality map</a></article></main>
+<script id="data" type="application/json">__DATA__</script>
+<script>
+const $=id=>document.getElementById(id), {level,rows}=JSON.parse($('data').textContent)
+const link='../quality/'+level+'/index.html'
+$('audit').href=link
+const n=rows.filter(r=>r.grade==='B').length
+$('totals').textContent=rows.length+' buildings / '+n+' recognisable / '+(rows.length-n)+' approximate'
+function show(){
+ const r=rows.find(v=>v.id===$('site').value)
+ document.querySelector('main').hidden=!r
+ document.querySelector('main').style.display=r?'':'none'
+ if(!r)return
+ history.replaceState(null,'','#'+r.id)
+ const e=r.evidence
+ for(const [key,text] of Object.entries({title:r.title,status:r.grade==='B'?'B / Recognisable':'C / Approximate',identity:r.id+' / '+r.street,reason:r.reason,basis:e.scope+' reference',description:e.observed,limits:e.unknown,credit:e.credit,first:'First trial / '+r.first,roof:r.roof,camera:r.camera+' / Unreal Engine 5.9'}))$(key).textContent=text
+ $('before').src=$('old').href=r.before
+ $('after').src=$('new').href=r.after
+ $('ref').href=e.url
+ $('map').href=link+'#'+r.id
+}
+function update(){
+ const selected=location.hash.slice(1),term=$('search').value.toLowerCase()
+ const matches=rows.filter(r=>(!$('grade').value||r.grade===$('grade').value)&&(!$('scope').value||r.evidence.scope===$('scope').value)&&[r.title,r.id,r.street,r.address].join(' ').toLowerCase().includes(term))
+ $('site').replaceChildren(...matches.map(r=>new Option(r.camera+' / '+r.title,r.id,false,r.id===selected)))
+ if(!matches.length)$('site').add(new Option('No results',''))
+ show()
+}
+for(const id of ['search','grade','scope'])$(id).oninput=update
+$('site').onchange=show
+function move(d){const s=$('site');s.selectedIndex=(s.selectedIndex+d+s.length)%s.length;show()}
+$('next').onclick=()=>move(1)
+$('prev').onclick=()=>move(-1)
+$('slider').oninput=()=>{const v=$('slider').value;$('cut').style.left=v+'%';$('before').style.clipPath='inset(0 '+(100-v)+'% 0 0)'}
+$('slider').oninput()
+window.onhashchange=update
+update()
+</script></html>

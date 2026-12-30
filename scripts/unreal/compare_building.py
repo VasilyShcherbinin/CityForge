@@ -41,7 +41,7 @@ if not street.level.load_level(f"/Game/CityForge/{level}/L_{level}"):
     raise RuntimeError(level)
 editor = ue.get_editor_subsystem(ue.UnrealEditorSubsystem)
 world = editor.get_editor_world()
-if study in ("finish", "realm", "tide", "photo", "fronts", "autumn", "areas"):
+if study in ("finish", "realm", "tide", "photo", "fronts", "autumn", "areas", "centre"):
     inventory = {}
     for actor in street.actors.get_all_level_actors():
         if not isinstance(actor, ue.StaticMeshActor):
@@ -54,27 +54,31 @@ if study in ("finish", "realm", "tide", "photo", "fronts", "autumn", "areas"):
             c.get_material(0).get_path_name(),
             c.static_mesh.get_num_triangles(0),
         ]
-    if study in ("tide", "photo", "fronts", "autumn", "areas"):
+    if study in ("tide", "photo", "fronts", "autumn", "areas", "centre"):
         import sys
 
         sys.path.insert(0, str(Path(__file__).resolve().parent))
         import tide_sky
 
-        if study == "areas" or (study == "autumn" and level.startswith("SurveyAutumn")):
+        if study in ("areas", "centre") or (
+            study == "autumn" and level.startswith("SurveyAutumn")
+        ):
             import autumn_sky as tide_sky
 
         (out / "sky.json").write_text(
             json.dumps(tide_sky.state(street.actors), indent=2)
         )
-    if study in ("realm", "tide", "photo", "fronts", "autumn", "areas"):
+    if study in ("realm", "tide", "photo", "fronts", "autumn", "areas", "centre"):
         inst = {}
         trees = {}
         for a in street.actors.get_all_level_actors():
             h = a.get_component_by_class(ue.HierarchicalInstancedStaticMeshComponent)
             if h:
-                if study in ("autumn", "areas") and a.get_actor_label().startswith(
-                    "SM_CF_Tree"
-                ):
+                if study in (
+                    "autumn",
+                    "areas",
+                    "centre",
+                ) and a.get_actor_label().startswith("SM_CF_Tree"):
                     transforms = []
                     for index in range(h.get_instance_count()):
                         t = h.get_instance_transform(index, world_space=True)
@@ -178,7 +182,7 @@ def tick(dt):
             return
         if elapsed < (
             (0.14 if label[1:].isdigit() else 0.55)
-            if study in ("photo", "fronts", "autumn", "areas")
+            if study in ("photo", "fronts", "autumn", "areas", "centre")
             else 1.3
             if study in ("village", "finish", "realm", "tide")
             else 1.65
@@ -193,7 +197,9 @@ def tick(dt):
             h * scale,
             (out / (label + ".png")).as_posix(),
             camera,
-            delay=0.055 if study in ("photo", "fronts", "autumn", "areas") else 1.0,
+            delay=0.055
+            if study in ("photo", "fronts", "autumn", "areas", "centre")
+            else 1.0,
         )
     except Exception:  # noqa: BLE001 - release the editor's tick handler on any failure
         ue.log_error(traceback.format_exc())

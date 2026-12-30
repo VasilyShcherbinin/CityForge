@@ -1,6 +1,8 @@
 # Southampton district environment pass
 
-**Drive Southampton** launches `/Game/CityForge/SurveyAreas03/L_SurveyAreas03` in SouthamptonMap. Use the [district selector](../runs/areas/index.html) to compare October lighting before and after the street and material work. [All eight comparisons](../runs/areas/before-after.png) and [the verification record](../runs/areas/SurveyAreas03/verified.json) are local build outputs. The earlier drive shortcut is backed up in `runs/areas/SurveyAreas03`. The Building Quality shortcut retains the photographic review baseline.
+The [City Centre revision](../studies/city-centre/README.md) supersedes this build for both desktop shortcuts.
+
+The original district build used `/Game/CityForge/SurveyAreas03/L_SurveyAreas03` in SouthamptonMap. Use the [district selector](../runs/areas/index.html) to compare October lighting before and after the street and material work. [All eight comparisons](../runs/areas/before-after.png) and [the verification record](../runs/areas/SurveyAreas03/verified.json) are local build outputs. The earlier drive shortcut is backed up in `runs/areas/SurveyAreas03`. At that point the Building Quality shortcut retained the photographic review baseline.
 
 ## District inspection
 
