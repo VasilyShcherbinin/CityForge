@@ -39,7 +39,12 @@ if not street.level.load_level(f"/Game/CityForge/{level}/L_{level}"):
     raise RuntimeError(level)
 editor = ue.get_editor_subsystem(ue.UnrealEditorSubsystem)
 world = editor.get_editor_world()
-family = {"empress": "Empress", "quay": "Quay", "suspects": "Survey"}.get(study)
+family = {
+    "empress": "Empress",
+    "quay": "Quay",
+    "suspects": "Survey",
+    "village": "SurveyVillage",
+}.get(study)
 if family and level.startswith(family):
     actual = {a.get_actor_label(): a for a in street.actors.get_all_level_actors()}
     for item in json.loads(
@@ -55,7 +60,7 @@ if family and level.startswith(family):
         component = actual[key].static_mesh_component
         mesh = component.static_mesh
         if (
-            family in ("Quay", "Survey")
+            family in ("Quay", "Survey", "SurveyVillage")
             and item["role"] == "tile"
             and component.get_material(0).get_name() != "M_CF_slate"
         ):
@@ -116,7 +121,9 @@ def tick(dt):
             )
             since = time.monotonic()
             return
-        if elapsed < (1.65 if study == "suspects" else 3):
+        if elapsed < (
+            1.3 if study == "village" else 1.65 if study == "suspects" else 3
+        ):
             return
         scale = 2 if w < 1000 else 1
         ue.log("Building capture " + label)

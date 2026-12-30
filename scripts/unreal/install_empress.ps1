@@ -23,6 +23,11 @@ if ($Level.StartsWith('Survey')) {
     $viewCount=39
     $parent='Quay03'
 }
+if ($Level.StartsWith('SurveyVillage')) {
+    $study='village'
+    $viewCount=78
+    $parent='Survey03'
+}
 if ($study -ne 'empress') {
     foreach($file in (Get-ChildItem "$src/Content/CityForge/$parent" -Recurse -File)){
         $dest=Join-Path $base $file.FullName.Substring($src.Length+1)
@@ -36,9 +41,9 @@ foreach($rel in 'Content/CityForge/Drive/L_Drive.umap','Content/CityForge/Drive/
     if ((Get-FileHash "$src/$rel").Hash -ne (Get-FileHash "$base/$rel").Hash){throw "Mismatched Drive prerequisite $rel"}
 }
 $files=@(Get-Item "$src/$folder/L_$Level.umap"; Get-ChildItem "$src/$folder/Meshes/*.uasset" -File)
-$family=if ($study -eq 'quay') {'Quay'} elseif ($study -eq 'suspects') {'Survey'} else {'Empress'}
+$family=if ($study -eq 'village') {'SurveyVillage'} elseif ($study -eq 'quay') {'Quay'} elseif ($study -eq 'suspects') {'Survey'} else {'Empress'}
 $expected=@("L_$Level.umap")
-if ($study -eq 'suspects') {
+if ($study -in 'suspects','village') {
     $files+=Get-Item "$src/$folder/ground.bin"
     $expected+='ground.bin'
 }

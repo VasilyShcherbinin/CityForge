@@ -16,9 +16,11 @@ SITE = ("way/185004157", "way/185004149")
 OUT = SAVED / "QuayBase"
 
 
-def main(keys=None, clear=SITE):
+def main(keys=None, clear=SITE, village=False):
     survey = keys is not None
     out = SAVED / "SurveyBase" if survey else OUT
+    if village:
+        out = SAVED / "SurveyVillageBase"
     source = Path("runs/v2/glb/CityForge")
     release = read(DATA / "manifest.json")
     trims = read(SAVED / "Frontages/manifest.json")
@@ -67,6 +69,10 @@ def main(keys=None, clear=SITE):
         parents["QuayBase"] = read(OUT / "manifest.json")
         if set(keys) & set(parents["QuayBase"]["removed"]):
             raise ValueError("Already replaced in Quay")
+    if village:
+        parents["SurveyBase"] = read(SAVED / "SurveyBase/manifest.json")
+        if set(keys) & set(parents["SurveyBase"]["removed"]):
+            raise ValueError("Already replaced in Survey")
     active = {
         name: {item["actor"]: item for item in src["files"]}
         for name, src in parents.items()

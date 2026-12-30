@@ -1,0 +1,72 @@
+{
+  "way/176646926": {
+    "title": "European Way entrance, National Oceanography Centre, Esri World Imagery",
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175765/260112",
+    "observed": "Small dark pitched roof on road island at lower edge of tile, aligned across the access lanes.",
+    "unknown": "Aerial only. Entrance use, sheltered outlook, materials and door position inferred.",
+    "guided": true
+  },
+  "way/184342426": {
+    "title": "Canute Road at St Lawrence Road, Esri World Imagery",
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175757/260112",
+    "observed": "Compact dark hipped roof aligned with St Lawrence Road and near-flush corner return on Canute Road.",
+    "unknown": "Aerial only. V2 residential rhythm retained. Repeated floor bands and brick piers inferred. Occupant uncertain.",
+    "guided": true
+  },
+  "way/184354982": {
+    "title": "Captains Place flats, Southampton, group reference",
+    "url": "https://www.rightmove.co.uk/properties/96288633",
+    "observed": "Red brick flats with cream arched details, pale casings and low contrasting course. Dark roof checked at https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175755/260112.",
+    "unknown": "Group only. Entry position and colours inferred. Dormer layout uncertain.",
+    "guided": true
+  },
+  "way/184354986": {
+    "title": "Captains Place flats, Southampton, group reference",
+    "url": "https://www.rightmove.co.uk/properties/96288633",
+    "observed": "Red brick apartment group with pale bands, projecting brickwork and white casings. Dark roof checked at https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175755/260111.",
+    "unknown": "Group only. Roof appears pitched in aerial but retained flat as v2. Dormers and entry position uncertain.",
+    "guided": true
+  },
+  "way/184354988": {
+    "title": "Former Olleco site, Royal Crescent Road, agent aerials",
+    "url": "https://media.onthemarket.com/properties/11087556/1372138052/document-0.pdf",
+    "observed": "Brick warehouse with a band of small high windows, pale roller shutters in a three-bay bank and several adjoining roof spans.",
+    "unknown": "Door spacing approximate. Retains v2 roof instead of rebuilding the sawtooth profile. Redevelopment status uncertain.",
+    "guided": true
+  },
+  "way/184356096": {
+    "title": "Neptune House, City Council Canute Road appraisal, figure 27",
+    "url": "https://www.southampton.gov.uk/media/mpbhmcx3/canute_road_conservation_area_appraisal_tcm63-363417.pdf#page=16",
+    "observed": "Council identifies yellow brick over stone and five angled balconies on Neptune Way. Roof layout checked against https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175758/260112.",
+    "unknown": "Tower treatment above Canute Road, projecting balcony angles, guard pattern and exact bay unresolved.",
+    "guided": true
+  },
+  "way/184997484": {
+    "title": "Floating Bridge Road industrial group, Esri World Imagery",
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175754/260121",
+    "observed": "Pale low roof with paired repeated dark rooflights. Unit cut by east tile edge, continues into tile 260122.",
+    "unknown": "Aerial only. Shutter colours, split and exact rooflight count inferred from group.",
+    "guided": true
+  },
+  "way/185005943": {
+    "title": "Industrial group adjoining former Olleco, background of agent aerials",
+    "url": "https://media.onthemarket.com/properties/11087556/1372138052/document-0.pdf",
+    "observed": "Higher pale green and grey sheeted sheds with dark fascias, red verticals and an adjoining brick office section.",
+    "unknown": "Site association based on aerial position beyond the yard. Loading pattern, use and rear bays inferred. V2 height at survey boundary uncertain.",
+    "guided": true
+  },
+  "way/1285063344": {
+    "title": "Saltmarsh Road and Tram Workshop edge, Esri World Imagery",
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175755/260116",
+    "observed": "Pale sheeted low shelter beside the larger workshop roof. Site visible across tile boundary to 260115.",
+    "unknown": "Aerial only. Shelter alignment and extent uncertain. V2 polygon retained. End shutters and rib profile inferred.",
+    "guided": true
+  },
+  "way/1465356954": {
+    "title": "Low outbuilding west of Neptune Way, Esri World Imagery",
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175760/260111",
+    "observed": "Short pale rectangular roof at top centre against bare yard, continuing across tile boundary to 175759.",
+    "unknown": "Aerial only. Use, extent of cladding and door position inferred.",
+    "guided": true
+  }
+}

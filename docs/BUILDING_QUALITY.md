@@ -1,5 +1,7 @@
 # Southampton building quality
 
+[Ocean Village](OCEAN_VILLAGE.md) covers the original marina and its approaches in [SurveyVillage03](../runs/quality/SurveyVillage03/index.html#way/185004148). [Compare 78 views](../runs/village/index.html) and inspect the aerial references and eight additional roof judgements separately.
+
 The [64-site follow-up](SURVEY.md) retains the original selection in [Survey03](../runs/quality/Survey03/index.html). [Compare 39 views](../runs/suspects/index.html) or choose **Survey follow-up** in the map to inspect the ten unresolved sites.
 
 The [Canute Road and waterfront revision](QUAY.md) includes [11 paired views](../runs/quay/index.html) and a [Quay03 audit](../runs/quality/Quay03/index.html#way/96921758) that retains the Empress Heights pilot.

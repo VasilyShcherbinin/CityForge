@@ -3,6 +3,7 @@
 import hashlib
 import json
 import re
+import shutil
 
 import cityforge_import as cf
 import cityforge_street as street
@@ -38,6 +39,8 @@ family = "Quay" if "-CFStudy=quay" in arg else "Empress"
 template = "Empress03" if family == "Quay" else "Drive"
 if "-CFStudy=suspects" in arg:
     family, template = "Survey", "Quay03"
+if "-CFStudy=village" in arg:
+    family, template = "SurveyVillage", "Survey03"
 if not re.fullmatch(rf"{family}[A-Za-z0-9]*", level):
     raise ValueError(level)
 root = "/Game/CityForge/" + level
@@ -92,7 +95,7 @@ for folder in [family + "Base", family]:
             )
             if family == "Quay" and item["role"] == "tile":
                 material = slate(root)
-            if family == "Survey" and item["role"] == "tile":
+            if family in ("Survey", "SurveyVillage") and item["role"] == "tile":
                 material = street.db.load_asset(
                     "/Game/CityForge/Quay03/Materials/M_CF_slate"
                 )
@@ -102,4 +105,7 @@ for folder in [family + "Base", family]:
 street.actors.select_nothing()
 if not street.level.save_current_level():
     raise RuntimeError(root)
+if family == "SurveyVillage":
+    maps = src.parent / "Content/CityForge"
+    shutil.copyfile(maps / template / "ground.bin", maps / level / "ground.bin")
 ue.log(f"{family} level saved " + level)

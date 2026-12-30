@@ -51,6 +51,27 @@ function Invoke-EmpressEditor($Script,$Name,$Marker) {
         }
     }
 }
+if ($Level.StartsWith('SurveyVillage')) {
+    $study='village'
+    $family='SurveyVillage'
+    $parent='Survey03'
+    $out='runs/village'
+    & $py scripts/audit/village_views.py
+    if ($LASTEXITCODE) {throw 'Check village cameras'}
+    if (!$Recapture) {
+        if (Test-Path "$project/Content/CityForge/$Level") {throw 'Use a fresh revision'}
+        & $bpy scripts/unreal/village_export.py
+        if ($LASTEXITCODE) {throw 'Village export failed'}
+        Invoke-EmpressEditor empress_level $Level "SurveyVillage level saved $Level"
+    }
+    & $py scripts/audit/village_roofs.py
+    if ($LASTEXITCODE) {throw 'Check village geometry'}
+    Invoke-EmpressEditor compare_building $parent 'Building capture complete'
+    Invoke-EmpressEditor compare_building $Level 'Building capture complete'
+    & $py scripts/audit/village_review.py $Level
+    if ($LASTEXITCODE) {throw 'Check review inputs'}
+    return
+}
 if ($study -eq 'suspects') {
     & $py scripts/audit/suspects.py
     if ($LASTEXITCODE) {throw 'Check Quay03 and v2 inputs'}
