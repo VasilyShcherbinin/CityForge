@@ -1,6 +1,6 @@
 # Ocean Village water, planting and daylight
 
-**Drive Southampton** selects `/Game/CityForge/SurveyTide03/L_SurveyTide03` in SouthamptonMap. [Pass 2](OCEAN_STREETS.md) remains the parent. Buildings, grades, road geometry, driving grid, starting location and controls are unchanged.
+[Pass 4](OCEAN_PHOTO.md) now uses this map as its parent. The Pass 3 level is `/Game/CityForge/SurveyTide03/L_SurveyTide03` in SouthamptonMap. [Pass 2](OCEAN_STREETS.md) remains the parent. Buildings, grades, road geometry, driving grid, starting location and controls are unchanged.
 
 [Compare 22 camera positions](../runs/tide/index.html) · [Three matched pairs](../runs/tide/before-after.png) · [Eight-second flythrough](../runs/tide/SurveyTide03/Marina.mp4) · [Package and image checksums](../runs/tide/SurveyTide03/verified.json)
 

@@ -41,7 +41,7 @@ if not street.level.load_level(f"/Game/CityForge/{level}/L_{level}"):
     raise RuntimeError(level)
 editor = ue.get_editor_subsystem(ue.UnrealEditorSubsystem)
 world = editor.get_editor_world()
-if study in ("finish", "realm", "tide"):
+if study in ("finish", "realm", "tide", "photo"):
     inventory = {}
     for actor in street.actors.get_all_level_actors():
         if not isinstance(actor, ue.StaticMeshActor):
@@ -54,7 +54,7 @@ if study in ("finish", "realm", "tide"):
             c.get_material(0).get_path_name(),
             c.static_mesh.get_num_triangles(0),
         ]
-    if study == "tide":
+    if study in ("tide", "photo"):
         import sys
 
         sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -63,7 +63,7 @@ if study in ("finish", "realm", "tide"):
         (out / "sky.json").write_text(
             json.dumps(tide_sky.state(street.actors), indent=2)
         )
-    if study in ("realm", "tide"):
+    if study in ("realm", "tide", "photo"):
         inst = {}
         for a in street.actors.get_all_level_actors():
             h = a.get_component_by_class(ue.HierarchicalInstancedStaticMeshComponent)
@@ -159,7 +159,9 @@ def tick(dt):
             since = time.monotonic()
             return
         if elapsed < (
-            1.3
+            (0.14 if label[1:].isdigit() else 0.55)
+            if study == "photo"
+            else 1.3
             if study in ("village", "finish", "realm", "tide")
             else 1.65
             if study == "suspects"
@@ -169,7 +171,11 @@ def tick(dt):
         scale = 2 if w < 1000 else 1
         ue.log("Building capture " + label)
         task = ue.AutomationLibrary.take_high_res_screenshot(
-            w * scale, h * scale, (out / (label + ".png")).as_posix(), camera, delay=1.0
+            w * scale,
+            h * scale,
+            (out / (label + ".png")).as_posix(),
+            camera,
+            delay=0.055 if study == "photo" else 1.0,
         )
     except Exception:  # noqa: BLE001 - release the editor's tick handler on any failure
         ue.log_error(traceback.format_exc())

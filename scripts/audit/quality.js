@@ -4,14 +4,16 @@ const city = JSON.parse($("data").textContent)
 const rows = city.buildings
 const lookup = new Map(rows.map(r => [r.id, r]))
 const title = r => r.name || r.address || r.street || r.id
-const labels = {A:"Photorealistic",B:"Recognisable",C:"Approximate",D:"Suspect",E:"Missing"}
-const colors = {A:"#196244",B:"#02867b",C:"#647fa1",D:"#d55225",E:"#922050"}
+const photoStudy=rows.some(r=>r.tags.includes("photoPending")||r.tags.includes("photoMatched"))
+const labels = {...(photoStudy?{P:"Photographically Matched"}:{}),A:"Photorealistic",B:"Recognisable",C:"Approximate",D:"Suspect",E:"Missing"}
+const colors = {P:"#7542ab",A:"#196244",B:"#02867b",C:"#647fa1",D:"#d55225",E:"#922050"}
 const fmt = n => n.toLocaleString("en-GB")
 const options = {
   all:"All buildings", start:"Near drive start · 300 m", generic:"Inferred buildings", unknown:"Unresolved use or exterior",
   roof:"Over 25% of hits off by >3 m", conflict:"Conflicting evidence", sparse:"Sparse roof data",
   edge:"Street edge off by >1 m", estimate:"Assumed height or podium", blocked:"Uncertain sightline",
   reference:"Study reference", changed:"CityDetail additions", comparison:"Unreal comparison views",
+  ...(photoStudy?{photoMatched:"Matched public elevations",photoPending:"Photographic follow-up",photoDetail:"Pass 4 geometry",photoRef:"Local photo comparison"}:{}),
   village:"Ocean Village buildings", villagePending:"Ocean Village follow-up", villageSite:"Ocean Village historic plots", villageAir:"Ocean Village aerial evidence", villageReview:"Ocean Village roof review",
   cohort:"Quay03 suspects (64)", unresolved:"Survey follow-up",
   reviewed:"Manually graded",pending:"Awaiting manual review"
@@ -49,6 +51,7 @@ function notify(message) {
 const build = JSON.stringify([city.model, city.report, city.overlays])
 const storageKey = "cityforge-grades-v1-"+build
 const valid = x => x && lookup.has(x.id) && Object.hasOwn(labels,x.grade) &&
+  (x.grade!=="P" || (lookup.get(x.id).tags.includes("photoRef") && /^https?:\/\//i.test(x.source))) &&
   [x.note,x.source,x.date].every(v => typeof v==="string" && v.trim()) &&
   x.note.length<=1500 && x.source.length<=500 && Number.isFinite(Date.parse(x.date))
 let reviews = new Map()
@@ -63,7 +66,7 @@ const filterMatch = (r, f) => f==="all" || (f==="reviewed" ? reviews.has(r.id) :
 const normal = s => s.toLowerCase().replaceAll("’","'").replace(/\s+/g," ").trim()
 const severity = r => (r.tags.includes("roof") ? 10 : 0) + (r.tags.includes("edge") ? 5 : 0) +
    (r.tags.includes("unknown") ? 3 : 0) + (r.tags.includes("sparse") ? 1 : 0)
-const byRisk = (a,b) => grade(b).localeCompare(grade(a)) ||
+const byRisk = (a,b) => "PABCDE".indexOf(grade(b))-"PABCDE".indexOf(grade(a)) ||
   severity(b)-severity(a) || b.area-a.area || a.id.localeCompare(b.id)
 let chosen = "all", results = [], selected = null, visible = 0, savedScroll = 0
 $("version").textContent = city.version
@@ -447,7 +450,7 @@ $("review").onsubmit=e=>{
   e.preventDefault()
   const m={id:selected.id,grade:$("choice").value,note:$("comment").value.trim(),
     source:$("source").value.trim(),date:new Date().toISOString()}
-  if(!valid(m)) return alert("Enter both observations and evidence.")
+  if(!valid(m)) return alert(m.grade==="P" ? "Select a building with a photo comparison and supply a photograph URL and observations." : "Enter both observations and evidence.")
   reviews.set(m.id,m)
   $("editor").close()
   persist()

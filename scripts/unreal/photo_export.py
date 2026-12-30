@@ -1,0 +1,76 @@
+"""Build an additive, address-indexed set of photographic corrections."""
+
+import json
+from pathlib import Path
+
+import numpy as np
+import photo_andes
+import photo_canute
+import photo_chambers
+import photo_homes
+import photo_mirror
+import photo_museum
+import photo_terminus
+import photo_waterfront
+from empress import export_block
+from exclude_empress import subtract_group
+from union_castle import Geometry
+
+OUT = Path("unreal/CityForge/Saved/Photo")
+
+
+def main():
+    rows = json.loads(Path("runs/village/comparison.json").read_bytes())["entries"]
+    ids = {r["id"] for r in rows if r["group"] != "Historic plot"}
+    layer = Geometry()
+    index = {}
+    for module in (
+        photo_terminus,
+        photo_andes,
+        photo_chambers,
+        photo_canute,
+        photo_homes,
+        photo_museum,
+        photo_waterfront,
+    ):
+        for ident, m in module.build().items():
+            if ident not in ids or not m.parts:
+                raise ValueError(ident)
+            if module is photo_homes:
+                photo_mirror.overlay(ident, m)
+            partition = index.setdefault(ident, {})
+            for role, parts in m.parts.items():
+                xyz, rgb = map(np.asarray, zip(*parts))
+                norms = np.linalg.norm(
+                    np.cross(xyz[:, 1] - xyz[:, 0], xyz[:, 2] - xyz[:, 0]), axis=1
+                )
+                if (
+                    not np.isfinite(xyz).all()
+                    or not np.isfinite(rgb).all()
+                    or np.min(norms) < 1e-7
+                    or rgb.min() < 0
+                    or rgb.max() > 255
+                ):
+                    raise ValueError((ident, role, norms.min(), rgb.min(), rgb.max()))
+                partition.setdefault(role, []).append(
+                    [len(layer.parts[role]), len(parts)]
+                )
+                layer.parts[role].extend(parts)
+    export_block(layer, OUT, "Photo", 0)
+    current = OUT.parent / "SurveyVillageBase"
+    targets = photo_andes.removals()
+    sources = [
+        (current, r)
+        for r in json.loads((current / "manifest.json").read_bytes())["files"]
+        if r["actor"].startswith("CF_Marina_") and r["role"] != "glass"
+    ]
+    replacements = subtract_group(sources, targets, targets[:0], OUT, "PhotoBase")
+    replacements = photo_mirror.build(replacements, OUT)
+    (OUT / "replaced.json").write_text(json.dumps(replacements, indent=2))
+    print("Retired", [(item["actor"], item["removed"]) for item in replacements])
+    (OUT / "index.json").write_text(json.dumps(index, indent=2))
+    print(len(index), "footprints", {k: len(v) for k, v in layer.parts.items()})
+
+
+if __name__ == "__main__":
+    main()

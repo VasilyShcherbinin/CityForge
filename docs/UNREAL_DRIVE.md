@@ -1,5 +1,7 @@
 # Drive Southampton
 
+The desktop shortcut now selects [Pass 4](OCEAN_PHOTO.md), `/Game/CityForge/SurveyPhoto05/L_SurveyPhoto05`. The earlier maps remain available.
+
 The [Survey03 map](SURVEY.md) includes the Quay03 work plus the suspect-site revisions. Use `/Game/CityForge/Survey03/L_Survey03` with its own ground file and the updated plugin to drive under the Westquay footbridge.
 
 The [Quay03 revision](QUAY.md) uses the same controls. Its level is `/Game/CityForge/Quay03/L_Quay03` and includes the earlier Empress Heights work.
