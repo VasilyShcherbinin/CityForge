@@ -26,9 +26,11 @@ def arg(key, default):
 level = arg("Level", "Drive")
 study = arg("Study", "empress")
 dest = cf.DATA.parents[2] / "runs" / study
-if study == "centre" and "-CFAngles" in cmd:
+if study in ("centre", "portrait") and "-CFAngles" in cmd:
     dest = dest / "angles"
 out = dest / level
+if study == "portrait":
+    study = "benchmark"  # Share exposure, capture timing and scene inventory.
 if study == "finish" and "-CFShadowDetail" in cmd:
     out = out / "detail"
 out.mkdir(exist_ok=True, parents=True)
@@ -66,6 +68,20 @@ if study in (
             c.get_material(0).get_path_name(),
             c.static_mesh.get_num_triangles(0),
         ]
+    if level.startswith("SurveyPortrait"):
+        volumes = [
+            a
+            for a in street.actors.get_all_level_actors()
+            if isinstance(a, ue.PostProcessVolume) and a.get_editor_property("unbound")
+        ]
+        settings = volumes[0].get_editor_property("settings")
+        if not all(
+            settings.get_editor_property(
+                k + "lumen_front_layer_translucency_reflections"
+            )
+            for k in ("override_", "")
+        ):
+            raise ValueError("Shop reflections lost")
     if study in ("tide", "photo", "fronts", "autumn", "areas", "centre", "benchmark"):
         import sys
 

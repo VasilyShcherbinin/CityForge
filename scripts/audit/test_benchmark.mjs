@@ -3,7 +3,8 @@ import assert from 'node:assert/strict'
 import {pathToFileURL} from 'node:url'
 import {chromium} from '../../runs/v2/node_modules/playwright-core/index.mjs'
 
-const root = 'runs/benchmark/'
+const portrait=process.argv.includes('--portrait')
+const root = portrait?'runs/portrait/':'runs/benchmark/'
 const browser = await chromium.launch({channel:'chrome', headless:true})
 try {
   const page = await browser.newPage({viewport:{width:1440,height:960}})
@@ -13,8 +14,8 @@ try {
   await page.goto(pathToFileURL(root+'index.html').href)
   assert.equal(await page.locator('#rows tr').count(),10)
   const pairs = []
-  for (let i=1;i<=5;i++) {
-    assert.equal(await page.inputValue('#cam'),'B0'+i)
+  for (let i=1;i<=(portrait?10:5);i++) {
+    assert.equal(await page.inputValue('#cam'),'B'+String(i).padStart(2,'0'))
     pairs.push(await page.evaluate(async()=>{
       const src = await Promise.all(['left','right'].map(async id=>{
         const img=document.getElementById(id)
@@ -30,7 +31,7 @@ try {
   await page.locator('#split').press('Home')
   assert.equal(await page.locator('#boundary').evaluate(e=>e.style.left),'0%')
   assert.deepEqual(errors,[])
-  await page.setViewportSize({width:1600,height:3240})
+  await page.setViewportSize({width:1600,height:648*pairs.length})
   await page.evaluate(async pairs=>{
     const sheet=document.createElement('main')
     sheet.style.cssText='max-width:none;width:1600px;padding:0'
@@ -51,7 +52,12 @@ try {
   },pairs)
   await page.screenshot({path:root+'before-after.jpg',quality:94})
   await page.screenshot({path:root+'prudential.jpg',quality:94,clip:{x:0,y:0,width:1600,height:648}})
-  console.log('Verified all five pairs, slider and performance table')
+  if(portrait) {
+    for(const [name,row] of [['guildhall',2],['shops',6],['elevation',8],['park',1]]){
+      await page.screenshot({path:root+name+'.jpg',quality:94,clip:{x:0,y:648*row,width:1600,height:648}})
+    }
+  }
+  console.log('Verified camera pairs, slider and performance table')
 } finally {
   await browser.close()
 }

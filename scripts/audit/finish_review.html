@@ -108,7 +108,14 @@ if(data.benchmark){
  el('left').alt='Pass 1';el('right').alt='Pass 2';
  el('changes').textContent='The new layout adds '+data.street.Car+' parked cars, '+data.street.Person+' pedestrians, '+data.street.Tree+' trees and '+data.street.Planter+' planted containers. Look for new quay seating, grilles, dropped kerbs, paving and road markings. People and cars are static. Individual placements and markings are inferred.';
 }else el('panels').textContent=data.panels.toLocaleString('en-GB');
-const b=data.bench.Benchmark||data.bench.Districts||data.bench.Autumn||data.bench.Waterfront||data.bench.Streets||data.bench.Materials;
+if(data.portrait){
+  document.title='CityForge / Above Bar architectural study';
+  el('pass').textContent='Phase 2';
+  el('changes').textContent='Compare the Guildhall entrance and wings, Prudential terracotta, two furnished shops, Park House upper windows, cafe joinery and awnings. Interior layouts are interpretations. Both runs retain the original weather, exposure and camera positions. The first five views have matched performance samples.';
+  el('left').alt='Phase 1';
+  el('right').alt='Phase 2';
+}
+const b=data.bench['Phase 2']||data.bench.Benchmark||data.bench.Districts||data.bench.Autumn||data.bench.Waterfront||data.bench.Streets||data.bench.Materials;
 el('platform').textContent=b.hardware.gpu+' · '+Object.values(b.views)[0].viewport_px.join(' × ')+' viewport · '+data.level;
 for(const name of Object.keys(b.views))for(const [label,bench] of Object.entries(data.bench)){
  const v=bench.views[name], row=el('rows').insertRow();
