@@ -1,14 +1,15 @@
-# OldWest requires SurveyOldPort03. OldCore requires SurveyOldWest03. Use a fresh process for each pass.
+# OldWest requires SurveyOldPort03. OldCore requires SurveyOldWest03. OldMatch requires SurveyOldCore03. Use a fresh process for each pass.
 param(
-    [Parameter(Mandatory)][ValidatePattern('^SurveyOld(?:West|Core)[A-Za-z0-9]+$')][string]$Level,
+    [Parameter(Mandatory)][ValidatePattern('^SurveyOld(?:West|Core|Match)[A-Za-z0-9]+$')][string]$Level,
     [string]$Editor='D:/UE_5.9/Engine/Binaries/Win64/UnrealEditor.exe',
     [ValidatePattern('^[A-Za-z0-9_]+$')][string]$Cameras='All',[switch]$Recapture,[switch]$Baseline,[switch]$Profile
 )
 $ErrorActionPreference='Stop'
+$matchStudy=$Level -like 'SurveyOldMatch*'
 $core=$Level -like 'SurveyOldCore*'
-$study=if($core){'OldCore'}else{'OldWest'}
+$study=if($matchStudy){'OldMatch'}elseif($core){'OldCore'}else{'OldWest'}
 $family=$study.ToLowerInvariant()
-$base=if($core){'SurveyOldWest03'}else{'SurveyOldPort03'}
+$base=if($matchStudy){'SurveyOldCore03'}elseif($core){'SurveyOldWest03'}else{'SurveyOldPort03'}
 function Invoke-OldWestPass($Map,$Script,$Mode,$Success) {
     $python=(Resolve-Path "$PSScriptRoot/$Script.py").Path
     $log="$study-$Map-$Mode.log"

@@ -31,6 +31,15 @@ def settings(level):
             33,
             44,
         ),
+        "OldMatch": (
+            Path("runs/oldmatch"),
+            Path("studies/old-match"),
+            "SurveyOldCore03",
+            "Old Town photo review",
+            "M",
+            200,
+            211,
+        ),
         "OldCore": (
             Path("runs/oldcore"),
             Path("studies/old-core"),
@@ -119,7 +128,33 @@ def publish(level):
     notes = evidence(study)
     decisions = read(study / "review.json")
     mesh = read(folder / "geometry.json")
-    keys = [key for key in pin["ids"] if key in notes]
+    if field == "oldmatch":
+        # Capture the entire pinned C cohort. Inherited references alone
+        # cannot change the evidence, grade or modelling history of a site.
+        if notes.keys() != mesh.keys():
+            raise ValueError("Each rebuilt property needs independent documentation")
+        keys = [k for k in pin["ids"] if index[k]["grade"] == "C"]
+        if not mesh.keys() <= set(keys):
+            raise ValueError("Outside approximate selection")
+        pending = oldtown_gallery.pending_cases(study)
+        if set(keys) - mesh.keys() != pending.keys():
+            raise ValueError("Incomplete list of pending buildings")
+        for key in keys:
+            if key not in notes:
+                e = index[key]["reference"]
+                notes[key] = {
+                    **e,
+                    "scope": "unreviewed",
+                    "unknown": pending[key]["need"],
+                }
+        for spec in read(root / "poses.json"):
+            k = spec.get("id")
+            if k in mesh and any(
+                spec[f] != notes[k][f] for f in ("eye", "target", "fov")
+            ):
+                raise ValueError(("Evidence and capture disagree", k))
+    else:
+        keys = [key for key in pin["ids"] if key in notes]
     cams = {s["id"]: s["name"] for s in read(root / "poses.json") if s.get("id")}
     if (
         len(keys) != expected
@@ -138,11 +173,17 @@ def publish(level):
         "views": views,
         "trees_removed": count,
         "survey": stats,
-        "sources": {f.name: digest(f) for f in sorted(study.glob("*.json"))},
+        "sources": {
+            f.relative_to(study).as_posix(): digest(f)
+            for f in sorted(study.rglob("*.json"))
+        },
     }
     out = folder / "verified.json"
     for key in keys:
         row = index[key]
+        if field == "oldmatch" and key not in mesh:
+            # The CSV includes untouched cases, without modifying the audit.
+            row = index[key] = dict(row)
         e = notes[key]
         cam = cams[key]
         if cam != f"{prefix}{pin['ids'].index(key) + 1:03}":
@@ -156,6 +197,9 @@ def publish(level):
             "prior_reference": row.get("reference"),
             "prior_comparison": row.get("comparison"),
         }
+        if field == "oldmatch" and key not in mesh:
+            # Used by the comparison CSV only. Preserve the untouched audit row.
+            continue
         row["comparison"] = f"../../{field}/index.html#" + key
         row["reference"] = {
             k: e.get(k, "")
@@ -177,6 +221,12 @@ def publish(level):
                 raise ValueError(key)
             if d["grade"] == "P" and not (e.get("eye") and e.get("secondary")):
                 raise ValueError(key)
+            if field == "oldmatch":
+                if d["grade"] == "P" and (
+                    not e["era"] or not e["face"] or e["url"] == e["secondary"]
+                ):
+                    raise ValueError(("Unverified photograph", key))
+                row["extras"].append(f"{e['face']}, {e['era']}.")
             row.update(grade=d["grade"], reason=d["reason"])
             row["extras"].append(
                 f"{label} roof median absolute error {r['median_abs_m']} m at {r['hits']} of {r['cells']} samples. {r['over_3m']} exceed 3 m."

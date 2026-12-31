@@ -16,11 +16,28 @@ from surface_graph import verified
 
 project = cf.DATA.parent
 west = "-CFStudy=oldwest" in ue.SystemLibrary.get_command_line().split()
+match_study = "-CFStudy=oldmatch" in ue.SystemLibrary.get_command_line().split()
 core = "-CFStudy=oldcore" in ue.SystemLibrary.get_command_line().split()
-study = "OldCore" if core else "OldWest" if west else "OldPort"
+study = (
+    "OldMatch"
+    if match_study
+    else "OldCore"
+    if core
+    else "OldWest"
+    if west
+    else "OldPort"
+)
 out = project.parents[1] / "runs" / study.lower()
 src = project / "Saved" / study
-base = "SurveyOldWest03" if core else "SurveyOldPort03" if west else "SurveyOldTown05"
+base = (
+    "SurveyOldCore03"
+    if match_study
+    else "SurveyOldWest03"
+    if core
+    else "SurveyOldPort03"
+    if west
+    else "SurveyOldTown05"
+)
 level = next(
     x.split("=")[1]
     for x in ue.SystemLibrary.get_command_line().split()

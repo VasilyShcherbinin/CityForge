@@ -42,6 +42,16 @@ def sources(record):
     return links
 
 
+def pending_cases(study):
+    records = {}
+    for path in sorted((study / "pending").glob("*.json")):
+        block = read(path)
+        if records.keys() & block.keys():
+            raise ValueError(("Duplicate pending ID", path))
+        records.update(block)
+    return records
+
+
 def gallery_data(level, root=ROOT, study=STUDY, base=BASE):
     if not re.fullmatch(r"[A-Za-z0-9_-]+", level):
         raise ValueError(f"Invalid level {level!r}")
@@ -56,6 +66,7 @@ def gallery_data(level, root=ROOT, study=STUDY, base=BASE):
             records[key] = {**records.get(key, {}), **row}
             if file.stem in {"landmarks", "holyrood", "harbour"}:
                 landmarks.add(key)
+    pending = pending_cases(study)
     views = {}
     overview = []
     for pose in read(root / "poses.json"):
@@ -76,6 +87,24 @@ def gallery_data(level, root=ROOT, study=STUDY, base=BASE):
     for key, cams in views.items():
         a = audit[key]
         e = records.get(key, {})
+        if root.name == "oldmatch":
+            if not e:
+                # Keep inherited links without implying new evidence.
+                case = pending[key]
+                e = {
+                    **(a.get("reference") or {}),
+                    "unknown": case["need"]
+                    + (
+                        " The last link is a research lead only."
+                        if case.get("lead")
+                        else ""
+                    ),
+                    "additional": [case.get("lead")],
+                    "scope": "unreviewed",
+                    "change": "Retained from the parent. No new model or grade in this pass.",
+                }
+            elif e.get("face") and e.get("era"):
+                e = {**e, "observed": f"{e['face']}, {e['era']}. {e['observed']}"}
         grade = a.get("grade", "")
         scope = e.get("scope") or ("direct" if e else "unreviewed")
         title = (
@@ -97,7 +126,9 @@ def gallery_data(level, root=ROOT, study=STUDY, base=BASE):
                 "reason": a.get("reason"),
                 "scope": "direct" if scope == "individual" else scope,
                 "observed": e.get("observed"),
-                "change": (a.get("reference") or {}).get("change", e.get("change")),
+                "change": e.get("change")
+                if root.name == "oldmatch"
+                else (a.get("reference") or {}).get("change", e.get("change")),
                 "unknown": e.get("unknown"),
                 "sources": sources(e),
                 "cams": sorted(cams, key=lambda c: not c["detail"]),
@@ -120,7 +151,9 @@ def gallery_data(level, root=ROOT, study=STUDY, base=BASE):
 def write(level, root=ROOT, study=STUDY, base=BASE):
     """Generate the gallery after poses and audit have been written."""
     data = json.dumps(
-        gallery_data(level, root, study, base), ensure_ascii=False, separators=(",", ":")
+        gallery_data(level, root, study, base),
+        ensure_ascii=False,
+        separators=(",", ":"),
     ).replace("<", r"\u003c")
     output = root / "index.html"
     output.write_text(PAGE.replace("__REGISTER__", data), encoding="utf8")

@@ -122,7 +122,7 @@ def retain_faces(path, label, p, item, raw, xyz, mask):
     )
 
 
-def new_meshes(m, folder, prefix):
+def new_meshes(m, folder, prefix, *, uv_builder=None):
     for role, parts in m.parts.items():
         if not parts:
             continue
@@ -138,7 +138,12 @@ def new_meshes(m, folder, prefix):
         extra = openings(xyz)[0] if role == "glass" else None
         print(role, len(xyz), flush=True)
         yield export.export_piece(
-            folder / f"{prefix}_{role}.fbx", xyz, rgba, role, extra_uvs=extra
+            folder / f"{prefix}_{role}.fbx",
+            xyz,
+            rgba,
+            role,
+            extra_uvs=extra,
+            surface_uv=uv_builder(xyz, role) if uv_builder else None,
         )
 
 

@@ -36,7 +36,17 @@ def original(scene, row):
         yield v
 
 
-def retain(scene, rows, *, parent=BASE, saved=OUT, prefix="SM_OP", extra=(), retire=()):
+def retain(
+    scene,
+    rows,
+    *,
+    parent=BASE,
+    saved=OUT,
+    prefix="SM_OP",
+    extra=(),
+    retire=(),
+    previous=None,
+):
     sources = {}
     for directory, index in [
         ("Data", "manifest"),
@@ -63,13 +73,30 @@ def retain(scene, rows, *, parent=BASE, saved=OUT, prefix="SM_OP", extra=(), ret
             if r["replaced"]:
                 raise ValueError("Expected a retained v2 body")
             parts[key + " front"] = overlay[r["start"] : r["end"]] * 100
+    if previous:
+        # Replacement bodies in later revisions have no v2 shell left.
+        # Their per-ID ENU spans are the exact source of the current FBX batches.
+        for folder, keys in previous.items():
+            if keys and folder == ROOT / "Saved/Survey":
+                with np.load(folder / "sites.npz") as archive:
+                    for key in keys:
+                        parts[key + " survey"] = archive[key] * 100
+            elif keys:
+                index = read(folder / "geometry.json")
+                xyz = np.load(folder / "geometry.npy")
+                for key in keys:
+                    r = index[key]
+                    parts[key + " revised"] = xyz[r["start"] : r["end"]] * 100
     v = np.concatenate(list(parts.values()))
     target = face_keys(v)
     hits = Counter()
     for actor, (name, _, count) in read(parent / "surfaces.json").items():
-        if not actor.startswith(("CF_Outer_", "SM_OT_")):
-            continue
-        if not actor.startswith("SM_OT_") and not any(
+        revised = (
+            ("SM_OT_", "SM_OW_", "SM_OCX_", "SM_OP_", "SM_CF_Survey_")
+            if previous
+            else ("SM_OT_",)
+        )
+        if not actor.startswith(revised) and not any(
             actor.startswith("CF_Outer_" + role + "_")
             for role in (
                 "brick",
