@@ -1,0 +1,893 @@
+{
+  "way/184117987": {
+    "title": "Castle House, Hamtun Street",
+    "url": "https://commons.wikimedia.org/wiki/File:Castle_House%2C_Southampton_-_geograph.org.uk_-_26110.jpg",
+    "secondary": "https://www.geograph.org.uk/photo/4318844",
+    "observed": "Continuous balcony rails on the south with a brick retaining wall at street level. A horizontal multicoloured ceramic artwork sits above the pavement. The back has a projecting vertical circulation core breaking the galleries.",
+    "change": "Retain the thirteen-level v2 slab and gallery rails. Add the raised north core, lift landing strips and a schematic stepped tile installation on red brick.",
+    "unknown": "Tile colours are abstract indications only. No image or text of the mural has been copied. Core location, floors and stair doors need survey.",
+    "face": [
+      -1044.6607420116177,
+      552.3906721891404
+    ],
+    "material": "paint",
+    "colour": [
+      163,
+      157,
+      143
+    ],
+    "floors": 13,
+    "bays": 13,
+    "features": [
+      "balcony"
+    ],
+    "scope": "individual",
+    "additional": [
+      "https://www.geograph.org.uk/photo/4058775",
+      "https://www.geograph.org.uk/photo/4173392",
+      "https://www.geograph.org.uk/photo/7631259"
+    ],
+    "eye": [
+      -1040,
+      618,
+      23
+    ],
+    "target": [
+      -1044,
+      583,
+      30
+    ],
+    "fov": 81,
+    "direct": true
+  },
+  "way/184120200": {
+    "title": "The Juniper Berry, Cement Terrace",
+    "url": "https://www.geograph.org.uk/photo/4736387",
+    "secondary": "https://www.geograph.org.uk/photo/4736390",
+    "observed": "Dark timber rails and upper white panels over brick, repeating white-framed pointed lights and a central gold name strip. Flowers hang alongside the double yellow lines. Older photos show the former pub name.",
+    "change": "Keep the original framed gables and lights. Add a gold-on-dark name and suspended flower baskets.",
+    "unknown": "Name and planters reflect the dated pub frontage. Current opening status and furniture can change.",
+    "face": [
+      -1095.889421954306,
+      628.9729933988449
+    ],
+    "material": "paint",
+    "colour": [
+      222,
+      219,
+      211
+    ],
+    "floors": 2,
+    "bays": 9,
+    "features": [
+      "door"
+    ],
+    "scope": "individual",
+    "additional": [
+      "https://www.geograph.org.uk/photo/1428419",
+      "https://www.geograph.org.uk/photo/1428428"
+    ],
+    "sign": "JUNIPER BERRY",
+    "sign_colour": [
+      45,
+      38,
+      31
+    ],
+    "eye": [
+      -1075,
+      630,
+      11.85
+    ],
+    "target": [
+      -1096,
+      624,
+      13.86
+    ],
+    "fov": 59,
+    "direct": true
+  },
+  "way/184118518": {
+    "title": "Old Court House and castle wall, Castle Lane",
+    "url": "https://www.geograph.org.uk/photo/884618",
+    "secondary": "https://www.geograph.org.uk/photo/2312633",
+    "observed": "Pale rusticated piers, dark brick panels, a raised middle bay and PUBLIC ENTRANCE lettering above arches. Iron railings and a street lamp flank the narrow paving. North of the rear of this range the castle wall has deep stone arch recesses and a pedestrian gateway at Maddison Street.",
+    "change": "Add stepped cornices, entrance lettering and matching rustication. Place arch surrounds and dark recesses on existing Town_Walls aligned to the archived city wall centreline.",
+    "unknown": "These are external treatments. No through opening has been cut. Recess depth, arch count, entrance symmetry and rear roof unresolved.",
+    "face": [
+      -1037.3543956438573,
+      640.0545002725169
+    ],
+    "material": "ashlar",
+    "colour": [
+      191,
+      174,
+      143
+    ],
+    "floors": 1,
+    "bays": 9,
+    "features": [
+      "arch",
+      "quoin",
+      "cornice"
+    ],
+    "scope": "individual",
+    "additional": [
+      "https://commons.wikimedia.org/wiki/File:Southampton_Castle_Wall_alongside_Castle_Lane.jpg",
+      "https://www.geograph.org.uk/photo/7565022",
+      "https://www.geograph.org.uk/photo/4113542"
+    ],
+    "eye": [
+      -1053,
+      635,
+      12.36
+    ],
+    "target": [
+      -1039,
+      642,
+      13.93
+    ],
+    "fov": 79,
+    "direct": true
+  },
+  "way/184117990": {
+    "title": "Castle Chambers, Castle Square",
+    "url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/pdf/1cacf4386dc92aacb022146af3b03aa7.pdf",
+    "secondary": "https://www.geograph.org.uk/photo/4736387",
+    "observed": "The Vail Williams exterior photographs show a white plinth, entrance surround with the building name, red brick, broad white multipane windows and inset roof dormers. A pillar box stands on the uphill side. The end elevation has a painted triangular pediment.",
+    "change": "Face the longer elevation onto Castle Square. Add a red-brick sash frontage with arched heads, pilasters and white cornice.",
+    "unknown": "Painted plinth, lettering, sloping grade and dormer positions need a dedicated pass.",
+    "face": [
+      -1073,
+      614
+    ],
+    "material": "brick",
+    "colour": [
+      151,
+      81,
+      57
+    ],
+    "floors": 3,
+    "bays": 8,
+    "features": [
+      "sash",
+      "arch",
+      "door",
+      "cornice",
+      "pilaster"
+    ],
+    "scope": "individual",
+    "direct": true
+  },
+  "way/183760329": {
+    "title": "Shanghai 1814, 165 to 168 High Street",
+    "url": "https://www.flickr.com/photos/23222810%40N07/53801631384/",
+    "secondary": "https://www.geograph.org.uk/photo/2312633",
+    "observed": "Warm pale stone former bank with monumental arched lights, projecting corner entrance and tall pilasters. A dark corner crest, trimmed greenery and small rooftop cupolas are visible.",
+    "change": "Orient tall arches, cornice and pilasters toward High Street.",
+    "unknown": "Corner cupolas, crest, lamps and exact lettering require closer checks.",
+    "face": [
+      -952,
+      665
+    ],
+    "material": "ashlar",
+    "colour": [
+      199,
+      187,
+      163
+    ],
+    "floors": 2,
+    "bays": 3,
+    "features": [
+      "arch",
+      "pilaster",
+      "door",
+      "quoin",
+      "cornice"
+    ],
+    "scope": "individual",
+    "direct": true,
+    "eye": [
+      -949,
+      665,
+      11.1
+    ],
+    "target": [
+      -969,
+      665,
+      15
+    ],
+    "fov": 74
+  },
+  "way/183760346": {
+    "title": "Castle Lane east of Castle Way, south side",
+    "url": "https://www.geograph.org.uk/photo/2312633",
+    "secondary": "https://www.geograph.org.uk/photo/884618",
+    "observed": "Photographer looking east shows three floors of red brick with cream horizontal bands, stone sills, a regularly spaced window row and kerbside double yellow lines.",
+    "change": "Use a red sash and cornice elevation facing the paved lane.",
+    "unknown": "Building boundaries and panes on the High Street return unresolved.",
+    "face": [
+      -988.6220815343843,
+      654.1573100028716
+    ],
+    "material": "brick",
+    "colour": [
+      151,
+      81,
+      57
+    ],
+    "floors": 3,
+    "bays": 6,
+    "features": [
+      "sash",
+      "cornice",
+      "pilaster"
+    ],
+    "scope": "individual",
+    "direct": true
+  },
+  "way/184118517": {
+    "title": "Maddison Street east range",
+    "url": "https://www.geograph.org.uk/photo/7565022",
+    "secondary": "https://www.geograph.org.uk/photo/4113542",
+    "observed": "Looking towards the gate, brick piers project between tall narrow openings on the right, with light strings between floors and a nearly flush kerb.",
+    "change": "Set a dense red two-storey frontage with pilasters and a pale string band.",
+    "unknown": "Lower sills and the rear are obscured.",
+    "face": [
+      -1067.9131961702083,
+      662.288720621932
+    ],
+    "material": "brick",
+    "colour": [
+      151,
+      81,
+      57
+    ],
+    "floors": 2,
+    "bays": 9,
+    "features": [
+      "door",
+      "pilaster",
+      "cornice"
+    ],
+    "scope": "individual",
+    "direct": true
+  },
+  "way/184118528": {
+    "title": "Forest View, white north end frontage",
+    "url": "https://commons.wikimedia.org/wiki/File:Southampton_Forest_View_(55548437598).jpg",
+    "secondary": "https://www.geograph.org.uk/photo/8057918",
+    "observed": "Shared street evidence. The two directions confirm pale painted houses between rendered white and exposed brick ends. Arched entries pair up between ground-floor bays. Dormers punctuate the roof. A curved black lamp stands on the wall above the Esplanade.",
+    "change": "Use white north end alongside its neighbours in the observed sequence. Alternate the door side and keep two principal levels with a lower bay.",
+    "unknown": "Some rear lots share a continuous front. Colour order is visible but party lines and dormer counts are inferred.",
+    "face": [
+      -1107.005763820599,
+      674.2435552176297
+    ],
+    "material": "paint",
+    "colour": [
+      222,
+      219,
+      211
+    ],
+    "floors": 2,
+    "bays": 2,
+    "features": [
+      "door",
+      "bay",
+      "sash",
+      "arch",
+      "cornice"
+    ],
+    "scope": "group",
+    "direct": false
+  },
+  "way/184118526": {
+    "title": "Forest View, white paired-entry range frontage",
+    "url": "https://commons.wikimedia.org/wiki/File:Southampton_Forest_View_(55548437598).jpg",
+    "secondary": "https://www.geograph.org.uk/photo/8057918",
+    "observed": "Shared street evidence. The two directions confirm pale painted houses between rendered white and exposed brick ends. Arched entries pair up between ground-floor bays. Dormers punctuate the roof. A curved black lamp stands on the wall above the Esplanade.",
+    "change": "Use white paired-entry range alongside its neighbours in the observed sequence. Alternate the door side and keep two principal levels with a lower bay.",
+    "unknown": "Some rear lots share a continuous front. Colour order is visible but party lines and dormer counts are inferred.",
+    "face": [
+      -1107.6498429936205,
+      667.4435774930284
+    ],
+    "material": "paint",
+    "colour": [
+      222,
+      219,
+      211
+    ],
+    "floors": 2,
+    "bays": 2,
+    "features": [
+      "door",
+      "bay",
+      "sash",
+      "arch",
+      "cornice",
+      "end"
+    ],
+    "scope": "group",
+    "direct": false
+  },
+  "way/184118522": {
+    "title": "Forest View, blue frontage",
+    "url": "https://commons.wikimedia.org/wiki/File:Southampton_Forest_View_(55548437598).jpg",
+    "secondary": "https://www.geograph.org.uk/photo/8057918",
+    "observed": "The two directions confirm pale painted houses between rendered white and exposed brick ends. Arched entries pair up between ground-floor bays. Dormers punctuate the roof. A curved black lamp stands on the wall above the Esplanade.",
+    "change": "Use blue alongside its neighbours in the observed sequence. Alternate the door side and keep two principal levels with a lower bay.",
+    "unknown": "Some rear lots share a continuous front. Colour order is visible but party lines and dormer counts are inferred.",
+    "face": [
+      -1108.0873851480314,
+      662.824150211113
+    ],
+    "material": "paint",
+    "colour": [
+      171,
+      198,
+      216
+    ],
+    "floors": 2,
+    "bays": 2,
+    "features": [
+      "door",
+      "bay",
+      "sash",
+      "arch",
+      "cornice"
+    ],
+    "scope": "individual",
+    "direct": true
+  },
+  "way/184118524": {
+    "title": "Forest View, pale cream frontage",
+    "url": "https://commons.wikimedia.org/wiki/File:Southampton_Forest_View_(55548437598).jpg",
+    "secondary": "https://www.geograph.org.uk/photo/8057918",
+    "observed": "The two directions confirm pale painted houses between rendered white and exposed brick ends. Arched entries pair up between ground-floor bays. Dormers punctuate the roof. A curved black lamp stands on the wall above the Esplanade.",
+    "change": "Use pale cream alongside its neighbours in the observed sequence. Alternate the door side and keep two principal levels with a lower bay.",
+    "unknown": "Some rear lots share a continuous front. Colour order is visible but party lines and dormer counts are inferred.",
+    "face": [
+      -1108.521124330069,
+      658.2448734704836
+    ],
+    "material": "paint",
+    "colour": [
+      230,
+      223,
+      194
+    ],
+    "floors": 2,
+    "bays": 2,
+    "features": [
+      "door",
+      "bay",
+      "sash",
+      "arch",
+      "cornice",
+      "end"
+    ],
+    "scope": "individual",
+    "direct": true
+  },
+  "way/184118525": {
+    "title": "Forest View, green frontage",
+    "url": "https://commons.wikimedia.org/wiki/File:Southampton_Forest_View_(55548437598).jpg",
+    "secondary": "https://www.geograph.org.uk/photo/8057918",
+    "observed": "The two directions confirm pale painted houses between rendered white and exposed brick ends. Arched entries pair up between ground-floor bays. Dormers punctuate the roof. A curved black lamp stands on the wall above the Esplanade.",
+    "change": "Use green alongside its neighbours in the observed sequence. Alternate the door side and keep two principal levels with a lower bay.",
+    "unknown": "Some rear lots share a continuous front. Colour order is visible but party lines and dormer counts are inferred.",
+    "face": [
+      -1108.9941902630937,
+      653.2503977265364
+    ],
+    "material": "paint",
+    "colour": [
+      158,
+      194,
+      167
+    ],
+    "floors": 2,
+    "bays": 2,
+    "features": [
+      "door",
+      "bay",
+      "sash",
+      "arch",
+      "cornice"
+    ],
+    "scope": "individual",
+    "direct": true
+  },
+  "way/184118519": {
+    "title": "Forest View, ivory frontage",
+    "url": "https://commons.wikimedia.org/wiki/File:Southampton_Forest_View_(55548437598).jpg",
+    "secondary": "https://www.geograph.org.uk/photo/8057918",
+    "observed": "The two directions confirm pale painted houses between rendered white and exposed brick ends. Arched entries pair up between ground-floor bays. Dormers punctuate the roof. A curved black lamp stands on the wall above the Esplanade.",
+    "change": "Use ivory alongside its neighbours in the observed sequence. Alternate the door side and keep two principal levels with a lower bay.",
+    "unknown": "Some rear lots share a continuous front. Colour order is visible but party lines and dormer counts are inferred.",
+    "face": [
+      -1109.446872903578,
+      648.4711221334985
+    ],
+    "material": "paint",
+    "colour": [
+      222,
+      219,
+      211
+    ],
+    "floors": 2,
+    "bays": 2,
+    "features": [
+      "door",
+      "bay",
+      "sash",
+      "arch",
+      "cornice",
+      "end"
+    ],
+    "scope": "individual",
+    "direct": true
+  },
+  "way/184118520": {
+    "title": "Forest View, lilac frontage",
+    "url": "https://commons.wikimedia.org/wiki/File:Southampton_Forest_View_(55548437598).jpg",
+    "secondary": "https://www.geograph.org.uk/photo/8057918",
+    "observed": "The two directions confirm pale painted houses between rendered white and exposed brick ends. Arched entries pair up between ground-floor bays. Dormers punctuate the roof. A curved black lamp stands on the wall above the Esplanade.",
+    "change": "Use lilac alongside its neighbours in the observed sequence. Alternate the door side and keep two principal levels with a lower bay.",
+    "unknown": "Some rear lots share a continuous front. Colour order is visible but party lines and dormer counts are inferred.",
+    "face": [
+      -1109.876924057746,
+      643.9307823875876
+    ],
+    "material": "paint",
+    "colour": [
+      195,
+      185,
+      210
+    ],
+    "floors": 2,
+    "bays": 2,
+    "features": [
+      "door",
+      "bay",
+      "sash",
+      "arch",
+      "cornice"
+    ],
+    "scope": "individual",
+    "direct": true
+  },
+  "way/184118521": {
+    "title": "Forest View, red brick frontage",
+    "url": "https://commons.wikimedia.org/wiki/File:Southampton_Forest_View_(55548437598).jpg",
+    "secondary": "https://www.geograph.org.uk/photo/8057918",
+    "observed": "The two directions confirm pale painted houses between rendered white and exposed brick ends. Arched entries pair up between ground-floor bays. Dormers punctuate the roof. A curved black lamp stands on the wall above the Esplanade.",
+    "change": "Use red brick alongside its neighbours in the observed sequence. Alternate the door side and keep two principal levels with a lower bay.",
+    "unknown": "Some rear lots share a continuous front. Colour order is visible but party lines and dormer counts are inferred.",
+    "face": [
+      -1110.313330899199,
+      639.3233413693941
+    ],
+    "material": "brick",
+    "colour": [
+      151,
+      81,
+      57
+    ],
+    "floors": 2,
+    "bays": 2,
+    "features": [
+      "door",
+      "bay",
+      "sash",
+      "arch",
+      "cornice",
+      "end"
+    ],
+    "scope": "individual",
+    "direct": true
+  },
+  "way/184118523": {
+    "title": "Forest View, buff brick corner frontage",
+    "url": "https://commons.wikimedia.org/wiki/File:Southampton_Forest_View_(55548437598).jpg",
+    "secondary": "https://www.geograph.org.uk/photo/8057918",
+    "observed": "The two directions confirm pale painted houses between rendered white and exposed brick ends. Arched entries pair up between ground-floor bays. Dormers punctuate the roof. A curved black lamp stands on the wall above the Esplanade.",
+    "change": "Use buff brick corner alongside its neighbours in the observed sequence. Alternate the door side and keep two principal levels with a lower bay.",
+    "unknown": "Some rear lots share a continuous front. Colour order is visible but party lines and dormer counts are inferred.",
+    "face": [
+      -1111,
+      634
+    ],
+    "material": "brick",
+    "colour": [
+      166,
+      133,
+      92
+    ],
+    "floors": 2,
+    "bays": 2,
+    "features": [
+      "door",
+      "bay",
+      "sash",
+      "arch",
+      "cornice"
+    ],
+    "scope": "individual",
+    "direct": true
+  },
+  "way/184118531": {
+    "title": "1 Maddison Street",
+    "url": "https://www.geograph.org.uk/photo/7565022",
+    "secondary": "https://www.geograph.org.uk/photo/4113542",
+    "observed": "Shared street evidence. Facing north the left side uses a brick base, white panels, a dark roof edge and small attached planters. A lantern, bollards, bin and tree sit near the blocked and open wall arches.",
+    "change": "Use off-white render over 2 storeys with 2 principal axes. Detail with door.",
+    "unknown": "The rhythm is visible as a group. Individual door leaf colours are unresolved.",
+    "face": [
+      -1069.0537690635347,
+      672.7564920278236
+    ],
+    "material": "paint",
+    "colour": [
+      222,
+      219,
+      211
+    ],
+    "floors": 2,
+    "bays": 2,
+    "features": [
+      "door"
+    ],
+    "scope": "group",
+    "direct": false
+  },
+  "way/184118527": {
+    "title": "2 Maddison Street",
+    "url": "https://www.geograph.org.uk/photo/7565022",
+    "secondary": "https://www.geograph.org.uk/photo/4113542",
+    "observed": "Shared street evidence. Facing north the left side uses a brick base, white panels, a dark roof edge and small attached planters. A lantern, bollards, bin and tree sit near the blocked and open wall arches.",
+    "change": "Use off-white render over 2 storeys with 2 principal axes. Detail with door.",
+    "unknown": "The rhythm is visible as a group. Individual door leaf colours are unresolved.",
+    "face": [
+      -1068.3467500369761,
+      666.2677234511427
+    ],
+    "material": "paint",
+    "colour": [
+      222,
+      219,
+      211
+    ],
+    "floors": 2,
+    "bays": 2,
+    "features": [
+      "door"
+    ],
+    "scope": "group",
+    "direct": false
+  },
+  "way/184118530": {
+    "title": "3 Maddison Street",
+    "url": "https://www.geograph.org.uk/photo/7565022",
+    "secondary": "https://www.geograph.org.uk/photo/4113542",
+    "observed": "Shared street evidence. Facing north the left side uses a brick base, white panels, a dark roof edge and small attached planters. A lantern, bollards, bin and tree sit near the blocked and open wall arches.",
+    "change": "Use off-white render over 2 storeys with 2 principal axes. Detail with door.",
+    "unknown": "The rhythm is visible as a group. Individual door leaf colours are unresolved.",
+    "face": [
+      -1067.664696559064,
+      660.0080797798321
+    ],
+    "material": "paint",
+    "colour": [
+      222,
+      219,
+      211
+    ],
+    "floors": 2,
+    "bays": 2,
+    "features": [
+      "door"
+    ],
+    "scope": "group",
+    "direct": false
+  },
+  "way/184118533": {
+    "title": "6 Maddison Street",
+    "url": "https://www.geograph.org.uk/photo/7565022",
+    "secondary": "https://www.geograph.org.uk/photo/4113542",
+    "observed": "Shared street evidence. Facing north the left side uses a brick base, white panels, a dark roof edge and small attached planters. A lantern, bollards, bin and tree sit near the blocked and open wall arches.",
+    "change": "Use warm red brick over 2 storeys with 2 principal axes. Detail with door.",
+    "unknown": "The rhythm is visible as a group. Individual door leaf colours are unresolved.",
+    "face": [
+      -1066.9847798533026,
+      653.7680466415705
+    ],
+    "material": "brick",
+    "colour": [
+      151,
+      81,
+      57
+    ],
+    "floors": 2,
+    "bays": 2,
+    "features": [
+      "door"
+    ],
+    "scope": "group",
+    "direct": false
+  },
+  "way/184120221": {
+    "title": "Castle Keep, above the western wall near 50.90094, -1.4063",
+    "url": "https://www.geograph.org.uk/photo/7764349",
+    "secondary": "https://www.geograph.org.uk/photo/4736390",
+    "observed": "Shared street evidence. From the west the Juniper Berry meets a pale, low row with a few widely spaced sash windows and chimney stacks above the massive stone curtain wall.",
+    "change": "Use cream render over 2 storeys with 2 principal axes. Detail with sash.",
+    "unknown": "The exposed wall blocks the lower storeys. Rear faces cannot be confirmed.",
+    "face": [
+      -1115.2311744840956,
+      602.8734843240676
+    ],
+    "material": "paint",
+    "colour": [
+      226,
+      215,
+      184
+    ],
+    "floors": 2,
+    "bays": 2,
+    "features": [
+      "sash"
+    ],
+    "scope": "group",
+    "direct": false
+  },
+  "way/184120220": {
+    "title": "Castle Keep, above the western wall near 50.90098, -1.4063",
+    "url": "https://www.geograph.org.uk/photo/7764349",
+    "secondary": "https://www.geograph.org.uk/photo/4736390",
+    "observed": "Shared street evidence. From the west the Juniper Berry meets a pale, low row with a few widely spaced sash windows and chimney stacks above the massive stone curtain wall.",
+    "change": "Use off-white render over 2 storeys with 1 principal axis. Detail with sash.",
+    "unknown": "The exposed wall blocks the lower storeys. Rear faces cannot be confirmed.",
+    "face": [
+      -1114.8118735760447,
+      607.4002598391892
+    ],
+    "material": "paint",
+    "colour": [
+      222,
+      219,
+      211
+    ],
+    "floors": 2,
+    "bays": 1,
+    "features": [
+      "sash"
+    ],
+    "scope": "group",
+    "direct": false
+  },
+  "way/184120219": {
+    "title": "Castle Keep, above the western wall near 50.90103, -1.40629",
+    "url": "https://www.geograph.org.uk/photo/7764349",
+    "secondary": "https://www.geograph.org.uk/photo/4736390",
+    "observed": "Shared street evidence. From the west the Juniper Berry meets a pale, low row with a few widely spaced sash windows and chimney stacks above the massive stone curtain wall.",
+    "change": "Use cream render over 2 storeys with 2 principal axes. Detail with sash.",
+    "unknown": "The exposed wall blocks the lower storeys. Rear faces cannot be confirmed.",
+    "face": [
+      -1114.302049387336,
+      612.9043253209236
+    ],
+    "material": "paint",
+    "colour": [
+      226,
+      215,
+      184
+    ],
+    "floors": 2,
+    "bays": 2,
+    "features": [
+      "sash"
+    ],
+    "scope": "group",
+    "direct": false
+  },
+  "way/184120202": {
+    "title": "Castle Square west side near 50.90079, -1.40587",
+    "url": "https://www.geograph.org.uk/photo/7764349",
+    "secondary": "https://www.geograph.org.uk/photo/4736390",
+    "observed": "Shared street evidence. Red-brick gables appear south of the pale terrace beneath Castle House. A wall with a low arch dominates the foreground.",
+    "change": "Use warm red brick over 3 storeys with 6 principal axes. Detail with sash, door.",
+    "unknown": "The front elevation facing Castle Square is out of view. Individual frontage identity unconfirmed.",
+    "face": [
+      -1084.2090992309118,
+      585.6725485256718
+    ],
+    "material": "brick",
+    "colour": [
+      151,
+      81,
+      57
+    ],
+    "floors": 3,
+    "bays": 6,
+    "features": [
+      "sash",
+      "door"
+    ],
+    "scope": "context",
+    "direct": false
+  },
+  "way/184120203": {
+    "title": "Castle Square west side near 50.90092, -1.40582",
+    "url": "https://www.geograph.org.uk/photo/7764349",
+    "secondary": "https://www.geograph.org.uk/photo/4736390",
+    "observed": "Shared street evidence. Red-brick gables appear south of the pale terrace beneath Castle House. A wall with a low arch dominates the foreground.",
+    "change": "Use warm red brick over 2 storeys with 2 principal axes. Detail with door.",
+    "unknown": "The front elevation facing Castle Square is out of view. Individual frontage identity unconfirmed.",
+    "face": [
+      -1080.9339895453659,
+      600.5325201403683
+    ],
+    "material": "brick",
+    "colour": [
+      151,
+      81,
+      57
+    ],
+    "floors": 2,
+    "bays": 2,
+    "features": [
+      "door"
+    ],
+    "scope": "context",
+    "direct": false
+  },
+  "way/1485140460": {
+    "title": "Cement Terrace and service court near 50.90119, -1.4058",
+    "url": "https://www.geograph.org.uk/photo/4736387",
+    "secondary": "https://www.geograph.org.uk/photo/7565022",
+    "observed": "Shared street evidence. The view along the pub catches a pale facade opposite and red brick further east. Brick walls line nearby Maddison Street.",
+    "change": "Use cream render over 3 storeys with 2 principal axes.",
+    "unknown": "The service yard and surveyed tunnel mouths are concealed. Preserve existing geometry. Individual frontage identity unconfirmed.",
+    "face": [
+      -1080.331994906005,
+      630.1737621740635
+    ],
+    "material": "paint",
+    "colour": [
+      226,
+      215,
+      184
+    ],
+    "floors": 3,
+    "bays": 2,
+    "features": [],
+    "scope": "context",
+    "direct": false
+  },
+  "way/184118532": {
+    "title": "Cement Terrace and service court near 50.9012, -1.40559",
+    "url": "https://www.geograph.org.uk/photo/4736387",
+    "secondary": "https://www.geograph.org.uk/photo/7565022",
+    "observed": "Shared street evidence. The view along the pub catches a pale facade opposite and red brick further east. Brick walls line nearby Maddison Street.",
+    "change": "Use warm red brick over 3 storeys with 5 principal axes.",
+    "unknown": "The service yard and surveyed tunnel mouths are concealed. Preserve existing geometry. Individual frontage identity unconfirmed.",
+    "face": [
+      -1065.5289850153658,
+      631.3177924207201
+    ],
+    "material": "brick",
+    "colour": [
+      151,
+      81,
+      57
+    ],
+    "floors": 3,
+    "bays": 5,
+    "features": [],
+    "scope": "context",
+    "direct": false
+  },
+  "way/1485140461": {
+    "title": "Cement Terrace and service court near 50.90133, -1.40581",
+    "url": "https://www.geograph.org.uk/photo/4736387",
+    "secondary": "https://www.geograph.org.uk/photo/7565022",
+    "observed": "Shared street evidence. The view along the pub catches a pale facade opposite and red brick further east. Brick walls line nearby Maddison Street.",
+    "change": "Use warm red brick over 1 storeys with 1 principal axis.",
+    "unknown": "The service yard and surveyed tunnel mouths are concealed. Preserve existing geometry. Individual frontage identity unconfirmed.",
+    "face": [
+      -1080.7644679476703,
+      646.0237328698003
+    ],
+    "material": "brick",
+    "colour": [
+      151,
+      81,
+      57
+    ],
+    "floors": 1,
+    "bays": 1,
+    "features": [],
+    "scope": "context",
+    "direct": false
+  },
+  "way/184117994": {
+    "title": "Castle Lane and Lansdowne Hill near 50.90127, -1.40521",
+    "url": "https://www.geograph.org.uk/photo/4318844",
+    "secondary": "https://www.geograph.org.uk/photo/2312633",
+    "observed": "Shared street evidence. A white three-level corner with sparse sash openings and a low dark plinth interrupts the brick group at the turn off Castle Way. The next street beyond has taller red openings.",
+    "change": "Use off-white render over 3 storeys with 5 principal axes. Detail with sash, door.",
+    "unknown": "Only the common street palette is supported. Party lines and the building at the bend need a closer view. Individual frontage identity unconfirmed.",
+    "face": [
+      -1038.3928362849629,
+      639.6820310797085
+    ],
+    "material": "paint",
+    "colour": [
+      222,
+      219,
+      211
+    ],
+    "floors": 3,
+    "bays": 5,
+    "features": [
+      "sash",
+      "door"
+    ],
+    "scope": "context",
+    "direct": false
+  },
+  "way/184117991": {
+    "title": "Castle Lane and Lansdowne Hill near 50.90112, -1.40539",
+    "url": "https://www.geograph.org.uk/photo/4318844",
+    "secondary": "https://www.geograph.org.uk/photo/2312633",
+    "observed": "Shared street evidence. A white three-level corner with sparse sash openings and a low dark plinth interrupts the brick group at the turn off Castle Way. The next street beyond has taller red openings.",
+    "change": "Use cream render over 2 storeys with 2 principal axes. Detail with sash, door.",
+    "unknown": "Only the common street palette is supported. Party lines and the building at the bend need a closer view. Individual frontage identity unconfirmed.",
+    "face": [
+      -1051.0065999763808,
+      623.4238240644991
+    ],
+    "material": "paint",
+    "colour": [
+      226,
+      215,
+      184
+    ],
+    "floors": 2,
+    "bays": 2,
+    "features": [
+      "sash",
+      "door"
+    ],
+    "scope": "context",
+    "direct": false
+  },
+  "way/184117992": {
+    "title": "Castle Lane and Lansdowne Hill near 50.90131, -1.40502",
+    "url": "https://www.geograph.org.uk/photo/4318844",
+    "secondary": "https://www.geograph.org.uk/photo/2312633",
+    "observed": "Shared street evidence. A white three-level corner with sparse sash openings and a low dark plinth interrupts the brick group at the turn off Castle Way. The next street beyond has taller red openings.",
+    "change": "Use warm red brick over 3 storeys with 3 principal axes. Detail with sash, cornice.",
+    "unknown": "Only the common street palette is supported. Party lines and the building at the bend need a closer view. Individual frontage identity unconfirmed.",
+    "face": [
+      -1025.237653090912,
+      644.4005487027445
+    ],
+    "material": "brick",
+    "colour": [
+      151,
+      81,
+      57
+    ],
+    "floors": 3,
+    "bays": 3,
+    "features": [
+      "sash",
+      "cornice"
+    ],
+    "scope": "context",
+    "direct": false
+  }
+}

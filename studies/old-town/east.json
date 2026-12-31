@@ -1,0 +1,1343 @@
+{
+  "way/183690159": {
+    "direct": true,
+    "title": "Bowling Green House, south end of Lower Canal Walk",
+    "url": "https://commons.wikimedia.org/wiki/File:Bowling_Green_House_-_geograph.org.uk_-_1722043.jpg",
+    "secondary": "https://commons.wikimedia.org/wiki/File:Southampton_Old_Bowling_Green.JPG",
+    "scope": "direct",
+    "observed": "Warm buff wall with a long row of white small-pane sashes. A weathered green roof, central cupola and white building name sit above a brick screen. Old bowling green sign at the adjacent wall.",
+    "change": "Use the long west elevation for pale sashes and a light cornice.",
+    "unknown": "The cupola, oxidised roof and recessed floor have not been independently measured. Verify wall extent on the green side.",
+    "face": [
+      -869,
+      115
+    ],
+    "material": "brick",
+    "colour": [
+      171,
+      137,
+      90
+    ],
+    "floors": 4,
+    "bays": 7,
+    "sign": "",
+    "sign_colour": [
+      44,
+      43,
+      43
+    ],
+    "features": [
+      "sash",
+      "cornice"
+    ]
+  },
+  "way/183690158": {
+    "direct": false,
+    "title": "Lower Canal Walk rear lot",
+    "url": "https://commons.wikimedia.org/wiki/File:Orchard_Place_-_geograph.org.uk_-_7787882.jpg",
+    "secondary": "https://commons.wikimedia.org/wiki/File:Road_beside_Queen%27s_Park_-_geograph.org.uk_-_5349295.jpg",
+    "scope": "context",
+    "observed": "Context only. The park edge has a line of trees, pale residential walls and low boundary fencing. The back lot is screened.",
+    "change": "Keep the low mapped block. No invented windows or signage.",
+    "unknown": "Neighbourhood reference only. No reliable unit identification or verified elevation. Keep provisional.",
+    "face": [
+      -829.9,
+      122.9
+    ],
+    "material": "paint",
+    "colour": [
+      167,
+      166,
+      155
+    ],
+    "floors": 1,
+    "bays": 2,
+    "sign": "",
+    "sign_colour": [
+      44,
+      43,
+      43
+    ],
+    "features": [],
+    "retain": true
+  },
+  "way/183690160": {
+    "direct": false,
+    "title": "Orchard Place small outbuilding",
+    "url": "https://commons.wikimedia.org/wiki/File:Orchard_Place_-_geograph.org.uk_-_7787882.jpg",
+    "secondary": "https://commons.wikimedia.org/wiki/File:Looking_from_Oxford_Street_into_Orchard_Place_-_geograph.org.uk_-_3483448.jpg",
+    "scope": "context",
+    "observed": "Context only. Lamps, trees and a hedge line the park side. The very small structure has no visible street frontage.",
+    "change": "Preserve the shell.",
+    "unknown": "Neighbourhood reference only. No reliable unit identification or verified elevation. Keep provisional.",
+    "face": [
+      -781.4,
+      133.0
+    ],
+    "material": "paint",
+    "colour": [
+      167,
+      166,
+      155
+    ],
+    "floors": 1,
+    "bays": 1,
+    "sign": "",
+    "sign_colour": [
+      44,
+      43,
+      43
+    ],
+    "features": [],
+    "retain": true
+  },
+  "way/183690157": {
+    "direct": false,
+    "title": "Lower Canal Walk flats 30",
+    "url": "https://pearsons.com/properties/lower-canal-walk-southampton/PSHCC_616061",
+    "secondary": "https://s3-eu-west-1.amazonaws.com/assets-pro-utili/homecloud/pdfs/34.pdf",
+    "scope": "group",
+    "observed": "Street group. Brick flats step between white rendered projections and recessed balcony bays. Round corner towards the southern end. Cars along the edge. Ruin, railing and shrubs to the rear.",
+    "change": "Use four to five repeated residential tiers with projecting metal balcony profiles.",
+    "unknown": "Pearsons street view and the Admirals Wharf brochure establish the local types. Individual building joins and number of balcony stacks remain approximate.",
+    "face": [
+      -829.6,
+      138.5
+    ],
+    "material": "brick",
+    "colour": [
+      171,
+      137,
+      90
+    ],
+    "floors": 5,
+    "bays": 5,
+    "sign": "",
+    "sign_colour": [
+      44,
+      43,
+      43
+    ],
+    "features": [
+      "balcony",
+      "door"
+    ]
+  },
+  "way/183691394": {
+    "direct": false,
+    "title": "Back of the Walls, southern residential court",
+    "url": "https://pearsons.com/properties/lower-canal-walk-southampton/PSHCC_616061",
+    "secondary": "https://commons.wikimedia.org/wiki/File:Bowling_Green_House_-_geograph.org.uk_-_1722043.jpg",
+    "scope": "context",
+    "observed": "Context only. Brick and white housing and the signed bowling green define the neighbouring route. The inner court cannot be resolved.",
+    "change": "Keep its mapped massing pending a reliable rear view.",
+    "unknown": "Neighbourhood reference only. No reliable unit identification or verified elevation. Keep provisional.",
+    "face": [
+      -865.2,
+      154.0
+    ],
+    "material": "brick",
+    "colour": [
+      128,
+      94,
+      71
+    ],
+    "floors": 3,
+    "bays": 5,
+    "sign": "",
+    "sign_colour": [
+      44,
+      43,
+      43
+    ],
+    "features": [],
+    "retain": true
+  },
+  "way/183690161": {
+    "direct": false,
+    "title": "Lower Canal Walk flats 37",
+    "url": "https://pearsons.com/properties/lower-canal-walk-southampton/PSHCC_616061",
+    "secondary": "https://s3-eu-west-1.amazonaws.com/assets-pro-utili/homecloud/pdfs/34.pdf",
+    "scope": "group",
+    "observed": "Street group. Brick flats step between white rendered projections and recessed balcony bays. Round corner towards the southern end. Cars along the edge. Ruin, railing and shrubs to the rear.",
+    "change": "Use four to five repeated residential tiers with projecting metal balcony profiles.",
+    "unknown": "Pearsons street view and the Admirals Wharf brochure establish the local types. Individual building joins and number of balcony stacks remain approximate.",
+    "face": [
+      -829.2,
+      159.7
+    ],
+    "material": "paint",
+    "colour": [
+      218,
+      208,
+      187
+    ],
+    "floors": 5,
+    "bays": 5,
+    "sign": "",
+    "sign_colour": [
+      44,
+      43,
+      43
+    ],
+    "features": [
+      "balcony",
+      "door"
+    ]
+  },
+  "way/543776223": {
+    "direct": false,
+    "title": "Orchard Place, southern street block",
+    "url": "https://commons.wikimedia.org/wiki/File:Orchard_Place_-_geograph.org.uk_-_7787882.jpg",
+    "secondary": "https://commons.wikimedia.org/wiki/File:Looking_from_Oxford_Street_into_Orchard_Place_-_geograph.org.uk_-_3483448.jpg",
+    "scope": "group",
+    "observed": "Street group. Mature trees on the park side, low red-brick buildings towards the bend and pale flats beyond, narrow kerbside bays.",
+    "change": "Use a restrained brick elevation and keep the park boundary unobstructed.",
+    "unknown": "Street group evidence. Unit boundaries, materials and bay count are estimated. No independent unit survey.",
+    "face": [
+      -775.1,
+      169.0
+    ],
+    "material": "brick",
+    "colour": [
+      158,
+      79,
+      54
+    ],
+    "floors": 3,
+    "bays": 3,
+    "sign": "",
+    "sign_colour": [
+      44,
+      43,
+      43
+    ],
+    "features": [
+      "door"
+    ]
+  },
+  "way/183691509": {
+    "direct": false,
+    "title": "7 Lower Canal Walk",
+    "url": "https://pearsons.com/properties/lower-canal-walk-southampton/PSHCC_616061",
+    "secondary": "https://s3-eu-west-1.amazonaws.com/assets-pro-utili/homecloud/pdfs/34.pdf",
+    "scope": "group",
+    "observed": "Street group. Brick flats step between white rendered projections and recessed balcony bays. Round corner towards the southern end. Cars along the edge. Ruin, railing and shrubs to the rear.",
+    "change": "Use four to five repeated residential tiers with projecting metal balcony profiles.",
+    "unknown": "Pearsons street view and the Admirals Wharf brochure establish the local types. Individual building joins and number of balcony stacks remain approximate.",
+    "face": [
+      -828.9,
+      186.3
+    ],
+    "material": "brick",
+    "colour": [
+      158,
+      79,
+      54
+    ],
+    "floors": 5,
+    "bays": 7,
+    "sign": "",
+    "sign_colour": [
+      44,
+      43,
+      43
+    ],
+    "features": [
+      "balcony",
+      "door"
+    ]
+  },
+  "way/146620412": {
+    "direct": true,
+    "title": "Oceana Boulevard at Briton Street",
+    "url": "https://www.chiswellandco.com/properties/lower-canal-walk/",
+    "secondary": "https://commons.wikimedia.org/wiki/File:Flats_on_Briton_Street_-_geograph.org.uk_-_6438043.jpg",
+    "scope": "direct",
+    "observed": "Rounded white corner to the lower walk with dark-framed windows. Alternating tall vertical white and red brick blocks towards Briton Street, continuous projecting balconies and a deep roof overhang. Short bollards and a paved corner.",
+    "change": "Emphasise the white residential tower and repeating balcony profiles on the main Briton Street face.",
+    "unknown": "Complex multiple wings. The street rhythm is approximate and the rounded corner remains within the baked shell silhouette.",
+    "face": [
+      -797,
+      278
+    ],
+    "material": "paint",
+    "colour": [
+      218,
+      208,
+      187
+    ],
+    "floors": 10,
+    "bays": 12,
+    "sign": "",
+    "sign_colour": [
+      44,
+      43,
+      43
+    ],
+    "features": [
+      "balcony",
+      "door"
+    ]
+  },
+  "way/183691507": {
+    "direct": false,
+    "title": "Briton Street",
+    "url": "https://pearsons.com/properties/lower-canal-walk-southampton/PSHCC_616061",
+    "secondary": "https://s3-eu-west-1.amazonaws.com/assets-pro-utili/homecloud/pdfs/34.pdf",
+    "scope": "group",
+    "observed": "Street group. Brick flats step between white rendered projections and recessed balcony bays. Round corner towards the southern end. Cars along the edge. Ruin, railing and shrubs to the rear.",
+    "change": "Use four to five repeated residential tiers with projecting metal balcony profiles.",
+    "unknown": "Pearsons street view and the Admirals Wharf brochure establish the local types. Individual building joins and number of balcony stacks remain approximate.",
+    "face": [
+      -826.8,
+      235.3
+    ],
+    "material": "brick",
+    "colour": [
+      158,
+      79,
+      54
+    ],
+    "floors": 5,
+    "bays": 11,
+    "sign": "",
+    "sign_colour": [
+      44,
+      43,
+      43
+    ],
+    "features": [
+      "balcony",
+      "door"
+    ]
+  },
+  "way/53541759": {
+    "direct": false,
+    "title": "Briton Street south, near Back of the Walls",
+    "url": "https://commons.wikimedia.org/wiki/File:Looking_from_the_High_Street_into_Briton_Street_-_geograph.org.uk_-_2292258.jpg",
+    "secondary": "https://pearsons.com/properties/lower-canal-walk-southampton/PSHCC_616061",
+    "scope": "group",
+    "observed": "Street group. Beyond the clipped white corner at the junction, a street wall has red-brown courses with a dark window band and little ornament.",
+    "change": "Use restrained brick with broad horizontal glazing.",
+    "unknown": "Street group evidence. Unit boundaries, materials and bay count are estimated. No independent unit survey.",
+    "face": [
+      -878,
+      279
+    ],
+    "material": "brick",
+    "colour": [
+      128,
+      94,
+      71
+    ],
+    "floors": 5,
+    "bays": 8,
+    "sign": "",
+    "sign_colour": [
+      44,
+      43,
+      43
+    ],
+    "features": [
+      "door"
+    ]
+  },
+  "way/146620418": {
+    "direct": false,
+    "title": "6 Briton Street",
+    "url": "https://commons.wikimedia.org/wiki/File:Looking_from_the_High_Street_into_Briton_Street_-_geograph.org.uk_-_2292258.jpg",
+    "secondary": "https://commons.wikimedia.org/wiki/File:Traffic_lights_in_the_High_Street_-_geograph.org.uk_-_2292313.jpg",
+    "scope": "group",
+    "observed": "Street group. Looking east from High Street the north side starts with round balcony stacks, dark railings, red masonry and cream apartments. A narrow footway and dark boundary rail follow the street.",
+    "change": "Use an apartment elevation with grouped balcony stacks and regular verticals on the south face.",
+    "unknown": "The nearer corner is legible. Bay counts and exact cladding further along the group are inferred. No residence nameplates have been added.",
+    "face": [
+      -834.0,
+      276.3
+    ],
+    "material": "brick",
+    "colour": [
+      171,
+      137,
+      90
+    ],
+    "floors": 4,
+    "bays": 5,
+    "sign": "",
+    "sign_colour": [
+      44,
+      43,
+      43
+    ],
+    "features": [
+      "balcony",
+      "door"
+    ]
+  },
+  "way/204733820": {
+    "direct": false,
+    "title": "Briton Street return at Queensway",
+    "url": "https://commons.wikimedia.org/wiki/File:POSH_Indian_restaurant_on_the_corner_of_Queen%27s_Way_and_Briton_Street_-_geograph.org.uk_-_1720880.jpg",
+    "secondary": "https://commons.wikimedia.org/wiki/File:Lamppost_in_Queen%27s_Way_-_geograph.org.uk_-_3483478.jpg",
+    "scope": "group",
+    "observed": "Street group. Two-storey red corner with white quoins, pale arched openings and blue-painted shop base. The historic restaurant faced the junction opposite taller flats.",
+    "change": "Use red brick and pale corner blocks above a blue ground-floor shop. Omit the former occupier.",
+    "unknown": "The old restaurant photographs predate recent development. Confirm the extent of redevelopment at this junction.",
+    "face": [
+      -786,
+      290
+    ],
+    "material": "brick",
+    "colour": [
+      158,
+      79,
+      54
+    ],
+    "floors": 2,
+    "bays": 6,
+    "sign": "",
+    "sign_colour": [
+      27,
+      54,
+      85
+    ],
+    "features": [
+      "shop",
+      "quoin",
+      "arch"
+    ]
+  },
+  "way/146620423": {
+    "direct": false,
+    "title": "Coopers Court, 4 Briton Street",
+    "url": "https://commons.wikimedia.org/wiki/File:Looking_from_the_High_Street_into_Briton_Street_-_geograph.org.uk_-_2292258.jpg",
+    "secondary": "https://commons.wikimedia.org/wiki/File:Traffic_lights_in_the_High_Street_-_geograph.org.uk_-_2292313.jpg",
+    "scope": "group",
+    "observed": "Street group. Looking east from High Street the north side starts with round balcony stacks, dark railings, red masonry and cream apartments. A narrow footway and dark boundary rail follow the street.",
+    "change": "Use an apartment elevation with grouped balcony stacks and regular verticals on the south face.",
+    "unknown": "The nearer corner is legible. Bay counts and exact cladding further along the group are inferred. No residence nameplates have been added.",
+    "face": [
+      -873.8,
+      280.0
+    ],
+    "material": "brick",
+    "colour": [
+      158,
+      79,
+      54
+    ],
+    "floors": 6,
+    "bays": 7,
+    "sign": "",
+    "sign_colour": [
+      44,
+      43,
+      43
+    ],
+    "features": [
+      "balcony",
+      "door"
+    ]
+  },
+  "way/183497611": {
+    "direct": false,
+    "title": "Goldsmiths Court, 2 Briton Street",
+    "url": "https://commons.wikimedia.org/wiki/File:Looking_from_the_High_Street_into_Briton_Street_-_geograph.org.uk_-_2292258.jpg",
+    "secondary": "https://commons.wikimedia.org/wiki/File:Traffic_lights_in_the_High_Street_-_geograph.org.uk_-_2292313.jpg",
+    "scope": "group",
+    "observed": "Street group. Looking east from High Street the north side starts with round balcony stacks, dark railings, red masonry and cream apartments. A narrow footway and dark boundary rail follow the street.",
+    "change": "Use an apartment elevation with grouped balcony stacks and regular verticals on the south face.",
+    "unknown": "The nearer corner is legible. Bay counts and exact cladding further along the group are inferred. No residence nameplates have been added.",
+    "face": [
+      -929.7,
+      285.4
+    ],
+    "material": "brick",
+    "colour": [
+      158,
+      79,
+      54
+    ],
+    "floors": 7,
+    "bays": 7,
+    "sign": "",
+    "sign_colour": [
+      44,
+      43,
+      43
+    ],
+    "features": [
+      "balcony",
+      "door"
+    ]
+  },
+  "way/183497606": {
+    "direct": false,
+    "title": "Southampton Vaults, Oriental Terrace side of High Street",
+    "url": "https://commons.wikimedia.org/wiki/File:High_Street_in_Southampton_-_geograph.org.uk_-_7145565.jpg",
+    "secondary": "https://commons.wikimedia.org/wiki/File:Oakley_%5E_Watling_building%2C_56_High_Street_-_geograph.org.uk_-_4053029.jpg",
+    "scope": "group",
+    "observed": "Street group. A deep red terracotta frontage appears down the High Street side beside the white gable and the pub. Gothic upper details and a narrow pale pavement against a red wall.",
+    "change": "Use red facing and a vertical window rhythm on the street side.",
+    "unknown": "Terrace rear and boundaries with adjacent buildings unclear. Precision ornament requires a closer frontal view.",
+    "face": [
+      -949,
+      331
+    ],
+    "material": "brick",
+    "colour": [
+      145,
+      76,
+      49
+    ],
+    "floors": 4,
+    "bays": 4,
+    "sign": "",
+    "sign_colour": [
+      44,
+      43,
+      43
+    ],
+    "features": [
+      "arch",
+      "door",
+      "pilaster",
+      "cornice"
+    ]
+  },
+  "way/183497593": {
+    "direct": false,
+    "title": "Guild House, Oriental Terrace",
+    "url": "https://commons.wikimedia.org/wiki/File:Looking_from_the_High_Street_into_Briton_Street_-_geograph.org.uk_-_2292258.jpg",
+    "secondary": "https://commons.wikimedia.org/wiki/File:New_flats_on_the_Fruit_Market_site_-_geograph.org.uk_-_6438041.jpg",
+    "scope": "context",
+    "observed": "Context only. Briton Street apartment context and the neighbouring redeveloped Fruit Market courtyard. The inner terrace elevations are behind the street wall.",
+    "change": "Preserve the current envelope without transferring newer market details.",
+    "unknown": "Neighbourhood reference only. No reliable unit identification or verified elevation. Keep provisional.",
+    "face": [
+      -892.6,
+      316.3
+    ],
+    "material": "brick",
+    "colour": [
+      128,
+      94,
+      71
+    ],
+    "floors": 4,
+    "bays": 5,
+    "sign": "",
+    "sign_colour": [
+      44,
+      43,
+      43
+    ],
+    "features": [],
+    "retain": true
+  },
+  "way/183497588": {
+    "direct": false,
+    "title": "Chandlers Court, Oriental Terrace",
+    "url": "https://commons.wikimedia.org/wiki/File:Looking_from_the_High_Street_into_Briton_Street_-_geograph.org.uk_-_2292258.jpg",
+    "secondary": "https://commons.wikimedia.org/wiki/File:New_flats_on_the_Fruit_Market_site_-_geograph.org.uk_-_6438041.jpg",
+    "scope": "context",
+    "observed": "Context only. Briton Street apartment context and the neighbouring redeveloped Fruit Market courtyard. The inner terrace elevations are behind the street wall.",
+    "change": "Preserve the current envelope without transferring newer market details.",
+    "unknown": "Neighbourhood reference only. No reliable unit identification or verified elevation. Keep provisional.",
+    "face": [
+      -839.0,
+      340.5
+    ],
+    "material": "brick",
+    "colour": [
+      128,
+      94,
+      71
+    ],
+    "floors": 4,
+    "bays": 5,
+    "sign": "",
+    "sign_colour": [
+      44,
+      43,
+      43
+    ],
+    "features": [],
+    "retain": true
+  },
+  "way/345727075": {
+    "direct": true,
+    "title": "Halfords Autocentre, Queensway return",
+    "url": "https://commons.wikimedia.org/wiki/File:Halfords_autocentre%2C_Southampton_-_geograph.org.uk_-_5805792.jpg",
+    "secondary": "https://commons.wikimedia.org/wiki/File:Halfords%2C_Queensway%2C_Southampton_-_geograph.org.uk_-_4737195.jpg",
+    "scope": "direct",
+    "observed": "Brown brick roadside workshop. Black and orange band, deep dark service bays, stand-alone pole sign and an apron of parked cars. White fence near the end.",
+    "change": "Face the shop and workshop towards Queensway and add the observed trading name on dark joinery.",
+    "unknown": "Garage doors and pole sign scale unresolved. The logo is represented as text only.",
+    "face": [
+      -755,
+      383
+    ],
+    "material": "brick",
+    "colour": [
+      128,
+      94,
+      71
+    ],
+    "floors": 2,
+    "bays": 4,
+    "sign": "halfords autocentre",
+    "sign_colour": [
+      44,
+      43,
+      43
+    ],
+    "features": [
+      "shop"
+    ]
+  },
+  "way/146620408": {
+    "direct": false,
+    "title": "Bridge Court at the Fruit Market",
+    "url": "https://commons.wikimedia.org/wiki/File:Looking_south_on_Queensway_to_flats_on_Briton_Street%2C_Southampton_-_geograph.org.uk_-_4774507.jpg",
+    "secondary": "https://commons.wikimedia.org/wiki/File:New_flats_on_the_Fruit_Market_site_-_geograph.org.uk_-_6438041.jpg",
+    "scope": "group",
+    "observed": "Street group. New residential group under construction behind the market hoarding and facing red apartment blocks. Rows of tall narrow window groups flanking dark balcony slots.",
+    "change": "Use a six-level residential wall and restrained balcony lines on Bernard Street.",
+    "unknown": "The two images show successive stages. Apartment identities and the corners facing the square need close photographs.",
+    "face": [
+      -795.0,
+      434.2
+    ],
+    "material": "brick",
+    "colour": [
+      158,
+      79,
+      54
+    ],
+    "floors": 6,
+    "bays": 12,
+    "sign": "",
+    "sign_colour": [
+      44,
+      43,
+      43
+    ],
+    "features": [
+      "door",
+      "balcony"
+    ]
+  },
+  "way/183497613": {
+    "direct": false,
+    "title": "Brunswick Square west side",
+    "url": "https://commons.wikimedia.org/wiki/File:Looking_from_Bernard_Street_into_Brunswick_Square_-_geograph.org.uk_-_3483470.jpg",
+    "secondary": "https://commons.wikimedia.org/wiki/File:Looking_north_in_Queen%27s_Way_-_geograph.org.uk_-_3483481.jpg",
+    "scope": "group",
+    "observed": "Street group. Back of the Queensway trading blocks. Brick on both sides, broad blank walls at the rear and restrained upper windows. Parallel parking and double yellow lines.",
+    "change": "Use brick and vertical openings facing the square.",
+    "unknown": "Street group evidence. Unit boundaries, materials and bay count are estimated. No independent unit survey.",
+    "face": [
+      -724.9,
+      405.8
+    ],
+    "material": "brick",
+    "colour": [
+      128,
+      94,
+      71
+    ],
+    "floors": 3,
+    "bays": 5,
+    "sign": "",
+    "sign_colour": [
+      44,
+      43,
+      43
+    ],
+    "features": [
+      "door"
+    ]
+  },
+  "way/399380293": {
+    "direct": false,
+    "title": "Market Quarter, Bernard Street",
+    "url": "https://commons.wikimedia.org/wiki/File:New_flats_on_the_Fruit_Market_site_-_geograph.org.uk_-_6438041.jpg",
+    "secondary": "https://commons.wikimedia.org/wiki/File:Demolition_of_the_fruit_market_-_geograph.org.uk_-_4958422.jpg",
+    "scope": "group",
+    "observed": "Street group. Red apartment walls have full-height narrow window stacks interleaved with dark inset balconies. Young trees, low brick planters and black railings surround the paved courts. The second photo records the earlier clearance.",
+    "change": "Use red brick and regular alternating balcony groups on the Bernard Street frontage.",
+    "unknown": "Views verify the new development rather than individual apartment numbers. Public frontage and internal courtyard rhythm may differ.",
+    "face": [
+      -861.2,
+      439.9
+    ],
+    "material": "brick",
+    "colour": [
+      158,
+      79,
+      54
+    ],
+    "floors": 6,
+    "bays": 11,
+    "sign": "",
+    "sign_colour": [
+      44,
+      43,
+      43
+    ],
+    "features": [
+      "balcony",
+      "door"
+    ]
+  },
+  "way/183497586": {
+    "direct": false,
+    "title": "Bernard Street, near the High Street junction",
+    "url": "https://commons.wikimedia.org/wiki/File:Southampton_%2C_Bernard_Street_-_geograph.org.uk_-_6692965.jpg",
+    "secondary": "https://commons.wikimedia.org/wiki/File:Car_turning_from_Bernard_Street_into_High_Street_-_geograph.org.uk_-_2292309.jpg",
+    "scope": "group",
+    "observed": "Street group. Low commercial frontage towards Holy Rood. White-framed upper windows in red brick above a horizontal shop strip, traffic lights and a pedestrian refuge at the junction.",
+    "change": "Use two storeys and a dark recessed shop strip, leaving tenant copy off.",
+    "unknown": "Street group evidence. Unit boundaries, materials and bay count are estimated. No independent unit survey.",
+    "face": [
+      -912.2,
+      443.8
+    ],
+    "material": "brick",
+    "colour": [
+      158,
+      79,
+      54
+    ],
+    "floors": 2,
+    "bays": 7,
+    "sign": "",
+    "sign_colour": [
+      44,
+      43,
+      43
+    ],
+    "features": [
+      "shop"
+    ]
+  },
+  "way/184267150": {
+    "direct": false,
+    "title": "Bernard Street at the Queensway junction",
+    "url": "https://commons.wikimedia.org/wiki/File:Crossroads_of_Queen%27s_Way_and_Bernard_Street_-_geograph.org.uk_-_3483462.jpg",
+    "secondary": "https://commons.wikimedia.org/wiki/File:Looking_across_Queensway_towards_a_petrol_station_-_geograph.org.uk_-_4048324.jpg",
+    "scope": "group",
+    "observed": "Street group. Red brick corner block, shallow white fascia, pale spandrel panels beneath repeated upper openings and a broad dark glazed base. Small traffic island and simple street lighting.",
+    "change": "Use three levels and pale vertical divisions over a restrained shop band on the junction.",
+    "unknown": "Street group evidence. Unit boundaries, materials and bay count are estimated. No independent unit survey.",
+    "face": [
+      -767,
+      460
+    ],
+    "material": "brick",
+    "colour": [
+      128,
+      94,
+      71
+    ],
+    "floors": 3,
+    "bays": 6,
+    "sign": "",
+    "sign_colour": [
+      27,
+      54,
+      85
+    ],
+    "features": [
+      "shop",
+      "pilaster"
+    ]
+  },
+  "way/184267149": {
+    "direct": false,
+    "title": "The Walls, 24 Bernard Street",
+    "url": "https://commons.wikimedia.org/wiki/File:Looking_north_from_Bernard_Street_into_Back_of_the_Walls_-_geograph.org.uk_-_2292527.jpg",
+    "secondary": "https://commons.wikimedia.org/wiki/File:One_way_only_in_Back_of_the_Walls_-_geograph.org.uk_-_2296149.jpg",
+    "scope": "group",
+    "observed": "Street group. Regular vertical windows in buff brick along the narrow Back of the Walls side. One-way sign, double yellow edges and a brick compound opposite.",
+    "change": "Keep the quieter three-level side elevation with evenly spaced windows and brick facing.",
+    "unknown": "The images predate student conversion. Recent entrance lettering and service doors remain unverified.",
+    "face": [
+      -831,
+      463
+    ],
+    "material": "brick",
+    "colour": [
+      171,
+      137,
+      90
+    ],
+    "floors": 3,
+    "bays": 10,
+    "sign": "",
+    "sign_colour": [
+      44,
+      43,
+      43
+    ],
+    "features": [
+      "door"
+    ]
+  },
+  "way/183772293": {
+    "direct": false,
+    "title": "Rear service block 182",
+    "url": "https://commons.wikimedia.org/wiki/File:Back_of_the_Walls_-_geograph.org.uk_-_7609818.jpg",
+    "secondary": "https://commons.wikimedia.org/wiki/File:South_on_Back_of_the_Walls%2C_Southampton%2C_looking_left_-_geograph.org.uk_-_4768803.jpg",
+    "scope": "context",
+    "observed": "Context only. Enclosed yards and low roofs behind the High Street frontage. Service entrances and the distant car park obscure the individual units.",
+    "change": "Preserve the service shell. No street signs or residential windows inferred.",
+    "unknown": "Neighbourhood reference only. No reliable unit identification or verified elevation. Keep provisional.",
+    "face": [
+      -862.9,
+      503.8
+    ],
+    "material": "brick",
+    "colour": [
+      128,
+      94,
+      71
+    ],
+    "floors": 3,
+    "bays": 3,
+    "sign": "",
+    "sign_colour": [
+      44,
+      43,
+      43
+    ],
+    "features": [],
+    "retain": true
+  },
+  "way/243994326": {
+    "direct": true,
+    "title": "Texaco forecourt canopy, Queensway",
+    "url": "https://commons.wikimedia.org/wiki/File:Vanishing_sight_-_geograph.org.uk_-_7787876.jpg",
+    "secondary": "https://commons.wikimedia.org/wiki/File:Looking_across_Queensway_towards_a_petrol_station_-_geograph.org.uk_-_4048324.jpg",
+    "scope": "direct",
+    "observed": "Thin bright red canopy with a dark underside above open forecourt and pumps. A separate tall price totem and tree canopy on the opposite pavement.",
+    "change": "Retain the mapped canopy. Do not add a full-height building facade.",
+    "unknown": "Canopy text, pumps and the illuminated price totem require a dedicated open structure.",
+    "face": [
+      -782.4,
+      507.7
+    ],
+    "material": "brick",
+    "colour": [
+      158,
+      79,
+      54
+    ],
+    "floors": 1,
+    "bays": 1,
+    "sign": "",
+    "sign_colour": [
+      44,
+      43,
+      43
+    ],
+    "features": [],
+    "retain": true
+  },
+  "way/183692905": {
+    "direct": true,
+    "title": "Oasis Bar, 137 High Street",
+    "url": "https://camra.org.uk/index.php/pubs/oasis-southampton-189074",
+    "secondary": "https://www.pubsgalore.co.uk/pubs/72758/",
+    "scope": "direct",
+    "observed": "Black sign above an ochre ground-floor bar. Three upper window groups with white reveals, broad black awning, brown doors, black rails and small bollards next to a belisha beacon.",
+    "change": "Use a pale three-storey front, dark bar fascia and awning facing High Street.",
+    "unknown": "Awning striping and frame divisions are approximate. The orange palm graphic, crossing and pavement railings remain outside this facade pass.",
+    "face": [
+      -946,
+      512
+    ],
+    "material": "paint",
+    "colour": [
+      221,
+      219,
+      208
+    ],
+    "floors": 3,
+    "bays": 4,
+    "sign": "OASIS BAR",
+    "sign_colour": [
+      44,
+      43,
+      43
+    ],
+    "features": [
+      "shop",
+      "awning"
+    ]
+  },
+  "way/183772298": {
+    "direct": false,
+    "title": "Rear service block 191",
+    "url": "https://commons.wikimedia.org/wiki/File:Courtyard_at_the_rear_of_the_Dolphin_Hotel_-_geograph.org.uk_-_495739.jpg",
+    "secondary": "https://commons.wikimedia.org/wiki/File:Junction_of_High_Street_and_West_Street_-_geograph.org.uk_-_3030561.jpg",
+    "scope": "context",
+    "observed": "Context only. Red brick and pale courtyard return, framed sections and a paved access behind the Dolphin.",
+    "change": "Preserve the service shell. No street signs or residential windows inferred.",
+    "unknown": "Neighbourhood reference only. No reliable unit identification or verified elevation. Keep provisional.",
+    "face": [
+      -862.9,
+      503.8
+    ],
+    "material": "brick",
+    "colour": [
+      128,
+      94,
+      71
+    ],
+    "floors": 4,
+    "bays": 3,
+    "sign": "",
+    "sign_colour": [
+      44,
+      43,
+      43
+    ],
+    "features": [],
+    "retain": true
+  },
+  "way/184267146": {
+    "direct": true,
+    "title": "Petrol station shop on Queensway",
+    "url": "https://commons.wikimedia.org/wiki/File:Vanishing_sight_-_geograph.org.uk_-_7787876.jpg",
+    "secondary": "https://commons.wikimedia.org/wiki/File:Looking_across_Queensway_towards_a_petrol_station_-_geograph.org.uk_-_4048324.jpg",
+    "scope": "direct",
+    "observed": "Low green, white and red convenience shop behind the canopy. Strong strip of fascia and glass, vehicles and signs in front. Tall buff building beyond.",
+    "change": "Use a low green shop band facing the pumps.",
+    "unknown": "Shop text obscured by the pumps. Avoid attributing a modern logo to the older image.",
+    "face": [
+      -763,
+      518
+    ],
+    "material": "paint",
+    "colour": [
+      218,
+      208,
+      187
+    ],
+    "floors": 1,
+    "bays": 4,
+    "sign": "",
+    "sign_colour": [
+      29,
+      65,
+      50
+    ],
+    "features": [
+      "shop"
+    ]
+  },
+  "way/183772292": {
+    "direct": false,
+    "title": "Rear service block 194",
+    "url": "https://commons.wikimedia.org/wiki/File:Courtyard_at_the_rear_of_the_Dolphin_Hotel_-_geograph.org.uk_-_495739.jpg",
+    "secondary": "https://commons.wikimedia.org/wiki/File:Back_of_the_Walls_-_geograph.org.uk_-_7609818.jpg",
+    "scope": "context",
+    "observed": "Context only. Red brick and pale courtyard return, framed sections and a paved access behind the Dolphin.",
+    "change": "Preserve the service shell. No street signs or residential windows inferred.",
+    "unknown": "Neighbourhood reference only. No reliable unit identification or verified elevation. Keep provisional.",
+    "face": [
+      -871.7,
+      520.1
+    ],
+    "material": "brick",
+    "colour": [
+      128,
+      94,
+      71
+    ],
+    "floors": 3,
+    "bays": 3,
+    "sign": "",
+    "sign_colour": [
+      44,
+      43,
+      43
+    ],
+    "features": [],
+    "retain": true
+  },
+  "way/183760348": {
+    "direct": false,
+    "title": "High Street at West Street north corner",
+    "url": "https://commons.wikimedia.org/wiki/File:Empty_premises_on_the_High_Street_-_geograph.org.uk_-_6438025.jpg",
+    "secondary": "https://commons.wikimedia.org/wiki/File:Looking_up_West_Street_towards_Castle_Way_-_geograph.org.uk_-_2286208.jpg",
+    "scope": "group",
+    "observed": "Street group. The block near the cut-through has brown brick piers and a muted ground face below two visible rows of windows. A plain cream return, dark lamp standards and a light paved kerb line on West Street.",
+    "change": "Align the frontage to High Street. Use restrained brick and no lettering from earlier shops.",
+    "unknown": "Rebuilding and changes to coffee and dessert shops are evident along this row. The specific current tenancy is not independently confirmed.",
+    "face": [
+      -945,
+      544
+    ],
+    "material": "brick",
+    "colour": [
+      128,
+      94,
+      71
+    ],
+    "floors": 4,
+    "bays": 5,
+    "sign": "",
+    "sign_colour": [
+      44,
+      43,
+      43
+    ],
+    "features": [
+      "shop"
+    ]
+  },
+  "way/184267135": {
+    "direct": false,
+    "title": "Queensway shop parade, facing east",
+    "url": "https://commons.wikimedia.org/wiki/File:Shops_and_flats%2C_Queensway_-_geograph.org.uk_-_8232530.jpg",
+    "secondary": "https://commons.wikimedia.org/wiki/File:Canal_Walk_-_geograph.org.uk_-_8232526.jpg",
+    "scope": "group",
+    "observed": "Street group. Deep continuous white fascia below a translucent parapet with broad flat paving slabs. Long low shopfronts lead to stepped ochre brick flats. A-board and sparse poles.",
+    "change": "Use shallow white shopfront panels below the flats. Leave brand lettering off.",
+    "unknown": "The different depth of the upper walk and setback of the taller apartments require a stepped section.",
+    "face": [
+      -738.6,
+      584.6
+    ],
+    "material": "paint",
+    "colour": [
+      221,
+      219,
+      208
+    ],
+    "floors": 2,
+    "bays": 15,
+    "sign": "",
+    "sign_colour": [
+      37,
+      90,
+      95
+    ],
+    "features": [
+      "shop"
+    ]
+  },
+  "way/27236416": {
+    "direct": true,
+    "title": "Eastgate Street multi-storey car park",
+    "url": "https://commons.wikimedia.org/wiki/File:Back_of_the_Walls_car_park_-_geograph.org.uk_-_1428657.jpg",
+    "secondary": "https://commons.wikimedia.org/wiki/File:North_on_Back_of_the_Walls%2C_Southampton_%E2%80%93_new_multi-storey_car_park_-_geograph.org.uk_-_4768812.jpg",
+    "scope": "direct",
+    "observed": "Open decks with broad ribbed white fascia bands, narrow blue rails and a blue diagonal security fence. Dark stair enclosure, pavement railing and two yellow lines by the kerb.",
+    "change": "Preserve the parking envelope pending an open-deck model. Avoid domestic window strips.",
+    "unknown": "A facade grid cannot represent these open decks. Roof guardrails and ramp positions require a separate pass.",
+    "face": [
+      -816.2,
+      591.4
+    ],
+    "material": "paint",
+    "colour": [
+      221,
+      219,
+      208
+    ],
+    "floors": 4,
+    "bays": 15,
+    "sign": "",
+    "sign_colour": [
+      44,
+      43,
+      43
+    ],
+    "features": [],
+    "retain": true
+  },
+  "way/183772286": {
+    "direct": false,
+    "title": "Rear service block 222",
+    "url": "https://commons.wikimedia.org/wiki/File:Royal_British_Legion_premises%2C_Eastgate_Street%2C_Southampton_-_geograph.org.uk_-_4771532.jpg",
+    "secondary": "https://commons.wikimedia.org/wiki/File:South_on_High_Street%2C_Southampton%2C_from_the_top_floor_of_the_Star_Hotel_-_geograph.org.uk_-_4318821.jpg",
+    "scope": "context",
+    "observed": "Context only. Enclosed yards and low roofs behind the High Street frontage. Service entrances and the distant car park obscure the individual units.",
+    "change": "Preserve the service shell. No street signs or residential windows inferred.",
+    "unknown": "Neighbourhood reference only. No reliable unit identification or verified elevation. Keep provisional.",
+    "face": [
+      -900.4,
+      603.9
+    ],
+    "material": "brick",
+    "colour": [
+      128,
+      94,
+      71
+    ],
+    "floors": 3,
+    "bays": 3,
+    "sign": "",
+    "sign_colour": [
+      44,
+      43,
+      43
+    ],
+    "features": [],
+    "retain": true
+  },
+  "relation/2454102": {
+    "direct": false,
+    "title": "Saxongate, Canal Walk",
+    "url": "https://commons.wikimedia.org/wiki/File:Canal_Walk_-_geograph.org.uk_-_8232526.jpg",
+    "secondary": "https://commons.wikimedia.org/wiki/File:Crossroads_of_Eastgate_Street%2C_Canal_Walk_and_Back_of_the_Walls_-_geograph.org.uk_-_2296239.jpg",
+    "scope": "group",
+    "observed": "Street group. Ochre brick apartment slabs with plain flank walls, stacked white balconies and a low connecting podium. Street runs behind the long garage row.",
+    "change": "Use four storeys with pale balcony stacks and a brick base over the existing footprint.",
+    "unknown": "Street group evidence. Unit boundaries, materials and bay count are estimated. No independent unit survey.",
+    "face": [
+      -769.3,
+      592.5
+    ],
+    "material": "brick",
+    "colour": [
+      171,
+      137,
+      90
+    ],
+    "floors": 4,
+    "bays": 5,
+    "sign": "",
+    "sign_colour": [
+      44,
+      43,
+      43
+    ],
+    "features": [
+      "balcony",
+      "door"
+    ]
+  },
+  "way/184267134": {
+    "direct": false,
+    "title": "Back of the Walls, south of East Street",
+    "url": "https://commons.wikimedia.org/wiki/File:Canal_Walk_-_geograph.org.uk_-_8232526.jpg",
+    "secondary": "https://commons.wikimedia.org/wiki/File:Lamppost_in_Canal_Walk_-_geograph.org.uk_-_2296310.jpg",
+    "scope": "group",
+    "observed": "Street group. Stepped yellow brick residential and service group. Flat copings, narrow garage doors, tall lamps, white balconies and plain low returns.",
+    "change": "Use a quiet brick service side without retail advertising.",
+    "unknown": "Street group evidence. Unit boundaries, materials and bay count are estimated. No independent unit survey.",
+    "face": [
+      -815.8,
+      611.0
+    ],
+    "material": "brick",
+    "colour": [
+      171,
+      137,
+      90
+    ],
+    "floors": 4,
+    "bays": 4,
+    "sign": "",
+    "sign_colour": [
+      44,
+      43,
+      43
+    ],
+    "features": [
+      "door"
+    ]
+  },
+  "way/184266754": {
+    "direct": false,
+    "title": "Rear service block 236",
+    "url": "https://commons.wikimedia.org/wiki/File:Royal_British_Legion_premises%2C_Eastgate_Street%2C_Southampton_-_geograph.org.uk_-_4771532.jpg",
+    "secondary": "https://commons.wikimedia.org/wiki/File:Lamppost_in_Canal_Walk_-_geograph.org.uk_-_2296310.jpg",
+    "scope": "context",
+    "observed": "Context only. Enclosed yards and low roofs behind the High Street frontage. Service entrances and the distant car park obscure the individual units.",
+    "change": "Preserve the service shell. No street signs or residential windows inferred.",
+    "unknown": "Neighbourhood reference only. No reliable unit identification or verified elevation. Keep provisional.",
+    "face": [
+      -886.6,
+      604.3
+    ],
+    "material": "brick",
+    "colour": [
+      128,
+      94,
+      71
+    ],
+    "floors": 2,
+    "bays": 3,
+    "sign": "",
+    "sign_colour": [
+      44,
+      43,
+      43
+    ],
+    "features": [],
+    "retain": true
+  },
+  "way/184267156": {
+    "direct": false,
+    "title": "Sillence Hurn Southampton Office",
+    "url": "https://commons.wikimedia.org/wiki/File:Canal_Walk_-_geograph.org.uk_-_8232526.jpg",
+    "secondary": "https://commons.wikimedia.org/wiki/File:Lamppost_in_Canal_Walk_-_geograph.org.uk_-_2296310.jpg",
+    "scope": "group",
+    "observed": "Street group. Stepped yellow brick residential and service group. Flat copings, narrow garage doors, tall lamps, white balconies and plain low returns.",
+    "change": "Use a quiet brick service side without retail advertising.",
+    "unknown": "Street group evidence. Unit boundaries, materials and bay count are estimated. No independent unit survey.",
+    "face": [
+      -815.4,
+      624.8
+    ],
+    "material": "brick",
+    "colour": [
+      171,
+      137,
+      90
+    ],
+    "floors": 2,
+    "bays": 4,
+    "sign": "",
+    "sign_colour": [
+      44,
+      43,
+      43
+    ],
+    "features": [
+      "door"
+    ]
+  },
+  "way/374165243": {
+    "direct": false,
+    "title": "74 Canal Walk",
+    "url": "https://commons.wikimedia.org/wiki/File:Canal_Walk_-_geograph.org.uk_-_8232526.jpg",
+    "secondary": "https://commons.wikimedia.org/wiki/File:Lamppost_in_Canal_Walk_-_geograph.org.uk_-_2296310.jpg",
+    "scope": "group",
+    "observed": "Street group. Stepped yellow brick residential and service group. Flat copings, narrow garage doors, tall lamps, white balconies and plain low returns.",
+    "change": "Use balconies on the taller residential slab.",
+    "unknown": "Street group evidence. Unit boundaries, materials and bay count are estimated. No independent unit survey.",
+    "face": [
+      -767.1,
+      632.2
+    ],
+    "material": "brick",
+    "colour": [
+      171,
+      137,
+      90
+    ],
+    "floors": 4,
+    "bays": 4,
+    "sign": "",
+    "sign_colour": [
+      44,
+      43,
+      43
+    ],
+    "features": [
+      "door",
+      "balcony"
+    ]
+  },
+  "way/184266765": {
+    "direct": false,
+    "title": "Eighteen East, Queensway corner",
+    "url": "https://commons.wikimedia.org/wiki/File:Queens_Way_-_geograph.org.uk_-_7640664.jpg",
+    "secondary": "https://commons.wikimedia.org/wiki/File:Looking_from_East_Street_into_Queen%27s_Way_-_geograph.org.uk_-_2332871.jpg",
+    "scope": "group",
+    "observed": "Street group. North view to the East Street junction with ochre apartment stacks near a dark shop plinth. Light railings and dark framed openings, raised median and blue posts. The older view records a lower retail corner.",
+    "change": "Use a five-storey street block with dark shop base and narrow balcony groups.",
+    "unknown": "The row changed after redevelopment. Check which stacks face Queensway and which face East Street.",
+    "face": [
+      -736.8,
+      675.7
+    ],
+    "material": "brick",
+    "colour": [
+      171,
+      137,
+      90
+    ],
+    "floors": 5,
+    "bays": 7,
+    "sign": "",
+    "sign_colour": [
+      44,
+      43,
+      43
+    ],
+    "features": [
+      "shop",
+      "balcony"
+    ]
+  },
+  "way/153484336": {
+    "direct": false,
+    "title": "East Street at Back of the Walls",
+    "url": "https://commons.wikimedia.org/wiki/File:Junction_of_Back_of_the_Walls_and_East_Street_-_geograph.org.uk_-_2296619.jpg",
+    "secondary": "https://commons.wikimedia.org/wiki/File:Looking_from_Back_of_the_Walls_into_East_Street_-_geograph.org.uk_-_2296314.jpg",
+    "scope": "group",
+    "observed": "Street group. Low brown brick corner, pale fascia, white window surrounds and large upper shop glazing. Pale side paving with black bollards and double yellow lines.",
+    "change": "Use two storeys with dark glazing below a lighter brick row.",
+    "unknown": "Street group evidence. Unit boundaries, materials and bay count are estimated. No independent unit survey.",
+    "face": [
+      -830,
+      697
+    ],
+    "material": "brick",
+    "colour": [
+      128,
+      94,
+      71
+    ],
+    "floors": 2,
+    "bays": 3,
+    "sign": "",
+    "sign_colour": [
+      44,
+      43,
+      43
+    ],
+    "features": [
+      "shop"
+    ]
+  },
+  "way/184266757": {
+    "direct": false,
+    "title": "East Street near the Queensway end",
+    "url": "https://commons.wikimedia.org/wiki/File:Looking_from_East_Street_out_into_Queen%27s_Way_-_geograph.org.uk_-_2296631.jpg",
+    "secondary": "https://commons.wikimedia.org/wiki/File:Looking_from_East_Street_into_Queen%27s_Way_-_geograph.org.uk_-_2332871.jpg",
+    "scope": "context",
+    "observed": "Context only. Simple low shops with plain upper panes, strong horizontal fascia bands, black poles and short corner markings. Access behind the street frontage appears screened.",
+    "change": "Retain the small rear unit until its street relationship is documented.",
+    "unknown": "Neighbourhood reference only. No reliable unit identification or verified elevation. Keep provisional.",
+    "face": [
+      -776.3,
+      678.0
+    ],
+    "material": "brick",
+    "colour": [
+      128,
+      94,
+      71
+    ],
+    "floors": 2,
+    "bays": 2,
+    "sign": "",
+    "sign_colour": [
+      44,
+      43,
+      43
+    ],
+    "features": [],
+    "retain": true
+  }
+}

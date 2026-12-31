@@ -15,6 +15,7 @@ const options = {
   reference:"Study reference", changed:"CityDetail additions", comparison:"Unreal comparison views",
   ...(photoStudy?{photoMatched:"Matched public elevations",photoPending:"Photographic follow-up",photoDetail:"Pass 4 geometry",photoRef:"Local photo comparison"}:{}),
   ...(rows.some(r=>r.tags.includes("centre"))?{centre:"City Centre buildings",centreOpen:"City Centre follow-up",centreRoof:"City Centre roof review",centreAir:"City Centre aerial reference"}:{}),
+  ...(rows.some(r=>r.oldtown)?{oldtown:"Old Town buildings"}:{}),
   ...(rows.some(r=>r.tags.includes("precinct"))?{precinct:"City Centre landmark review"}:{}),
   village:"Ocean Village buildings", villagePending:"Ocean Village follow-up", villageSite:"Ocean Village historic plots", villageAir:"Ocean Village aerial evidence", villageReview:"Ocean Village roof review",
   cohort:"Quay03 suspects (64)", unresolved:"Survey follow-up",
@@ -72,6 +73,7 @@ const byRisk = (a,b) => "PABCDE".indexOf(grade(b))-"PABCDE".indexOf(grade(a)) ||
   severity(b)-severity(a) || b.area-a.area || a.id.localeCompare(b.id)
 let chosen = "all", results = [], selected = null, visible = 0, savedScroll = 0
 $("version").textContent = city.version
+if(city.oldTownGallery) $("version").after(link("Compare Old Town in Unreal",city.oldTownGallery))
 for (const [key,value] of Object.entries(options)) {
   if (["comparison","changed","cohort","unresolved","village","villagePending","villageSite","villageAir","villageReview"].includes(key) && !rows.some(r=>r.tags.includes(key))) continue
   $("filter").add(new Option(value,key))
