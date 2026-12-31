@@ -16,7 +16,13 @@ if($study -in @('precinct','tower','station','oldtown','oldport','oldwest','oldc
         $gallery="$repo/runs/station/fit/index.html"
     }
     if($study -in @('oldtown','oldport','oldwest','oldcore','oldmatch','citypass')){
-        $views=@((Get-Content "$repo/runs/$study/poses.json" -Raw | ConvertFrom-Json)).Count
+        $posePath="$repo/runs/$study/poses.json"
+        if ($study -eq 'citypass' -and (Test-Path "$folder/poses.json")){
+            $posePath="$folder/poses.json"
+            $expectedNames=@((Get-Content $posePath -Raw | ConvertFrom-Json).name)
+            if (Compare-Object $expectedNames @($report.views.name)){throw 'Level cameras differ from verified views'}
+        }
+        $views=@((Get-Content $posePath -Raw | ConvertFrom-Json)).Count
     }
     $audit=Get-Content "$repo/runs/quality/$Level/audit.json" -Raw -Encoding UTF8 | ConvertFrom-Json
     if ($report.level -ne $Level -or $report.views.Count -ne $views -or $audit.version -ne $Level -or

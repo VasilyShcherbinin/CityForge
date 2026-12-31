@@ -309,6 +309,9 @@ def publish(level):
     if field == "citypass":
         from citypass_views import ledger
 
+        # The next baseline run regenerates the working camera list. Preserve
+        # this level's checked poses alongside its capture hashes.
+        (folder / "poses.json").write_bytes((root / "poses.json").read_bytes())
         ledger(pin, index, folder / "register.csv")
         data["cityPassGallery"] = "../../citypass/index.html"
     else:
