@@ -114,6 +114,42 @@ Offscreen pan results use the same settings as the preceding checkpoint.
 | High Street | 6.45 | 6.55 | 8.33 | 8.34 | 4635 |
 | Aerial | 12.55 | 12.63 | 13.04 | 14.00 | 4661 |
 
+### SurveyCityPass08
+
+This revision covers 919 buildings with 924 paired views. The previous
+702 per-ID triangle arrays matched exactly. The four new groups add 217
+sites. Ninety more buildings reached Recognisable. The register now holds
+126 Photographically Matched, 1,070 Recognisable, 3,775 Approximate and
+seven Suspect. All 52 level files passed transfer verification.
+
+| New group | Reviewed | Recognisable | Still Approximate |
+| --- | ---: | ---: | ---: |
+| Broad Green | 14 | 9 | 5 |
+| Northbrook Road | 72 | 21 | 51 |
+| Obelisk Road | 61 | 27 | 34 |
+| Mortimer and Lower Mortimer | 70 | 33 | 37 |
+
+The mapped north end of Broad Green, C3683, moved from Suspect to
+Approximate. Street and garden photos show a green end house with a
+white lobby below the row's unbroken flat roof. The model follows the
+13.34 m ODN roof and original plan. Thirteen of 26 height residuals
+still exceed 3 m at this end, so the overlap with the footprint needs
+another survey. At the southern end, check the addresses of the green
+and ochre pair before assigning their colours. Their photographed
+canopy crosses a different party wall from the initial model.
+
+Northbrook's unnumbered footprints require particular care. See the
+per-ID address notes and the open views at 5, 6, 9, 32 and 73.
+Revisit 72 and 74 Obelisk for entrance placement, and 59 for the blank
+return. Recheck the apron at 36 and 45 Lower Mortimer and the base of
+102 Mortimer. C2553 has only three survey samples. No trees were removed.
+
+| View | Parent GPU | New GPU | Median frame | 95th percentile | Peak local MB |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Hexham | 5.96 | 5.94 | 8.33 | 8.34 | 4634 |
+| High Street | 6.40 | 6.60 | 8.33 | 8.34 | 4666 |
+| Aerial | 12.54 | 12.73 | 13.18 | 14.49 | 4692 |
+
 ## Rebuild
 
 Run from the repository root with the parent study and earlier raw export
@@ -129,7 +165,7 @@ $py = '.venv/Scripts/python.exe'
 $scope = '.agents/skills/cityforge-improve-area/scripts/scope.py'
 & $py $scope --level SurveyOldMatch06 --list
 & $py $scope --level SurveyOldMatch06 --bounds -10000 -10000 10000 10000 --out runs/citypass/baseline.json
-$level = 'SurveyCityPass07'
+$level = 'SurveyCityPass08'
 & scripts/unreal/run_oldwest.ps1 -Level $level -Baseline
 & scripts/unreal/run_oldwest.ps1 -Level $level
 # Inspect paired PNGs, check roof exceptions and record per-ID decisions.
@@ -137,7 +173,7 @@ $level = 'SurveyCityPass07'
 & $py $scope --level $level --verify runs/citypass/baseline.json
 & $py -m pytest tests/ocean -q
 & scripts/unreal/run_oldwest.ps1 -Level $level -Profile
-# Deploy to the local driving project after reviewing the 707 pairs.
+# Deploy to the local driving project after reviewing the 924 pairs.
 $project = "$HOME/Documents/Unreal Projects/SouthamptonMap/SouthamptonMap.uproject"
 & scripts/unreal/install_finish.ps1 -Level $level -Project $project -CheckDrive -UpdateShortcut
 & scripts/unreal/photo_shortcut.ps1 -Level $level
