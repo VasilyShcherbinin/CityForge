@@ -31,7 +31,7 @@ if study in ("centre", "portrait") and "-CFAngles" in cmd:
 if study == "station":
     dest = dest / "fit"
 out = dest / level
-if study in ("oldtown", "oldport", "oldwest", "oldcore", "oldmatch"):
+if study in ("oldtown", "oldport", "oldwest", "oldcore", "oldmatch", "citypass"):
     study = "centre"
 if study in ("portrait", "grove", "precinct", "tower", "station"):
     study = "benchmark"  # Share exposure, capture timing and scene inventory.

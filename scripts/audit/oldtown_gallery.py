@@ -42,6 +42,18 @@ def sources(record):
     return links
 
 
+def study_files(study):
+    """Keep work in progress out of the verified batch."""
+    if study.name != "city-pass":
+        return sorted(study.glob("*.json"))
+    names = (study / "active.txt").read_text().split()
+    if len(names) != len(set(names)) or not all(
+        re.fullmatch("[a-z][a-z_]*", name) for name in names
+    ):
+        raise ValueError("Invalid study selection")
+    return [study / (name + ".json") for name in names]
+
+
 def pending_cases(study):
     records = {}
     for path in sorted((study / "pending").glob("*.json")):
@@ -59,7 +71,7 @@ def gallery_data(level, root=ROOT, study=STUDY, base=BASE):
     audit = {row["id"]: row for row in survey}
     records = {}
     landmarks = set()
-    for file in sorted(study.glob("*.json")):
+    for file in study_files(study):
         if file.name == "review.json":
             continue
         for key, row in read(file).items():
@@ -156,7 +168,12 @@ def write(level, root=ROOT, study=STUDY, base=BASE):
         separators=(",", ":"),
     ).replace("<", r"\u003c")
     output = root / "index.html"
-    output.write_text(PAGE.replace("__REGISTER__", data), encoding="utf8")
+    template = PAGE
+    if root.name == "citypass":
+        template = template.replace("Old Town", "City review").replace(
+            'direct:"Individual"', 'direct:"Individual",plan:"Development plan"'
+        )
+    output.write_text(template.replace("__REGISTER__", data), encoding="utf8")
     return output
 
 

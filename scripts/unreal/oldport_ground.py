@@ -34,6 +34,9 @@ if __name__ == "__main__":
             else "OldPort"
         )
     )
+    if "--citypass" in sys.argv:
+        src = p / "Content/CityForge/SurveyOldMatch06/ground.bin"
+        out = p / "Saved/CityPass"
     (out / "ground.bin").write_bytes(
         update(
             src.read_bytes(), json.loads((out / "site.json").read_bytes())["obstacles"]

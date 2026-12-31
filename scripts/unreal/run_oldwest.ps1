@@ -1,15 +1,16 @@
 # OldWest requires SurveyOldPort03. OldCore requires SurveyOldWest03. OldMatch requires SurveyOldCore03. Use a fresh process for each pass.
 param(
-    [Parameter(Mandatory)][ValidatePattern('^SurveyOld(?:West|Core|Match)[A-Za-z0-9]+$')][string]$Level,
+    [Parameter(Mandatory)][ValidatePattern('^SurveyOld(?:West|Core|Match)[A-Za-z0-9]+$|^SurveyCityPass[A-Za-z0-9]+$')][string]$Level,
     [string]$Editor='D:/UE_5.9/Engine/Binaries/Win64/UnrealEditor.exe',
     [ValidatePattern('^[A-Za-z0-9_]+$')][string]$Cameras='All',[switch]$Recapture,[switch]$Baseline,[switch]$Profile
 )
 $ErrorActionPreference='Stop'
 $matchStudy=$Level -like 'SurveyOldMatch*'
 $core=$Level -like 'SurveyOldCore*'
-$study=if($matchStudy){'OldMatch'}elseif($core){'OldCore'}else{'OldWest'}
+$city=$Level -like 'SurveyCityPass*'
+$study=if($city){'CityPass'}elseif($matchStudy){'OldMatch'}elseif($core){'OldCore'}else{'OldWest'}
 $family=$study.ToLowerInvariant()
-$base=if($matchStudy){'SurveyOldCore03'}elseif($core){'SurveyOldWest03'}else{'SurveyOldPort03'}
+$base=if($city){'SurveyOldMatch06'}elseif($matchStudy){'SurveyOldCore03'}elseif($core){'SurveyOldWest03'}else{'SurveyOldPort03'}
 function Invoke-OldWestPass($Map,$Script,$Mode,$Success) {
     $python=(Resolve-Path "$PSScriptRoot/$Script.py").Path
     $log="$study-$Map-$Mode.log"

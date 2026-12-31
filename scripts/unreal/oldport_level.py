@@ -27,6 +27,8 @@ study = (
     if west
     else "OldPort"
 )
+if "-CFStudy=citypass" in ue.SystemLibrary.get_command_line().split():
+    study = "CityPass"
 out = project.parents[1] / "runs" / study.lower()
 src = project / "Saved" / study
 base = (
@@ -38,6 +40,8 @@ base = (
     if west
     else "SurveyOldTown05"
 )
+if study == "CityPass":
+    base = "SurveyOldMatch06"
 level = next(
     x.split("=")[1]
     for x in ue.SystemLibrary.get_command_line().split()

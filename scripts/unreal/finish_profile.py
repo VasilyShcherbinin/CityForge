@@ -72,6 +72,9 @@ if "-CFStudy=oldcore" in ue.SystemLibrary.get_command_line().split():
 if "-CFStudy=oldmatch" in ue.SystemLibrary.get_command_line().split():
     ROOT = cf.DATA.parents[2] / "runs/oldmatch"
     NAMES = ("Bugle", "Westgate", "Aerial")
+if "-CFStudy=citypass" in ue.SystemLibrary.get_command_line().split():
+    ROOT = cf.DATA.parents[2] / "runs/citypass"
+    NAMES = ("Hexham", "HighStreet", "Aerial")
 level = next(
     v.split("=", 1)[1]
     for v in ue.SystemLibrary.get_command_line().split()

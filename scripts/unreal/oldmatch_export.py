@@ -81,19 +81,17 @@ def surface_uv(xyz, role):
     return uv
 
 
-def main():
-    keys = set().union(*(m.KEYS for m in MODULES))
-    if not keys <= set(selection(read(RUN / "baseline.json")).values()):
-        raise ValueError("Building outside selection")
-    scene, rows = prepare(OUT)
-    m, replace = assemble(MODULES, run=RUN, saved=OUT)
+def export_study(modules, out, run, base, history, prefix):
+    keys = set().union(*(m.KEYS for m in modules))
+    scene, rows = prepare(out)
+    m, replace = assemble(modules, run=run, saved=out)
     replace = set(replace)
     previous = {}
-    survey = OUT.parent / "Survey"
+    survey = out.parent / "Survey"
     previous[survey] = keys & read(survey / "index.json").keys()
     done = set()
     bodies = set(previous[survey])
-    for study, level in HISTORY.items():
+    for study, level in history.items():
         folder = Path("runs") / study.lower() / level
         index = read(folder / "geometry.json")
         previous[folder] = keys & index.keys()
@@ -103,7 +101,7 @@ def main():
         bodies.update(k for k in previous[folder] if index[k]["replaced"])
     if not bodies <= replace:
         raise ValueError("Cannot remove an earlier body to apply a facade")
-    templates = read(BASE / "surfaces.json")
+    templates = read(base / "surfaces.json")
     for role, triangles in m.parts.items():
         if (
             triangles
@@ -116,18 +114,25 @@ def main():
             retain(
                 scene,
                 [rows[k] for k in sorted(replace - bodies)],
-                parent=BASE,
-                saved=OUT,
-                prefix="SM_OM",
+                parent=base,
+                saved=out,
+                prefix=prefix,
                 extra=[
-                    ("Saved/" + s, "manifest") for s in (*HISTORY, "Survey", "Station")
+                    ("Saved/" + s, "manifest") for s in (*history, "Survey", "Station")
                 ],
                 retire=keys - done,
                 previous=previous,
             )
         )
-        files.extend(new_meshes(m, OUT, "SM_OM", uv_builder=surface_uv))
-    (OUT / "manifest.json").write_text(json.dumps(files, indent=1))
+        files.extend(new_meshes(m, out, prefix, uv_builder=surface_uv))
+    (out / "manifest.json").write_text(json.dumps(files, indent=1))
+
+
+def main():
+    keys = set().union(*(m.KEYS for m in MODULES))
+    if not keys <= set(selection(read(RUN / "baseline.json")).values()):
+        raise ValueError("Building outside selection")
+    export_study(MODULES, OUT, RUN, BASE, HISTORY, "SM_OM")
 
 
 if __name__ == "__main__":

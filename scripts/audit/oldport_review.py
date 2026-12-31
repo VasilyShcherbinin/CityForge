@@ -19,6 +19,20 @@ ROLLBACK = "way/183690159"
 
 
 def settings(level):
+    if re.fullmatch(r"SurveyCityPass[A-Za-z0-9]+", level):
+        root = Path("runs/citypass")
+        study = Path("studies/city-pass")
+        count = len(evidence(study))
+        return (
+            "CityPass",
+            root,
+            study,
+            "SurveyOldMatch06",
+            "City review",
+            "C",
+            count,
+            count + 5,
+        )
     # The IDs share a single ordered register across all Old Town revisions.
     studies = {
         "OldPort": (OUT, STUDY, BASE, "Waterfront", "P", 22, 30),
@@ -103,7 +117,7 @@ def inventory(level):
 
 def evidence(study=STUDY):
     data = {}
-    for f in sorted(study.glob("*.json")):
+    for f in oldtown_gallery.study_files(study):
         if f.stem == "review":
             continue
         items = read(f)
@@ -111,6 +125,38 @@ def evidence(study=STUDY):
             raise ValueError(f)
         data.update(items)
     return data
+
+
+def validate_city(key, cam, decision, entry, fit, model):
+    """Only the documented post-survey terraces use a dated plan exception."""
+    if (
+        decision["grade"] not in {"B", "C"}
+        or decision.get("camera") != cam
+        or not decision["reason"].strip()
+        or not entry["url"].startswith("https://")
+        or not all(
+            entry.get(f) for f in ("face", "era", "observed", "change", "unknown")
+        )
+    ):
+        raise ValueError(("Incomplete review", key))
+    if decision["grade"] == "C":
+        return
+    if entry["scope"] == "direct" and ot.sound(fit):
+        return
+    if entry["scope"] == "plan" and model["builder"] == "city_quay":
+        from woolston_rows import FILEY, HEXHAM
+
+        if (
+            key in {f"way/{n}" for n in HEXHAM + FILEY}
+            and model["replaced"]
+            and fit["coverage"] == 1
+            and fit["hits"] >= 8
+            and decision.get("exception") == "phase6"
+            and entry.get("secondary")
+            and "24265-development-brochure.pdf" in entry["url"]
+        ):
+            return
+    raise ValueError(("Unresolved identity or roof", key))
 
 
 def publish(level):
@@ -164,6 +210,17 @@ def publish(level):
         or not mesh.keys() <= notes.keys()
     ):
         raise ValueError("Review scope")
+    if field == "citypass":
+        if (
+            not notes
+            or notes.keys() != mesh.keys()
+            or any(index[k]["grade"] not in {"C", "D"} for k in keys)
+        ):
+            raise ValueError("Review changes protected buildings")
+        for spec in read(root / "poses.json"):
+            key = spec.get("id")
+            if key and any(spec[f] != notes[key][f] for f in ("eye", "target", "fov")):
+                raise ValueError(("Camera mismatch", key))
     stats = ot.roofs(folder, root)
     files, count = inventory(level)
     views = ot.captures(level, root, base, minimum)
@@ -175,7 +232,15 @@ def publish(level):
         "survey": stats,
         "sources": {
             f.relative_to(study).as_posix(): digest(f)
-            for f in sorted(study.rglob("*.json"))
+            for f in (
+                [
+                    study / "active.txt",
+                    study / "review.json",
+                    *oldtown_gallery.study_files(study),
+                ]
+                if field == "citypass"
+                else sorted(study.rglob("*.json"))
+            )
         },
     }
     out = folder / "verified.json"
@@ -186,7 +251,8 @@ def publish(level):
             row = index[key] = dict(row)
         e = notes[key]
         cam = cams[key]
-        if cam != f"{prefix}{pin['ids'].index(key) + 1:03}":
+        width = 4 if field == "citypass" else 3
+        if cam != f"{prefix}{pin['ids'].index(key) + 1:0{width}}":
             raise ValueError(cam)
         info = row[field] = {
             "camera": cam,
@@ -215,13 +281,19 @@ def publish(level):
         elif key in mesh:
             d = decisions[key]
             r = stats[key]["revised"]
-            if d["grade"] not in {"B", "C", "P"} or not e["url"] or not ot.sound(r):
-                raise ValueError(key)
-            if d["grade"] in {"B", "P"} and e["scope"] != "direct":
+            if field == "citypass":
+                validate_city(key, cam, d, e, r, mesh[key])
+            elif (
+                d["grade"] not in {"B", "C", "P"}
+                or not e["url"]
+                or not ot.sound(r)
+                or d["grade"] in {"B", "P"}
+                and e["scope"] != "direct"
+            ):
                 raise ValueError(key)
             if d["grade"] == "P" and not (e.get("eye") and e.get("secondary")):
                 raise ValueError(key)
-            if field == "oldmatch":
+            if field in {"oldmatch", "citypass"}:
                 if d["grade"] == "P" and (
                     not e["era"] or not e["face"] or e["url"] == e["secondary"]
                 ):
@@ -233,9 +305,14 @@ def publish(level):
             )
         row["extras"].append(f"{label} {cam}. " + e["unknown"])
     out.write_text(json.dumps(report, indent=1))
-    data.update(
-        version=level, defaultFilter="all", oldTownGallery=f"../../{field}/index.html"
-    )
+    data.update(version=level, defaultFilter="all")
+    if field == "citypass":
+        from citypass_views import ledger
+
+        ledger(pin, index, folder / "register.csv")
+        data["cityPassGallery"] = "../../citypass/index.html"
+    else:
+        data["oldTownGallery"] = f"../../{field}/index.html"
     data["overlays"][field] = digest(out)
     ot.export_csv(
         folder / (study.name + ".csv"), keys, index, notes, mesh, stats, field, root

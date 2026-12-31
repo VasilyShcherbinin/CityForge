@@ -67,7 +67,16 @@ def retain(
     # Retire exact previous overlays when replacing a body or reskinning it.
     prev = read(BASE / "geometry.json")
     overlay = np.load(BASE / "geometry.npy")
-    for key in set(parts).union(retire):
+    # For a later replacement of a reskinned v2 body, the initial OldTown
+    # facade is already gone. Only remove the currently live overlay.
+    revised_keys = set().union(
+        *(
+            keys
+            for folder, keys in (previous or {}).items()
+            if folder != ROOT / "Saved/Survey"
+        )
+    )
+    for key in set(parts).union(retire) - revised_keys:
         if key in prev:
             r = prev[key]
             if r["replaced"]:
@@ -92,7 +101,7 @@ def retain(
     hits = Counter()
     for actor, (name, _, count) in read(parent / "surfaces.json").items():
         revised = (
-            ("SM_OT_", "SM_OW_", "SM_OCX_", "SM_OP_", "SM_CF_Survey_")
+            ("SM_OM_", "SM_OT_", "SM_OW_", "SM_OCX_", "SM_OP_", "SM_CF_Survey_")
             if previous
             else ("SM_OT_",)
         )

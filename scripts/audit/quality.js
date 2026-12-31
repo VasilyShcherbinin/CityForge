@@ -73,6 +73,7 @@ const byRisk = (a,b) => "PABCDE".indexOf(grade(b))-"PABCDE".indexOf(grade(a)) ||
   severity(b)-severity(a) || b.area-a.area || a.id.localeCompare(b.id)
 let chosen = "all", results = [], selected = null, visible = 0, savedScroll = 0
 $("version").textContent = city.version
+if(city.cityPassGallery) $("version").after(link("Compare city revisions in Unreal",city.cityPassGallery))
 if(city.oldTownGallery) $("version").after(link("Compare Old Town in Unreal",city.oldTownGallery))
 for (const [key,value] of Object.entries(options)) {
   if (["comparison","changed","cohort","unresolved","village","villagePending","villageSite","villageAir","villageReview"].includes(key) && !rows.some(r=>r.tags.includes(key))) continue
