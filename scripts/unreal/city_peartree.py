@@ -46,8 +46,6 @@ def outlines():
 def plants(s):
     z = s["ground"] - 0.217
     n = s["number"]
-    if n == "A11":
-        yield 2.79, 2.792, z + 1.717, 1.543, 3.451
     if n == "R17":
         yield 2.695, 0.997, z, 0.395, 0.964
     if n == "R8":
@@ -107,6 +105,22 @@ def surrounds(m, s):
                     0.039,
                 )
             trim(m, x, d + 0.042, z + 0.133, b, 0.112, DARK, 0.094)
+        elif s["number"] in ("A17", "A19", "R2"):
+            stone = (136, 132, 109) if s["number"] != "R2" else (107, 89, 68)
+            trim(m, x, d, z - 0.917, b, 1.422, stone, 0.198, "brick")
+            trim(m, x, d + 0.028, z + 0.494, b + 0.048, 0.088, SILL, 0.247)
+            for i in (-1, 1):
+                trim(
+                    m,
+                    x + i * b * 0.481,
+                    d + 0.046,
+                    z - 0.538,
+                    0.218,
+                    1.327,
+                    stone,
+                    0.27,
+                    "brick",
+                )
         else:
             garden(m, s)
         if s["number"] == "R14":
@@ -135,8 +149,6 @@ def surrounds(m, s):
                     0.021,
                     WHITE,
                 )
-    if s["number"] == "A11":
-        trim(m, 2.79, 2.907, z - 0.361, 0.266, 2.674, OAK, 0.231)
     for args in plants(s):
         shrub(m, *args)
 
@@ -150,6 +162,29 @@ def road(m, s, w, c):
     h = e - z
     x = -d * w * 0.182
     u = d * (w * 0.5 - 1.061)
+    if n in ("R1", "R2"):
+        # The entrance visible at the party line is the left dwelling's.
+        # No 2 has a single window on each level and a side access.
+        x = 0.272 if n == "R2" else -0.541
+        win(m, x, z + 0.796, 1.916, 1.402, 3, 1)
+        trim(m, x, 0.15, z + 1.816, 1.929, 0.056, WHITE, 0.092)
+        win(m, x, e - 1.674, 1.071, 1.154, 2, 1)
+        trim(m, 0, 0.277, e - 0.146, w, 0.165, SLATE, 0.299)
+        if n == "R1":
+            entrance(m, u, z + 0.104, 0.967, DARK, False)
+            trim(m, u, 0.654, z + 2.335, 1.439, 0.147, SILL, 0.714)
+        else:
+            for a in (x - 1.247, x + 1.247):
+                trim(m, a, 0.209, z + 0.687, 0.283, 1.841, OAK, 0.061)
+                for j in range(8):
+                    panel(m, a, 0.219, z + 0.76 + j * 0.211, 0.261, 0.036, DARK)
+            frame(m, (w * 0.5, 0.066), (w * 0.5, 10.314))
+            for h in (0.838, 3.359):
+                win(m, -2.987, z + h, 0.911, 1.048)
+                win(m, 0.765, z + h, 0.735, 1.177)
+            entrance(m, 3.009, z + 0.079, 0.89, OAK, False)
+            m.angles.pop()
+        return
     if kind in ("bow", "oriel"):
         if n == "R6":
             x = 0
@@ -173,25 +208,36 @@ def road(m, s, w, c):
 
     elif kind == "stepped":
         win(m, 0.095, z + 0.907, 1.698, 1.23, 2, 2)
-        gable(m, -0.041, 0.167, e - 0.207, 3.418, 1.344, WHITE)
+        gable(m, -0.041, 0.193, e - 0.078, 3.556, 1.438, BRICK)
+        trim(m, 0, 0.177, e - 1.982, 1.974, 0.157, (180, 137, 84), 0.232, "brick")
+        trim(m, 0, 0.182, z + 2.213, 2.107, 0.137, (180, 137, 84), 0.169, "brick")
+        for u in (-1.714, 1.714):
+            trim(m, u, 0.123, z + 0.233, 0.081, 4.976, WHITE, 0.158)
+        trim(m, 3.336, 1.719, e - 0.115, 2.424, 0.126, WHITE, 0.312)
         win(m, -0.011, e - 1.934, 1.533, 1.372)
-        trim(m, -0.01, 0.186, z + 2.393, 1.582, 0.963, OAK, 0.2)
+        trim(m, 3.365, 1.512, z + 2.657, 1.387, 0.466, SILL, 0.2)
+        for side in (-1, 1):
+            trim(m, 3.365 + side * 0.691, 1.561, z + 2.648, 0.062, 0.561, WHITE, 0.118)
         frame(m, (2.22, -1.479), (4.48, -1.479))
         entrance(m, 0, z + 0.093, 0.93, OAK, False)
         win(m, 0, e - 1.931, 0.968, 1.273)
         m.angles.pop()
         return
     else:
+        if n == "R16":
+            x = 0.281
         win(m, x, z + 0.791, 2.075 if kind == "house" else 1.663, 1.346, 3, 1)
         win(m, x, e - 1.768, 1.667, 1.271, 2, 1)
-        if n == "R2":
-            for a in (x - 1.168, x + 1.168):
-                trim(m, a, 0.171, z + 0.19, 0.264, 1.82, OAK, 0.131)
+        if n == "R16":
+            # Side passage below the smaller outer light, looking from No 17.
+            panel(m, w * 0.5 - 0.594, 0.091, z + 0.031, 1.099, 2.349, INK)
+            panel(m, w * 0.5 - 0.594, 0.102, z + 0.129, 0.786, 1.946, (72, 75, 58))
+            win(m, w * 0.5 - 0.622, e - 1.723, 0.795, 1.246, 1, 2)
         if n == "R17":
-            for j in range(8):
-                trim(m, 0, 0.069, z + 0.457 + j * 0.606, w, 0.042, SILL, 0.089)
-                for a in np.arange(-w / 2 + 0.125 + 0.46 * (j % 2), w / 2, 0.979):
-                    trim(m, a, 0.08, z + 0.48 + j * 0.606, 0.043, 0.586, SILL, 0.081)
+            for j in range(10):
+                trim(m, 0, 0.069, z + 0.361 + j * 0.486, w, 0.038, SILL, 0.089)
+                for a in np.arange(-w / 2 + 0.125 + 0.389 * (j % 2), w / 2, 0.817):
+                    trim(m, a, 0.08, z + 0.369 + j * 0.486, 0.033, 0.476, SILL, 0.081)
     trim(m, 0, 0.148, e - 0.132, w, 0.141, SLATE, 0.161)
     if n == "R6":
         trim(m, 0, 0.117, z + 2.956, w, 0.071, SILL, 0.124)
@@ -213,6 +259,7 @@ def road(m, s, w, c):
     door = {
         "R5": (111, 146, 129),
         "R16": BLUE,
+        "R17": OAK,
         "R18": BLUE,
         "R3": OAK,
         "R4": DARK,
@@ -236,6 +283,10 @@ def avenue(m, s, w, c):
     x = 0 if offset else -d * w * 0.184
     u = 0 if offset else d * (w * 0.5 - 1.427)
     width = 2.977 if offset else 3.124
+    if kind == "hip":
+        trim(m, 0, 0.265, e - 0.148, w, 0.163, INK, 0.297)
+        if n in ("A17", "A19"):
+            trim(m, d * 3.829, -0.601, e - 0.117, 3.17, 0.142, INK, 0.312)
     if kind == "tudor":
         if n == "A2":
             trim(m, -4.103, -1.238, z - 0.346, 1.675, 2.617, SILL, 0.182)
@@ -283,7 +334,7 @@ def avenue(m, s, w, c):
                 1.397,
                 BRICK if n == "A15" else WHITE,
             )
-        if kind == "hip" or n == "A15":
+        if (kind == "hip" and n != "A11") or n == "A15":
             trim(
                 m,
                 x,
@@ -305,6 +356,49 @@ def avenue(m, s, w, c):
                     0.043,
                     (114, 61, 47),
                     0.061,
+                )
+    if n == "A11":
+        gable(m, x, 0.854, e - 0.093, width + 0.242, 0.927, WHITE)
+        trim(m, x, 0.671, z + 0.112, width * 0.637, 0.661, BRICK, 0.091, "brick")
+        arch(m, u, z + 1.881, 1.816, 0.603, 0.174, BRICK, DARK, 0.219)
+    if n in ("A17", "A19", "A21", "A23"):
+        # Short, separate hipped cap over each projecting bay. The eave
+        # returns to the offset entry rather than growing across the pair.
+        left = x - width * 0.555
+        right = x + width * 0.555
+        z0 = e - 0.072
+        a, b, c1, d1 = (
+            (left, -0.917, z0),
+            (right, -0.917, z0),
+            (right, 1.49, z0),
+            (left, 1.49, z0),
+        )
+        apex = (x, 0.861, z0 + 0.992)
+        for p1, p2 in ((a, b), (b, c1), (c1, d1), (d1, a)):
+            m.poly([p1, p2, apex], (115, 65, 43), "tile")
+        trim(m, x, 0.929, z0 - 0.092, right - left + 0.024, 0.117, SILL, 0.166)
+        if n in ("A17", "A19"):
+            trim(
+                m,
+                x,
+                0.778,
+                z + 2.409,
+                width * 0.649,
+                h - 4.638,
+                (161, 81, 49),
+                0.159,
+                "tile",
+            )
+            for j in range(5):
+                trim(
+                    m,
+                    x,
+                    0.804,
+                    z + 2.439 + (h - 4.713) * j * 0.204,
+                    width * 0.653,
+                    0.038,
+                    (118, 52, 36),
+                    0.043,
                 )
     if n in ("A11", "A21", "A23"):
         trim(
@@ -331,12 +425,46 @@ def avenue(m, s, w, c):
         col,
         kind == "villa" or n in ("A11", "A15", "A17", "A19"),
     )
+    if n in ("A17", "A19"):
+        # Brick arch with a recessed panel on the outer side of each bay.
+        arch(m, u, z + 1.914, 1.385, 0.594, 0.249, (120, 63, 39), INK, 0.174)
+        for edge in (-1, 1):
+            trim(
+                m,
+                u + edge * 0.753,
+                0.207,
+                z - 0.039,
+                0.169,
+                1.957,
+                (135, 71, 47),
+                0.246,
+                "brick",
+            )
+        trim(m, u, 0.281, z + 0.122, 1.19, 1.94, OAK if n == "A17" else WHITE, 0.164)
+        for edge in (-1, 1):
+            win(m, u + edge * 0.163, z + 0.882, 0.174, 0.962, 1, 1, WHITE, 0.319)
+        trim(m, u, 0.481, z - 0.364, 1.284, 0.491, SILL, 0.514)
+    if n in ("A21", "A23"):
+        trim(
+            m,
+            u,
+            0.287,
+            z + 2.271,
+            1.889,
+            0.148,
+            (77, 58, 47) if n == "A21" else SILL,
+            0.312,
+        )
+        if n == "A21":
+            win(m, u, z + 0.183, 0.909, 1.951, 1, 2, WHITE, 0.235)
     if n in ("A11", "A21", "A23", "A2", "A4", "A6", "A10", "A12"):
         for sign in (-1, 1):
             win(m, u + 0.726 * sign, z + 0.23, 0.251, 1.902, 1, 1)
     if kind == "apex" and n != "A15" or kind == "tudor":
         rooflet(m, u, z + 2.411, 2.03, 0.847, 0.495, BRICK)
-    win(m, u, e - 2.063, 1.276, 1.434, 2, 2)
+    win(m, u, e - 2.063, 0.819 if n == "A19" else 1.276, 1.434, 2, 2)
+    if n == "A11":
+        trim(m, u, 0.174, e - 2.092, 1.432, 0.149, SILL, 0.246)
     if offset:
         m.angles.pop()
 
@@ -349,6 +477,8 @@ def build(m, key):
     x, y, r, t = p.bounds
     n = s["number"]
     kind = s["style"]
+    if kind == "hip":
+        s = dict(s, eave=s["eave"] - 0.416, ridge=s["ridge"] + 0.132)
     z = s["ground"]
     split = s["split"]
     eave = s["eave"]
@@ -371,7 +501,11 @@ def build(m, key):
             bounds = (x - 0.027, y - 0.006, r + 6.93, split)
         if n in ("A19", "A23"):
             bounds = (x - 6.93, y - 0.006, r + 0.017, split)
+        first = len(m.parts.get("tile", []))
         hipped(m, p, bounds, z - 0.784, eave, ridge, c, role)
+        for i in range(first, len(m.parts["tile"])):
+            tri, _ = m.parts["tile"][i]
+            m.parts["tile"][i] = (tri, (108, 65, 49) if n != "A11" else (76, 72, 69))
     elif kind == "villa":
         # A taller pitched street range and a separate ridge running back above the wing.
         zone(

@@ -181,10 +181,22 @@
         "photo_sha256": "635a1978fcc43e0048d27ceef8569c74ea3691061993ac8ec9ba4d2194d170d8",
         "url": "https://www.rightmove.co.uk/house-prices/details/c875d1ee-0f5e-437f-a492-d2ba2d858664",
         "author": "Rightmove listing photographer"
+      },
+      {
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/af54d5147/158900270/af54d5147a285bf27659615040082c67_max_656x437.jpeg",
+        "photo_sha256": "cfefc124c832bbba512c39fb4b3917f7733739db6d56bad19530c46c8599dfee",
+        "url": "https://www.rightmove.co.uk/house-prices/details/58e1c445-2dcf-4138-a34f-99a417c3ba6e",
+        "author": "Rightmove listing photographer"
+      },
+      {
+        "image_url": "https://lid.zoocdn.com/645/430/7ca34995171c0eaf5a3a436c999f074c1da4cdc4.jpg",
+        "photo_sha256": "8acb48d4896ba6f872f692f9be04bb571ec395e01018488ad3b6163ccb6bed52",
+        "url": "https://www.zoopla.co.uk/house-prices/southampton/queens-terrace/so14-3bq/",
+        "author": "Photographer credited on source page"
       }
     ],
-    "observed": "Photographed frontage in 104. Square left and bowed right oriel above dark bar with upper ironwork. Latimer return has separate bow, shutter, arched portal, ornate central heads, black shop band and bins. See 210 for width.",
-    "change": "25 Latimer Street and 48-49 Oxford Street. Rebuild hanging bows, balcony, basement fascia and deep Latimer return on the mapped plan of depth 12.34 m. Primary roof 12.68 m above the original datum.",
+    "observed": "Photographed frontage in 104. Square left and bowed right oriel above dark bar with upper ironwork. Latimer return has separate bow, shutter, arched portal, ornate central heads, black shop band and bins. See 210 for width. At the far end facing Queen's Park the same OSM parcel includes In The Park. In Q101 and W10 see a dark green sign, two projecting glass shops, a recessed central entry, two canted oriels and paired sets of narrow upper sashes.",
+    "change": "25 Latimer Street and 48-49 Oxford Street. Rebuild hanging bows, balcony, basement fascia and deep Latimer return on the mapped plan of depth 12.34 m. Primary roof 12.68 m above the original datum. Add the In The Park restaurant frontage at 23 and 24 Queen's Terrace.",
     "unknown": "Rear windows, private and street details partly inferred.",
     "eye": [
       -559.992,
@@ -196,7 +208,8 @@
       284.139,
       8.485
     ],
-    "fov": 87
+    "fov": 87,
+    "listing": "https://historicengland.org.uk/listing/the-list/list-entry/1092000"
   },
   "way/183447739": {
     "title": "25 Oxford Street return",
@@ -287,8 +300,8 @@
         "author": "Victor M. Martinez Valero, Vivir Europa"
       }
     ],
-    "observed": "Photographed frontage in Star5. Last short two-storey section at alley. Upper pair cropped near edge of picture. Yellow base interrupted by narrow dark opening and cornice above.",
-    "change": "25 Oxford Street rear. Rebuild two upper sashes and dark fascia over bright piers on the mapped plan of depth 4.65 m. Primary roof 6.97 m above the original datum.",
+    "observed": "Photographed frontage in Star5. Last two-storey section behind the corner of Oxford Street. Pair of slim upper sashes, black fascia above narrow dark doorway at left and broad ochre inset panel with three smaller panels above. Black plinth and ribbed piers. Car partly conceals kerb.",
+    "change": "Replace glazed shop with yellow wall, narrow dark door, shuttered end panel, ribbed piers and black dado on the existing footprint.",
     "unknown": "Rear windows, private and street details partly inferred.",
     "eye": [
       -546.345,

@@ -7,6 +7,7 @@ from pathlib import Path
 from city_bryanston import CLAY, DARK, FRAME, HEATH, IVORY, REPORT, TILES, WHITE
 from city_inkerman import Plot
 from city_longmore import Longmore
+from city_manor import shrub
 from city_waverley import Terrace
 from port_harbour import opening
 from west_gate import prism
@@ -157,15 +158,21 @@ class Crescent(Terrace):
         for j in range(15):
             y = -0.214 - j * 0.438
             if n in ("1A", "3", "4"):
-                for i in range(4):
-                    px = (x + dx) / 2 + (i - 1.5) * 1.588
-                    b(
-                        px,
-                        y,
-                        self.surface(px, y) - 0.279,
-                        1.59,
-                        0.439,
-                        0.322,
+                # Sample shared vertices. Independent boxes on the gradient gave
+                # the gravel the appearance of a staircase in the reopened level.
+                for i in range(12):
+                    x0 = (x + dx) * 0.5 + (i - 6) * 0.524
+                    y0 = -(j + 1) * 0.427
+                    self.poly(
+                        [
+                            (u, v, self.surface(u, v) + 0.049)
+                            for u, v in (
+                                (x0, y0),
+                                (x0 + 0.524, y0),
+                                (x0 + 0.524, y0 + 0.427),
+                                (x0, y0 + 0.427),
+                            )
+                        ],
                         (183, 155, 118) if n != "4" else (109, 103, 93),
                         "stone",
                     )
@@ -197,6 +204,12 @@ class Crescent(Terrace):
                     "brick",
                 )
         if n == "1A":
+            for j in range(5):
+                px = -1.173 + j * 0.569
+                shrub(self, px, 1.442, self.surface(px, -1.442) - 0.274, 0.546, 1.467)
+            for j in range(5):
+                px = 4.936 + j * 0.516
+                shrub(self, px, 0.368, self.surface(px, -0.368) - 0.259, 0.582, 2.194)
             y = -0.974
             for j in range(5):
                 px = 4.932 + j * 0.512
@@ -212,6 +225,8 @@ class Crescent(Terrace):
 
 def house(row, study):
     site = Crescent(row, dict(study, wall="brick", door="white"))
+    if site.number == "10":
+        site.door = (76, 65, 57)
     site.draw()
     return site
 

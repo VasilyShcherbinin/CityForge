@@ -404,6 +404,68 @@ Offscreen panning measurements in milliseconds, with local memory in MB.
 | HighStreet | 6.52 | 6.87 | 8.33 | 8.34 | 4768 |
 | Aerial | 12.61 | 12.98 | 13.45 | 14.79 | 4794 |
 
+### SurveyCityPass14
+
+The reopened level covers 2,894 IDs in 2,899 paired views. There are
+235 new IDs, 14 changed camera pairs and five supplementary views.
+Edith Haisman Close includes a relocated study for C4616. The local
+review13.html keeps the previous camera pairs.
+
+| Group | Reviewed | Recognisable | Still Approximate |
+| --- | ---: | ---: | ---: |
+| Albert Road North and adjoining yards | 19 | 7 | 12 |
+| Argyle Road | 9 | 5 | 4 |
+| Bloomsbury Walk | 8 | 3 | 5 |
+| Captains Place | 6 | 2 | 4 |
+| Commercial Road | 3 | 2 | 1 |
+| Commercial Road east | 7 | 7 | 0 |
+| Cossack Green | 18 | 7 | 11 |
+| Edith Haisman Close | 16 | 5 | 11 |
+| Enfield Grove | 15 | 2 | 13 |
+| Hazel Road | 23 | 6 | 17 |
+| Hill Street | 11 | 0 | 11 |
+| John Street | 20 | 7 | 13 |
+| Mirabella Close | 10 | 6 | 4 |
+| Osterly Road | 4 | 3 | 1 |
+| Paget Street | 1 | 1 | 0 |
+| Peartree Close | 9 | 5 | 4 |
+| Queen's Terrace | 13 | 12 | 1 |
+| Radcliffe Road | 18 | 5 | 13 |
+| Wharf Road | 26 | 4 | 22 |
+
+Across the whole map the count is 126 Photographically Matched,
+1,997 Recognisable, 2,849 Approximate and six Suspect.
+The net gain is 102 Recognisable, including a parking site.
+Of 2,855 unresolved IDs, 1,505 have provisional city-pass
+studies and 1,350 await a first study in this series.
+
+C2819 retains the source ID for a site on Paget Street. The assumed
+six-metre building was absent in the May 2025 overhead view, in all
+158 EA samples and in both October 2026 OS OpenMap Local building
+layers. The nearest mapped building was 8.18 metres away. The new
+parking surface has a median absolute height difference of 0.056 m.
+The driving grid changed 970 solid cells to parking on this footprint.
+No terrain height changed. The bay count is an estimate.
+
+At Ashburnham Close the C4093 roof projection is gone and the revised
+drives follow the ground. C4093 still needs a photograph. Cossack Green
+now has individually coloured fronts, split canopies and raised beds.
+C3546, C3625 and C3635 each have fewer than eight roof samples.
+The two-storey bays at 1 and 2 Enfield Grove need narrower glazing.
+The Griffon Hoverwork slipway remains filled in by the quay surface.
+A tree partly hides the tower at Papillon. C4949 still needs its gabled
+canopy. The approach to the Mayflower Theatre has an intrusive road
+divider in the captured view. The citywide pin and comparison gallery
+passed validation with 127 tests passing and no P or B regressions.
+
+Offscreen panning measurements in milliseconds, with local memory in MB.
+
+| View | Parent GPU | New GPU | Median frame | 95th percentile | Peak local MB |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Hexham | 6.10 | 6.42 | 8.33 | 8.34 | 4773 |
+| HighStreet | 6.52 | 7.04 | 8.33 | 8.34 | 4805 |
+| Aerial | 12.70 | 13.04 | 13.41 | 14.71 | 4833 |
+
 ## Rebuild
 
 Run from the repository root with the parent study and earlier raw export
@@ -419,7 +481,7 @@ $py = '.venv/Scripts/python.exe'
 $scope = '.agents/skills/cityforge-improve-area/scripts/scope.py'
 & $py $scope --level SurveyOldMatch06 --list
 & $py $scope --level SurveyOldMatch06 --bounds -10000 -10000 10000 10000 --out runs/citypass/baseline.json
-$level = 'SurveyCityPass13'
+$level = 'SurveyCityPass14'
 & scripts/unreal/run_oldwest.ps1 -Level $level -Baseline
 & scripts/unreal/run_oldwest.ps1 -Level $level
 # Inspect paired PNGs, check roof exceptions and record per-ID decisions.
@@ -427,7 +489,7 @@ $level = 'SurveyCityPass13'
 & $py $scope --level $level --verify runs/citypass/baseline.json
 & $py -m pytest tests/ocean -q
 & scripts/unreal/run_oldwest.ps1 -Level $level -Profile
-# Deploy to the local driving project after reviewing the 2,664 pairs.
+# Deploy to the local driving project after reviewing the 2,899 pairs.
 $project = "$HOME/Documents/Unreal Projects/SouthamptonMap/SouthamptonMap.uproject"
 & scripts/unreal/install_finish.ps1 -Level $level -Project $project -CheckDrive -UpdateShortcut
 & scripts/unreal/photo_shortcut.ps1 -Level $level

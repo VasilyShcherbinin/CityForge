@@ -1,0 +1,882 @@
+{
+ "way/183446615": {
+  "title": "5 John Street, Southampton",
+  "plot": "5",
+  "scope": "plan",
+  "author": "Rightmove listing photograph",
+  "url": "https://www.rightmove.co.uk/house-prices/details/edf4d8ab-53b3-4a2a-bd92-09215dc77eeb",
+  "era": "Archived marketing view",
+  "face": "John Street",
+  "eye": [
+   -493.26,
+   320.132,
+   4.352
+  ],
+  "target": [
+   -505.092,
+   322.12,
+   6.821
+  ],
+  "fov": 68,
+  "observed": "EA roof and OSM footprint. Adjoining terrace continuation used to infer visible window and door details.",
+  "change": "Restore garage, white-railed balcony, twin round heads, chimney and pitched roof.",
+  "unknown": "Archive listing numbers may locate a different unit. Count north end garages back from the passage. Rear windows, exact door patterns, dishes, service items and paving unresolved. Garage identifiers denote sequence only.",
+  "rights": "Reference only. No photograph redistributed.",
+  "anchor": "9",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/96b02f8b6/173826656/96b02f8b6b640d9fb6e45a0029bb1b4b_max_656x437.jpeg",
+  "photo_sha256": "e5220161827701c6c762f55db1df2794c39c72863b4d9add77b0fd4c4d02dc6e",
+  "secondary": "https://www.openstreetmap.org/way/183446615",
+  "finish": [
+   "red",
+   "black"
+  ],
+  "style": "west",
+  "label": "-",
+  "edge": 2,
+  "roof": [
+   10.401,
+   5.291,
+   0.562,
+   9.958,
+   0.613
+  ],
+  "lights": 2,
+  "entry": "L"
+ },
+ "way/183445891": {
+  "title": "23 John Street, Southampton",
+  "plot": "23",
+  "scope": "plan",
+  "author": "Rightmove listing photograph",
+  "url": "https://www.rightmove.co.uk/house-prices/details/c55d7a16-2e84-443f-b82a-2c30acaa66c2",
+  "era": "Archived marketing view",
+  "face": "John Street",
+  "eye": [
+   -499.91,
+   327.801,
+   4.142
+  ],
+  "target": [
+   -487.07,
+   325.62,
+   6.611
+  ],
+  "fov": 68,
+  "observed": "EA roof and OSM footprint. Adjoining terrace continuation used to infer visible window and door details.",
+  "change": "Restore three-storey brick terrace with arched entrance and two separate black upper balconies.",
+  "unknown": "Archive listing numbers may locate a different unit. Count north end garages back from the passage. Rear windows, exact door patterns, dishes, service items and paving unresolved. Garage identifiers denote sequence only.",
+  "rights": "Reference only. No photograph redistributed.",
+  "anchor": "21",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/29883c36c/112501808/29883c36c91b18846b484d105dd8d307_max_656x437.jpg",
+  "photo_sha256": "fc579e7b14af6952e2db4d6c17e986f11bef7e400332662a9c331c759df1bcc1",
+  "secondary": "https://www.openstreetmap.org/way/183445891",
+  "finish": [
+   "red",
+   "black"
+  ],
+  "style": "east",
+  "label": "-",
+  "edge": 0,
+  "roof": [
+   10.611,
+   5.817,
+   0.501,
+   10.241,
+   1.644
+  ],
+  "lights": 2,
+  "entry": "L"
+ },
+ "way/183446613": {
+  "title": "6 John Street, Southampton",
+  "plot": "6",
+  "scope": "plan",
+  "author": "Rightmove listing photograph",
+  "url": "https://www.rightmove.co.uk/house-prices/details/edf4d8ab-53b3-4a2a-bd92-09215dc77eeb",
+  "era": "Archived marketing view",
+  "face": "John Street",
+  "eye": [
+   -492.354,
+   323.488,
+   4.382
+  ],
+  "target": [
+   -503.487,
+   328.064,
+   6.851
+  ],
+  "fov": 68,
+  "observed": "EA roof and OSM footprint. Adjoining terrace continuation used to infer visible window and door details.",
+  "change": "Restore garage, white-railed balcony, twin round heads, chimney and pitched roof.",
+  "unknown": "Archive listing numbers may locate a different unit. Count north end garages back from the passage. Rear windows, exact door patterns, dishes, service items and paving unresolved. Garage identifiers denote sequence only.",
+  "rights": "Reference only. No photograph redistributed.",
+  "anchor": "9",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/96b02f8b6/173826656/96b02f8b6b640d9fb6e45a0029bb1b4b_max_656x437.jpeg",
+  "photo_sha256": "e5220161827701c6c762f55db1df2794c39c72863b4d9add77b0fd4c4d02dc6e",
+  "secondary": "https://www.openstreetmap.org/way/183446613",
+  "finish": [
+   "red",
+   "black"
+  ],
+  "style": "west",
+  "label": "-",
+  "edge": 2,
+  "roof": [
+   10.371,
+   5.291,
+   0.562,
+   9.958,
+   0.613
+  ],
+  "lights": 2,
+  "entry": "L"
+ },
+ "way/183445897": {
+  "title": "22 John Street, Southampton",
+  "plot": "22",
+  "scope": "direct",
+  "author": "Rightmove listing photograph",
+  "url": "https://www.rightmove.co.uk/house-prices/details/c55d7a16-2e84-443f-b82a-2c30acaa66c2",
+  "era": "Archived marketing view",
+  "face": "John Street",
+  "eye": [
+   -497.886,
+   335.423,
+   4.122
+  ],
+  "target": [
+   -485.747,
+   330.606,
+   6.591
+  ],
+  "fov": 68,
+  "observed": "Right of 21. Pale left arch surround and brown door with pair of upper balconies, small dark lamp beside door and pale rainwater head.",
+  "change": "Restore three-storey brick terrace with arched entrance and two separate black upper balconies.",
+  "unknown": "Archive listing numbers may locate a different unit. Count north end garages back from the passage. Rear windows, exact door patterns, dishes, service items and paving unresolved. Garage identifiers denote sequence only.",
+  "rights": "Reference only. No photograph redistributed.",
+  "anchor": "21",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/29883c36c/112501808/29883c36c91b18846b484d105dd8d307_max_656x437.jpg",
+  "photo_sha256": "fc579e7b14af6952e2db4d6c17e986f11bef7e400332662a9c331c759df1bcc1",
+  "secondary": "https://www.openstreetmap.org/way/183445897",
+  "finish": [
+   "red",
+   "black"
+  ],
+  "style": "east",
+  "label": "-",
+  "edge": 0,
+  "roof": [
+   10.631,
+   5.817,
+   0.501,
+   10.241,
+   1.644
+  ],
+  "lights": 2,
+  "entry": "L"
+ },
+ "way/183446620": {
+  "title": "7 John Street, Southampton",
+  "plot": "7",
+  "scope": "plan",
+  "author": "Rightmove listing photograph",
+  "url": "https://www.rightmove.co.uk/house-prices/details/edf4d8ab-53b3-4a2a-bd92-09215dc77eeb",
+  "era": "Archived marketing view",
+  "face": "John Street",
+  "eye": [
+   -490.307,
+   331.096,
+   4.382
+  ],
+  "target": [
+   -502.142,
+   333.064,
+   6.851
+  ],
+  "fov": 68,
+  "observed": "EA roof and OSM footprint. Adjoining terrace continuation used to infer visible window and door details.",
+  "change": "Restore garage, white-railed balcony, twin round heads, chimney and pitched roof.",
+  "unknown": "Archive listing numbers may locate a different unit. Count north end garages back from the passage. Rear windows, exact door patterns, dishes, service items and paving unresolved. Garage identifiers denote sequence only.",
+  "rights": "Reference only. No photograph redistributed.",
+  "anchor": "9",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/96b02f8b6/173826656/96b02f8b6b640d9fb6e45a0029bb1b4b_max_656x437.jpeg",
+  "photo_sha256": "e5220161827701c6c762f55db1df2794c39c72863b4d9add77b0fd4c4d02dc6e",
+  "secondary": "https://www.openstreetmap.org/way/183446620",
+  "finish": [
+   "red",
+   "black"
+  ],
+  "style": "west",
+  "label": "-",
+  "edge": 2,
+  "roof": [
+   10.371,
+   5.291,
+   0.562,
+   9.958,
+   0.613
+  ],
+  "lights": 2,
+  "entry": "L"
+ },
+ "way/183445894": {
+  "title": "21 John Street, Southampton",
+  "plot": "21",
+  "scope": "direct",
+  "author": "Rightmove listing photograph",
+  "url": "https://www.rightmove.co.uk/house-prices/details/c55d7a16-2e84-443f-b82a-2c30acaa66c2",
+  "era": "Archived marketing view",
+  "face": "John Street",
+  "eye": [
+   -497.259,
+   337.782,
+   4.112
+  ],
+  "target": [
+   -484.421,
+   335.595,
+   6.581
+  ],
+  "fov": 68,
+  "observed": "Black recessed doorway and tall round arch. Pair of sash windows with projecting black balustrades and two shallower upper sashes. Bollards linked by low chains.",
+  "change": "Restore three-storey brick terrace with arched entrance and two separate black upper balconies.",
+  "unknown": "Archive listing numbers may locate a different unit. Count north end garages back from the passage. Rear windows, exact door patterns, dishes, service items and paving unresolved. Garage identifiers denote sequence only.",
+  "rights": "Reference only. No photograph redistributed.",
+  "anchor": "21",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/29883c36c/112501808/29883c36c91b18846b484d105dd8d307_max_656x437.jpg",
+  "photo_sha256": "fc579e7b14af6952e2db4d6c17e986f11bef7e400332662a9c331c759df1bcc1",
+  "secondary": "https://www.openstreetmap.org/way/183445894",
+  "finish": [
+   "red",
+   "black"
+  ],
+  "style": "east",
+  "label": "-",
+  "edge": 0,
+  "roof": [
+   10.641,
+   5.817,
+   0.501,
+   10.241,
+   1.644
+  ],
+  "lights": 2,
+  "entry": "L"
+ },
+ "way/183446618": {
+  "title": "8 John Street, Southampton",
+  "plot": "8",
+  "scope": "plan",
+  "author": "Rightmove listing photograph",
+  "url": "https://www.rightmove.co.uk/house-prices/details/edf4d8ab-53b3-4a2a-bd92-09215dc77eeb",
+  "era": "Archived marketing view",
+  "face": "John Street",
+  "eye": [
+   -489.664,
+   333.488,
+   4.362
+  ],
+  "target": [
+   -500.797,
+   338.064,
+   6.831
+  ],
+  "fov": 68,
+  "observed": "EA roof and OSM footprint. Adjoining terrace continuation used to infer visible window and door details.",
+  "change": "Restore garage, white-railed balcony, twin round heads, chimney and pitched roof.",
+  "unknown": "Archive listing numbers may locate a different unit. Count north end garages back from the passage. Rear windows, exact door patterns, dishes, service items and paving unresolved. Garage identifiers denote sequence only.",
+  "rights": "Reference only. No photograph redistributed.",
+  "anchor": "9",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/96b02f8b6/173826656/96b02f8b6b640d9fb6e45a0029bb1b4b_max_656x437.jpeg",
+  "photo_sha256": "e5220161827701c6c762f55db1df2794c39c72863b4d9add77b0fd4c4d02dc6e",
+  "secondary": "https://www.openstreetmap.org/way/183446618",
+  "finish": [
+   "red",
+   "black"
+  ],
+  "style": "west",
+  "label": "-",
+  "edge": 2,
+  "roof": [
+   10.391,
+   5.291,
+   0.562,
+   9.958,
+   0.613
+  ],
+  "lights": 2,
+  "entry": "L"
+ },
+ "way/183445901": {
+  "title": "20 John Street, Southampton",
+  "plot": "20",
+  "scope": "direct",
+  "author": "Rightmove listing photograph",
+  "url": "https://www.rightmove.co.uk/house-prices/details/2a55d528-aad0-4c26-8801-755f3fbda0ed",
+  "era": "Archived marketing view",
+  "face": "John Street",
+  "eye": [
+   -495.251,
+   345.373,
+   4.152
+  ],
+  "target": [
+   -483.101,
+   340.585,
+   6.621
+  ],
+  "fov": 68,
+  "observed": "Recorded numbered terrace. Pale recessed doorway under brick arch and single lower sash. Two black Juliette balconies, paved front, bollards, bins.",
+  "change": "Restore three-storey brick terrace with arched entrance and two separate black upper balconies.",
+  "unknown": "Archive listing numbers may locate a different unit. Count north end garages back from the passage. Rear windows, exact door patterns, dishes, service items and paving unresolved. Garage identifiers denote sequence only.",
+  "rights": "Reference only. No photograph redistributed.",
+  "anchor": "20",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/0580b8e84/141836687/0580b8e844d91b86c99ab0cd2e6f9f9e_max_656x437.jpg",
+  "photo_sha256": "5b79d75e3add8b682ffc38c357de41dccc6a5fcfe584418da66652f4d20ba9ca",
+  "secondary": "https://www.openstreetmap.org/way/183445901",
+  "finish": [
+   "red",
+   "black"
+  ],
+  "style": "east",
+  "label": "-",
+  "edge": 0,
+  "roof": [
+   10.601,
+   5.817,
+   0.501,
+   10.241,
+   1.644
+  ],
+  "lights": 2,
+  "entry": "L"
+ },
+ "way/183446624": {
+  "title": "9 John Street, Southampton",
+  "plot": "9",
+  "scope": "plan",
+  "author": "Rightmove listing photograph",
+  "url": "https://www.rightmove.co.uk/house-prices/details/edf4d8ab-53b3-4a2a-bd92-09215dc77eeb",
+  "era": "Archived marketing view",
+  "face": "John Street",
+  "eye": [
+   -487.616,
+   341.107,
+   4.362
+  ],
+  "target": [
+   -499.452,
+   343.069,
+   6.831
+  ],
+  "fov": 68,
+  "observed": "EA roof and OSM footprint. Adjoining terrace continuation used to infer visible window and door details.",
+  "change": "Restore garage, white-railed balcony, twin round heads, chimney and pitched roof.",
+  "unknown": "Archive listing numbers may locate a different unit. Count north end garages back from the passage. Rear windows, exact door patterns, dishes, service items and paving unresolved. Garage identifiers denote sequence only.",
+  "rights": "Reference only. No photograph redistributed.",
+  "anchor": "9",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/96b02f8b6/173826656/96b02f8b6b640d9fb6e45a0029bb1b4b_max_656x437.jpeg",
+  "photo_sha256": "e5220161827701c6c762f55db1df2794c39c72863b4d9add77b0fd4c4d02dc6e",
+  "secondary": "https://www.openstreetmap.org/way/183446624",
+  "finish": [
+   "red",
+   "black"
+  ],
+  "style": "west",
+  "label": "-",
+  "edge": 2,
+  "roof": [
+   10.391,
+   5.291,
+   0.562,
+   9.958,
+   0.613
+  ],
+  "lights": 2,
+  "entry": "L"
+ },
+ "way/183445898": {
+  "title": "19 John Street, Southampton",
+  "plot": "19",
+  "scope": "direct",
+  "author": "Rightmove listing photograph",
+  "url": "https://www.rightmove.co.uk/house-prices/details/2a55d528-aad0-4c26-8801-755f3fbda0ed",
+  "era": "Archived marketing view",
+  "face": "John Street",
+  "eye": [
+   -494.603,
+   347.804,
+   4.222
+  ],
+  "target": [
+   -481.772,
+   345.569,
+   6.691
+  ],
+  "fov": 68,
+  "observed": "Immediately left of 20. White shutter to round entry and dark paired ironwork, upper gutter and white sash. Entry partly cropped.",
+  "change": "Restore three-storey brick terrace with arched entrance and two separate black upper balconies.",
+  "unknown": "Archive listing numbers may locate a different unit. Count north end garages back from the passage. Rear windows, exact door patterns, dishes, service items and paving unresolved. Garage identifiers denote sequence only.",
+  "rights": "Reference only. No photograph redistributed.",
+  "anchor": "20",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/0580b8e84/141836687/0580b8e844d91b86c99ab0cd2e6f9f9e_max_656x437.jpg",
+  "photo_sha256": "5b79d75e3add8b682ffc38c357de41dccc6a5fcfe584418da66652f4d20ba9ca",
+  "secondary": "https://www.openstreetmap.org/way/183445898",
+  "finish": [
+   "red",
+   "black"
+  ],
+  "style": "east",
+  "label": "-",
+  "edge": 0,
+  "roof": [
+   10.531,
+   5.817,
+   0.501,
+   10.241,
+   1.644
+  ],
+  "lights": 2,
+  "entry": "L"
+ },
+ "way/183446622": {
+  "title": "10 John Street, Southampton",
+  "plot": "10",
+  "scope": "direct",
+  "author": "Rightmove listing photograph",
+  "url": "https://www.rightmove.co.uk/house-prices/details/edf4d8ab-53b3-4a2a-bd92-09215dc77eeb",
+  "era": "Archived marketing view",
+  "face": "John Street",
+  "eye": [
+   -486.975,
+   343.497,
+   4.342
+  ],
+  "target": [
+   -498.112,
+   348.064,
+   6.811
+  ],
+  "fov": 68,
+  "observed": "Third from northern end, pale front door, light garage, green bin and twin round heads behind long white balcony. Partially cropped.",
+  "change": "Restore garage, white-railed balcony, twin round heads, chimney and pitched roof.",
+  "unknown": "Archive listing numbers may locate a different unit. Count north end garages back from the passage. Rear windows, exact door patterns, dishes, service items and paving unresolved. Garage identifiers denote sequence only.",
+  "rights": "Reference only. No photograph redistributed.",
+  "anchor": "9",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/96b02f8b6/173826656/96b02f8b6b640d9fb6e45a0029bb1b4b_max_656x437.jpeg",
+  "photo_sha256": "e5220161827701c6c762f55db1df2794c39c72863b4d9add77b0fd4c4d02dc6e",
+  "secondary": "https://www.openstreetmap.org/way/183446622",
+  "finish": [
+   "red",
+   "black"
+  ],
+  "style": "west",
+  "label": "-",
+  "edge": 2,
+  "roof": [
+   10.411,
+   5.291,
+   0.562,
+   9.958,
+   0.613
+  ],
+  "lights": 2,
+  "entry": "L"
+ },
+ "way/183445886": {
+  "title": "18 John Street, Southampton",
+  "plot": "18",
+  "scope": "plan",
+  "author": "Rightmove listing photograph",
+  "url": "https://www.rightmove.co.uk/house-prices/details/2a55d528-aad0-4c26-8801-755f3fbda0ed",
+  "era": "Archived marketing view",
+  "face": "John Street",
+  "eye": [
+   -492.591,
+   355.353,
+   4.192
+  ],
+  "target": [
+   -480.441,
+   350.565,
+   6.661
+  ],
+  "fov": 68,
+  "observed": "EA roof and OSM footprint. Adjoining terrace continuation used to infer visible window and door details.",
+  "change": "Restore three-storey brick terrace with arched entrance and two separate black upper balconies.",
+  "unknown": "Archive listing numbers may locate a different unit. Count north end garages back from the passage. Rear windows, exact door patterns, dishes, service items and paving unresolved. Garage identifiers denote sequence only.",
+  "rights": "Reference only. No photograph redistributed.",
+  "anchor": "20",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/0580b8e84/141836687/0580b8e844d91b86c99ab0cd2e6f9f9e_max_656x437.jpg",
+  "photo_sha256": "5b79d75e3add8b682ffc38c357de41dccc6a5fcfe584418da66652f4d20ba9ca",
+  "secondary": "https://www.openstreetmap.org/way/183445886",
+  "finish": [
+   "red",
+   "black"
+  ],
+  "style": "east",
+  "label": "-",
+  "edge": 0,
+  "roof": [
+   10.561,
+   5.817,
+   0.501,
+   10.241,
+   1.644
+  ],
+  "lights": 2,
+  "entry": "L"
+ },
+ "way/183446611": {
+  "title": "11 John Street, Southampton",
+  "plot": "11",
+  "scope": "direct",
+  "author": "Rightmove listing photograph",
+  "url": "https://www.rightmove.co.uk/house-prices/details/864f1556-34d7-4481-896f-59fecda68d2b",
+  "era": "Archived marketing view",
+  "face": "John Street",
+  "eye": [
+   -484.934,
+   351.087,
+   4.332
+  ],
+  "target": [
+   -496.767,
+   353.064,
+   6.801
+  ],
+  "fov": 68,
+  "observed": "Second from northern end beside cut-through. Dark left door, white garage, two round heads and white four-light upper casements. Front dish.",
+  "change": "Restore garage, white-railed balcony, twin round heads, chimney and pitched roof.",
+  "unknown": "Archive listing numbers may locate a different unit. Count north end garages back from the passage. Rear windows, exact door patterns, dishes, service items and paving unresolved. Garage identifiers denote sequence only.",
+  "rights": "Reference only. No photograph redistributed.",
+  "anchor": "10",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/2fade5f87/173824919/2fade5f87430abc29066070c07fe6fdc_max_656x437.jpeg",
+  "photo_sha256": "17c66ae49bb4e20012007e2af9a5796f927ace690151b74b8693f562897b710d",
+  "secondary": "https://www.openstreetmap.org/way/183446611",
+  "finish": [
+   "red",
+   "black"
+  ],
+  "style": "west",
+  "label": "-",
+  "edge": 2,
+  "roof": [
+   10.421,
+   5.291,
+   0.562,
+   9.958,
+   0.613
+  ],
+  "lights": 2,
+  "entry": "L"
+ },
+ "way/183446626": {
+  "title": "12 John Street, Southampton",
+  "plot": "12",
+  "scope": "direct",
+  "author": "Rightmove listing photograph",
+  "url": "https://www.rightmove.co.uk/house-prices/details/864f1556-34d7-4481-896f-59fecda68d2b",
+  "era": "Archived marketing view",
+  "face": "John Street",
+  "eye": [
+   -484.196,
+   353.825,
+   4.342
+  ],
+  "target": [
+   -495.327,
+   358.405,
+   6.811
+  ],
+  "fov": 68,
+  "observed": "Northern end by paved passage to Bernard Street. Light garage, dark recessed door left, paired round heads behind white railing. Chimney and satellite dish.",
+  "change": "Restore garage, white-railed balcony, twin round heads, chimney and pitched roof.",
+  "unknown": "Archive listing numbers may locate a different unit. Count north end garages back from the passage. Rear windows, exact door patterns, dishes, service items and paving unresolved. Garage identifiers denote sequence only.",
+  "rights": "Reference only. No photograph redistributed.",
+  "anchor": "10",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/2fade5f87/173824919/2fade5f87430abc29066070c07fe6fdc_max_656x437.jpeg",
+  "photo_sha256": "17c66ae49bb4e20012007e2af9a5796f927ace690151b74b8693f562897b710d",
+  "secondary": "https://www.openstreetmap.org/way/183446626",
+  "finish": [
+   "red",
+   "black"
+  ],
+  "style": "west",
+  "label": "-",
+  "edge": 1,
+  "roof": [
+   10.411,
+   5.291,
+   0.562,
+   9.958,
+   0.613
+  ],
+  "lights": 2,
+  "entry": "L"
+ },
+ "way/183445888": {
+  "title": "John Street rear service garage 1 south",
+  "plot": "31",
+  "scope": "plan",
+  "author": "Rightmove listing photograph",
+  "url": "https://www.rightmove.co.uk/house-prices/details/c55d7a16-2e84-443f-b82a-2c30acaa66c2",
+  "era": "Archived marketing view",
+  "face": "John Street service lane",
+  "eye": [
+   -463.116,
+   321.041,
+   3.932
+  ],
+  "target": [
+   -469.259,
+   322.039,
+   3.941
+  ],
+  "fov": 68,
+  "observed": "EA roof and OSM footprint. Adjoining garage pair in the rear court used to infer visible window and door details.",
+  "change": "Rebuild one half of paired low service garage with pitched slate roof and panelled shutter.",
+  "unknown": "Archive listing numbers may locate a different unit. Count north end garages back from the passage. Rear windows, exact door patterns, dishes, service items and paving unresolved. Garage identifiers denote sequence only.",
+  "rights": "Reference only. No photograph redistributed.",
+  "anchor": "21",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/1928dfbe8/112501808/1928dfbe881dbfba9a5f14476df12f11_max_656x437.jpg",
+  "photo_sha256": "6acb482ed35c3b0d9959ef71aaff092545de784de8a8b995fd88f96db32e461c",
+  "secondary": "https://www.openstreetmap.org/way/183445888",
+  "finish": [
+   "red",
+   "black"
+  ],
+  "style": "garage",
+  "label": "-",
+  "edge": 1,
+  "roof": [
+   3.706,
+   3.072,
+   0.478,
+   6.184,
+   0.041
+  ],
+  "lights": 2,
+  "entry": "L"
+ },
+ "way/183445887": {
+  "title": "John Street rear service garage 1 north",
+  "plot": "32",
+  "scope": "plan",
+  "author": "Rightmove listing photograph",
+  "url": "https://www.rightmove.co.uk/house-prices/details/c55d7a16-2e84-443f-b82a-2c30acaa66c2",
+  "era": "Archived marketing view",
+  "face": "John Street service lane",
+  "eye": [
+   -463.1,
+   321.084,
+   3.862
+  ],
+  "target": [
+   -468.334,
+   324.589,
+   3.871
+  ],
+  "fov": 68,
+  "observed": "EA roof and OSM footprint. Adjoining garage pair in the rear court used to infer visible window and door details.",
+  "change": "Rebuild one half of paired low service garage with pitched slate roof and panelled shutter.",
+  "unknown": "Archive listing numbers may locate a different unit. Count north end garages back from the passage. Rear windows, exact door patterns, dishes, service items and paving unresolved. Garage identifiers denote sequence only.",
+  "rights": "Reference only. No photograph redistributed.",
+  "anchor": "21",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/1928dfbe8/112501808/1928dfbe881dbfba9a5f14476df12f11_max_656x437.jpg",
+  "photo_sha256": "6acb482ed35c3b0d9959ef71aaff092545de784de8a8b995fd88f96db32e461c",
+  "secondary": "https://www.openstreetmap.org/way/183445887",
+  "finish": [
+   "red",
+   "black"
+  ],
+  "style": "garage",
+  "label": "-",
+  "edge": 0,
+  "roof": [
+   3.776,
+   3.072,
+   0.478,
+   6.184,
+   0.041
+  ],
+  "lights": 2,
+  "entry": "L"
+ },
+ "way/183445892": {
+  "title": "John Street rear service garage 2 south",
+  "plot": "33",
+  "scope": "plan",
+  "author": "Rightmove listing photograph",
+  "url": "https://www.rightmove.co.uk/house-prices/details/c55d7a16-2e84-443f-b82a-2c30acaa66c2",
+  "era": "Archived marketing view",
+  "face": "John Street service lane",
+  "eye": [
+   -459.78,
+   330.374,
+   3.912
+  ],
+  "target": [
+   -465.918,
+   331.394,
+   3.921
+  ],
+  "fov": 68,
+  "observed": "EA roof and OSM footprint. Adjoining garage pair in the rear court used to infer visible window and door details.",
+  "change": "Rebuild one half of paired low service garage with pitched slate roof and panelled shutter.",
+  "unknown": "Archive listing numbers may locate a different unit. Count north end garages back from the passage. Rear windows, exact door patterns, dishes, service items and paving unresolved. Garage identifiers denote sequence only.",
+  "rights": "Reference only. No photograph redistributed.",
+  "anchor": "21",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/1928dfbe8/112501808/1928dfbe881dbfba9a5f14476df12f11_max_656x437.jpg",
+  "photo_sha256": "6acb482ed35c3b0d9959ef71aaff092545de784de8a8b995fd88f96db32e461c",
+  "secondary": "https://www.openstreetmap.org/way/183445892",
+  "finish": [
+   "red",
+   "black"
+  ],
+  "style": "garage",
+  "label": "-",
+  "edge": 1,
+  "roof": [
+   3.726,
+   3.072,
+   0.478,
+   6.184,
+   0.041
+  ],
+  "lights": 2,
+  "entry": "L"
+ },
+ "way/183445889": {
+  "title": "John Street rear service garage 2 north",
+  "plot": "34",
+  "scope": "plan",
+  "author": "Rightmove listing photograph",
+  "url": "https://www.rightmove.co.uk/house-prices/details/c55d7a16-2e84-443f-b82a-2c30acaa66c2",
+  "era": "Archived marketing view",
+  "face": "John Street service lane",
+  "eye": [
+   -459.776,
+   330.387,
+   3.912
+  ],
+  "target": [
+   -464.973,
+   333.944,
+   3.921
+  ],
+  "fov": 68,
+  "observed": "EA roof and OSM footprint. Adjoining garage pair in the rear court used to infer visible window and door details.",
+  "change": "Rebuild one half of paired low service garage with pitched slate roof and panelled shutter.",
+  "unknown": "Archive listing numbers may locate a different unit. Count north end garages back from the passage. Rear windows, exact door patterns, dishes, service items and paving unresolved. Garage identifiers denote sequence only.",
+  "rights": "Reference only. No photograph redistributed.",
+  "anchor": "21",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/1928dfbe8/112501808/1928dfbe881dbfba9a5f14476df12f11_max_656x437.jpg",
+  "photo_sha256": "6acb482ed35c3b0d9959ef71aaff092545de784de8a8b995fd88f96db32e461c",
+  "secondary": "https://www.openstreetmap.org/way/183445889",
+  "finish": [
+   "red",
+   "black"
+  ],
+  "style": "garage",
+  "label": "-",
+  "edge": 0,
+  "roof": [
+   3.726,
+   3.072,
+   0.478,
+   6.184,
+   0.041
+  ],
+  "lights": 2,
+  "entry": "L"
+ },
+ "way/183445893": {
+  "title": "John Street rear service garage 3 south",
+  "plot": "35",
+  "scope": "plan",
+  "author": "Rightmove listing photograph",
+  "url": "https://www.rightmove.co.uk/house-prices/details/c55d7a16-2e84-443f-b82a-2c30acaa66c2",
+  "era": "Archived marketing view",
+  "face": "John Street service lane",
+  "eye": [
+   -456.751,
+   339.382,
+   3.952
+  ],
+  "target": [
+   -462.914,
+   340.243,
+   3.961
+  ],
+  "fov": 68,
+  "observed": "EA roof and OSM footprint. Adjoining garage pair in the rear court used to infer visible window and door details.",
+  "change": "Rebuild one half of paired low service garage with pitched slate roof and panelled shutter.",
+  "unknown": "Archive listing numbers may locate a different unit. Count north end garages back from the passage. Rear windows, exact door patterns, dishes, service items and paving unresolved. Garage identifiers denote sequence only.",
+  "rights": "Reference only. No photograph redistributed.",
+  "anchor": "21",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/1928dfbe8/112501808/1928dfbe881dbfba9a5f14476df12f11_max_656x437.jpg",
+  "photo_sha256": "6acb482ed35c3b0d9959ef71aaff092545de784de8a8b995fd88f96db32e461c",
+  "secondary": "https://www.openstreetmap.org/way/183445893",
+  "finish": [
+   "red",
+   "black"
+  ],
+  "style": "garage",
+  "label": "-",
+  "edge": 1,
+  "roof": [
+   3.686,
+   3.072,
+   0.478,
+   6.184,
+   0.041
+  ],
+  "lights": 2,
+  "entry": "L"
+ },
+ "way/183445903": {
+  "title": "John Street rear service garage 3 north",
+  "plot": "36",
+  "scope": "plan",
+  "author": "Rightmove listing photograph",
+  "url": "https://www.rightmove.co.uk/house-prices/details/c55d7a16-2e84-443f-b82a-2c30acaa66c2",
+  "era": "Archived marketing view",
+  "face": "John Street service lane",
+  "eye": [
+   -456.756,
+   339.366,
+   3.932
+  ],
+  "target": [
+   -462.054,
+   342.773,
+   3.941
+  ],
+  "fov": 68,
+  "observed": "EA roof and OSM footprint. Adjoining garage pair in the rear court used to infer visible window and door details.",
+  "change": "Rebuild one half of paired low service garage with pitched slate roof and panelled shutter.",
+  "unknown": "Archive listing numbers may locate a different unit. Count north end garages back from the passage. Rear windows, exact door patterns, dishes, service items and paving unresolved. Garage identifiers denote sequence only.",
+  "rights": "Reference only. No photograph redistributed.",
+  "anchor": "21",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/1928dfbe8/112501808/1928dfbe881dbfba9a5f14476df12f11_max_656x437.jpg",
+  "photo_sha256": "6acb482ed35c3b0d9959ef71aaff092545de784de8a8b995fd88f96db32e461c",
+  "secondary": "https://www.openstreetmap.org/way/183445903",
+  "finish": [
+   "red",
+   "black"
+  ],
+  "style": "garage",
+  "label": "-",
+  "edge": 0,
+  "roof": [
+   3.706,
+   3.072,
+   0.478,
+   6.184,
+   0.041
+  ],
+  "lights": 2,
+  "entry": "L"
+ }
+}

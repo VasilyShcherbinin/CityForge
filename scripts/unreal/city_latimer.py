@@ -267,6 +267,25 @@ class Latimer(Oxford):
         self.lamp(-7.384, -1.77)
         self.angles.pop()
 
+        # The same OSM footprint spans the full block. Independent
+        # restaurant entrance faces Queen's Park at the south end.
+        self.angles.append((1.581, 20.749, 6.746))
+        green = (27, 63, 52)
+        for j in (-1, 1):
+            x = j * 2.659
+            b(x, -0.434, -0.593, 4.191, 1.132, 3.419, INK)
+            self.light(x, 1.028, 0.493, 3.988, 2.101, 2)
+            b(x, -1.061, 0.871, 4.034, 0.069, 0.324, ASH)
+            self.tripartite(x, 3.745, False)
+            for k in (-1, 0, 1):
+                self.sash(x + k * 0.941, 7.341, 0.739, 1.733, 0.109, 1)
+            b(x, -0.471, 6.522, 3.44, 1.09, 0.114, INK)
+            b(x, -0.073, 9.412, 5.443, 0.319, 0.343, IVORY)
+        self.portal(0, False)
+        b(0, -0.538, 2.734, 10.894, 1.281, 0.825, green)
+        logo(self, "IN THE PARK", 0, 1.202, 3.172, 3.119, 0.368, WHITE, None)
+        self.angles.pop()
+
     def tavern(self):
         b = self.box
         head = self.shape.intersection(sh.box(3.61, -1, 16, 20))
@@ -426,6 +445,32 @@ class Latimer(Oxford):
             elif self.number == "Garage":
                 for i in (-1, 1):
                     b(i * 1.224, -0.122, -0.157, 2.213, 0.352, 2.271, IVORY)
+            elif self.number == "End":
+                # In Star5 the final bay above the alley has a dark base,
+                # a narrow black door and a broad painted yellow panel.
+                w = self.w
+                paint = (190, 150, 49)
+                b(0, -0.116, -0.723, w, 0.372, 3.679, paint)
+                b(0, -0.287, -0.744, w, 0.137, 1.223, INK)
+                for z, d, h, col in (
+                    (2.839, 0.342, 0.118, paint),
+                    (2.945, 0.324, 0.566, INK),
+                    (3.468, 0.445, 0.113, INK),
+                    (5.116, 0.323, 0.233, IVORY),
+                ):
+                    b(0, -0.091 - d / 2, z, w, d, h, col)
+                for i in (-1, 1):
+                    self.sash(self.w * i * 0.239, 3.649, 0.742, 1.212, 0.127, 2)
+                b(-1.666, -0.347, 0.041, 0.881, 0.126, 2.736, INK)
+                b(-1.429, -0.416, 0.931, 0.088, 0.092, 0.184, ASH)
+                for x in (-2.217, -0.809, 2.119):
+                    for j in range(7):
+                        b(x, -0.327, 0.462 + j * 0.341, 0.434, 0.153, 0.318, paint)
+                    b(x, -0.435, 2.218, 0.179, 0.153, 0.201, INK)
+                b(0.61, -0.32, 0.517, 2.245, 0.134, 1.691, (160, 128, 48))
+                b(0.61, -0.315, 2.205, 2.322, 0.284, 0.111, paint)
+                for x in (-0.248, 0.611, 1.473):
+                    b(x, -0.351, 2.383, 0.473, 0.113, 0.246, (122, 97, 38))
             else:
                 self.shop(0, self.w, None, INK, False)
                 for i in (-1, 1):

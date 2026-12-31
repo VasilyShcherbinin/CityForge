@@ -132,7 +132,25 @@ class Oxford(Bernard):
             if index == "4":
                 self.wheelies(x + 0.931, -1.97, 2)
             return
-        if index in ("6", "8"):
+        if index == "6":
+            # The photo looking from No 5 separates a small display bay
+            # from a residential door and the dark passage under No 7.
+            b(x, -0.105, 3.093, w, 0.264, 0.149, IVORY)
+            for offset in (-1.23, 1.416):
+                self.sash(x + offset, 3.974, 0.929, 1.866, 0.098, 2)
+                self.sash(x + offset, 7.513, 0.921, 1.443, 0.099, 2)
+            b(x - 1.199, -0.216, 2.669, 2.529, 0.488, 0.392, INK)
+            b(x - 1.199, -0.168, 2.509, 2.633, 0.506, 0.169, IVORY)
+            self.portal(x - 2.065, False)
+            self.portal(x + 0.509, False)
+            b(x - 0.808, -0.176, 0.067, 1.376, 0.424, 2.418, IVORY)
+            self.light(x - 0.808, 0.447, 0.741, 1.277, 1.592, 2)
+            b(x - 0.808, -0.391, 0.617, 1.533, 0.332, 0.124, IVORY)
+            b(x + 1.887, -0.024, -0.355, 1.391, 0.153, 3.379, (42, 36, 33))
+            for sign in (-1, 1):
+                b(x + 1.887 + sign * 0.662, -0.113, -0.24, 0.132, 0.199, 3.264, ASH)
+            return
+        if index == "8":
             # The solicitors' fascia sits above two short display bays.
             b(x, -0.087, 2.446, w, 0.286, 0.453, NAVY)
             if self.sign:

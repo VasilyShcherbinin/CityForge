@@ -7,6 +7,7 @@ from pathlib import Path
 
 import shapely as sh
 from city_bryanston import REPORT, WHITE
+from city_manor import shrub
 from city_waverley import Terrace
 from port_harbour import opening
 from west_gate import prism
@@ -53,7 +54,18 @@ class Close(Terrace):
         w = self.width
         z = self.surface(0, -0.721) + 0.195
         if n == 9:
-            prism(self, self.shape, -1.536, top, BRICK, "brick", 0, 3.21, 0.626, TILE)
+            prism(
+                self,
+                self.shape,
+                -1.536,
+                top,
+                BRICK,
+                "brick",
+                1,
+                5.375,
+                (top - eave) / 5.375,
+                TILE,
+            )
         else:
             main = self.shape.intersection(sh.box(-5, -1, 5, 8.182))
             prism(self, main, -1.539, eave, BRICK, "brick", roof=TILE)
@@ -173,19 +185,48 @@ class Close(Terrace):
                 10: (137, 133, 124),
             }.get(n, (195, 174, 134))
             for j in range(14):
-                y = -0.254 - j * 0.473
-                for i in (-1, 1):
-                    x = i * w / 4
-                    b(
-                        x,
-                        y,
-                        self.surface(x, y) - 0.235,
-                        w * 0.499,
-                        0.474,
-                        0.297,
+                y = -(j + 1) * 0.466
+                for i in range(12):
+                    x = (i - 6) * w / 12
+                    self.poly(
+                        [
+                            (u, v, self.surface(u, v) + 0.062)
+                            for u, v in (
+                                (x, y),
+                                (x + w / 12, y),
+                                (x + w / 12, y + 0.466),
+                                (x, y + 0.466),
+                            )
+                        ],
                         material,
                         "stone",
                     )
+        if n in (3, 5, 7, 12):
+            for j in range(7):
+                x = t * (w / 2 - 0.272)
+                y = -1.638 - j * 0.664
+                shrub(
+                    self,
+                    x,
+                    -y,
+                    self.surface(x, y) - 0.293,
+                    0.69,
+                    1.655 if n in (5, 12) else 1.056,
+                )
+        if n in (2, 6):
+            for j in range(9):
+                x = (j - 4) * 0.556
+                y = -3.876
+                b(
+                    x,
+                    y,
+                    self.surface(x, y) - 0.501,
+                    0.557,
+                    0.171,
+                    0.942,
+                    (153, 125, 103),
+                    "stone",
+                )
         if n == 3:
             for j in range(9):
                 x = -2.359 + j * 0.612

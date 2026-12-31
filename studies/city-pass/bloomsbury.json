@@ -1,0 +1,372 @@
+{
+ "way/808540802": {
+  "title": "2 Bloomsbury Walk",
+  "url": "https://www.rightmove.co.uk/house-prices/details/df98da37-8abc-465a-bde5-b50596df237c",
+  "secondary": "https://media.rightmove.co.uk/dir/property-photo/9b5cd0328/128659652/9b5cd0328c24fe2b92260d43c4a059d9_max_476x317.jpg",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 7, Bloomsbury Walk, Southampton SO19 9GB",
+  "sha256": "2690ef025a13172e56f003f1c59b45f1aa9c2cf9e87a9c1ac557e8c746b1a6e6",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/6f5f75af9/128659652/6f5f75af9e86b7d68dfcbce0e742969e_max_476x317.jpg",
+  "scope": "plan",
+  "face": "North",
+  "eye": [
+   1181.74,
+   -150.283,
+   23.812
+  ],
+  "target": [
+   1180.109,
+   -157.275,
+   25.481
+  ],
+  "fov": 75,
+  "observed": "Two-storey paired footprint, narrow attached rear. Pale buildings and chimneys seen beyond the oriel at No 7 cannot be assigned unambiguously to this plot. EA survey spans 13 samples, median 28.35 m ODN.",
+  "change": "Build 4.88 m surveyed span with buff walls and paired hip and lower rear additions. Set roof peak at 29.23 m ODN.",
+  "unknown": "Plot-specific frontage inferred from street comparator. Openings, rear trim, paths and planting estimated where unseen.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1182.42,
+    -157.92
+   ],
+   "b": [
+    1177.87,
+    -156.65
+   ],
+   "number": "2",
+   "style": "cottage",
+   "colour": "buff",
+   "door": -1,
+   "eave": 27.57,
+   "ridge": 29.23,
+   "ground": 22.06,
+   "sill": 22.197,
+   "boundary": "wall"
+  }
+ },
+ "way/808540801": {
+  "title": "3 Bloomsbury Walk",
+  "url": "https://www.rightmove.co.uk/house-prices/details/df98da37-8abc-465a-bde5-b50596df237c",
+  "secondary": "https://media.rightmove.co.uk/dir/property-photo/9b5cd0328/128659652/9b5cd0328c24fe2b92260d43c4a059d9_max_476x317.jpg",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 7, Bloomsbury Walk, Southampton SO19 9GB",
+  "sha256": "2690ef025a13172e56f003f1c59b45f1aa9c2cf9e87a9c1ac557e8c746b1a6e6",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/6f5f75af9/128659652/6f5f75af9e86b7d68dfcbce0e742969e_max_476x317.jpg",
+  "scope": "plan",
+  "face": "North",
+  "eye": [
+   1177.509,
+   -149.078,
+   23.822
+  ],
+  "target": [
+   1175.811,
+   -156.054,
+   25.391
+  ],
+  "fov": 75,
+  "observed": "Western half of pair, rear section falling from two storeys to a single storey. No 7 offers a colour comparator only. EA survey spans 15 samples, median 28.20 m ODN.",
+  "change": "Build 4.30 m surveyed span with buff walls and paired hip and lower rear additions. Set roof peak at 29.14 m ODN.",
+  "unknown": "Plot-specific frontage inferred from street comparator. Openings, rear trim, paths and planting estimated where unseen.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1177.87,
+    -156.65
+   ],
+   "b": [
+    1173.76,
+    -155.46
+   ],
+   "number": "3",
+   "style": "cottage",
+   "colour": "buff",
+   "door": 1,
+   "eave": 27.48,
+   "ridge": 29.14,
+   "ground": 21.97,
+   "sill": 22.177,
+   "boundary": "wall"
+  }
+ },
+ "way/808801681": {
+  "title": "4 Bloomsbury Walk",
+  "url": "https://www.rightmove.co.uk/house-prices/details/62e047fd-d05e-4c94-9ee8-4051588c168e",
+  "secondary": "https://media.rightmove.co.uk/dir/property-photo/7bc8fa816/53308843/7bc8fa816aaa3c49cf3ab68028e5e176_max_476x317.jpg",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 4, Bloomsbury Walk, Southampton SO19 9GB",
+  "sha256": "281a2af6590445ba29869a6b9fbb8f19e3a0dc9cb5ae7a2ea264e67398026e26",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/1cedaa4e9/53308843/1cedaa4e9ee9cb656d85c178e6aa2741_max_296x197.jpg",
+  "scope": "direct",
+  "face": "East",
+  "eye": [
+   1183.055,
+   -144.627,
+   23.942
+  ],
+  "target": [
+   1174.585,
+   -142.115,
+   24.632
+  ],
+  "fov": 80,
+  "observed": "Pale front has a solitary centre upper light, two small lower lights and a full-height right light. Eaves antenna, edge hedge and light pickets. EA survey spans 19 samples, median 27.56 m ODN.",
+  "change": "Build 8.09 m surveyed span with cream walls and uneven window spacing and side entry. Set roof peak at 27.93 m ODN.",
+  "unknown": "Openings, rear trim, paths and planting estimated where unseen.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1173.3,
+    -145.95
+   ],
+   "b": [
+    1175.87,
+    -138.28
+   ],
+   "number": "4",
+   "style": "plain",
+   "colour": "cream",
+   "door": 1,
+   "eave": 27.071,
+   "ridge": 27.934,
+   "ground": 22.14,
+   "sill": 22.297,
+   "boundary": "picket",
+   "wall": [
+    3.337,
+    1.207,
+    2.371
+   ]
+  }
+ },
+ "way/808540807": {
+  "title": "5 Bloomsbury Walk",
+  "url": "https://www.rightmove.co.uk/house-prices/details/df98da37-8abc-465a-bde5-b50596df237c",
+  "secondary": "https://media.rightmove.co.uk/dir/property-photo/9b5cd0328/128659652/9b5cd0328c24fe2b92260d43c4a059d9_max_476x317.jpg",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 7, Bloomsbury Walk, Southampton SO19 9GB",
+  "sha256": "e579c8afba0facdbc5b970603cf5dd07e6df203d67545ea0060ebd7d6d711a59",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/28497ec0d/128659652/28497ec0d302899a5a2f71838fdc3734_max_476x317.jpg",
+  "scope": "plan",
+  "face": "East",
+  "eye": [
+   1170.002,
+   -155.649,
+   23.712
+  ],
+  "target": [
+   1163.261,
+   -152.039,
+   24.422
+  ],
+  "fov": 80,
+  "observed": "Low hipped volume with projecting rear room. Garden view from No 7 shows small tile roofs but precise plot unresolved. EA survey spans 34 samples, median 25.96 m ODN.",
+  "change": "Build 10.79 m surveyed span with brown walls and tiled hip and measured lower annex. Set roof peak at 26.70 m ODN.",
+  "unknown": "Plot-specific frontage inferred from street comparator. Openings, rear trim, paths and planting estimated where unseen.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1161.92,
+    -155.94
+   ],
+   "b": [
+    1164.87,
+    -147.36
+   ],
+   "number": "5",
+   "style": "low",
+   "colour": "brown",
+   "door": -1,
+   "eave": 24.579,
+   "ridge": 26.701,
+   "ground": 21.93,
+   "sill": 22.117,
+   "boundary": "wall"
+  }
+ },
+ "way/808801680": {
+  "title": "6 Bloomsbury Walk",
+  "url": "https://www.rightmove.co.uk/house-prices/details/c9b9004c-108f-46bb-87be-9a18c666785d",
+  "secondary": "https://media.rightmove.co.uk/dir/property-photo/51b8452c3/108782309/51b8452c3dec967e0161f5ca05d68c9f_max_476x317.jpeg",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 6, Bloomsbury Walk, Southampton SO19 9GB",
+  "sha256": "2cf5748ee94976d17e150c7001877b17cceaaf8524dc1186881a8d4e6fdf1d5b",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/25285a2ad/108782309/25285a2adad65f4e158f74b9a0f9a875_max_476x317.jpeg",
+  "scope": "direct",
+  "face": "East",
+  "eye": [
+   1191.612,
+   -134.075,
+   24.272
+  ],
+  "target": [
+   1184.58,
+   -126.429,
+   24.902
+  ],
+  "fov": 80,
+  "observed": "Lane view shows exposed red brick and white frames, cream return, tall stack, low board fence, palm-like plant. Garden side painted yellow with patio doors. EA survey spans 41 samples, median 26.83 m ODN.",
+  "change": "Build 10.64 m surveyed span with red walls and cream flank, red brick face and board fence. Set roof peak at 28.24 m ODN.",
+  "unknown": "Garden wing extents uncertain at profile edge. Openings, rear trim, paths and planting estimated where unseen.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1183.73,
+    -130.01
+   ],
+   "b": [
+    1186.12,
+    -119.65
+   ],
+   "number": "6",
+   "style": "lane",
+   "colour": "red",
+   "door": 1,
+   "eave": 27.327,
+   "ridge": 28.243,
+   "ground": 22.41,
+   "sill": 22.547,
+   "boundary": "board",
+   "wall": [
+    -1.965,
+    5.398,
+    1.153
+   ]
+  }
+ },
+ "way/808540804": {
+  "title": "7 Bloomsbury Walk",
+  "url": "https://www.rightmove.co.uk/house-prices/details/df98da37-8abc-465a-bde5-b50596df237c",
+  "secondary": "https://media.rightmove.co.uk/dir/property-photo/9b5cd0328/128659652/9b5cd0328c24fe2b92260d43c4a059d9_max_296x197.jpg",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 7, Bloomsbury Walk, Southampton SO19 9GB",
+  "sha256": "7947b4d54b8d27332ad7c4a9337d0d089eb806c5cd037af52f5d27d73e507942",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/9b5cd0328/128659652/9b5cd0328c24fe2b92260d43c4a059d9_max_476x317.jpg",
+  "scope": "direct",
+  "face": "East",
+  "eye": [
+   1164.808,
+   -168.613,
+   23.502
+  ],
+  "target": [
+   1154.1,
+   -164.94,
+   25.041
+  ],
+  "fov": 75,
+  "observed": "Arched dark double door, oriel, stained top lights in two-level bow, pale upper storey, gable, chimney, tiled hip, small skylight. Hedges frame gravel parking. EA survey spans 50 samples, median 29.70 m ODN.",
+  "change": "Build 10.38 m surveyed span with red walls and stacked bow, arch and suspended oriel. Set roof peak at 31.25 m ODN.",
+  "unknown": "Kerb-side hedge shortened for vehicle clearance. Openings, rear trim, paths and planting estimated where unseen.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1153.04,
+    -168.82
+   ],
+   "b": [
+    1155.36,
+    -160.33
+   ],
+   "number": "7",
+   "style": "oriel",
+   "colour": "red",
+   "door": -1,
+   "eave": 27.854,
+   "ridge": 31.248,
+   "ground": 21.62,
+   "sill": 21.767,
+   "boundary": "wall"
+  }
+ },
+ "way/808540803": {
+  "title": "8 Bloomsbury Walk",
+  "url": "https://www.rightmove.co.uk/house-prices/details/df98da37-8abc-465a-bde5-b50596df237c",
+  "secondary": "https://media.rightmove.co.uk/dir/property-photo/9b5cd0328/128659652/9b5cd0328c24fe2b92260d43c4a059d9_max_476x317.jpg",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 7, Bloomsbury Walk, Southampton SO19 9GB",
+  "sha256": "e579c8afba0facdbc5b970603cf5dd07e6df203d67545ea0060ebd7d6d711a59",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/28497ec0d/128659652/28497ec0d302899a5a2f71838fdc3734_max_476x317.jpg",
+  "scope": "plan",
+  "face": "East",
+  "eye": [
+   1166.94,
+   -186.453,
+   23.422
+  ],
+  "target": [
+   1151.2,
+   -182.512,
+   23.832
+  ],
+  "fov": 75,
+  "observed": "Broad low footprint with projecting central section. Tile roof visible from garden at No 7 used as a local reference only. EA survey spans 92 samples, median 25.70 m ODN.",
+  "change": "Build 15.58 m surveyed span with brown walls and tiled hip and measured lower annex. Set roof peak at 26.86 m ODN.",
+  "unknown": "Plot-specific frontage inferred from street comparator. Openings, rear trim, paths and planting estimated where unseen.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1150.97,
+    -183.36
+   ],
+   "b": [
+    1152.6,
+    -177.34
+   ],
+   "number": "8",
+   "style": "low",
+   "colour": "brown",
+   "door": -1,
+   "eave": 24.141,
+   "ridge": 26.864,
+   "ground": 21.34,
+   "sill": 21.537,
+   "boundary": "wall"
+  }
+ },
+ "way/808801682": {
+  "title": "5 Obelisk Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/c9b9004c-108f-46bb-87be-9a18c666785d",
+  "secondary": "https://media.rightmove.co.uk/dir/property-photo/7bc8fa816/53308843/7bc8fa816aaa3c49cf3ab68028e5e176_max_476x317.jpg",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 6, Bloomsbury Walk, Southampton SO19 9GB",
+  "sha256": "fb04145e2eb0127c701b413cc7e1c019f99578f93da2f91f8beed701871e7026",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/51b8452c3/108782309/51b8452c3dec967e0161f5ca05d68c9f_max_476x317.jpeg",
+  "scope": "direct",
+  "face": "East",
+  "eye": [
+   1190.643,
+   -127.866,
+   24.372
+  ],
+  "target": [
+   1179.374,
+   -132.749,
+   25.741
+  ],
+  "fov": 75,
+  "observed": "Red flank with small low window, varied brick repairs and two stacks adjoining the garden of No 6. Paired lane view shows pale return, white window sills and privacy wall. EA survey spans 17 samples, median 28.98 m ODN.",
+  "change": "Build 5.04 m surveyed span with red walls and two stacks, service light and red brickwork. Set roof peak at 29.73 m ODN.",
+  "unknown": "Oblique or partial view of adjacent property, unseen parts estimated. Entry estimated, primary evidence concerns masonry flank. Openings, rear trim, paths and planting estimated where unseen.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1181.35,
+    -138.51
+   ],
+   "b": [
+    1182.73,
+    -133.69
+   ],
+   "number": "5O",
+   "style": "end",
+   "colour": "red",
+   "door": 1,
+   "eave": 28.066,
+   "ridge": 29.734,
+   "ground": 22.32,
+   "sill": 22.517,
+   "boundary": "wall"
+  }
+ }
+}
