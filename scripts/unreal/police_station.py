@@ -10,7 +10,8 @@ from itertools import pairwise
 import numpy as np
 import shapely as sh
 from precinct_north import logo, panel, rod
-from precinct_walk import paving
+from station_forecourt import ANGLE, ORIGIN
+from station_forecourt import build as forecourt
 
 SHELL = (218, 213, 201)
 REVEAL = (183, 177, 166)
@@ -101,6 +102,40 @@ def office(m):
         m.angles.pop()
 
 
+# Read left-to-right from Geograph 2293418. B = bronze, G = glass.
+# Top three courses are visible. Repeat their cadence below the tree line.
+BAYS = [
+    "BGG BGG G BGG G BG BGG G BGG BG BGG G BGG",
+    "GGB G GGB BG BGG BGG G BG GGB G GGB BGG BG",
+    "BGG BG BGG BGG G GGB BG GGB BG BGG G BGG BG",
+]
+
+
+def ribbon(m, j):
+    groups = BAYS[(5 - j) % 3].split()
+    # Anchor the first and last jambs to the oblique photograph.
+    z = 10.27 + j * 3.815
+    pier = 0.60
+    module = (47.57 - (len(groups) - 1) * pier) / sum(map(len, groups))
+    x = -23.28
+    for group in groups:
+        w = len(group) * module
+        panel(m, x + w / 2, 0.039, z, w, 3.235, (36, 41, 43))
+        for edge in (x, x + w):
+            m.box(edge, -0.098, z - 0.04, 0.074, 0.18, 3.31, SHELL, "plain")
+        m.box(x + w / 2, -0.097, z + 3.234, w, 0.19, 0.06, REVEAL, "plain")
+        m.box(x + w / 2, -0.12, z - 0.035, w, 0.237, 0.068, ALLOY, "paint")
+        for k, kind in enumerate(group):
+            u = x + (k + 0.5) * module
+            if kind == "B":
+                panel(m, u, 0.074, z + 0.048, module - 0.056, 3.135, BRONZE, "paint")
+                for offset in (-0.32, 0, 0.32):
+                    panel(m, u + offset, 0.077, z + 0.048, 0.019, 3.135, (69, 42, 34))
+            else:
+                panel(m, u, 0.066, z + 0.065, module - 0.082, 3.105, GLASS, "glass")
+        x += w + pier
+
+
 def cladding(m, street):
     # Narrow joints between off-white large-format rainscreen panels.
     for j in range(28):
@@ -110,53 +145,15 @@ def cladding(m, street):
             panel(m, x, 0.016, z, 0.017, 0.95, REVEAL)
     if street:
         # Drip edge and narrow recessed lights under the overhang.
+        for k in range(10):
+            panel(m, -22.0 + 4.96 * k, -0.116, 8.15, 1.53, 0.37, GLASS, "glass")
         for k in range(30):
-            panel(m, -27.4 + 1.8 * k, -0.116, 9.18, 1.73, 0.67, GLASS, "glass")
+            panel(m, -27.4 + 1.8 * k, -0.116, 9.68, 1.73, 0.34, GLASS, "glass")
         m.box(-1, -0.01, 10.13, 56.9, 0.24, 0.104, ALLOY, "paint")
     for j in range(6):
         z = SILL + j * PITCH
         if street:
-            # Groups of tall dark panes with offset bronze end panels.
-            groups = [3, 3, 1, 3, 1, 1, 3, 1, 3, 3, 1, 3, 1, 3]
-            shift = j % 3
-            groups = groups[shift:] + groups[:shift]
-            pitch = 49.2 / sum(groups)
-            x = -24.24
-            for i, n in enumerate(groups):
-                w = n * pitch - 0.53
-                u = x + 0.265
-                panel(m, u + w / 2, 0.04, z + 0.09, w, 3.35, (45, 45, 44))
-                for v in (u, u + w):
-                    m.box(v, -0.085, z + 0.08, 0.082, 0.177, 3.38, SHELL, "plain")
-                gap = 0.09
-                if n == 3:
-                    left = (i + j) % 3 != 0
-                    panel(
-                        m,
-                        u + (0.63 if left else w - 0.63),
-                        0.06,
-                        z + 0.16,
-                        1.19,
-                        3.21,
-                        BRONZE,
-                        "paint",
-                    )
-                    if left:
-                        u += 1.23
-                    w -= 1.23
-                for k in range(1 if n == 1 else 2):
-                    width = w if n == 1 else w / 2
-                    panel(
-                        m,
-                        u + (k + 0.5) * width,
-                        0.064,
-                        z + 0.18,
-                        width - gap,
-                        3.15,
-                        GLASS,
-                        "glass",
-                    )
-                x += pitch * n
+            ribbon(m, j)
         else:
             for start, end, height, offset in [
                 (-28, -1, 1.47, 1.02),
@@ -179,15 +176,17 @@ def cladding(m, street):
                         GLASS,
                         "glass",
                     )
-        for x, w in [(0.36, 49.32)] if street else [(-14.5, 27)]:
-            m.box(
-                x, -0.09, z + 0.1 if street else z + 1, w, 0.16, 0.065, ALLOY, "paint"
-            )
+        if not street:
+            m.box(-14.5, -0.09, z + 1, 27, 0.16, 0.065, ALLOY, "paint")
 
 
 def screen(m, entrance):
     depth = 4.26 if entrance else 2.64
     for s in (-1, 1):
+        m.angles.append((s * math.pi / 2, -s * 7.92, 0))
+        for h in np.arange(10.2, 36, 0.95):
+            panel(m, -s * depth / 2, 0.013, h, depth, 0.936, (206, 194, 172))
+        m.angles.pop()
         panel(m, s * 8.32, depth + 0.01, 10.2, 0.8, 26.7, SHELL)
     # Continuous curtain wall. Five double-width bays, the fins offset
     # by half a bay on alternate storeys and carried on projecting arms.
@@ -196,24 +195,36 @@ def screen(m, entrance):
         for i in range(10):
             u = (i - 4.5) * 1.58
             panel(m, u, 0.055, z, 1.57, PITCH, (44, 99, 104), "jade")
+            panel(m, u, 0.062, z + 0.31, 1.564, 0.078, (116, 131, 129), "paint")
             m.box(u - 0.79, -0.08, z, 0.06, 0.094, PITCH, METAL, "paint")
         m.box(0, -0.1, z, 15.81, 0.17, 0.12, METAL, "paint")
         if j == 1:
-            panel(m, 0, 0.064, z + 0.18, 15.79, 1.24, (42, 68, 71), "plain")
+            panel(m, 0, 0.064, z + 0.15, 15.79, 1.79, (36, 56, 50), "plain")
+            panel(m, 0, 0.069, z + 1.89, 15.79, 0.09, METAL, "paint")
             for x in [-5.5, -2.2, 1.1, 4.4, 6.2]:
-                m.box(x, -0.104, z + 0.25, 0.54, 0.06, 0.62, (136, 57, 43), "paint")
+                m.box(x, -0.104, z + 0.29, 0.52, 0.06, 0.56, (164, 50, 33), "paint")
+            for k in range(11):
+                m.box((k - 5) * 1.58, -0.144, z, 0.053, 0.12, 2.1, METAL, "paint")
+            panel(m, 0, 0.216, z + 0.2, 15.78, 1.74, GLASS, "pane")
         m.box(0, -0.105, z + 0.44, 15.8, 0.065, 0.05, ALLOY, "paint")
         for k in range(1 + j % 2, 10, 2):
             x = (k - 5) * 1.58
             if entrance and j == 0 and x > -0.8:
                 continue
-            m.box(x, -0.73, z + 0.16, 0.105, 1.28, 3.49, FIRE, "paint")
-            m.box(x - 0.067, -1.47, z + 0.13, 0.165, 0.13, 3.58, BRONZE, "paint")
+            m.box(x, -0.49, z + 0.16, 0.078, 0.76, 3.49, FIRE, "paint")
+            m.box(x - 0.048, -0.94, z + 0.13, 0.097, 0.10, 3.58, BRONZE, "paint")
+            m.box(x + 0.042, -0.956, z + 0.08, 0.043, 0.111, 3.74, ALLOY, "paint")
+            m.box(x - 0.624, -0.947, z + 0.12, 0.035, 0.048, 3.57, METAL, "paint")
             for h in [0.14, 3.65]:
-                m.box(x, -0.87, z + h, 0.082, 1.6, 0.078, ALLOY, "paint")
-                m.box(x - 0.32, -1.46, z + h, 0.7, 0.075, 0.065, METAL, "paint")
+                m.box(x, -0.56, z + h, 0.062, 1.06, 0.078, ALLOY, "paint")
+                m.box(x - 0.32, -0.96, z + h, 0.70, 0.058, 0.044, METAL, "paint")
             for h in np.arange(0.29, 3.6, 0.165):
-                panel(m, x - 0.35, 1.448, z + h, 0.55, 0.048, (84, 102, 109), "paint")
+                panel(m, x - 0.35, 0.937, z + h, 0.55, 0.046, (84, 102, 109), "paint")
+    for side in (-1, 1):
+        for h in np.arange(11.14, 36.65, 0.95):
+            panel(m, side * 8.32, depth + 0.016, h, 0.8, 0.012, REVEAL)
+    # Silver roof flashing and narrow glazing cap.
+    m.box(0, -0.095, 32.97, 15.83, 0.15, 0.08, REVEAL, "paint")
     m.box(0, -0.06, 33.26, 15.8, 0.15, 0.16, ALLOY, "paint")
 
 
@@ -223,44 +234,50 @@ def approach(m):
     m.box(0, 0.92, 2.8, 17.33, 4.4, 4.35, BRICK, "brick")
     m.box(0, -2.305, 2.95, 17.22, 4.93, 4.02, BRICK, "brick")
     m.box(0, -2.305, 6.97, 17.25, 4.93, 0.08, SHELL, "stone")
-    for x, w in [(-4.89, 7.55), (8.08, 1.18)]:
+    for x, w in [(-4.39, 8.55), (8.08, 1.18)]:
         m.box(x, 1.46, 7.05, w, 3.15, 3.15, BRICK, "brick")
         m.box(x, 1.46, 10.16, w + 0.08, 3.21, 0.1, METAL, "paint")
     # Two nested surrounds, recessed shopfront, and dark door reveals.
-    m.box(3.33, 2.72, 7.05, 9.21, 0.72, 7.51, (46, 74, 67), "paint")
+    m.box(3.86, 2.72, 7.05, 8.31, 0.72, 6.29, (46, 74, 67), "paint")
     for i in range(6):
-        m.box(0.05 + i * 1.31, 1.94, 7.05, 0.11, 0.16, 7.36, (96, 115, 107), "paint")
-    m.box(3.33, 1.71, 11.42, 8.87, 1.36, 0.24, ALLOY, "paint")
+        m.box(0.72 + i * 1.21, 1.94, 7.05, 0.11, 0.16, 6.31, (96, 115, 107), "paint")
+    m.box(3.86, 1.71, 11.02, 8.02, 1.36, 0.24, ALLOY, "paint")
     for x in (0.8, 2.5, 4.2, 5.9):
-        m.box(x, 1.63, 10.96, 0.29, 0.29, 0.09, SHELL, "paint")
-        rod(m, (x, 1.63, 11.04), (x, 1.63, 11.45), 0.015)
+        m.box(x, 1.63, 10.6, 0.29, 0.29, 0.09, SHELL, "paint")
+        rod(m, (x, 1.63, 10.69), (x, 1.63, 11.05), 0.015)
 
     for i in range(8):
         for j in range(3):
             panel(
                 m,
-                -0.57 + i * 1.106,
+                0.48 + i * 0.968,
                 -0.99,
-                7.09 + 2.39 * j,
-                1.06,
-                2.33,
+                7.09 + 2.04 * j,
+                0.94,
+                2.0,
                 GLASS,
                 "pane",
             )
-    for x in (-1.06, 7.72):
-        m.box(x, 0.29, 7.05, 0.49, 2.42, 7.39, SHELL, "plain")
-    m.box(3.33, 0.29, 14.44, 9.27, 2.42, 0.47, SHELL, "plain")
-    for x in (1.48, 5.18):
-        m.box(x, 0.12, 7.05, 0.25, 2.04, 2.76, SHELL, "plain")
-    m.box(3.33, 0.12, 9.81, 3.95, 2.04, 0.29, SHELL, "plain")
+    for x in (-0.19, 7.92):
+        m.box(x, 0.29, 7.05, 0.45, 2.42, 6.22, SHELL, "plain")
+    m.box(3.865, 0.29, 13.27, 8.56, 2.42, 0.42, SHELL, "plain")
+    for x in (2.73, 6.43):
+        m.box(x, 0.12, 7.05, 0.25, 2.04, 2.38, SHELL, "plain")
+    m.box(4.58, 0.12, 9.43, 3.95, 2.04, 0.29, SHELL, "plain")
     for i in range(4):
-        panel(m, 2.085 + i * 0.83, 0.19, 7.09, 0.78, 2.64, GLASS, "glass")
-    for x in [3.24, 3.42]:
+        panel(m, 3.335 + i * 0.83, 0.19, 7.09, 0.78, 2.29, GLASS, "glass")
+    for k in range(5):
+        m.box(2.92 + 0.83 * k, -0.23, 7.06, 0.058, 0.09, 2.4, ALLOY, "paint")
+    for k in range(16):
+        panel(m, 3.04 + k * 0.204, 0.255, 8.31, 0.069, 0.072, SHELL, "paint")
+    for x in (1.18, 7.23):
+        m.box(x, 0.87, 7.08, 0.13, 0.16, 5.87, METAL, "paint")
+    for x in [4.49, 4.67]:
         rod(m, (x, -0.26, 7.95), (x, -0.26, 8.63), 0.024)
     for i in range(9):
-        m.box(-1.12 + i * 1.106, 0.966, 7.05, 0.064, 0.108, 7.31, METAL, "paint")
-    for z in (9.46, 11.86, 13.91):
-        m.box(3.3, 0.966, z, 8.82, 0.113, 0.089, METAL, "paint")
+        m.box(-0.004 + i * 0.968, 0.966, 7.05, 0.064, 0.108, 6.18, METAL, "paint")
+    for z in (9.12, 11.17, 12.91):
+        m.box(3.86, 0.966, z, 7.86, 0.113, 0.089, METAL, "paint")
     m.angles.pop()
     m.angles.append((math.pi / 2, 30.98, -2.58))
     # 18 risers with an intermediate landing. Lowest courses bed into
@@ -270,9 +287,18 @@ def approach(m):
         d = 1.25 + i * 0.296 + (0.536 if i >= 9 else 0)
         run = 0.832 if i == 8 else 0.296
         top = 7.05 - (i + 1) * 0.153
-        m.box(-0.58, -d - run / 2, 3.35, 15.55, run, top - 3.35, SHELL, "stone")
+        right = min(10.21, 4.83 + 0.318 * i)
+        center, width = (right - 8.35) / 2, right + 8.35
+        m.box(center, -d - run / 2, 3.35, width, run, top - 3.35, SHELL, "stone")
         m.box(
-            -0.58, -d - run + 0.026, top - 0.017, 15.54, 0.061, 0.019, REVEAL, "plain"
+            center,
+            -d - run + 0.026,
+            top - 0.017,
+            width - 0.012,
+            0.061,
+            0.019,
+            REVEAL,
+            "plain",
         )
         treads.append((d, top))
     for i, width in enumerate((12.4, 6.1)):
@@ -286,7 +312,7 @@ def approach(m):
             SHELL,
             "stone",
         )
-    for x in [-8.09, -4.13, -0.17, 3.79, 7.02]:
+    for x in [-8.09, -4.13, -0.17, 3.58]:
         for i, j in [(0, 8), (9, 17)]:
 
             def hand(k, x=x):
@@ -298,46 +324,46 @@ def approach(m):
                 rod(m, (u, v, h - 1.06), (u, v, h), 0.026)
             rod(m, hand(i), hand(j), 0.033)
         rod(m, hand(8), hand(9), 0.033)
-    m.box(-8.83, -2.55, 2.98, 1.04, 12.38, 6.82, BRICK, "brick")
-    m.box(-7.83, -8.65, 3.58, 3.04, 0.33, 6.22, BRICK, "brick")
-    m.box(-7.83, -8.65, 9.8, 3.13, 0.46, 0.095, METAL, "paint")
-    m.box(-7.83, -8.86, 8.34, 2.98, 0.13, 1.02, (32, 46, 90), "paint")
+    for side in (-1, 1):
+        for row in (0, 1):
+            for i in range(13):
+                m.box(
+                    side * 3.09 + (i - 6) * 0.15,
+                    -4.17 - row * 0.17,
+                    5.674,
+                    0.06,
+                    0.068,
+                    0.013,
+                    (134, 128, 118),
+                    "plain",
+                )
+    for x in (-1.91, 3.95):
+        m.box(x, -6.92, 4.29, 0.165, 0.146, 3.42, ALLOY, "paint")
+        panel(m, x, 7.004, 4.52, 0.062, 2.98, (78, 86, 88), "paint")
+    m.box(-8.83, -2.55, 2.98, 1.04, 12.38, 6.47, BRICK, "brick")
+    m.box(-7.46, -8.65, 3.58, 4.58, 0.33, 5.87, BRICK, "brick")
+    m.box(-7.46, -8.65, 9.45, 4.64, 0.46, 0.095, METAL, "paint")
+    m.box(-6.99, -8.86, 7.99, 3.47, 0.13, 1.02, (21, 31, 64), "paint")
     for text, z, w, h in [
-        ("SOUTHAMPTON CENTRAL", 9.04, 2.43, 0.27),
-        ("POLICE STATION", 8.65, 2.47, 0.45),
+        ("SOUTHAMPTON CENTRAL", 8.69, 2.86, 0.27),
+        ("POLICE STATION", 8.30, 2.82, 0.45),
     ]:
-        logo(m, text, -7.61, 8.94, z, w, h, (245, 245, 239), None)
+        logo(m, text, -6.71, 8.94, z, w, h, (245, 245, 239), None)
     for i in range(8):
         a = i * math.pi / 8
         rod(
             m,
-            (-9.02 - 0.197 * math.cos(a), -8.95, 8.86 - 0.25 * math.sin(a)),
-            (-9.02 + 0.197 * math.cos(a), -8.95, 8.86 + 0.25 * math.sin(a)),
+            (-8.36 - 0.197 * math.cos(a), -8.95, 8.51 - 0.25 * math.sin(a)),
+            (-8.36 + 0.197 * math.cos(a), -8.95, 8.51 + 0.25 * math.sin(a)),
             0.019,
         )
-    # The low brick wall runs to the right of the stair.
-    m.box(7.92, -1.76, 3.35, 1.39, 10.75, 3.74, BRICK, "brick")
-    m.box(7.92, -1.76, 7.09, 1.43, 10.78, 0.085, ALLOY, "paint")
-    for d in np.linspace(-3.55, 7.1, 9):
-        rod(m, (7.86, -d, 7.13), (7.86, -d, 8.04), 0.025)
-    rod(m, (7.86, 3.55, 8.04), (7.86, -7.1, 8.04), 0.039)
-    # Stainless posts on the paved apron, set back from the traffic grid.
-    a, x0, y0 = m.angles[1]
-    for u in (-5.85, -3.88, -1.91, 0.06, 2.03, 4, 5.97):
-        x, y = 39.26 - 0.13 * u, u - 2.58
-        z = paving(
-            x0 + x * math.cos(a) - y * math.sin(a),
-            y0 + x * math.sin(a) + y * math.cos(a),
-        )
-        v = 30.98 - x
-        rod(m, (u, v, z - 0.17), (u, v, z + 0.92), 0.064, ALLOY, 10)
-        rod(m, (u, v, z + 0.77), (u, v, z + 0.829), 0.067, METAL, 10)
     m.angles.pop()
 
 
 def build(m):
-    m.angles.append((math.radians(-32.68), -1821.76, 1212.91))
+    m.angles.append((math.radians(ANGLE), *ORIGIN))
     podium(m)
     office(m)
     approach(m)
+    forecourt(m)
     m.angles.pop()

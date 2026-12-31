@@ -28,6 +28,8 @@ study = arg("Study", "empress")
 dest = cf.DATA.parents[2] / "runs" / study
 if study in ("centre", "portrait") and "-CFAngles" in cmd:
     dest = dest / "angles"
+if study == "station":
+    dest = dest / "fit"
 out = dest / level
 if study in ("portrait", "grove", "precinct", "tower", "station"):
     study = "benchmark"  # Share exposure, capture timing and scene inventory.

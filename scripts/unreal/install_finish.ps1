@@ -29,6 +29,10 @@ if($Level -like 'SurveyPrecinct*' -or $Level -like 'SurveyTower*' -or $Level -li
             $study='station'
             $parents+='SurveyTower02'
             $expected=15
+            if($Level -ne 'SurveyStation04'){
+                $expected=16
+                $views=11
+            }
         }
     }
 }

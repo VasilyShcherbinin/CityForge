@@ -67,6 +67,19 @@ def jade():
     return g.done()
 
 
+def station_glass():
+    # Blue-grey solar control glass on the police station end screens.
+    g = Graph(root, "screen", "M_PS_")
+    g.output(
+        mp.MP_BASE_COLOR,
+        g.node("Constant3Vector", constant=ue.LinearColor(0.074, 0.145, 0.171, 1)),
+    )
+    g.scalar(mp.MP_ROUGHNESS, 0.235)
+    g.scalar(mp.MP_METALLIC, 0.09)
+    g.scalar(mp.MP_SPECULAR, 0.49)
+    return g.done()
+
+
 def sail():
     # Diffuse light transmitted by the fine tensile fabric under the canopy.
     g = Graph(root, "sail", "M_W_")
@@ -117,11 +130,7 @@ def build():
             if role == "sail":
                 mat = sail()
             elif role == "jade":
-                mat = (
-                    actors["SM_W_jade"].static_mesh_component.get_material(0)
-                    if station
-                    else jade()
-                )
+                mat = station_glass() if station else jade()
             elif role in ("lamp", "pane", "room"):
                 mat = actors["SM_P_" + role].static_mesh_component.get_material(0)
             else:
@@ -140,7 +149,7 @@ def build():
         raise RuntimeError(level)
     content = project / "Content/CityForge"
     shutil.copyfile(
-        (content / base if station else src if tower else out) / "ground.bin",
+        (src if tower or station else out) / "ground.bin",
         content / level / "ground.bin",
     )
     dest = out / level

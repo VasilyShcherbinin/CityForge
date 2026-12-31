@@ -10,10 +10,15 @@ if($study -notin @('precinct','tower','station')){
 }
 if($study -in @('precinct','tower','station')){
     $views=if($study -in @('tower','station')){8}else{24}
+    $gallery="$repo/runs/$study/index.html"
+    if($study -eq 'station' -and $Level -ne 'SurveyStation04'){
+        $views=11
+        $gallery="$repo/runs/station/fit/index.html"
+    }
     $audit=Get-Content "$repo/runs/quality/$Level/audit.json" -Raw -Encoding UTF8 | ConvertFrom-Json
     if ($report.level -ne $Level -or $report.views.Count -ne $views -or $audit.version -ne $Level -or
         $audit.buildings.Count -ne 4978 -or $audit.overlays.$study -ne (Get-FileHash "$folder/verified.json").Hash -or
-        !(Test-Path "$repo/runs/$study/index.html") -or !(Test-Path "$repo/runs/precinct/photos.html")){throw 'Verify the local landmark review first'}
+        !(Test-Path $gallery) -or ($study -ne 'station' -and !(Test-Path "$repo/runs/precinct/photos.html"))){throw 'Verify the local landmark review first'}
 }elseif($study -eq 'centre'){
     if ($report.level -ne $Level -or $report.views.Count -ne $views6 -or $review.level -ne $Level -or $review.rows.Count -ne 246){throw 'Verify the City Centre review first'}
 }elseif($report.level -ne $Level -or $report.views.Count -ne 357 -or $review.level -ne $Level -or $review.records.Count -ne 324){throw 'Verify the review first'}

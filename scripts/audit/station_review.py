@@ -1,6 +1,7 @@
 """Check the installed geometry against the source, the survey and the parent UE captures."""
 
 import argparse
+import hashlib
 import json
 import re
 import sys
@@ -14,10 +15,15 @@ from portrait_review import require
 from realm_review import captures
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "unreal"))
+import shapely as sh
 from exclude_union import array
+from station_forecourt import LAMP, POSTS, TREES, placed
+from station_ground import update
 
 OUT = Path("runs/station")
 BASE = "SurveyTower02"
+PRIOR = "SurveyStation04"
+FIT = OUT / "fit"
 CONTENT = PROJECT / "Content/CityForge"
 SRC = PROJECT / "Saved/Station"
 
@@ -67,33 +73,30 @@ def survey():
 
 
 def audit(level, stats):
-    data = read(Path("runs/quality") / BASE / "audit.json")
-    require(data["version"] == BASE and len(data["buildings"]) == 4978, "Audit parent")
+    data = read(Path("runs/quality") / PRIOR / "audit.json")
+    require(data["version"] == PRIOR and len(data["buildings"]) == 4978, "Audit parent")
     (row,) = [r for r in data["buildings"] if r["id"] == ID]
     require(
-        row["grade"] == "C"
-        and all(
-            row["revision"]["revised"][k] == stats["before"][k]
-            for k in ("hits", "median_abs_m", "mean_abs_m", "abs_quantiles_m")
-        ),
-        "Station baseline",
+        row["grade"] == "B"
+        and row["revision"]["revised"]
+        == read(OUT / PRIOR / "verified.json")["survey"]["after"],
+        "Prior station review",
     )
-    data["overlays"]["station"] = digest(OUT / level / "verified.json")
     data["version"] = level
-    row["comparison"] = "../../station/index.html#Entrance"
-    row["grade"] = "B"
-    row["tags"].remove("generic")
+    data["overlays"]["station"] = digest(OUT / level / "verified.json")
+    row["comparison"] = "../../station/fit/index.html#Facey"
+    row["grade"] = "P"
     row["reason"] = (
-        "Recognisable by the projecting pale frame, alternating screen fins, dark bronze window groups and stepped brick approach."
+        "Photographically Matched for the public entrance in March 2011. See the Facey view and the junction check."
     )
     row["reference"].update(
-        secondary="https://www.geograph.org.uk/photo/2293418",
-        change="Six rows of windows on the long elevation, contrasting strip windows on the return and a recessed entrance behind the brick sign.",
-        unknown="West end, roof equipment, lettering, exact bay spacing and stair dimensions remain approximate.",
+        secondary="https://www.geograph.org.uk/photo/2293406",
+        change="The open crown, six glazing courses, offset fins, pale entrance surrounds, brick sign, steps and sloping return are compared with Peter Facey's entrance photograph.",
+        unknown="The west end and concealed parts of the side elevations are inferred. The street layout, planting, glazing colour and sign artwork still vary from the photograph.",
     )
     row["revision"]["revised"] = stats["after"]
     row["extras"].append(
-        f"Station study at {level}. Median absolute roof difference {stats['after']['median_abs_m']:.2f} m. {stats['after']['over_3m']} of 4033 shared points still differ by over 3 m. Four more fall on the paved approach outside the new mesh."
+        f"Public entrance study at {level}. Median roof difference {stats['after']['median_abs_m']:.2f} m, with {stats['after']['over_3m']} of 4033 samples over 3 m. Four points on the approach remain outside the mesh."
     )
     quality.write(data, Path("runs/quality") / level)
 
@@ -104,30 +107,47 @@ def check_apron(triangles, ground):
     p = triangles.reshape(-1, 3)
     a = np.deg2rad(-32.68)
     local_x = (p[:, 0] + 1821.76) * np.cos(a) + (p[:, 1] - 1212.91) * np.sin(a)
-    x, y, _ = p[local_x > 33].T
+    # Test ground contacts, excluding flush tree grilles, twigs and lamp heads.
+    mask = (local_x > 33) & (p[:, 2] < 7.2)
+    for point in TREES:
+        x, y = placed(sh.Point(point)).coords[0]
+        mask &= np.hypot(p[:, 0] - x, p[:, 1] - y) > 0.96
+    x, y, _ = p[mask].T
     grid = np.frombuffer(ground, "u1", 4120 * 6880).reshape(4120, 6880)
     i, j = ((1600 - y) * 2).astype(int), ((2240 + x) * 2).astype(int)
     require(len(x) > 100 and np.all(grid[i, j] == 1), "Check apron clearance")
+    for point in [*TREES, LAMP, *POSTS]:
+        u, v = placed(sh.Point(point)).coords[0]
+        require(grid[int((1600 - v) * 2), int((2240 + u) * 2)] == 1, point)
     return len(x)
 
 
-def check(level):
+def check(level, publish=False):
     require(re.fullmatch("SurveyStation[A-Za-z0-9]+", level), level)
     dest = OUT / level
     folder = CONTENT / level
     old = read(OUT / BASE / "surfaces.json")
     require(old == read(Path("runs/tower") / BASE / "surfaces.json"), "Wrong parent")
-    new = read(dest / "surfaces.json")
+    new = read(FIT / level / "surfaces.json")
     changes = read(dest / "expected.json")
     require(
         old | changes == new and len(changes) == 13 and len(new) == len(old) + 7,
         "Reopened map",
     )
     for field in ("instances.json", "trees.json", "sky.json"):
-        require(read(OUT / BASE / field) == read(dest / field), field)
-    parent = (CONTENT / BASE / "ground.bin").read_bytes()
+        require(read(OUT / BASE / field) == read(FIT / level / field), field)
+    previous = read(FIT / PRIOR / "surfaces.json")
+    require(
+        previous == read(OUT / PRIOR / "surfaces.json")
+        and previous | changes == new
+        and previous.keys() == new.keys(),
+        "Unexpected change outside station",
+    )
+    for field in ("instances.json", "trees.json", "sky.json"):
+        require(read(FIT / PRIOR / field) == read(FIT / level / field), field)
+    parent = (CONTENT / PRIOR / "ground.bin").read_bytes()
     ground = (folder / "ground.bin").read_bytes()
-    require(ground == parent, "Ground differs")
+    require(ground == update(parent), "Ground differs")
     manifest = read(dest / "manifest.json")
     require(manifest == read(SRC / "manifest.json"), "Wrong staging")
     inventory = {f"L_{level}.umap", "ground.bin"}
@@ -152,6 +172,9 @@ def check(level):
                 item["role"], "SM_CF_Centre_" + item["role"]
             )
             material = old[actor][1]
+            if item["role"] == "jade":
+                material = f"/Game/CityForge/{level}/Materials/M_PS_screen.M_PS_screen"
+                inventory.add("Materials/M_PS_screen.uasset")
             added += item["triangles"]
             tris.append(array(path.read_bytes(), "Vertices").reshape(-1, 3, 3) / 100)
         require(changes[name] == [path.stem, material, item["triangles"]], name)
@@ -167,8 +190,11 @@ def check(level):
         for p in sorted(folder.rglob("*"))
         if p.is_file()
     ]
-    require(len(files) == 15 and {f["name"] for f in files} == inventory, "Files")
-    views = captures(OUT, BASE, level, count=8, scale=2)
+    require(len(files) == 16 and {f["name"] for f in files} == inventory, "Files")
+    views = captures(FIT, PRIOR, level, count=11, scale=2)
+    evidence = read(Path("studies/west/station-photos.json"))
+    for ref in evidence:
+        require(digest(OUT / "refs" / ref["file"]) == ref["sha256"], ref["file"])
     stats = survey()
     summary = {
         "level": level,
@@ -176,21 +202,48 @@ def check(level):
         "views": views,
         "added": added,
         "removed": removed,
-        "ground_cells": 0,
+        "ground_cells": int(
+            np.count_nonzero(np.frombuffer(ground, "u1") != np.frombuffer(parent, "u1"))
+        ),
+        "photos": evidence,
         "apron_vertices": check_apron(np.concatenate(tris), ground),
         "survey": stats,
-        "poses": digest(OUT / "poses.json"),
+        "poses": digest(FIT / "poses.json"),
     }
     (dest / "verified.json").write_text(json.dumps(summary, indent=2))
     html = Path(__file__).with_name("station_review.html").read_text(encoding="utf8")
-    (OUT / "index.html").write_text(
+    (FIT / "index.html").write_text(
         html.replace("__DATA__", json.dumps(summary)), encoding="utf8"
     )
-    audit(level, stats)
+    inputs = {
+        p: hashlib.sha256(Path(p).read_bytes().replace(b"\r\n", b"\n")).hexdigest()
+        for p in [
+            "studies/west/station-photos.json",
+            "scripts/unreal/police_station.py",
+            "scripts/unreal/station_forecourt.py",
+            "scripts/unreal/station_ground.py",
+            "scripts/unreal/station_views.py",
+            "scripts/unreal/precinct_level.py",
+        ]
+    }
+    inputs["geometry"] = digest(SRC / "after.npy")
+    inputs["poses"] = summary["poses"]
+    (dest / "inputs.json").write_text(json.dumps(inputs, indent=2))
+    if publish:
+        decision = read(Path("studies/west/station-match.json"))
+        require(
+            decision["id"] == ID
+            and decision["grade"] == "P"
+            and decision["inputs"] == inputs,
+            "Review changed evidence before grading",
+        )
+        audit(level, stats)
     print(level, added, removed, stats)
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("level")
-    check(parser.parse_args().level)
+    parser.add_argument("--publish", action="store_true")
+    args = parser.parse_args()
+    check(args.level, args.publish)

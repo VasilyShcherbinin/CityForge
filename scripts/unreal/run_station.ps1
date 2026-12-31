@@ -5,7 +5,7 @@ param(
     [switch]$Recapture,[switch]$Baseline
 )
 $ErrorActionPreference='Stop'
-$base='SurveyTower02'
+$base='SurveyStation04'
 function Invoke-StationPass($Map,$Script,$Mode,$Success) {
     $python=(Resolve-Path "$PSScriptRoot/$Script.py").Path
     $log="Station-$Map-$Mode.log"
@@ -28,10 +28,12 @@ try {
         Invoke-StationPass $base compare_building before 'Building capture complete'
         return
     }
-    if (!(Test-Path 'runs/station/poses.json')){throw 'Run -Baseline before building a revision'}
+    if (!(Test-Path 'runs/station/fit/poses.json')){throw 'Run -Baseline before building a revision'}
     if (!$Recapture){
         & runs/street-venv/Scripts/python.exe scripts/unreal/station_export.py
         if ($LASTEXITCODE){throw 'Station export failed'}
+        & $py scripts/unreal/station_ground.py
+        if ($LASTEXITCODE){throw 'Station ground failed'}
         Invoke-StationPass $Level precinct_level build "Station saved $Level"
     }
     Invoke-StationPass $Level compare_building after 'Building capture complete'
