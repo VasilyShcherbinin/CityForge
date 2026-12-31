@@ -1,0 +1,1815 @@
+{
+ "way/809957113": {
+  "title": "1 Oak Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/cfe30b9b-fcf4-4ffd-894d-b081a56a3c4e",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/51d69ee1-6b4f-4a5f-a48a-3a833b0fbe9a",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 1, Oak Road, Southampton SO19 9BQ",
+  "sha256": "7830f6658d22fadcae56766e93bb6fd1c660c2b2e3ae37df4a979336bdcade82",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/2e86eb01f/46649338/2e86eb01f7ad0fa245399df0ac94dd73_max_296x197.jpg",
+  "scope": "direct",
+  "face": "East",
+  "eye": [
+   1017.557,
+   32.982,
+   22.257
+  ],
+  "target": [
+   1008.22,
+   37.475,
+   23.854
+  ],
+  "fov": 74,
+  "observed": "Red left member, wide white two-level curved window, brown shared hip and high chimney. Red paved side drive. EA survey spans 30 samples, median 27.61 m ODN.",
+  "change": "Build 6.72 m surveyed span with red walls and full-height bowed casement. Set roof peak at 29.10 m ODN.",
+  "unknown": "Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1007.46,
+    35.32
+   ],
+   "b": [
+    1008.98,
+    39.63
+   ],
+   "number": "1",
+   "style": "bow",
+   "colour": "red",
+   "door": -1,
+   "boundary": "plain",
+   "split": 12.3,
+   "eave": 26.52,
+   "ridge": 29.1,
+   "rear": 26.19,
+   "ground": 20.71
+  }
+ },
+ "way/809957114": {
+  "title": "3 Oak Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/51d69ee1-6b4f-4a5f-a48a-3a833b0fbe9a",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/cfe30b9b-fcf4-4ffd-894d-b081a56a3c4e",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 3, Oak Road, Southampton SO19 9BQ",
+  "sha256": "a4ccd50053aa9a7e9dc3f07e2f97a0c514ca6bbb863a9e9e0c271becc2d4d313",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/bd512ace9/75487097/bd512ace954a5c41734288b87c2233bc_max_296x197.jpg",
+  "scope": "direct",
+  "face": "East",
+  "eye": [
+   1019.074,
+   37.28,
+   22.367
+  ],
+  "target": [
+   1009.74,
+   41.78,
+   23.924
+  ],
+  "fov": 74,
+  "observed": "Right bow with white panel, long flat flank and side entry under same brown hip. Gravel drive and iron gate. EA survey spans 21 samples, median 27.56 m ODN.",
+  "change": "Build 6.30 m surveyed span with red walls and full-height bowed casement. Set roof peak at 29.09 m ODN.",
+  "unknown": "Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1008.98,
+    39.63
+   ],
+   "b": [
+    1010.5,
+    43.93
+   ],
+   "number": "3",
+   "style": "bow",
+   "colour": "red",
+   "door": 1,
+   "boundary": "plain",
+   "split": 12.3,
+   "eave": 26.56,
+   "ridge": 29.09,
+   "rear": 26.5,
+   "ground": 20.78
+  }
+ },
+ "way/809957140": {
+  "title": "2 Oak Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/34cd349c-1d2c-4ba9-82c3-f0f99f91cbbc",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/a78189e4-f172-43e8-83d3-2d528bd065d9",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 4, Oak Road, Southampton SO19 9BR",
+  "sha256": "92e1c8bc7104a9653591cfd18773023fd7f567f020d23ab07dc0de501cbd0f31",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/7b5077785/161228663/7b5077785705b0a37d3a35382b6d7c3c_max_296x197.jpeg",
+  "scope": "plan",
+  "face": "West",
+  "eye": [
+   1006.608,
+   4.911,
+   21.707
+  ],
+  "target": [
+   1020.045,
+   -1.08,
+   23.664
+  ],
+  "fov": 84,
+  "observed": "Short wide detached footprint with shallow crown. Rectangular lights borrowed from nearby detached house. EA survey spans 19 samples, median 27.32 m ODN.",
+  "change": "Build 11.19 m surveyed span with red walls and central portico and stepped sashes. Set roof peak at 27.78 m ODN.",
+  "unknown": "Plot-specific frontage inferred from street comparator. Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1021.92,
+    4.18
+   ],
+   "b": [
+    1018.17,
+    -6.34
+   ],
+   "number": "2",
+   "style": "villa",
+   "colour": "red",
+   "door": 0,
+   "boundary": "plain",
+   "split": 5.3,
+   "eave": 26.8,
+   "ridge": 27.78,
+   "rear": 27.24,
+   "ground": 20.52
+  }
+ },
+ "way/809957139": {
+  "title": "4 Oak Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/34cd349c-1d2c-4ba9-82c3-f0f99f91cbbc",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/a78189e4-f172-43e8-83d3-2d528bd065d9",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 4, Oak Road, Southampton SO19 9BR",
+  "sha256": "92e1c8bc7104a9653591cfd18773023fd7f567f020d23ab07dc0de501cbd0f31",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/7b5077785/161228663/7b5077785705b0a37d3a35382b6d7c3c_max_296x197.jpeg",
+  "scope": "direct",
+  "face": "West",
+  "eye": [
+   1018.181,
+   27.206,
+   22.197
+  ],
+  "target": [
+   1027.975,
+   22.62,
+   24.164
+  ],
+  "fov": 74,
+  "observed": "Hipped brick house with two levels of white canted glazing on left and white glazed right lobby. Wide pavers and planted brick border. Low returns over side projection may predate outbuilding. EA survey spans 34 samples, median 27.50 m ODN.",
+  "change": "Build 10.44 m surveyed span with orange walls and two levels of canted windows. Set roof peak at 28.54 m ODN.",
+  "unknown": "Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1029.12,
+    25.93
+   ],
+   "b": [
+    1026.83,
+    19.31
+   ],
+   "number": "4",
+   "style": "square",
+   "colour": "orange",
+   "door": 1,
+   "boundary": "wall",
+   "split": 9.7,
+   "eave": 26.53,
+   "ridge": 28.54,
+   "rear": 27.56,
+   "ground": 21.02,
+   "wall": [
+    -1.268,
+    3.622,
+    2.595
+   ]
+  }
+ },
+ "way/809957134": {
+  "title": "6 Oak Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/a78189e4-f172-43e8-83d3-2d528bd065d9",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/cf74cc29-3c24-4e26-a34c-28938a3bbf4c",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 6, Oak Road, Southampton SO19 9BR",
+  "sha256": "9ac9c6b69ccd9af71d7ebe3f784d260e62fa2d542792ed215b815a5c0fa3fc1d",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/350932bc1/19280627/350932bc127b124aefad71d1ff87ca7d_max_296x197.jpg",
+  "scope": "direct",
+  "face": "West",
+  "eye": [
+   1020.276,
+   38.185,
+   22.407
+  ],
+  "target": [
+   1032.365,
+   32.71,
+   24.494
+  ],
+  "fov": 74,
+  "observed": "Yellow stock house with two tall chimneys, shallow hip, centred arch, tall outer lights and ivy above brick wall. EA survey spans 39 samples, median 28.03 m ODN.",
+  "change": "Build 10.46 m surveyed span with buff walls and central portico and stepped sashes. Set roof peak at 28.98 m ODN.",
+  "unknown": "Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1033.97,
+    37.25
+   ],
+   "b": [
+    1030.76,
+    28.17
+   ],
+   "number": "6",
+   "style": "villa",
+   "colour": "buff",
+   "door": 0,
+   "boundary": "hedge",
+   "split": 7.29,
+   "eave": 27.27,
+   "ridge": 28.98,
+   "rear": 25.0,
+   "ground": 21.35,
+   "wall": [
+    0.0,
+    4.979,
+    2.595
+   ]
+  }
+ },
+ "way/809957133": {
+  "title": "8 Oak Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/a78189e4-f172-43e8-83d3-2d528bd065d9",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/34cd349c-1d2c-4ba9-82c3-f0f99f91cbbc",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 6, Oak Road, Southampton SO19 9BR",
+  "sha256": "9ac9c6b69ccd9af71d7ebe3f784d260e62fa2d542792ed215b815a5c0fa3fc1d",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/350932bc1/19280627/350932bc127b124aefad71d1ff87ca7d_max_296x197.jpg",
+  "scope": "plan",
+  "face": "West",
+  "eye": [
+   1024.509,
+   51.549,
+   22.667
+  ],
+  "target": [
+   1036.645,
+   46.055,
+   24.754
+  ],
+  "fov": 84,
+  "observed": "Detached wide front with low rear. Sale listing headed 8 actually depicts Heather Court, so reference is neighbour. EA survey spans 59 samples, median 27.76 m ODN.",
+  "change": "Build 11.94 m surveyed span with buff walls and central portico and stepped sashes. Set roof peak at 29.17 m ODN.",
+  "unknown": "Plot-specific frontage inferred from street comparator. Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1038.26,
+    50.62
+   ],
+   "b": [
+    1035.03,
+    41.49
+   ],
+   "number": "8",
+   "style": "villa",
+   "colour": "buff",
+   "door": 0,
+   "boundary": "plain",
+   "split": 7.23,
+   "eave": 27.27,
+   "ridge": 29.17,
+   "rear": 25.59,
+   "ground": 21.61
+  }
+ },
+ "way/809957111": {
+  "title": "5 Oak Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/4a976a71-1d8f-4320-b350-025aca02e150",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/a78189e4-f172-43e8-83d3-2d528bd065d9",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 5, Oak Road, Southampton SO19 9BQ",
+  "sha256": "221578ed5b0b40242c6fb0c4a29509179bf4d03d50ae3f9f72e08b49c46b90ca",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/0398acc49/33313591/0398acc49cc739728ed7a79b60260cb7_max_476x317.jpg",
+  "scope": "direct",
+  "face": "East",
+  "eye": [
+   1021.158,
+   45.211,
+   22.507
+  ],
+  "target": [
+   1012.967,
+   53.219,
+   24.084
+  ],
+  "fov": 74,
+  "observed": "Yellow broad left residence with recessed central wing and white side portico, high stacks and low timber gate beside drive. EA survey spans 56 samples, median 28.65 m ODN.",
+  "change": "Build 9.05 m surveyed span with buff walls and setback half with side entrance. Set roof peak at 29.71 m ODN.",
+  "unknown": "Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1011.58,
+    49.05
+   ],
+   "b": [
+    1013.36,
+    54.4
+   ],
+   "number": "5",
+   "style": "coupled",
+   "colour": "buff",
+   "door": -1,
+   "boundary": "wall",
+   "split": 12.12,
+   "eave": 27.33,
+   "ridge": 29.71,
+   "rear": 28.35,
+   "ground": 20.94,
+   "wall": [
+    1.021,
+    2.915,
+    2.595
+   ]
+  }
+ },
+ "way/809957112": {
+  "title": "7 Oak Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/4a976a71-1d8f-4320-b350-025aca02e150",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/34cd349c-1d2c-4ba9-82c3-f0f99f91cbbc",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 5, Oak Road, Southampton SO19 9BQ",
+  "sha256": "221578ed5b0b40242c6fb0c4a29509179bf4d03d50ae3f9f72e08b49c46b90ca",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/0398acc49/33313591/0398acc49cc739728ed7a79b60260cb7_max_476x317.jpg",
+  "scope": "direct",
+  "face": "East",
+  "eye": [
+   1025.317,
+   57.69,
+   22.817
+  ],
+  "target": [
+   1015.911,
+   62.036,
+   24.154
+  ],
+  "fov": 74,
+  "observed": "Right stock partner behind leafy screen. Narrow upper sash above inset central recess and stepped roof. EA survey spans 49 samples, median 28.46 m ODN.",
+  "change": "Build 9.09 m surveyed span with buff walls and setback half with side entrance. Set roof peak at 29.35 m ODN.",
+  "unknown": "Oblique or partial view of adjacent property, unseen parts estimated. Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1015.51,
+    60.84
+   ],
+   "b": [
+    1017.31,
+    66.21
+   ],
+   "number": "7",
+   "style": "coupled",
+   "colour": "buff",
+   "door": 1,
+   "boundary": "hedge",
+   "split": 11.19,
+   "eave": 27.35,
+   "ridge": 29.35,
+   "rear": 27.87,
+   "ground": 21.01,
+   "wall": [
+    -1.025,
+    2.928,
+    2.595
+   ]
+  }
+ },
+ "way/809957132": {
+  "title": "10 Oak Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/a78189e4-f172-43e8-83d3-2d528bd065d9",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/34cd349c-1d2c-4ba9-82c3-f0f99f91cbbc",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 6, Oak Road, Southampton SO19 9BR",
+  "sha256": "9ac9c6b69ccd9af71d7ebe3f784d260e62fa2d542792ed215b815a5c0fa3fc1d",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/350932bc1/19280627/350932bc127b124aefad71d1ff87ca7d_max_296x197.jpg",
+  "scope": "plan",
+  "face": "West",
+  "eye": [
+   1029.167,
+   64.972,
+   22.917
+  ],
+  "target": [
+   1041.51,
+   59.515,
+   24.824
+  ],
+  "fov": 74,
+  "observed": "Broad detached rectangle facing green corner, shallow profile across survey. Sash rhythm from adjacent villa. EA survey spans 31 samples, median 28.02 m ODN.",
+  "change": "Build 9.88 m surveyed span with buff walls and central portico and stepped sashes. Set roof peak at 28.70 m ODN.",
+  "unknown": "Plot-specific frontage inferred from street comparator. Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1043.12,
+    64.18
+   ],
+   "b": [
+    1039.9,
+    54.85
+   ],
+   "number": "10",
+   "style": "villa",
+   "colour": "buff",
+   "door": 0,
+   "boundary": "hedge",
+   "split": 7.65,
+   "eave": 27.59,
+   "ridge": 28.7,
+   "rear": 27.2,
+   "ground": 21.68,
+   "wall": [
+    0.0,
+    5.103,
+    2.595
+   ]
+  }
+ },
+ "way/809957131": {
+  "title": "12 Oak Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/34cd349c-1d2c-4ba9-82c3-f0f99f91cbbc",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/a78189e4-f172-43e8-83d3-2d528bd065d9",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 4, Oak Road, Southampton SO19 9BR",
+  "sha256": "92e1c8bc7104a9653591cfd18773023fd7f567f020d23ab07dc0de501cbd0f31",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/7b5077785/161228663/7b5077785705b0a37d3a35382b6d7c3c_max_296x197.jpeg",
+  "scope": "plan",
+  "face": "West",
+  "eye": [
+   1039.01,
+   84.331,
+   23.267
+  ],
+  "target": [
+   1048.37,
+   79.885,
+   25.334
+  ],
+  "fov": 74,
+  "observed": "Paired frontage and narrow rear stem. Bay and door proportions from nearby reference. EA survey spans 15 samples, median 29.14 m ODN.",
+  "change": "Build 5.45 m surveyed span with orange walls and two levels of canted windows. Set roof peak at 30.02 m ODN.",
+  "unknown": "Plot-specific frontage inferred from street comparator. Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1049.26,
+    82.45
+   ],
+   "b": [
+    1047.48,
+    77.32
+   ],
+   "number": "12",
+   "style": "square",
+   "colour": "orange",
+   "door": -1,
+   "boundary": "plain",
+   "split": 8.66,
+   "eave": 28.02,
+   "ridge": 30.02,
+   "rear": 27.74,
+   "ground": 22.19
+  }
+ },
+ "way/809957130": {
+  "title": "14 Oak Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/34cd349c-1d2c-4ba9-82c3-f0f99f91cbbc",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/a78189e4-f172-43e8-83d3-2d528bd065d9",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 4, Oak Road, Southampton SO19 9BR",
+  "sha256": "92e1c8bc7104a9653591cfd18773023fd7f567f020d23ab07dc0de501cbd0f31",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/7b5077785/161228663/7b5077785705b0a37d3a35382b6d7c3c_max_296x197.jpeg",
+  "scope": "plan",
+  "face": "West",
+  "eye": [
+   1040.818,
+   89.494,
+   23.357
+  ],
+  "target": [
+   1050.16,
+   85.01,
+   25.354
+  ],
+  "fov": 74,
+  "observed": "Partner to number 12, longer narrow east return. Front inferred. EA survey spans 16 samples, median 28.82 m ODN.",
+  "change": "Build 5.48 m surveyed span with red walls and two levels of canted windows. Set roof peak at 30.04 m ODN.",
+  "unknown": "Plot-specific frontage inferred from street comparator. Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1051.06,
+    87.57
+   ],
+   "b": [
+    1049.26,
+    82.45
+   ],
+   "number": "14",
+   "style": "square",
+   "colour": "red",
+   "door": 1,
+   "boundary": "plain",
+   "split": 8.66,
+   "eave": 28.04,
+   "ridge": 30.04,
+   "rear": 26.78,
+   "ground": 22.21
+  }
+ },
+ "way/809957107": {
+  "title": "9 Oak Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/6d772ce1-16c1-4fc6-82b7-5b45b25366a0",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/34cd349c-1d2c-4ba9-82c3-f0f99f91cbbc",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 9, Oak Road, Southampton SO19 9BQ",
+  "sha256": "462a0e1110164f41f955adad67db9ca0c1e8556f0963ad09a46b89cd897ccd70",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/6cb3dfce2/44787827/6cb3dfce2f75adb7c987d6718336f1a7_max_296x197.jpg",
+  "scope": "direct",
+  "face": "East",
+  "eye": [
+   1040.365,
+   85.472,
+   23.257
+  ],
+  "target": [
+   1027.075,
+   89.985,
+   25.737
+  ],
+  "fov": 84,
+  "observed": "Stock brick with white central portico, projecting left feature, tall upper sash, rail above and pink pickets. EA survey spans 80 samples, median 27.93 m ODN.",
+  "change": "Build 15.73 m surveyed span with buff walls and central portico and stepped sashes. Set roof peak at 29.48 m ODN.",
+  "unknown": "Rear openings, planting and small trim estimated. Front boundary omitted where driving grid provides insufficient clearance.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1025.8,
+    84.92
+   ],
+   "b": [
+    1028.35,
+    95.05
+   ],
+   "number": "9",
+   "style": "villa",
+   "colour": "buff",
+   "door": 0,
+   "boundary": "picket",
+   "split": 7.76,
+   "eave": 27.54,
+   "ridge": 29.48,
+   "rear": 25.55,
+   "ground": 21.57
+  }
+ },
+ "way/809957129": {
+  "title": "16 Oak Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/5c03d104-767d-480d-bcbe-f91dda8b1f27",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/34cd349c-1d2c-4ba9-82c3-f0f99f91cbbc",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, Flat 1, 18, Oak Road, Southampton SO19 9BR",
+  "sha256": "b907b1db1a3d651f19e0cf315b221ce5ae3f92ae2644afb4930f57a5fe8e615a",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/d128fd3a5/151516997/d128fd3a59284888a53a26ad1fe71955_max_296x197.jpg",
+  "scope": "plan",
+  "face": "West",
+  "eye": [
+   1040.717,
+   106.091,
+   23.247
+  ],
+  "target": [
+   1054.875,
+   100.585,
+   26.507
+  ],
+  "fov": 84,
+  "observed": "Detached wide body with two shallow extra rear steps and shallow hip based on next house. EA survey spans 56 samples, median 29.38 m ODN.",
+  "change": "Build 13.70 m surveyed span with buff walls and central portico and stepped sashes. Set roof peak at 30.55 m ODN.",
+  "unknown": "Plot-specific frontage inferred from street comparator. Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1056.58,
+    106.17
+   ],
+   "b": [
+    1053.17,
+    95.0
+   ],
+   "number": "16",
+   "style": "villa",
+   "colour": "buff",
+   "door": 0,
+   "boundary": "hedge",
+   "split": 8.98,
+   "eave": 28.51,
+   "ridge": 30.55,
+   "rear": 27.63,
+   "ground": 22.34,
+   "wall": [
+    0.0,
+    6.038,
+    2.595
+   ]
+  }
+ },
+ "way/809957106": {
+  "title": "11 Oak Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/6d772ce1-16c1-4fc6-82b7-5b45b25366a0",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/34cd349c-1d2c-4ba9-82c3-f0f99f91cbbc",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 9, Oak Road, Southampton SO19 9BQ",
+  "sha256": "462a0e1110164f41f955adad67db9ca0c1e8556f0963ad09a46b89cd897ccd70",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/6cb3dfce2/44787827/6cb3dfce2f75adb7c987d6718336f1a7_max_296x197.jpg",
+  "scope": "plan",
+  "face": "East",
+  "eye": [
+   1038.99,
+   98.658,
+   23.277
+  ],
+  "target": [
+   1027.385,
+   102.815,
+   24.654
+  ],
+  "fov": 74,
+  "observed": "Detached front with lower stepped end return, ornament inferred from 9. EA survey spans 45 samples, median 28.44 m ODN.",
+  "change": "Build 8.65 m surveyed span with buff walls and central portico and stepped sashes. Set roof peak at 29.82 m ODN.",
+  "unknown": "Plot-specific frontage inferred from street comparator. Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1026.31,
+    98.64
+   ],
+   "b": [
+    1028.46,
+    106.99
+   ],
+   "number": "11",
+   "style": "villa",
+   "colour": "buff",
+   "door": 0,
+   "boundary": "plain",
+   "split": 8.88,
+   "eave": 27.27,
+   "ridge": 29.82,
+   "rear": 25.3,
+   "ground": 21.51
+  }
+ },
+ "way/809957126": {
+  "title": "18 Oak Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/cf74cc29-3c24-4e26-a34c-28938a3bbf4c",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/5c03d104-767d-480d-bcbe-f91dda8b1f27",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, Flat 6, 18, Oak Road, Southampton SO19 9BR",
+  "sha256": "1b53345c54b8898b505208f6660fd799ce6335e0e68e546e70c8ce99c6415b03",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/1ee50ca7b/62058456/1ee50ca7b57bc0f447d86370826331a7_max_296x197.jpg",
+  "scope": "direct",
+  "face": "West",
+  "eye": [
+   1044.974,
+   121.074,
+   22.927
+  ],
+  "target": [
+   1057.55,
+   115.245,
+   25.304
+  ],
+  "fov": 74,
+  "observed": "Three-sash stock brick front, white belt and dark central door inside cream arch. Red brick flank and open lawn beside drive. EA survey spans 54 samples, median 28.15 m ODN.",
+  "change": "Build 10.27 m surveyed span with buff walls and central portico and stepped sashes. Set roof peak at 29.18 m ODN.",
+  "unknown": "Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1059.32,
+    120.06
+   ],
+   "b": [
+    1055.78,
+    110.43
+   ],
+   "number": "18",
+   "style": "villa",
+   "colour": "buff",
+   "door": 0,
+   "boundary": "plain",
+   "split": 11.73,
+   "eave": 27.65,
+   "ridge": 29.18,
+   "rear": 28.32,
+   "ground": 22.16
+  }
+ },
+ "way/809957105": {
+  "title": "13 Oak Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/851c0a3b-5685-4a39-9654-f609b2143d5e",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/34cd349c-1d2c-4ba9-82c3-f0f99f91cbbc",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 15, Oak Road, Southampton SO19 9BQ",
+  "sha256": "b0d9f4202747a8e3db244544c9e9e302449508b46518846f3e422535b8aff9e6",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/88d8d7429/28437544/88d8d7429d6bea457100e0d6193437d5_max_296x197.jpg",
+  "scope": "plan",
+  "face": "East",
+  "eye": [
+   1039.838,
+   110.392,
+   23.117
+  ],
+  "target": [
+   1030.135,
+   114.03,
+   24.424
+  ],
+  "fov": 74,
+  "observed": "Tall projecting shoulder with 2.6 m setback side wing. Openings inferred. EA survey spans 42 samples, median 28.80 m ODN.",
+  "change": "Build 8.39 m surveyed span with red walls and two levels of canted windows. Set roof peak at 30.07 m ODN.",
+  "unknown": "Plot-specific frontage inferred from street comparator. Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1029.43,
+    111.26
+   ],
+   "b": [
+    1030.84,
+    116.8
+   ],
+   "number": "13",
+   "style": "square",
+   "colour": "red",
+   "door": -1,
+   "boundary": "plain",
+   "split": 14.4,
+   "eave": 27.79,
+   "ridge": 30.07,
+   "rear": 28.24,
+   "ground": 21.28
+  }
+ },
+ "way/809957104": {
+  "title": "15 Oak Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/851c0a3b-5685-4a39-9654-f609b2143d5e",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/176c3a7b-e263-48a4-857a-5b570e151ead",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 15, Oak Road, Southampton SO19 9BQ",
+  "sha256": "6f7c4ccfa5b606906d44baf887b157733bb2157ab5da150ad57cf849943e4588",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/88d8d7429/28437544/88d8d7429d6bea457100e0d6193437d5_max_476x317.jpg",
+  "scope": "direct",
+  "face": "East",
+  "eye": [
+   1041.019,
+   115.453,
+   23.067
+  ],
+  "target": [
+   1031.815,
+   120.855,
+   24.134
+  ],
+  "fov": 74,
+  "observed": "White cap with narrow cornice over broad gridded panes, doors in recessed side wing to left and low brick divider. EA survey spans 23 samples, median 27.89 m ODN.",
+  "change": "Build 5.73 m surveyed span with red walls and front gable with recessed side hall. Set roof peak at 28.54 m ODN.",
+  "unknown": "Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1031.25,
+    118.78
+   ],
+   "b": [
+    1032.38,
+    122.93
+   ],
+   "number": "15",
+   "style": "gable",
+   "colour": "red",
+   "door": -1,
+   "boundary": "plain",
+   "split": 16.19,
+   "eave": 27.25,
+   "ridge": 28.54,
+   "rear": 27.76,
+   "ground": 20.99
+  }
+ },
+ "way/809957103": {
+  "title": "17 Oak Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/851c0a3b-5685-4a39-9654-f609b2143d5e",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/176c3a7b-e263-48a4-857a-5b570e151ead",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 15, Oak Road, Southampton SO19 9BQ",
+  "sha256": "6f7c4ccfa5b606906d44baf887b157733bb2157ab5da150ad57cf849943e4588",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/88d8d7429/28437544/88d8d7429d6bea457100e0d6193437d5_max_476x317.jpg",
+  "scope": "direct",
+  "face": "East",
+  "eye": [
+   1043.653,
+   125.097,
+   22.867
+  ],
+  "target": [
+   1032.955,
+   125.03,
+   23.994
+  ],
+  "fov": 74,
+  "observed": "Two paired tall white-trimmed openings, decorative struts to right gable and low masonry dividing wall. EA survey spans 24 samples, median 27.82 m ODN.",
+  "change": "Build 5.75 m surveyed span with red walls and front gable with recessed side hall. Set roof peak at 28.40 m ODN.",
+  "unknown": "Oblique or partial view of adjacent property, unseen parts estimated. Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1032.38,
+    122.93
+   ],
+   "b": [
+    1033.53,
+    127.13
+   ],
+   "number": "17",
+   "style": "gable",
+   "colour": "red",
+   "door": 1,
+   "boundary": "wall",
+   "split": 16.19,
+   "eave": 27.11,
+   "ridge": 28.4,
+   "rear": 27.64,
+   "ground": 20.85,
+   "wall": [
+    -0.788,
+    2.251,
+    2.595
+   ]
+  }
+ },
+ "way/809957102": {
+  "title": "19 Oak Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/176c3a7b-e263-48a4-857a-5b570e151ead",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/34cd349c-1d2c-4ba9-82c3-f0f99f91cbbc",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 19, Oak Road, Southampton SO19 9BQ",
+  "sha256": "f7813bbb61752b742740f7f3bc7b1b45aed81d0eb02da7dc0cd63feaddab05ad",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/f7b76d410/41691568/f7b76d41071480c6bdf27b229f06f963_max_296x197.jpg",
+  "scope": "direct",
+  "face": "East",
+  "eye": [
+   1044.834,
+   129.965,
+   22.797
+  ],
+  "target": [
+   1034.465,
+   133.83,
+   23.784
+  ],
+  "fov": 74,
+  "observed": "White render with projecting gable over angled bay, white arched entry at left below grouped pane. Paved apron. EA survey spans 47 samples, median 27.61 m ODN.",
+  "change": "Build 7.32 m surveyed span with white walls and low projecting bay with taller gable. Set roof peak at 29.45 m ODN.",
+  "unknown": "Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1033.55,
+    130.31
+   ],
+   "b": [
+    1035.38,
+    137.35
+   ],
+   "number": "19",
+   "style": "bay",
+   "colour": "white",
+   "door": -1,
+   "boundary": "plain",
+   "split": 10.34,
+   "eave": 26.93,
+   "ridge": 29.45,
+   "rear": 23.4,
+   "ground": 20.64
+  }
+ },
+ "way/809957101": {
+  "title": "21 Oak Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/176c3a7b-e263-48a4-857a-5b570e151ead",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/34cd349c-1d2c-4ba9-82c3-f0f99f91cbbc",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 19, Oak Road, Southampton SO19 9BQ",
+  "sha256": "f7813bbb61752b742740f7f3bc7b1b45aed81d0eb02da7dc0cd63feaddab05ad",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/f7b76d410/41691568/f7b76d41071480c6bdf27b229f06f963_max_296x197.jpg",
+  "scope": "direct",
+  "face": "East",
+  "eye": [
+   1046.962,
+   137.018,
+   22.627
+  ],
+  "target": [
+   1036.35,
+   141.005,
+   23.664
+  ],
+  "fov": 74,
+  "observed": "Right red half with gable and white gridded casements, ground opening partly hidden behind parked car. EA survey spans 38 samples, median 27.53 m ODN.",
+  "change": "Build 7.63 m surveyed span with red walls and low projecting bay with taller gable. Set roof peak at 29.11 m ODN.",
+  "unknown": "Oblique or partial view of adjacent property, unseen parts estimated. Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1035.38,
+    137.35
+   ],
+   "b": [
+    1037.32,
+    144.66
+   ],
+   "number": "21",
+   "style": "bay",
+   "colour": "red",
+   "door": 1,
+   "boundary": "plain",
+   "split": 10.7,
+   "eave": 26.74,
+   "ridge": 29.11,
+   "rear": 24.85,
+   "ground": 20.52
+  }
+ },
+ "way/809957125": {
+  "title": "20 Oak Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/57f11121-c4c9-4b72-ad7d-1cd5dc2e9761",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/34cd349c-1d2c-4ba9-82c3-f0f99f91cbbc",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 26, Oak Road, Southampton SO19 9BR",
+  "sha256": "3fd3b9afab607387fcdf0c135f9ee4dbb18cd55195093f9174a32e841bfc8212",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/00032e5a4/166648322/00032e5a45b7e6ef7eed6b8b12b4fe0d_max_476x317.jpeg",
+  "scope": "plan",
+  "face": "West",
+  "eye": [
+   1049.201,
+   131.462,
+   22.847
+  ],
+  "target": [
+   1058.71,
+   127.345,
+   25.064
+  ],
+  "fov": 74,
+  "observed": "Southern short end of mapped row, white panels and door inferred. EA survey spans 12 samples, median 28.38 m ODN.",
+  "change": "Build 4.64 m surveyed span with red walls and pale vertical door panel. Set roof peak at 29.01 m ODN.",
+  "unknown": "Plot-specific frontage inferred from street comparator. Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1059.39,
+    129.55
+   ],
+   "b": [
+    1058.03,
+    125.14
+   ],
+   "number": "20",
+   "style": "terrace",
+   "colour": "red",
+   "door": -1,
+   "boundary": "plain",
+   "split": 10.77,
+   "eave": 27.04,
+   "ridge": 29.01,
+   "rear": 28.38,
+   "ground": 21.92
+  }
+ },
+ "way/809957123": {
+  "title": "22 Oak Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/57f11121-c4c9-4b72-ad7d-1cd5dc2e9761",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/34cd349c-1d2c-4ba9-82c3-f0f99f91cbbc",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 26, Oak Road, Southampton SO19 9BR",
+  "sha256": "3fd3b9afab607387fcdf0c135f9ee4dbb18cd55195093f9174a32e841bfc8212",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/00032e5a4/166648322/00032e5a45b7e6ef7eed6b8b12b4fe0d_max_476x317.jpeg",
+  "scope": "plan",
+  "face": "West",
+  "eye": [
+   1050.58,
+   135.922,
+   22.807
+  ],
+  "target": [
+   1060.085,
+   131.795,
+   24.954
+  ],
+  "fov": 74,
+  "observed": "Second frequent narrow plan bay under a shared pitch. Simple horizontal panes inferred. EA survey spans 13 samples, median 28.20 m ODN.",
+  "change": "Build 4.71 m surveyed span with red walls and pale vertical door panel. Set roof peak at 29.06 m ODN.",
+  "unknown": "Plot-specific frontage inferred from street comparator. Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1060.78,
+    134.04
+   ],
+   "b": [
+    1059.39,
+    129.55
+   ],
+   "number": "22",
+   "style": "terrace",
+   "colour": "red",
+   "door": 1,
+   "boundary": "plain",
+   "split": 10.77,
+   "eave": 26.99,
+   "ridge": 29.06,
+   "rear": 28.22,
+   "ground": 21.81
+  }
+ },
+ "way/809957124": {
+  "title": "24 Oak Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/57f11121-c4c9-4b72-ad7d-1cd5dc2e9761",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/34cd349c-1d2c-4ba9-82c3-f0f99f91cbbc",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 26, Oak Road, Southampton SO19 9BR",
+  "sha256": "3fd3b9afab607387fcdf0c135f9ee4dbb18cd55195093f9174a32e841bfc8212",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/00032e5a4/166648322/00032e5a45b7e6ef7eed6b8b12b4fe0d_max_476x317.jpeg",
+  "scope": "direct",
+  "face": "West",
+  "eye": [
+   1051.963,
+   140.41,
+   22.587
+  ],
+  "target": [
+   1061.475,
+   136.3,
+   24.894
+  ],
+  "fov": 74,
+  "observed": "Darker projecting rectangular lower porch under pale sloped canopy at left of 26, large white-framed upper opening. EA survey spans 13 samples, median 28.23 m ODN.",
+  "change": "Build 4.75 m surveyed span with red walls and glazed projecting lobby. Set roof peak at 29.04 m ODN.",
+  "unknown": "Oblique or partial view of adjacent property, unseen parts estimated. Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1062.17,
+    138.56
+   ],
+   "b": [
+    1060.78,
+    134.04
+   ],
+   "number": "24",
+   "style": "porch",
+   "colour": "red",
+   "door": 1,
+   "boundary": "plain",
+   "split": 10.77,
+   "eave": 27.0,
+   "ridge": 29.04,
+   "rear": 28.19,
+   "ground": 21.75
+  }
+ },
+ "way/809957121": {
+  "title": "26 Oak Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/57f11121-c4c9-4b72-ad7d-1cd5dc2e9761",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/43a4cce1-b1f7-445f-abcd-0a99ad12d093",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 26, Oak Road, Southampton SO19 9BR",
+  "sha256": "3fd3b9afab607387fcdf0c135f9ee4dbb18cd55195093f9174a32e841bfc8212",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/00032e5a4/166648322/00032e5a45b7e6ef7eed6b8b12b4fe0d_max_476x317.jpeg",
+  "scope": "direct",
+  "face": "West",
+  "eye": [
+   1053.311,
+   144.827,
+   22.597
+  ],
+  "target": [
+   1062.835,
+   140.745,
+   24.754
+  ],
+  "fov": 74,
+  "observed": "White vertical entry strip, small two-light stair window, rectangular upper casement and stepped front walk. EA survey spans 13 samples, median 28.40 m ODN.",
+  "change": "Build 4.59 m surveyed span with red walls and pale vertical door panel. Set roof peak at 29.10 m ODN.",
+  "unknown": "Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1063.5,
+    142.93
+   ],
+   "b": [
+    1062.17,
+    138.56
+   ],
+   "number": "26",
+   "style": "terrace",
+   "colour": "red",
+   "door": 1,
+   "boundary": "plain",
+   "split": 10.77,
+   "eave": 26.9,
+   "ridge": 29.1,
+   "rear": 28.09,
+   "ground": 21.61
+  }
+ },
+ "way/809957122": {
+  "title": "28 Oak Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/43a4cce1-b1f7-445f-abcd-0a99ad12d093",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/7be8e916-41b0-4a83-af3e-005a8c125195",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 28, Oak Road, Southampton SO19 9BR",
+  "sha256": "49c9e8ab8203a5ae3c9dbc5d850c1908cd0b9199f5dec7003436c2ea73371832",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/5da799688/13644045/5da799688882d8abfd35840795f5b276_max_296x197.jpg",
+  "scope": "direct",
+  "face": "West",
+  "eye": [
+   1054.672,
+   149.281,
+   22.477
+  ],
+  "target": [
+   1064.19,
+   145.185,
+   24.644
+  ],
+  "fov": 74,
+  "observed": "White square lobby with full-height side lights and brick base. White upper panel next to wide short casement. EA survey spans 12 samples, median 28.30 m ODN.",
+  "change": "Build 4.72 m surveyed span with red walls and glazed projecting lobby. Set roof peak at 29.03 m ODN.",
+  "unknown": "Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1064.88,
+    147.44
+   ],
+   "b": [
+    1063.5,
+    142.93
+   ],
+   "number": "28",
+   "style": "porch",
+   "colour": "red",
+   "door": -1,
+   "boundary": "plain",
+   "split": 10.77,
+   "eave": 26.83,
+   "ridge": 29.03,
+   "rear": 27.99,
+   "ground": 21.5
+  }
+ },
+ "way/809957120": {
+  "title": "30 Oak Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/7be8e916-41b0-4a83-af3e-005a8c125195",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/43a4cce1-b1f7-445f-abcd-0a99ad12d093",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 30, Oak Road, Southampton SO19 9BR",
+  "sha256": "44f4bf3bfc93e3d6117e66bcf41c4a0a2d8cb9b69fb357db9c478cc6568da3c0",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/707cc34d7/138079619/707cc34d796dd8a791857df54a2af688_max_296x197.jpg",
+  "scope": "direct",
+  "face": "West",
+  "eye": [
+   1056.068,
+   153.811,
+   22.457
+  ],
+  "target": [
+   1065.575,
+   149.69,
+   24.444
+  ],
+  "fov": 74,
+  "observed": "Two compact lower lights, white entrance panel beside plain brick, low steps with rail. White horizontal upper. EA survey spans 13 samples, median 28.17 m ODN.",
+  "change": "Build 4.73 m surveyed span with red walls and pale vertical door panel. Set roof peak at 29.09 m ODN.",
+  "unknown": "Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1066.27,
+    151.94
+   ],
+   "b": [
+    1064.88,
+    147.44
+   ],
+   "number": "30",
+   "style": "terrace",
+   "colour": "red",
+   "door": 1,
+   "boundary": "plain",
+   "split": 10.77,
+   "eave": 26.65,
+   "ridge": 29.09,
+   "rear": 27.81,
+   "ground": 21.3
+  }
+ },
+ "way/809957119": {
+  "title": "32 Oak Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/7be8e916-41b0-4a83-af3e-005a8c125195",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/11c40432-a135-416a-9788-6d0250db136d",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 30, Oak Road, Southampton SO19 9BR",
+  "sha256": "44f4bf3bfc93e3d6117e66bcf41c4a0a2d8cb9b69fb357db9c478cc6568da3c0",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/707cc34d7/138079619/707cc34d796dd8a791857df54a2af688_max_296x197.jpg",
+  "scope": "direct",
+  "face": "West",
+  "eye": [
+   1057.442,
+   158.291,
+   22.327
+  ],
+  "target": [
+   1066.96,
+   154.195,
+   24.264
+  ],
+  "fov": 74,
+  "observed": "End of row with projecting twin pale doors, broad white spandrel above hood and single short upper window. Reverse image shows sloping garden. EA survey spans 12 samples, median 28.38 m ODN.",
+  "change": "Build 4.74 m surveyed span with orange walls and glazed projecting lobby. Set roof peak at 29.01 m ODN.",
+  "unknown": "Oblique or partial view of adjacent property, unseen parts estimated. Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1067.65,
+    156.45
+   ],
+   "b": [
+    1066.27,
+    151.94
+   ],
+   "number": "32",
+   "style": "porch",
+   "colour": "orange",
+   "door": 1,
+   "boundary": "plain",
+   "split": 10.77,
+   "eave": 26.49,
+   "ridge": 29.01,
+   "rear": 27.88,
+   "ground": 21.12
+  }
+ },
+ "way/809957100": {
+  "title": "25 Oak Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/b62f9ce4-33c0-40b7-b8a5-9c7771e8a192",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/aa2473f7-ea2d-4136-9935-882dd0d2eab6",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 25, Oak Road, Southampton SO19 9BQ",
+  "sha256": "700abbaedfe8f3877150500dc3742aeef25864c5d93fe376fb76809572138876",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/ff5b15ee4/157411847/ff5b15ee4d39a3a9c0a6562f3ddc32ee_max_476x317.jpeg",
+  "scope": "direct",
+  "face": "East",
+  "eye": [
+   1053.937,
+   147.331,
+   22.457
+  ],
+  "target": [
+   1040.13,
+   151.635,
+   23.474
+  ],
+  "fov": 74,
+  "observed": "Large paired red tiled bows on either side of centre green glazed entrance. Individual hipped caps, low brick retaining edge. EA survey spans 60 samples, median 27.59 m ODN.",
+  "change": "Build 10.91 m surveyed span with orange walls and twin bowed windows under tile hips. Set roof peak at 29.20 m ODN.",
+  "unknown": "Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1038.92,
+    146.32
+   ],
+   "b": [
+    1041.34,
+    156.95
+   ],
+   "number": "25",
+   "style": "twin",
+   "colour": "orange",
+   "door": 0,
+   "boundary": "wall",
+   "split": 10.78,
+   "eave": 26.27,
+   "ridge": 29.2,
+   "rear": 24.85,
+   "ground": 20.33,
+   "wall": [
+    -3.213,
+    3.927,
+    2.595
+   ]
+  }
+ },
+ "way/809957099": {
+  "title": "27 Oak Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/aa2473f7-ea2d-4136-9935-882dd0d2eab6",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/34cd349c-1d2c-4ba9-82c3-f0f99f91cbbc",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 27, Oak Road, Southampton SO19 9BQ",
+  "sha256": "e618196e45baafd9611cc025f76e35c12033fe89efee3f9459e818308ba24790",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/79f0c6731/127860200/79f0c6731ea31094adac300c3452287e_max_296x197.jpeg",
+  "scope": "direct",
+  "face": "East",
+  "eye": [
+   1052.371,
+   160.106,
+   22.187
+  ],
+  "target": [
+   1042.47,
+   163.162,
+   23.264
+  ],
+  "fov": 74,
+  "observed": "Tall white gable with dark exposed grid and struts, dark square leaded windows, red tiled lower wing with blue entrance on right. EA survey spans 25 samples, median 27.31 m ODN.",
+  "change": "Build 9.05 m surveyed span with white walls and expressed timber gable and blue entry. Set roof peak at 28.38 m ODN.",
+  "unknown": "Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1041.72,
+    159.26
+   ],
+   "b": [
+    1042.51,
+    163.37
+   ],
+   "number": "27",
+   "style": "timber",
+   "colour": "white",
+   "door": 1,
+   "boundary": "plain",
+   "split": 12.93,
+   "eave": 25.98,
+   "ridge": 28.38,
+   "rear": 26.81,
+   "ground": 20.12
+  }
+ },
+ "way/772935488": {
+  "title": "33 Oak Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/8bed640b-e24e-4c30-ba5c-0d30c17a6ee9",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/34cd349c-1d2c-4ba9-82c3-f0f99f91cbbc",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 35, Oak Road, Southampton SO19 9BQ",
+  "sha256": "ac053418325d6434672c9682260a95aa356a35f176e47f519fc3429be85e8ebc",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/4b00cd800/69724966/4b00cd800ff05077173b361552ebeaed_max_296x197.jpg",
+  "scope": "direct",
+  "face": "East",
+  "eye": [
+   1059.704,
+   180.869,
+   22.267
+  ],
+  "target": [
+   1049.831,
+   184.013,
+   23.454
+  ],
+  "fov": 74,
+  "observed": "Left edge of adjoining stock house shows splayed two-level bay. Second projection confirmed on measured outline. EA survey spans 63 samples, median 27.69 m ODN.",
+  "change": "Build 10.23 m surveyed span with buff walls and tall angled bays with pale trim. Set roof peak at 29.59 m ODN.",
+  "unknown": "Oblique or partial view of adjacent property, unseen parts estimated. Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1049.03,
+    180.04
+   ],
+   "b": [
+    1049.83,
+    184.01
+   ],
+   "number": "33",
+   "style": "paired",
+   "colour": "buff",
+   "door": 1,
+   "boundary": "plain",
+   "split": 11.48,
+   "eave": 26.72,
+   "ridge": 29.59,
+   "rear": 27.6,
+   "ground": 20.31
+  }
+ },
+ "way/772944633": {
+  "title": "35 Oak Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/8bed640b-e24e-4c30-ba5c-0d30c17a6ee9",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/34cd349c-1d2c-4ba9-82c3-f0f99f91cbbc",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 35, Oak Road, Southampton SO19 9BQ",
+  "sha256": "ac053418325d6434672c9682260a95aa356a35f176e47f519fc3429be85e8ebc",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/4b00cd800/69724966/4b00cd800ff05077173b361552ebeaed_max_296x197.jpg",
+  "scope": "direct",
+  "face": "East",
+  "eye": [
+   1062.199,
+   192.238,
+   22.387
+  ],
+  "target": [
+   1052.255,
+   195.152,
+   23.934
+  ],
+  "fov": 84,
+  "observed": "Double yellow brick canted bays with cream heads, central recessed white porch and upper window. Broad gravel front. EA survey spans 68 samples, median 27.57 m ODN.",
+  "change": "Build 11.06 m surveyed span with buff walls and tall angled bays with pale trim. Set roof peak at 29.38 m ODN.",
+  "unknown": "Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1051.3,
+    189.77
+   ],
+   "b": [
+    1052.15,
+    194.56
+   ],
+   "number": "35",
+   "style": "paired",
+   "colour": "buff",
+   "door": 0,
+   "boundary": "plain",
+   "split": 10.14,
+   "eave": 26.63,
+   "ridge": 29.38,
+   "rear": 25.26,
+   "ground": 20.79
+  }
+ },
+ "way/810251065": {
+  "title": "42 Oak Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/b2cc25f3-0edd-4518-b0ca-2bb0a72e0720",
+  "secondary": "https://www.southampton.gov.uk/media/yyncgowi/woolston_conservation_area_appraisal_january_2010_af.pdf#page=33",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 42, Oak Road, Southampton SO19 9BR",
+  "sha256": "990ba3077f25598cd1fede64ff4c0ceb9ce17913738ab43feedcbf3d1eccdcaf",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/39c029dc6/42011731/39c029dc6392899d36f3c89c4763eeea_max_296x197.jpg",
+  "scope": "direct",
+  "face": "West",
+  "eye": [
+   1084.629,
+   194.954,
+   22.737
+  ],
+  "target": [
+   1094.12,
+   190.795,
+   24.244
+  ],
+  "fov": 74,
+  "observed": "Gabled brick cottage with cream dressed upper window and discrete dark entry on left side, mature shrubs above lawn. EA survey spans 48 samples, median 28.44 m ODN.",
+  "change": "Build 6.58 m surveyed span with red walls and ornamental gable and short lower splay. Set roof peak at 29.69 m ODN.",
+  "unknown": "Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1094.82,
+    193.03
+   ],
+   "b": [
+    1093.42,
+    188.56
+   ],
+   "number": "42",
+   "style": "ginger",
+   "colour": "red",
+   "door": -1,
+   "boundary": "hedge",
+   "split": 15.15,
+   "eave": 27.38,
+   "ridge": 29.69,
+   "rear": 25.29,
+   "ground": 21.1,
+   "wall": [
+    0.848,
+    2.422,
+    2.595
+   ]
+  }
+ },
+ "way/810251067": {
+  "title": "44 Oak Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/247fd9a8-27b7-422e-a182-c36c9586f028",
+  "secondary": "https://www.southampton.gov.uk/media/yyncgowi/woolston_conservation_area_appraisal_january_2010_af.pdf#page=33",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 44, Oak Road, Southampton SO19 9BR",
+  "sha256": "0698900597166a1329b449839fa06773ee4fe926562966a2203b43bcf77068d7",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/e1e5e1f50/87720236/e1e5e1f50b373cdfc21fc1dd084de368_max_476x317.jpg",
+  "scope": "direct",
+  "face": "West",
+  "eye": [
+   1087.779,
+   202.67,
+   22.617
+  ],
+  "target": [
+   1097.325,
+   198.64,
+   24.094
+  ],
+  "fov": 74,
+  "observed": "Number 44 on right of ornate pair. Red gable with scalloped white bargeboard, slim inset vent, tall chimney and canted lower bay. EA survey spans 25 samples, median 28.31 m ODN.",
+  "change": "Build 6.47 m surveyed span with red walls and ornamental gable and short lower splay. Set roof peak at 29.38 m ODN.",
+  "unknown": "Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1098.25,
+    201.74
+   ],
+   "b": [
+    1096.4,
+    195.54
+   ],
+   "number": "C1567",
+   "style": "ginger",
+   "colour": "red",
+   "door": -1,
+   "boundary": "hedge",
+   "split": 9.08,
+   "eave": 27.29,
+   "ridge": 29.38,
+   "rear": 27.22,
+   "ground": 20.95,
+   "wall": [
+    1.171,
+    3.345,
+    2.595
+   ]
+  }
+ },
+ "way/810251068": {
+  "title": "46 Oak Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/247fd9a8-27b7-422e-a182-c36c9586f028",
+  "secondary": "https://www.southampton.gov.uk/media/yyncgowi/woolston_conservation_area_appraisal_january_2010_af.pdf#page=33",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 44, Oak Road, Southampton SO19 9BR",
+  "sha256": "0698900597166a1329b449839fa06773ee4fe926562966a2203b43bcf77068d7",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/e1e5e1f50/87720236/e1e5e1f50b373cdfc21fc1dd084de368_max_476x317.jpg",
+  "scope": "direct",
+  "face": "West",
+  "eye": [
+   1089.649,
+   208.862,
+   22.667
+  ],
+  "target": [
+   1099.175,
+   204.785,
+   24.104
+  ],
+  "fov": 74,
+  "observed": "Left gable with white fretwork and long central gutter of the same pair behind dense foliage. EA survey spans 25 samples, median 28.30 m ODN.",
+  "change": "Build 6.41 m surveyed span with red walls and ornamental gable and short lower splay. Set roof peak at 29.39 m ODN.",
+  "unknown": "Oblique or partial view of adjacent property, unseen parts estimated. Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1100.1,
+    207.83
+   ],
+   "b": [
+    1098.25,
+    201.74
+   ],
+   "number": "C1582",
+   "style": "ginger",
+   "colour": "red",
+   "door": 1,
+   "boundary": "hedge",
+   "split": 9.08,
+   "eave": 27.3,
+   "ridge": 29.39,
+   "rear": 27.23,
+   "ground": 20.96,
+   "wall": [
+    -1.152,
+    3.291,
+    2.595
+   ]
+  }
+ },
+ "way/810251093": {
+  "title": "Southern half of pair north of 46 Oak Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/a78189e4-f172-43e8-83d3-2d528bd065d9",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/34cd349c-1d2c-4ba9-82c3-f0f99f91cbbc",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 6, Oak Road, Southampton SO19 9BR",
+  "sha256": "9ac9c6b69ccd9af71d7ebe3f784d260e62fa2d542792ed215b815a5c0fa3fc1d",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/350932bc1/19280627/350932bc127b124aefad71d1ff87ca7d_max_296x197.jpg",
+  "scope": "plan",
+  "face": "West",
+  "eye": [
+   1094.186,
+   216.277,
+   22.787
+  ],
+  "target": [
+   1103.825,
+   212.475,
+   24.204
+  ],
+  "fov": 74,
+  "observed": "Narrow right half of paired hipped mass. Pale stock brick and white upper sashes inferred. EA survey spans 27 samples, median 27.86 m ODN.",
+  "change": "Build 7.21 m surveyed span with buff walls and central portico and stepped sashes. Set roof peak at 28.69 m ODN.",
+  "unknown": "Plot-specific frontage inferred from street comparator. Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1104.5,
+    214.95
+   ],
+   "b": [
+    1103.15,
+    210.0
+   ],
+   "number": "C1598",
+   "style": "villa",
+   "colour": "buff",
+   "door": 0,
+   "boundary": "plain",
+   "split": 10.5,
+   "eave": 26.92,
+   "ridge": 28.69,
+   "rear": 27.88,
+   "ground": 21.06
+  }
+ },
+ "way/810251094": {
+  "title": "Northern half of pair north of 46 Oak Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/a78189e4-f172-43e8-83d3-2d528bd065d9",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/34cd349c-1d2c-4ba9-82c3-f0f99f91cbbc",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 6, Oak Road, Southampton SO19 9BR",
+  "sha256": "9ac9c6b69ccd9af71d7ebe3f784d260e62fa2d542792ed215b815a5c0fa3fc1d",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/350932bc1/19280627/350932bc127b124aefad71d1ff87ca7d_max_296x197.jpg",
+  "scope": "plan",
+  "face": "West",
+  "eye": [
+   1095.55,
+   221.245,
+   22.777
+  ],
+  "target": [
+   1105.18,
+   217.42,
+   24.274
+  ],
+  "fov": 74,
+  "observed": "Left half below high outlying surface returns. Roof follows adjoining plane rather than isolated peaks. EA survey spans 25 samples, median 28.60 m ODN.",
+  "change": "Build 7.24 m surveyed span with buff walls and central portico and stepped sashes. Set roof peak at 28.92 m ODN.",
+  "unknown": "Plot-specific frontage inferred from street comparator. Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1105.86,
+    219.89
+   ],
+   "b": [
+    1104.5,
+    214.95
+   ],
+   "number": "C1612",
+   "style": "villa",
+   "colour": "buff",
+   "door": 0,
+   "boundary": "plain",
+   "split": 10.5,
+   "eave": 27.05,
+   "ridge": 28.92,
+   "rear": 27.97,
+   "ground": 21.13
+  }
+ },
+ "way/810251096": {
+  "title": "Old Library and Alston Villa, 50-52 Oak Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/79c4dd73-d6ed-4ca3-a4a6-f6aeca2c59ac",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/5b9342c3-ff25-42d0-bbea-45a86c8e2fec",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, Flat 3, 52 Old Library, Oak Road, Southampton SO19 9BR",
+  "sha256": "997b1769ca13640bf701337d38ed23cf3dddc3bfc22a6d83c3782f4e162f4fe9",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/049c2b1f2/158766032/049c2b1f20d0e4c4f2515f06038caffe_max_476x317.jpeg",
+  "scope": "direct",
+  "face": "Northwest",
+  "eye": [
+   1084.637,
+   275.688,
+   23.217
+  ],
+  "target": [
+   1092.763,
+   260.96,
+   25.887
+  ],
+  "fov": 84,
+  "observed": "Public Library corner arch flanked by banded brick piers, fanhead lettering, two tall sash rows and iron rails. Adjoining buff Alston Villa at 50 has white arched portico and French doors. Council history and corner photo at https://www.southampton.gov.uk/media/yyncgowi/woolston_conservation_area_appraisal_january_2010_af.pdf#page=30 EA survey spans 102 samples, median 30.41 m ODN.",
+  "change": "Build 23.17 m surveyed span with white walls and arched corner lettering and lower stock wing. Set roof peak at 32.58 m ODN.",
+  "unknown": "The stair, parapet and angled portal are fitted to the mapped square corner. Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1093.57,
+    263.65
+   ],
+   "b": [
+    1086.91,
+    241.46
+   ],
+   "number": "C1735",
+   "style": "library",
+   "colour": "white",
+   "door": -1,
+   "boundary": "rail",
+   "split": 9.17,
+   "eave": 29.9,
+   "ridge": 32.58,
+   "rear": 29.13,
+   "ground": 21.72,
+   "wall": [
+    -5.148,
+    7.782,
+    2.595
+   ]
+  }
+ },
+ "way/810251062": {
+  "title": "Heather Court, 40 Oak Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/ee397c67-9c5f-4bcc-b4c2-8baa7faaa9d1",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/6a26501f-f5d0-4316-bb75-0e4dac5e0d72",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, Flat 11, 40 Heather Court, Oak Road, Southampton SO19 9BR",
+  "sha256": "599878a7345365db31e1e4be21172cba6c21ab29ea53681dc6db17906e802a38",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/99a86e3ae/158366189/99a86e3ae952cc65511543506300d02d_max_296x197.jpeg",
+  "scope": "direct",
+  "face": "West",
+  "eye": [
+   1065.194,
+   178.268,
+   22.317
+  ],
+  "target": [
+   1082.209,
+   181.074,
+   25.477
+  ],
+  "fov": 84,
+  "observed": "Heather Court. Red end gables with grouped vertical lights and railed upper windows, pale middle and two dormers over dark doorway. Grass verge and low wall. 40 Oak Road confirmed by multiple Heather Court flat listings and SO19 9BR UPRNs, despite the source label 40 Inkerman Road. EA survey spans 187 samples, median 30.22 m ODN.",
+  "change": "Build 17.61 m surveyed span with red walls and gabled glazed ends and central dormers. Set roof peak at 31.77 m ODN.",
+  "unknown": "Two-level side returns and dormer count estimated. Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1082.58,
+    181.97
+   ],
+   "b": [
+    1079.58,
+    174.73
+   ],
+   "number": "40",
+   "style": "heather",
+   "colour": "red",
+   "door": 1,
+   "boundary": "wall",
+   "split": 21.25,
+   "eave": 28.86,
+   "ridge": 31.77,
+   "rear": 30.2,
+   "ground": 21.31,
+   "wall": [
+    1.236,
+    4.602,
+    2.595
+   ]
+  }
+ }
+}

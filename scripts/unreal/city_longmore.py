@@ -186,7 +186,11 @@ class Longmore(House):
             prism(self, low, -1.2, self.base + 2.729, self.wall, "brick", roof=SLATE)
             self.box(3.487, 0.698, self.base + 2.507, 3.881, 0.328, 0.237, WHITE)
             self.light(3.959, -0.659, self.base + 0.911, 1.711, 1.229, 3)
+            # The pipe belongs to the annexe. Stop it under that fascia.
+            main_eave = self.eave
+            self.eave = self.base + 2.638
             self.entry(2.382, 0.792, 1.098, self.base, False)
+            self.eave = main_eave
             # The common eave and rear opening generator follows q. The
             # garage has its own roof and therefore cannot share this outline.
             self.q = np.asarray(sh.orient_polygons(self.shape).exterior.coords)

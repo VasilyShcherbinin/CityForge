@@ -20,6 +20,7 @@ from city_bryanston import (
     House,
     roof,
 )
+from city_laurel import driveway
 from port_harbour import opening
 from special_sites import Site
 from west_gate import prism
@@ -145,6 +146,18 @@ class Court(House):
             b(dx, -0.44, z + 2.289, 1.336, 0.966, 0.245, RED, "paint")
             b(dx, -0.94, z + 2.324, 1.041, 0.041, 0.127, IVORY)
         if n == 35:
+            # A small room on the left steps out under the tiled canopy.
+            b(
+                -w / 2 + 0.487,
+                -0.581,
+                z - 0.615,
+                0.964,
+                1.174,
+                2.776,
+                self.wall,
+                "paint",
+            )
+            self.light(-w / 2 + 0.485, 1.193, z + 1.062, 0.593, 0.752, 1)
             for i in range(8):
                 b(
                     0,
@@ -174,18 +187,14 @@ class Court(House):
         if not porch:
             b(dx, -depth - 0.231, z + 0.841, 0.266, 0.032, 0.062, BRASS)
         b(dx, -depth - 0.224, z - 0.447, 1.421, 0.614, 0.46, ASH, "stone")
+        driveway(
+            self,
+            w - 0.119,
+            5.45,
+            (163, 101, 77) if n == 1 else (194, 179, 147) if n == 7 else ASH,
+        )
         for i in range(10):
             y = -0.274 - i * 0.545
-            b(
-                0,
-                y,
-                self.surface(0, y) - 0.301,
-                w - 0.119,
-                0.542,
-                0.346,
-                (163, 101, 77) if n == 1 else (194, 179, 147) if n == 7 else ASH,
-                "stone",
-            )
             if n in (1, 2, 23, 29):
                 x0 = -side * (w / 2 - 0.114)
                 b(

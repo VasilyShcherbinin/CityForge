@@ -238,6 +238,55 @@ sequence, with times in milliseconds.
 | High Street | 6.45 | 6.82 | 8.33 | 8.34 | 4708 |
 | Aerial | 12.59 | 12.84 | 13.29 | 14.25 | 4734 |
 
+### SurveyCityPass11
+
+The 1,983 pairs cover 1,978 buildings and five wider views. This pass
+adds 311 IDs and revises 66 existing meshes. One is Heather Court, C1500.
+The study associates it with Oak Road and retains the original Inkerman
+Road address in the input data. The tree across the new view obscures
+the entrance. This building stays Approximate.
+
+| Group | Reviewed | Recognisable | Still Approximate |
+| --- | ---: | ---: | ---: |
+| Carolyn Close | 20 | 9 | 11 |
+| Derby Road | 53 | 27 | 26 |
+| Oak Road including C1500 | 38 | 14 | 24 |
+| Millbrook Road East | 39 | 21 | 18 |
+| Lake Road | 27 | 16 | 11 |
+| West Road | 24 | 12 | 12 |
+| Waverley Road | 32 | 12 | 20 |
+| Garton Road | 26 | 10 | 16 |
+| Hewitts Road | 21 | 12 | 9 |
+| Manor Road South, Tranby and church hall | 32 | 12 | 20 |
+
+These streets contributed 145 new Recognisable buildings. Three further
+promotions came from 22 Longmore Avenue, 2 Laurel Close and 23 Swanage Close.
+The small annexe now has a correctly terminated rain pipe. The bay at
+No. 2 has canted sides under a tiled cap. Its plinth still needs pale brick.
+The view at No. 23 now clears the tree. C1500 and C2977 were recaptured on
+both levels. The previous parent images are archived locally. The 62
+driveway revisions on Swanage and Laurel follow the terrain continuously.
+The legible replacement signs at C1494 and C1549 do not establish the
+shopfronts. The upper openings at 5?7 Hewitts meet the eave too closely.
+The ramp rail at Peartree Church Hall intersects the pavement.
+
+Twelve new properties lack eight usable roof samples, ten on Derby Road
+and two on Lake Road. Garton C2142 and C2143 exceed the 25% limit for
+errors above three metres. Earlier conflicts at C2629 and C3683 persist.
+The city now contains 126 Photographically Matched, 1,532 Recognisable,
+3,313 Approximate and seven Suspect. All prior P and B grades remain.
+Of the 3,320 unresolved IDs, 1,054 have a model and review in this series.
+The remaining 2,266 include the seven Suspect sites. All 53 transfer files
+verified, all 125 tests passed and no trees were removed.
+
+Offscreen panning measurements in milliseconds, with local memory in MB.
+
+| View | Parent GPU | New GPU | Median frame | 95th percentile | Peak local MB |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Hexham | 5.86 | 6.22 | 8.33 | 8.34 | 4721 |
+| High Street | 6.46 | 6.76 | 8.33 | 8.34 | 4689 |
+| Aerial | 12.53 | 12.96 | 13.30 | 14.49 | 4716 |
+
 ## Rebuild
 
 Run from the repository root with the parent study and earlier raw export
@@ -253,7 +302,7 @@ $py = '.venv/Scripts/python.exe'
 $scope = '.agents/skills/cityforge-improve-area/scripts/scope.py'
 & $py $scope --level SurveyOldMatch06 --list
 & $py $scope --level SurveyOldMatch06 --bounds -10000 -10000 10000 10000 --out runs/citypass/baseline.json
-$level = 'SurveyCityPass10'
+$level = 'SurveyCityPass11'
 & scripts/unreal/run_oldwest.ps1 -Level $level -Baseline
 & scripts/unreal/run_oldwest.ps1 -Level $level
 # Inspect paired PNGs, check roof exceptions and record per-ID decisions.
@@ -261,7 +310,7 @@ $level = 'SurveyCityPass10'
 & $py $scope --level $level --verify runs/citypass/baseline.json
 & $py -m pytest tests/ocean -q
 & scripts/unreal/run_oldwest.ps1 -Level $level -Profile
-# Deploy to the local driving project after reviewing the 1,672 pairs.
+# Deploy to the local driving project after reviewing the 1,983 pairs.
 $project = "$HOME/Documents/Unreal Projects/SouthamptonMap/SouthamptonMap.uproject"
 & scripts/unreal/install_finish.ps1 -Level $level -Project $project -CheckDrive -UpdateShortcut
 & scripts/unreal/photo_shortcut.ps1 -Level $level

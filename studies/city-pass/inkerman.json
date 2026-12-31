@@ -1053,40 +1053,6 @@
   "tiles": "slate",
   "plot": "22"
  },
- "way/810251062": {
-  "title": "40 Inkerman Road",
-  "scope": "plan",
-  "url": "https://www.rightmove.co.uk/house-prices/details/0e3ae343-6392-43ac-b3d3-b30502d7583f",
-  "secondary": "https://www.openstreetmap.org/way/810251062",
-  "author": "Sale photograph via Rightmove. See listing for agent attribution.",
-  "era": "Archived property listing, exposure date not supplied.",
-  "face": "Inkerman Road",
-  "eye": [
-   1083.512,
-   153.577,
-   22.943
-  ],
-  "target": [
-   1088.613,
-   168.9,
-   25.42
-  ],
-  "fov": 76,
-  "observed": "Area reference only. No resolved view of the numbered elevation. Heights and footprint from survey. Finish, entrance and fenestration are inferred. Two addresses share number 40. This is the eastern apartment block.",
-  "change": "Rebuild the three-level stepped apartment frontage across a 21.15 m mapped span, 17.62 m deep. Model a 10.02 m main peak and 8.46 m street eave relative to the plot datum.",
-  "unknown": "Rear finishes, boundary treatments, vegetation, exact joinery and dates of alterations unresolved.",
-  "rights": "Reference only. No photograph redistributed.",
-  "anchor": "52-FLAT4",
-  "photo_sha256": "ab67f404494820705689fc5641feb77bcd8da7b4a48761d8e9a8218dfef0f24a",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/b28e889ad/67502157/b28e889adb9fd43ebe2c8bb803e109e5_max_296x197.jpg",
-  "finish": [
-   "red",
-   "cream",
-   "white"
-  ],
-  "tiles": "slate",
-  "plot": "40E"
- },
  "way/810270757": {
   "title": "20 Inkerman Road",
   "scope": "plan",

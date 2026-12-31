@@ -27,6 +27,30 @@ def rows():
     }
 
 
+def driveway(home, width, reach, colour):
+    """Tessellate one continuous apron against the terrain on sloping plots."""
+
+    def point(i, j):
+        x = (i / 10 - 0.5) * width
+        y = -reach * j / 10
+        return x, y, home.surface(x, y) + 0.047
+
+    grid = [[point(i, j) for j in range(11)] for i in range(11)]
+    for i in range(10):
+        for j in range(10):
+            a, b = grid[i][j + 1], grid[i + 1][j + 1]
+            c, d = grid[i + 1][j], grid[i][j]
+            home.poly([a, b, c], colour, "stone")
+            home.poly([a, c, d], colour, "stone")
+            for edge, u, v in ((i == 0, d, a), (i == 9, b, c), (j == 9, a, b)):
+                if edge:
+                    home.poly(
+                        [(u[0], u[1], u[2] - 0.218), (v[0], v[1], v[2] - 0.218), v, u],
+                        colour,
+                        "stone",
+                    )
+
+
 class Court(House):
     def __init__(self, row, s):
         p = np.asarray(row["outline"][0])
@@ -102,16 +126,12 @@ class Court(House):
             depth = 0.753 if n == 2 else 0.114
             if n == 2:
                 b(dx, -0.391, z - 0.414, 1.922, 0.86, 2.867, FACING, "brick")
-                b(x, -0.299, z - 0.33, 2.149, 0.663, 2.677, FACING, "brick")
-                b(x, -0.316, z + 2.275, 2.33, 0.86, 0.212, SLATE, "tile")
-            self.light(
-                x,
-                0.698 if n == 2 else 0.089,
-                z + 0.809,
-                1.931 if n == 2 else 1.375,
-                1.224,
-                3 if n == 2 else 2,
-            )
+                self.wall, self.role = FACING, "brick"
+                self.single = True
+                self.tile = SLATE
+                self.bay(x, 2.251, z + 2.399)
+            else:
+                self.light(x, 0.089, z + 0.809, 1.375, 1.224)
             b(
                 dx - self.side * 0.357,
                 -0.587,
@@ -143,18 +163,9 @@ class Court(House):
                 for i in range(11):
                     b(x, -0.142, z + i * 0.194, 2.362, 0.121, 0.19, color, "paint")
                 b(x, -0.237, z + 1.025, 0.207, 0.086, 0.064, SLATE)
+        driveway(self, w - 0.107, 5.59, (173, 107, 74) if n == 1 else ASH)
         for j in range(10):
             y = -0.285 - 0.559 * j
-            b(
-                0,
-                y,
-                self.surface(0, y) - 0.396,
-                w - 0.107,
-                0.561,
-                0.434,
-                (173, 107, 74) if n == 1 else ASH,
-                "stone",
-            )
             if n in (1, 8, 12, 13, 17, 19, 20):
                 u = self.side * (w / 2 - 0.104)
                 b(

@@ -1,0 +1,1339 @@
+{
+ "way/810517530": {
+  "title": "1 Lake Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/ca642181-2d35-4e70-9cec-2c1f6d94903e",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/f4c8d901-30dc-4d49-9571-1a1abe7bc6ee",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 3, Lake Road, Southampton SO19 9EB",
+  "sha256": "f14d9627f1ea6f698f9c6039521d77cf1a89e572df5b2bf1e4915e84d0c15482",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/a0e21df11/21682476/a0e21df11c7751073f91ddf6138ecaad_max_296x197.jpg",
+  "scope": "direct",
+  "face": "Northeast",
+  "eye": [
+   833.195,
+   -158.807,
+   17.367
+  ],
+  "target": [
+   827.935,
+   -166.69,
+   18.464
+  ],
+  "fov": 74,
+  "observed": "Pale stock neighbour at left. Angled stacked bay beneath narrow white gable. Pale boundary wall with brick end pier. EA survey spans 46 samples, median 21.54 m ODN.",
+  "change": "Build 4.05 m surveyed span with buff walls and stacked bay and separate gable. Set roof peak at 22.91 m ODN.",
+  "unknown": "Oblique or partial view of adjacent property, unseen parts estimated. Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    829.75,
+    -167.54
+   ],
+   "b": [
+    826.12,
+    -165.84
+   ],
+   "number": "1",
+   "style": "double",
+   "colour": "buff",
+   "door": -1,
+   "boundary": "wall",
+   "split": 14.52,
+   "eave": 21.14,
+   "ridge": 22.91,
+   "rear": 18.84,
+   "ground": 15.32,
+   "wall": [
+    0.726,
+    2.072,
+    2.251
+   ]
+  }
+ },
+ "way/810517529": {
+  "title": "3 Lake Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/ca642181-2d35-4e70-9cec-2c1f6d94903e",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/f4c8d901-30dc-4d49-9571-1a1abe7bc6ee",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 3, Lake Road, Southampton SO19 9EB",
+  "sha256": "f14d9627f1ea6f698f9c6039521d77cf1a89e572df5b2bf1e4915e84d0c15482",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/a0e21df11/21682476/a0e21df11c7751073f91ddf6138ecaad_max_296x197.jpg",
+  "scope": "direct",
+  "face": "Northeast",
+  "eye": [
+   826.982,
+   -155.868,
+   17.007
+  ],
+  "target": [
+   824.225,
+   -164.935,
+   18.294
+  ],
+  "fov": 74,
+  "observed": "Pale right end with dark timbered cap, repeated canted lights and dark blue corner trims. Side path. EA survey spans 10 samples, median 21.88 m ODN.",
+  "change": "Build 4.28 m surveyed span with white walls and stacked bay and separate gable. Set roof peak at 22.91 m ODN.",
+  "unknown": "Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    826.12,
+    -165.84
+   ],
+   "b": [
+    822.33,
+    -164.03
+   ],
+   "number": "3",
+   "style": "double",
+   "colour": "white",
+   "door": 1,
+   "boundary": "wall",
+   "split": 14.52,
+   "eave": 21.06,
+   "ridge": 22.91,
+   "rear": 19.06,
+   "ground": 15.15,
+   "wall": [
+    -0.76,
+    2.171,
+    2.079
+   ]
+  }
+ },
+ "way/810517528": {
+  "title": "5 Lake Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/f4c8d901-30dc-4d49-9571-1a1abe7bc6ee",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/67c1c020-68aa-40b5-b800-88dd9a5aaf93",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 5, Lake Road, Southampton SO19 9EB",
+  "sha256": "041aff1c596637076c6c3a874eeeea2e71fb786782742d7bbb1aa8502b933337",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/29b001a4b/148668209/29b001a4b273a406e341557ef79f0445_max_296x197.jpeg",
+  "scope": "direct",
+  "face": "Northeast",
+  "eye": [
+   824.144,
+   -154.914,
+   16.807
+  ],
+  "target": [
+   818.94,
+   -162.835,
+   17.904
+  ],
+  "fov": 74,
+  "observed": "Left member of brick pair with dark bowed cap, black frames, white upper header and low brick garden screen with open patterned blocks. EA survey spans 7 samples, median 20.93 m ODN.",
+  "change": "Build 4.25 m surveyed span with red walls and splayed lower sash and pale headers. Set roof peak at 21.67 m ODN.",
+  "unknown": "Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    820.8,
+    -163.69
+   ],
+   "b": [
+    817.08,
+    -161.98
+   ],
+   "number": "5",
+   "style": "canted",
+   "colour": "red",
+   "door": -1,
+   "boundary": "wall",
+   "split": 10.06,
+   "eave": 20.42,
+   "ridge": 21.67,
+   "rear": 20.18,
+   "ground": 14.76,
+   "wall": [
+    0.741,
+    2.117,
+    2.595
+   ]
+  }
+ },
+ "way/810517527": {
+  "title": "7 Lake Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/67c1c020-68aa-40b5-b800-88dd9a5aaf93",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/f4c8d901-30dc-4d49-9571-1a1abe7bc6ee",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 7, Lake Road, Southampton SO19 9EB",
+  "sha256": "0eece1c504c440bb5d5e70191a071230690b2104fa89c79f1aa602f0cdd044ff",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/161cf743d/31940926/161cf743d96f1ce1f174aaf8538a52c6_max_296x197.jpg",
+  "scope": "direct",
+  "face": "Northeast",
+  "eye": [
+   817.953,
+   -152.028,
+   15.917
+  ],
+  "target": [
+   815.23,
+   -161.105,
+   17.674
+  ],
+  "fov": 74,
+  "observed": "Red right half, bright ground surround and white first floor sash under shared slate eaves. Low rendered boundary and iron gate. EA survey spans 8 samples, median 21.19 m ODN.",
+  "change": "Build 4.11 m surveyed span with orange walls and splayed lower sash and pale headers. Set roof peak at 21.67 m ODN.",
+  "unknown": "Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    817.08,
+    -161.98
+   ],
+   "b": [
+    813.38,
+    -160.23
+   ],
+   "number": "7",
+   "style": "canted",
+   "colour": "orange",
+   "door": 1,
+   "boundary": "wall",
+   "split": 10.06,
+   "eave": 20.34,
+   "ridge": 21.67,
+   "rear": 20.04,
+   "ground": 14.53,
+   "wall": [
+    -0.741,
+    2.116,
+    2.595
+   ]
+  }
+ },
+ "way/810517533": {
+  "title": "9 Lake Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/67c1c020-68aa-40b5-b800-88dd9a5aaf93",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/ead46858-5df1-466e-8cd2-a380c170f753",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 7, Lake Road, Southampton SO19 9EB",
+  "sha256": "0eece1c504c440bb5d5e70191a071230690b2104fa89c79f1aa602f0cdd044ff",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/161cf743d/31940926/161cf743d96f1ce1f174aaf8538a52c6_max_296x197.jpg",
+  "scope": "direct",
+  "face": "Northeast",
+  "eye": [
+   816.089,
+   -150.951,
+   15.767
+  ],
+  "target": [
+   810.8,
+   -158.815,
+   17.024
+  ],
+  "fov": 74,
+  "observed": "Red plot at right of alley with dark-framed bay, pale lintel and parking sign. Only left portion visible. EA survey spans 10 samples, median 20.34 m ODN.",
+  "change": "Build 4.48 m surveyed span with red walls and splayed lower sash and pale headers. Set roof peak at 20.76 m ODN.",
+  "unknown": "Oblique or partial view of adjacent property, unseen parts estimated. Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    812.82,
+    -159.77
+   ],
+   "b": [
+    808.78,
+    -157.86
+   ],
+   "number": "9",
+   "style": "canted",
+   "colour": "red",
+   "door": -1,
+   "boundary": "plain",
+   "split": 9.87,
+   "eave": 19.53,
+   "ridge": 20.76,
+   "rear": 19.0,
+   "ground": 13.88
+  }
+ },
+ "way/810517521": {
+  "title": "11 Lake Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/ead46858-5df1-466e-8cd2-a380c170f753",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/7f928bab-0905-4015-9a79-8b000c91a5d6",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 11, Lake Road, Southampton SO19 9EB",
+  "sha256": "b353b042991f89bc27baf288b8543fa7bfc78e644d51bec034442c5d6edf8fcf",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/079dcaa25/30816066/079dcaa25b9d13cf64d9c406b41191ea_max_296x197.jpg",
+  "scope": "direct",
+  "face": "Northeast",
+  "eye": [
+   811.094,
+   -148.814,
+   15.047
+  ],
+  "target": [
+   805.89,
+   -156.735,
+   16.094
+  ],
+  "fov": 74,
+  "observed": "White segmented lower frames beneath pitched hood and tall upper white sash. Open paving and low dividing wall. EA survey spans 8 samples, median 18.95 m ODN.",
+  "change": "Build 4.25 m surveyed span with red walls and splayed lower sash and pale headers. Set roof peak at 19.81 m ODN.",
+  "unknown": "Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    807.75,
+    -157.59
+   ],
+   "b": [
+    804.03,
+    -155.88
+   ],
+   "number": "11",
+   "style": "canted",
+   "colour": "red",
+   "door": -1,
+   "boundary": "plain",
+   "split": 10.06,
+   "eave": 18.52,
+   "ridge": 19.81,
+   "rear": 17.81,
+   "ground": 12.95
+  }
+ },
+ "way/810517522": {
+  "title": "13 Lake Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/ead46858-5df1-466e-8cd2-a380c170f753",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/ead46858-5df1-466e-8cd2-a380c170f753",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 11, Lake Road, Southampton SO19 9EB",
+  "sha256": "b353b042991f89bc27baf288b8543fa7bfc78e644d51bec034442c5d6edf8fcf",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/079dcaa25/30816066/079dcaa25b9d13cf64d9c406b41191ea_max_296x197.jpg",
+  "scope": "direct",
+  "face": "Northeast",
+  "eye": [
+   804.888,
+   -145.925,
+   13.827
+  ],
+  "target": [
+   802.175,
+   -155.005,
+   15.514
+  ],
+  "fov": 74,
+  "observed": "Tall upper sash across party drainpipe, pale projecting bay hidden in ivy. Corner masonry pier. EA survey spans 10 samples, median 19.29 m ODN.",
+  "change": "Build 4.12 m surveyed span with red walls and splayed lower sash and pale headers. Set roof peak at 19.93 m ODN.",
+  "unknown": "Oblique or partial view of adjacent property, unseen parts estimated. Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    804.03,
+    -155.88
+   ],
+   "b": [
+    800.32,
+    -154.13
+   ],
+   "number": "13",
+   "style": "canted",
+   "colour": "red",
+   "door": 1,
+   "boundary": "hedge",
+   "split": 10.06,
+   "eave": 18.48,
+   "ridge": 19.93,
+   "rear": 17.62,
+   "ground": 12.37,
+   "wall": [
+    -0.742,
+    2.121,
+    2.595
+   ]
+  }
+ },
+ "way/810517524": {
+  "title": "15 Lake Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/7f928bab-0905-4015-9a79-8b000c91a5d6",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/ec830486-cd10-4c3a-916e-a836efec1f87",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 17, Lake Road, Southampton SO19 9EB",
+  "sha256": "8c3730c845d0c533706ca8ca1e58d722c9b5562039b23ac9dc4786cb12b3e076",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/3b413c610/46692960/3b413c610e1a261abbe0cb132ff146e6_max_296x197.jpg",
+  "scope": "direct",
+  "face": "Northeast",
+  "eye": [
+   802.674,
+   -144.651,
+   13.477
+  ],
+  "target": [
+   797.4,
+   -152.525,
+   14.574
+  ],
+  "fov": 74,
+  "observed": "Left half with shallow pale casement projection, simple upper light and sloping brick front wall. EA survey spans 13 samples, median 17.29 m ODN.",
+  "change": "Build 4.13 m surveyed span with red walls and splayed lower sash and pale headers. Set roof peak at 18.10 m ODN.",
+  "unknown": "Oblique or partial view of adjacent property, unseen parts estimated. Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    799.26,
+    -153.4
+   ],
+   "b": [
+    795.54,
+    -151.65
+   ],
+   "number": "15",
+   "style": "canted",
+   "colour": "red",
+   "door": -1,
+   "boundary": "wall",
+   "split": 10.06,
+   "eave": 17.03,
+   "ridge": 18.1,
+   "rear": 15.75,
+   "ground": 11.43,
+   "wall": [
+    0.744,
+    2.125,
+    2.595
+   ]
+  }
+ },
+ "way/810517523": {
+  "title": "17 Lake Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/7f928bab-0905-4015-9a79-8b000c91a5d6",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/ec830486-cd10-4c3a-916e-a836efec1f87",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 17, Lake Road, Southampton SO19 9EB",
+  "sha256": "8c3730c845d0c533706ca8ca1e58d722c9b5562039b23ac9dc4786cb12b3e076",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/3b413c610/46692960/3b413c610e1a261abbe0cb132ff146e6_max_296x197.jpg",
+  "scope": "direct",
+  "face": "Northeast",
+  "eye": [
+   796.372,
+   -141.696,
+   12.467
+  ],
+  "target": [
+   793.69,
+   -150.785,
+   14.084
+  ],
+  "fov": 74,
+  "observed": "Right member with white sash and dark hipped cap to three-face brick bay. Chimney over party seam, parking sign at alley. EA survey spans 37 samples, median 17.21 m ODN.",
+  "change": "Build 4.13 m surveyed span with red walls and splayed lower sash and pale headers. Set roof peak at 18.33 m ODN.",
+  "unknown": "Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    795.54,
+    -151.65
+   ],
+   "b": [
+    791.84,
+    -149.92
+   ],
+   "number": "17",
+   "style": "canted",
+   "colour": "red",
+   "door": 1,
+   "boundary": "wall",
+   "split": 10.06,
+   "eave": 17.04,
+   "ridge": 18.33,
+   "rear": 16.73,
+   "ground": 10.94,
+   "wall": [
+    -0.739,
+    2.112,
+    2.595
+   ]
+  }
+ },
+ "way/810517532": {
+  "title": "19 Lake Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/ec830486-cd10-4c3a-916e-a836efec1f87",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/7f928bab-0905-4015-9a79-8b000c91a5d6",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 19, Lake Road, Southampton SO19 9EB",
+  "sha256": "c488cf37389835eba76a85ca2786dc2acf2d98a1a915ba0871637913c50a48d6",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/ff35cafdd/161068562/ff35cafdde6ae0e02cc316ab957d70bd_max_296x197.jpeg",
+  "scope": "direct",
+  "face": "Northeast",
+  "eye": [
+   794.451,
+   -140.911,
+   12.137
+  ],
+  "target": [
+   789.23,
+   -148.82,
+   13.214
+  ],
+  "fov": 74,
+  "observed": "Left warm red brick, bright buff corner dressings, raised stepped tile cap and canted sash. Slender green lawn. EA survey spans 37 samples, median 15.71 m ODN.",
+  "change": "Build 4.19 m surveyed span with orange walls and splayed lower sash and pale headers. Set roof peak at 16.98 m ODN.",
+  "unknown": "Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    791.09,
+    -149.68
+   ],
+   "b": [
+    787.37,
+    -147.96
+   ],
+   "number": "19",
+   "style": "canted",
+   "colour": "orange",
+   "door": -1,
+   "boundary": "wall",
+   "split": 10.06,
+   "eave": 15.71,
+   "ridge": 16.98,
+   "rear": 14.75,
+   "ground": 10.07,
+   "wall": [
+    0.742,
+    2.119,
+    2.595
+   ]
+  }
+ },
+ "way/810517531": {
+  "title": "21 Lake Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/ec830486-cd10-4c3a-916e-a836efec1f87",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/b03190d9-624c-4108-bfc5-32fbd7cd86c7",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 19, Lake Road, Southampton SO19 9EB",
+  "sha256": "c488cf37389835eba76a85ca2786dc2acf2d98a1a915ba0871637913c50a48d6",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/ff35cafdd/161068562/ff35cafdde6ae0e02cc316ab957d70bd_max_296x197.jpeg",
+  "scope": "direct",
+  "face": "Northeast",
+  "eye": [
+   788.202,
+   -138.006,
+   11.297
+  ],
+  "target": [
+   785.52,
+   -147.095,
+   12.754
+  ],
+  "fov": 74,
+  "observed": "White painted member on right with tall cream lintel and heavy ivy at ground bay. EA survey spans 15 samples, median 16.51 m ODN.",
+  "change": "Build 4.84 m surveyed span with white walls and splayed lower sash and pale headers. Set roof peak at 17.22 m ODN.",
+  "unknown": "Oblique or partial view of adjacent property, unseen parts estimated. Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    787.37,
+    -147.96
+   ],
+   "b": [
+    783.67,
+    -146.23
+   ],
+   "number": "21",
+   "style": "canted",
+   "colour": "white",
+   "door": 1,
+   "boundary": "hedge",
+   "split": 10.06,
+   "eave": 15.65,
+   "ridge": 17.22,
+   "rear": 14.32,
+   "ground": 9.61,
+   "wall": [
+    -0.739,
+    2.112,
+    2.595
+   ]
+  }
+ },
+ "way/810517526": {
+  "title": "23 Lake Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/b03190d9-624c-4108-bfc5-32fbd7cd86c7",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/48738fc7-144d-404c-8edd-5b42ceef867f",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 23, Lake Road, Southampton SO19 9EB",
+  "sha256": "847a6e268209d7afdf10999720c6a94345cbbedd2c01b2ebd99a7c680131ed43",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/16a6ba92c/18522379/16a6ba92c18b4d17ac087fd69ea03d9e_max_296x197.jpg",
+  "scope": "direct",
+  "face": "Northeast",
+  "eye": [
+   785.754,
+   -136.904,
+   10.887
+  ],
+  "target": [
+   780.55,
+   -144.825,
+   12.264
+  ],
+  "fov": 74,
+  "observed": "Brick house with white window inside lower angular projection under dark roof. Solid brick front and public parking plate near left. EA survey spans 13 samples, median 14.78 m ODN.",
+  "change": "Build 4.84 m surveyed span with red walls and splayed lower sash and pale headers. Set roof peak at 15.87 m ODN.",
+  "unknown": "Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    782.41,
+    -145.68
+   ],
+   "b": [
+    778.69,
+    -143.97
+   ],
+   "number": "23",
+   "style": "canted",
+   "colour": "red",
+   "door": -1,
+   "boundary": "wall",
+   "split": 10.06,
+   "eave": 14.68,
+   "ridge": 15.87,
+   "rear": 12.9,
+   "ground": 9.12,
+   "wall": [
+    0.741,
+    2.117,
+    2.595
+   ]
+  }
+ },
+ "way/810517525": {
+  "title": "25 Lake Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/48738fc7-144d-404c-8edd-5b42ceef867f",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/b03190d9-624c-4108-bfc5-32fbd7cd86c7",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 25, Lake Road, Southampton SO19 9EB",
+  "sha256": "fd78160d6bab6aee30899b8a22400c71e5093d0145d1b2f2d1c674654d790a1a",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/75e2fec60/27475539/75e2fec60c64a70d77aa73af88be1338_max_296x197.jpg",
+  "scope": "direct",
+  "face": "Northeast",
+  "eye": [
+   779.534,
+   -134.012,
+   10.207
+  ],
+  "target": [
+   776.83,
+   -143.095,
+   11.814
+  ],
+  "fov": 74,
+  "observed": "Right member with broad central sash, dark low hipped hood and white edge posts at ground. Chimney and low forecourt wall. EA survey spans 6 samples, median 15.21 m ODN.",
+  "change": "Build 4.13 m surveyed span with red walls and splayed lower sash and pale headers. Set roof peak at 15.84 m ODN.",
+  "unknown": "Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    778.69,
+    -143.97
+   ],
+   "b": [
+    774.97,
+    -142.22
+   ],
+   "number": "25",
+   "style": "canted",
+   "colour": "red",
+   "door": 1,
+   "boundary": "wall",
+   "split": 10.06,
+   "eave": 14.56,
+   "ridge": 15.84,
+   "rear": 13.44,
+   "ground": 8.67,
+   "wall": [
+    -0.744,
+    2.125,
+    2.595
+   ]
+  }
+ },
+ "way/810517535": {
+  "title": "27 Lake Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/d926e937-9693-45b0-963c-25a2e65a48c3",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/48738fc7-144d-404c-8edd-5b42ceef867f",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 27, Lake Road, Southampton SO19 9EB",
+  "sha256": "939d3e6b449bf1c10a08716179acd56270a86924e514a5f74dc7a9daf7f7bb59",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/4805128be/79046112/4805128be25edaab39f288168547006f_max_476x317.jpeg",
+  "scope": "direct",
+  "face": "Northeast",
+  "eye": [
+   775.867,
+   -132.159,
+   9.877
+  ],
+  "target": [
+   770.625,
+   -140.055,
+   11.254
+  ],
+  "fov": 74,
+  "observed": "Tall pale canted stack on right beside orange door under dark rooflet. Brick upper wall with no window above lobby. Paved drive. EA survey spans 25 samples, median 14.72 m ODN.",
+  "change": "Build 6.38 m surveyed span with orange walls and hooded entry beside two-storey projection. Set roof peak at 15.94 m ODN.",
+  "unknown": "Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    773.45,
+    -141.37
+   ],
+   "b": [
+    767.8,
+    -138.74
+   ],
+   "number": "27",
+   "style": "lobby",
+   "colour": "orange",
+   "door": -1,
+   "boundary": "plain",
+   "split": 9.43,
+   "eave": 14.15,
+   "ridge": 15.94,
+   "rear": 12.37,
+   "ground": 8.11
+  }
+ },
+ "way/810517536": {
+  "title": "29 Lake Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/d926e937-9693-45b0-963c-25a2e65a48c3",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/48738fc7-144d-404c-8edd-5b42ceef867f",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 27, Lake Road, Southampton SO19 9EB",
+  "sha256": "ab8b162050668017a89cc10f8ad0882dc115ddde8c429a7326df6a09a76c1a8a",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/136999d62/79046112/136999d62a595e11c79d115c8dc85eb0_max_476x317.jpeg",
+  "scope": "direct",
+  "face": "Northeast",
+  "eye": [
+   767.662,
+   -128.279,
+   9.427
+  ],
+  "target": [
+   764.885,
+   -137.34,
+   10.824
+  ],
+  "fov": 74,
+  "observed": "Pale right neighbour with left stacked bay, right entry beneath timber-braced slate canopy. White wall and open driveway. EA survey spans 24 samples, median 14.69 m ODN.",
+  "change": "Build 6.48 m surveyed span with pale walls and hooded entry beside two-storey projection. Set roof peak at 15.82 m ODN.",
+  "unknown": "Oblique or partial view of adjacent property, unseen parts estimated. Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    767.8,
+    -138.74
+   ],
+   "b": [
+    761.97,
+    -135.94
+   ],
+   "number": "29",
+   "style": "lobby",
+   "colour": "pale",
+   "door": 1,
+   "boundary": "wall",
+   "split": 9.63,
+   "eave": 14.09,
+   "ridge": 15.82,
+   "rear": 13.44,
+   "ground": 7.68,
+   "wall": [
+    -1.171,
+    3.344,
+    2.595
+   ]
+  }
+ },
+ "way/810711540": {
+  "title": "2 Lake Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/30106dcd-ae19-46ef-99f3-cbef14e9b48f",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/67e1538e-4b76-4ad3-bfc4-e13cd11f0b0a",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 2, Lake Road, Southampton SO19 9EB",
+  "sha256": "adf11cab179e8c5a1a22b84ec9b1f18f4eccf2610ef603e9fc7fabfc56cc68c8",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/e057920d1/29068716/e057920d12cd31ad23ca1c0f84d13626_max_476x317.jpg",
+  "scope": "direct",
+  "face": "Southwest",
+  "eye": [
+   809.758,
+   -155.6,
+   15.357
+  ],
+  "target": [
+   812.405,
+   -146.5,
+   16.584
+  ],
+  "fov": 74,
+  "observed": "Right gable with two pairs of lights and stone-coloured headers, black gutter and ascending boundary. End entry not on street face. EA survey spans 13 samples, median 17.69 m ODN.",
+  "change": "Build 4.66 m surveyed span with white walls and paired sashes beneath projecting verge. Set roof peak at 20.13 m ODN.",
+  "unknown": "Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    810.59,
+    -145.66
+   ],
+   "b": [
+    814.22,
+    -147.34
+   ],
+   "number": "2",
+   "style": "twin",
+   "colour": "white",
+   "door": 1,
+   "boundary": "wall",
+   "split": 7.83,
+   "eave": 18.96,
+   "ridge": 20.13,
+   "rear": 16.45,
+   "ground": 13.44,
+   "wall": [
+    -0.724,
+    2.068,
+    1.735
+   ]
+  }
+ },
+ "way/810711539": {
+  "title": "4 Lake Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/67e1538e-4b76-4ad3-bfc4-e13cd11f0b0a",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/30106dcd-ae19-46ef-99f3-cbef14e9b48f",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 4, Lake Road, Southampton SO19 9EB",
+  "sha256": "d598431d6d8b35facabc651a3dfe7cf493700b59c3583211660a2ccf6db4076c",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/93fb5d90e/89287863/93fb5d90eb1413d997275e26bfd6f34f_max_476x317.jpeg",
+  "scope": "direct",
+  "face": "Southwest",
+  "eye": [
+   803.569,
+   -152.744,
+   14.227
+  ],
+  "target": [
+   808.775,
+   -144.825,
+   15.994
+  ],
+  "fov": 74,
+  "observed": "Pale left gable, paired sashes with stock lintels and small yellow alarm, tall brick gateposts and side passage. EA survey spans 34 samples, median 19.16 m ODN.",
+  "change": "Build 4.07 m surveyed span with pale walls and paired sashes beneath projecting verge. Set roof peak at 20.49 m ODN.",
+  "unknown": "Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    806.96,
+    -143.99
+   ],
+   "b": [
+    810.59,
+    -145.66
+   ],
+   "number": "4",
+   "style": "twin",
+   "colour": "pale",
+   "door": -1,
+   "boundary": "wall",
+   "split": 10.04,
+   "eave": 19.06,
+   "ridge": 20.49,
+   "rear": 18.79,
+   "ground": 12.85,
+   "wall": [
+    0.723,
+    2.066,
+    1.649
+   ]
+  }
+ },
+ "way/810711536": {
+  "title": "6 Lake Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/a4eb48fe-9f0e-4308-83a6-c97653624d8e",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/67e1538e-4b76-4ad3-bfc4-e13cd11f0b0a",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 6, Lake Road, Southampton SO19 9EB",
+  "sha256": "de90c15703fb5a4d92f830effd49a8a01eb6b6842273082a3e5d7a0e094ff88c",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/e02c69278/12033209/e02c69278365c830ef5386dd517107d6_max_476x317.jpg",
+  "scope": "direct",
+  "face": "Southwest",
+  "eye": [
+   800.852,
+   -151.319,
+   13.787
+  ],
+  "target": [
+   803.485,
+   -142.215,
+   14.974
+  ],
+  "fov": 74,
+  "observed": "Red gable with broad upper opening and large lower sash, pale corner blocks at right above side path. Clipped shrub and red piers. EA survey spans 8 samples, median 17.63 m ODN.",
+  "change": "Build 4.38 m surveyed span with red walls and broad picture windows and shallow cheek walls. Set roof peak at 18.48 m ODN.",
+  "unknown": "Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    801.5,
+    -141.3
+   ],
+   "b": [
+    805.47,
+    -143.13
+   ],
+   "number": "6",
+   "style": "panel",
+   "colour": "red",
+   "door": 1,
+   "boundary": "hedge",
+   "split": 9.46,
+   "eave": 17.37,
+   "ridge": 18.48,
+   "rear": 16.45,
+   "ground": 11.83,
+   "wall": [
+    -0.791,
+    2.26,
+    1.563
+   ]
+  }
+ },
+ "way/810711535": {
+  "title": "8 Lake Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/a4eb48fe-9f0e-4308-83a6-c97653624d8e",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/ead46858-5df1-466e-8cd2-a380c170f753",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 6, Lake Road, Southampton SO19 9EB",
+  "sha256": "de90c15703fb5a4d92f830effd49a8a01eb6b6842273082a3e5d7a0e094ff88c",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/e02c69278/12033209/e02c69278365c830ef5386dd517107d6_max_476x317.jpg",
+  "scope": "direct",
+  "face": "Southwest",
+  "eye": [
+   794.259,
+   -148.263,
+   12.637
+  ],
+  "target": [
+   799.505,
+   -140.37,
+   14.294
+  ],
+  "fov": 74,
+  "observed": "Left contrasting half with paired lights and exposed red surround under individual gable, lower wall partly behind planting. EA survey spans 9 samples, median 17.79 m ODN.",
+  "change": "Build 4.43 m surveyed span with red walls and paired sashes beneath projecting verge. Set roof peak at 18.40 m ODN.",
+  "unknown": "Oblique or partial view of adjacent property, unseen parts estimated. Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    797.51,
+    -139.44
+   ],
+   "b": [
+    801.5,
+    -141.3
+   ],
+   "number": "8",
+   "style": "twin",
+   "colour": "red",
+   "door": -1,
+   "boundary": "wall",
+   "split": 9.46,
+   "eave": 17.12,
+   "ridge": 18.4,
+   "rear": 16.47,
+   "ground": 11.15,
+   "wall": [
+    0.797,
+    2.276,
+    1.477
+   ]
+  }
+ },
+ "way/810711538": {
+  "title": "10 Lake Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/a4eb48fe-9f0e-4308-83a6-c97653624d8e",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/ead46858-5df1-466e-8cd2-a380c170f753",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 6, Lake Road, Southampton SO19 9EB",
+  "sha256": "de90c15703fb5a4d92f830effd49a8a01eb6b6842273082a3e5d7a0e094ff88c",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/e02c69278/12033209/e02c69278365c830ef5386dd517107d6_max_476x317.jpg",
+  "scope": "plan",
+  "face": "Southwest",
+  "eye": [
+   791.488,
+   -146.964,
+   12.097
+  ],
+  "target": [
+   794.085,
+   -137.85,
+   13.274
+  ],
+  "fov": 74,
+  "observed": "Repeated gabled pair on same-width footprint. Opening count unknown. EA survey spans 8 samples, median 16.40 m ODN.",
+  "change": "Build 4.43 m surveyed span with red walls and paired sashes beneath projecting verge. Set roof peak at 17.32 m ODN.",
+  "unknown": "Plot-specific frontage inferred from street comparator. Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    792.09,
+    -136.94
+   ],
+   "b": [
+    796.08,
+    -138.76
+   ],
+   "number": "10",
+   "style": "twin",
+   "colour": "red",
+   "door": 1,
+   "boundary": "plain",
+   "split": 9.46,
+   "eave": 15.87,
+   "ridge": 17.32,
+   "rear": 15.5,
+   "ground": 10.13
+  }
+ },
+ "way/810711537": {
+  "title": "12 Lake Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/a4eb48fe-9f0e-4308-83a6-c97653624d8e",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/ead46858-5df1-466e-8cd2-a380c170f753",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 6, Lake Road, Southampton SO19 9EB",
+  "sha256": "de90c15703fb5a4d92f830effd49a8a01eb6b6842273082a3e5d7a0e094ff88c",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/e02c69278/12033209/e02c69278365c830ef5386dd517107d6_max_476x317.jpg",
+  "scope": "plan",
+  "face": "Southwest",
+  "eye": [
+   784.846,
+   -143.898,
+   11.187
+  ],
+  "target": [
+   790.1,
+   -136.01,
+   12.874
+  ],
+  "fov": 74,
+  "observed": "Similar attached retreat from road, broad upper lights by comparison with 6. EA survey spans 10 samples, median 16.24 m ODN.",
+  "change": "Build 4.44 m surveyed span with red walls and broad picture windows and shallow cheek walls. Set roof peak at 16.95 m ODN.",
+  "unknown": "Plot-specific frontage inferred from street comparator. Rear openings, planting and small trim estimated. Front boundary omitted where driving grid provides insufficient clearance.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    788.11,
+    -135.08
+   ],
+   "b": [
+    792.09,
+    -136.94
+   ],
+   "number": "12",
+   "style": "panel",
+   "colour": "red",
+   "door": -1,
+   "boundary": "wall",
+   "split": 9.46,
+   "eave": 15.64,
+   "ridge": 16.95,
+   "rear": 15.19,
+   "ground": 9.73
+  }
+ },
+ "way/810711541": {
+  "title": "14 Lake Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/8f37512f-59b5-406b-92d5-b56dbd58086d",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/ead46858-5df1-466e-8cd2-a380c170f753",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 16, Lake Road, Southampton SO19 9EB",
+  "sha256": "22d00458395f2303d3c57e56537aa8ce3da5b3415e1da135be8804f654aa3b32",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/fa21d5377/118917074/fa21d5377b27653fe1a6b251291f006e_max_476x317.jpg",
+  "scope": "direct",
+  "face": "Southwest",
+  "eye": [
+   782.394,
+   -142.375,
+   10.847
+  ],
+  "target": [
+   784.99,
+   -133.26,
+   12.134
+  ],
+  "fov": 74,
+  "observed": "Pale pebbled right face under gable and broad horizontal glazing. Raised corner posts and pierced upper screen. EA survey spans 35 samples, median 14.75 m ODN.",
+  "change": "Build 4.08 m surveyed span with white walls and broad picture windows and shallow cheek walls. Set roof peak at 16.15 m ODN.",
+  "unknown": "Oblique or partial view of adjacent property, unseen parts estimated. Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    783.17,
+    -132.43
+   ],
+   "b": [
+    786.81,
+    -134.09
+   ],
+   "number": "14",
+   "style": "panel",
+   "colour": "white",
+   "door": 1,
+   "boundary": "wall",
+   "split": 8.06,
+   "eave": 14.68,
+   "ridge": 16.15,
+   "rear": 13.9,
+   "ground": 8.99,
+   "wall": [
+    -0.724,
+    2.068,
+    1.477
+   ]
+  }
+ },
+ "way/810711542": {
+  "title": "16 Lake Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/8f37512f-59b5-406b-92d5-b56dbd58086d",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/73c62410-1cb3-4f52-b3ba-9f1953459fe8",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 16, Lake Road, Southampton SO19 9EB",
+  "sha256": "22d00458395f2303d3c57e56537aa8ce3da5b3415e1da135be8804f654aa3b32",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/fa21d5377/118917074/fa21d5377b27653fe1a6b251291f006e_max_476x317.jpg",
+  "scope": "direct",
+  "face": "Southwest",
+  "eye": [
+   776.124,
+   -139.486,
+   10.237
+  ],
+  "target": [
+   781.365,
+   -131.59,
+   11.764
+  ],
+  "fov": 74,
+  "observed": "Red left gable with white barge, broad unbroken panes and pale braces either side. Open concrete pattern on brick wall. EA survey spans 34 samples, median 14.80 m ODN.",
+  "change": "Build 3.98 m surveyed span with red walls and broad picture windows and shallow cheek walls. Set roof peak at 16.15 m ODN.",
+  "unknown": "Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    779.56,
+    -130.75
+   ],
+   "b": [
+    783.17,
+    -132.43
+   ],
+   "number": "16",
+   "style": "panel",
+   "colour": "red",
+   "door": -1,
+   "boundary": "wall",
+   "split": 8.06,
+   "eave": 14.63,
+   "ridge": 16.15,
+   "rear": 13.98,
+   "ground": 8.62,
+   "wall": [
+    0.721,
+    2.059,
+    1.391
+   ]
+  }
+ },
+ "way/810711545": {
+  "title": "18 Lake Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/73c62410-1cb3-4f52-b3ba-9f1953459fe8",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/950fe2ac-c2c6-4a02-b327-254d922b6cbb",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 18, Lake Road, Southampton SO19 9EB",
+  "sha256": "a07affafc0e0cbe27b1ebfabcc93a2e98dafcc3373f4135807d2b5b2022e78fb",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/3482c5c45/79935849/3482c5c451fd64be2b78529d07fe8b72_max_296x197.jpg",
+  "scope": "direct",
+  "face": "Southwest",
+  "eye": [
+   769.33,
+   -136.256,
+   9.777
+  ],
+  "target": [
+   774.51,
+   -128.32,
+   11.354
+  ],
+  "fov": 74,
+  "observed": "Right red gable above bright lintels, pale fanhead entry on left at centre seam and low gate beside hedge. EA survey spans 34 samples, median 14.75 m ODN.",
+  "change": "Build 4.08 m surveyed span with red walls and round portal beside a projecting gable. Set roof peak at 16.66 m ODN.",
+  "unknown": "Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    772.69,
+    -127.49
+   ],
+   "b": [
+    776.33,
+    -129.15
+   ],
+   "number": "18",
+   "style": "arch",
+   "colour": "red",
+   "door": -1,
+   "boundary": "hedge",
+   "split": 9.41,
+   "eave": 14.66,
+   "ridge": 16.66,
+   "rear": 14.82,
+   "ground": 8.21,
+   "wall": [
+    0.724,
+    2.068,
+    1.305
+   ]
+  }
+ },
+ "way/810711546": {
+  "title": "20 Lake Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/950fe2ac-c2c6-4a02-b327-254d922b6cbb",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/73c62410-1cb3-4f52-b3ba-9f1953459fe8",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 22, Lake Road, Southampton SO19 9EB",
+  "sha256": "308d8b9eb9a17c21ed979c85efff3da6f33a271d5a99b4a1c2a438e08d445ecf",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/90fecdefb/126783524/90fecdefb11b8bedfb31d2991bb4bd78_max_476x317.jpeg",
+  "scope": "direct",
+  "face": "Southwest",
+  "eye": [
+   768.047,
+   -135.672,
+   9.687
+  ],
+  "target": [
+   770.635,
+   -126.555,
+   11.174
+  ],
+  "fov": 74,
+  "observed": "Red gable with bright green painted headers and edge of white portal. Low front wall with pierced top. EA survey spans 9 samples, median 15.32 m ODN.",
+  "change": "Build 4.63 m surveyed span with orange walls and round portal beside a projecting gable. Set roof peak at 16.43 m ODN.",
+  "unknown": "Oblique or partial view of adjacent property, unseen parts estimated. Rear openings, planting and small trim estimated. Front boundary omitted where driving grid provides insufficient clearance.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    768.58,
+    -125.62
+   ],
+   "b": [
+    772.69,
+    -127.49
+   ],
+   "number": "20",
+   "style": "arch",
+   "colour": "orange",
+   "door": 1,
+   "boundary": "wall",
+   "split": 9.41,
+   "eave": 14.74,
+   "ridge": 16.43,
+   "rear": 14.75,
+   "ground": 8.03
+  }
+ },
+ "way/810711543": {
+  "title": "22 Lake Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/950fe2ac-c2c6-4a02-b327-254d922b6cbb",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/73c62410-1cb3-4f52-b3ba-9f1953459fe8",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 22, Lake Road, Southampton SO19 9EB",
+  "sha256": "308d8b9eb9a17c21ed979c85efff3da6f33a271d5a99b4a1c2a438e08d445ecf",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/90fecdefb/126783524/90fecdefb11b8bedfb31d2991bb4bd78_max_476x317.jpeg",
+  "scope": "direct",
+  "face": "Southwest",
+  "eye": [
+   761.222,
+   -132.511,
+   9.407
+  ],
+  "target": [
+   766.5,
+   -124.64,
+   10.964
+  ],
+  "fov": 74,
+  "observed": "White gable with dark headers and sill, white arched entry to left below recessed panel, open red paving. EA survey spans 9 samples, median 15.19 m ODN.",
+  "change": "Build 4.67 m surveyed span with white walls and round portal beside a projecting gable. Set roof peak at 16.14 m ODN.",
+  "unknown": "Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    764.42,
+    -123.66
+   ],
+   "b": [
+    768.58,
+    -125.62
+   ],
+   "number": "22",
+   "style": "arch",
+   "colour": "white",
+   "door": -1,
+   "boundary": "plain",
+   "split": 9.41,
+   "eave": 14.51,
+   "ridge": 16.14,
+   "rear": 13.58,
+   "ground": 7.82
+  }
+ },
+ "way/810711544": {
+  "title": "24 Lake Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/950fe2ac-c2c6-4a02-b327-254d922b6cbb",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/ead46858-5df1-466e-8cd2-a380c170f753",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 22, Lake Road, Southampton SO19 9EB",
+  "sha256": "308d8b9eb9a17c21ed979c85efff3da6f33a271d5a99b4a1c2a438e08d445ecf",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/90fecdefb/126783524/90fecdefb11b8bedfb31d2991bb4bd78_max_476x317.jpeg",
+  "scope": "direct",
+  "face": "Southwest",
+  "eye": [
+   759.998,
+   -131.939,
+   9.287
+  ],
+  "target": [
+   762.63,
+   -122.835,
+   10.774
+  ],
+  "fov": 74,
+  "observed": "Buff left end with white grouped casements beneath white gable. Concrete front wall and thick shrubs. EA survey spans 40 samples, median 14.22 m ODN.",
+  "change": "Build 4.01 m surveyed span with buff walls and round portal beside a projecting gable. Set roof peak at 15.66 m ODN.",
+  "unknown": "Oblique or partial view of adjacent property, unseen parts estimated. Rear openings, planting and small trim estimated. Front boundary omitted where driving grid provides insufficient clearance.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    760.84,
+    -122.01
+   ],
+   "b": [
+    764.42,
+    -123.66
+   ],
+   "number": "24",
+   "style": "arch",
+   "colour": "buff",
+   "door": 1,
+   "boundary": "wall",
+   "split": 11.71,
+   "eave": 14.17,
+   "ridge": 15.66,
+   "rear": 10.8,
+   "ground": 7.63
+  }
+ }
+}
