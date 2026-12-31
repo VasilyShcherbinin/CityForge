@@ -1,15 +1,15 @@
 # Update only the existing local Building Quality shortcut after reviewing the new map.
-param([Parameter(Mandatory)][ValidatePattern('^Survey(?:Photo|Fronts|Centre|Precinct|Tower)[A-Za-z0-9]+$')][string]$Level)
+param([Parameter(Mandatory)][ValidatePattern('^Survey(?:Photo|Fronts|Centre|Precinct|Tower|Station)[A-Za-z0-9]+$')][string]$Level)
 $ErrorActionPreference='Stop'
 $repo=(Resolve-Path "$PSScriptRoot/../..").Path
-$study=if($Level -like 'SurveyTower*'){'tower'}elseif($Level -like 'SurveyPrecinct*'){'precinct'}elseif($Level -like 'SurveyCentre*'){'centre'}elseif($Level -like 'SurveyFronts*'){'fronts'}else{'photo'}
+$study=if($Level -like 'SurveyStation*'){'station'}elseif($Level -like 'SurveyTower*'){'tower'}elseif($Level -like 'SurveyPrecinct*'){'precinct'}elseif($Level -like 'SurveyCentre*'){'centre'}elseif($Level -like 'SurveyFronts*'){'fronts'}else{'photo'}
 $folder="$repo/runs/$study/$Level"
 $report=Get-Content "$folder/verified.json" -Raw -Encoding UTF8 | ConvertFrom-Json
-if($study -notin @('precinct','tower')){
+if($study -notin @('precinct','tower','station')){
     $review=Get-Content "$repo/runs/$study/comparison.json" -Raw -Encoding UTF8 | ConvertFrom-Json
 }
-if($study -in @('precinct','tower')){
-    $views=if($study -eq 'tower'){8}else{24}
+if($study -in @('precinct','tower','station')){
+    $views=if($study -in @('tower','station')){8}else{24}
     $audit=Get-Content "$repo/runs/quality/$Level/audit.json" -Raw -Encoding UTF8 | ConvertFrom-Json
     if ($report.level -ne $Level -or $report.views.Count -ne $views -or $audit.version -ne $Level -or
         $audit.buildings.Count -ne 4978 -or $audit.overlays.$study -ne (Get-FileHash "$folder/verified.json").Hash -or
@@ -22,7 +22,7 @@ $shell=New-Object -ComObject WScript.Shell
 $link=$shell.CreateShortcut($path)
 $to=(Resolve-Path "$repo/runs/quality/$Level/index.html").Path
 if ($link.TargetPath -eq $to){return}
-$pattern='^'+[regex]::Escape($repo)+'\\runs\\quality\\(SurveyVillage03|Survey(?:Photo|Fronts|Centre|Precinct|Tower)[A-Za-z0-9]+)\\index\.html$'
+$pattern='^'+[regex]::Escape($repo)+'\\runs\\quality\\(SurveyVillage03|Survey(?:Photo|Fronts|Centre|Precinct|Tower|Station)[A-Za-z0-9]+)\\index\.html$'
 if ($link.TargetPath -notmatch $pattern -or $link.Arguments){throw 'Unexpected quality shortcut'}
 [IO.File]::Copy($path,"$folder/Original Southampton Building Quality.lnk",$false)
 $link.TargetPath=$to

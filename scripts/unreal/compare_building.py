@@ -29,7 +29,7 @@ dest = cf.DATA.parents[2] / "runs" / study
 if study in ("centre", "portrait") and "-CFAngles" in cmd:
     dest = dest / "angles"
 out = dest / level
-if study in ("portrait", "grove", "precinct", "tower"):
+if study in ("portrait", "grove", "precinct", "tower", "station"):
     study = "benchmark"  # Share exposure, capture timing and scene inventory.
 if study == "finish" and "-CFShadowDetail" in cmd:
     out = out / "detail"

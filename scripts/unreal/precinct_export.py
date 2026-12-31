@@ -79,44 +79,67 @@ def retire():
                         raise ValueError("C049 roof")
                 else:
                     mask[i:j] = True
-        n = int(mask.sum())
-        uv, rgba = attributes(raw)
-        extra = {}
-        if role == "glass":
-            extra = channels(raw)
-            extra.pop("Surface")
-        keep = ~mask
         path = OUT / f"SM_W_{group}_{role}.fbx"
-        record = export.export_piece(
-            path,
-            xyz[keep] / 100,
-            rgba[keep].astype("f"),
-            role,
-            surface_uv=uv[keep].astype("f"),
-            extra_uvs={k: v[keep] for k, v in extra.items()},
-        )
-        new = path.read_bytes()
-        if not np.array_equal(array(new, "Vertices").reshape(-1, 3, 3), xyz[keep]):
-            raise ValueError(path)
-        for old, retained in zip((uv, rgba), attributes(new), strict=True):
-            if not np.allclose(old[keep], retained, atol=1e-6):
-                raise ValueError("Corner attributes")
-        if extra:
-            result = channels(new)
-            for name, coords in extra.items():
-                if not np.allclose(result[name], coords[keep], atol=1e-6):
-                    raise ValueError(name)
-        files.append(
-            dict(
-                record,
-                replaces=label,
-                previous=p.stem,
-                original=str(p),
-                removed=n,
-                source=item["sha256"],
-            )
-        )
+        files.append(retain_faces(path, label, p, item, raw, xyz, mask))
     return files
+
+
+def retain_faces(path, label, p, item, raw, xyz, mask):
+    role = item["role"]
+    n = int(mask.sum())
+    uv, rgba = attributes(raw)
+    extra = {}
+    if role == "glass":
+        extra = channels(raw)
+        extra.pop("Surface")
+    keep = ~mask
+    record = export.export_piece(
+        path,
+        xyz[keep] / 100,
+        rgba[keep].astype("f"),
+        role,
+        surface_uv=uv[keep].astype("f"),
+        extra_uvs={k: v[keep] for k, v in extra.items()},
+    )
+    new = path.read_bytes()
+    if not np.array_equal(array(new, "Vertices").reshape(-1, 3, 3), xyz[keep]):
+        raise ValueError(path)
+    for old, retained in zip((uv, rgba), attributes(new), strict=True):
+        if not np.allclose(old[keep], retained, atol=1e-6):
+            raise ValueError("Corner attributes")
+    if extra:
+        result = channels(new)
+        for name, coords in extra.items():
+            if not np.allclose(result[name], coords[keep], atol=1e-6):
+                raise ValueError(name)
+    return dict(
+        record,
+        replaces=label,
+        previous=p.stem,
+        original=str(p),
+        removed=n,
+        source=item["sha256"],
+    )
+
+
+def new_meshes(m, folder, prefix):
+    for role, parts in m.parts.items():
+        if not parts:
+            continue
+        xyz, rgb = map(np.array, zip(*parts))
+        xyz = xyz.astype("f")
+        if not np.isfinite(xyz).all() or rgb.min() < 0 or rgb.max() > 255:
+            raise ValueError(role)
+        c = rgb.astype("f") / 255
+        rgba = np.ones((len(xyz), 3, 4), "f")
+        rgba[:, :, :3] = np.where(
+            c <= 0.04045, c / 12.92, ((c + 0.055) / 1.055) ** 2.4
+        )[:, None, :]
+        extra = openings(xyz)[0] if role == "glass" else None
+        print(role, len(xyz), flush=True)
+        yield export.export_piece(
+            folder / f"{prefix}_{role}.fbx", xyz, rgba, role, extra_uvs=extra
+        )
 
 
 def main():
@@ -163,25 +186,7 @@ def main():
                 {r: len(v) - before.get(r, 0) for r, v in m.parts.items()},
             )
         (OUT / "obstacles.json").write_text(json.dumps(obstacles))
-        for role, parts in m.parts.items():
-            if not parts:
-                continue
-            xyz, rgb = map(np.array, zip(*parts))
-            xyz = xyz.astype("f")
-            if not np.isfinite(xyz).all() or rgb.min() < 0 or rgb.max() > 255:
-                raise ValueError(role)
-            c = rgb.astype("f") / 255
-            rgba = np.ones((len(xyz), 3, 4), "f")
-            rgba[:, :, :3] = np.where(
-                c <= 0.04045, c / 12.92, ((c + 0.055) / 1.055) ** 2.4
-            )[:, None, :]
-            extra = openings(xyz)[0] if role == "glass" else None
-            print(role, len(xyz), flush=True)
-            files.append(
-                export.export_piece(
-                    OUT / f"SM_W_{role}.fbx", xyz, rgba, role, extra_uvs=extra
-                )
-            )
+        files.extend(new_meshes(m, OUT, "SM_W"))
     (OUT / "manifest.json").write_text(json.dumps(files, indent=2))
     print([(f["role"], f["triangles"]) for f in files])
 

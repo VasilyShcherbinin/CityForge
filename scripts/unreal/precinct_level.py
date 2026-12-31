@@ -1,4 +1,4 @@
-"""Apply a precinct or Civic Centre tower layer to a fresh UE map."""
+"""Apply a precinct, tower or station layer to a fresh UE map."""
 
 import json
 import re
@@ -16,10 +16,11 @@ from surface_graph import Graph, mp, props, verified
 
 project = cf.DATA.parent
 tower = "-CFStudy=tower" in ue.SystemLibrary.get_command_line().split()
-study = "Tower" if tower else "Precinct"
+station = "-CFStudy=station" in ue.SystemLibrary.get_command_line().split()
+study = "Station" if station else "Tower" if tower else "Precinct"
 out = project.parents[1] / "runs" / study.lower()
 src = project / "Saved" / study
-base = "SurveyPrecinct03" if tower else "SurveyGrove04"
+base = "SurveyTower02" if station else "SurveyPrecinct03" if tower else "SurveyGrove04"
 level = next(
     x.split("=")[1]
     for x in ue.SystemLibrary.get_command_line().split()
@@ -116,7 +117,11 @@ def build():
             if role == "sail":
                 mat = sail()
             elif role == "jade":
-                mat = jade()
+                mat = (
+                    actors["SM_W_jade"].static_mesh_component.get_material(0)
+                    if station
+                    else jade()
+                )
             elif role in ("lamp", "pane", "room"):
                 mat = actors["SM_P_" + role].static_mesh_component.get_material(0)
             else:
@@ -135,13 +140,14 @@ def build():
         raise RuntimeError(level)
     content = project / "Content/CityForge"
     shutil.copyfile(
-        (src if tower else out) / "ground.bin", content / level / "ground.bin"
+        (content / base if station else src if tower else out) / "ground.bin",
+        content / level / "ground.bin",
     )
     dest = out / level
     dest.mkdir(exist_ok=True)
     (dest / "expected.json").write_text(json.dumps(changes, indent=2))
     shutil.copyfile(src / "manifest.json", dest / "manifest.json")
-    if not tower:
+    if not tower and not station:
         shutil.copyfile(src / "obstacles.json", dest / "obstacles.json")
     ue.log(study + " saved " + level)
 
