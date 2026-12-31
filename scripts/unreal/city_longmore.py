@@ -184,7 +184,58 @@ class Longmore(House):
             low = self.shape.intersection(sh.box(1.623, -1, 8, 14))
             self.shape = self.shape.intersection(sh.box(-8, -1, 1.623, 18))
             prism(self, low, -1.2, self.base + 2.729, self.wall, "brick", roof=SLATE)
-            self.box(3.487, 0.698, self.base + 2.507, 3.881, 0.328, 0.237, WHITE)
+            # The white fascia continues across the glazed porch, alongside the
+            # converted garage. The gravel drive falls towards the footway.
+            self.box(2.18, 0.599, self.base + 2.507, 6.471, 0.535, 0.237, WHITE)
+            for j in range(2):
+                self.light(
+                    -0.48 + j * 1.286, -0.419, self.base + 0.132, 1.086, 2.068, 1
+                )
+            self.box(0.153, 0.389, self.base + 0.023, 0.089, 0.093, 2.484, WHITE)
+            for j in range(14):
+                y = 0.602 - j * 0.439
+                for k in range(4):
+                    x = -0.328 + k * 1.59
+                    self.box(
+                        x,
+                        y,
+                        self.surface(x, y) - 0.259,
+                        1.592,
+                        0.441,
+                        0.296,
+                        (178, 146, 109),
+                        "stone",
+                    )
+            for x in (-1.146, 5.303):
+                self.box(
+                    x,
+                    -5.132,
+                    self.surface(x, -5.132) - 0.364,
+                    0.429,
+                    0.419,
+                    1.339,
+                    HEATH,
+                    "brick",
+                )
+                self.box(
+                    x,
+                    -5.132,
+                    self.surface(x, -5.132) + 0.966,
+                    0.471,
+                    0.462,
+                    0.082,
+                    IVORY,
+                )
+            self.box(
+                -3.267,
+                -5.133,
+                self.surface(-3.267, -5.133) - 0.294,
+                4.117,
+                0.276,
+                1.04,
+                HEATH,
+                "brick",
+            )
             self.light(3.959, -0.659, self.base + 0.911, 1.711, 1.229, 3)
             # The pipe belongs to the annexe. Stop it under that fascia.
             main_eave = self.eave

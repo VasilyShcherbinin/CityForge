@@ -287,6 +287,63 @@ Offscreen panning measurements in milliseconds, with local memory in MB.
 | High Street | 6.46 | 6.76 | 8.33 | 8.34 | 4689 |
 | Aerial | 12.53 | 12.96 | 13.30 | 14.49 | 4716 |
 
+### SurveyCityPass12
+
+The reopened level has 2,340 paired camera views covering 2,335
+building IDs and five wider views. This checkpoint adds 357 properties
+and revisits 46 earlier meshes and the bay colour at 2 Laurel Close.
+The replacements for C1500, C2092, C4257 and C4405 have new views
+on both levels. The previous pairs are preserved locally.
+
+| Group | Reviewed | Recognisable | Still Approximate |
+| --- | ---: | ---: | ---: |
+| Mandela Way | 63 | 11 | 52 |
+| Nichols Road | 23 | 11 | 12 |
+| Hartington Road | 21 | 6 | 15 |
+| Surrey Road | 14 | 11 | 3 |
+| Defender Walk and Road | 24 | 6 | 18 |
+| Oswald Road | 17 | 11 | 6 |
+| Ailsa Lane | 17 | 2 | 15 |
+| Portsmouth Road | 48 | 12 | 36 |
+| Old Northam Road | 54 | 22 | 32 |
+| The Polygon | 33 | 16 | 17 |
+| Bernard Street and Jessie Terrace | 43 | 31 | 12 |
+
+The new streets account for 139 promotions, with another 25 from
+revisiting prior models. The revised porch and shared fascia at 22
+Longmore Avenue now match the reference. The hedge is missing. The
+replacement view of Heather Court resolves two dormers and the entrance
+under a canopy. The left bay is still partially obscured. The paired
+Garton Road entrances and window divisions are clearer, although
+the central stack is missing at Nos. 1 and 3. The ramp at Peartree
+Church Hall now has a visible rail above the verge.
+
+At 123 to 133 Bernard Street the original wall meshes extended into
+five marina material batches. Rebuilding the seam removed 1,494
+overlapping triangles at the six houses. Independent FBX checks
+confirmed preservation of the remaining faces, UVs and colours.
+The bridge toll corridor has 7.1 m of clear width and at least
+4.56 m of clearance above sampled terrain in the exported geometry.
+This is a static measurement. The nearest lamp still crosses the view.
+An extra upper sash at 83 Bernard Street, high lawns on Defender Road
+and the obstructed Portsmouth Road shop at C1929 need attention.
+
+Nine new IDs have fewer than eight roof samples. They stay provisional,
+as do the previous survey conflicts. All prior P and B grades remain.
+The city now has 126 Photographically Matched, 1,696 Recognisable,
+3,149 Approximate and seven Suspect. Of 3,156 outstanding
+IDs, 1,247 have a provisional decision in this series. The
+other 1,909 include the seven Suspect sites. All 125 tests passed,
+58 transfer files verified and no trees were removed.
+
+Offscreen panning measurements in milliseconds, with local memory in MB.
+
+| View | Parent GPU | New GPU | Median frame | 95th percentile | Peak local MB |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Hexham | 6.13 | 6.30 | 8.33 | 8.34 | 4688 |
+| High Street | 6.71 | 6.89 | 8.33 | 8.34 | 4720 |
+| Aerial | 12.60 | 12.85 | 13.36 | 14.88 | 4746 |
+
 ## Rebuild
 
 Run from the repository root with the parent study and earlier raw export
@@ -302,7 +359,7 @@ $py = '.venv/Scripts/python.exe'
 $scope = '.agents/skills/cityforge-improve-area/scripts/scope.py'
 & $py $scope --level SurveyOldMatch06 --list
 & $py $scope --level SurveyOldMatch06 --bounds -10000 -10000 10000 10000 --out runs/citypass/baseline.json
-$level = 'SurveyCityPass11'
+$level = 'SurveyCityPass12'
 & scripts/unreal/run_oldwest.ps1 -Level $level -Baseline
 & scripts/unreal/run_oldwest.ps1 -Level $level
 # Inspect paired PNGs, check roof exceptions and record per-ID decisions.
@@ -310,7 +367,7 @@ $level = 'SurveyCityPass11'
 & $py $scope --level $level --verify runs/citypass/baseline.json
 & $py -m pytest tests/ocean -q
 & scripts/unreal/run_oldwest.ps1 -Level $level -Profile
-# Deploy to the local driving project after reviewing the 1,983 pairs.
+# Deploy to the local driving project after reviewing the 2,340 pairs.
 $project = "$HOME/Documents/Unreal Projects/SouthamptonMap/SouthamptonMap.uproject"
 & scripts/unreal/install_finish.ps1 -Level $level -Project $project -CheckDrive -UpdateShortcut
 & scripts/unreal/photo_shortcut.ps1 -Level $level

@@ -6,7 +6,7 @@
   "edge": 3,
   "hand": 1,
   "wall": "brick",
-  "door": "white",
+  "door": "brown",
   "face": "north",
   "anchor": "4",
   "url": "https://www.rightmove.co.uk/house-prices/details/9e19347a-e048-4318-bf25-840cc6f55c61",
@@ -25,8 +25,8 @@
    13.556
   ],
   "fov": 65,
-  "observed": "Right of the blue doorway, the adjoining red brick elevation has a single white sash and paired pale heads.",
-  "change": "Follow the 4.58 m north entrance edge, with brick finish, right door and measured roof profile.",
+  "observed": "View south at No.4. First house on left, brown entry directly beside the blue door with deep pale heads above black framed lights and a timber fence.",
+  "change": "Pair the brown right entrance of 2 with the blue left entrance at 4. Add pale lintels and gate.",
   "unknown": "Rear alterations, door furniture and boundaries are approximate."
  },
  "way/656622856": {
@@ -36,7 +36,7 @@
   "edge": 6,
   "hand": 1,
   "wall": "brick",
-  "door": "brown",
+  "door": "white",
   "face": "north",
   "anchor": "4",
   "url": "https://www.rightmove.co.uk/house-prices/details/9e19347a-e048-4318-bf25-840cc6f55c61",
@@ -55,8 +55,8 @@
    13.496
   ],
   "fov": 65,
-  "observed": "Adjoining brown doorway to left, pale flat heads above stacked sashes and grey ground trim.",
-  "change": "Follow the 3.91 m north entrance edge, with brick finish, right door and measured roof profile.",
+  "observed": "Next red house right of No.4, white entrance against the red door to its right and flat pale heads over a narrow left window pair.",
+  "change": "Give 6 a white right door, grey lower trim and pale gate on the 3.91 m north edge.",
   "unknown": "Rear alterations, door furniture and boundaries are approximate."
  },
  "way/1195895681": {
@@ -124,15 +124,15 @@
   "number": "8",
   "scope": "plan",
   "edge": 0,
-  "hand": 1,
+  "hand": -1,
   "wall": "brick",
-  "door": "white",
+  "door": "red",
   "face": "north",
-  "anchor": "10",
-  "url": "https://www.rightmove.co.uk/house-prices/details/afc1b4e2-b589-402d-b364-b7d90cf2e17b",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/cbcc3199f/4661101/cbcc3199ff02b1b7c4910d8509289340_max_296x197.jpg",
+  "anchor": "4",
+  "url": "https://www.rightmove.co.uk/house-prices/details/9e19347a-e048-4318-bf25-840cc6f55c61",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/76aedbc06/154696256/76aedbc06c02c4943a2dad57c45f3dc8_max_296x197.jpeg",
   "secondary": "https://www.openstreetmap.org/way/1195895680",
-  "credit": "Rightmove archived photograph for 10 Waverley Road. Study only.",
+  "credit": "Rightmove archived photograph for 4 Waverley Road. Study only.",
   "era": "Sale dates vary. EA survey and recorded footprint.",
   "eye": [
    -2178.022,
@@ -145,8 +145,8 @@
    13.456
   ],
   "fov": 65,
-  "observed": "No independent exterior found at 8. Openings are inferred from adjacent measured terraces.",
-  "change": "Follow the 3.94 m north entrance edge, with brick finish, right door and measured roof profile.",
+  "observed": "Only the red left entrance is distinguishable on the far right of the No.4 gallery frame. Remaining lights inferred.",
+  "change": "Pair a red left entry with white door at 6.",
   "unknown": "Unconfirmed individual facade. Do not infer identity from the neighbouring view."
  },
  "way/1195895679": {
@@ -326,7 +326,7 @@
   ],
   "fov": 65,
   "observed": "End rendered house with ornamental white spindles under upper sash. White right door under a shared brick arch beside timber partition.",
-  "change": "Follow the 3.69 m north entrance edge, with white finish, right door and measured roof profile.",
+  "change": "Follow the 3.69 m north entrance edge, with white finish, right door and measured roof profile. Share a continuous entrance arch at one elevation across the change in ground level.",
   "unknown": "Rear alterations, door furniture and boundaries are approximate."
  },
  "way/1195895671": {
@@ -356,7 +356,7 @@
   ],
   "fov": 65,
   "observed": "Cream right half, brick arch curves over left doorway. Tall sash with reddish projecting sill above, low front fence.",
-  "change": "Follow the 3.63 m north entrance edge, with cream finish, left door and measured roof profile.",
+  "change": "Follow the 3.63 m north entrance edge, with cream finish, left door and measured roof profile. Share a continuous entrance arch at one elevation across the change in ground level.",
   "unknown": "Rear alterations, door furniture and boundaries are approximate."
  },
  "way/1195895673": {
@@ -806,7 +806,7 @@
   ],
   "fov": 65,
   "observed": "Pale grey painted bricks and small grey right entry below short hood, two stacked white windows with projecting sills.",
-  "change": "Follow the 4.28 m south entrance edge, with grey finish, right door and measured roof profile.",
+  "change": "Follow the 4.28 m south entrance edge, with grey finish, right door and measured roof profile. Fit short entrance hood.",
   "unknown": "Rear alterations, door furniture and boundaries are approximate."
  },
  "way/1195865018": {
@@ -896,7 +896,7 @@
   ],
   "fov": 65,
   "observed": "Right half beside deep through passage, white door on left and broad white casements on right, narrow forecourt wall.",
-  "change": "Follow the 4.30 m south entrance edge, with brick finish, left door and measured roof profile.",
+  "change": "Follow the 4.30 m south entrance edge, with brick finish, left door and measured roof profile. Add the door steps and divide the principal casements. Only 27 has a visible narrow landing window.",
   "unknown": "Rear alterations, door furniture and boundaries are approximate."
  },
  "way/1195865013": {
@@ -926,7 +926,7 @@
   ],
   "fov": 65,
   "observed": "White right door beside through alley with narrow landing light above, horizontal white casement grids and brick boundary walls.",
-  "change": "Follow the 4.27 m south entrance edge, with brick finish, right door and measured roof profile.",
+  "change": "Follow the 4.27 m south entrance edge, with brick finish, right door and measured roof profile. Add the door steps and divide the principal casements. Only 27 has a visible narrow landing window.",
   "unknown": "Rear alterations, door furniture and boundaries are approximate."
  },
  "way/1195865014": {

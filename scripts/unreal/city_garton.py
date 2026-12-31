@@ -76,9 +76,23 @@ class PlotHouse(Terrace):
             self.light(x, 0.071, z + 3.217, 1.071, 1.417, 1)
             self.crown(x, z + 2.249, 1.071)
         else:
-            if n in ("4", "9", "11", "13", "15"):
+            if n in ("4", "9", "11", "13", "14", "15"):
                 b(x, -0.293, -0.913, 2.349, 0.677, z + 3.306, self.wall, self.role)
-                self.light(x, 0.672, z + 0.746, 1.988, 1.471, 2)
+                if n in ("9", "11", "15"):
+                    # The low projection has two distinct reveals, not a shared frame.
+                    for sign in (-1, 1):
+                        self.light(x + sign * 0.536, 0.685, z + 0.752, 0.816, 1.446, 1)
+                        b(
+                            x + sign * 0.536,
+                            -0.794,
+                            z + 2.211,
+                            0.971,
+                            0.252,
+                            0.089,
+                            IVORY,
+                        )
+                else:
+                    self.light(x, 0.672, z + 0.746, 1.988, 1.471, 2)
                 for j in range(6):
                     b(
                         x,
@@ -97,21 +111,37 @@ class PlotHouse(Terrace):
                 Plot.gable(
                     self,
                     x,
-                    2.667,
+                    2.194,
                     self.eave,
                     min(1.23, self.high - self.eave),
                     0.247,
                     IVORY,
                 )
-            self.light(
-                x,
-                0.072,
-                z + 3.249,
-                1.697 if n in ("1", "3", "4") else 1.04,
-                1.411,
-                2 if n in ("1", "3", "4") else 1,
-            )
-            self.crown(x, z + 4.686, 1.153)
+            if n in ("1", "3"):
+                for sign in (-1, 1):
+                    self.light(x + sign * 0.526, 0.077, z + 3.201, 0.769, 1.428, 1)
+                    self.crown(x + sign * 0.526, z + 4.649, 0.725)
+                for j in range(6):
+                    b(
+                        dx,
+                        -0.91 + 0.171 * j,
+                        z + 2.361 + j * 0.067,
+                        1.747,
+                        0.188,
+                        0.111,
+                        SLATE,
+                        "tile",
+                    )
+            else:
+                self.light(
+                    x,
+                    0.072,
+                    z + 3.249,
+                    1.697 if n == "4" else 1.04,
+                    1.411,
+                    2 if n == "4" else 1,
+                )
+                self.crown(x, z + 4.686, 1.153)
         if n in ("17", "26"):
             b(dx, dy - 0.031, -0.419, 1.506, 0.159, z + 3.075, CLAY, "brick")
         if n == "19":
@@ -162,6 +192,21 @@ class PlotHouse(Terrace):
                     "brick",
                 )
                 b(centre + i * 1.086, y, base + 1.019, 0.322, 0.314, 0.099, IVORY)
+        if n in ("9", "11"):
+            b(dx, -0.185, z + 2.193, 1.418, 0.327, 0.396, IVORY)
+        if n == "15":
+            for j in (-1, 1):
+                b(
+                    centre + j * 1.086,
+                    y,
+                    base + 0.994,
+                    0.271,
+                    0.277,
+                    0.546,
+                    HEATH,
+                    "brick",
+                )
+                b(centre + j * 1.086, y, base + 1.511, 0.322, 0.314, 0.095, IVORY)
         if n == "9":
             for i in range(11):
                 b(

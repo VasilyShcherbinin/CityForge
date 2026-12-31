@@ -1,0 +1,845 @@
+{
+ "way/760026660": {
+  "title": "1 Ailsa Lane",
+  "url": "https://www.rightmove.co.uk/house-prices/details/7604fab0-189c-4107-8543-7b8a54eca27f",
+  "secondary": "https://media.rightmove.co.uk/dir/property-photo/d806fa0bc/152395601/d806fa0bca90d8bd59f26034472edb0c_max_476x317.jpeg",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 1, Ailsa Lane, Southampton SO19 7GT",
+  "sha256": "3e9a88e025d9cabda5040479e7d1e1fbb9f8dd4080afd6e0fc624a6c10c81934",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/70920175e/152395601/70920175ec8d08b2313e770a972a7b4a_max_476x317.jpeg",
+  "scope": "direct",
+  "face": "East",
+  "eye": [
+   893.91,
+   689.466,
+   24.96
+  ],
+  "target": [
+   884.125,
+   689.305,
+   26.352
+  ],
+  "fov": 75,
+  "observed": "Right half of east-facing pair. Blue-grey pebbledash, two white upstairs casements, slender flat hood shared with No 2, glazed white door, red brick chimney. Shrubs above path and grass strips alongside parking. Vehicle hides lower right window. Garden canopy and rear patio doors in second view. EA survey spans 20 samples, median 29.86 m ODN.",
+  "change": "Build 8.06 m frontage in slate finish with projected door canopy, split opening lights and garden edge. Set roof peak at 30.45 m ODN.",
+  "unknown": "Opening positions, trim and colours estimated where unseen.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    884.34,
+    685.28
+   ],
+   "b": [
+    883.91,
+    693.33
+   ],
+   "number": "1",
+   "style": "pair",
+   "colour": "slate",
+   "door": -1,
+   "eave": 28.41,
+   "ridge": 30.45,
+   "ground": 23.26,
+   "bed": [
+    1.35,
+    3.02,
+    0.35,
+    3.68,
+    [
+     [
+      23.176,
+      23.166,
+      23.166,
+      23.216,
+      23.286,
+      23.286
+     ],
+     [
+      23.176,
+      23.166,
+      23.166,
+      23.216,
+      23.286,
+      23.286
+     ],
+     [
+      23.186,
+      23.166,
+      23.166,
+      23.216,
+      23.266,
+      23.266
+     ],
+     [
+      23.186,
+      23.166,
+      23.166,
+      23.216,
+      23.236,
+      23.236
+     ],
+     [
+      23.186,
+      23.166,
+      23.166,
+      23.216,
+      23.236,
+      23.236
+     ],
+     [
+      23.186,
+      23.186,
+      23.166,
+      23.226,
+      23.226,
+      23.226
+     ]
+    ]
+   ]
+  }
+ },
+ "way/760026661": {
+  "title": "2 Ailsa Lane",
+  "url": "https://www.rightmove.co.uk/house-prices/details/7604fab0-189c-4107-8543-7b8a54eca27f",
+  "secondary": "https://www.rightmove.co.uk/house-prices/so19/ailsa-lane.html",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 1, Ailsa Lane, Southampton SO19 7GT",
+  "sha256": "3e9a88e025d9cabda5040479e7d1e1fbb9f8dd4080afd6e0fc624a6c10c81934",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/70920175e/152395601/70920175ec8d08b2313e770a972a7b4a_max_476x317.jpeg",
+  "scope": "direct",
+  "face": "East",
+  "eye": [
+   894.24,
+   683.16,
+   25.01
+  ],
+  "target": [
+   884.545,
+   681.245,
+   26.292
+  ],
+  "fov": 75,
+  "observed": "Left of No 1 in same frame. Butter-cream painted walls, grey roof, fanlight over white door below common canopy. Open lawn, doorstep bin, small red-leaved tree obscuring ground window. EA survey spans 22 samples, median 29.84 m ODN.",
+  "change": "Build 8.08 m frontage in cream finish with projected door canopy, split opening lights and garden edge. Set roof peak at 30.41 m ODN.",
+  "unknown": "Oblique or partial view of adjacent property, unseen parts estimated. Opening positions, trim and colours estimated where unseen.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    884.75,
+    677.21
+   ],
+   "b": [
+    884.34,
+    685.28
+   ],
+   "number": "2",
+   "style": "pair",
+   "colour": "cream",
+   "door": 1,
+   "eave": 28.37,
+   "ridge": 30.41,
+   "ground": 23.18,
+   "bed": [
+    -1.35,
+    3.02,
+    0.35,
+    3.68,
+    [
+     [
+      23.136,
+      23.136,
+      23.166,
+      23.156,
+      23.156,
+      23.166
+     ],
+     [
+      23.116,
+      23.116,
+      23.116,
+      23.146,
+      23.146,
+      23.156
+     ],
+     [
+      23.176,
+      23.116,
+      23.116,
+      23.116,
+      23.146,
+      23.156
+     ],
+     [
+      23.196,
+      23.136,
+      23.186,
+      23.186,
+      23.236,
+      23.236
+     ],
+     [
+      23.196,
+      23.136,
+      23.186,
+      23.186,
+      23.236,
+      23.236
+     ],
+     [
+      23.216,
+      23.196,
+      23.226,
+      23.226,
+      23.246,
+      23.286
+     ]
+    ]
+   ]
+  }
+ },
+ "way/760026666": {
+  "title": "3 Ailsa Lane",
+  "url": "https://www.rightmove.co.uk/house-prices/details/7604fab0-189c-4107-8543-7b8a54eca27f",
+  "secondary": "https://www.rightmove.co.uk/house-prices/so19/ailsa-lane.html",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 1, Ailsa Lane, Southampton SO19 7GT",
+  "sha256": "3e9a88e025d9cabda5040479e7d1e1fbb9f8dd4080afd6e0fc624a6c10c81934",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/70920175e/152395601/70920175ec8d08b2313e770a972a7b4a_max_476x317.jpeg",
+  "scope": "plan",
+  "face": "North",
+  "eye": [
+   888.967,
+   687.612,
+   24.96
+  ],
+  "target": [
+   890.0,
+   679.185,
+   26.261
+  ],
+  "fov": 75,
+  "observed": "West end of the four-plot terrace opposite the lane bend. Hipped returns unsupported by EA ridge near west end. Near-square casements estimated. EA survey spans 23 samples, median 30.07 m ODN.",
+  "change": "Build 6.51 m frontage in cream finish with aligned ridge and alternating door position. Set roof peak at 31.03 m ODN.",
+  "unknown": "No direct exterior. Reference for street context only. Opening positions, trim and colours estimated where unseen.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    893.25,
+    679.36
+   ],
+   "b": [
+    886.75,
+    679.01
+   ],
+   "number": "3",
+   "style": "row",
+   "colour": "cream",
+   "door": -1,
+   "eave": 28.31,
+   "ridge": 31.03,
+   "ground": 23.18
+  }
+ },
+ "way/760026665": {
+  "title": "4 Ailsa Lane",
+  "url": "https://www.rightmove.co.uk/house-prices/details/d3863072-24b0-40da-9b98-21a9772d802a",
+  "secondary": "https://www.rightmove.co.uk/house-prices/so19/ailsa-lane.html",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 4, Ailsa Lane, Southampton SO19 7GT",
+  "sha256": "7c35acd5d8e5ea1bf4b1b71faf3002adef91a5e12218cd69f851349a6479a898",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/e0e6ba636/91990821/e0e6ba6360a304913314c84aca852f70_max_476x317.png",
+  "scope": "plan",
+  "face": "North",
+  "eye": [
+   895.508,
+   687.948,
+   24.95
+  ],
+  "target": [
+   896.49,
+   679.515,
+   26.316
+  ],
+  "fov": 75,
+  "observed": "Interior listing shows paired white casements with short high opening lights. Exterior arrangement inferred on measured middle terrace footprint. EA survey spans 21 samples, median 30.12 m ODN.",
+  "change": "Build 6.49 m frontage in light finish with aligned ridge and alternating door position. Set roof peak at 31.06 m ODN.",
+  "unknown": "No direct exterior. Reference for street context only. Opening positions, trim and colours estimated where unseen.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    899.73,
+    679.67
+   ],
+   "b": [
+    893.25,
+    679.36
+   ],
+   "number": "4",
+   "style": "row",
+   "colour": "light",
+   "door": 1,
+   "eave": 28.34,
+   "ridge": 31.06,
+   "ground": 23.26
+  }
+ },
+ "way/760026667": {
+  "title": "5 Ailsa Lane",
+  "url": "https://www.rightmove.co.uk/house-prices/details/7604fab0-189c-4107-8543-7b8a54eca27f",
+  "secondary": "https://www.rightmove.co.uk/house-prices/so19/ailsa-lane.html",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 1, Ailsa Lane, Southampton SO19 7GT",
+  "sha256": "3e9a88e025d9cabda5040479e7d1e1fbb9f8dd4080afd6e0fc624a6c10c81934",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/70920175e/152395601/70920175ec8d08b2313e770a972a7b4a_max_476x317.jpeg",
+  "scope": "plan",
+  "face": "North",
+  "eye": [
+   901.966,
+   688.268,
+   25.01
+  ],
+  "target": [
+   902.985,
+   679.84,
+   26.331
+  ],
+  "fov": 75,
+  "observed": "Inner terrace between Nos 4 and 6. Contiguous high pitched roofs around 31 m ODN. Casing based on street comparator. EA survey spans 21 samples, median 30.13 m ODN.",
+  "change": "Build 6.52 m frontage in light finish with aligned ridge and alternating door position. Set roof peak at 31.08 m ODN.",
+  "unknown": "No direct exterior. Reference for street context only. Opening positions, trim and colours estimated where unseen.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    906.24,
+    680.01
+   ],
+   "b": [
+    899.73,
+    679.67
+   ],
+   "number": "5",
+   "style": "row",
+   "colour": "light",
+   "door": -1,
+   "eave": 28.39,
+   "ridge": 31.08,
+   "ground": 23.24
+  }
+ },
+ "way/760026668": {
+  "title": "6 Ailsa Lane",
+  "url": "https://www.rightmove.co.uk/house-prices/details/7604fab0-189c-4107-8543-7b8a54eca27f",
+  "secondary": "https://www.rightmove.co.uk/house-prices/so19/ailsa-lane.html",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 1, Ailsa Lane, Southampton SO19 7GT",
+  "sha256": "3e9a88e025d9cabda5040479e7d1e1fbb9f8dd4080afd6e0fc624a6c10c81934",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/70920175e/152395601/70920175ec8d08b2313e770a972a7b4a_max_476x317.jpeg",
+  "scope": "plan",
+  "face": "North",
+  "eye": [
+   908.484,
+   688.616,
+   24.92
+  ],
+  "target": [
+   909.525,
+   680.19,
+   26.271
+  ],
+  "fov": 75,
+  "observed": "East end of terrace. Narrow step in side wall meets long low outbuilding. Peaked ridge along lane. EA survey spans 23 samples, median 30.22 m ODN.",
+  "change": "Build 6.58 m frontage in cream finish with aligned ridge and alternating door position. Set roof peak at 31.06 m ODN.",
+  "unknown": "No direct exterior. Reference for street context only. Opening positions, trim and colours estimated where unseen.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    912.81,
+    680.37
+   ],
+   "b": [
+    906.24,
+    680.01
+   ],
+   "number": "6",
+   "style": "row",
+   "colour": "cream",
+   "door": 1,
+   "eave": 28.33,
+   "ridge": 31.06,
+   "ground": 23.18
+  }
+ },
+ "way/760026653": {
+  "title": "8 Ailsa Lane",
+  "url": "https://www.rightmove.co.uk/house-prices/details/7604fab0-189c-4107-8543-7b8a54eca27f",
+  "secondary": "https://www.rightmove.co.uk/house-prices/so19/ailsa-lane.html",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 1, Ailsa Lane, Southampton SO19 7GT",
+  "sha256": "3e9a88e025d9cabda5040479e7d1e1fbb9f8dd4080afd6e0fc624a6c10c81934",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/70920175e/152395601/70920175ec8d08b2313e770a972a7b4a_max_476x317.jpeg",
+  "scope": "plan",
+  "face": "Southwest",
+  "eye": [
+   896.625,
+   693.58,
+   24.88
+  ],
+  "target": [
+   903.585,
+   700.475,
+   26.406
+  ],
+  "fov": 75,
+  "observed": "South-east half of diagonal pair, built to full height near both ends. Front parallel to diagonal plot edge. EA survey spans 31 samples, median 30.17 m ODN.",
+  "change": "Build 9.76 m frontage in light finish with diagonal ridge and paired casements. Set roof peak at 30.84 m ODN.",
+  "unknown": "No direct exterior. Reference for street context only. Opening positions, trim and colours estimated where unseen.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    900.36,
+    704.14
+   ],
+   "b": [
+    906.81,
+    696.81
+   ],
+   "number": "8",
+   "style": "angled",
+   "colour": "light",
+   "door": -1,
+   "eave": 28.46,
+   "ridge": 30.84,
+   "ground": 23.32
+  }
+ },
+ "way/760026654": {
+  "title": "9 Ailsa Lane",
+  "url": "https://www.rightmove.co.uk/house-prices/details/7604fab0-189c-4107-8543-7b8a54eca27f",
+  "secondary": "https://www.rightmove.co.uk/house-prices/so19/ailsa-lane.html",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 1, Ailsa Lane, Southampton SO19 7GT",
+  "sha256": "3e9a88e025d9cabda5040479e7d1e1fbb9f8dd4080afd6e0fc624a6c10c81934",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/70920175e/152395601/70920175ec8d08b2313e770a972a7b4a_max_476x317.jpeg",
+  "scope": "plan",
+  "face": "Southwest",
+  "eye": [
+   890.187,
+   700.913,
+   24.81
+  ],
+  "target": [
+   897.165,
+   707.79,
+   26.426
+  ],
+  "fov": 75,
+  "observed": "North-west half of diagonal pair. EA drops to 2.6-2.8 m above grade over leftmost 3.4 m. Keep low side wing distinct from main house. EA survey spans 31 samples, median 29.59 m ODN.",
+  "change": "Build 9.70 m frontage in cream finish with diagonal ridge and paired casements. Set roof peak at 30.87 m ODN.",
+  "unknown": "No direct exterior. Reference for street context only. Opening positions, trim and colours estimated where unseen.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    893.97,
+    711.44
+   ],
+   "b": [
+    900.36,
+    704.14
+   ],
+   "number": "9",
+   "style": "angled",
+   "colour": "cream",
+   "door": 1,
+   "eave": 28.48,
+   "ridge": 30.87,
+   "ground": 23.34
+  }
+ },
+ "way/760026669": {
+  "title": "Ailsa Lane C2914 outbuilding",
+  "url": "https://www.rightmove.co.uk/house-prices/details/7604fab0-189c-4107-8543-7b8a54eca27f",
+  "secondary": "https://www.rightmove.co.uk/house-prices/so19/ailsa-lane.html",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 1, Ailsa Lane, Southampton SO19 7GT",
+  "sha256": "a43abccd91377c9bd75e011fe54f43ae6299797825ab0a424673e921086e0cc5",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/70af41264/152395601/70af41264fc84876d3874d36a424b491_max_476x317.jpeg",
+  "scope": "plan",
+  "face": "North",
+  "eye": [
+   915.227,
+   686.082,
+   24.72
+  ],
+  "target": [
+   913.865,
+   679.92,
+   24.565
+  ],
+  "fov": 70,
+  "observed": "Long narrow shed against east side of terrace. Measured widening beyond first 8.7 m. EA survey spans 27 samples, median 25.58 m ODN.",
+  "change": "Build 2.07 m frontage in timber finish with light framed door and ridge in depth. Set roof peak at 25.79 m ODN.",
+  "unknown": "No direct exterior. Reference for street context only. Opening positions, trim and colours estimated where unseen.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    914.9,
+    679.95
+   ],
+   "b": [
+    912.83,
+    679.89
+   ],
+   "number": "C2914",
+   "style": "shed",
+   "colour": "timber",
+   "door": -1,
+   "eave": 25.1,
+   "ridge": 25.79,
+   "ground": 23.06
+  }
+ },
+ "way/760026673": {
+  "title": "Ailsa Lane C2924 outbuilding",
+  "url": "https://www.rightmove.co.uk/house-prices/details/7604fab0-189c-4107-8543-7b8a54eca27f",
+  "secondary": "https://www.rightmove.co.uk/house-prices/so19/ailsa-lane.html",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 1, Ailsa Lane, Southampton SO19 7GT",
+  "sha256": "a43abccd91377c9bd75e011fe54f43ae6299797825ab0a424673e921086e0cc5",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/70af41264/152395601/70af41264fc84876d3874d36a424b491_max_476x317.jpeg",
+  "scope": "plan",
+  "face": "South",
+  "eye": [
+   885.384,
+   667.232,
+   24.77
+  ],
+  "target": [
+   884.585,
+   671.96,
+   24.675
+  ],
+  "fov": 70,
+  "observed": "Five samples over small return behind end pair. Low utility roof faces garden. EA survey spans 5 samples, median 25.41 m ODN.",
+  "change": "Build 2.15 m frontage in slate finish with light framed door and ridge in depth. Set roof peak at 25.53 m ODN.",
+  "unknown": "No direct exterior. Reference for street context only. Opening positions, trim and colours estimated where unseen.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    883.51,
+    671.91
+   ],
+   "b": [
+    885.66,
+    672.01
+   ],
+   "number": "C2924",
+   "style": "shed",
+   "colour": "slate",
+   "door": 1,
+   "eave": 25.21,
+   "ridge": 25.53,
+   "ground": 23.17
+  }
+ },
+ "way/760026686": {
+  "title": "Ailsa Lane C2981 outbuilding",
+  "url": "https://www.rightmove.co.uk/house-prices/details/7604fab0-189c-4107-8543-7b8a54eca27f",
+  "secondary": "https://www.rightmove.co.uk/house-prices/so19/ailsa-lane.html",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 1, Ailsa Lane, Southampton SO19 7GT",
+  "sha256": "a43abccd91377c9bd75e011fe54f43ae6299797825ab0a424673e921086e0cc5",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/70af41264/152395601/70af41264fc84876d3874d36a424b491_max_476x317.jpeg",
+  "scope": "plan",
+  "face": "East",
+  "eye": [
+   869.896,
+   691.933,
+   24.85
+  ],
+  "target": [
+   864.77,
+   691.105,
+   24.575
+  ],
+  "fov": 70,
+  "observed": "Small detached structure at back of west garden. Near-square plan. EA survey spans 4 samples, median 25.20 m ODN.",
+  "change": "Build 3.29 m frontage in slate finish with light framed door and ridge in depth. Set roof peak at 25.34 m ODN.",
+  "unknown": "No direct exterior. Reference for street context only. Opening positions, trim and colours estimated where unseen.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    864.85,
+    689.46
+   ],
+   "b": [
+    864.69,
+    692.75
+   ],
+   "number": "C2981",
+   "style": "shed",
+   "colour": "slate",
+   "door": 1,
+   "eave": 25.11,
+   "ridge": 25.34,
+   "ground": 23.07
+  }
+ },
+ "way/760026674": {
+  "title": "Ailsa Lane C2984 garden wing",
+  "url": "https://www.rightmove.co.uk/house-prices/details/7604fab0-189c-4107-8543-7b8a54eca27f",
+  "secondary": "https://media.rightmove.co.uk/dir/property-photo/d806fa0bc/152395601/d806fa0bca90d8bd59f26034472edb0c_max_476x317.jpeg",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 1, Ailsa Lane, Southampton SO19 7GT",
+  "sha256": "a43abccd91377c9bd75e011fe54f43ae6299797825ab0a424673e921086e0cc5",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/70af41264/152395601/70af41264fc84876d3874d36a424b491_max_476x317.jpeg",
+  "scope": "direct",
+  "face": "South",
+  "eye": [
+   874.578,
+   685.771,
+   24.99
+  ],
+  "target": [
+   873.525,
+   691.595,
+   24.751
+  ],
+  "fov": 70,
+  "observed": "Low wing perpendicular to rear of No 1. Dark blue-grey walls with white fascia, broad dark glazed strip beside tall light opening. Open timber canopy visible to right in photograph. EA survey spans 6 samples, median 25.41 m ODN.",
+  "change": "Build 5.07 m frontage in slate finish with dark bands of glazing and pale fascia. Set roof peak at 25.68 m ODN.",
+  "unknown": "Oblique or partial view of adjacent property, unseen parts estimated. Opening positions, trim and colours estimated where unseen.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    871.0,
+    691.39
+   ],
+   "b": [
+    876.05,
+    691.8
+   ],
+   "number": "C2984",
+   "style": "garden",
+   "colour": "slate",
+   "door": 1,
+   "eave": 25.32,
+   "ridge": 25.68,
+   "ground": 23.21
+  }
+ },
+ "way/760026659": {
+  "title": "Ailsa Lane C2991 garage",
+  "url": "https://www.rightmove.co.uk/house-prices/details/7604fab0-189c-4107-8543-7b8a54eca27f",
+  "secondary": "https://www.rightmove.co.uk/house-prices/so19/ailsa-lane.html",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 1, Ailsa Lane, Southampton SO19 7GT",
+  "sha256": "a43abccd91377c9bd75e011fe54f43ae6299797825ab0a424673e921086e0cc5",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/70af41264/152395601/70af41264fc84876d3874d36a424b491_max_476x317.jpeg",
+  "scope": "plan",
+  "face": "South",
+  "eye": [
+   925.352,
+   685.968,
+   24.45
+  ],
+  "target": [
+   924.795,
+   692.21,
+   24.941
+  ],
+  "fov": 70,
+  "observed": "Lane-facing garage with 6 m width and ridge running back from lane. Eaves estimated from measured roof slope. EA survey spans 15 samples, median 26.71 m ODN.",
+  "change": "Build 6.01 m frontage in brick finish with twin vehicle doors. Set roof peak at 27.01 m ODN.",
+  "unknown": "No direct exterior. Reference for street context only. Opening positions, trim and colours estimated where unseen.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    921.79,
+    692.22
+   ],
+   "b": [
+    927.8,
+    692.2
+   ],
+   "number": "C2991",
+   "style": "double",
+   "colour": "brick",
+   "door": 1,
+   "eave": 25.73,
+   "ridge": 27.01,
+   "ground": 23.17
+  }
+ },
+ "way/760026658": {
+  "title": "Ailsa Lane C2995 utility building",
+  "url": "https://www.rightmove.co.uk/house-prices/details/7604fab0-189c-4107-8543-7b8a54eca27f",
+  "secondary": "https://www.rightmove.co.uk/house-prices/so19/ailsa-lane.html",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 1, Ailsa Lane, Southampton SO19 7GT",
+  "sha256": "a43abccd91377c9bd75e011fe54f43ae6299797825ab0a424673e921086e0cc5",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/70af41264/152395601/70af41264fc84876d3874d36a424b491_max_476x317.jpeg",
+  "scope": "plan",
+  "face": "South",
+  "eye": [
+   916.554,
+   685.838,
+   24.7
+  ],
+  "target": [
+   916.12,
+   692.09,
+   24.965
+  ],
+  "fov": 70,
+  "observed": "Long low building next to garage. EA shows taller street-end roof, lower rear ridge. Usage unresolved. EA survey spans 27 samples, median 26.61 m ODN.",
+  "change": "Build 6.06 m frontage in brick finish with stepped ridge over utility bays. Set roof peak at 27.17 m ODN.",
+  "unknown": "No direct exterior. Reference for street context only. Opening positions, trim and colours estimated where unseen.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    913.09,
+    692.16
+   ],
+   "b": [
+    919.15,
+    692.02
+   ],
+   "number": "C2995",
+   "style": "store",
+   "colour": "brick",
+   "door": 1,
+   "eave": 25.73,
+   "ridge": 27.17,
+   "ground": 23.22
+  }
+ },
+ "way/760026676": {
+  "title": "Ailsa Lane C2999 outbuilding",
+  "url": "https://www.rightmove.co.uk/house-prices/details/7604fab0-189c-4107-8543-7b8a54eca27f",
+  "secondary": "https://www.rightmove.co.uk/house-prices/so19/ailsa-lane.html",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 1, Ailsa Lane, Southampton SO19 7GT",
+  "sha256": "a43abccd91377c9bd75e011fe54f43ae6299797825ab0a424673e921086e0cc5",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/70af41264/152395601/70af41264fc84876d3874d36a424b491_max_476x317.jpeg",
+  "scope": "plan",
+  "face": "West",
+  "eye": [
+   864.454,
+   699.501,
+   24.51
+  ],
+  "target": [
+   870.66,
+   700.375,
+   24.466
+  ],
+  "fov": 70,
+  "observed": "Narrow garden building parallel to Lane return. Small roof sample. EA survey spans 7 samples, median 25.36 m ODN.",
+  "change": "Build 5.06 m frontage in timber finish with light framed door and ridge in depth. Set roof peak at 25.42 m ODN.",
+  "unknown": "No direct exterior. Reference for street context only. Opening positions, trim and colours estimated where unseen.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    870.54,
+    702.9
+   ],
+   "b": [
+    870.78,
+    697.85
+   ],
+   "number": "C2999",
+   "style": "shed",
+   "colour": "timber",
+   "door": 1,
+   "eave": 25.02,
+   "ridge": 25.42,
+   "ground": 22.94
+  }
+ },
+ "way/760026651": {
+  "title": "Ailsa Lane C3044 garage",
+  "url": "https://www.rightmove.co.uk/house-prices/details/7604fab0-189c-4107-8543-7b8a54eca27f",
+  "secondary": "https://www.rightmove.co.uk/house-prices/so19/ailsa-lane.html",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 1, Ailsa Lane, Southampton SO19 7GT",
+  "sha256": "a43abccd91377c9bd75e011fe54f43ae6299797825ab0a424673e921086e0cc5",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/70af41264/152395601/70af41264fc84876d3874d36a424b491_max_476x317.jpeg",
+  "scope": "plan",
+  "face": "Southeast",
+  "eye": [
+   888.419,
+   706.867,
+   24.83
+  ],
+  "target": [
+   883.93,
+   711.24,
+   24.837
+  ],
+  "fov": 70,
+  "observed": "Diagonal garage facing lane. Single opening sized for measured 3.39 m span. EA survey spans 16 samples, median 26.28 m ODN.",
+  "change": "Build 3.39 m frontage in brick finish with single panelled gate. Set roof peak at 26.47 m ODN.",
+  "unknown": "No direct exterior. Reference for street context only. Opening positions, trim and colours estimated where unseen.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    882.64,
+    710.14
+   ],
+   "b": [
+    885.22,
+    712.34
+   ],
+   "number": "C3044",
+   "style": "single",
+   "colour": "brick",
+   "door": 1,
+   "eave": 25.71,
+   "ridge": 26.47,
+   "ground": 22.98
+  }
+ },
+ "way/760026650": {
+  "title": "Ailsa Lane C3059 outbuilding",
+  "url": "https://www.rightmove.co.uk/house-prices/details/7604fab0-189c-4107-8543-7b8a54eca27f",
+  "secondary": "https://www.rightmove.co.uk/house-prices/so19/ailsa-lane.html",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 1, Ailsa Lane, Southampton SO19 7GT",
+  "sha256": "a43abccd91377c9bd75e011fe54f43ae6299797825ab0a424673e921086e0cc5",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/70af41264/152395601/70af41264fc84876d3874d36a424b491_max_476x317.jpeg",
+  "scope": "plan",
+  "face": "Southeast",
+  "eye": [
+   894.757,
+   711.253,
+   25.14
+  ],
+  "target": [
+   891.035,
+   716.295,
+   24.402
+  ],
+  "fov": 70,
+  "observed": "Low detached shed east of diagonal garage. Sparse samples over short ridge. EA survey spans 5 samples, median 24.95 m ODN.",
+  "change": "Build 2.18 m frontage in timber finish with light framed door and ridge in depth. Set roof peak at 25.02 m ODN.",
+  "unknown": "No direct exterior. Reference for street context only. Opening positions, trim and colours estimated where unseen.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    890.1,
+    715.73
+   ],
+   "b": [
+    891.97,
+    716.86
+   ],
+   "number": "C3059",
+   "style": "shed",
+   "colour": "timber",
+   "door": -1,
+   "eave": 24.78,
+   "ridge": 25.02,
+   "ground": 23.06
+  }
+ }
+}

@@ -35,7 +35,8 @@ class House(Terrace):
         if self.number == "1":
             self.entry(0.922, 0, 1.089, z, False)
             self.arch_head(0.922, z + 1.904, IVORY)
-            for x in (-2.904, 4.276):
+            self.light(0.922, 0.079, z + 3.237, 0.662, 1.332, 1)
+            for x in (-4.064, 4.426):
                 self.light(x, 0.093, z + 0.879, 1.106, 1.303, 1)
                 self.light(x, 0.089, z + 3.238, 1.117, 1.29, 1)
             self.angles.append((-math.pi / 2, -self.width / 2, 2.116))
@@ -55,7 +56,7 @@ class House(Terrace):
             g = sign * 3.376
             if sign == -1:
                 self.light(g, 0.071, z + 0.53, 1.891, 1.634)
-            self.light(g, 0.078, z + 2.861, 1.847, 2.046)
+            self.light(g, 0.078, z + 2.861, 1.847, 1.793)
             b(g, -0.468, z + 3.712, 2.079, 0.076, 0.08, DARK)
             for j in range(15):
                 b(g + (j - 7) * 0.143, -0.469, z + 2.648, 0.038, 0.048, 1.083, DARK)
@@ -140,6 +141,25 @@ class House(Terrace):
         if n in ("2", "4", "10", "18", "1A", "26", "28", "32"):
             self.arch_head(
                 dx, z + 1.968, GREEN if n == "26" else SLATE if n == "2" else WHITE
+            )
+        if n == "30":
+            b(x, -0.836, z + 2.306, 2.432, 0.169, 0.222, WHITE)
+            b(dx, -0.192, z + 1.99, 1.324, 0.296, 0.297, WHITE)
+            for sign in (-1, 1):
+                b(dx + sign * 0.562, -0.169, z, 0.105, 0.215, 2.047, WHITE)
+                b(x + sign * 1.051, -0.811, z + 0.627, 0.147, 0.164, 1.692, WHITE)
+        if n == "26":
+            b(x, -0.184, z + 3.128, 1.319, 0.257, 0.079, GREEN)
+            b(x, -0.223, z + 4.615, 1.38, 0.186, 0.12, GREEN)
+        if n in ("2B", "24"):
+            self.poly(
+                [
+                    (dx - 0.964, -0.968, z + 2.213),
+                    (dx + 0.964, -0.968, z + 2.213),
+                    (dx, -0.968, z + 2.66),
+                ],
+                WHITE,
+                "paint",
             )
         if n == "32":
             self.angles.append((math.pi / 2, w / 2, 4.041))

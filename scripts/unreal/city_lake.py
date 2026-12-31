@@ -7,14 +7,16 @@ from pathlib import Path
 
 import numpy as np
 import shapely as sh
-from city_bridge import garden, projecting
+from city_bridge import garden
 from city_florence import baystack
+from city_manor import shrub
 from city_obelisk import OAK, PAINT, gable, quoins, sash, stack
 from city_swift import (
-    BRICK,
     CREAM,
     DARK,
+    GREY,
     INK,
+    SILL,
     SLATE,
     WHITE,
     entrance,
@@ -41,17 +43,94 @@ def outlines():
     }
 
 
+def layout(s, w):
+    n = s["number"]
+    d = s["door"]
+    if n in ("5", "7", "9", "13", "15", "17", "19", "21", "23", "25"):
+        s = {
+            **s,
+            "wall": [
+                -d * w * 0.121,
+                w * 0.661,
+                2.487 if n in ("5", "7", "9") else 2.591,
+            ],
+        }
+    if n in ("20", "24"):
+        s = {**s, "wall": [-d * w * 0.121, w * 0.661, 0.996]}
+    return s
+
+
+def poles(s, w):
+    if s["number"] in ("9", "17", "23", "27"):
+        yield s["door"] * (w * 0.45 + 0.189), 2.406
+
+
+def planting(s, w):
+    if s["number"] in ("13", "21"):
+        x = 0.847 if s["number"] == "13" else -0.792
+        for i in range(4 if s["number"] == "13" else 2):
+            yield x, 1.13, s["ground"] + i * 0.827, 0.473, 1.269
+    if s["number"] == "24":
+        yield -0.993, 0.691, s["ground"], 0.362, 1.763
+    if s["number"] == "7":
+        for dx in (-0.71, -0.04, 0.62):
+            yield dx, 1.686, s["ground"], 0.409, 0.944
+
+
 def blockers():
     result = []
     for item in STUDY.values():
         s = item["design"]
+        w, cen, ax = locality(s)
+        s = layout(s, w)
+        for u, v in poles(s, w):
+            result.append([*(cen + ax @ np.array([u, -v])), 0.127])
+        for u, v, z, r, h in planting(s, w):
+            result.append([*(cen + ax @ np.array([u, -v])), r])
         if "wall" not in s:
             continue
-        _w, cen, ax = locality(s)
         x, span, d = s["wall"]
         for u in np.linspace(x - span / 2, x + span / 2, int(span / 0.326) + 2):
             result.append([*(cen + ax @ np.array([u, -d])), 0.212])
     return result
+
+
+def pier_bay(m, n, z, c):
+    # Separate brick cheeks interrupt the panes. The front sash is narrower
+    # than the masonry panel and the canted side sashes narrower again.
+    b = 1.347
+    pts = [(-b, 0.016), (-0.863, -0.739), (0.863, -0.739), (b, 0.016)]
+    for j, (a, bb) in enumerate(pairwise(pts)):
+        side = frame(m, a, bb)
+        render = n in ("7", "13", "21")
+        trim(
+            m,
+            0,
+            0.024,
+            z - 0.532,
+            side + 0.019,
+            3.11,
+            WHITE if render else c,
+            0.104,
+            "paint" if render else "brick",
+        )
+        win(
+            m,
+            0,
+            z + 0.623,
+            1.025 if j == 1 else 0.416,
+            1.624,
+            1,
+            2,
+            INK if n == "5" else WHITE,
+            0.148,
+        )
+        for level, span in ((0.554, side - 0.11), (2.406, side + 0.042)):
+            trim(m, 0, 0.153, z + level, span, 0.127, WHITE, 0.173)
+        m.angles.pop()
+        m.poly(
+            [(*a, z + 2.549), (*bb, z + 2.549), (0, 0.089, z + 3.113)], SLATE, "tile"
+        )
 
 
 def home(m, s, w, h, q):
@@ -93,16 +172,7 @@ def home(m, s, w, h, q):
             for v in (2.324, h - 0.205):
                 trim(m, 0, 0.965, z + v, 2.201, 0.141, INK, 0.176)
     elif style == "canted":
-        projecting(
-            m,
-            0,
-            z,
-            2.67,
-            2.523,
-            0.56,
-            DARK if n == "5" else WHITE,
-            apron=WHITE if n in ("7", "13", "21") else BRICK,
-        )
+        pier_bay(m, n, z, c)
         sash(m, 0, z + h - 1.995, 1.166, 0.144, 1.486, 1)
         if n in ("19", "6"):
             quoins(m, -w * 0.449, z, h)
@@ -183,10 +253,28 @@ def build(m, key):
     if n in ("3", "7", "11", "17", "19", "25", "27", "14", "20", "24"):
         u = -w * 0.357 * s["door"]
         stack(m, u, split * 0.482, ridge)
+    s = layout(s, w)
     garden(m, s)
-    if n in ("17", "23") and "wall" in s:
+    if "wall" in s:
         x, b, d = s["wall"]
-        u = x - s["door"] * (b * 0.437)
+        if n in ("1", "7", "24"):
+            trim(
+                m,
+                x,
+                d + 0.103,
+                z - 0.756,
+                b + 0.087,
+                1.577,
+                WHITE if n != "24" else GREY,
+                0.253,
+            )
+        if n in ("5", "14", "16", "20"):
+            for u in np.linspace(x - b * 0.473, x + b * 0.473, 9):
+                trim(m, u, d, z + 0.698, 0.123, 0.262, SILL, 0.243)
+            trim(m, x, d, z + 0.956, b + 0.047, 0.062, SILL, 0.26)
+    for args in planting(s, w):
+        shrub(m, *args)
+    for u, d in poles(s, w):
         trim(m, u, d + 0.042, z - 0.487, 0.058, 2.876, SLATE, 0.063)
         trim(m, u, d + 0.089, z + 1.917, 0.362, 0.471, WHITE, 0.063)
         trim(m, u - 0.078, d + 0.128, z + 2.192, 0.126, 0.131, (32, 75, 167), 0.027)

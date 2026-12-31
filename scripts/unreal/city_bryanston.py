@@ -342,7 +342,7 @@ class House(Site):
             8,
         )
 
-    def bay(self, x, width, h):
+    def bay(self, x, width, h, plinth=None):
         # A three-facet bay with glazed returns, cills and a continuous spandrel.
         corner = width * 0.334
         outside = width * 0.504
@@ -367,7 +367,7 @@ class House(Site):
                 w + 0.04,
                 0.087,
                 1.527,
-                CLAY if self.number in {"54","56"} else HEATH if self.wall != WHITE else IVORY,
+                plinth or (CLAY if self.number in {"54","56"} else HEATH if self.wall != WHITE else IVORY),
                 self.role,
             )
             self.light(

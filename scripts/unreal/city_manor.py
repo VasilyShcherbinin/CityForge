@@ -45,11 +45,37 @@ def outlines():
     }
 
 
+# Thresholds follow the local EA terrain at each street door. The imported
+# site heights and roof planes stay fixed to the original survey datum.
+THRESHOLDS = {
+    "T5": 24.49,
+    "T6": 24.49,
+    "T12A": 25.162,
+    "T14": 25.162,
+    "T15": 25.19,
+    "T16": 25.24,
+}
+
+
+def bins(s):
+    if s["number"] == "T15":
+        for x, c in [
+            (2.116, (44, 93, 49)),
+            (2.722, (42, 79, 122)),
+            (-1.25, (47, 91, 56)),
+        ]:
+            yield x, 1.241, c
+    if s["number"] == "T16":
+        yield 1.224, 1.778, (41, 99, 68)
+
+
 def blockers():
     result = []
     for item in STUDY.values():
         s = item["design"]
         _w, cen, ax = locality(s)
+        for x, d, c1 in bins(s):
+            result.append([*(cen + ax @ np.array([x, -d])), 0.341])
         for x, d, z, r, h in plantings(s):
             result.append([*(cen + ax @ np.array([x, -d])), r])
         if "wall" not in s:
@@ -113,6 +139,9 @@ def forecourt(m, s):
     z = s["ground"]
     for item in plantings(s):
         shrub(m, *item)
+    for x, d, c in bins(s):
+        trim(m, x, d, z - 0.074, 0.507, 0.984, c, 0.568)
+        trim(m, x, d, z + 0.876, 0.558, 0.087, SLATE, 0.619)
     garden(m, s)
     if "wall" not in s:
         return
@@ -153,21 +182,21 @@ def hall(m, s, p):
         1,
     )
     trim(m, -9.365, 0.457, z + 4.219, 5.735, 0.491, SLATE, 0.688)
-    trim(m, -7.943, 0.224, z + 0.195, 2.107, 3.614, INK, 0.411)
+    trim(m, -7.943, 0.224, z + 1.368, 2.107, 2.574, INK, 0.411)
     for dx in (-0.477, 0.477):
-        win(m, -7.943 + dx, z + 0.234, 0.887, 3.051, 1, 1, WHITE, 0.461)
-        trim(m, -7.943 + dx, 0.515, z + 1.343, 0.918, 0.153, WHITE, 0.099)
-        trim(m, -7.943 + dx, 0.514, z + 0.216, 0.922, 0.238, SILL, 0.109)
-    trim(m, -10.357, 0.226, z + 1.343, 0.689, 0.843, (222, 172, 25), 0.391)
-    trim(m, -10.357, 0.431, z + 1.389, 0.544, 0.749, (30, 121, 64), 0.047)
+        win(m, -7.943 + dx, z + 1.549, 0.887, 2.341, 1, 1, WHITE, 0.461)
+        trim(m, -7.943 + dx, 0.515, z + 2.549, 0.918, 0.153, WHITE, 0.099)
+        trim(m, -7.943 + dx, 0.514, z + 1.462, 0.922, 0.238, SILL, 0.109)
+    trim(m, -10.357, 0.226, z + 2.491, 0.689, 0.843, (222, 172, 25), 0.391)
+    trim(m, -10.357, 0.431, z + 2.516, 0.544, 0.749, (30, 121, 64), 0.047)
     trim(m, -5.708, 0.321, z - 0.955, 1.931, 8.213, BRICK, 0.786, "brick")
     trim(m, -5.693, 0.754, z + 4.653, 1.412, 1.857, (49, 104, 171), 0.118)
     for j, label in enumerate(("PEAR", "TREE", "CHURCH", "HALL")):
         sign(m, label, -5.693, 0.821, z + 6.173 - j * 0.374, 1.283, 0.286)
     for j in range(5):
         x = -3.692 + 2.759 * j
-        win(m, x, z + 0.683, 1.91, 5.611, 2, 1, WHITE, 0.145)
-        trim(m, x, 0.236, z + 1.816, 1.981, 0.729, INK, 0.173)
+        win(m, x, z + 1.781, 1.91, 4.483, 2, 1, WHITE, 0.145)
+        trim(m, x, 0.236, z + 2.691, 1.981, 0.729, INK, 0.173)
         trim(m, x, 0.234, z + 5.614, 1.981, 0.106, SILL, 0.188)
         trim(m, x + 1.396, 0.357, z - 1.146, 0.778, 8.417, BRICK, 0.735, "brick")
     trim(m, 2.011, 0.236, z + 6.239, 14.182, 0.984, BRICK, 0.458, "brick")
@@ -175,15 +204,30 @@ def hall(m, s, p):
     trim(m, 2.795, -t - 0.061, z + 7.124, 18.582, 0.097, SLATE, 0.209)
     for x in (-10.358, -7.924):
         win(m, x, z + 1.982, 1.989, 1.103, 3, 1, WHITE, 0.13 - t)
+    # Hall ramp door is 1.41 m above the low rear ground. The railing
+    # descends toward the access court, in front of the service block.
+    trim(m, -8.11, 1.644, z + 0.482, 3.844, 1.126, GREY, 2.827)
+    for j, ht in enumerate((1.427, 1.422, 1.396, 1.337, 1.388, 1.346, 1.206)):
+        trim(
+            m,
+            -4.361 + j * 2.361,
+            0.917,
+            z + 0.29,
+            2.363,
+            ht - 0.229,
+            (67, 99, 47),
+            0.731,
+            "plain",
+        )
     if "wall" in s:
         x, b, d = s["wall"]
         for i in range(8):
             u = x + b * (i - 3.5) / 8
-            trim(m, u, d, z - 1.33, b * 0.126, 1.871 - 0.069 * i, GREY, 0.279)
-            trim(m, u, d, z + 0.486 - 0.069 * i, b * 0.131, 0.072, SILL, 0.322)
-            trim(m, u, d, z + 1.524 - 0.069 * i, b * 0.131, 0.079, SILL, 0.154)
+            trim(m, u, d, z - 0.333, b * 0.126, 2.088 - 0.031 * i, GREY, 0.279)
+            trim(m, u, d, z + 1.711 - 0.031 * i, b * 0.131, 0.072, SILL, 0.322)
+            trim(m, u, d, z + 2.751 - 0.031 * i, b * 0.131, 0.079, SILL, 0.154)
             for dx in (-0.165, 0, 0.165):
-                trim(m, u + dx, d, z + 0.509 - 0.069 * i, 0.042, 1.049, SILL, 0.059)
+                trim(m, u + dx, d, z + 1.738 - 0.031 * i, 0.042, 1.049, SILL, 0.059)
 
 
 def manor(m, s, w, h, q):
@@ -332,6 +376,34 @@ def manor(m, s, w, h, q):
         )
 
 
+def masonry_bay(m, n, x, z, span):
+    # Lintel and sill wrap the three walls. These are punched openings.
+    pts = [
+        (x - span * 0.5, 0.011),
+        (x - span * 0.303, -0.711),
+        (x + span * 0.303, -0.711),
+        (x + span * 0.5, 0.011),
+    ]
+    for j, (a, b) in enumerate(pairwise(pts)):
+        width = frame(m, a, b)
+        trim(m, 0, 0.042, z - 0.635, width + 0.024, 3.113, BRICK, 0.109, "brick")
+        win(
+            m,
+            0,
+            z + 0.571,
+            1.076 if j == 1 else 0.491,
+            1.697,
+            1,
+            2,
+            DARK if n == "T6" else WHITE,
+            0.156,
+        )
+        for level in (0.473, 2.299):
+            trim(m, 0, 0.191, z + level, width + 0.076, 0.144, WHITE, 0.253)
+        m.angles.pop()
+        m.poly([(*a, z + 2.452), (*b, z + 2.452), (x, 0.104, z + 3.024)], SLATE, "tile")
+
+
 def tranby(m, s, w, h):
     n = s["number"]
     z = s["ground"]
@@ -362,22 +434,32 @@ def tranby(m, s, w, h):
     large = n in ("T12A", "T14", "T15", "T16")
     painted = n in ("T5", "T6", "T1", "T2", "T3", "T4")
     projection = 2.757 if large else 2.594
-    projecting(
-        m,
-        x,
-        z,
-        projection,
-        2.78 if large else 2.562,
-        0.587,
-        INK if n == "T6" else WHITE,
-        apron=BRICK,
-    )
+    if large or n in ("T5", "T6"):
+        masonry_bay(m, n, x, z, projection)
+    else:
+        projecting(
+            m,
+            x,
+            z,
+            projection,
+            2.78 if large else 2.562,
+            0.587,
+            INK if n == "T6" else WHITE,
+            apron=BRICK,
+        )
     for v in (x, u):
         sash(m, v, z + h - 2.153, 1.193 if v == x else 0.811, 0.174, 1.631, 1)
-    entrance(m, u, z, 0.889, INK if n == "T6" else WHITE, False)
-    if painted:
+    entrance(m, u, z, 0.889, INK if n in ("T6", "T14", "T12A") else WHITE, False)
+    if n in ("T5", "T6"):
+        trim(m, u, 0.374, z + 2.29, 1.79, 0.137, WHITE, 0.785)
+        if n == "T6":
+            arch(m, u + d * 0.819, z + 2.398, 3.302, 0.463, 0.238, CREAM, SILL, 0.1)
+        trim(m, u + d * 0.694, 0.372, z + 0.016, 0.16, 2.283, WHITE, 0.172)
+    elif painted:
         arch(m, u, z + 2.336, 1.618, 0.34, 0.214, WHITE, INK, 0.183)
         trim(m, u, 0.358, z + 2.273, 1.81, 0.14, SILL, 0.611)
+    elif large:
+        rooflet(m, d * 1.635, z + 2.402, 2.446, 0.731, 0.473, SLATE)
     else:
         rooflet(m, u, z + 2.598, 1.577, 0.713, 0.329, SLATE)
     if large:
@@ -458,7 +540,8 @@ def build(m, key):
     if n.startswith("M"):
         manor(m, s, w, h, q)
     else:
-        tranby(m, s, w, h)
+        s = {**s, "ground": THRESHOLDS.get(n, z)}
+        tranby(m, s, w, eave - s["ground"])
     if n in ("M11", "M19", "M23", "T1", "T5", "T6", "T12A", "T15"):
         stack(m, -w * 0.362 * s["door"], split * 0.482, ridge)
     forecourt(m, s)

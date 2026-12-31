@@ -121,7 +121,19 @@ class Terrace(House):
                 (29, 27, 26),
             )
             b(side * (w / 2 - 0.279), -0.172, z - 0.261, 0.551, 0.295, 0.301, SLATE)
-            self.light(dx, 0.059, z + 3.162, 0.504, 1.267, 1)
+            if n == "27":
+                self.light(dx, 0.059, z + 3.162, 0.504, 1.267, 1)
+            for j in range(3):
+                b(
+                    dx,
+                    -0.296 - j * 0.315,
+                    z - 0.71,
+                    1.065,
+                    0.339,
+                    0.708 - 0.103 * j,
+                    SLATE,
+                    "stone",
+                )
         broad = n in (
             "1",
             "1A",
@@ -143,6 +155,27 @@ class Terrace(House):
             self.bay(x, 2.137, z + 2.378)
         else:
             self.light(x, 0.079, z + 0.756, sash, 1.263, panes)
+        if n in ("25", "27"):
+            for bottom in (0.756, 3.132):
+                b(x, -0.215, z + bottom + 0.959, sash, 0.042, 0.053, WHITE)
+                for offset in (-0.416, 0.416):
+                    b(x + offset, -0.22, z + bottom, 0.042, 0.031, 1.213, WHITE)
+        if n in ("2", "6"):
+            bottom = self.surface(x, -4.589)
+            colour = WHITE if n == "6" else (119, 89, 69)
+            for j in range(16):
+                b(
+                    x + (j - 7.5) * 0.143,
+                    -4.589,
+                    bottom - 0.227,
+                    0.12,
+                    0.093,
+                    1.252,
+                    colour,
+                )
+            b(x, -4.633, bottom + 0.797, 2.289, 0.082, 0.081, colour)
+            if n == "6":
+                b(0, -0.056, z - 0.211, w, 0.119, 0.543, SLATE)
         if n in ("24", "28"):
             for i in range(-3, 4):
                 b(x + i * 0.144, -0.212, z + 2.586, 0.053, 0.091, 0.458, WHITE)
@@ -156,7 +189,7 @@ class Terrace(House):
             self.light(-4.226, -2.13, z + 3.172, 1.347, 1.182)
             self.light(-4.226, -2.13, z + 0.816, 1.347, 1.182)
         self.entry(dx, 0, 1.029, z, False)
-        if n in ("4", "6", "8", "21", "23", "29"):
+        if n in ("2", "4", "6", "8", "21", "23", "29"):
             self.crown(x, z + 4.361, sash)
             if n != "29":
                 self.crown(x, z + 2.031, sash)
@@ -164,7 +197,49 @@ class Terrace(House):
         if n in ("7", "15", "28"):
             self.arch_head(dx, z + 1.982, HEATH if n == "7" else WHITE)
         if n in ("24", "26"):
-            self.arch_head(side * w / 2, z + 1.526, CLAY)
+            # Both plots terminate in the same brick arch. Only make the
+            # half on our own frontage, down to the outside jamb.
+            x0 = side * w / 2
+            arch_z = 10.83 - self.z
+            for j in range(18):
+                a = j * math.pi / 36
+                e = (j + 1) * math.pi / 36
+                self.poly(
+                    [
+                        (x0 - side * r * math.cos(t), -0.279, arch_z + r * math.sin(t))
+                        for r, t in [(1.244, a), (1.411, a), (1.411, e), (1.244, e)][
+                            ::-side
+                        ]
+                    ],
+                    CLAY if n == "26" else IVORY,
+                    "brick",
+                )
+            b(
+                x0 - side * 1.329,
+                -0.149,
+                z - 0.247,
+                0.165,
+                0.296,
+                arch_z - z + 0.259,
+                CLAY if n == "26" else IVORY,
+                "brick",
+            )
+            if n == "26":
+                b(x, -0.143, z + 2.963, 1.205, 0.276, 0.091, HEATH)
+        if n == "19":
+            b(dx, -0.133, z + 2.102, 1.131, 0.383, 0.081, SLATE)
+        if n == "30":
+            for i in range(3):
+                b(
+                    dx,
+                    -0.264 - i * 0.283,
+                    z - 0.72,
+                    1.198,
+                    0.292,
+                    0.714 - i * 0.103,
+                    HEATH,
+                    "brick",
+                )
         if n in ("1", "1A", "3", "9", "9A", "11", "17", "5"):
             for j in range(6):
                 b(

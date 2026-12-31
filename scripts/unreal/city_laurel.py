@@ -129,7 +129,7 @@ class Court(House):
                 self.wall, self.role = FACING, "brick"
                 self.single = True
                 self.tile = SLATE
-                self.bay(x, 2.251, z + 2.399)
+                self.bay(x, 2.251, z + 2.399, plinth=self.wall)
             else:
                 self.light(x, 0.089, z + 0.809, 1.375, 1.224)
             b(
