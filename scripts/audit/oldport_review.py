@@ -143,7 +143,7 @@ def evidence(study=STUDY):
     return data
 
 
-def validate_city(key, cam, decision, entry, fit, model):
+def validate_city(key, cam, decision, entry, fit, model, secondary=None):
     """Only the documented post-survey terraces use a dated plan exception."""
     if (
         decision["grade"] not in {"B", "C"}
@@ -159,6 +159,15 @@ def validate_city(key, cam, decision, entry, fit, model):
         return
     if entry["scope"] == "direct" and ot.sound(fit):
         return
+    if (
+        entry["scope"] == "direct"
+        and decision.get("survey") == "ea2024"
+        and model["replaced"]
+    ):
+        import city_survey
+
+        if city_survey.supports(fit, secondary, ot.sound):
+            return
     if entry["scope"] == "plan" and model["builder"] == "city_quay":
         from woolston_rows import FILEY, HEXHAM
 
@@ -237,7 +246,12 @@ def publish(level):
             key = spec.get("id")
             if key and any(spec[f] != notes[key][f] for f in ("eye", "target", "fov")):
                 raise ValueError(("Camera mismatch", key))
-    stats = ot.roofs(folder, root)
+    secondary = None
+    if field == "citypass":
+        import city_survey
+
+        secondary = city_survey.samples()
+    stats = ot.roofs(folder, root, secondary=secondary)
     files, count = inventory(level)
     views = ot.captures(level, root, base, minimum)
     report = {
@@ -252,6 +266,7 @@ def publish(level):
                 [
                     study / "active.txt",
                     study / "review.json",
+                    city_survey.CSV,
                     *oldtown_gallery.study_files(study),
                 ]
                 if field == "citypass"
@@ -298,7 +313,16 @@ def publish(level):
             d = decisions[key]
             r = stats[key]["revised"]
             if field == "citypass":
-                validate_city(key, cam, d, e, r, mesh[key])
+                survey = stats[key].get("ea2024")
+                validate_city(key, cam, d, e, r, mesh[key], survey)
+                if survey:
+                    fit = survey["fit"]
+                    row["extras"].append(
+                        f"EA 7 May 2024, {survey['returns']} last returns. "
+                        f"Roof median absolute error {fit['median_abs_m']} m "
+                        f"at {fit['hits']} of {fit['cells']} occupied 0.5 m cells. "
+                        f"{fit['over_3m']} exceed 3 m."
+                    )
             elif (
                 d["grade"] not in {"B", "C", "P"}
                 or not e["url"]
