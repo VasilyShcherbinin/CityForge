@@ -1,15 +1,18 @@
-# Run from a prepared SurveyOldPort03 checkout. Each pass uses a fresh UE process.
+# OldWest requires SurveyOldPort03. OldCore requires SurveyOldWest03. Use a fresh process for each pass.
 param(
-    [Parameter(Mandatory)][ValidatePattern('^SurveyOldWest[A-Za-z0-9]+$')][string]$Level,
+    [Parameter(Mandatory)][ValidatePattern('^SurveyOld(?:West|Core)[A-Za-z0-9]+$')][string]$Level,
     [string]$Editor='D:/UE_5.9/Engine/Binaries/Win64/UnrealEditor.exe',
     [ValidatePattern('^[A-Za-z0-9_]+$')][string]$Cameras='All',[switch]$Recapture,[switch]$Baseline,[switch]$Profile
 )
 $ErrorActionPreference='Stop'
-$base='SurveyOldPort03'
+$core=$Level -like 'SurveyOldCore*'
+$study=if($core){'OldCore'}else{'OldWest'}
+$family=$study.ToLowerInvariant()
+$base=if($core){'SurveyOldWest03'}else{'SurveyOldPort03'}
 function Invoke-OldWestPass($Map,$Script,$Mode,$Success) {
     $python=(Resolve-Path "$PSScriptRoot/$Script.py").Path
-    $log="OldWest-$Map-$Mode.log"
-    $options='"'+$project+'" -ExecutePythonScript="'+$python+'" -CFStudy=oldwest -CFLevel='+$Map+' -Unattended -NoSplash -NoSound -NoSourceControl -RenderOffscreen -NoThrottle -ResX=1600 -ResY=1000 -ini:EditorPerProjectUserSettings:[/Script/ModelContextProtocol.ModelContextProtocolSettings]:bAutoStartServer=False -log='+$log
+    $log="$study-$Map-$Mode.log"
+    $options='"'+$project+'" -ExecutePythonScript="'+$python+'" -CFStudy='+$family+' -CFLevel='+$Map+' -Unattended -NoSplash -NoSound -NoSourceControl -RenderOffscreen -NoThrottle -ResX=1600 -ResY=1000 -ini:EditorPerProjectUserSettings:[/Script/ModelContextProtocol.ModelContextProtocolSettings]:bAutoStartServer=False -log='+$log
 
     $options+=" -CFCameras=$Cameras"
     Write-Output "Running $Map $Mode"
@@ -30,18 +33,18 @@ try {
         return
     }
     if ($Baseline){
-        & $py scripts/unreal/oldwest_views.py
+        & $py "scripts/unreal/${family}_views.py"
         if ($LASTEXITCODE){throw 'Camera setup failed'}
         Invoke-OldWestPass $base compare_building before 'Building capture complete'
         return
     }
-    if (!(Test-Path 'runs/oldwest/poses.json')){throw 'Run -Baseline before building a revision'}
+    if (!(Test-Path "runs/$family/poses.json")){throw 'Run -Baseline before building a revision'}
     if (!$Recapture){
-        & runs/street-venv/Scripts/python.exe scripts/unreal/oldwest_export.py
-        if ($LASTEXITCODE){throw 'OldWest export failed'}
-        & $py scripts/unreal/oldport_ground.py --west
-        if ($LASTEXITCODE){throw 'OldWest ground failed'}
-        Invoke-OldWestPass $Level oldport_level build "OldWest saved $Level"
+        & runs/street-venv/Scripts/python.exe "scripts/unreal/${family}_export.py"
+        if ($LASTEXITCODE){throw "$study export failed"}
+        & $py scripts/unreal/oldport_ground.py "--$family"
+        if ($LASTEXITCODE){throw "$study ground failed"}
+        Invoke-OldWestPass $Level oldport_level build "$study saved $Level"
     }
     Invoke-OldWestPass $Level compare_building after 'Building capture complete'
 } finally { Pop-Location }

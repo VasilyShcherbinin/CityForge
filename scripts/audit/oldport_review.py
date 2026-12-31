@@ -18,9 +18,38 @@ BASE = "SurveyOldTown05"
 ROLLBACK = "way/183690159"
 
 
-def inventory(level, *, west=False):
-    root = Path("runs/oldwest") if west else OUT
-    base = "SurveyOldPort03" if west else BASE
+def settings(level):
+    # The IDs share a single ordered register across all Old Town revisions.
+    studies = {
+        "OldPort": (OUT, STUDY, BASE, "Waterfront", "P", 22, 30),
+        "OldWest": (
+            Path("runs/oldwest"),
+            Path("studies/old-west"),
+            "SurveyOldPort03",
+            "Western Old Town",
+            "W",
+            33,
+            44,
+        ),
+        "OldCore": (
+            Path("runs/oldcore"),
+            Path("studies/old-core"),
+            "SurveyOldWest03",
+            "Old Town core",
+            "K",
+            40,
+            49,
+        ),
+    }
+    for key, args in studies.items():
+        if re.fullmatch(f"Survey{key}[A-Za-z0-9]+", level):
+            return (key, *args)
+    raise ValueError(level)
+
+
+def inventory(level):
+    key, root, _, base, *_ = settings(level)
+    west = key != "OldPort"
     folder = root / level
     parent = root / base
     if read(parent / "surfaces.json") | read(folder / "expected.json") != read(
@@ -56,8 +85,8 @@ def inventory(level, *, west=False):
         before = (content / base / "ground.bin").read_bytes()
         after = (content / level / "ground.bin").read_bytes()
         if update(before, read(folder / "site.json")["obstacles"]) != after:
-            raise ValueError("Westgate blockers")
-        return ot.packages(level, folder, ot.PROJECT / "Saved/OldWest"), count
+            raise ValueError("Unexpected drive grid changes")
+        return ot.packages(level, folder, ot.PROJECT / "Saved" / key), count
     if digest(content / level / "ground.bin") != digest(content / BASE / "ground.bin"):
         raise ValueError("Ground")
     return ot.packages(level, folder, ot.PROJECT / "Saved/OldPort"), count
@@ -76,17 +105,8 @@ def evidence(study=STUDY):
 
 
 def publish(level):
-    west = level.startswith("SurveyOldWest")
-    root, study, base = (
-        (Path("runs/oldwest"), Path("studies/old-west"), "SurveyOldPort03")
-        if west
-        else (OUT, STUDY, BASE)
-    )
-    label = "Western Old Town" if west else "Waterfront"
+    _, root, study, base, label, prefix, expected, minimum = settings(level)
     field = root.name
-    prefix = "W" if west else "P"
-    if not re.fullmatch(r"SurveyOld(?:Port|West)[A-Za-z0-9]+", level):
-        raise ValueError(level)
     folder = root / level
     pin = read(root / "baseline.json")
     audit = ot.QUALITY / base / "audit.json"
@@ -102,7 +122,7 @@ def publish(level):
     keys = [key for key in pin["ids"] if key in notes]
     cams = {s["id"]: s["name"] for s in read(root / "poses.json") if s.get("id")}
     if (
-        len(keys) != (33 if west else 22)
+        len(keys) != expected
         or set(keys) != notes.keys()
         or notes.keys() != cams.keys()
         or decisions.keys() != mesh.keys()
@@ -110,8 +130,8 @@ def publish(level):
     ):
         raise ValueError("Review scope")
     stats = ot.roofs(folder, root)
-    files, count = inventory(level, west=west)
-    views = ot.captures(level, root, base, 44 if west else 30)
+    files, count = inventory(level)
+    views = ot.captures(level, root, base, minimum)
     report = {
         "level": level,
         "files": files,
