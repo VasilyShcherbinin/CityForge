@@ -123,6 +123,8 @@ class Glen(House):
         self.cut, self.peak, self.pitch, self.high, self.back = section(r, n, q, o, v)
         self.eave = self.high - self.peak * self.pitch
         self.wall, self.panel, self.door = [COLOURS[c] for c in spec["finish"]]
+        if self.number == "87":
+            self.wall = (224, 178, 91)
         self.role = (
             "brick"
             if spec["finish"][0] in ("brown", "red", "honey", "buffbrick", "coral")
@@ -308,8 +310,12 @@ class Glen(House):
         if porch:
             b(dx, -0.44, z + 2.178, 1.536, 1.097, 0.108, WHITE)
             b(dx, -0.44, z + 2.281, 1.588, 1.134, 0.079, SLATE)
-        if self.number == "29":
-            self.pointed(dx, 0, z + 2.357, 1.512, 1.031)
+        if self.number in ("29", "31"):
+            # The shared view of 29 and 31 shows two little lean-to hoods.
+            for i in range(8):
+                self.box(dx, -1.089 + i*0.144, z + 2.364 + i*0.079, 1.804,
+                         0.188, 0.097, TILES, "tile")
+            self.box(dx, -1.154, z+2.31, 1.838, 0.116, 0.109, WHITE)
         if self.number == "35":
             for u in np.linspace(x - w * 0.426, x + w * 0.426, 12):
                 h = self.surface(u, -2.11)
@@ -375,7 +381,13 @@ class Glen(House):
         self.angles.append((sign * math.pi / 2, x + sign * self.w * 0.5, 1.269))
         opening(self, 0, 0.072, 0.431, 0.722, 0.915, 1, 1, WHITE)
         self.angles.pop()
-        self.garden(x, 2.969, 1.724)
+        if self.number == "87":
+            for xx in (x-1.747,x,x+1.747):
+                self.box(xx,-1.829,z-0.46,0.117,0.132,1.42,METAL)
+            for dz in (0.17,0.794):
+                self.box(x,-1.838,z+dz,3.627,0.104,0.116,METAL)
+        else:
+            self.garden(x, 2.969, 1.724)
 
     def twin(self):
         # Paired polygonal bays in the survey. Attach a light to each

@@ -70,6 +70,50 @@ These are local offscreen measurements, not a driving benchmark.
 | High Street | 6.51 | 6.59 | 8.33 | 8.34 | 4640 |
 | Aerial | 12.59 | 12.66 | 13.06 | 14.20 | 4666 |
 
+### SurveyCityPass07
+
+The cumulative review now covers 702 properties. Of these, 372 reached
+Recognisable and 330 stay Approximate. City totals are 126 Photographically
+Matched, 980 Recognisable, 3,864 Approximate and eight Suspect. No previous
+B or P was lost. The comparison gallery has 707 pairs, including five
+control and context cameras. All 50 level files passed transfer verification.
+
+| New group | Reviewed | Recognisable | Still Approximate |
+| --- | ---: | ---: | ---: |
+| Church Road | 93 | 39 | 54 |
+| College Road | 64 | 29 | 35 |
+| Inkerman Road | 68 | 13 | 55 |
+
+Of the previous 477 models, 42 changed geometrically. The Swift Road
+review added 17 B grades, Gainsford four, Glen two and Bryanston one.
+The 81 Swift opening is visual only. The two smaller passages at the
+Hollow remain closed. The revised buildings include a glazed raised
+porch at 58 Gainsford, two unequal garage doors at 62, a yellow end
+house at 87 Glen and upper lights on the extension at 52 Bryanston.
+The roof at 9 Gainsford remains higher than shown in the sale photograph.
+
+Church Road arches now use a true triangle fan to avoid submillimetre
+slivers in their painted infill. The build still reports near-zero tangents
+on some meshes including brick. Check the bay caps at 132 and 134 Church,
+the party roof at 74 and 76, the College Road entrances at 15 to 19 and the
+missing rear extension at 25. Number 60 Church has only seven roof samples.
+
+[Eight suspect site notes](pending/sites07.json) include dated imagery
+metadata, National Grid positions, tile references and individual findings.
+The May 2025 aerial has quoted accuracy of 8.47 m. It supports context
+checks alongside the mapped plots and survey. It cannot resolve small
+boundaries by itself. No reference photographs or tiles are redistributed.
+Site C2819 appears to be parking. C3683 belongs to Broad Green despite
+the nearest-road label. Keep both open until independently resolved.
+
+Offscreen pan results use the same settings as the preceding checkpoint.
+
+| View | Parent GPU | New GPU | Median frame | 95th percentile | Peak local MB |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Hexham | 5.97 | 6.06 | 8.33 | 8.34 | 4635 |
+| High Street | 6.45 | 6.55 | 8.33 | 8.34 | 4635 |
+| Aerial | 12.55 | 12.63 | 13.04 | 14.00 | 4661 |
+
 ## Rebuild
 
 Run from the repository root with the parent study and earlier raw export
@@ -85,7 +129,7 @@ $py = '.venv/Scripts/python.exe'
 $scope = '.agents/skills/cityforge-improve-area/scripts/scope.py'
 & $py $scope --level SurveyOldMatch06 --list
 & $py $scope --level SurveyOldMatch06 --bounds -10000 -10000 10000 10000 --out runs/citypass/baseline.json
-$level = 'SurveyCityPass06'
+$level = 'SurveyCityPass07'
 & scripts/unreal/run_oldwest.ps1 -Level $level -Baseline
 & scripts/unreal/run_oldwest.ps1 -Level $level
 # Inspect paired PNGs, check roof exceptions and record per-ID decisions.
@@ -93,7 +137,7 @@ $level = 'SurveyCityPass06'
 & $py $scope --level $level --verify runs/citypass/baseline.json
 & $py -m pytest tests/ocean -q
 & scripts/unreal/run_oldwest.ps1 -Level $level -Profile
-# Deploy to the local driving project after reviewing the 482 pairs.
+# Deploy to the local driving project after reviewing the 707 pairs.
 $project = "$HOME/Documents/Unreal Projects/SouthamptonMap/SouthamptonMap.uproject"
 & scripts/unreal/install_finish.ps1 -Level $level -Project $project -CheckDrive -UpdateShortcut
 & scripts/unreal/photo_shortcut.ps1 -Level $level

@@ -444,7 +444,13 @@ class House(Site):
             dy = max(dy, 5.04)
         if n == "52":
             dx = x + step * 3.194
-            self.light(dx + 2.51, 0.046 - dy, 0.797, 2.23, 1.289, 3)
+            # The extension lies behind the bow. Both rows of casements
+            # are directly above the red engineering-brick plinth.
+            side = dx + 3.235
+            self.box(side, dy - 0.052, -1.52, 4.952, 0.148, 2.224, CLAY, "brick")
+            self.light(side, 0.149 - dy, 0.797, 2.032, 1.289, 3)
+            self.light(side, 0.145 - dy, 3.551, 2.022, 1.382, 3)
+            self.box(dx + 1.874, dy - 0.12, self.eave - 0.08, 7.26, 0.312, 0.18, WHITE)
         self.base = min(0.408, max(-0.091, self.surface(dx, min(0, dy - 0.86)) + 0.117))
         split = n in ("68", "69", "70", "71", "72", "72A", "54", "55")
         if split:

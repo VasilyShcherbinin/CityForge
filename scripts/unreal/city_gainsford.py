@@ -96,8 +96,17 @@ class Plot(House):
         )
         self.eave = self.high - self.peak * self.pitch
         self.base = max(-0.31, min(0.81, self.surface(0, -0.591) + 0.148))
+        # The four bungalows have raised window cills above the sloping drives.
+        # No. 9 has a much higher measured roof than its archived sale photo.
+        if n in (9, 11, 13, 15):
+            self.base = {9: 0.81, 11: 0.647, 13: 0.354, 15: 0.83}[n]
+        if n == 58:
+            self.base = 1.02
         if self.single:
             self.eave = max(self.eave, self.base + 2.359)
+            if n == 15:
+                # Raising the cill and the eave must not lift the ridge.
+                self.pitch = (self.high - self.eave) / self.peak
             self.high = self.eave + self.peak * self.pitch
         elif not self.terrace and n != 47:
             self.eave = max(self.eave, self.base + 4.936)
@@ -310,6 +319,36 @@ class Plot(House):
             avail = self.width * 0.393
             y = 0.0
         z = self.base
+        if n in (9, 13, 15):
+            # These drive-facing elevations have windows and side access.
+            # Trim to the direction and length of the *front* edge only.
+            if n == 9:
+                for x0, depth, width in [
+                    (-0.56, -0.74, 1.76),
+                    (1.89, 0.108, 1.805),
+                    (3.62, 0.107, 0.682),
+                ]:
+                    self.light(x0, depth, z + 0.826, width, 1.42, 1 if width < 1 else 2)
+                self.box(2.42, -0.179, z + 2.411, 3.828, 0.45, 0.151, IVORY)
+            elif n == 13:
+                self.bay(-0.034, 2.768, self.eave - 0.064)
+                self.light(2.19, 0.091, z + 0.827, 1.21, 1.37)
+                for i in range(15):
+                    self.box(
+                        3.305,
+                        -0.07,
+                        z - 0.232 + i * 0.222,
+                        0.253 + 0.137 * (i % 2),
+                        0.175,
+                        0.21,
+                        CLAY,
+                        "brick",
+                    )
+            else:
+                self.bay(x, w, self.eave)
+                self.light(dx, 0.084 - y, z + 0.791, 1.283, 1.241)
+                self.chimney(-2.17)
+            return
         if self.single:
             if avail > 3.13:
                 dx -= self.side * 0.797
@@ -321,12 +360,22 @@ class Plot(House):
                 self.bay(x, w, self.eave)
                 self.entry(dx, y, 1.293, z, False)
             if n in (11, 17):
-                j = 0.27 if n == 11 else -0.436
+                j = -0.97 if n == 11 else -0.436
+                width = 2.143 if n == 11 else 3.553
                 self.box(
-                    j, 2.603, self.eave - 0.194, 3.553, 3.271, 1.771, IVORY, "paint"
+                    j, 2.603, self.eave - 0.194, width, 3.271, 1.771, IVORY, "paint"
                 )
-                self.light(j, -0.861, self.eave + 0.22, 3.19, 1.09, 3)
-                self.box(j, 2.621, self.eave + 1.52, 3.873, 3.552, 0.144, CHARCOAL)
+                self.light(
+                    j,
+                    -0.861,
+                    self.eave + 0.22,
+                    width - 0.363,
+                    1.09,
+                    2 if n == 11 else 3,
+                )
+                self.box(
+                    j, 2.621, self.eave + 1.52, width + 0.32, 3.552, 0.144, CHARCOAL
+                )
             if n == 12:
                 for off in (1.89, 2.824):
                     self.poly(
@@ -348,7 +397,24 @@ class Plot(House):
         if n == 62:
             dx = 0.202
             avail = 2.19
-            self.box(-3.061, y - 0.15, z - 0.424, 3.421, 0.223, 2.718, WHITE)
+            # Contrast the pair of pale doors with the white painted wall.
+            for gx, gw in [(-4.327, 1.126), (-2.053, 2.84)]:
+                self.box(gx, y - 0.122, z - 0.265, gw + 0.122, 0.208, 2.485, DARK)
+                self.box(
+                    gx, y - 0.157, z + 2.148, gw + 0.146, 0.242, 0.219, HEATH, "brick"
+                )
+                for j in range(11):
+                    self.box(
+                        gx,
+                        y - 0.249,
+                        z - 0.085 + 0.201 * j,
+                        gw,
+                        0.081,
+                        0.191,
+                        (196, 191, 177),
+                        "paint",
+                    )
+                self.box(gx, y - 0.318, z + 1.018, 0.161, 0.061, 0.051, DARK)
             self.light(-3.194, 0.181 - y, z + 3.32, 2.33, 1.275, 3)
         if n == 46:
             self.light(-1.969, 0.085 - y, z + 0.865, 2.408, 1.348, 3)
@@ -358,8 +424,8 @@ class Plot(House):
         if n in (8, 10):
             self.box(dx, y - 0.074, -0.761, avail, 0.18, 3.489, CLAY, "brick")
             self.light(dx, 0.19 - y, z + 0.814, 1.362, 1.299)
-        else:
-            self.entry(dx, y, min(1.629, avail - 0.193), z, n == 58)
+        elif n != 58:
+            self.entry(dx, y, min(1.629, avail - 0.193), z, False)
             if n in (1, 3, 5, 7, 16, 18, 50, 52, 62, 66, 68):
                 # Recessed porch with profiled brick arch around the opening.
                 rad = 0.835
@@ -407,8 +473,26 @@ class Plot(House):
                     "brick",
                 )
         if n == 58:
-            self.box(dx, -0.538, z - 0.52, 1.678, 1.038, 1.323, IVORY, "paint")
-            self.light(dx, 1.07, z + 0.815, 1.521, 1.313)
+            self.box(dx, -0.538, -0.91, 1.678, 1.038, z + 0.896, CLAY, "brick")
+            self.box(dx, -0.538, z, 1.678, 1.038, 2.17, IVORY, "paint")
+            self.entry(dx, -1.048, 1.46, z, False)
+            for side in (-1, 1):
+                self.box(
+                    dx + side * 0.909, -1.608, z + 0.059, 0.039, 1.276, 0.043, FRAME
+                )
+                for j in range(6):
+                    self.box(
+                        dx + side * 0.909,
+                        -1.138 - j * 0.197,
+                        z - 0.812,
+                        0.028,
+                        0.03,
+                        1.68,
+                        FRAME,
+                    )
+                self.box(
+                    dx + side * 0.909, -1.608, z + 0.878, 0.054, 1.276, 0.064, FRAME
+                )
             self.box(dx, -0.536, z + 2.176, 1.914, 1.273, 0.167, TILES, "tile")
         self.light(dx, 0.104 - y, z + 3.327, min(avail - 0.354, 1.504), 1.338)
         self.bay(x, w, self.eave)
