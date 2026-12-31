@@ -150,6 +150,48 @@ return. Recheck the apron at 36 and 45 Lower Mortimer and the base of
 | High Street | 6.40 | 6.60 | 8.33 | 8.34 | 4666 |
 | Aerial | 12.54 | 12.73 | 13.18 | 14.49 | 4692 |
 
+### SurveyCityPass09
+
+The register now covers 1,311 revised properties through 1,316 matched
+camera pairs. Of 392 new models, 142 reached Recognisable. The citywide
+register holds 126 Photographically Matched, 1,212 Recognisable,
+3,633 Approximate and seven Suspect. The 706 reviewed properties still at
+Approximate have individual notes in review.json. None of the prior
+Recognisable or Photographically Matched grades changed.
+
+| New group | Reviewed | Recognisable | Still Approximate |
+| --- | ---: | ---: | ---: |
+| Victoria Road | 116 | 28 | 88 |
+| Bridge Road | 82 | 27 | 55 |
+| Weston Grove | 58 | 32 | 26 |
+| John's Road | 53 | 33 | 20 |
+| Vineyard Close | 40 | 14 | 26 |
+| Longmore Avenue | 43 | 8 | 35 |
+
+The original 919 triangle arrays changed only at three shutters, C2553,
+C2787 and C2851. The corrected front at C2851 now fits below the fascia.
+At Broad Green, C3549, C3554 and C3562 have revised colours. The green
+and ochre units share a hood, but the absolute addresses remain unverified.
+Use the mapped footprint in local metres to identify a property. The
+original survey latitude and longitude can describe a street camera shared
+by multiple properties.
+
+Three Victoria Road side walls generate elevated gutters at C0993, C1017
+and C1061. C1049 has a plausible facade but only seven inset roof samples.
+Check the hip pairs and drive walls on Bridge Road, the landing at Grove Court,
+the shared porch heights on Vineyard Close, and the overhanging gutter at
+22 Longmore. Retake 11 and 31 Longmore from beside the trees. Conservation
+of the parent tree inventory leaves some obstructed views. The original
+street images are linked for study and are not included in the repository.
+
+Offscreen pan results in milliseconds except where indicated.
+
+| View | Parent GPU | New GPU | Median frame | 95th percentile | Peak local MB |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Hexham | 5.88 | 6.08 | 8.33 | 8.34 | 4658 |
+| High Street | 6.41 | 6.64 | 8.33 | 8.34 | 4690 |
+| Aerial | 12.57 | 12.78 | 13.20 | 14.47 | 4716 |
+
 ## Rebuild
 
 Run from the repository root with the parent study and earlier raw export
@@ -165,7 +207,7 @@ $py = '.venv/Scripts/python.exe'
 $scope = '.agents/skills/cityforge-improve-area/scripts/scope.py'
 & $py $scope --level SurveyOldMatch06 --list
 & $py $scope --level SurveyOldMatch06 --bounds -10000 -10000 10000 10000 --out runs/citypass/baseline.json
-$level = 'SurveyCityPass08'
+$level = 'SurveyCityPass09'
 & scripts/unreal/run_oldwest.ps1 -Level $level -Baseline
 & scripts/unreal/run_oldwest.ps1 -Level $level
 # Inspect paired PNGs, check roof exceptions and record per-ID decisions.
@@ -173,7 +215,7 @@ $level = 'SurveyCityPass08'
 & $py $scope --level $level --verify runs/citypass/baseline.json
 & $py -m pytest tests/ocean -q
 & scripts/unreal/run_oldwest.ps1 -Level $level -Profile
-# Deploy to the local driving project after reviewing the 924 pairs.
+# Deploy to the local driving project after reviewing the 1,316 pairs.
 $project = "$HOME/Documents/Unreal Projects/SouthamptonMap/SouthamptonMap.uproject"
 & scripts/unreal/install_finish.ps1 -Level $level -Project $project -CheckDrive -UpdateShortcut
 & scripts/unreal/photo_shortcut.ps1 -Level $level

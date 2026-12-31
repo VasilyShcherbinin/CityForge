@@ -243,12 +243,29 @@ class Plot(Church):
         w = self.width
         z = self.base
         if self.single:
+            # On the steep return the rendered terrain eats into the useful
+            # height. Keep the shutter and its surround below the fascia.
+            top = min(2.04, self.eave - z - 0.185)
             self.box(
-                0, -0.056, z - 0.214, min(w - 0.26, 2.327), 0.118, 2.254, DARK, "paint"
+                0,
+                -0.056,
+                z - 0.214,
+                min(w - 0.26, 2.327),
+                0.118,
+                top + 0.214,
+                DARK,
+                "paint",
             )
-            for a in np.arange(0.04, 1.967, 0.174):
+            for a in np.arange(0.04, top - 0.073, 0.174):
                 self.box(
-                    0, -0.127, z + a, min(w - 0.37, 2.246), 0.06, 0.167, ASH, "paint"
+                    0,
+                    -0.127,
+                    z + a,
+                    min(w - 0.37, 2.246),
+                    0.06,
+                    min(0.167, top - a - 0.02),
+                    ASH,
+                    "paint",
                 )
         elif self.style == "shop":
             self.light(-0.629, 0.066, z + 0.433, w - 1.861, 1.832, 3)

@@ -1,0 +1,4044 @@
+{
+ "way/760258605": {
+  "title": "2 Bridge Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/385d51a7-e1c2-46c3-8645-9b5d5cd5e19b",
+  "secondary": "https://www.restaurants10.com/GB/Southampton/101911815332012/Bridge-Road-Tea-Room",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 6a, Bridge Road, Southampton SO19 7GQ",
+  "sha256": "4f36a2af863063c61a35458c409ddcd7cd8055af7d0c52efd401168774e1a2ad",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/6ef33d0d7/73246408/6ef33d0d715749d61f968bd927f08889_max_296x197.jpg",
+  "scope": "plan",
+  "face": "West",
+  "eye": [
+   916.178,
+   531.243,
+   17.417
+  ],
+  "target": [
+   929.33,
+   530.845,
+   19.424
+  ],
+  "fov": 74,
+  "observed": "Large curved corner return, two floors, longer lower service tail. Shop glazing and fascia inferred from row. EA survey spans 136 samples, median 23.84 m ODN.",
+  "change": "Build 9.76 m principal frontage with angled shop end and raised roof. Set roof peak at 25.47 m ODN.",
+  "unknown": "Plot-specific frontage inferred from the named street comparison. Rear openings, planting and small trim estimated. Trading names reflect reference dates only.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    930.59,
+    535.56
+   ],
+   "b": [
+    928.07,
+    526.13
+   ],
+   "number": "2",
+   "style": "corner",
+   "colour": "red",
+   "door": 0,
+   "boundary": "plain",
+   "split": 17.78,
+   "eave": 22.866,
+   "ridge": 25.47,
+   "rear": 20.31,
+   "ground": 16.28
+  }
+ },
+ "way/760258623": {
+  "title": "4 Bridge Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/385d51a7-e1c2-46c3-8645-9b5d5cd5e19b",
+  "secondary": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/55ca5ea4584a32760cf53dd603be11b7-wa-196258-43a-bridge-road.pdf",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 6a, Bridge Road, Southampton SO19 7GQ",
+  "sha256": "4f36a2af863063c61a35458c409ddcd7cd8055af7d0c52efd401168774e1a2ad",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/6ef33d0d7/73246408/6ef33d0d715749d61f968bd927f08889_max_296x197.jpg",
+  "scope": "plan",
+  "face": "West",
+  "eye": [
+   921.396,
+   543.599,
+   17.767
+  ],
+  "target": [
+   931.37,
+   539.165,
+   19.574
+  ],
+  "fov": 74,
+  "observed": "First narrow brick shop in terrace. No verified tenant sign at this plot. EA survey spans 18 samples, median 22.83 m ODN.",
+  "change": "Build 4.99 m principal frontage with glazed shop plinth and paired upper lights. Set roof peak at 23.99 m ODN.",
+  "unknown": "Plot-specific frontage inferred from the named street comparison. Rear openings, planting and small trim estimated. Trading names reflect reference dates only.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    932.14,
+    541.54
+   ],
+   "b": [
+    930.6,
+    536.79
+   ],
+   "number": "4",
+   "style": "shop",
+   "colour": "red",
+   "door": 1,
+   "boundary": "plain",
+   "split": 8.4,
+   "eave": 21.952,
+   "ridge": 23.993,
+   "rear": 20.15,
+   "ground": 16.43
+  }
+ },
+ "way/760258624": {
+  "title": "6 Bridge Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/385d51a7-e1c2-46c3-8645-9b5d5cd5e19b",
+  "secondary": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/55ca5ea4584a32760cf53dd603be11b7-wa-196258-43a-bridge-road.pdf",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 6a, Bridge Road, Southampton SO19 7GQ",
+  "sha256": "4f36a2af863063c61a35458c409ddcd7cd8055af7d0c52efd401168774e1a2ad",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/6ef33d0d7/73246408/6ef33d0d715749d61f968bd927f08889_max_296x197.jpg",
+  "scope": "direct",
+  "face": "West",
+  "eye": [
+   922.938,
+   548.2,
+   17.937
+  ],
+  "target": [
+   932.94,
+   543.83,
+   19.614
+  ],
+  "fov": 74,
+  "observed": "Pink salon band, paired white lintels on flat upper brick face and white frames. Number 6A is represented on the mapped 6 frontage. EA survey spans 39 samples, median 21.07 m ODN.",
+  "change": "Build 4.76 m principal frontage with pink sign band and pale lintels. Set roof peak at 24.08 m ODN.",
+  "unknown": "Rear openings, planting and small trim estimated. Trading names reflect reference dates only.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    933.66,
+    546.1
+   ],
+   "b": [
+    932.22,
+    541.56
+   ],
+   "number": "6",
+   "style": "salon",
+   "colour": "red",
+   "door": 1,
+   "boundary": "plain",
+   "split": 10.6,
+   "eave": 21.768,
+   "ridge": 24.08,
+   "rear": 19.12,
+   "ground": 16.47
+  }
+ },
+ "way/761566043": {
+  "title": "6B Bridge Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/385d51a7-e1c2-46c3-8645-9b5d5cd5e19b",
+  "secondary": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/55ca5ea4584a32760cf53dd603be11b7-wa-196258-43a-bridge-road.pdf",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 6a, Bridge Road, Southampton SO19 7GQ",
+  "sha256": "4f36a2af863063c61a35458c409ddcd7cd8055af7d0c52efd401168774e1a2ad",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/6ef33d0d7/73246408/6ef33d0d715749d61f968bd927f08889_max_296x197.jpg",
+  "scope": "plan",
+  "face": "West",
+  "eye": [
+   923.966,
+   551.428,
+   18.027
+  ],
+  "target": [
+   933.96,
+   547.04,
+   18.34
+  ],
+  "fov": 74,
+  "observed": "Narrow low interposed footprint. Service access, pale trim and recessed single opening inferred. EA survey spans 29 samples, median 19.02 m ODN.",
+  "change": "Build 1.97 m principal frontage with low glazed frontage. Set roof peak at 19.69 m ODN.",
+  "unknown": "Plot-specific frontage inferred from the named street comparison. Rear openings, planting and small trim estimated. Trading names reflect reference dates only.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    934.26,
+    547.98
+   ],
+   "b": [
+    933.66,
+    546.1
+   ],
+   "number": "6B",
+   "style": "kiosk",
+   "colour": "white",
+   "door": 1,
+   "boundary": "plain",
+   "split": 23.578,
+   "eave": 19.689,
+   "ridge": 19.689,
+   "rear": 18.996,
+   "ground": 16.57
+  }
+ },
+ "way/760258626": {
+  "title": "8 Bridge Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/385d51a7-e1c2-46c3-8645-9b5d5cd5e19b",
+  "secondary": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/55ca5ea4584a32760cf53dd603be11b7-wa-196258-43a-bridge-road.pdf",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 6a, Bridge Road, Southampton SO19 7GQ",
+  "sha256": "4f36a2af863063c61a35458c409ddcd7cd8055af7d0c52efd401168774e1a2ad",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/6ef33d0d7/73246408/6ef33d0d715749d61f968bd927f08889_max_296x197.jpg",
+  "scope": "direct",
+  "face": "West",
+  "eye": [
+   924.904,
+   554.41,
+   18.137
+  ],
+  "target": [
+   934.915,
+   550.06,
+   20.244
+  ],
+  "fov": 74,
+  "observed": "Dark band over the unit beside the pink salon, tall upper lights and continuous pale sills. Exact shop extent uncertain. EA survey spans 36 samples, median 20.74 m ODN.",
+  "change": "Build 4.36 m principal frontage with glazed shop plinth and paired upper lights. Set roof peak at 23.75 m ODN.",
+  "unknown": "Oblique or partial view of neighbouring property. Rear openings, planting and small trim estimated. Trading names reflect reference dates only.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    935.57,
+    552.14
+   ],
+   "b": [
+    934.26,
+    547.98
+   ],
+   "number": "8",
+   "style": "shop",
+   "colour": "red",
+   "door": -1,
+   "boundary": "plain",
+   "split": 10.18,
+   "eave": 22.398,
+   "ridge": 23.754,
+   "rear": 20.65,
+   "ground": 17.1
+  }
+ },
+ "way/760258625": {
+  "title": "10 Bridge Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/385d51a7-e1c2-46c3-8645-9b5d5cd5e19b",
+  "secondary": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/55ca5ea4584a32760cf53dd603be11b7-wa-196258-43a-bridge-road.pdf",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 6a, Bridge Road, Southampton SO19 7GQ",
+  "sha256": "4f36a2af863063c61a35458c409ddcd7cd8055af7d0c52efd401168774e1a2ad",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/6ef33d0d7/73246408/6ef33d0d715749d61f968bd927f08889_max_296x197.jpg",
+  "scope": "plan",
+  "face": "West",
+  "eye": [
+   926.463,
+   558.999,
+   18.227
+  ],
+  "target": [
+   936.425,
+   554.54,
+   19.664
+  ],
+  "fov": 74,
+  "observed": "Five metre frontage on longer return, simple brick and pale heads from adjoining terrace. EA survey spans 14 samples, median 22.67 m ODN.",
+  "change": "Build 4.99 m principal frontage with glazed shop plinth and paired upper lights. Set roof peak at 23.62 m ODN.",
+  "unknown": "Plot-specific frontage inferred from the named street comparison. Rear openings, planting and small trim estimated. Trading names reflect reference dates only.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    937.2,
+    556.91
+   ],
+   "b": [
+    935.65,
+    552.17
+   ],
+   "number": "10",
+   "style": "shop",
+   "colour": "red",
+   "door": 1,
+   "boundary": "plain",
+   "split": 8.54,
+   "eave": 21.818,
+   "ridge": 23.621,
+   "rear": 22.37,
+   "ground": 16.52
+  }
+ },
+ "way/760258622": {
+  "title": "12 Bridge Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/385d51a7-e1c2-46c3-8645-9b5d5cd5e19b",
+  "secondary": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/55ca5ea4584a32760cf53dd603be11b7-wa-196258-43a-bridge-road.pdf",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 6a, Bridge Road, Southampton SO19 7GQ",
+  "sha256": "4f36a2af863063c61a35458c409ddcd7cd8055af7d0c52efd401168774e1a2ad",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/6ef33d0d7/73246408/6ef33d0d715749d61f968bd927f08889_max_296x197.jpg",
+  "scope": "plan",
+  "face": "West",
+  "eye": [
+   927.636,
+   565.809,
+   18.477
+  ],
+  "target": [
+   937.61,
+   561.375,
+   19.754
+  ],
+  "fov": 74,
+  "observed": "Shallow shop return after alley. Paired upper openings and a dark recessed entrance assumed. EA survey spans 16 samples, median 23.27 m ODN.",
+  "change": "Build 4.99 m principal frontage with glazed shop plinth and paired upper lights. Set roof peak at 24.44 m ODN.",
+  "unknown": "Plot-specific frontage inferred from the named street comparison. Rear openings, planting and small trim estimated. Trading names reflect reference dates only.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    938.38,
+    563.75
+   ],
+   "b": [
+    936.84,
+    559.0
+   ],
+   "number": "12",
+   "style": "shop",
+   "colour": "red",
+   "door": -1,
+   "boundary": "plain",
+   "split": 9.77,
+   "eave": 22.154,
+   "ridge": 24.44,
+   "rear": 21.818,
+   "ground": 16.61
+  }
+ },
+ "way/760258621": {
+  "title": "14 Bridge Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/385d51a7-e1c2-46c3-8645-9b5d5cd5e19b",
+  "secondary": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/55ca5ea4584a32760cf53dd603be11b7-wa-196258-43a-bridge-road.pdf",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 6a, Bridge Road, Southampton SO19 7GQ",
+  "sha256": "4f36a2af863063c61a35458c409ddcd7cd8055af7d0c52efd401168774e1a2ad",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/6ef33d0d7/73246408/6ef33d0d715749d61f968bd927f08889_max_296x197.jpg",
+  "scope": "plan",
+  "face": "West",
+  "eye": [
+   929.196,
+   570.568,
+   18.637
+  ],
+  "target": [
+   939.15,
+   566.09,
+   19.854
+  ],
+  "fov": 74,
+  "observed": "The narrower member of pair sits higher on the survey. Simple pale window surrounds and shop fascia inferred. EA survey spans 20 samples, median 22.79 m ODN.",
+  "change": "Build 4.93 m principal frontage with glazed shop plinth and paired upper lights. Set roof peak at 23.72 m ODN.",
+  "unknown": "Plot-specific frontage inferred from the named street comparison. Rear openings, planting and small trim estimated. Trading names reflect reference dates only.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    939.92,
+    568.43
+   ],
+   "b": [
+    938.38,
+    563.75
+   ],
+   "number": "14",
+   "style": "shop",
+   "colour": "orange",
+   "door": 1,
+   "boundary": "plain",
+   "split": 10.67,
+   "eave": 22.008,
+   "ridge": 23.717,
+   "rear": 22.21,
+   "ground": 16.71
+  }
+ },
+ "way/760258620": {
+  "title": "16 Bridge Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/385d51a7-e1c2-46c3-8645-9b5d5cd5e19b",
+  "secondary": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/55ca5ea4584a32760cf53dd603be11b7-wa-196258-43a-bridge-road.pdf",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 6a, Bridge Road, Southampton SO19 7GQ",
+  "sha256": "4f36a2af863063c61a35458c409ddcd7cd8055af7d0c52efd401168774e1a2ad",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/6ef33d0d7/73246408/6ef33d0d715749d61f968bd927f08889_max_296x197.jpg",
+  "scope": "plan",
+  "face": "West",
+  "eye": [
+   930.802,
+   582.011,
+   18.947
+  ],
+  "target": [
+   940.158,
+   575.448,
+   20.094
+  ],
+  "fov": 74,
+  "observed": "Splayed north-west end, projecting short front with angled return and tall tiled crown. Shop occupancy unresolved. EA survey spans 53 samples, median 24.39 m ODN.",
+  "change": "Build 5.42 m principal frontage with angled shop end and raised roof. Set roof peak at 26.17 m ODN.",
+  "unknown": "Plot-specific frontage inferred from the named street comparison. Rear openings, planting and small trim estimated. Trading names reflect reference dates only.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    940.7,
+    577.24
+   ],
+   "b": [
+    939.13,
+    572.05
+   ],
+   "number": "16",
+   "style": "corner",
+   "colour": "red",
+   "door": 0,
+   "boundary": "plain",
+   "split": 12.766,
+   "eave": 23.536,
+   "ridge": 26.17,
+   "rear": 22.938,
+   "ground": 16.95
+  }
+ },
+ "way/759983733": {
+  "title": "18 Bridge Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/83dfde8a-77c7-43e4-9dc6-870398b013e7",
+  "secondary": "https://docs.planning.org.uk/20220804/71/RFH463OZGG600/z7w4dr1eoxe30dbr.pdf",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, Ground Floor Flat, 71, Bridge Road, Southampton SO19 7GR",
+  "sha256": "3e683a76bb67e88f6cf493e8c443f7b4351e36285c5677ab59e0a1d405eab53b",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/675522c0b/145843169/675522c0b961840290e7fad2c09d2c28_max_296x197.jpeg",
+  "scope": "plan",
+  "face": "West",
+  "eye": [
+   941.652,
+   618.157,
+   20.027
+  ],
+  "target": [
+   954.38,
+   613.03,
+   21.454
+  ],
+  "fov": 74,
+  "observed": "Broad slightly stepped house with shallow hipped cap based on 71. Two-storey mass and return from local height samples. EA survey spans 65 samples, median 25.39 m ODN.",
+  "change": "Build 10.84 m principal frontage with detached hipped front and projecting lintels. Set roof peak at 26.76 m ODN.",
+  "unknown": "Plot-specific frontage inferred from the named street comparison. Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    955.98,
+    618.21
+   ],
+   "b": [
+    952.78,
+    607.85
+   ],
+   "number": "18",
+   "style": "villa",
+   "colour": "white",
+   "door": 0,
+   "boundary": "wall",
+   "split": 11.093,
+   "eave": 24.032,
+   "ridge": 26.76,
+   "rear": 23.938,
+   "ground": 18.31,
+   "wall": [
+    -2.827,
+    2.982,
+    2.595
+   ]
+  }
+ },
+ "way/759983732": {
+  "title": "20 Bridge Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/24b53eb3-9d08-45ff-bae8-468dfc95126c",
+  "secondary": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/55ca5ea4584a32760cf53dd603be11b7-wa-196258-43a-bridge-road.pdf",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 26, Bridge Road, Southampton SO19 7GQ",
+  "sha256": "2568559b180cf266836b9d63a798f8b559e460d24d10114fa2efd72e0c41f113",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/35f181410/74796834/35f181410675a1909182e8a08bd965cb_max_296x197.jpg",
+  "scope": "plan",
+  "face": "West",
+  "eye": [
+   946.789,
+   625.092,
+   20.327
+  ],
+  "target": [
+   956.775,
+   620.685,
+   21.464
+  ],
+  "fov": 74,
+  "observed": "Front casement recess visible only from interior. Pitched ground projection, pale lintels and short wall based on nearby pair. EA survey spans 28 samples, median 24.77 m ODN.",
+  "change": "Build 5.20 m principal frontage with low canted bay and stepped return. Set roof peak at 25.93 m ODN.",
+  "unknown": "Plot-specific frontage inferred from the named street comparison. Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    957.57,
+    623.16
+   ],
+   "b": [
+    955.98,
+    618.21
+   ],
+   "number": "20",
+   "style": "bay",
+   "colour": "red",
+   "door": -1,
+   "boundary": "hedge",
+   "split": 8.968,
+   "eave": 23.984,
+   "ridge": 25.926,
+   "rear": 22.5,
+   "ground": 18.32,
+   "wall": [
+    0.941,
+    2.688,
+    2.595
+   ]
+  }
+ },
+ "way/759983730": {
+  "title": "22 Bridge Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/24b53eb3-9d08-45ff-bae8-468dfc95126c",
+  "secondary": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/55ca5ea4584a32760cf53dd603be11b7-wa-196258-43a-bridge-road.pdf",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 26, Bridge Road, Southampton SO19 7GQ",
+  "sha256": "2568559b180cf266836b9d63a798f8b559e460d24d10114fa2efd72e0c41f113",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/35f181410/74796834/35f181410675a1909182e8a08bd965cb_max_296x197.jpg",
+  "scope": "plan",
+  "face": "West",
+  "eye": [
+   948.711,
+   630.59,
+   20.457
+  ],
+  "target": [
+   958.675,
+   626.135,
+   21.374
+  ],
+  "fov": 74,
+  "observed": "Lower entrance at the central seam. Narrow rear stem and two-storey front from mapped semi. EA survey spans 18 samples, median 24.80 m ODN.",
+  "change": "Build 5.19 m principal frontage with low canted bay and stepped return. Set roof peak at 25.85 m ODN.",
+  "unknown": "Plot-specific frontage inferred from the named street comparison. Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    959.48,
+    628.6
+   ],
+   "b": [
+    957.87,
+    623.67
+   ],
+   "number": "22",
+   "style": "bay",
+   "colour": "red",
+   "door": 1,
+   "boundary": "wall",
+   "split": 8.968,
+   "eave": 23.814,
+   "ridge": 25.846,
+   "rear": 23.42,
+   "ground": 18.23,
+   "wall": [
+    -0.939,
+    2.681,
+    2.595
+   ]
+  }
+ },
+ "way/759983731": {
+  "title": "24 Bridge Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/24b53eb3-9d08-45ff-bae8-468dfc95126c",
+  "secondary": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/55ca5ea4584a32760cf53dd603be11b7-wa-196258-43a-bridge-road.pdf",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 26, Bridge Road, Southampton SO19 7GQ",
+  "sha256": "2568559b180cf266836b9d63a798f8b559e460d24d10114fa2efd72e0c41f113",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/35f181410/74796834/35f181410675a1909182e8a08bd965cb_max_296x197.jpg",
+  "scope": "plan",
+  "face": "West",
+  "eye": [
+   950.263,
+   635.445,
+   20.607
+  ],
+  "target": [
+   960.265,
+   631.075,
+   21.414
+  ],
+  "fov": 74,
+  "observed": "Partner of 22 with unusually low rear samples. Light upper render from neighbouring view. EA survey spans 18 samples, median 24.86 m ODN.",
+  "change": "Build 5.19 m principal frontage with low canted bay and stepped return. Set roof peak at 25.90 m ODN.",
+  "unknown": "Plot-specific frontage inferred from the named street comparison. Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    961.05,
+    633.55
+   ],
+   "b": [
+    959.48,
+    628.6
+   ],
+   "number": "24",
+   "style": "bay",
+   "colour": "pale",
+   "door": -1,
+   "boundary": "wall",
+   "split": 8.968,
+   "eave": 23.826,
+   "ridge": 25.901,
+   "rear": 22.25,
+   "ground": 18.27,
+   "wall": [
+    0.94,
+    2.685,
+    2.595
+   ]
+  }
+ },
+ "way/759983728": {
+  "title": "26 Bridge Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/24b53eb3-9d08-45ff-bae8-468dfc95126c",
+  "secondary": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/55ca5ea4584a32760cf53dd603be11b7-wa-196258-43a-bridge-road.pdf",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 26, Bridge Road, Southampton SO19 7GQ",
+  "sha256": "2568559b180cf266836b9d63a798f8b559e460d24d10114fa2efd72e0c41f113",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/35f181410/74796834/35f181410675a1909182e8a08bd965cb_max_296x197.jpg",
+  "scope": "direct",
+  "face": "West",
+  "eye": [
+   952.251,
+   641.62,
+   20.797
+  ],
+  "target": [
+   962.215,
+   637.165,
+   21.564
+  ],
+  "fov": 74,
+  "observed": "Pale blue face on right of pair, bright canted lower window, narrow stair light, recessed cream entry and paved parking. EA survey spans 16 samples, median 25.53 m ODN.",
+  "change": "Build 5.19 m principal frontage with low canted bay and stepped return. Set roof peak at 26.62 m ODN.",
+  "unknown": "Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    963.02,
+    639.63
+   ],
+   "b": [
+    961.41,
+    634.7
+   ],
+   "number": "26",
+   "style": "bay",
+   "colour": "blue",
+   "door": -1,
+   "boundary": "hedge",
+   "split": 8.968,
+   "eave": 24.364,
+   "ridge": 26.617,
+   "rear": 24.44,
+   "ground": 18.42,
+   "wall": [
+    0.939,
+    2.681,
+    2.595
+   ]
+  }
+ },
+ "way/759983729": {
+  "title": "28 Bridge Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/24b53eb3-9d08-45ff-bae8-468dfc95126c",
+  "secondary": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/55ca5ea4584a32760cf53dd603be11b7-wa-196258-43a-bridge-road.pdf",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 26, Bridge Road, Southampton SO19 7GQ",
+  "sha256": "2568559b180cf266836b9d63a798f8b559e460d24d10114fa2efd72e0c41f113",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/35f181410/74796834/35f181410675a1909182e8a08bd965cb_max_296x197.jpg",
+  "scope": "direct",
+  "face": "West",
+  "eye": [
+   953.806,
+   646.476,
+   21.017
+  ],
+  "target": [
+   963.805,
+   642.1,
+   21.704
+  ],
+  "fov": 74,
+  "observed": "Cream half behind the hedge beside 26. Narrow upper light at the joint and two tall lights to its left. EA survey spans 16 samples, median 25.29 m ODN.",
+  "change": "Build 5.18 m principal frontage with low canted bay and stepped return. Set roof peak at 26.16 m ODN.",
+  "unknown": "Oblique or partial view of neighbouring property. Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    964.59,
+    644.57
+   ],
+   "b": [
+    963.02,
+    639.63
+   ],
+   "number": "28",
+   "style": "bay",
+   "colour": "pale",
+   "door": 1,
+   "boundary": "hedge",
+   "split": 8.968,
+   "eave": 24.364,
+   "ridge": 26.16,
+   "rear": 24.2,
+   "ground": 18.56,
+   "wall": [
+    -0.938,
+    2.68,
+    2.595
+   ]
+  }
+ },
+ "way/759983726": {
+  "title": "30 Bridge Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/c93596a4-7867-4620-9719-3142e7a0d765",
+  "secondary": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/55ca5ea4584a32760cf53dd603be11b7-wa-196258-43a-bridge-road.pdf",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 30, Bridge Road, Southampton SO19 7GQ",
+  "sha256": "cdf0a92ba2dab78feca242b8c79179c6f576b2f84e33604ededebb7e71fd5a38",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/4ccc55707/168221735/4ccc5570740ae93098a0011b8b78df47_max_296x197.jpeg",
+  "scope": "direct",
+  "face": "West",
+  "eye": [
+   955.723,
+   652.371,
+   21.197
+  ],
+  "target": [
+   965.685,
+   647.91,
+   21.824
+  ],
+  "fov": 74,
+  "observed": "Right half in red brick. Paired upper sashes directly over a white splayed projection. Deep gravel drive and brick divider. EA survey spans 16 samples, median 25.61 m ODN.",
+  "change": "Build 5.18 m principal frontage with low canted bay and stepped return. Set roof peak at 26.69 m ODN.",
+  "unknown": "Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    966.49,
+    650.37
+   ],
+   "b": [
+    964.88,
+    645.45
+   ],
+   "number": "30",
+   "style": "bay",
+   "colour": "red",
+   "door": -1,
+   "boundary": "wall",
+   "split": 8.968,
+   "eave": 24.656,
+   "ridge": 26.686,
+   "rear": 24.78,
+   "ground": 18.68,
+   "wall": [
+    0.937,
+    2.676,
+    2.595
+   ]
+  }
+ },
+ "way/759983727": {
+  "title": "32 Bridge Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/c93596a4-7867-4620-9719-3142e7a0d765",
+  "secondary": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/55ca5ea4584a32760cf53dd603be11b7-wa-196258-43a-bridge-road.pdf",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 30, Bridge Road, Southampton SO19 7GQ",
+  "sha256": "cdf0a92ba2dab78feca242b8c79179c6f576b2f84e33604ededebb7e71fd5a38",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/4ccc55707/168221735/4ccc5570740ae93098a0011b8b78df47_max_296x197.jpeg",
+  "scope": "direct",
+  "face": "West",
+  "eye": [
+   957.26,
+   657.197,
+   21.367
+  ],
+  "target": [
+   967.27,
+   652.845,
+   21.884
+  ],
+  "fov": 74,
+  "observed": "Matching left bay and white door of 30 pair, broad white upper window partly concealed by car. EA survey spans 18 samples, median 25.45 m ODN.",
+  "change": "Build 5.19 m principal frontage with low canted bay and stepped return. Set roof peak at 26.45 m ODN.",
+  "unknown": "Oblique or partial view of neighbouring property. Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    968.05,
+    655.32
+   ],
+   "b": [
+    966.49,
+    650.37
+   ],
+   "number": "32",
+   "style": "bay",
+   "colour": "red",
+   "door": 1,
+   "boundary": "wall",
+   "split": 8.968,
+   "eave": 24.304,
+   "ridge": 26.446,
+   "rear": 23.61,
+   "ground": 18.74,
+   "wall": [
+    -0.939,
+    2.683,
+    2.595
+   ]
+  }
+ },
+ "way/759983724": {
+  "title": "34 Bridge Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/b55da933-e4ee-4baa-a8b0-df9a9fb57234",
+  "secondary": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/55ca5ea4584a32760cf53dd603be11b7-wa-196258-43a-bridge-road.pdf",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 34, Bridge Road, Southampton SO19 7GQ",
+  "sha256": "236286f3a0d8588077060d938dafc553c1b68ca5005c701e4873a710d0b091db",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/5020110ec/21929465/5020110ec7f845a03071688854d37421_max_296x197.jpg",
+  "scope": "direct",
+  "face": "West",
+  "eye": [
+   958.941,
+   663.49,
+   21.587
+  ],
+  "target": [
+   968.905,
+   659.035,
+   21.994
+  ],
+  "fov": 74,
+  "observed": "Orange brick with twin white side sashes over the hipped front bay and narrow light over the white inset doorway. Flower baskets flank the window. EA survey spans 16 samples, median 26.01 m ODN.",
+  "change": "Build 5.19 m principal frontage with low canted bay and stepped return. Set roof peak at 27.10 m ODN.",
+  "unknown": "Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    969.71,
+    661.5
+   ],
+   "b": [
+    968.1,
+    656.57
+   ],
+   "number": "34",
+   "style": "bay",
+   "colour": "orange",
+   "door": -1,
+   "boundary": "plain",
+   "split": 8.968,
+   "eave": 25.086,
+   "ridge": 27.1,
+   "rear": 25.395,
+   "ground": 18.85
+  }
+ },
+ "way/759983725": {
+  "title": "36 Bridge Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/b55da933-e4ee-4baa-a8b0-df9a9fb57234",
+  "secondary": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/55ca5ea4584a32760cf53dd603be11b7-wa-196258-43a-bridge-road.pdf",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 34, Bridge Road, Southampton SO19 7GQ",
+  "sha256": "236286f3a0d8588077060d938dafc553c1b68ca5005c701e4873a710d0b091db",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/5020110ec/21929465/5020110ec7f845a03071688854d37421_max_296x197.jpg",
+  "scope": "direct",
+  "face": "West",
+  "eye": [
+   960.48,
+   668.327,
+   21.777
+  ],
+  "target": [
+   970.49,
+   663.975,
+   22.094
+  ],
+  "fov": 74,
+  "observed": "Left member of 34 pair, continuous hip, two upper lights and central doorway beside a pale parked car. EA survey spans 17 samples, median 25.76 m ODN.",
+  "change": "Build 5.19 m principal frontage with low canted bay and stepped return. Set roof peak at 26.62 m ODN.",
+  "unknown": "Oblique or partial view of neighbouring property. Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    971.27,
+    666.45
+   ],
+   "b": [
+    969.71,
+    661.5
+   ],
+   "number": "36",
+   "style": "bay",
+   "colour": "orange",
+   "door": 1,
+   "boundary": "plain",
+   "split": 8.968,
+   "eave": 24.834,
+   "ridge": 26.623,
+   "rear": 24.99,
+   "ground": 18.95
+  }
+ },
+ "way/759985757": {
+  "title": "38 Bridge Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/b55da933-e4ee-4baa-a8b0-df9a9fb57234",
+  "secondary": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/55ca5ea4584a32760cf53dd603be11b7-wa-196258-43a-bridge-road.pdf",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 34, Bridge Road, Southampton SO19 7GQ",
+  "sha256": "236286f3a0d8588077060d938dafc553c1b68ca5005c701e4873a710d0b091db",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/5020110ec/21929465/5020110ec7f845a03071688854d37421_max_296x197.jpg",
+  "scope": "plan",
+  "face": "West",
+  "eye": [
+   962.297,
+   674.18,
+   21.987
+  ],
+  "target": [
+   972.34,
+   669.905,
+   22.144
+  ],
+  "fov": 74,
+  "observed": "Survey has a deeper garden addition and high ridge. Front details based on paired orange houses. EA survey spans 13 samples, median 26.86 m ODN.",
+  "change": "Build 5.11 m principal frontage with low canted bay and stepped return. Set roof peak at 27.77 m ODN.",
+  "unknown": "Plot-specific frontage inferred from the named street comparison. Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    973.09,
+    672.35
+   ],
+   "b": [
+    971.59,
+    667.46
+   ],
+   "number": "38",
+   "style": "bay",
+   "colour": "red",
+   "door": -1,
+   "boundary": "wall",
+   "split": 8.968,
+   "eave": 25.389,
+   "ridge": 27.77,
+   "rear": 25.408,
+   "ground": 19.0,
+   "wall": [
+    0.926,
+    2.644,
+    2.595
+   ]
+  }
+ },
+ "way/759985758": {
+  "title": "40 Bridge Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/b55da933-e4ee-4baa-a8b0-df9a9fb57234",
+  "secondary": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/55ca5ea4584a32760cf53dd603be11b7-wa-196258-43a-bridge-road.pdf",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 34, Bridge Road, Southampton SO19 7GQ",
+  "sha256": "236286f3a0d8588077060d938dafc553c1b68ca5005c701e4873a710d0b091db",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/5020110ec/21929465/5020110ec7f845a03071688854d37421_max_296x197.jpg",
+  "scope": "plan",
+  "face": "West",
+  "eye": [
+   963.334,
+   680.806,
+   22.197
+  ],
+  "target": [
+   974.28,
+   676.395,
+   22.674
+  ],
+  "fov": 74,
+  "observed": "Wide front with displaced rear return and a shorter pitch. Paired window placement inferred. EA survey spans 51 samples, median 25.71 m ODN.",
+  "change": "Build 8.43 m principal frontage with detached hipped front and projecting lintels. Set roof peak at 27.49 m ODN.",
+  "unknown": "Plot-specific frontage inferred from the named street comparison. Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    975.47,
+    680.44
+   ],
+   "b": [
+    973.09,
+    672.35
+   ],
+   "number": "40",
+   "style": "villa",
+   "colour": "red",
+   "door": 0,
+   "boundary": "hedge",
+   "split": 10.155,
+   "eave": 24.828,
+   "ridge": 27.494,
+   "rear": 23.57,
+   "ground": 19.53,
+   "wall": [
+    -2.827,
+    2.982,
+    2.595
+   ]
+  }
+ },
+ "way/759983722": {
+  "title": "42 Bridge Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/91e2770e-bdab-4770-87a5-a0d042658e17",
+  "secondary": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/55ca5ea4584a32760cf53dd603be11b7-wa-196258-43a-bridge-road.pdf",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 44, Bridge Road, Southampton SO19 7GQ",
+  "sha256": "f4118007df5f35449eb1a2c3385252a4a0ef488ad41573c2a1fd27052599b388",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/3e9e850b7/89724738/3e9e850b7b0760353c62e827ab371c8a_max_476x317.jpeg",
+  "scope": "direct",
+  "face": "West",
+  "eye": [
+   967.9,
+   692.221,
+   22.587
+  ],
+  "target": [
+   977.635,
+   687.285,
+   22.954
+  ],
+  "fov": 74,
+  "observed": "Red upper brick and broad projecting pale bay on right of 44, two narrow window heads beneath dark eaves. EA survey spans 19 samples, median 27.49 m ODN.",
+  "change": "Build 5.19 m principal frontage with low canted bay and stepped return. Set roof peak at 28.97 m ODN.",
+  "unknown": "Oblique or partial view of neighbouring property. Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    978.56,
+    689.71
+   ],
+   "b": [
+    976.71,
+    684.86
+   ],
+   "number": "42",
+   "style": "bay",
+   "colour": "red",
+   "door": -1,
+   "boundary": "board",
+   "split": 8.968,
+   "eave": 26.199,
+   "ridge": 28.966,
+   "rear": 26.535,
+   "ground": 19.81,
+   "wall": [
+    0.94,
+    2.684,
+    2.595
+   ]
+  }
+ },
+ "way/759983723": {
+  "title": "44 Bridge Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/91e2770e-bdab-4770-87a5-a0d042658e17",
+  "secondary": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/55ca5ea4584a32760cf53dd603be11b7-wa-196258-43a-bridge-road.pdf",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 44, Bridge Road, Southampton SO19 7GQ",
+  "sha256": "f4118007df5f35449eb1a2c3385252a4a0ef488ad41573c2a1fd27052599b388",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/3e9e850b7/89724738/3e9e850b7b0760353c62e827ab371c8a_max_476x317.jpeg",
+  "scope": "direct",
+  "face": "West",
+  "eye": [
+   969.688,
+   696.997,
+   22.717
+  ],
+  "target": [
+   979.465,
+   692.145,
+   23.364
+  ],
+  "fov": 74,
+  "observed": "Cream painted upper, broad white-framed lower casement beneath a continuous tiled lean-to with brackets. Gravel drive separated by low timber panels. EA survey spans 18 samples, median 27.57 m ODN.",
+  "change": "Build 5.20 m principal frontage with a full-width tiled hood and shallow plinth. Set roof peak at 28.60 m ODN.",
+  "unknown": "Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    980.37,
+    694.58
+   ],
+   "b": [
+    978.56,
+    689.71
+   ],
+   "number": "44",
+   "style": "canopy",
+   "colour": "pale",
+   "door": 1,
+   "boundary": "board",
+   "split": 8.968,
+   "eave": 26.214,
+   "ridge": 28.602,
+   "rear": 26.795,
+   "ground": 20.22,
+   "wall": [
+    -0.94,
+    2.686,
+    2.595
+   ]
+  }
+ },
+ "way/759985756": {
+  "title": "46 Bridge Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/91e2770e-bdab-4770-87a5-a0d042658e17",
+  "secondary": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/55ca5ea4584a32760cf53dd603be11b7-wa-196258-43a-bridge-road.pdf",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 44, Bridge Road, Southampton SO19 7GQ",
+  "sha256": "f4118007df5f35449eb1a2c3385252a4a0ef488ad41573c2a1fd27052599b388",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/3e9e850b7/89724738/3e9e850b7b0760353c62e827ab371c8a_max_476x317.jpeg",
+  "scope": "plan",
+  "face": "West",
+  "eye": [
+   972.415,
+   703.455,
+   22.907
+  ],
+  "target": [
+   982.22,
+   698.66,
+   23.524
+  ],
+  "fov": 74,
+  "observed": "High ridge and narrow return. Casements and central doorway are estimated from earlier pair. EA survey spans 21 samples, median 28.24 m ODN.",
+  "change": "Build 5.37 m principal frontage with low canted bay and stepped return. Set roof peak at 29.53 m ODN.",
+  "unknown": "Plot-specific frontage inferred from the named street comparison. Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    983.14,
+    701.18
+   ],
+   "b": [
+    981.3,
+    696.14
+   ],
+   "number": "46",
+   "style": "bay",
+   "colour": "orange",
+   "door": -1,
+   "boundary": "hedge",
+   "split": 8.968,
+   "eave": 26.769,
+   "ridge": 29.53,
+   "rear": 27.05,
+   "ground": 20.38,
+   "wall": [
+    0.971,
+    2.774,
+    2.595
+   ]
+  }
+ },
+ "way/759985755": {
+  "title": "48 Bridge Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/91e2770e-bdab-4770-87a5-a0d042658e17",
+  "secondary": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/55ca5ea4584a32760cf53dd603be11b7-wa-196258-43a-bridge-road.pdf",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 44, Bridge Road, Southampton SO19 7GQ",
+  "sha256": "f4118007df5f35449eb1a2c3385252a4a0ef488ad41573c2a1fd27052599b388",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/3e9e850b7/89724738/3e9e850b7b0760353c62e827ab371c8a_max_476x317.jpeg",
+  "scope": "plan",
+  "face": "West",
+  "eye": [
+   974.38,
+   708.547,
+   23.047
+  ],
+  "target": [
+   984.055,
+   703.495,
+   23.774
+  ],
+  "fov": 74,
+  "observed": "Five metre elevated half of pair. Ground projection and upper lights assumed from west-facing row. EA survey spans 16 samples, median 28.20 m ODN.",
+  "change": "Build 4.98 m principal frontage with low canted bay and stepped return. Set roof peak at 29.24 m ODN.",
+  "unknown": "Plot-specific frontage inferred from the named street comparison. Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    984.97,
+    705.81
+   ],
+   "b": [
+    983.14,
+    701.18
+   ],
+   "number": "48",
+   "style": "bay",
+   "colour": "red",
+   "door": 1,
+   "boundary": "hedge",
+   "split": 8.968,
+   "eave": 27.019,
+   "ridge": 29.244,
+   "rear": 26.93,
+   "ground": 20.63,
+   "wall": [
+    -0.901,
+    2.574,
+    2.595
+   ]
+  }
+ },
+ "way/759983714": {
+  "title": "50 Bridge Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/4a488f51-9747-4422-9be7-1b558392b435",
+  "secondary": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/55ca5ea4584a32760cf53dd603be11b7-wa-196258-43a-bridge-road.pdf",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 54, Bridge Road, Southampton SO19 7GQ",
+  "sha256": "07f3669d3702bf232d2b18d6a336ebcad0e18e9ea30b08ed4f359e85191c59e2",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/ef08a97fd/89765019/ef08a97fd28446c74dd6eb488a424dd2_max_296x197.jpeg",
+  "scope": "plan",
+  "face": "West",
+  "eye": [
+   976.84,
+   716.06,
+   23.327
+  ],
+  "target": [
+   986.445,
+   710.875,
+   24.224
+  ],
+  "fov": 74,
+  "observed": "Long semi with small rear return. Brick, canted bay and arch inferred from 54. EA survey spans 16 samples, median 28.64 m ODN.",
+  "change": "Build 5.18 m principal frontage with pale entrance arch beside projecting bay. Set roof peak at 29.64 m ODN.",
+  "unknown": "Plot-specific frontage inferred from the named street comparison. Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    987.43,
+    713.27
+   ],
+   "b": [
+    985.46,
+    708.48
+   ],
+   "number": "50",
+   "style": "archbay",
+   "colour": "orange",
+   "door": -1,
+   "boundary": "wall",
+   "split": 8.968,
+   "eave": 27.469,
+   "ridge": 29.64,
+   "rear": 27.1,
+   "ground": 21.08,
+   "wall": [
+    0.937,
+    2.678,
+    2.595
+   ]
+  }
+ },
+ "way/759983715": {
+  "title": "52 Bridge Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/4a488f51-9747-4422-9be7-1b558392b435",
+  "secondary": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/55ca5ea4584a32760cf53dd603be11b7-wa-196258-43a-bridge-road.pdf",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 54, Bridge Road, Southampton SO19 7GQ",
+  "sha256": "07f3669d3702bf232d2b18d6a336ebcad0e18e9ea30b08ed4f359e85191c59e2",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/ef08a97fd/89765019/ef08a97fd28446c74dd6eb488a424dd2_max_296x197.jpeg",
+  "scope": "plan",
+  "face": "West",
+  "eye": [
+   978.753,
+   720.791,
+   23.447
+  ],
+  "target": [
+   988.4,
+   715.685,
+   24.464
+  ],
+  "fov": 74,
+  "observed": "Companion to 50 on higher terrain. Narrow upper sash and lower arch derived from 54 image. EA survey spans 18 samples, median 28.32 m ODN.",
+  "change": "Build 5.21 m principal frontage with pale entrance arch beside projecting bay. Set roof peak at 29.40 m ODN.",
+  "unknown": "Plot-specific frontage inferred from the named street comparison. Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    989.37,
+    718.1
+   ],
+   "b": [
+    987.43,
+    713.27
+   ],
+   "number": "52",
+   "style": "archbay",
+   "colour": "red",
+   "door": 1,
+   "boundary": "wall",
+   "split": 8.968,
+   "eave": 27.466,
+   "ridge": 29.402,
+   "rear": 26.91,
+   "ground": 21.32,
+   "wall": [
+    -0.942,
+    2.691,
+    2.595
+   ]
+  }
+ },
+ "way/759983713": {
+  "title": "54 Bridge Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/4a488f51-9747-4422-9be7-1b558392b435",
+  "secondary": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/55ca5ea4584a32760cf53dd603be11b7-wa-196258-43a-bridge-road.pdf",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 54, Bridge Road, Southampton SO19 7GQ",
+  "sha256": "07f3669d3702bf232d2b18d6a336ebcad0e18e9ea30b08ed4f359e85191c59e2",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/ef08a97fd/89765019/ef08a97fd28446c74dd6eb488a424dd2_max_296x197.jpeg",
+  "scope": "direct",
+  "face": "West",
+  "eye": [
+   980.909,
+   727.704,
+   23.697
+  ],
+  "target": [
+   990.56,
+   722.605,
+   24.814
+  ],
+  "fov": 74,
+  "observed": "Inner white round arch and external red canted bay with pale frames. Tall single sash above window. Narrow brick wall beside paving. EA survey spans 15 samples, median 28.94 m ODN.",
+  "change": "Build 5.16 m principal frontage with pale entrance arch beside projecting bay. Set roof peak at 29.95 m ODN.",
+  "unknown": "Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    991.52,
+    725.0
+   ],
+   "b": [
+    989.6,
+    720.21
+   ],
+   "number": "54",
+   "style": "archbay",
+   "colour": "red",
+   "door": -1,
+   "boundary": "wall",
+   "split": 8.968,
+   "eave": 27.944,
+   "ridge": 29.952,
+   "rear": 28.25,
+   "ground": 21.67,
+   "wall": [
+    0.934,
+    2.668,
+    2.595
+   ]
+  }
+ },
+ "way/759983712": {
+  "title": "56 Bridge Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/4a488f51-9747-4422-9be7-1b558392b435",
+  "secondary": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/55ca5ea4584a32760cf53dd603be11b7-wa-196258-43a-bridge-road.pdf",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 54, Bridge Road, Southampton SO19 7GQ",
+  "sha256": "07f3669d3702bf232d2b18d6a336ebcad0e18e9ea30b08ed4f359e85191c59e2",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/ef08a97fd/89765019/ef08a97fd28446c74dd6eb488a424dd2_max_296x197.jpeg",
+  "scope": "direct",
+  "face": "West",
+  "eye": [
+   982.836,
+   732.517,
+   23.847
+  ],
+  "target": [
+   992.49,
+   727.425,
+   24.974
+  ],
+  "fov": 74,
+  "observed": "Left member in 54 photo. Cropped bay and matching central arched recess with dark door and slender stair sash. EA survey spans 20 samples, median 28.74 m ODN.",
+  "change": "Build 5.22 m principal frontage with pale entrance arch beside projecting bay. Set roof peak at 29.93 m ODN.",
+  "unknown": "Oblique or partial view of neighbouring property. Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    993.46,
+    729.85
+   ],
+   "b": [
+    991.52,
+    725.0
+   ],
+   "number": "56",
+   "style": "archbay",
+   "colour": "red",
+   "door": 1,
+   "boundary": "wall",
+   "split": 8.968,
+   "eave": 27.604,
+   "ridge": 29.928,
+   "rear": 26.375,
+   "ground": 21.83,
+   "wall": [
+    -0.945,
+    2.701,
+    2.595
+   ]
+  }
+ },
+ "way/759983710": {
+  "title": "58 Bridge Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/7c50f8db-e221-4818-a46f-2049c538d0d2",
+  "secondary": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/55ca5ea4584a32760cf53dd603be11b7-wa-196258-43a-bridge-road.pdf",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 58, Bridge Road, Southampton SO19 7GQ",
+  "sha256": "9e0a2bab9fd9aa01cf6505043ea2eb0619e345ff939907b0b28a6578d28c3443",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/aaca17c7a/64734906/aaca17c7aaf8cb458a31dd7238fbde33_max_296x197.jpg",
+  "scope": "direct",
+  "face": "West",
+  "eye": [
+   985.193,
+   740.021,
+   24.067
+  ],
+  "target": [
+   994.835,
+   734.905,
+   25.404
+  ],
+  "fov": 74,
+  "observed": "Right half, lime-white arch over pale pink door, rectangular lower sash under light lintel and adjoining slim upper pair. Paved drive. EA survey spans 15 samples, median 29.22 m ODN.",
+  "change": "Build 5.16 m principal frontage with central paired arch and flush sash. Set roof peak at 30.25 m ODN.",
+  "unknown": "Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    995.8,
+    737.3
+   ],
+   "b": [
+    993.87,
+    732.51
+   ],
+   "number": "58",
+   "style": "arch",
+   "colour": "red",
+   "door": -1,
+   "boundary": "plain",
+   "split": 8.968,
+   "eave": 28.09,
+   "ridge": 30.254,
+   "rear": 27.07,
+   "ground": 22.26
+  }
+ },
+ "way/759983711": {
+  "title": "60 Bridge Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/0e2c0711-7b3b-4865-90c2-ea73e0053b80",
+  "secondary": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/55ca5ea4584a32760cf53dd603be11b7-wa-196258-43a-bridge-road.pdf",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 60, Bridge Road, Southampton SO19 7GQ",
+  "sha256": "3316f9fb3c95031dc0f6cc88a2f43a44f2c5f893638d11e8d222a685eade079f",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/3f235aa11/90839131/3f235aa1196a869469a7f69ff7839d39_max_296x197.jpg",
+  "scope": "direct",
+  "face": "West",
+  "eye": [
+   987.101,
+   744.8,
+   24.187
+  ],
+  "target": [
+   996.765,
+   739.725,
+   25.484
+  ],
+  "fov": 74,
+  "observed": "Left half with pale green panelled entry. White arched head, flush lower window, tall narrow upper pair and uninterrupted brick-paved drive. EA survey spans 20 samples, median 28.91 m ODN.",
+  "change": "Build 5.22 m principal frontage with central paired arch and flush sash. Set roof peak at 30.16 m ODN.",
+  "unknown": "Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    997.73,
+    742.15
+   ],
+   "b": [
+    995.8,
+    737.3
+   ],
+   "number": "60",
+   "style": "arch",
+   "colour": "red",
+   "door": 1,
+   "boundary": "plain",
+   "split": 8.968,
+   "eave": 28.002,
+   "ridge": 30.158,
+   "rear": 27.74,
+   "ground": 22.34
+  }
+ },
+ "way/759983708": {
+  "title": "62 Bridge Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/d9acb4d7-6f5b-47ce-95a4-97d8c0d3cb83",
+  "secondary": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/55ca5ea4584a32760cf53dd603be11b7-wa-196258-43a-bridge-road.pdf",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 64, Bridge Road, Southampton SO19 7GQ",
+  "sha256": "3fbf47219e06eb8507c39703de045ff92448536cfc65fc023edce78e97c4aceb",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/f7614debc/96645253/f7614debc205851b6e5bbe826ecb34e1_max_296x197.jpg",
+  "scope": "direct",
+  "face": "West",
+  "eye": [
+   990.262,
+   752.533,
+   24.457
+  ],
+  "target": [
+   999.55,
+   746.8,
+   25.694
+  ],
+  "fov": 74,
+  "observed": "Right member with white upper and lower headers. Tall dark board partition hides the bottom of the entry arch. EA survey spans 18 samples, median 29.60 m ODN.",
+  "change": "Build 5.22 m principal frontage with central paired arch and flush sash. Set roof peak at 30.58 m ODN.",
+  "unknown": "Oblique or partial view of neighbouring property. Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1000.68,
+    749.15
+   ],
+   "b": [
+    998.42,
+    744.45
+   ],
+   "number": "62",
+   "style": "arch",
+   "colour": "red",
+   "door": -1,
+   "boundary": "board",
+   "split": 8.968,
+   "eave": 28.616,
+   "ridge": 30.576,
+   "rear": 25.04,
+   "ground": 22.55,
+   "wall": [
+    0.944,
+    2.696,
+    2.595
+   ]
+  }
+ },
+ "way/759983709": {
+  "title": "64 Bridge Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/d9acb4d7-6f5b-47ce-95a4-97d8c0d3cb83",
+  "secondary": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/55ca5ea4584a32760cf53dd603be11b7-wa-196258-43a-bridge-road.pdf",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 64, Bridge Road, Southampton SO19 7GQ",
+  "sha256": "3fbf47219e06eb8507c39703de045ff92448536cfc65fc023edce78e97c4aceb",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/f7614debc/96645253/f7614debc205851b6e5bbe826ecb34e1_max_296x197.jpg",
+  "scope": "direct",
+  "face": "West",
+  "eye": [
+   992.437,
+   757.139,
+   24.557
+  ],
+  "target": [
+   1001.78,
+   751.495,
+   25.804
+  ],
+  "fov": 74,
+  "observed": "White arched black entry and dark sash glass under white headers. Herringbone hardstanding and timber screen divide the drive. EA survey spans 19 samples, median 29.22 m ODN.",
+  "change": "Build 5.18 m principal frontage with central paired arch and flush sash. Set roof peak at 31.13 m ODN.",
+  "unknown": "Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1002.88,
+    753.84
+   ],
+   "b": [
+    1000.68,
+    749.15
+   ],
+   "number": "64",
+   "style": "arch",
+   "colour": "red",
+   "door": 1,
+   "boundary": "board",
+   "split": 8.968,
+   "eave": 28.322,
+   "ridge": 31.128,
+   "rear": 27.23,
+   "ground": 22.66,
+   "wall": [
+    -0.938,
+    2.678,
+    2.595
+   ]
+  }
+ },
+ "way/759983706": {
+  "title": "66 Bridge Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/4c79b367-c388-4f8e-b8df-63f58a11432d",
+  "secondary": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/55ca5ea4584a32760cf53dd603be11b7-wa-196258-43a-bridge-road.pdf",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 68, Bridge Road, Southampton SO19 7GQ",
+  "sha256": "e1ca1a7d5eba58933a7c68132613c263688cf8d75cd9f7ed0d38d6ce97742080",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/928c27a98/28717763/928c27a98af8e1c0ff78cedea8839fe1_max_296x197.jpg",
+  "scope": "direct",
+  "face": "West",
+  "eye": [
+   995.858,
+   764.545,
+   24.717
+  ],
+  "target": [
+   1004.67,
+   758.105,
+   25.994
+  ],
+  "fov": 74,
+  "observed": "Warmer red right half beside 68 has matching slender high lights and central arch. Low planting covers entry. EA survey spans 25 samples, median 29.45 m ODN.",
+  "change": "Build 5.22 m principal frontage with central paired arch and flush sash. Set roof peak at 30.84 m ODN.",
+  "unknown": "Oblique or partial view of neighbouring property. Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1005.98,
+    760.36
+   ],
+   "b": [
+    1003.36,
+    755.85
+   ],
+   "number": "66",
+   "style": "arch",
+   "colour": "red",
+   "door": -1,
+   "boundary": "hedge",
+   "split": 8.968,
+   "eave": 28.664,
+   "ridge": 30.838,
+   "rear": 26.58,
+   "ground": 22.85,
+   "wall": [
+    0.944,
+    2.697,
+    2.595
+   ]
+  }
+ },
+ "way/759983707": {
+  "title": "68 Bridge Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/4c79b367-c388-4f8e-b8df-63f58a11432d",
+  "secondary": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/55ca5ea4584a32760cf53dd603be11b7-wa-196258-43a-bridge-road.pdf",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 68, Bridge Road, Southampton SO19 7GQ",
+  "sha256": "e1ca1a7d5eba58933a7c68132613c263688cf8d75cd9f7ed0d38d6ce97742080",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/928c27a98/28717763/928c27a98af8e1c0ff78cedea8839fe1_max_296x197.jpg",
+  "scope": "direct",
+  "face": "West",
+  "eye": [
+   998.362,
+   768.948,
+   24.777
+  ],
+  "target": [
+   1007.255,
+   762.62,
+   26.084
+  ],
+  "fov": 74,
+  "observed": "Buff red left face, tall white window lintels and round central arch. Clipped hedge and low wall in front of gate. EA survey spans 19 samples, median 29.31 m ODN.",
+  "change": "Build 5.19 m principal frontage with central paired arch and flush sash. Set roof peak at 30.51 m ODN.",
+  "unknown": "Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1008.53,
+    764.88
+   ],
+   "b": [
+    1005.98,
+    760.36
+   ],
+   "number": "68",
+   "style": "arch",
+   "colour": "buff",
+   "door": 1,
+   "boundary": "hedge",
+   "split": 8.968,
+   "eave": 28.456,
+   "ridge": 30.506,
+   "rear": 25.366,
+   "ground": 22.94,
+   "wall": [
+    -0.939,
+    2.683,
+    2.595
+   ]
+  }
+ },
+ "way/759983704": {
+  "title": "70 Bridge Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/423a94e6-7d86-4728-8e56-fd44f5921d23",
+  "secondary": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/55ca5ea4584a32760cf53dd603be11b7-wa-196258-43a-bridge-road.pdf",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 72, Bridge Road, Southampton SO19 7GQ",
+  "sha256": "660d9f3e1447530e5fde3b12fc43da6bf10e044f0196519d3afa1eb4e9abeb06",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/cef2f5c01/5615251/cef2f5c01034330e68dfd4cccaf633e9_max_296x197.jpg",
+  "scope": "direct",
+  "face": "West",
+  "eye": [
+   1001.292,
+   775.979,
+   24.957
+  ],
+  "target": [
+   1009.75,
+   769.08,
+   26.224
+  ],
+  "fov": 74,
+  "observed": "Right half beside 72 is cream-painted with pale round entrance. Terracotta roof crosses the party wall. EA survey spans 17 samples, median 30.21 m ODN.",
+  "change": "Build 5.19 m principal frontage with central paired arch and flush sash. Set roof peak at 31.24 m ODN.",
+  "unknown": "Oblique or partial view of neighbouring property. Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1011.17,
+    771.25
+   ],
+   "b": [
+    1008.33,
+    766.91
+   ],
+   "number": "70",
+   "style": "arch",
+   "colour": "white",
+   "door": -1,
+   "boundary": "plain",
+   "split": 8.968,
+   "eave": 29.19,
+   "ridge": 31.237,
+   "rear": 28.38,
+   "ground": 23.08
+  }
+ },
+ "way/759983703": {
+  "title": "72 Bridge Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/423a94e6-7d86-4728-8e56-fd44f5921d23",
+  "secondary": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/55ca5ea4584a32760cf53dd603be11b7-wa-196258-43a-bridge-road.pdf",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 72, Bridge Road, Southampton SO19 7GQ",
+  "sha256": "660d9f3e1447530e5fde3b12fc43da6bf10e044f0196519d3afa1eb4e9abeb06",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/cef2f5c01/5615251/cef2f5c01034330e68dfd4cccaf633e9_max_296x197.jpg",
+  "scope": "direct",
+  "face": "West",
+  "eye": [
+   1004.046,
+   780.253,
+   25.017
+  ],
+  "target": [
+   1012.57,
+   773.435,
+   26.364
+  ],
+  "fov": 74,
+  "observed": "Red left half under dark hip with end stack. Narrow high light and warm entrance surround over white door. EA survey spans 16 samples, median 29.93 m ODN.",
+  "change": "Build 5.19 m principal frontage with central paired arch and flush sash. Set roof peak at 30.94 m ODN.",
+  "unknown": "Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1013.97,
+    775.62
+   ],
+   "b": [
+    1011.17,
+    771.25
+   ],
+   "number": "72",
+   "style": "arch",
+   "colour": "red",
+   "door": 1,
+   "boundary": "plain",
+   "split": 8.968,
+   "eave": 28.916,
+   "ridge": 30.936,
+   "rear": 28.435,
+   "ground": 23.22
+  }
+ },
+ "way/759983705": {
+  "title": "74 Bridge Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/98b36ddb-9f52-42fd-91b5-864282e2c9c8",
+  "secondary": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/55ca5ea4584a32760cf53dd603be11b7-wa-196258-43a-bridge-road.pdf",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 78, Bridge Road, Southampton SO19 7GQ",
+  "sha256": "a5cbea533e194a75badb9b53841034fae12f5758250513432597c432bc62d594",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/e67236553/45449007/e67236553cfd741ab58c16e068e20fb9_max_296x197.jpg",
+  "scope": "plan",
+  "face": "West",
+  "eye": [
+   1007.879,
+   787.82,
+   25.177
+  ],
+  "target": [
+   1015.575,
+   780.08,
+   26.514
+  ],
+  "fov": 74,
+  "observed": "Narrow garden addition. Ground projection inferred from 78, actual head and side access unverified. EA survey spans 20 samples, median 29.94 m ODN.",
+  "change": "Build 5.21 m principal frontage with low canted bay and stepped return. Set roof peak at 30.83 m ODN.",
+  "unknown": "Plot-specific frontage inferred from the named street comparison. Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1017.22,
+    782.1
+   ],
+   "b": [
+    1013.93,
+    778.06
+   ],
+   "number": "74",
+   "style": "bay",
+   "colour": "red",
+   "door": -1,
+   "boundary": "hedge",
+   "split": 8.968,
+   "eave": 28.934,
+   "ridge": 30.832,
+   "rear": 26.0,
+   "ground": 23.37,
+   "wall": [
+    0.943,
+    2.694,
+    2.595
+   ]
+  }
+ },
+ "way/759983702": {
+  "title": "76 Bridge Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/98b36ddb-9f52-42fd-91b5-864282e2c9c8",
+  "secondary": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/55ca5ea4584a32760cf53dd603be11b7-wa-196258-43a-bridge-road.pdf",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 78, Bridge Road, Southampton SO19 7GQ",
+  "sha256": "a5cbea533e194a75badb9b53841034fae12f5758250513432597c432bc62d594",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/e67236553/45449007/e67236553cfd741ab58c16e068e20fb9_max_296x197.jpg",
+  "scope": "plan",
+  "face": "West",
+  "eye": [
+   1011.077,
+   791.798,
+   25.167
+  ],
+  "target": [
+   1018.84,
+   784.125,
+   26.624
+  ],
+  "fov": 74,
+  "observed": "Similar width opposite partner. Shallow hipped canopy and narrow side casement inferred. EA survey spans 18 samples, median 29.73 m ODN.",
+  "change": "Build 5.19 m principal frontage with low canted bay and stepped return. Set roof peak at 31.10 m ODN.",
+  "unknown": "Plot-specific frontage inferred from the named street comparison. Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1020.46,
+    786.15
+   ],
+   "b": [
+    1017.22,
+    782.1
+   ],
+   "number": "76",
+   "style": "bay",
+   "colour": "red",
+   "door": 1,
+   "boundary": "hedge",
+   "split": 8.968,
+   "eave": 28.826,
+   "ridge": 31.1,
+   "rear": 28.77,
+   "ground": 23.48,
+   "wall": [
+    -0.939,
+    2.681,
+    2.595
+   ]
+  }
+ },
+ "way/759983700": {
+  "title": "78 Bridge Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/98b36ddb-9f52-42fd-91b5-864282e2c9c8",
+  "secondary": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/55ca5ea4584a32760cf53dd603be11b7-wa-196258-43a-bridge-road.pdf",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 78, Bridge Road, Southampton SO19 7GQ",
+  "sha256": "a5cbea533e194a75badb9b53841034fae12f5758250513432597c432bc62d594",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/e67236553/45449007/e67236553cfd741ab58c16e068e20fb9_max_296x197.jpg",
+  "scope": "direct",
+  "face": "West",
+  "eye": [
+   1013.639,
+   799.101,
+   25.417
+  ],
+  "target": [
+   1020.97,
+   791.015,
+   26.634
+  ],
+  "fov": 74,
+  "observed": "Deep brown hipped bay cap, broad white lower sash, projecting entrance with blue door and light cheek. Tall orange timber fence on left. EA survey spans 20 samples, median 30.18 m ODN.",
+  "change": "Build 5.19 m principal frontage with projected front lobby and box window. Set roof peak at 31.37 m ODN.",
+  "unknown": "Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1022.7,
+    792.95
+   ],
+   "b": [
+    1019.24,
+    789.08
+   ],
+   "number": "78",
+   "style": "porch",
+   "colour": "red",
+   "door": -1,
+   "boundary": "board",
+   "split": 8.968,
+   "eave": 29.352,
+   "ridge": 31.367,
+   "rear": 26.635,
+   "ground": 23.49,
+   "wall": [
+    0.94,
+    2.684,
+    2.595
+   ]
+  }
+ },
+ "way/759983701": {
+  "title": "80 Bridge Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/98b36ddb-9f52-42fd-91b5-864282e2c9c8",
+  "secondary": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/55ca5ea4584a32760cf53dd603be11b7-wa-196258-43a-bridge-road.pdf",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 78, Bridge Road, Southampton SO19 7GQ",
+  "sha256": "a5cbea533e194a75badb9b53841034fae12f5758250513432597c432bc62d594",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/e67236553/45449007/e67236553cfd741ab58c16e068e20fb9_max_296x197.jpg",
+  "scope": "direct",
+  "face": "West",
+  "eye": [
+   1017.018,
+   802.926,
+   25.377
+  ],
+  "target": [
+   1024.415,
+   794.9,
+   26.704
+  ],
+  "fov": 74,
+  "observed": "Left member in 78 exterior. Broad white sash across lower bay, slender inside light and shared timber boundary. EA survey spans 17 samples, median 30.27 m ODN.",
+  "change": "Build 5.19 m principal frontage with low canted bay and stepped return. Set roof peak at 31.12 m ODN.",
+  "unknown": "Oblique or partial view of neighbouring property. Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1026.13,
+    796.85
+   ],
+   "b": [
+    1022.7,
+    792.95
+   ],
+   "number": "80",
+   "style": "bay",
+   "colour": "red",
+   "door": 1,
+   "boundary": "board",
+   "split": 8.968,
+   "eave": 29.122,
+   "ridge": 31.12,
+   "rear": 28.5,
+   "ground": 23.56,
+   "wall": [
+    -0.94,
+    2.685,
+    2.595
+   ]
+  }
+ },
+ "way/759907270": {
+  "title": "82 Bridge Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/98b36ddb-9f52-42fd-91b5-864282e2c9c8",
+  "secondary": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/55ca5ea4584a32760cf53dd603be11b7-wa-196258-43a-bridge-road.pdf",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 78, Bridge Road, Southampton SO19 7GQ",
+  "sha256": "a5cbea533e194a75badb9b53841034fae12f5758250513432597c432bc62d594",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/e67236553/45449007/e67236553cfd741ab58c16e068e20fb9_max_296x197.jpg",
+  "scope": "plan",
+  "face": "West",
+  "eye": [
+   1020.864,
+   810.558,
+   25.557
+  ],
+  "target": [
+   1027.595,
+   801.965,
+   26.834
+  ],
+  "fov": 74,
+  "observed": "Final mapped pair. Front wall and return are slightly rotated with the street, white joinery inferred. EA survey spans 19 samples, median 30.72 m ODN.",
+  "change": "Build 5.28 m principal frontage with low canted bay and stepped return. Set roof peak at 31.90 m ODN.",
+  "unknown": "Plot-specific frontage inferred from the named street comparison. Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1029.49,
+    803.8
+   ],
+   "b": [
+    1025.7,
+    800.13
+   ],
+   "number": "82",
+   "style": "bay",
+   "colour": "orange",
+   "door": -1,
+   "boundary": "hedge",
+   "split": 8.968,
+   "eave": 29.462,
+   "ridge": 31.904,
+   "rear": 30.1,
+   "ground": 23.69,
+   "wall": [
+    0.955,
+    2.728,
+    2.595
+   ]
+  }
+ },
+ "way/759907271": {
+  "title": "84 Bridge Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/98b36ddb-9f52-42fd-91b5-864282e2c9c8",
+  "secondary": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/55ca5ea4584a32760cf53dd603be11b7-wa-196258-43a-bridge-road.pdf",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 78, Bridge Road, Southampton SO19 7GQ",
+  "sha256": "a5cbea533e194a75badb9b53841034fae12f5758250513432597c432bc62d594",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/e67236553/45449007/e67236553cfd741ab58c16e068e20fb9_max_296x197.jpg",
+  "scope": "plan",
+  "face": "West",
+  "eye": [
+   1024.712,
+   814.263,
+   25.597
+  ],
+  "target": [
+   1031.41,
+   805.645,
+   26.864
+  ],
+  "fov": 74,
+  "observed": "End semi with slightly shorter roof and long narrow return. Window treatment estimated from the southern pair. EA survey spans 12 samples, median 30.28 m ODN.",
+  "change": "Build 5.33 m principal frontage with low canted bay and stepped return. Set roof peak at 31.02 m ODN.",
+  "unknown": "Plot-specific frontage inferred from the named street comparison. Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1033.33,
+    807.49
+   ],
+   "b": [
+    1029.49,
+    803.8
+   ],
+   "number": "84",
+   "style": "bay",
+   "colour": "orange",
+   "door": 1,
+   "boundary": "hedge",
+   "split": 8.968,
+   "eave": 29.018,
+   "ridge": 31.018,
+   "rear": 28.828,
+   "ground": 23.72,
+   "wall": [
+    -0.964,
+    2.753,
+    2.595
+   ]
+  }
+ },
+ "way/760501794": {
+  "title": "33 Bridge Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/9671dbff-bbea-47cb-b752-c798df7d9597",
+  "secondary": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/55ca5ea4584a32760cf53dd603be11b7-wa-196258-43a-bridge-road.pdf",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 33, Bridge Road, Southampton SO19 7GP",
+  "sha256": "e440752fdad4eaf05e3d756b6b37bef5df9668dc82d9111f1a64cdbc8d0ef5ba",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/786b7584b/35041029/786b7584baac53c0e9646b4ad88cd8fe_max_296x197.jpg",
+  "scope": "direct",
+  "face": "East",
+  "eye": [
+   902.045,
+   476.213,
+   15.347
+  ],
+  "target": [
+   891.455,
+   480.8,
+   17.964
+  ],
+  "fov": 74,
+  "observed": "Two narrow units on one footprint, cream quoin strips, two red inset doors, continuous slate canopy and short white pickets at right. EA survey spans 22 samples, median 22.21 m ODN.",
+  "change": "Build 8.11 m principal frontage with two entries beneath a continuous canopy. Set roof peak at 23.09 m ODN.",
+  "unknown": "Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    890.22,
+    476.94
+   ],
+   "b": [
+    892.69,
+    484.66
+   ],
+   "number": "33",
+   "style": "double",
+   "colour": "red",
+   "door": 0,
+   "boundary": "picket",
+   "split": 7.54,
+   "eave": 21.062,
+   "ridge": 23.09,
+   "rear": 20.145,
+   "ground": 14.82,
+   "wall": [
+    2.114,
+    3.714,
+    2.595
+   ]
+  }
+ },
+ "way/760501791": {
+  "title": "35 Bridge Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/a00c0e3c-2f45-4786-99ca-089ffc10283f",
+  "secondary": "https://www.dignityfunerals.co.uk/funeral-directors/locations/england/hampshire/woolston/35-bridge-road",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 33a-35, Bridge Road, Southampton SO19 7GP",
+  "sha256": "24e13573093235078de83f1e541a31ddf9c8af256cccf48e757e7b69a81e299b",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/51a075500/13732324/51a075500484d38c4086b169ab6f882b_max_476x317.jpg",
+  "scope": "direct",
+  "face": "East",
+  "eye": [
+   908.336,
+   487.661,
+   15.997
+  ],
+  "target": [
+   895.891,
+   492.441,
+   18.43
+  ],
+  "fov": 74,
+  "observed": "Cream dressings wrap the full brick height, taller left bay, blue arched central door, low right bay, inset date stone, pale sign and short front wall. EA survey spans 45 samples, median 21.61 m ODN.",
+  "change": "Separate the 3 m low wing from the hipped brick pavilion, wrap its two bays in cream trim and model a blue arched doorway and lettering between them.",
+  "unknown": "Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    894.29,
+    487.28
+   ],
+   "b": [
+    896.32,
+    493.64
+   ],
+   "number": "35",
+   "style": "beeston",
+   "colour": "red",
+   "door": 0,
+   "boundary": "wall",
+   "split": 10.04,
+   "eave": 20.982,
+   "ridge": 23.032,
+   "rear": 20.158,
+   "ground": 15.08,
+   "wall": [
+    1.381,
+    2.639,
+    2.135
+   ]
+  }
+ },
+ "way/760245183": {
+  "title": "37 Bridge Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/2b230789-ba9c-4ab2-bc64-52945a49ebdb",
+  "secondary": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/55ca5ea4584a32760cf53dd603be11b7-wa-196258-43a-bridge-road.pdf",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 43b, Bridge Road, Southampton SO19 7GP",
+  "sha256": "a0958dd9304c18046996badb299cfddd9bc7dc1a2d19e436ff08e4ef0966c130",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/e74850848/12525018/e74850848c05175da2406604362aecb4_max_476x317.jpg",
+  "scope": "plan",
+  "face": "East",
+  "eye": [
+   912.89,
+   511.034,
+   16.867
+  ],
+  "target": [
+   902.875,
+   515.375,
+   19.164
+  ],
+  "fov": 74,
+  "observed": "Wider terminal shop with offset side return. Upper oriel and plain lower fascia inferred from nearby units. EA survey spans 41 samples, median 22.14 m ODN.",
+  "change": "Build 5.04 m principal frontage with gabled first-floor oriel. Set roof peak at 23.45 m ODN.",
+  "unknown": "Plot-specific frontage inferred from the named street comparison. Rear openings, planting and small trim estimated. Trading names reflect reference dates only.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    902.12,
+    512.97
+   ],
+   "b": [
+    903.63,
+    517.78
+   ],
+   "number": "37",
+   "style": "gshop",
+   "colour": "red",
+   "door": 1,
+   "boundary": "plain",
+   "split": 8.968,
+   "eave": 21.837,
+   "ridge": 23.452,
+   "rear": 22.0,
+   "ground": 16.02
+  }
+ },
+ "way/760245182": {
+  "title": "39 Bridge Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/2b230789-ba9c-4ab2-bc64-52945a49ebdb",
+  "secondary": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/55ca5ea4584a32760cf53dd603be11b7-wa-196258-43a-bridge-road.pdf",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 43b, Bridge Road, Southampton SO19 7GP",
+  "sha256": "a0958dd9304c18046996badb299cfddd9bc7dc1a2d19e436ff08e4ef0966c130",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/e74850848/12525018/e74850848c05175da2406604362aecb4_max_476x317.jpg",
+  "scope": "plan",
+  "face": "East",
+  "eye": [
+   914.397,
+   515.855,
+   17.037
+  ],
+  "target": [
+   904.365,
+   520.155,
+   19.214
+  ],
+  "fov": 74,
+  "observed": "Second unit of row. Assumed display glass and bowed upper casement below a shallow tile cap. EA survey spans 29 samples, median 22.34 m ODN.",
+  "change": "Build 4.97 m principal frontage with projecting first-floor bow and display frontage. Set roof peak at 23.75 m ODN.",
+  "unknown": "Plot-specific frontage inferred from the named street comparison. Rear openings, planting and small trim estimated. Trading names reflect reference dates only.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    903.63,
+    517.78
+   ],
+   "b": [
+    905.1,
+    522.53
+   ],
+   "number": "39",
+   "style": "rshop",
+   "colour": "red",
+   "door": -1,
+   "boundary": "plain",
+   "split": 8.968,
+   "eave": 21.887,
+   "ridge": 23.746,
+   "rear": 22.07,
+   "ground": 16.07
+  }
+ },
+ "way/760245181": {
+  "title": "41 Bridge Road",
+  "url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/55ca5ea4584a32760cf53dd603be11b7-wa-196258-43a-bridge-road.pdf",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/2b230789-ba9c-4ab2-bc64-52945a49ebdb",
+  "era": "Archived trade or planning photography",
+  "credit": "Goadsby, 43a Bridge Road particulars, pp. 1 and 4",
+  "sha256": "91ac4750716c63c03c3c6aa67918cb98ccf98b1458a19cc78831dd943d842867",
+  "image_url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/55ca5ea4584a32760cf53dd603be11b7-wa-196258-43a-bridge-road.pdf",
+  "scope": "direct",
+  "face": "East",
+  "eye": [
+   915.798,
+   520.302,
+   17.147
+  ],
+  "target": [
+   905.855,
+   524.805,
+   19.324
+  ],
+  "fov": 74,
+  "observed": "Pale wall at first floor, white timber gable, dark grid of display glass over brown tiles and raised copper letters. EA survey spans 25 samples, median 22.46 m ODN.",
+  "change": "Build 4.79 m principal frontage with gridded period shopfront and white gable. Set roof peak at 23.98 m ODN.",
+  "unknown": "Oblique or partial view of neighbouring property. Rear openings, planting and small trim estimated. Trading names reflect reference dates only.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    905.1,
+    522.53
+   ],
+   "b": [
+    906.61,
+    527.08
+   ],
+   "number": "41",
+   "style": "potato",
+   "colour": "white",
+   "door": 1,
+   "boundary": "plain",
+   "split": 8.968,
+   "eave": 21.997,
+   "ridge": 23.975,
+   "rear": 22.17,
+   "ground": 16.18
+  }
+ },
+ "way/760245180": {
+  "title": "43 Bridge Road",
+  "url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/55ca5ea4584a32760cf53dd603be11b7-wa-196258-43a-bridge-road.pdf",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/2b230789-ba9c-4ab2-bc64-52945a49ebdb",
+  "era": "Archived trade or planning photography",
+  "credit": "Goadsby, 43a Bridge Road particulars, pp. 1 and 4",
+  "sha256": "91ac4750716c63c03c3c6aa67918cb98ccf98b1458a19cc78831dd943d842867",
+  "image_url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/55ca5ea4584a32760cf53dd603be11b7-wa-196258-43a-bridge-road.pdf",
+  "scope": "direct",
+  "face": "East",
+  "eye": [
+   917.338,
+   524.996,
+   17.207
+  ],
+  "target": [
+   907.34,
+   529.375,
+   19.464
+  ],
+  "fov": 74,
+  "observed": "Later agent view shows plain white fascia, three large glass panes, white door at right and an upper bowed window with low curved roof. EA survey spans 27 samples, median 22.66 m ODN.",
+  "change": "Build 4.82 m principal frontage with white display frame and upper bowed oriel. Set roof peak at 24.25 m ODN.",
+  "unknown": "Rear openings, planting and small trim estimated. Trading names reflect reference dates only.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    906.61,
+    527.08
+   ],
+   "b": [
+    908.07,
+    531.67
+   ],
+   "number": "43",
+   "style": "vacant",
+   "colour": "red",
+   "door": 1,
+   "boundary": "plain",
+   "split": 8.968,
+   "eave": 22.137,
+   "ridge": 24.247,
+   "rear": 22.235,
+   "ground": 16.32
+  }
+ },
+ "way/760245179": {
+  "title": "45 Bridge Road",
+  "url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/55ca5ea4584a32760cf53dd603be11b7-wa-196258-43a-bridge-road.pdf",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/2b230789-ba9c-4ab2-bc64-52945a49ebdb",
+  "era": "Archived trade or planning photography",
+  "credit": "Goadsby, 43a Bridge Road particulars, pp. 1 and 4",
+  "sha256": "91ac4750716c63c03c3c6aa67918cb98ccf98b1458a19cc78831dd943d842867",
+  "image_url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/55ca5ea4584a32760cf53dd603be11b7-wa-196258-43a-bridge-road.pdf",
+  "scope": "direct",
+  "face": "East",
+  "eye": [
+   918.867,
+   529.845,
+   17.347
+  ],
+  "target": [
+   908.83,
+   534.135,
+   19.624
+  ],
+  "fov": 74,
+  "observed": "Shallow white canted oriel under a clay gable, white workshop fascia and central glazed door between displays. EA survey spans 31 samples, median 22.79 m ODN.",
+  "change": "Build 5.16 m principal frontage with central glazed entrance and pale shop band. Set roof peak at 24.36 m ODN.",
+  "unknown": "Oblique or partial view of neighbouring property. Rear openings, planting and small trim estimated. Trading names reflect reference dates only.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    908.07,
+    531.67
+   ],
+   "b": [
+    909.59,
+    536.6
+   ],
+   "number": "45",
+   "style": "workshop",
+   "colour": "red",
+   "door": 0,
+   "boundary": "plain",
+   "split": 8.968,
+   "eave": 22.297,
+   "ridge": 24.356,
+   "rear": 22.56,
+   "ground": 16.48
+  }
+ },
+ "way/760245178": {
+  "title": "47 Bridge Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/2b230789-ba9c-4ab2-bc64-52945a49ebdb",
+  "secondary": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/55ca5ea4584a32760cf53dd603be11b7-wa-196258-43a-bridge-road.pdf",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 43b, Bridge Road, Southampton SO19 7GP",
+  "sha256": "a0958dd9304c18046996badb299cfddd9bc7dc1a2d19e436ff08e4ef0966c130",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/e74850848/12525018/e74850848c05175da2406604362aecb4_max_476x317.jpg",
+  "scope": "plan",
+  "face": "East",
+  "eye": [
+   920.37,
+   534.68,
+   17.457
+  ],
+  "target": [
+   910.37,
+   539.055,
+   19.744
+  ],
+  "fov": 74,
+  "observed": "Upper bow and lower display rhythm extended from nearby group. Trader unverified. EA survey spans 32 samples, median 23.15 m ODN.",
+  "change": "Build 5.15 m principal frontage with projecting first-floor bow and display frontage. Set roof peak at 24.54 m ODN.",
+  "unknown": "Plot-specific frontage inferred from the named street comparison. Rear openings, planting and small trim estimated. Trading names reflect reference dates only.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    909.59,
+    536.6
+   ],
+   "b": [
+    911.15,
+    541.51
+   ],
+   "number": "47",
+   "style": "rshop",
+   "colour": "red",
+   "door": 1,
+   "boundary": "plain",
+   "split": 8.968,
+   "eave": 22.417,
+   "ridge": 24.536,
+   "rear": 22.89,
+   "ground": 16.6
+  }
+ },
+ "way/760245177": {
+  "title": "49 Bridge Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/2b230789-ba9c-4ab2-bc64-52945a49ebdb",
+  "secondary": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/55ca5ea4584a32760cf53dd603be11b7-wa-196258-43a-bridge-road.pdf",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 43b, Bridge Road, Southampton SO19 7GP",
+  "sha256": "a0958dd9304c18046996badb299cfddd9bc7dc1a2d19e436ff08e4ef0966c130",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/e74850848/12525018/e74850848c05175da2406604362aecb4_max_476x317.jpg",
+  "scope": "plan",
+  "face": "East",
+  "eye": [
+   921.932,
+   539.601,
+   17.607
+  ],
+  "target": [
+   911.93,
+   543.97,
+   19.884
+  ],
+  "fov": 74,
+  "observed": "Last five metre parcel adjacent to the supermarket. Narrow gable and shop window estimated from the older parade. EA survey spans 31 samples, median 23.19 m ODN.",
+  "change": "Build 5.16 m principal frontage with gabled first-floor oriel. Set roof peak at 24.75 m ODN.",
+  "unknown": "Plot-specific frontage inferred from the named street comparison. Rear openings, planting and small trim estimated. Trading names reflect reference dates only.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    911.15,
+    541.51
+   ],
+   "b": [
+    912.71,
+    546.43
+   ],
+   "number": "49",
+   "style": "gshop",
+   "colour": "red",
+   "door": -1,
+   "boundary": "plain",
+   "split": 8.968,
+   "eave": 22.557,
+   "ridge": 24.752,
+   "rear": 22.83,
+   "ground": 16.74
+  }
+ },
+ "way/760245176": {
+  "title": "47-51 Bridge Road",
+  "url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/55ca5ea4584a32760cf53dd603be11b7-wa-196258-43a-bridge-road.pdf",
+  "secondary": "https://www.coop.co.uk/store-finder/SO19-7GP/49-51-bridge-road",
+  "era": "Archived trade or planning photography",
+  "credit": "Goadsby, 43a Bridge Road particulars, pp. 1 and 4",
+  "sha256": "91ac4750716c63c03c3c6aa67918cb98ccf98b1458a19cc78831dd943d842867",
+  "image_url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/55ca5ea4584a32760cf53dd603be11b7-wa-196258-43a-bridge-road.pdf",
+  "scope": "plan",
+  "face": "East",
+  "eye": [
+   933.703,
+   550.246,
+   17.947
+  ],
+  "target": [
+   915.84,
+   556.82,
+   20.574
+  ],
+  "fov": 81,
+  "observed": "Mapped supermarket block with angled corner and high service mass. Chain and address verified, glazing and sign positions inferred. EA survey spans 461 samples, median 23.49 m ODN.",
+  "change": "Build 21.70 m principal frontage with recessed opening and high rear service block. Set roof peak at 25.32 m ODN.",
+  "unknown": "Plot-specific frontage inferred from the named street comparison. Rear openings, planting and small trim estimated. Trading names reflect reference dates only.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    912.71,
+    546.43
+   ],
+   "b": [
+    918.97,
+    567.21
+   ],
+   "number": "47-51",
+   "style": "coop",
+   "colour": "red",
+   "door": 0,
+   "boundary": "plain",
+   "split": 23.95,
+   "eave": 23.11,
+   "ridge": 25.322,
+   "rear": 26.56,
+   "ground": 17.43
+  }
+ },
+ "way/760258606": {
+  "title": "53 Bridge Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/171adc13-b9dc-45f0-bdb6-383a105c7fbe",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/2a275445-9f47-4ff2-b677-6c71e0cb94c0",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, Flat 2, 53, Bridge Road, Southampton SO19 7GR",
+  "sha256": "a6744202688b7422e0a6ea9508087c715fbb6bcb1837866fe5720f0577e2efbf",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/c6529f4ea/28808723/c6529f4ea489d07ead92e21b25bc69e8_max_476x317.jpg",
+  "scope": "direct",
+  "face": "East",
+  "eye": [
+   934.98,
+   570.609,
+   18.517
+  ],
+  "target": [
+   924.346,
+   580.868,
+   21.044
+  ],
+  "fov": 74,
+  "observed": "Cream corner return with two levels of broad casements, narrow high window and rear access. Only the long side wall is clearly visible. EA survey spans 31 samples, median 24.61 m ODN.",
+  "change": "Build 4.51 m principal frontage with perpendicular return windows. Set roof peak at 26.10 m ODN.",
+  "unknown": "Rear openings, planting and small trim estimated. Trading names reflect reference dates only.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    924.06,
+    579.98
+   ],
+   "b": [
+    925.44,
+    584.27
+   ],
+   "number": "53",
+   "style": "flat",
+   "colour": "white",
+   "door": 1,
+   "boundary": "plain",
+   "split": 12.96,
+   "eave": 23.734,
+   "ridge": 26.1,
+   "rear": 23.78,
+   "ground": 17.9
+  }
+ },
+ "way/760258607": {
+  "title": "55 Bridge Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/171adc13-b9dc-45f0-bdb6-383a105c7fbe",
+  "secondary": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/55ca5ea4584a32760cf53dd603be11b7-wa-196258-43a-bridge-road.pdf",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, Flat 2, 53, Bridge Road, Southampton SO19 7GR",
+  "sha256": "a6744202688b7422e0a6ea9508087c715fbb6bcb1837866fe5720f0577e2efbf",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/c6529f4ea/28808723/c6529f4ea489d07ead92e21b25bc69e8_max_476x317.jpg",
+  "scope": "direct",
+  "face": "East",
+  "eye": [
+   936.251,
+   582.628,
+   18.907
+  ],
+  "target": [
+   926.1,
+   586.64,
+   21.394
+  ],
+  "fov": 74,
+  "observed": "Red upper wall and projecting angled bay immediately beside the pale return, lower fascia partly hidden by van. EA survey spans 26 samples, median 24.72 m ODN.",
+  "change": "Build 4.92 m principal frontage with gabled first-floor oriel. Set roof peak at 26.21 m ODN.",
+  "unknown": "Oblique or partial view of neighbouring property. Rear openings, planting and small trim estimated. Trading names reflect reference dates only.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    925.44,
+    584.27
+   ],
+   "b": [
+    926.76,
+    589.01
+   ],
+   "number": "55",
+   "style": "gshop",
+   "colour": "red",
+   "door": 1,
+   "boundary": "plain",
+   "split": 11.0,
+   "eave": 23.726,
+   "ridge": 26.209,
+   "rear": 24.39,
+   "ground": 18.25
+  }
+ },
+ "way/760258608": {
+  "title": "57 Bridge Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/33bf70e8-e379-44da-9081-116cfc81bf2e",
+  "secondary": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/55ca5ea4584a32760cf53dd603be11b7-wa-196258-43a-bridge-road.pdf",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 59a, Bridge Road, Southampton SO19 7GR",
+  "sha256": "9a53a8ba1ea6baff13ae4954bd0bb26a5ee0aa87f38dadd90c1cf198457f3df7",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/6c114f184/90847011/6c114f184a87ceb24074ee6600261a3c_max_476x317.jpeg",
+  "scope": "direct",
+  "face": "East",
+  "eye": [
+   937.506,
+   587.102,
+   19.137
+  ],
+  "target": [
+   927.39,
+   591.2,
+   21.624
+  ],
+  "fov": 74,
+  "observed": "Boarded timber upper bay over turquoise fascia and broad glass display with glazed paired doors at right. EA survey spans 13 samples, median 25.24 m ODN.",
+  "change": "Build 4.56 m principal frontage with boarded bay and turquoise sign. Set roof peak at 26.91 m ODN.",
+  "unknown": "Oblique or partial view of neighbouring property. Rear openings, planting and small trim estimated. Trading names reflect reference dates only.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    926.76,
+    589.01
+   ],
+   "b": [
+    928.02,
+    593.39
+   ],
+   "number": "57",
+   "style": "laundry",
+   "colour": "orange",
+   "door": 1,
+   "boundary": "plain",
+   "split": 10.11,
+   "eave": 24.116,
+   "ridge": 26.914,
+   "rear": 24.63,
+   "ground": 18.48
+  }
+ },
+ "way/760258609": {
+  "title": "59 Bridge Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/33bf70e8-e379-44da-9081-116cfc81bf2e",
+  "secondary": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/55ca5ea4584a32760cf53dd603be11b7-wa-196258-43a-bridge-road.pdf",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 59a, Bridge Road, Southampton SO19 7GR",
+  "sha256": "9a53a8ba1ea6baff13ae4954bd0bb26a5ee0aa87f38dadd90c1cf198457f3df7",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/6c114f184/90847011/6c114f184a87ceb24074ee6600261a3c_max_476x317.jpeg",
+  "scope": "direct",
+  "face": "East",
+  "eye": [
+   938.726,
+   591.284,
+   19.257
+  ],
+  "target": [
+   928.675,
+   595.54,
+   21.784
+  ],
+  "fov": 74,
+  "observed": "Black fascia with gold letters, pale blind, dark right entry, cream upper gable with black chevron and steps along the side. EA survey spans 12 samples, median 25.12 m ODN.",
+  "change": "Build 4.50 m principal frontage with black fascia and timbered gable. Set roof peak at 25.96 m ODN.",
+  "unknown": "Rear openings, planting and small trim estimated. Trading names reflect reference dates only.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    928.02,
+    593.39
+   ],
+   "b": [
+    929.33,
+    597.69
+   ],
+   "number": "59",
+   "style": "tattoo",
+   "colour": "pale",
+   "door": 1,
+   "boundary": "plain",
+   "split": 10.22,
+   "eave": 24.214,
+   "ridge": 25.958,
+   "rear": 25.1,
+   "ground": 18.64
+  }
+ },
+ "way/760258610": {
+  "title": "61 Bridge Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/33bf70e8-e379-44da-9081-116cfc81bf2e",
+  "secondary": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/55ca5ea4584a32760cf53dd603be11b7-wa-196258-43a-bridge-road.pdf",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 59a, Bridge Road, Southampton SO19 7GR",
+  "sha256": "9a53a8ba1ea6baff13ae4954bd0bb26a5ee0aa87f38dadd90c1cf198457f3df7",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/6c114f184/90847011/6c114f184a87ceb24074ee6600261a3c_max_476x317.jpeg",
+  "scope": "direct",
+  "face": "East",
+  "eye": [
+   938.19,
+   596.957,
+   19.427
+  ],
+  "target": [
+   928.09,
+   601.095,
+   22.154
+  ],
+  "fov": 74,
+  "observed": "Left side of raised pair, white right entrance, canted tiled bay and simple upper glazing. Retaining wall and shrub beside steps. EA survey spans 17 samples, median 26.24 m ODN.",
+  "change": "Build 5.78 m principal frontage with low canted bay and stepped return. Set roof peak at 27.33 m ODN.",
+  "unknown": "Oblique or partial view of neighbouring property. Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    927.28,
+    598.32
+   ],
+   "b": [
+    928.9,
+    603.87
+   ],
+   "number": "61",
+   "style": "bay",
+   "colour": "red",
+   "door": 1,
+   "boundary": "hedge",
+   "split": 8.968,
+   "eave": 25.046,
+   "ridge": 27.333,
+   "rear": 24.788,
+   "ground": 19.01,
+   "wall": [
+    -1.046,
+    2.989,
+    2.595
+   ]
+  }
+ },
+ "way/760258611": {
+  "title": "63 Bridge Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/cc4e10c7-7029-47ba-9db6-4724d7fe3db0",
+  "secondary": "https://docs.planning.org.uk/20220804/71/RFH463OZGG600/z7w4dr1eoxe30dbr.pdf",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 65, Bridge Road, Southampton SO19 7GR",
+  "sha256": "438272912dcc9296f20b138aa537426ee33da03b5392a5bac0692aa8ea71a006",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/9c00d4d31/52938602/9c00d4d3100b5a1f38bfea281768f068_max_296x197.jpg",
+  "scope": "direct",
+  "face": "East",
+  "eye": [
+   939.781,
+   602.34,
+   19.627
+  ],
+  "target": [
+   929.73,
+   606.595,
+   22.284
+  ],
+  "fov": 74,
+  "observed": "End of the next pair visible on the left in the 65 image. Pale projecting lower window and second light above. EA survey spans 20 samples, median 25.93 m ODN.",
+  "change": "Build 5.70 m principal frontage with low canted bay and stepped return. Set roof peak at 27.26 m ODN.",
+  "unknown": "Oblique or partial view of neighbouring property. Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    928.9,
+    603.87
+   ],
+   "b": [
+    930.56,
+    609.32
+   ],
+   "number": "63",
+   "style": "bay",
+   "colour": "red",
+   "door": -1,
+   "boundary": "hedge",
+   "split": 8.968,
+   "eave": 24.93,
+   "ridge": 27.255,
+   "rear": 22.74,
+   "ground": 19.14,
+   "wall": [
+    1.031,
+    2.945,
+    2.595
+   ]
+  }
+ },
+ "way/760258612": {
+  "title": "65 Bridge Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/cc4e10c7-7029-47ba-9db6-4724d7fe3db0",
+  "secondary": "https://docs.planning.org.uk/20220804/71/RFH463OZGG600/z7w4dr1eoxe30dbr.pdf",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 65, Bridge Road, Southampton SO19 7GR",
+  "sha256": "438272912dcc9296f20b138aa537426ee33da03b5392a5bac0692aa8ea71a006",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/9c00d4d31/52938602/9c00d4d3100b5a1f38bfea281768f068_max_296x197.jpg",
+  "scope": "direct",
+  "face": "East",
+  "eye": [
+   941.488,
+   607.983,
+   19.787
+  ],
+  "target": [
+   931.41,
+   612.175,
+   22.104
+  ],
+  "fov": 74,
+  "observed": "White lintels over two separate bright lights above a darker canted bay, slim stair light and squared entry beside a trimmed hedge. EA survey spans 18 samples, median 26.37 m ODN.",
+  "change": "Build 5.96 m principal frontage with low canted bay and stepped return. Set roof peak at 27.43 m ODN.",
+  "unknown": "Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    930.56,
+    609.32
+   ],
+   "b": [
+    932.26,
+    615.03
+   ],
+   "number": "65",
+   "style": "bay",
+   "colour": "red",
+   "door": 1,
+   "boundary": "hedge",
+   "split": 8.897,
+   "eave": 25.064,
+   "ridge": 27.427,
+   "rear": 24.918,
+   "ground": 18.96,
+   "wall": [
+    -1.078,
+    3.08,
+    2.595
+   ]
+  }
+ },
+ "way/760258613": {
+  "title": "67 Bridge Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/7422fd4b-88bd-4354-ad92-7cdee273fc3c",
+  "secondary": "https://docs.planning.org.uk/20220804/71/RFH463OZGG600/z7w4dr1eoxe30dbr.pdf",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 67, Bridge Road, Southampton SO19 7GR",
+  "sha256": "8f8c2f45884694f45f8ddd9c3966e618163bf179af336a8ceeca34ca5a906ec6",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/b8c21118b/114984395/b8c21118b4ad563a407bd500555f7b10_max_296x197.jpg",
+  "scope": "direct",
+  "face": "East",
+  "eye": [
+   943.186,
+   613.687,
+   19.947
+  ],
+  "target": [
+   933.115,
+   617.895,
+   22.054
+  ],
+  "fov": 74,
+  "observed": "Squared door opening, cream lower projection on right with two slim windows above it, high red wall, blue direction sign and pole. EA survey spans 18 samples, median 26.23 m ODN.",
+  "change": "Build 5.96 m principal frontage with low canted bay and stepped return. Set roof peak at 27.37 m ODN.",
+  "unknown": "Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    932.26,
+    615.04
+   ],
+   "b": [
+    933.97,
+    620.75
+   ],
+   "number": "67",
+   "style": "bay",
+   "colour": "orange",
+   "door": -1,
+   "boundary": "wall",
+   "split": 8.888,
+   "eave": 25.174,
+   "ridge": 27.366,
+   "rear": 24.783,
+   "ground": 18.91,
+   "wall": [
+    1.079,
+    3.082,
+    2.595
+   ]
+  }
+ },
+ "way/760258614": {
+  "title": "69 Bridge Road",
+  "url": "https://docs.planning.org.uk/20220804/71/RFH463OZGG600/z7w4dr1eoxe30dbr.pdf",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/83dfde8a-77c7-43e4-9dc6-870398b013e7",
+  "era": "Archived trade or planning photography",
+  "credit": "Planning design statement, 71 Bridge Road, pp. 4 to 6",
+  "sha256": "587fac609a9a38443126b810fb26e027454a8b86f7f1efcb26f85264063df0ff",
+  "image_url": "https://docs.planning.org.uk/20220804/71/RFH463OZGG600/z7w4dr1eoxe30dbr.pdf",
+  "scope": "direct",
+  "face": "East",
+  "eye": [
+   947.508,
+   620.115,
+   20.087
+  ],
+  "target": [
+   935.141,
+   625.048,
+   22.214
+  ],
+  "fov": 74,
+  "observed": "Brick corner at the next side street with upper projecting bay, dark steep roof cheek and lower trade band in the planning photographs. EA survey spans 35 samples, median 26.64 m ODN.",
+  "change": "Build 5.98 m principal frontage with projecting upper bay and steep roof. Set roof peak at 27.56 m ODN.",
+  "unknown": "Oblique or partial view of neighbouring property. Rear openings, planting and small trim estimated. Trading names reflect reference dates only.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    934.02,
+    621.34
+   ],
+   "b": [
+    935.75,
+    627.06
+   ],
+   "number": "69",
+   "style": "mansard",
+   "colour": "red",
+   "door": 0,
+   "boundary": "plain",
+   "split": 10.329,
+   "eave": 24.716,
+   "ridge": 27.564,
+   "rear": 25.188,
+   "ground": 19.07
+  }
+ },
+ "way/760258615": {
+  "title": "71 Bridge Road",
+  "url": "https://docs.planning.org.uk/20220804/71/RFH463OZGG600/z7w4dr1eoxe30dbr.pdf",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/83dfde8a-77c7-43e4-9dc6-870398b013e7",
+  "era": "Archived trade or planning photography",
+  "credit": "Planning design statement, 71 Bridge Road, pp. 4 to 6",
+  "sha256": "587fac609a9a38443126b810fb26e027454a8b86f7f1efcb26f85264063df0ff",
+  "image_url": "https://docs.planning.org.uk/20220804/71/RFH463OZGG600/z7w4dr1eoxe30dbr.pdf",
+  "scope": "direct",
+  "face": "East",
+  "eye": [
+   952.14,
+   637.049,
+   20.607
+  ],
+  "target": [
+   938.755,
+   636.82,
+   22.544
+  ],
+  "fov": 74,
+  "observed": "White corner villa with slate hip, two chimneys, small upper casements and arched portal between former office windows. Later residential view shows steps and lawn. EA survey spans 45 samples, median 26.31 m ODN.",
+  "change": "Build 9.66 m principal frontage with hipped mass and recessed arched door. Set roof peak at 27.47 m ODN.",
+  "unknown": "Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    937.34,
+    632.2
+   ],
+   "b": [
+    940.17,
+    641.44
+   ],
+   "number": "71",
+   "style": "converted",
+   "colour": "white",
+   "door": 0,
+   "boundary": "rail",
+   "split": 8.661,
+   "eave": 25.244,
+   "ridge": 27.468,
+   "rear": 24.858,
+   "ground": 19.4,
+   "wall": [
+    -2.827,
+    2.982,
+    2.595
+   ]
+  }
+ },
+ "way/760026700": {
+  "title": "73 Bridge Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/2f0b4601-8a81-42a2-9edb-a201b8e9b235",
+  "secondary": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/55ca5ea4584a32760cf53dd603be11b7-wa-196258-43a-bridge-road.pdf",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 75, Bridge Road, Southampton SO19 7GS",
+  "sha256": "cf9081fc39e72a9118824ec1009e90ca192775dd2f9540c189b5d4e9ed9dba7e",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/41bac0d2c/67154305/41bac0d2cb98bc55ae099b4b5e1bcc45_max_476x317.jpg",
+  "scope": "direct",
+  "face": "East",
+  "eye": [
+   952.432,
+   653.819,
+   21.217
+  ],
+  "target": [
+   942.495,
+   658.335,
+   24.404
+  ],
+  "fov": 74,
+  "observed": "Left half on high retaining wall. Flat white casements, centre entrance and weathered brown vertical pickets. EA survey spans 12 samples, median 27.94 m ODN.",
+  "change": "Build 4.40 m principal frontage with sheltered entrance and broad framed openings. Set roof peak at 28.67 m ODN.",
+  "unknown": "Oblique or partial view of neighbouring property. Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    941.8,
+    656.25
+   ],
+   "b": [
+    943.19,
+    660.42
+   ],
+   "number": "73",
+   "style": "modern",
+   "colour": "orange",
+   "door": 1,
+   "boundary": "picket",
+   "split": 8.968,
+   "eave": 26.558,
+   "ridge": 28.672,
+   "rear": 25.29,
+   "ground": 21.26,
+   "wall": [
+    -0.796,
+    2.273,
+    2.595
+   ]
+  }
+ },
+ "way/760026699": {
+  "title": "75 Bridge Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/2f0b4601-8a81-42a2-9edb-a201b8e9b235",
+  "secondary": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/55ca5ea4584a32760cf53dd603be11b7-wa-196258-43a-bridge-road.pdf",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 75, Bridge Road, Southampton SO19 7GS",
+  "sha256": "cf9081fc39e72a9118824ec1009e90ca192775dd2f9540c189b5d4e9ed9dba7e",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/41bac0d2c/67154305/41bac0d2cb98bc55ae099b4b5e1bcc45_max_476x317.jpg",
+  "scope": "direct",
+  "face": "East",
+  "eye": [
+   953.855,
+   658.072,
+   21.337
+  ],
+  "target": [
+   943.94,
+   662.635,
+   24.894
+  ],
+  "fov": 74,
+  "observed": "Brick right half beside white-painted 77. Pale lintel strip, sheltered door, high garden with brown pickets and tall retaining wall. EA survey spans 8 samples, median 28.55 m ODN.",
+  "change": "Build 4.68 m principal frontage with sheltered entrance and broad framed openings. Set roof peak at 29.21 m ODN.",
+  "unknown": "Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    943.19,
+    660.42
+   ],
+   "b": [
+    944.69,
+    664.85
+   ],
+   "number": "75",
+   "style": "modern",
+   "colour": "orange",
+   "door": -1,
+   "boundary": "picket",
+   "split": 8.968,
+   "eave": 27.236,
+   "ridge": 29.205,
+   "rear": 27.093,
+   "ground": 21.75,
+   "wall": [
+    0.847,
+    2.418,
+    2.595
+   ]
+  }
+ },
+ "way/760026695": {
+  "title": "77 Bridge Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/4596a3b7-53fe-42b9-b477-8b3cc94d5919",
+  "secondary": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/55ca5ea4584a32760cf53dd603be11b7-wa-196258-43a-bridge-road.pdf",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 77, Bridge Road, Southampton SO19 7GS",
+  "sha256": "845a025a2a733eb94c41455c18f341eeac81b6e35c8339eb6dc3d14a6f50900d",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/9fee265fa/47678102/9fee265faa1224cfc6cd79f9860969c6_max_296x197.jpg",
+  "scope": "direct",
+  "face": "East",
+  "eye": [
+   955.329,
+   662.437,
+   21.497
+  ],
+  "target": [
+   945.395,
+   666.96,
+   24.904
+  ],
+  "fov": 74,
+  "observed": "Bright white upper face with black casement and overhang, dark lower door, smaller lower light and thick shrub on elevated garden. EA survey spans 35 samples, median 27.90 m ODN.",
+  "change": "Build 4.45 m principal frontage with sheltered entrance and broad framed openings. Set roof peak at 29.28 m ODN.",
+  "unknown": "Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    944.69,
+    664.85
+   ],
+   "b": [
+    946.1,
+    669.07
+   ],
+   "number": "77",
+   "style": "modern",
+   "colour": "white",
+   "door": 1,
+   "boundary": "hedge",
+   "split": 8.968,
+   "eave": 27.058,
+   "ridge": 29.276,
+   "rear": 25.825,
+   "ground": 21.76,
+   "wall": [
+    -0.805,
+    2.3,
+    2.595
+   ]
+  }
+ },
+ "way/760026696": {
+  "title": "79 Bridge Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/4596a3b7-53fe-42b9-b477-8b3cc94d5919",
+  "secondary": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/55ca5ea4584a32760cf53dd603be11b7-wa-196258-43a-bridge-road.pdf",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 77, Bridge Road, Southampton SO19 7GS",
+  "sha256": "845a025a2a733eb94c41455c18f341eeac81b6e35c8339eb6dc3d14a6f50900d",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/9fee265fa/47678102/9fee265faa1224cfc6cd79f9860969c6_max_296x197.jpg",
+  "scope": "direct",
+  "face": "East",
+  "eye": [
+   956.802,
+   666.862,
+   21.627
+  ],
+  "target": [
+   946.85,
+   671.345,
+   24.894
+  ],
+  "fov": 74,
+  "observed": "Left-hand white arch at the seam with white 77 and broad pale lights. Brick retaining wall separated from pavement by steps. EA survey spans 8 samples, median 28.50 m ODN.",
+  "change": "Build 4.79 m principal frontage with arch and grouped casements. Set roof peak at 29.28 m ODN.",
+  "unknown": "Oblique or partial view of neighbouring property. Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    946.1,
+    669.07
+   ],
+   "b": [
+    947.6,
+    673.62
+   ],
+   "number": "79",
+   "style": "slim",
+   "colour": "red",
+   "door": -1,
+   "boundary": "wall",
+   "split": 8.968,
+   "eave": 27.384,
+   "ridge": 29.28,
+   "rear": 27.048,
+   "ground": 21.75,
+   "wall": [
+    0.867,
+    2.477,
+    2.595
+   ]
+  }
+ },
+ "way/760026698": {
+  "title": "81 Bridge Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/4db27e2c-5f1e-42c5-86e2-8215f32500c5",
+  "secondary": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/55ca5ea4584a32760cf53dd603be11b7-wa-196258-43a-bridge-road.pdf",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 81, Bridge Road, Southampton SO19 7GS",
+  "sha256": "730d7e6c7d407e62e96a1141f6d005f9e06e5acb22e86af23248e0e8f86565ae",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/1c7d71065/131151164/1c7d7106579b5bd264625f32d481ed7b_max_296x197.jpeg",
+  "scope": "direct",
+  "face": "East",
+  "eye": [
+   958.308,
+   671.457,
+   21.837
+  ],
+  "target": [
+   948.33,
+   675.88,
+   24.894
+  ],
+  "fov": 74,
+  "observed": "Two broad white casements with centre stack. White arch on right meets corresponding arch on next house. Garden sits above a long masonry wall. EA survey spans 8 samples, median 28.44 m ODN.",
+  "change": "Build 4.75 m principal frontage with arch and grouped casements. Set roof peak at 29.27 m ODN.",
+  "unknown": "Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    947.6,
+    673.62
+   ],
+   "b": [
+    949.06,
+    678.14
+   ],
+   "number": "81",
+   "style": "slim",
+   "colour": "red",
+   "door": 1,
+   "boundary": "wall",
+   "split": 8.968,
+   "eave": 27.406,
+   "ridge": 29.272,
+   "rear": 26.988,
+   "ground": 21.75,
+   "wall": [
+    -0.86,
+    2.456,
+    2.595
+   ]
+  }
+ },
+ "way/760026697": {
+  "title": "83 Bridge Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/4db27e2c-5f1e-42c5-86e2-8215f32500c5",
+  "secondary": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/55ca5ea4584a32760cf53dd603be11b7-wa-196258-43a-bridge-road.pdf",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 81, Bridge Road, Southampton SO19 7GS",
+  "sha256": "730d7e6c7d407e62e96a1141f6d005f9e06e5acb22e86af23248e0e8f86565ae",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/1c7d71065/131151164/1c7d7106579b5bd264625f32d481ed7b_max_296x197.jpeg",
+  "scope": "direct",
+  "face": "East",
+  "eye": [
+   959.714,
+   675.767,
+   21.957
+  ],
+  "target": [
+   949.79,
+   680.31,
+   24.884
+  ],
+  "fov": 74,
+  "observed": "Partner to 81, adjacent white round head, red upper wall and dense tree shielding the right light. Wide rear extension surveyed. EA survey spans 26 samples, median 27.48 m ODN.",
+  "change": "Build 4.58 m principal frontage with arch and grouped casements. Set roof peak at 28.63 m ODN.",
+  "unknown": "Oblique or partial view of neighbouring property. Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    949.06,
+    678.14
+   ],
+   "b": [
+    950.52,
+    682.48
+   ],
+   "number": "83",
+   "style": "slim",
+   "colour": "orange",
+   "door": -1,
+   "boundary": "hedge",
+   "split": 8.968,
+   "eave": 27.038,
+   "ridge": 28.628,
+   "rear": 26.023,
+   "ground": 21.74,
+   "wall": [
+    0.829,
+    2.367,
+    2.595
+   ]
+  }
+ },
+ "way/759985777": {
+  "title": "85 Bridge Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/d3c0243f-0569-4cb5-a9dd-9ebbbf959333",
+  "secondary": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/55ca5ea4584a32760cf53dd603be11b7-wa-196258-43a-bridge-road.pdf",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 91, Bridge Road, Southampton SO19 7GS",
+  "sha256": "8beb9f4bd15faf50bf675d69956ae503a0e36c29d79380bb4d72724f831b02d2",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/236a78603/75597387/236a786031afb7b7022aa27afc082ee0_max_296x197.png",
+  "scope": "plan",
+  "face": "East",
+  "eye": [
+   964.807,
+   688.583,
+   22.457
+  ],
+  "target": [
+   953.815,
+   694.4,
+   26.024
+  ],
+  "fov": 74,
+  "observed": "Wide detached front with a lower return. Pitched roof and pale sash details estimated from the nearby red pair. EA survey spans 62 samples, median 29.34 m ODN.",
+  "change": "Build 9.23 m principal frontage with detached hipped front and projecting lintels. Set roof peak at 30.71 m ODN.",
+  "unknown": "Plot-specific frontage inferred from the named street comparison. Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    952.04,
+    690.14
+   ],
+   "b": [
+    955.59,
+    698.66
+   ],
+   "number": "85",
+   "style": "villa",
+   "colour": "red",
+   "door": 0,
+   "boundary": "wall",
+   "split": 8.99,
+   "eave": 28.234,
+   "ridge": 30.706,
+   "rear": 25.83,
+   "ground": 22.88,
+   "wall": [
+    2.68,
+    2.32,
+    1.435
+   ]
+  }
+ },
+ "way/759985775": {
+  "title": "87 Bridge Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/a1c2a203-fa61-4c63-8b61-7fae9e828084",
+  "secondary": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/55ca5ea4584a32760cf53dd603be11b7-wa-196258-43a-bridge-road.pdf",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 87, Bridge Road, Southampton SO19 7GS",
+  "sha256": "72c2c169196a3cf0254fcc14dfd433db13de3e738f816f20f32c2cd59c0bf29c",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/eb02ffc7e/34852705/eb02ffc7ebe9e4b4cb7cb25310bd1e4f_max_296x197.jpg",
+  "scope": "direct",
+  "face": "East",
+  "eye": [
+   966.66,
+   697.353,
+   22.707
+  ],
+  "target": [
+   956.91,
+   702.26,
+   26.264
+  ],
+  "fov": 74,
+  "observed": "Curved dark-framed lower bay at left, white arch with dark door and white upper sills. Dense green planting above a rough retaining wall. EA survey spans 19 samples, median 29.47 m ODN.",
+  "change": "Build 5.26 m principal frontage with curved low bay and arched entry. Set roof peak at 30.59 m ODN.",
+  "unknown": "Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    955.98,
+    699.8
+   ],
+   "b": [
+    957.84,
+    704.72
+   ],
+   "number": "87",
+   "style": "bow",
+   "colour": "red",
+   "door": 1,
+   "boundary": "hedge",
+   "split": 9.71,
+   "eave": 28.436,
+   "ridge": 30.588,
+   "rear": 27.78,
+   "ground": 23.12,
+   "wall": [
+    -0.952,
+    2.719,
+    2.595
+   ]
+  }
+ },
+ "way/759985776": {
+  "title": "89 Bridge Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/a1c2a203-fa61-4c63-8b61-7fae9e828084",
+  "secondary": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/55ca5ea4584a32760cf53dd603be11b7-wa-196258-43a-bridge-road.pdf",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 87, Bridge Road, Southampton SO19 7GS",
+  "sha256": "72c2c169196a3cf0254fcc14dfd433db13de3e738f816f20f32c2cd59c0bf29c",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/eb02ffc7e/34852705/eb02ffc7ebe9e4b4cb7cb25310bd1e4f_max_296x197.jpg",
+  "scope": "direct",
+  "face": "East",
+  "eye": [
+   968.418,
+   701.919,
+   22.817
+  ],
+  "target": [
+   958.79,
+   707.06,
+   26.244
+  ],
+  "fov": 74,
+  "observed": "Right half of 87 view. Cream door under white arch with plain right casement and shallow retaining wall, greenery masks sill. EA survey spans 25 samples, median 28.81 m ODN.",
+  "change": "Build 5.05 m principal frontage with central paired arch and flush sash. Set roof peak at 30.29 m ODN.",
+  "unknown": "Oblique or partial view of neighbouring property. Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    957.84,
+    704.72
+   ],
+   "b": [
+    959.74,
+    709.4
+   ],
+   "number": "89",
+   "style": "arch",
+   "colour": "red",
+   "door": -1,
+   "boundary": "hedge",
+   "split": 9.72,
+   "eave": 28.398,
+   "ridge": 30.286,
+   "rear": 27.23,
+   "ground": 23.1,
+   "wall": [
+    0.914,
+    2.611,
+    2.595
+   ]
+  }
+ },
+ "way/759985771": {
+  "title": "91 Bridge Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/d3c0243f-0569-4cb5-a9dd-9ebbbf959333",
+  "secondary": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/55ca5ea4584a32760cf53dd603be11b7-wa-196258-43a-bridge-road.pdf",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 91, Bridge Road, Southampton SO19 7GS",
+  "sha256": "8beb9f4bd15faf50bf675d69956ae503a0e36c29d79380bb4d72724f831b02d2",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/236a78603/75597387/236a786031afb7b7022aa27afc082ee0_max_296x197.png",
+  "scope": "direct",
+  "face": "East",
+  "eye": [
+   971.497,
+   709.226,
+   23.087
+  ],
+  "target": [
+   961.805,
+   714.245,
+   26.184
+  ],
+  "fov": 74,
+  "observed": "Left member under shared brown hip, grey door and pale arched surround beside thick evergreen. Short picket screen. EA survey spans 17 samples, median 29.99 m ODN.",
+  "change": "Build 5.19 m principal frontage with central paired arch and flush sash. Set roof peak at 31.05 m ODN.",
+  "unknown": "Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    960.86,
+    711.83
+   ],
+   "b": [
+    962.75,
+    716.66
+   ],
+   "number": "91",
+   "style": "arch",
+   "colour": "red",
+   "door": 1,
+   "boundary": "picket",
+   "split": 8.968,
+   "eave": 28.902,
+   "ridge": 31.05,
+   "rear": 28.62,
+   "ground": 23.04,
+   "wall": [
+    -0.939,
+    2.681,
+    2.595
+   ]
+  }
+ },
+ "way/759985772": {
+  "title": "93 Bridge Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/d3c0243f-0569-4cb5-a9dd-9ebbbf959333",
+  "secondary": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/55ca5ea4584a32760cf53dd603be11b7-wa-196258-43a-bridge-road.pdf",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 91, Bridge Road, Southampton SO19 7GS",
+  "sha256": "8beb9f4bd15faf50bf675d69956ae503a0e36c29d79380bb4d72724f831b02d2",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/236a78603/75597387/236a786031afb7b7022aa27afc082ee0_max_296x197.png",
+  "scope": "direct",
+  "face": "East",
+  "eye": [
+   973.359,
+   713.94,
+   23.227
+  ],
+  "target": [
+   963.725,
+   719.07,
+   26.264
+  ],
+  "fov": 74,
+  "observed": "White right door with tall narrow stair sash, raised lintels, shallow roof and low masonry garden wall beside 91. EA survey spans 17 samples, median 29.68 m ODN.",
+  "change": "Build 5.20 m principal frontage with central paired arch and flush sash. Set roof peak at 30.68 m ODN.",
+  "unknown": "Oblique or partial view of neighbouring property. Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    962.75,
+    716.66
+   ],
+   "b": [
+    964.7,
+    721.48
+   ],
+   "number": "93",
+   "style": "arch",
+   "colour": "red",
+   "door": -1,
+   "boundary": "wall",
+   "split": 8.968,
+   "eave": 28.666,
+   "ridge": 30.684,
+   "rear": 28.54,
+   "ground": 23.12,
+   "wall": [
+    0.941,
+    2.688,
+    2.595
+   ]
+  }
+ },
+ "way/759985769": {
+  "title": "95 Bridge Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/d3c0243f-0569-4cb5-a9dd-9ebbbf959333",
+  "secondary": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/55ca5ea4584a32760cf53dd603be11b7-wa-196258-43a-bridge-road.pdf",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 91, Bridge Road, Southampton SO19 7GS",
+  "sha256": "8beb9f4bd15faf50bf675d69956ae503a0e36c29d79380bb4d72724f831b02d2",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/236a78603/75597387/236a786031afb7b7022aa27afc082ee0_max_296x197.png",
+  "scope": "plan",
+  "face": "East",
+  "eye": [
+   976.103,
+   720.899,
+   23.447
+  ],
+  "target": [
+   966.42,
+   725.935,
+   26.394
+  ],
+  "fov": 74,
+  "observed": "Narrow semi with long garden leg. Entry position and brick colours inferred from next pair. EA survey spans 16 samples, median 30.09 m ODN.",
+  "change": "Build 5.19 m principal frontage with central paired arch and flush sash. Set roof peak at 31.32 m ODN.",
+  "unknown": "Plot-specific frontage inferred from the named street comparison. Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    965.47,
+    723.52
+   ],
+   "b": [
+    967.37,
+    728.35
+   ],
+   "number": "95",
+   "style": "arch",
+   "colour": "red",
+   "door": 1,
+   "boundary": "hedge",
+   "split": 8.968,
+   "eave": 29.012,
+   "ridge": 31.324,
+   "rear": 29.11,
+   "ground": 23.25,
+   "wall": [
+    -0.939,
+    2.683,
+    2.595
+   ]
+  }
+ },
+ "way/759985770": {
+  "title": "97 Bridge Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/d3c0243f-0569-4cb5-a9dd-9ebbbf959333",
+  "secondary": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/55ca5ea4584a32760cf53dd603be11b7-wa-196258-43a-bridge-road.pdf",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 91, Bridge Road, Southampton SO19 7GS",
+  "sha256": "8beb9f4bd15faf50bf675d69956ae503a0e36c29d79380bb4d72724f831b02d2",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/236a78603/75597387/236a786031afb7b7022aa27afc082ee0_max_296x197.png",
+  "scope": "plan",
+  "face": "East",
+  "eye": [
+   977.984,
+   725.648,
+   23.577
+  ],
+  "target": [
+   968.34,
+   730.76,
+   26.504
+  ],
+  "fov": 74,
+  "observed": "Lower crown at second half. Central arched opening and raised garden estimated. EA survey spans 17 samples, median 29.79 m ODN.",
+  "change": "Build 5.20 m principal frontage with central paired arch and flush sash. Set roof peak at 30.80 m ODN.",
+  "unknown": "Plot-specific frontage inferred from the named street comparison. Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    967.37,
+    728.35
+   ],
+   "b": [
+    969.31,
+    733.17
+   ],
+   "number": "97",
+   "style": "arch",
+   "colour": "red",
+   "door": -1,
+   "boundary": "hedge",
+   "split": 8.968,
+   "eave": 28.794,
+   "ridge": 30.802,
+   "rear": 28.98,
+   "ground": 23.36,
+   "wall": [
+    0.94,
+    2.686,
+    2.595
+   ]
+  }
+ },
+ "way/759985773": {
+  "title": "99 Bridge Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/8273bded-66a1-4adc-ae52-a47140fdf04a",
+  "secondary": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/55ca5ea4584a32760cf53dd603be11b7-wa-196258-43a-bridge-road.pdf",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 101, Bridge Road, Southampton SO19 7GS",
+  "sha256": "d8b8ef32a30321e3bd23b097b5ee40f4f6447fffb1d464f87abdeba1060583f6",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/69f39e360/31960188/69f39e3600c32e05702870730bff971f_max_296x197.jpg",
+  "scope": "plan",
+  "face": "East",
+  "eye": [
+   981.477,
+   732.516,
+   23.847
+  ],
+  "target": [
+   971.785,
+   737.535,
+   26.634
+  ],
+  "fov": 74,
+  "observed": "Similar mapped partner to 101. Tall grass bank, shallow hip and pale sash proportions inferred. EA survey spans 16 samples, median 30.19 m ODN.",
+  "change": "Build 5.19 m principal frontage with central paired arch and flush sash. Set roof peak at 31.15 m ODN.",
+  "unknown": "Plot-specific frontage inferred from the named street comparison. Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    970.84,
+    735.12
+   ],
+   "b": [
+    972.73,
+    739.95
+   ],
+   "number": "99",
+   "style": "arch",
+   "colour": "orange",
+   "door": 1,
+   "boundary": "wall",
+   "split": 8.968,
+   "eave": 29.226,
+   "ridge": 31.155,
+   "rear": 29.0,
+   "ground": 23.49,
+   "wall": [
+    -0.939,
+    2.681,
+    2.595
+   ]
+  }
+ },
+ "way/759985774": {
+  "title": "101 Bridge Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/8273bded-66a1-4adc-ae52-a47140fdf04a",
+  "secondary": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/55ca5ea4584a32760cf53dd603be11b7-wa-196258-43a-bridge-road.pdf",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 101, Bridge Road, Southampton SO19 7GS",
+  "sha256": "d8b8ef32a30321e3bd23b097b5ee40f4f6447fffb1d464f87abdeba1060583f6",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/69f39e360/31960188/69f39e3600c32e05702870730bff971f_max_296x197.jpg",
+  "scope": "direct",
+  "face": "East",
+  "eye": [
+   983.339,
+   737.23,
+   23.997
+  ],
+  "target": [
+   973.705,
+   742.36,
+   26.754
+  ],
+  "fov": 74,
+  "observed": "Right member with white panelled door, flush white windows, bright ground lintel and grassy bank above short retaining wall. EA survey spans 18 samples, median 30.01 m ODN.",
+  "change": "Build 5.20 m principal frontage with central paired arch and flush sash. Set roof peak at 30.99 m ODN.",
+  "unknown": "Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    972.73,
+    739.95
+   ],
+   "b": [
+    974.68,
+    744.77
+   ],
+   "number": "101",
+   "style": "arch",
+   "colour": "orange",
+   "door": -1,
+   "boundary": "wall",
+   "split": 8.968,
+   "eave": 29.068,
+   "ridge": 30.991,
+   "rear": 28.75,
+   "ground": 23.61,
+   "wall": [
+    0.941,
+    2.688,
+    2.595
+   ]
+  }
+ },
+ "way/759985778": {
+  "title": "103 Bridge Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/ae3357f7-87ce-403c-ab32-e3ac09b8976d",
+  "secondary": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/55ca5ea4584a32760cf53dd603be11b7-wa-196258-43a-bridge-road.pdf",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 103, Bridge Road, Southampton SO19 7GS",
+  "sha256": "18c64b8c0657909f26ace2048ada26c5001ac5fbd4ada032fad03e593301b8fa",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/2af5b1708/55557312/2af5b1708aa06d68ec8b80bff06b606f_max_296x197.jpg",
+  "scope": "direct",
+  "face": "East",
+  "eye": [
+   986.347,
+   744.843,
+   24.187
+  ],
+  "target": [
+   976.73,
+   750.005,
+   26.884
+  ],
+  "fov": 74,
+  "observed": "Narrow detached gable-side mass. White lower splayed window under a small dark cap, slim stair opening at right and hedge covering entrance. EA survey spans 14 samples, median 30.45 m ODN.",
+  "change": "Build 5.61 m principal frontage with low canted bay and stepped return. Set roof peak at 31.14 m ODN.",
+  "unknown": "Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    975.67,
+    747.41
+   ],
+   "b": [
+    977.79,
+    752.6
+   ],
+   "number": "103",
+   "style": "bay",
+   "colour": "red",
+   "door": 1,
+   "boundary": "hedge",
+   "split": 8.968,
+   "eave": 29.276,
+   "ridge": 31.136,
+   "rear": 28.998,
+   "ground": 23.74,
+   "wall": [
+    -1.015,
+    2.898,
+    2.595
+   ]
+  }
+ },
+ "way/759985780": {
+  "title": "107A Bridge Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/4a540d4a-3523-423b-a261-dd53a4ee90cf",
+  "secondary": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/55ca5ea4584a32760cf53dd603be11b7-wa-196258-43a-bridge-road.pdf",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, Flat 2, 107a, Bridge Road, Southampton SO19 7GS",
+  "sha256": "d23b1be1360baad768431889d540a549ae6fe18e91814b25659422108550a3c5",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/e477f7269/46005504/e477f726972bb62c7ed046875301ae54_max_296x197.jpg",
+  "scope": "direct",
+  "face": "East",
+  "eye": [
+   995.87,
+   762.802,
+   24.657
+  ],
+  "target": [
+   986.305,
+   768.06,
+   27.004
+  ],
+  "fov": 74,
+  "observed": "Pale first half with small upper gabled bay above the flat entrance extension, lower rectangular window and black iron fence. EA survey spans 19 samples, median 30.67 m ODN.",
+  "change": "Build 5.71 m principal frontage with gable bay and lower entrance. Set roof peak at 32.03 m ODN.",
+  "unknown": "Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    985.2,
+    765.43
+   ],
+   "b": [
+    987.41,
+    770.69
+   ],
+   "number": "107A",
+   "style": "twin",
+   "colour": "pink",
+   "door": 1,
+   "boundary": "rail",
+   "split": 12.82,
+   "eave": 29.572,
+   "ridge": 32.028,
+   "rear": 29.218,
+   "ground": 23.86,
+   "wall": [
+    -1.033,
+    2.95,
+    2.595
+   ]
+  }
+ },
+ "way/759985779": {
+  "title": "107B Bridge Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/bed412da-24f1-4de1-94b8-aa5ec5dd9119",
+  "secondary": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/55ca5ea4584a32760cf53dd603be11b7-wa-196258-43a-bridge-road.pdf",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, Flat 2, 107b, Bridge Road, Southampton SO19 7GS",
+  "sha256": "453045e40634b88ded65da517923017cde1e4b4d2e6f1c3d2b1abfda0a0f5c0e",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/5f7d2951d/158849729/5f7d2951d37c4f38c7b0f5df4ddc56db_max_135x100.jpeg",
+  "scope": "direct",
+  "face": "East",
+  "eye": [
+   998.098,
+   768.128,
+   24.777
+  ],
+  "target": [
+   988.505,
+   773.335,
+   27.054
+  ],
+  "fov": 74,
+  "observed": "Taller pale right bay rises two levels to triangular cap, arched inset entry beside lower left extension and low rail. EA survey spans 18 samples, median 30.89 m ODN.",
+  "change": "Build 5.73 m principal frontage with gable bay and lower entrance. Set roof peak at 31.71 m ODN.",
+  "unknown": "Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    987.41,
+    770.69
+   ],
+   "b": [
+    989.6,
+    775.98
+   ],
+   "number": "107B",
+   "style": "twin",
+   "colour": "pale",
+   "door": -1,
+   "boundary": "rail",
+   "split": 12.82,
+   "eave": 29.94,
+   "ridge": 31.705,
+   "rear": 29.438,
+   "ground": 23.91,
+   "wall": [
+    1.036,
+    2.96,
+    2.595
+   ]
+  }
+ },
+ "way/759985781": {
+  "title": "109 Bridge Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/4a540d4a-3523-423b-a261-dd53a4ee90cf",
+  "secondary": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/55ca5ea4584a32760cf53dd603be11b7-wa-196258-43a-bridge-road.pdf",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, Flat 2, 107a, Bridge Road, Southampton SO19 7GS",
+  "sha256": "d23b1be1360baad768431889d540a549ae6fe18e91814b25659422108550a3c5",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/e477f7269/46005504/e477f726972bb62c7ed046875301ae54_max_296x197.jpg",
+  "scope": "plan",
+  "face": "East",
+  "eye": [
+   1001.514,
+   778.163,
+   25.037
+  ],
+  "target": [
+   989.925,
+   784.51,
+   27.134
+  ],
+  "fov": 74,
+  "observed": "Wide shallow detached cap beside gabled flats. Front windows, entry and boundary derived from the preceding pair. EA survey spans 21 samples, median 30.72 m ODN.",
+  "change": "Build 10.20 m principal frontage with detached hipped front and projecting lintels. Set roof peak at 31.60 m ODN.",
+  "unknown": "Plot-specific frontage inferred from the named street comparison. Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    987.87,
+    779.84
+   ],
+   "b": [
+    991.98,
+    789.18
+   ],
+   "number": "109",
+   "style": "villa",
+   "colour": "pale",
+   "door": 0,
+   "boundary": "hedge",
+   "split": 6.769,
+   "eave": 29.614,
+   "ridge": 31.602,
+   "rear": 29.268,
+   "ground": 23.99,
+   "wall": [
+    -2.827,
+    2.982,
+    2.595
+   ]
+  }
+ }
+}

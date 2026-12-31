@@ -1,0 +1,350 @@
+"""John's Road on the Woolston survey datum. See johns.json for evidence.
+
+The address list uses OSM punctuation. Sold house records use 'Johns Road'.
+Joined plot labels describe one mapped volume even when divided into flats.
+"""
+
+import json
+import math
+from functools import lru_cache
+from itertools import pairwise
+from pathlib import Path
+
+import numpy as np
+import shapely as sh
+from city_bryanston import ASH, COLOURS, DARK, HEATH, IVORY, REPORT, SLATE, WHITE
+from city_college import College
+from city_glen import STONE
+from city_northbrook import Northbrook
+from old_landmarks import tube
+from precinct_north import logo
+from west_gate import prism
+
+REGISTER = json.loads(Path("studies/city-pass/johns.json").read_bytes())
+KEYS = REPLACE = set(REGISTER)
+
+
+@lru_cache(maxsize=1)
+def rows():
+    return {
+        r["id"]: r
+        for r in json.loads(REPORT.read_bytes())["extension"]
+        if r["id"] in KEYS
+    }
+
+
+PINK = (181, 134, 128)
+COOP = (41, 142, 160)
+NAVY = (46, 67, 95)
+
+
+class Johns(Northbrook):
+    def profile(self, row):
+        n = self.number
+        if n not in ("Brewers", "Coop", "S1", "S2"):
+            super().profile(row)
+            # Both early terrace wings descend continuously behind short
+            # front pitches. At 16 the survey shows a separate low roof.
+            if n in ("13", "15", "16", "34"):
+                self.peak, self.high, self.pitch, self.cut = {
+                    "13": (4.273, 7.286, 0.479, self.depth),
+                    "15": (4.037, 7.77, 0.504, self.depth),
+                    "16": (4.238, 7.159, 0.393, 8.806),
+                    "34": (3.459, 7.894, 0.587, 6.994),
+                }[n]
+                self.eave = self.high - self.peak * self.pitch
+                self.tail = (
+                    []
+                    if self.cut == self.depth
+                    else [(self.cut, self.depth, 3.169 if n == "16" else 2.287)]
+                )
+            if n == "49":
+                self.wall = PINK
+            if n == "8":
+                self.frame = DARK
+            if n == "24":
+                self.frame = (157, 172, 143)
+            return
+        self.cut = self.depth
+        self.peak = self.cut / 2
+        self.high = {"S1": 2.65, "S2": 2.58, "Brewers": 7.748, "Coop": 6.716}[n]
+        self.eave = self.high - 0.081
+
+    def home(self):
+        n = self.number
+        k = self.kind
+        s = self.hand
+        z = self.base
+        w = self.w
+        x = self.x - w * s * 0.153
+        dx = self.x + s * (w * 0.5 - 0.862)
+        if w < 4:
+            dx = self.x + s * 0.892
+            x = self.x - s * 0.746
+        self.portal(
+            dx, k in ("bay", "plain", "bow") or n in ("1", "3a", "6", "43", "47", "51")
+        )
+        if k == "bow":
+            self.bow(x)
+        elif k == "bay":
+            self.window_bay(x)
+        elif k in ("flat", "plain"):
+            self.sash_window(x, z + 0.669, min(1.253, w * 0.299))
+        elif k == "box":
+            self.box(x, -0.221, -0.533, 2.567, 0.461, 3.021, self.wall, self.role)
+            self.light(x, 0.495, z + 0.757, 2.394, 1.451, 3)
+            self.canopy(x, 2.833, z + 2.409)
+        else:
+            self.light(x, 0.038, z + 0.831, min(2.398, w * 0.44), 1.227, 3)
+        if k != "bow":
+            width = (
+                min(2.121, w * 0.381)
+                if k in ("modern", "wide", "box")
+                and n not in ("1", "6", "43", "47", "51")
+                else min(1.204, w * 0.297)
+            )
+            self.light(x, 0.044, z + 3.414, width, 1.404, 2 if width > 1.44 else 1)
+            self.box(x, -0.104, z + 4.826, width + 0.182, 0.138, 0.094, IVORY)
+        if k in ("bow", "modern") or n in (
+            "1",
+            "10",
+            "12",
+            "14",
+            "16",
+            "37",
+            "32",
+            "34",
+            "36",
+        ):
+            self.light(
+                dx,
+                0.043,
+                z + 3.524,
+                0.775 if n != "1" else 0.631,
+                1.214 if n != "1" else 0.986,
+                1,
+            )
+        if k in ("flat", "modern", "porch"):
+            if k == "flat":
+                self.lintel(dx, z + 2.018, 1.285)
+            else:
+                self.canopy(dx, 1.697, z + 2.324)
+        if n == "28":
+            self.pointed(x, 0, self.eave - 0.188, 2.485, 0.338)
+        if k == "modern":
+            self.box(self.x, -0.031, 2.892, w, 0.141, 0.228, self.panel, "brick")
+        if n == "57":
+            self.arch_band(dx, z)
+        if n in ("7,7a", "14"):
+            for j in range(11):
+                self.box(
+                    self.x + w / 2 - 0.141,
+                    -0.064,
+                    z + 0.241 + 0.413 * j,
+                    0.25,
+                    0.176,
+                    0.196,
+                    STONE,
+                    "ashlar",
+                )
+        if n in (
+            "1",
+            "7,7a",
+            "11",
+            "14",
+            "21",
+            "25",
+            "31",
+            "39",
+            "43",
+            "45",
+            "49",
+            "53",
+            "57",
+            "6",
+        ):
+            self.flue(self.x + s * w * 0.365)
+        tube(
+            self,
+            self.x - s * (w * 0.5 - 0.092),
+            -0.094,
+            [(-0.479, 0.047), (self.eave, 0.044)],
+            DARK,
+            8,
+        )
+        self.boundary_detail(x)
+
+    def sash_window(self, x, z, w):
+        self.light(x, 0.055, z, w, 1.423, 1)
+        self.lintel(x, z + 1.436, w)
+
+    def lintel(self, x, z, w):
+        self.poly(
+            [
+                (x - w * 0.491, -0.164, z),
+                (x + w * 0.491, -0.164, z),
+                (x + w * 0.651, -0.164, z + 0.255),
+                (x - w * 0.651, -0.164, z + 0.255),
+            ],
+            DARK if self.number == "57" else WHITE,
+            "ashlar",
+        )
+
+    def arch_band(self, x, z):
+        for a, b in pairwise(np.linspace(0, math.pi, 18)):
+
+            def p(t, r):
+                return x + r * math.cos(t), -0.187, z + 1.992 + math.sin(t) * r
+
+            self.poly([p(a, 0.62), p(a, 0.788), p(b, 0.788), p(b, 0.62)], DARK, "paint")
+
+    def canopy(self, x, w, z):
+        self.box(x, -0.373, z - 0.099, w, 0.825, 0.122, WHITE)
+        self.poly(
+            [
+                (x - w / 2, -0.826, z),
+                (x + w / 2, -0.826, z),
+                (x + w / 2, 0.021, z + 0.422),
+                (x - w / 2, 0.021, z + 0.422),
+            ],
+            self.tile,
+            "tile",
+        )
+        for j in range(4):
+            self.box(x, -0.811 + j * 0.191, z + 0.094 * j, w, 0.081, 0.073, SLATE)
+
+    def bow(self, x):
+        # Curved ground and upper casements below the timbered gable
+        # at 24 and 26. Each pane is tangent to the bow.
+        z = self.base
+        radius = 2.083
+
+        def point(t):
+            return np.array([x + radius * math.sin(t), 1.352 - radius * math.cos(t)])
+
+        for a, b in pairwise(np.linspace(-0.866, 0.866, 8)):
+            u, v = point(a), point(b)
+            self.angles.append(((a + b) * 0.5, *(u + v) / 2))
+            w = np.linalg.norm(v - u)
+            self.box(0, 0.051, -0.69, w + 0.065, 0.164, 6.053, self.wall, self.role)
+            for h in (0.748, 3.426):
+                self.light(0, 0.057, z + h, w - 0.068, 1.426, 1)
+                self.box(0, -0.048, z + h - 0.119, w + 0.068, 0.196, 0.096, self.frame)
+            self.box(0, -0.054, 5.224, w + 0.121, 0.264, 0.151, WHITE)
+            self.angles.pop()
+        College.gable(self, x, 3.211, 5.327, 6.651, (76, 91, 75), self.frame, 1)
+
+    def boundary_detail(self, x):
+        n = self.number
+        w = min(2.673, self.w * 0.526)
+        if n in ("8", "4", "6", "10", "12", "14", "16", "20", "2b", "2c,2d"):
+            return
+        y = -2.226
+        base = self.surface(x, y)
+        colour = self.wall if n in ("49", "57") else HEATH
+        self.box(x, y, base - 0.172, w, 0.211, 0.731, colour, "brick")
+        self.box(x, y, base + 0.558, w + 0.057, 0.237, 0.089, ASH)
+        for tip in (-1, 1):
+            t = x + tip * w * 0.472
+            self.box(t, y, base - 0.071, 0.254, 0.296, 1.026, colour, "brick")
+            self.box(t, y, base + 0.912, 0.317, 0.361, 0.105, STONE)
+        if n in ("25", "27"):
+            for i in range(9):
+                self.box(
+                    x + (i - 4) * 0.243,
+                    y,
+                    base + 0.628,
+                    0.145,
+                    0.187,
+                    0.131,
+                    HEATH,
+                    "brick",
+                )
+            self.box(x, y, base + 0.737, w, 0.216, 0.092, HEATH, "brick")
+        if n in ("29", "35", "45a", "47", "51"):
+            for u in np.linspace(x - w * 0.424, x + w * 0.424, 12):
+                self.box(u, y, base + 0.579, 0.034, 0.037, 0.642, DARK)
+            self.box(x, y, base + 1.118, w, 0.047, 0.046, DARK)
+        if n in ("7,7a", "9", "21", "23", "24", "37", "43"):
+            for i in range(7):
+                t = x + (i - 3) * 0.334
+                h = base + 0.941 + 0.21 * math.sin(i * 0.64)
+                tube(
+                    self,
+                    t,
+                    -1.728,
+                    [(base - 0.144, 0.177), (h - 0.316, 0.317), (h, 0.141)],
+                    (76 + i * 4, 103 + i * 3, 57),
+                    7,
+                    "paint",
+                )
+        if n in ("23", "29", "53", "55"):
+            self.box(x, -1.166, base - 0.075, 0.53, 0.572, 1.024, COLOURS["green"])
+            self.box(x, -1.166, base + 0.929, 0.572, 0.607, 0.071, DARK)
+
+    def business(self):
+        if self.number == "Brewers":
+            ranges = ((-20, -3.539, 3.797), (-3.539, 3.124, 5.922), (3.124, 20, 7.748))
+            for start, end, top in ranges:
+                q = self.shape.intersection(sh.box(start, -1, end, 34))
+                prism(
+                    self,
+                    q,
+                    -1.366,
+                    top,
+                    self.wall,
+                    self.role,
+                    1,
+                    3.379,
+                    0.113 if start < 0 else 0.325,
+                    SLATE,
+                )
+            self.angles.append((0.006, -0.136, 0.142))
+            self.box(0, -0.081, 2.717, 30.3, 0.245, 0.693, NAVY, "paint")
+            for x in (-13, -9.14, -5.28):
+                self.box(x, -0.103, -0.061, 3.48, 0.182, 2.594, DARK)
+                for j in range(14):
+                    self.box(x, -0.245, 0.032 + j * 0.173, 3.397, 0.121, 0.146, IVORY)
+            logo(self, "BREWERS", 7.053, 0.259, 3.305, 5.371, 0.519, WHITE, NAVY)
+            for x in (-1.456, 1.876, 5.208, 8.54, 11.872):
+                self.light(x, 0.091, 0.545, 2.987, 1.93, 3)
+                self.light(x, 0.091, 3.852, 1.446, 1.308, 2)
+            self.portal(14.617, False)
+            self.angles.pop()
+            self.angles.append((1.84, 16.119, 4.143))
+            self.box(0, -0.113, 2.733, 4.68, 0.254, 0.71, NAVY)
+            logo(self, "BREWERS", 0, 0.326, 3.354, 4.315, 0.558, WHITE, NAVY)
+            self.light(0, 0.07, 0.697, 3.763, 1.762, 4)
+            self.angles.pop()
+        else:
+            for start, end, top in (
+                (-1, 4.686, 4.317),
+                (4.686, 20.84, 6.716),
+                (20.84, 30, 3.688),
+            ):
+                q = self.shape.intersection(sh.box(-30, start, 30, end))
+                prism(self, q, -1.445, top, self.wall, self.role, roof=SLATE)
+            for i, (a, b) in enumerate(pairwise(self.q[:3])):
+                width = np.linalg.norm(b - a)
+                self.angles.append((math.atan2(*(b - a)[::-1]), *(a + b) / 2))
+                self.box(0, -0.11, 3.031, width, 0.349, 0.895, COOP, "paint")
+                for u in (-1, 1):
+                    self.light(u * width * 0.288, 0.051, 0.458, width * 0.381, 2.196, 3)
+                if not i:
+                    self.portal(0, False)
+                    logo(self, "CO OP", 0, 0.361, 3.832, 3.329, 0.698, WHITE, COOP)
+                self.angles.pop()
+
+
+def build(m, key):
+    b = Johns(rows()[key], REGISTER[key])
+    if b.kind == "shed":
+        prism(b, b.shape, -0.847, b.high, b.wall, b.role, 1, b.peak, 0.119, SLATE)
+        College.shutters(b)
+    elif b.kind in ("paintshop", "grocer"):
+        b.business()
+    else:
+        b.shell()
+        b.home()
+    for role, parts in b.parts.items():
+        m.parts[role].extend(parts)
