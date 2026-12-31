@@ -15,10 +15,11 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from surface_graph import verified
 
 project = cf.DATA.parent
-study = "OldPort"
+west = "-CFStudy=oldwest" in ue.SystemLibrary.get_command_line().split()
+study = "OldWest" if west else "OldPort"
 out = project.parents[1] / "runs" / study.lower()
 src = project / "Saved" / study
-base = "SurveyOldTown05"
+base = "SurveyOldPort03" if west else "SurveyOldTown05"
 level = next(
     x.split("=")[1]
     for x in ue.SystemLibrary.get_command_line().split()

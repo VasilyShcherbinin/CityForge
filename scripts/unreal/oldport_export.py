@@ -36,7 +36,7 @@ def original(scene, row):
         yield v
 
 
-def retain(scene, rows):
+def retain(scene, rows, *, parent=BASE, saved=OUT, prefix="SM_OP", extra=(), retire=()):
     sources = {}
     for directory, index in [
         ("Data", "manifest"),
@@ -46,6 +46,7 @@ def retain(scene, rows):
         ("Saved/Tower", "manifest"),
         ("Saved/Parade", "manifest"),
         ("Saved/OldTown", "manifest"),
+        *extra,
     ]:
         folder = ROOT / directory
         files = read(folder / (index + ".json"))
@@ -53,26 +54,19 @@ def retain(scene, rows):
             path = folder / item["file"]
             sources[path.stem] = path, item
     parts = {r["id"]: np.concatenate(list(original(scene, r))) * 100 for r in rows}
-    # Include per-building overlays only for IDs being rebuilt from scratch.
+    # Retire exact previous overlays when replacing a body or reskinning it.
     prev = read(BASE / "geometry.json")
     overlay = np.load(BASE / "geometry.npy")
-    for key in list(parts):
+    for key in set(parts).union(retire):
         if key in prev:
             r = prev[key]
             if r["replaced"]:
                 raise ValueError("Expected a retained v2 body")
             parts[key + " front"] = overlay[r["start"] : r["end"]] * 100
-    # The previously assigned Bowling Green House photo belongs to Orchard Place.
-    # Retire just that inferred west face on Lower Canal Walk, not its v2 building.
-    misidentified = "way/183690159"
-    if misidentified in parts:
-        raise ValueError("Unexpected O025 replacement")
-    old = prev[misidentified]
-    parts["O025 front"] = overlay[old["start"] : old["end"]] * 100
     v = np.concatenate(list(parts.values()))
     target = face_keys(v)
     hits = Counter()
-    for actor, (name, _, count) in read(BASE / "surfaces.json").items():
+    for actor, (name, _, count) in read(parent / "surfaces.json").items():
         if not actor.startswith(("CF_Outer_", "SM_OT_")):
             continue
         if not actor.startswith("SM_OT_") and not any(
@@ -104,7 +98,7 @@ def retain(scene, rows):
         hits.update(face_keys(xyz[found]))
         mask = np.zeros(len(xyz), bool)
         mask[found] = True
-        dest = OUT / ("SM_OP_" + actor + ".fbx")
+        dest = saved / (prefix + "_" + actor + ".fbx")
         rec = retain_faces(dest, actor, path, item, raw, xyz, mask)
         yield dict(rec, parent_count=count)
     if hits != target:
@@ -117,11 +111,11 @@ def retain(scene, rows):
         )
 
 
-def prepare():
+def prepare(saved=OUT):
     bpy.ops.wm.read_factory_settings(use_empty=True)
     bpy.context.scene.unit_settings.system = "METRIC"
     bpy.context.scene.unit_settings.scale_length = 0.01
-    OUT.mkdir(parents=True, exist_ok=True)
+    saved.mkdir(parents=True, exist_ok=True)
     if (
         export.digest(GLB / "model.glb") != MODEL
         or export.digest(GLB / "report.json") != REPORT
@@ -132,8 +126,8 @@ def prepare():
     }
 
 
-def assemble(modules):
-    ids = read(RUN / "baseline.json")["ids"]
+def assemble(modules, *, run=RUN, saved=OUT, remove=None):
+    ids = read(run / "baseline.json")["ids"]
     m = Geometry()
     spans = {}
     obstacles = []
@@ -168,10 +162,10 @@ def assemble(modules):
             }
         if hasattr(module, "blockers"):
             obstacles.extend(module.blockers())
-    np.save(OUT / "geometry.npy", np.asarray(triangles, dtype="f"))
-    (OUT / "geometry.json").write_text(json.dumps(spans, indent=1))
-    (OUT / "site.json").write_text(
-        json.dumps({"obstacles": obstacles, "remove": clear_deck()}, indent=1)
+    np.save(saved / "geometry.npy", np.asarray(triangles, dtype="f"))
+    (saved / "geometry.json").write_text(json.dumps(spans, indent=1))
+    (saved / "site.json").write_text(
+        json.dumps({"obstacles": obstacles, "remove": remove or {}}, indent=1)
     )
     return m, [k for k, r in spans.items() if r["replaced"]]
 
@@ -202,9 +196,14 @@ def main():
     import port_winkle
 
     scene, rows = prepare()
-    m, replace = assemble([port_pier, port_harbour, port_winkle, port_canal])
+    m, replace = assemble(
+        [port_pier, port_harbour, port_winkle, port_canal], remove=clear_deck()
+    )
     with flat_normals():
-        files = list(retain(scene, [rows[k] for k in replace]))
+        # Only the previous misidentified Bowling Green House overlay at Lower Canal Walk.
+        files = list(
+            retain(scene, [rows[k] for k in replace], retire=["way/183690159"])
+        )
         files.extend(new_meshes(m, OUT, "SM_OP"))
     (OUT / "manifest.json").write_text(json.dumps(files, indent=1))
 

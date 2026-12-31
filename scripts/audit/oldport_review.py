@@ -1,4 +1,4 @@
-"""Check the Old Town waterfront revision against the reopened parent."""
+"""Check waterfront and western Old Town revisions against their reopened parent."""
 
 import json
 import re
@@ -18,9 +18,11 @@ BASE = "SurveyOldTown05"
 ROLLBACK = "way/183690159"
 
 
-def inventory(level):
-    folder = OUT / level
-    parent = OUT / BASE
+def inventory(level, *, west=False):
+    root = Path("runs/oldwest") if west else OUT
+    base = "SurveyOldPort03" if west else BASE
+    folder = root / level
+    parent = root / base
     if read(parent / "surfaces.json") | read(folder / "expected.json") != read(
         folder / "surfaces.json"
     ):
@@ -40,21 +42,30 @@ def inventory(level):
         instances[k][0] -= len(t)
     actual = read(folder / "trees.json")
     if (
-        count != 15
+        count != (0 if west else 15)
         or instances != read(folder / "instances.json")
         or trees.keys() != actual.keys()
         or any(sorted(actual[k]) != sorted(t) for k, t in trees.items())
     ):
         raise ValueError("Tree or instance inventory")
     content = ot.PROJECT / "Content/CityForge"
+    if west:
+        sys.path.insert(0, str(Path("scripts/unreal").resolve()))
+        from oldtown_ground import update
+
+        before = (content / base / "ground.bin").read_bytes()
+        after = (content / level / "ground.bin").read_bytes()
+        if update(before, read(folder / "site.json")["obstacles"]) != after:
+            raise ValueError("Westgate blockers")
+        return ot.packages(level, folder, ot.PROJECT / "Saved/OldWest"), count
     if digest(content / level / "ground.bin") != digest(content / BASE / "ground.bin"):
         raise ValueError("Ground")
     return ot.packages(level, folder, ot.PROJECT / "Saved/OldPort"), count
 
 
-def evidence():
+def evidence(study=STUDY):
     data = {}
-    for f in sorted(STUDY.glob("*.json")):
+    for f in sorted(study.glob("*.json")):
         if f.stem == "review":
             continue
         items = read(f)
@@ -65,49 +76,58 @@ def evidence():
 
 
 def publish(level):
-    if not re.fullmatch("SurveyOldPort[A-Za-z0-9]+", level):
+    west = level.startswith("SurveyOldWest")
+    root, study, base = (
+        (Path("runs/oldwest"), Path("studies/old-west"), "SurveyOldPort03")
+        if west
+        else (OUT, STUDY, BASE)
+    )
+    label = "Western Old Town" if west else "Waterfront"
+    field = root.name
+    prefix = "W" if west else "P"
+    if not re.fullmatch(r"SurveyOld(?:Port|West)[A-Za-z0-9]+", level):
         raise ValueError(level)
-    folder = OUT / level
-    pin = read(OUT / "baseline.json")
-    audit = ot.QUALITY / BASE / "audit.json"
-    if pin["level"] != BASE or digest(audit) != pin["audit_sha256"]:
+    folder = root / level
+    pin = read(root / "baseline.json")
+    audit = ot.QUALITY / base / "audit.json"
+    if pin["level"] != base or digest(audit) != pin["audit_sha256"]:
         raise ValueError("Parent")
     data = read(audit)
     index = {r["id"]: r for r in data["buildings"]}
-    if data["version"] != BASE or len(index) != 4978:
-        raise ValueError(BASE)
-    notes = evidence()
-    decisions = read(STUDY / "review.json")
+    if data["version"] != base or len(index) != 4978:
+        raise ValueError(base)
+    notes = evidence(study)
+    decisions = read(study / "review.json")
     mesh = read(folder / "geometry.json")
     keys = [key for key in pin["ids"] if key in notes]
-    cams = {s["id"]: s["name"] for s in read(OUT / "poses.json") if s.get("id")}
+    cams = {s["id"]: s["name"] for s in read(root / "poses.json") if s.get("id")}
     if (
-        len(keys) != 22
+        len(keys) != (33 if west else 22)
         or set(keys) != notes.keys()
         or notes.keys() != cams.keys()
         or decisions.keys() != mesh.keys()
         or not mesh.keys() <= notes.keys()
     ):
         raise ValueError("Review scope")
-    stats = ot.roofs(folder, OUT)
-    files, count = inventory(level)
-    views = ot.captures(level, OUT, BASE, 30)
+    stats = ot.roofs(folder, root)
+    files, count = inventory(level, west=west)
+    views = ot.captures(level, root, base, 44 if west else 30)
     report = {
         "level": level,
         "files": files,
         "views": views,
         "trees_removed": count,
         "survey": stats,
-        "sources": {f.name: digest(f) for f in sorted(STUDY.glob("*.json"))},
+        "sources": {f.name: digest(f) for f in sorted(study.glob("*.json"))},
     }
     out = folder / "verified.json"
     for key in keys:
         row = index[key]
         e = notes[key]
         cam = cams[key]
-        if cam != f"P{pin['ids'].index(key) + 1:03}":
+        if cam != f"{prefix}{pin['ids'].index(key) + 1:03}":
             raise ValueError(cam)
-        info = row["oldport"] = {
+        info = row[field] = {
             "camera": cam,
             "scope": e["scope"],
             "prior": row["grade"],
@@ -116,12 +136,12 @@ def publish(level):
             "prior_reference": row.get("reference"),
             "prior_comparison": row.get("comparison"),
         }
-        row["comparison"] = "../../oldport/index.html#" + key
+        row["comparison"] = f"../../{field}/index.html#" + key
         row["reference"] = {
             k: e.get(k, "")
             for k in ("title", "url", "secondary", "observed", "change", "unknown")
         }
-        row["tags"] = sorted(set(row["tags"]) | {"oldport", "reference", "comparison"})
+        row["tags"] = sorted(set(row["tags"]) | {field, "reference", "comparison"})
         row["evidence"] = e["title"]
         if key in mesh or key == ROLLBACK:
             row["extras"] = [t for t in row["extras"] if not t.startswith("Old Town ")]
@@ -139,20 +159,20 @@ def publish(level):
                 raise ValueError(key)
             row.update(grade=d["grade"], reason=d["reason"])
             row["extras"].append(
-                f"Waterfront roof median absolute error {r['median_abs_m']} m at {r['hits']} of {r['cells']} samples. {r['over_3m']} exceed 3 m."
+                f"{label} roof median absolute error {r['median_abs_m']} m at {r['hits']} of {r['cells']} samples. {r['over_3m']} exceed 3 m."
             )
-        row["extras"].append(f"Waterfront {cam}. " + e["unknown"])
+        row["extras"].append(f"{label} {cam}. " + e["unknown"])
     out.write_text(json.dumps(report, indent=1))
     data.update(
-        version=level, defaultFilter="all", oldTownGallery="../../oldport/index.html"
+        version=level, defaultFilter="all", oldTownGallery=f"../../{field}/index.html"
     )
-    data["overlays"]["oldport"] = digest(out)
+    data["overlays"][field] = digest(out)
     ot.export_csv(
-        folder / "old-port.csv", keys, index, notes, mesh, stats, "oldport", OUT
+        folder / (study.name + ".csv"), keys, index, notes, mesh, stats, field, root
     )
     quality.write(data, ot.QUALITY / level)
     citywide.publish((ot.QUALITY / level).resolve())
-    oldtown_gallery.write(level, OUT, STUDY, BASE)
+    oldtown_gallery.write(level, root, study, base)
     for ids in [keys, pin["ids"], index]:
         print(len(ids), Counter(index[k]["grade"] for k in ids))
 
