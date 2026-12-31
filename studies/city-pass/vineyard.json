@@ -21,12 +21,13 @@
   ],
   "fov": 69,
   "observed": "End of the eastern-facing row, no documentary view of the gable.",
-  "change": "Follow the 3.97 m east face of the mapped plot with cream walls, a left entrance and a roof fitted to the local survey.",
+  "change": "Follow the 3.97 m east face of the mapped plot with cream walls, a right entrance and a roof fitted to the local survey. Shared porch landing at 17.413 m to span the terrain slope.",
   "unknown": "Position on the run and frontage hand inferred. Obtain a separate exterior before promotion.",
   "number": 22,
-  "hand": -1,
+  "hand": 1,
   "wall": "cream",
-  "door": "white"
+  "door": "white",
+  "landing": 17.413
  },
  "way/761505720": {
   "title": "14 Vineyard Close",
@@ -108,12 +109,13 @@
   ],
   "fov": 69,
   "observed": "Matching measured bay in the pale row beyond the edge of the image.",
-  "change": "Follow the 3.91 m east face of the mapped plot with cream walls, a right entrance and a roof fitted to the local survey.",
+  "change": "Follow the 3.91 m east face of the mapped plot with cream walls, a left entrance and a roof fitted to the local survey. Shared porch landing at 17.413 m to span the terrain slope.",
   "unknown": "Position on the run and frontage hand inferred. Obtain a separate exterior before promotion.",
   "number": 21,
-  "hand": 1,
+  "hand": -1,
   "wall": "cream",
-  "door": "white"
+  "door": "white",
+  "landing": 17.413
  },
  "way/761505716": {
   "title": "13 Vineyard Close",
@@ -224,12 +226,13 @@
   ],
   "fov": 69,
   "observed": "Same tile porch at left of white door, warm timber door and pale upper render. Dark narrow top casement.",
-  "change": "Follow the 4.04 m east face of the mapped plot with cream walls, a left entrance and a roof fitted to the local survey.",
+  "change": "Follow the 4.04 m east face of the mapped plot with cream walls, a right entrance and a roof fitted to the local survey. Shared porch landing at 17.283 m to span the terrain slope.",
   "unknown": "Door colour, exact porch depth, garden planting and rear openings are estimates.",
   "number": 20,
-  "hand": -1,
+  "hand": 1,
   "wall": "cream",
-  "door": "timber"
+  "door": "timber",
+  "landing": 17.283
  },
  "way/761505717": {
   "title": "12 Vineyard Close",
@@ -340,12 +343,13 @@
   ],
   "fov": 69,
   "observed": "Blue painted end with contrasting brick lintel and projecting ground floor wing with tiled roof beside black door. Low clipped hedge.",
-  "change": "Follow the 4.04 m west face of the mapped plot with blue walls, a left entrance and a roof fitted to the local survey.",
+  "change": "Follow the 4.04 m west face of the mapped plot with blue walls, a left entrance and a roof fitted to the local survey. Shared porch landing at 17.687 m to span the terrain slope. Include the blue single-storey projection and small front casement.",
   "unknown": "Door colour, exact porch depth, garden planting and rear openings are estimates.",
   "number": 25,
   "hand": -1,
   "wall": "blue",
-  "door": "dark"
+  "door": "white",
+  "landing": 17.687
  },
  "way/761505726": {
   "title": "19 Vineyard Close",
@@ -369,12 +373,13 @@
   ],
   "fov": 69,
   "observed": "Pale rendered end and drive between end and hedge. White entrance under paired brown tiles and red brick eyebrow over the square light.",
-  "change": "Follow the 3.91 m east face of the mapped plot with cream walls, a right entrance and a roof fitted to the local survey.",
+  "change": "Follow the 3.91 m east face of the mapped plot with cream walls, a left entrance and a roof fitted to the local survey. Shared porch landing at 17.283 m to span the terrain slope.",
   "unknown": "Door colour, exact porch depth, garden planting and rear openings are estimates.",
   "number": 19,
-  "hand": 1,
+  "hand": -1,
   "wall": "cream",
-  "door": "white"
+  "door": "white",
+  "landing": 17.283
  },
  "way/761505718": {
   "title": "11 Vineyard Close",
@@ -456,12 +461,13 @@
   ],
   "fov": 69,
   "observed": "Cream wall and dark-framed casements. Pale entrance just beside the black one, tiled hood with narrow support.",
-  "change": "Follow the 3.95 m west face of the mapped plot with cream walls, a right entrance and a roof fitted to the local survey.",
+  "change": "Follow the 3.95 m west face of the mapped plot with cream walls, a right entrance and a roof fitted to the local survey. Shared porch landing at 17.687 m to span the terrain slope.",
   "unknown": "Door colour, exact porch depth, garden planting and rear openings are estimates.",
   "number": 26,
   "hand": 1,
   "wall": "cream",
-  "door": "white"
+  "door": "dark",
+  "landing": 17.687
  },
  "way/761505719": {
   "title": "10 Vineyard Close",
@@ -514,12 +520,13 @@
   ],
   "fov": 69,
   "observed": "Pale paint and dark brown diamond panes beside narrow upper light. Dark wood doorway next to the white one and brick lintel.",
-  "change": "Follow the 3.98 m west face of the mapped plot with cream walls, a left entrance and a roof fitted to the local survey.",
+  "change": "Follow the 3.98 m west face of the mapped plot with cream walls, a left entrance and a roof fitted to the local survey. Shared porch landing at 18.125 m to span the terrain slope.",
   "unknown": "Door colour, exact porch depth, garden planting and rear openings are estimates.",
   "number": 27,
   "hand": -1,
   "wall": "cream",
-  "door": "dark"
+  "door": "dark",
+  "landing": 18.125
  },
  "way/761505739": {
   "title": "31 Vineyard Close",
@@ -543,12 +550,13 @@
   ],
   "fov": 69,
   "observed": "Adjoining red half behind the low fence with a white entry under the other half of the canopy and white casement outside.",
-  "change": "Follow the 3.96 m east face of the mapped plot with brick walls, a right entrance and a roof fitted to the local survey.",
+  "change": "Follow the 3.96 m east face of the mapped plot with brick walls, a right entrance and a roof fitted to the local survey. Shared porch landing at 17.889 m to span the terrain slope.",
   "unknown": "Door colour, exact porch depth, garden planting and rear openings are estimates.",
   "number": 31,
   "hand": 1,
   "wall": "brick",
-  "door": "white"
+  "door": "white",
+  "landing": 17.889
  },
  "way/761505732": {
   "title": "32 Vineyard Close",
@@ -572,12 +580,13 @@
   ],
   "fov": 69,
   "observed": "White corner flank and dark red-brown frames under cream render and shallow brown tiled roof. Return beside the streetlight and hedge.",
-  "change": "Follow the 3.96 m west face of the mapped plot with cream walls, a left entrance and a roof fitted to the local survey.",
+  "change": "Follow the 3.96 m west face of the mapped plot with cream walls, a left entrance and a roof fitted to the local survey. Shared porch landing at 17.716 m to span the terrain slope.",
   "unknown": "Door colour, exact porch depth, garden planting and rear openings are estimates.",
   "number": 32,
   "hand": -1,
   "wall": "cream",
-  "door": "red"
+  "door": "red",
+  "landing": 17.716
  },
  "way/761505744": {
   "title": "28 Vineyard Close",
@@ -601,12 +610,13 @@
   ],
   "fov": 69,
   "observed": "Green door beside dark glazed entrance, pale render, brick lintels, paired path and garden hedge.",
-  "change": "Follow the 3.97 m west face of the mapped plot with cream walls, a right entrance and a roof fitted to the local survey.",
+  "change": "Follow the 3.97 m west face of the mapped plot with cream walls, a right entrance and a roof fitted to the local survey. Shared porch landing at 18.125 m to span the terrain slope.",
   "unknown": "Door colour, exact porch depth, garden planting and rear openings are estimates.",
   "number": 28,
   "hand": 1,
   "wall": "cream",
-  "door": "green"
+  "door": "green",
+  "landing": 18.125
  },
  "way/761505740": {
   "title": "30 Vineyard Close",
@@ -630,12 +640,13 @@
   ],
   "fov": 69,
   "observed": "Shared tile canopy, red wall, glazed front door to the left, white light on right, timber fence dividing paved entrances.",
-  "change": "Follow the 3.91 m east face of the mapped plot with brick walls, a left entrance and a roof fitted to the local survey.",
+  "change": "Follow the 3.91 m east face of the mapped plot with brick walls, a left entrance and a roof fitted to the local survey. Shared porch landing at 17.889 m to span the terrain slope.",
   "unknown": "Door colour, exact porch depth, garden planting and rear openings are estimates.",
   "number": 30,
   "hand": -1,
   "wall": "brick",
-  "door": "white"
+  "door": "white",
+  "landing": 17.889
  },
  "way/761505736": {
   "title": "38 Vineyard Close",
@@ -688,12 +699,13 @@
   ],
   "fov": 69,
   "observed": "Pale row next to 34, only a partial view. Entry pairing unresolved.",
-  "change": "Follow the 3.98 m west face of the mapped plot with cream walls, a right entrance and a roof fitted to the local survey.",
+  "change": "Follow the 3.98 m west face of the mapped plot with cream walls, a right entrance and a roof fitted to the local survey. Shared porch landing at 17.716 m to span the terrain slope.",
   "unknown": "Position on the run and frontage hand inferred. Obtain a separate exterior before promotion.",
   "number": 33,
   "hand": 1,
   "wall": "cream",
-  "door": "white"
+  "door": "white",
+  "landing": 17.716
  },
  "way/761505741": {
   "title": "29 Vineyard Close",
@@ -775,12 +787,13 @@
   ],
   "fov": 69,
   "observed": "Cream terrace steps in plan with dark narrow upper casement, brown paired canopy and black entrance at garden path.",
-  "change": "Follow the 3.97 m west face of the mapped plot with cream walls, a left entrance and a roof fitted to the local survey.",
+  "change": "Follow the 3.97 m west face of the mapped plot with cream walls, a left entrance and a roof fitted to the local survey. Shared porch landing at 18.287 m to span the terrain slope.",
   "unknown": "Door colour, exact porch depth, garden planting and rear openings are estimates.",
   "number": 34,
   "hand": -1,
   "wall": "cream",
-  "door": "dark"
+  "door": "dark",
+  "landing": 18.287
  },
  "way/761505749": {
   "title": "39 Vineyard Close",
@@ -862,12 +875,13 @@
   ],
   "fov": 69,
   "observed": "Cream end next to trees with brown frames and deep timber doorway beneath red-brown tiles. Gravel and timber rail boundary.",
-  "change": "Follow the 3.91 m west face of the mapped plot with cream walls, a right entrance and a roof fitted to the local survey.",
+  "change": "Follow the 3.91 m west face of the mapped plot with cream walls, a right entrance and a roof fitted to the local survey. Shared porch landing at 18.287 m to span the terrain slope.",
   "unknown": "Door colour, exact porch depth, garden planting and rear openings are estimates.",
   "number": 35,
   "hand": 1,
   "wall": "cream",
-  "door": "timber"
+  "door": "timber",
+  "landing": 18.287
  },
  "way/761505748": {
   "title": "40 Vineyard Close",
@@ -1055,7 +1069,7 @@
   "era": "Public sale exterior, date unconfirmed. EA roof survey, archived map footprints.",
   "eye": [
    899.635,
-   477.272,
+   473.372,
    15.504
   ],
   "target": [

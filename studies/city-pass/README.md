@@ -192,6 +192,52 @@ Offscreen pan results in milliseconds except where indicated.
 | High Street | 6.41 | 6.64 | 8.33 | 8.34 | 4690 |
 | Aerial | 12.57 | 12.78 | 13.20 | 14.47 | 4716 |
 
+### SurveyCityPass10
+
+This revision adds 356 models and revisits 41 earlier meshes. The
+1,672 camera pairs cover 1,667 properties and five wider views. The
+new groups account for 149 promotions. Of the previous properties,
+11 on Vineyard Close, five on Weston Grove, four on Victoria Road and
+three on Longmore Avenue reached Recognisable. The city now contains
+126 Photographically Matched, 1,384 Recognisable, 3,461 Approximate
+and seven Suspect records. The audit retained all earlier B and P grades.
+
+| New group | Reviewed | Recognisable | Still Approximate |
+| --- | ---: | ---: | ---: |
+| Brintons | 57 | 17 | 40 |
+| Florence Road | 44 | 22 | 22 |
+| Victoria Road shops and adjoining properties | 57 | 27 | 30 |
+| Swanage Close | 34 | 13 | 21 |
+| Laurel Close | 28 | 14 | 14 |
+| Radstock Road | 27 | 11 | 16 |
+| Norton Close | 22 | 14 | 8 |
+| Northumberland Road | 57 | 20 | 37 |
+| Poole Road | 30 | 11 | 19 |
+
+The three stray eaves on Victoria Road have gone. The shared entrance
+roofs on Vineyard Close now align across steps. Grove Court has a hipped
+roof and upper landing door. On Longmore Avenue the converted garage at
+22 has its own eave, but its pipe still extends above that roof. Views
+C0648, C0894 and C2390 were retaken on both levels. The three previous
+baseline views are archived with the local Pass 09 comparison. No trees
+were removed. Remaining issues include missing boundary planting, driveway
+steps on Laurel Close, an occluding tree at 23 Swanage and a misidentified
+shop sign at 36 Victoria Road. Eight Northumberland properties have fewer
+than eight usable roof samples.
+
+The survey reader now partitions the original city map once per batch.
+All 1,311 previous survey records matched exactly when recomputed on the
+Pass 09 mesh. Paired image checks run in parallel with unchanged ordering,
+size, luminance and digest checks. The per-level poses.json accompanies
+the verified hashes. Each profile below uses the same offscreen panning
+sequence, with times in milliseconds.
+
+| View | Parent GPU | New GPU | Median frame | 95th percentile | Peak local MB |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Hexham | 5.94 | 6.24 | 8.33 | 8.34 | 4676 |
+| High Street | 6.45 | 6.82 | 8.33 | 8.34 | 4708 |
+| Aerial | 12.59 | 12.84 | 13.29 | 14.25 | 4734 |
+
 ## Rebuild
 
 Run from the repository root with the parent study and earlier raw export
@@ -207,7 +253,7 @@ $py = '.venv/Scripts/python.exe'
 $scope = '.agents/skills/cityforge-improve-area/scripts/scope.py'
 & $py $scope --level SurveyOldMatch06 --list
 & $py $scope --level SurveyOldMatch06 --bounds -10000 -10000 10000 10000 --out runs/citypass/baseline.json
-$level = 'SurveyCityPass09'
+$level = 'SurveyCityPass10'
 & scripts/unreal/run_oldwest.ps1 -Level $level -Baseline
 & scripts/unreal/run_oldwest.ps1 -Level $level
 # Inspect paired PNGs, check roof exceptions and record per-ID decisions.
@@ -215,7 +261,7 @@ $level = 'SurveyCityPass09'
 & $py $scope --level $level --verify runs/citypass/baseline.json
 & $py -m pytest tests/ocean -q
 & scripts/unreal/run_oldwest.ps1 -Level $level -Profile
-# Deploy to the local driving project after reviewing the 1,316 pairs.
+# Deploy to the local driving project after reviewing the 1,672 pairs.
 $project = "$HOME/Documents/Unreal Projects/SouthamptonMap/SouthamptonMap.uproject"
 & scripts/unreal/install_finish.ps1 -Level $level -Project $project -CheckDrive -UpdateShortcut
 & scripts/unreal/photo_shortcut.ps1 -Level $level

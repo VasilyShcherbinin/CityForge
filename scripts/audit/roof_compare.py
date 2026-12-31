@@ -49,18 +49,24 @@ def verified(source):
     return data
 
 
-def footprint(key, origin):
+def footprints(keys, origin):
+    """Read and partition the survey once per batch, including both Terminus sites."""
     # Use the original millimetre map and holes. The release outline contains
     # only exterior rings, rounded to centimetres.
+    wanted = set(keys) | {terminus.HOTEL, terminus.CAFE}
     sites = {}
     for f in read(STUDY / MAP)["features"]:
-        if f["id"] in (key, terminus.HOTEL, terminus.CAFE):
+        if f["id"] in wanted:
             sites[f["id"]] = (
                 translate(sh.geometry.shape(f["geometry"]), -origin[0], -origin[1]),
                 f["properties"],
             )
     terminus.partition(sites)
-    return sites[key][0]
+    return {key: geom for key, (geom, _) in sites.items()}
+
+
+def footprint(key, origin):
+    return footprints([key], origin)[key]
 
 
 def inset(site):

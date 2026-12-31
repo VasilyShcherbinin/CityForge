@@ -6,6 +6,7 @@ from functools import cache
 from itertools import pairwise
 from pathlib import Path
 
+import numpy as np
 import shapely as sh
 from city_bryanston import (
     BLUE,
@@ -129,13 +130,38 @@ class Longmore(House):
         trim = {19: (46, 95, 112), 33: (172, 80, 72), 41: BLUE}.get(n, DARK)
         height = min(1.742, self.peak * self.pitch + 0.16)
         Plot.gable(self, x, width, self.eave, height, 0.769, IVORY, WHITE)
-        if n not in (3, 11, 26, 28):
+        if n == 27:
+            # Pale diamond at the centre with two outer vertical boards.
+            for side in (-1, 1):
+                self.box(
+                    x + side * 0.914,
+                    -0.797,
+                    self.eave,
+                    0.081,
+                    0.084,
+                    height * 0.435,
+                    SLATE,
+                    "paint",
+                )
+                for z0, z1 in ((0.037, 0.40), (0.829, 0.40)):
+                    self.poly(
+                        [
+                            (x - 0.051, -0.829, self.eave + z0 * height),
+                            (x + 0.051, -0.829, self.eave + z0 * height),
+                            (x + side * 0.597 + 0.051, -0.829, self.eave + z1 * height),
+                            (x + side * 0.597 - 0.051, -0.829, self.eave + z1 * height),
+                        ][:: 1 if z0 < z1 else -1],
+                        SLATE,
+                        "paint",
+                    )
+            self.box(x, -0.795, self.eave + 0.024, width - 0.22, 0.081, 0.102, SLATE)
+        elif n not in (3, 11, 26, 28):
             for i in range(-2, 3):
                 dx = i * width * 0.156
                 z = self.eave
                 top = height * (1 - abs(i) * 0.312) - 0.112
                 # The braces fan out over the bay on the pink gable.
-                if n in (27, 33, 35) and i:
+                if n in (33, 35) and i:
                     x0 = x + dx * 0.2
                     self.poly(
                         [
@@ -161,6 +187,9 @@ class Longmore(House):
             self.box(3.487, 0.698, self.base + 2.507, 3.881, 0.328, 0.237, WHITE)
             self.light(3.959, -0.659, self.base + 0.911, 1.711, 1.229, 3)
             self.entry(2.382, 0.792, 1.098, self.base, False)
+            # The common eave and rear opening generator follows q. The
+            # garage has its own roof and therefore cannot share this outline.
+            self.q = np.asarray(sh.orient_polygons(self.shape).exterior.coords)
         self.envelope()
         edges = sorted(
             [
@@ -195,8 +224,46 @@ class Longmore(House):
         self.bay(x, width, self.eave)
         if n not in (2, 4, 6, 8, 10, 20, 36):
             self.cross_gable(x, width + 0.311)
-        self.entry(dx, dy, 1.453, self.base, False)
-        self.arch(dx, dy)
+        if n == 27:
+            # Square glazing on both returns of the projected entrance.
+            self.box(dx, dy - 0.619, self.base + 2.117, 2.311, 1.403, 0.167, IVORY)
+            for side in (-1, 1):
+                self.box(
+                    dx + side * 1.046,
+                    dy - 0.643,
+                    self.base - 0.542,
+                    0.141,
+                    1.283,
+                    1.227,
+                    HEATH,
+                    "brick",
+                )
+                self.box(
+                    dx + side * 1.046,
+                    dy - 0.642,
+                    self.base + 0.678,
+                    0.11,
+                    1.229,
+                    1.461,
+                    (76, 88, 105),
+                    "glass",
+                )
+                self.box(
+                    dx + side * 1.046,
+                    dy - 1.234,
+                    self.base + 0.641,
+                    0.133,
+                    0.114,
+                    1.481,
+                    FRAME,
+                )
+                self.light(
+                    dx + side * 0.848, 1.242 - dy, self.base + 0.635, 0.442, 1.422, 1
+                )
+            self.entry(dx, dy - 1.24, 1.161, self.base, False)
+        else:
+            self.entry(dx, dy, 1.453, self.base, False)
+            self.arch(dx, dy)
         if n in (28, 33, 35, 41):
             self.box(
                 dx, dy - 0.203, self.base + 3.079, 1.478, 0.489, 1.633, IVORY, "paint"

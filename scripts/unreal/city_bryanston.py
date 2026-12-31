@@ -254,7 +254,7 @@ class House(Site):
             )
         self.angles.pop()
         for a, b in pairwise(self.q):
-            if b[0] - a[0] < 1 or a[1] > 5.75:
+            if b[0] - a[0] < 1 or max(a[1], b[1]) > 5.75:
                 continue
             self.angles.append((math.atan2(*(b - a)[::-1]), *(a + b) / 2))
             w = np.linalg.norm(b - a)

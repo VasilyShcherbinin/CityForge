@@ -61,7 +61,7 @@ class Weston(Northbrook):
         )
         self.tile = TILES if spec["tiles"] == "red" else SLATE
         self.single = k == "store"
-        self.frame = FRAME
+        self.frame = (67, 53, 47) if n in ("3", "5", "32") else FRAME
         edge = self.q[self.q[:, 1] < 0.39, 0]
         self.x = (edge.min() + edge.max()) / 2
         self.w = np.ptp(edge)
@@ -89,7 +89,9 @@ class Weston(Northbrook):
         n = self.number
         k = self.kind
         x, y = samples.T
-        self.axis = int(k not in ("villa", "peak", "grove", "modern"))
+        self.axis = int(
+            k not in ("villa", "peak", "grove", "modern") or n in ("3", "5")
+        )
         self.peak = self.x
         self.cut = self.depth
         if k in ("villa", "peak"):
@@ -157,8 +159,51 @@ class Weston(Northbrook):
             candidate(z * pitch) for z in (0.681, 0.874, 1, 1.153, 1.294)
         )
         self.eave = self.high - self.pitch * (self.peak if self.axis else self.w / 2)
+        if n == "Grove":
+            self.eave, self.high = 5.191, 9.193
+
+    def hip(self, left, right, front, back, eave, top):
+        """Four planes intersect on the north-south ridge in the local frame."""
+        x = (left + right) / 2
+        r = (right - left) / 2
+        a = (left, front, eave)
+        b = (right, front, eave)
+        c = (right, back, eave)
+        d = (left, back, eave)
+        p = (x, front + r, top)
+        q = (x, back - r, top)
+        for face in ((a, b, p), (b, c, q, p), (c, d, q), (d, a, p, q)):
+            self.poly(list(face), self.tile, "tile")
+        self.box(x, front + 0.03, eave - 0.123, right - left, 0.198, 0.128, IVORY)
+        self.box(x, front - 0.031, eave - 0.023, right - left, 0.179, 0.081, DARK)
+        self.box(
+            x,
+            (front + back) / 2,
+            top - 0.091,
+            0.161,
+            back - front - 2 * r + 0.213,
+            0.165,
+            self.tile,
+            "tile",
+        )
 
     def shell(self):
+        if self.number == "Grove":
+            # EA cross sections rise 4 m above eaves. The short right-hand
+            # shoulder has its own hip projecting beyond the entrance.
+            prism(
+                self, self.main, -1.339, self.eave, self.wall, self.role, roof=self.tile
+            )
+            self.hip(-5.55, 5.55, 0.648, 17.857, self.eave, self.high)
+            self.hip(1.175, 5.582, -0.204, 6.844, self.eave, 6.936)
+            self.hip(-5.58, -0.872, 12.402, 19.573, self.eave, 7.024)
+            for sign in (-1, 1):
+                self.angles.append((sign * math.pi / 2, sign * 5.346, 9.195))
+                for u in (-5.447, -0.01, 5.425):
+                    for z in (0.833, 3.445):
+                        self.light(u, 0.063, z, 1.852, 1.265)
+                self.angles.pop()
+            return
         prism(
             self,
             self.main,
@@ -324,54 +369,21 @@ class Weston(Northbrook):
         else:
             # The low red pair have a narrow feature above the window.
             # At 44/46 the projecting gable runs nearly the whole width.
-            front = w - 0.101 if k == "peak" else 2.507
-            self.box(x, -0.364, 2.891, front, 0.823, 2.46, self.wall, self.role)
-            self.box(x, -0.345, 2.786, front + 0.046, 0.921, 0.112, DARK)
-            self.light(x, 0.039, 0.941, 2.455, 1.183, 3)
-            self.light(x, 0.814, 3.5, 2.101, 1.361, 3)
-            College.gable(
-                self, x, front, 5.349, max(6.72, self.high), self.wall, WHITE, 0
-            )
-            if n in ("44", "46"):
-                s = self.hand
-                self.box(
-                    x + s * 2.247,
-                    -0.287,
-                    -0.314,
-                    0.866,
-                    0.607,
-                    2.702,
-                    self.wall,
-                    self.role,
-                )
-                self.angles.append((0, x + s * 2.176, -0.618))
-                self.portal(0, False)
-                self.angles.pop()
             if n in ("3", "5"):
-                u = x + self.hand * w * 0.442
-                for j in range(14):
-                    self.box(
-                        u,
-                        -0.104 - j * 0.225,
-                        -0.251,
-                        0.084,
-                        0.215,
-                        1.156,
-                        (138, 61, 45),
-                        "paint",
-                    )
-                if n == "5":
-                    for j in range(9):
-                        self.box(
-                            u - 0.98 + j * 0.115,
-                            -3.148,
-                            -0.228,
-                            0.035,
-                            0.044,
-                            1.196,
-                            DARK,
-                        )
-                    self.box(u - 0.508, -3.148, 0.849, 1.011, 0.065, 0.069, DARK)
+                self.light(x, 0.054, 0.879, 1.772, 1.132, 3)
+                self.light(x, 0.054, 3.526, 1.847, 1.237, 3)
+                for h in (0.69, 3.328):
+                    self.box(x, -0.123, h, 2.08, 0.218, 0.122, HEATH, "brick")
+                self.angles.append((0, 0, 0.741))
+                College.gable(self, x, 2.248, 5.13, 6.178, self.wall, DARK, -1)
+                self.angles.pop()
+            else:
+                self.peak_front()
+            if n in ("3", "5"):
+                self.fenced_drive()
+        if n in ("15", "17"):
+            self.wall = IVORY
+            self.role = "paint"
         if n in (
             "15",
             "17",
@@ -389,6 +401,112 @@ class Weston(Northbrook):
             self.garden(x, w * 0.773, 2.65)
         if n in ("19", "21", "23", "25", "31", "33", "58"):
             self.hedge(x, -2.135, w * 0.786, 1.56 if n == "58" else 0.993)
+        if n in ("58", "48"):
+            self.corner_detail()
+
+    def peak_front(self):
+        n, k, x, w = self.number, self.kind, self.x, self.w
+        narrow = n in ("44", "46")
+        front = w - 1.168 if narrow else w - 0.101 if k == "peak" else 2.507
+        if narrow:
+            x -= self.hand * 0.509
+        self.box(x, -0.364, 2.891, front, 0.823, 2.46, self.wall, self.role)
+        self.box(x, -0.345, 2.786, front + 0.046, 0.921, 0.112, ASH if narrow else DARK)
+        self.light(x, 0.039, 0.941, 2.455, 1.183, 3)
+        self.light(
+            x,
+            0.814,
+            3.455 if narrow else 3.5,
+            1.851 if narrow else 2.101,
+            1.624 if narrow else 1.361,
+            3,
+        )
+        College.gable(
+            self,
+            x,
+            front,
+            5.349,
+            max(7.312 if narrow else 6.72, self.high),
+            self.wall,
+            DARK if narrow else WHITE,
+            -1 if narrow else 0,
+        )
+        if n in ("44", "46"):
+            s = self.hand
+            x = self.x
+            self.box(
+                x - s * w * 0.469, -1.646, -0.412, 0.213, 3.301, 1.141, HEATH, "brick"
+            )
+            self.box(
+                x + s * 2.247,
+                -0.287,
+                -0.314,
+                0.866,
+                0.607,
+                2.702,
+                self.wall,
+                self.role,
+            )
+            self.angles.append((0, x + s * 2.176, -0.618))
+            self.portal(0, False)
+            self.angles.pop()
+
+    def fenced_drive(self):
+        n, x, w = self.number, self.x, self.w
+        u = x + self.hand * w * 0.442
+        if n == "3":
+            # Low red close-boarded return along the forecourt.
+            for j in range(11):
+                a = u + 0.094 + 0.166 * j
+                h = self.surface(a, -2.951)
+                self.box(
+                    a, -2.951, h - 0.087, 0.162, 0.103, 0.977, (147, 69, 55), "paint"
+                )
+            h = self.surface(u, -3.386)
+            tube(self, u, -3.386, [(h - 0.181, 0.06), (h + 2.614, 0.041)], DARK, 12)
+            for depth, radius, c in (
+                (3.449, 0.273, (167, 46, 38)),
+                (3.452, 0.212, WHITE),
+            ):
+                self.poly(
+                    [
+                        (
+                            u + radius * math.cos(t),
+                            -depth,
+                            h + 2.513 + radius * math.sin(t),
+                        )
+                        for t in np.linspace(0, math.tau, 17)[:-1]
+                    ],
+                    c,
+                    "paint",
+                )
+            logo(self, "20", u, 3.468, h + 2.585, 0.268, 0.151, DARK, WHITE)
+        for j in range(14):
+            self.box(
+                u,
+                -0.104 - j * 0.225,
+                -0.251,
+                0.084,
+                0.215,
+                1.156,
+                (138, 61, 45),
+                "paint",
+            )
+        if n == "5":
+            for j in range(9):
+                self.box(
+                    u - 0.98 + j * 0.115,
+                    -3.148,
+                    -0.228,
+                    0.035,
+                    0.044,
+                    1.196,
+                    DARK,
+                )
+            self.box(u - 0.508, -3.148, 0.849, 1.011, 0.065, 0.069, DARK)
+
+    def corner_detail(self):
+        n, x = self.number, self.x
         if n == "58":
             self.box(x - 1.778, 4.575, 6.144, 1.659, 4.872, 2.037, SLATE, "tile")
             self.box(x - 1.779, 4.575, 8.134, 1.905, 5.054, 0.114, DARK)
@@ -446,7 +564,12 @@ class Weston(Northbrook):
         if k == "cottage":
             self.side(3.06)
             self.window_bay(x)
-            self.light(x, 0.044, 3.477, 1.531, 1.33, 2)
+            if n in ("27", "29"):
+                self.light(x, 0.044, 3.477, 1.041, 1.487, 1)
+            else:
+                self.light(x, 0.044, 3.477, 1.531, 1.33, 2)
+            if n == "10":
+                self.hedge(x - 0.174, -1.624, 2.421, 1.412)
             if s < 0:
                 self.flue(x + w * 0.391)
             if n == "4":
@@ -459,6 +582,60 @@ class Weston(Northbrook):
             return
         dx = x + s * w * 0.309
         cx = x - s * w * 0.157
+        if n in ("36", "38"):
+            # One pitched apron spans both porch lights and the glazed doors.
+            a = x - w * 0.491
+            b = x + w * 0.491
+            self.box(x, -0.352, -0.361, w * 0.949, 0.781, 3.032, self.wall, self.role)
+            self.angles.append((0, 0, -0.739))
+            self.portal(dx, False)
+            self.light(cx, 0.038, 0.779, 2.671, 1.496, 3)
+            self.angles.pop()
+            self.poly(
+                [
+                    (a, -1.083, 2.749),
+                    (b, -1.083, 2.749),
+                    (b, 0.019, 3.189),
+                    (a, 0.019, 3.189),
+                ],
+                SLATE,
+                "tile",
+            )
+            self.box(x, -1.018, 2.638, w * 0.983, 0.153, 0.133, WHITE)
+            self.light(cx, 0.049, 3.495, 1.331, 1.391)
+            self.light(dx, 0.041, 3.517, 0.818, 1.34)
+            return
+        if n == "28":
+            self.portal(dx, False)
+            self.light(cx, 0.066, 0.776, 2.471, 1.342, 3)
+            self.light(cx, 0.039, 3.518, 1.771, 1.392, 3)
+            for sign in (-1, 1):
+                for j in range(15):
+                    self.box(
+                        cx + sign * 1.222,
+                        -0.073,
+                        3.475 + j * 0.097,
+                        0.462,
+                        0.135,
+                        0.088,
+                        (97, 78, 67),
+                        "paint",
+                    )
+            self.box(cx, -0.059, 2.514, 2.708, 0.174, 0.518, IVORY, "paint")
+            for j in range(17):
+                for i in range(3):
+                    self.box(
+                        cx + (j - 8) * 0.148,
+                        -0.151,
+                        2.588 + 0.141 * i,
+                        0.078,
+                        0.031,
+                        0.069,
+                        ASH,
+                        "stone",
+                    )
+            self.box(x - w * 0.459, -1.783, -0.488, 0.187, 3.592, 1.142, IVORY, "paint")
+            return
         self.portal(dx, k in ("arch", "detached"))
         if k in ("arch", "detached") and n != "16":
             self.window_bay(cx)
@@ -533,7 +710,10 @@ class Weston(Northbrook):
             self.box(-0.087, 0.719, -0.416, 3.247, 0.412, 3.082, self.wall, "brick")
             for u in (-1.806, 1.308):
                 self.box(u, -0.731, -0.429, 0.223, 0.24, 3.097, self.wall, "brick")
-            self.box(-0.143, 0.78, 2.84, 1.031, 0.187, 2.071, COLOURS["red"], "paint")
+            self.box(-0.738, 0.611, 2.84, 1.134, 0.547, 2.177, WHITE, "paint")
+            self.box(-0.738, 0.296, 2.84, 1.022, 0.112, 2.112, (168, 36, 37), "paint")
+            self.box(-0.738, 0.216, 3.752, 0.324, 0.063, 0.084, ASH)
+            self.light(0.573, -0.791, 3.514, 1.043, 1.347)
             for j in range(16):
                 self.box(-1.864 + j * 0.224, -1.012, 2.8, 0.038, 0.037, 0.956, DARK)
             self.box(-0.143, -1.013, 3.711, 3.566, 0.062, 0.059, DARK)

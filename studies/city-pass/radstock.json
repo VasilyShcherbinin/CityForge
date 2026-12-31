@@ -1,0 +1,1324 @@
+{
+ "way/760501758": {
+  "title": "1 Radstock Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/e15e2cd3-367d-46bc-a320-675f8c00d794",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/87aa1657-f291-4883-b11a-c104396fa549",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 3, Radstock Road, Southampton SO19 2HN",
+  "sha256": "459f28b62a92da2244799847c61040b22b45d1126392c4ed49f78ce9796e3771",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/26b5bbefc/158406899/26b5bbefc54f256eb0db1ac1ff1248a0_max_476x317.jpeg",
+  "scope": "direct",
+  "face": "South",
+  "eye": [
+   978.361,
+   510.745,
+   20.507
+  ],
+  "target": [
+   980.48,
+   520.695,
+   22.064
+  ],
+  "fov": 74,
+  "observed": "Red left bay beneath a white gable, pale lintels, pointed arch and brick approach wall. EA survey spans 35 samples, median 25.87 m ODN.",
+  "change": "Build 5.27 m surveyed span with orange walls and gabled oriel with arch. Set roof peak at 27.41 m ODN.",
+  "unknown": "Oblique or partial view of adjacent property, unseen parts estimated. Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    977.86,
+    520.93
+   ],
+   "b": [
+    983.1,
+    520.46
+   ],
+   "number": "1",
+   "style": "gable",
+   "colour": "orange",
+   "door": 1,
+   "boundary": "wall",
+   "split": 12.95,
+   "eave": 25.25,
+   "ridge": 27.41,
+   "rear": 22.66,
+   "ground": 18.92,
+   "wall": [
+    -0.952,
+    2.72,
+    2.595
+   ]
+  }
+ },
+ "way/760501757": {
+  "title": "3 Radstock Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/e15e2cd3-367d-46bc-a320-675f8c00d794",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/87aa1657-f291-4883-b11a-c104396fa549",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 3, Radstock Road, Southampton SO19 2HN",
+  "sha256": "459f28b62a92da2244799847c61040b22b45d1126392c4ed49f78ce9796e3771",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/26b5bbefc/158406899/26b5bbefc54f256eb0db1ac1ff1248a0_max_476x317.jpeg",
+  "scope": "direct",
+  "face": "South",
+  "eye": [
+   983.619,
+   510.276,
+   20.867
+  ],
+  "target": [
+   985.72,
+   520.23,
+   22.314
+  ],
+  "fov": 74,
+  "observed": "Stone-faced right half with angled two-storey sash bay, high white pointed door arch and gravel drive. EA survey spans 25 samples, median 26.07 m ODN.",
+  "change": "Build 5.26 m surveyed span with buff walls and gabled oriel with arch. Set roof peak at 27.66 m ODN.",
+  "unknown": "Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    983.1,
+    520.46
+   ],
+   "b": [
+    988.34,
+    520.0
+   ],
+   "number": "3",
+   "style": "gable",
+   "colour": "buff",
+   "door": -1,
+   "boundary": "plain",
+   "split": 13.6,
+   "eave": 25.5,
+   "ridge": 27.66,
+   "rear": 26.27,
+   "ground": 19.17
+  }
+ },
+ "way/760501759": {
+  "title": "5 Radstock Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/87aa1657-f291-4883-b11a-c104396fa549",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/e15e2cd3-367d-46bc-a320-675f8c00d794",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 7, Radstock Road, Southampton SO19 2HN",
+  "sha256": "1f745bc7364fb8860005a383f32222930b260418eaae3d4061845e4590913680",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/2fd54fbfe/130309610/2fd54fbfe88505b99327cdcb28c62416_max_296x197.jpg",
+  "scope": "direct",
+  "face": "South",
+  "eye": [
+   990.314,
+   509.794,
+   21.277
+  ],
+  "target": [
+   992.43,
+   519.745,
+   22.674
+  ],
+  "fov": 74,
+  "observed": "Pale stone left partner with narrow upper over central white arch. Bright eaves, brick wall and sloping paved front. EA survey spans 25 samples, median 26.83 m ODN.",
+  "change": "Build 5.30 m surveyed span with pale walls and gabled oriel with arch. Set roof peak at 27.92 m ODN.",
+  "unknown": "Oblique or partial view of adjacent property, unseen parts estimated. Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    989.8,
+    519.98
+   ],
+   "b": [
+    995.06,
+    519.51
+   ],
+   "number": "5",
+   "style": "gable",
+   "colour": "pale",
+   "door": 1,
+   "boundary": "wall",
+   "split": 13.85,
+   "eave": 25.85,
+   "ridge": 27.92,
+   "rear": 26.78,
+   "ground": 19.53,
+   "wall": [
+    -0.956,
+    2.73,
+    2.595
+   ]
+  }
+ },
+ "way/760501760": {
+  "title": "7 Radstock Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/87aa1657-f291-4883-b11a-c104396fa549",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/412b4614-71fe-4392-99c3-4dce6a1141d6",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 7, Radstock Road, Southampton SO19 2HN",
+  "sha256": "1f745bc7364fb8860005a383f32222930b260418eaae3d4061845e4590913680",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/2fd54fbfe/130309610/2fd54fbfe88505b99327cdcb28c62416_max_296x197.jpg",
+  "scope": "direct",
+  "face": "South",
+  "eye": [
+   995.573,
+   509.326,
+   21.517
+  ],
+  "target": [
+   997.675,
+   519.28,
+   22.954
+  ],
+  "fov": 74,
+  "observed": "Red splayed bay under white gable with buff inset triangle. Rounded ornamental head, black arch and open drive. EA survey spans 25 samples, median 26.83 m ODN.",
+  "change": "Build 5.26 m surveyed span with orange walls and gabled oriel with arch. Set roof peak at 28.20 m ODN.",
+  "unknown": "Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    995.06,
+    519.51
+   ],
+   "b": [
+    1000.29,
+    519.05
+   ],
+   "number": "7",
+   "style": "gable",
+   "colour": "orange",
+   "door": -1,
+   "boundary": "plain",
+   "split": 13.85,
+   "eave": 26.13,
+   "ridge": 28.2,
+   "rear": 26.58,
+   "ground": 19.81
+  }
+ },
+ "way/760501761": {
+  "title": "9 Radstock Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/412b4614-71fe-4392-99c3-4dce6a1141d6",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/87aa1657-f291-4883-b11a-c104396fa549",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 9a, Radstock Road, Southampton SO19 2HN",
+  "sha256": "114fd3c18f28325684c8997fd24d88974b8427c5f9aaa535c390fac8c5a1a1d6",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/6eff2e8e3/14113978/6eff2e8e3a1539738313385757c3c48c_max_476x317.jpg",
+  "scope": "direct",
+  "face": "South",
+  "eye": [
+   1002.733,
+   508.785,
+   21.877
+  ],
+  "target": [
+   1004.83,
+   518.74,
+   23.314
+  ],
+  "fov": 74,
+  "observed": "Paired two-storey brick bays with white gables, narrow central upper lights and linked white lintels. Low brick piers. EA survey spans 25 samples, median 27.65 m ODN.",
+  "change": "Build 5.31 m surveyed span with red walls and gabled oriel with arch. Set roof peak at 28.61 m ODN.",
+  "unknown": "Sale image for flat 9A assigned by numbered row and flanking properties. Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1002.2,
+    518.97
+   ],
+   "b": [
+    1007.46,
+    518.51
+   ],
+   "number": "9",
+   "style": "gable",
+   "colour": "red",
+   "door": 1,
+   "boundary": "wall",
+   "split": 13.85,
+   "eave": 26.55,
+   "ridge": 28.61,
+   "rear": 27.27,
+   "ground": 20.17,
+   "wall": [
+    -0.956,
+    2.73,
+    2.595
+   ]
+  }
+ },
+ "way/760501762": {
+  "title": "11 Radstock Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/412b4614-71fe-4392-99c3-4dce6a1141d6",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/4c710333-0f27-47de-b2ae-e6a808532558",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 9a, Radstock Road, Southampton SO19 2HN",
+  "sha256": "114fd3c18f28325684c8997fd24d88974b8427c5f9aaa535c390fac8c5a1a1d6",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/6eff2e8e3/14113978/6eff2e8e3a1539738313385757c3c48c_max_476x317.jpg",
+  "scope": "direct",
+  "face": "South",
+  "eye": [
+   1007.973,
+   508.326,
+   22.147
+  ],
+  "target": [
+   1010.075,
+   518.28,
+   23.554
+  ],
+  "fov": 74,
+  "observed": "Right hand bay with tall upper lights and broad white verge above shrub-screened front. Side wall also visible from number 13. EA survey spans 28 samples, median 27.08 m ODN.",
+  "change": "Build 5.26 m surveyed span with red walls and gabled oriel with arch. Set roof peak at 28.85 m ODN.",
+  "unknown": "Oblique or partial view of adjacent property, unseen parts estimated. Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1007.46,
+    518.51
+   ],
+   "b": [
+    1012.69,
+    518.05
+   ],
+   "number": "11",
+   "style": "gable",
+   "colour": "red",
+   "door": -1,
+   "boundary": "hedge",
+   "split": 13.85,
+   "eave": 26.79,
+   "ridge": 28.85,
+   "rear": 24.81,
+   "ground": 20.41,
+   "wall": [
+    0.95,
+    2.714,
+    2.595
+   ]
+  }
+ },
+ "way/760501764": {
+  "title": "13 Radstock Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/4c710333-0f27-47de-b2ae-e6a808532558",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/412b4614-71fe-4392-99c3-4dce6a1141d6",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 13, Radstock Road, Southampton SO19 2HN",
+  "sha256": "ab252d3e7cb79f0f592af31e9d6ad480e10f4cf732240a69bb8538dfd9f002b2",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/32843ee81/153085937/32843ee814ec3dfddb8de2024ed033fd_max_296x197.jpeg",
+  "scope": "direct",
+  "face": "South",
+  "eye": [
+   1013.486,
+   508.701,
+   22.447
+  ],
+  "target": [
+   1017.455,
+   518.545,
+   23.894
+  ],
+  "fov": 74,
+  "observed": "Golden render, twin stacked pale trimmed bays with tiled hips, recessed side entry and white door. Open forecourt. EA survey spans 24 samples, median 27.91 m ODN.",
+  "change": "Build 5.70 m surveyed span with pale walls and stacked polygonal bay and side entry. Set roof peak at 29.11 m ODN.",
+  "unknown": "Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1015.41,
+    518.69
+   ],
+   "b": [
+    1019.5,
+    518.4
+   ],
+   "number": "13",
+   "style": "twin",
+   "colour": "pale",
+   "door": -1,
+   "boundary": "plain",
+   "split": 14.65,
+   "eave": 26.89,
+   "ridge": 29.11,
+   "rear": 24.31,
+   "ground": 20.75
+  }
+ },
+ "way/760501765": {
+  "title": "15 Radstock Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/4c710333-0f27-47de-b2ae-e6a808532558",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/412b4614-71fe-4392-99c3-4dce6a1141d6",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 13, Radstock Road, Southampton SO19 2HN",
+  "sha256": "ab252d3e7cb79f0f592af31e9d6ad480e10f4cf732240a69bb8538dfd9f002b2",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/32843ee81/153085937/32843ee814ec3dfddb8de2024ed033fd_max_296x197.jpeg",
+  "scope": "direct",
+  "face": "South",
+  "eye": [
+   1023.964,
+   507.903,
+   22.987
+  ],
+  "target": [
+   1021.525,
+   518.235,
+   24.174
+  ],
+  "fov": 74,
+  "observed": "White right bay of shared villa, red hip and narrow side lights, low brick divider. EA survey spans 22 samples, median 27.68 m ODN.",
+  "change": "Build 5.15 m surveyed span with white walls and stacked polygonal bay and side entry. Set roof peak at 29.39 m ODN.",
+  "unknown": "Oblique or partial view of adjacent property, unseen parts estimated. Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1019.5,
+    518.4
+   ],
+   "b": [
+    1023.55,
+    518.07
+   ],
+   "number": "15",
+   "style": "twin",
+   "colour": "white",
+   "door": 1,
+   "boundary": "wall",
+   "split": 14.65,
+   "eave": 27.17,
+   "ridge": 29.39,
+   "rear": 24.62,
+   "ground": 21.03,
+   "wall": [
+    -0.735,
+    2.101,
+    2.595
+   ]
+  }
+ },
+ "way/760501763": {
+  "title": "17 Radstock Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/4c710333-0f27-47de-b2ae-e6a808532558",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/412b4614-71fe-4392-99c3-4dce6a1141d6",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 13, Radstock Road, Southampton SO19 2HN",
+  "sha256": "ab252d3e7cb79f0f592af31e9d6ad480e10f4cf732240a69bb8538dfd9f002b2",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/32843ee81/153085937/32843ee814ec3dfddb8de2024ed033fd_max_296x197.jpeg",
+  "scope": "plan",
+  "face": "South",
+  "eye": [
+   1026.728,
+   506.714,
+   23.117
+  ],
+  "target": [
+   1028.775,
+   516.68,
+   24.624
+  ],
+  "fov": 74,
+  "observed": "High two-storey profile with narrow side recess and deep rear mass. Bay finish inferred. EA survey spans 25 samples, median 29.00 m ODN.",
+  "change": "Build 5.96 m surveyed span with pale walls and stacked polygonal bay and side entry. Set roof peak at 30.37 m ODN.",
+  "unknown": "Plot-specific frontage inferred from street comparator. Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1025.86,
+    516.92
+   ],
+   "b": [
+    1031.69,
+    516.44
+   ],
+   "number": "17",
+   "style": "twin",
+   "colour": "pale",
+   "door": -1,
+   "boundary": "plain",
+   "split": 13.9,
+   "eave": 28.01,
+   "ridge": 30.37,
+   "rear": 28.72,
+   "ground": 21.48
+  }
+ },
+ "way/760501766": {
+  "title": "19 Radstock Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/4c710333-0f27-47de-b2ae-e6a808532558",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/412b4614-71fe-4392-99c3-4dce6a1141d6",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 13, Radstock Road, Southampton SO19 2HN",
+  "sha256": "ab252d3e7cb79f0f592af31e9d6ad480e10f4cf732240a69bb8538dfd9f002b2",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/32843ee81/153085937/32843ee814ec3dfddb8de2024ed033fd_max_296x197.jpeg",
+  "scope": "plan",
+  "face": "South",
+  "eye": [
+   1032.458,
+   506.23,
+   23.437
+  ],
+  "target": [
+   1034.58,
+   516.18,
+   25.004
+  ],
+  "fov": 74,
+  "observed": "Paired front line but lower profile and falling rear section. Render and openings by comparison. EA survey spans 36 samples, median 28.09 m ODN.",
+  "change": "Build 5.81 m surveyed span with white walls and stacked polygonal bay and side entry. Set roof peak at 29.49 m ODN.",
+  "unknown": "Plot-specific frontage inferred from street comparator. Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1031.69,
+    516.44
+   ],
+   "b": [
+    1037.47,
+    515.92
+   ],
+   "number": "19",
+   "style": "twin",
+   "colour": "white",
+   "door": 1,
+   "boundary": "wall",
+   "split": 11.2,
+   "eave": 27.81,
+   "ridge": 29.49,
+   "rear": 26.64,
+   "ground": 21.86,
+   "wall": [
+    -1.05,
+    3.0,
+    2.595
+   ]
+  }
+ },
+ "way/760501767": {
+  "title": "23 Radstock Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/c7ddf60a-ed8a-4633-b055-6fee0a156130",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/412b4614-71fe-4392-99c3-4dce6a1141d6",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 23, Radstock Road, Southampton SO19 2HN",
+  "sha256": "3233fbecaefd4f2711bfc4473eede47c811864bc89a0db570fd83520dc326c55",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/7569590de/25284994/7569590debd6649086a39a8ecbe3b1d5_max_476x317.jpg",
+  "scope": "direct",
+  "face": "South",
+  "eye": [
+   1042.204,
+   508.275,
+   23.827
+  ],
+  "target": [
+   1044.265,
+   518.37,
+   25.234
+  ],
+  "fov": 74,
+  "observed": "Detached cream house with tile hip, flared lower white window and white posted porch, red plinth and gravel drive. EA survey spans 30 samples, median 28.79 m ODN.",
+  "change": "Build 6.81 m surveyed span with pale walls and hipped roof and front porch. Set roof peak at 30.01 m ODN.",
+  "unknown": "Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1040.88,
+    518.65
+   ],
+   "b": [
+    1047.65,
+    518.09
+   ],
+   "number": "23",
+   "style": "hip",
+   "colour": "pale",
+   "door": 1,
+   "boundary": "wall",
+   "split": 8.52,
+   "eave": 27.67,
+   "ridge": 30.01,
+   "rear": 26.26,
+   "ground": 22.09,
+   "wall": [
+    -1.23,
+    3.512,
+    2.595
+   ]
+  }
+ },
+ "way/760501775": {
+  "title": "25-27 Radstock Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/7810b26a-2d6d-48ff-b03b-10408c6a22dd",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/8902bddb-f861-4011-935e-142329de3c91",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, Flat 2, Laburnum Court, Radstock Road, Southampton SO19 2HP",
+  "sha256": "fd247671edbd9b3d2fab475444145f7d3727ebe3d58133380c406ca7f8f1e215",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/cc2d5b056/169696661/cc2d5b056b7742ccb97ebe9482f54481_max_296x197.jpeg",
+  "scope": "plan",
+  "face": "South",
+  "eye": [
+   1061.983,
+   500.07,
+   24.527
+  ],
+  "target": [
+   1064.465,
+   515.66,
+   27.147
+  ],
+  "fov": 84,
+  "observed": "T plan and three storeys indicated by survey. Recessed broad side wings and elevated front roof. Window heights by comparison. EA survey spans 200 samples, median 32.52 m ODN.",
+  "change": "Build 22.64 m surveyed span with red walls and three floors and stepped return windows. Set roof peak at 34.35 m ODN.",
+  "unknown": "Plot-specific frontage inferred from street comparator. Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1059.5,
+    516.06
+   ],
+   "b": [
+    1069.43,
+    515.26
+   ],
+   "number": "25-27",
+   "style": "block",
+   "colour": "red",
+   "door": 0,
+   "boundary": "hedge",
+   "split": 17.96,
+   "eave": 31.73,
+   "ridge": 34.35,
+   "rear": 32.49,
+   "ground": 22.98,
+   "wall": [
+    0.0,
+    5.15,
+    2.595
+   ]
+  }
+ },
+ "way/760501782": {
+  "title": "29A Radstock Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/40cfceeb-c2b5-44ad-9488-9e7601f74c65",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/c5925f47-fefd-428c-949c-effe94759dab",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 29a, Radstock Road, Southampton SO19 2HN",
+  "sha256": "b5a1abe68a22276bd98e326c260088d0e9924f7add3a6d5249a19a3ae5b883a2",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/8a331bbf7/12238880/8a331bbf759b0bc50a452cd600897021_max_296x197.jpg",
+  "scope": "direct",
+  "face": "South",
+  "eye": [
+   1074.048,
+   509.112,
+   24.927
+  ],
+  "target": [
+   1076.175,
+   519.061,
+   26.654
+  ],
+  "fov": 74,
+  "observed": "Small red brick terrace, paired brown timber doors under shared tiled rooflet, setback three-light side panels and open paving. EA survey spans 35 samples, median 30.25 m ODN.",
+  "change": "Build 3.78 m surveyed span with red walls and staggered door canopy and setback window. Set roof peak at 31.75 m ODN.",
+  "unknown": "Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1075.96,
+    519.08
+   ],
+   "b": [
+    1077.73,
+    518.92
+   ],
+   "number": "29A",
+   "style": "stepped",
+   "colour": "red",
+   "door": 1,
+   "boundary": "plain",
+   "split": 11.97,
+   "eave": 29.25,
+   "ridge": 31.75,
+   "rear": 29.43,
+   "ground": 23.51
+  }
+ },
+ "way/760501781": {
+  "title": "29B Radstock Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/c5925f47-fefd-428c-949c-effe94759dab",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/40cfceeb-c2b5-44ad-9488-9e7601f74c65",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 29b, Radstock Road, Southampton SO19 2HN",
+  "sha256": "e5ec5490bf4b4f46f07778fae2a28e7ba2d3b0ec8c9d890cb42b334dd89b9bc4",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/76e5c74be/119456171/76e5c74be2d644f8047793159ddf882e_max_296x197.jpg",
+  "scope": "direct",
+  "face": "South",
+  "eye": [
+   1077.351,
+   508.817,
+   24.967
+  ],
+  "target": [
+   1079.407,
+   518.78,
+   26.954
+  ],
+  "fov": 74,
+  "observed": "Black door on right under paired hood, pale casements on return, dark header, red pavers and tan side fence. EA survey spans 33 samples, median 30.75 m ODN.",
+  "change": "Build 3.89 m surveyed span with red walls and staggered door canopy and setback window. Set roof peak at 32.05 m ODN.",
+  "unknown": "Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1077.73,
+    518.92
+   ],
+   "b": [
+    1079.53,
+    518.77
+   ],
+   "number": "29B",
+   "style": "stepped",
+   "colour": "red",
+   "door": -1,
+   "boundary": "plain",
+   "split": 11.97,
+   "eave": 29.55,
+   "ridge": 32.05,
+   "rear": 29.95,
+   "ground": 23.81
+  }
+ },
+ "way/760501783": {
+  "title": "29C Radstock Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/c5925f47-fefd-428c-949c-effe94759dab",
+  "secondary": "https://www.ukpostcodecheck.com/address/172bf9b5/29c-radstock-road_southampton_so19-2hn",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 29b, Radstock Road, Southampton SO19 2HN",
+  "sha256": "e5ec5490bf4b4f46f07778fae2a28e7ba2d3b0ec8c9d890cb42b334dd89b9bc4",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/76e5c74be/119456171/76e5c74be2d644f8047793159ddf882e_max_296x197.jpg",
+  "scope": "direct",
+  "face": "South",
+  "eye": [
+   1081.077,
+   505.106,
+   25.147
+  ],
+  "target": [
+   1083.204,
+   515.055,
+   27.034
+  ],
+  "fov": 74,
+  "observed": "Projecting red right neighbour. Brown door with own canopy and dark upper frames above low timber fence. Far return hidden. EA survey spans 23 samples, median 30.82 m ODN.",
+  "change": "Build 6.40 m surveyed span with orange walls and staggered door canopy and setback window. Set roof peak at 32.10 m ODN.",
+  "unknown": "Oblique or partial view of adjacent property, unseen parts estimated. Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1081.27,
+    515.23
+   ],
+   "b": [
+    1083.04,
+    515.07
+   ],
+   "number": "29C",
+   "style": "stepped",
+   "colour": "orange",
+   "door": 1,
+   "boundary": "board",
+   "split": 11.97,
+   "eave": 29.75,
+   "ridge": 32.1,
+   "rear": 30.25,
+   "ground": 23.89,
+   "wall": [
+    1.764,
+    1.811,
+    2.595
+   ]
+  }
+ },
+ "way/760501785": {
+  "title": "Buriton Court, 31 Radstock Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/e0215528-3214-4e1a-8eb7-aa2ee41f516b",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/fca15a9e-a1a9-4d46-b978-f3b935e3a152",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, Flat 5, 31 Buriton Court, Radstock Road, Southampton SO19 2HN",
+  "sha256": "48f60d2a822fdd77a22cd98a259ebee0d29f402225cd13a050df2f7dc32b26dc",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/0c60a9733/24909590/0c60a9733b1f98865ab31841e6b17ebf_max_296x197.jpg",
+  "scope": "direct",
+  "face": "South",
+  "eye": [
+   1095.925,
+   495.85,
+   25.677
+  ],
+  "target": [
+   1098.355,
+   511.51,
+   28.337
+  ],
+  "fov": 84,
+  "observed": "Buriton Court. Ochre walls with red quoins and band course, central projecting gable, paired brown framed windows and hedge on brick plinth. EA survey spans 111 samples, median 30.91 m ODN.",
+  "change": "Build 19.57 m surveyed span with buff walls and central projecting gable with corner stones. Set roof peak at 31.99 m ODN.",
+  "unknown": "Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1088.6,
+    512.26
+   ],
+   "b": [
+    1108.11,
+    510.76
+   ],
+   "number": "31",
+   "style": "buriton",
+   "colour": "buff",
+   "door": 1,
+   "boundary": "hedge",
+   "split": 10.35,
+   "eave": 29.96,
+   "ridge": 31.99,
+   "rear": 30.73,
+   "ground": 24.17,
+   "wall": [
+    -3.542,
+    10.116,
+    2.595
+   ]
+  }
+ },
+ "way/761569146": {
+  "title": "14 Radstock Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/27477db7-67eb-4852-8a24-78a5d9c46c3a",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/6a387f4d-62d9-4191-b735-6d68514d8c0d",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, Flat 3, 14, Radstock Road, Southampton SO19 2HP",
+  "sha256": "6cfa53accc6270e3f910f285bac25579dfb1c775e755d697bd11cbe46e44f307",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/1d9261bc7/165587234/1d9261bc7598301425f8a6d0aabd5514_max_476x317.jpeg",
+  "scope": "direct",
+  "face": "North",
+  "eye": [
+   1057.938,
+   506.666,
+   24.397
+  ],
+  "target": [
+   1055.605,
+   492.265,
+   27.017
+  ],
+  "fov": 84,
+  "observed": "Deep yellow-grey brick villa and attached red side wing. White full-height pilasters, paired bands, tall sash windows and fanlight above recessed doorway. EA survey spans 130 samples, median 29.73 m ODN.",
+  "change": "Build 15.04 m surveyed span with buff walls and two levels of capitalled pilasters. Set roof peak at 31.18 m ODN.",
+  "unknown": "Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1061.78,
+    491.79
+   ],
+   "b": [
+    1049.43,
+    492.74
+   ],
+   "number": "14",
+   "style": "pilaster",
+   "colour": "buff",
+   "door": 1,
+   "boundary": "board",
+   "split": 10.87,
+   "eave": 29.39,
+   "ridge": 31.18,
+   "rear": 30.03,
+   "ground": 22.85,
+   "wall": [
+    -2.242,
+    6.404,
+    2.595
+   ]
+  }
+ },
+ "way/761569147": {
+  "title": "16 Radstock Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/6a387f4d-62d9-4191-b735-6d68514d8c0d",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/412b4614-71fe-4392-99c3-4dce6a1141d6",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 22, Radstock Road, Southampton SO19 2HP",
+  "sha256": "b1415dc630fa2af742838da00f10aa09ba807dea487bebc85528d9037c1b4f7a",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/030ef866c/123912149/030ef866ce81eaa0fe385439a5f7d8ad_max_296x197.jpg",
+  "scope": "plan",
+  "face": "North",
+  "eye": [
+   1072.065,
+   500.5,
+   24.797
+  ],
+  "target": [
+   1070.615,
+   490.43,
+   26.624
+  ],
+  "fov": 74,
+  "observed": "Narrow detached front with unusually tall roof and long asymmetric return. Opening arrangement from nearby comparison. EA survey spans 30 samples, median 31.52 m ODN.",
+  "change": "Build 6.20 m surveyed span with buff walls and paired upper sashes and shallow bay. Set roof peak at 32.35 m ODN.",
+  "unknown": "Plot-specific frontage inferred from street comparator. Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1073.71,
+    490.36
+   ],
+   "b": [
+    1067.52,
+    490.5
+   ],
+   "number": "16",
+   "style": "bay",
+   "colour": "buff",
+   "door": -1,
+   "boundary": "plain",
+   "split": 16.93,
+   "eave": 30.46,
+   "ridge": 32.35,
+   "rear": 31.09,
+   "ground": 23.48
+  }
+ },
+ "way/761569148": {
+  "title": "18 Radstock Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/6a387f4d-62d9-4191-b735-6d68514d8c0d",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/412b4614-71fe-4392-99c3-4dce6a1141d6",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 22, Radstock Road, Southampton SO19 2HP",
+  "sha256": "b1415dc630fa2af742838da00f10aa09ba807dea487bebc85528d9037c1b4f7a",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/030ef866c/123912149/030ef866ce81eaa0fe385439a5f7d8ad_max_296x197.jpg",
+  "scope": "plan",
+  "face": "North",
+  "eye": [
+   1080.837,
+   500.751,
+   25.097
+  ],
+  "target": [
+   1078.675,
+   490.81,
+   26.814
+  ],
+  "fov": 74,
+  "observed": "East-facing return behind paired house, high centre ridge. Stone and bay details borrowed from number 22. EA survey spans 24 samples, median 30.88 m ODN.",
+  "change": "Build 5.72 m surveyed span with buff walls and paired upper sashes and shallow bay. Set roof peak at 32.24 m ODN.",
+  "unknown": "Plot-specific frontage inferred from street comparator. Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1081.44,
+    490.55
+   ],
+   "b": [
+    1075.91,
+    491.07
+   ],
+   "number": "18",
+   "style": "bay",
+   "colour": "buff",
+   "door": -1,
+   "boundary": "plain",
+   "split": 16.82,
+   "eave": 30.15,
+   "ridge": 32.24,
+   "rear": 29.61,
+   "ground": 23.67
+  }
+ },
+ "way/761569149": {
+  "title": "20 Radstock Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/6a387f4d-62d9-4191-b735-6d68514d8c0d",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/412b4614-71fe-4392-99c3-4dce6a1141d6",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 22, Radstock Road, Southampton SO19 2HP",
+  "sha256": "b1415dc630fa2af742838da00f10aa09ba807dea487bebc85528d9037c1b4f7a",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/030ef866c/123912149/030ef866ce81eaa0fe385439a5f7d8ad_max_296x197.jpg",
+  "scope": "plan",
+  "face": "North",
+  "eye": [
+   1086.281,
+   500.276,
+   25.257
+  ],
+  "target": [
+   1084.21,
+   490.315,
+   26.884
+  ],
+  "fov": 74,
+  "observed": "Western return of paired mass with lower last section. Pale bay and trim borrowed from comparison. EA survey spans 22 samples, median 30.74 m ODN.",
+  "change": "Build 5.57 m surveyed span with buff walls and paired upper sashes and shallow bay. Set roof peak at 32.31 m ODN.",
+  "unknown": "Plot-specific frontage inferred from street comparator. Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1086.98,
+    490.08
+   ],
+   "b": [
+    1081.44,
+    490.55
+   ],
+   "number": "20",
+   "style": "bay",
+   "colour": "buff",
+   "door": 1,
+   "boundary": "plain",
+   "split": 16.82,
+   "eave": 30.22,
+   "ridge": 32.31,
+   "rear": 27.87,
+   "ground": 23.74
+  }
+ },
+ "way/761569150": {
+  "title": "22,22a Radstock Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/6a387f4d-62d9-4191-b735-6d68514d8c0d",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/163a3754-b7a8-4180-87b3-643c3e495107",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 22, Radstock Road, Southampton SO19 2HP",
+  "sha256": "b1415dc630fa2af742838da00f10aa09ba807dea487bebc85528d9037c1b4f7a",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/030ef866c/123912149/030ef866ce81eaa0fe385439a5f7d8ad_max_296x197.jpg",
+  "scope": "direct",
+  "face": "North",
+  "eye": [
+   1094.334,
+   499.611,
+   25.417
+  ],
+  "target": [
+   1092.17,
+   489.67,
+   27.034
+  ],
+  "fov": 74,
+  "observed": "Rough pale front, two narrow upper sashes above pale broad bay, white side-set door under matching hood and low garden gate at right. EA survey spans 22 samples, median 31.39 m ODN.",
+  "change": "Build 5.72 m surveyed span with buff walls and paired upper sashes and shallow bay. Set roof peak at 32.61 m ODN.",
+  "unknown": "Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1094.93,
+    489.41
+   ],
+   "b": [
+    1089.41,
+    489.93
+   ],
+   "number": "22,22a",
+   "style": "bay",
+   "colour": "buff",
+   "door": -1,
+   "boundary": "plain",
+   "split": 16.28,
+   "eave": 30.43,
+   "ridge": 32.61,
+   "rear": 29.46,
+   "ground": 23.89
+  }
+ },
+ "way/761569151": {
+  "title": "24,24a Radstock Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/b7ba8864-2e1d-42ea-96a1-213bbce97fab",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/163a3754-b7a8-4180-87b3-643c3e495107",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 24a, Radstock Road, Southampton SO19 2HP",
+  "sha256": "1de1e2c09a7eb426c35a82a3b3293c04294cf3a794b84804fd8df5ac2177e744",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/efb2646a5/39013002/efb2646a5c2f9853c81437fd1ad02ebd_max_296x197.jpg",
+  "scope": "direct",
+  "face": "North",
+  "eye": [
+   1099.999,
+   497.671,
+   25.547
+  ],
+  "target": [
+   1098.03,
+   487.69,
+   27.114
+  ],
+  "fov": 74,
+  "observed": "Modest lower brick house to left with shallow hip roof and asymmetric pairs of white casements at both levels, side access. EA survey spans 29 samples, median 30.61 m ODN.",
+  "change": "Build 6.59 m surveyed span with red walls and asymmetric white two- and three-light frames. Set roof peak at 31.66 m ODN.",
+  "unknown": "Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1101.25,
+    487.45
+   ],
+   "b": [
+    1094.81,
+    487.93
+   ],
+   "number": "24,24a",
+   "style": "simple",
+   "colour": "red",
+   "door": 0,
+   "boundary": "plain",
+   "split": 13.7,
+   "eave": 29.74,
+   "ridge": 31.66,
+   "rear": 30.15,
+   "ground": 23.97
+  }
+ },
+ "way/761505708": {
+  "title": "Robere House, courtyard wing, Radstock Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/508d6916-8026-4327-9543-a8c081030a22",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/e6b9a5a5-528d-417b-8668-a4b91323cca3",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, Flat 22, Robere House, Radstock Road, Southampton SO19 2QW",
+  "sha256": "5b33b63addf927474ef7ba43eea0857b70604a35837a3ae8f87aa336a2bb31e7",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/420274b9f/139848047/420274b9fe5276e9fecedeeabf327cd2_max_296x197.jpg",
+  "scope": "direct",
+  "face": "West",
+  "eye": [
+   968.198,
+   488.755,
+   20.747
+  ],
+  "target": [
+   978.375,
+   481.975,
+   24.137
+  ],
+  "fov": 84,
+  "observed": "Robere House. Three entries along long block, three storeys, horizontal white-framed lights, brown end panels, low steps and clipped shrubs. EA survey spans 188 samples, median 29.80 m ODN.",
+  "change": "Build 33.22 m surveyed span with red walls and stair cores and dark spandrels. Set roof peak at 30.87 m ODN.",
+  "unknown": "Block assignment inferred from road, orientation, entrance count and neighbouring garages. Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    979.91,
+    498.51
+   ],
+   "b": [
+    976.84,
+    465.44
+   ],
+   "number": "C2407",
+   "style": "robere",
+   "colour": "red",
+   "door": 1,
+   "boundary": "hedge",
+   "split": 9.35,
+   "eave": 28.94,
+   "ridge": 30.87,
+   "rear": 29.19,
+   "ground": 19.97,
+   "wall": [
+    -6.011,
+    17.171,
+    2.595
+   ]
+  }
+ },
+ "way/761569145": {
+  "title": "Buttercup House, 12 Radstock Road",
+  "url": "https://housingcare.org/housing-care/facility-info-132104-buttercup-house-woolston-england",
+  "secondary": "https://www.nhs.uk/services/care-provider/buttercup-house-care-home/1-447273783",
+  "era": "Historical care home view",
+  "credit": "HousingCare, Buttercup House",
+  "sha256": "95def755d4b20691841e52debfa5c6055aef3b875feadf565335e354951b6a52",
+  "image_url": "https://housingcare.org/downloads/facilities/photos/132104.jpg",
+  "scope": "direct",
+  "face": "North",
+  "eye": [
+   1042.83,
+   509.028,
+   23.797
+  ],
+  "target": [
+   1040.393,
+   493.497,
+   26.737
+  ],
+  "fov": 84,
+  "observed": "Rendered pediments on old left block. Yellow right wing with rectangular nameboard, two light sizes, glazed link, white post canopy and black access rails. EA survey spans 257 samples, median 29.46 m ODN.",
+  "change": "Build 17.65 m surveyed span with buff walls and glazed entrance link, porch and nameplate. Set roof peak at 31.15 m ODN.",
+  "unknown": "View shows earlier appearance. Sign uses current care home name. Left wing inferred from adjoining building. Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1039.2,
+    493.59
+   ],
+   "b": [
+    1031.89,
+    494.16
+   ],
+   "number": "C2414",
+   "style": "butter",
+   "colour": "buff",
+   "door": 0,
+   "boundary": "rail",
+   "split": 11.7,
+   "eave": 28.64,
+   "ridge": 31.15,
+   "rear": 29.1,
+   "ground": 22.57,
+   "wall": [
+    -1.401,
+    3.231,
+    2.595
+   ]
+  }
+ },
+ "way/761505709": {
+  "title": "Robere House, street wing, Radstock Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/6f484bd3-9e1c-4949-8a73-0b85204aab5c",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/6469c3cf-94ec-4300-b99e-470a909fe7c8",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, Flat 7, Robere House, Radstock Road, Southampton SO19 2QW",
+  "sha256": "14131715c4f179aab534fa7345e30e46b0a14823ad0ab339366e5d9c7d41440c",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/9320551b6/165128975/9320551b6395080e881c0bab404c347e_max_296x197.jpeg",
+  "scope": "direct",
+  "face": "North",
+  "eye": [
+   1011.193,
+   512.129,
+   22.167
+  ],
+  "target": [
+   1014.305,
+   496.075,
+   25.647
+  ],
+  "fov": 84,
+  "observed": "Robere House road block, two stair cores behind lawns. Red double doors, short black caps, dark end spandrels and low broken-top brick walls. EA survey spans 126 samples, median 31.04 m ODN.",
+  "change": "Build 22.41 m surveyed span with red walls and stair cores and dark spandrels. Set roof peak at 31.98 m ODN.",
+  "unknown": "Block assignment inferred from road, orientation, entrance count and neighbouring garages. Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1025.48,
+    495.3
+   ],
+   "b": [
+    1003.13,
+    496.85
+   ],
+   "number": "C2435",
+   "style": "robere",
+   "colour": "red",
+   "door": 1,
+   "boundary": "wall",
+   "split": 9.51,
+   "eave": 30.31,
+   "ridge": 31.98,
+   "rear": 30.75,
+   "ground": 21.48,
+   "wall": [
+    -4.055,
+    11.583,
+    2.595
+   ]
+  }
+ },
+ "way/761569155": {
+  "title": "Eastern apartment block, Radstock Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/163a3754-b7a8-4180-87b3-643c3e495107",
+  "secondary": "https://www.bricksandlogic.co.uk/place/postcode/so19-2hr",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 24, Radstock Road, Southampton SO19 2HP",
+  "sha256": "ad641169ea5383433622ed58fef135111327ebbc4817ac2aecf41a2caa95a2b8",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/184fcef5e/27222653/184fcef5e972a86a0a3e4a0008e219ac_max_296x197.jpg",
+  "scope": "plan",
+  "face": "North",
+  "eye": [
+   1153.429,
+   508.346,
+   26.457
+  ],
+  "target": [
+   1151.87,
+   489.17,
+   28.697
+  ],
+  "fov": 84,
+  "observed": "Long two-storey apartment plan by the eastern map limit, shallow central ridge. Stair spacing and casements based on scale and nearby flats. EA survey spans 167 samples, median 30.75 m ODN.",
+  "change": "Build 36.45 m surveyed span with red walls and six grouped bays in a shallow two-storey range. Set roof peak at 31.34 m ODN.",
+  "unknown": "Plot-specific frontage inferred from street comparator. Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1170.09,
+    488.85
+   ],
+   "b": [
+    1133.65,
+    489.49
+   ],
+   "number": "C2419",
+   "style": "lowrise",
+   "colour": "red",
+   "door": 1,
+   "boundary": "hedge",
+   "split": 8.2,
+   "eave": 30.02,
+   "ridge": 31.34,
+   "rear": 30.41,
+   "ground": 24.53,
+   "wall": [
+    -6.597,
+    18.842,
+    2.595
+   ]
+  }
+ },
+ "way/761306130": {
+  "title": "Laburnum Court, Radstock Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/7810b26a-2d6d-48ff-b03b-10408c6a22dd",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/25455cb2-ca29-4fbe-8394-b0379edf2b63",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, Flat 2, Laburnum Court, Radstock Road, Southampton SO19 2HP",
+  "sha256": "fd247671edbd9b3d2fab475444145f7d3727ebe3d58133380c406ca7f8f1e215",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/cc2d5b056/169696661/cc2d5b056b7742ccb97ebe9482f54481_max_296x197.jpeg",
+  "scope": "direct",
+  "face": "North",
+  "eye": [
+   955.599,
+   515.858,
+   19.097
+  ],
+  "target": [
+   953.36,
+   500.17,
+   21.827
+  ],
+  "fov": 84,
+  "observed": "Laburnum Court. Pale brick stair between two banks of dark brick and paired strip windows. Flat entrance hood, central path and shaped low wall. EA survey spans 169 samples, median 27.04 m ODN.",
+  "change": "Build 19.23 m surveyed span with red walls and pale core and lateral strip glazing. Set roof peak at 28.42 m ODN.",
+  "unknown": "Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    962.95,
+    499.55
+   ],
+   "b": [
+    943.77,
+    500.79
+   ],
+   "number": "C2438",
+   "style": "laburnum",
+   "colour": "red",
+   "door": 1,
+   "boundary": "wall",
+   "split": 13.6,
+   "eave": 26.17,
+   "ridge": 28.42,
+   "rear": 27.27,
+   "ground": 17.66,
+   "wall": [
+    -4.745,
+    7.132,
+    2.595
+   ]
+  }
+ }
+}

@@ -72,6 +72,8 @@ class Home(House):
         self.base = max(-0.36, min(0.54, self.surface(0, -0.616) + 0.128))
         if n <= 9:
             self.base = 14.76 - self.z
+        elif "landing" in s:
+            self.base = s["landing"] - self.z
 
     def approach(self, dx):
         b = self.box
@@ -146,8 +148,25 @@ class Home(House):
         trim = (127, 75, 57) if self.role == "paint" else self.wall
         dx = side * (w / 2 - 0.961)
         x = -side * (w / 2 - 1.019)
-        self.light(x, 0.064, z + 0.894, 1.199, 1.106)
-        b(x, -0.073, z + 2.112, 1.475, 0.12, 0.173, trim, "brick")
+        if n == 25:
+            # Blue end wing reaches into the front garden beside the porch.
+            b(x, -1.279, z - 0.721, 1.924, 2.638, 3.087, self.wall, "paint")
+            self.light(x, 2.641, z + 0.935, 0.795, 1.079)
+            for j in range(12):
+                b(
+                    x,
+                    -2.645 + j * 0.231,
+                    z + 2.285 + j * 0.083,
+                    2.021,
+                    0.252,
+                    0.109,
+                    TILES,
+                    "tile",
+                )
+            b(x, -2.757, z + 2.217, 2.026, 0.112, 0.116, IVORY)
+        else:
+            self.light(x, 0.064, z + 0.894, 1.199, 1.106)
+            b(x, -0.073, z + 2.112, 1.475, 0.12, 0.173, trim, "brick")
         self.light(x, 0.056, z + 3.422, 0.589, 1.126, 1)
         self.light(dx, 0.069, z + 3.416, 1.207, 1.138)
         deep = 0.619 if n in (11, 12, 30, 31) else 0.083
@@ -161,7 +180,7 @@ class Home(House):
         b(dx + side * 0.331, -deep - 0.158, z + 0.961, 0.062, 0.048, 0.123, BRASS)
         # Half of the common tiled hood above the pair of entrance doors.
         cx = side * (w / 2 - 0.841)
-        if n in (10, 25, 29, 36, 39, 40, 1):
+        if n in (10, 29, 36, 39, 40, 1):
             cx = dx
         for j in range(6):
             b(

@@ -4,6 +4,7 @@ import csv
 import json
 import sys
 from collections import Counter
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 import numpy as np
@@ -40,6 +41,7 @@ def roofs(folder, root=OUT):
     rows = {r["id"]: r for r in report["extension"]}
     scene = trimesh.load_scene(rc.SOURCE / "model.glb", process=False)
     mesh = read(folder / "geometry.json")
+    outlines = rc.footprints(mesh, report["origin_bng"])
     tri = np.load(folder / "geometry.npy")
     with np.load(rc.STUDY / rc.DTM) as f, np.load(rc.STUDY / rc.PROFILE) as g:
         terrain, heights = f["cm"], g["heights"]
@@ -48,7 +50,7 @@ def roofs(folder, root=OUT):
         if key not in mesh:
             continue
         a = mesh[key]
-        site, margin = rc.inset(rc.footprint(key, report["origin_bng"]))
+        site, margin = rc.inset(outlines[key])
         xy, obs, _ = rc.samples(site, heights, terrain)
         orig = rc.indexed(scene, rows[key])
         new = tri[a["start"] : a["end"]].astype(float)
@@ -145,8 +147,7 @@ def packages(level, folder, saved):
 
 
 def captures(level, root=OUT, base=BASE, minimum=285):
-    views = []
-    for spec in read(root / "poses.json"):
+    def inspect_pair(spec):
         name = spec["name"]
         view = {"name": name}
         for stage, rev in [("before", base), ("after", level)]:
@@ -159,7 +160,11 @@ def captures(level, root=OUT, base=BASE, minimum=285):
                     raise ValueError(path)
             view[stage] = path.relative_to(root).as_posix()
             view[stage + "_hash"] = digest(path)
-        views.append(view)
+        return view
+
+    # Each worker owns its PIL images. Preserve pose order and propagate errors.
+    with ThreadPoolExecutor(max_workers=6) as pool:
+        views = list(pool.map(inspect_pair, read(root / "poses.json")))
     if len(views) != len({row["name"] for row in views}) or len(views) < minimum:
         raise ValueError("Camera list")
     return views

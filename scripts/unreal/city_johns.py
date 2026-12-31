@@ -64,6 +64,8 @@ class Johns(Northbrook):
                 self.frame = DARK
             if n == "24":
                 self.frame = (157, 172, 143)
+            if n in ("25", "41"):
+                self.door = {"25": (164, 193, 199), "41": (167, 201, 184)}[n]
             return
         self.cut = self.depth
         self.peak = self.cut / 2
@@ -81,9 +83,59 @@ class Johns(Northbrook):
         if w < 4:
             dx = self.x + s * 0.892
             x = self.x - s * 0.746
-        self.portal(
-            dx, k in ("bay", "plain", "bow") or n in ("1", "3a", "6", "43", "47", "51")
-        )
+        if n == "2c,2d":
+            x = self.x - 0.213
+            # Narrow hall light under the hood immediately beside 2b.
+            # The neighbouring entrance is concealed by a shrub.
+            self.light(dx, 0.046, 1.021, 0.829, 0.911)
+            self.portal(self.x - w * 0.346, False)
+            for j in range(6):
+                xh = self.x - w * 0.411 + j * 0.423
+                h = self.surface(xh, -1.349)
+                tube(
+                    self,
+                    xh,
+                    -1.349,
+                    [
+                        (h - 0.138, 0.167),
+                        (h + 1.417, 0.638),
+                        (h + 2.163 + math.sin(j) * 0.252, 0.265),
+                    ],
+                    (72 + 4 * j, 94 + 2 * j, 59),
+                    8,
+                    "paint",
+                )
+        else:
+            self.portal(
+                dx,
+                k in ("bay", "plain", "bow") or n in ("1", "3a", "6", "43", "47", "51"),
+            )
+        if n == "47":
+            # The yellow repair runs up the outer jamb of the brick arch.
+            self.box(
+                dx + 0.729,
+                -0.116,
+                z - 0.181,
+                0.148,
+                0.113,
+                2.265,
+                (192, 155, 87),
+                "brick",
+            )
+            for a, b in pairwise(np.linspace(0, math.pi * 0.533, 14)):
+                self.poly(
+                    [
+                        (dx + r * math.cos(t), -0.176, z + 1.984 + r * math.sin(t))
+                        for t, r in ((a, 0.697), (a, 0.781), (b, 0.781), (b, 0.697))
+                    ],
+                    (193, 161, 105),
+                    "brick",
+                )
+        if n == "45a":
+            self.box(dx - 0.874, -0.143, z + 2.153, 0.064, 0.319, 0.067, DARK)
+            self.box(dx - 0.874, -0.247, z + 1.868, 0.204, 0.188, 0.316, IVORY)
+            self.box(dx - 0.874, -0.247, z + 1.838, 0.236, 0.204, 0.063, DARK)
+            self.box(dx - 0.874, -0.247, z + 2.15, 0.261, 0.218, 0.062, DARK)
         if k == "bow":
             self.bow(x)
         elif k == "bay":
@@ -128,7 +180,11 @@ class Johns(Northbrook):
             if k == "flat":
                 self.lintel(dx, z + 2.018, 1.285)
             else:
-                self.canopy(dx, 1.697, z + 2.324)
+                self.canopy(
+                    dx - s * 0.141 if k == "modern" else dx,
+                    2.018 if k == "modern" else 1.697,
+                    z + 2.324,
+                )
         if n == "28":
             self.pointed(x, 0, self.eave - 0.188, 2.485, 0.338)
         if k == "modern":
@@ -249,6 +305,29 @@ class Johns(Northbrook):
             self.box(t, y, base - 0.071, 0.254, 0.296, 1.026, colour, "brick")
             self.box(t, y, base + 0.912, 0.317, 0.361, 0.105, STONE)
         if n in ("25", "27"):
+            centre = self.x + self.hand * (self.w / 2 - 0.892)
+            for i in range(9):
+                self.box(
+                    centre + (i - 4) * 0.112,
+                    y,
+                    base - 0.064,
+                    0.103,
+                    0.091,
+                    0.876,
+                    (101, 73, 59),
+                    "paint",
+                )
+            for h in (0.14, 0.669):
+                self.box(
+                    centre,
+                    y - 0.06,
+                    base + h,
+                    1.041,
+                    0.052,
+                    0.097,
+                    (91, 67, 54),
+                    "paint",
+                )
             for i in range(9):
                 self.box(
                     x + (i - 4) * 0.243,
@@ -261,7 +340,22 @@ class Johns(Northbrook):
                     "brick",
                 )
             self.box(x, y, base + 0.737, w, 0.216, 0.092, HEATH, "brick")
-        if n in ("29", "35", "45a", "47", "51"):
+        if n == "29":
+            # Horizontal rails and slanted, weathered timber boards.
+            for h in (0.598, 0.997):
+                self.box(x, y, base + h, w, 0.063, 0.087, (109, 92, 77), "paint")
+            for u in np.linspace(x - w * 0.406, x + w * 0.406, 12):
+                self.poly(
+                    [
+                        (u - 0.14, y - 0.069, base + 0.54),
+                        (u - 0.049, y - 0.069, base + 0.54),
+                        (u + 0.14, y - 0.069, base + 1.136),
+                        (u + 0.049, y - 0.069, base + 1.136),
+                    ],
+                    (106, 98, 79),
+                    "paint",
+                )
+        if n in ("35", "45a", "47", "51"):
             for u in np.linspace(x - w * 0.424, x + w * 0.424, 12):
                 self.box(u, y, base + 0.579, 0.034, 0.037, 0.642, DARK)
             self.box(x, y, base + 1.118, w, 0.047, 0.046, DARK)
