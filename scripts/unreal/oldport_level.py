@@ -141,6 +141,13 @@ def build():
             c.set_cast_shadow(role not in ("lamp", "pane", "jade"))
         c.set_material(0, mat)
         changes[label] = info(c)
+    if study == "CityPass":
+        for label, original in read(src / "retired.json").items():
+            actor = actors[label]
+            if label in changes or info(actor.static_mesh_component) != original:
+                raise ValueError(("Unexpected retired mesh", label))
+            if not street.actors.destroy_actor(actor):
+                raise RuntimeError(("Cannot retire empty batch", label))
     street.actors.select_nothing()
     if not street.level.save_current_level():
         raise RuntimeError(level)
@@ -153,6 +160,8 @@ def build():
     dest.mkdir(exist_ok=True)
     (dest / "expected.json").write_text(json.dumps(changes, indent=2))
     shutil.copyfile(src / "manifest.json", dest / "manifest.json")
+    if study == "CityPass":
+        shutil.copyfile(src / "retired.json", dest / "retired.json")
     for filename in ("geometry.json", "geometry.npy", "site.json"):
         shutil.copyfile(src / filename, dest / filename)
     ue.log(study + " saved " + level)

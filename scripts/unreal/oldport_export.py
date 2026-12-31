@@ -139,7 +139,8 @@ def retain(
     v = np.concatenate(list(parts.values()))
     target = face_keys(v)
     hits = Counter()
-    for actor, (name, _, count) in read(parent / "surfaces.json").items():
+    retired = {}
+    for actor, (name, material, count) in read(parent / "surfaces.json").items():
         revised = (
             ("SM_OM_", "SM_OT_", "SM_OW_", "SM_OCX_", "SM_OP_", "SM_CF_Survey_")
             if previous
@@ -179,6 +180,13 @@ def retain(
         hits.update(face_keys(xyz[found]))
         mask = np.zeros(len(xyz), bool)
         mask[found] = True
+        if remove_details and mask.all():
+            # A whole batch may belong to the replacement set. Record it
+            # only after checking both counts and the global face multiset.
+            if len(found) != len(xyz) or len(xyz) != count:
+                raise ValueError(("Unexpected complete batch", actor, len(xyz), count))
+            retired[actor] = [name, material, count]
+            continue
         dest = saved / (prefix + "_" + actor + ".fbx")
         rec = retain_faces(dest, actor, path, item, raw, xyz, mask)
         yield dict(rec, parent_count=count)
@@ -196,6 +204,8 @@ def retain(
                 sum((hits - target).values()),
             )
         )
+    if remove_details:
+        (saved / "retired.json").write_text(json.dumps(retired, indent=2))
 
 
 def prepare(saved=OUT):

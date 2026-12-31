@@ -70,15 +70,27 @@ def settings(level):
     raise ValueError(level)
 
 
+def verify_surfaces(parent, changes, retired, reopened):
+    expected = dict(parent)
+    for label, original in retired.items():
+        if label in changes or label not in parent or expected.pop(label) != original:
+            raise ValueError(("Unexpected retired mesh", label))
+    if expected | changes != reopened:
+        raise ValueError("Mesh or material")
+
+
 def inventory(level):
     key, root, _, base, *_ = settings(level)
     west = key != "OldPort"
     folder = root / level
     parent = root / base
-    if read(parent / "surfaces.json") | read(folder / "expected.json") != read(
-        folder / "surfaces.json"
-    ):
-        raise ValueError("Mesh or material")
+    retired = folder / "retired.json"
+    verify_surfaces(
+        read(parent / "surfaces.json"),
+        read(folder / "expected.json"),
+        read(retired) if key == "CityPass" and retired.exists() else {},
+        read(folder / "surfaces.json"),
+    )
     if read(parent / "sky.json") != read(folder / "sky.json"):
         raise ValueError("Sky")
     trees = read(parent / "trees.json")

@@ -18,6 +18,27 @@ def modules(monkeypatch):
     return citypass_views, oldport_review
 
 
+def test_fully_replaced_surface_disappears_only_in_child(modules):
+    _, op = modules
+    old = ["SM_CF_Trim_10", "TrimStone", 3336]
+    parent = {"trim": old, "roof": ["slate", "Slate", 512]}
+    new = {"bay": ["new", "Brick", 76]}
+    reopened = {"roof": parent["roof"], **new}
+    op.verify_surfaces(parent, new, {"trim": old}, reopened)
+    assert parent["trim"] == old
+    for retired, actual in [
+        ({}, reopened),
+        ({"trim": old}, parent | new),
+        ({"trim": old}, new),
+        ({"trim": old[:2] + [3335]}, reopened),
+        ({"trim": old, "missing": old}, reopened),
+    ]:
+        with pytest.raises(ValueError):
+            op.verify_surfaces(parent, new, retired, actual)
+    with pytest.raises(ValueError):
+        op.verify_surfaces(parent, {"trim": old}, {"trim": old}, parent)
+
+
 def test_citypass_cohort_and_labels(modules):
     cv, _ = modules
     ids = [f"way/{i}" for i in range(4978)]
