@@ -3289,7 +3289,7 @@
  "way/809962344": {
   "camera": "C0323",
   "grade": "C",
-  "reason": "The new quoined end and wide lower window match the corner location. Only seven valid inset roof points and the lower bay has a brick base instead of a pale one."
+  "reason": "EA 2024 resolves the sparse roof. No.60 has the quoined corner and correct three lights but the photograph shows white below the window, a tiled cover over both openings and a timber boundary. The render still has brick, a short roof and wall."
  },
  "way/809699488": {
   "camera": "C0324",
@@ -4823,8 +4823,9 @@
  },
  "way/810517498": {
   "camera": "C0657",
-  "grade": "C",
-  "reason": "Narrowed upper opening now fits the white right half over the canted bay and low wall. Too few independent roof samples."
+  "grade": "B",
+  "reason": "No.29 is the right white half with a capped canted bay, single upper light, staggered eaves and low red wall. The bay and wall read correctly, chimney missing. EA 2024 confirms 36 measured roof cells.",
+  "survey": "ea2024"
  },
  "way/810517497": {
   "camera": "C0664",
@@ -4848,8 +4849,9 @@
  },
  "way/810517502": {
   "camera": "C0686",
-  "grade": "C",
-  "reason": "Gold-toned right bay, hedge and narrow passage are visible, but the roof has fewer than eight reliable samples. Hold until a better check."
+  "grade": "B",
+  "reason": "No.21 has the right twin-height bay, pale corner blocks, gable and front hedge by the lane. The warm trim is too dark and the hedge is angular. EA 2024 confirms 31 measured roof cells.",
+  "survey": "ea2024"
  },
  "way/810517501": {
   "camera": "C0692",
@@ -4858,13 +4860,15 @@
  },
  "way/810517504": {
   "camera": "C0701",
-  "grade": "C",
-  "reason": "Alternating light quoins frame the red double bay and white gable as in the source. Sparse roof samples still prevent verification."
+  "grade": "B",
+  "reason": "No.17 matches the right gable, stacked bays, brick bands and side alley. The front boundary should be painted and the corner blocks narrower. EA 2024 confirms 28 measured roof cells.",
+  "survey": "ea2024"
  },
  "way/810517503": {
   "camera": "C0708",
-  "grade": "C",
-  "reason": "Warm quoins, two white bay tiers and aligned tile bands read clearly. Insufficient roof samples."
+  "grade": "B",
+  "reason": "No.15 forms the left gable with the chimney behind the join, two white window tiers and red belt courses. Correct the low wall colour in the next pass. EA 2024 confirms 32 measured roof cells.",
+  "survey": "ea2024"
  },
  "way/813253675": {
   "camera": "C0716",
@@ -6118,8 +6122,9 @@
  },
  "way/810714500": {
   "camera": "C1049",
-  "grade": "C",
-  "reason": "Gutter corrected and dark apron recognisable beside 79. Only seven roof samples and lamp crossing glazing limit verification."
+  "grade": "B",
+  "reason": "No.77 has the right oriel with the dark apron, tile pediment, brickwork and paired door arch. A lamp still overlaps the windows and the planting is absent. EA 2024 confirms 41 measured roof cells.",
+  "survey": "ea2024"
  },
  "way/1148154974": {
   "camera": "C1055",
@@ -7843,8 +7848,8 @@
  },
  "way/187160756": {
   "camera": "C4252",
-  "grade": "C",
-  "reason": "Green vertical panel and new low wall fit the local complex, but three bays and central access cannot be tied to this isolated block from the 61 image."
+  "grade": "B",
+  "reason": "No.1 is the right end of the pair beside the raised grille. Yellow panels, small pitched white hood and projecting white bay align with the photograph. Tree and side arch absent."
  },
  "way/187709535": {
   "camera": "C4254",
@@ -8143,8 +8148,9 @@
  },
  "way/190012068": {
   "camera": "C4355",
-  "grade": "C",
-  "reason": "End of red row with a square bay and planting behind the low enclosure broadly matches. Five independent cells only."
+  "grade": "B",
+  "reason": "The path-end plot has a straight white bay, left arch, high sash and planting behind the low brick return. Roses and ironwork still simplified. EA 2024 confirms 27 measured roof cells.",
+  "survey": "ea2024"
  },
  "way/188330947": {
   "camera": "C4364",
@@ -8183,8 +8189,9 @@
  },
  "way/190012085": {
   "camera": "C4434",
-  "grade": "C",
-  "reason": "Slim sash over a canted bay with left arch appears beside 27. Only five roof samples."
+  "grade": "B",
+  "reason": "The bay immediately beyond No.27 is canted, beside a pair of white arches and below a slim upright light. The bin and planting need detail. EA 2024 confirms 30 measured roof cells.",
+  "survey": "ea2024"
  },
  "way/188330934": {
   "camera": "C4442",
@@ -8218,8 +8225,9 @@
  },
  "way/188330927": {
   "camera": "C4511",
-  "grade": "C",
-  "reason": "Tall white bay to left of 46, with a prominent parking post and white boundary. Five roof samples."
+  "grade": "B",
+  "reason": "Left of the source house, tall pale canted bay, white leaf inside the arch and roadside sign match the pair. The foreground wall is simplified. EA 2024 confirms 28 measured roof cells.",
+  "survey": "ea2024"
  },
  "way/190012070": {
   "camera": "C4527",
@@ -8273,8 +8281,9 @@
  },
  "way/190012074": {
   "camera": "C4652",
-  "grade": "C",
-  "reason": "White arch and hipped bay against red follow the left edge of 45. Seven roof samples."
+  "grade": "B",
+  "reason": "The left neighbour of 45 has the narrow upper window above a pale projecting bay with broad dark cap and a right arch. The forecourt gate needs work. EA 2024 confirms 30 measured roof cells.",
+  "survey": "ea2024"
  },
  "way/188330937": {
   "camera": "C4674",
@@ -8288,8 +8297,9 @@
  },
  "way/188330949": {
   "camera": "C4705",
-  "grade": "C",
-  "reason": "Pale bay and dark entrance by taller return identify this end well. Six roof samples and the neighbouring side is blank."
+  "grade": "B",
+  "reason": "End beside a taller neighbour, white canted bay, tall light, dark left door and bins agree with the listing. The taller adjoining return reads blank. EA 2024 confirms 33 measured roof cells.",
+  "survey": "ea2024"
  },
  "way/190012069": {
   "camera": "C4709",
@@ -8343,8 +8353,9 @@
  },
  "way/190119330": {
   "camera": "C4952",
-  "grade": "C",
-  "reason": "Separate upstairs openings, broad flat casement and right rectangular door match the address view, but seven roof samples only."
+  "grade": "B",
+  "reason": "Twin high white lights, broad three-part lower casement, right square doorway and short brick wall fit the listing. Forecourt gate and pole are absent. EA 2024 confirms 26 measured roof cells.",
+  "survey": "ea2024"
  },
  "way/190117918": {
   "camera": "C4961",
@@ -8379,7 +8390,7 @@
  "way/810517528": {
   "camera": "C0773",
   "grade": "C",
-  "reason": "New perforated wall and brick bay piers improve the red end but the frame is too dark, tree absent and only seven inset hits."
+  "reason": "The 2024 height check now passes but the dark framing, change in roof shape at the party wall and absent tree weaken the match with the photograph of No.5."
  },
  "way/810517527": {
   "camera": "C0778",
@@ -8428,8 +8439,9 @@
  },
  "way/810517525": {
   "camera": "C0852",
-  "grade": "C",
-  "reason": "Right bay piers improved and pole now clear but roof tile depth, side cill and boundary pillar unresolved. Only six inset hits."
+  "grade": "B",
+  "reason": "No.25 is recognisable as the right half with the tall single sash, dark bay cap, brick piers, white trim and forecourt wall. The projecting sill and right post need more detail. EA 2024 confirms 31 measured roof cells.",
+  "survey": "ea2024"
  },
  "way/810517535": {
   "camera": "C0861",
@@ -9724,7 +9736,7 @@
  "way/188330945": {
   "camera": "C4340",
   "grade": "C",
-  "reason": "Brick half and narrow high sash align but cap lacks strong green band and only five roof samples."
+  "reason": "The narrow high sash and red brick match the neighbour but the bay still lacks the distinctive green band and the capped projection looks too wide."
  },
  "way/188330957": {
   "camera": "C4365",
@@ -9738,8 +9750,9 @@
  },
  "way/188330951": {
   "camera": "C4401",
-  "grade": "C",
-  "reason": "White face with red canopy over ground bay and black door match. Only five roof returns."
+  "grade": "B",
+  "reason": "The white central plot, dark door on the left beneath an arch, reddish cap and projecting white bay between different neighbours agree. Low enclosure should be white. EA 2024 confirms 28 measured roof cells.",
+  "survey": "ea2024"
  },
  "way/188330964": {
   "camera": "C4423",
@@ -9759,7 +9772,7 @@
  "way/188330955": {
   "camera": "C4453",
   "grade": "C",
-  "reason": "Pink wall, square lower projection and right arch match, although low wall is unpainted and only seven roof hits."
+  "reason": "Pink render and right arch are present, but the tiled brow over the shallow bay is missing and the wall has the wrong material."
  },
  "way/187715011": {
   "camera": "C4461",
@@ -9793,8 +9806,9 @@
  },
  "way/187714996": {
   "camera": "C4545",
-  "grade": "C",
-  "reason": "Diamond panes and dark porch in place beside 27, but only six roof samples."
+  "grade": "B",
+  "reason": "The contrast with the red neighbour is clear. Dark frames, leaded glazing, left doorway and brown canopy distinguish this house. Upper casement is slightly wide. EA 2024 confirms 48 measured roof cells.",
+  "survey": "ea2024"
  },
  "way/188330936": {
   "camera": "C4560",
@@ -9864,7 +9878,7 @@
  "way/188330946": {
   "camera": "C4712",
   "grade": "C",
-  "reason": "Grey wall and flat low window beside white leaf are visible, but high opening too broad and only six roof hits."
+  "reason": "Survey supports the roof, but the narrow upper light reads as a broad three-panel window and the tall painted boundary as a low brick wall."
  },
  "way/187714999": {
   "camera": "C4731",
@@ -9909,7 +9923,7 @@
  "way/190119273": {
   "camera": "C4954",
   "grade": "C",
-  "reason": "Pale left arch and group light between dark hood and white neighbour. Only six roof samples."
+  "reason": "The frontage has the expected white arch and wide lights. In the photograph the dark porch is to its left. In Unreal the dark porch is to the right. Recheck the exact address."
  },
  "way/190119264": {
   "camera": "C4966",
@@ -13823,18 +13837,18 @@
  },
  "way/185005940": {
   "camera": "C2282",
-  "grade": "C",
-  "reason": "Broad red flank with service door at far left and long blank range. No opening evidence in A0 for this version."
+  "grade": "B",
+  "reason": "Court-facing run of four glazed fronts with black numbers along the projecting pale fascia and red brick piers. Unit 79 matches W0_7 opaque transoms, widths and diagonal location follow W0_1. Hardstanding markings sparse."
  },
  "way/185005936": {
   "camera": "C2391",
-  "grade": "C",
-  "reason": "Length and industrial scale legible but long repeating run of shutters in pass 14 was inferred. Further evidence required."
+  "grade": "B",
+  "reason": "Long numbered row of dark glazed openings under one pale soffit along the right edge of the marked parking court matches W0_5 and the site plan. Earlier road-side shutters hid its identity. Rear services inferred."
  },
  "way/185005949": {
   "camera": "C2465",
-  "grade": "C",
-  "reason": "Projecting shutter, separate door and short strip of glazing on lowered end. Present proportions and finish not confirmed by A0."
+  "grade": "B",
+  "reason": "Generic window grids replaced with a five-unit court-facing glazed cross range and pale fascia beneath the tall parapet at the school end as W0_5 and W0_1. W0_2 shows rear lights, outside this view. Interior units follow 79."
  },
  "way/185007993": {
   "camera": "C2523",
@@ -13863,13 +13877,13 @@
  },
  "way/379025650": {
   "camera": "C2712",
-  "grade": "C",
-  "reason": "Right corner blank wall masks the key three balcony stack and portal. Partial metal strip survives but image does not match R2_6."
+  "grade": "B",
+  "reason": "Blank projecting corner now has all three decks, heavy dark eave, narrow grey seam, dark balcony rails and low hedge as R2_6. Balustrade opacity and garden depth simplified."
  },
  "way/185010580": {
   "camera": "C2744",
-  "grade": "C",
-  "reason": "Clear pub name, oval upper light, two chimneys and red tile dado. Doors missing behind tile surface. Hold for geometry correction."
+  "grade": "B",
+  "reason": "Door beneath the oval on the cut corner and second entrance on the long face now visible, complementing the dark signed fascia, red dado and paired chimneys in CAM0. Historical reference, detail of displayed notices omitted."
  },
  "way/185010590": {
   "camera": "C2801",
@@ -13919,7 +13933,7 @@
  "way/760501805": {
   "camera": "C2585",
   "grade": "C",
-  "reason": "Three-level end stair sits above steep forecourt. Entry riser looks too high. Neighbouring Vosper homes cannot confirm Hill finish."
+  "reason": "Reframed end shows three tiers of paired windows and staggered stairs against steep rising bank. Nearest image confirms only nearby architecture and planting, not this entrance or flat roofline."
  },
  "way/760501806": {
   "camera": "C2587",
@@ -13944,7 +13958,7 @@
  "way/760501801": {
   "camera": "C2662",
   "grade": "C",
-  "reason": "Right-canted view exposes a narrow sliver of entrance. Footprint test confirms overlap with neighbour in current build. Needs entry moved onto exposed span."
+  "reason": "Staggered brick frontage and projecting paired windows now readable opposite the paved apron. Comparison image shows a gabled neighbouring row, insufficient to confirm this individual entrance and materials."
  },
  "way/760501800": {
   "camera": "C2674",
@@ -14068,8 +14082,9 @@
  },
  "way/189141390": {
   "camera": "C3546",
-  "grade": "C",
-  "reason": "Apricot, gridded windows and entrance next to mint match the view, but only six EA returns support this footprint."
+  "grade": "B",
+  "reason": "Apricot elevation at No.10 between mint and pale render, broad centre window, contrasting left entrance and edged planting bed read together. EA 2024 confirms 34 measured roof cells.",
+  "survey": "ea2024"
  },
  "way/189141383": {
   "camera": "C3550",
@@ -14084,12 +14099,13 @@
  "way/189141369": {
   "camera": "C3625",
   "grade": "C",
-  "reason": "No.24 is on the expected side of No.26 but the right door reads white and only seven EA samples fall inside."
+  "reason": "The new survey supports the roof but No.24 still reads grey with a white door instead of the distinct cream and dark right entry beside No.26."
  },
  "way/189141378": {
   "camera": "C3635",
-  "grade": "C",
-  "reason": "Six samples leave the roof unconfirmed despite the right sequence of glazing and shared entrance slab."
+  "grade": "B",
+  "reason": "The No.26 shared canopy, light left door with dark glazing, gravel, two square upper lights and broad middle opening agree. Weathering and the wall box are missing. EA 2024 confirms 29 measured roof cells.",
+  "survey": "ea2024"
  },
  "way/189141372": {
   "camera": "C3648",
@@ -14144,7 +14160,7 @@
  "way/761323898": {
   "camera": "C2536",
   "grade": "B",
-  "reason": "Right flat dormer, glazed balcony, rail and entrance steps match the development. Tree blocks paired dormers in C2536 but C2557 shows the matching pair. Entrance recesses too shallow."
+  "reason": "Twin white gables and paired central stair, tall triple windows and railings now visible from corrected angle. Tree crosses right balcony previously clear in C2536 of Pass 14."
  },
  "way/761323897": {
   "camera": "C2557",
@@ -14153,8 +14169,8 @@
  },
  "way/761323896": {
   "camera": "C2568",
-  "grade": "C",
-  "reason": "Red gable and cream lower wall identify the terrace. Door blends into lower paint, giving impression of a hovering glass panel. Tree crosses canopy and brick heads need refinement."
+  "grade": "B",
+  "reason": "Render preserves brick upper gable, white painted base, dark lintels over tall paired lights and offset white door. Transom and fanlight details still simplified."
  },
  "way/761323895": {
   "camera": "C2581",
@@ -14163,8 +14179,8 @@
  },
  "way/761323894": {
   "camera": "C2593",
-  "grade": "C",
-  "reason": "Green wall next to yellow cottage recognizable in outline. Missing second upper light and round vent, lower doorway should read as a deeper recess."
+  "grade": "B",
+  "reason": "Pale green end wall with upper window pair, black vent and narrow right entrance alongside yellow house. Upper glazing division and recess depth uncertain."
  },
  "way/761323885": {
   "camera": "C2636",
@@ -14253,8 +14269,8 @@
  },
  "way/194171542": {
   "camera": "C4531",
-  "grade": "C",
-  "reason": "Triple round heads, pale buttresses and side porch are visible, but the tree trunk hides part of the principal gable and most of the tower. Need west-facing end framed nearer centre before approval."
+  "grade": "B",
+  "reason": "New camera clears the tree from the tower, gable and entrance. The pointed cap, oculus over three round-headed lights, buttresses and hanging sign beside gabled porch identify former St Peter's. Stone too bright and plain, front steps disappear into grade and rear bays are obscured."
  },
  "way/194171554": {
   "camera": "C4470",
@@ -14313,8 +14329,9 @@
  },
  "way/187714980": {
   "camera": "C4841",
-  "grade": "C",
-  "reason": "No.11 has the broad casements framed between the two white fronts. Seven roof hits only and the ridge line needs inspection."
+  "grade": "B",
+  "reason": "The red inset between pale neighbours has the paired arch and broad three-part lights. Ridge peaks at 13.00 m against 13.16 m on both sides. Roof edges still need blending. EA 2024 confirms 29 measured roof cells.",
+  "survey": "ea2024"
  },
  "way/187715008": {
   "camera": "C4843",
@@ -14478,8 +14495,8 @@
  },
  "way/185765685": {
   "camera": "C4949",
-  "grade": "C",
-  "reason": "Red brick end before the gap has the correct single sash. The source shows a distinct gabled hood over its bay, currently a shallow hip. Confirm the end door arrangement."
+  "grade": "B",
+  "reason": "Reopened end house now has a light triangular hood with dark trim above the canted white bay next to the passage. Single upper light, arched entrance and bin positions follow the row photo. Apex runs close to the sill and exact door glazing remains uncertain."
  },
  "way/185765700": {
   "camera": "C4957",
@@ -14500,5 +14517,1145 @@
   "camera": "C4974",
   "grade": "C",
   "reason": "White finish and arched doorway visible next to No. 8. Street photo crops the house, narrow map extent clips context."
+ },
+ "way/808901163": {
+  "camera": "C0485",
+  "grade": "B",
+  "reason": "Stone porch with pointed door on the right, paired traceried clerestory lights, low aisle and blue board behind railings between gate piers identify St Mark's. Rail height and spacing of pollards differ. Entry hedge is too sparse."
+ },
+ "way/30556258": {
+  "camera": "C0618",
+  "grade": "B",
+  "reason": "Tall brick gable with small pale triangle over arched divided window and lower red door, pollards, boundary wall and yellow bollard identify the former school. Modern signed lobby follows the centre's secondary view. Roof over the second range looks too tall and plain."
+ },
+ "way/810506879": {
+  "camera": "C0888",
+  "grade": "C",
+  "reason": "The left hip and low white bay align with the visible portion of No. 5 photo but hedge protrudes across the new kerb. Hold until shortened and reviewed."
+ },
+ "way/810506878": {
+  "camera": "C0891",
+  "grade": "B",
+  "reason": "Buff corner, shallow tiled ground bay, single upper casement and stack align with No. 5. Side entry now in passage and shared white pipe appears doubled. Drive planting sparse."
+ },
+ "way/810506877": {
+  "camera": "C0904",
+  "grade": "B",
+  "reason": "Two-stage projecting bay under a hip with tile between window floors and right brick wall match No. 7. Side path visible, hedge shape still rough."
+ },
+ "way/810506876": {
+  "camera": "C0913",
+  "grade": "B",
+  "reason": "Upper bay and continuous hip to the right of No. 7 match the paired reference. Lower bay visible here but mostly hidden by real planting. Vegetation simplified."
+ },
+ "way/810496710": {
+  "camera": "C0928",
+  "grade": "C",
+  "reason": "Cream chamfer, unequal openings and black door fit the photographed corner. Low boundary extends onto apparent asphalt. Hold until tightened and rechecked."
+ },
+ "way/810506870": {
+  "camera": "C0948",
+  "grade": "C",
+  "reason": "Red brick gable with left white lights now visible beyond the wall. Yard partially occludes entrance and no direct photo."
+ },
+ "way/810496713": {
+  "camera": "C0964",
+  "grade": "C",
+  "reason": "Front projection and tiled hip retained at left of garage house. Photo of No. 6 does not identify the opening pattern on No. 2."
+ },
+ "way/810496712": {
+  "camera": "C0965",
+  "grade": "C",
+  "reason": "Central door, three upper openings and garage now read separately from the plain block. No view confirms that arrangement."
+ },
+ "way/810496714": {
+  "camera": "C0966",
+  "grade": "C",
+  "reason": "Right bay and hip visible behind planting with similar left neighbour. Projection and entrance positions inferred."
+ },
+ "way/810506867": {
+  "camera": "C0975",
+  "grade": "C",
+  "reason": "Split render, white sill and inset brick side hall match No. 6. Front wall overextends into apparent asphalt. Hold for setback correction."
+ },
+ "way/810506868": {
+  "camera": "C0976",
+  "grade": "C",
+  "reason": "Pale projecting bay and rendered face agree with left half of No. 6 view. Hedge intrudes from opposite side and doubled drain visible. Hold for corrected boundary."
+ },
+ "way/810506869": {
+  "camera": "C0985",
+  "grade": "C",
+  "reason": "Upper gable and smaller side light clear in the new image. Adjacent structure still crops the entry and reference is only the adjoining row."
+ },
+ "way/810517491": {
+  "camera": "C1115",
+  "grade": "C",
+  "reason": "Garnock Road, plot C1115 remains provisional after the paired view check. Neighbour beyond left of 5. Only the pale wall is clear. Tall low-pitched roof and lower eastern return inferred from survey. The visible finish cannot be verified independently."
+ },
+ "way/810517488": {
+  "camera": "C1059",
+  "grade": "C",
+  "reason": "Garnock Road, plot C1059 remains provisional after the paired view check. Only a narrow fragment visible on left of the photograph at 11. Measured adjoining profile confirms a shared roof. The visible finish cannot be verified independently."
+ },
+ "way/810517477": {
+  "camera": "C1138",
+  "grade": "C",
+  "reason": "Garnock Road, plot C1138 remains provisional after the paired view check. Apartment block facing the head of the lane. Main ridge and low rear wing measurable, with no secure photograph of the entrance. The visible finish cannot be verified independently."
+ },
+ "way/353239894": {
+  "camera": "C1171",
+  "grade": "C",
+  "reason": "A newly located image of No.10 Obelisk Road places the door on the lane. The current red brick face with three upstairs openings facing north is wrong."
+ },
+ "way/810517495": {
+  "camera": "C1136",
+  "grade": "C",
+  "reason": "Garnock Road, plot C1136 remains provisional after the paired view check. Outbuilding behind the detached villa. No street image of the garage. The visible finish cannot be verified independently."
+ },
+ "way/810517487": {
+  "camera": "C1046",
+  "grade": "B",
+  "reason": "No.11 has the distinctive reddish tile upper tier, contrasting neighbour and separate glazed porch at the right. Adjacent carport missing."
+ },
+ "way/810517489": {
+  "camera": "C1071",
+  "grade": "B",
+  "reason": "No.7 shows the ivy, multi-pane lights, white upper shutters and dark arched entrance in the right positions. Ivy repeats too evenly, a tree overlaps the left window."
+ },
+ "way/810517493": {
+  "camera": "C1084",
+  "grade": "C",
+  "reason": "No.6 shows the expected forward gable, white porch and pale piers but the return reads as an unroofed box. The tile silhouette and verge need repair."
+ },
+ "way/810517490": {
+  "camera": "C1097",
+  "grade": "B",
+  "reason": "No.5 shows the paired central upper lights over the arch, flanking windows and lower courses. Drive lacks gravel and surrounding planting."
+ },
+ "way/810517481": {
+  "camera": "C1104",
+  "grade": "B",
+  "reason": "No.4 has white lower trim, central glazed entrance, three upper sashes and the lower annex on the left. Missing the mature tree and the gable looks stepped."
+ },
+ "way/810517480": {
+  "camera": "C1118",
+  "grade": "B",
+  "reason": "The quoined corner, buff belt, blocked upper light and projecting blue glazed porch identify No.2. The canopy steps and planted bed need finer detail."
+ },
+ "way/1354229757": {
+  "camera": "C0327",
+  "grade": "C",
+  "reason": "Four-level quay wing with grey core, dark window stacks and separate balcony pairs along the river. Lower portion hidden by parking ramp. OS and new EA support mass but no independent photo for this face."
+ },
+ "way/1187552918": {
+  "camera": "C0477",
+  "grade": "B",
+  "reason": "Filled wall across the approach now has an actual drive beneath stacked dark decks, aligned to the far kerb. Raised red pier, lower wing and grey roof band read as JT14. Balcony infill and trees generalised."
+ },
+ "way/1359091476": {
+  "camera": "C0487",
+  "grade": "C",
+  "reason": "Four levels with taller steel balcony posts replacing cantilever slabs and repeated dark doors along the car park. Plan and illustrative CGI only, no verified frontage photo."
+ },
+ "way/1359088680": {
+  "camera": "C0609",
+  "grade": "C",
+  "reason": "The paired balcony groups and four brick levels resemble JT6 and JT7. Both the primary grid and May 2024 flight predate this elevation. No current measured roof yet."
+ },
+ "way/226438330": {
+  "camera": "C0655",
+  "grade": "C",
+  "reason": "Brick, dark stacked decks and pale service strips now present. Neighbour masks the southern return at left and two broad strips dominate the image in place of the single narrow band in JC3. Recheck end portal and camera."
+ },
+ "way/226438326": {
+  "camera": "C0729",
+  "grade": "C",
+  "reason": "Recognisable Joiners Mews drive opening beneath the paired balconies, red adjoining pier and grey overhanging upper band consistent with JC13. A tree masks the middle and top storey looks more continuous than photographed. OSM cross-check shows this view is from the Mews side, verify opposite street face."
+ },
+ "way/809973636": {
+  "camera": "C0803",
+  "grade": "B",
+  "reason": "Twin green risers, clustered metal balcony groups, red fields and dark roof storey now pick out JQ51 against the tower. Distinct white flank bands and play court finish still missing."
+ },
+ "way/226438322": {
+  "camera": "C0819",
+  "grade": "C",
+  "reason": "Stair shaft in red breaks a dark capped storey beside the single stack of grey decks and wider paired decks towards the lower end. Reads as JC16 alongside the drive, pale strips and boundary planting simplified. Geolocated camera is on rear side, check actual road frontage."
+ },
+ "way/226438319": {
+  "camera": "C0885",
+  "grade": "C",
+  "reason": "Pale riser, red brick and paired balcony groups replace the buff bays, but adjoining house covers the right end. This view faces the rear, so cannot confirm JC4 terminal brick frame."
+ },
+ "way/391466493": {
+  "camera": "C0951",
+  "grade": "B",
+  "reason": "Concave white wall, dark cap and leftward tier of stacked balconies above the glass base distinguish this plaza frontage. JH0 supports the curve and JQ60 the finish. Partial background views limit detail of the right half."
+ },
+ "way/386093895": {
+  "camera": "C0974",
+  "grade": "B",
+  "reason": "Opposed balcony stacks flanking a grey strip with narrow slot lights, recessed-looking glazed entrances and short hedge at the end of four floors identify JP1. Brick framing too thin and end wall out of frame."
+ },
+ "way/391465629": {
+  "camera": "C0977",
+  "grade": "B",
+  "reason": "Parker House alongside the curved wing clearly has JQ79 red pier, charcoal penthouse, terracotta CENTENARY QUAY band, yellow posts and glazed entrance above planter curb. Forecourt and temporary works differ, address corrected from mapped label."
+ },
+ "way/386093894": {
+  "camera": "C0998",
+  "grade": "C",
+  "reason": "Balcony pairs and grey strips along the turn now resemble JL21. An intervening tree still covers nearly all this unit, leaving facades either side visible instead. Move the camera."
+ },
+ "way/386089647": {
+  "camera": "C1025",
+  "grade": "B",
+  "reason": "Angled inset after the projecting grey stair stacks is clear, including dark rails, cream infill behind and hedge edging per JL1. Red frame light and slot window alignment approximate."
+ },
+ "way/1351664650": {
+  "camera": "C1031",
+  "grade": "C",
+  "reason": "The pale shoulder and bronze main shaft identify the waterfront tower, but the assumed top is 89.71 m ODN. The 2024 flight has a strong roof cluster near 84 m and no return above 86.93 m here."
+ },
+ "way/386089645": {
+  "camera": "C1050",
+  "grade": "C",
+  "reason": "New foreground obstruction covers almost all of Crossbow House up to its top storey. Cannot verify the brick frame or steel stacks from JC75."
+ },
+ "way/386094119": {
+  "camera": "C1053",
+  "grade": "B",
+  "reason": "Faceted red curve, paired metal balcony stacks and low glazed ribbon clearly identify the concave side of Mitchell House in JX0. Empty paving and missing plaza planting remain conspicuous."
+ },
+ "way/391465009": {
+  "camera": "C1090",
+  "grade": "B",
+  "reason": "Taller dark deck corner leads to a stepped lower wing, alternating yellow bands and white surrounds above glazed plinth like JQ0 and JQ6. Shadowed rails read rather solid and seating not visible."
+ },
+ "way/367513253": {
+  "camera": "C1106",
+  "grade": "C",
+  "reason": "Former blank wall has the correct vehicle opening and metal stacks. A blank red strip still appears above the opening in place of the white three-storey balcony group in JC67. Repair required."
+ },
+ "way/809973630": {
+  "camera": "C1134",
+  "grade": "B",
+  "reason": "Red quay slab with long dark decks, ochre frieze, tall shaded base and stack rhythm consistent with JQ24, identifiable from the water. Path treatment and end elevation remain approximate."
+ },
+ "way/367512025": {
+  "camera": "C1166",
+  "grade": "C",
+  "reason": "Pale corner with grey stair and darker top storey replaces sand brick. JC53 and JC54 show the planted interior court, while this is the road side. JC49 suggests a red street end instead."
+ },
+ "way/367512477": {
+  "camera": "C1186",
+  "grade": "C",
+  "reason": "Looking from the landscaped side towards a red and pale bay series. JC49 and JC50 show the other side on John Thornycroft Road including a dark cap, thin projecting service boxes and inset corner decks. Need street-side check."
+ },
+ "way/815055531": {
+  "camera": "C1206",
+  "grade": "B",
+  "reason": "Red inner court, change in height across the bend, tall corner lights and recessed dark stacks restore the linked pair in QL00_1. Interior return has too much grey, road and verge sparse."
+ },
+ "way/794937661": {
+  "camera": "C1893",
+  "grade": "B",
+  "reason": "Distinctive faceted brown corner with pale uprights next to a purple fascia and pale upper wall matches the parade end. Yellow marks omit the old shop text and upper glazing is too broad."
+ },
+ "way/794937660": {
+  "camera": "C1914",
+  "grade": "C",
+  "reason": "Pale return and flat white fascia between the purple and grey shops align. Very distant photograph cannot confirm door layout or individual window sizes on the two upper lights."
+ },
+ "way/794937659": {
+  "camera": "C1939",
+  "grade": "C",
+  "reason": "Brown upper wall, narrow upper lights and grey band locate the frontage beside the salon. Photograph is too small to confirm identity of this unit and the blank fascia and central door remain generic."
+ },
+ "way/794937658": {
+  "camera": "C1953",
+  "grade": "B",
+  "reason": "Exceptionally narrow signed doorway below one upper window, white piers, grey band and white Mac Hair lettering identify the salon. Transom framing differs and the glazed door loses the photographed interior planting."
+ },
+ "way/794937657": {
+  "camera": "C1958",
+  "grade": "B",
+  "reason": "Last pitched roof in row with redder tile and large oriel below dormer, navy band and projecting yellow sign match the photograph. Dormer glass divisions finer and shop lettering absent."
+ },
+ "way/794937656": {
+  "camera": "C1983",
+  "grade": "B",
+  "reason": "Red plinth, grocery lettering, red and white valance and broad bay under grey dormer identify this historic frontage. Simplified door, white piers and upper bay lights. Present tenant not established."
+ },
+ "way/794937655": {
+  "camera": "C2009",
+  "grade": "B",
+  "reason": "Green shutter and readable Post Office sign, flanking pale piers and projected bay under slate dormer agree with 2012. Later caf? view shows red and white postal frontage so not a current livery match."
+ },
+ "way/794937654": {
+  "camera": "C2033",
+  "grade": "B",
+  "reason": "The broad light shutter below a grey fascia, projecting white bay and position immediately beside Boat Shop Caf? match its listing view. Raised sign lettering reduced to blocks, door concealed."
+ },
+ "way/794937653": {
+  "camera": "C2059",
+  "grade": "C",
+  "reason": "Own view still completely inside concrete, same as baseline. C2033 shows the blue signed caf? with left doors, low terrace and pavement board, but side sign and alley cannot be confirmed. Move eye towards C2033."
+ },
+ "way/185005939": {
+  "camera": "C2324",
+  "grade": "B",
+  "reason": "Reopened corner now has a broad faceted white canopy, narrow black upper lights, signed white fascia over brick piers, tables and pavement post as W0_3. Tenant lettering may have changed."
+ },
+ "way/240953523": {
+  "camera": "C2376",
+  "grade": "C",
+  "reason": "Low white Chantry wing turns toward the taller block, with timber infills, dark base, grey hanging stair and three tiers of balconies in TB20. Second opening group more heavily balconied, planted verge sparse. Vertical seam protrudes past the top cap."
+ },
+ "way/240954483": {
+  "camera": "C2386",
+  "grade": "C",
+  "reason": "Five-level corner now shows white walls over a dark plinth, paired timber panels around the tall glazed core and two balcony stacks in AD2. Stair cladding narrower and shrubs very blocky. Dark seam projects visibly above the roof."
+ },
+ "way/240955335": {
+  "camera": "C2420",
+  "grade": "C",
+  "reason": "First after taller block has the white belt, timber panels and zinc box in AD27, with railing above the retaining wall. Left tree obscures join and vertical fitting spikes through the roof."
+ },
+ "way/185005941": {
+  "camera": "C2422",
+  "grade": "B",
+  "reason": "Glazed bays with dark horizontal band, brick piers and shallow continuous canopy along left of parking court match W0_5. Estate plan confirms position. Units and trim depth simplified."
+ },
+ "way/240955609": {
+  "camera": "C2430",
+  "grade": "C",
+  "reason": "AD30 middle unit shows contrasting horizontal bands, timber and glass front to left of hanging stair, fence and canopy. Stair seam protrudes past the roof. Number inferred."
+ },
+ "way/240953224": {
+  "camera": "C2443",
+  "grade": "C",
+  "reason": "White four-floor wing with timber inserts and balcony stacks within the grass court. Blank returns and no direct photograph tying AD26 to this exact wing."
+ },
+ "way/240955911": {
+  "camera": "C2445",
+  "grade": "C",
+  "reason": "End unit by the gap rebuilt with short dark canopy, grey top storey and timber slats beside dark glass as AD29. Stair projects above cap, gap in low screen and number inferred."
+ },
+ "way/185007996": {
+  "camera": "C2485",
+  "grade": "C",
+  "reason": "Paired decks and three hanging cores over black plinth replace a plain brick bar, and rail and cycle stands read well against TB8. A fin extends above each stair core."
+ },
+ "way/185007997": {
+  "camera": "C2562",
+  "grade": "C",
+  "reason": "White return, broad cap, timber inserts, planting and Ted Bates nameplate under stacked decks agree with TB0. Three roof spikes and an over-long canopy seam at the return need attention."
+ },
+ "way/185007995": {
+  "camera": "C2628",
+  "grade": "C",
+  "reason": "White stepped entrance group now has grey hanging boxes, slatted timber infill and dark fence as AD18. Thinner tree cover, and fins extend above the roofline."
+ },
+ "way/185007992": {
+  "camera": "C2637",
+  "grade": "B",
+  "reason": "School now shows three principal tiers of tall white-framed lights over a dark brick base, raised end consoles and pale horizontal string consistent with AD11. Tree obscures part of parapet, gate outside image."
+ },
+ "way/709622266": {
+  "camera": "C2639",
+  "grade": "C",
+  "reason": "Ted Bates style panels, stepped strip and hanging boxes improve the line of houses. TB19 does not establish actual spacing or number of fronts. Visible roof spikes."
+ },
+ "way/185305631": {
+  "camera": "C3366",
+  "grade": "B",
+  "reason": "Five levels with three red open access decks, white uprights, low top lights and dark ground doors match the No.74 court. Parking and mature canopy remain sparse."
+ },
+ "way/185305666": {
+  "camera": "C3394",
+  "grade": "B",
+  "reason": "The return on the left in the No.74 view resolves as five buff levels with offset connected white paired lights and dark pipes beside the red gallery. Planting is sparse."
+ },
+ "way/185305555": {
+  "camera": "C3415",
+  "grade": "B",
+  "reason": "170 James Street has the pale left-hand tower, white infill, central entrance, boarded store and divided red garden wall. The porch needs more depth."
+ },
+ "way/185305640": {
+  "camera": "C3427",
+  "grade": "B",
+  "reason": "No.128 has the linked pairs and raised narrow vents above the pierced screen at the gallery end. The green below lacks mature trees."
+ },
+ "way/185305676": {
+  "camera": "C3437",
+  "grade": "B",
+  "reason": "No.11 has its right-hand tower and dark strips between the lights, white left wing, central door and flanking hedges. The foliage silhouettes are coarse."
+ },
+ "way/185305557": {
+  "camera": "C3492",
+  "grade": "B",
+  "reason": "No.5 combines the west-facing tower, white strip between windows, right door and cream boundary between red piers. Gate and hanging basket missing."
+ },
+ "way/185305677": {
+  "camera": "C3518",
+  "grade": "B",
+  "reason": "End plot with right-hand tower, boarded spandrel, flat left wing and distinctive closely spaced posts on the return. Side light is outside this view."
+ },
+ "way/191972367": {
+  "camera": "C3326",
+  "grade": "B",
+  "reason": "Tall white masts, peaked canopy and twin upper poster bays match the former ScS shell alongside Argos. Mountain Warehouse is supported by the tenancy plan and directory, not the precise replacement sign. Bicycle racks absent from this view."
+ },
+ "way/191972373": {
+  "camera": "C3340",
+  "grade": "B",
+  "reason": "Red rectangular Argos panel between blue ends, small repeat sign, white truss and blue bollards match the close-up and the wider ScS view. Mast tops are short and shopfront glass too dark."
+ },
+ "way/191972369": {
+  "camera": "C3360",
+  "grade": "B",
+  "reason": "Recognisable pre-conversion unit. Long red screens across lower frontage, empty sign rails above shallow projecting cover and white gable agree with directory photograph. Missing temporary white lettering, no claim about finished Lidl."
+ },
+ "way/191972371": {
+  "camera": "C3361",
+  "grade": "C",
+  "reason": "Raised canopy and white mast frame plausible but the reference shows the older Next / Starbucks arrangement and a taller entrance opening. The Matalan placement is supported by the plan only and door rhythm is not verified."
+ },
+ "way/191972361": {
+  "camera": "C3369",
+  "grade": "B",
+  "reason": "Red British Heart Foundation sign between white masts under the white peak, glass entry and low red bands beside Boots match this location. White emblem, setback and lower promotional panels simplified."
+ },
+ "way/191972370": {
+  "camera": "C3371",
+  "grade": "C",
+  "reason": "Slender slot, glazed doors and canopy appear, but the photograph along the pedestrian route shows JD rather than the claimed 8B elevation. Mamas and Papas name and disposition derived from plan."
+ },
+ "way/191972372": {
+  "camera": "C3383",
+  "grade": "B",
+  "reason": "Navy sign between high white posts, deep blue panels either side of the central door, triangular roof and bollards match Boots. The mast sign is high and stylised script and poster text are absent."
+ },
+ "way/191972368": {
+  "camera": "C3385",
+  "grade": "B",
+  "reason": "Two small black projecting JD blades beneath continuous walkway cover, pale posts and blue bollards identify this frontage. The large upper sign is inferred from adjacent units, lower blade graphics and bollard stripes simplified."
+ },
+ "way/191972362": {
+  "camera": "C3400",
+  "grade": "C",
+  "reason": "Shallow gable with broad glazing between Boots and the larger food shop, but the reference shows Wilko. The adjacent building presents a blank return at right and the covered trolley bay is missing."
+ },
+ "way/869749087": {
+  "camera": "C3413",
+  "grade": "B",
+  "reason": "Legible red two-line Food Warehouse board above white frame and raised central roof with purple panels of Currys alongside. Panel width and pitch differ, black canopies and red bollards understated."
+ },
+ "way/191972363": {
+  "camera": "C3429",
+  "grade": "B",
+  "reason": "Purple Currys board between twin mast posts, violet backing panels and shared stepped high roof with Food Warehouse agree with the newer and older views. Sign proportions, sloped truss and glass entrance simplified."
+ },
+ "way/191972365": {
+  "camera": "C3440",
+  "grade": "C",
+  "reason": "Outer peaked roof and tall mast frame are present. Photo shows former Poundland entrance with low side signage. The 2026 Smyths frontage including the isolated blue and yellow board is unverified."
+ },
+ "way/185308997": {
+  "camera": "C3663",
+  "grade": "C",
+  "reason": "The stepped buff base and entrance appear at the end of the run, but the uppermost return is cropped and the stair light needs checking."
+ },
+ "way/185309022": {
+  "camera": "C3673",
+  "grade": "B",
+  "reason": "No.5 terminates the shared projecting rail over two white garages beside the stair. The separate right entrance and small upper windows match. Garage surround is simplified."
+ },
+ "way/185309032": {
+  "camera": "C3675",
+  "grade": "B",
+  "reason": "No.4 is the signed white garage with left entrance, red plate and glazed doors above, just beside the forked light. Recess depth and paving differ."
+ },
+ "way/185309003": {
+  "camera": "C3676",
+  "grade": "B",
+  "reason": "No.3 is the right-hand half of the No.2 balcony. The panel garage, narrow entrance on the right, upper small casements and adjacent paired lamp line up. Notice missing."
+ },
+ "way/185309016": {
+  "camera": "C3677",
+  "grade": "B",
+  "reason": "No.2 resolves behind the tree in the reference. Left door, broad garage, iron balcony between supports and green bin match the pair. Tree missing."
+ },
+ "way/185305633": {
+  "camera": "C3703",
+  "grade": "B",
+  "reason": "No.275 shows its single projecting gallery above the three vertical stacks, with narrow slots between, buff facing and a band of thin windows at roof level. Bollards and blue panels are muted."
+ },
+ "way/185305653": {
+  "camera": "C3713",
+  "grade": "B",
+  "reason": "Two frosted galleries over a regular white entrance row, buff brickwork and low slot windows at the head match No.23. The wire boundary is missing."
+ },
+ "way/185309011": {
+  "camera": "C3733",
+  "grade": "B",
+  "reason": "Immediately beside the green stair, No.14 has a left door, garage plate, dish and screened shared balcony. The recess is shallow."
+ },
+ "way/185309034": {
+  "camera": "C3734",
+  "grade": "B",
+  "reason": "No.15, on the right of the screened half, has an open guard over the white garage and small upper light beside the twin lamp fittings. Satellite count differs."
+ },
+ "way/185309025": {
+  "camera": "C3736",
+  "grade": "B",
+  "reason": "The left door, converted garage window under a shared guard and adjacent twin lamp identify No.16. Paving and wall detail differ."
+ },
+ "way/185308995": {
+  "camera": "C3742",
+  "grade": "C",
+  "reason": "Green entrance and buff corner locate this stair, but the small upper opening is missing and the top is cut off."
+ },
+ "way/185305658": {
+  "camera": "C3751",
+  "grade": "B",
+  "reason": "The narrow glazed porch, low kitchen strip, white fascia and green bins identify No.9 beneath the brown tile-hung upper level. The lower porch panels are simplified."
+ },
+ "way/185305620": {
+  "camera": "C3752",
+  "grade": "B",
+  "reason": "The grass-fronted end in the No.9 view has its wider full glazing, projecting brick cheeks and upper hung tile band. Side face still needs evidence."
+ },
+ "way/185305662": {
+  "camera": "C3786",
+  "grade": "C",
+  "reason": "Long pale deck fronts and high windows match the location, but the distinctive glazed stair end and blue-grey doors are not apparent. Hedge missing."
+ },
+ "way/185308998": {
+  "camera": "C3794",
+  "grade": "C",
+  "reason": "The gateway and the green door are legible. A cropped stair top conceals the expected opening and roof outline."
+ },
+ "way/185305623": {
+  "camera": "C3800",
+  "grade": "B",
+  "reason": "No.89 has its buff end, small high light and narrow slots between deep white infill stacks beneath a single gallery. Street plate and planting remain thin."
+ },
+ "way/185309012": {
+  "camera": "C3802",
+  "grade": "B",
+  "reason": "No.12 sits against the green entry with right-hand white door, garage, bin pair and open paired balcony meeting the converted bay at left."
+ },
+ "way/185309000": {
+  "camera": "C3803",
+  "grade": "B",
+  "reason": "The purple left entrance, converted broad lower window, bin pair and shared rail with No.12 identify No.11. The vent count differs."
+ },
+ "way/185309026": {
+  "camera": "C3805",
+  "grade": "B",
+  "reason": "No.10 matches the garage on the right of the conversion, entry beside the floodlight pipe, upper casements and continuous balcony. Gravel and recess incomplete."
+ },
+ "way/185309010": {
+  "camera": "C3807",
+  "grade": "B",
+  "reason": "No.9 matches the end position, left door and converted divided light beneath the first half of the balcony. The thin return shadow is missing."
+ },
+ "way/185305629": {
+  "camera": "C3809",
+  "grade": "C",
+  "reason": "Lamp obscures the door and the white strip at No.14. The photograph also crops the left side."
+ },
+ "way/185305667": {
+  "camera": "C3810",
+  "grade": "B",
+  "reason": "No.12A has the left white entrance, light painted masonry, broad divided strip and offset high lights in the brown hanging tiles. The adjacent porch projects too far."
+ },
+ "way/185305643": {
+  "camera": "C3811",
+  "grade": "C",
+  "reason": "The dark door and brick pier are visible. Too little of the house east of 12A appears in the actual photo to confirm the whole frontage."
+ },
+ "way/191973284": {
+  "camera": "C3611",
+  "grade": "B",
+  "reason": "Double-height display wall and raised green Wren Kitchens panel between roof posts match the showroom beside Dreams. Parking lines survive but the foreground lacks planted islands and flags. Glazing too dark."
+ },
+ "way/191973285": {
+  "camera": "C3654",
+  "grade": "B",
+  "reason": "Recessed return between the two larger shops matches Dreams. White board with blue name and subtitle over dark entry, projecting canopy and striped panels read clearly. Side posters simplified and glazing too opaque."
+ },
+ "way/191973287": {
+  "camera": "C3706",
+  "grade": "B",
+  "reason": "Broad green Dunelm panel framed by two posts and a dark angular canopy, green promotional panels and horizontal cladding match the end elevation alongside Dreams. Side return sign out of view. Glazing on the sides reads too black."
+ },
+ "way/191973289": {
+  "camera": "C3773",
+  "grade": "B",
+  "reason": "Twin black Majestic signs straddle the striped panel corner and offset right entry under wrapping sloped canopy as in the photo. Door canopy too thin and adjoining PureGym frontage, parking and bushes remain incomplete."
+ },
+ "way/185309036": {
+  "camera": "C3857",
+  "grade": "C",
+  "reason": "Across the court the glass strip is still too continuous. The upper dark units need projecting rails and a better view of the return."
+ },
+ "way/185309027": {
+  "camera": "C3869",
+  "grade": "B",
+  "reason": "The left edge of the first pair has its white door and garage, open guard and adjacent satellite dish. Tree and paving need work."
+ },
+ "way/185309015": {
+  "camera": "C3870",
+  "grade": "B",
+  "reason": "No.18 shows the green privacy screen, bright garage and right entrance alongside the paired lights and bins. Garage recess shallow."
+ },
+ "way/185309002": {
+  "camera": "C3872",
+  "grade": "C",
+  "reason": "The second balcony and garage match in outline but the tree covers the dividing pier and the photograph is too distant to resolve the entrance."
+ },
+ "way/185309031": {
+  "camera": "C3874",
+  "grade": "B",
+  "reason": "The second right bay has grey infill under a continuous paired guard with white entrance to its right, beside the detached single balcony. The gravel and rough finish are missing."
+ },
+ "way/185309020": {
+  "camera": "C3875",
+  "grade": "B",
+  "reason": "No.21 has the isolated end balcony, left door and white garage directly beyond the twin lights. Drive and tree cover differ."
+ },
+ "way/185305619": {
+  "camera": "C3899",
+  "grade": "B",
+  "reason": "The right-hand return of the No.81 court shows the single pale gallery, vertical strip windows and low hedge across a short four-floor block. The court itself lacks parking."
+ },
+ "way/185305630": {
+  "camera": "C3906",
+  "grade": "C",
+  "reason": "White gallery stack at end of No.81 court visible, but the distant stair treatment and end bay need an independent angle."
+ },
+ "way/185305655": {
+  "camera": "C3909",
+  "grade": "C",
+  "reason": "Right sequence of alternating slots and light stacks, but the diagnostic end gable is off screen and the infill lacks the pale green tint."
+ },
+ "way/190393821": {
+  "camera": "C3912",
+  "grade": "B",
+  "reason": "No.3 matches the white left door beneath a tiled canopy, upper slit, red projecting pier with paired lights and low buff garden wall. Glazing bars and planting vary."
+ },
+ "way/190393812": {
+  "camera": "C3913",
+  "grade": "B",
+  "reason": "Beside No.3 the second red band to the right carries two stacked casements with a pale pier to the right. Canopy and door beyond the board are provisional."
+ },
+ "way/190393825": {
+  "camera": "C3919",
+  "grade": "C",
+  "reason": "Only the stacked lights show on the edge of the No.7 photograph. Tree screens the entry in the reopened view as well."
+ },
+ "way/185309037": {
+  "camera": "C3921",
+  "grade": "C",
+  "reason": "The recessed stack is there, but the tree intercepts the western top, and the dark returns and row of lower windows differ."
+ },
+ "way/190393822": {
+  "camera": "C3922",
+  "grade": "B",
+  "reason": "The terminal green door and red brick cheek below the narrow light, dish beside the porch and red vertical window band identify No.7. The tree is one bay away."
+ },
+ "way/185309018": {
+  "camera": "C3926",
+  "grade": "B",
+  "reason": "The blue hood tucked beside the projecting red stair and single sash per level match the junction in the No.24 parking view. Parking and grille simplified."
+ },
+ "way/185309021": {
+  "camera": "C3929",
+  "grade": "B",
+  "reason": "The centre reads as two close sash stacks between pipes with a row of dormers, divided lights below and the offset return to left. Sill sizes differ."
+ },
+ "way/185309023": {
+  "camera": "C3930",
+  "grade": "C",
+  "reason": "Foreground tree hides the top and centre of the cream bay, and the plain gable face is outside frame."
+ },
+ "way/187160750": {
+  "camera": "C4235",
+  "grade": "C",
+  "reason": "The pale projecting window and hood can be seen but the tree hides the shared gable centre. No.15 gives only an oblique view of this half."
+ },
+ "way/187160742": {
+  "camera": "C4238",
+  "grade": "B",
+  "reason": "The compound gable to the left of No.1 has a projecting white top light, yellow panels and brick ring beside the gridded stair hood. The arch needs a deeper reveal."
+ },
+ "way/187160757": {
+  "camera": "C4239",
+  "grade": "C",
+  "reason": "The shared gable is present, but the tree covers the roundel and the bay. Need the view along the path."
+ },
+ "way/187160743": {
+  "camera": "C4245",
+  "grade": "B",
+  "reason": "Yellow panels on the outer side of No.15, projecting white window and the right-hand raised hood with gridded arch match the photo. Stair railing and soffit incomplete."
+ },
+ "way/185305651": {
+  "camera": "C3450",
+  "grade": "C",
+  "reason": "Golden Grove, 442754 E 111868 N remains provisional after the paired view check. Second short wing. Mapped return matches block form. No positive stair identification. The visible finish cannot be verified independently."
+ },
+ "way/185305632": {
+  "camera": "C3476",
+  "grade": "C",
+  "reason": "Golden Grove, 442750 E 111899 N remains provisional after the paired view check. Third long wing. Same roof depth as the southern wing, balcony finish inferred. The visible finish cannot be verified independently."
+ },
+ "way/185305660": {
+  "camera": "C3515",
+  "grade": "C",
+  "reason": "Golden Grove, 442759 E 111919 N remains provisional after the paired view check. Northernmost short return toward Albion Towers. Exterior not verified. The visible finish cannot be verified independently."
+ },
+ "way/185305584": {
+  "camera": "C3378",
+  "grade": "C",
+  "reason": "176 James Street remains provisional after the paired view check. Position 1 along the west front. Roof and terrace plan correspond. Finish derived from nearby No.170, not an identified frontage. The visible finish cannot be verified independently."
+ },
+ "way/185305559": {
+  "camera": "C3390",
+  "grade": "C",
+  "reason": "174 James Street remains provisional after the paired view check. Position 2 along the west front. Roof and terrace plan correspond. Finish derived from nearby No.170, not an identified frontage. The visible finish cannot be verified independently."
+ },
+ "way/185305567": {
+  "camera": "C3402",
+  "grade": "C",
+  "reason": "172 James Street remains provisional after the paired view check. Position 3 along the west front. Roof and terrace plan correspond. Finish derived from nearby No.170, not an identified frontage. The visible finish cannot be verified independently."
+ },
+ "way/185305553": {
+  "camera": "C3424",
+  "grade": "C",
+  "reason": "168 James Street remains provisional after the paired view check. Position 5 along the west front. Roof and terrace plan correspond. Finish derived from nearby No.170, not an identified frontage. The visible finish cannot be verified independently."
+ },
+ "way/185305674": {
+  "camera": "C3436",
+  "grade": "C",
+  "reason": "166 James Street remains provisional after the paired view check. Position 6 along the west front. Roof and terrace plan correspond. Finish derived from nearby No.170, not an identified frontage. The visible finish cannot be verified independently."
+ },
+ "way/185305554": {
+  "camera": "C3379",
+  "grade": "C",
+  "reason": "1 Golden Grove remains provisional after the paired view check. Position 1 along the east front. Roof and terrace plan correspond. Finish derived from nearby No.11, not an identified frontage. The visible finish cannot be verified independently."
+ },
+ "way/185305569": {
+  "camera": "C3391",
+  "grade": "C",
+  "reason": "3 Golden Grove remains provisional after the paired view check. Position 2 along the east front. Roof and terrace plan correspond. Finish derived from nearby No.11, not an identified frontage. The visible finish cannot be verified independently."
+ },
+ "way/185305551": {
+  "camera": "C3403",
+  "grade": "C",
+  "reason": "5 Golden Grove remains provisional after the paired view check. No.5 walled lawn behind. Pale brick flank, clerestory and white canopy opposite. Front not shown. The visible finish cannot be verified independently."
+ },
+ "way/185305552": {
+  "camera": "C3417",
+  "grade": "C",
+  "reason": "7 Golden Grove remains provisional after the paired view check. Position 4 along the east front. Roof and terrace plan correspond. Finish derived from nearby No.11, not an identified frontage. The visible finish cannot be verified independently."
+ },
+ "way/185305572": {
+  "camera": "C3425",
+  "grade": "C",
+  "reason": "9 Golden Grove remains provisional after the paired view check. Position 5 along the east front. Roof and terrace plan correspond. Finish derived from nearby No.11, not an identified frontage. The visible finish cannot be verified independently."
+ },
+ "way/185305585": {
+  "camera": "C3462",
+  "grade": "C",
+  "reason": "1 James Street remains provisional after the paired view check. Position 1 along the west front. Roof and terrace plan correspond. Finish derived from nearby No.5, not an identified frontage. The visible finish cannot be verified independently."
+ },
+ "way/185305574": {
+  "camera": "C3473",
+  "grade": "C",
+  "reason": "3 James Street remains provisional after the paired view check. Position 2 along the west front. Roof and terrace plan correspond. Finish derived from nearby No.5, not an identified frontage. The visible finish cannot be verified independently."
+ },
+ "way/185305588": {
+  "camera": "C3506",
+  "grade": "C",
+  "reason": "7 James Street remains provisional after the paired view check. Position 4 along the west front. Roof and terrace plan correspond. Finish derived from nearby No.5, not an identified frontage. The visible finish cannot be verified independently."
+ },
+ "way/185305675": {
+  "camera": "C3517",
+  "grade": "C",
+  "reason": "9 James Street remains provisional after the paired view check. Position 5 along the west front. Roof and terrace plan correspond. Finish derived from nearby No.5, not an identified frontage. The visible finish cannot be verified independently."
+ },
+ "way/185305556": {
+  "camera": "C3463",
+  "grade": "C",
+  "reason": "11 James Street remains provisional after the paired view check. Position 1 along the east front. Roof and terrace plan correspond. Finish derived from nearby No.19, not an identified frontage. The visible finish cannot be verified independently."
+ },
+ "way/185305570": {
+  "camera": "C3475",
+  "grade": "C",
+  "reason": "13 James Street remains provisional after the paired view check. Position 2 along the east front. Roof and terrace plan correspond. Finish derived from nearby No.19, not an identified frontage. The visible finish cannot be verified independently."
+ },
+ "way/185305582": {
+  "camera": "C3494",
+  "grade": "C",
+  "reason": "15 James Street remains provisional after the paired view check. Position 3 along the east front. Roof and terrace plan correspond. Finish derived from nearby No.19, not an identified frontage. The visible finish cannot be verified independently."
+ },
+ "way/185305586": {
+  "camera": "C3507",
+  "grade": "C",
+  "reason": "17 James Street remains provisional after the paired view check. Position 4 along the east front. Roof and terrace plan correspond. Finish derived from nearby No.19, not an identified frontage. The visible finish cannot be verified independently."
+ },
+ "way/185305661": {
+  "camera": "C3688",
+  "grade": "C",
+  "reason": "1 Josian Walk remains provisional after the paired view check. Position 1 along the north front. Roof and terrace plan correspond. Finish derived from nearby No.9, not an identified frontage. The visible finish cannot be verified independently."
+ },
+ "way/185305622": {
+  "camera": "C3689",
+  "grade": "C",
+  "reason": "2 Josian Walk remains provisional after the paired view check. Position 2 along the north front. Roof and terrace plan correspond. Finish derived from nearby No.9, not an identified frontage. The visible finish cannot be verified independently."
+ },
+ "way/185305645": {
+  "camera": "C3690",
+  "grade": "C",
+  "reason": "3 Josian Walk remains provisional after the paired view check. Position 3 along the north front. Roof and terrace plan correspond. Finish derived from nearby No.9, not an identified frontage. The visible finish cannot be verified independently."
+ },
+ "way/185305663": {
+  "camera": "C3691",
+  "grade": "C",
+  "reason": "4 Josian Walk remains provisional after the paired view check. Position 4 along the north front. Roof and terrace plan correspond. Finish derived from nearby No.9, not an identified frontage. The visible finish cannot be verified independently."
+ },
+ "way/185305624": {
+  "camera": "C3692",
+  "grade": "C",
+  "reason": "5 Josian Walk remains provisional after the paired view check. Position 5 along the north front. Roof and terrace plan correspond. Finish derived from nearby No.9, not an identified frontage. The visible finish cannot be verified independently."
+ },
+ "way/185305664": {
+  "camera": "C3745",
+  "grade": "C",
+  "reason": "6 Josian Walk remains provisional after the paired view check. Position 1 along the north front. Roof and terrace plan correspond. Finish derived from nearby No.9, not an identified frontage. The visible finish cannot be verified independently."
+ },
+ "way/185305625": {
+  "camera": "C3748",
+  "grade": "C",
+  "reason": "7 Josian Walk remains provisional after the paired view check. Position 2 along the north front. Roof and terrace plan correspond. Finish derived from nearby No.9, not an identified frontage. The visible finish cannot be verified independently."
+ },
+ "way/185305641": {
+  "camera": "C3750",
+  "grade": "C",
+  "reason": "8 Josian Walk remains provisional after the paired view check. Position 3 along the north front. Roof and terrace plan correspond. Finish derived from nearby No.9, not an identified frontage. The visible finish cannot be verified independently."
+ },
+ "way/185305628": {
+  "camera": "C3812",
+  "grade": "C",
+  "reason": "11 Josian Walk remains provisional after the paired view check. Position 1 along the north front. Roof and terrace plan correspond. Finish derived from nearby No.12A, not an identified frontage. The visible finish cannot be verified independently."
+ },
+ "way/185305644": {
+  "camera": "C3808",
+  "grade": "C",
+  "reason": "15 Josian Walk remains provisional after the paired view check. Position 5 along the north front. Roof and terrace plan correspond. Finish derived from nearby No.12A, not an identified frontage. The visible finish cannot be verified independently."
+ },
+ "way/185309028": {
+  "camera": "C3678",
+  "grade": "C",
+  "reason": "1 Winton Street remains provisional after the paired view check. Tree obscures most of the first garage and the end balcony. No.1 own photograph shows a different pair beside the stair tower. The visible finish cannot be verified independently."
+ },
+ "way/185309008": {
+  "camera": "C3737",
+  "grade": "C",
+  "reason": "17 Winton Street remains provisional after the paired view check. Only the edge of an additional large light behind the right-hand balcony can be seen. The visible finish cannot be verified independently."
+ },
+ "way/185308999": {
+  "camera": "C3738",
+  "grade": "C",
+  "reason": "18 Winton Street remains provisional after the paired view check. Terminal house. Plans and roof visible. Front cropped in neighbouring sale photograph. The visible finish cannot be verified independently."
+ },
+ "way/190393820": {
+  "camera": "C3907",
+  "grade": "C",
+  "reason": "1 Clifford Street remains provisional after the paired view check. Western end at the returning block with rear yard and short front plot. Finish inferred from No.3. The visible finish cannot be verified independently."
+ },
+ "way/190393811": {
+  "camera": "C3910",
+  "grade": "C",
+  "reason": "2 Clifford Street remains provisional after the paired view check. Second narrow bay from west. Right part of canopy and upper light next to No.3 only. Entrance concealed. The visible finish cannot be verified independently."
+ },
+ "way/190393830": {
+  "camera": "C3914",
+  "grade": "C",
+  "reason": "5 Clifford Street remains provisional after the paired view check. End of five in the lower run immediately before the offset. Dressings follow No.3 provisionally. The visible finish cannot be verified independently."
+ },
+ "way/187160760": {
+  "camera": "C4225",
+  "grade": "C",
+  "reason": "5-6 St Matthews Close remains provisional after the paired view check. Ordered pair 5-6, 6.04 m frontage. Roof ridge on surveyed plot. Decorative detail inferred from No.1. The visible finish cannot be verified independently."
+ },
+ "way/187160752": {
+  "camera": "C4209",
+  "grade": "C",
+  "reason": "7-8 St Matthews Close remains provisional after the paired view check. Ordered pair 7-8, 6.37 m frontage. Roof ridge on surveyed plot. Decorative detail inferred from No.1. The visible finish cannot be verified independently."
+ },
+ "way/187160747": {
+  "camera": "C4233",
+  "grade": "C",
+  "reason": "9-10 St Matthews Close remains provisional after the paired view check. Ordered pair 9-10, 5.79 m frontage. Roof ridge on surveyed plot. Decorative detail inferred from No.15. The visible finish cannot be verified independently."
+ },
+ "way/187160759": {
+  "camera": "C4263",
+  "grade": "C",
+  "reason": "17-18 St Matthews Close remains provisional after the paired view check. Ordered pair 17-18, 6.02 m frontage. Roof ridge on surveyed plot. Decorative detail inferred from No.15. The visible finish cannot be verified independently."
+ },
+ "way/187160753": {
+  "camera": "C4287",
+  "grade": "C",
+  "reason": "19-20 St Matthews Close remains provisional after the paired view check. Ordered pair 19-20, 6.15 m frontage. Roof ridge on surveyed plot. Decorative detail inferred from No.15. The visible finish cannot be verified independently."
+ },
+ "way/187160761": {
+  "camera": "C4303",
+  "grade": "C",
+  "reason": "21-22 St Matthews Close remains provisional after the paired view check. Ordered pair 21-22, 6.11 m frontage. Roof ridge on surveyed plot. Decorative detail inferred from No.15. The visible finish cannot be verified independently."
+ },
+ "way/187160762": {
+  "camera": "C4320",
+  "grade": "C",
+  "reason": "23-24 St Matthews Close remains provisional after the paired view check. Ordered pair 23-24, 7.09 m frontage. Roof ridge on surveyed plot. Decorative detail inferred from No.15. The visible finish cannot be verified independently."
+ },
+ "way/382216375": {
+  "camera": "C4523",
+  "grade": "B",
+  "reason": "Central four-storey glazing between narrow brick uprights and pointed pediment, flanking banks of smaller dark windows and low hedges match the agency entrance. Large tree obscures the right pier, adjacent wing glazing and eave height do not fully align."
+ },
+ "way/164645345": {
+  "camera": "C4561",
+  "grade": "B",
+  "reason": "Five teal glass bands, silver metal courses, broad roof overhang and braced entry canopy agree with Oceana House. A tree obscures the first part of the name and the brick service wing is largely hidden."
+ },
+ "way/194171575": {
+  "camera": "C4579",
+  "grade": "B",
+  "reason": "Signed projecting white Cadogan canopy, keystones, red plaque and two lines of paired lights on dark brick support identification in the historic photograph. Arched heads are too shallow. The low wall cuts the bottom of this view but the adjacent Papillon frame shows the full entrance."
+ },
+ "way/656622847": {
+  "camera": "C4429",
+  "grade": "C",
+  "reason": "Small pale infill appears between two taller brick blocks with a narrow lower strip and grouped lights. Nearby paired-house photo does not document this side wall or side access."
+ },
+ "way/656622840": {
+  "camera": "C4488",
+  "grade": "C",
+  "reason": "Two stepped three-storey runs and separate pale entrances appear at the paved edge. The court photo depicts a different block and cannot confirm this flat roof edge or fenestration."
+ },
+ "way/656622839": {
+  "camera": "C4548",
+  "grade": "C",
+  "reason": "Two upper windows and a shallow canopy now visible against the tall blank party wall. Hedge partly hides the entrance, and the numbered photo documents a separate house."
+ },
+ "way/656622846": {
+  "camera": "C4599",
+  "grade": "B",
+  "reason": "Distinctive run of gabled dormers, white panels, dark balcony rail and lower left wing align with the Brookside Court photo. Hedge and foreground wall hide the right end and threshold. Confirm by moving the camera closer to the road."
+ },
+ "way/656622843": {
+  "camera": "C4673",
+  "grade": "C",
+  "reason": "Pale two-level end with canopy and left door now faces the camera. The image of number 8 does not cover this property. Ten percent of roof comparisons still differ by over 3 m."
+ },
+ "way/656622841": {
+  "camera": "C4686",
+  "grade": "B",
+  "reason": "Shared low hip, pale halves with a central dividing post, two split hoods and pair of brick walls match number 8 and its companion. Pedestrian overlaps the right gate in this view, limiting assessment of the white door."
+ },
+ "way/855893962": {
+  "camera": "C4717",
+  "grade": "C",
+  "reason": "Four windows on the taller brick section and a low right-hand entrance step down to the garden wall. This asymmetry is unconfirmed in the reference of the opposite pair."
+ },
+ "way/656622842": {
+  "camera": "C4740",
+  "grade": "B",
+  "reason": "Three-part windows, brick division over the tiled hood and perforated left wall distinguish the photographed pair from the former slab. Cream and white nearly merge in shade and the unglazed left entrance needs a fanlight."
+ },
+ "way/656622844": {
+  "camera": "C4766",
+  "grade": "C",
+  "reason": "Brick two-storey section with a projecting cover and low left entrance comes through clearly. The photo shows different houses, leaving number of openings, wall colour and fence layout unresolved."
+ },
+ "way/656622845": {
+  "camera": "C4801",
+  "grade": "C",
+  "reason": "Long tile strip across pale infill and adjoining black yard gate read clearly. Reference number 2 shows the paired houses instead of this block and cannot confirm the wall finish and door position."
+ },
+ "way/698112052": {
+  "camera": "C4904",
+  "grade": "B",
+  "reason": "Both Osborne signs on the dark wraparound fascia, cream corner cut, paired and narrow arched lights, sashes, pub tables and hipped roof match all three CAMRA views. Hanging sign artwork, poster frames, flagpoles and service-yard trim remain simplified."
+ },
+ "way/284137301": {
+  "camera": "C4266",
+  "grade": "B",
+  "reason": "Six narrow lights in the two upper rows between projecting brown-framed bays, signed central entrance and low planted retaining walls replace generic bands. Porch curvature, shrub texture and tenant graphics are simplified."
+ },
+ "way/284137302": {
+  "camera": "C4311",
+  "grade": "B",
+  "reason": "Three narrow openings per floor and the terminal projecting bay now turn continuously around the brick office towards the shops as in the brochure. Base of end bay lacks full entrance recess and brick garden wall ends short."
+ },
+ "way/284137309": {
+  "camera": "C4326",
+  "grade": "C",
+  "reason": "Low green shop now has a distinct inset door beside the office. Only part of this frontage appears in the angled brochure view, inadequate to confirm actual signage and shopfront divisions."
+ },
+ "way/284137311": {
+  "camera": "C4344",
+  "grade": "C",
+  "reason": "Reopened view shows the white hatch and continuous canopy in place of a blank door. A street lamp masks one end and the photograph does not verify the canopy width or use."
+ },
+ "way/284137310": {
+  "camera": "C4358",
+  "grade": "B",
+  "reason": "Purple Emons board, dark upper window under pale lintel, adjacent bin and break between low and tall neighbours identify number 12. Lettering and angle of the projecting sign are simplified. Photograph does not establish current tenant."
+ },
+ "way/284137312": {
+  "camera": "C4420",
+  "grade": "C",
+  "reason": "The long three-storey block now has lower hipped eaves, dark Juliet rails and varied door positions. The angled photo glimpses an oversailing upper section beyond Emons but cannot verify these facade materials and setbacks."
+ },
+ "way/284137305": {
+  "camera": "C4473",
+  "grade": "C",
+  "reason": "Red brick end with stair, dark arched door and lower area rail. The office reference does not show this lot, and the upstairs sill nearly meets the ground window head."
+ },
+ "way/284137306": {
+  "camera": "C4492",
+  "grade": "C",
+  "reason": "Reopened view shows a shared roof, two close entrance stairs and a gridded lower window. No numbered house photograph confirms the paired arches or basement treatment."
+ },
+ "way/284137304": {
+  "camera": "C4516",
+  "grade": "C",
+  "reason": "Tree masks the central entrance. Survey supports the narrow roof but has just seven samples. No direct evidence for the altered height and window stack."
+ },
+ "way/284137308": {
+  "camera": "C4539",
+  "grade": "C",
+  "reason": "Stepped roof break on the right and basement railings are clear in the new view. Red finish and entrance position remain inferred, particularly given the earlier pale render."
+ },
+ "way/284137307": {
+  "camera": "C4554",
+  "grade": "C",
+  "reason": "Tree crosses the shared door approach and a lower ridge sits against the taller left neighbour. The reference is further down the road and cannot establish the right-hand door surround."
+ },
+ "way/284137303": {
+  "camera": "C4574",
+  "grade": "C",
+  "reason": "Lamp crosses the paired steps on this free terrace end. Lower grille, masonry arch and end-wall finish are uncorroborated by a plot-specific image."
+ },
+ "way/656622873": {
+  "camera": "C4629",
+  "grade": "C",
+  "reason": "Four broad upper lights and two well separated entrances stand clear of the cycle rail. Neither the dark red finish nor door spacing is verified by this distant office photo."
+ },
+ "way/656622872": {
+  "camera": "C4669",
+  "grade": "C",
+  "reason": "Offset ground doors and four upper windows follow the continuous two-storey mass. The change from white to brick and surrounds at number 40a still need a direct image."
+ },
+ "way/656622871": {
+  "camera": "C4721",
+  "grade": "C",
+  "reason": "Two-level end mass, right door and edge pipe are visible behind a tree obscuring the other entrance. No evidence resolves the prior three-level appearance beyond the measured roof."
+ },
+ "way/284526644": {
+  "camera": "C4802",
+  "grade": "C",
+  "reason": "Three shop-scale glazed bays under a dark blue fascia and open forecourt replace the small windows. Motor use, sign and vehicle access need frontage evidence."
+ },
+ "way/284526643": {
+  "camera": "C4863",
+  "grade": "C",
+  "reason": "A narrow two-level brick return with dark shopfront and right entrance now sits beside the low premises. The square upper window and missing side lights need confirmation against the actual business."
+ },
+ "way/142182910": {
+  "camera": "C4933",
+  "grade": "B",
+  "reason": "Buff and red banding, continuous upper glazing, bracketed eaves, signed porch and right bus shelter now identify Supreme House. A tree interrupts a window group and the side lettering is outside the frame."
+ },
+ "way/235886234": {
+  "camera": "C4764",
+  "grade": "C",
+  "reason": "Taller roof now breaks over a two-level end with inset white door and lawn. The photographed lower loft terrace across the way cannot establish this end elevation."
+ },
+ "way/235886225": {
+  "camera": "C4774",
+  "grade": "C",
+  "reason": "Regular lower windows and a small vertical upper light repeat through the longer terrace. The referenced numbered house has a different roof form and cannot verify the frontage here."
+ },
+ "way/235886219": {
+  "camera": "C4783",
+  "grade": "C",
+  "reason": "Tree masks much of the left entrance at the gap beside the lower row. Neither the brick nor the paired window spacing is tied to a verified image."
+ },
+ "way/235886262": {
+  "camera": "C4798",
+  "grade": "C",
+  "reason": "End of low row carries a roof light, white leaf, meter and fenced drive. Image shows similar homes elsewhere along the run but cannot confirm this far end."
+ },
+ "way/235886255": {
+  "camera": "C4809",
+  "grade": "C",
+  "reason": "The visible window to the right of No.9 has a high vent and grey band above. Neither reads clearly at the projecting bay, and the door itself is outside the photograph."
+ },
+ "way/235886235": {
+  "camera": "C4813",
+  "grade": "B",
+  "reason": "Single roof light, tiled projecting entrance with meter, left paired light and timber drive divider beside the cordyline identify number 9. Paving texture and vent details remain simpler."
+ },
+ "way/235886226": {
+  "camera": "C4823",
+  "grade": "B",
+  "reason": "Left end next to number 9 shows the gable slope, two glazed door strips, projecting roof and shared fence. The street edge still lacks the low brick and timber return visible beyond the drive."
+ },
+ "way/235886274": {
+  "camera": "C4897",
+  "grade": "C",
+  "reason": "Mirrored door and upper lights now face an open drive beside twin garages. The number 4 image is a neighbouring type, not an exact view."
+ },
+ "way/235886228": {
+  "camera": "C4906",
+  "grade": "C",
+  "reason": "Low tiled double run with white doors replaces the broad panels. Eight samples establish roof proximity only and this individual shutter is unverified."
+ },
+ "way/235886285": {
+  "camera": "C4910",
+  "grade": "C",
+  "reason": "Left half of pair with two meter boxes, trellis and divided driveway. Exact placement and colour of these borrowed details need a view of this house."
+ },
+ "way/235886257": {
+  "camera": "C4912",
+  "grade": "C",
+  "reason": "Second service door between red walls now has horizontal panels and handle. Eight roof samples and another pair in the listing cannot establish a retained shutter here."
+ },
+ "way/235886277": {
+  "camera": "C4920",
+  "grade": "C",
+  "reason": "Right half now has a narrow upper light, canopy and short dividing wall. The garage is next to the house but the reference centres a different numbered plot."
+ },
+ "way/235886263": {
+  "camera": "C4927",
+  "grade": "B",
+  "reason": "White shallow shutter beside the converted garage and repeated party pier now read as the same attached pair visible left of number 4. Only part of this shutter shows in the photo, so hardware and far jamb remain uncertain."
+ },
+ "way/235886275": {
+  "camera": "C4930",
+  "grade": "B",
+  "reason": "Single narrow and broad upper lights, brick ground floor with two white service boxes, trellis, pitched canopy, low right wall and adjacent converted garage identify number 4. Neighbouring fence line and planting disappear at survey edge."
+ },
+ "way/235886246": {
+  "camera": "C4931",
+  "grade": "B",
+  "reason": "Converted red-brick front with a narrow white window instead of the former shutter matches the exact low return left of number 4. Upper transom and window covering remain simplified."
  }
 }

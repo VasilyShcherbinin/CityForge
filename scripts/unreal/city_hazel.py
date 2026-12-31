@@ -298,6 +298,27 @@ class Plot(Terrace):
             opening(self, -h * 0.891, 0.127, b + 0.961, 1.136, 1.106, 1, 1, FRAME)
             opening(self, -h * 0.946, 0.277, b + 3.06, 1.145, 1.199, 2, 1, FRAME)
             self.door_leaf(h * 1.586, b, IVORY, True)
+            if n == "23894":
+                opening(self, 1.473, 0.131, b + 3.083, 0.686, 1.16, 1, 1, FRAME)
+                for j in range(12):
+                    a, c = j * np.pi / 6, (j + 1) * np.pi / 6
+                    self.poly(
+                        [
+                            (0.411, -0.125, b + 1.823),
+                            (
+                                0.411 + 0.122 * np.cos(a),
+                                -0.125,
+                                b + 1.823 + 0.122 * np.sin(a),
+                            ),
+                            (
+                                0.411 + 0.122 * np.cos(c),
+                                -0.125,
+                                b + 1.823 + 0.122 * np.sin(c),
+                            ),
+                        ],
+                        DARK,
+                        "paint",
+                    )
             self.box(0, -0.105, 4.728, w, 0.268, 0.156, FRAME, "paint")
             return
         h = self.hand
@@ -342,7 +363,18 @@ class Plot(Terrace):
             IVORY if h > 0 else DARK,
             "paint",
         )
-        self.door_leaf(h * (w / 2 - 0.654), b, IVORY if h > 0 else DARK, True)
+        if n == "23896":
+            # Pale panel and short high light read against the cream render.
+            entry = h * (w / 2 - 0.654)
+            self.box(entry, -0.176, b - 0.206, 1.097, 0.112, 2.454, ASH, "paint")
+            self.box(entry, -0.247, b - 0.136, 0.949, 0.094, 2.257, FRAME, "paint")
+            opening(self, entry, 0.321, b + 0.926, 0.382, 0.484, 1, 1, FRAME)
+            opening(self, entry, 0.321, b + 2.226, 0.848, 0.217, 1, 1, FRAME)
+            self.box(
+                entry + 0.318, -0.331, b + 0.912, 0.053, 0.085, 0.114, DARK, "paint"
+            )
+        else:
+            self.door_leaf(h * (w / 2 - 0.654), b, DARK, True)
         self.box(
             h * (w / 2 - 0.654), -0.198, b + 2.324, 1.484, 0.161, 0.236, tone, "stone"
         )
@@ -416,6 +448,10 @@ class Plot(Terrace):
         tail = self.shape.difference(body).intersection(
             sh.box(-40, self.cut - 0.002, 40, 40)
         )
+        if n == "23896":
+            # The east return shares a nearly collinear boundary with the
+            # front body. A direct cut avoids retracing its two-millimetre lip.
+            tail = self.shape.intersection(sh.box(-40, self.cut, 40, 40))
         if tail.area > 0.04:
             low = {
                 "23894": 2.974,

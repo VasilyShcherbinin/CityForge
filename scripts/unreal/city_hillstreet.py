@@ -98,12 +98,31 @@ class Plot(Terrace):
         front = self.q[self.q[:, 1] < 0.3, 0]
         w = np.ptp(front)
         x = (front.min() + front.max()) * 0.5
+        # No. 18 shares the leftmost continuation of its collinear front
+        # edge with No. 17. Only the east-facing segment is exposed.
+        if self.number == "01801":
+            w, x = self.width, 0
         h = self.hand
         entry = x + h * (w * 0.5 - 0.947)
         self.door_leaf(entry, b, DARK, True)
         self.box(entry, -0.369, b + 2.138, 1.382, 0.848, 0.115, ZINC, "paint")
         self.box(entry, -0.351, b - 0.597, 1.273, 0.837, 0.626, ASH, "stone")
         self.box(entry, -0.878, b - 0.647, 1.273, 0.333, 0.525, ASH, "stone")
+        if self.number == "01805":
+            # The approach slopes down at the road end of the terrace.
+            for j in range(1, 5):
+                y = -0.878 - 0.261 * j
+                foot = self.surface(entry, y) - 0.189
+                self.box(
+                    entry,
+                    y,
+                    foot,
+                    1.273,
+                    0.278,
+                    b - 0.121 - 0.136 * j - foot,
+                    ASH,
+                    "stone",
+                )
         window = x - h * 0.905
         wide = w > 5
         self.box(

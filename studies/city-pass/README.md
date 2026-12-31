@@ -466,6 +466,65 @@ Offscreen panning measurements in milliseconds, with local memory in MB.
 | HighStreet | 6.52 | 7.04 | 8.33 | 8.34 | 4805 |
 | Aerial | 12.70 | 13.04 | 13.41 | 14.71 | 4833 |
 
+### SurveyCityPass15
+
+The reopened level covers 3,122 IDs in 3,127 paired views. The table
+counts 228 new studies plus C4252, reassigned to St Matthews Close.
+Seven cameras changed. review14.html keeps their earlier pairs.
+Parker House had a UV reversal on its fine lettering after export.
+A 3 mm shift to the sign detail cleared the check on the next build.
+
+| Group | Reviewed | Recognisable | Still Approximate |
+| --- | ---: | ---: | ---: |
+| Andersons Road | 13 | 3 | 10 |
+| Bourne Road | 10 | 3 | 7 |
+| Centenary Quay | 23 | 10 | 13 |
+| Swift Road church and hall | 2 | 2 | 0 |
+| The Colonnade | 9 | 6 | 3 |
+| Commercial Road west | 3 | 3 | 0 |
+| Winton Street and Craven Street | 27 | 17 | 10 |
+| Mountbatten Retail Park | 4 | 4 | 0 |
+| Garnock Road and corner | 11 | 5 | 6 |
+| Golden Grove flats | 13 | 7 | 6 |
+| Holland Road | 12 | 3 | 9 |
+| Clifford Street and St Matthews Close | 19 | 6 | 13 |
+| The Osborne | 1 | 1 | 0 |
+| West Quay Retail Park | 12 | 8 | 4 |
+| Shirley Road | 18 | 4 | 14 |
+| Tintern Grove | 15 | 5 | 10 |
+| James Street, Golden Grove and Josian Walk | 37 | 7 | 30 |
+
+Across the whole map the count is 126 Photographically Matched,
+2,117 Recognisable, 2,729 Approximate and six Suspect.
+The net gain is 120 Recognisable. Of 2,735 unresolved IDs,
+1,613 have provisional city-pass studies and 1,122 await a first
+study in this series. 17 homes passed a second measured roof check and
+individual review against street photographs. See the [flight record](survey/README.md).
+Retain both checks. The original raster was sparse on these plots.
+
+At Golden Grove, three red galleries distinguish the No.74 court from
+the pale decks farther north. The grounds lack mature planting and
+parking detail. C3809 is obstructed by a lamp. C3663, C3742 and C3794
+need new stair lights and higher framing. The conversion windows and
+garage pairs on Winton and Craven streets are visible. The small dishes
+are angular and the entrances shallow. At St Matthews Close two angles
+are obstructed by a tree. Derby Road still needs the green band at C4340,
+the tile brow at C4453 and a narrower high light at C4712.
+
+Vantage Tower remains provisional. The revised facade is visible, but
+the top reaches 89.71 m ODN and the May 2024 point cloud clusters around
+83.94 m at the upper roof. The Andersons Road stair joints also need
+correction. The city pin and comparison gallery passed verification,
+with 130 tests passing and no P or B regressions.
+
+Offscreen panning measurements in milliseconds, with local memory in MB.
+
+| View | Parent GPU | New GPU | Median frame | 95th percentile | Peak local MB |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Hexham | 6.00 | 6.43 | 8.33 | 8.34 | 4782 |
+| HighStreet | 6.52 | 7.05 | 8.33 | 8.34 | 4782 |
+| Aerial | 12.64 | 13.10 | 13.57 | 14.72 | 4808 |
+
 ## Rebuild
 
 Run from the repository root with the parent study and earlier raw export
@@ -481,7 +540,7 @@ $py = '.venv/Scripts/python.exe'
 $scope = '.agents/skills/cityforge-improve-area/scripts/scope.py'
 & $py $scope --level SurveyOldMatch06 --list
 & $py $scope --level SurveyOldMatch06 --bounds -10000 -10000 10000 10000 --out runs/citypass/baseline.json
-$level = 'SurveyCityPass14'
+$level = 'SurveyCityPass15'
 & scripts/unreal/run_oldwest.ps1 -Level $level -Baseline
 & scripts/unreal/run_oldwest.ps1 -Level $level
 # Inspect paired PNGs, check roof exceptions and record per-ID decisions.
@@ -489,7 +548,7 @@ $level = 'SurveyCityPass14'
 & $py $scope --level $level --verify runs/citypass/baseline.json
 & $py -m pytest tests/ocean -q
 & scripts/unreal/run_oldwest.ps1 -Level $level -Profile
-# Deploy to the local driving project after reviewing the 2,899 pairs.
+# Deploy to the local driving project after reviewing the 3,127 pairs.
 $project = "$HOME/Documents/Unreal Projects/SouthamptonMap/SouthamptonMap.uproject"
 & scripts/unreal/install_finish.ps1 -Level $level -Project $project -CheckDrive -UpdateShortcut
 & scripts/unreal/photo_shortcut.ps1 -Level $level

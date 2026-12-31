@@ -1,0 +1,803 @@
+{
+ "way/284137301": {
+  "title": "Anglo City House, 2-6 Shirley Road",
+  "plot": "37301",
+  "scope": "direct",
+  "url": "https://www.geograph.org.uk/photo/3750030",
+  "author": "Jaggery via Geograph, CC BY-SA 2.0",
+  "era": "2013",
+  "face": "Shirley Road",
+  "eye": [
+   -1812.534,
+   1454.73,
+   13.544
+  ],
+  "target": [
+   -1839.016,
+   1444.066,
+   17.365
+  ],
+  "fov": 66,
+  "observed": "Long Millbrook corner. Six narrow dark lights between paired oriels, three red brick floors. Deep porch with curved lettering above brick steps and shrubs. Independent Vail Williams brochure confirms six window rhythm, planted retaining walls and glazing.",
+  "change": "Align central opening, boxed upper bays, brick planters with clipped bushes, steps and raised lettering.",
+  "unknown": "Rear openings, exact finish, current signage, landscaping and trim inferred.",
+  "rights": "Reference only. No photograph redistributed.",
+  "anchor": "Anglo City House",
+  "image_url": "https://s0.geograph.org.uk/geophotos/03/75/00/3750030_4ec3e420.jpg",
+  "photo_sha256": "417972a2c4fa66158f6a10d3cd4c937d86c67862a046f5879f5a9a4ff9263324",
+  "secondary": "https://www.openstreetmap.org/way/284137301",
+  "finish": [
+   "red",
+   "black"
+  ],
+  "style": "anglo",
+  "label": "-",
+  "edge": 2,
+  "roof": [
+   13.978,
+   7.651,
+   0.361,
+   0,
+   0
+  ],
+  "lights": 2,
+  "entry": "R",
+  "additional_view": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/pdf/b8974e4666007fee152a94c0d5a6f831.pdf#page=1"
+ },
+ "way/284137302": {
+  "title": "Anglo City House, northern wing, 2-6 Shirley Road",
+  "plot": "37302",
+  "scope": "direct",
+  "url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/pdf/b8974e4666007fee152a94c0d5a6f831.pdf#page=1",
+  "author": "Vail Williams property brochure, cover photograph",
+  "era": "Historic listing",
+  "face": "Shirley Road",
+  "eye": [
+   -1821.705,
+   1461.638,
+   14.364
+  ],
+  "target": [
+   -1841.595,
+   1459.44,
+   17.716
+  ],
+  "fov": 66,
+  "observed": "Continuous office turns to face shops. Three narrower brown frames per floor, projecting brick corner with paired windows above a recessed ground entrance.",
+  "change": "Continue office upper levels across separately mapped wedge, turn windows and add last oriel.",
+  "unknown": "Rear openings, exact finish, current signage, landscaping and trim inferred.",
+  "rights": "Reference only. No photograph redistributed.",
+  "anchor": "Anglo City House",
+  "image_url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/pdf/b8974e4666007fee152a94c0d5a6f831.pdf#page=1",
+  "photo_sha256": "a8378f597ced4c805056e7f63c902c478af6bb99cc8f6918c893c4e1e120ce90",
+  "secondary": "https://www.openstreetmap.org/way/284137302",
+  "finish": [
+   "red",
+   "black"
+  ],
+  "style": "anglo",
+  "label": "-",
+  "edge": 1,
+  "roof": [
+   12.877,
+   7.463,
+   0.338,
+   0,
+   0
+  ],
+  "lights": 2,
+  "entry": "L",
+  "image_method": "The photo hash identifies embedded JPEG stream zero of the linked PDF. Save the first JPEG without recompression."
+ },
+ "way/284137309": {
+  "title": "8 Shirley Road",
+  "plot": "37309",
+  "scope": "plan",
+  "url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/pdf/b8974e4666007fee152a94c0d5a6f831.pdf#page=1",
+  "author": "Vail Williams property brochure, cover photograph",
+  "era": "Historic listing",
+  "face": "Shirley Road",
+  "eye": [
+   -1833.985,
+   1469.132,
+   14.534
+  ],
+  "target": [
+   -1846.105,
+   1466.405,
+   14.245
+  ],
+  "fov": 66,
+  "observed": "First low shop against the oriel, very narrow portion of front visible in Vail Williams view.",
+  "change": "Keep roof low, fit narrow entrance and display without guessing the sign text.",
+  "unknown": "Rear openings, exact finish, current signage, landscaping and trim inferred. No plot-level front identification. Colours and door order provisional.",
+  "rights": "Reference only. No photograph redistributed.",
+  "anchor": "Anglo City House",
+  "image_url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/pdf/b8974e4666007fee152a94c0d5a6f831.pdf#page=1",
+  "photo_sha256": "a8378f597ced4c805056e7f63c902c478af6bb99cc8f6918c893c4e1e120ce90",
+  "secondary": "https://www.openstreetmap.org/way/284137309",
+  "finish": [
+   "red",
+   "green"
+  ],
+  "style": "shop",
+  "label": "-",
+  "edge": 4,
+  "roof": [
+   4.332,
+   0,
+   0,
+   0,
+   0
+  ],
+  "lights": 2,
+  "entry": "R",
+  "image_method": "The photo hash identifies embedded JPEG stream zero of the linked PDF. Save the first JPEG without recompression."
+ },
+ "way/284137311": {
+  "title": "10 Shirley Road",
+  "plot": "37311",
+  "scope": "plan",
+  "url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/pdf/b8974e4666007fee152a94c0d5a6f831.pdf#page=1",
+  "author": "Vail Williams property brochure, cover photograph",
+  "era": "Historic listing",
+  "face": "Shirley Road",
+  "eye": [
+   -1838.776,
+   1474.408,
+   15.034
+  ],
+  "target": [
+   -1848.73,
+   1470.16,
+   14.566
+  ],
+  "fov": 66,
+  "observed": "Central low unit appears to have a projecting rolled shop blind and pink lettering on white.",
+  "change": "Model pale edge on weathered canopy and inset display. Leave illegible sign unlettered.",
+  "unknown": "Rear openings, exact finish, current signage, landscaping and trim inferred. No plot-level front identification. Colours and door order provisional.",
+  "rights": "Reference only. No photograph redistributed.",
+  "anchor": "Anglo City House",
+  "image_url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/pdf/b8974e4666007fee152a94c0d5a6f831.pdf#page=1",
+  "photo_sha256": "a8378f597ced4c805056e7f63c902c478af6bb99cc8f6918c893c4e1e120ce90",
+  "secondary": "https://www.openstreetmap.org/way/284137311",
+  "finish": [
+   "red",
+   "white"
+  ],
+  "style": "shop",
+  "label": "-",
+  "edge": 1,
+  "roof": [
+   3.911,
+   0,
+   0,
+   0,
+   0
+  ],
+  "lights": 2,
+  "entry": "L",
+  "image_method": "The photo hash identifies embedded JPEG stream zero of the linked PDF. Save the first JPEG without recompression."
+ },
+ "way/284137310": {
+  "title": "Emons, 12 Shirley Road",
+  "plot": "37310",
+  "scope": "direct",
+  "url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/pdf/b8974e4666007fee152a94c0d5a6f831.pdf#page=1",
+  "author": "Vail Williams property brochure, cover photograph",
+  "era": "Historic listing",
+  "face": "Shirley Road",
+  "eye": [
+   -1839.011,
+   1476.394,
+   15.254
+  ],
+  "target": [
+   -1851.6,
+   1474.145,
+   15.855
+  ],
+  "fov": 66,
+  "observed": "Purple projecting Emons sign beneath broad dark window and white head to 12. Brick upper storey. Waste bin at walk edge.",
+  "change": "Set projecting takeaway name, dark upper frames, shop glazing and low rear section.",
+  "unknown": "Rear openings, exact finish, current signage, landscaping and trim inferred.",
+  "rights": "Reference only. No photograph redistributed.",
+  "anchor": "Anglo City House",
+  "image_url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/pdf/b8974e4666007fee152a94c0d5a6f831.pdf#page=1",
+  "photo_sha256": "a8378f597ced4c805056e7f63c902c478af6bb99cc8f6918c893c4e1e120ce90",
+  "secondary": "https://www.openstreetmap.org/way/284137310",
+  "finish": [
+   "red",
+   "purple"
+  ],
+  "style": "shop",
+  "label": "EMONS",
+  "edge": 3,
+  "roof": [
+   6.42,
+   0,
+   0,
+   19.297,
+   2.955
+  ],
+  "lights": 2,
+  "entry": "R",
+  "image_method": "The photo hash identifies embedded JPEG stream zero of the linked PDF. Save the first JPEG without recompression.",
+  "address_record": "https://vinsights.co.uk/Business/219956"
+ },
+ "way/284137312": {
+  "title": "14-20 Shirley Road",
+  "plot": "37312",
+  "scope": "plan",
+  "url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/pdf/b8974e4666007fee152a94c0d5a6f831.pdf#page=1",
+  "author": "Vail Williams property brochure, cover photograph",
+  "era": "Historic listing",
+  "face": "Shirley Road",
+  "eye": [
+   -1837.656,
+   1494.758,
+   15.584
+  ],
+  "target": [
+   -1860.605,
+   1486.305,
+   17.56
+  ],
+  "fov": 66,
+  "observed": "Higher block at end of shops. Orange brick, inset dark window groups behind projecting brick ends. Pale metal roof parapet. Front only partly visible at extreme angle.",
+  "change": "Long brick wing with groups of casements, Juliet rails and split rear roofline.",
+  "unknown": "Rear openings, exact finish, current signage, landscaping and trim inferred. No plot-level front identification. Colours and door order provisional.",
+  "rights": "Reference only. No photograph redistributed.",
+  "anchor": "Anglo City House",
+  "image_url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/pdf/b8974e4666007fee152a94c0d5a6f831.pdf#page=1",
+  "photo_sha256": "a8378f597ced4c805056e7f63c902c478af6bb99cc8f6918c893c4e1e120ce90",
+  "secondary": "https://www.openstreetmap.org/way/284137312",
+  "finish": [
+   "buffbrick",
+   "black"
+  ],
+  "style": "apartments",
+  "label": "-",
+  "edge": 7,
+  "roof": [
+   9.648,
+   4.921,
+   0.438,
+   10.836,
+   7.481
+  ],
+  "lights": 2,
+  "entry": "L",
+  "image_method": "The photo hash identifies embedded JPEG stream zero of the linked PDF. Save the first JPEG without recompression."
+ },
+ "way/284137305": {
+  "title": "Terrace way/284137305 Shirley Road",
+  "plot": "37305",
+  "scope": "plan",
+  "url": "https://www.geograph.org.uk/photo/3750030",
+  "author": "Jaggery via Geograph, CC BY-SA 2.0",
+  "era": "2013",
+  "face": "Shirley Road",
+  "eye": [
+   -1864.307,
+   1509.774,
+   15.904
+  ],
+  "target": [
+   -1872.02,
+   1500.26,
+   17.77
+  ],
+  "fov": 66,
+  "observed": "A six-house terrace in OSM with a common steep ridge, surveyed frontage 4.37 m. The office brochure shows the adjoining uphill block only.",
+  "change": "Stepped sash terrace on the original plot with separate entry, rail and downpipe.",
+  "unknown": "Rear openings, exact finish, current signage, landscaping and trim inferred. No plot-level front identification. Colours and door order provisional.",
+  "rights": "Reference only. No photograph redistributed.",
+  "anchor": "Anglo City House",
+  "image_url": "https://s0.geograph.org.uk/geophotos/03/75/00/3750030_4ec3e420.jpg",
+  "photo_sha256": "417972a2c4fa66158f6a10d3cd4c937d86c67862a046f5879f5a9a4ff9263324",
+  "secondary": "https://www.openstreetmap.org/way/284137305",
+  "finish": [
+   "red",
+   "black"
+  ],
+  "style": "house",
+  "label": "-",
+  "edge": 2,
+  "roof": [
+   9.39,
+   4.37,
+   0.892,
+   0,
+   0
+  ],
+  "lights": 2,
+  "entry": "R"
+ },
+ "way/284137306": {
+  "title": "Terrace way/284137306 Shirley Road",
+  "plot": "37306",
+  "scope": "plan",
+  "url": "https://www.geograph.org.uk/photo/3750030",
+  "author": "Jaggery via Geograph, CC BY-SA 2.0",
+  "era": "2013",
+  "face": "Shirley Road",
+  "eye": [
+   -1867.323,
+   1513.048,
+   16.004
+  ],
+  "target": [
+   -1875.025,
+   1503.525,
+   17.828
+  ],
+  "fov": 66,
+  "observed": "A six-house terrace in OSM with a common steep ridge, surveyed frontage 4.50 m. The office brochure shows the adjoining uphill block only.",
+  "change": "Stepped sash terrace on the original plot with separate entry, rail and downpipe.",
+  "unknown": "Rear openings, exact finish, current signage, landscaping and trim inferred. No plot-level front identification. Colours and door order provisional.",
+  "rights": "Reference only. No photograph redistributed.",
+  "anchor": "Anglo City House",
+  "image_url": "https://s0.geograph.org.uk/geophotos/03/75/00/3750030_4ec3e420.jpg",
+  "photo_sha256": "417972a2c4fa66158f6a10d3cd4c937d86c67862a046f5879f5a9a4ff9263324",
+  "secondary": "https://www.openstreetmap.org/way/284137306",
+  "finish": [
+   "red",
+   "black"
+  ],
+  "style": "house",
+  "label": "-",
+  "edge": 1,
+  "roof": [
+   9.29,
+   4.37,
+   0.892,
+   0,
+   0
+  ],
+  "lights": 2,
+  "entry": "L"
+ },
+ "way/284137304": {
+  "title": "Terrace way/284137304 Shirley Road",
+  "plot": "37304",
+  "scope": "plan",
+  "url": "https://www.geograph.org.uk/photo/3750030",
+  "author": "Jaggery via Geograph, CC BY-SA 2.0",
+  "era": "2013",
+  "face": "Shirley Road",
+  "eye": [
+   -1870.505,
+   1516.506,
+   16.094
+  ],
+  "target": [
+   -1878.215,
+   1506.99,
+   17.879
+  ],
+  "fov": 66,
+  "observed": "A six-house terrace in OSM with a common steep ridge, surveyed frontage 4.92 m. The office brochure shows the adjoining uphill block only.",
+  "change": "Stepped sash terrace on the original plot with separate entry, rail and downpipe.",
+  "unknown": "Rear openings, exact finish, current signage, landscaping and trim inferred. No plot-level front identification. Colours and door order provisional.",
+  "rights": "Reference only. No photograph redistributed.",
+  "anchor": "Anglo City House",
+  "image_url": "https://s0.geograph.org.uk/geophotos/03/75/00/3750030_4ec3e420.jpg",
+  "photo_sha256": "417972a2c4fa66158f6a10d3cd4c937d86c67862a046f5879f5a9a4ff9263324",
+  "secondary": "https://www.openstreetmap.org/way/284137304",
+  "finish": [
+   "red",
+   "black"
+  ],
+  "style": "house",
+  "label": "-",
+  "edge": 1,
+  "roof": [
+   9.2,
+   4.37,
+   0.892,
+   0,
+   0
+  ],
+  "lights": 2,
+  "entry": "R"
+ },
+ "way/284137308": {
+  "title": "Terrace way/284137308 Shirley Road",
+  "plot": "37308",
+  "scope": "plan",
+  "url": "https://www.geograph.org.uk/photo/3750030",
+  "author": "Jaggery via Geograph, CC BY-SA 2.0",
+  "era": "2013",
+  "face": "Shirley Road",
+  "eye": [
+   -1873.587,
+   1519.874,
+   16.194
+  ],
+  "target": [
+   -1881.325,
+   1510.38,
+   17.937
+  ],
+  "fov": 66,
+  "observed": "A six-house terrace in OSM with a common steep ridge, surveyed frontage 4.28 m. The office brochure shows the adjoining uphill block only.",
+  "change": "Stepped sash terrace on the original plot with separate entry, rail and downpipe.",
+  "unknown": "Rear openings, exact finish, current signage, landscaping and trim inferred. No plot-level front identification. Colours and door order provisional.",
+  "rights": "Reference only. No photograph redistributed.",
+  "anchor": "Anglo City House",
+  "image_url": "https://s0.geograph.org.uk/geophotos/03/75/00/3750030_4ec3e420.jpg",
+  "photo_sha256": "417972a2c4fa66158f6a10d3cd4c937d86c67862a046f5879f5a9a4ff9263324",
+  "secondary": "https://www.openstreetmap.org/way/284137308",
+  "finish": [
+   "red",
+   "black"
+  ],
+  "style": "house",
+  "label": "-",
+  "edge": 2,
+  "roof": [
+   9.1,
+   4.37,
+   0.892,
+   0,
+   0
+  ],
+  "lights": 2,
+  "entry": "L"
+ },
+ "way/284137307": {
+  "title": "Terrace way/284137307 Shirley Road",
+  "plot": "37307",
+  "scope": "plan",
+  "url": "https://www.geograph.org.uk/photo/3750030",
+  "author": "Jaggery via Geograph, CC BY-SA 2.0",
+  "era": "2013",
+  "face": "Shirley Road",
+  "eye": [
+   -1877.688,
+   1522.613,
+   16.274
+  ],
+  "target": [
+   -1885.39,
+   1513.09,
+   17.983
+  ],
+  "fov": 66,
+  "observed": "A six-house terrace in OSM with a common steep ridge, surveyed frontage 5.19 m. The office brochure shows the adjoining uphill block only.",
+  "change": "Stepped sash terrace on the original plot with separate entry, rail and downpipe.",
+  "unknown": "Rear openings, exact finish, current signage, landscaping and trim inferred. No plot-level front identification. Colours and door order provisional.",
+  "rights": "Reference only. No photograph redistributed.",
+  "anchor": "Anglo City House",
+  "image_url": "https://s0.geograph.org.uk/geophotos/03/75/00/3750030_4ec3e420.jpg",
+  "photo_sha256": "417972a2c4fa66158f6a10d3cd4c937d86c67862a046f5879f5a9a4ff9263324",
+  "secondary": "https://www.openstreetmap.org/way/284137307",
+  "finish": [
+   "red",
+   "black"
+  ],
+  "style": "house",
+  "label": "-",
+  "edge": 3,
+  "roof": [
+   9.02,
+   4.37,
+   0.892,
+   0,
+   0
+  ],
+  "lights": 2,
+  "entry": "R"
+ },
+ "way/284137303": {
+  "title": "Terrace way/284137303 Shirley Road",
+  "plot": "37303",
+  "scope": "plan",
+  "url": "https://www.geograph.org.uk/photo/3750030",
+  "author": "Jaggery via Geograph, CC BY-SA 2.0",
+  "era": "2013",
+  "face": "Shirley Road",
+  "eye": [
+   -1881.099,
+   1526.32,
+   16.364
+  ],
+  "target": [
+   -1888.81,
+   1516.805,
+   18.034
+  ],
+  "fov": 66,
+  "observed": "A six-house terrace in OSM with a common steep ridge, surveyed frontage 4.90 m. The office brochure shows the adjoining uphill block only.",
+  "change": "Stepped sash terrace on the original plot with separate entry, rail and downpipe.",
+  "unknown": "Rear openings, exact finish, current signage, landscaping and trim inferred. No plot-level front identification. Colours and door order provisional.",
+  "rights": "Reference only. No photograph redistributed.",
+  "anchor": "Anglo City House",
+  "image_url": "https://s0.geograph.org.uk/geophotos/03/75/00/3750030_4ec3e420.jpg",
+  "photo_sha256": "417972a2c4fa66158f6a10d3cd4c937d86c67862a046f5879f5a9a4ff9263324",
+  "secondary": "https://www.openstreetmap.org/way/284137303",
+  "finish": [
+   "red",
+   "black"
+  ],
+  "style": "house",
+  "label": "-",
+  "edge": 1,
+  "roof": [
+   8.93,
+   4.37,
+   0.892,
+   0,
+   0
+  ],
+  "lights": 2,
+  "entry": "L"
+ },
+ "way/656622873": {
+  "title": "House way/656622873 Shirley Road",
+  "plot": "22873",
+  "scope": "plan",
+  "url": "https://www.geograph.org.uk/photo/3750030",
+  "author": "Jaggery via Geograph, CC BY-SA 2.0",
+  "era": "2013",
+  "face": "Shirley Road",
+  "eye": [
+   -1899.225,
+   1544.636,
+   16.514
+  ],
+  "target": [
+   -1907.135,
+   1530.71,
+   17.793
+  ],
+  "fov": 66,
+  "observed": "Broad housing on OSM plot with 12.15 m frontage, EA slope break at 10.12 m. Corner office photo is local context only.",
+  "change": "Two-level brick housing, hoods, white frames and downpipes with stepped rear section.",
+  "unknown": "Rear openings, exact finish, current signage, landscaping and trim inferred. No plot-level front identification. Colours and door order provisional.",
+  "rights": "Reference only. No photograph redistributed.",
+  "anchor": "Anglo City House",
+  "image_url": "https://s0.geograph.org.uk/geophotos/03/75/00/3750030_4ec3e420.jpg",
+  "photo_sha256": "417972a2c4fa66158f6a10d3cd4c937d86c67862a046f5879f5a9a4ff9263324",
+  "secondary": "https://www.openstreetmap.org/way/656622873",
+  "finish": [
+   "red",
+   "black"
+  ],
+  "style": "apartments",
+  "label": "-",
+  "edge": 4,
+  "roof": [
+   8.012,
+   4.324,
+   0.228,
+   10.124,
+   6.268
+  ],
+  "lights": 2,
+  "entry": "R"
+ },
+ "way/656622872": {
+  "title": "40a Shirley Road",
+  "plot": "22872",
+  "scope": "plan",
+  "url": "https://www.geograph.org.uk/photo/3750030",
+  "author": "Jaggery via Geograph, CC BY-SA 2.0",
+  "era": "2013",
+  "face": "Shirley Road",
+  "eye": [
+   -1910.142,
+   1553.099,
+   16.534
+  ],
+  "target": [
+   -1917.89,
+   1538.55,
+   17.787
+  ],
+  "fov": 66,
+  "observed": "Broad housing on OSM plot with 12.51 m frontage, EA slope break at 10.17 m. Corner office photo is local context only.",
+  "change": "Two-level brick housing, hoods, white frames and downpipes with stepped rear section.",
+  "unknown": "Rear openings, exact finish, current signage, landscaping and trim inferred. No plot-level front identification. Colours and door order provisional.",
+  "rights": "Reference only. No photograph redistributed.",
+  "anchor": "Anglo City House",
+  "image_url": "https://s0.geograph.org.uk/geophotos/03/75/00/3750030_4ec3e420.jpg",
+  "photo_sha256": "417972a2c4fa66158f6a10d3cd4c937d86c67862a046f5879f5a9a4ff9263324",
+  "secondary": "https://www.openstreetmap.org/way/656622872",
+  "finish": [
+   "red",
+   "black"
+  ],
+  "style": "apartments",
+  "label": "-",
+  "edge": 6,
+  "roof": [
+   7.951,
+   4.145,
+   0.219,
+   10.174,
+   6.373
+  ],
+  "lights": 2,
+  "entry": "L"
+ },
+ "way/656622871": {
+  "title": "House way/656622871 Shirley Road",
+  "plot": "22871",
+  "scope": "plan",
+  "url": "https://www.geograph.org.uk/photo/3750030",
+  "author": "Jaggery via Geograph, CC BY-SA 2.0",
+  "era": "2013",
+  "face": "Shirley Road",
+  "eye": [
+   -1922.029,
+   1558.148,
+   16.624
+  ],
+  "target": [
+   -1928.455,
+   1545.575,
+   17.835
+  ],
+  "fov": 66,
+  "observed": "Broad housing on OSM plot with 10.69 m frontage, EA slope break at 9.44 m. Corner office photo is local context only.",
+  "change": "Two-level brick housing, hoods, white frames and downpipes with stepped rear section.",
+  "unknown": "Rear openings, exact finish, current signage, landscaping and trim inferred. No plot-level front identification. Colours and door order provisional.",
+  "rights": "Reference only. No photograph redistributed.",
+  "anchor": "Anglo City House",
+  "image_url": "https://s0.geograph.org.uk/geophotos/03/75/00/3750030_4ec3e420.jpg",
+  "photo_sha256": "417972a2c4fa66158f6a10d3cd4c937d86c67862a046f5879f5a9a4ff9263324",
+  "secondary": "https://www.openstreetmap.org/way/656622871",
+  "finish": [
+   "red",
+   "black"
+  ],
+  "style": "apartments",
+  "label": "-",
+  "edge": 6,
+  "roof": [
+   7.851,
+   3.712,
+   0.238,
+   9.438,
+   5.559
+  ],
+  "lights": 2,
+  "entry": "R"
+ },
+ "way/284526644": {
+  "title": "Motor premises Shirley Road",
+  "plot": "26644",
+  "scope": "plan",
+  "url": "https://www.geograph.org.uk/photo/3750030",
+  "author": "Jaggery via Geograph, CC BY-SA 2.0",
+  "era": "2013",
+  "face": "Shirley Road",
+  "eye": [
+   -1950.916,
+   1578.954,
+   16.754
+  ],
+  "target": [
+   -1958.895,
+   1562.625,
+   16.667
+  ],
+  "fov": 66,
+  "observed": "Local business addresses include West Park Motors at 48-52. EA shows a low forecourt building before the deeper two-level return. The office photo is district context only.",
+  "change": "Low vehicle showroom with display lights and unlettered sign.",
+  "unknown": "Rear openings, exact finish, current signage, landscaping and trim inferred. No plot-level front identification. Colours and door order provisional.",
+  "rights": "Reference only. No photograph redistributed.",
+  "anchor": "Anglo City House",
+  "image_url": "https://s0.geograph.org.uk/geophotos/03/75/00/3750030_4ec3e420.jpg",
+  "photo_sha256": "417972a2c4fa66158f6a10d3cd4c937d86c67862a046f5879f5a9a4ff9263324",
+  "secondary": "https://www.openstreetmap.org/way/284526644",
+  "finish": [
+   "red",
+   "navy"
+  ],
+  "style": "motor",
+  "label": "-",
+  "edge": 4,
+  "roof": [
+   4.806,
+   3.518,
+   0.433,
+   7.21,
+   3.088
+  ],
+  "lights": 2,
+  "entry": "L",
+  "address_record": "https://www.ukpostcodecheck.com/postcode/so15-3eu"
+ },
+ "way/284526643": {
+  "title": "Commercial way/284526643 Shirley Road",
+  "plot": "26643",
+  "scope": "plan",
+  "url": "https://www.geograph.org.uk/photo/3750030",
+  "author": "Jaggery via Geograph, CC BY-SA 2.0",
+  "era": "2013",
+  "face": "Shirley Road",
+  "eye": [
+   -1979.076,
+   1583.61,
+   16.744
+  ],
+  "target": [
+   -1973.965,
+   1572.48,
+   17.667
+  ],
+  "fov": 66,
+  "observed": "Local business addresses include West Park Motors at 48-52. EA shows a low forecourt building before the deeper two-level return. The office photo is district context only.",
+  "change": "Model matching return with upper office light.",
+  "unknown": "Rear openings, exact finish, current signage, landscaping and trim inferred. No plot-level front identification. Colours and door order provisional.",
+  "rights": "Reference only. No photograph redistributed.",
+  "anchor": "Anglo City House",
+  "image_url": "https://s0.geograph.org.uk/geophotos/03/75/00/3750030_4ec3e420.jpg",
+  "photo_sha256": "417972a2c4fa66158f6a10d3cd4c937d86c67862a046f5879f5a9a4ff9263324",
+  "secondary": "https://www.openstreetmap.org/way/284526643",
+  "finish": [
+   "red",
+   "black"
+  ],
+  "style": "workshop",
+  "label": "-",
+  "edge": 4,
+  "roof": [
+   7.176,
+   0,
+   0,
+   0,
+   0
+  ],
+  "lights": 2,
+  "entry": "R",
+  "address_record": "https://www.ukpostcodecheck.com/postcode/so15-3eu"
+ },
+ "way/142182910": {
+  "title": "Supreme House, 29-33 Shirley Road",
+  "plot": "82910",
+  "scope": "direct",
+  "url": "https://axis-house.com/project/supreme-freight/",
+  "author": "Axis House, Supreme Freight project gallery",
+  "era": "2025 gallery",
+  "face": "Shirley Road",
+  "eye": [
+   -1949.361,
+   1560.725,
+   16.984
+  ],
+  "target": [
+   -1929.115,
+   1573.18,
+   19.363
+  ],
+  "fov": 66,
+  "observed": "Axis House exterior. Buff and orange brick, horizontal red bands. Three groups of three dark windows below continuous upper ribbons. Eaves brackets, grey tiled porch on brick piers, short steps and rail, white name on front and west side. Blue topped bus shelter on right.",
+  "change": "Reconstruct fixed window groups and lintel surrounds, side return and upper ribbons, branded porch and shelter in forecourt.",
+  "unknown": "Rear openings, exact finish, current signage, landscaping and trim inferred.",
+  "rights": "Reference only. No photograph redistributed.",
+  "anchor": "Supreme House",
+  "image_url": "https://axis-house.com/wp-content/uploads/2025/08/gallery_supreme_freight18.webp",
+  "photo_sha256": "4cbc587b291a227f2972c18dd63c7693fa139dc27817e8eb728fc74e6a2c329b",
+  "secondary": "https://www.openstreetmap.org/way/142182910",
+  "finish": [
+   "buffbrick",
+   "black"
+  ],
+  "style": "supreme",
+  "label": "-",
+  "edge": 0,
+  "roof": [
+   10.594,
+   0,
+   0,
+   0,
+   0
+  ],
+  "lights": 2,
+  "entry": "L"
+ }
+}

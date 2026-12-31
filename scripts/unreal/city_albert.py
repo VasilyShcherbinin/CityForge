@@ -50,10 +50,31 @@ class Albert(Queens):
         odd = n > 2750
         w = np.ptp(self.q[:, 0])
         self.frame = INK
-        self.angles.append((0, 0, 2.2) if n == 2712 else self.edge)
+        if n == 2712:
+            # R2_6: last bay stands proud of its neighbours by 2.18 m.
+            # This is the street plane, not the plane of the recessed middle.
+            self.angles.append(self.edge)
+            b(0, -0.44, 11.746, 6.644, 1.487, 0.192, INK)
+            for level in range(4):
+                z = 0.329 + level * 2.835
+                self.curtain(0.426, 0.076, z + 0.146, 3.279, 1.952, 3, 1)
+                b(0.853, -0.263, z + 0.148, 0.686, 0.121, 1.928, HEATH)
+                if level:
+                    self.deck(0.426, z, 3.762)
+            self.hedge(1.104, -2.034, 4.533)
+            self.angles.pop()
+            self.angles.append((math.pi / 2, 8.084, 5.332))
+            for level in range(4):
+                z = 0.584 + level * 2.835
+                self.curtain(0.333, 0.063, z, 0.692, 1.412, 1, 1)
+                self.curtain(3.279, 0.063, z, 1.081, 1.412, 1, 1)
+            self.angles.pop()
+        self.angles.append((0, 0, 2.181) if n == 2712 else self.edge)
         count = 1 if w < 9 else 3
         span = w / count
         for i in range(count):
+            if n == 2712 and i == 2:
+                continue
             x = span * (i - (count - 1) / 2)
             panel = odd or i != 1
             if not panel:
@@ -76,10 +97,13 @@ class Albert(Queens):
                 if j and (odd or i == count - 1 and n != 2697 or j == 2):
                     self.deck(x, z, min(3.421, span - 0.221))
         if n in (2712, 2702, 2812, 2821):
-            riser = w * 0.166
+            riser = 0.761 if n == 2712 else w * 0.166
             b(riser, -0.151, 0, 1.086, 0.493, 11.648, SLATE)
             self.curtain(riser, 0.442, 0.14, 1.035, 8.967, 1, 6)
             b(riser, -0.468, 2.293, 1.926, 1.263, 0.143, INK)
+        if n == 2712:
+            self.angles.pop()
+            self.angles.append((0, 0, -0.076))
         for x in np.arange(-w * 0.5 + 0.171, w * 0.5, 0.866):
             b(x, -2.402, -0.582, 0.058, 0.061, 1.619, INK)
         b(0, -2.402, 0.971, w, 0.081, 0.069, INK)
@@ -283,7 +307,9 @@ class Albert(Queens):
             b(0, -0.112, -0.511, w, 0.279, 3.679, (139, 46, 20), "tile")
             b(0, -0.118, 2.824, w, 0.387, 0.805, INK)
             if w < 5:
+                self.angles.append((0, 0, -0.256))
                 self.portal(0, False)
+                self.angles.pop()
                 for s in (-1, 1):
                     self.light(s * 1.037, 0.263, 1.037, 0.726, 1.251, 1)
                 for t, u in pairwise(np.linspace(0, math.tau, 29)):
@@ -311,7 +337,9 @@ class Albert(Queens):
                 for u in (-0.384, -0.181, 0.181, 0.384):
                     self.sash(u * w, 4.022, 1.117, 1.611, 0.128, 2)
                     self.sash(u * w, 0.814, 1.264, 1.63, 0.266, 2)
+                self.angles.append((0, 0, -0.256))
                 self.portal(0.049, False)
+                self.angles.pop()
             logo(
                 self,
                 "CHAPEL ARMS",
@@ -377,16 +405,66 @@ class Albert(Queens):
             b(-3.283 + j * 0.203, -3.385, 0.05, 0.141, 0.077, 0.872, (54, 118, 80))
         self.angles.pop()
 
+    def basepoint(self):
+        # Omega's numbered site plan is rotated with north at the left.
+        # The glazed units of F/G/H all face the central parking court.
+        b = self.box
+        silver = (162, 168, 172)
+        n = self.number
+        if n == "2391":
+            self.angles.append((math.pi / 2, 6.468, 31.613))
+            units = range(70, 79)
+            span = 6.964
+        elif n == "2282":
+            self.angles.append((math.pi, -0.92, 11.382))
+            units = range(79, 83)
+            span = 6.141
+        else:
+            self.angles.append((-math.pi / 2, -5.807, 25.743))
+            units = range(65, 70)
+            span = 5.812
+        length = len(units) * span
+        b(0, -0.547, 3.654, length, 1.371, 0.127, IVORY)
+        b(0, -1.227, 3.71, length, 0.126, 0.317, silver)
+        b(0, -0.055, 2.733, length, 0.259, 0.872, ASH)
+        for i, number in enumerate(units):
+            x = (i - (len(units) - 1) * 0.5) * span
+            self.curtain(x, 0.091, 0.064, 2.836, 2.642, 3, 1)
+            for z in (0.092, 2.252):
+                b(x, -0.169, z, 2.835, 0.074, 0.387, IVORY)
+            for u in (-0.461, 0.471):
+                b(x + u, -0.208, 0.053, 0.077, 0.081, 2.633, INK)
+            logo(self, str(number), x, 0.209, 3.132, 0.597, 0.332, INK, None)
+            b(x - 1.894, -0.225, 3.278, 0.198, 0.125, 0.148, IVORY)
+            b(x - span * 0.487, -0.165, -0.609, 0.076, 0.113, 4.329, silver)
+        self.angles.pop()
+        if n == "2391":
+            self.angles.append((-math.pi / 2, -6.463, 25.883))
+            for x in np.arange(-22.55, 24, 6.447):
+                self.curtain(x, 0.071, 2.573, 2.614, 0.691, 3, 1)
+            self.angles.pop()
+        if n == "2465":
+            self.angles.append((math.pi / 2, 5.819, 24.625))
+            for i in range(-3, 4):
+                self.curtain(i * 4.606, 0.122, 2.999, 1.544, 0.947, 1, 1)
+            b(0, -0.041, 1.21, 31.115, 0.233, 0.437, ASH)
+            b(0, -0.184, 4.536, 31.161, 0.694, 0.181, ASH)
+            self.angles.pop()
+            # Low bicycle canopy and charging posts at the end near Albert Road.
+            b(0, -0.217, 2.594, 8.813, 0.912, 0.241, SLATE)
+            b(0.552, -0.261, 0.041, 6.668, 0.757, 1.363, HEATH, "brick")
+            for x in (-2.573, 3.818):
+                b(x, -1.021, -0.662, 0.372, 0.461, 1.643, SLATE)
+                b(x, -1.041, 0.973, 0.579, 0.482, 0.584, (49, 94, 148))
+                b(x, -1.279, 1.143, 0.257, 0.091, 0.214, IVORY)
+            self.pole(1.389, -1.108, 0.046, -0.863, 2.754, SLATE)
+            b(1.389, -1.165, 1.857, 0.472, 0.109, 0.819, (44, 91, 152))
+            logo(self, "P", 1.389, 1.223, 2.351, 0.237, 0.343, IVORY, None)
+
     def workshops(self):
         b = self.box
-        if self.number == "2391":
-            self.angles.append((-math.pi / 2, -6.461, 25.883))
-            for x in np.arange(-22.55, 24, 6.447):
-                b(x, -0.086, -0.291, 4.412, 0.249, 3.706, SLATE)
-                for j in range(12):
-                    b(x, -0.225, 0.273 + j * 0.241, 4.408, 0.048, 0.051, ASH)
-                self.sash(x, 3.768, 3.612, 0.684, 0.072, 4)
-            self.angles.pop()
+        if self.number in ("2282", "2391", "2465"):
+            self.basepoint()
             return
         w = self.w
         self.angles.append(self.edge)

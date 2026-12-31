@@ -1,0 +1,86 @@
+{
+ "way/808901163": {
+  "title": "St Mark's Church - 117 Swift Road",
+  "url": "https://www.peartreeandstmarkschurches.org/st-marks",
+  "secondary": "https://s0.geograph.org.uk/geophotos/01/54/84/1548410_dab0bbb7.jpg",
+  "era": "Published photograph, capture date not supplied",
+  "credit": "St Marks Church | Pear Tree/St Mark's",
+  "sha256": "7acf15887e6c9efdbd1b155787d6e7df200d4a963e96c0d7dce08606b4cd88e2",
+  "image_url": "https://static.wixstatic.com/media/4bb08b_5db5ca73d23e40ea9d6ee0b1e6bbedba~mv2.jpg/v1/fill/w_932%2Ch_551%2Cal_c%2Cq_85%2Cenc_avif%2Cquality_auto/Church%20Pic6.jpg",
+  "scope": "direct",
+  "face": "North",
+  "eye": [
+   861.179,
+   -236.415,
+   17.603
+  ],
+  "target": [
+   852.625,
+   -264.324,
+   21.631
+  ],
+  "fov": 74,
+  "observed": "Pale rubble church with slate roofs. Pointed arches and traceried upper windows above low side aisles. North gabled porch, lamp, blue board, paired gate piers and railings. Trees and clipped evergreen beside door. Historic England confirms incomplete low tower. EA survey spans 459 samples, median 24.42 m ODN.",
+  "change": "Reconstruct stepped wings from separate roof sections and localise principal windows, entrances and boundary details.",
+  "unknown": "Rear joinery, planting, slopes between samples and sign trim estimated. Narrow masonry detail simplified. Stained glass artwork omitted, window divisions simplified.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    843.42,
+    -253.55
+   ],
+   "b": [
+    833.59,
+    -270.47
+   ],
+   "number": "C0485",
+   "style": "church",
+   "ridge": 30.414,
+   "ground": 15.39
+  },
+  "history": "https://historicengland.org.uk/listing/the-list/list-entry/1091989",
+  "porch": "https://s0.geograph.org.uk/geophotos/02/43/04/2430443_a4ea23ef.jpg",
+  "east": "https://s0.geograph.org.uk/geophotos/03/31/20/3312061_fea59dcd.jpg"
+ },
+ "way/30556258": {
+  "title": "Woolston Community Centre - Church Road",
+  "url": "https://www.geograph.org.uk/photo/2585632",
+  "secondary": "https://www.woolstoncommunitycentre.com/uploads/2/1/6/8/21686786/background-images/1868041138.jpg",
+  "era": "Published photograph, capture date not supplied",
+  "credit": "Bus stop outside Woolston Community... ? Basher Eyre cc-by-sa/2.0 :: Geograph Britain and Ireland",
+  "sha256": "66b011145c1a60674174858089f56d9fceeb504aef67c14a383778a010d8c085",
+  "image_url": "https://s0.geograph.org.uk/geophotos/02/58/56/2585632_bb4e57ea.jpg",
+  "scope": "direct",
+  "face": "South",
+  "eye": [
+   872.63,
+   -253.477,
+   17.553
+  ],
+  "target": [
+   867.101,
+   -225.617,
+   19.886
+  ],
+  "fov": 74,
+  "observed": "Former school. Tall brick gable with pale divided windows, arched upper light, small triangular panel, finial and red entrance beside. Lower slate wing and twin gables running back, black sign over modern entrance. Bus flag, pollards, yellow bollard and capped wall. EA survey spans 464 samples, median 22.22 m ODN.",
+  "change": "Reconstruct stepped wings from separate roof sections and localise principal windows, entrances and boundary details.",
+  "unknown": "Rear joinery, planting, slopes between samples and sign trim estimated. Narrow masonry detail simplified.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    865.91,
+    -206.16
+   ],
+   "b": [
+    856.81,
+    -229.21
+   ],
+   "number": "C0618",
+   "style": "hall",
+   "ridge": 24.305,
+   "ground": 15.95
+  },
+  "entrance": "https://www.woolstoncommunitycentre.com/uploads/2/1/6/8/21686786/5134701.jpg"
+ }
+}

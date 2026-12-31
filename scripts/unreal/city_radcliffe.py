@@ -132,6 +132,43 @@ class Plot(Northbrook):
         else:
             self.portal(door)
             self.window_bay(bay)
+            if n == "6":
+                # The end house has a gabled face above the bay, unlike
+                # the hipped cap on its adjoining neighbour.
+                ridge = z + 3.308
+                edge = z + 2.618
+                self.poly(
+                    [
+                        (bay - 1.416, -0.953, edge),
+                        (bay + 1.416, -0.953, edge),
+                        (bay, -0.953, ridge),
+                    ],
+                    IVORY,
+                    "paint",
+                )
+                self.box(bay, -0.54, z + 2.55, 2.833, 0.892, 0.083, SLATE, "tile")
+                for sign in (-1, 1):
+                    x1 = bay + sign * 1.458
+                    self.poly(
+                        [
+                            (bay, -1.052, ridge + 0.055),
+                            (x1, -1.052, edge),
+                            (x1, 0.122, edge),
+                            (bay, 0.122, ridge + 0.055),
+                        ],
+                        SLATE,
+                        "tile",
+                    )
+                    self.poly(
+                        [
+                            (bay, -1.052, ridge - 0.048),
+                            (x1, -1.052, edge - 0.1),
+                            (x1, -1.052, edge),
+                            (bay, -1.052, ridge + 0.055),
+                        ],
+                        DARK,
+                        "paint",
+                    )
             if n == "31":
                 self.box(x, -0.021, -0.443, w, 0.081, 3.596, WHITE, "paint")
                 for p in (-0.406, 0.406):

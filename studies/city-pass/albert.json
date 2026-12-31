@@ -1,16 +1,16 @@
 {
   "way/185005940": {
-    "title": "South yard",
-    "image_url": "https://lid.zoocdn.com/645/430/7c65341ceabe28746ade1b04984f46f4012e2c8e.jpg",
-    "photo_sha256": "81112ad7373c4d543a16e52bbbeb65c43e023a0f8df80beae0132ed9325af8ca",
-    "url": "https://www.primelocation.com/for-sale/details/65893383/",
-    "author": "Property photographer credited on listing",
+    "title": "Basepoint H, 79 to 82",
+    "image_url": "https://omega-re.co.uk/wp-content/uploads/2024/11/64238ee4caa97fba58a548fd65b14c1c-Unit-79-exterior-768x1024.jpg",
+    "photo_sha256": "8dba786c1a093cae288290a39f6477f2145a7a33aa778d9b2964b87b45f94d4a",
+    "url": "https://omega-re.co.uk/properties/andersons-road/",
+    "author": "Basepoint marketing material hosted by Omega RE",
     "secondary": "https://www.openstreetmap.org/way/185005940",
-    "anchor": "A0",
+    "anchor": "W0_7",
     "rights": "Study only. No photo redistributed.",
     "face": "Albert Road North",
     "era": "Street or marketing photograph. Exposure date unknown.",
-    "scope": "plan",
+    "scope": "direct",
     "unit": "2282",
     "locator": "South_yard",
     "door": "right",
@@ -28,33 +28,47 @@
       0,
       12
     ],
-    "observed": "Measured plan. A0 context only. Low oblong yard unit with broad range across southeast. Raised short end and clipped corner from surveyed outline. Workshop doors not shown.",
-    "change": "South yard. Rebuild service openings and low industrial wall on the mapped plan of depth 11.41 m. Primary roof 4.39 m above the original datum.",
-    "unknown": "Rear windows, private and street details partly inferred. Require separate photo verification.",
+    "observed": "Photographed in W0_7. Close view of unit 79 shows brick walls, three glazed panes, white lights top and bottom, deep white soffit and dark number on pale grey fascia. Position on diagonal southern range and four shop widths verified on W0_1. Other doors inferred.",
+    "change": "Rebuild internal court facade and service side of Basepoint H, 79 to 82 on the surveyed roof and footprint.",
+    "unknown": "Exact unit sign positions and part of the rear elevations are conjectural.",
     "eye": [
-      -82.052,
-      416.504,
-      8.106
+      -107.993,
+      443.299,
+      5.425
     ],
     "target": [
-      -88.571,
-      427.692,
-      5.493
+      -96.001,
+      436.039,
+      6.158
     ],
-    "fov": 83
+    "fov": 86,
+    "additional": [
+      {
+        "image_url": "https://omega-re.co.uk/wp-content/uploads/2025/04/35a8592b76d394723aa78caef233b5f3-Basepoint-Southampton-site-plan-1024x830.jpg",
+        "photo_sha256": "04da919c4f91b8568015b7e0d684e7d7810eb52290ff56f473d4ebce825b0ba2",
+        "url": "https://omega-re.co.uk/properties/andersons-road/",
+        "author": "Basepoint marketing material hosted by Omega RE"
+      },
+      {
+        "image_url": "https://omega-re.co.uk/wp-content/uploads/2024/11/aa1c84fedf37e0beedc7f067bf46acd4-Industrial-units-car-park-1024x999.jpg",
+        "photo_sha256": "95d50587989a3784028c46a2f96804428e1f1e5a337d2ad86b3d8c087917a005",
+        "url": "https://omega-re.co.uk/properties/andersons-road/",
+        "author": "Basepoint marketing material hosted by Omega RE"
+      }
+    ]
   },
   "way/185005936": {
-    "title": "West range",
-    "image_url": "https://lid.zoocdn.com/645/430/7c65341ceabe28746ade1b04984f46f4012e2c8e.jpg",
-    "photo_sha256": "81112ad7373c4d543a16e52bbbeb65c43e023a0f8df80beae0132ed9325af8ca",
-    "url": "https://www.primelocation.com/for-sale/details/65893383/",
-    "author": "Property photographer credited on listing",
+    "title": "Basepoint G, 70 to 78",
+    "image_url": "https://omega-re.co.uk/wp-content/uploads/2024/11/aa1c84fedf37e0beedc7f067bf46acd4-Industrial-units-car-park-1024x999.jpg",
+    "photo_sha256": "95d50587989a3784028c46a2f96804428e1f1e5a337d2ad86b3d8c087917a005",
+    "url": "https://omega-re.co.uk/properties/andersons-road/",
+    "author": "Basepoint marketing material hosted by Omega RE",
     "secondary": "https://www.openstreetmap.org/way/185005936",
-    "anchor": "A0",
+    "anchor": "W0_5",
     "rights": "Study only. No photo redistributed.",
     "face": "Albert Road North",
     "era": "Street or marketing photograph. Exposure date unknown.",
-    "scope": "plan",
+    "scope": "direct",
     "unit": "2391",
     "locator": "West_range",
     "door": "left",
@@ -72,33 +86,47 @@
       0,
       66
     ],
-    "observed": "Measured plan. A0 context only. Very long shallow shed running parallel to road, with shoulder steps at the south. Flat roof confirmed by plateau at five metres. Exact use unresolved.",
-    "change": "West range. Rebuild service openings and low industrial wall on the mapped plan of depth 65.19 m. Primary roof 5.11 m above the original datum.",
-    "unknown": "Rear windows, private and street details partly inferred. Require separate photo verification.",
+    "observed": "Photographed in W0_5. East range to right as viewed towards the former school. Nine openings below continuous grey fascia and long shallow canopy, brick uprights and parking spaces opposite. Distinctive stepped rear edge on block plan. Detailed glazing follows 79.",
+    "change": "Rebuild internal court facade and service side of Basepoint G, 70 to 78 on the surveyed roof and footprint.",
+    "unknown": "Exact unit sign positions and part of the rear elevations are conjectural.",
     "eye": [
-      -54.807,
-      468.154,
-      5.269
+      -98.996,
+      455.174,
+      5.358
     ],
     "target": [
-      -68.606,
-      477.468,
-      5.703
+      -81.291,
+      476.721,
+      6.048
     ],
-    "fov": 83
+    "fov": 86,
+    "additional": [
+      {
+        "image_url": "https://omega-re.co.uk/wp-content/uploads/2025/04/35a8592b76d394723aa78caef233b5f3-Basepoint-Southampton-site-plan-1024x830.jpg",
+        "photo_sha256": "04da919c4f91b8568015b7e0d684e7d7810eb52290ff56f473d4ebce825b0ba2",
+        "url": "https://omega-re.co.uk/properties/andersons-road/",
+        "author": "Basepoint marketing material hosted by Omega RE"
+      },
+      {
+        "image_url": "https://omega-re.co.uk/wp-content/uploads/2024/11/64238ee4caa97fba58a548fd65b14c1c-Unit-79-exterior-768x1024.jpg",
+        "photo_sha256": "8dba786c1a093cae288290a39f6477f2145a7a33aa778d9b2964b87b45f94d4a",
+        "url": "https://omega-re.co.uk/properties/andersons-road/",
+        "author": "Basepoint marketing material hosted by Omega RE"
+      }
+    ]
   },
   "way/185005949": {
-    "title": "Cross range",
-    "image_url": "https://lid.zoocdn.com/645/430/7c65341ceabe28746ade1b04984f46f4012e2c8e.jpg",
-    "photo_sha256": "81112ad7373c4d543a16e52bbbeb65c43e023a0f8df80beae0132ed9325af8ca",
-    "url": "https://www.primelocation.com/for-sale/details/65893383/",
-    "author": "Property photographer credited on listing",
+    "title": "Basepoint F, 65 to 69",
+    "image_url": "https://omega-re.co.uk/wp-content/uploads/2025/04/28276762e16765bd6d84407466b606d1-Nursery-day-care-768x1024.jpg",
+    "photo_sha256": "c67c97d8f206b224120d30cc81670f53e48d86f4677a6485f86b92694c3e179f",
+    "url": "https://omega-re.co.uk/properties/andersons-road/",
+    "author": "Basepoint marketing material hosted by Omega RE",
     "secondary": "https://www.openstreetmap.org/way/185005949",
-    "anchor": "A0",
+    "anchor": "W0_2",
     "rights": "Study only. No photo redistributed.",
     "face": "Albert Road North",
     "era": "Street or marketing photograph. Exposure date unknown.",
-    "scope": "plan",
+    "scope": "direct",
     "unit": "2465",
     "locator": "Cross_range",
     "door": "left",
@@ -120,20 +148,40 @@
         5.117
       ]
     ],
-    "observed": "Measured plan. A0 context only. Long flat roof inland from the road. Lower square street end measures about one and a half metres below main range.",
-    "change": "Cross range. Rebuild service openings and low industrial wall on the mapped plan of depth 40.45 m. Primary roof 3.58 m above the original datum.",
-    "unknown": "Rear windows, private and street details partly inferred. Require separate photo verification.",
+    "observed": "Photographed in W0_2. Brick cross range opposite City Annexe, narrow high rear lights and low grey door. Five internal units under canopy as shown on estate plan and distant in W0_5. Low bicycle shelter and electric charging posts beside gable in W0_4, exact end placement inferred.",
+    "change": "Rebuild internal court facade and service side of Basepoint F, 65 to 69 on the surveyed roof and footprint.",
+    "unknown": "Exact unit sign positions and part of the rear elevations are conjectural.",
     "eye": [
-      -54.17,
-      512.525,
-      4.176
+      -88.889,
+      494.565,
+      5.355
     ],
     "target": [
-      -67.116,
-      512.767,
-      4.937
+      -90.124,
+      509.441,
+      5.968
     ],
-    "fov": 83
+    "fov": 86,
+    "additional": [
+      {
+        "image_url": "https://omega-re.co.uk/wp-content/uploads/2025/04/35a8592b76d394723aa78caef233b5f3-Basepoint-Southampton-site-plan-1024x830.jpg",
+        "photo_sha256": "04da919c4f91b8568015b7e0d684e7d7810eb52290ff56f473d4ebce825b0ba2",
+        "url": "https://omega-re.co.uk/properties/andersons-road/",
+        "author": "Basepoint marketing material hosted by Omega RE"
+      },
+      {
+        "image_url": "https://omega-re.co.uk/wp-content/uploads/2024/11/d1fb53100ed8cbc9802607ba073050d9-EV-charging-ports-768x1024.jpg",
+        "photo_sha256": "167dc5e5d0a9b454584011605cf95046542b120242ca19dabbbec95392b722c7",
+        "url": "https://omega-re.co.uk/properties/andersons-road/",
+        "author": "Basepoint marketing material hosted by Omega RE"
+      },
+      {
+        "image_url": "https://omega-re.co.uk/wp-content/uploads/2024/11/aa1c84fedf37e0beedc7f067bf46acd4-Industrial-units-car-park-1024x999.jpg",
+        "photo_sha256": "95d50587989a3784028c46a2f96804428e1f1e5a337d2ad86b3d8c087917a005",
+        "url": "https://omega-re.co.uk/properties/andersons-road/",
+        "author": "Basepoint marketing material hosted by Omega RE"
+      }
+    ]
   },
   "way/185007993": {
     "title": "Play Away Day Nursery",
