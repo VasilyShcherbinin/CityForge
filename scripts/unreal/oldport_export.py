@@ -91,6 +91,7 @@ def retain(
         ("Saved/Tower", "manifest"),
         ("Saved/Parade", "manifest"),
         ("Saved/OldTown", "manifest"),
+        *([("Saved/Fronts", "replaced")] if remove_details else []),
         *extra,
     ]:
         folder = ROOT / directory
@@ -145,7 +146,10 @@ def retain(
             else ("SM_OT_",)
         )
         if remove_details:
-            revised+=("SM_CF_Trim_","SM_CF_Relief_")
+            # The v2 marina partition reaches Bernard Street. Its retained
+            # material batches also contain ordinary, unreviewed buildings.
+            # Apply the same exact multiset check on both sides of the seam.
+            revised += ("SM_CF_Trim_", "SM_CF_Relief_", "CF_Marina_")
         if not actor.startswith(revised) and not any(
             actor.startswith("CF_Outer_" + role + "_")
             for role in (
@@ -182,7 +186,13 @@ def retain(
         raise ValueError(
             (
                 "Incomplete removal",
-                {k: sum((face_keys(v) - hits).values()) for k, v in parts.items()},
+                {
+                    k: missing
+                    for k, block in parts.items()
+                    if (missing := sum(
+                        max(0, count - hits[t]) for t, count in face_keys(block).items()
+                    ))
+                },
                 sum((hits - target).values()),
             )
         )
