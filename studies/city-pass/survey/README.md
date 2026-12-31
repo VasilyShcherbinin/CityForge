@@ -39,3 +39,41 @@ coverage, median absolute error at most 2 m and at most 25% over 3 m.
 The reviewer still needs an identified photo and a matching reopened
 view. Record the decision with `"survey": "ea2024"` and a specific reason.
 Both measurements remain in verified.json and the citywide audit.
+
+## Changed sites across three surveys
+
+The 2022 composite edition can show the earlier use of a site. For five
+disputed IDs compare the [2020 DSM](https://environment.data.gov.uk/tiles/collections/survey/lidar_tiles_dsm/2020/1/SU4010),
+[March 2022 flights](https://environment.data.gov.uk/tiles/collections/survey/lidar_tiles_dsm/2022/1/SU4010)
+and the May 2024 point cloud linked above, under the same OGL terms.
+
+```powershell
+uv run --frozen --with rasterio --with laspy --with lazrs python scripts/audit/city_change.py --download
+```
+
+The script checks each source file's SHA-256, grid centres and coverage.
+It compares two regenerated extracts with the committed measurements.
+The 2,560 grid heights in dated-dsm.csv use **decimetres** east and
+north from the same origin and millimetres ODN. The 7,475 last returns
+in dated-cloud.csv use the point format above. Retain only complete
+flights at a site. At every tested grid centre the flight of 20 September
+2020 matches the composite within 11 mm. This suggests the same source
+surface but does not establish its acquisition date.
+
+* C3411 and C3419 at Casita Park now have a roof where a car wash
+  had been cleared. Both the 19 March 2022 DSM and 7 May 2024 survey
+  must independently pass the usual coverage and error checks.
+* C2885 at Canal House was still low on 4 March 2022. Compare the
+  architect's 20.19 m top slab with the median building returns and
+  corresponding model hits in May 2024. Require both within 25 cm,
+  as well as the usual fit across **all** occupied cells.
+* C1031 at Vantage Tower and C3448 at Marine Parade retain all
+  measurements for diagnosis. Neither qualifies for this route.
+
+Only the three specified redevelopment plots can use `"survey": "dated"`.
+They require full intersection with at least eight legacy samples,
+dated redevelopment evidence, the identified photographic reference,
+a replacement model, and a reviewed view from the reopened level.
+Require at least two class 6 returns and two occupied half-metre cells
+per square metre in the 2024 survey. The original fit stays visible in
+the audit. No grade is assigned by survey agreement alone.

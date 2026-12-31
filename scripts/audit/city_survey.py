@@ -85,11 +85,12 @@ def sparse_sites():
     return sites
 
 
-def extract():
+def extract(sites=None):
     """Select by the pinned survey mask alone, before looking at mesh or photos."""
     import laspy
 
-    sites = sparse_sites()
+    if sites is None:
+        sites = sparse_sites()
     points = []
     for tile, sha in TILES.items():
         path = CACHE / filename(tile)
@@ -137,13 +138,13 @@ def extract():
     writer = csv.writer(out, lineterminator="\n")
     writer.writerow(HEADER)
     writer.writerows(sorted(points))
-    print(len(sites), "sparse sites,", len(points), "returns")
+    print(len(sites), "survey sites,", len(points), "returns")
     return out.getvalue().encode("ascii")
 
 
-def samples():
-    content = CSV.read_bytes().replace(b"\r\n", b"\n")
-    if hashlib.sha256(content).hexdigest() != SHA:
+def samples(path=CSV, expected=SHA):
+    content = path.read_bytes().replace(b"\r\n", b"\n")
+    if hashlib.sha256(content).hexdigest() != expected:
         raise ValueError("EA return sample hash mismatch")
     rows = csv.reader(io.StringIO(content.decode("ascii")))
     if next(rows) != HEADER:
@@ -154,7 +155,7 @@ def samples():
     return {k: np.array(g) for k, g in groups.items()}
 
 
-def compare(site, points, triangles):
+def compare(site, points, triangles, *, sample_sha=SHA):
     """Give every occupied half-metre square one vote, including non-roof returns."""
     if not len(points) or not np.all(
         sh.contains_xy(site.buffer(0.001), *points[:, :2].T)
@@ -179,7 +180,7 @@ def compare(site, points, triangles):
         "area_m2": round(site.area, 4),
         "source": URL,
         "date": "2024-05-07",
-        "sample_sha256": SHA,
+        "sample_sha256": sample_sha,
     }
 
 

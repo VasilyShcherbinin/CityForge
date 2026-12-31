@@ -35,7 +35,7 @@ def evidence():
     return data
 
 
-def roofs(folder, root=OUT, *, secondary=None):
+def roofs(folder, root=OUT, *, secondary=None, dated=None):
     """Per-ID v2 plus revised mesh. No neighbouring roofs or props from other IDs."""
     report = rc.verified(rc.SOURCE)
     rows = {r["id"]: r for r in report["extension"]}
@@ -67,6 +67,10 @@ def roofs(folder, root=OUT, *, secondary=None):
             import city_survey
 
             stats[key]["ea2024"] = city_survey.compare(site, secondary[key], new)
+        if dated and key in dated:
+            import city_change
+
+            stats[key]["dated"] = city_change.compare(site, xy, obs, new, dated[key])
     return stats
 
 

@@ -143,7 +143,7 @@ def evidence(study=STUDY):
     return data
 
 
-def validate_city(key, cam, decision, entry, fit, model, secondary=None):
+def validate_city(key, cam, decision, entry, fit, model, secondary=None, dated=None):
     """Only the documented post-survey terraces use a dated plan exception."""
     if (
         decision["grade"] not in {"B", "C"}
@@ -156,6 +156,12 @@ def validate_city(key, cam, decision, entry, fit, model, secondary=None):
     ):
         raise ValueError(("Incomplete review", key))
     if decision["grade"] == "C":
+        return
+    if decision.get("survey") == "dated":
+        import city_change
+
+        if not city_change.supports(key, dated, entry, model, fit, ot.sound):
+            raise ValueError(("Unverified dated change", key))
         return
     if entry["scope"] == "direct" and ot.sound(fit):
         return
@@ -246,12 +252,14 @@ def publish(level):
             key = spec.get("id")
             if key and any(spec[f] != notes[key][f] for f in ("eye", "target", "fov")):
                 raise ValueError(("Camera mismatch", key))
-    secondary = None
+    secondary = dated = None
     if field == "citypass":
+        import city_change
         import city_survey
 
         secondary = city_survey.samples()
-    stats = ot.roofs(folder, root, secondary=secondary)
+        dated = city_change.samples()
+    stats = ot.roofs(folder, root, secondary=secondary, dated=dated)
     files, count = inventory(level)
     views = ot.captures(level, root, base, minimum)
     report = {
@@ -267,6 +275,8 @@ def publish(level):
                     study / "active.txt",
                     study / "review.json",
                     city_survey.CSV,
+                    city_change.GRID,
+                    city_change.CLOUD,
                     *oldtown_gallery.study_files(study),
                 ]
                 if field == "citypass"
@@ -314,7 +324,24 @@ def publish(level):
             r = stats[key]["revised"]
             if field == "citypass":
                 survey = stats[key].get("ea2024")
-                validate_city(key, cam, d, e, r, mesh[key], survey)
+                history = stats[key].get("dated")
+                validate_city(key, cam, d, e, r, mesh[key], survey, history)
+                if history:
+                    info["survey_used"] = d.get("survey", "original")
+                    row["extras"].append(
+                        f"20 September 2020 DSM differs from the original sample "
+                        f"by at most {history['original_max_delta_m']} m."
+                    )
+                    for date, flight in [
+                        *history["flights"].items(),
+                        ("2024-05-07", history["ea2024"]),
+                    ]:
+                        fit = flight["fit"]
+                        row["extras"].append(
+                            f"EA {date} median absolute error {fit['median_abs_m']} m "
+                            f"at {fit['hits']} of {fit['cells']} cells. "
+                            f"{fit['over_3m']} exceed 3 m."
+                        )
                 if survey:
                     fit = survey["fit"]
                     row["extras"].append(
