@@ -25,6 +25,51 @@ The Halfords service approach needs paving, tree clearance and a check of
 the small sign lettering. The audit contains design-era signage and does
 not assert that any shop is currently trading. Original photos stay external.
 
+### SurveyCityPass06
+
+This map includes the first 63 sites. It adds 414 individual models and
+removes old window surrounds and roof pieces left across new elevations.
+The garage doors on Carpathia Drive now sit clear of the brick plinth.
+No trees were removed. The paired cameras include 73 retaken views after
+correcting street heights on Swift and Gainsford roads.
+
+| Group | Reviewed | Recognisable | Still Approximate |
+| --- | ---: | ---: | ---: |
+| First four groups | 63 | 56 | 7 |
+| Bryanston | 94 | 58 | 36 |
+| Carpathia | 56 | 29 | 27 |
+| St Mary | 14 | 12 | 2 |
+| Glen | 81 | 35 | 46 |
+| Gainsford | 66 | 40 | 26 |
+| Swift | 103 | 37 | 66 |
+| Total | 477 | 267 | 210 |
+
+City totals are 126 Photographically Matched, 875 Recognisable,
+3,969 Approximate and eight Suspect. 27 Carpathia Drive moved from
+Suspect to Approximate. Median absolute roof error fell from 3.30 to
+0.54 m, but three of eleven samples still exceed 3 m. 46 Glen Road has
+only seven usable samples. Both fail the normal roof test. Automatic
+roof checks alone cannot establish an address or a facade match.
+
+The evidence files link to external photographs. An adjoining frontage
+counts only where it can be identified in the frame. A proposed colour
+from a neighbouring property does not qualify. See review.json for
+each decision. Recheck the blank upper wall at 9 Gainsford, garage at
+62 Gainsford, exposed foundation at 20 Glen, upper extension at 52
+Bryanston and passage at 81 Swift. Rear walls, site boundaries, steps
+and vegetation often remain estimates. Unreal reported near-zero tangents
+on some re-exported outer meshes. Their shading needs further inspection.
+
+Each editor pan ran for 180 frames at 1270 by 830 and 100% screen
+percentage. Values are in milliseconds except the final column.
+These are local offscreen measurements, not a driving benchmark.
+
+| View | Parent GPU | New GPU | Median frame | 95th percentile | Peak local MB |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Hexham | 5.99 | 6.08 | 8.33 | 8.34 | 4608 |
+| High Street | 6.51 | 6.59 | 8.33 | 8.34 | 4640 |
+| Aerial | 12.59 | 12.66 | 13.06 | 14.20 | 4666 |
+
 ## Rebuild
 
 Run from the repository root with the parent study and earlier raw export
@@ -40,13 +85,18 @@ $py = '.venv/Scripts/python.exe'
 $scope = '.agents/skills/cityforge-improve-area/scripts/scope.py'
 & $py $scope --level SurveyOldMatch06 --list
 & $py $scope --level SurveyOldMatch06 --bounds -10000 -10000 10000 10000 --out runs/citypass/baseline.json
-$level = 'SurveyCityPass03'
+$level = 'SurveyCityPass06'
 & scripts/unreal/run_oldwest.ps1 -Level $level -Baseline
 & scripts/unreal/run_oldwest.ps1 -Level $level
 # Inspect paired PNGs, check roof exceptions and record per-ID decisions.
 & $py scripts/audit/oldport_review.py $level
 & $py $scope --level $level --verify runs/citypass/baseline.json
 & $py -m pytest tests/ocean -q
+& scripts/unreal/run_oldwest.ps1 -Level $level -Profile
+# Deploy to the local driving project after reviewing the 482 pairs.
+$project = "$HOME/Documents/Unreal Projects/SouthamptonMap/SouthamptonMap.uproject"
+& scripts/unreal/install_finish.ps1 -Level $level -Project $project -CheckDrive -UpdateShortcut
+& scripts/unreal/photo_shortcut.ps1 -Level $level
 ```
 
 Review runs/citypass/index.html and the level-specific register.csv,

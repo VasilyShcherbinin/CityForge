@@ -1,0 +1,438 @@
+"""Gainsford Road, Southampton. Independent measured envelopes for each audit ID.
+
+Reuse the Bryanston openings and sampled pitched roof fitter. The stacked flats,
+staggered gables with integral garages and stepped outer bays follow this road.
+The photographic anchors and evidence limits are in studies/city-pass/gainsford.json.
+"""
+
+import json
+import math
+from functools import lru_cache
+from itertools import pairwise
+from pathlib import Path
+
+import numpy as np
+import shapely as sh
+from city_bryanston import (
+    ASH,
+    CHARCOAL,
+    CLAY,
+    COLOURS,
+    DARK,
+    FRAME,
+    HEATH,
+    IVORY,
+    SLATE,
+    TAN,
+    TILES,
+    WHITE,
+    House,
+    frame_for,
+    roof,
+)
+from special_sites import Site
+from west_gate import prism
+
+STUDY = Path("studies/city-pass/gainsford.json")
+REGISTER = json.loads(STUDY.read_bytes())
+KEYS = REPLACE = set(REGISTER)
+
+
+@lru_cache(maxsize=1)
+def surveyed():
+    v = json.loads(Path("runs/v2/glb/CityForge/report.json").read_bytes())
+    return {r["id"]: r for r in v["extension"] if r["id"] in KEYS}
+
+
+class Plot(House):
+    def __init__(self, r, s):
+        self.number = r["address"].split()[0].split(",")[0]
+        self.n = n = int(self.number.rstrip("A"))
+        self.terrace = n in (37, 39, 41, 43, 45)
+        self.flat = n in (25, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 38, 40, 42, 44)
+        self.single = n in (
+            9,
+            11,
+            12,
+            13,
+            14,
+            15,
+            17,
+            19,
+            21,
+            23,
+            53,
+            54,
+            55,
+            56,
+            70,
+            72,
+        )
+        self.q, self.u, self.v, self.origin = frame_for(r, "52" if n == 24 else "0")
+        if n == 24 and (self.origin - r["eye"]) @ self.v < 0:
+            self.u = -self.u
+            self.v = -self.v
+            p = np.asarray(r["outline"][0])
+            mat = np.stack([self.u, self.v]).T
+            q = p @ mat
+            self.origin = (
+                np.array([(q[:, 0].min() + q[:, 0].max()) / 2, q[:, 1].min()]) @ mat.T
+            )
+            self.q = (p - self.origin) @ mat
+        Site.__init__(self, *self.origin, r["ground"], math.atan2(self.u[1], self.u[0]))
+        self.rng = np.random.default_rng(int(r["id"][4:]))
+        self.shape = sh.Polygon(self.q)
+        self.width = np.ptp(self.q[:, 0])
+        self.wall, self.panel, self.door = [COLOURS[c] for c in s["finish"]]
+        self.frame = (95, 55, 48) if n in (22, 52, 72) else FRAME
+        self.tile = TILES if s["tiles"] == "red" else SLATE
+        self.role = (
+            "brick"
+            if s["finish"][0] in ("red", "brown", "buffbrick", "honey")
+            else "paint"
+        )
+        self.cut, self.peak, self.pitch, self.high, self.back = roof(
+            r, "47" if self.single else "0", self.q, self.v, self.origin
+        )
+        self.eave = self.high - self.peak * self.pitch
+        self.base = max(-0.31, min(0.81, self.surface(0, -0.591) + 0.148))
+        if self.single:
+            self.eave = max(self.eave, self.base + 2.359)
+            self.high = self.eave + self.peak * self.pitch
+        elif not self.terrace and n != 47:
+            self.eave = max(self.eave, self.base + 4.936)
+            self.high = self.eave + self.peak * self.pitch
+        self.edges = sorted(
+            [
+                ((float(a[1]) + float(b[1])) / 2, (a[0] + b[0]) / 2, b[0] - a[0])
+                for a, b in pairwise(self.q)
+                if b[0] - a[0] > 1.325 and a[1] < 5.5
+            ]
+        )
+        y, x, w = self.edges[0]
+        if len(self.edges) == 1:
+            if self.flat:
+                hand = 1 if n in (25, 29, 33, 32, 36, 40, 44) else -1
+                x = -hand * 1.437
+            elif n in (58, 24, 11, 53):
+                x = self.width * 0.222
+            elif n == 13:
+                x = -self.width * 0.22
+            else:
+                x = -self.width * 0.23
+            w = min(self.width * 0.526, 3.48)
+        self.offset = y
+        self.centre = x
+        self.span = w
+        self.side = 1 if x < 0 else -1
+
+    def chimney(self, x):
+        z = self.high - 0.917
+        self.box(x, self.peak, z, 0.681, 0.792, 1.487, CLAY, "brick")
+        self.box(x, self.peak, z + 1.437, 0.799, 0.879, 0.132, ASH)
+        for dy in [-0.211, 0.211]:
+            self.pole(x, self.peak + dy, 0.122, z + 1.557, z + 1.973, HEATH, 8)
+
+    def townhouse(self):
+        # Three floors below a cross-gable. The entrance follows the road grade.
+        self.base = self.surface(0, -0.26) + 0.086
+        w = self.width
+        hand = 1 if self.number.endswith("A") else -1
+        self.high = max(self.high, self.base + 11.417)
+        self.eave = self.high - 0.923 * w * 0.5
+        prism(
+            self,
+            self.shape,
+            -2.18,
+            self.high,
+            self.wall,
+            "brick",
+            0,
+            0,
+            0.923,
+            self.tile,
+        )
+        for s in (-1, 1):
+            self.box(
+                s * (w / 2 - 0.107),
+                -0.051,
+                self.base,
+                0.172,
+                0.174,
+                self.eave - self.base,
+                IVORY,
+                "paint",
+            )
+            self.poly(
+                [
+                    (0, -0.179, self.high + 0.03),
+                    (s * w / 2, -0.179, self.eave + 0.03),
+                    (s * w / 2, -0.179, self.eave - 0.22),
+                    (0, -0.179, self.high - 0.22),
+                ][::-s],
+                WHITE,
+                "paint",
+            )
+            self.light(s * w * 0.222, 0.081, self.base + 5.87, 1.234, 1.303)
+        self.light(0, 0.087, self.eave + 0.029, 1.238, 1.091)
+        self.entry(hand * 1.609, 0, 1.147, self.base, False)
+        self.box(-hand * 0.829, -0.082, self.base - 0.241, 2.547, 0.157, 2.621, DARK)
+        for i in range(12):
+            self.box(
+                -hand * 0.829,
+                -0.173,
+                self.base + i * 0.194,
+                2.404,
+                0.078,
+                0.184,
+                (121, 152, 146),
+                "paint",
+            )
+        self.box(0, -0.192, self.base + 2.547, w, 0.494, 0.172, HEATH, "brick")
+        self.light(hand * 1.053, 0.098, self.base + 2.874, 1.519, 2.242)
+        self.light(-hand * 1.168, 0.084, self.base + 3.634, 1.027, 1.173)
+        for i in np.linspace(-0.846, 0.846, 10):
+            self.box(
+                hand * 1.053 + i,
+                -0.273,
+                self.base + 2.851,
+                0.038,
+                0.047,
+                0.978,
+                DARK,
+                "paint",
+            )
+        self.box(
+            hand * 1.053, -0.276, self.base + 3.835, 1.763, 0.082, 0.063, DARK, "paint"
+        )
+        a, b = max(
+            ((a, b) for a, b in pairwise(self.q) if a[0] - b[0] > 1.0),
+            key=lambda ab: ab[0][0] - ab[1][0],
+        )
+        self.angles.append((math.atan2(*(b - a)[::-1]), *(a + b) / 2))
+        for h in (1.129, 4.047, 6.905):
+            self.light(0, 0.072, h, 2.371, 1.313, 3)
+        self.angles.pop()
+
+    def paired_flats(self):
+        # Entries on the free return, two square openings alongside a shallow
+        # centre projection on the pavement face. Each OSM plan covers two levels.
+        if self.n == 28:
+            for h in (self.base + 0.643, self.base + 3.387):
+                for x in (-1.738, 1.315):
+                    self.light(x, 0.069, h, 1.839 if x < 0 else 1.423, 1.197)
+            self.angles.append((math.pi / 2, self.width * 0.5, 3.6))
+            self.entry(0, 0.0, 1.308, self.base)
+            self.angles.pop()
+            return
+        sign = self.side
+        x = -sign * 1.684
+        for j in range(2):
+            z = self.base + 0.792 + j * 2.731
+            self.light(x, 0.273, z, 2.926, 1.303, 3)
+            self.light(sign * 1.651, 0.074, z, 1.728, 1.293)
+        self.box(x, -0.092, -0.873, 3.071, 0.297, 1.504 + self.base, HEATH, "brick")
+        self.box(x, -0.108, self.base + 2.157, 3.061, 0.328, 1.212, self.panel, "paint")
+        self.box(
+            x,
+            -0.113,
+            self.base + 4.921,
+            3.082,
+            0.359,
+            max(0.069, self.eave - self.base - 4.913),
+            self.panel,
+            "paint",
+        )
+        for dx in (-1.51, 1.51):
+            self.box(x + dx, -0.102, self.base + 0.415, 0.112, 0.338, 4.617, IVORY)
+        self.angles.append((sign * math.pi / 2, sign * self.width * 0.5, 4.137))
+        self.entry(-1.046, 0, 1.223, self.base, False)
+        self.light(1.098, 0.097, self.base + 0.998, 1.047, 1.066)
+        for off in (-1.045, 1.11):
+            self.light(off, 0.079, self.base + 3.533, 1.069, 1.089)
+        self.angles.pop()
+        if sign > 0:
+            self.chimney(-self.width * 0.5 + 0.419)
+
+    def detached(self):
+        w = self.width
+        z = self.base
+        if self.n == 47:
+            self.box(1.668, -0.146, z - 0.511, 2.691, 0.302, 2.831, DARK)
+            for j in range(11):
+                self.box(
+                    1.668,
+                    -0.327,
+                    z + j * 0.199,
+                    2.513,
+                    0.1,
+                    0.189,
+                    (134, 163, 155),
+                    "paint",
+                )
+            self.entry(-0.511, 0, 1.273, z)
+            self.light(-2.696, 0.112, z + 0.604, 1.511, 1.305)
+            self.light(-2.696, 0.109, z + 3.314, 1.511, 1.305)
+            self.light(1.364, 0.14, z + 2.874, 2.091, 2.097)
+            self.light(1.364, 0.105, z + 5.986, 1.714, 1.383)
+            self.poly(
+                [
+                    (-1.05, -0.052, 5.371),
+                    (w * 0.487, -0.052, 5.371),
+                    (1.41, -0.052, self.high + 0.261),
+                ],
+                CLAY,
+                "brick",
+            )
+            self.box(1.409, -0.282, z + 3.478, 2.282, 0.082, 0.067, DARK)
+            for x in np.linspace(0.28, 2.54, 12):
+                self.box(x, -0.272, z + 2.73, 0.042, 0.051, 0.751, DARK)
+            return
+        self.entry(-w * 0.284, 0, 1.228, z)
+        self.light(-w * 0.284, 0.129, z + 3.448, 1.582, 1.372)
+        self.light(0.872, 0.124, z + 3.431, 2.299, 1.372, 3)
+        if self.n == 24:
+            self.single = True
+            self.bay(0.899, 3.026, z + 2.547)
+            self.single = False
+        else:
+            self.light(0.879, 0.112, z + 0.874, 2.151, 1.303, 3)
+        self.chimney(w * 0.5 - 0.391)
+
+    def house(self):
+        n = self.n
+        x = self.centre
+        w = min(self.span - 0.234, 3.373)
+        if len(self.edges) > 1:
+            y, dx, avail = self.edges[1]
+        else:
+            dx = self.side * self.width * 0.26
+            avail = self.width * 0.393
+            y = 0.0
+        z = self.base
+        if self.single:
+            if avail > 3.13:
+                dx -= self.side * 0.797
+                self.light(dx + self.side * 1.627, 0.058 - y, z + 0.894, 1.228, 1.077)
+            if n == 11:
+                self.light(x, 0.078, z + 0.827, 1.898, 1.149)
+                self.light(dx, 0.078, z + 0.827, 1.412, 1.149)
+            else:
+                self.bay(x, w, self.eave)
+                self.entry(dx, y, 1.293, z, False)
+            if n in (11, 17):
+                j = 0.27 if n == 11 else -0.436
+                self.box(
+                    j, 2.603, self.eave - 0.194, 3.553, 3.271, 1.771, IVORY, "paint"
+                )
+                self.light(j, -0.861, self.eave + 0.22, 3.19, 1.09, 3)
+                self.box(j, 2.621, self.eave + 1.52, 3.873, 3.552, 0.144, CHARCOAL)
+            if n == 12:
+                for off in (1.89, 2.824):
+                    self.poly(
+                        [
+                            (off + u, v, self.eave + v * self.pitch + 0.045)
+                            for u, v in [
+                                (-0.375, 2.2),
+                                (0.375, 2.2),
+                                (0.375, 3.54),
+                                (-0.375, 3.54),
+                            ]
+                        ],
+                        (66, 78, 86),
+                        "glass",
+                    )
+            return
+        if n == 58:
+            dx = -1.409
+        if n == 62:
+            dx = 0.202
+            avail = 2.19
+            self.box(-3.061, y - 0.15, z - 0.424, 3.421, 0.223, 2.718, WHITE)
+            self.light(-3.194, 0.181 - y, z + 3.32, 2.33, 1.275, 3)
+        if n == 46:
+            self.light(-1.969, 0.085 - y, z + 0.865, 2.408, 1.348, 3)
+            self.light(-1.969, 0.089 - y, z + 3.365, 2.397, 1.345, 3)
+            self.bay(x, w, self.eave)
+            return
+        if n in (8, 10):
+            self.box(dx, y - 0.074, -0.761, avail, 0.18, 3.489, CLAY, "brick")
+            self.light(dx, 0.19 - y, z + 0.814, 1.362, 1.299)
+        else:
+            self.entry(dx, y, min(1.629, avail - 0.193), z, n == 58)
+            if n in (1, 3, 5, 7, 16, 18, 50, 52, 62, 66, 68):
+                # Recessed porch with profiled brick arch around the opening.
+                rad = 0.835
+                for deg in range(16):
+                    t = deg * math.pi / 16
+                    q = (deg + 1) * math.pi / 16
+                    self.poly(
+                        [
+                            (
+                                dx + r * math.cos(a),
+                                y - 0.241,
+                                z + 1.543 + r * math.sin(a),
+                            )
+                            for r, a in [
+                                (rad, t),
+                                (rad + 0.159, t),
+                                (rad + 0.159, q),
+                                (rad, q),
+                            ]
+                        ],
+                        IVORY if n in (16, 18) else CLAY,
+                        "brick",
+                    )
+                for side in (-1, 1):
+                    self.box(
+                        dx + side * 0.913,
+                        y - 0.146,
+                        z - 0.271,
+                        0.159,
+                        0.217,
+                        1.831,
+                        IVORY if n in (16, 18) else CLAY,
+                        "brick",
+                    )
+        if n in (58, 66):
+            for i in range(24):
+                self.box(
+                    -self.width / 2 + 0.113 + 0.046 * (i % 2),
+                    -0.037 + y,
+                    z + i * 0.217,
+                    0.266 + 0.088 * (i % 2),
+                    0.19,
+                    0.208,
+                    CLAY,
+                    "brick",
+                )
+        if n == 58:
+            self.box(dx, -0.538, z - 0.52, 1.678, 1.038, 1.323, IVORY, "paint")
+            self.light(dx, 1.07, z + 0.815, 1.521, 1.313)
+            self.box(dx, -0.536, z + 2.176, 1.914, 1.273, 0.167, TILES, "tile")
+        self.light(dx, 0.104 - y, z + 3.327, min(avail - 0.354, 1.504), 1.338)
+        self.bay(x, w, self.eave)
+        if self.panel in (HEATH, CLAY, TAN):
+            for dz in np.arange(2.21, 3.13, 0.153):
+                self.box(x, -0.636, z + dz, w * 0.646, 0.022, 0.015, DARK)
+        if x > 0:
+            self.chimney(self.width * 0.5 - 0.497)
+
+    def generate(self):
+        if self.terrace:
+            self.townhouse()
+        else:
+            self.envelope()
+            if self.flat:
+                self.paired_flats()
+            elif self.n in (22, 24, 47):
+                self.detached()
+            else:
+                self.house()
+
+
+def build(m, key):
+    home = Plot(surveyed()[key], REGISTER[key])
+    home.generate()
+    for role, parts in home.parts.items():
+        m.parts[role].extend(parts)

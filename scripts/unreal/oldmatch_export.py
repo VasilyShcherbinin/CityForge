@@ -81,7 +81,7 @@ def surface_uv(xyz, role):
     return uv
 
 
-def export_study(modules, out, run, base, history, prefix):
+def export_study(modules, out, run, base, history, prefix, *, remove_details=False):
     keys = set().union(*(m.KEYS for m in modules))
     scene, rows = prepare(out)
     m, replace = assemble(modules, run=run, saved=out)
@@ -109,6 +109,9 @@ def export_study(modules, out, run, base, history, prefix):
             and role not in ("lamp", "pane", "room", "jade")
         ):
             raise ValueError(("No material template", role))
+    sources=[*history,"Survey","Station"]
+    if remove_details:
+        sources.extend(["Frontages","EmpressBase","QuayBase","SurveyVillageBase"])
     with flat_normals():
         files = list(
             retain(
@@ -118,10 +121,10 @@ def export_study(modules, out, run, base, history, prefix):
                 saved=out,
                 prefix=prefix,
                 extra=[
-                    ("Saved/" + s, "manifest") for s in (*history, "Survey", "Station")
+                    ("Saved/" + s, "manifest") for s in sources
                 ],
                 retire=keys - done,
-                previous=previous,
+                previous=previous,remove_details=remove_details,
             )
         )
         files.extend(new_meshes(m, out, prefix, uv_builder=surface_uv))

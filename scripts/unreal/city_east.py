@@ -50,7 +50,7 @@ def garage(m, p, poly):
     logo(m, "halfords", 3.09, 0.216, 8.64, 4.61, 1.082, INK, YELLOW)
     logo(m, "autocentre", 7.064, 0.222, 8.707, 3.234, 0.657, WHITE, INK)
     logo(m, "MOT", 9.352, 0.227, 8.61, 1.03, 0.71, WHITE, BLUE)
-    logo(m, "brakes   tyres", 12.544, 0.226, 8.623, 4.61, 0.672, WHITE, INK)
+    logo(m, "brakes", 10.97, 0.226, 8.623, 1.57, 0.672, WHITE, INK)
     for x, w, n in [
         (2.31, 1.27, 2),
         (5.56, 3.364, 5),

@@ -36,6 +36,40 @@ def original(scene, row):
         yield v
 
 
+def applied_details(scene, rows):
+    """Replay the seeded trim for the original IDs and exact plant slab spans."""
+    from frontages import detail
+
+    saved=ROOT/"Saved"
+    trim=read(saved/"Frontages/manifest.json")["buildings"]
+    panels={role:scene.geometry["District_"+role].triangles for role in ("Glass","Joinery","Stonework")}
+    keys={r["id"] for r in rows}
+    parts={}
+    for r in rows:
+        key=r["id"]
+        if key not in trim:
+            continue
+        pieces=list(detail(r,panels))
+        if Counter(kind for kind,_ in pieces)!=Counter(trim[key]):
+            raise ValueError(("Trim changed",key))
+        parts[key+" trim"]=np.concatenate([v for _,(v,_) in pieces])*100
+    with np.load(saved/"Urban/relief.npz") as data:
+        relief=data["tri"]
+    start=0
+    for key,blocks in read(saved/"Urban/relief.json").items():
+        end=start+30*len(blocks)
+        if key in keys:
+            xyz=relief[start:end]
+            for slab,tri in zip(blocks,xyz.reshape(-1,30,3,3),strict=True):
+                if not np.allclose(tri[:2,:,:2].mean(axis=(0,1)),np.mean(slab["xy"],axis=0),rtol=0,atol=.002):
+                    raise ValueError(("Slab mismatch",key))
+            parts[key+" relief"]=xyz*100
+        start=end
+    if start!=len(relief):
+        raise ValueError("Plant slab inventory")
+    return parts
+
+
 def retain(
     scene,
     rows,
@@ -46,6 +80,7 @@ def retain(
     extra=(),
     retire=(),
     previous=None,
+    remove_details=False,
 ):
     sources = {}
     for directory, index in [
@@ -64,6 +99,10 @@ def retain(
             path = folder / item["file"]
             sources[path.stem] = path, item
     parts = {r["id"]: np.concatenate(list(original(scene, r))) * 100 for r in rows}
+    if remove_details:
+        details=applied_details(scene,rows)
+        (saved/"retired-details.json").write_text(json.dumps({k:len(v) for k,v in details.items()},indent=1))
+        parts.update(details)
     # Retire exact previous overlays when replacing a body or reskinning it.
     prev = read(BASE / "geometry.json")
     overlay = np.load(BASE / "geometry.npy")
@@ -105,6 +144,8 @@ def retain(
             if previous
             else ("SM_OT_",)
         )
+        if remove_details:
+            revised+=("SM_CF_Trim_","SM_CF_Relief_")
         if not actor.startswith(revised) and not any(
             actor.startswith("CF_Outer_" + role + "_")
             for role in (

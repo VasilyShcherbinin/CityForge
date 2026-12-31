@@ -30,4 +30,4 @@ if __name__ == "__main__":
         c["id"] for c in read(RUN / "poses.json") if "id" in c
     }:
         raise ValueError("Missing or stale cameras")
-    export_study(modules, OUT, RUN, BASE, {**HISTORY, "OldMatch": BASE.name}, "SM_CP")
+    export_study(modules, OUT, RUN, BASE, {**HISTORY, "OldMatch": BASE.name}, "SM_CP",remove_details=True)
