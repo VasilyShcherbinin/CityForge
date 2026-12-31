@@ -34,7 +34,7 @@ def evidence():
     return data
 
 
-def roofs(folder):
+def roofs(folder, root=OUT):
     """Per-ID v2 plus revised mesh. No neighbouring roofs or props from other IDs."""
     report = rc.verified(rc.SOURCE)
     rows = {r["id"]: r for r in report["extension"]}
@@ -44,7 +44,7 @@ def roofs(folder):
     with np.load(rc.STUDY / rc.DTM) as f, np.load(rc.STUDY / rc.PROFILE) as g:
         terrain, heights = f["cm"], g["heights"]
     stats = {}
-    for i, key in enumerate(read(OUT / "baseline.json")["ids"], 1):
+    for i, key in enumerate(read(root / "baseline.json")["ids"], 1):
         if key not in mesh:
             continue
         a = mesh[key]
@@ -124,10 +124,15 @@ def inventory(level):
         or (after[diff] != 1).any()
     ):
         raise ValueError("Ground")
+    return packages(level, folder, PROJECT / "Saved/OldTown"), len(diff)
+
+
+def packages(level, folder, saved):
+    content = PROJECT / "Content/CityForge"
     names = {"ground.bin", f"L_{level}.umap"}
     for item in read(folder / "manifest.json"):
         names.add(f"Meshes/{Path(item['file']).stem}.uasset")
-        if digest(PROJECT / "Saved/OldTown" / item["file"]) != item["sha256"]:
+        if digest(saved / item["file"]) != item["sha256"]:
             raise ValueError(item["file"])
     files = [
         {"name": p.relative_to(content / level).as_posix(), "sha256": digest(p)}
@@ -136,26 +141,26 @@ def inventory(level):
     ]
     if names != {i["name"] for i in files}:
         raise ValueError("Incomplete map")
-    return files, len(diff)
+    return files
 
 
-def captures(level):
+def captures(level, root=OUT, base=BASE, minimum=285):
     views = []
-    for spec in read(OUT / "poses.json"):
+    for spec in read(root / "poses.json"):
         name = spec["name"]
         view = {"name": name}
-        for stage, rev in [("before", BASE), ("after", level)]:
-            path = OUT / rev / (name + ".png")
+        for stage, rev in [("before", base), ("after", level)]:
+            path = root / rev / (name + ".png")
             with Image.open(path) as im:
                 if (
                     list(im.size) != spec["size"]
                     or im.convert("L").getextrema()[1] < 60
                 ):
                     raise ValueError(path)
-            view[stage] = path.relative_to(OUT).as_posix()
+            view[stage] = path.relative_to(root).as_posix()
             view[stage + "_hash"] = digest(path)
         views.append(view)
-    if len(views) != len({row["name"] for row in views}) or len(views) < 285:
+    if len(views) != len({row["name"] for row in views}) or len(views) < minimum:
         raise ValueError("Camera list")
     return views
 
@@ -263,7 +268,14 @@ def publish(level):
     out.write_text(json.dumps(report, indent=1))
     data["overlays"]["oldtown"] = digest(out)
     print(Counter(index[key]["grade"] for key in keys))
-    with (folder / "old-town.csv").open("w", encoding="utf-8-sig", newline="") as f:
+    export_csv(folder / "old-town.csv", keys, index, notes, mesh, stats)
+    quality.write(data, QUALITY / level)
+    citywide.publish((QUALITY / level).resolve())
+    oldtown_gallery.write(level)
+
+
+def export_csv(path, keys, index, notes, mesh, stats, field="oldtown", root=OUT):
+    with path.open("w", encoding="utf-8-sig", newline="") as f:
         table = csv.writer(f)
         table.writerow(
             [
@@ -288,11 +300,11 @@ def publish(level):
         )
         for key in keys:
             row = index[key]
-            study = row["oldtown"]
+            study = row[field]
             e = notes[key]
             shape = mesh.get(key)
             treatment = (
-                "Retained"
+                study.get("treatment", "Retained")
                 if not shape
                 else ("Replacement" if shape["replaced"] else "Overlay")
             )
@@ -316,12 +328,9 @@ def publish(level):
                     e["unknown"],
                     e["url"],
                     e.get("secondary", ""),
-                    (OUT / "index.html").resolve().as_uri() + "#" + key,
+                    (root / "index.html").resolve().as_uri() + "#" + key,
                 ]
             )
-    quality.write(data, QUALITY / level)
-    citywide.publish((QUALITY / level).resolve())
-    oldtown_gallery.write(level)
 
 
 if __name__ == "__main__" and "--survey" not in sys.argv:

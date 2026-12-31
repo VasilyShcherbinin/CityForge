@@ -1,0 +1,153 @@
+{
+  "way/183691408": {
+    "title": "St Julien's Chapel, Winkle Street",
+    "scope": "direct",
+    "url": "https://commons.wikimedia.org/wiki/File:Church_of_St_Julien,_Southampton_(1).jpg",
+    "secondary": "https://commons.wikimedia.org/wiki/File:Church_of_St_Julien,_Southampton_(3).jpg",
+    "additional": [
+      "https://commons.wikimedia.org/wiki/File:Church_of_St_Julien,_Southampton_(4).jpg",
+      "https://commons.wikimedia.org/wiki/File:Church_of_St_Julien,_Southampton_(5).jpg",
+      "https://commons.wikimedia.org/wiki/File:Church_of_St_Julien,_Southampton_(6).jpg",
+      "https://commons.wikimedia.org/wiki/File:St_Julien%27s_church,_2017.jpg",
+      "https://www.geograph.org.uk/photo/7625712",
+      "https://www.geograph.org.uk/photo/7625714",
+      "https://www.geograph.org.uk/photo/1575203",
+      "https://www.geograph.org.uk/photo/1428575",
+      "https://commons.wikimedia.org/wiki/File:St._Julien%27s_church_sign.JPG"
+    ],
+    "author": "Richard Nevell",
+    "date": "28 June 2014",
+    "observed": "Richard Nevell and N Chadwick show a square uncrowned west tower, battered lower wall, narrow paired lights, gate and pale stone mouldings. Lane-side lancets have diamond leading. The three east lights step up in the centre. A French plaque stands inside the passage. DSM returns reach 12 m at the tower and 9 to 10 m along the nave ridge.",
+    "change": "Replace the v2 flats and previous arch overlay with a gated through vault, square tower and sloping lower masonry, clay roof, leaded lights, east triplet, shafted surrounds, inner doorway and small plaque.",
+    "unknown": "North fenestration, exact arch profiles, roof pitch and the gated passage floor are inferred. The French plaque is abbreviated. No playable interior or altered drive grid.",
+    "eye": [
+      -935.6,
+      108.57,
+      5.55
+    ],
+    "target": [
+      -930,
+      110.55,
+      7.5
+    ],
+    "fov": 85
+  },
+  "way/543776223": {
+    "title": "Bowling Green House, Orchard Place",
+    "scope": "direct",
+    "url": "https://www.geograph.org.uk/photo/1722043",
+    "secondary": "https://historicengland.org.uk/listing/the-list/list-entry/1302185",
+    "additional": [
+      "https://commons.wikimedia.org/wiki/File:Southampton_Old_Bowling_Green.JPG",
+      "https://www.geograph.org.uk/photo/5206279"
+    ],
+    "author": "Stanley Howe",
+    "date": "18 February 2010",
+    "observed": "Howe looks north from SU42164 11000 to SU42164 11019, inside this footprint. Five white sash groups, Wainwright Brothers letters, iron rail, glazed side doors and a green turret over a standing seam roof face the green. The archived DSM has a 9 to 11 m core and low western strip.",
+    "change": "Move the study identification from Lower Canal Walk to the surveyed Orchard Place building. Reconstruct the south front, green roof, lantern, vane, distinct low west piece and rear return.",
+    "unknown": "The lantern is too fine for the raster. Its height follows photo proportions. Rear windows, west strip occupancy and the rail fixing are approximate.",
+    "eye": [
+      -796,
+      151,
+      6.1
+    ],
+    "target": [
+      -796,
+      179,
+      9.7
+    ],
+    "fov": 60
+  },
+  "way/183691404": {
+    "title": "Town Quay, east of the Platform Tavern",
+    "scope": "group",
+    "url": "https://www.geograph.org.uk/photo/7687559",
+    "secondary": "https://www.geograph.org.uk/photo/7625717",
+    "additional": [],
+    "author": "N Chadwick",
+    "date": "23 April 2022",
+    "observed": "Beyond the single-storey striped awnings the next building has terracotta brick, white dressings, dentils, pointed hood moulds and dormers. A lamp stands near the pavement edge. The photograph crops the eastern half.",
+    "change": "Fit a red-brick screen with repeated light stone hood mouldings and a layered cornice to the street face.",
+    "unknown": "The eastern half repeats the visible bay pattern. Dormers, ground doors and the Winkle Street rear remain uncertain.",
+    "eye": [
+      -908,
+      70,
+      5.4
+    ],
+    "target": [
+      -901,
+      91,
+      8
+    ],
+    "fov": 54
+  },
+  "way/183690159": {
+    "title": "Lower Canal Walk, south end",
+    "scope": "context",
+    "url": "https://www.geograph.org.uk/photo/1722043",
+    "secondary": "https://www.geograph.org.uk/photo/5206279",
+    "additional": [],
+    "author": "Stanley Howe",
+    "date": "18 February 2010",
+    "observed": "The cited photo belongs to the building on the far side of the green, about 80 m northeast. The geotag and view direction exclude this taller block.",
+    "change": "Retire the incorrect Bowling Green House identification and its previous street treatment. Preserve the measured shell.",
+    "unknown": "This block has no verified street portrait.",
+    "eye": [
+      -885,
+      106,
+      6.6
+    ],
+    "target": [
+      -856,
+      116,
+      11
+    ],
+    "fov": 64
+  },
+  "way/183691401": {
+    "title": "Winkle Street, east of the chapel",
+    "scope": "context",
+    "url": "https://www.geograph.org.uk/photo/7625717",
+    "secondary": "https://www.geograph.org.uk/photo/7625712",
+    "additional": [],
+    "author": "N Chadwick",
+    "date": "21 July 2022",
+    "observed": "A stone gate closes the view along the lane. Boundary walls and a tree screen the area east of the chapel. Black bins stand on the opposite side.",
+    "change": "Retain the pitched survey body.",
+    "unknown": "No unobscured view establishes this gable or its openings.",
+    "eye": [
+      -909,
+      99.45,
+      5.46
+    ],
+    "target": [
+      -899,
+      103,
+      8.3
+    ],
+    "fov": 77
+  },
+  "way/183691395": {
+    "title": "84 High Street, Town Quay corner",
+    "scope": "context",
+    "url": "https://www.geograph.org.uk/photo/7625712",
+    "secondary": "https://propertylinkassets.estatesgazette.com/images/20240610/1-120372590.pdf",
+    "additional": [],
+    "author": "N Chadwick",
+    "date": "21 July 2022",
+    "observed": "The Winkle Street view establishes a brick rear range on the approach to the chapel. An office letting identifies Notebeme House on the corner.",
+    "change": "Retain the original footprint and height.",
+    "unknown": "The available street photo does not resolve the individual frontage of the corner block.",
+    "eye": [
+      -974,
+      102,
+      5.3
+    ],
+    "target": [
+      -960,
+      110,
+      9
+    ],
+    "fov": 78
+  }
+}

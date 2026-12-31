@@ -1,0 +1,95 @@
+{
+  "way/1482370313": {
+    "title": "Canal Walk, rear of East Street beside Elias",
+    "url": "https://planningpublicaccess.southampton.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=PNL9OCOZJ5C00",
+    "secondary": "https://planningpublicaccess.southampton.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=TB0HRMOZ0KD00",
+    "references": [
+      "https://www.openstreetmap.org/way/1482370313",
+      "https://www.openstreetmap.org/changeset/178965533",
+      "https://www.flickr.com/photos/johnoram/9576271249/",
+      "https://planningpublicaccess.southampton.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=THY66COZM8000"
+    ],
+    "observed": "Southampton approved 19/00348/FUL for a five-storey 16-flat scheme behind 104–106 East Street on 30 October 2019. Related conditions on materials storage, nesting birds and contamination at the rear of 104–107 were approved on 7 April 2026 under 26/00205/DIS. The separate November decision for 79–82 Canal Walk covers a commercial conversion. The local rear parcel was mapped as building=yes in the cadastral update of 23 February 2026, with no use or height. Within its 1.5 m inset, 230 EA cells give 0.21 m median, 1.35 m p90 and 2.79 m maximum above terrain. John Oram's 23 August 2013 photograph shows low yards, broad plain walls and kerb markings along Canal Walk, without a verified contemporary view of this footprint.",
+    "change": "Preserve the mapped building and original assumed 6 m envelope. Separate the East Street application from the restaurant next door.",
+    "unknown": "The register establishes planned residential use in the vicinity, not present occupancy, site boundary match or completion. An older low survey surface and a later cadastral way do not fix the construction stage. No removal, five-storey extension or signage inferred.",
+    "scope": "context",
+    "eye": [
+      -785,
+      648,
+      7.02
+    ],
+    "target": [
+      -798.5,
+      655,
+      7.6
+    ],
+    "fov": 91
+  },
+  "way/184266761": {
+    "title": "Elias, 79–80 Canal Walk",
+    "url": "https://www.minube.net/place/elias-restaurant-a2178558",
+    "secondary": "https://planningpublicaccess.southampton.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=THY66COZM8000",
+    "references": [
+      "https://planningpublicaccess.southampton.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=QPPEW6OZJL700",
+      "https://www.openstreetmap.org/way/184266761"
+    ],
+    "observed": "Andrea Arroyo's photograph posted on Minube on 17 August 2013 shows a glazed brown timber door on the diagonal corner, tied lace curtain, framed menu cards, white mosaic walls and red wraparound lettering with Greek and English specialities. Brick and dark frames occupy the storey above. The OSM address and chamfer locate this entrance. The EA samples have a 3.625 m median and 6.02 m p90 with a higher L-shaped street edge. Southampton approved the 79–82 commercial conversion and first-floor extension in 26/00804/FUL on 30 November 2026.",
+    "change": "Retain the low service roof. Add the taller brick street edge, stepped shop fascia, corner door, curtain, framed menu cards and photographed historic lettering to both returns.",
+    "unknown": "The 2013 sign is a period reference. The planning decision does not establish the date of any conversion or present trading status. The menu type and roof details are approximate.",
+    "scope": "direct",
+    "eye": [
+      -778,
+      647.7,
+      7.0
+    ],
+    "target": [
+      -782.8,
+      654.6,
+      7.04
+    ],
+    "fov": 85
+  },
+  "way/374165243": {
+    "title": "Bond Central, 74 Canal Walk",
+    "url": "https://media.rightmove.co.uk/property-brochure/030f25d66/94237074/030f25d66ce64ba31baa2cc3cd8b5e9b.pdf",
+    "secondary": "https://www.flickr.com/photos/johnoram/9576271249/",
+    "references": [
+      "https://www.openstreetmap.org/way/374165243"
+    ],
+    "observed": "The Pearsons property brochure shows a five-level buff brick block with a charcoal brick base and dark vertical accent, floor-to-ceiling glazing around a curved entrance bay, projecting grey balcony screens, a thin dark eaves line and low railings at the pavement. Parked cars and an adjoining red apartment building are visible. John Oram's 23 August 2013 Canal Walk photograph supplies wider context. The 149 inset EA cells give 14.49 m median and 14.75 m p90.",
+    "change": "Replace the earlier street overlay and shell on the same v2 footprint. Add a five-storey brick skin, metal balcony screens, horizontal glazing bars, a faceted corner over the entrance and a thin dark coping at survey height.",
+    "unknown": "The estate photograph is undated. The precise balcony perforations, internal units and rear elevations remain approximate. Pavement cars and railings are excluded.",
+    "scope": "direct",
+    "eye": [
+      -768,
+      652,
+      7
+    ],
+    "target": [
+      -778,
+      639,
+      11.8
+    ],
+    "fov": 86
+  },
+  "way/184266757": {
+    "title": "East Street rear unit north of Elias",
+    "url": "https://www.openstreetmap.org/way/184266757",
+    "secondary": "https://www.flickr.com/photos/johnoram/9576271249/",
+    "observed": "The small unit sits directly south of the Powerhouse Music footprint, behind the East Street shop line. OSM records a building and street only. The 52 inset EA cells give a roof median of 7.175 m above ground and a 7.43 m p90. John Oram's 23 August 2013 street view does not isolate a public entrance.",
+    "change": "Retain the surveyed rear envelope. Check from above because adjoining shops obscure the ground frontage.",
+    "unknown": "No confirmed independent tenancy or facing street. No front sign assigned.",
+    "scope": "context",
+    "eye": [
+      -760,
+      663,
+      27
+    ],
+    "target": [
+      -783,
+      680,
+      11
+    ],
+    "fov": 72
+  }
+}

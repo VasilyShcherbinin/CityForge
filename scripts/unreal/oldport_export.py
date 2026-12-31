@@ -1,0 +1,213 @@
+"""Select exact v2 triangle multisets in the live Old Town parent, preserving all other corners."""
+
+import json
+from collections import Counter
+from pathlib import Path
+
+import bpy
+import export
+import numpy as np
+import trimesh
+from exclude_union import array, face_keys, matching
+from frontages import MODEL, REPORT
+from photo_mirror import flat_normals
+from precinct_export import new_meshes, retain_faces
+from union_castle import Geometry
+
+ROOT = Path("unreal/CityForge")
+GLB = Path("runs/v2/glb/CityForge")
+OUT = ROOT / "Saved/OldPort"
+RUN = Path("runs/oldport")
+BASE = Path("runs/oldtown/SurveyOldTown05")
+STUDY = Path("studies/old-port")
+
+
+def read(p):
+    return json.loads(p.read_bytes())
+
+
+def original(scene, row):
+    for name, (i, j) in row["faces"].items():
+        if name == "Foundations":
+            continue
+        mesh = scene.geometry[name]
+        v = mesh.vertices[mesh.faces[i:j]][:, :, [0, 2, 1]].astype("f")
+        v[:, :, 1] *= -1
+        yield v
+
+
+def retain(scene, rows):
+    sources = {}
+    for directory, index in [
+        ("Data", "manifest"),
+        ("Saved/SurveyBase", "manifest"),
+        ("Saved/PhotoMirror", "replaced"),
+        ("Saved/Centre", "replaced"),
+        ("Saved/Tower", "manifest"),
+        ("Saved/Parade", "manifest"),
+        ("Saved/OldTown", "manifest"),
+    ]:
+        folder = ROOT / directory
+        files = read(folder / (index + ".json"))
+        for item in files if isinstance(files, list) else files["files"]:
+            path = folder / item["file"]
+            sources[path.stem] = path, item
+    parts = {r["id"]: np.concatenate(list(original(scene, r))) * 100 for r in rows}
+    # Include per-building overlays only for IDs being rebuilt from scratch.
+    prev = read(BASE / "geometry.json")
+    overlay = np.load(BASE / "geometry.npy")
+    for key in list(parts):
+        if key in prev:
+            r = prev[key]
+            if r["replaced"]:
+                raise ValueError("Expected a retained v2 body")
+            parts[key + " front"] = overlay[r["start"] : r["end"]] * 100
+    # The previously assigned Bowling Green House photo belongs to Orchard Place.
+    # Retire just that inferred west face on Lower Canal Walk, not its v2 building.
+    misidentified = "way/183690159"
+    if misidentified in parts:
+        raise ValueError("Unexpected O025 replacement")
+    old = prev[misidentified]
+    parts["O025 front"] = overlay[old["start"] : old["end"]] * 100
+    v = np.concatenate(list(parts.values()))
+    target = face_keys(v)
+    hits = Counter()
+    for actor, (name, _, count) in read(BASE / "surfaces.json").items():
+        if not actor.startswith(("CF_Outer_", "SM_OT_")):
+            continue
+        if not actor.startswith("SM_OT_") and not any(
+            actor.startswith("CF_Outer_" + role + "_")
+            for role in (
+                "brick",
+                "paint",
+                "tile",
+                "plain",
+                "stone",
+                "ashlar",
+                "glass",
+                "metal",
+                "slate",
+                "clay",
+                "buff",
+            )
+        ):
+            continue
+        path, item = sources[name]
+        if export.digest(path) != item["sha256"]:
+            raise ValueError(path)
+        raw = path.read_bytes()
+        xyz = array(raw, "Vertices").reshape(-1, 3, 3)
+        found = matching(xyz, target, v.min((0, 1)), v.max((0, 1)))
+        if not found:
+            continue
+        print(actor, len(found), item["role"], flush=True)
+        hits.update(face_keys(xyz[found]))
+        mask = np.zeros(len(xyz), bool)
+        mask[found] = True
+        dest = OUT / ("SM_OP_" + actor + ".fbx")
+        rec = retain_faces(dest, actor, path, item, raw, xyz, mask)
+        yield dict(rec, parent_count=count)
+    if hits != target:
+        raise ValueError(
+            (
+                "Incomplete removal",
+                {k: sum((face_keys(v) - hits).values()) for k, v in parts.items()},
+                sum((hits - target).values()),
+            )
+        )
+
+
+def prepare():
+    bpy.ops.wm.read_factory_settings(use_empty=True)
+    bpy.context.scene.unit_settings.system = "METRIC"
+    bpy.context.scene.unit_settings.scale_length = 0.01
+    OUT.mkdir(parents=True, exist_ok=True)
+    if (
+        export.digest(GLB / "model.glb") != MODEL
+        or export.digest(GLB / "report.json") != REPORT
+    ):
+        raise ValueError("v2 release required")
+    return trimesh.load_scene(GLB / "model.glb", process=False), {
+        r["id"]: r for r in read(GLB / "report.json")["extension"]
+    }
+
+
+def assemble(modules):
+    ids = read(RUN / "baseline.json")["ids"]
+    m = Geometry()
+    spans = {}
+    obstacles = []
+    triangles = []
+    for module in modules:
+        if not module.REPLACE <= module.KEYS <= set(ids) or spans.keys() & module.KEYS:
+            raise ValueError(module)
+        for key in sorted(module.KEYS):
+            start = {k: len(v) for k, v in m.parts.items()}
+            module.build(m, key)
+            if m.angles != [0]:
+                raise ValueError(key)
+            first = len(triangles)
+            for role, parts in m.parts.items():
+                i = start.get(role, 0)
+                if i == len(parts):
+                    continue
+                # Do not send degenerate survey clipping slivers to the FBX importer.
+                xyz = np.array([v for v, _ in parts[i:]], dtype="f")
+                u, v, w = xyz.transpose(1, 0, 2)
+                keep = np.linalg.norm(np.cross(v - u, w - u), axis=1) > 0.00001
+                if not keep.all():
+                    parts[i:] = [q for q, ok in zip(parts[i:], keep, strict=True) if ok]
+                triangles.extend(xyz[keep])
+            if first == len(triangles):
+                raise ValueError(key)
+            spans[key] = {
+                "builder": module.__name__,
+                "replaced": key in module.REPLACE,
+                "start": first,
+                "end": len(triangles),
+            }
+        if hasattr(module, "blockers"):
+            obstacles.extend(module.blockers())
+    np.save(OUT / "geometry.npy", np.asarray(triangles, dtype="f"))
+    (OUT / "geometry.json").write_text(json.dumps(spans, indent=1))
+    (OUT / "site.json").write_text(
+        json.dumps({"obstacles": obstacles, "remove": clear_deck()}, indent=1)
+    )
+    return m, [k for k, r in spans.items() if r["replaced"]]
+
+
+def clear_deck():
+    # Photograph of the unenclosed pier apron shows lights and rails, no rows of street trees.
+    import port_pier as pier
+
+    trees = read(BASE / "trees.json")
+    cut = {}
+    for group in range(4):
+        a, b = [f"SM_CF_Tree{group}_{part}_0" for part in ("bark", "foliage")]
+        if trees[a] != trees[b]:
+            raise ValueError("Mismatched trees")
+        coords = []
+        for rec in trees[a]:
+            t, s = (np.array(rec[:2]) - pier.A) @ pier.R.T
+            if -22 < t < 26 and -135 < s < 86:
+                coords.append(rec)
+        cut[a] = cut[b] = coords
+    return cut
+
+
+def main():
+    import port_canal
+    import port_harbour
+    import port_pier
+    import port_winkle
+
+    scene, rows = prepare()
+    m, replace = assemble([port_pier, port_harbour, port_winkle, port_canal])
+    with flat_normals():
+        files = list(retain(scene, [rows[k] for k in replace]))
+        files.extend(new_meshes(m, OUT, "SM_OP"))
+    (OUT / "manifest.json").write_text(json.dumps(files, indent=1))
+
+
+if __name__ == "__main__":
+    main()

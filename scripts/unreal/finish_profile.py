@@ -60,6 +60,9 @@ ROOT = cf.DATA.parents[2] / (
     if "-CFStudy=realm" in ue.SystemLibrary.get_command_line().split()
     else "runs/finish"
 )
+if "-CFStudy=oldport" in ue.SystemLibrary.get_command_line().split():
+    ROOT = cf.DATA.parents[2] / "runs/oldport"
+    NAMES = ("P015", "Street", "Aerial")
 level = next(
     v.split("=", 1)[1]
     for v in ue.SystemLibrary.get_command_line().split()

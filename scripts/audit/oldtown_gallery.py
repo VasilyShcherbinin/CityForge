@@ -42,23 +42,23 @@ def sources(record):
     return links
 
 
-def gallery_data(level):
+def gallery_data(level, root=ROOT, study=STUDY, base=BASE):
     if not re.fullmatch(r"[A-Za-z0-9_-]+", level):
         raise ValueError(f"Invalid level {level!r}")
     survey = read(Path("runs/quality") / level / "audit.json")["buildings"]
     audit = {row["id"]: row for row in survey}
     records = {}
     landmarks = set()
-    for file in sorted(STUDY.glob("*.json")):
+    for file in sorted(study.glob("*.json")):
         if file.name == "review.json":
             continue
         for key, row in read(file).items():
             records[key] = {**records.get(key, {}), **row}
-            if file.stem in {"landmarks", "holyrood"}:
+            if file.stem in {"landmarks", "holyrood", "harbour"}:
                 landmarks.add(key)
     views = {}
     overview = []
-    for pose in read(ROOT / "poses.json"):
+    for pose in read(root / "poses.json"):
         name = pose["name"]
         if not re.fullmatch(r"[a-zA-Z0-9_-]+", name):
             raise ValueError(f"Invalid camera name {name!r}")
@@ -114,15 +114,15 @@ def gallery_data(level):
     )
     if not rows:
         raise ValueError("No building cameras in poses.json")
-    return {"before": BASE, "after": level, "rows": rows, "overview": overview}
+    return {"before": base, "after": level, "rows": rows, "overview": overview}
 
 
-def write(level):
+def write(level, root=ROOT, study=STUDY, base=BASE):
     """Generate the gallery after poses and audit have been written."""
     data = json.dumps(
-        gallery_data(level), ensure_ascii=False, separators=(",", ":")
+        gallery_data(level, root, study, base), ensure_ascii=False, separators=(",", ":")
     ).replace("<", r"\u003c")
-    output = ROOT / "index.html"
+    output = root / "index.html"
     output.write_text(PAGE.replace("__REGISTER__", data), encoding="utf8")
     return output
 
