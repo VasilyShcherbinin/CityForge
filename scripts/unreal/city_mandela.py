@@ -64,6 +64,10 @@ class Court(Terrace):
         b = self.box
         z, w, t = self.base, self.width, self.side
         door = t * (w / 2 - 1.047)
+        if n == 14:
+            # The image at 13 shows the sash of 14 beside its glazed sidelight.
+            door = w / 2 - 1.047
+            t = 1
         light = -t * 1.018
         studs = n in (6, 7, 8, 9, 39, 40, 41)
         b(0, -0.03, z + 2.488, w, 0.109, 0.254, BELT, "brick")
@@ -74,7 +78,13 @@ class Court(Terrace):
         self.light(light, 0.169, z + 3.394, 1.451, 1.119)
         self.light(door, 0.171, z + 3.392, 0.726, 1.12, 1)
         self.light(light, 0.078, z + 0.774, 1.287, 1.296)
-        self.entry(door, 0, 1.386 if n == 13 else 1.063, z, False)
+        if n == 13:
+            self.door = (63, 69, 77)
+            door -= 0.326
+            self.entry(door, 0, 1.049, z, False)
+            self.light(door + 0.821, 0.076, z + 0.254, 0.529, 1.679, 1)
+        else:
+            self.entry(door, 0, 1.063, z, False)
         b(-w / 2 + 0.07, -0.136, z - 0.282, 0.077, 0.106, self.eave - z + 0.19, DARK)
         if 39 <= n <= 41:
             x = door - 0.204 * t
@@ -103,8 +113,8 @@ class Court(Terrace):
                 "paint",
             )
             b(x, -depth - 0.082, z + 2.273, 0.086, 0.098, 0.874, DARK)
-            if n == 40:
-                self.garage(x, -depth, 2.148, z, (56, 99, 148))
+            if n in (40, 41):
+                self.garage(x, -depth, 2.148, z, (56, 99, 148) if n == 40 else WHITE)
             else:
                 self.light(x, depth + 0.063, z + 0.09, 2.137, 1.984, 4)
                 b(x, -depth - 0.221, z + 0.025, 0.076, 0.073, 2.074, WHITE)
@@ -123,7 +133,7 @@ class Court(Terrace):
                                 role,
                             )
             return
-        self.shed(door, 2.046, z + 2.143)
+        self.shed(door + (0.258 if n == 13 else 0), 2.046, z + 2.143)
         if n in (7, 9):
             for side in (-1, 1):
                 b(door + side * 0.938, -0.48, z, 0.109, 1.087, 2.153, WHITE)

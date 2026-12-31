@@ -452,16 +452,22 @@ class PolygonStreet(Northumberland):
                 b(u, -0.186, -0.411, 2.923, 0.448, 6.856, self.wall, "paint")
                 for j in range(2):
                     for k in (-1, 1):
-                        self.sash(u + 0.656 * k, 0.714 + 3.077 * j, 0.896, 1.596, 0.446)
+                        self.sash(
+                            u + 0.656 * k,
+                            self.base + 0.529 + 2.498 * j,
+                            0.896,
+                            1.426,
+                            0.446,
+                        )
             self.portal(x - 0.512, False)
             for u in (-1.221, 1.221):
-                self.sash(x + u, 4.007, 0.688, 1.348)
-            b(x, -0.664, 2.567, 4.814, 1.465, 0.414, (112, 153, 136))
+                self.sash(x + u, self.base + 3.081, 0.688, 1.348)
+            b(x, -0.664, self.base + 2.301, 4.814, 1.465, 0.414, (112, 153, 136))
             for j in range(32):
                 b(
                     x + 0.145 * (j - 15.5),
                     -1.412,
-                    2.514,
+                    self.base + 2.248,
                     0.077,
                     0.075,
                     0.449,
@@ -652,8 +658,22 @@ class PolygonStreet(Northumberland):
                     self.sash(u + 0.726 * s, 0.81 + 3.276 * j, 1.182, 1.848, 0.817)
             College.gable(self, u, 3.876, 7.216, 8.418, IVORY, INK, -1)
             self.sash(u, 7.342, 0.561, 0.359, 0.933)
-            self.box(u, -1.024, 2.793, 3.662, 0.941, 0.63, PORT)
-            logo(self, "MAYVIEW", u, 1.521, 3.36, 3.436, 0.493, WHITE, PORT)
+            self.box(u, -1.196, 2.832, 3.662, 0.777, 0.394, PORT)
+            verts = [
+                (u + t * 1.831, y, h)
+                for t, y, h in (
+                    (-1, -1.581, 3.216),
+                    (1, -1.581, 3.216),
+                    (1, -0.771, 3.807),
+                    (-1, -0.771, 3.807),
+                )
+            ]
+            self.poly(verts, PORT, "paint")
+            self.poly([(x, y, z - 0.074) for x, y, z in verts[::-1]], PORT, "paint")
+            for i in range(14):
+                self.box(u + 0.26 * (i - 6.5), -1.568, 2.736, 0.219, 0.071, 0.139, PORT)
+            self.box(dx, -0.343, 2.581, 1.312, 0.973, 0.258, PORT)
+            logo(self, "MAYVIEW", u, 1.624, 3.046, 3.318, 0.291, WHITE, PORT)
         elif n in ("36", "39", "41", "43", "44", "46", "47", "50", "45", "12"):
             self.two_storey_bay(u)
             if n == "36":
@@ -703,7 +723,7 @@ class PolygonStreet(Northumberland):
             self.regency()
         elif self.kind == "lodging":
             self.lodging()
-        elif self.kind == "gable":
+        elif self.kind == "gable" and self.number != "30":
             self.gable_house()
         elif self.kind == "club":
             self.manor()

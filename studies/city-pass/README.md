@@ -344,6 +344,66 @@ Offscreen panning measurements in milliseconds, with local memory in MB.
 | High Street | 6.71 | 6.89 | 8.33 | 8.34 | 4720 |
 | Aerial | 12.60 | 12.85 | 13.36 | 14.88 | 4746 |
 
+### SurveyCityPass13
+
+The reopened level has 2,664 camera pairs, covering 2,659 IDs and
+five wider views. We added 324 properties and recaptured both sides
+of 11 earlier views. The local review12.html retains the earlier pairs.
+
+| Group | Reviewed | Recognisable | Still Approximate |
+| --- | ---: | ---: | ---: |
+| St Andrews Road | 19 | 12 | 7 |
+| Peartree | 37 | 21 | 16 |
+| Wharncliffe | 17 | 13 | 4 |
+| St Mary Street | 45 | 20 | 25 |
+| St Mary's Road | 46 | 9 | 37 |
+| Oxford Street | 43 | 40 | 3 |
+| Latimer Street | 20 | 15 | 5 |
+| Joiners Mews | 16 | 12 | 4 |
+| Ashburnham Close | 12 | 9 | 3 |
+| Longmore Crescent | 13 | 7 | 6 |
+| Swift Gardens | 17 | 4 | 13 |
+| Thornycroft | 11 | 7 | 4 |
+| Archery | 13 | 7 | 6 |
+| Vosper | 15 | 14 | 1 |
+
+The new groups account for 190 promotions, with 9
+more from the earlier groups. The city now has 126 Photographically
+Matched, 1,895 Recognisable, 2,950 Approximate and seven
+Suspect. Of 2,957 outstanding IDs, 1,372 have a provisional
+decision in this series and 1,585 are still awaiting a first city pass.
+No prior P or B was downgraded.
+
+At Joiners Mews the new two-storey houses have paired entries and
+perforated store fronts. Four still lack sufficient frontage evidence.
+The 1A Longmore Crescent sale fixes the corner previously labelled
+1a Church Road. No. 30 Hewitts Road now has its own frame colour.
+The return at 39 Mandela Way shows both diamond lights beside
+the drive. The neighbouring blue garage at 40 no longer abuts it.
+
+Confirmed issues include stepped drive surfaces on Longmore Crescent
+and Ashburnham Close, a misaligned roof at C4093, and the stock
+terrain ending in view at C3828, about eight metres from the eastern
+limit. The same edge is present in the parent. C4959 also looks
+out of bounds. A grass strip breaks the paving at C4891 and C4943. Eight
+photographed Swift Gardens fronts need another pass. C0032 and
+C4017 have fewer than eight valid samples. At C4267 nine of the 23
+survey hits differ by over three metres.
+
+The final 3,336 triangles of SM_CF_Trim_10 were replaced in this
+checkpoint. The exporter now records a fully depleted parent mesh
+in retired.json. The importer removes only that actor from the child.
+The inventory check compares its full label, material and count with
+the parent and verifies every remaining and new surface after reopen.
+
+Offscreen panning measurements in milliseconds, with local memory in MB.
+
+| View | Parent GPU | New GPU | Median frame | 95th percentile | Peak local MB |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Hexham | 6.07 | 6.30 | 8.33 | 8.34 | 4736 |
+| HighStreet | 6.52 | 6.87 | 8.33 | 8.34 | 4768 |
+| Aerial | 12.61 | 12.98 | 13.45 | 14.79 | 4794 |
+
 ## Rebuild
 
 Run from the repository root with the parent study and earlier raw export
@@ -359,7 +419,7 @@ $py = '.venv/Scripts/python.exe'
 $scope = '.agents/skills/cityforge-improve-area/scripts/scope.py'
 & $py $scope --level SurveyOldMatch06 --list
 & $py $scope --level SurveyOldMatch06 --bounds -10000 -10000 10000 10000 --out runs/citypass/baseline.json
-$level = 'SurveyCityPass12'
+$level = 'SurveyCityPass13'
 & scripts/unreal/run_oldwest.ps1 -Level $level -Baseline
 & scripts/unreal/run_oldwest.ps1 -Level $level
 # Inspect paired PNGs, check roof exceptions and record per-ID decisions.
@@ -367,7 +427,7 @@ $level = 'SurveyCityPass12'
 & $py $scope --level $level --verify runs/citypass/baseline.json
 & $py -m pytest tests/ocean -q
 & scripts/unreal/run_oldwest.ps1 -Level $level -Profile
-# Deploy to the local driving project after reviewing the 2,340 pairs.
+# Deploy to the local driving project after reviewing the 2,664 pairs.
 $project = "$HOME/Documents/Unreal Projects/SouthamptonMap/SouthamptonMap.uproject"
 & scripts/unreal/install_finish.ps1 -Level $level -Project $project -CheckDrive -UpdateShortcut
 & scripts/unreal/photo_shortcut.ps1 -Level $level

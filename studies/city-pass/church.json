@@ -3096,31 +3096,31 @@
   "plot": "116"
  },
  "way/810306428": {
-  "title": "1a Church Road",
-  "scope": "plan",
-  "url": "https://www.rightmove.co.uk/house-prices/details/2eccb88a-24fd-4512-abaf-7d23b60ad18b",
+  "title": "1A Longmore Crescent",
+  "scope": "direct",
+  "url": "https://www.rightmove.co.uk/house-prices/details/b9545054-f75a-4049-8cb4-0050e1363e9e",
   "secondary": "https://www.openstreetmap.org/way/810306428",
   "author": "Sale photograph via Rightmove. See listing for agent attribution.",
-  "era": "Archived property listing, exposure date not supplied.",
-  "face": "Church Road",
+  "era": "Sale dates vary. Individual map positions checked against UPRN sequence and sale locations with neighbouring houses for orientation.",
+  "face": "west",
   "eye": [
-   933.479,
-   -95.465,
-   16.468
+   930.21,
+   -95.779,
+   16.3
   ],
   "target": [
-   944.103,
-   -95.846,
-   18.306
+   944.113,
+   -95.793,
+   18.271
   ],
-  "fov": 64,
-  "observed": "Area comparison only. Surveyed parcel shape and roof, estimated openings and finishes. Duplicate number north of the similarly numbered southern record. No attribution to the other sale.",
-  "change": "Rebuild the stepped frontage on the 6.60 m mapped span, 10.89 m deep. Fit a 7.39 m main ridge relative to plot datum and a terrain-adjusted entrance level.",
-  "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
+  "fov": 63,
+  "observed": "Source address 1a Church Road. Sale pin 950.2,-96.6 local and neighbouring pair at left tie the photograph to this corner. Red tile hanging, broad hipped bay, small white oriel over glazed arch, gravel drive and white gate on right.",
+  "change": "Align opening and roof frame to the 3.87 m mapped front edge. Model bay and approach separately.",
+  "unknown": "Boundary length, rear additions, porch depth and recent repainting not established.",
   "rights": "Reference only. No photograph redistributed.",
-  "anchor": "122",
+  "anchor": "1A",
   "photo_sha256": "04176193f83dba5746f3b3f474ccf2703545b0a0b3b6d4ec64c6bc477320ea44",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/a342aeb37/6296431/a342aeb375d14aafcaf93813323908b8_max_296x197.jpg",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/74a710abf/85250365/74a710abf918fca1b61ff2484480bac6_max_296x197.jpg",
   "finish": [
    "red",
    "cream",
@@ -3128,8 +3128,11 @@
   ],
   "tiles": "slate",
   "style": "stepped",
-  "hand": "L",
-  "plot": "1AN"
+  "hand": 1,
+  "plot": "1AN",
+  "number": "1A",
+  "edge": 0,
+  "credit": "Rightmove listing for 1A Longmore Crescent, external study only."
  },
  "way/810306429": {
   "title": "122 Church Road",

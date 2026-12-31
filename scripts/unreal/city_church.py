@@ -695,7 +695,14 @@ class Plot(House):
 
 
 def build(m, key):
-    home = Plot(surveyed()[key], REGISTER[key])
-    home.generate()
+    if key == "way/810306428":
+        # The sale pin resolves 1a Church Road as the west-facing corner
+        # of Longmore Crescent. Preserve its original Church Road ID.
+        from city_crescent import house
+
+        home = house(surveyed()[key], REGISTER[key])
+    else:
+        home = Plot(surveyed()[key], REGISTER[key])
+        home.generate()
     for role, parts in home.parts.items():
         m.parts[role].extend(parts)

@@ -28,6 +28,9 @@ class House(Terrace):
             self.wall = (177, 160, 123)
         if self.number in ("18", "32", "28"):
             self.frame = BROWN
+        elif self.number == "30":
+            # The parent terrace uses dark casements at 30 Waverley Road.
+            self.frame = WHITE
 
     def south(self):
         b = self.box

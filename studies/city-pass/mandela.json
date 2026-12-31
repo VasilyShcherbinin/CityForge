@@ -1321,7 +1321,7 @@
   "face": "north",
   "scope": "direct",
   "edge": 1,
-  "hand": 1,
+  "hand": -1,
   "anchor": "39",
   "url": "https://www.rightmove.co.uk/house-prices/details/2505c69b-b191-4a12-bf34-ab73f3fdc573",
   "image_url": "https://media.rightmove.co.uk/dir/property-photo/9b96f981c/139470713/9b96f981cc6405252a49696157bc4c14_max_296x197.jpeg",
@@ -1329,18 +1329,18 @@
   "credit": "Rightmove archived sale, 39 Mandela Way. Reference only.",
   "era": "Dates vary. EA survey and OSM. Address sequence inferred from UPRN and archived pins.",
   "eye": [
-   -1830.463,
-   1544.988,
-   17.091
+   -1836.617,
+   1541.471,
+   17.079
   ],
   "target": [
-   -1828.802,
-   1530.6,
-   18.01
+   -1829.341,
+   1533.215,
+   18.009
   ],
-  "fov": 65,
+  "fov": 68,
   "observed": "Converted projecting brick garage with white double lights, triangular dark timbers and diamond side lights below white and dark studwork.",
-  "change": "Fit 5.24 m principal edge and roof to parcel, projecting garage and vertical timbers.",
+  "change": "Place conversion on the left of No.39 when viewed from the garage court. Diamond lights face the end drive.",
   "unknown": "Back gardens and hidden openings estimated. Some screens, porch and planting details unresolved."
  },
  "way/235886217": {
@@ -1357,32 +1357,32 @@
   "credit": "Rightmove archived sale, 40 Mandela Way. Reference only.",
   "era": "Dates vary. EA survey and OSM. Address sequence inferred from UPRN and archived pins.",
   "eye": [
-   -1825.532,
-   1546.52,
-   17.075
+   -1828.582,
+   1545.437,
+   17.113
   ],
   "target": [
-   -1823.792,
-   1532.159,
-   18.06
+   -1825.179,
+   1534.203,
+   18.154
   ],
-  "fov": 65,
+  "fov": 66,
   "observed": "Blue boarded garage under shallow timber gable, single ground window to right, studded upper across row.",
-  "change": "Fit 5.26 m principal edge and roof to parcel, projecting garage and vertical timbers.",
+  "change": "Separate the blue boarded garage from the projecting conversion at 39 by an open concrete approach.",
   "unknown": "Back gardens and hidden openings estimated. Some screens, porch and planting details unresolved."
  },
  "way/235886229": {
   "title": "41 Mandela Way",
   "number": "41",
   "face": "north",
-  "scope": "direct",
+  "scope": "plan",
   "edge": 1,
   "hand": 1,
-  "anchor": "40",
-  "url": "https://www.rightmove.co.uk/house-prices/details/4ecd2e2d-c8a3-4ed6-bb9c-68886be3a860",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/ba3b5fc29/82549514/ba3b5fc290a2c7f4f3dbbe2bb5a4bad5_max_296x197.jpg",
+  "anchor": "39",
+  "url": "https://www.rightmove.co.uk/house-prices/details/2505c69b-b191-4a12-bf34-ab73f3fdc573",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/9b96f981c/139470713/9b96f981cc6405252a49696157bc4c14_max_296x197.jpeg",
   "secondary": "https://www.openstreetmap.org/way/235886229",
-  "credit": "Rightmove archived sale, 40 Mandela Way. Reference only.",
+  "credit": "Rightmove archived sale, 39 Mandela Way. Reference only.",
   "era": "Dates vary. EA survey and OSM. Address sequence inferred from UPRN and archived pins.",
   "eye": [
    -1824.94,
@@ -1395,7 +1395,7 @@
    18.09
   ],
   "fov": 65,
-  "observed": "Right end garage with white glazed doors beside blue garage in 40.",
+  "observed": "Leftmost plot. The end view at No.39 shows a distant pale garage door next to the blue door. No independent view.",
   "change": "Fit 5.25 m principal edge and roof to parcel, projecting garage and vertical timbers.",
   "unknown": "Back gardens and hidden openings estimated. Some screens, porch and planting details unresolved."
  },

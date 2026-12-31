@@ -389,7 +389,11 @@ class Plot(Shop):
             self.light(x, 0.076, 3.254, min(1.944, w * 0.327), 1.207)
             if abs(x - door) > 1.23:
                 self.light(x, 0.064, 0.743, 1.672, 1.34)
-        if w > 4:
+        if w > 4 and not self.hand:
+            # The entry on a centred frontage needs a clear approach.
+            self.boundary(-w * 0.276, w * 0.407, HEATH)
+            self.shrub(-w * 0.291, -1.779, 0.736, 1.219, int(self.number))
+        elif w > 4:
             self.boundary(-self.hand * w * 0.174, w * 0.512, HEATH)
             self.shrub(-self.hand * 0.721, -1.779, 0.736, 1.219, int(self.number))
 
