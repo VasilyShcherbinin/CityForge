@@ -1,0 +1,44 @@
+{
+ "way/185010586": {
+  "title": "Paget Street, open parking north of the Andersons Road flats",
+  "scope": "direct",
+  "face": "south to north, looking down",
+  "era": "2 May 2025 Vantor WV02 and October 2026 OS OpenMap Local SU. Source address absent.",
+  "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-154928.1836361893%2C6603836.3359878715&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+  "secondary": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+  "credit": "Esri World Imagery, Vantor WV02, 0.5 m imagery, reported 8.47 m accuracy. Study only. Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+  "tiles": [
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175747/260116",
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175747/260117",
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175748/260116",
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175748/260117"
+  ],
+  "map_record": {
+   "camera": "C2819",
+   "street": "Paget Street",
+   "area_m2": 242.273,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 8.18,
+   "nearest_record": [
+    "SU_Building.shp",
+    730408
+   ],
+   "matches": []
+  },
+  "observed": "Aerial shows paved parking, faded pale double row of bays and one dark car. No building in the inset. All 158 EA samples lie at ground level. Neither OS building layer intersects, with a gap of 8.18 m to the nearest outline.",
+  "change": "Remove assumed six-metre structure and inferred windows. Restore the metalled surface, pale bay lines and drive grid only inside way/185010586. Preserve the source ID as a site, not a standing house.",
+  "unknown": "No demolition date or building identity inferred. Stall widths, count, surface colour and line wear approximate. No assumption about parking rights.",
+  "eye": [
+   -93.035,
+   620.741,
+   18.593
+  ],
+  "target": [
+   -91.47,
+   640.17,
+   2.61
+  ],
+  "fov": 63
+ }
+}

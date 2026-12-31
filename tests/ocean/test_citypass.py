@@ -55,6 +55,27 @@ def test_citypass_cohort_and_labels(modules):
         cv.allowed(pin)
 
 
+def test_parking_only_replaces_the_assumed_paget_block(modules):
+    import drive_ground as drive
+    import numpy as np
+    from oldport_ground import PAGET, city_ground
+
+    count = int(np.prod(drive.SHAPE))
+    parent = bytes([drive.SOLID]) * count + b"terrain"
+    lot = {PAGET: {"builder": "city_paget", "replaced": True}}
+    assert city_ground(parent, {}) is parent
+    child = city_ground(parent, lot)
+    assert child[count:] == parent[count:]
+    assert child[:count].count(drive.PARKING) == 970
+    assert child[:count].count(drive.SOLID) == count - 970
+    centre = 1920 * drive.SHAPE[1] + 4297
+    assert child[centre] == drive.PARKING and parent[centre] == drive.SOLID
+    with pytest.raises(ValueError, match="parent grid"):
+        city_ground(child, lot)
+    with pytest.raises(ValueError, match="parking mesh"):
+        city_ground(parent, {PAGET: {"builder": "other", "replaced": True}})
+
+
 def test_citypass_review(modules):
     _, op = modules
     evidence = op.evidence(STUDY)

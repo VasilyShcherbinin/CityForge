@@ -119,6 +119,10 @@ def inventory(level):
 
         before = (content / base / "ground.bin").read_bytes()
         after = (content / level / "ground.bin").read_bytes()
+        if key == "CityPass":
+            from oldport_ground import city_ground
+
+            before = city_ground(before, read(folder / "geometry.json"))
         if update(before, read(folder / "site.json")["obstacles"]) != after:
             raise ValueError("Unexpected drive grid changes")
         return ot.packages(level, folder, ot.PROJECT / "Saved" / key), count
