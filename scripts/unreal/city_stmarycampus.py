@@ -507,11 +507,17 @@ def mary(m, p, q, g):
             m.poly([end, v[2], (x, 26.693, 14.218)], GREY, "paint")
         rod(m, (x, 23.318, 12.604), (x, 23.082, 12.604), 0.34, DARK, 12)
         strip(m, x, 23.054, 12.314, 0.047, 0.068, 0.58, SILVER)
+    # Extend the upper wall to the eaves behind the dentil course.
+    strip(m, -25.541, 22.176, 11.254, 15.979, 1.178, 0.819, WARM)
+    strip(m, -25.541, 21.757, 12.046, 16.048, 0.821, 0.131, BRICK)
     for x in np.arange(-33.496, -17.61, 0.354):
         strip(m, x, 21.517, 11.903, 0.179, 0.218, 0.206, BRICK)
     frame(m, q[9], q[10])
     win(m, 0, 5.517, 16.042, 3.139, 13, 1, DARK, 0.158, GLAZE)
     trim(m, 0, 0.173, 8.721, 16.551, 0.181, GREY, 0.61)
+    trim(m, 0, 0.192, 8.214, 16.051, 0.074, PALE, 0.122)
+    for x in np.linspace(-7.983, 7.983, 9):
+        trim(m, x, 0.211, 5.465, 0.096, 3.262, SILVER, 0.142)
     m.angles.pop()
     # Cupola sits on the ridge of the west range.
     strip(m, -40.883, 27.073, 15.441, 4.336, 4.318, 3.269, PALE)

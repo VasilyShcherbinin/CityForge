@@ -57,9 +57,10 @@ class Bernard(PolygonStreet):
                 .union(sh.box(-25, 18, -7.816, 36.512))
                 .union(sh.box(10.438, 18, 15.961, 38.61))
             )
+            self.wall = (195, 173, 138)
             self.live = self.shape.intersection(bounds)
             tall = (
-                self.live.intersection(sh.box(-25, 16, -8.207, 61))
+                self.live.intersection(sh.box(-25, 15.198, -8.742, 61))
                 if n == "Bridge"
                 else sh.Polygon()
             )
@@ -336,13 +337,27 @@ class Bernard(PolygonStreet):
     def apartment(self):
         b = self.box
         bridge = self.number == "Bridge"
-        for a, c in pairwise(np.asarray(sh.orient_polygons(self.live).exterior.coords)):
+        # Break the long outside face at the change of height so the
+        # extra storey is glazed and its band ends at the actual step.
+        ring = np.asarray(sh.orient_polygons(self.live).exterior.coords)
+        edges = []
+        for a, c in pairwise(ring):
+            if (
+                bridge
+                and (a[1] - 15.198) * (c[1] - 15.198) < 0
+                and max(a[0], c[0]) < -20
+            ):
+                joint = a + (c - a) * ((15.198 - a[1]) / (c[1] - a[1]))
+                edges.extend([(a, joint), (joint, c)])
+            else:
+                edges.append((a, c))
+        for a, c in edges:
             width = np.linalg.norm(c - a)
             if width < 3.415:
                 continue
             x, y = (a + c) / 2
             self.angles.append((math.atan2(*(c - a)[::-1]), x, y))
-            levels = 7 if bridge and y > 22.084 and x < -7 else 6 if bridge else 5
+            levels = 7 if bridge and y > 15.199 and x < -8.7 else 6 if bridge else 5
             top = 21.438 if levels == 7 else self.high
             dh = top / levels
             count = round(width / 3.072)
@@ -351,7 +366,22 @@ class Bernard(PolygonStreet):
             b(0, -0.089, top - 0.242, width, 0.171, 0.201, SLATE)
             # The north and street-side returns are pale. Red brick faces
             # the interior, apart from the white central stair bay.
-            inner = (y > 19 and abs(x) < 15 and width > 4) or (y > 35 and width > 4)
+            end = y > 34 and abs(c[1] - a[1]) < 0.34
+            court = y > 19 and abs(x) < 14.8 and width > 4
+            inner = end or court and (bridge or abs(x) > 5)
+            if not inner:
+                b(
+                    0,
+                    -0.059,
+                    dh,
+                    width - 0.022,
+                    0.096,
+                    top - dh - 0.3,
+                    (224, 216, 192) if y > 19 and abs(x) < 5 else (201, 185, 154),
+                    "brick",
+                )
+            if bridge and levels == 7 and x < -20:
+                b(0, -0.139, top - 1.226, width, 0.063, 1.052, (215, 213, 198))
             if inner:
                 b(
                     0,
@@ -365,7 +395,7 @@ class Bernard(PolygonStreet):
                 )
             for j in range(count):
                 u = size * (j + 0.5 - count / 2)
-                balcony = j % 4 in (1, 2) and count > 5
+                balcony = j % 4 in (1, 2) and count > 5 and not end
                 for k in range(levels):
                     z = dh * k + 0.367
                     w = 1.62 if balcony else 1.199
@@ -395,6 +425,8 @@ class Bernard(PolygonStreet):
                                 0.948,
                                 INK,
                             )
+                    elif end and not bridge and k > 0 and (j == 0 or j == count - 1):
+                        b(u, -0.319, z - 0.313, w, 0.117, 0.596, (147, 160, 72))
                     elif inner and k > 0 and (j % 3 == 2):
                         b(u, -0.311, z - 0.061, w, 0.126, 0.387, (142, 163, 76))
             if not bridge and y < 5:
@@ -414,21 +446,26 @@ class Bernard(PolygonStreet):
                 b(-width * 0.17, -0.244, 0.126, 4.247, 0.541, 2.718, INK)
                 self.light(-width * 0.17, 0.558, 0.216, 3.885, 2.38, 4)
             self.angles.pop()
-        # Two long banks run down the east wing. Limit each pitched
-        # table to a single roof height to avoid ledges at the plant step.
-        for x in np.arange(-19.354, 17, 4.918):
-            for y in np.arange(6.581, 54.216, 4.821):
-                if not self.live.contains(
-                    sh.box(x - 2.09, y - 1.89, x + 2.09, y + 1.89)
-                ):
+        # Spacing of the two arrays and a white service box.
+        # The rectangles stop before parapets and the short north step.
+        plant = sh.box(-18.602, 10.148, -14.871, 14.544)
+        b(-16.737, 12.346, self.high + 0.011, 3.731, 4.396, 0.944, (212, 214, 207))
+        for x in np.arange(-19.594, 18.9, 3.077):
+            for y in np.arange(6.244, 55.415, 2.351):
+                span = sh.box(x - 1.356, y - 1.014, x + 1.356, y + 1.014)
+                if not self.live.contains(span) or plant.intersects(span):
                     continue
-                if bridge and x < -9 and abs(y - 16) < 1.91:
+                if bridge and x < -6 and abs(y - 15.198) < 1.04:
                     continue
-                h = 21.438 if bridge and x < -9 and y > 16 else self.high
-                b(x, y, h + 0.07, 4.144, 3.76, 0.114, (55, 71, 86))
-                for i in range(4):
-                    b(x + (i - 1.5) * 1.049, y, h + 0.181, 0.028, 3.705, 0.021, ASH)
-                b(x, y, h + 0.196, 4.138, 0.054, 0.033, ASH)
+                if bridge and -16.423 < x < -14.108 and y > 18:
+                    continue
+                if not bridge and (-16.638 < x < -14 or 12.146 < x < 14.817 and y < 17):
+                    continue
+                h = 21.429 if bridge and x < -8.7 and y > 15.198 else self.high
+                b(x, y, h + 0.076, 2.682, 2.009, 0.122, (57, 74, 91))
+                for du in (-0.882, 0, 0.882):
+                    b(x + du, y, h + 0.207, 0.021, 2.017, 0.026, ASH)
+                b(x, y, h + 0.212, 2.687, 0.028, 0.019, ASH)
 
     def gallery(self):
         b = self.box

@@ -451,29 +451,29 @@
  },
  "way/815529617": {
   "title": "1 Keswick Road",
-  "url": "https://www.rightmove.co.uk/house-prices/details/4c07f276-77cb-4ac0-8051-9532519bd832",
-  "secondary": "https://media.rightmove.co.uk/dir/property-photo/8dc653736/132109595/8dc653736ee7521b522debf1f48ff65c_max_476x317.jpg",
-  "era": "Rightmove archive, photo date unavailable",
-  "credit": "Rightmove public archive, 7, Wharf Road, Southampton SO19 9TJ",
-  "sha256": "18533090e6cfcacf0ee7ef719ba6eba71e12a6d97ffb69d31f3665cb84efd36b",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/fb66eb25a/132109595/fb66eb25ade47938dd21217014572dd2_max_476x317.jpg",
-  "scope": "plan",
-  "face": "South",
+  "url": "https://www.thorpe.uk.com/projects/ocean-infinity/",
+  "secondary": "https://www.openstreetmap.org/way/815529617",
+  "era": "Thorpe Engineering Consultants project photography, Environment Agency 7 May 2024 survey",
+  "credit": "Thorpe Engineering Consultants, view from the Itchen towards Woolston",
+  "sha256": "bd115f0c89a4f63a48d47daad939049cc9de5d85d84612850388f6dea0c08498",
+  "image_url": "https://www.thorpe.uk.com/wp-content/uploads/2022/11/OFA1-1.jpg",
+  "scope": "direct",
+  "face": "South-west",
   "eye": [
-   581.555,
-   172.744,
-   5.562
+   572.691,
+   177.759,
+   7.392
   ],
   "target": [
-   585.595,
-   186.51,
-   8.224
+   586.051,
+   188.135,
+   7.797
   ],
-  "fov": 59,
-  "observed": "West end of Keswick run, reduced span between gable and stepped pair. EA survey spans 10 samples, median 11.68 m ODN.",
-  "change": "Build 4.50 m surveyed span with red walls and short pitched volume with roof light and rear pair. Set roof peak at 13.11 m ODN.",
-  "unknown": "Plot-specific frontage inferred from street comparator. Openings, rear trim, paths and planting estimated where unseen.",
-  "rights": "Reference only. Image rights remain with the original contributor.",
+  "fov": 60,
+  "observed": "The western end at the Wharf Road corner has warm ochre courses above and below the red band. A small stair opening is set high in the side and a white gabled canopy covers the dark entrance on Keswick Road.",
+  "change": "Restore three brick zones to the west gable, the small stair light, gabled porch and denser upper casements. Fit the asymmetric roof to 2024 returns.",
+  "unknown": "Car hides the far side of the entrance, where a dark opening is suggested. Rear trim and exact panes inferred.",
+  "rights": "Reference-only photography and World Imagery. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
   "design": {
    "a": [
     583.45,
@@ -487,11 +487,23 @@
    "style": "end",
    "colour": "red",
    "door": -1,
-   "eave": 9.371,
-   "ridge": 13.113,
+   "eave": 10.075,
+   "ridge": 12.908,
    "ground": 3.71,
    "sill": 3.907,
    "boundary": "wall"
+  },
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175757/260131",
+  "aerial_sha256": "dec49092202ebb3fa7448b966127f20b3685e018aae4096c30d94a77d079eae4",
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 124,
+   "z_relative_percentiles_5_50_95": [
+    2.723,
+    7.36,
+    8.939
+   ]
   }
  },
  "way/815529619": {
@@ -811,29 +823,29 @@
  },
  "way/816518273": {
   "title": "Condor Close",
-  "url": "https://www.rightmove.co.uk/house-prices/details/4c07f276-77cb-4ac0-8051-9532519bd832",
-  "secondary": "https://media.rightmove.co.uk/dir/property-photo/8dc653736/132109595/8dc653736ee7521b522debf1f48ff65c_max_476x317.jpg",
-  "era": "Rightmove archive, photo date unavailable",
-  "credit": "Rightmove public archive, 7, Wharf Road, Southampton SO19 9TJ",
-  "sha256": "18533090e6cfcacf0ee7ef719ba6eba71e12a6d97ffb69d31f3665cb84efd36b",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/fb66eb25a/132109595/fb66eb25ade47938dd21217014572dd2_max_476x317.jpg",
-  "scope": "plan",
-  "face": "East",
+  "url": "https://www.thorpe.uk.com/projects/ocean-infinity/",
+  "secondary": "https://www.openstreetmap.org/way/816518273",
+  "era": "Thorpe Engineering Consultants project photography, Environment Agency 7 May 2024 survey",
+  "credit": "Thorpe Engineering Consultants, view from the Itchen towards Woolston",
+  "sha256": "bd115f0c89a4f63a48d47daad939049cc9de5d85d84612850388f6dea0c08498",
+  "image_url": "https://www.thorpe.uk.com/wp-content/uploads/2022/11/OFA1-1.jpg",
+  "scope": "direct",
+  "face": "South-west",
   "eye": [
-   640.575,
-   181.456,
-   7.562
+   596.391,
+   164.481,
+   10.733
   ],
   "target": [
-   624.488,
-   184.079,
-   8.714
+   611.107,
+   174.665,
+   9.483
   ],
-  "fov": 68,
-  "observed": "Apartment corner adjoining Keswick stepped terrace with long cross-wing and narrow return to Condor Close. EA survey spans 211 samples, median 14.19 m ODN.",
-  "change": "Build 20.03 m surveyed span with red walls and three-storey L-shaped apartment wing. Set roof peak at 14.90 m ODN.",
-  "unknown": "Plot-specific frontage inferred from street comparator. Openings, rear trim, paths and planting estimated where unseen.",
-  "rights": "Reference only. Image rights remain with the original contributor.",
+  "fov": 69,
+  "observed": "The direct river aerial resolves a red three-storey corner block east of the stepped Keswick houses, cream dormers either side of a low rooflight, a taller hipped range with a white-trimmed projecting gable and a lighter brick base. The May flight separates four ridges.",
+  "change": "Split the flats into the high hipped principal roof, east gable, northern return and western dormer range. Replace generic bays on the Keswick face with paired attic lights, a projecting central gable and dark drainpipes.",
+  "unknown": "Window and door positions on the hidden sides follow the measured walls. Oblique reference limits fine detail at street level.",
+  "rights": "Reference-only photography and World Imagery. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
   "design": {
    "a": [
     626.46,
@@ -847,11 +859,23 @@
    "style": "flats",
    "colour": "red",
    "door": 1,
-   "eave": 11.962,
-   "ridge": 14.898,
+   "eave": 12.167,
+   "ridge": 16.557,
    "ground": 4.2,
    "sill": 4.317,
    "boundary": "wall"
+  },
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175757/260131",
+  "aerial_sha256": "dec49092202ebb3fa7448b966127f20b3685e018aae4096c30d94a77d079eae4",
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 1289,
+   "z_relative_percentiles_5_50_95": [
+    3.748,
+    9.53,
+    11.68
+   ]
   }
  },
  "way/816518274": {

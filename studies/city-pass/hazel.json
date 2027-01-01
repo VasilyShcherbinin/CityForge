@@ -538,32 +538,32 @@
   "source_address": "13 Hazel Road"
  },
  "way/761323885": {
-  "title": "Jubilee Sailing Trust",
+  "title": "Doyle Sails, former Supermarine Mould Loft, 12 Hazel Road",
   "plot": "23885",
-  "scope": "plan",
-  "author": "Rightmove archived agency photograph",
-  "url": "https://www.rightmove.co.uk/house-prices/details/abfb8995-8cb1-4239-b4a8-3dbdc767ef7a",
-  "era": "Dated marketing or corporate view",
-  "face": "Hazel Road",
+  "scope": "direct",
+  "author": "The Spitfire Makers Charitable Trust",
+  "url": "https://spitfiremakers.org.uk/plaques/",
+  "era": "Hazel Road plaque unveiling on 20 September 2025. Environment Agency May 2024 cloud.",
+  "face": "Hazel Road west gable, plaque side",
   "eye": [
-   581.841,
-   578.457,
-   5.361
+   580.173,
+   581.891,
+   5.826
   ],
   "target": [
-   596.98,
-   580.535,
-   8.447
+   597.226,
+   580.816,
+   8.559
   ],
-  "fov": 77,
-  "observed": "Measured EA roof shape and parcel. Local context image used only for finish family. Specific elevations and entrances are inferred.",
-  "change": "Rebuild measured service or workshop roof and introduce scale-appropriate shutters and utility openings.",
-  "unknown": "Archive numbering may differ from mapped address. Verify using continuous row order. Roof finish, exact sash dimensions, rear openings and dated tenants unresolved.",
-  "rights": "Reference only. No photograph redistributed.",
-  "anchor": "14",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/66cab93fd/766181378860785/66cab93fda6dc343639157e6b9d1a3f1_max_656x437.jpeg",
-  "photo_sha256": "0cc9afcea1c4bf5c68582d4d85f4cf04e360d60df0d1f5a1e52b16942201a7ca",
-  "secondary": "https://www.openstreetmap.org/way/761323885",
+  "fov": 75,
+  "observed": "The former Supermarine Mould Loft next to the rowing club has buff lower brick, cream vertically ribbed cladding, dark trim, white divided lights with yellow stripes and a dark sign carrying a yellow sail. The circular blue plaque unveiling was at the left of the northernmost window. The Jubilee Sailing Trust listed 12 Hazel Road as its principal address in the 2020 accounts. Retain that name as source provenance only.",
+  "change": "Retain the measured pitched envelope. Restore the two facade materials, dark frame, paired windows with branded transoms, main sail panel and the north blue plaque. Add glazed entry on the side facing the rowing club.",
+  "unknown": "The oblique views do not resolve the full upper west face, exact high window spacing, southern wall or rear. These remain inferred. Minute plaque inscription omitted. Upper badge text illegible.",
+  "rights": "References only. No photograph redistributed. Environment Agency copyright and/or database right, Open Government Licence v3.0.",
+  "anchor": "12 Hazel Road, Supermarine Mould Loft and neighbouring Southampton Amateur Rowing Club",
+  "image_url": "https://spitfiremakers.org.uk/wp-content/uploads/2026/03/284cf2d7-0e62-454d-b758-c02d378e3e97.jpeg",
+  "photo_sha256": "3514b19504d79a541bd73131aa997c0696c3a6671e799aaa32e25c7b63cd228b",
+  "secondary": "https://spitfiremakers.org.uk/chairs-updates-2/september-2024/",
   "finish": [
    "grey",
    "black"
@@ -579,7 +579,30 @@
    0.0
   ],
   "lights": 2,
-  "entry": "C"
+  "entry": "C",
+  "additional_images": [
+   "https://spitfiremakers.org.uk/wp-content/uploads/2026/03/68bfd900-0cd6-444b-b71b-3085801cff99.jpeg",
+   "https://spitfiremakers.org.uk/wp-content/uploads/2026/03/b724355e-7e23-49dc-a15e-377ff4963b98.jpeg",
+   "https://spitfiremakers.org.uk/wp-content/uploads/2026/03/6aeebf27-279a-47c0-ba3c-03524eba089d.jpeg",
+   "https://spitfiremakers.org.uk/wp-content/uploads/2026/03/doyle-sails-2-rowing-club.jpg",
+   "https://spitfiremakers.org.uk/wp-content/uploads/2026/03/2d9ddb26-1906-4647-95f5-cd997349873e.jpeg"
+  ],
+  "additional_sources": [
+   "https://spitfiremakers.org.uk/chairs-updates-2/september-2025/",
+   "https://spitfiremakers.org.uk/wp-content/uploads/2025/10/woolston-back-final.pdf",
+   "https://register-of-charities.charitycommission.gov.uk/en/charity-search?_uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet_objectiveId=A10771963&_uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet_priv_r_p_mvcRenderCommandName=%2Ffull-print&_uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet_priv_r_p_organisationNumber=277810&p_p_cacheability=cacheLevelPage&p_p_id=uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet&p_p_lifecycle=2&p_p_mode=view&p_p_resource_id=%2Faccounts-resource&p_p_state=maximized#page=54"
+  ],
+  "source_title": "Jubilee Sailing Trust",
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 3799,
+   "z_relative_percentiles_5_50_95": [
+    7.71,
+    9.54,
+    11.36
+   ]
+  }
  },
  "way/761323887": {
   "title": "Hazel Road shed 23887",
@@ -802,31 +825,31 @@
   "entry": "C"
  },
  "way/761323893": {
-  "title": "Hazel Road shed 23893",
+  "title": "Hercules House, Merlin Quay",
   "plot": "23893",
-  "scope": "plan",
+  "scope": "direct",
   "author": "Merlin Quay commercial listing brochure",
-  "url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/e7f10ab3ff2d50fd4710c70d2101fad0-workshop-unit-merlin-quay-marinahazel-road-woolston-southampton-so19-7gb-mar-2026.pdf",
-  "era": "Dated marketing or corporate view",
-  "face": "Hazel Road",
+  "url": "https://hlp.co.uk/property/merlin-quay-hazel-road-woolston-southampton/",
+  "era": "Hellier Langston letting photographs, undated. EA May 2024 verifies the fall toward the street.",
+  "face": "West car park",
   "eye": [
-   613.774,
-   723.132,
-   5.131
+   539.506,
+   738.726,
+   5.317
   ],
   "target": [
-   581.065,
-   728.02,
-   7.033
+   563.813,
+   729.841,
+   7.633
   ],
-  "fov": 77,
-  "observed": "Measured EA roof shape and parcel. Local context image used only for finish family. Specific elevations and entrances are inferred.",
-  "change": "Rebuild measured service or workshop roof and introduce scale-appropriate shutters and utility openings.",
-  "unknown": "Archive numbering may differ from mapped address. Verify using continuous row order. Roof finish, exact sash dimensions, rear openings and dated tenants unresolved.",
-  "rights": "Reference only. No photograph redistributed.",
+  "fov": 86,
+  "observed": "Two floors of horizontal lights, three bays left of the projecting entrance, two to right. Full height glazing under a raised central cap. Protruding rails, steps, brise soleil and white parking lines.",
+  "change": "Replace the shed treatment with the mono-pitch silver office, outlined window bands, lobby, landing, rails and overhanging eaves.",
+  "unknown": "Rear windows, north fire stair, ramp length and parking striping need further work.",
+  "rights": "References only. No image reuse.",
   "anchor": "merlin",
-  "image_url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/e7f10ab3ff2d50fd4710c70d2101fad0-workshop-unit-merlin-quay-marinahazel-road-woolston-southampton-so19-7gb-mar-2026.pdf",
-  "photo_sha256": "ced8644f6096e049b80c7c2eb9f72d55f0ba3836ddd85231852c0042bfe5701f",
+  "image_url": "https://as-images.imgix.net/165257e8422276d0fd0f8703135f0633-img-4782.JPG?width=1200",
+  "photo_sha256": "4d8d3756b5d99b988825264eed76f280ac03616dbba8e719ff08b786aa765f5d",
   "secondary": "https://www.openstreetmap.org/way/761323893",
   "finish": [
    "grey",
@@ -843,7 +866,84 @@
    0.0
   ],
   "lights": 2,
-  "entry": "C"
+  "entry": "C",
+  "record": 3080,
+  "axes": [
+   572.67,
+   729.84,
+   -1.784992653589793
+  ],
+  "credit": "Hellier Langston, ground floor office letting gallery",
+  "additional": [
+   {
+    "url": "https://hlp.co.uk/property/merlin-quay-hazel-road-woolston-southampton/",
+    "image_url": "https://as-images.imgix.net/63567003c4a0c593fe67a113a1cadd3d-merlin-house-main.JPG?width=1200",
+    "photo_sha256": "24d011e74f31730af3020821095617cc1aebd67089453ac63d5daa85ffb8df09",
+    "credit": "Hellier Langston, ground floor office letting gallery"
+   },
+   {
+    "url": "https://hlp.co.uk/property/merlin-quay-hazel-road-woolston-southampton/",
+    "image_url": "https://as-images.imgix.net/ce62d725c4f61e544faf62a01a99bb13-20210709-141629.jpg?width=1200",
+    "photo_sha256": "4b973785f75540f9fc45de489d19a35952a49a6bc64e680963d13925453cf12f",
+    "credit": "Hellier Langston, ground floor office letting gallery"
+   },
+   {
+    "url": "https://hlp.co.uk/property/merlin-quay-hazel-road-woolston-southampton-2/",
+    "credit": "Hellier Langston, Hercules House listing"
+   },
+   {
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+    "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175744/260130",
+    "photo_sha256": "e4f42c16cafb4e4a510b6ffd3fd2d00464437d75bcea97275cdf35fc616ab3a5",
+    "credit": "Esri World Imagery and contributors"
+   }
+  ],
+  "additional_solid_rings": [
+   [
+    [
+     560.832597,
+     725.653513
+    ],
+    [
+     563.037042,
+     725.173972
+    ],
+    [
+     564.987088,
+     734.138324
+    ],
+    [
+     562.782643,
+     734.617864
+    ],
+    [
+     560.832597,
+     725.653513
+    ]
+   ],
+   [
+    [
+     560.671498,
+     728.836495
+    ],
+    [
+     561.51673,
+     728.652629
+    ],
+    [
+     562.159093,
+     731.605569
+    ],
+    [
+     561.313861,
+     731.789435
+    ],
+    [
+     560.671498,
+     728.836495
+    ]
+   ]
+  ]
  },
  "way/265076854": {
   "title": "Griffon Hoverwork",

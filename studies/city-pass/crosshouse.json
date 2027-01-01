@@ -1,0 +1,238 @@
+{
+ "way/445594426": {
+  "title": "Cross House, Itchen ferry shelter",
+  "url": "https://historicsouthampton.co.uk/austen/",
+  "secondary": "https://s0.geograph.org.uk/photos/44/60/446021_6439c67f.jpg",
+  "image_url": "https://historicsouthampton.co.uk/wp-content/uploads/2020/09/172-1024x768.jpg",
+  "photo_sha256": "c5f8ef6dfec6f1257d9c8b14b22faa19981e6c35b4f812513f3120a0863cc186",
+  "credit": "In Jane Austen\u2019s Footsteps \u2013 Historic Southampton. Reference only. No imagery redistributed.",
+  "era": "2020 Historic Southampton view and 2007 street view checked against EA profile and 7 May 2024 last returns.",
+  "scope": "direct",
+  "observed": "Cruciform rubble walls, ashlar quoin ends and four bays. Exposed stone seats, individual timber uprights halfway between walls. Dark tiled cone with a slight eaves flare, iron finial and weather vane. Circular raised step and setts on a paved return. Also Historic England listing 1339995.",
+  "change": "Refine original Survey shelter. Fit centre (158.54, 465.90) to 63 EA roof returns, radius slope 1.178, crown 7.606 m ODN, residual RMS 0.044 m. Rebuild stepped cone, timber posts, stone seating, finial, vane and adjacent paved corner. Keep original fixed test XYs. Solid base radius 2.01 m.",
+  "unknown": "Mapped centre is 2.02 m north-east of laser fit. Only five of eleven mapped inset points actually strike the canopy. Remaining six are pavement, so overall median is not a roof-only test. Wall bearings, seat widths, paving tones and vane silhouette approximate.",
+  "face": "southwest",
+  "eye": [
+   150.3,
+   462.3,
+   4.69
+  ],
+  "target": [
+   158.54,
+   465.9,
+   5.56
+  ],
+  "fov": 65,
+  "design": {
+   "number": "C2372",
+   "style": "cross",
+   "a": [
+    159.63,
+    465.76
+   ],
+   "b": [
+    160.27,
+    466.04
+   ],
+   "ground": 2.91
+  },
+  "solid_ring": [
+   [
+    160.55,
+    465.9
+   ],
+   [
+    160.5328,
+    465.63764
+   ],
+   [
+    160.48151,
+    465.37977
+   ],
+   [
+    160.397,
+    465.13081
+   ],
+   [
+    160.28071,
+    464.895
+   ],
+   [
+    160.13464,
+    464.67639
+   ],
+   [
+    159.96128,
+    464.47872
+   ],
+   [
+    159.76361,
+    464.30536
+   ],
+   [
+    159.545,
+    464.15929
+   ],
+   [
+    159.30919,
+    464.043
+   ],
+   [
+    159.06023,
+    463.95849
+   ],
+   [
+    158.80236,
+    463.9072
+   ],
+   [
+    158.54,
+    463.89
+   ],
+   [
+    158.27764,
+    463.9072
+   ],
+   [
+    158.01977,
+    463.95849
+   ],
+   [
+    157.77081,
+    464.043
+   ],
+   [
+    157.535,
+    464.15929
+   ],
+   [
+    157.31639,
+    464.30536
+   ],
+   [
+    157.11872,
+    464.47872
+   ],
+   [
+    156.94536,
+    464.67639
+   ],
+   [
+    156.79929,
+    464.895
+   ],
+   [
+    156.683,
+    465.13081
+   ],
+   [
+    156.59849,
+    465.37977
+   ],
+   [
+    156.5472,
+    465.63764
+   ],
+   [
+    156.53,
+    465.9
+   ],
+   [
+    156.5472,
+    466.16236
+   ],
+   [
+    156.59849,
+    466.42023
+   ],
+   [
+    156.683,
+    466.66919
+   ],
+   [
+    156.79929,
+    466.905
+   ],
+   [
+    156.94536,
+    467.12361
+   ],
+   [
+    157.11872,
+    467.32128
+   ],
+   [
+    157.31639,
+    467.49464
+   ],
+   [
+    157.535,
+    467.64071
+   ],
+   [
+    157.77081,
+    467.757
+   ],
+   [
+    158.01977,
+    467.84151
+   ],
+   [
+    158.27764,
+    467.8928
+   ],
+   [
+    158.54,
+    467.91
+   ],
+   [
+    158.80236,
+    467.8928
+   ],
+   [
+    159.06023,
+    467.84151
+   ],
+   [
+    159.30919,
+    467.757
+   ],
+   [
+    159.545,
+    467.64071
+   ],
+   [
+    159.76361,
+    467.49464
+   ],
+   [
+    159.96128,
+    467.32128
+   ],
+   [
+    160.13464,
+    467.12361
+   ],
+   [
+    160.28071,
+    466.905
+   ],
+   [
+    160.397,
+    466.66919
+   ],
+   [
+    160.48151,
+    466.42023
+   ],
+   [
+    160.5328,
+    466.16236
+   ],
+   [
+    160.55,
+    465.9
+   ]
+  ]
+ }
+}

@@ -64,6 +64,20 @@ def amend(xyz):
     return count
 
 
+def adjust_stone(actor, xyz, removed):
+    # The road crossing also has a stone underlay. It belongs to an
+    # already edited building batch. Adjust the surviving corners once,
+    # without adding a second replacement for this actor.
+    if actor != "CF_Outer_stone_00":
+        return xyz
+    result = xyz.copy()
+    selected = result[~removed]
+    if amend(selected) != 90:
+        raise ValueError("Unexpected terminal path extent")
+    result[~removed] = selected
+    return result
+
+
 def surfaces(out, base):
     import export
     from exclude_union import array
@@ -109,6 +123,8 @@ def surfaces(out, base):
 def append_surfaces(out, base):
     path = out / "manifest.json"
     files = json.loads(path.read_bytes())
+    if sum(q.get("replaces") == "CF_Outer_stone_00" for q in files) != 1:
+        raise ValueError("Missing crossing underlay")
     extra = list(surfaces(out, base))
     if {q.get("replaces") for q in files} & {q["replaces"] for q in extra}:
         raise ValueError("Duplicate surface replacement")

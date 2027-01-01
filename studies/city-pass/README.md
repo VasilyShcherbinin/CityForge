@@ -845,6 +845,78 @@ uncapped. The parent was profiled again immediately before this map.
 | HighStreet | 6.49 | 7.15 | 8.33 | 11.64 | 4893 |
 | Aerial | 12.43 | 12.90 | 13.40 | 27.41 | 4919 |
 
+### SurveyCityPass21
+
+The saved and reopened map covers 3,721 properties and 3,726 camera pairs.
+The table shows the 128 first studies. We also retook 16 earlier pairs and
+reviewed two more earlier properties from their existing cameras. The
+previous gallery remains available locally in review20.html.
+
+| Group | Reviewed | Recognisable | Still Approximate |
+| --- | ---: | ---: | ---: |
+| Merlin Quay and Hazel Road | 5 | 1 | 4 |
+| Willments and Spitfire Quay | 16 | 2 | 14 |
+| Keswick | 3 | 3 | 0 |
+| Central | 18 | 16 | 2 |
+| Chapel Quay | 10 | 10 | 0 |
+| Briton Street flats | 5 | 4 | 1 |
+| West Briton Street | 2 | 2 | 0 |
+| Brunswick | 4 | 2 | 2 |
+| Oxford mews | 6 | 0 | 6 |
+| Endle Street | 14 | 14 | 0 |
+| Cross House | 1 | 0 | 1 |
+| Hewitts | 6 | 1 | 5 |
+| Maryfield | 10 | 3 | 7 |
+| St Mark's | 6 | 0 | 6 |
+| Cross Road | 6 | 4 | 2 |
+| Terminus Terrace | 7 | 5 | 2 |
+| College Row | 7 | 2 | 5 |
+| St Mary's and Pear Tree churches | 2 | 1 | 1 |
+
+City totals are 126 Photographically Matched, 2,466 Recognisable,
+2,386 Approximate and zero Suspect. Of 84 additional
+Recognisable IDs, 70 are first studies and 14 are
+revisions. The remaining 2,386 include 1,863 provisional studies
+and 523 buildings outside the active series. The denser second survey
+supports 24 decisions across the series.
+
+* The return at C3359 now exposes the loading door, cooler bank and
+  SIVA panel. C3323 no longer carries the floating course across the
+  window heads. C4307 and C3081 now have usable camera positions.
+  Keep C2467 behind the trees and C3189 behind foliage provisional.
+  The east face at the junction of C1717 and C1739 needs continuation.
+* Keep the authored church meshes. At C3235 the original tower, spire
+  and transepts are present. C3376 retains a tree over the west lights
+  and needs more clearance around the apparent paving edge. The memorial
+  positions are illustrative. C2372 has only five canopy hits.
+* C3035 corrects 90 surviving stone corners on the drop-off strip. The
+  earlier height observations still predate the terminal. The drive grid
+  changes 3,701 half-metre cells at other sites, opening 2,592 and closing
+  1,109. The 31 existing solid cells along Friary House are counted once.
+  No change to traffic codes or terrain height from Pass 20.
+* C1807 lost two triangles on the first import. A narrow clip at Briton
+  House collapsed after conversion to float32 centimetres. Correct the cut
+  at source and fail the export on a collapsed triangle with its ID and
+  material. The rejected map was excluded from the review.
+* The installer counts the selected map's own views. On this 24 GB card
+  the optional `-LargeGeometryPool` switch reserves a 3,072 MB resident
+  ray-tracing geometry pool on the driving shortcut. This suppresses a
+  capacity warning seen in the original 1,536 MB configuration. It does
+  not change the project, live editor or profile commands.
+
+The scope check, gallery, 146 tests and 16 installed drive checks passed. No earlier Recognisable
+or Photographically Matched ID lost its grade.
+
+Offscreen panning timings in ms, local memory in MB. The separate live
+editor was limited to 6 fps during profiling. The benchmark editor was
+uncapped. The parent was profiled again immediately before this map.
+
+| View | Parent GPU | New GPU | Median frame | 95th percentile | Peak local MB |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Hexham | 5.94 | 6.65 | 8.33 | 8.34 | 4853 |
+| HighStreet | 6.48 | 7.33 | 8.33 | 8.82 | 4885 |
+| Aerial | 12.37 | 13.02 | 13.51 | 22.75 | 4912 |
+
 ## Rebuild
 
 Run from the repository root with the parent study and earlier raw export
@@ -860,7 +932,7 @@ $py = '.venv/Scripts/python.exe'
 $scope = '.agents/skills/cityforge-improve-area/scripts/scope.py'
 & $py $scope --level SurveyOldMatch06 --list
 & $py $scope --level SurveyOldMatch06 --bounds -10000 -10000 10000 10000 --out runs/citypass/baseline.json
-$level = 'SurveyCityPass20'
+$level = 'SurveyCityPass21'
 & scripts/unreal/run_oldwest.ps1 -Level $level -Baseline
 & scripts/unreal/run_oldwest.ps1 -Level $level
 # Inspect paired PNGs, check roof exceptions and record per-ID decisions.
@@ -868,9 +940,9 @@ $level = 'SurveyCityPass20'
 & $py $scope --level $level --verify runs/citypass/baseline.json
 & $py -m pytest tests/ocean -q
 & scripts/unreal/run_oldwest.ps1 -Level $level -Profile
-# Deploy to the local driving project after reviewing the 3,598 pairs.
+# Deploy to the local driving project after reviewing the 3,726 pairs.
 $project = "$HOME/Documents/Unreal Projects/SouthamptonMap/SouthamptonMap.uproject"
-& scripts/unreal/install_finish.ps1 -Level $level -Project $project -CheckDrive -UpdateShortcut
+& scripts/unreal/install_finish.ps1 -Level $level -Project $project -CheckDrive -UpdateShortcut -LargeGeometryPool
 & scripts/unreal/photo_shortcut.ps1 -Level $level
 ```
 

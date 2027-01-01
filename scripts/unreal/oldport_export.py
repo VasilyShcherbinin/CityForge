@@ -84,6 +84,7 @@ def retain(
     retire=(),
     previous=None,
     remove_details=False,
+    revise_retained=None,
 ):
     sources = {}
     for directory, index in [
@@ -193,6 +194,10 @@ def retain(
             retired[actor] = [name, material, count]
             continue
         dest = saved / (prefix + "_" + actor + ".fbx")
+        # Apply location-specific height repairs only after matching the
+        # original triangle multiset, before the checked UV and colour transfer.
+        if revise_retained is not None:
+            xyz = revise_retained(actor, xyz, mask)
         rec = retain_faces(dest, actor, path, item, raw, xyz, mask)
         yield dict(rec, parent_count=count)
     if hits != target:
@@ -251,6 +256,13 @@ def assemble(modules, *, run=RUN, saved=OUT, remove=None):
                 xyz = np.array([v for v, _ in parts[i:]], dtype="f")
                 u, v, w = xyz.transpose(1, 0, 2)
                 keep = np.linalg.norm(np.cross(v - u, w - u), axis=1) > 0.00001
+                # FBX stores centimetres. A valid metre-space face can lose
+                # an edge after the float32 conversion in export.export_piece.
+                # Fail with the building ID before starting Unreal.
+                if run.name == "citypass":
+                    from citypass_precision import check_faces
+
+                    check_faces(xyz[keep], key, role)
                 if not keep.all():
                     parts[i:] = [q for q, ok in zip(parts[i:], keep, strict=True) if ok]
                 triangles.extend(xyz[keep])

@@ -1,0 +1,255 @@
+{
+ "way/815055530": {
+  "title": "Ocean Infinity, Unit 1 Keel Road, Woolston",
+  "scope": "direct",
+  "plot": "1373",
+  "face": "Local edge 3",
+  "url": "https://www.jbhopkins.co.uk/portfolio/ocean-infinity-southampton/",
+  "image_url": "https://www.jbhopkins.co.uk/wp-content/uploads/Ocean-Infinity_85.jpg",
+  "photo_sha256": "bb843a4a081bf591ad3b120132f395217d14bb2f2ae2a4afc4e6ccfd07fb33aa",
+  "secondary": "https://oceaninfinity.com/contact/",
+  "anchor": "Ocean Infinity, Woolston, Southampton",
+  "author": "J&B Hopkins, TNG Consulting Engineers, Boyle and Summers, Thorpe Engineering Consultants",
+  "era": "Archive imagery, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://www.jbhopkins.co.uk/wp-content/uploads/elementor/thumbs/Ocean-Infinity_4-q927tdyxjzhs5skyqxnyn3ps2ko2655ig88b2eyubk.jpg",
+   "https://www.tngconsultingengineers.co.uk/wp-content/uploads/2024/09/OF4-1.jpg",
+   "https://www.tngconsultingengineers.co.uk/wp-content/uploads/2024/09/OF5-1.jpg",
+   "https://boyleandsummers.co.uk/assets/media/designs/946/boyle-summers-ocean-infinity-night-114222.jpg",
+   "https://www.thorpe.uk.com/wp-content/uploads/2022/11/OFA1-1.jpg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175758/260132",
+  "aerial_sha256": "c1334f4b6ce1cc2a5044a0ed612d4c80eb8925ab77856c75e928d61e3e28d757",
+  "observed": "The contractor and engineering images locate the splayed blue portal right of twin high loading shutters flanking a blue ribbon emblem. The aerial shows the white gable emblem over a third shutter at the river end, silver horizontal cladding, dark plinth, planters and solar fields at the Victoria Road end. Council report 25/00609/FUL section on employment identifies the existing 3147 square metre facility.",
+  "change": "Fit the south loading face, sloping returns around the stacked white entrance lettering, glazed revolving door, rolled steel cladding courses, planted tubs, blue and white emblems, PV arrays and roof strips. Align the slight ridge skew with May 2024 laser returns. Keep the original wall plan and drive mask.",
+  "unknown": "OSM corners sit about two metres north-west of the 2024 roof outline. Victoria Road fenestration, northern wall, loading shutters and panel spacing simplified. A parked car at ENU 659.954 110.815 intrudes on the approach. Recessed door and planters clear its footprint.",
+  "rights": "Photography and World Imagery retained locally for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   666.206,
+   84.011,
+   9.752
+  ],
+  "target": [
+   646.208,
+   117.681,
+   10.977
+  ],
+  "fov": 72,
+  "style": "ocean",
+  "edge": 3,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "1373",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   12.636,
+   12.339,
+   0.102,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 12525,
+   "z_relative_percentiles_5_50_95": [
+    0.042,
+    11.92,
+    12.53
+   ]
+  },
+  "map_record": {
+   "camera": "C1373",
+   "street": "Keswick Road",
+   "area_m2": 3171.008,
+   "overlap_m2": 2896.532,
+   "fraction": 0.91344,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    723968
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     723968,
+     2896.532
+    ]
+   ]
+  },
+  "planning": "https://www.southampton.gov.uk/moderngov/documents/s82094/MEQ%20Panel%2014%20October%202025.pdf",
+  "additional_sources": [
+   "https://www.tngconsultingengineers.co.uk/case-studies/ocean-infinity/",
+   "https://boyleandsummers.co.uk/case-studies/ocean-infinity/",
+   "https://www.thorpe.uk.com/projects/ocean-infinity/"
+  ]
+ },
+ "way/98933096": {
+  "title": "Former Woolston Health Clinic and veterans drop-in, Woodley Road",
+  "scope": "direct",
+  "plot": "1489",
+  "face": "Local edge 3",
+  "url": "https://www.thorpe.uk.com/projects/ocean-infinity/",
+  "image_url": "https://www.thorpe.uk.com/wp-content/uploads/2022/11/OFA1-1.jpg",
+  "photo_sha256": "bd115f0c89a4f63a48d47daad939049cc9de5d85d84612850388f6dea0c08498",
+  "secondary": "https://www.192.com/places/so/so19/so19-9dw/",
+  "anchor": "Ocean Infinity, Woolston, Southampton",
+  "author": "Thorpe Engineering Consultants",
+  "era": "Archive imagery, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175758/260132",
+  "aerial_sha256": "c1334f4b6ce1cc2a5044a0ed612d4c80eb8925ab77856c75e928d61e3e28d757",
+  "observed": "The engineering aerial shows this square hipped pavilion above the north edge of Ocean Infinity between Condor Close and the Woodley Road parking. The old health clinic has a diagonal segmented rooflight, faded red band between two darker pitches, red-brown walls and tall slit openings at the west end. Vantor imagery and the 2024 survey confirm the roof and north forecourt.",
+  "change": "Replace the indexed ridge form by all four pyramid falls, the cross-roof lantern and a red middle course. Add the car park entrance and a low hedge by the east footway. Leave off the former tenant sign. The trust reports moving to Cobbett Road.",
+  "unknown": "Direct aerial of roof and part of west side. Confirm north entrance, door colour and individual openings with a street photograph. Recent reuse not established.",
+  "rights": "Photography and World Imagery retained locally for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   618.959,
+   159.506,
+   21.792
+  ],
+  "target": [
+   648.666,
+   174.048,
+   10.495
+  ],
+  "fov": 60,
+  "style": "clinic",
+  "edge": 3,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "1489",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   7.191,
+   0,
+   0,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 1600,
+   "z_relative_percentiles_5_50_95": [
+    1.29,
+    4.24,
+    6.21
+   ]
+  },
+  "map_record": {
+   "camera": "C1489",
+   "street": "Keswick Road",
+   "area_m2": 398.223,
+   "overlap_m2": 365.66,
+   "fraction": 0.91823,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    723971
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     723971,
+     365.66
+    ]
+   ]
+  },
+  "additional_sources": [
+   "https://southampton-veterans.co.uk/",
+   "https://www.southampton.gov.uk/moderngov/documents/s21111/Report.pdf"
+  ]
+ },
+ "way/460205759": {
+  "title": "25 to 39 Woodley Road, Woolston",
+  "scope": "direct",
+  "plot": "1651",
+  "face": "Local edge 7",
+  "url": "https://www.rightmove.co.uk/house-prices/details/9b5a5e97-5f47-4c85-ac3c-495c7efd1d40",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/c5b8c877e/86701137/c5b8c877e5e346130b86fd0d80027619_max_656x437.jpg",
+  "photo_sha256": "83387befbc4486f27d982a85a0b0bebc6af0e358a6559799cb72c32aca89daef",
+  "secondary": "https://www.ukpostcodecheck.com/postcode/SO19-9DW",
+  "anchor": "35 Woodley Road, Woolston",
+  "author": "Sale photographs via Rightmove",
+  "era": "Archive imagery, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/42aa40053/91337325/42aa40053017e5b9caf3db95eee8b1e9_max_656x437.jpeg",
+   "https://media.rightmove.co.uk/dir/property-photo/e2c227026/66480706/e2c22702646e6a578eda543c4fe21e83_max_656x437.jpg",
+   "https://media.rightmove.co.uk/dir/property-photo/61707664b/86701137/61707664b01375098199c50c9e5887c9_max_656x437.jpg",
+   "https://media.rightmove.co.uk/dir/property-photo/d7342953d/91337325/d7342953d04e0f853c58289065833c93_max_656x437.jpeg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175756/260132",
+  "aerial_sha256": "ea0d9f67125319b66f9078999bfc748f956e74cf603911587fcd1893296ec4f0",
+  "observed": "No.25 is at the left end beside the trees with a brick-bottom bay and open paved approach. No.27 adjoins in pale roughcast. The view of 35 shows a warm buff wall, white plinth, black gate, a red tile canopy and three neighbouring bays. Four rear ranges are separated by small private paved courts on the May survey.",
+  "change": "Build eight paired handed fronts with projecting ground bays, shared pitched canopy, small gardens, satellite dishes, chimneys and low brick walls. Shape a double hip, four rear hips and patio recesses. Keep the original private yard collision envelope.",
+  "unknown": "Nos.31 and 39 details partly inferred. Individual flue counts, upper side windows and unseen garden boundaries estimated.",
+  "rights": "Photography and World Imagery retained locally for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   705.132,
+   223.174,
+   11.972
+  ],
+  "target": [
+   681.498,
+   233.441,
+   12.593
+  ],
+  "fov": 84,
+  "style": "woodley",
+  "edge": 7,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "1651",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   8.716,
+   4.446,
+   0.83,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 2047,
+   "z_relative_percentiles_5_50_95": [
+    0.013,
+    6.79,
+    8.6
+   ]
+  },
+  "map_record": {
+   "camera": "C1651",
+   "street": "Woodley Road",
+   "area_m2": 484.409,
+   "overlap_m2": 434.801,
+   "fraction": 0.89759,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    723972
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     723972,
+     434.801
+    ]
+   ]
+  },
+  "additional_sources": [
+   "https://www.rightmove.co.uk/house-prices/details/1290b854-b7f7-4997-a5ec-c0ebf5c900d8",
+   "https://www.rightmove.co.uk/house-prices/details/7b467647-3b3a-4a87-ab55-8564749b197e"
+  ]
+ }
+}

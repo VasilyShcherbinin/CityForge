@@ -1981,34 +1981,89 @@
  },
  "way/241092573": {
   "title": "81 White Star Place",
-  "url": "https://www.onthemarket.com/details/20073127/",
-  "secondary": "https://www.onthemarket.com/details/20540799/",
-  "credit": "OnTheMarket, listing 20073127, image 0",
-  "sha256": "b99fcc10acb4c2564a4a528f8d6bfcd76ad5dbcc2d007649b95a10fc17b91cc9",
-  "era": "Capture date unavailable, listing exterior",
-  "face": "West",
-  "scope": "plan",
+  "scope": "direct",
+  "plot": "2853",
+  "face": "Local edge 0",
+  "url": "https://www.rightmove.co.uk/house-prices/details/ad9039d8-e112-4aa4-ad37-7e92ca2663fd",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/8a569e746/93796659/8a569e746671aea21111e2f178a1d48e_max_656x437.jpeg",
+  "photo_sha256": "b04ec8dca43cce2f8ed6f9e98ba81b73ba2146321955df8f3ff387d863e447e8",
+  "secondary": "https://www.openstreetmap.org/way/241092573",
+  "anchor": "81, White Star Place, Southampton SO14 3GN",
+  "author": "Listing photograph via Rightmove",
+  "era": "Archive images, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/c82bdbbc2/93796659/c82bdbbc2ffc7719ffc898fa39db2a97_max_656x437.jpeg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175747/260112",
+  "aerial_sha256": "ec67f2f4ccbe75b77a0bbb786d5b60469ad8d168aec5b9a2319d2ce287ec4d80",
+  "observed": "The sale board is by the right recessed entrance of the terminal pair. Broad white-framed lower light, small square stair window, dark Juliet guard, pale buff upper brickwork, orange band, flush stepped gable shared across the division.",
+  "change": "Replace the twin garage assumption with a set-back entry and broad lower window. Continue the shared cap and align the parapet at the party wall.",
+  "unknown": "Confirm the precise position of the letter box and the depth of the soffit. The bins obscure part of the lower wall.",
+  "rights": "Photographs and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
   "eye": [
-   -315.703,
-   656.405,
-   5.24
+   -316.043,
+   653.461,
+   6.02
   ],
   "target": [
-   -303.815,
-   653.33,
-   7.75
+   -303.261,
+   654.99,
+   9.193
   ],
-  "fov": 77,
-  "observed": "White Star Place. Red brick garage storey, lighter upper masonry with a horizontal orange band, dark Juliets and the gabled end bay next to a pedestrian cut. EA inset at 81 White Star Place has 11 samples with median 13.40 m ODN.",
-  "change": "Follow 81 White Star Place outline, fit roof to 14.03 m ODN high zone and build recessed door, vertical garage ribs and dark Juliet rails.",
-  "unknown": "Street photograph used for the shared architectural treatment. Exact plot handedness, opening count, window colour and rear yard details inferred.",
-  "rights": "Reference only. See listing for image rights.",
+  "fov": 80,
+  "style": "dwelling",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "2853",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   10.552,
+   4.226,
+   0.526,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 254,
+   "z_relative_percentiles_5_50_95": [
+    8.25,
+    9.38,
+    10.457
+   ]
+  },
+  "map_record": {
+   "camera": "C2853",
+   "street": "White Star Place",
+   "area_m2": 42.119,
+   "overlap_m2": 37.899,
+   "fraction": 0.89979,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    730582
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     730582,
+     37.899
+    ]
+   ]
+  },
   "design": {
-   "style": "garage",
+   "style": "white_star_pair",
    "edge": 0,
    "ridge": 14.03,
    "group": "white",
    "datum": 3.57
-  }
+  },
+  "sha256": "b04ec8dca43cce2f8ed6f9e98ba81b73ba2146321955df8f3ff387d863e447e8",
+  "credit": "Listing photograph via Rightmove"
  }
 }

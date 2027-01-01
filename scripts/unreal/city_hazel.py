@@ -14,6 +14,7 @@ from city_bryanston import ASH, DARK, FRAME, IVORY, SLATE, TILES, WHITE
 from city_northam import Plot as Terrace
 from city_stmary import Plot as Street
 from city_vosper import Plot as Quay
+from old_holyrood import beam
 from port_harbour import opening
 from precinct_north import logo
 from west_gate import prism
@@ -424,8 +425,130 @@ class Plot(Terrace):
                 )
         self.box(0, -0.083, 6.291, w, 0.297, 0.188, DARK, "paint")
 
+    def mould_loft(self):
+        # 12 Hazel Road. Spitfire Makers plaque 17, September 2025.
+        buff = (195, 153, 107)
+        rib = (165, 161, 146)
+        panel = (211, 204, 181)
+        cap = (70, 78, 81)
+        metal = (158, 164, 165)
+        iris = (36, 76, 135)
+        sill = 2.446
+        prism(self, self.shape, -1.472, sill, buff, "brick", roof=cap)
+        prism(
+            self,
+            self.shape,
+            sill,
+            self.high,
+            panel,
+            "paint",
+            0,
+            self.peak,
+            self.pitch,
+            cap,
+        )
+
+        def roof(x):
+            return self.high - abs(x - self.peak) * self.pitch
+
+        for x in np.arange(-8.479, 8.525, 0.173):
+            self.box(x, -0.031, sill, 0.048, 0.072, 7.033 - sill, rib, "paint")
+        for x in (-8.476, 8.465):
+            self.box(x, -0.063, -0.952, 0.128, 0.144, 8.268, cap, "paint")
+        self.box(0, -0.068, sill - 0.077, 17.181, 0.168, 0.098, NAVY, "paint")
+        # Dark gable cap and the ventilation reveal above the high lights.
+        left = (-8.553, -0.084, roof(-8.553))
+        apex = (self.peak, -0.084, self.high)
+        right = (8.551, -0.084, roof(8.551))
+        self.poly(
+            [(-8.53, -0.078, 7.013), (8.533, -0.078, 7.013), right, apex, left],
+            cap,
+            "paint",
+        )
+        for p, q in ((left, apex), (apex, right)):
+            beam(self, p, q, 0.087, metal, 6)
+        for i, x in enumerate((-5.693, -1.952, 1.922, 5.747)):
+            opening(self, x, 0.082, 0.681, 1.721, 1.45, 2, 1, WHITE)
+            self.box(x, -0.188, 1.738, 1.722, 0.066, 0.068, WHITE, "paint")
+            self.box(x, -0.214, 1.818, 1.632, 0.022, 0.021, (209, 205, 68), "paint")
+            if i < 2:
+                logo(self, "DOYLE", x - 0.416, 0.216, 1.957, 0.738, 0.122, WHITE, None)
+            opening(self, x, 0.106, 4.379, 1.855, 1.802, 2, 1, WHITE)
+            self.box(x, -0.217, 5.678, 1.883, 0.057, 0.055, WHITE, "paint")
+
+        # Circular blue plaque to the left of the north-west window.
+        def disc(x, z, d, r, c):
+            beam(self, (x, -d + 0.058, z), (x, -d, z), r, c, 36)
+
+        x = -7.626
+        disc(x, 1.879, 0.124, 0.328, IVORY)
+        disc(x, 1.879, 0.149, 0.309, iris)
+        logo(self, "THE SPITFIRE MAKERS", x, 0.153, 2.014, 0.587, 0.058, WHITE, None)
+        for j in np.linspace(1.748, 1.94, 8):
+            self.box(
+                x,
+                -0.154,
+                j,
+                0.38 + 0.059 * np.cos(j * 26),
+                0.011,
+                0.009,
+                (141, 170, 200),
+                "paint",
+            )
+        # The upper dark panel carries a round light badge. No invented wording.
+        self.box(-5.388, -0.153, 2.621, 2.758, 0.146, 1.433, (58, 62, 73), "paint")
+        disc(-5.386, 3.343, 0.277, 0.571, IVORY)
+        disc(-5.386, 3.343, 0.295, 0.542, cap)
+        # Raised yellow sail above the DOYLE name between the centre lights.
+        x = -0.03
+        self.box(x, -0.189, 0.922, 1.638, 0.193, 2.133, (37, 44, 59), "paint")
+        self.box(x, -0.327, 1.073, 1.433, 0.044, 0.462, IVORY, "paint")
+        logo(self, "DOYLE", x, 0.358, 1.299, 1.44, 0.296, NAVY, None)
+        disc(x, 2.253, 0.335, 0.634, WHITE)
+        disc(x, 2.253, 0.354, 0.575, (222, 196, 38))
+        self.poly(
+            [
+                (x - 0.496, -0.381, 1.743),
+                (x + 0.318, -0.381, 1.743),
+                (x + 0.281, -0.381, 3.042),
+            ],
+            WHITE,
+            "paint",
+        )
+        self.poly(
+            [
+                (x - 0.314, -0.389, 1.801),
+                (x + 0.221, -0.389, 1.801),
+                (x + 0.203, -0.389, 2.748),
+            ],
+            NAVY,
+            "paint",
+        )
+        # Side entrance off the rowing-club court and high level daylighting.
+        for edge in (1, 3):
+            w = self.run(edge)
+            self.box(0, -0.052, sill - 0.081, w, 0.129, 0.123, cap, "paint")
+            self.box(0, -0.061, 7.351, w, 0.185, 0.148, NAVY, "paint")
+            for x in np.arange(-18.619, 18.691, 0.236):
+                self.box(x, -0.015, sill, 0.046, 0.054, 4.929, rib, "paint")
+            for x in (-15.138, -10.462, -4.731, 1.152, 7.772, 14.663):
+                opening(self, x, 0.075, 4.638, 1.997, 1.786, 2, 2, IVORY)
+            if edge == 3:
+                self.box(14.708, -0.071, -0.831, 2.103, 0.211, 2.989, IVORY, "paint")
+                opening(self, 14.708, 0.198, 0.161, 1.867, 1.881, 2, 2, WHITE)
+                self.box(14.708, -0.265, 2.228, 2.367, 0.595, 0.132, NAVY, "paint")
+                opening(self, 16.825, 0.069, 0.641, 1.462, 1.457, 2, 2, IVORY)
+            self.angles.pop()
+        self.run(2)
+        for x in (-5.261, 0, 5.271):
+            opening(self, x, 0.091, 4.565, 1.958, 1.683, 2, 2, IVORY)
+        self.angles.pop()
+
     def generate(self):
         n = self.number
+        if n == "23885":
+            self.mould_loft()
+            return
         if n == "23895":
             self.wall = (219, 186, 100)
         if n == "23894":
@@ -498,6 +621,11 @@ class Plot(Terrace):
 
 
 def build(m, key):
+    if REGISTER[key].get("record") == 3080:
+        from city_merlin import place
+
+        place(m, REGISTER[key], surveyed()[key]["outline"][0])
+        return
     b = Plot(surveyed()[key], REGISTER[key])
     b.generate()
     for role, parts in b.parts.items():

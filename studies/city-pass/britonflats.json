@@ -1,0 +1,994 @@
+{
+  "way/146620423": {
+    "title": "Coopers Court, 4 Briton Street",
+    "unit": "1855",
+    "scope": "direct",
+    "face": "Briton Street",
+    "secondary": "https://www.openstreetmap.org/way/146620423",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Property listings compared with EA 7 May 2024, Vantor 2 May 2025 and OS OpenMap Local 2026-10.",
+    "anchor": "CO15-0",
+    "reference": "CO15-0",
+    "url": "https://www.rightmove.co.uk/house-prices/details/6ed75bc0-80c5-4ed7-b85c-64b65c9384d2",
+    "image_url": "https://media.rightmove.co.uk/property-photo/3a67554ad/137222696/3a67554ad6b2ca43588fd773b43a33c7.jpeg",
+    "author": "Rightmove listing, Flat 15, 4 Coopers Court, Briton Street, Southampton SO14 3EN",
+    "photo_sha256": "8f7245b14e42327844069f4bd86b6e7494f2f743b7b2491710a55a69db4aae82",
+    "additional": [
+      {
+        "reference": "CO1",
+        "url": "https://www.rightmove.co.uk/house-prices/details/70899d40-c08c-4e44-8f80-23b2d48ea877",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/3f20991e4/154434044/3f20991e411c8ce70a73f09045de34e8_max_296x197.jpeg",
+        "author": "Rightmove listing, Flat 1, 4 Coopers Court, Briton Street, Southampton SO14 3EN",
+        "photo_sha256": "47a90ff8c5d442b34df9b783cc574e4b06bb4530f9818b577dd1ace7556d624d"
+      },
+      {
+        "reference": "CO7",
+        "url": "https://www.rightmove.co.uk/house-prices/details/56ad5cea-cf5a-45a6-b8e0-286cb5cbe2ce",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/1e7e48045/41759391/1e7e48045db5a430a853207806a83e31_max_296x197.jpg",
+        "author": "Rightmove listing, Flat 7, 4 Coopers Court, Briton Street, Southampton SO14 3EN",
+        "photo_sha256": "9cd254902e1d58261a8d613a9fe175c951cfb4cc87535548cebf9f2a48728869"
+      },
+      {
+        "reference": "CO15-19",
+        "url": "https://www.rightmove.co.uk/house-prices/details/6ed75bc0-80c5-4ed7-b85c-64b65c9384d2",
+        "image_url": "https://media.rightmove.co.uk/property-photo/ac923bc20/137222696/ac923bc20cdd2e338e8c2f73897b9bf7.jpeg",
+        "author": "Rightmove listing, Flat 15, 4 Coopers Court, Briton Street, Southampton SO14 3EN",
+        "photo_sha256": "794dacb4f6e4cc7ca2a5a03e585a4e33c1d2edec5a957eea996a6af9bb75d00e"
+      },
+      {
+        "reference": "CO15-20",
+        "url": "https://www.rightmove.co.uk/house-prices/details/6ed75bc0-80c5-4ed7-b85c-64b65c9384d2",
+        "image_url": "https://media.rightmove.co.uk/property-photo/e530a762c/137222696/e530a762c0c56a55c254ebf730685e2f.jpeg",
+        "author": "Rightmove listing, Flat 15, 4 Coopers Court, Briton Street, Southampton SO14 3EN",
+        "photo_sha256": "c2f985f4dc9ab9f3dcfa82578f04863e191d5031b346b86a8128801d8853b195"
+      },
+      {
+        "reference": "CO10",
+        "url": "https://www.rightmove.co.uk/house-prices/details/2472789c-ccfd-46e5-aba1-0f1674a30205",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/623f8d3ce/159245729/623f8d3cec02352cc767d42ee0c8c741_max_296x197.jpeg",
+        "author": "Rightmove listing, Flat 10, 4 Coopers Court, Briton Street, Southampton SO14 3EN",
+        "photo_sha256": "f5245b3e530c47657091d167cd87ffe18352b2fa24aad4b432b689384968e05a"
+      },
+      {
+        "reference": "t130050-87877",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156168.8566608118%2C6603307.586885258&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87877/130050",
+        "author": "Vantor via Esri World Imagery",
+        "photo_sha256": "8e7e70e79722309afe6963562098f0fa32ca920ca1f9950b6a37642bb4973523",
+        "source": {
+          "OBJECTID": 2024103,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130050.44761783407,
+          87877.57097111882
+        ]
+      }
+    ],
+    "front": 6,
+    "height": 20.843,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4210_P_13093_20240507_20240507.laz"
+      ],
+      "n": 2442,
+      "classes": {
+        "1": 422,
+        "2": 27,
+        "4": 48,
+        "5": 143,
+        "6": 1801,
+        "7": 1
+      },
+      "odn_q05_q50_q95_m": [
+        9.42,
+        23.86,
+        26.17
+      ]
+    },
+    "observed": "CO15 provides an axial comparison for the central cap, three dark-railed stacks, two pairs of windows on each side, pale top two levels and blue entrance. CO1 and CO7 establish a lower east end, clipped hedge walls, bus stop and paving. CO15-19 and CO15-20 show the tiled private terrace and raised garden side. EA identifies upper ridge near local x10.1 above the 15.2 m end decks.",
+    "change": "Replace the M068 group interpretation. Keep separate lower wings, centre the stack beneath the pitched white lip, return the deep coloured piers and profile the two roof terraces from the EA cloud. Add the low side brick planters, gate rails, shelter glazing and bus stop pole.",
+    "unknown": "Exact east deck parapet, internal arrangement, less visible north windows and entrance labels remain unresolved. No change to neighbouring Goldsmiths Court or common access.",
+    "eye": [
+      -875.847,
+      267.771,
+      8.116
+    ],
+    "target": [
+      -872.52,
+      291.01,
+      14.469
+    ],
+    "fov": 84,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C1855",
+        "street": "Briton Street",
+        "area_m2": 544.998,
+        "overlap_m2": 498.1,
+        "fraction": 0.91395,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          730532
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            730532,
+            498.1
+          ]
+        ]
+      }
+    },
+    "additional_solid_rings": [
+      [
+        [
+          -874.4106,
+          284.72
+        ],
+        [
+          -874.304,
+          285.4694
+        ],
+        [
+          -878.7701,
+          286.1046
+        ],
+        [
+          -878.8767,
+          285.3551
+        ],
+        [
+          -874.4106,
+          284.72
+        ]
+      ],
+      [
+        [
+          -881.8987,
+          288.1898
+        ],
+        [
+          -881.7865,
+          288.9789
+        ],
+        [
+          -886.9248,
+          289.7096
+        ],
+        [
+          -887.037,
+          288.9205
+        ],
+        [
+          -881.8987,
+          288.1898
+        ]
+      ],
+      [
+        [
+          -858.0874,
+          284.8238
+        ],
+        [
+          -857.9634,
+          285.696
+        ],
+        [
+          -864.4461,
+          286.6179
+        ],
+        [
+          -864.5702,
+          285.7457
+        ],
+        [
+          -858.0874,
+          284.8238
+        ]
+      ],
+      [
+        [
+          -871.9282,
+          286.5143
+        ],
+        [
+          -871.5401,
+          289.2439
+        ],
+        [
+          -873.9726,
+          289.5898
+        ],
+        [
+          -874.3608,
+          286.8603
+        ],
+        [
+          -871.9282,
+          286.5143
+        ]
+      ]
+    ]
+  },
+  "way/146620418": {
+    "title": "6 Briton Street, projecting entrance range",
+    "unit": "1831",
+    "scope": "direct",
+    "face": "Briton Street",
+    "secondary": "https://www.openstreetmap.org/way/146620418",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Property listings compared with EA 7 May 2024, Vantor 2 May 2025 and OS OpenMap Local 2026-10.",
+    "anchor": "BS9-0",
+    "reference": "BS9-0",
+    "url": "https://www.rightmove.co.uk/house-prices/details/145ec219-129d-4582-8070-4d6c0df43f52",
+    "image_url": "https://media.rightmove.co.uk/property-photo/451412e79/43499586/451412e79258ec7dc181f7be81459aca.jpg",
+    "author": "Rightmove listing, Flat 9, 6, Briton Street, Southampton SO14 3ES",
+    "photo_sha256": "b62cae1c8c77526b0bc4c11dc88d754f549f42dbf22efa58dcfa6b188ac98b70",
+    "additional": [
+      {
+        "reference": "BS3",
+        "url": "https://www.rightmove.co.uk/house-prices/details/1148a702-9b35-4060-a0e9-ccbd4b36937d",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/dc8595627/124989368/dc8595627f9b6b1ab9ae936b71c989e6_max_296x197.jpeg",
+        "author": "Rightmove listing, Flat 3, 6, Briton Street, Southampton SO14 3ES",
+        "photo_sha256": "6e2249523e226a6a6ae36d0cb805c48c8fc462fd88b73042d3a4aea55d180a2b"
+      },
+      {
+        "reference": "BS4",
+        "url": "https://www.rightmove.co.uk/house-prices/details/aea7ff26-c856-4fb2-ad09-3edbf31dbf6b",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/4e46c7326/49307754/4e46c7326f8e5a3728d46fb35f33d7db_max_296x197.jpg",
+        "author": "Rightmove listing, Flat 4, 6, Briton Street, Southampton SO14 3ES",
+        "photo_sha256": "b067f7e0f0236d53c45794c47008d4c12da1ba139e0f5d1dcbef96b56d7da3ff"
+      },
+      {
+        "reference": "BS5",
+        "url": "https://www.rightmove.co.uk/house-prices/details/2a2cca22-733e-4285-8eaf-03d115500e5f",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/5d3ed0828/49866844/5d3ed0828d73833bcfc6c68e49da5fbd_max_296x197.jpg",
+        "author": "Rightmove listing, Flat 5, 6, Briton Street, Southampton SO14 3ES",
+        "photo_sha256": "c389f239e8eb3a361e5abde8f17c077eb013e9d3de31dd692ce511b81fb4edcc"
+      },
+      {
+        "reference": "BS6",
+        "url": "https://www.rightmove.co.uk/house-prices/details/72934fe7-3e24-4339-a94e-48e0cb0eb55c",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/9f816c594/19115549/9f816c594ea6de9b4c5a4b7b7fcde81e_max_296x197.jpg",
+        "author": "Rightmove listing, Flat 6, 6, Briton Street, Southampton SO14 3ES",
+        "photo_sha256": "05beeec1c38d1967beee3a9571ae98eea8763b1f02f698224461328c11e8f20b"
+      },
+      {
+        "reference": "t130050-87877",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156106.8099200865%2C6603296.446533115&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87877/130050",
+        "author": "Vantor via Esri World Imagery",
+        "photo_sha256": "8e7e70e79722309afe6963562098f0fa32ca920ca1f9950b6a37642bb4973523",
+        "source": {
+          "OBJECTID": 2024103,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130050.85348618164,
+          87877.64384386383
+        ]
+      }
+    ],
+    "front": 3,
+    "height": 14.838,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4210_P_13093_20240507_20240507.laz"
+      ],
+      "n": 966,
+      "classes": {
+        "1": 66,
+        "2": 14,
+        "3": 3,
+        "4": 8,
+        "6": 874,
+        "7": 1
+      },
+      "odn_q05_q50_q95_m": [
+        10.57,
+        19.0,
+        20.23
+      ]
+    },
+    "observed": "BS9 and BS6 show a white door in the projecting bay under the pale courses, two openings on each of four upper landings, and two forward-projecting four-tier balconies on the recessed wings. The oblique BS4 view fixes the exposed left flank, plaque and black fence next to the lower planting. BS3 shows the strip of pavement round the west end.",
+    "change": "Roof the measured 8.4 m central projection separately over two lower shoulders. Return the cream and red courses around the central bay with dark inset surrounds. Model individual decks, white-framed entry, downpipes and stepped planting on the recessed edges.",
+    "unknown": "Plaque text, rear openings and exact top floor layout unverified. The plaque is a blank dark panel.",
+    "eye": [
+      -831.838,
+      270.547,
+      7.575
+    ],
+    "target": [
+      -833.26,
+      286.559,
+      12.488
+    ],
+    "fov": 81,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C1831",
+        "street": "Briton Street",
+        "area_m2": 228.303,
+        "overlap_m2": 203.425,
+        "fraction": 0.89103,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          730607
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            730607,
+            203.425
+          ]
+        ]
+      }
+    }
+  },
+  "way/146620419": {
+    "title": "Briton House, 10-12 Briton Street",
+    "unit": "1807",
+    "scope": "direct",
+    "face": "Briton Street",
+    "secondary": "https://www.openstreetmap.org/way/146620419",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Property listings compared with EA 7 May 2024, Vantor 2 May 2025 and OS OpenMap Local 2026-10.",
+    "anchor": "BH1",
+    "reference": "BH1",
+    "url": "https://www.readkong.com/page/a-prominent-hq-office-investment-in-the-heart-of-6544883",
+    "image_url": "https://www.readkong.com/static/84/c5/84c57af58ce7b75e177e318d5057cb15/a-prominent-hq-office-investment-in-the-heart-of-6544883-1.jpg",
+    "author": "Briton House office sales details, p. 1, via ReadKong",
+    "photo_sha256": "d048561604093b11ff8aa541fbe2ed02946613760ef083b96a004fd6ac6bb22e",
+    "additional": [
+      {
+        "reference": "BH2",
+        "url": "https://www.readkong.com/page/a-prominent-hq-office-investment-in-the-heart-of-6544883",
+        "image_url": "https://www.readkong.com/static/84/c5/84c57af58ce7b75e177e318d5057cb15/a-prominent-hq-office-investment-in-the-heart-of-6544883-2.jpg",
+        "author": "Briton House office sales details, p. 2, via ReadKong",
+        "photo_sha256": "989c1134560a374f92b8f95461382e9d37f437499267af096534b0b7aebd130e"
+      },
+      {
+        "reference": "BH5",
+        "url": "https://www.readkong.com/page/a-prominent-hq-office-investment-in-the-heart-of-6544883",
+        "image_url": "https://www.readkong.com/static/84/c5/84c57af58ce7b75e177e318d5057cb15/a-prominent-hq-office-investment-in-the-heart-of-6544883-5.jpg",
+        "author": "Briton House office sales details, p. 5, via ReadKong",
+        "photo_sha256": "258fd0a9f323fc2d2cbf34f91caa78221347c121fdc196ae855ee95426b13949"
+      },
+      {
+        "reference": "DY1",
+        "author": "D Young Southampton location sheet, page 1",
+        "url": "https://dyoung-mud.files.svdcdn.com/production/downloads/directions/DYoungSouthampton.pdf?dm=1538561203#page=1",
+        "image_url": "https://dyoung-mud.files.svdcdn.com/production/downloads/directions/DYoungSouthampton.pdf?dm=1538561203",
+        "photo_sha256": "1dc95065b21a657b7c819480528ff20881f652fc5b6bcd256f0fc2a8efc5385b",
+        "hash_notes": "Hash of the complete source PDF"
+      },
+      {
+        "reference": "BH10",
+        "url": "https://www.readkong.com/page/a-prominent-hq-office-investment-in-the-heart-of-6544883",
+        "image_url": "https://www.readkong.com/static/84/c5/84c57af58ce7b75e177e318d5057cb15/a-prominent-hq-office-investment-in-the-heart-of-6544883-10.jpg",
+        "author": "Briton House office sales details, p. 10, via ReadKong",
+        "photo_sha256": "6cad59fdcf13cab68f5c3a336b209bc4c2d02411b691da03fe74a81d456747e6"
+      },
+      {
+        "reference": "t130052-87877",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-155928.35558703498%2C6603284.496566161&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87877/130052",
+        "author": "Vantor via Esri World Imagery",
+        "photo_sha256": "0e19221ca984e97270627af8e8b99c8a76650360aba48857add71565d6ef760b",
+        "source": {
+          "OBJECTID": 2024103,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130052.02081526975,
+          87877.72201256834
+        ]
+      }
+    ],
+    "front": 8,
+    "height": 21.643,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4210_P_13093_20240507_20240507.laz"
+      ],
+      "n": 2619,
+      "classes": {
+        "1": 27,
+        "2": 8,
+        "4": 4,
+        "6": 2580
+      },
+      "odn_q05_q50_q95_m": [
+        22.49,
+        24.14,
+        25.32
+      ]
+    },
+    "observed": "The sales brochure cover and D Young location photograph agree on a double-height soffit with slender pale columns and barrel of green glass at Orchard Place. Paired and tripled dark slots pierce two broad panels of buff brick. A recessed dark attic sits below deep eaves with a round cap. The Orchard Place glazed stair and low shrub bed are visible in BH5. The sales address includes No 12 where the survey says 10-11.",
+    "change": "Recess both lower floors inside the upper chamfer and trace the curved glazing in individual panes. Add columns, grouped slots, short front steps, paired pitches, stair curtain and curved head. Use the actual ground polygon for the street edge.",
+    "unknown": "Rear plant, north stair and private parking inferred. No period-specific tenant markings. Distances to columns and undercroft clearances approximate.",
+    "eye": [
+      -709.579,
+      251.474,
+      6.234
+    ],
+    "target": [
+      -721.455,
+      277.504,
+      13.872
+    ],
+    "fov": 79,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C1807",
+        "street": "Briton Street",
+        "area_m2": 638.786,
+        "overlap_m2": 568.445,
+        "fraction": 0.88988,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          730604
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            730604,
+            568.445
+          ]
+        ]
+      }
+    },
+    "solid_ring": [
+      [
+        -711.29,
+        301.33
+      ],
+      [
+        -711.2898,
+        301.3299
+      ],
+      [
+        -711.2898,
+        301.3297
+      ],
+      [
+        -704.1001,
+        299.13
+      ],
+      [
+        -709.34,
+        282.9161
+      ],
+      [
+        -711.4696,
+        283.6046
+      ],
+      [
+        -714.4799,
+        278.0127
+      ],
+      [
+        -714.0993,
+        277.4822
+      ],
+      [
+        -713.8336,
+        276.8857
+      ],
+      [
+        -713.694,
+        276.2478
+      ],
+      [
+        -713.6861,
+        275.5949
+      ],
+      [
+        -713.8102,
+        274.9538
+      ],
+      [
+        -714.0612,
+        274.351
+      ],
+      [
+        -714.4288,
+        273.8114
+      ],
+      [
+        -714.8979,
+        273.3571
+      ],
+      [
+        -715.449,
+        273.0069
+      ],
+      [
+        -716.0595,
+        272.7753
+      ],
+      [
+        -716.7043,
+        272.6718
+      ],
+      [
+        -717.3566,
+        272.7006
+      ],
+      [
+        -717.9897,
+        272.8606
+      ],
+      [
+        -718.5774,
+        273.1452
+      ],
+      [
+        -719.0955,
+        273.5426
+      ],
+      [
+        -719.5226,
+        274.0365
+      ],
+      [
+        -719.8412,
+        274.6065
+      ],
+      [
+        -720.0381,
+        275.229
+      ],
+      [
+        -732.3949,
+        277.1457
+      ],
+      [
+        -732.8629,
+        274.1308
+      ],
+      [
+        -737.11,
+        274.79
+      ],
+      [
+        -736.09,
+        289.2699
+      ],
+      [
+        -732.3671,
+        288.78
+      ],
+      [
+        -724.01,
+        287.68
+      ],
+      [
+        -724.0099,
+        287.6802
+      ],
+      [
+        -724.0099,
+        287.6802
+      ],
+      [
+        -723.5975,
+        288.9332
+      ],
+      [
+        -718.8,
+        303.51
+      ],
+      [
+        -718.2574,
+        305.3656
+      ],
+      [
+        -717.9898,
+        306.28
+      ],
+      [
+        -717.9888,
+        306.2798
+      ],
+      [
+        -714.8298,
+        305.6195
+      ],
+      [
+        -710.9002,
+        303.6899
+      ],
+      [
+        -711.0829,
+        302.583
+      ],
+      [
+        -711.29,
+        301.33
+      ]
+    ],
+    "post_xy_radius_m": [
+      [
+        -732.5978,
+        274.4499,
+        0.267
+      ],
+      [
+        -726.5323,
+        273.5024,
+        0.267
+      ],
+      [
+        -720.8782,
+        272.6369,
+        0.267
+      ],
+      [
+        -713.1749,
+        273.6159,
+        0.267
+      ],
+      [
+        -710.9164,
+        279.5275,
+        0.267
+      ]
+    ]
+  },
+  "way/183497593": {
+    "title": "Guild House, 4a Briton Street",
+    "unit": "2020",
+    "scope": "direct",
+    "face": "Oriental Terrace",
+    "secondary": "https://www.openstreetmap.org/way/183497593",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Property listings compared with EA 7 May 2024, Vantor 2 May 2025 and OS OpenMap Local 2026-10.",
+    "anchor": "GH19-0",
+    "reference": "GH19-0",
+    "url": "https://www.rightmove.co.uk/house-prices/details/3f77022f-17ed-459d-9922-2e105c5d9766",
+    "image_url": "https://media.rightmove.co.uk/property-photo/2d4c09f48/154395545/2d4c09f48a1d119d50eb882d372ce2d8.jpeg",
+    "author": "Rightmove listing, Flat 19, 4a Guild House, Briton Street, Southampton SO14 3EY",
+    "photo_sha256": "40bcebe2890a0fdbb18dc54e8e73243dcb7eedca8a2592ad2cd0022305302f02",
+    "additional": [
+      {
+        "reference": "GH24",
+        "url": "https://www.rightmove.co.uk/house-prices/details/6e82ddf0-dceb-4218-8c01-f35b7299ee11",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/a8587e211/133052537/a8587e2116889744fdc71885310bf157_max_296x197.jpg",
+        "author": "Rightmove listing, Flat 24, 4a Guild House, Briton Street, Southampton SO14 3EY",
+        "photo_sha256": "090e4b9f7dfc17bc85c438eb7ad8dcb3eb1a759b5c47d37564b4b80b297ec4e6"
+      },
+      {
+        "reference": "GH17",
+        "url": "https://www.rightmove.co.uk/house-prices/details/25a1f6b8-7d02-4efb-bb74-4583d740b607",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/f9d9270c3/49952377/f9d9270c3e4e6c6b16ea259920712f21_max_296x197.jpg",
+        "author": "Rightmove listing, Flat 17, 4a Guild House, Briton Street, Southampton SO14 3EY",
+        "photo_sha256": "ea1e18588000ae8f3bdda3ba2b620e5043fffec0cc1195879135fe102351d388"
+      },
+      {
+        "reference": "GH26",
+        "url": "https://www.rightmove.co.uk/house-prices/details/19023f3d-2922-4bcb-b58d-b6ba2b377af3",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/89fd39d96/42094048/89fd39d96e0fd1eac9c4369b9b03ab6e_max_296x197.jpg",
+        "author": "Rightmove listing, Flat 26, 4a Guild House, Briton Street, Southampton SO14 3EY",
+        "photo_sha256": "cc42fcfd930a4d6129a1f23fd467b45db9017e5475d097137b3d9755255f8fd0"
+      },
+      {
+        "reference": "GH21",
+        "url": "https://www.rightmove.co.uk/house-prices/details/e41cf84d-6ff9-4e33-8c30-973988cb6561",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/1e429e7c9/41477227/1e429e7c92e3219342148047ef70326a_max_296x197.jpg",
+        "author": "Rightmove listing, Flat 21, 4a Guild House, Briton Street, Southampton SO14 3EY",
+        "photo_sha256": "2bd483e7ce7679c304e375b59ee0b99d7712c44e165ad1bd2d68872fed29870e"
+      },
+      {
+        "reference": "GH19-13",
+        "url": "https://www.rightmove.co.uk/house-prices/details/3f77022f-17ed-459d-9922-2e105c5d9766",
+        "image_url": "https://media.rightmove.co.uk/property-photo/be5c56d87/154395545/be5c56d87118f3af587e5cb063f61fb0.jpeg",
+        "author": "Rightmove listing, Flat 19, 4a Guild House, Briton Street, Southampton SO14 3EY",
+        "photo_sha256": "ea349e540dc968b1d0305deafd0649e09f2b60f36d97f50eec4a19607089d5cc"
+      },
+      {
+        "reference": "t130050-87877",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156194.9092300307%2C6603376.2154276995&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87877/130050",
+        "author": "Vantor via Esri World Imagery",
+        "photo_sha256": "8e7e70e79722309afe6963562098f0fa32ca920ca1f9950b6a37642bb4973523",
+        "source": {
+          "OBJECTID": 2024103,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130050.27719932224,
+          87877.12204901928
+        ]
+      }
+    ],
+    "front": 5,
+    "height": 13.015,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4210_P_13093_20240507_20240507.laz"
+      ],
+      "n": 4445,
+      "classes": {
+        "1": 442,
+        "2": 155,
+        "3": 4,
+        "4": 25,
+        "5": 65,
+        "6": 3753,
+        "7": 1
+      },
+      "odn_q05_q50_q95_m": [
+        9.79,
+        18.36,
+        19.29
+      ]
+    },
+    "observed": "The south-west corner in GH19 has paired white heads, offset cream gables over last-floor balconies, red brick base and three dark balcony frames on continuous round posts. GH24 turns to a narrow gabled stair between the wider ranges, with shuttered garage openings to the right. GH17 shows ground garden doors, cut hedging and cone vent in the inner court. EA crest positions identify the south gable, north terminal and staggered garden projections.",
+    "change": "Use separate surveyed pitches and stack the gables over the actual balcony posts. Return the double band and pale attic around both wings. Add narrow stair sidelights, lintels, garage fronts, drainpipes and low planting on the inner side.",
+    "unknown": "Later listing photos include neighbouring development views. Exact service openings and inaccessible north face remain inferred. Shuttered garages are closed.",
+    "eye": [
+      -913.069,
+      317.452,
+      8.274
+    ],
+    "target": [
+      -898.042,
+      330.62,
+      12.294
+    ],
+    "fov": 73,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C2020",
+        "street": "Oriental Terrace",
+        "area_m2": 814.112,
+        "overlap_m2": 589.916,
+        "fraction": 0.72461,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          730528
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            730528,
+            589.916
+          ]
+        ]
+      }
+    }
+  },
+  "way/183497588": {
+    "title": "Chandlers Court, Briton Street",
+    "unit": "2021",
+    "scope": "direct",
+    "face": "Back of the Walls",
+    "secondary": "https://www.openstreetmap.org/way/183497588",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Property listings compared with EA 7 May 2024, Vantor 2 May 2025 and OS OpenMap Local 2026-10.",
+    "anchor": "CH17-0",
+    "reference": "CH17-0",
+    "url": "https://www.rightmove.co.uk/house-prices/details/db4e87c9-709e-4663-8c55-e2641d731e0f",
+    "image_url": "https://media.rightmove.co.uk/property-photo/5cbde1d87/171212174/5cbde1d87f33503bde065595894255eb.jpeg",
+    "author": "Rightmove listing, Flat 17, Chandlers Court, Briton Street, Southampton SO14 3EZ",
+    "photo_sha256": "a17f2a5d3f2c25c5b6c2a16156c9fc3a482e655d7b7ca4c0b8bc413f995ecb8d",
+    "additional": [
+      {
+        "reference": "CH4",
+        "url": "https://www.rightmove.co.uk/house-prices/details/cbb54bdd-6fcd-4a52-9033-6d9a41b236ca",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/516ad80e6/38138179/516ad80e69676bd91e6ed74e41557079_max_296x197.jpg",
+        "author": "Rightmove listing, Flat 4, Chandlers Court, Briton Street, Southampton SO14 3EZ",
+        "photo_sha256": "e2789be21e3f46ba331b6c0047c5ee944511d9bb245f52920be8ec039bb10210"
+      },
+      {
+        "reference": "CH11",
+        "url": "https://www.rightmove.co.uk/house-prices/details/38f14fe1-ece9-4cff-9bf7-89f925cbe36f",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/6ca11172e/93004461/6ca11172e983503e7e00a7d557c6d0dc_max_296x197.jpeg",
+        "author": "Rightmove listing, Flat 11, Chandlers Court, Briton Street, Southampton SO14 3EZ",
+        "photo_sha256": "6dcdf22b7818ca38757735e6980f7a0b04e4fe87c318b53f4f7e5a20db5ea0c6"
+      },
+      {
+        "reference": "CH17-14",
+        "url": "https://www.rightmove.co.uk/house-prices/details/db4e87c9-709e-4663-8c55-e2641d731e0f",
+        "image_url": "https://media.rightmove.co.uk/property-photo/0f785e98f/171212174/0f785e98f9c830865098f95946740d93.jpeg",
+        "author": "Rightmove listing, Flat 17, Chandlers Court, Briton Street, Southampton SO14 3EZ",
+        "photo_sha256": "a9af675db87fe32268bd549ce6d4ad618841beee38c58398052e8472dc811c3a"
+      },
+      {
+        "reference": "CH3",
+        "url": "https://www.rightmove.co.uk/house-prices/details/b8cbcee4-dc83-4b73-a574-2be410bbebab",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/a77139fed/153845312/a77139fedca71077245cf71a362cbcbd_max_296x197.jpeg",
+        "author": "Rightmove listing, Flat 3, Chandlers Court, Briton Street, Southampton SO14 3EZ",
+        "photo_sha256": "170dc1756d59b2a90db8a135b3efd98cadf1e2499e7d1c4b556b6fdecfa5e23d"
+      },
+      {
+        "reference": "CH13",
+        "url": "https://www.rightmove.co.uk/house-prices/details/34aa3e63-33b0-4d0d-acce-87012baa32f3",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/da42cdf0f/125391254/da42cdf0fd801a222ab33ec8c91a5602_max_296x197.jpg",
+        "author": "Rightmove listing, Flat 13, Chandlers Court, Briton Street, Southampton SO14 3EZ",
+        "photo_sha256": "8ad006683421ee3362537ecabebfbd11a5f4f690e9cdb90aacca538bd1bee9fc"
+      },
+      {
+        "reference": "CH2",
+        "url": "https://www.rightmove.co.uk/house-prices/details/9b6ccc1f-74bf-4aeb-aad8-4c9098fe0bbc",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/6ad1dcf3e/162482036/6ad1dcf3e117eb64046240d9b595d576_max_296x197.jpeg",
+        "author": "Rightmove listing, Flat 2, Chandlers Court, Briton Street, Southampton SO14 3EZ",
+        "photo_sha256": "ebeb5362eff0bafd90826723b42fc6b00b40ddad6642f6b1a380861be60f5c03"
+      },
+      {
+        "reference": "t130050-87877",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156145.9544228953%2C6603376.258172623&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87877/130050",
+        "author": "Vantor via Esri World Imagery",
+        "photo_sha256": "8e7e70e79722309afe6963562098f0fa32ca920ca1f9950b6a37642bb4973523",
+        "source": {
+          "OBJECTID": 2024103,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130050.59742898209,
+          87877.12176941053
+        ]
+      }
+    ],
+    "front": 9,
+    "height": 13.093,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4210_P_13093_20240507_20240507.laz"
+      ],
+      "n": 4332,
+      "classes": {
+        "1": 414,
+        "2": 123,
+        "4": 47,
+        "5": 57,
+        "6": 3690,
+        "7": 1
+      },
+      "odn_q05_q50_q95_m": [
+        9.75,
+        18.22,
+        19.26
+      ]
+    },
+    "observed": "The north end in CH17 shows an offset cream gable over a dark balcony stack left of a drive-through. Three cream garage shutters face into the yard on the return. Vent bricks pick out the otherwise blind end. The inner garden view CH17-14 has ground doors, cream window heads, hedge clumps and a black conical vent. CH11 and CH2 show the projecting pale stair and rim gable.",
+    "change": "Model the open passage beneath the north arm, garage return and end vents. Keep four levels, dark stacked balconies, projecting bedroom gables and four separate ridge directions or offsets from the EA profile. Add the corner hedge and isolated vent on the garden side.",
+    "unknown": "Internal piers and passage width scaled from CH17. East wing and part of the hidden stairs inferred from the repeated court treatment.",
+    "eye": [
+      -877.052,
+      365.05,
+      8.624
+    ],
+    "target": [
+      -860.745,
+      360.981,
+      12.015
+    ],
+    "fov": 72,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C2021",
+        "street": "Back of the Walls",
+        "area_m2": 669.392,
+        "overlap_m2": 523.469,
+        "fraction": 0.78201,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          730535
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            730535,
+            523.469
+          ]
+        ]
+      }
+    },
+    "portal_ring": [
+      [
+        -850.9415,
+        356.4619
+      ],
+      [
+        -850.6403,
+        360.2199
+      ],
+      [
+        -860.8077,
+        361.0347
+      ],
+      [
+        -861.1089,
+        357.2767
+      ],
+      [
+        -850.9415,
+        356.4619
+      ]
+    ]
+  }
+}

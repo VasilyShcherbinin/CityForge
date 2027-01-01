@@ -18,10 +18,12 @@ from city_swift import (
     entrance,
     locality,
 )
+from old_holyrood import beam
 from port_canal import trim
 from precinct_gallery import sign
 from precinct_north import frame
 from west_bugle import zone
+from west_gate import prism
 from west_high import win
 
 STUDY = json.loads(Path("studies/city-pass/wharf.json").read_bytes())
@@ -260,40 +262,232 @@ def special(m, s, p):
                 win(m, u, z + h, 1.237, 1.389, 2, 1)
         m.angles.pop()
         return
+    condor(m, s, p)
+
+
+def condor(m, s, p):
+    # The flats are three intersecting ranges. The roofs share neither
+    # one axis nor one ridge level. Work in the original north-facing frame.
+    g = s["ground"]
+    q = np.array(p.exterior.coords)
+    terracotta = (173, 91, 63)
+    slate = (111, 101, 98)
+    prism(m, p, g - 0.74, 11.792, terracotta, "brick", roof=slate)
+    # West and north street returns. The high cross-gable overlooks the
+    # former clinic. Its eave, ridge and spring lie in the 2024 point cloud.
     zone(
         m,
         p,
-        (x - 0.048, y - 0.043, 4.982, t + 0.052),
-        z - 0.742,
-        s["eave"],
-        s["ridge"],
-        RUSSET,
+        (-4.969, -0.064, 4.986, 11.127),
+        11.775,
+        11.874,
+        14.681,
+        terracotta,
         "brick",
         0,
     )
     zone(
         m,
         p,
-        (4.982, 8.451, r + 0.051, t + 0.065),
-        z - 0.644,
-        s["eave"],
-        s["ridge"],
-        RUSSET,
+        (-4.963, 7.213, 1.682, 16.762),
+        11.777,
+        11.855,
+        15.956,
+        terracotta,
         "brick",
         1,
     )
-    for a, b in pairwise(p.exterior.coords):
-        if np.linalg.norm(np.subtract(a, b)) < 4.018:
+    zone(
+        m,
+        p,
+        (3.771, 10.723, 15.175, 20.437),
+        11.774,
+        11.87,
+        14.921,
+        terracotta,
+        "brick",
+        1,
+    )
+    # Hip over the principal corner, drawn inside the parcel outline.
+    a = (-3.936, 8.662, 12.167)
+    b = (7.032, 8.662, 12.167)
+    c = (7.032, 22.928, 12.167)
+    d = (-3.936, 22.928, 12.167)
+    u = (1.442, 13.577, 16.557)
+    v = (1.442, 17.544, 16.557)
+    for r, t in pairwise((a, b, c, d, a)):
+        m.poly([(*r[:2], 11.786), (*t[:2], 11.786), t, r], terracotta, "brick")
+    for face in ((a, b, u), (b, c, v, u), (c, d, v), (d, a, u, v)):
+        m.poly(face, slate, "tile")
+    for r, t in ((a, u), (b, u), (c, v), (d, v), (u, v)):
+        beam(m, r, t, 0.062, (129, 113, 96), 6)
+    for i, (a, b) in enumerate(pairwise(q)):
+        span = np.linalg.norm(b - a)
+        if span < 3.56:
             continue
-        span = frame(m, a, b)
-        for j in range(round(span / 2.921)):
-            u = ((j + 0.5) / round(span / 2.921) - 0.5) * span
-            for floor in range(3):
-                if floor == 0 and j == 1:
-                    entrance(m, u, z + 0.164, 0.962, BLUE, False)
+        frame(m, a, b)
+        trim(m, 0, 0.014, g - 0.389, span, 0.471, GREY, 0.116)
+        trim(m, 0, 0.018, g + 0.034, span, 2.669, GOLD, 0.081, "brick")
+        trim(m, 0, 0.026, g + 2.687, span, 0.137, (167, 112, 75), 0.086, "brick")
+        trim(m, -span * 0.5 + 0.153, 0.132, g - 0.173, 0.075, 7.796, INK, 0.094)
+        if i == 1:
+            # West wing with two attic dormers and a single rooflight.
+            for j, x in enumerate((-2.761, -0.816, 0.74, 2.679)):
+                win(
+                    m,
+                    x,
+                    g + 3.639,
+                    0.77 if j in (1, 2) else 1.157,
+                    1.181,
+                    1 if j in (1, 2) else 2,
+                    1,
+                )
+                if j == 1:
+                    entrance(m, x, g + 0.096, 0.839, WHITE, False)
                 else:
-                    win(m, u, z + 0.811 + floor * 2.459, 1.343, 1.236)
+                    win(m, x, g + 0.927, 1.104 if j != 2 else 0.771, 1.289, 2, 1)
+            for x in (-2.756, 2.67):
+                dorm = sh.box(x - 0.903, -0.142, x + 0.903, 2.244)
+                zone(
+                    m,
+                    dorm,
+                    (x - 0.974, -0.153, x + 0.974, 2.254),
+                    11.593,
+                    12.624,
+                    13.46,
+                    WHITE,
+                    "paint",
+                    0,
+                )
+                win(m, x, 11.663, 1.142, 0.884, 2, 1, WHITE, 0.247)
+                for side in (-1, 1):
+                    beam(
+                        m,
+                        (x + side * 0.952, -0.183, 12.626),
+                        (x, -0.183, 13.451),
+                        0.058,
+                        WHITE,
+                        6,
+                    )
+            m.poly(
+                [
+                    (x, y, 11.942 + y * 0.628)
+                    for x, y in (
+                        (-0.641, 1.343),
+                        (0.412, 1.343),
+                        (0.412, 2.658),
+                        (-0.641, 2.658),
+                    )
+                ],
+                INK,
+                "glass",
+            )
+            trim(m, 0, 0.071, 11.717, span, 0.126, WHITE, 0.181)
+        elif i == 3:
+            # The projecting gable is in front of an unbroken hipped roof.
+            proj = sh.box(-1.43, -0.371, 1.43, 2.219)
+            zone(
+                m,
+                proj,
+                (-1.491, -0.381, 1.491, 2.246),
+                g - 0.274,
+                12.343,
+                13.731,
+                terracotta,
+                "brick",
+                0,
+            )
+            trim(m, 0, 0.392, g - 0.165, 2.871, 2.868, GOLD, 0.079, "brick")
+            for side in (-1, 1):
+                beam(
+                    m,
+                    (side * 1.563, -0.464, 12.25),
+                    (0, -0.464, 13.754),
+                    0.102,
+                    WHITE,
+                    6,
+                )
+                trim(m, side * 3.501, 0.049, 12.058, 4.025, 0.139, WHITE, 0.155)
+            for level in range(3):
+                z = g + 1.109 + level * 2.579
+                win(m, 0, z, 1.416, 1.329, 2, 1, WHITE, 0.518)
+                for x in (-4.233, -2.977, 2.954, 4.21):
+                    win(m, x, z, 0.923, 1.172, 1, 1)
+        else:
+            count = max(1, round(span / 3.018))
+            for x in np.linspace(
+                -span / 2 + span / (2 * count), span / 2 - span / (2 * count), count
+            ):
+                for level in range(3):
+                    z = g + 0.966 + level * 2.516
+                    if level == 0 and i in (6, 8) and abs(x) < 1.718:
+                        entrance(m, x, g + 0.21, 0.916, BLUE, False)
+                    else:
+                        win(m, x, z, 1.179, 1.092, 2, 1)
         m.angles.pop()
+
+
+def keswick_corner(m, s, p):
+    # A two-storey end wall with a square stair light and sheltered dark
+    # door. The flanking loft units keep their original carport geometry.
+    g = s["ground"]
+    w = 4.493
+    low = (197, 132, 78)
+    red = (168, 87, 65)
+    prism(m, p, g - 0.597, g + 2.629, low, "brick", roof=INK)
+    prism(m, p, g + 2.629, g + 5.477, red, "brick", roof=INK)
+    zone(
+        m,
+        p,
+        (-2.299, -0.034, 2.305, 7.264),
+        g + 5.476,
+        g + 6.365,
+        g + 9.198,
+        low,
+        "brick",
+        1,
+    )
+    # Back roof continues down to the garden eave.
+    q = p.intersection(sh.box(-2.3, 3.617, 2.3, 9.11))
+    zone(
+        m,
+        q,
+        (-2.318, -1.98, 2.327, 9.151),
+        g + 5.445,
+        g + 5.443,
+        g + 9.194,
+        low,
+        "brick",
+        1,
+    )
+    frame(m, (-2.251, 9.051), (-2.25, -0.003))
+    win(m, 0.349, g + 4.554, 0.707, 0.708, 1, 1)
+    trim(m, 0, 0.052, g + 2.571, 9.044, 0.149, GOLD, 0.111, "brick")
+    trim(m, 4.273, 0.092, g + 0.087, 0.099, 5.532, INK, 0.083)
+    m.angles.pop()
+    entrance(m, -0.29, g + 0.169, 0.919, BLUE, False)
+    win(m, -1.627, g + 1.121, 0.724, 0.91, 1, 1)
+    win(m, -1.535, g + 3.839, 0.804, 1.063, 1, 1)
+    for x in (0.433, 1.499):
+        win(m, x, g + 3.744, 0.824, 1.282, 1, 1)
+    trim(m, 1.352, 0.06, g + 0.073, 1.606, 2.247, (102, 84, 69), 0.123)
+    porch = sh.box(-1.306, -1.126, 0.698, 0.034)
+    zone(
+        m,
+        porch,
+        (-1.362, -1.174, 0.741, 0.057),
+        g + 2.323,
+        g + 2.451,
+        g + 3.266,
+        WHITE,
+        "paint",
+        0,
+    )
+    for x in (-1.349, 0.737):
+        beam(m, (x, -1.154, g + 2.453), (-0.312, -1.154, g + 3.274), 0.068, WHITE, 6)
+    trim(m, 0, 0.057, g + 6.294, w, 0.136, WHITE, 0.189)
+    trim(m, -2.077, 0.129, g - 0.023, 0.072, 6.368, DARK, 0.063)
+    rear(m, w, 9.052, s)
 
 
 def build(m, key):
@@ -302,7 +496,9 @@ def build(m, key):
     p = sh.Polygon((outlines()[key] - cen) @ ax)
     x, _y, r, t = p.bounds
     frame(m, s["a"], s["b"])
-    if s["number"] in ("C1", "W13"):
+    if s["number"] == "K1":
+        keswick_corner(m, s, p)
+    elif s["number"] in ("C1", "W13"):
         special(m, s, p)
     else:
         zone(

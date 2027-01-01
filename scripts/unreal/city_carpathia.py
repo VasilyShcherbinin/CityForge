@@ -383,6 +383,11 @@ def block(m, key, q, s):
 
 
 def build(m, key):
+    if key == "way/241092573":
+        from city_maryfield import build as paired_house
+
+        paired_house(m, key, STUDY[key])
+        return
     spec = STUDY[key]["design"]
     ring = outlines()[key]
     (block if spec["style"] == "block" else house)(m, key, ring, spec)

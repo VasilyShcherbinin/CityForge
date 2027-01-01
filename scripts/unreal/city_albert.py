@@ -498,7 +498,160 @@ class Albert(Queens):
             self.pub()
 
 
+def paget_estate(m, key):
+    """Late oblique views resolve the stepped roofline west of Albert Road."""
+    from city_central import (
+        board,
+        cap,
+        door,
+        frame,
+        rain,
+        rod,
+        shrub,
+        shutter,
+        span,
+        trim,
+        win,
+    )
+    from city_swift import locality
+
+    item = REGISTER[key]["design"]
+    _, mid, ax = locality(item)
+    q = (np.array(rows()[key]["outline"][0]) - mid) @ ax
+    p = sh.Polygon(q)
+    n = item["number"]
+    g = item["ground"]
+    frame(m, item["a"], item["b"])
+    yellow = (197, 147, 53)
+    shade = (172, 129, 48)
+    metal = (175, 177, 172)
+    blue = (40, 67, 91)
+    rib = (121, 144, 148)
+    brick = (130, 72, 52)
+    ash = (118, 113, 107)
+    navy = (36, 47, 54)
+
+    def doors(x, w):
+        # Alternating faces of the tall folding leaves. Slight angular change
+        # breaks the reflection without requiring a painted shutter texture.
+        trim(m, x, 0.066, g - 0.384, w + 0.16, 3.817, navy, 0.122)
+        edges = np.linspace(x - w * 0.5, x + w * 0.5, 2 * int(w / 0.397) + 1)
+        for i, (a, b) in enumerate(pairwise(edges)):
+            u, v = (0.097, 0.178) if i % 2 else (0.178, 0.097)
+            m.poly(
+                [
+                    (a, -u, g - 0.291),
+                    (b, -v, g - 0.291),
+                    (b, -v, g + 3.26),
+                    (a, -u, g + 3.26),
+                ],
+                rib if i % 2 else blue,
+                "paint",
+            )
+        trim(m, x, 0.198, g + 3.254, w + 0.214, 0.185, navy, 0.209)
+        for t in (-1, 1):
+            trim(m, x + t * w * 0.499, 0.22, g - 0.312, 0.108, 3.804, metal, 0.226)
+
+    if n == "C2950":
+        level = span(m, p, g, 0.339, 7.838, 0.204, brick, metal)
+        for x in np.arange(-7.584, 7.691, 0.527):
+            cap(m, level, x, 0.074, x, 15.537, (152, 155, 151), 0.052)
+        shutter(m, -0.973, g, 3.291, 3.189, ash, navy)
+        door(m, 5.771, g, navy)
+        win(m, -5.298, g + 1.527, 1.977, 1.078, 3, 1, metal, 0.153, navy)
+        for x in [-7.543, 7.533]:
+            rain(m, x, g, 6.222, ash)
+        for x in [-7.24, -6.671, -6.128]:
+            shrub(m, x, 0.558, g - 0.217, 0.581, 0.771)
+    else:
+        end = n == "C2910"
+        ridge = -1.197 if end else 3.409
+        level = span(
+            m,
+            p,
+            g,
+            ridge,
+            10.626 if end else 10.719,
+            0.106 if end else 0.115,
+            brick,
+            (197, 194, 179),
+        )
+        cap(m, level, ridge, 0.105 if end else 0.101, ridge, 15.932, metal, 0.188)
+
+        def skin(a, b, d):
+            e, f = level(a, d), level(b, d)
+            x = 0.5 * (a + b)
+            trim(m, x, 0.093 - d, 5.942, b - a, min(e, f) - 5.927, yellow, 0.184)
+            m.poly(
+                [
+                    (a, d - 0.104, 5.933),
+                    (b, d - 0.104, 5.933),
+                    (b, d - 0.104, f),
+                    (a, d - 0.104, e),
+                ],
+                yellow,
+                "paint",
+            )
+            for u in np.arange(a + 0.189, b, 0.364):
+                trim(m, u, 0.138 - d, 6.016, 0.023, level(u, d) - 6.104, shade, 0.062)
+            rod(m, (a, d - 0.16, e), (b, d - 0.16, f), 0.079, metal, 6)
+            trim(m, x, 0.208 - d, 5.922, b - a, 0.148, shade, 0.248)
+
+        if end:
+            skin(-6.174, ridge, 0)
+            skin(ridge, 6.174, 0)
+            doors(-1.105, 5.718)
+            door(m, 4.597, g, navy)
+            win(m, -0.846, 7.146, 4.605, 0.724, 5, 1, navy, 0.232, navy)
+            board(m, -0.718, 8.356, 6.624, 1.231, blue, 0.237)
+            trim(m, -0.694, 0.253, 8.826, 4.62, 0.161, metal, 0.056)
+            for u in (-5.96, 6.017):
+                rain(m, u, g, 9.829, ash)
+            for x in (-2.599, -1.428):
+                rod(m, (x, 13.381, 10.154), (x, 13.381, 11.369), 0.197, metal, 8)
+                rod(m, (x, 13.381, 11.369), (x, 13.867, 11.369), 0.197, metal, 8)
+            w = frame(m, q[0], q[1])
+            trim(m, 0, 0.15, 5.947, w, 3.88, yellow, 0.185)
+            for x in (-4.941, 0.064, 4.988):
+                win(m, x, 7.243, 3.837, 0.791, 4, 1, navy, 0.23, navy)
+            door(m, -5.316, g, ash)
+            m.angles.pop()
+        else:
+            skin(-5.59, ridge, 0)
+            skin(ridge, 5.586, 0)
+            skin(5.611, 12.494, 2.425)
+            door(m, -3.834, g, ash)
+            shutter(m, 1.609, g, 5.731, 3.139, ash, navy)
+            win(m, -2.551, 7.424, 2.317, 0.776, 3, 1, navy, 0.218, navy)
+            win(m, 1.957, 7.317, 3.989, 0.801, 4, 1, navy, 0.21, navy)
+            frame(m, q[1], q[2])
+            trim(m, 0, 0.147, 5.938, 2.417, 4.476, yellow, 0.18)
+            m.angles.pop()
+            frame(m, q[2], q[3])
+            doors(-0.063, 6.044)
+            win(m, -0.042, 7.376, 5.089, 0.774, 5, 1, navy, 0.219, navy)
+            rain(m, 3.247, g, 9.547, ash)
+            m.angles.pop()
+            for x in (-5.399, 5.431):
+                rain(m, x, g, 9.727, ash)
+    m.angles.pop()
+
+
+def blockers():
+    from city_swift import locality
+
+    output = []
+    for entry in REGISTER.values():
+        if entry["unit"] == "2950":
+            _, mid, ax = locality(entry["design"])
+            for x in (-7.24, -6.671, -6.128):
+                output.append((*(mid + ax @ np.array([x, -0.558])), 0.58))
+    return output
+
+
 def build(m, key):
+    if "design" in REGISTER[key]:
+        return paget_estate(m, key)
     building = Albert(rows()[key], REGISTER[key])
     building.frontage()
     for role, parts in building.parts.items():

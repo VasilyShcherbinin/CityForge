@@ -41,7 +41,23 @@ WINKLE = {"way/183691401": (494, 534), "way/183691394": (3313, 3188)}
 MAYFLOWER_PORTAL = "way/184121097"
 VICTORIA_YARD = "way/690061544"
 PORTMERE = "way/690061550"
+# Surface replacements for the shared service yards and overhanging blocks.
+# Counts pin the surveyed parent and selected cells, excluding all traffic.
+YARD_CHANGES = {
+    "way/761323893": ("hazel", 0, 85),
+    "way/761698729": ("itchenworks", 181, 115),
+    "way/146620419": ("britonflats", 282, 0),
+    "way/53541759": ("britonwest", 0, 450),
+    "way/183497588": ("britonflats", 141, 0),
+    "way/146620423": ("britonflats", 0, 78),
+    "way/445594426": ("crosshouse", 33, 30),
+    "way/345727074": ("oxfordmews", 166, 382),
+    "way/761698720": ("willments", 891, 0),
+    "way/31119357": ("terminus", 772, 0),
+    "way/211762754": ("endle", 126, 0),
+}
 SITES = {
+    **{k: "city_" + g for k, (g, _, _) in YARD_CHANGES.items()},
     MAYFLOWER_PORTAL: "city_buglemews",
     VICTORIA_YARD: "city_northamworks",
     PORTMERE: "city_northamworks",
@@ -239,6 +255,33 @@ def footprint_changes(grid, geometry):
             grid[extension] = drive.SOLID
         else:
             retire(rings[key].intersection(area), count)
+    for key in sorted(YARD_CHANGES.keys() & rings.keys()):
+        group, opened, added = YARD_CHANGES[key]
+        file = Path("studies/city-pass") / (group + ".json")
+        spec = json.loads(file.read_bytes())[key]
+        previous = rings[key]
+        if "portal_ring" in spec:
+            revised = previous.difference(sh.Polygon(spec["portal_ring"]))
+        elif "solid_ring" in spec:
+            revised = sh.Polygon(spec["solid_ring"])
+        elif "solid_rings" in spec:
+            revised = sh.union_all([sh.Polygon(r) for r in spec["solid_rings"]])
+        else:
+            revised = previous
+        extras = [sh.Polygon(r) for r in spec.get("additional_solid_rings", [])]
+        extras.extend(
+            sh.Point(x, y).buffer(r) for x, y, r in spec.get("post_xy_radius_m", [])
+        )
+        revised = sh.union_all([revised, *extras])
+        retire(previous.difference(revised), opened)
+        extension = mask(revised.difference(previous), added)
+        # The Friary House ramp overlaps a previously solid strip.
+        # Reject any other overlap instead of silently double-counting.
+        if (grid[extension] == drive.SOLID).sum() != (
+            31 if key == "way/53541759" else 0
+        ):
+            raise ValueError("Unexpected existing solid at yard extension")
+        grid[extension] = drive.SOLID
     if ITCHEN_WORKS in rings:
         # The high bay and cased silos lie outside the old factory outline.
         file = Path("studies/city-pass/itchenworks.json")

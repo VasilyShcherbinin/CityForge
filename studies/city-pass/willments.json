@@ -1,0 +1,757 @@
+{
+ "way/265076852": {
+  "record": 3460,
+  "title": "Spitfire Quay, high industrial bay by the rail bend",
+  "axes": [
+   630.985,
+   1037.795,
+   1.139847
+  ],
+  "floor": 3.1,
+  "front": 2,
+  "eye": [
+   670.179,
+   1029.681,
+   7.2
+  ],
+  "target": [
+   645.031,
+   1032.438,
+   14.8
+  ],
+  "fov": 82,
+  "face": "Quay estate, service side",
+  "era": "May 2024 EA P_13093, World Imagery and undated marketing where available.",
+  "profile": [
+   1,
+   3.161,
+   25.327,
+   0.052
+  ],
+  "scope": "plan",
+  "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+  "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175739/260132",
+  "photo_sha256": "778547de791a41f707d8b62a198c4ccc164eea05f304eb36fe7755eaf4e449f4",
+  "credit": "Esri World Imagery and contributors",
+  "secondary": "https://www.openstreetmap.org/way/265076852",
+  "additional": [],
+  "observed": "Broad dark roof. The ridge axis follows the rail bend, peaking 25.3 m ODN. South-west corner abuts the main works.",
+  "change": "Rebuild the shallow asymmetric gable above a deep silver loading wall.",
+  "unknown": "Adjacent extensions, doors and colour breaks need dated photographs.",
+  "rights": "Reference only. No third-party imagery redistributed."
+ },
+ "way/761698720": {
+  "record": 3529,
+  "title": "Northern pallet yard, Spitfire Quay",
+  "axes": [
+   625.25,
+   1101.42,
+   0.858816
+  ],
+  "floor": 3.13,
+  "front": 1,
+  "eye": [
+   641.252,
+   1086.29,
+   16
+  ],
+  "target": [
+   625.25,
+   1101.42,
+   3.89
+  ],
+  "fov": 68,
+  "face": "Quay estate, service side",
+  "era": "May 2024 EA P_13093, World Imagery and undated marketing where available.",
+  "profile": null,
+  "scope": "plan",
+  "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+  "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175739/260132",
+  "photo_sha256": "778547de791a41f707d8b62a198c4ccc164eea05f304eb36fe7755eaf4e449f4",
+  "credit": "Esri World Imagery and contributors",
+  "secondary": "https://www.openstreetmap.org/way/761698720",
+  "additional": [],
+  "observed": "2024 laser returns alternate between 3 m yard and short runs at 6 to 7 m. The aerial shows separated stacks instead of a continuous roof.",
+  "change": "Separate three cargo rows and leave gaps where the old shed crossed pavement.",
+  "unknown": "Storage is movable. Original building record retained as unresolved pending dated removal evidence.",
+  "rights": "Reference only. No third-party imagery redistributed.",
+  "solid_rings": [
+   [
+    [
+     628.081271,
+     1095.595216
+    ],
+    [
+     619.231128,
+     1103.232694
+    ],
+    [
+     616.204883,
+     1099.725948
+    ],
+    [
+     625.055026,
+     1092.08847
+    ],
+    [
+     628.081271,
+     1095.595216
+    ]
+   ],
+   [
+    [
+     629.323629,
+     1102.528958
+    ],
+    [
+     623.064935,
+     1107.930073
+    ],
+    [
+     621.351893,
+     1105.945036
+    ],
+    [
+     627.610586,
+     1100.543922
+    ],
+    [
+     629.323629,
+     1102.528958
+    ]
+   ],
+   [
+    [
+     636.116672,
+     1104.838352
+    ],
+    [
+     627.70033,
+     1112.101469
+    ],
+    [
+     626.651729,
+     1110.886373
+    ],
+    [
+     635.068071,
+     1103.623256
+    ],
+    [
+     636.116672,
+     1104.838352
+    ]
+   ]
+  ]
+ },
+ "way/265076848": {
+  "record": 3647,
+  "title": "Tall warehouse north of Spitfire Quay",
+  "axes": [
+   690.989,
+   1155.695,
+   -0.856904
+  ],
+  "floor": 3.12,
+  "front": 0,
+  "eye": [
+   723.174,
+   1120.07,
+   8
+  ],
+  "target": [
+   706.049,
+   1138.311,
+   12.2
+  ],
+  "fov": 79,
+  "face": "Quay estate, service side",
+  "era": "May 2024 EA P_13093, World Imagery and undated marketing where available.",
+  "profile": [
+   1,
+   -0.071,
+   21.883,
+   0.31
+  ],
+  "scope": "plan",
+  "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+  "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175738/260132",
+  "photo_sha256": "a220d559992e8088835a588a090d1b59d571b4642a87d0667f608eef5874af29",
+  "credit": "Esri World Imagery and contributors",
+  "secondary": "https://www.openstreetmap.org/way/265076848",
+  "additional": [],
+  "observed": "Long grey shed with steep 21.9 m ridge and a low side bay on the south apron.",
+  "change": "Set the high twin door end on the service court and model the dominant pitched roof.",
+  "unknown": "Exact southern loading shelter, roof skew and occupied entrances need closer survey.",
+  "rights": "Reference only. No third-party imagery redistributed."
+ },
+ "way/761698719": {
+  "record": 3710,
+  "title": "Narrow rail-side range opposite the silver office",
+  "axes": [
+   755.987,
+   1180.682,
+   0.905119
+  ],
+  "floor": 2.77,
+  "front": 3,
+  "eye": [
+   743.489,
+   1180.514,
+   5.351
+  ],
+  "target": [
+   753.628,
+   1182.535,
+   6.4
+  ],
+  "fov": 99,
+  "face": "Quay estate, service side",
+  "era": "May 2024 EA P_13093, World Imagery and undated marketing where available.",
+  "profile": [
+   1,
+   0.167,
+   10.159,
+   0.629
+  ],
+  "scope": "plan",
+  "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+  "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175737/260134",
+  "photo_sha256": "13c87aa9908a559968d19a58360081d1047e08d75c8aedcd7319dd01425fce5a",
+  "credit": "Esri World Imagery and contributors",
+  "secondary": "https://www.openstreetmap.org/way/761698719",
+  "additional": [],
+  "observed": "Narrow strip 25 by 6 m. Steeper pitch than its neighbour and two groups of roof lights.",
+  "change": "Return the narrow gable at the angle of the rail spur and lower the door heads.",
+  "unknown": "Walling and extent of offices inferred.",
+  "rights": "Reference only. No third-party imagery redistributed."
+ },
+ "way/265076851": {
+  "record": 3719,
+  "title": "Willments, probable Alpha Building",
+  "axes": [
+   736.06,
+   1186.48,
+   0.784074
+  ],
+  "floor": 3.52,
+  "front": 2,
+  "eye": [
+   739.919,
+   1157.121,
+   5.745
+  ],
+  "target": [
+   736.973,
+   1177.068,
+   6.792
+  ],
+  "fov": 94,
+  "face": "Railway entrance court",
+  "era": "May 2024 EA P_13093, World Imagery and undated marketing where available.",
+  "profile": null,
+  "scope": "direct",
+  "url": "https://www.rightmove.co.uk/properties/759323043773648",
+  "image_url": "https://media.rightmove.co.uk/property-photo/31df06937/759323043773648/31df06937fd6c36ef4e693e5793cd3fb.jpeg",
+  "photo_sha256": "9d709fad316033a674e78fa7ecf2706236c9303a2e4f6642d2186c143bf5ef77",
+  "credit": "Mava Real Estate via Rightmove",
+  "secondary": "https://media.rightmove.co.uk/property-brochure/64188bbc8/759323043773648/64188bbc823186c15fa9c93f748ed46e.pdf",
+  "additional": [
+   {
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+    "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175737/260134",
+    "photo_sha256": "13c87aa9908a559968d19a58360081d1047e08d75c8aedcd7319dd01425fce5a",
+    "credit": "Esri World Imagery and contributors"
+   },
+   {
+    "url": "https://www.rightmove.co.uk/properties/759323043773648",
+    "image_url": "https://media.rightmove.co.uk/property-photo/ca346a06e/759323043773648/ca346a06e9489a2692bdaae674381962.jpeg",
+    "photo_sha256": "de286d2088691e7b1471db5bf69d23f23ea923e868d0aff29ce5bbf97758ec60",
+    "credit": "Mava Real Estate via Rightmove"
+   },
+   {
+    "url": "https://media.rightmove.co.uk/property-brochure/64188bbc8/759323043773648/64188bbc823186c15fa9c93f748ed46e.pdf",
+    "image_url": "https://media.rightmove.co.uk/property-brochure/64188bbc8/759323043773648/64188bbc823186c15fa9c93f748ed46e.pdf",
+    "photo_sha256": "f701ae00fc299d8d628f3329bba62be3bbcec6f79d9fab69d66fb90f9ffc1d95",
+    "credit": "Mava letting particulars, pages 1 and 2"
+   }
+  ],
+  "observed": "The shorter silver shed, narrow building opposite its forecourt, dark high shed to the west and masts to the east agree with the two listing views. Paired shutters, small blue doors and a long office light at the free end. Pins for Alpha and Beta coincide and were not used to distinguish them.",
+  "change": "Add two shutters and blue personnel doors, horizontal folded sheets, raised roof edge, dark rear loader and separate bands of high level windows.",
+  "unknown": "Attribution by shape and surrounds. The brochure quotes 754 square metres on the ground floor, slightly larger than this mapped rectangle. Office split and rear shutter position estimated.",
+  "rights": "Reference only. No third-party imagery redistributed."
+ },
+ "way/265076849": {
+  "record": 3847,
+  "title": "Oblique workshop west of Beta",
+  "axes": [
+   781.701,
+   1237.062,
+   1.208657
+  ],
+  "floor": 3.12,
+  "front": 2,
+  "eye": [
+   801.821,
+   1233.717,
+   5.217
+  ],
+  "target": [
+   788.373,
+   1235.604,
+   6.691
+  ],
+  "fov": 82,
+  "face": "Quay estate, service side",
+  "era": "May 2024 EA P_13093, World Imagery and undated marketing where available.",
+  "profile": [
+   1,
+   -0.29,
+   11.294,
+   0.43
+  ],
+  "scope": "plan",
+  "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+  "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175735/260135",
+  "photo_sha256": "cf20aaeb582e74d26821cd148ef071bce84d7dab84881b243d14372ca11af903",
+  "credit": "Esri World Imagery and contributors",
+  "secondary": "https://www.openstreetmap.org/way/265076849",
+  "additional": [],
+  "observed": "The smaller grey-green shed is oblique to both the rail line and the silver block. Broken light strips cross the roof.",
+  "change": "Restore the 11.3 m crown and single loading bay on the forecourt.",
+  "unknown": "Occupier and window pattern need a direct view.",
+  "rights": "Reference only. No third-party imagery redistributed."
+ },
+ "way/761698718": {
+  "record": 3863,
+  "title": "Dog-leg roof in the Willments repair yard",
+  "axes": [
+   755.26,
+   1244.351,
+   1.171432
+  ],
+  "floor": 2.88,
+  "front": 3,
+  "eye": [
+   775.098,
+   1242.491,
+   9.216
+  ],
+  "target": [
+   760.255,
+   1243.328,
+   5.318
+  ],
+  "fov": 95,
+  "face": "Quay estate, service side",
+  "era": "May 2024 EA P_13093, World Imagery and undated marketing where available.",
+  "profile": [
+   1,
+   3.74,
+   8.12,
+   0.444
+  ],
+  "scope": "plan",
+  "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+  "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175735/260134",
+  "photo_sha256": "51ded0f9688179d713a483ae22f222e8de6d26f9510c624c365b3a819f510396",
+  "credit": "Esri World Imagery and contributors",
+  "secondary": "https://www.openstreetmap.org/way/761698718",
+  "additional": [],
+  "observed": "Short low rear return and longer light roof turn along the scrap yard.",
+  "change": "Separate the 7.64 and 8.12 m ridges and bring the taller half back from the court.",
+  "unknown": "Storage and entrance sequence unverified.",
+  "rights": "Reference only. No third-party imagery redistributed."
+ },
+ "way/761698717": {
+  "record": 3866,
+  "title": "Willments boat yard, west short gable",
+  "axes": [
+   708.255,
+   1246.375,
+   -0.802148
+  ],
+  "floor": 2.83,
+  "front": 3,
+  "eye": [
+   693.104,
+   1265.11,
+   5.215
+  ],
+  "target": [
+   701.55,
+   1253.308,
+   7.445
+  ],
+  "fov": 77,
+  "face": "Quay estate, service side",
+  "era": "May 2024 EA P_13093, World Imagery and undated marketing where available.",
+  "profile": [
+   1,
+   -0.226,
+   12.715,
+   0.58
+  ],
+  "scope": "plan",
+  "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+  "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175736/260133",
+  "photo_sha256": "c357836513c66138ecf6a96459caba817c8459af4249b98715ce62e693937b67",
+  "credit": "Esri World Imagery and contributors",
+  "secondary": "https://www.openstreetmap.org/way/761698717",
+  "additional": [],
+  "observed": "Separate west ridge with a short top vent on the roughly 19 by 13 m plan.",
+  "change": "Restore individual steep pitch, cap, framed metal shutter and side access.",
+  "unknown": "No individual frontage or door colours confirmed.",
+  "rights": "Reference only. No third-party imagery redistributed."
+ },
+ "way/761698716": {
+  "record": 3895,
+  "title": "Willments boat yard, east short gable",
+  "axes": [
+   723.497,
+   1260.998,
+   -0.854681
+  ],
+  "floor": 2.91,
+  "front": 3,
+  "eye": [
+   709.351,
+   1280.503,
+   5.215
+  ],
+  "target": [
+   717.165,
+   1268.274,
+   7.445
+  ],
+  "fov": 77,
+  "face": "Quay estate, service side",
+  "era": "May 2024 EA P_13093, World Imagery and undated marketing where available.",
+  "profile": [
+   1,
+   -0.226,
+   12.804,
+   0.58
+  ],
+  "scope": "plan",
+  "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+  "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175735/260134",
+  "photo_sha256": "51ded0f9688179d713a483ae22f222e8de6d26f9510c624c365b3a819f510396",
+  "credit": "Esri World Imagery and contributors",
+  "secondary": "https://www.openstreetmap.org/way/761698716",
+  "additional": [],
+  "observed": "Separate east ridge with a short top vent on the roughly 19 by 13 m plan.",
+  "change": "Restore individual steep pitch, cap, framed metal shutter and side access.",
+  "unknown": "No individual frontage or door colours confirmed.",
+  "rights": "Reference only. No third-party imagery redistributed."
+ },
+ "way/761698714": {
+  "record": 3940,
+  "title": "Willments, probable Beta 1 and adjoining bays",
+  "axes": [
+   811.035,
+   1281.185,
+   0.846312
+  ],
+  "floor": 3.97,
+  "front": 2,
+  "eye": [
+   813.655,
+   1240.14,
+   5.539
+  ],
+  "target": [
+   802.084,
+   1259.728,
+   7.09
+  ],
+  "fov": 79,
+  "face": "Railway entrance court",
+  "era": "May 2024 EA P_13093, World Imagery and undated marketing where available.",
+  "profile": null,
+  "scope": "direct",
+  "url": "https://www.rightmove.co.uk/properties/759321569411488",
+  "image_url": "https://media.rightmove.co.uk/property-photo/b1bdc4af8/759321569411488/b1bdc4af8de2446ddd840defcb9bf1f3.jpeg",
+  "photo_sha256": "9b048727a76e1c09a8d09f7706e25f0271d5a789d38dc802166c1a6b833fa055",
+  "credit": "Mava Real Estate via Rightmove",
+  "secondary": "https://media.rightmove.co.uk/property-brochure/82b67bd9e/759321569411488/82b67bd9e4da293326b921b817d6521a.pdf",
+  "additional": [
+   {
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+    "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175735/260136",
+    "photo_sha256": "3c8797c7db68fe1a194e7601dcf413d0d8919013049c107c4b29c29e4fc8e312",
+    "credit": "Esri World Imagery and contributors"
+   },
+   {
+    "url": "https://www.rightmove.co.uk/properties/759321569411488",
+    "image_url": "https://media.rightmove.co.uk/property-photo/b3912c4e2/759321569411488/b3912c4e2831ca180a98318e74a10053.jpeg",
+    "photo_sha256": "d806552594b88dcf22c7f47db8a9a1cb86ab882e1f80cf9ca7a3fa81905ab700",
+    "credit": "Mava Real Estate via Rightmove"
+   },
+   {
+    "url": "https://media.rightmove.co.uk/property-brochure/82b67bd9e/759321569411488/82b67bd9e4da293326b921b817d6521a.pdf",
+    "image_url": "https://media.rightmove.co.uk/property-brochure/82b67bd9e/759321569411488/82b67bd9e4da293326b921b817d6521a.pdf",
+    "photo_sha256": "03ab8f4416b4cf3afa6f71dae416c6e146991ba7281c7b74b527db8cc1cc68f7",
+    "credit": "Mava letting particulars, pages 1 and 2"
+   }
+  ],
+  "observed": "The taller silver range has a grey oblique neighbour at its west end, a narrow grass edge and clear apron. Letting photographs show a two-storey grey glazed entrance to left of two closely spaced shutters. Small dark panel field over the far bays.",
+  "change": "Model the two tall entrances, divided grey glass, folded cladding, high parapet and the panel array away from the first unit.",
+  "unknown": "Only western end attributable. Repeated doors to the east, upper rear lights and internal divisions are estimates. No reliance on the shared listing pin.",
+  "rights": "Reference only. No third-party imagery redistributed."
+ },
+ "way/761698715": {
+  "record": 3977,
+  "title": "Long gable by the Itchen, Willments",
+  "axes": [
+   792.904,
+   1312.849,
+   0.611227
+  ],
+  "floor": 2.87,
+  "front": 3,
+  "eye": [
+   775.933,
+   1338.81,
+   6
+  ],
+  "target": [
+   788.961,
+   1318.475,
+   6.421
+  ],
+  "fov": 79,
+  "face": "Quay estate, service side",
+  "era": "May 2024 EA P_13093, World Imagery and undated marketing where available.",
+  "profile": [
+   1,
+   0,
+   9.918,
+   0.595
+  ],
+  "scope": "plan",
+  "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+  "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175734/260135",
+  "photo_sha256": "b9644a607ff3cbf919279ad946d8c299996f138e5cced062705ff0febb26cd2b",
+  "credit": "Esri World Imagery and contributors",
+  "secondary": "https://www.openstreetmap.org/way/761698715",
+  "additional": [],
+  "observed": "Dark 37.7 by 13.8 m shed parallel to the river. Relatively low wall plate beside trees.",
+  "change": "Form the steep ridge and single waterside loading bay.",
+  "unknown": "Entrances, moorings and side colour provisional.",
+  "rights": "Reference only. No third-party imagery redistributed."
+ },
+ "way/761698713": {
+  "record": 4056,
+  "title": "Willments, large riverside works with three front annexes",
+  "axes": [
+   868.886,
+   1346.755,
+   0.66
+  ],
+  "floor": 3.13,
+  "front": 7,
+  "eye": [
+   886.206,
+   1303.235,
+   12
+  ],
+  "target": [
+   875.618,
+   1326.663,
+   6.718
+  ],
+  "fov": 89,
+  "face": "Quay estate, service side",
+  "era": "May 2024 EA P_13093, World Imagery and undated marketing where available.",
+  "profile": null,
+  "scope": "plan",
+  "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+  "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175734/260137",
+  "photo_sha256": "cfd54a592584ccd8eaf8c5f01742a6e4d9f60432c7dc3e813822136e9aff8959",
+  "credit": "Esri World Imagery and contributors",
+  "secondary": "https://www.proplist.com/listing/primmer-olds-southampton/hazel-rd-6",
+  "additional": [
+   {
+    "url": "https://www.proplist.com/listing/primmer-olds-southampton/hazel-rd-4",
+    "image_url": "https://dq4ibox9pjxii.cloudfront.net/eyJidWNrZXQiOiJwcm9wbGlzdC1pbWFnZXMtbGl2ZSIsImtleSI6Im1lZGlhXC9wcm9wZXJ0aWVzXC84NDU0ODNcL3Bob3Rvc1wvMjAzOWRkMWVmMTc3YWRmZTRiYmFmMWMzMWQwMGFkNmQuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyNTYwLCJoZWlnaHQiOjE0NDAsImZpdCI6Im91dHNpZGUifX19",
+    "photo_sha256": "c00be156698578efc1e1f7742152d28b380d95b3159bbeeb04a099db114ef0cf",
+    "credit": "Primmer Olds via PropList, unit type only"
+   },
+   {
+    "url": "https://www.proplist.com/listing/primmer-olds-southampton/hazel-rd-6",
+    "image_url": "https://dq4ibox9pjxii.cloudfront.net/eyJidWNrZXQiOiJwcm9wbGlzdC1pbWFnZXMtbGl2ZSIsImtleSI6Im1lZGlhXC9wcm9wZXJ0aWVzXC84NDU0ODZcL3Bob3Rvc1wvMmRjZDJiY2NjY2E0YzY2YjRjODQxODQ0MzAyOTc2ZWIuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxMTEwLCJoZWlnaHQiOjgzMywiZml0IjoiY292ZXIifX19",
+    "photo_sha256": "29e806db23ee5bff60954411255f2bce204a9cd1045232e457f8e38ac5222078",
+    "credit": "Primmer Olds via PropList, unit type only"
+   }
+  ],
+  "observed": "Three distinct low forecourt projections before a continuous shallow roof. Repeated rooflights on the bright centre strip. The V2 and V4 listings show weathered sheeting, low brick offices and vents but the exact unit order is not established.",
+  "change": "Carry the longitudinal roof over the core only. Lower the projections to separate office bands, expose the access gaps and add individual glazed openings.",
+  "unknown": "Individual bays, ground floor lettering and assignment of V units unresolved.",
+  "rights": "Reference only. No third-party imagery redistributed."
+ },
+ "way/761698712": {
+  "record": 4143,
+  "title": "Twin ridge shed east of the large riverside works",
+  "axes": [
+   931.983,
+   1390.116,
+   0.67
+  ],
+  "floor": 3.02,
+  "front": 9,
+  "eye": [
+   955.448,
+   1365.329,
+   8
+  ],
+  "target": [
+   941.919,
+   1377.575,
+   6.41
+  ],
+  "fov": 88,
+  "face": "Quay estate, service side",
+  "era": "May 2024 EA P_13093, World Imagery and undated marketing where available.",
+  "profile": [
+   0,
+   -9.182,
+   9.751,
+   0.115
+  ],
+  "scope": "plan",
+  "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+  "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175733/260137",
+  "photo_sha256": "aba1a7c83585bef3c08cce87ddd863191475fff8a20782aa3241f7182ae92443",
+  "credit": "Esri World Imagery and contributors",
+  "secondary": "https://www.openstreetmap.org/way/761698712",
+  "additional": [],
+  "observed": "Two north-south roof ridges fall toward central valley. Forecourt and quay annexes peak below the main eave.",
+  "change": "Clip both roof ridges to the original plan and lower the flanking brick offices.",
+  "unknown": "Number of lights and rear storage bays need verification.",
+  "rights": "Reference only. No third-party imagery redistributed."
+ },
+ "way/761698711": {
+  "record": 4182,
+  "title": "Asymmetric riverside store",
+  "axes": [
+   967.192,
+   1412.439,
+   0.69
+  ],
+  "floor": 3.05,
+  "front": 1,
+  "eye": [
+   986.925,
+   1388.53,
+   7
+  ],
+  "target": [
+   975.156,
+   1402.789,
+   6.122
+  ],
+  "fov": 79,
+  "face": "Quay estate, service side",
+  "era": "May 2024 EA P_13093, World Imagery and undated marketing where available.",
+  "profile": [
+   0,
+   -0.401,
+   9.772,
+   0.098
+  ],
+  "scope": "plan",
+  "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+  "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175732/260139",
+  "photo_sha256": "7dfd135daa0f033b2ecf343eceb7933b410e8c6671ded49b526f4dcb8c666b64",
+  "credit": "Esri World Imagery and contributors",
+  "secondary": "https://www.openstreetmap.org/way/761698711",
+  "additional": [],
+  "observed": "The 2024 ridge occupies a narrower area than the mapped envelope. Smaller flat roof to the east.",
+  "change": "Fit the transverse ridge, secondary volume and service doors.",
+  "unknown": "West shoulder and side rooms unresolved. Earlier mapped footprint retained.",
+  "rights": "Reference only. No third-party imagery redistributed."
+ },
+ "way/761698710": {
+  "record": 4334,
+  "title": "Willments rail bend, five-bay range",
+  "axes": [
+   1032.424,
+   1463.17,
+   0.663
+  ],
+  "floor": 3.07,
+  "front": 4,
+  "eye": [
+   1056.503,
+   1438.835,
+   7
+  ],
+  "target": [
+   1038.414,
+   1455.5,
+   6.261
+  ],
+  "fov": 91,
+  "face": "Quay estate, service side",
+  "era": "May 2024 EA P_13093, World Imagery and undated marketing where available.",
+  "profile": [
+   1,
+   -0.127,
+   9.835,
+   0.103
+  ],
+  "scope": "plan",
+  "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+  "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175731/260140",
+  "photo_sha256": "f8e121f504cb074fbdede06a6dddfe08d82cb245e44dcfbf3a84f75aa95b2f19",
+  "credit": "Esri World Imagery and contributors",
+  "secondary": "https://www.openstreetmap.org/way/761698710",
+  "additional": [],
+  "observed": "The five-bay range has a long shallow ridge at 9.835 m ODN parallel to the river, stepping to lower flat ends.",
+  "change": "Lower each return to one storey and reinstate the service apron rhythm.",
+  "unknown": "Tenant names, number of units and loading door positions await a clear yard view.",
+  "rights": "Reference only. No third-party imagery redistributed."
+ },
+ "way/761698709": {
+  "record": 4550,
+  "title": "Willments rail bend, last range",
+  "axes": [
+   1087.129,
+   1508.742,
+   0.672
+  ],
+  "floor": 2.96,
+  "front": 3,
+  "eye": [
+   1107.068,
+   1490.103,
+   7
+  ],
+  "target": [
+   1093.188,
+   1501.126,
+   6.261
+  ],
+  "fov": 91,
+  "face": "Quay estate, service side",
+  "era": "May 2024 EA P_13093, World Imagery and undated marketing where available.",
+  "profile": [
+   1,
+   -0.127,
+   9.794,
+   0.103
+  ],
+  "scope": "plan",
+  "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+  "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175730/260141",
+  "photo_sha256": "217ef4e97a8c388017753d6e62b3d814b126dd5b3c6350757224bf762493b8ec",
+  "credit": "Esri World Imagery and contributors",
+  "secondary": "https://www.openstreetmap.org/way/761698709",
+  "additional": [],
+  "observed": "The last range has a long shallow ridge at 9.794 m ODN parallel to the river, stepping to lower flat ends.",
+  "change": "Lower each return to one storey and reinstate the service apron rhythm.",
+  "unknown": "Tenant names, number of units and loading door positions await a clear yard view.",
+  "rights": "Reference only. No third-party imagery redistributed."
+ }
+}

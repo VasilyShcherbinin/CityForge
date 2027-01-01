@@ -1,0 +1,471 @@
+{
+ "way/187709514": {
+  "title": "46 Brintons Road corner of St Marks Road",
+  "scope": "plan",
+  "plot": "4319",
+  "face": "Local edge 6",
+  "url": "https://www.rightmove.co.uk/house-prices/details/c193131f-2fa9-401c-b606-574052676cc9",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/f30fc640d/72882189/f30fc640d165174f78a7e8437542abfa_max_656x437.jpg",
+  "photo_sha256": "af3f6f7d33cf3c60c66a421d3b295b4ca3defea19ce5219629537522bcffd3c9",
+  "secondary": "https://find-and-update.company-information.service.gov.uk/company/15185661",
+  "anchor": "40 brintons",
+  "author": "Listing photograph via Rightmove",
+  "era": "Archive images, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/20b448b0e/146394836/20b448b0ea0fcabaf9ba32310b03a62a_max_656x437.jpg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175731/260111",
+  "aerial_sha256": "ccd086a2314cd9d48c3029f082cf6e1e337891a7f5f0caf0e1a6114358cc7079",
+  "observed": "High corner, mid-height side ridge and long low rear flat roof. Small pale stone window heads, pale upper render and dark frames appear along the street. Historic Biedronka registration and a later taxi company registration both name 46.",
+  "change": "Model three distinct roof levels, inset glazing, understated address board and side rainwater fittings. Keep the shop unbranded pending a dated direct view.",
+  "unknown": "Old OSM business name may be stale. The rear tree crown causes high isolated returns. Check shop colour, fascia lettering and entrances.",
+  "rights": "Photographs and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   -399.936,
+   1441.209,
+   7.56
+  ],
+  "target": [
+   -384.863,
+   1446.229,
+   9.45
+  ],
+  "fov": 76,
+  "style": "dwelling",
+  "edge": 6,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "4319",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   8.726,
+   5.068,
+   0.36,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 782,
+   "z_relative_percentiles_5_50_95": [
+    3.008,
+    6.273,
+    9.232
+   ]
+  },
+  "map_record": {
+   "camera": "C4319",
+   "street": "St Marks Road",
+   "area_m2": 236.929,
+   "overlap_m2": 212.271,
+   "fraction": 0.89593,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    730155
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     730155,
+     212.271
+    ]
+   ]
+  },
+  "historic_tenant": "https://find-and-update.company-information.service.gov.uk/company/06415682/filing-history"
+ },
+ "way/187160767": {
+  "title": "U Saver, 48 Brintons Road corner of St Marks Road",
+  "scope": "plan",
+  "plot": "4342",
+  "face": "Local edge 0",
+  "url": "https://www.rightmove.co.uk/house-prices/details/c193131f-2fa9-401c-b606-574052676cc9",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/f30fc640d/72882189/f30fc640d165174f78a7e8437542abfa_max_656x437.jpg",
+  "photo_sha256": "af3f6f7d33cf3c60c66a421d3b295b4ca3defea19ce5219629537522bcffd3c9",
+  "secondary": "https://ratings.food.gov.uk/business/489776/u-saver",
+  "anchor": "40 brintons",
+  "author": "Listing photograph via Rightmove",
+  "era": "Archive images, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/2824c6449/121358855/2824c64494f862df0488dd322e2f218d_max_656x437.jpg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175731/260110",
+  "aerial_sha256": "78308483b1e78320dd3ce175c4e69d84eb925fa72e96af62a49798f461b74356",
+  "observed": "Food Standards Agency inspection confirms U Saver at 48. Narrow corner site with a high return ridge on the St Marks side. Nearby shops share light trims and rain pipes with the residential terrace.",
+  "change": "Separate the principal ridge and long return, add a restrained named fascia at the address, illuminated display divisions and street plate.",
+  "unknown": "Check shop colour, sign lettering, door side and shutter state against a direct dated view.",
+  "rights": "Photographs and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   -401.298,
+   1442.572,
+   7.48
+  ],
+  "target": [
+   -399.927,
+   1458.213,
+   9.75
+  ],
+  "fov": 72,
+  "style": "dwelling",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "4342",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   8.912,
+   3.312,
+   0.491,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 219,
+   "z_relative_percentiles_5_50_95": [
+    6.878,
+    7.811,
+    8.619
+   ]
+  },
+  "map_record": {
+   "camera": "C4342",
+   "street": "St Marks Road",
+   "area_m2": 75.391,
+   "overlap_m2": 62.662,
+   "fraction": 0.83116,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    730137
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     730137,
+     62.662
+    ]
+   ]
+  }
+ },
+ "way/187709478": {
+  "title": "Low gabled return on St Marks Road beside the gap to U Saver",
+  "scope": "plan",
+  "plot": "4398",
+  "face": "Local edge 2",
+  "url": "https://www.rightmove.co.uk/house-prices/details/026f08d0-c5d9-4619-964d-9a7dd77903da",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/d859d50ab/31506506/d859d50ab96a4252c75d0c4befc1b7e7_max_656x437.jpg",
+  "photo_sha256": "0ee5309c4dda70098a6e8c8c6131fa7ab2ae824b7c9dea2eb340530d8aa6f734",
+  "secondary": "https://www.openstreetmap.org/way/187709478",
+  "anchor": "36 northbrook",
+  "author": "Listing photograph via Rightmove",
+  "era": "Archive images, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/f30fc640d/72882189/f30fc640d165174f78a7e8437542abfa_max_656x437.jpg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175730/260111",
+  "aerial_sha256": "8ea1ad572bb1c701c2c46b3448a76f576258b21e513d87e45ed4c58012bd96fd",
+  "observed": "Exceptionally shallow transverse span with a low peak. Brick and white casings appear on nearby Northbrook Road.",
+  "change": "Correct the direction of the low gable and place slim door and casement under the measured eaves.",
+  "unknown": "The upper finish, door and window heads are not visible in the adjacent reference.",
+  "rights": "Photographs and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   -378.968,
+   1467.619,
+   7.3
+  ],
+  "target": [
+   -385.805,
+   1475.59,
+   8.36
+  ],
+  "fov": 64,
+  "style": "dwelling",
+  "edge": 2,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "4398",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   6.026,
+   0.16,
+   0.434,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 222,
+   "z_relative_percentiles_5_50_95": [
+    5.142,
+    5.525,
+    5.978
+   ]
+  },
+  "map_record": {
+   "camera": "C4398",
+   "street": "St Marks Road",
+   "area_m2": 44.286,
+   "overlap_m2": 39.944,
+   "fraction": 0.90196,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    730137
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     730137,
+     39.944
+    ]
+   ]
+  }
+ },
+ "way/187709533": {
+  "title": "Northbrook Road corner opposite the St Marks Road pair",
+  "scope": "plan",
+  "plot": "4407",
+  "face": "Local edge 5",
+  "url": "https://www.rightmove.co.uk/house-prices/details/df581de1-00ab-4821-bdca-4ad6a9b630fd",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/36230e9af/14995870/36230e9af9d913521e1c030bb3242bbd_max_296x197.jpg",
+  "photo_sha256": "5f3fd3220d1c08081dbd0b504d193f3323cb1d9956aa6396b95bec611a2cde63",
+  "secondary": "https://www.openstreetmap.org/way/187709533",
+  "anchor": "30 northbrook",
+  "author": "Listing photograph via Rightmove",
+  "era": "Archive images, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/d859d50ab/31506506/d859d50ab96a4252c75d0c4befc1b7e7_max_656x437.jpg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175730/260111",
+  "aerial_sha256": "8ea1ad572bb1c701c2c46b3448a76f576258b21e513d87e45ed4c58012bd96fd",
+  "observed": "Long body at the north corner with an asymmetric roof falling towards Brintons. Nearby houses have brick walls and white hoods over arched doors.",
+  "change": "Restore the steep front fall and long shallow rear slope, street plate, side door and detached window rhythm.",
+  "unknown": "Check the exact number of addresses, bay profile and any later render.",
+  "rights": "Photographs and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   -353.683,
+   1501.845,
+   7.16
+  ],
+  "target": [
+   -356.231,
+   1488.044,
+   8.75
+  ],
+  "fov": 77,
+  "style": "dwelling",
+  "edge": 5,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "4407",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   7.541,
+   5.249,
+   0.339,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 433,
+   "z_relative_percentiles_5_50_95": [
+    5.47,
+    6.442,
+    7.358
+   ]
+  },
+  "map_record": {
+   "camera": "C4407",
+   "street": "St Marks Road",
+   "area_m2": 136.786,
+   "overlap_m2": 117.522,
+   "fraction": 0.85917,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    730155
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     730155,
+     117.522
+    ]
+   ]
+  }
+ },
+ "way/187709496": {
+  "title": "Southeast St Marks Road frontage of the pair, southwest half",
+  "scope": "plan",
+  "plot": "4427",
+  "face": "Local edge 4",
+  "url": "https://www.rightmove.co.uk/house-prices/details/026f08d0-c5d9-4619-964d-9a7dd77903da",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/d859d50ab/31506506/d859d50ab96a4252c75d0c4befc1b7e7_max_656x437.jpg",
+  "photo_sha256": "0ee5309c4dda70098a6e8c8c6131fa7ab2ae824b7c9dea2eb340530d8aa6f734",
+  "secondary": "https://www.openstreetmap.org/way/187709496",
+  "anchor": "36 northbrook",
+  "author": "Listing photograph via Rightmove",
+  "era": "Archive images, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/36230e9af/14995870/36230e9af9d913521e1c030bb3242bbd_max_296x197.jpg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175730/260111",
+  "aerial_sha256": "8ea1ad572bb1c701c2c46b3448a76f576258b21e513d87e45ed4c58012bd96fd",
+  "observed": "The narrow main roof continues into the adjoining house above a lower western appendage. White arched inner doors beside tall sashes are visible on the adjacent street.",
+  "change": "Keep the eave aligned over the pair, use a right-side entrance and model the lower rear section separately.",
+  "unknown": "Confirm the pitch of the small rear strip and whether the white door arch returns here.",
+  "rights": "Photographs and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   -375.959,
+   1473.536,
+   7.32
+  ],
+  "target": [
+   -383.99,
+   1480.385,
+   9.0
+  ],
+  "fov": 67,
+  "style": "dwelling",
+  "edge": 4,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "4427",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   7.548,
+   4.077,
+   0.411,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 349,
+   "z_relative_percentiles_5_50_95": [
+    5.045,
+    5.872,
+    7.128
+   ]
+  },
+  "map_record": {
+   "camera": "C4427",
+   "street": "St Marks Road",
+   "area_m2": 57.987,
+   "overlap_m2": 55.19,
+   "fraction": 0.95177,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    730137
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     730137,
+     55.19
+    ]
+   ]
+  }
+ },
+ "way/187709509": {
+  "title": "Southeast St Marks Road frontage of the pair, northeast half",
+  "scope": "plan",
+  "plot": "4439",
+  "face": "Local edge 1",
+  "url": "https://www.rightmove.co.uk/house-prices/details/026f08d0-c5d9-4619-964d-9a7dd77903da",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/d859d50ab/31506506/d859d50ab96a4252c75d0c4befc1b7e7_max_656x437.jpg",
+  "photo_sha256": "0ee5309c4dda70098a6e8c8c6131fa7ab2ae824b7c9dea2eb340530d8aa6f734",
+  "secondary": "https://www.openstreetmap.org/way/187709509",
+  "anchor": "36 northbrook",
+  "author": "Listing photograph via Rightmove",
+  "era": "Archive images, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/36230e9af/14995870/36230e9af9d913521e1c030bb3242bbd_max_296x197.jpg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175730/260111",
+  "aerial_sha256": "8ea1ad572bb1c701c2c46b3448a76f576258b21e513d87e45ed4c58012bd96fd",
+  "observed": "The north end steps down sharply behind the party seam. The nearby red terrace shows white casings beside dark leaves and a low wall.",
+  "change": "Resolve the lower end of the pair and the rear service volume with the shared inner entry on the left.",
+  "unknown": "Exact end render, wall and door colours remain provisional.",
+  "rights": "Photographs and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   -372.055,
+   1478.976,
+   7.35
+  ],
+  "target": [
+   -381.08,
+   1484.44,
+   9.01
+  ],
+  "fov": 67,
+  "style": "dwelling",
+  "edge": 1,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "4439",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   7.529,
+   4.063,
+   0.413,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 261,
+   "z_relative_percentiles_5_50_95": [
+    4.734,
+    5.282,
+    7.107
+   ]
+  },
+  "map_record": {
+   "camera": "C4439",
+   "street": "St Marks Road",
+   "area_m2": 54.015,
+   "overlap_m2": 53.209,
+   "fraction": 0.98508,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    730137
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     730137,
+     53.209
+    ]
+   ]
+  }
+ }
+}

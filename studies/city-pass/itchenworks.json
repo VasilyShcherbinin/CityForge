@@ -32,16 +32,16 @@
   "scope": "direct",
   "face": "West side from the service yard",
   "eye": [
-   467.819,
-   972.611,
-   5.634
+   459.817,
+   982.935,
+   7.964
   ],
   "target": [
-   518.052,
-   954.317,
-   11.9
+   517.33,
+   957.741,
+   12.465
   ],
-  "fov": 88,
+  "fov": 81,
   "era": "EA P_13093 flight on 7 May 2024 and World Imagery. Occupancy subject to change.",
   "rights": "Photographs and imagery for local reference only. No rights to redistribution assumed.",
   "survey_tile": "SU4210",
@@ -1485,9 +1485,9 @@
   ]
  },
  "way/761698729": {
-  "title": "Spitfire Quay, east works at 632 m east",
+  "title": "Northern shed and tank, Spitfire Quay",
   "url": "https://www.southampton.gov.uk/moderngov/documents/s55873/Siva%20OMP%2013%2008%202021%20Appendix%203%20002.pdf#page=12",
-  "secondary": "https://spitfiremakers.org.uk/the-commemorative-plaques-project/",
+  "secondary": "https://www.southampton.gov.uk/moderngov/documents/s55872/Siva%20Panel%20Report%2020.00495%20loading%20doc%2019.pdf#page=4",
   "credit": "EA survey, aerial and SIVA site plan for context",
   "scope": "plan",
   "era": "EA P_13093 flight on 7 May 2024 and World Imagery. Occupancy subject to change.",
@@ -1683,25 +1683,269 @@
    ]
   },
   "eye": [
-   613.185,
-   963.66,
-   7.716
+   604.728,
+   970.291,
+   9.413
   ],
   "target": [
-   625.05,
-   960.91,
-   6.16
+   630.7,
+   961.1,
+   7.082
   ],
-  "fov": 95,
+  "fov": 77,
   "face": "Yard side",
-  "observed": "Separate pale industrial roof in the east row, 15.06 by 26.35 m. Central crest measured at 9.16 m ODN. Narrow internal roadway.",
-  "change": "Place a shallow sheet roof at 9.16 m ODN with individual warehouse loading bay, light and protective posts on the yard side.",
-  "unknown": "Street doors and colours inferred. No independent frontage match or confirmed unit number.",
+  "observed": "Council report 12 July 2022 paragraph 4.5 records a sprinkler tank. The May 2024 section shows the pitched roof stopping 9 m short of the northern limit, a 6.8 m ODN flat roof and a circular 15.97 m top. 273 last returns within 20 cm of the top plane.",
+  "change": "End the workshop at its measured eaves. Add the independent tank and lower rectangular enclosure. Remove the false shed wall behind the tank.",
+  "unknown": "No direct yard view found. Exact tank purpose, cladding and doors remain inferred. The earlier grid has open ground at the north end.",
   "station": [
    0,
    9.157,
    0.101,
    3
+  ],
+  "solid_rings": [
+   [
+    [
+     636.52,
+     944.81
+    ],
+    [
+     622.09,
+     948.14
+    ],
+    [
+     625.973772,
+     964.895327
+    ],
+    [
+     640.427142,
+     961.694672
+    ],
+    [
+     636.52,
+     944.81
+    ]
+   ],
+   [
+    [
+     630.738629,
+     966.641422
+    ],
+    [
+     632.114151,
+     972.852942
+    ],
+    [
+     624.147159,
+     974.617208
+    ],
+    [
+     622.771637,
+     968.405687
+    ],
+    [
+     630.738629,
+     966.641422
+    ]
+   ],
+   [
+    [
+     640.175731,
+     967.11729
+    ],
+    [
+     640.012027,
+     966.555153
+    ],
+    [
+     639.77635,
+     966.019193
+    ],
+    [
+     639.472732,
+     965.51858
+    ],
+    [
+     639.106369,
+     965.06188
+    ],
+    [
+     638.683529,
+     964.656907
+    ],
+    [
+     638.211446,
+     964.31059
+    ],
+    [
+     637.698199,
+     964.028855
+    ],
+    [
+     637.152569,
+     963.816523
+    ],
+    [
+     636.583892,
+     963.677226
+    ],
+    [
+     636.001898,
+     963.613348
+    ],
+    [
+     635.416546,
+     963.625983
+    ],
+    [
+     634.83785,
+     963.714912
+    ],
+    [
+     634.275713,
+     963.878616
+    ],
+    [
+     633.739753,
+     964.114294
+    ],
+    [
+     633.23914,
+     964.417911
+    ],
+    [
+     632.782439,
+     964.784275
+    ],
+    [
+     632.377466,
+     965.207115
+    ],
+    [
+     632.03115,
+     965.679198
+    ],
+    [
+     631.749415,
+     966.192445
+    ],
+    [
+     631.537083,
+     966.738075
+    ],
+    [
+     631.397786,
+     967.306752
+    ],
+    [
+     631.333908,
+     967.888746
+    ],
+    [
+     631.346542,
+     968.474098
+    ],
+    [
+     631.435472,
+     969.052794
+    ],
+    [
+     631.599176,
+     969.614931
+    ],
+    [
+     631.834853,
+     970.150891
+    ],
+    [
+     632.138471,
+     970.651504
+    ],
+    [
+     632.504834,
+     971.108204
+    ],
+    [
+     632.927675,
+     971.513177
+    ],
+    [
+     633.399757,
+     971.859494
+    ],
+    [
+     633.913004,
+     972.141229
+    ],
+    [
+     634.458635,
+     972.353561
+    ],
+    [
+     635.027312,
+     972.492858
+    ],
+    [
+     635.609305,
+     972.556736
+    ],
+    [
+     636.194658,
+     972.544102
+    ],
+    [
+     636.773353,
+     972.455172
+    ],
+    [
+     637.335491,
+     972.291468
+    ],
+    [
+     637.871451,
+     972.05579
+    ],
+    [
+     638.372064,
+     971.752173
+    ],
+    [
+     638.828764,
+     971.385809
+    ],
+    [
+     639.233737,
+     970.962969
+    ],
+    [
+     639.580054,
+     970.490887
+    ],
+    [
+     639.861789,
+     969.977639
+    ],
+    [
+     640.074121,
+     969.432009
+    ],
+    [
+     640.213418,
+     968.863332
+    ],
+    [
+     640.277295,
+     968.281338
+    ],
+    [
+     640.264661,
+     967.695986
+    ],
+    [
+     640.175731,
+     967.11729
+    ]
+   ]
   ]
  }
 }

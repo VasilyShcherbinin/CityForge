@@ -119,19 +119,23 @@ def hall(m, plan):
         glazing(m, u, 5.147, 5.706)
     # North extension tied to the measured ridge. The outer wall stays
     # just inside the inner edge of the surveyed service carriageway.
+    # prism clips gable halves in local +/-100 m. Rebase about the
+    # ridge so the wall reaches the far loading door at station 105.
+    m.angles.append((0, 0, 96.176))
     prism(
         m,
-        sh.box(-22.407, 77.817, 2.412, 113.512),
+        sh.box(-22.407, 77.817 - 96.176, 2.412, 113.512 - 96.176),
         1.592,
         24.754,
         LIGHT,
         "paint",
         1,
-        96.176,
+        0,
         0.119,
         TOP,
     )
-    m.angles.append((-math.pi / 2, -22.412, 96.176))
+    m.angles.pop()
+    m.angles.append((-math.pi / 2, -22.412, 95.661))
     for z in np.arange(4.623, 22.417, 1.061):
         m.box(0, -0.043, z, 34.49, 0.059, 0.036, WALL)
     m.box(0, -0.072, 2.021, 34.51, 0.175, 2.262, BRICK, "brick")
@@ -165,11 +169,24 @@ def hall(m, plan):
         0.101,
         OLD,
     )
+    # The front projects 2.12 m farther into the yard between stations
+    # 8.1 and 30.7. Split rails at both plan steps and bring the entry out.
+    for left, right, depth in [
+        (3.44, 8.18, 22.297),
+        (8.18, 30.698, 24.418),
+        (30.698, 51.369, 22.297),
+    ]:
+        m.angles.append((-math.pi / 2, -depth, (left + right) / 2))
+        for z in np.arange(3.44, 13.303, 0.268):
+            m.box(0, -0.082, z, right - left, 0.122, 0.052, IRON)
+        m.angles.pop()
     m.angles.append((-math.pi / 2, -22.298, 26.78))
-    for z in np.arange(3.44, 13.603, 0.268):
-        m.box(0, -0.066, z, 46.775, 0.106, 0.052, IRON)
-    for u in [-17.311, -10.211, 8.732, 15.651]:
+    for u in [-17.311, -10.211]:
         glazing(m, u, 4.045, 5.924)
+    m.angles.pop()
+    m.angles.append((-math.pi / 2, -24.418, 25.851))
+    for u in [8.932, 15.241]:
+        glazing(m, u, 4.045, 4.546)
     opening(m, 0, 0.158, 3.209, 4.656, 2.674, 4, 1, SHADE, GLASS)
     m.box(-3.348, -0.13, 3.048, 1.71, 0.237, 3.547, SHADE)
     m.ring(-3.348, -0.283, 5.12, 0.004, 0.402, (38, 63, 88), 32)
@@ -201,6 +218,30 @@ def hall(m, plan):
         beam(m, (x, 122.248, 10.469), (x, 113.559, 10.469), 0.169, SHADE)
 
 
+def tank_yard(site, q):
+    # C3374. The north end is three separate heights in the 2024 cloud.
+    # Choose the surveyed local origin, not the mean of the rounded polygon.
+    u, v = math.cos(ANGLE), math.sin(ANGLE)
+    origin = (np.array([632.2625, 959.245]) - BASE) @ np.array([(u, v), (-v, u)]).T
+    site.angles.append((0, *origin))
+    main = sh.Polygon(q - origin).intersection(sh.box(-14, -15, 14, 4.157))
+    prism(site, main, 1.57, 9.157, WALL, "paint", 0, 0, 0.101, TOP)
+    frame(site, (-7.362, 4.157), (-7.531, -13.041))
+    dock(site, -1.65, 3.204, 4.869, 4.321)
+    site.box(5.123, -0.173, 2.986, 1.138, 0.181, 2.441, SHADE)
+    site.angles.pop()
+    # Low yard building and cylinder at the north end. All z values are ODN.
+    site.box(-7.167, 10.073, 1.757, 8.16, 6.362, 5.056, WALL, "paint")
+    site.box(-7.167, 10.073, 6.754, 8.353, 6.559, 0.143, SHEET)
+    site.box(-7.538, 6.799, 3.04, 2.267, 0.204, 2.537, SHADE)
+    x, y = 1.548, 9.397
+    site.lathe(x, y, [(4.434, 1.704), (4.434, 15.943), (0.059, 15.976)], SHEET, 48)
+    site.poly([(x+.062*math.cos(t),y+.062*math.sin(t),15.976) for t in np.arange(8)*math.pi/4],SHEET)
+    for h in np.linspace(3.332, 15.879, 11):
+        site.lathe(x, y, [(4.476, h), (4.476, h + 0.081)], IRON, 48)
+    site.angles.pop()
+
+
 def build(m, key):
     data = json.loads(REPORT.read_bytes())
     row = next(q for q in data["extension"] + data["buildings"] if q["id"] == key)
@@ -209,7 +250,9 @@ def build(m, key):
     q = (np.asarray(row["outline"][0]) - BASE) @ np.stack([u, v]).T
     site = Site(*BASE, 0, ANGLE)
     spec = STUDY[key]
-    if "station" not in spec:
+    if key == "way/761698729":
+        tank_yard(site, q)
+    elif "station" not in spec:
         hall(site, sh.Polygon(q))
     else:
         z = row["ground"]

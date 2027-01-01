@@ -81,7 +81,7 @@ def surface_uv(xyz, role):
     return uv
 
 
-def export_study(modules, out, run, base, history, prefix, *, remove_details=False):
+def export_study(modules, out, run, base, history, prefix, *, remove_details=False, revise_retained=None):
     keys = set().union(*(m.KEYS for m in modules))
     scene, rows = prepare(out)
     m, replace = assemble(modules, run=run, saved=out)
@@ -125,6 +125,7 @@ def export_study(modules, out, run, base, history, prefix, *, remove_details=Fal
                 ],
                 retire=keys - done,
                 previous=previous,remove_details=remove_details,
+                revise_retained=revise_retained,
             )
         )
         files.extend(new_meshes(m, out, prefix, uv_builder=surface_uv))

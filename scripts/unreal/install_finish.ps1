@@ -3,7 +3,8 @@ param(
     [Parameter(Mandatory)][string]$Project,
     [ValidatePattern('^Survey(Finish|Realm|Tide|Photo|Fronts|Autumn|Areas|Centre|Benchmark|Portrait|Grove|Precinct|Tower|Station|OldTown|OldPort|OldWest|OldCore|OldMatch|CityPass)[A-Za-z0-9]+$')][string]$Level='SurveyFinish03',
     [switch]$CheckDrive,
-    [switch]$UpdateShortcut
+    [switch]$UpdateShortcut,
+    [switch]$LargeGeometryPool
 )
 $ErrorActionPreference='Stop'
 $repo=(Resolve-Path "$PSScriptRoot/../..").Path
@@ -53,7 +54,11 @@ if($Level -like 'SurveyPrecinct*' -or $Level -like 'SurveyTower*' -or $Level -li
                     }
                 }
                 $expected=2+@((Get-Content "$repo/runs/$study/$Level/manifest.json" -Raw | ConvertFrom-Json)).Count
-                $views=@((Get-Content "$repo/runs/$study/poses.json" -Raw | ConvertFrom-Json)).Count
+                # The shared camera list advances as soon as the next pass starts.
+                # The reopened CityPass copy belongs to the selected map.
+                $poses="$repo/runs/$study/poses.json"
+                if ($study -eq 'citypass') { $poses="$repo/runs/$study/$Level/poses.json" }
+                $views=@((Get-Content -LiteralPath $poses -Raw | ConvertFrom-Json)).Count
             }elseif($Level -ne 'SurveyStation04'){
                 $expected=16
                 $views=11
@@ -159,6 +164,17 @@ if ($CheckDrive -or $UpdateShortcut) {
     $from=$Matches[1]
     $to="/Game/CityForge/$Level/L_$Level"
     $options=$link.Arguments.Replace($from,$to)
+    # Opt in on high-memory hardware. The live editor, profiling runs and
+    # other projects keep their settings. Preserve any larger explicit pool.
+    $pool='-ini:Engine:[SystemSettings]:r.RayTracing.ResidentGeometryMemoryPoolSizeInMB='
+    if ($LargeGeometryPool) {
+        $pattern=[regex]::Escape($pool)+'([0-9]+)(?= |$)'
+        if ($options -match $pattern) {
+            if ([int]$Matches[1] -lt 3072) { $options=$options -replace $pattern,($pool+'3072') }
+        } else {
+            $options+=' '+$pool+'3072'
+        }
+    }
     $log="DriveCheck$Level.log"
     $run=Start-Process -FilePath $link.TargetPath -WorkingDirectory $link.WorkingDirectory -WindowStyle Hidden -Wait -PassThru -ArgumentList ($options+" -CFDriveCheck -AudioMixer -RenderOffscreen -Unattended -log=$log")
     $result="$target/Saved/Logs/$log"
@@ -168,9 +184,10 @@ if ($CheckDrive -or $UpdateShortcut) {
         (Select-String 'Drive test \d+ OK=1 ' $result).Count -ne 16 -or
         (Select-String -Quiet 'Failed to compile Material|: Error:|Fatal error' $result)){throw "Check $result"}
     Write-Output "Passed all 16 drive checks on $Level"
-    if (!$UpdateShortcut -or $from -eq $to){return}
+    if (!$UpdateShortcut -or $link.Arguments -eq $options){return}
     if ($shell.CreateShortcut($path).Arguments -ne $link.Arguments){throw 'Shortcut changed during test'}
     $backup="$repo/runs/$study/$Level/Original Drive Southampton.lnk"
+    if ($from -eq $to) { $backup="$repo/runs/$study/$Level/Before Geometry Pool.lnk" }
     [IO.File]::Copy($path,$backup,$false)
     $link.Arguments=$options
     $link.Save()

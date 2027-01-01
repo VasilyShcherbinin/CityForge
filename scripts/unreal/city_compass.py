@@ -213,6 +213,11 @@ def garden(m, p, q, g):
     for i in (14, 5):
         frame(m, q[i], q[i + 1])
         cornice(m, 0, 0.13, 12.613, np.linalg.norm(q[i + 1] - q[i]) + 0.126)
+        if i == 14:
+            # At right in the Hawke frontage photograph the exposed
+            # eastern return is uninterrupted brick to the eaves.
+            m.angles.pop()
+            continue
         trim(m, -1.407, 0.132, 4.113, 1.172, 2.395, PALE, 0.217)
         for z in (5.215, 8.016, 10.805):
             for x in (-3.309, 2.828):

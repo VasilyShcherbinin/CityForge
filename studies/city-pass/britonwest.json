@@ -1,0 +1,290 @@
+{
+  "way/53541759": {
+    "title": "Friary House, former BT offices on Briton Street",
+    "unit": "1687",
+    "scope": "direct",
+    "face": "Back of the Walls",
+    "secondary": "https://www.openstreetmap.org/way/53541759",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Property listings compared with EA 7 May 2024, Vantor 2 May 2025 and OS OpenMap Local 2026-10.",
+    "anchor": "tt",
+    "reference": "tt",
+    "url": "https://www.ttg.co.uk/news/tt-group-sells-former-bt-offices-in-southampton",
+    "image_url": "https://www.ttg.co.uk/uploads/ttg/images/Friary-House.png",
+    "author": "TT Group, Friary House former BT offices",
+    "photo_sha256": "4c47be404e0432416e496f0ce791568c51df6e9eda7d8e8572748883c5998986",
+    "additional": [
+      {
+        "reference": "frgeo",
+        "url": "https://www.geograph.org.uk/photo/4768832",
+        "image_url": "https://s0.geograph.org.uk/geophotos/04/76/88/4768832_21655a91.jpg",
+        "author": "Robin Stott via Geograph 4768832, CC BY-SA 2.0",
+        "photo_sha256": "88142f17a7819648baff122a8ae42c75d2a709714831dfa318c692064cab69f1"
+      },
+      {
+        "reference": "FR22",
+        "url": "https://www.rightmove.co.uk/house-prices/details/521c4c61-ea74-4ec5-9e93-1e80ca59b950",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/e3f2c3920/116541551/e3f2c39202ec173e6473e0e8105612c5_max_296x197.jpg",
+        "author": "Rightmove listing, Flat 22, 1, Briton Street, Southampton SO14 3JD",
+        "photo_sha256": "a6ace6ada05d9a9e03eac2a037672c372f51ed3c4777841cfbacbf8523cceef3"
+      },
+      {
+        "reference": "otm6",
+        "url": "https://www.onthemarket.com/details/18880603/",
+        "image_url": "https://media.onthemarket.com/properties/18880603/1658657709/image-0-1024x1024.webp",
+        "author": "Friary House rental listing otm",
+        "photo_sha256": "6529a2c267e532546b7415124b65519c11fe312e40d139df0a5c39795dd5bd0e"
+      },
+      {
+        "reference": "rm2",
+        "url": "https://www.rightmove.co.uk/properties/95093277",
+        "image_url": "https://media.rightmove.co.uk/property-photo/7e63d0bb3/95093277/7e63d0bb3d809d36d54812664d245702.jpeg",
+        "author": "Friary House rental listing rm",
+        "photo_sha256": "9d7843d74f425bc505e022ef8940d738dabef1d80d7ceac2f8d12a26fcd379f7"
+      },
+      {
+        "reference": "t130050-87878",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156177.36818136825%2C6603215.957130763&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87878/130050",
+        "author": "Vantor via Esri World Imagery",
+        "photo_sha256": "fb775400b75f5b3a6df5b22f6943b6d42b9a0e6ba96a861e142156c8fc8a7cbf",
+        "source": {
+          "OBJECTID": 2024103,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130050.39194114997,
+          87878.1703517891
+        ]
+      }
+    ],
+    "front": 0,
+    "height": 17.655,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4210_P_13093_20240507_20240507.laz"
+      ],
+      "n": 5038,
+      "classes": {
+        "1": 636,
+        "2": 6,
+        "3": 1,
+        "4": 7,
+        "5": 410,
+        "6": 3978
+      },
+      "odn_q05_q50_q95_m": [
+        18.69,
+        22.44,
+        25.74
+      ]
+    },
+    "observed": "TT Group sale photograph and Robin Stott 4768832 show dark brick ribbons and end piers, three visible glazed tiers above a raised base, an inset grey mansard, white lettering, broad steps, handrails and planting. The photograph of 1 Briton shows the west corner. The completed residential conversion is confirmed by Rengen. Upper windows in rental room rm2 look back at Coopers Court. The earlier eight-storey proposal is not a photographic reference.",
+    "change": "Correct the previous four identical dark bands. Raise the entrance under separate white lettering and rebuild the three visible tiers plus inset roof level. Add the planted ramp and steps. Respect EA flat roof, parapet and measured rooftop enclosures.",
+    "unknown": "Sign, landscaping and lower glazing are based on pre-conversion photographs. Rengen confirms the change of use but the complete current frontage and plant are unverified. See https://rengendevelopments.com/friary-house/ .",
+    "eye": [
+      -887.464,
+      286.861,
+      6.975
+    ],
+    "target": [
+      -875.409,
+      263.31,
+      13.127
+    ],
+    "fov": 80,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C1687",
+        "street": "Back of the Walls",
+        "area_m2": 1250.922,
+        "overlap_m2": 1238.782,
+        "fraction": 0.9903,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          730654
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            730654,
+            1238.782
+          ]
+        ]
+      }
+    },
+    "additional_solid_rings": [
+      [
+        [
+          -878.1747,
+          267.5005
+        ],
+        [
+          -878.5141,
+          263.7257
+        ],
+        [
+          -862.4917,
+          262.2853
+        ],
+        [
+          -862.1523,
+          266.0601
+        ],
+        [
+          -878.1747,
+          267.5005
+        ]
+      ],
+      [
+        [
+          -888.2567,
+          269.6619
+        ],
+        [
+          -888.708,
+          264.6422
+        ],
+        [
+          -878.5141,
+          263.7257
+        ],
+        [
+          -878.0628,
+          268.7455
+        ],
+        [
+          -888.2567,
+          269.6619
+        ]
+      ]
+    ]
+  },
+  "way/183691507": {
+    "title": "Briton Street and Lower Canal Walk, rounded western range",
+    "unit": "1655",
+    "scope": "direct",
+    "face": "Lower Canal Walk",
+    "secondary": "https://www.openstreetmap.org/way/183691507",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Property listings compared with EA 7 May 2024, Vantor 2 May 2025 and OS OpenMap Local 2026-10.",
+    "anchor": "frgeo",
+    "reference": "frgeo",
+    "url": "https://www.geograph.org.uk/photo/4768832",
+    "image_url": "https://s0.geograph.org.uk/geophotos/04/76/88/4768832_21655a91.jpg",
+    "author": "Robin Stott via Geograph 4768832, CC BY-SA 2.0",
+    "photo_sha256": "88142f17a7819648baff122a8ae42c75d2a709714831dfa318c692064cab69f1",
+    "additional": [
+      {
+        "reference": "tt",
+        "url": "https://www.ttg.co.uk/news/tt-group-sells-former-bt-offices-in-southampton",
+        "image_url": "https://www.ttg.co.uk/uploads/ttg/images/Friary-House.png",
+        "author": "TT Group, Friary House former BT offices",
+        "photo_sha256": "4c47be404e0432416e496f0ce791568c51df6e9eda7d8e8572748883c5998986"
+      },
+      {
+        "reference": "t130050-87878",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156116.56170244893%2C6603205.8913151175&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87878/130050",
+        "author": "Vantor via Esri World Imagery",
+        "photo_sha256": "fb775400b75f5b3a6df5b22f6943b6d42b9a0e6ba96a861e142156c8fc8a7cbf",
+        "source": {
+          "OBJECTID": 2024103,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130050.78969653294,
+          87878.23619563383
+        ]
+      }
+    ],
+    "front": 33,
+    "height": 19.825,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4210_P_13093_20240507_20240507.laz"
+      ],
+      "n": 3987,
+      "classes": {
+        "1": 487,
+        "2": 165,
+        "3": 8,
+        "4": 22,
+        "5": 107,
+        "6": 3197,
+        "7": 1
+      },
+      "odn_q05_q50_q95_m": [
+        6.46,
+        20.6,
+        23.37
+      ]
+    },
+    "observed": "The Briton Street photograph 4768832 identifies the rounded corner opposite the eastern end of Friary House. The TT sale picture reverses the view. Both show white-rendered flanks with white frame grids on a buff curved balcony bay and a glazed ground floor. Two smaller masses step down the canal side in the EA data. The eastern corner radius is in the mapped plan.",
+    "change": "Retain the measured stepped roof heights of the earlier study. Reconstruct the street corner with concentric slab and rail returns, curved glazing, tall white returns and buff central panels. Set out the stepped brick wings in the measured lower range.",
+    "unknown": "Only the western round corner is fully visible from these two viewpoints. Eastern symmetry, recessed links, top level, podium details and flat identities remain inferential.",
+    "eye": [
+      -828.333,
+      283.237,
+      6.158
+    ],
+    "target": [
+      -837.517,
+      264.754,
+      12.975
+    ],
+    "fov": 84,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C1655",
+        "street": "Lower Canal Walk",
+        "area_m2": 1064.584,
+        "overlap_m2": 995.66,
+        "fraction": 0.93526,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          730685
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            730685,
+            995.66
+          ]
+        ]
+      }
+    }
+  }
+}

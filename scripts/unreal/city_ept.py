@@ -253,10 +253,10 @@ def millais(m, p, q, g):
     # The west end, facing East Park Terrace.
     for i, (a, b) in enumerate([(q[0], q[1]), (q[1], q[2])]):
         w = frame(m, a, b)
-        for z in (13.872, 17.443, 21.019, 24.499, 27.978, 29.637):
+        for z in (15.579, 19.229, 22.887, 26.472, 29.637):
             trim(m, 0, 0.073, z, w, 0.303 if z < 29 else 1.165, SILVER, 0.166)
         for x in (-5.172, 2.488, 5.323):
-            for z in (14.511, 18.122) if i else (14.511, 18.122, 21.649):
+            for z in (15.982, 19.642) if i else (19.642, 23.267):
                 win(m, x, z, 2.56, 2.866, 2, 2, GREY, 0.144, GLAZE)
         for x in (-3.486, 0.813, 6.989):
             trim(m, x, 0.299, 10.374, 0.514, 20.54, BROWN, 0.664, "brick")
@@ -264,23 +264,24 @@ def millais(m, p, q, g):
     frame(m, q[0], q[1])
     trim(m, -1.197, 0.171, 9.714, 3.846, 20.825, BROWN, 0.434, "brick")
     for x in (-5.124, 2.363, 5.387):
-        win(m, x, 10.845, 2.687, 2.952, 2, 2, DARK, 0.223, GLAZE)
-    trim(m, 4.046, 0.329, 13.35, 4.825, 0.321, DARK, 0.204)
+        win(m, x, 15.952, 2.687, 3.041, 2, 2, DARK, 0.223, GLAZE)
+    trim(m, 4.046, 0.329, 18.947, 4.825, 0.321, DARK, 0.204)
+    # West pavement rises to 14.7 m ODN, five metres above the lower court.
     for i in range(7):
         trim(
             m,
             2.982,
-            1.664 - i * 0.183,
-            8.978,
+            3.316 - i * 0.337,
+            14.158,
             8.965,
-            1.046 + 0.141 * i,
+            0.698 + 0.161 * i,
             SILVER,
             3.536 - i * 0.368,
         )
     for x in (-1.345, 1.487, 4.445, 7.212):
         for y in (3.31, 1.127):
-            rod(m, (x, -y, 9.097), (x, -y, 12.177 - 0.396 * y), 0.049, PALE)
-        rod(m, (x, -3.316, 10.856), (x, -1.106, 11.739), 0.052, PALE)
+            rod(m, (x, -y, 14.251), (x, -y, 17.291 - 0.443 * y), 0.049, PALE)
+        rod(m, (x, -3.316, 15.822), (x, -1.106, 16.802), 0.052, PALE)
     m.angles.pop()
 
 

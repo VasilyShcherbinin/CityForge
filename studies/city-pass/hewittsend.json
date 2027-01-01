@@ -1,0 +1,479 @@
+{
+ "way/692992437": {
+  "title": "Recessed return beside 7 Hewitts Road",
+  "scope": "plan",
+  "plot": "4122",
+  "face": "Local edge 13",
+  "url": "https://www.rightmove.co.uk/house-prices/details/09a1d63b-cb59-4434-ad04-9f7ed9deebd2",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/6d2146cea/151775888/6d2146cea0fce6403cade88f35254562_max_656x437.jpeg",
+  "photo_sha256": "78639516cc468b129f71d491edba17f204316ef89b37fcc35aace3b402cde651",
+  "secondary": "https://www.openstreetmap.org/way/692992437",
+  "anchor": "7 hewitts",
+  "author": "Listing photograph via Rightmove",
+  "era": "Archive images, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/5f54f518b/151775888/5f54f518b63df47fd853386d19b97e9b_max_656x437.jpeg",
+   "https://media.rightmove.co.uk/dir/property-photo/e2402054f/135974708/e2402054f786ac404ac807629875eb0b_max_656x437.jpg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175732/260074",
+  "aerial_sha256": "72a5ca38fe33ed53c436447349b03af6265c138af1547bbbefc60303f29d9999",
+  "observed": "A brick return and short row above a blue gate appear at the far left of 7. The stepped plan carries two shallow parallel roof ridges.",
+  "change": "Resolve the narrow front and deep rear strip independently. Add the visible end eaves, upper casement and a blue gate on the inner return.",
+  "unknown": "Only the junction beside 7 is visible. Confirm garage count and unit entrances.",
+  "rights": "Photographs and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   -2139.881,
+   1391.902,
+   12.67
+  ],
+  "target": [
+   -2138.352,
+   1378.802,
+   13.86
+  ],
+  "fov": 82,
+  "style": "dwelling",
+  "edge": 13,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "4122",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   7.091,
+   6.121,
+   0.384,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 539,
+   "z_relative_percentiles_5_50_95": [
+    2.874,
+    6.378,
+    6.943
+   ]
+  },
+  "map_record": {
+   "camera": "C4122",
+   "street": "Hewitts Road",
+   "area_m2": 158.186,
+   "overlap_m2": 143.973,
+   "fraction": 0.91015,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    730020
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     730020,
+     143.973
+    ]
+   ]
+  }
+ },
+ "way/692992439": {
+  "title": "White hipped house facing the garden gate of 1B Hewitts Road",
+  "scope": "direct",
+  "plot": "4125",
+  "face": "Local edge 0",
+  "url": "https://www.rightmove.co.uk/house-prices/details/05b513d5-8739-4926-86f4-d45a37ad8a5f",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/fd50e0a58/92476272/fd50e0a58d82a2b9d8b0eb454d728242_max_656x437.jpeg",
+  "photo_sha256": "ea71dd7b3d4c88a746f6d7462690b83b3f862869165986a124db518d071087fe",
+  "secondary": "https://www.openstreetmap.org/way/692992439",
+  "anchor": "1B Hewitts Road",
+  "author": "Listing photograph via Rightmove",
+  "era": "Archive images, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/e90cb421f/92476272/e90cb421faa1a60a61363e3bc1ef757e_max_656x437.jpeg",
+   "https://media.rightmove.co.uk/dir/property-photo/6d2146cea/151775888/6d2146cea0fce6403cade88f35254562_max_656x437.jpeg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175732/260074",
+  "aerial_sha256": "72a5ca38fe33ed53c436447349b03af6265c138af1547bbbefc60303f29d9999",
+  "observed": "Western return of the white house at the end of the 1B side path. Pair of white casements high at the north corner, a much smaller high light farther along, dark rainpipe, hip and low rear projection, twin pots. Horizontal black fences meet the garden gate.",
+  "change": "Make the verified pale return the main view, duplicate the paired small lights, stepped roof and rainwater gear, and fit the return hip to the last returns.",
+  "unknown": "The ground-floor return behind the fence and street-side door remain partly unseen. Confirm the postal number.",
+  "rights": "Photographs and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   -2178.712,
+   1381.035,
+   12.685
+  ],
+  "target": [
+   -2169.019,
+   1377.59,
+   14.78
+  ],
+  "fov": 71,
+  "style": "dwelling",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "4125",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   8.426,
+   0.0,
+   0.568,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 219,
+   "z_relative_percentiles_5_50_95": [
+    0.507,
+    7.001,
+    8.252
+   ]
+  },
+  "map_record": {
+   "camera": "C4125",
+   "street": "Hewitts Road",
+   "area_m2": 65.805,
+   "overlap_m2": 65.567,
+   "fraction": 0.99638,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    730016
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     730016,
+     65.567
+    ]
+   ]
+  }
+ },
+ "way/1195895682": {
+  "title": "1B Hewitts Road",
+  "scope": "direct",
+  "plot": "4140",
+  "face": "Local edge 3",
+  "url": "https://www.rightmove.co.uk/house-prices/details/05b513d5-8739-4926-86f4-d45a37ad8a5f",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/e90cb421f/92476272/e90cb421faa1a60a61363e3bc1ef757e_max_656x437.jpeg",
+  "photo_sha256": "c855c014203194cfc5e19bce34e3156bdf62b60946a4211bed209085632d5e0e",
+  "secondary": "https://www.openstreetmap.org/way/1195895682",
+  "anchor": "1B Hewitts Road",
+  "author": "Listing photograph via Rightmove",
+  "era": "Archive images, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/5129501a3/44843100/5129501a3cbb07d2c95f39547d209deb_max_656x437.jpg",
+   "https://media.rightmove.co.uk/dir/property-photo/fd50e0a58/92476272/fd50e0a58d82a2b9d8b0eb454d728242_max_656x437.jpeg",
+   "https://media.rightmove.co.uk/dir/property-photo/b97523d00/92476272/b97523d0064d35864dfe99826483efdf_max_656x437.jpeg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175732/260074",
+  "aerial_sha256": "72a5ca38fe33ed53c436447349b03af6265c138af1547bbbefc60303f29d9999",
+  "observed": "Pale left partner of red 1A at the blind end. Recessed turquoise door with small slots and white semicircular fanlight, two sashes with broad pale lintels, grey base and a low side shed beyond the gate.",
+  "change": "Cut a side path and low rear conservatory from the tall envelope. Restore the arched left door, opposite stacked casements and pale end strip.",
+  "unknown": "Recheck the side gate and timber shed limit. The street photograph shows the pole beyond the boundary.",
+  "rights": "Photographs and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   -2162.06,
+   1381.094,
+   12.34
+  ],
+  "target": [
+   -2170.978,
+   1385.263,
+   13.97
+  ],
+  "fov": 67,
+  "style": "dwelling",
+  "edge": 3,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "4140",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   7.822,
+   3.662,
+   0.481,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 164,
+   "z_relative_percentiles_5_50_95": [
+    0.127,
+    6.101,
+    7.277
+   ]
+  },
+  "map_record": {
+   "camera": "C4140",
+   "street": "Hewitts Road",
+   "area_m2": 51.859,
+   "overlap_m2": 37.982,
+   "fraction": 0.73241,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    730014
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     730014,
+     37.982
+    ]
+   ]
+  }
+ },
+ "way/1195544216": {
+  "title": "46A Millbrook Road East, detached Hewitts Road return",
+  "scope": "plan",
+  "plot": "4371",
+  "face": "Local edge 2",
+  "url": "https://www.rightmove.co.uk/house-prices/details/dbe4e38a-a6f9-4559-acb1-516e22f6a666",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/3a768db40/170251943/3a768db40c00cfd4f86076f1377a8ee2_max_656x437.jpeg",
+  "photo_sha256": "f97faec2083358ccfd37df24f07d94ce67693b87fd7dc7da61019779e0e934e6",
+  "secondary": "https://www.openstreetmap.org/way/1195544216",
+  "anchor": "2B hewitts",
+  "author": "Listing photograph via Rightmove",
+  "era": "Archive images, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/9e88886e2/7032563/9e88886e20a25a06f14ec07905db527c_max_656x437.jpg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175730/260074",
+  "aerial_sha256": "eaf635de37aa447007109458343290438f28411fcfc64d866ccdb0ace62f4dba",
+  "observed": "A short pitched body, low flat extension and end apron occupy the previously continuous parcel. The 2B garden view shows dark brick and pale casements nearby.",
+  "change": "Partition the body on actual breaks in elevation. Retain a low wall along the exposed private strip and a glazed opening on the return.",
+  "unknown": "Aerial shadow and garden fencing obscure the entrance. Confirm use and whether a short canopy has changed. Keep private plot collision.",
+  "rights": "Photographs and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   -2144.663,
+   1468.846,
+   12.62
+  ],
+  "target": [
+   -2154.904,
+   1470.084,
+   13.651
+  ],
+  "fov": 76,
+  "style": "dwelling",
+  "edge": 2,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "4371",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   6.761,
+   -2.181,
+   0.581,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 183,
+   "z_relative_percentiles_5_50_95": [
+    -0.005,
+    4.07,
+    6.54
+   ]
+  },
+  "map_record": {
+   "camera": "C4371",
+   "street": "Hewitts Road",
+   "area_m2": 58.312,
+   "overlap_m2": 30.136,
+   "fraction": 0.5168,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    730018
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     730018,
+     30.136
+    ]
+   ]
+  }
+ },
+ "way/1196122869": {
+  "title": "42 Millbrook Road East at Hewitts Road",
+  "scope": "plan",
+  "plot": "4444",
+  "face": "Local edge 0",
+  "url": "https://www.rightmove.co.uk/house-prices/details/01d77c82-08f2-4ad4-92e2-951df11088cc",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/5710f86b8/62777145/5710f86b84c99c6982b8ae3c350898ea_max_296x197.JPG",
+  "photo_sha256": "bfc5befea06b29ab7bb417b212c244217ebca2d727fa5f9ef2c737189a3252aa",
+  "secondary": "https://www.openstreetmap.org/way/1196122869",
+  "anchor": "40 millbrook",
+  "author": "Listing photograph via Rightmove",
+  "era": "Archive images, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/3a768db40/170251943/3a768db40c00cfd4f86076f1377a8ee2_max_656x437.jpeg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175730/260074",
+  "aerial_sha256": "eaf635de37aa447007109458343290438f28411fcfc64d866ccdb0ace62f4dba",
+  "observed": "The pale street corner beside 40 turns into a narrower rear wing with low inner roof. Two tall sashes and a white belt occur in the photograph of 40 looking along the pavement.",
+  "change": "Fit a hipped end over the high front section, then the lower wing and lean-to separately. Add the road name plate and corner rainwater stack.",
+  "unknown": "The photo at 40 cuts away the far corner. Confirm the upper sash count, rendered colour and entry side.",
+  "rights": "Photographs and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   -2141.713,
+   1511.133,
+   12.85
+  ],
+  "target": [
+   -2135.219,
+   1497.843,
+   14.958
+  ],
+  "fov": 74,
+  "style": "dwelling",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "4444",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   8.961,
+   4.344,
+   0.616,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 465,
+   "z_relative_percentiles_5_50_95": [
+    2.858,
+    6.671,
+    8.636
+   ]
+  },
+  "map_record": {
+   "camera": "C4444",
+   "street": "Hewitts Road",
+   "area_m2": 121.669,
+   "overlap_m2": 96.036,
+   "fraction": 0.78932,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    730021
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     730021,
+     9.98
+    ],
+    [
+     "SU_Building.shp",
+     730022,
+     86.055
+    ]
+   ]
+  }
+ },
+ "way/693100217": {
+  "title": "46 Millbrook Road East at the western approach to Hewitts",
+  "scope": "plan",
+  "plot": "4463",
+  "face": "Local edge 4",
+  "url": "https://www.rightmove.co.uk/house-prices/details/c7d063c6-b48d-425f-bc2a-4380a568809e",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/9e88886e2/7032563/9e88886e20a25a06f14ec07905db527c_max_656x437.jpg",
+  "photo_sha256": "bd7b7701c74c312211331999d1b32ca748710567867038a12c47c87ee1912144",
+  "secondary": "https://assets.publishing.service.gov.uk/media/648c4301103ca6000c03a01d/Flat_8__46_Millbrook_Road_East__Reasons.pdf",
+  "anchor": "48 millbrook",
+  "author": "Listing photograph via Rightmove",
+  "era": "Archive images, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/5710f86b8/62777145/5710f86b84c99c6982b8ae3c350898ea_max_296x197.JPG"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175730/260074",
+  "aerial_sha256": "eaf635de37aa447007109458343290438f28411fcfc64d866ccdb0ace62f4dba",
+  "observed": "The tribunal describes a masonry conversion, tiled roof, private ground access and shared garden with hardstanding. No. 48 shows a tall plain brick flank across the side gap. EA shows crossing high ridges and a lower rear ridge.",
+  "change": "Build separate front and rear roof folds, model the individual side entrance and timber trim and retain the concrete approach.",
+  "unknown": "Evidence for construction and access does not resolve the exact opening pattern or wall colour. Confirm the converted garage extent.",
+  "rights": "Photographs and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   -2141.729,
+   1515.235,
+   12.78
+  ],
+  "target": [
+   -2152.425,
+   1503.327,
+   14.8
+  ],
+  "fov": 75,
+  "style": "dwelling",
+  "edge": 4,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "4463",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   8.891,
+   4.45,
+   0.559,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 423,
+   "z_relative_percentiles_5_50_95": [
+    3.312,
+    7.617,
+    8.747
+   ]
+  },
+  "map_record": {
+   "camera": "C4463",
+   "street": "Hewitts Road",
+   "area_m2": 122.746,
+   "overlap_m2": 122.746,
+   "fraction": 1.0,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    730017
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     730017,
+     122.746
+    ]
+   ]
+  }
+ }
+}

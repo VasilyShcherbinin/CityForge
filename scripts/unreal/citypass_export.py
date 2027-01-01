@@ -30,6 +30,11 @@ if __name__ == "__main__":
         c["id"] for c in read(RUN / "poses.json") if "id" in c
     }:
         raise ValueError("Missing or stale cameras")
+    revise = None
+    if "way/1237218979" in {k for m in modules for k in m.KEYS}:
+        from horizon_apron import adjust_stone
+
+        revise = adjust_stone
     export_study(
         modules,
         OUT,
@@ -38,9 +43,10 @@ if __name__ == "__main__":
         {**HISTORY, "OldMatch": BASE.name},
         "SM_CP",
         remove_details=True,
+        revise_retained=revise,
     )
 
-    if "way/1237218979" in {k for m in modules for k in m.KEYS}:
+    if revise is not None:
         from horizon_apron import append_surfaces
 
         append_surfaces(OUT, BASE)

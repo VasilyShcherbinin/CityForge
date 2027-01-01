@@ -377,3 +377,78 @@ def test_horizon_regrades_only_the_surveyed_mound(modules):
     assert np.array_equal(xyz[:, 1:], old[:, 1:])
     with pytest.raises(ValueError, match="parent elevation"):
         correct(modified)
+
+
+def test_horizon_stone_changes_only_surviving_corners(modules):
+    import numpy as np
+    from horizon_apron import adjust_stone
+
+    xyz = np.tile(
+        np.array(
+            [[-195200.0, 76800.0, 628.0], [-195200.0, 79000.0, 361.0], [0.0, 0.0, 0.0]]
+        ),
+        (91, 1, 1),
+    )
+    original = xyz.copy()
+    removed = np.zeros(91, dtype=bool)
+    removed[8] = True
+    assert adjust_stone("CF_Outer_stone_01", xyz, removed) is xyz
+    adjusted = adjust_stone("CF_Outer_stone_00", xyz, removed)
+    assert np.array_equal(original, xyz)
+    assert np.array_equal(adjusted[removed], xyz[removed])
+    assert np.count_nonzero(adjusted != xyz) == 90
+    assert np.all(adjusted[~removed, 0, 2] == 390)
+    with pytest.raises(ValueError, match="terminal path"):
+        adjust_stone("CF_Outer_stone_00", xyz, ~removed)
+
+
+def test_yard_replacements_preserve_traffic_and_datum(modules):
+    import drive_ground as drive
+    import numpy as np
+    from oldport_ground import SITES, YARD_CHANGES, city_ground
+
+    folder = Path("unreal/CityForge/Content/CityForge/SurveyOldMatch06")
+    if not (folder / "ground.bin").is_file() or not drive.MAP.is_file():
+        pytest.skip("Requires v2 study and parent drive grid")
+    parent = (folder / "ground.bin").read_bytes()
+    jobs = {key: {"builder": SITES[key], "replaced": True} for key in YARD_CHANGES}
+    result = city_ground(parent, jobs)
+    count = int(np.prod(drive.SHAPE))
+    before = np.frombuffer(parent, "u1", count=count)
+    after = np.frombuffer(result, "u1", count=count)
+    assert result[count:] == parent[count:]
+    assert np.array_equal(before[before > drive.SOLID], after[before > drive.SOLID])
+    assert (before > after).sum() == sum(r[1] for r in YARD_CHANGES.values())
+    # Friary House has 450 extension cells of which 31 were already solid.
+    assert (before < after).sum() == sum(r[2] for r in YARD_CHANGES.values()) - 31
+    with pytest.raises(ValueError, match="parent grid"):
+        city_ground(result, jobs)
+
+
+def test_parish_keeps_both_authored_churches(modules):
+    import city_parish
+
+    assert city_parish.KEYS == {"way/185281223", "way/66084295"}
+    assert not city_parish.REPLACE
+
+
+def test_briton_house_clipping_at_fbx_precision(modules):
+    import numpy as np
+    from citypass_precision import check_faces
+
+    # Distinct metre coordinates, identical at float32 centimetre precision.
+    tri = np.array(
+        [
+            [
+                [-724.0099, 287.68024, 2.02],
+                [-724.00995, 287.68024, 2.02],
+                [-724.00995, 287.68024, 11.409],
+            ]
+        ],
+        dtype="f",
+    )
+    assert tri[0, 0, 0] != tri[0, 1, 0]
+    with pytest.raises(ValueError, match="way/146620419.*brick"):
+        check_faces(tri, "way/146620419", "brick")
+    tri[0, 1:, 0] -= 0.001
+    check_faces(tri, "way/146620419", "brick")

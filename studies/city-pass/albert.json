@@ -823,27 +823,27 @@
     "fov": 94
   },
   "way/185010588": {
-    "title": "Paget south workshop",
-    "image_url": "https://media.rightmove.co.uk/dir/property-photo/636c92a87/171214259/636c92a870f6589987301a4e6be71fdf_max_656x437.jpeg",
-    "photo_sha256": "4e662123bfcab7cc94cd645a808643e9f944ff088a3499ac724d3228e7d60c6b",
-    "url": "https://www.rightmove.co.uk/house-prices/details/25ae88ce-8d45-4753-87fe-50ccbc055291",
-    "author": "Property photographer credited on listing",
-    "secondary": "https://www.openstreetmap.org/way/185010588",
-    "anchor": "P10",
+    "title": "Paget Street Industrial Estate, southern gable",
+    "image_url": "https://cdn.novaloca.com/docs/12018_302059_ad5dca57-648a-4553-b438-5056a1b3e43c.pdf#page=8",
+    "photo_sha256": "69d779c6fbf300770dfb73ffa83553d6ce660203ef9383fd1e66e62c8667746c",
+    "url": "https://cdn.novaloca.com/docs/12018_302059_ad5dca57-648a-4553-b438-5056a1b3e43c.pdf",
+    "author": "Newmark and Realest, 20-25 Chapel Road, page 8",
+    "secondary": "https://cdn.novaloca.com/docs/12018_302059_ad5dca57-648a-4553-b438-5056a1b3e43c.pdf#page=9",
+    "anchor": "uchapi45",
     "rights": "Study only. No photo redistributed.",
     "face": "Paget Street",
-    "era": "Street or marketing photograph. Exposure date unknown.",
-    "scope": "plan",
+    "era": "Completed estate as seen from the west. EA heights and 7 May 2024 point cloud.",
+    "scope": "direct",
     "unit": "2910",
     "locator": "Paget_south_workshop",
     "door": "right",
     "type": "works",
     "finish": [
-      "red",
-      "white",
-      "dark"
+      "yellow",
+      "brick",
+      "blue"
     ],
-    "tiles": "slate",
+    "tiles": "sheet",
     "sign": null,
     "section": [
       7.637,
@@ -851,20 +851,34 @@
       0,
       17
     ],
-    "observed": "Measured plan. P10 context only. Adjacent to white boundary wall across road from terraced houses. Squared plan, higher than industrial roofs fronting Albert. No clear entrance view.",
-    "change": "Paget south workshop. Rebuild service openings and low industrial wall on the mapped plan of depth 16.04 m. Primary roof 7.64 m above the original datum.",
-    "unknown": "Rear windows, private and street details partly inferred. Require separate photo verification.",
+    "observed": "Shorter pitched southern unit, gable turned to Paget Street. Mustard sheet upper half, long dark sign over single strip light, dark brickwork at ground, blue-green concertina loading doors with pale verticals, dark pedestrian opening near south end. Two short extract stacks.",
+    "change": "Rebuild transverse shallow pitched roof, fluted yellow cladding, matching signboard footprint, strip glass, pleated door, brick panels and paired vent ends. Preserve stepped joint with C2966.",
+    "unknown": "The lettering on the blue board cannot be resolved. Foxtec confirms occupation of Units 2-3, individual unit assignment uncertain. Southern return door and shutter detail inferred.",
     "eye": [
-      -94.226,
-      675.63,
-      4.578
+      -95.2,
+      666.3,
+      6.5
     ],
     "target": [
-      -81.725,
-      672.255,
-      5.999
+      -81.2,
+      672.3,
+      6.35
     ],
-    "fov": 83
+    "fov": 72,
+    "pdf_stream": 45,
+    "design": {
+      "number": "C2910",
+      "a": [
+        -80.82,
+        678.36
+      ],
+      "b": [
+        -82.97,
+        666.2
+      ],
+      "ground": 2.57
+    },
+    "tenant_context": "https://www.foxtecservices.co.uk/"
   },
   "way/185010583": {
     "title": "2-16 Paget Street",
@@ -941,27 +955,27 @@
     "fov": 94
   },
   "way/185010585": {
-    "title": "Albert north workshop",
-    "image_url": "https://media.rightmove.co.uk/dir/property-photo/636c92a87/171214259/636c92a870f6589987301a4e6be71fdf_max_656x437.jpeg",
-    "photo_sha256": "4e662123bfcab7cc94cd645a808643e9f944ff088a3499ac724d3228e7d60c6b",
-    "url": "https://www.rightmove.co.uk/house-prices/details/25ae88ce-8d45-4753-87fe-50ccbc055291",
-    "author": "Property photographer credited on listing",
-    "secondary": "https://www.openstreetmap.org/way/185010585",
-    "anchor": "P10",
+    "title": "Albert Road North, low shed behind Paget Street",
+    "image_url": "https://cdn.novaloca.com/docs/12018_302059_ad5dca57-648a-4553-b438-5056a1b3e43c.pdf#page=8",
+    "photo_sha256": "69d779c6fbf300770dfb73ffa83553d6ce660203ef9383fd1e66e62c8667746c",
+    "url": "https://cdn.novaloca.com/docs/12018_302059_ad5dca57-648a-4553-b438-5056a1b3e43c.pdf",
+    "author": "Newmark and Realest, 20-25 Chapel Road, page 8",
+    "secondary": "https://cdn.novaloca.com/docs/12018_302059_ad5dca57-648a-4553-b438-5056a1b3e43c.pdf#page=9",
+    "anchor": "uchapi45",
     "rights": "Study only. No photo redistributed.",
     "face": "Albert Road North",
-    "era": "Street or marketing photograph. Exposure date unknown.",
+    "era": "Completed estate as seen from the west. EA heights and 7 May 2024 point cloud.",
     "scope": "plan",
     "unit": "2950",
     "locator": "Albert_north_workshop",
     "door": "left",
     "type": "works",
     "finish": [
-      "brown",
-      "white",
+      "brick",
+      "grey",
       "dark"
     ],
-    "tiles": "slate",
+    "tiles": "sheet",
     "sign": null,
     "section": [
       4.449,
@@ -969,43 +983,56 @@
       0,
       17
     ],
-    "observed": "Measured plan. P10 context only. Squarish low flat range at road edge. Survey suggests a low ridge at street wall only. Shutter and service doors provisional.",
-    "change": "Albert north workshop. Rebuild service openings and low industrial wall on the mapped plan of depth 15.75 m. Primary roof 4.45 m above the original datum.",
-    "unknown": "Rear windows, private and street details partly inferred. Require separate photo verification.",
+    "observed": "Low pale grey roof behind the first yellow step with a lengthwise crown, separate from the light-coloured roofs nearer the camera. Only a small part visible. Trees obscure the elevation along Albert Road North.",
+    "change": "Preserve separate plan and roof height. Add pale folded metal, narrow gutters, keep the existing service shutter and door, edge planting on the return.",
+    "unknown": "No clear photograph of the street wall. Service layout and materials below the eaves remain provisional.",
     "eye": [
-      -35.092,
-      682.61,
-      4.433
+      -33.14,
+      679.21,
+      8.3
     ],
     "target": [
-      -48.039,
-      682.763,
-      4.568
+      -49,
+      682.1,
+      4.81
     ],
-    "fov": 83
+    "fov": 69,
+    "pdf_stream": 45,
+    "design": {
+      "number": "C2950",
+      "a": [
+        -48.66,
+        675.02
+      ],
+      "b": [
+        -47.08,
+        690.47
+      ],
+      "ground": 2.57
+    }
   },
   "way/185010591": {
-    "title": "Paget north workshop",
-    "image_url": "https://media.rightmove.co.uk/dir/property-photo/636c92a87/171214259/636c92a870f6589987301a4e6be71fdf_max_656x437.jpeg",
-    "photo_sha256": "4e662123bfcab7cc94cd645a808643e9f944ff088a3499ac724d3228e7d60c6b",
-    "url": "https://www.rightmove.co.uk/house-prices/details/25ae88ce-8d45-4753-87fe-50ccbc055291",
-    "author": "Property photographer credited on listing",
-    "secondary": "https://www.openstreetmap.org/way/185010591",
-    "anchor": "P10",
+    "title": "Paget Street Industrial Estate, stepped middle units",
+    "image_url": "https://cdn.novaloca.com/docs/12018_302059_ad5dca57-648a-4553-b438-5056a1b3e43c.pdf#page=9",
+    "photo_sha256": "5e6b3d981780f441d4984e2122a9f3b033243d7c9af1420feeb663176d4c77c9",
+    "url": "https://cdn.novaloca.com/docs/12018_302059_ad5dca57-648a-4553-b438-5056a1b3e43c.pdf",
+    "author": "Newmark and Realest, 20-25 Chapel Road, page 9",
+    "secondary": "https://cdn.novaloca.com/docs/12018_302059_ad5dca57-648a-4553-b438-5056a1b3e43c.pdf#page=8",
+    "anchor": "uchapi52",
     "rights": "Study only. No photo redistributed.",
     "face": "Paget Street",
-    "era": "Street or marketing photograph. Exposure date unknown.",
-    "scope": "plan",
+    "era": "Completed estate as seen from the west. EA heights and 7 May 2024 point cloud.",
+    "scope": "direct",
     "unit": "2966",
     "locator": "Paget_north_workshop",
     "door": "left",
     "type": "works",
     "finish": [
-      "red",
-      "white",
-      "dark"
+      "yellow",
+      "brick",
+      "blue"
     ],
-    "tiles": "slate",
+    "tiles": "sheet",
     "sign": null,
     "section": [
       7.636,
@@ -1013,19 +1040,33 @@
       0,
       18
     ],
-    "observed": "Measured plan. P10 context only. Street wall steps inward before junction with shorter unit. EA confirms two levels of height available, no visible photo evidence of specific openings.",
-    "change": "Paget north workshop. Rebuild service openings and low industrial wall on the mapped plan of depth 16.26 m. Primary roof 7.64 m above the original datum.",
-    "unknown": "Rear windows, private and street details partly inferred. Require separate photo verification.",
+    "observed": "Two units under a shared shallow gable. Right half steps back. Yellow ribbed upper level, three distinct dark ribbon windows. Dark red brick below with door and broad dark opening on left, narrower blue-green folding doors at the step. White roof and dark gutter.",
+    "change": "Set back the southern bay at the measured corner. Preserve two separate eave lengths. Build upper panels with two unequal strip windows on projecting half, blue corrugated folding door and central downpipe.",
+    "unknown": "No readable tenant text. Foxtec address confirms two units on this street but not sign placement. Exit and frame sizes from the oblique view.",
     "eye": [
-      -94.372,
-      688.755,
-      4.537
+      -96.4,
+      684.21,
+      7.3
     ],
     "target": [
-      -81.469,
-      687.664,
-      6.029
+      -80,
+      687.3,
+      6.34
     ],
-    "fov": 83
+    "fov": 75,
+    "pdf_stream": 52,
+    "design": {
+      "number": "C2966",
+      "a": [
+        -80.07,
+        696.61
+      ],
+      "b": [
+        -82.01,
+        685.6
+      ],
+      "ground": 2.6
+    },
+    "tenant_context": "https://www.foxtecservices.co.uk/"
   }
 }
