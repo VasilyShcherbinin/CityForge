@@ -1537,7 +1537,7 @@
   ],
   "fov": 74,
   "observed": "Right member with white upper and lower headers. Tall dark board partition hides the bottom of the entry arch. EA survey spans 18 samples, median 29.60 m ODN.",
-  "change": "Build 5.22 m principal frontage with central paired arch and flush sash. Set roof peak at 30.58 m ODN.",
+  "change": "Build 5.22 m principal frontage with central paired arch and flush sash. Set roof peak at 30.58 m ODN. Leave the drive open up to the shared screen at 64. Paving pattern still unresolved.",
   "unknown": "Oblique or partial view of neighbouring property. Rear openings, planting and small trim estimated.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
@@ -1577,18 +1577,18 @@
   "scope": "direct",
   "face": "West",
   "eye": [
-   992.437,
-   757.139,
-   24.557
+   991.486,
+   750.754,
+   24.742
   ],
   "target": [
    1001.78,
    751.495,
    25.804
   ],
-  "fov": 74,
+  "fov": 85,
   "observed": "White arched black entry and dark sash glass under white headers. Herringbone hardstanding and timber screen divide the drive. EA survey spans 19 samples, median 29.22 m ODN.",
-  "change": "Build 5.18 m principal frontage with central paired arch and flush sash. Set roof peak at 31.13 m ODN.",
+  "change": "Build 5.18 m principal frontage with central paired arch and flush sash. Set roof peak at 31.13 m ODN. Move the timber boards to the shared boundary with 62. Retain the open approach.",
   "unknown": "Rear openings, planting and small trim estimated.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
@@ -3553,7 +3553,7 @@
   ],
   "fov": 74,
   "observed": "Left member under shared brown hip, grey door and pale arched surround beside thick evergreen. Short picket screen. EA survey spans 17 samples, median 29.99 m ODN.",
-  "change": "Build 5.19 m principal frontage with central paired arch and flush sash. Set roof peak at 31.05 m ODN.",
+  "change": "Build 5.19 m principal frontage with central paired arch and flush sash. Set roof peak at 30.87 m ODN. Build a continuous hip across the pair and restore the tall evergreen behind the pickets.",
   "unknown": "Rear openings, planting and small trim estimated.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
@@ -3571,8 +3571,8 @@
    "door": 1,
    "boundary": "picket",
    "split": 8.968,
-   "eave": 28.902,
-   "ridge": 31.05,
+   "eave": 28.784,
+   "ridge": 30.867,
    "rear": 28.62,
    "ground": 23.04,
    "wall": [
@@ -3593,18 +3593,18 @@
   "scope": "direct",
   "face": "East",
   "eye": [
-   973.359,
-   713.94,
-   23.227
+   973.288,
+   718.698,
+   23.678
   ],
   "target": [
    963.725,
    719.07,
    26.264
   ],
-  "fov": 74,
+  "fov": 85,
   "observed": "White right door with tall narrow stair sash, raised lintels, shallow roof and low masonry garden wall beside 91. EA survey spans 17 samples, median 29.68 m ODN.",
-  "change": "Build 5.20 m principal frontage with central paired arch and flush sash. Set roof peak at 30.68 m ODN.",
+  "change": "Build 5.20 m principal frontage with central paired arch and flush sash. Set roof peak at 30.87 m ODN. Use the same continuous hip profile as 91. Intersect each pitch with the original survey footprint.",
   "unknown": "Oblique or partial view of neighbouring property. Rear openings, planting and small trim estimated.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
@@ -3622,8 +3622,8 @@
    "door": -1,
    "boundary": "wall",
    "split": 8.968,
-   "eave": 28.666,
-   "ridge": 30.684,
+   "eave": 28.784,
+   "ridge": 30.867,
    "rear": 28.54,
    "ground": 23.12,
    "wall": [

@@ -196,7 +196,38 @@ class College(Glen):
             self.pitch,
             self.tile,
         )
-        if self.annex.area > 0.014:
+        if self.number == "25":
+            # The return is two storeys for only its first three metres.
+            # The 1 m raster falls to 22-23 m ODN at the garden end.
+            split = 14.138
+            upper = self.annex.intersection(sh.box(-4, 11.28, 4, split))
+            prism(
+                self,
+                upper,
+                -1.438,
+                5.926,
+                self.wall,
+                self.role,
+                1,
+                11.34,
+                0.178,
+                self.tile,
+            )
+            lower = self.annex.intersection(sh.box(-4, split, 4, 17.27))
+            prism(
+                self,
+                lower,
+                -1.435,
+                3.628,
+                self.wall,
+                self.role,
+                1,
+                split,
+                0.316,
+                (133, 84, 59),
+            )
+            self.box(1.135, 17.219, 2.561, 3.076, 0.152, 0.17, WHITE)
+        elif self.annex.area > 0.014:
             prism(self, self.annex, -1.439, self.back, self.wall, self.role, roof=SLATE)
         if self.axis:
             self.box(self.x, -0.066, self.eave - 0.114, self.w, 0.207, 0.139, WHITE)
@@ -334,6 +365,9 @@ class College(Glen):
             self.light(x, 0.422, 0.777, 2.697, 1.456, 3)
             b(x, -0.277, 2.412, 3.314, 0.728, 0.143, DARK)
         self.entry(dx, 0, 1.547, self.base)
+        if self.number == "5":
+            b(x, -0.431, 0.118, 2.878, 0.124, 0.559, (133, 79, 65), "paint")
+            b(dx, -0.238, 2.164, 1.564, 0.572, 0.141, WHITE, "paint")
         if self.number == "1":
             for t in np.linspace(-2.83, 0.087, 16):
                 b(
@@ -526,8 +560,8 @@ class College(Glen):
             self.light(0, 0.039, 3.574, 1.432, 1.139)
             self.entry(0, 0, 1.367, 0.146, False)
             self.angles.pop()
-            self.angles.append((math.pi, 1.15, 17.236))
-            self.light(0, 0.044, 2.514, 1.316, 1.125)
+            self.angles.append((math.pi, 1.15, 14.146))
+            self.light(0, 0.044, 3.751, 1.316, 1.125)
             self.angles.pop()
         else:
             self.flue(2.672)

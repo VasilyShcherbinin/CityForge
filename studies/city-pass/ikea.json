@@ -50,7 +50,7 @@
   ],
   "fov": 84,
   "observed": "The blue west elevation has two tiers of restaurant glazing to the left and one central yellow sign. Long vertical light near the north end. South end turns into a tall yellow corner with glass strip. Short trees and signal heads by entrance. EA shows a 28.27 m ODN main roof and plant bands near 30 m.",
-  "change": "Follow the original plan. Replace continuous shop windows with blue cladding, panel seams, asymmetric strip glazing, face lettering, entrance marker and measured roof plant. Reconstruct a 72 by 14 m fabric cover. LiDAR along the common wall shows a 12 m period from 29.5 to 30.4 m ODN and a flatter centre.",
+  "change": "Follow the original plan. Replace continuous shop windows with blue cladding, panel seams, asymmetric strip glazing, face lettering, entrance marker and measured roof plant. Reconstruct a 72 by 14 m fabric cover. LiDAR along the common wall shows a 12 m period from 29.5 to 30.4 m ODN and a flatter centre. Widen the yellow sign strokes and add shadow returns to the letters on each elevation.",
   "unknown": "Trees, signal heads and street furniture outside the parcel unchanged. Back of house lighting, roof plant layouts and service shutters simplified.",
   "aerial": {
    "coords": [
@@ -182,18 +182,18 @@
   "face": "South-west spiral at the tapered end",
   "era": "2009 Geograph street views, modern access guide and manufacturer photographs. Check against the May 2025 aerial.",
   "eye": [
-   -1440,
-   684,
-   4.93
+   -1412.4,
+   693.6,
+   5.544
   ],
   "target": [
-   -1398,
-   719,
-   13.493
+   -1391.88,
+   713.1,
+   12.963
   ],
-  "fov": 84,
+  "fov": 78,
   "observed": "Twin spiral ends are caged in narrow timber fins with horizontal rings and smaller dark plates above a mesh base. Five raised decks and an open top. Access guide shows a blue screen beside a yellow entrance under a waving fabric roof. Fabric Architecture gives the cover as 72 by 14 metres. Deck roof 21.29 m ODN.",
-  "change": "Model five slabs, two independent rising spirals, timber guards, circular steels, deck markings, perforated blue screens, glazed entrance under the tensile canopy modelled with the store.",
+  "change": "Model five slabs, two independent rising spirals, timber guards, circular steels, deck markings, perforated blue screens, glazed entrance under the tensile canopy modelled with the store. Use raised block lettering on the east parapet to match the store.",
   "unknown": "Ramp pitch and internal column grid estimated. Parking levels are visual only and cannot be driven on the single ground surface. Sign typeface, rear lighting, roof truss pitch and exact fabric sag approximate.",
   "aerial": {
    "coords": [

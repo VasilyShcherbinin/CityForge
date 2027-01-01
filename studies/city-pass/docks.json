@@ -1,0 +1,272 @@
+{
+ "way/10522950": {
+  "title": "City Cruise Terminal, Berth 101",
+  "scope": "direct",
+  "url": "https://www.geograph.org.uk/photo/3045394",
+  "secondary": "https://www.geograph.org.uk/photo/3834911",
+  "walk": "https://emmacruises.com/southampton-cruise-terminal-guide/",
+  "image_url": "https://s0.geograph.org.uk/geophotos/03/04/53/3045394_5a3e73f5.jpg",
+  "sha256": "0cdc63a60a496e880e214b5bd5d576116dbaa234cf0066d84a8af4f181dbd046",
+  "credit": "Steve Daniels / Geograph 3045394",
+  "additional": [
+   {
+    "image_url": "https://s0.geograph.org.uk/geophotos/03/83/49/3834911_7b1018e1.jpg",
+    "sha256": "04b792673b069420b6048a322cd99690304f81e247f325b25acd16449c61c476",
+    "credit": "Terry Robinson / Geograph 3834911"
+   },
+   {
+    "image_url": "https://spcdn.shortpixel.ai/spio/ret_img+q_cdnize+to_auto+s_webp:avif/emmacruises.com/wp-content/uploads/2025/07/image-4.jpg",
+    "sha256": "d034d6efc2513cfc98309c93ddced8fc66790fd7ec42e84c2634a72e83387306",
+    "credit": "Emma Cruises"
+   }
+  ],
+  "face": "Eastern gable from the water",
+  "era": "Geograph archive and passenger guide, checked against May 2024 flight and May 2025 aerial.",
+  "eye": [
+   -1558.812,
+   377.661,
+   5.712
+  ],
+  "target": [
+   -1614.561,
+   467.6,
+   10.016
+  ],
+  "fov": 77,
+  "rights": "Reference only. No photos redistributed.",
+  "aerial": {
+   "coords": [
+    260084.07352988498,
+    175750.56240297024
+   ],
+   "bng": [
+    441273.5157662676,
+    111354.6525055602
+   ],
+   "key": "way/10522950",
+   "tiles": [
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175749/260082",
+     "file": "175749-260082.jpg",
+     "sha": "7c59286ff92e328ae4e10240e6ea913c58d3d7c88c574e87d635e9a4d9ed91d8"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175749/260083",
+     "file": "175749-260083.jpg",
+     "sha": "6365bb1f21057c870be7256d795928a171e20047874b671f698a31cb74d041d0"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175749/260084",
+     "file": "175749-260084.jpg",
+     "sha": "1eb5d3cf2c5b57cc17738167236ffe56f4fd7fe09cfbc4f58c8b2b0a487f8cd3"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175749/260085",
+     "file": "175749-260085.jpg",
+     "sha": "3fb7f0a87b9668b3f8041395868ff07efb1297efefdd139a911e9657d96fb596"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175750/260082",
+     "file": "175750-260082.jpg",
+     "sha": "0e234b53fb778e954f2dfa3164ba6bf8976f77bf54469039e0228910ebd5ee35"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175750/260083",
+     "file": "175750-260083.jpg",
+     "sha": "4627e38191433d03b9175322a2b635eb1bd35783da159ac7927ba7a3567eb014"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175750/260084",
+     "file": "175750-260084.jpg",
+     "sha": "0f43dd1ea46f3d93646c7a76b5809b61e2166a858787e8884e2b2af874b05a2c"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175750/260085",
+     "file": "175750-260085.jpg",
+     "sha": "ef2cb2e6a04d0e3e6126cf695d955e6e988b1311bc0ee302ea737bfe2214bc11"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175751/260082",
+     "file": "175751-260082.jpg",
+     "sha": "b68fd88f7e7695da38654db198858437814d58e033206e1f8ca80da9b67ce1cd"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175751/260083",
+     "file": "175751-260083.jpg",
+     "sha": "244aa3d2821d2a2059cd605fd8381d9e259950ad7a4c18ae87d4c6aef17da02d"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175751/260084",
+     "file": "175751-260084.jpg",
+     "sha": "aa1cea51842c66d7242a7de0474377af970d1fa5502c5a36e128f930e3cda7a2"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175751/260085",
+     "file": "175751-260085.jpg",
+     "sha": "e85d0ad98c31a7a8b73ad27270bc37f60de56898ce64d8d7ba0b7199fdac1e31"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175752/260082",
+     "file": "175752-260082.jpg",
+     "sha": "b6a9a11b10dca28b462d149c6049f5a2782fa0c61da3282d6171455c9369fd1d"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175752/260083",
+     "file": "175752-260083.jpg",
+     "sha": "cb9dfc780d377b66498ed444f4ea3ab70abe7d110e477e6ab49b2ad802c67a23"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175752/260084",
+     "file": "175752-260084.jpg",
+     "sha": "38b2126f65b10c29d75dd403510143f6a2ef86e19627c7271dc999e9a8fb16e2"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175752/260085",
+     "file": "175752-260085.jpg",
+     "sha": "672cf0ca01a9d45fabb0f37bb61041a11d12c4d028cb6fdc4689c2898dce978f"
+    }
+   ],
+   "metadata": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-157454.65786156594%2C6603657.633257772&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false"
+  },
+  "observed": "Long pale pitched warehouse with red brick below, green rake edge, blue ABP above City Cruise Terminal lettering, dark shutters and deep eaves. Suspended access gallery along the quay wall. EA ridge near 16.1 m ODN and lower curved entrance about 11.6 m.",
+  "change": "Separate the two long pitches, low and curved returns. Add a projecting quay gallery, columns, raised terminal lettering, green trim, red brick baggage openings, kerbside canopy and translucent roof strips.",
+  "unknown": "Short end loading doors and passenger entrance proportions approximate. Heritage cranes, passenger bridges, ship and other movable equipment omitted. Quay walls and berthing surfaces outside plot unchanged."
+ },
+ "way/314606884": {
+  "title": "Ocean Cruise Terminal, Berth 46",
+  "scope": "direct",
+  "url": "https://stridetreglown.com/projects/ocean-cruise-terminal/",
+  "secondary": "https://www.geograph.org.uk/photo/3057971",
+  "image_url": "https://media.stridetreglown.com/wp-content/uploads/2016/01/16204515/ocean-terminal-southampton2.jpg",
+  "sha256": "8494831bf1c677fe0530b070f79e9a481eb63378c8188947443b457436755a93",
+  "credit": "Stride Treglown project gallery",
+  "additional": [
+   {
+    "image_url": "https://s0.geograph.org.uk/geophotos/03/05/79/3057971_758847d0.jpg",
+    "sha256": "8e3a42f0a0497428ad9fbfeb50ff132303c2e9121bf6dd4b889a5a4049c00095",
+    "credit": "Terry Robinson / Geograph 3057971"
+   },
+   {
+    "image_url": "https://media.stridetreglown.com/wp-content/uploads/2016/01/16204529/ocean-terminal-southampton1.jpg",
+    "sha256": "5b825843abe733b074bbd205bf24376c58beabafe18803ffc320eb22b14fc405",
+    "credit": "Stride Treglown project gallery"
+   },
+   {
+    "image_url": "https://s0.geograph.org.uk/geophotos/03/05/76/3057692_985019a3.jpg",
+    "sha256": "12adbf73da0390f5ed5c6c73f799008ce7f55d02a68b5d9330109cb5e8a6eb93",
+    "credit": "Terry Robinson / Geograph 3057692"
+   }
+  ],
+  "face": "South end by the road",
+  "era": "Architect gallery and 2012 Geograph, checked against May 2024 flight and May 2025 aerial.",
+  "eye": [
+   -743.232,
+   -427.964,
+   5.712
+  ],
+  "target": [
+   -703.81,
+   -382.183,
+   10.016
+  ],
+  "fov": 77,
+  "rights": "Reference only. No photos redistributed.",
+  "aerial": {
+   "coords": [
+    260104.63724970407,
+    175767.9076579996
+   ],
+   "bng": [
+    442273.1936548036,
+    110527.28072608817
+   ],
+   "key": "way/314606884",
+   "tiles": [
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175766/260103",
+     "file": "175766-260103.jpg",
+     "sha": "4e0d297003a27e0260084c2a3f2ff86644802bb44a8e9af2fc73d2dbae03c7ee"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175766/260104",
+     "file": "175766-260104.jpg",
+     "sha": "39378732e297d6e2021efed2f60ee95e9202f9be44a4f923ef682090f2e38c43"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175766/260105",
+     "file": "175766-260105.jpg",
+     "sha": "d1c908d72e2f1eafc2ca54ce25fa6ccdf5e5b8ac3ac90624f9c53ba5c5ddf9a5"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175766/260106",
+     "file": "175766-260106.jpg",
+     "sha": "0b7222558e205d72b41ff51ac551cbebfff91e141d2250ab7500f5a5c5e914c0"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175767/260103",
+     "file": "175767-260103.jpg",
+     "sha": "74118e828553d3e75e8c36ed2e867898e4f21f3c4f3581a07c2df2d822a48637"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175767/260104",
+     "file": "175767-260104.jpg",
+     "sha": "ebc3e23b7987c4e0f7680e846fcd0c7416169c6a6cf56499e79ff913c3730a72"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175767/260105",
+     "file": "175767-260105.jpg",
+     "sha": "bfd8ea328806e4ad520ab2252f528c10b9e46c97e7a5deb659ed7413577856a5"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175767/260106",
+     "file": "175767-260106.jpg",
+     "sha": "663db0a2b402cded622ac46b8af5e8a4ba0bf00accf926d5389023b0a82ab37c"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175768/260103",
+     "file": "175768-260103.jpg",
+     "sha": "b858e1ac03d223135aa8d1a6618a47936b97fbcefd2f04d9d355aa0e667ecd0f"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175768/260104",
+     "file": "175768-260104.jpg",
+     "sha": "5559efb04151c98747e28670864858501d290a7c7fafa159fd3a02ad80d45732"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175768/260105",
+     "file": "175768-260105.jpg",
+     "sha": "ad61582e4df5db3c88c5790846a9edfaf3ba9f493e1a71a788a41f07da60101e"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175768/260106",
+     "file": "175768-260106.jpg",
+     "sha": "d2fb5f4ebdfff9ba2731e3ab361542ea60bdbeef44e92750ca7410de09bea37a"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175769/260103",
+     "file": "175769-260103.jpg",
+     "sha": "4cb5b131621e340bf34e5fb7dceeb7ea4308132f25e4de708ec57bc8366405b5"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175769/260104",
+     "file": "175769-260104.jpg",
+     "sha": "beb21dfe787f3f5173b5c23a2b0f9365a605007dd9a829790427cd7d396fed8b"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175769/260105",
+     "file": "175769-260105.jpg",
+     "sha": "ebeba532eb9465f7c97263225ca3f9745defb98279629072ce0efa28aae180fb"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175769/260106",
+     "file": "175769-260106.jpg",
+     "sha": "5b3f2950dac940f1783101c8a1e054bb81fd24fd643ed0c9dcdc05d810746fd1"
+    }
+   ],
+   "metadata": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-155882.82822810527%2C6602331.81350848&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false"
+  },
+  "observed": "Asymmetrical pale barrel rolls into the west wall over horizontal slit vents, small canopied doors and a row of black bollards. Quay end has a long glazed band framed in silver. Short end shows glazed arch above dark loading door. Raised round roof vents along the crown. Survey peak near 16.53 m ODN.",
+  "change": "Use the EA profile stations to model the continuous metal roof and round the west wall down. Add narrow raised ribs, skylight drums, shuttered loading bays, multi-pane arch, canopied service doors, road bollards and a continuous quay wall.",
+  "unknown": "End mullion count, reversibility of loading bays and seaward service zones inferred. Boarding bridges, retractable barriers, ferry equipment and the adjacent independent drop-off shelter outside this record are omitted."
+ }
+}

@@ -714,6 +714,78 @@ Offscreen panning measurements in milliseconds, with local memory in MB.
 | HighStreet | 6.50 | 7.15 | 8.33 | 8.34 | 4890 |
 | Aerial | 12.39 | 12.88 | 13.30 | 13.91 | 4917 |
 
+### SurveyCityPass19
+
+The reopened map covers 3,495 properties and 3,500 paired views. The
+table covers the 100 new records. We retook 40 earlier camera pairs
+and checked 147 priority views including altered buildings with unchanged
+cameras. The previous comparison is archived locally in review18.html.
+The local driving and audit shortcuts now point to Pass 19.
+
+| Group | Reviewed | Recognisable | Still Approximate |
+| --- | ---: | ---: | ---: |
+| Argyle and Northbrook ends | 8 | 2 | 6 |
+| Craven Walk | 5 | 5 | 0 |
+| City and Ocean cruise terminals | 2 | 2 | 0 |
+| Fleming Court | 4 | 1 | 3 |
+| Grand Harbour | 1 | 0 | 1 |
+| Broad Green and yards | 14 | 3 | 11 |
+| High Street and Castle | 11 | 2 | 9 |
+| Horizon Cruise Terminal | 1 | 0 | 1 |
+| Lower Canal Walk | 5 | 4 | 1 |
+| Market Place and Town Quay | 9 | 1 | 8 |
+| Mullen Close | 8 | 1 | 7 |
+| Pear Tree Green URC | 2 | 0 | 2 |
+| Saxon Road | 7 | 1 | 6 |
+| School Place | 7 | 4 | 3 |
+| Shamrock Road | 8 | 0 | 8 |
+| Winton Court | 8 | 0 | 8 |
+
+The city now has 126 Photographically Matched, 2,324 Recognisable,
+2,528 Approximate and zero Suspect. The net gain is 47
+Recognisable, 26 in the table and 21 in earlier groups.
+Of the 2,528 unresolved IDs, 1,779 have provisional city-pass studies.
+Another 749 await a first study in this series. The total using the
+denser second roof check is 24.
+
+* Ocean C0378 and City C2464 have distinct roof profiles, entrances and
+  quayside walls. The boarding bridges, crane and quay dressing are still
+  incomplete. C2367 retains an obstructed lobby and opaque podium. The
+  grass bank at C3035 cuts across the drop-off. Neither passed. The earlier
+  survey predates Horizon and cannot validate its new roof independently.
+* C3147 now shows the parking ramps. C3307 has the heavier shop lettering.
+  C3447 retains a low verge with modelled banks and reeds. C3456 has a
+  two-level louvre bank. Craven Walk still needs better lawn coverage.
+* Restored the passage at C1533 and the set-down lanes beneath Horizon
+  while retaining structural posts. Yard and court changes are checked
+  against the fixed driving parent. The elevation grid is unchanged.
+* C1330 had an obsolete Bowling Green House treatment removed in OldPort03.
+  Skip the already removed frontage only in that history. The original
+  triangle multiset still has to match exactly. Restrict the old rollback
+  to the waterfront audit too, so that the new Monument Court model goes
+  through the same evidence checks as every other city building.
+* For a blocked view, run the sightline tool below, inspect the proposed
+  pose and update its study before recapturing both maps. The tool checks
+  plan intersections and tree proximity. It cannot establish identity.
+
+```powershell
+& .venv/Scripts/python.exe scripts/audit/city_sightlines.py SurveyCityPass19 C4239 --out runs/citypass/suggested.json
+```
+
+The scope check, comparison gallery and 140 tests passed. No prior
+Photographically Matched or Recognisable ID lost its grade.
+
+Offscreen panning measurements in milliseconds, with local memory in MB.
+Repeated both maps with the separate live editor limited to 6 fps after
+observing severe GPU contention during the first parent run. The profiled
+editor had no such cap. These are editor measurements.
+
+| View | Parent GPU | New GPU | Median frame | 95th percentile | Peak local MB |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Hexham | 6.04 | 6.57 | 8.33 | 10.77 | 4800 |
+| HighStreet | 6.54 | 7.24 | 8.33 | 12.13 | 4832 |
+| Aerial | 12.39 | 13.03 | 13.51 | 28.39 | 4857 |
+
 ## Rebuild
 
 Run from the repository root with the parent study and earlier raw export
@@ -729,7 +801,7 @@ $py = '.venv/Scripts/python.exe'
 $scope = '.agents/skills/cityforge-improve-area/scripts/scope.py'
 & $py $scope --level SurveyOldMatch06 --list
 & $py $scope --level SurveyOldMatch06 --bounds -10000 -10000 10000 10000 --out runs/citypass/baseline.json
-$level = 'SurveyCityPass18'
+$level = 'SurveyCityPass19'
 & scripts/unreal/run_oldwest.ps1 -Level $level -Baseline
 & scripts/unreal/run_oldwest.ps1 -Level $level
 # Inspect paired PNGs, check roof exceptions and record per-ID decisions.
@@ -737,7 +809,7 @@ $level = 'SurveyCityPass18'
 & $py $scope --level $level --verify runs/citypass/baseline.json
 & $py -m pytest tests/ocean -q
 & scripts/unreal/run_oldwest.ps1 -Level $level -Profile
-# Deploy to the local driving project after reviewing the 3,400 pairs.
+# Deploy to the local driving project after reviewing the 3,500 pairs.
 $project = "$HOME/Documents/Unreal Projects/SouthamptonMap/SouthamptonMap.uproject"
 & scripts/unreal/install_finish.ps1 -Level $level -Project $project -CheckDrive -UpdateShortcut
 & scripts/unreal/photo_shortcut.ps1 -Level $level

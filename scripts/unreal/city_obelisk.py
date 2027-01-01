@@ -313,7 +313,7 @@ def terrace(m, s, w, h, q):
         z,
         0.929,
         WHITE if n in ("9", "11", "17", "19", "39") else INK,
-        style == "corner",
+        style == "corner" and n not in ("17", "19"),
     )
     if style == "corner":
         quoins(m, -hand * (w * 0.5 - 0.179), z, h)
@@ -324,7 +324,23 @@ def terrace(m, s, w, h, q):
         else:
             boxes(m, x, z, h, 2.215, WHITE if n != "11" else PAINT["pink"])
             if n in ("17", "19"):
-                rooflet(m, dx, z + 2.569, 1.636, 0.638, 0.354, SLATE)
+                # One deep paired porch with white reveals under a dark hood.
+                start = hand * w * 0.5
+                mid = start - hand * 0.883
+                trim(m, mid, 1.083, 16.849, 1.766, 0.141, WHITE, 1.096)
+                trim(
+                    m,
+                    start - hand * 1.654,
+                    1.062,
+                    z - 0.244,
+                    0.186,
+                    17.095 - z,
+                    WHITE,
+                    1.084,
+                )
+                if n == "19":
+                    trim(m, start, 1.054, z - 0.465, 0.208, 17.316 - z, WHITE, 1.081)
+                rooflet(m, mid, 17.012, 1.757, 1.209, 0.464, SLATE)
         if n in ("17", "19"):
             sash(m, dx, z + h - 2.053, 0.667, 0.169, 1.479, 1)
     elif style in ("garage", "facet"):

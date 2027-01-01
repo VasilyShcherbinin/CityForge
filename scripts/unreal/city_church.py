@@ -186,7 +186,28 @@ class Plot(House):
             self.single = not high
             if n == "104":
                 self.panel = COLOURS["blue"]
-            self.bay(x, span, self.eave if high else z + 2.489)
+            if n == "5":
+                self.box(
+                    x, -0.115, z - 0.845, span + 0.212, 0.317, 3.659, self.wall, "brick"
+                )
+                for t in (-0.518, 0.518):
+                    self.light(x + t, 0.301, z + 0.702, 0.794, 1.497, 1)
+                self.box(x, -0.275, z + 2.223, 2.192, 0.13, 0.122, IVORY, "ashlar")
+                self.box(
+                    x,
+                    -0.226,
+                    z + 2.377,
+                    span + 0.221,
+                    0.164,
+                    0.764,
+                    (201, 173, 139),
+                    "ashlar",
+                )
+                self.box(
+                    x, -0.31, z + 3.143, span + 0.179, 0.115, 0.093, IVORY, "ashlar"
+                )
+            else:
+                self.bay(x, span, self.eave if high else z + 2.489)
             self.single = False
             if not high:
                 if n in ("3", "5"):
@@ -284,6 +305,31 @@ class Plot(House):
             z,
             n in ("11", "13", "53", "55", "104", "130"),
         )
+        if n == "5":
+            self.box(dx, -0.183, z - 0.016, 1.56, 0.176, 2.463, WHITE, "paint")
+            self.box(dx, -0.28, z + 1.994, 1.343, 0.072, 0.334, (68, 71, 72), "glass")
+            self.box(
+                dx - 0.483,
+                -0.289,
+                z + 0.361,
+                0.331,
+                0.083,
+                1.503,
+                (68, 71, 72),
+                "glass",
+            )
+            self.box(
+                dx + 0.181,
+                -0.337,
+                z + 0.911,
+                0.769,
+                0.069,
+                0.852,
+                (68, 71, 72),
+                "glass",
+            )
+            self.box(dx + 0.18, -0.381, z + 1.308, 0.802, 0.037, 0.04, WHITE)
+            self.box(dx + 0.183, -0.382, z + 0.926, 0.042, 0.037, 0.835, WHITE)
         if n not in ("3", "5", "11", "13", "33", "40", "53", "55", "60", "104", "130"):
             self.arch(dx, 0, WHITE if self.role == "brick" else self.wall)
         if kind in ("band", "bandwide"):

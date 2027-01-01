@@ -249,3 +249,55 @@ def test_high_street_closes_only_the_old_loop_under_the_new_wings(modules):
     del jobs[min(UNILIFE)]
     with pytest.raises(ValueError, match="replacement"):
         city_ground(parent, jobs)
+
+
+def test_terminal_arch_and_yards_preserves_traffic_surfaces(modules):
+    import drive_ground as drive
+    import numpy as np
+    from oldport_ground import (
+        ADMIRALS,
+        HORIZON,
+        MARKET,
+        SCHOOL,
+        SHAMROCK_HOUSE,
+        SHAMROCK_YARD,
+        SITES,
+        city_ground,
+    )
+
+    folder = Path("unreal/CityForge/Content/CityForge/SurveyOldMatch06")
+    if not (folder / "ground.bin").is_file() or not drive.MAP.is_file():
+        pytest.skip("Requires v2 study and parent drive grid")
+    parent = (folder / "ground.bin").read_bytes()
+    jobs = {
+        key: {"builder": SITES[key], "replaced": True}
+        for key in (ADMIRALS, SCHOOL, HORIZON, SHAMROCK_HOUSE, SHAMROCK_YARD, *MARKET)
+    }
+    result = city_ground(parent, jobs)
+    count = int(np.prod(drive.SHAPE))
+    before = np.frombuffer(parent, "u1", count=count)
+    after = np.frombuffer(result, "u1", count=count)
+    assert result[count:] == parent[count:]
+    assert np.array_equal(before[before > 1], after[before > 1])
+    assert (before > after).sum() == 14345 + 218 + 196 + 182 + 61 + sum(MARKET.values())
+    assert (before < after).sum() == 77
+    with pytest.raises(ValueError, match="parent grid"):
+        city_ground(result, jobs)
+
+
+def test_sightlines_avoid_intervening_walls_and_trees(modules):
+    import numpy as np
+    import shapely as sh
+    from city_sightlines import propose
+
+    record = {"eye": [0, -13, 2], "target": [0, 0, 3], "fov": 68}
+    ring = np.array([[-6, 0], [6, 0], [6, 7], [-6, 7], [-6, 0]], float)
+    trees = np.array([[0, -9, 0, 1]])
+    result = propose(record, ring, trees, sh.STRtree([]), lambda x, y: 1.82)
+    assert result["target"] == record["target"]
+    assert result["eye"][2] >= 3.695
+    assert np.linalg.norm(np.array(result["eye"][:2]) - [0, -13]) >= 1.65
+    assert 45 <= result["fov"] <= 99
+    wall = sh.STRtree([sh.box(-17, -4, 17, -3)])
+    assert propose(record, ring, trees, wall, lambda x, y: 0) is None
+    assert record["eye"] == [0, -13, 2]

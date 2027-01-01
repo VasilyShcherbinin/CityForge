@@ -151,7 +151,7 @@
   ],
   "fov": 82,
   "observed": "Geograph 4473270 and 408303 show red ribbed sheet, a light sign panel, a mono-pitched annex, high-level window strip and tall grouped flues opposite the car park. Two aerials show the flues beside the higher blue shed. Inset sample count 527. Median 11.07 m ODN.",
-  "change": "Split the stepped heating hall from the lower pitched service bays along the survey lines. Add sheet-panel ribs, louvers, side entrance, white signs and bundled chimney centred over the elevated returns.",
+  "change": "Split the stepped heating hall from the lower pitched service bays along the survey lines. Add sheet-panel ribs, louvers, side entrance, white signs and bundled chimney centred over the elevated returns. Cover the false tidal cut in the verge with a shallow isolated depression, sloped banks and low planting. Preserve its original solid driving mask.",
   "unknown": "Flue details simplified. The central void between south bay and blue extension has sparse and low returns. No process equipment inferred inside.",
   "rights": "References only. No photograph redistributed.",
   "design": {
@@ -167,6 +167,96 @@
    "ridge": 31.8,
    "number": "C3447",
    "style": "heat"
+  },
+  "inland_basin": {
+   "id": "way/1567208637",
+   "outline": [
+    [
+     -1339.448,
+     1062.919
+    ],
+    [
+     -1333.917,
+     1058.87
+    ],
+    [
+     -1331.353,
+     1056.6
+    ],
+    [
+     -1328.538,
+     1053.587
+    ],
+    [
+     -1325.801,
+     1049.85
+    ],
+    [
+     -1323.541,
+     1044.196
+    ],
+    [
+     -1323.607,
+     1042.817
+    ],
+    [
+     -1327.936,
+     1046.897
+    ],
+    [
+     -1334.229,
+     1053.074
+    ],
+    [
+     -1337.708,
+     1057.261
+    ],
+    [
+     -1338.844,
+     1059.52
+    ],
+    [
+     -1339.448,
+     1062.919
+    ]
+   ],
+   "inset_median_odn": 3.38,
+   "survey": "P_13093, 7 May 2024. Median 3.38 m ODN over 47 last returns within 0.65 m inset. 43 ground returns. Outer margin circa 3.6 m. Water level and plant species uncertain.",
+   "source": "https://environment.data.gov.uk/tiles/collections/survey/lidar_point_cloud/2024/NaN/SU4010",
+   "aerial": {
+    "coords": [
+     260091.51431397436,
+     175739.4388087874
+    ],
+    "bng": [
+     441628.5,
+     111893.15
+    ],
+    "key": "way/10522525",
+    "tiles": [
+     {
+      "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175738/260091",
+      "file": "175738-260091.jpg",
+      "sha": "fe171bba65b608b0c244390116f6310068a5df11516fced3ae077fe6da1ec17d"
+     },
+     {
+      "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175738/260092",
+      "file": "175738-260092.jpg",
+      "sha": "20b80468fd8e7775c9270f1b2e7d56a71b570ace2ea39db7aba5bd68bfe46bde"
+     },
+     {
+      "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175739/260091",
+      "file": "175739-260091.jpg",
+      "sha": "3ccb2681434b1dc4e8285cb3152f0a03add81c050f85e64dc48980fbb256e4f1"
+     },
+     {
+      "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175739/260092",
+      "file": "175739-260092.jpg",
+      "sha": "eaff823d6a76ac7bfd71f5639fdc253ad1fdbe6992d37617b0e6ec89ed9db444"
+     }
+    ],
+    "metadata": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156885.90643766124%2C6604507.887740959&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false"
+   }
   }
  },
  "way/146620409": {
@@ -182,18 +272,18 @@
   "scope": "direct",
   "face": "North-west car park side",
   "eye": [
-   -1350.908,
-   1058.426,
-   5.07
+   -1352.42,
+   1062.621,
+   16.3
   ],
   "target": [
-   -1366.843,
-   1034.888,
-   9.57
+   -1368.941,
+   1036.265,
+   8.823
   ],
-  "fov": 69,
+  "fov": 64,
   "observed": "Geograph 408303 shows the blue extension with high louvres above a dark door and repeated rooftop frames rising over the edge. The corner of the blue plant is visible from the Furniture Village photograph. Inset sample count 99. Median 10.19 m ODN.",
-  "change": "Trace the return and high blue screen, louvres, service door and framed plant deck. Match the neighbouring blue upper hall on the heating plot.",
+  "change": "Move the double louvre bank and service door to the long outer wall, remove the speculative sign, and separate the open-framed rooftop equipment groups. The dated foreground tank is absent from recent survey returns.",
   "unknown": "Open plant frame spacing, fan cowls and yard barriers inferred. EA sees a mixture of high screen and lower surfaces here.",
   "rights": "References only. No photograph redistributed.",
   "design": {

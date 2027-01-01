@@ -422,7 +422,7 @@ class Plot(Terrace):
                 0,
                 width,
                 head,
-                FRAME if s in ("plain", "black") else WOOD,
+                (43, 45, 51) if s == "black" else FRAME if s == "plain" else WOOD,
                 boards=s != "black",
             )
             if s == "black":

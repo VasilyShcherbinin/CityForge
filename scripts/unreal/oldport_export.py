@@ -20,6 +20,9 @@ OUT = ROOT / "Saved/OldPort"
 RUN = Path("runs/oldport")
 BASE = Path("runs/oldtown/SurveyOldTown05")
 STUDY = Path("studies/old-port")
+# OldPort removed this mistaken Bowling Green House overlay without
+# generating any replacement triangles. It has no OldPort geometry span.
+REMOVED_FRONT = "way/183690159"
 
 
 def read(p):
@@ -116,6 +119,8 @@ def retain(
             if folder != ROOT / "Saved/Survey"
         )
     )
+    if RUN / "SurveyOldPort03" in (previous or {}):
+        revised_keys.add(REMOVED_FRONT)
     for key in set(parts).union(retire) - revised_keys:
         if key in prev:
             r = prev[key]
@@ -299,7 +304,7 @@ def main():
     with flat_normals():
         # Only the previous misidentified Bowling Green House overlay at Lower Canal Walk.
         files = list(
-            retain(scene, [rows[k] for k in replace], retire=["way/183690159"])
+            retain(scene, [rows[k] for k in replace], retire=[REMOVED_FRONT])
         )
         files.extend(new_meshes(m, OUT, "SM_OP"))
     (OUT / "manifest.json").write_text(json.dumps(files, indent=1))

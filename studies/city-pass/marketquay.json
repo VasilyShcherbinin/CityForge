@@ -1,0 +1,1151 @@
+{
+  "way/128360617": {
+    "title": "5 Waterside Place, Town Quay",
+    "unit": "1205",
+    "scope": "direct",
+    "face": "Town Quay",
+    "secondary": "https://www.openstreetmap.org/way/128360617",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Architectural photographs and marketing images compared with EA 7 May 2024 and Vantor 2 May 2025.",
+    "anchor": "WP1-10",
+    "reference": "WP1-10",
+    "url": "https://www.rightmove.co.uk/properties/773382879132176",
+    "image_url": "https://media.rightmove.co.uk/property-photo/6bb4744bd/773382879132176/6bb4744bdb689c937a5448d5d0314b64.jpeg",
+    "author": "Rightmove, Traditional office to let in 3rd Floor, 5 Waterside Place, Town Quay, Southampton, SO14 2AQ",
+    "photo_sha256": "571a287099e4aa6ed7ae1d3b7e13baa74c64b01ca6d0677ac27a6f63d15f438b",
+    "additional": [
+      {
+        "reference": "WP1-0",
+        "url": "https://www.rightmove.co.uk/properties/773382879132176",
+        "image_url": "https://media.rightmove.co.uk/property-photo/739a30a3b/773382879132176/739a30a3bd7f6cfe14b97833632d074e.jpeg",
+        "author": "Rightmove, Traditional office to let in 3rd Floor, 5 Waterside Place, Town Quay, Southampton, SO14 2AQ",
+        "photo_sha256": "ea4b80f726b7b233109f4c00bb5b55288f9939a6ca5e4ea596505eb5cd515491"
+      },
+      {
+        "reference": "WP1-6",
+        "url": "https://www.rightmove.co.uk/properties/773382879132176",
+        "image_url": "https://media.rightmove.co.uk/property-photo/a43d5d3d3/773382879132176/a43d5d3d36ee0ba7e85e89bc356f8941.jpeg",
+        "author": "Rightmove, Traditional office to let in 3rd Floor, 5 Waterside Place, Town Quay, Southampton, SO14 2AQ",
+        "photo_sha256": "8f2db96f7b143d2c9ccef69066eca4108fe405c38fa5713c919f8f37803da313"
+      },
+      {
+        "reference": "WP1-11",
+        "url": "https://www.rightmove.co.uk/properties/773382879132176",
+        "image_url": "https://media.rightmove.co.uk/property-photo/f1e6f929d/773382879132176/f1e6f929d523da815ca7c746ea307af6.jpeg",
+        "author": "Rightmove, Traditional office to let in 3rd Floor, 5 Waterside Place, Town Quay, Southampton, SO14 2AQ",
+        "photo_sha256": "43f0194234e5022bd0714408b7be4bdcf0518a610acb06f315478f4dbab5f91b"
+      },
+      {
+        "reference": "445694",
+        "url": "https://www.geograph.org.uk/photo/445694",
+        "image_url": "https://s0.geograph.org.uk/photos/44/56/445694_758bb8ce.jpg",
+        "author": "Peter Facey, Geograph",
+        "photo_sha256": "f1bc2e5f5616dfac7f07c78aeccbeffc7b73b289083f701e87eff46a9b3d2c1e"
+      },
+      {
+        "reference": "t130050-87880",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156193.12998866092%2C6602875.973126343&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87880/130050",
+        "author": "Vantor via Esri World Imagery",
+        "photo_sha256": "04aa6b66159844ff5259d7e86b2d6357512c67fe229ba25002c590d2942c4820",
+        "source": {
+          "OBJECTID": 2024103,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130050.28883793124,
+          87880.39430012963
+        ]
+      }
+    ],
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4210_P_13093_20240507_20240507.laz"
+      ],
+      "n": 1362,
+      "classes": {
+        "1": 109,
+        "2": 39,
+        "3": 18,
+        "4": 40,
+        "6": 1151,
+        "7": 5
+      },
+      "odn_q05_q50_q95_m": [
+        3.96,
+        19.1,
+        21.43
+      ]
+    },
+    "observed": "WP1-11 locates the rightmost range across the marina. WP1-10 shows twin west gables with white tie rods, buff arcaded parking plinth, blue pipes and bollards, and stair lights on the south. WP1-0 shows three round lights on the long wall. WP1-6 marks the recessed corner entrance.",
+    "change": "Recreate Waterside Place with three transverse ridges, separate lower roof, white framed stacks, blue rainwater goods and named hood.",
+    "unknown": "Entrance depth, return openings, glazing and parking infill approximate.",
+    "front": 1,
+    "height": 18.562,
+    "eye": [
+      -918.314,
+      -2.907,
+      9.872
+    ],
+    "target": [
+      -887.464,
+      22.893,
+      12.208
+    ],
+    "fov": 68,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00c2\u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C1205",
+        "street": "Town Quay",
+        "area_m2": 564.414,
+        "overlap_m2": 509.588,
+        "fraction": 0.90286,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          730630
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            730630,
+            509.588
+          ]
+        ]
+      }
+    }
+  },
+  "way/129851881": {
+    "title": "Mayflower Park kiosk",
+    "unit": "1654",
+    "scope": "plan",
+    "face": "Town Quay",
+    "secondary": "https://www.openstreetmap.org/way/129851881",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Architectural photographs and marketing images compared with EA 7 May 2024 and Vantor 2 May 2025.",
+    "anchor": "t130047-87878",
+    "reference": "t130047-87878",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156676.0207751674%2C6603209.698541261&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+    "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87878/130047",
+    "author": "Vantor via Esri World Imagery",
+    "photo_sha256": "be5ed713c0bdf89382c13dabda2dca558053b9a07e289c5dbbaf802a536c720a",
+    "source": {
+      "OBJECTID": 2024087,
+      "SRC_DATE": 20250502,
+      "SRC_RES": 0.5,
+      "SRC_ACC": 8.47,
+      "SRC_DESC": "WV02",
+      "MinMapLevel": 12,
+      "MaxMapLevel": 19,
+      "NICE_NAME": "Vivid Advanced",
+      "DrawOrder": 80,
+      "SRC_DATE2": 1746144000000,
+      "NICE_DESC": "Vantor",
+      "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+      "ReleaseName": "Raster Basemaps 2025.R07"
+    },
+    "anchor_tiles": [
+      130047.13008884496,
+      87878.21129130259
+    ],
+    "additional": [
+      {
+        "reference": "1720852",
+        "url": "https://www.geograph.org.uk/photo/1720852",
+        "image_url": "https://s0.geograph.org.uk/geophotos/01/72/08/1720852_27fa7ec5.jpg",
+        "author": "Stanley Howe, Geograph",
+        "photo_sha256": "7c736596262511a5ad91d5c5c7b66d59a5eed83e7cbda52c8b021072082c1126"
+      },
+      {
+        "reference": "1722334",
+        "url": "https://www.geograph.org.uk/photo/1722334",
+        "image_url": "https://s0.geograph.org.uk/geophotos/01/72/23/1722334_bdf8e03e.jpg",
+        "author": "Rod Allday, Geograph",
+        "photo_sha256": "48378d474648ff19d6161e5805d407f20e3eabb5dcb0ae5c9604249eadd6ba47"
+      }
+    ],
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4010_P_13093_20240507_20240507.laz"
+      ],
+      "n": 122,
+      "classes": {
+        "2": 24,
+        "3": 3,
+        "4": 3,
+        "6": 92
+      },
+      "odn_q05_q50_q95_m": [
+        3.65,
+        6.68,
+        6.91
+      ]
+    },
+    "observed": "The park photos establish play equipment and coloured fencing. The kiosk itself is faint behind the play area. The 2024 EA roof reaches 6.9 m ODN, extending beyond the 29 square metre OS core on the park side.",
+    "change": "Reduce the enclosure and extend a low roof supported by posts. Keep the kiosk beside the play area.",
+    "unknown": "Counter, orientation, materials and roof edges inferred. Hold C.",
+    "front": 1,
+    "height": 3.088,
+    "eye": [
+      -1205.327,
+      228.091,
+      7.453
+    ],
+    "target": [
+      -1191.802,
+      234.904,
+      5.023
+    ],
+    "fov": 63,
+    "solid_ring": [
+      [
+        -1191.018249,
+        232.689953
+      ],
+      [
+        -1188.144905,
+        238.070836
+      ],
+      [
+        -1192.258192,
+        240.267295
+      ],
+      [
+        -1195.131536,
+        234.886413
+      ],
+      [
+        -1191.018249,
+        232.689953
+      ]
+    ],
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00c2\u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C1654",
+        "street": "Town Quay",
+        "area_m2": 70.947,
+        "overlap_m2": 29.369,
+        "fraction": 0.41396,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          730656
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            730656,
+            29.369
+          ]
+        ]
+      }
+    }
+  },
+  "way/129851884": {
+    "title": "Mayflower Park open paving north of kiosk",
+    "unit": "1702",
+    "scope": "plan",
+    "face": "Town Quay",
+    "secondary": "https://www.openstreetmap.org/way/129851884",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Architectural photographs and marketing images compared with EA 7 May 2024 and Vantor 2 May 2025.",
+    "anchor": "t130047-87878",
+    "reference": "t130047-87878",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156685.437119697%2C6603224.607176712&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+    "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87878/130047",
+    "author": "Vantor via Esri World Imagery",
+    "photo_sha256": "be5ed713c0bdf89382c13dabda2dca558053b9a07e289c5dbbaf802a536c720a",
+    "source": {
+      "OBJECTID": 2024087,
+      "SRC_DATE": 20250502,
+      "SRC_RES": 0.5,
+      "SRC_ACC": 8.47,
+      "SRC_DESC": "WV02",
+      "MinMapLevel": 12,
+      "MaxMapLevel": 19,
+      "NICE_NAME": "Vivid Advanced",
+      "DrawOrder": 80,
+      "SRC_DATE2": 1746144000000,
+      "NICE_DESC": "Vantor",
+      "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+      "ReleaseName": "Raster Basemaps 2025.R07"
+    },
+    "anchor_tiles": [
+      130047.0684934066,
+      87878.11376896437
+    ],
+    "additional": [
+      {
+        "reference": "1720852",
+        "url": "https://www.geograph.org.uk/photo/1720852",
+        "image_url": "https://s0.geograph.org.uk/geophotos/01/72/08/1720852_27fa7ec5.jpg",
+        "author": "Stanley Howe, Geograph",
+        "photo_sha256": "7c736596262511a5ad91d5c5c7b66d59a5eed83e7cbda52c8b021072082c1126"
+      },
+      {
+        "reference": "1722334",
+        "url": "https://www.geograph.org.uk/photo/1722334",
+        "image_url": "https://s0.geograph.org.uk/geophotos/01/72/23/1722334_bdf8e03e.jpg",
+        "author": "Rod Allday, Geograph",
+        "photo_sha256": "48378d474648ff19d6161e5805d407f20e3eabb5dcb0ae5c9604249eadd6ba47"
+      }
+    ],
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4010_P_13093_20240507_20240507.laz"
+      ],
+      "n": 57,
+      "classes": {
+        "2": 27,
+        "3": 17,
+        "4": 13
+      },
+      "odn_q05_q50_q95_m": [
+        3.838,
+        3.9,
+        4.062
+      ]
+    },
+    "observed": "The mapped toilet block is absent from the 7 May 2024 survey. All 57 inset returns are classes 2, 3 or 4, median 3.90 m ODN near ground, with no raised surface. 2 May 2025 imagery shows a light open apron. October 2026 OS OpenMap Local overlap is zero.",
+    "change": "Restore ground-level park paving. Release the former collision polygon.",
+    "unknown": "Older raster and OSM show a building. Temporary installations or a later reinstatement remain possible. No claim about toilet facilities elsewhere. Hold C.",
+    "front": 3,
+    "height": 0.086,
+    "eye": [
+      -1208.514,
+      252.818,
+      10.521
+    ],
+    "target": [
+      -1197.494,
+      244.987,
+      4.56
+    ],
+    "fov": 69,
+    "solid_ring": [],
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00c2\u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C1702",
+        "street": "Town Quay",
+        "area_m2": 34.999,
+        "overlap_m2": 0.0,
+        "fraction": 0.0,
+        "nearest_m": 1.763,
+        "nearest_record": [
+          "SU_Building.shp",
+          730656
+        ],
+        "matches": []
+      }
+    }
+  },
+  "way/183497595": {
+    "title": "Market Place southern duplex side",
+    "unit": "2128",
+    "scope": "plan",
+    "face": "Market Place",
+    "secondary": "https://www.openstreetmap.org/way/183497595",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Architectural photographs and marketing images compared with EA 7 May 2024 and Vantor 2 May 2025.",
+    "anchor": "t130050-87876",
+    "reference": "t130050-87876",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156175.98523019947%2C6603424.7829997&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+    "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87876/130050",
+    "author": "Vantor via Esri World Imagery",
+    "photo_sha256": "a0913f7066d8f41cd5092d1686a38f797430a0170c6f0bbb4dc8ae758f8c1501",
+    "source": {
+      "OBJECTID": 2024103,
+      "SRC_DATE": 20250502,
+      "SRC_RES": 0.5,
+      "SRC_ACC": 8.47,
+      "SRC_DESC": "WV02",
+      "MinMapLevel": 12,
+      "MaxMapLevel": 19,
+      "NICE_NAME": "Vivid Advanced",
+      "DrawOrder": 80,
+      "SRC_DATE2": 1746144000000,
+      "NICE_DESC": "Vantor",
+      "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+      "ReleaseName": "Raster Basemaps 2025.R07"
+    },
+    "anchor_tiles": [
+      130050.40098749308,
+      87876.80435239311
+    ],
+    "additional": [
+      {
+        "reference": "SN2",
+        "url": "https://www.snugarchitects.co.uk/our-work/market-place",
+        "image_url": "https://www.snugarchitects.co.uk/assets/site/Aerial-1-1800-x-1200-Banner.jpg",
+        "author": "Snug Architects",
+        "photo_sha256": "3feb8de02d5413075dccd243044081b47a3ad885bdc12872da437aabc6e9e9f8"
+      },
+      {
+        "reference": "SN6",
+        "url": "https://www.snugarchitects.co.uk/our-work/market-place",
+        "image_url": "https://www.snugarchitects.co.uk/assets/site/750-x-533-Landscape6.jpg",
+        "author": "Snug Architects",
+        "photo_sha256": "d6af1a94b9ab90b2a33f73b409e33e5d6d7d057d53165efdfca8bbf0a3e5c5ca"
+      },
+      {
+        "reference": "SN9",
+        "url": "https://www.snugarchitects.co.uk/our-work/market-place",
+        "image_url": "https://www.snugarchitects.co.uk/assets/site/m5.jpg",
+        "author": "Snug Architects",
+        "photo_sha256": "1886f1d4c0d4d83ed25b6c5cd684ca0bd7e8bd4e31ad233346fd2c3180a00537"
+      }
+    ],
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4210_P_13093_20240507_20240507.laz"
+      ],
+      "n": 873,
+      "classes": {
+        "1": 207,
+        "2": 71,
+        "3": 5,
+        "4": 7,
+        "5": 47,
+        "6": 536
+      },
+      "odn_q05_q50_q95_m": [
+        4.15,
+        21.71,
+        22.51
+      ]
+    },
+    "observed": "7 May 2024 EA building returns near 22.1 m ODN, sharply higher than the old 14.46 m median. The long elevated band continues across the two adjoining polygons. The 2025 image agrees with Snug Architects' site and its south-facing access decks.",
+    "change": "Tie roof into the adjacent frontage. Inset southern wall for projecting decks on alternating levels.",
+    "unknown": "Architect views show design intent. As-built glazing and lower court access unresolved. Hold C.",
+    "front": 1,
+    "height": 16.21,
+    "eye": [
+      -871.967,
+      357.101,
+      12.182
+    ],
+    "target": [
+      -875.91,
+      372.937,
+      13.702
+    ],
+    "fov": 85,
+    "solid_ring": [
+      [
+        -885.26,
+        377.44
+      ],
+      [
+        -868.58,
+        376.82
+      ],
+      [
+        -868.640221,
+        371.828321
+      ],
+      [
+        -885.412195,
+        372.616065
+      ],
+      [
+        -885.26,
+        377.44
+      ]
+    ],
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00c2\u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C2128",
+        "street": "Market Place",
+        "area_m2": 123.644,
+        "overlap_m2": 123.644,
+        "fraction": 1.0,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          730528
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            730528,
+            123.644
+          ]
+        ]
+      }
+    }
+  },
+  "way/183497604": {
+    "title": "Market Place rear block west of the redevelopment",
+    "unit": "2134",
+    "scope": "plan",
+    "face": "Market Place",
+    "secondary": "https://www.openstreetmap.org/way/183497604",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Architectural photographs and marketing images compared with EA 7 May 2024 and Vantor 2 May 2025.",
+    "anchor": "t130050-87876",
+    "reference": "t130050-87876",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156214.99653639822%2C6603426.905520894&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+    "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87876/130050",
+    "author": "Vantor via Esri World Imagery",
+    "photo_sha256": "a0913f7066d8f41cd5092d1686a38f797430a0170c6f0bbb4dc8ae758f8c1501",
+    "source": {
+      "OBJECTID": 2024103,
+      "SRC_DATE": 20250502,
+      "SRC_RES": 0.5,
+      "SRC_ACC": 8.47,
+      "SRC_DESC": "WV02",
+      "MinMapLevel": 12,
+      "MaxMapLevel": 19,
+      "NICE_NAME": "Vivid Advanced",
+      "DrawOrder": 80,
+      "SRC_DATE2": 1746144000000,
+      "NICE_DESC": "Vantor",
+      "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+      "ReleaseName": "Raster Basemaps 2025.R07"
+    },
+    "anchor_tiles": [
+      130050.14580157681,
+      87876.79046827673
+    ],
+    "additional": [
+      {
+        "reference": "SN2",
+        "url": "https://www.snugarchitects.co.uk/our-work/market-place",
+        "image_url": "https://www.snugarchitects.co.uk/assets/site/Aerial-1-1800-x-1200-Banner.jpg",
+        "author": "Snug Architects",
+        "photo_sha256": "3feb8de02d5413075dccd243044081b47a3ad885bdc12872da437aabc6e9e9f8"
+      },
+      {
+        "reference": "SN4",
+        "url": "https://www.snugarchitects.co.uk/our-work/market-place",
+        "image_url": "https://www.snugarchitects.co.uk/assets/site/Aerial-2-1800-x-1200-Banner.jpg",
+        "author": "Snug Architects",
+        "photo_sha256": "51df0dc810a87e4abe94b4da0926fffc058361d28bf10d8b9bf469f705d2d39c"
+      }
+    ],
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4210_P_13093_20240507_20240507.laz"
+      ],
+      "n": 661,
+      "classes": {
+        "1": 46,
+        "6": 615
+      },
+      "odn_q05_q50_q95_m": [
+        11.86,
+        14.91,
+        15.7
+      ]
+    },
+    "observed": "A transverse lower roof remains behind the High Street buildings. The pitch and lower level remain distinct in the May 2024 cloud, and the architect aerial shows retained rear ranges.",
+    "change": "Fit a shallow surveyed ridge and recess the service openings under a low eaves line.",
+    "unknown": "Roof only verified. Back doors and materials inferred. Hold C.",
+    "front": 5,
+    "height": 9.351,
+    "eye": [
+      -910.479,
+      384.716,
+      11.772
+    ],
+    "target": [
+      -902.341,
+      377.991,
+      11.207
+    ],
+    "fov": 96,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00c2\u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C2134",
+        "street": "Market Place",
+        "area_m2": 111.622,
+        "overlap_m2": 111.622,
+        "fraction": 1.0,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          730528
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            730528,
+            111.622
+          ]
+        ]
+      }
+    }
+  },
+  "way/183497602": {
+    "title": "Market Place eastern entrance at Back of the Walls",
+    "unit": "2136",
+    "scope": "plan",
+    "face": "Market Place",
+    "secondary": "https://www.openstreetmap.org/way/183497602",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Architectural photographs and marketing images compared with EA 7 May 2024 and Vantor 2 May 2025.",
+    "anchor": "t130050-87876",
+    "reference": "t130050-87876",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156141.07537212851%2C6603428.25596811&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+    "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87876/130050",
+    "author": "Vantor via Esri World Imagery",
+    "photo_sha256": "a0913f7066d8f41cd5092d1686a38f797430a0170c6f0bbb4dc8ae758f8c1501",
+    "source": {
+      "OBJECTID": 2024103,
+      "SRC_DATE": 20250502,
+      "SRC_RES": 0.5,
+      "SRC_ACC": 8.47,
+      "SRC_DESC": "WV02",
+      "MinMapLevel": 12,
+      "MaxMapLevel": 19,
+      "NICE_NAME": "Vivid Advanced",
+      "DrawOrder": 80,
+      "SRC_DATE2": 1746144000000,
+      "NICE_DESC": "Vantor",
+      "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+      "ReleaseName": "Raster Basemaps 2025.R07"
+    },
+    "anchor_tiles": [
+      130050.62934447434,
+      87876.78163455277
+    ],
+    "additional": [
+      {
+        "reference": "SN0",
+        "url": "https://www.snugarchitects.co.uk/our-work/market-place",
+        "image_url": "https://www.snugarchitects.co.uk/assets/site/m1.jpg",
+        "author": "Snug Architects",
+        "photo_sha256": "5cb54f1138dbfa59c8a3750483469c34c8b58707e07a1f4877aea21650906d11"
+      },
+      {
+        "reference": "SN1",
+        "url": "https://www.snugarchitects.co.uk/our-work/market-place",
+        "image_url": "https://www.snugarchitects.co.uk/assets/site/P843-FruitMarketCGI-Back-of-the-Walls-view-copy.jpg",
+        "author": "Snug Architects",
+        "photo_sha256": "22aad3083910077702efcba8d0d3a4812fdb91ecafe9e968cfed3c14572c01a8"
+      },
+      {
+        "reference": "SN4",
+        "url": "https://www.snugarchitects.co.uk/our-work/market-place",
+        "image_url": "https://www.snugarchitects.co.uk/assets/site/Aerial-2-1800-x-1200-Banner.jpg",
+        "author": "Snug Architects",
+        "photo_sha256": "51df0dc810a87e4abe94b4da0926fffc058361d28bf10d8b9bf469f705d2d39c"
+      },
+      {
+        "reference": "SN7",
+        "url": "https://www.snugarchitects.co.uk/our-work/market-place",
+        "image_url": "https://www.snugarchitects.co.uk/assets/site/01-Amenity-Space.jpg",
+        "author": "Snug Architects",
+        "photo_sha256": "bfeb4ef5a8d7259be7292eb35daae5a672049ccde5bca591cb6253666c803b79"
+      }
+    ],
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4210_P_13093_20240507_20240507.laz"
+      ],
+      "n": 1921,
+      "classes": {
+        "1": 357,
+        "2": 80,
+        "3": 4,
+        "4": 8,
+        "5": 75,
+        "6": 1397
+      },
+      "odn_q05_q50_q95_m": [
+        5.84,
+        21.94,
+        22.61
+      ]
+    },
+    "observed": "Snug places paired recessed decks on a low brick entrance with a pale setback. The May 2024 EA roof has a strong step over the eastern end and a 22.19 m ODN median for class 6 returns. The completed long roof is visible in 2025.",
+    "change": "Recover the raised body and lower end, street balcony bays and pale upper storeys. Keep the east kerb clear.",
+    "unknown": "The published views are proposals. Placement and height are corroborated, finishes provisional. Hold C.",
+    "front": 4,
+    "height": 16.36,
+    "eye": [
+      -826.354,
+      386.141,
+      14.911
+    ],
+    "target": [
+      -845.147,
+      376.697,
+      13.988
+    ],
+    "fov": 88,
+    "solid_ring": [
+      [
+        -868.58,
+        376.82
+      ],
+      [
+        -868.51,
+        382.58
+      ],
+      [
+        -841.2,
+        382.25
+      ],
+      [
+        -841.36,
+        369.02
+      ],
+      [
+        -852.827977,
+        369.162772
+      ],
+      [
+        -852.798317,
+        371.617362
+      ],
+      [
+        -868.640457,
+        371.80879
+      ],
+      [
+        -868.58,
+        376.82
+      ]
+    ],
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00c2\u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C2136",
+        "street": "Market Place",
+        "area_m2": 361.23,
+        "overlap_m2": 332.557,
+        "fraction": 0.92062,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          730528
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            730528,
+            332.557
+          ]
+        ]
+      }
+    }
+  },
+  "way/183497607": {
+    "title": "Market Place north frontage and west step",
+    "unit": "2150",
+    "scope": "plan",
+    "face": "Market Place",
+    "secondary": "https://www.openstreetmap.org/way/183497607",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Architectural photographs and marketing images compared with EA 7 May 2024 and Vantor 2 May 2025.",
+    "anchor": "t130050-87876",
+    "reference": "t130050-87876",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156183.71333572248%2C6603435.9035067875&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+    "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87876/130050",
+    "author": "Vantor via Esri World Imagery",
+    "photo_sha256": "a0913f7066d8f41cd5092d1686a38f797430a0170c6f0bbb4dc8ae758f8c1501",
+    "source": {
+      "OBJECTID": 2024103,
+      "SRC_DATE": 20250502,
+      "SRC_RES": 0.5,
+      "SRC_ACC": 8.47,
+      "SRC_DESC": "WV02",
+      "MinMapLevel": 12,
+      "MaxMapLevel": 19,
+      "NICE_NAME": "Vivid Advanced",
+      "DrawOrder": 80,
+      "SRC_DATE2": 1746144000000,
+      "NICE_DESC": "Vantor",
+      "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+      "ReleaseName": "Raster Basemaps 2025.R07"
+    },
+    "anchor_tiles": [
+      130050.35043538701,
+      87876.7316094612
+    ],
+    "additional": [
+      {
+        "reference": "SN1",
+        "url": "https://www.snugarchitects.co.uk/our-work/market-place",
+        "image_url": "https://www.snugarchitects.co.uk/assets/site/P843-FruitMarketCGI-Back-of-the-Walls-view-copy.jpg",
+        "author": "Snug Architects",
+        "photo_sha256": "22aad3083910077702efcba8d0d3a4812fdb91ecafe9e968cfed3c14572c01a8"
+      },
+      {
+        "reference": "SN2",
+        "url": "https://www.snugarchitects.co.uk/our-work/market-place",
+        "image_url": "https://www.snugarchitects.co.uk/assets/site/Aerial-1-1800-x-1200-Banner.jpg",
+        "author": "Snug Architects",
+        "photo_sha256": "3feb8de02d5413075dccd243044081b47a3ad885bdc12872da437aabc6e9e9f8"
+      },
+      {
+        "reference": "SN4",
+        "url": "https://www.snugarchitects.co.uk/our-work/market-place",
+        "image_url": "https://www.snugarchitects.co.uk/assets/site/Aerial-2-1800-x-1200-Banner.jpg",
+        "author": "Snug Architects",
+        "photo_sha256": "51df0dc810a87e4abe94b4da0926fffc058361d28bf10d8b9bf469f705d2d39c"
+      }
+    ],
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4210_P_13093_20240507_20240507.laz"
+      ],
+      "n": 940,
+      "classes": {
+        "1": 145,
+        "2": 7,
+        "4": 12,
+        "5": 40,
+        "6": 736
+      },
+      "odn_q05_q50_q95_m": [
+        10.21,
+        16.7,
+        22.45
+      ]
+    },
+    "observed": "Strong steps in EA from 11 to 16 to 22 m ODN progressing east. A flat roof occupies the former burgage strip opposite Market Quarter. Snug's street view suggests dark paired lights in brick.",
+    "change": "Restore stepped street frontage linked at roof level to east and south wings.",
+    "unknown": "Legacy tiles predate redevelopment. Wall treatment and bay widths approximate. Hold C.",
+    "front": 5,
+    "height": 16.63,
+    "eye": [
+      -891.218,
+      393.766,
+      13.846
+    ],
+    "target": [
+      -880.157,
+      381.942,
+      13.234
+    ],
+    "fov": 94,
+    "solid_ring": [
+      [
+        -894.67,
+        384.36
+      ],
+      [
+        -894.72,
+        377.78
+      ],
+      [
+        -893.53,
+        377.74
+      ],
+      [
+        -885.26,
+        377.44
+      ],
+      [
+        -868.58,
+        376.82
+      ],
+      [
+        -868.51,
+        382.58
+      ],
+      [
+        -894.67,
+        384.36
+      ]
+    ],
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00c2\u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C2150",
+        "street": "Market Place",
+        "area_m2": 161.318,
+        "overlap_m2": 146.078,
+        "fraction": 0.90553,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          730528
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            730528,
+            146.078
+          ]
+        ]
+      }
+    }
+  },
+  "way/183497599": {
+    "title": "Market Place service wing behind 46-47 High Street",
+    "unit": "2224",
+    "scope": "plan",
+    "face": "Market Place",
+    "secondary": "https://www.openstreetmap.org/way/183497599",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Architectural photographs and marketing images compared with EA 7 May 2024 and Vantor 2 May 2025.",
+    "anchor": "t130050-87876",
+    "reference": "t130050-87876",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156208.35410336353%2C6603477.642791911&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+    "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87876/130050",
+    "author": "Vantor via Esri World Imagery",
+    "photo_sha256": "a0913f7066d8f41cd5092d1686a38f797430a0170c6f0bbb4dc8ae758f8c1501",
+    "source": {
+      "OBJECTID": 2024103,
+      "SRC_DATE": 20250502,
+      "SRC_RES": 0.5,
+      "SRC_ACC": 8.47,
+      "SRC_DESC": "WV02",
+      "MinMapLevel": 12,
+      "MaxMapLevel": 19,
+      "NICE_NAME": "Vivid Advanced",
+      "DrawOrder": 80,
+      "SRC_DATE2": 1746144000000,
+      "NICE_DESC": "Vantor",
+      "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+      "ReleaseName": "Raster Basemaps 2025.R07"
+    },
+    "anchor_tiles": [
+      130050.1892519384,
+      87876.45857892836
+    ],
+    "additional": [
+      {
+        "reference": "SN4",
+        "url": "https://www.snugarchitects.co.uk/our-work/market-place",
+        "image_url": "https://www.snugarchitects.co.uk/assets/site/Aerial-2-1800-x-1200-Banner.jpg",
+        "author": "Snug Architects",
+        "photo_sha256": "51df0dc810a87e4abe94b4da0926fffc058361d28bf10d8b9bf469f705d2d39c"
+      },
+      {
+        "reference": "6692965",
+        "url": "https://www.geograph.org.uk/photo/6692965",
+        "image_url": "https://s0.geograph.org.uk/geophotos/06/69/29/6692965_8403a307.jpg",
+        "author": "Lewis Clarke, Geograph",
+        "photo_sha256": "02c218ddab3051bf0cb47072cadc66d5b0107907c69c0de31b586b15425bada0"
+      }
+    ],
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4210_P_13093_20240507_20240507.laz"
+      ],
+      "n": 203,
+      "classes": {
+        "1": 16,
+        "6": 187
+      },
+      "odn_q05_q50_q95_m": [
+        11.05,
+        11.65,
+        13.149
+      ]
+    },
+    "observed": "A single east-facing ridge is centred on the shallow projection behind the beer hall. EA class 6 returns and the Vantor overhead locate the small return.",
+    "change": "Separate the gabled service face and place a modest pair of service lights beneath the peak.",
+    "unknown": "The surrounding views do not resolve the individual openings. Hold C.",
+    "front": 2,
+    "height": 7.443,
+    "eye": [
+      -887.586,
+      404.518,
+      10.372
+    ],
+    "target": [
+      -895.571,
+      406.689,
+      9.467
+    ],
+    "fov": 91,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00c2\u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C2224",
+        "street": "Market Place",
+        "area_m2": 40.957,
+        "overlap_m2": 40.957,
+        "fraction": 1.0,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          730528
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            730528,
+            40.957
+          ]
+        ]
+      }
+    }
+  },
+  "way/183497600": {
+    "title": "North end of Market Place beside Bernard Street",
+    "unit": "2272",
+    "scope": "plan",
+    "face": "Market Place",
+    "secondary": "https://www.openstreetmap.org/way/183497600",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Architectural photographs and marketing images compared with EA 7 May 2024 and Vantor 2 May 2025.",
+    "anchor": "t130050-87876",
+    "reference": "t130050-87876",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156205.74245924715%2C6603512.0616724705&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+    "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87876/130050",
+    "author": "Vantor via Esri World Imagery",
+    "photo_sha256": "a0913f7066d8f41cd5092d1686a38f797430a0170c6f0bbb4dc8ae758f8c1501",
+    "source": {
+      "OBJECTID": 2024103,
+      "SRC_DATE": 20250502,
+      "SRC_RES": 0.5,
+      "SRC_ACC": 8.47,
+      "SRC_DESC": "WV02",
+      "MinMapLevel": 12,
+      "MaxMapLevel": 19,
+      "NICE_NAME": "Vivid Advanced",
+      "DrawOrder": 80,
+      "SRC_DATE2": 1746144000000,
+      "NICE_DESC": "Vantor",
+      "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+      "ReleaseName": "Raster Basemaps 2025.R07"
+    },
+    "anchor_tiles": [
+      130050.20633557034,
+      87876.23343359414
+    ],
+    "additional": [
+      {
+        "reference": "6692965",
+        "url": "https://www.geograph.org.uk/photo/6692965",
+        "image_url": "https://s0.geograph.org.uk/geophotos/06/69/29/6692965_8403a307.jpg",
+        "author": "Lewis Clarke, Geograph",
+        "photo_sha256": "02c218ddab3051bf0cb47072cadc66d5b0107907c69c0de31b586b15425bada0"
+      },
+      {
+        "reference": "SN4",
+        "url": "https://www.snugarchitects.co.uk/our-work/market-place",
+        "image_url": "https://www.snugarchitects.co.uk/assets/site/Aerial-2-1800-x-1200-Banner.jpg",
+        "author": "Snug Architects",
+        "photo_sha256": "51df0dc810a87e4abe94b4da0926fffc058361d28bf10d8b9bf469f705d2d39c"
+      }
+    ],
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4210_P_13093_20240507_20240507.laz"
+      ],
+      "n": 133,
+      "classes": {
+        "1": 11,
+        "2": 14,
+        "3": 1,
+        "4": 13,
+        "6": 94
+      },
+      "odn_q05_q50_q95_m": [
+        5.95,
+        12.46,
+        13.116
+      ]
+    },
+    "observed": "The 6.34 m high roof stops just short of a 3 m gap at its southern end. October 2026 OS overlap is 67 percent and May 2024 EA returns in the gap are at grade.",
+    "change": "Remove the obsolete strip of building, reinstate paving and keep the angled return with flat parapet.",
+    "unknown": "No direct image of the doors or roof edge. Hold C.",
+    "front": 2,
+    "height": 6.358,
+    "eye": [
+      -887.555,
+      421.393,
+      10.481
+    ],
+    "target": [
+      -894.056,
+      429.018,
+      9.198
+    ],
+    "fov": 75,
+    "solid_ring": [
+      [
+        -897.49,
+        435.32
+      ],
+      [
+        -893.71,
+        430.74
+      ],
+      [
+        -894.223856,
+        426.203892
+      ],
+      [
+        -898.263213,
+        426.661475
+      ],
+      [
+        -897.49,
+        435.32
+      ]
+    ],
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00c2\u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C2272",
+        "street": "Market Place",
+        "area_m2": 40.276,
+        "overlap_m2": 27.071,
+        "fraction": 0.67213,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          730528
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            730528,
+            27.071
+          ]
+        ]
+      }
+    }
+  }
+}

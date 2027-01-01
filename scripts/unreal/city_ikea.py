@@ -29,6 +29,76 @@ RED = (165, 48, 36)
 TIMBER = (166, 135, 103)
 
 
+def shop_letters(m, x, d, z, w, h):
+    """Deep yellow channel letters on the blue cladding."""
+    shapes = [
+        sh.box(0, 0, 0.626, 1),
+        sh.Polygon(
+            [
+                (0.8, 0),
+                (1.277, 0),
+                (1.277, 0.348),
+                (1.584, 0),
+                (2.221, 0),
+                (1.732, 0.58),
+                (2.172, 1),
+                (1.593, 1),
+                (1.277, 0.663),
+                (1.277, 1),
+                (0.8, 1),
+            ]
+        ),
+        sh.Polygon(
+            [
+                (2.373, 0),
+                (3.441, 0),
+                (3.441, 0.245),
+                (2.883, 0.245),
+                (2.883, 0.392),
+                (3.299, 0.392),
+                (3.299, 0.633),
+                (2.883, 0.633),
+                (2.883, 0.758),
+                (3.429, 0.758),
+                (3.429, 1),
+                (2.373, 1),
+            ]
+        ),
+        sh.Polygon(
+            [
+                (3.543, 0),
+                (4.011, 0),
+                (4.062, 0.137),
+                (4.476, 0.137),
+                (4.524, 0),
+                (5.076, 0),
+                (4.639, 1),
+                (3.962, 1),
+            ],
+            holes=[[(4.127, 0.347), (4.267, 0.759), (4.41, 0.347)]],
+        ),
+    ]
+
+    def pt(a, b, offset=0):
+        return (x + w * (a / 5.076 - 0.5), -d + offset, z + h * (b - 0.5))
+
+    for shape in shapes:
+        p = sh.orient_polygons(shape)
+        for tri in sh.get_parts(sh.constrained_delaunay_triangles(p)):
+            m.poly(
+                [pt(*q) for q in sh.orient_polygons(tri).exterior.coords[:-1]],
+                YELLOW,
+                "plain",
+            )
+        for ring in [p.exterior, *p.interiors]:
+            for a, b in pairwise(ring.coords):
+                m.poly(
+                    [pt(*b), pt(*a), pt(*a, 0.197), pt(*b, 0.197)],
+                    (197, 143, 27),
+                    "paint",
+                )
+
+
 class Store(Site):
     def edge(self, p, q):
         u = q - p
@@ -44,7 +114,7 @@ class Store(Site):
         opening(self, -20.991, 0.795, 20.124, 29.183, 3.071, 15, 1, STEEL, GLASS)
         opening(self, -41.413, 0.247, 6.128, 2.163, 17.574, 2, 7, JOINT, GLASS)
         opening(self, 26.989, 0.259, 20.543, 5.796, 1.755, 4, 1, JOINT, GLASS)
-        logo(self, "IKEA", 7.693, 0.315, 22.516, 21.581, 5.359, YELLOW, None)
+        shop_letters(self, 7.693, 0.315, 22.317, 20.531, 3.897)
         for x in (-35, -20, -4, 10, 24, 37):
             b(x, -0.398, 24.848, 0.108, 0.872, 0.107, STEEL)
             b(x, -0.868, 24.803, 0.445, 0.177, 0.227, SHADE)
@@ -83,17 +153,7 @@ class Store(Site):
                 if j == 2:
                     self.restaurant()
                 if j in (15, 16, 18):
-                    logo(
-                        self,
-                        "IKEA",
-                        0,
-                        0.327,
-                        19.421,
-                        min(w * 0.71, 23.241),
-                        5.203,
-                        YELLOW,
-                        None,
-                    )
+                    shop_letters(self, 0, 0.327, 19.421, min(w * 0.71, 23.241), 4.143)
                 if j in (15, 16):
                     for x in (-w * 0.236, w * 0.219):
                         opening(
@@ -254,7 +314,7 @@ class Store(Site):
         self.angles.pop()
         self.edge(p[47], p[48])
         b(0, -0.16, 3.718, 77.822, 0.411, 15.586, BLUE, "paint")
-        logo(self, "IKEA", 13.169, 0.428, 14.958, 17.391, 4.427, YELLOW, None)
+        shop_letters(self, 13.169, 0.428, 14.958, 17.391, 3.446)
         for x in np.arange(-38, 39, 3.371):
             b(x, -0.39, 3.712, 0.076, 0.172, 15.668, JOINT, "paint")
         self.angles.pop()

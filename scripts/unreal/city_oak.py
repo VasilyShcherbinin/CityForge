@@ -1,6 +1,7 @@
 """Oak Road, Woolston. Field of view and local frame follow the individual frontage."""
 
 import json
+import math
 from functools import lru_cache
 from itertools import pairwise
 from pathlib import Path
@@ -44,6 +45,15 @@ def outlines():
     }
 
 
+def front_walls(s):
+    if "wall" not in s:
+        return []
+    if s["number"] == "6":
+        # Keep the path to the central arch clear of brickwork and hedges.
+        return [(side * 2.691, 3.416, s["wall"][2]) for side in (-1, 1)]
+    return [s["wall"]]
+
+
 def blockers():
     result = []
     for item in STUDY.values():
@@ -51,9 +61,9 @@ def blockers():
         if "wall" not in s:
             continue
         _w, cen, ax = locality(s)
-        x, span, d = s["wall"]
-        for u in np.linspace(x - span / 2, x + span / 2, int(span / 0.326) + 2):
-            result.append([*(cen + ax @ np.array([u, -d])), 0.212])
+        for x, span, d in front_walls(s):
+            for u in np.linspace(x - span / 2, x + span / 2, int(span / 0.326) + 2):
+                result.append([*(cen + ax @ np.array([u, -d])), 0.212])
     return result
 
 
@@ -419,7 +429,12 @@ def residence(m, s, w, h, q):
                 win(m, u + delta, z + 0.149, 0.231, 1.956, 1, 3)
             rooflet(m, u, z + 2.312, 1.731, 0.554, 0.221, WHITE)
     else:
-        projecting(m, x, z, min(2.918, w * 0.509), 2.614, 0.757, WHITE, apron=WHITE)
+        if n == "21":
+            # Crop of 21 in the listing at 19 shows a broad gridded light.
+            win(m, x, z + 0.694, 2.836, 1.576, 5, 3, WHITE, 0.184)
+            trim(m, x, 0.222, z + 2.289, 3.014, 0.114, (133, 65, 44), 0.238, "brick")
+        else:
+            projecting(m, x, z, min(2.918, w * 0.509), 2.614, 0.757, WHITE, apron=WHITE)
         r = 1.877 if style == "ginger" else 1.247
         b = min(4.168, w * 0.619)
         gable(m, x, 0.193, z + h - 0.341, b, r, c)
@@ -436,7 +451,10 @@ def residence(m, s, w, h, q):
                     0.162,
                 )
             trim(m, x, 0.235, z + h + 0.165, 0.136, 0.617, WHITE, 0.134)
-        sash(m, x, z + h - 2.147, 1.457, 0.151, 1.427)
+        if n == "21":
+            win(m, x, z + h - 2.147, 1.561, 1.427, 2, 3, WHITE, 0.151)
+        else:
+            sash(m, x, z + h - 2.147, 1.457, 0.151, 1.427)
     win(m, u, z + h - 1.913, 1.227, 1.299)
 
 
@@ -505,7 +523,33 @@ def build(m, key):
     if n in ("5", "6", "7", "9", "16", "18", "19", "25", "42", "C1567"):
         u = w * 0.357 if s["door"] >= 0 else -w * 0.357
         stack(m, u, split * 0.482, ridge)
-    garden(m, s)
+    for wall in front_walls(s):
+        garden(m, {**s, "wall": wall})
+    if n == "6":
+        for j in range(3):
+            trim(
+                m,
+                0,
+                0.542 + j * 0.357,
+                z - 0.724,
+                1.619 - j * 0.048,
+                0.967 - j * 0.085,
+                SILL,
+                0.394,
+            )
+        for side in (-1, 1):
+            for step in range(9):
+                trim(
+                    m,
+                    side * (0.771 + 0.056 * math.cos(step)),
+                    0.239,
+                    z + step * 0.298,
+                    0.153 + 0.041 * (step % 3),
+                    0.371,
+                    (74, 88, 44),
+                    0.322,
+                    "plain",
+                )
     if n in ("6", "18"):
         stack(m, -u, split * 0.48, ridge)
     for a, b in pairwise(q):

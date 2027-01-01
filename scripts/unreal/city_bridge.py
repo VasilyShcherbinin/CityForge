@@ -71,6 +71,12 @@ def blockers():
         if "wall" not in s:
             continue
         _, cen, ax = locality(s)
+        if s["number"] == "64":
+            for dep in np.linspace(0.256, 3.389, 15):
+                result.append([*(cen + ax @ np.array([2.51, -dep])), 0.174])
+            continue
+        if s["number"] == "62":
+            continue
         x, span, d = s["wall"]
         for u in np.linspace(x - span / 2, x + span / 2, int(span / 0.326) + 2):
             result.append([*(cen + ax @ np.array([u, -d])), 0.212])
@@ -587,6 +593,26 @@ def build(m, key):
             m, p, (-0.355, y - 0.024, r + 0.01, split), z - 0.826, eave, ridge, c, role
         )
         x = -0.234
+    elif n in ("91", "93"):
+        # Clip a continuous roof to each half of the original pair.
+        # Both parcels keep their own local frame for all other features.
+        m.angles.pop()
+        full = {"a": [960.86, 711.83], "b": [964.7, 721.48]}
+        span, centre, axes = locality(full)
+        frame(m, full["a"], full["b"])
+        footprint = sh.Polygon((outlines()[key] - centre) @ axes)
+        hipped(
+            m,
+            footprint,
+            (-span / 2 - 0.034, -0.061, span / 2 + 0.035, 8.968),
+            z - 0.917,
+            eave,
+            ridge,
+            c,
+            role,
+        )
+        m.angles.pop()
+        frame(m, s["a"], s["b"])
     elif n in ("18", "40", "71", "85", "109"):
         hipped(m, p, bounds, z - 0.917, eave, ridge, c, role)
     else:
@@ -649,7 +675,25 @@ def build(m, key):
         stack(m, u, split * 0.482, ridge)
         if n in ("18", "71"):
             stack(m, -u, split * 0.47, ridge)
-    garden(m, s)
+    if n == "64":
+        # The fence runs away from the party wall between both drives.
+        for depth in (0.229, 1.769, 3.349):
+            trim(m, 2.512, depth, z - 0.584, 0.133, 2.417, (98, 76, 57), 0.132)
+        for depth in np.linspace(0.286, 3.295, 24):
+            trim(m, 2.511, depth, z - 0.583, 0.066, 2.283, (84, 67, 56), 0.119)
+        for height in (0.329, 1.324):
+            trim(m, 2.47, 3.302, z + height, 0.078, 0.105, (104, 78, 53), 3.156)
+    elif n != "62":
+        garden(m, s)
+    if n == "91":
+        from city_manor import shrub
+
+        for x0, d0, r0, h0 in (
+            (-1.656, 1.793, 0.76, 2.825),
+            (-0.814, 1.577, 0.63, 3.757),
+            (-1.181, 1.821, 0.687, 3.226),
+        ):
+            shrub(m, x0, d0, z - 0.43, r0, h0)
     if style not in ("flat", "kiosk", "coop"):
         for a, b in pairwise(q):
             if b[0] - a[0] > -2.446 or min(a[1], b[1]) < t - 1.1:

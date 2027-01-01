@@ -85,7 +85,7 @@ class Place(Row):
         self.shutter(self.w / 2, 0.071, 2.42, 2.154)
         self.pole(0.18, -0.075, 0.048, -0.241, self.h, INK, 8)
         if self.n == "1362":
-            self.hedge(1.97, 3.94, 0.777)
+            self.hedge(0.182, 0.497, 0.638)
         else:
             self.light(4.474, 1.38, 0.759, 0.592, 0.064, PALE, 2)
 
@@ -120,26 +120,31 @@ class Place(Row):
                         (173, 173, 155),
                         "glass",
                     )
-            for x, w in ((2.495, 3.61), (8.206, 3.238)):
-                self.panel(x, 0.061, -0.218, w, 3.685, DARK)
-                self.panel(x, 0.082, 3.454, w + 0.37, 0.171, PALE)
-                self.panel(x, 0.107, 3.699, w * 0.759, 0.232, INK)
-                for side in (-1, 1):
-                    self.box(
-                        x + side * (w * 0.5 + 0.061),
-                        -0.09,
-                        -0.351,
-                        0.191,
-                        0.237,
-                        3.885,
-                        EARTH,
-                        "brick",
-                    )
-            self.pole(0.231, -0.146, 0.071, -0.453, 4.115, INK, 8)
-            self.light(11.16, 1.86, 1.327, 0.892, 0.069, PALE, 3)
+            # Geograph 4737176 shows two main openings in total across the
+            # pair. Small high lights occupy the wall between the two bays.
+            x = 5.129
+            w = 3.427 if n == "2082" else 3.753
+            self.panel(x, 0.061, -0.218, w, 3.685, (45, 42, 39))
+            self.panel(x, 0.082, 3.461, w + 0.38, 0.188, PALE)
+            self.panel(x, 0.107, 3.798, w * 0.681, 0.387, DARK)
+            self.panel(x, 0.143, 3.947, w * 0.549, 0.071, SAND)
+            for side in (-1, 1):
+                jamb = x + side * (w * 0.5 + 0.103)
+                self.box(jamb, -0.086, -0.381, 0.238, 0.253, 4.076, EARTH, "brick")
+                for z in (0.604, 1.283, 2.114, 2.783, 3.283):
+                    self.panel(jamb, 0.223, z, 0.305, 0.134, PALE)
+            for i in (-1, 1):
+                self.panel(x + i * w * 0.25, 0.147, 0.042, w * 0.46, 3.304, DARK)
+            self.pole(0.231, -0.146, 0.071, -0.453, 4.119, INK, 8)
             if n == "2118":
-                self.panel(11.364, 0.055, 0.058, 2.45, 3.45, WHITE)
-                self.light(11.229, 1.334, 1.59, 1.38, 0.097, INK)
+                self.panel(11.296, 0.055, -0.349, 2.889, 4.251, WHITE)
+                self.light(11.338, 1.344, 1.977, 1.23, 0.107, INK)
+                self.panel(11.389, 0.087, 3.053, 1.573, 0.467, PALE)
+                self.panel(11.347, 0.133, 3.213, 1.081, 0.097, EARTH)
+                self.light(1.936, 1.647, 1.341, 0.942, 0.081, SAND)
+            else:
+                self.light(10.912, 1.665, 1.412, 0.937, 0.079, SAND)
+                self.light(1.493, 1.287, 1.061, 1.847, 0.083, INK)
             return
         if n == "2175":
             low = self.plan.intersection(sh.box(-10, -2, -4.512, 20))
@@ -157,6 +162,10 @@ class Place(Row):
                 rise=0.522,
                 roof=(105, 104, 96),
             )
+            # Low front office is clad in horizontal metal sheets.
+            for z in np.arange(0.187, 4.057, 0.192):
+                self.panel(-2.243, -1.198, z, 4.396, 0.048, ASH)
+            self.box(4.233, -0.121, 4.048, 8.632, 0.331, 0.163, PALE, "paint")
             for z in np.arange(4.192, 6.46, 0.149):
                 half = (6.538 - z) / 0.522
                 self.panel(3.837, 0.043, z, 2 * min(3.822, half), 0.029, ASH)
@@ -173,7 +182,7 @@ class Place(Row):
             self.shutter(-6.458, 0.827, 3.236, 2.632)
             for x in (-3.5, -2.28, -1.06):
                 self.light(x, 1.327, 0.923, 0.986, -1.168, INK)
-            self.panel(11.539, -4.038, 0.188, 4.204, 2.282, (151, 149, 142))
+            self.shutter(11.578, -4.182, 4.941, 2.812)
             return
         link = self.plan.intersection(sh.box(-1, -2, 7.51, 12))
         prism(self, link, -0.571, 3.311, PALE, roof=ASH)
@@ -181,6 +190,8 @@ class Place(Row):
         self.shutter(3.801, 0.064, 5.692, 2.65)
         self.panel(3.938, 0.062, 2.852, 7.321, 0.37, ASH)
         self.light(11.418, 1.368, 5.212, 1.269, 0.065, PALE, 6)
+        self.pole(0.174, -0.082, 0.064, -0.258, 3.254, ASH, 8)
+        self.panel(3.811, 0.094, 2.708, 5.715, 0.139, SLATE)
         self.box(11.448, -0.048, 3.457, 7.496, 0.194, 0.294, PALE, "paint")
 
     def terrace(self):

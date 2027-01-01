@@ -1,0 +1,121 @@
+{
+ "way/760026636": {
+  "title": "Pear Tree Green United Reformed Church, 1838",
+  "scope": "direct",
+  "plot": "3150",
+  "face": "Local edge 14",
+  "url": "https://britishlistedbuildings.co.uk/101302133-peartree-green-united-reform-church-peartree-ward/photos/242213",
+  "image_url": "https://s3.britishlistedbuildings.co.uk/lbimg/101/302/133/101302133-242213-800.jpg",
+  "photo_sha256": "408af059555a48545147e03fd3de464aad3467000f295701b309f522d3c021ef",
+  "secondary": "https://historicengland.org.uk/listing/the-list/list-entry/1302133",
+  "anchor": "Peartree Green United Reform Church, Southampton",
+  "author": "British Listed Buildings",
+  "era": "Archive imagery, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://s3.britishlistedbuildings.co.uk/lbimg/101/302/133/101302133-242210-800.jpg",
+   "https://s3.britishlistedbuildings.co.uk/lbimg/101/302/133/101302133-242211-800.jpg",
+   "https://s3.britishlistedbuildings.co.uk/lbimg/101/302/133/101302133-242212-800.jpg",
+   "https://s3.britishlistedbuildings.co.uk/lbimg/101/302/133/101302133-242214-800.jpg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175745/260138",
+  "aerial_sha256": "7c879d49c864b6d4cf65f51eded5dc88c81b64795821470b000e1dfa536015df",
+  "observed": "Yellow brick neo-Decorated chapel. Three pointed front openings above the plinth, centre tripartite tracery, a matching arched door, stepped coping and slender carved finial. Five tall lancets on the exposed Peartree Road side, corner buttresses, rail, gate and white signboard.",
+  "change": "Separate the surveyed nave, low link and long hall roof on the opposite axis. Fit pointed cream surrounds with tracery, raised coping bands, buttress caps, entrance lamp, front rail, sign and planted side strip.",
+  "unknown": "Confirm rear hall doors and intermediate roofs. Finial carving, hedge volume and leadwork simplified.",
+  "rights": "Photography and World Imagery retained locally for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   957.3,
+   793.512,
+   26.868
+  ],
+  "target": [
+   947.518,
+   775.604,
+   29.453
+  ],
+  "fov": 65,
+  "style": "chapel",
+  "edge": 14,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "3150",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   10.349,
+   0.052,
+   0.638,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 1314,
+   "z_relative_percentiles_5_50_95": [
+    2.81,
+    5.23,
+    9.81
+   ]
+  }
+ },
+ "way/759985782": {
+  "title": "Store east of the United Reformed Church, Peartree Road",
+  "scope": "plan",
+  "plot": "3179",
+  "face": "Local edge 0",
+  "url": "https://britishlistedbuildings.co.uk/101302133-peartree-green-united-reform-church-peartree-ward/photos/242214",
+  "image_url": "https://s3.britishlistedbuildings.co.uk/lbimg/101/302/133/101302133-242214-800.jpg",
+  "photo_sha256": "a9de1347bd579a76da6b7a81f04c42dd7a8328a8e8b226edf3a513ff30f2b380",
+  "secondary": "https://www.openstreetmap.org/way/759985782",
+  "anchor": "Peartree Green United Reform Church, Southampton",
+  "author": "British Listed Buildings",
+  "era": "Archive imagery, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175745/260139",
+  "aerial_sha256": "606547cd5c7811eaf067d142ec569c78d262586986431aecfb6d2de4339b9e68",
+  "observed": "Pale shed with a dark fascia at the far edge of the chapel view. Separate stepped footprint under low roof returns toward the drive.",
+  "change": "Model the slight drop to the back, light boards, access jambs and one short side opening.",
+  "unknown": "Check identity of the edge shed and whether the narrow strip remains enclosed. Context only. Hold provisional.",
+  "rights": "Photography and World Imagery retained locally for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   975.001,
+   777.346,
+   25.835
+  ],
+  "target": [
+   978.018,
+   782.634,
+   25.313
+  ],
+  "fov": 70,
+  "style": "store",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "3179",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   2.329,
+   0.012,
+   -0.044,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 48,
+   "z_relative_percentiles_5_50_95": [
+    1.304,
+    2.165,
+    2.41
+   ]
+  }
+ }
+}

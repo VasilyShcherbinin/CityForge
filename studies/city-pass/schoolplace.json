@@ -1,0 +1,421 @@
+{
+ "way/759907227": {
+  "title": "Right end gable beside the school wall, School Place, Seaward Road",
+  "scope": "direct",
+  "plot": "3349",
+  "face": "Local edge 2",
+  "url": "https://www.rightmove.co.uk/house-prices/details/929c1d8d-697e-4261-885e-8da39627b0e7",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/3d73d59c0/33579482/3d73d59c0f3e26821b42c47c1d686466_max_656x437.jpg",
+  "photo_sha256": "e03811f80039cf4883edc41e0779661cce5896fbdaa4ba6b55ea836f187f8547",
+  "secondary": "https://www.openstreetmap.org/way/759907227",
+  "anchor": "9, 3 School Place, Seaward Road, Southampton SO19 2HA",
+  "author": "Sale photographs via Rightmove",
+  "era": "Archive imagery, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/e3a46e561/90132984/e3a46e561d66515f6241c98f79b7d0ae_max_656x437.jpeg",
+   "https://media.rightmove.co.uk/dir/property-photo/1ea724ba8/148554005/1ea724ba82c5240ab4df728f4ace3430_max_656x437.jpeg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175742/260143",
+  "aerial_sha256": "ce3e31c2edc60ae0d3007a1b94761683b2a78188951c738e948a5f34980848f1",
+  "observed": "Right end gable beside the school wall. Aerial and survey fix the alternating gable and lower eave. The sale pictures show red brick, contrasting soldier courses, timber porch triangles and divided white casements.",
+  "change": "Match the projecting gable, white verge and paired casements to this position. Fit the upper ridge and back fall to survey returns.",
+  "unknown": "Individual address, path and planting are uncertain.",
+  "rights": "Photography and World Imagery retained locally for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   1183.866,
+   926.307,
+   26.567
+  ],
+  "target": [
+   1175.884,
+   921.823,
+   28.093
+  ],
+  "fov": 64,
+  "style": "gable",
+  "edge": 2,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "3349",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   7.336,
+   5.351,
+   0.71,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 63,
+   "z_relative_percentiles_5_50_95": [
+    5.177,
+    6.392,
+    7.219
+   ]
+  }
+ },
+ "way/759907228": {
+  "title": "Mid-terrace recess to the left of the end gable, School Place, Seaward Road",
+  "scope": "direct",
+  "plot": "3347",
+  "face": "Local edge 2",
+  "url": "https://www.rightmove.co.uk/house-prices/details/00dc9073-61f5-4717-ad84-b1517590070e",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/c99808421/148554005/c99808421de344efbbf52d4bfd5f0fab_max_656x437.jpeg",
+  "photo_sha256": "64eaf764e858aaacc6f4d98636b7376cd962391f3dc781073f4879760ddc1454",
+  "secondary": "https://www.openstreetmap.org/way/759907228",
+  "anchor": "8, 3 School Place, Seaward Road, Southampton SO19 2HA",
+  "author": "Sale photographs via Rightmove",
+  "era": "Archive imagery, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/e3a46e561/90132984/e3a46e561d66515f6241c98f79b7d0ae_max_656x437.jpeg",
+   "https://media.rightmove.co.uk/dir/property-photo/1ea724ba8/148554005/1ea724ba82c5240ab4df728f4ace3430_max_656x437.jpeg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175742/260143",
+  "aerial_sha256": "ce3e31c2edc60ae0d3007a1b94761683b2a78188951c738e948a5f34980848f1",
+  "observed": "Mid-terrace recess to the left of the end gable. Aerial and survey fix the alternating gable and lower eave. The sale pictures show red brick, contrasting soldier courses, timber porch triangles and divided white casements.",
+  "change": "Match the short setback, grouped light, dark door and open truss to this position. Fit the upper ridge and back fall to survey returns.",
+  "unknown": "Individual address, path and planting are uncertain.",
+  "rights": "Photography and World Imagery retained locally for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   1186.291,
+   923.477,
+   26.197
+  ],
+  "target": [
+   1178.351,
+   918.921,
+   27.723
+  ],
+  "fov": 64,
+  "style": "inset",
+  "edge": 2,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "3347",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   7.636,
+   5.351,
+   0.71,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 55,
+   "z_relative_percentiles_5_50_95": [
+    1.63,
+    6.145,
+    7.491
+   ]
+  }
+ },
+ "way/759907230": {
+  "title": "Projecting gable facing the central tree, School Place, Seaward Road",
+  "scope": "direct",
+  "plot": "3344",
+  "face": "Local edge 2",
+  "url": "https://www.rightmove.co.uk/house-prices/details/00dc9073-61f5-4717-ad84-b1517590070e",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/bcb1436b5/148554005/bcb1436b56504b69cdeac6b2e2c2ea07_max_656x437.jpeg",
+  "photo_sha256": "b164dd5e05cf5ca8ee79b3014058e34dd4fb4d3494809a055e989bd2bfd4aa13",
+  "secondary": "https://www.openstreetmap.org/way/759907230",
+  "anchor": "8, 3 School Place, Seaward Road, Southampton SO19 2HA",
+  "author": "Sale photographs via Rightmove",
+  "era": "Archive imagery, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/e3a46e561/90132984/e3a46e561d66515f6241c98f79b7d0ae_max_656x437.jpeg",
+   "https://media.rightmove.co.uk/dir/property-photo/1ea724ba8/148554005/1ea724ba82c5240ab4df728f4ace3430_max_656x437.jpeg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175742/260143",
+  "aerial_sha256": "ce3e31c2edc60ae0d3007a1b94761683b2a78188951c738e948a5f34980848f1",
+  "observed": "Projecting gable facing the central tree. Aerial and survey fix the alternating gable and lower eave. The sale pictures show red brick, contrasting soldier courses, timber porch triangles and divided white casements.",
+  "change": "Match the projecting gable, white verge and paired casements to this position. Fit the upper ridge and back fall to survey returns.",
+  "unknown": "Individual address, path and planting are uncertain.",
+  "rights": "Photography and World Imagery retained locally for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   1188.712,
+   920.681,
+   25.937
+  ],
+  "target": [
+   1180.792,
+   916.089,
+   27.463
+  ],
+  "fov": 64,
+  "style": "gable",
+  "edge": 2,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "3344",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   7.976,
+   5.351,
+   0.71,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 58,
+   "z_relative_percentiles_5_50_95": [
+    5.896,
+    7.052,
+    7.849
+   ]
+  }
+ },
+ "way/759907229": {
+  "title": "Recess beside the court corner, School Place, Seaward Road",
+  "scope": "direct",
+  "plot": "3339",
+  "face": "Local edge 2",
+  "url": "https://www.rightmove.co.uk/house-prices/details/dd3e08da-e379-436f-bda9-85d5577bfcfd",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/bb7a65680/51300056/bb7a65680d0b413410f3a3b1772dd521_max_656x437.jpg",
+  "photo_sha256": "f56a4f0ebba91a23f59c6a7913e5a94668b4b4b2fd3c07d4ccdbaf7b2986dc47",
+  "secondary": "https://www.openstreetmap.org/way/759907229",
+  "anchor": "7, 3 School Place, Seaward Road, Southampton SO19 2HA",
+  "author": "Sale photographs via Rightmove",
+  "era": "Archive imagery, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/e3a46e561/90132984/e3a46e561d66515f6241c98f79b7d0ae_max_656x437.jpeg",
+   "https://media.rightmove.co.uk/dir/property-photo/1ea724ba8/148554005/1ea724ba82c5240ab4df728f4ace3430_max_656x437.jpeg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175742/260143",
+  "aerial_sha256": "ce3e31c2edc60ae0d3007a1b94761683b2a78188951c738e948a5f34980848f1",
+  "observed": "Recess beside the court corner. Aerial and survey fix the alternating gable and lower eave. The sale pictures show red brick, contrasting soldier courses, timber porch triangles and divided white casements.",
+  "change": "Match the short setback, grouped light, dark door and open truss to this position. Fit the upper ridge and back fall to survey returns.",
+  "unknown": "Individual address, path and planting are uncertain.",
+  "rights": "Photography and World Imagery retained locally for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   1189.2,
+   920.102,
+   25.647
+  ],
+  "target": [
+   1183.307,
+   913.116,
+   27.173
+  ],
+  "fov": 64,
+  "style": "inset",
+  "edge": 2,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "3339",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   8.215,
+   5.351,
+   0.71,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 64,
+   "z_relative_percentiles_5_50_95": [
+    0.978,
+    6.685,
+    8.056
+   ]
+  }
+ },
+ "way/759907232": {
+  "title": "Cross gable behind the young palm, School Place, Seaward Road",
+  "scope": "direct",
+  "plot": "3343",
+  "face": "Local edge 2",
+  "url": "https://www.rightmove.co.uk/house-prices/details/798942a8-4a5e-48b5-9c7d-ea4d03fcb85d",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/e600a2ad6/90132984/e600a2ad60763560793484878889d47b_max_656x437.jpeg",
+  "photo_sha256": "c19d8d05a63c666278256c6e3d21f310b1ae14327cba06d292c7820af4e1245e",
+  "secondary": "https://www.openstreetmap.org/way/759907232",
+  "anchor": "3, 3 School Place, Seaward Road, Southampton SO19 2HA",
+  "author": "Sale photographs via Rightmove",
+  "era": "Archive imagery, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/e3a46e561/90132984/e3a46e561d66515f6241c98f79b7d0ae_max_656x437.jpeg",
+   "https://media.rightmove.co.uk/dir/property-photo/1ea724ba8/148554005/1ea724ba82c5240ab4df728f4ace3430_max_656x437.jpeg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175742/260143",
+  "aerial_sha256": "ce3e31c2edc60ae0d3007a1b94761683b2a78188951c738e948a5f34980848f1",
+  "observed": "Cross gable behind the young palm. Aerial and survey fix the alternating gable and lower eave. The sale pictures show red brick, contrasting soldier courses, timber porch triangles and divided white casements.",
+  "change": "Match the projecting gable, white verge and paired casements to this position. Fit the upper ridge and back fall to survey returns.",
+  "unknown": "Individual address, path and planting are uncertain.",
+  "rights": "Photography and World Imagery retained locally for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   1180.555,
+   920.781,
+   25.107
+  ],
+  "target": [
+   1187.597,
+   914.954,
+   26.633
+  ],
+  "fov": 64,
+  "style": "gable",
+  "edge": 2,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "3343",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   7.951,
+   5.351,
+   0.71,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 56,
+   "z_relative_percentiles_5_50_95": [
+    5.902,
+    7.069,
+    7.892
+   ]
+  }
+ },
+ "way/759907233": {
+  "title": "Inset face at the approach to the car park, School Place, Seaward Road",
+  "scope": "plan",
+  "plot": "3345",
+  "face": "Local edge 2",
+  "url": "https://www.rightmove.co.uk/house-prices/details/47f62e1e-6e8f-47b7-b37f-93240fd1c445",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/e35076877/165149303/e350768778cf6b8b6e39254b84ca5a4a_max_656x437.jpeg",
+  "photo_sha256": "95519cd9fae451868d8f6be086bfd2ec83c26bd5aa124a82e96ac8e2c7d429ef",
+  "secondary": "https://www.openstreetmap.org/way/759907233",
+  "anchor": "1a, Seaward Road, Southampton SO19 2HA",
+  "author": "Sale photographs via Rightmove",
+  "era": "Archive imagery, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/e3a46e561/90132984/e3a46e561d66515f6241c98f79b7d0ae_max_656x437.jpeg",
+   "https://media.rightmove.co.uk/dir/property-photo/1ea724ba8/148554005/1ea724ba82c5240ab4df728f4ace3430_max_656x437.jpeg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175742/260143",
+  "aerial_sha256": "ce3e31c2edc60ae0d3007a1b94761683b2a78188951c738e948a5f34980848f1",
+  "observed": "Inset face at the approach to the car park. Aerial and survey fix the alternating gable and lower eave. The sale pictures show red brick, contrasting soldier courses, timber porch triangles and divided white casements.",
+  "change": "Match the short setback, grouped light, dark door and open truss to this position. Fit the upper ridge and back fall to survey returns.",
+  "unknown": "Individual address, path and planting are uncertain. Confirm the end of the return independently. Context only. Hold provisional.",
+  "rights": "Photography and World Imagery retained locally for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   1183.413,
+   923.188,
+   25.077
+  ],
+  "target": [
+   1190.457,
+   917.364,
+   26.603
+  ],
+  "fov": 64,
+  "style": "inset",
+  "edge": 2,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "3345",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   7.925,
+   5.351,
+   0.71,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 61,
+   "z_relative_percentiles_5_50_95": [
+    2.875,
+    6.354,
+    7.797
+   ]
+  }
+ },
+ "way/759907234": {
+  "title": "Inside corner, School Place, Seaward Road",
+  "scope": "plan",
+  "plot": "3334",
+  "face": "Local edge 4",
+  "url": "https://www.rightmove.co.uk/house-prices/details/798942a8-4a5e-48b5-9c7d-ea4d03fcb85d",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/e600a2ad6/90132984/e600a2ad60763560793484878889d47b_max_656x437.jpeg",
+  "photo_sha256": "c19d8d05a63c666278256c6e3d21f310b1ae14327cba06d292c7820af4e1245e",
+  "secondary": "https://www.openstreetmap.org/way/759907234",
+  "anchor": "3, 3 School Place, Seaward Road, Southampton SO19 2HA",
+  "author": "Sale photographs via Rightmove",
+  "era": "Archive imagery, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/e3a46e561/90132984/e3a46e561d66515f6241c98f79b7d0ae_max_656x437.jpeg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175742/260143",
+  "aerial_sha256": "ce3e31c2edc60ae0d3007a1b94761683b2a78188951c738e948a5f34980848f1",
+  "observed": "Two ridges meet behind the central path. The view shows a narrow gap and converging porch roofs.",
+  "change": "Split the unequal wings along measured axes and bring up the two corner walls separately.",
+  "unknown": "Resolve the low returns in the middle strip and exact rear service route. Context only. Hold provisional.",
+  "rights": "Photography and World Imagery retained locally for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   1184.505,
+   922.374,
+   25.821
+  ],
+  "target": [
+   1185.723,
+   912.513,
+   26.312
+  ],
+  "fov": 84,
+  "style": "corner",
+  "edge": 4,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "3334",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   7.827,
+   4.427,
+   0.72,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 215,
+   "z_relative_percentiles_5_50_95": [
+    0.299,
+    6.352,
+    7.44
+   ]
+  }
+ }
+}

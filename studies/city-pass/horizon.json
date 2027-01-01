@@ -1,0 +1,144 @@
+{
+ "way/1237218979": {
+  "title": "Horizon Cruise Terminal, Western Docks",
+  "scope": "direct",
+  "url": "https://stridetreglown.com/projects/the-horizon-terminal/",
+  "secondary": "https://www.abports.co.uk/media/nkegkb4q/abp-annual-review-2021.pdf#page=11",
+  "image_url": "https://media.stridetreglown.com/wp-content/uploads/2022/02/22104124/Horizon-Terminal_LowRES_54.jpg",
+  "sha256": "5430409f66f466aa6e6fc80dc9547714b86cfb1b5d3ad91066f0a60b6c1a7284",
+  "credit": "Stride Treglown project gallery",
+  "additional": [
+   {
+    "image_url": "https://media.stridetreglown.com/wp-content/uploads/2022/02/22104127/Horizon-Terminal_LowRES_55.jpg",
+    "sha256": "8e2a9dfb0a436778051a3606189554c8ee5987c3b0c7287166304ff82b4cd003",
+    "credit": "Stride Treglown project gallery"
+   },
+   {
+    "image_url": "https://media.stridetreglown.com/wp-content/uploads/2022/02/22110301/Horizon-Terminal_LowRES_7.jpg",
+    "sha256": "679df4402152eca5317b8370de63cf8d60d692b4f4de314a05efd9dbf20fe734",
+    "credit": "Stride Treglown project gallery"
+   },
+   {
+    "image_url": "https://media.stridetreglown.com/wp-content/uploads/2022/02/22104908/Horizon-Terminal_LowRES_51.jpg",
+    "sha256": "f9d0a9e4d9ce93d09db38fe0588898981a79881a6e34499f872d142c126ad508",
+    "credit": "Stride Treglown project gallery"
+   },
+   {
+    "image_url": "https://media.stridetreglown.com/wp-content/uploads/2022/02/22104152/Horizon-Terminal_LowRES_53.jpg",
+    "sha256": "199ee9f901722cc6595c468f8605e43cd7a2bfd19b19f1d4fb5d7059e30da6db",
+    "credit": "Stride Treglown project gallery"
+   }
+  ],
+  "rights": "Reference only, no images redistributed.",
+  "era": "Port operator records opening for 2021 season. Check against 7 May 2024 EA flight and 2 May 2025 aerial.",
+  "face": "Inland passenger set-down, facing the quay",
+  "eye": [
+   -1932.563,
+   821.252,
+   5.003
+  ],
+  "target": [
+   -1971.009,
+   746.566,
+   11.821
+  ],
+  "fov": 86,
+  "observed": "Single rising crown centred over two check-in portals with slim dark posts, pairs of raking braces, exposed timber beams and contrasting blue traffic lanes. Long high glass wall on ship side, dark short returns, flanking photovoltaic panels. EA flight P_13093 shows outer canopy around 17.9 m ODN, 22.5 m central crest, 13.9 m valley and 20.4 m quayside.",
+  "change": "Replace periodic roof with measured transverse camber and varying front crest. Add panel banks, deep linear timber ribs, braced drop-off frame, glass doors, quayside openings, guards, crossing and blue lanes. Keep the original quay axes.",
+  "unknown": "Original composite predates terminal. Roof and wall positions tied to flight data, portals, soffit lighting, lane spacing, cabin details and PV module count approximate. Passenger bridges, cruise ships, loose barriers and signs outside the parcel omitted.",
+  "aerial": {
+   "coords": [
+    260077.8899551481,
+    175746.41778872287
+   ],
+   "bng": [
+    440973.3756402602,
+    111551.87605510476
+   ],
+   "key": "way/1237218979",
+   "tiles": [
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175744/260076",
+     "file": "175744-260076.jpg",
+     "sha": "d85f593938318b3214d9253a15083db52dd746116e4b787e6b8383cb1459217f"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175744/260077",
+     "file": "175744-260077.jpg",
+     "sha": "ae7e762b856012279e8ff942e402e83b33d8181dec272dbcb2987713f753eeb7"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175744/260078",
+     "file": "175744-260078.jpg",
+     "sha": "301cf0e06137b7af96c18e45bba8b69c94e9a5ca286114f219deb5d1cc0b31e0"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175744/260079",
+     "file": "175744-260079.jpg",
+     "sha": "e6ab4fcc4697a2bf909912f1c93ba5a4556c3509320c65096c9072377f61a59c"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175745/260076",
+     "file": "175745-260076.jpg",
+     "sha": "98c436e7efd9bcbed3dea5ca54b6fd2e7bc12cb75b663620c2d536ed4ef0ed66"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175745/260077",
+     "file": "175745-260077.jpg",
+     "sha": "7199eedf7db79de99300a3fc4949798f6f9855452b50cfb415894c3a9f4886c4"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175745/260078",
+     "file": "175745-260078.jpg",
+     "sha": "425e133acee1891e193c6f4809313c614420042f774a95ad99c8b3abc87327c2"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175745/260079",
+     "file": "175745-260079.jpg",
+     "sha": "890c5ff1d6edd99182754b1263e0762a4e519bf84b5c6d846e4900f10d43c05f"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175746/260076",
+     "file": "175746-260076.jpg",
+     "sha": "6d5f1f5bca43cc91592caee377ae14552e2ee23f1ceaee7c2ada2559702391af"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175746/260077",
+     "file": "175746-260077.jpg",
+     "sha": "4f409a95d3c9091c68c350d74049eb08ad9c6c0d988e3298fe270de5a37978a3"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175746/260078",
+     "file": "175746-260078.jpg",
+     "sha": "2018d7711daec45c9c7dbbb1038f901eef0ed4f03c27023ebc7ace9c4bf092d4"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175746/260079",
+     "file": "175746-260079.jpg",
+     "sha": "985a9cd1063c4391f8f22bcb74d9bb74597a53c9dc566ba7934f401e761a66d0"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175747/260076",
+     "file": "175747-260076.jpg",
+     "sha": "6a5ad0d2d4a78532085ab7f9baf6e2f409530181d8b5a5a42e97005e57f86f2d"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175747/260077",
+     "file": "175747-260077.jpg",
+     "sha": "ac26f5ca4753b9db2c05d0a911a1706198bb0a3174d4412a0c7c357e644a327a"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175747/260078",
+     "file": "175747-260078.jpg",
+     "sha": "0b1e33c3615245d4c7b94a76e7b68b09b3dd5bf8a77b59c3d2966e840d467c6e"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175747/260079",
+     "file": "175747-260079.jpg",
+     "sha": "817524a26f0b3923b036902f3328faea8c5eed5c062eb43272f84cb3b31b9f06"
+    }
+   ],
+   "metadata": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-157927.31193863065%2C6603974.435254231&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false"
+  }
+ }
+}

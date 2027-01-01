@@ -596,10 +596,17 @@ def heat(m, p, q, g):
 
 
 def cool(m, p, q, g):
-    roof(m, p.intersection(sh.box(-12, -1, 8.536, 8.167)), g - 1.305, 8.96, BLUE)
+    # Low connecting deck, two groups of heat exchangers and a tall outer
+    # louvre screen. ODN levels and spacing follow the May 2024 returns.
+    # The historical foreground tank no longer appears in the survey.
+    for left, right, level in [
+        (-12, -1.1, 9.586),
+        (-1.1, 1.27, 7.056),
+        (1.27, 8.536, 9.656),
+    ]:
+        roof(m, p.intersection(sh.box(left, -1, right, 8.167)), g - 1.305, level, BLUE)
     roof(m, p.intersection(sh.box(8.536, -1, 12, 17)), g - 1.305, 9.966, BLUE)
     roof(m, p.intersection(sh.box(5.2, 8.167, 8.536, 17)), g - 1.304, 10.189, BLUE)
-    # Screens around the open service deck. Separate the paired plant groups.
     for a, b, height in [(-10.41, 8.663, 13.379), (8.714, 10.374, 10.173)]:
         trim(m, 0.5 * (a + b), 0.103, g - 0.368, b - a, height - g + 0.368, BLUE, 0.229)
         for x in np.arange(a + 0.161, b, 0.279):
@@ -607,28 +614,40 @@ def cool(m, p, q, g):
                 m, x, 0.139, g - 0.205, 0.042, height - g + 0.196, (44, 113, 155), 0.177
             )
     trim(m, -1.183, 0.158, 12.87, 18.851, 0.247, (28, 83, 132), 0.356)
-    trim(m, 0.287, 0.183, 8.366, 4.677, 1.131, PALE, 0.281)
-    sign(m, "DISTRICT COOLING", 0.287, 0.222, 8.914, 4.263, 0.393, BLUE)
+    # Two bands of six banks face the open yard. The service door is
+    # below the first bank, clear of the neighbouring bundled chimney.
+    trim(m, -1.313, 0.259, 6.845, 16.291, 3.627, INK, 0.158)
+    for x in np.linspace(-9.421, 6.795, 7):
+        trim(m, x, 0.386, 6.841, 0.122, 3.731, BLUE, 0.117)
+    for j in range(20):
+        trim(m, -1.313, 0.298, 6.926 + j * 0.178, 16.181, 0.082, SILVER, 0.142)
+    trim(m, -1.313, 0.401, 8.589, 16.349, 0.132, BLUE, 0.116)
+    trim(m, -5.036, 0.212, g - 0.421, 1.486, 2.991, INK, 0.233)
+    trim(m, -3.622, 0.244, g + 2.843, 3.477, 0.691, (23, 72, 111), 0.146)
     frame(m, q[5], q[0])
     trim(m, 0, 0.127, g - 0.467, 7.907, 10.718, BLUE, 0.242)
-    trim(m, 0, 0.183, 7.413, 6.454, 3.34, INK, 0.207)
-    for x in np.linspace(-3.221, 3.221, 6):
-        trim(m, x, 0.286, 7.401, 0.077, 3.365, BLUE, 0.169)
-    for j in range(16):
-        trim(m, 0, 0.236, 7.54 + j * 0.194, 6.402, 0.088, SILVER, 0.126)
-    trim(m, -0.823, 0.148, g - 0.534, 1.216, 2.996, INK, 0.233)
-    trim(m, 1.162, 0.209, g + 2.826, 3.373, 0.644, (23, 72, 111), 0.123)
+    for x in np.arange(-3.838, 3.893, 0.321):
+        trim(m, x, 0.2, g - 0.252, 0.048, 10.41, (42, 105, 147), 0.124)
     m.angles.pop()
-    for a, b in [(-10.305, -1.614), (2.002, 7.19)]:
-        for u in (a, b):
-            strip(m, u, 3.884, 8.74, 0.121, 7.688, 4.511, BLUE)
-        for y in (0.31, 3.817, 7.422):
-            strip(m, (a + b) / 2, y, 12.921, b - a, 0.256, 0.322, ZINC)
-        for x in np.linspace(a + 0.74, b - 0.74, 3):
-            strip(m, x, 3.82, 9.845, 0.156, 7.678, 3.415, ZINC)
-        for y in (2.257, 5.721):
-            strip(m, (a + b) / 2, y, 8.828, b - a - 0.435, 3.038, 3.86, ZINC)
-            rod(m, ((a + b) / 2, y, 12.44), ((a + b) / 2, y, 12.925), 1.214, INK, 16)
+    for a, b, y0, y1 in [(-10.21, -1.301, 2.736, 5.394), (3.642, 6.327, 0.32, 6.601)]:
+        cx, cy = (a + b) / 2, (y0 + y1) / 2
+        strip(m, cx, cy, 7.028, b - a, y1 - y0, 6.17, ZINC)
+        for y in (y0, y1):
+            strip(m, cx, y, 13.118, b - a, 0.139, 0.189, SILVER)
+        for x in np.linspace(a, b, 4):
+            strip(m, x, cy, 13.103, 0.103, y1 - y0, 0.183, BLUE)
+        for t in np.linspace(0.186, 0.814, 3):
+            x = a + (b - a) * t if a < 0 else cx
+            y = cy if a < 0 else y0 + (y1 - y0) * t
+            r = 1.074 if a < 0 else 0.809
+            rod(m, (x, y, 13.11), (x, y, 13.306), r, INK, 16)
+    strip(m, -5.534, 1.819, 6.922, 9.329, 1.162, 2.752, GREY)
+    strip(m, 2.353, 4.825, 9.656, 2.071, 4.19, 1.077, BLUE)
+    for x in [-10.298, -1.328, 3.628, 6.332]:
+        strip(m, x, 3.893, 7.026, 0.101, 7.613, 6.158, BLUE)
+    for x in [-5.824, 4.963]:
+        for y in [0.253, 7.44]:
+            strip(m, x, y, 12.965, 9.032 if x < 0 else 2.778, 0.122, 0.189, ZINC)
 
 
 def toy_sign(m, x, d, z, width, h, babies=False):
@@ -803,3 +822,55 @@ def build(m, key):
     frame(m, s["a"], s["b"])
     BUILDERS[s["style"]](m, sh.Polygon(q), q, s["ground"])
     m.angles.pop()
+    if "inland_basin" in STUDY[key]:
+        verge_basin(m, STUDY[key]["inland_basin"])
+
+
+def verge_basin(m, spec):
+    """Small isolated depression off Harbour Parade. Leave the tidal mesh alone."""
+    from city_marine import datum
+
+    ring = sh.Polygon(spec["outline"])
+    if not ring.is_valid or abs(ring.area - 80.902) > 0.004:
+        raise ValueError("Changed Harbour Parade water edge")
+    # The green margin slopes from the terrain to the inset median of 3.38 m.
+    low = spec["inset_median_odn"]
+    shore = ring.buffer(-0.617, join_style="mitre")
+    lip = ring.buffer(0.161, join_style="mitre")
+
+    def height(x, y):
+        return low if shore.distance(sh.Point(x, y)) < 0.01 else datum(x, y) + 0.057
+
+    for shape, colour, role in [
+        (lip.difference(shore), (85, 96, 58), "plain"),
+        (shore, (48, 66, 51), "glass"),
+    ]:
+        for t in sh.get_parts(sh.constrained_delaunay_triangles(shape)):
+            m.poly(
+                [
+                    (x, y, height(x, y))
+                    for x, y in sh.orient_polygons(t).exterior.coords[:-1]
+                ],
+                colour,
+                role,
+            )
+    # Sparse clumps along the margin keep the centre open. Use an independent
+    # seed so that samples for the nearby retail buildings cannot drift.
+    rng = np.random.default_rng(1567208637)
+    for _ in range(156):
+        x, y = shore.exterior.interpolate(rng.random(), normalized=True).coords[0]
+        for j in range(7):
+            a = rng.uniform(0, 2 * math.pi)
+            dx, dy = math.cos(a), math.sin(a)
+            u, v = x + 0.075 * dx, y + 0.075 * dy
+            h = rng.uniform(0.155, 0.416)
+            leaf = [
+                (u - 0.037 * dy, v + 0.037 * dx, low - 0.046),
+                (u + 0.037 * dy, v - 0.037 * dx, low - 0.046),
+                (u + 0.32 * h * dx, v + 0.32 * h * dy, low + h),
+            ]
+            colour = [(91, 105, 56), (74, 90, 45), (111, 119, 67), (130, 125, 79)][
+                j % 4
+            ]
+            m.poly(leaf, colour, "plain")
+            m.poly(leaf[::-1], colour, "plain")

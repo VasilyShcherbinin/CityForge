@@ -314,9 +314,12 @@ def publish(level):
         }
         row["tags"] = sorted(set(row["tags"]) | {field, "reference", "comparison"})
         row["evidence"] = e["title"]
-        if key in mesh or key == ROLLBACK:
+        # OldPort removed a misidentified frontage. Later studies of this
+        # same parcel have their own mesh and must pass the normal review.
+        rollback = field == "oldport" and key == ROLLBACK
+        if key in mesh or rollback:
             row["extras"] = [t for t in row["extras"] if not t.startswith("Old Town ")]
-        if key == ROLLBACK:
+        if rollback:
             info["treatment"] = "Previous overlay removed"
             row["reason"] = e["change"]
         elif key in mesh:
@@ -371,6 +374,8 @@ def publish(level):
                 f"{label} roof median absolute error {r['median_abs_m']} m at {r['hits']} of {r['cells']} samples. {r['over_3m']} exceed 3 m."
             )
         row["extras"].append(f"{label} {cam}. " + e["unknown"])
+        if field == "citypass" and row["grade"] != decisions[key]["grade"]:
+            raise ValueError(("City decision missing from published audit", key))
     out.write_text(json.dumps(report, indent=1))
     data.update(version=level, defaultFilter="all")
     if field == "citypass":

@@ -64,7 +64,7 @@
       ]
     },
     "observed": "Low dark rectangular roof between the longer south pavilion and the pavement corner. The sign photograph establishes the bowling green only.",
-    "change": "Keep the low store roof with edge capping and a short hedge along the green boundary.",
+    "change": "Keep the short garage shutter clear of the small planting strip and follow the surveyed cap level.",
     "unknown": "Door, finish, planting and use within the club unconfirmed.",
     "front": 2,
     "height": 2.39,
@@ -450,15 +450,15 @@
         10.34
       ]
     },
-    "observed": "Farther of two low red gables in the view towards Queens Terrace, beside the taller venue. Dark square bay below pale lintel, grey ridged roof and light strips.",
-    "change": "Reinstate asymmetric gable, paired dark bays and pale roof lights on the survey ridge.",
+    "observed": "4737176 looking south. The far red gable against the tall venue has one principal loading bay under a bright lintel. Two small high windows separate the main doors across the pair. Roof light rectangles along the pitch.",
+    "change": "Recover single tall opening, dark lintel panel and pale jamb accents. Keep the roof aligned to the measured crest.",
     "unknown": "Entry details and roof light count partly masked by the next shed.",
     "front": 2,
     "height": 6.557,
     "eye": [
-      -672.33,
-      364.661,
-      9.267
+      -672.155,
+      364.664,
+      9.27
     ],
     "target": [
       -684.137,
@@ -612,22 +612,22 @@
         10.31
       ]
     },
-    "observed": "The nearer brick gable in the pair has two dark bays under pale headers, a white return with dark window beside them and a broken row of rooflights. Vans often mask the lower openings.",
-    "change": "Model the two bays, piers, side office panel, guttering and daylight strips.",
+    "observed": "Closer inspection of 4737176 shows one tall dark opening in the nearer red gable, with light quoins, high small light towards the valley and a white return carrying a dark window on the office side. 3483448 shows the connection to the silver gable.",
+    "change": "Switch to one bay with pale jamb accents, a small high light and wider light office wall. Keep pitched rooflights.",
     "unknown": "Lettering and vehicle arrangements unresolved.",
     "front": 2,
     "height": 6.547,
     "eye": [
-      -673.142,
-      357.471,
-      8.898
+      -671.733,
+      372.117,
+      8.933
     ],
     "target": [
-      -680.912,
-      366.797,
-      6.924
+      -680.849,
+      366.468,
+      7.051
     ],
-    "fov": 85
+    "fov": 91
   },
   "way/183433980": {
     "title": "Oxford Heights, 42 Orchard Place",
@@ -800,21 +800,21 @@
       ]
     },
     "observed": "Silver gable above a square lattice of glass, brick jambs and a dark loading mouth with yellow-white plaque. A smaller three-window office and low roller bay stand to its left.",
-    "change": "Cut three roof levels using EA. Model silver horizontal siding, framed translucent grid, opening, sign field and office.",
+    "change": "Three EA roof levels. Restore silver sheet strips on the lower office and gable, square glass lattice, lintel and closed shutter in the wing to the north.",
     "unknown": "Plaque lettering, active tenant and temporary vans excluded.",
     "front": 4,
     "height": 6.543,
     "eye": [
-      -659.889,
-      397.713,
-      9.087
+      -671.791,
+      377.832,
+      8.214
     ],
     "target": [
-      -683.181,
-      386.04,
-      7.817
+      -682.199,
+      384.656,
+      7.079
     ],
-    "fov": 61
+    "fov": 83
   },
   "way/183492574": {
     "title": "Orchard Place low shutter return",
@@ -882,20 +882,20 @@
       ]
     },
     "observed": "Just beyond the main silver gable, low white fascia with grey shutter beside a recessed strip of hardstanding. Later part behind the front block shows two shallow levels in the cloud.",
-    "change": "Distinguish the low white roller bay from the slightly raised return.",
+    "change": "Set back white metal roller bay with shadowed head, rainwater pipe, light fascia and raised return.",
     "unknown": "Glazing behind the front office inferred.",
     "front": 0,
     "height": 3.744,
     "eye": [
-      -664.85,
-      396.399,
-      10.196
+      -671.711,
+      401.257,
+      9.138
     ],
     "target": [
-      -684.574,
-      400.737,
-      7.375
+      -683.417,
+      397.318,
+      6.794
     ],
-    "fov": 54
+    "fov": 95
   }
 }

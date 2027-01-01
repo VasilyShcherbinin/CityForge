@@ -63,6 +63,16 @@ def court(m, s):
     x, w, d = s["wall"]
     z = s["ground"]
     n = s["number"]
+    if n == "6":
+        # The low planted edge is open to the drive.
+        for u, dep, r, h in [
+            (-0.51, 0.374, 0.439, 1.396),
+            (0.42, 0.428, 0.398, 1.024),
+            (0.073, 0.127, 0.387, 1.288),
+            (-0.195, 0.592, 0.514, 1.54),
+        ]:
+            shrub(m, x + u, d - dep, z - 0.305, r, h)
+        return
     if s["boundary"] == "screen":
         # Brick bin store with grey board doors and four rows of through holes.
         trim(m, x, d - 0.496, z - 0.421, w + 0.017, 1.982, METAL, 1.017)

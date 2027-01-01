@@ -1,0 +1,403 @@
+{
+ "way/692992428": {
+  "title": "7 Saxon Road, Freemantle",
+  "scope": "direct",
+  "plot": "4097",
+  "face": "Local edge 3",
+  "url": "https://www.rightmove.co.uk/house-prices/details/e390b447-76da-45b1-9a67-6c978773356c",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/a45329e70/78292138/a45329e707399819bd2ebf841ce75820_max_656x437.jpg",
+  "photo_sha256": "475567b3e430a7fbe6a1cbc95d099c3b0e2eb3157fed3bad1eee4d30a3006a10",
+  "secondary": "https://www.openstreetmap.org/way/692992428",
+  "anchor": "7, Saxon Road, Southampton SO15 1JJ",
+  "author": "Sale photographs via Rightmove",
+  "era": "Archive imagery, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/c7d32bc89/78292138/c7d32bc8957c073a222a7265393ee996_max_656x437.jpg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175732/260072",
+  "aerial_sha256": "2c1a82a1a212bf2c888815cb379331b6b17b0d17e9b627e5c3faae81be5cf577",
+  "observed": "Red end elevation with dark gutter, white recessed entrance on the right, broad paired casements, smaller side lights, low brick and clipped hedge. Rail street on the south, party stack to left.",
+  "change": "Set the recessed entrance, two upstairs casements, rear gate side and brick stack under the measured common ridge.",
+  "unknown": "Check the end elevation and ground boundary.",
+  "rights": "Photography and World Imagery retained locally for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   -2231.364,
+   1345.819,
+   6.711
+  ],
+  "target": [
+   -2232.605,
+   1357.026,
+   8.106
+  ],
+  "fov": 64,
+  "style": "seven",
+  "edge": 3,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "4097",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   8.393,
+   3.909,
+   0.728,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 213,
+   "z_relative_percentiles_5_50_95": [
+    1.131,
+    6.744,
+    8.326
+   ]
+  }
+ },
+ "way/692992424": {
+  "title": "Two stepped bays east of 7 Saxon Road, Freemantle",
+  "scope": "plan",
+  "plot": "4095",
+  "face": "Local edge 8",
+  "url": "https://www.rightmove.co.uk/house-prices/details/d5b28405-9f84-4c0b-8d32-a4fccab5d534",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/34ad24608/90620821/34ad24608841aac0478658c8980889da_max_656x437.jpg",
+  "photo_sha256": "c58d3e0630e88d2ea20260ab1cfe35cc8ce0d492c1783261b92f0a6e43df14a8",
+  "secondary": "https://www.openstreetmap.org/way/692992424",
+  "anchor": "11, Saxon Road, Southampton SO15 1JJ",
+  "author": "Sale photographs via Rightmove",
+  "era": "Archive imagery, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175732/260073",
+  "aerial_sha256": "53a5dac31fa8be26c4dd9c5d5e14c1628166b14ed142b36de4b1a5f1f4269ca5",
+  "observed": "A pair of staggered front edges and a rising tiled ridge. A nearby run shows brown brick, white doors and grouped projecting lights.",
+  "change": "Model both level changes, ridge sections, porch strips and upper window groups.",
+  "unknown": "Exact house number, materials and openings need direct verification. Context only. Hold provisional.",
+  "rights": "Photography and World Imagery retained locally for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   -2225.227,
+   1342.795,
+   6.739
+  ],
+  "target": [
+   -2221.515,
+   1354.458,
+   8.311
+  ],
+  "fov": 68,
+  "style": "steps",
+  "edge": 8,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "4095",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   7.974,
+   5.249,
+   0.565,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 388,
+   "z_relative_percentiles_5_50_95": [
+    5.409,
+    6.844,
+    8.236
+   ]
+  }
+ },
+ "way/692992425": {
+  "title": "Short link between Saxon Road terraces, Freemantle",
+  "scope": "plan",
+  "plot": "4092",
+  "face": "Local edge 4",
+  "url": "https://www.rightmove.co.uk/house-prices/details/d5b28405-9f84-4c0b-8d32-a4fccab5d534",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/afda7a1b5/90620821/afda7a1b5e4d980e9bc82986dac67dec_max_656x437.jpg",
+  "photo_sha256": "5e0d97f01f166085cdf94ff19804d3ab7edb2f6f4baf9386d176a2f7aab3f24f",
+  "secondary": "https://www.openstreetmap.org/way/692992425",
+  "anchor": "11, Saxon Road, Southampton SO15 1JJ",
+  "author": "Sale photographs via Rightmove",
+  "era": "Archive imagery, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175732/260073",
+  "aerial_sha256": "53a5dac31fa8be26c4dd9c5d5e14c1628166b14ed142b36de4b1a5f1f4269ca5",
+  "observed": "A shorter roof intersects the high walls. The street photograph shows recessed doors between the bays.",
+  "change": "Use lower eaves and a narrow entry with two lights.",
+  "unknown": "Exact house number, materials and openings need direct verification. Context only. Hold provisional.",
+  "rights": "Photography and World Imagery retained locally for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   -2217.454,
+   1347.19,
+   7.264
+  ],
+  "target": [
+   -2213.895,
+   1355.182,
+   8.691
+  ],
+  "fov": 62,
+  "style": "infill",
+  "edge": 4,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "4092",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   7.336,
+   3.473,
+   0.524,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 101,
+   "z_relative_percentiles_5_50_95": [
+    0.044,
+    6.239,
+    7.248
+   ]
+  }
+ },
+ "way/692992422": {
+  "title": "Three stepped bays toward the Saxon Road corner, Freemantle",
+  "scope": "plan",
+  "plot": "4090",
+  "face": "Local edge 9",
+  "url": "https://www.rightmove.co.uk/house-prices/details/cf06dcd0-5a13-42ae-916d-a0341416d22b",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/c6b3f84d0/52007392/c6b3f84d08b83883528592e9f1765799_max_656x437.jpg",
+  "photo_sha256": "1afb61c632287cfd46b1204c4c6f01608cc12477c754f0a0bff9bbe1b498b474",
+  "secondary": "https://www.openstreetmap.org/way/692992422",
+  "anchor": "12, Saxon Road, Southampton SO15 1JJ",
+  "author": "Sale photographs via Rightmove",
+  "era": "Archive imagery, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175732/260073",
+  "aerial_sha256": "53a5dac31fa8be26c4dd9c5d5e14c1628166b14ed142b36de4b1a5f1f4269ca5",
+  "observed": "Three successive levels and deep upper roof planes. The local two-storey row has pale door reveals and short porch canopies.",
+  "change": "Split the ridge, advance each facade and insert individual doors, canopy strips and paired upper casements.",
+  "unknown": "Exact house number, materials and openings need direct verification. Context only. Hold provisional.",
+  "rights": "Photography and World Imagery retained locally for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   -2209.714,
+   1337.241,
+   7.663
+  ],
+  "target": [
+   -2205.272,
+   1351.007,
+   8.723
+  ],
+  "fov": 78,
+  "style": "steps",
+  "edge": 9,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "4090",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   7.925,
+   4.941,
+   0.598,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 573,
+   "z_relative_percentiles_5_50_95": [
+    5.292,
+    6.958,
+    8.445
+   ]
+  }
+ },
+ "way/692992460": {
+  "title": "Hipped block near the Hewitts Road junction, Freemantle",
+  "scope": "plan",
+  "plot": "4088",
+  "face": "Local edge 5",
+  "url": "https://www.rightmove.co.uk/house-prices/details/a966abb0-efd4-4d7f-b92f-ddd0383d04e2",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/151c277e0/48767351/151c277e0f506c64b290106f23f033e3_max_656x437.jpg",
+  "photo_sha256": "48cd94ed10f53fb28617800efcc3a71765550a87b548b89c4b83904bfa385570",
+  "secondary": "https://www.openstreetmap.org/way/692992460",
+  "anchor": "3a, Saxon Road, Southampton SO15 1JJ",
+  "author": "Sale photographs via Rightmove",
+  "era": "Archive imagery, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175733/260073",
+  "aerial_sha256": "d75edad8bff69215e95f832b8da8ef9c02483ffcc570c9c52b0c0cdba89b0db1",
+  "observed": "Survey shows a peak at the middle and distinct hips in four directions. A red brick house nearby has a narrow white gable verge and asymmetric lights.",
+  "change": "Return all four roof slopes and fit offset windows on both storeys.",
+  "unknown": "Exact house number, materials and openings need direct verification. Context only. Hold provisional.",
+  "rights": "Photography and World Imagery retained locally for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   -2193.343,
+   1338.805,
+   8.433
+  ],
+  "target": [
+   -2192.451,
+   1349.036,
+   9.752
+  ],
+  "fov": 67,
+  "style": "hip",
+  "edge": 5,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "4088",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   7.677,
+   0.176,
+   0.431,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 225,
+   "z_relative_percentiles_5_50_95": [
+    5.812,
+    6.403,
+    7.432
+   ]
+  }
+ },
+ "way/692992423": {
+  "title": "Double roof by the Saxon Road approach, Freemantle",
+  "scope": "plan",
+  "plot": "4082",
+  "face": "Local edge 5",
+  "url": "https://www.rightmove.co.uk/house-prices/details/3ec99cf9-38f5-4ed9-b7b2-d54dba9d8dff",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/00b21510d/158729519/00b21510d36403199d389bbd27c1b906_max_656x437.jpeg",
+  "photo_sha256": "91065103130e486000a81084cf1e03472197e59c63a0b3b989aa9207cfb971ca",
+  "secondary": "https://www.openstreetmap.org/way/692992423",
+  "anchor": "3, Saxon Road, Southampton SO15 1JJ",
+  "author": "Sale photographs via Rightmove",
+  "era": "Archive imagery, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175733/260073",
+  "aerial_sha256": "d75edad8bff69215e95f832b8da8ef9c02483ffcc570c9c52b0c0cdba89b0db1",
+  "observed": "Two parallel short ridges meet over a common front. Rendered pale pairs with white window frames and raised front steps appear on this side of the railway.",
+  "change": "Preserve the twin roof peaks with inclining aprons and pale two-storey frontage.",
+  "unknown": "Exact house number, materials and openings need direct verification. Context only. Hold provisional.",
+  "rights": "Photography and World Imagery retained locally for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   -2189.754,
+   1337.774,
+   8.656
+  ],
+  "target": [
+   -2184.3,
+   1346.777,
+   9.73
+  ],
+  "fov": 75,
+  "style": "twin",
+  "edge": 5,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "4082",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   6.958,
+   0,
+   0.49,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 255,
+   "z_relative_percentiles_5_50_95": [
+    5.815,
+    6.352,
+    6.893
+   ]
+  }
+ },
+ "way/692992485": {
+  "title": "Trackside structure at Saxon Road, Freemantle",
+  "scope": "plan",
+  "plot": "4041",
+  "face": "Local edge 3",
+  "url": "https://www.rightmove.co.uk/house-prices/details/a966abb0-efd4-4d7f-b92f-ddd0383d04e2",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/a81aceead/48767351/a81aceeadc864874d1cf3107ee9124d7_max_656x437.jpg",
+  "photo_sha256": "615ab69b9ba38f132cbba3ca7f075b1f99d9a0432f96172f8333b3e490a52a9a",
+  "secondary": "https://www.openstreetmap.org/way/692992485",
+  "anchor": "3a, Saxon Road, Southampton SO15 1JJ",
+  "author": "Sale photographs via Rightmove",
+  "era": "Archive imagery, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175733/260074",
+  "aerial_sha256": "540db9513fd8c2d5a11950fd73121c6b048f0e3019720197f2fa2731c79565e3",
+  "observed": "The lane photograph shows the dark brick flank and tall fence at the junction. A detached low ridge stands near the railway.",
+  "change": "Fit the gable and add narrow service doors on the road side.",
+  "unknown": "Exact house number, materials and openings need direct verification. Context only. Hold provisional.",
+  "rights": "Photography and World Imagery retained locally for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   -2172.921,
+   1329.019,
+   7.613
+  ],
+  "target": [
+   -2172.698,
+   1337.039,
+   7.586
+  ],
+  "fov": 71,
+  "style": "hut",
+  "edge": 3,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "4041",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   4.112,
+   1.828,
+   0.635,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 99,
+   "z_relative_percentiles_5_50_95": [
+    1.414,
+    3.415,
+    4.083
+   ]
+  }
+ }
+}

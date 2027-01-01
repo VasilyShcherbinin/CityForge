@@ -23,7 +23,25 @@ ARCH = "way/183772305"
 SWIFT = {"way/809575652": 16, "way/809942684": 26, "way/809699507": 32}
 CHURCH = "way/810496694"
 UNILIFE = {"way/183691887", "way/183691883", "way/53562046"}
+ADMIRALS = "way/183691509"
+SCHOOL = "way/183691506"
+HORIZON = "way/1237218979"
+SHAMROCK_YARD = "way/760258617"
+SHAMROCK_HOUSE = "way/760026694"
+MARKET = {
+    "way/129851881": 169,
+    "way/129851884": 140,
+    "way/183497595": 169,
+    "way/183497602": 147,
+    "way/183497600": 52,
+}
 SITES = {
+    ADMIRALS: "city_lowercanal",
+    SCHOOL: "city_highcastle",
+    HORIZON: "city_horizon",
+    SHAMROCK_HOUSE: "city_shamrock",
+    SHAMROCK_YARD: "city_shamrock",
+    **dict.fromkeys(MARKET, "city_marketquay"),
     **dict.fromkeys([*SWIFT, CHURCH], "city_swiftplots"),
     **dict.fromkeys(UNILIFE, "city_unilife119"),
     **dict.fromkeys(OPEN_YARDS, "city_openyards"),
@@ -32,6 +50,25 @@ SITES = {
     WING: "city_eastgate",
     ARCH: "city_eastgate",
 }
+
+
+def horizon_lanes(ring):
+    """Free the covered set-down only, including the timber roof footprint."""
+    import numpy as np
+    import shapely as sh
+    from shapely.affinity import affine_transform
+
+    x = np.linspace(2.014, 106.972, 13)
+    posts = [sh.Point(u, 100.183).buffer(0.46) for u in x]
+    posts.extend(
+        sh.Point(u + (5.57 if i < 6 else -5.57), 100.183).buffer(0.52)
+        for i, u in enumerate(x)
+        if i in (0, 2, 4, 8, 10, 12)
+    )
+    clear = sh.box(-1, 74.35, 115, 107).difference(sh.union_all(posts))
+    angle = np.arctan2(-17.25, 33.51)
+    u, v = np.cos(angle), np.sin(angle)
+    return ring.intersection(affine_transform(clear, [u, -v, v, u, -2061.56, 690.83]))
 
 
 def hotel_drive(ring):
@@ -173,6 +210,52 @@ def footprint_changes(grid, geometry):
         ):
             raise ValueError("119 High Street site or road loop changed")
         grid[layer] = drive.SOLID
+    if ADMIRALS in rings:
+        # Walk-through vault between the two residential entrances.
+        portal = sh.Polygon(
+            [
+                [-831.283621, 181.259998],
+                [-831.249176, 185.117845],
+                [-849.248458, 185.278553],
+                [-849.282903, 181.420706],
+            ]
+        )
+        retire(rings[ADMIRALS].intersection(portal), 218)
+    if HORIZON in rings:
+        retire(horizon_lanes(rings[HORIZON]), 14345)
+    if SCHOOL in rings:
+        main = sh.Polygon(
+            [
+                [-979.696641, 243.801434],
+                [-977.705548, 255.199836],
+                [-993.709217, 257.995385],
+                [-995.70031, 246.596983],
+            ]
+        )
+        retire(rings[SCHOOL].difference(main), 196)
+    if SHAMROCK_YARD in rings:
+        retire(rings[SHAMROCK_YARD], 66)
+        fence = sh.LineString([(909.24, 623.685), (909.549, 625.933)])
+        grid[mask(fence.buffer(0.254), 5)] = drive.SOLID
+    if SHAMROCK_HOUSE in rings:
+        retire(rings[SHAMROCK_HOUSE], 423)
+        house = sh.Polygon(
+            [
+                (923.343, 641.049),
+                (911.972, 639.62),
+                (912.838, 632.73),
+                (924.209, 634.159),
+            ]
+        )
+        grid[mask(house, 318)] = drive.SOLID
+    for key in MARKET.keys() & rings.keys():
+        filename = SITES[key].removeprefix("city_") + ".json"
+        spec = json.loads((Path("studies/city-pass") / filename).read_bytes())[key][
+            "solid_ring"
+        ]
+        kept = sh.Polygon(spec)
+        retire(rings[key].difference(kept), MARKET[key])
+
     if MILLBANK in rings:
         retire(rings[MILLBANK], 462)
         # Bent palisade and closed gate in city_millbank_yard.Plot.generate.
