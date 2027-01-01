@@ -786,6 +786,65 @@ editor had no such cap. These are editor measurements.
 | HighStreet | 6.54 | 7.24 | 8.33 | 12.13 | 4832 |
 | Aerial | 12.39 | 13.03 | 13.51 | 28.39 | 4857 |
 
+### SurveyCityPass20
+
+The saved and reopened map covers 3,593 properties and 3,598 camera pairs.
+The table shows 98 first studies. We retook 36 earlier pairs and checked
+11 additional revisions with the same camera. The previous gallery remains
+available locally in review19.html.
+
+| Group | Reviewed | Recognisable | Still Approximate |
+| --- | ---: | ---: | ---: |
+| St Alban's Road | 7 | 1 | 6 |
+| Bugle Street mews | 9 | 6 | 3 |
+| Compass | 5 | 3 | 2 |
+| East Park Terrace | 5 | 3 | 2 |
+| Itchen works | 7 | 0 | 7 |
+| Florence and Longmore | 13 | 0 | 13 |
+| Northam works | 8 | 3 | 5 |
+| Ocean Gate | 7 | 1 | 6 |
+| Old School | 2 | 2 | 0 |
+| Red Jet | 2 | 1 | 1 |
+| Sholing | 7 | 2 | 5 |
+| St Mary campus | 8 | 4 | 4 |
+| Tankerville | 5 | 1 | 4 |
+| Westgate mews | 5 | 2 | 3 |
+| Winkle Court | 8 | 1 | 7 |
+
+City totals are 126 Photographically Matched, 2,382 Recognisable,
+2,470 Approximate and zero Suspect. Of 58 additional
+Recognisable IDs, 30 are first studies and 28 are
+revisions. The remaining 2,470 include 1,819 provisional studies
+and 651 buildings outside the active series. The denser second survey
+supports 24 decisions across the series.
+
+* C4106 Portmere, C1074 Ocean Gate and C2367 Grand Harbour now read
+  clearly against their sources. C3359 still shows a clipped dock wall.
+  C3374 has different structures in the two surveys. C3323 has an unsupported
+  run of dentils, C2467 is screened and C4307 is below a surface.
+* Lowered the pre-terminal hump at Horizon on 11 surveyed grid nodes.
+  Correct the same points and the interpolated triangles in copies of
+  eight terrain, grass, asphalt and paving batches. The road codes and
+  XY coordinates stay fixed at the terminal. C3035 retains a raised
+  strip from an overlapping stone layer and remains Approximate.
+* The importer allows a missing colour channel on the inherited paving
+  mesh only when its only source colour is white. The other vertex
+  colour checks still apply. Regression tests cover the survey offsets
+  and driving footprints at Northam, Itchen, Florence and Mayflower.
+
+The scope check, gallery and 142 tests passed. No earlier Recognisable
+or Photographically Matched ID lost its grade.
+
+Offscreen panning timings in ms, local memory in MB. The separate live
+editor was limited to 6 fps during profiling. The benchmark editor was
+uncapped. The parent was profiled again immediately before this map.
+
+| View | Parent GPU | New GPU | Median frame | 95th percentile | Peak local MB |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Hexham | 6.00 | 6.51 | 8.33 | 10.27 | 4861 |
+| HighStreet | 6.49 | 7.15 | 8.33 | 11.64 | 4893 |
+| Aerial | 12.43 | 12.90 | 13.40 | 27.41 | 4919 |
+
 ## Rebuild
 
 Run from the repository root with the parent study and earlier raw export
@@ -801,7 +860,7 @@ $py = '.venv/Scripts/python.exe'
 $scope = '.agents/skills/cityforge-improve-area/scripts/scope.py'
 & $py $scope --level SurveyOldMatch06 --list
 & $py $scope --level SurveyOldMatch06 --bounds -10000 -10000 10000 10000 --out runs/citypass/baseline.json
-$level = 'SurveyCityPass19'
+$level = 'SurveyCityPass20'
 & scripts/unreal/run_oldwest.ps1 -Level $level -Baseline
 & scripts/unreal/run_oldwest.ps1 -Level $level
 # Inspect paired PNGs, check roof exceptions and record per-ID decisions.
@@ -809,7 +868,7 @@ $level = 'SurveyCityPass19'
 & $py $scope --level $level --verify runs/citypass/baseline.json
 & $py -m pytest tests/ocean -q
 & scripts/unreal/run_oldwest.ps1 -Level $level -Profile
-# Deploy to the local driving project after reviewing the 3,500 pairs.
+# Deploy to the local driving project after reviewing the 3,598 pairs.
 $project = "$HOME/Documents/Unreal Projects/SouthamptonMap/SouthamptonMap.uproject"
 & scripts/unreal/install_finish.ps1 -Level $level -Project $project -CheckDrive -UpdateShortcut
 & scripts/unreal/photo_shortcut.ps1 -Level $level

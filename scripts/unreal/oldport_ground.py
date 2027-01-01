@@ -35,7 +35,19 @@ MARKET = {
     "way/183497602": 147,
     "way/183497600": 52,
 }
+ITCHEN_WORKS = "way/265076855"
+FLORENCE_GATE = "way/810851792"
+WINKLE = {"way/183691401": (494, 534), "way/183691394": (3313, 3188)}
+MAYFLOWER_PORTAL = "way/184121097"
+VICTORIA_YARD = "way/690061544"
+PORTMERE = "way/690061550"
 SITES = {
+    MAYFLOWER_PORTAL: "city_buglemews",
+    VICTORIA_YARD: "city_northamworks",
+    PORTMERE: "city_northamworks",
+    **dict.fromkeys(WINKLE, "city_winklecourt"),
+    ITCHEN_WORKS: "city_itchenworks",
+    FLORENCE_GATE: "city_longmoreplots",
     ADMIRALS: "city_lowercanal",
     SCHOOL: "city_highcastle",
     HORIZON: "city_horizon",
@@ -210,6 +222,43 @@ def footprint_changes(grid, geometry):
         ):
             raise ValueError("119 High Street site or road loop changed")
         grid[layer] = drive.SOLID
+    for key, field, count in [
+        (MAYFLOWER_PORTAL, "portal_ring", 95),
+        (VICTORIA_YARD, "clearance", 486),
+        (PORTMERE, "additional_solid", 545),
+    ]:
+        if key not in rings:
+            continue
+        filename = SITES[key].removeprefix("city_") + ".json"
+        spec = json.loads((Path("studies/city-pass") / filename).read_bytes())[key]
+        area = sh.Polygon(spec[field])
+        if key == PORTMERE:
+            extension = mask(area, count)
+            if (grid[extension] == 0).sum() != 532:
+                raise ValueError("Portmere yard changed")
+            grid[extension] = drive.SOLID
+        else:
+            retire(rings[key].intersection(area), count)
+    if ITCHEN_WORKS in rings:
+        # The high bay and cased silos lie outside the old factory outline.
+        file = Path("studies/city-pass/itchenworks.json")
+        spec = json.loads(file.read_bytes())[ITCHEN_WORKS]
+        extras = sh.union_all(
+            [sh.Polygon(points) for points in spec["additional_solids"]]
+        )
+        extended = mask(extras, 8054)
+        if (grid[extended] == 0).sum() != 4184:
+            raise ValueError("Itchen Works yard changed")
+        grid[extended] = drive.SOLID
+    if FLORENCE_GATE in rings:
+        retire(rings[FLORENCE_GATE], 83)
+        gate = sh.LineString([(885.639, 112.278), (882.628, 113.527)])
+        grid[mask(gate.buffer(0.254), 8)] = drive.SOLID
+    for key in WINKLE.keys() & rings.keys():
+        old, new = WINKLE[key]
+        spec = json.loads(Path("studies/city-pass/winklecourt.json").read_bytes())[key]
+        retire(rings[key], old)
+        grid[mask(sh.Polygon(spec["solid_ring"]), new)] = drive.SOLID
     if ADMIRALS in rings:
         # Walk-through vault between the two residential entrances.
         portal = sh.Polygon(
@@ -291,6 +340,11 @@ def city_ground(parent, geometry):
     )
     if yards:
         footprint_changes(grid, geometry)
+    if HORIZON in geometry:
+        from horizon_apron import correct
+
+        heights = np.frombuffer(data, "<f4", offset=grid.size).reshape(drive.ELEVATION)
+        correct(heights)
     if PAGET in geometry:
         span = geometry[PAGET]
         if span["builder"] != "city_paget" or not span["replaced"]:

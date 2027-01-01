@@ -1,0 +1,294 @@
+{
+ "way/148796806": {
+  "title": "Tankerville Road court including 68 to 74, Woolston",
+  "scope": "direct",
+  "plot": "2753",
+  "face": "Local edge 0",
+  "url": "https://www.rightmove.co.uk/house-prices/details/8fd83d33-f6f1-4391-8163-c13a93b3aae9",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/2db9888d6/90707959/2db9888d6b5f25217d1233155dc9ec70_max_656x437.jpg",
+  "photo_sha256": "ed7bbf6b21bd4f82f27ff17a3474f03148cb9b154106e6e4743edd9b265d2adc",
+  "secondary": "https://www.openstreetmap.org/way/148796806",
+  "anchor": "70, Tankerville Road, Southampton SO19 7GN",
+  "author": "Sale photographs via Rightmove",
+  "era": "Archive imagery, Environment Agency May 2024",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/0bed2514c/95097443/0bed2514cff55d3d29624b0d08d1469c_max_656x437.jpg",
+   "https://media.rightmove.co.uk/dir/property-photo/d6bb089a3/8513307/d6bb089a3134b37152db65b5d927e2c8_max_656x437.jpg",
+   "https://media.rightmove.co.uk/dir/property-photo/9942efa42/72180600/9942efa428483a8c8ff1def9888cded7_max_656x437.jpg",
+   "https://media.rightmove.co.uk/dir/property-photo/dc60fb045/90707959/dc60fb04507b8bb3c0e1df068a43a2a1_max_656x437.jpg",
+   "https://media.rightmove.co.uk/dir/property-photo/6e10ef105/90707959/6e10ef1057742832e8fb137b3a0651d3_max_656x437.jpg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175748/260136",
+  "aerial_sha256": "090750c1f4ccdb025d74fe049990a0874ccc8b68578de3c9b3976e3252e9a8b5",
+  "observed": "The four-storey Tankerville end has golden brick, three tall French windows with white guards and a little ground opening. Blue stair doors face the lawn, beside a cream three-storey wing with sheltered entries. A second higher range turns across the end of the lawn with a white balustrade and blue panels above the entries. The SO19 7GN postcode point at 443825 111465 falls on the north wing.",
+  "change": "Split the L-plan into three roof steps and service heads. Place the wire guards, blue lobby, dark entrance gate, pipework, small signs, hoop fence and shrubs at the photographed end. Continue the low canopy and glazed upper ribbon along the residential court.",
+  "unknown": "External returns, unseen lobby walls and far wing opening intervals inferred. Small sign text unreadable and omitted. Existing public paths retained.",
+  "rights": "Photography and World Imagery retained locally for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   814.317,
+   615.561,
+   23.551
+  ],
+  "target": [
+   825.194,
+   626.064,
+   26.457
+  ],
+  "fov": 76,
+  "style": "court",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "2753",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   10.93,
+   0,
+   0,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 3685,
+   "z_relative_percentiles_5_50_95": [
+    7.13,
+    9.89,
+    11.882
+   ]
+  },
+  "location_check": "https://www.doogal.co.uk/ShowMap?postcode=SO19+7GN"
+ },
+ "way/760258616": {
+  "title": "Bridge Road rear store at the turn of the lane",
+  "scope": "plan",
+  "plot": "2783",
+  "face": "Local edge 2",
+  "url": "https://www.rightmove.co.uk/house-prices/details/7422fd4b-88bd-4354-ad92-7cdee273fc3c",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/414dd5cc8/114984395/414dd5cc8172d16a77f92115f59b950d_max_656x437.jpg",
+  "photo_sha256": "85f2a3e3bc2338f0959ea4630b59f56262315076ca597b718cc80da9cb3340f8",
+  "secondary": "https://www.openstreetmap.org/way/760258616",
+  "anchor": "67, Bridge Road, Southampton SO19 7GR",
+  "author": "Sale photographs via Rightmove",
+  "era": "Archive imagery, Environment Agency May 2024",
+  "additional_images": [],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175748/260138",
+  "aerial_sha256": "962baf55c7700843b963644f184f12c2796e7a59bf27f281a36113618be80649",
+  "observed": "Low oblong on the edge of the lane. The roof rises to the south in the May flight and lies east of the access corner.",
+  "change": "Retain the existing corner. Give the outbuilding a shallow lean-to, pale wall and board doors at the lane edge.",
+  "unknown": "The street photograph shows the nearby houses. Neither the door nor the cladding can be attributed to this exact store. Context only. Hold provisional.",
+  "rights": "Photography and World Imagery retained locally for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   923.216,
+   631.538,
+   22.785
+  ],
+  "target": [
+   919.667,
+   628.361,
+   21.08
+  ],
+  "fov": 82,
+  "style": "plain",
+  "edge": 2,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "2783",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   2.11,
+   0,
+   0.23,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 36,
+   "z_relative_percentiles_5_50_95": [
+    2.088,
+    2.375,
+    2.573
+   ]
+  }
+ },
+ "way/760026691": {
+  "title": "East-facing row behind Tankerville Road court",
+  "scope": "plan",
+  "plot": "2811",
+  "face": "Local edge 2",
+  "url": "https://www.rightmove.co.uk/house-prices/details/8fd83d33-f6f1-4391-8163-c13a93b3aae9",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/dc60fb045/90707959/dc60fb04507b8bb3c0e1df068a43a2a1_max_656x437.jpg",
+  "photo_sha256": "cd263544ff27814f0b76d3a9a4777c8408b8589c6fe270bf8729b655df02338d",
+  "secondary": "https://www.openstreetmap.org/way/760026691",
+  "anchor": "70, Tankerville Road, Southampton SO19 7GN",
+  "author": "Sale photographs via Rightmove",
+  "era": "Archive imagery, Environment Agency May 2024",
+  "additional_images": [],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175748/260137",
+  "aerial_sha256": "9f62dbdd38180e8964b28cc38ad4020dd5936f1bc72a965350bed3efb5aaca1e",
+  "observed": "Long low roof returns along the west side of the service court behind the flats. A narrow paved strip along the east leads out to Shamrock Road.",
+  "change": "Flat garage roof with slight fall west and four individually framed shutter openings onto the hardstanding.",
+  "unknown": "The view inside the court locates the neighbouring flats. Opening count inferred from 10.5 m frontage and exterior colours uncertain. Context only. Hold provisional.",
+  "rights": "Photography and World Imagery retained locally for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   887.309,
+   638.979,
+   22.429
+  ],
+  "target": [
+   879.767,
+   638.266,
+   21.95
+  ],
+  "fov": 87,
+  "style": "range",
+  "edge": 2,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "2811",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   1.885,
+   -0.006,
+   -0.028,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 166,
+   "z_relative_percentiles_5_50_95": [
+    1.752,
+    1.82,
+    1.89
+   ]
+  }
+ },
+ "way/760026692": {
+  "title": "Short garage pair north of the Tankerville Road service yard",
+  "scope": "plan",
+  "plot": "2835",
+  "face": "Local edge 0",
+  "url": "https://www.rightmove.co.uk/house-prices/details/8fd83d33-f6f1-4391-8163-c13a93b3aae9",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/dc60fb045/90707959/dc60fb04507b8bb3c0e1df068a43a2a1_max_656x437.jpg",
+  "photo_sha256": "cd263544ff27814f0b76d3a9a4777c8408b8589c6fe270bf8729b655df02338d",
+  "secondary": "https://www.openstreetmap.org/way/760026692",
+  "anchor": "70, Tankerville Road, Southampton SO19 7GN",
+  "author": "Sale photographs via Rightmove",
+  "era": "Archive imagery, Environment Agency May 2024",
+  "additional_images": [],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175748/260137",
+  "aerial_sha256": "9f62dbdd38180e8964b28cc38ad4020dd5936f1bc72a965350bed3efb5aaca1e",
+  "observed": "Smaller roof on the north side of the service yard faces the east-west range. It sits lower against local ground than the adjoining row to the west.",
+  "change": "Use the short 5.5 m front to space a pair of ribbed shutters with the survey roof falling away from the yard.",
+  "unknown": "Low apparent door clearance against terrain needs a ground survey. Yard is beyond the attached court photograph. Context only. Hold provisional.",
+  "rights": "Photography and World Imagery retained locally for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   883.937,
+   639.693,
+   22.77
+  ],
+  "target": [
+   883.498,
+   645.174,
+   22.061
+  ],
+  "fov": 70,
+  "style": "range",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "2835",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   1.544,
+   -0.001,
+   -0.03,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 82,
+   "z_relative_percentiles_5_50_95": [
+    1.42,
+    1.46,
+    1.52
+   ]
+  }
+ },
+ "way/760026684": {
+  "title": "Service store on the garden boundary near Defender Road",
+  "scope": "plan",
+  "plot": "2878",
+  "face": "Local edge 1",
+  "url": "https://www.rightmove.co.uk/house-prices/details/c92d2985-54d2-47ad-833a-3acc5753542c",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/3169bfcbe/72180600/3169bfcbe23a6285a3d883ba4e483b93_max_656x437.jpg",
+  "photo_sha256": "40362c9bf6182711c378ab21ce867086feca9297d0934d402f58a36ca9b6e5f2",
+  "secondary": "https://www.openstreetmap.org/way/760026684",
+  "anchor": "68, Tankerville Road, Southampton SO19 7GN",
+  "author": "Sale photographs via Rightmove",
+  "era": "Archive imagery, Environment Agency May 2024",
+  "additional_images": [],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175747/260136",
+  "aerial_sha256": "ef1b5030ff8811d1bdd5a4a27872a4fae0d52f63c1d8e3e79251bb27990db211",
+  "observed": "Slim rectangular cover with high east lip on the far side of the garden plots. Pitched return declines to the west.",
+  "change": "Close the garden end with a sloping roof and timber elevations under short projecting eaves.",
+  "unknown": "Context view does not show the service elevation. Door, colour and material remain provisional. Context only. Hold provisional.",
+  "rights": "Photography and World Imagery retained locally for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   852.729,
+   661.883,
+   24.482
+  ],
+  "target": [
+   847.513,
+   661.185,
+   24.157
+  ],
+  "fov": 70,
+  "style": "timber",
+  "edge": 1,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "2878",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   2.736,
+   0.013,
+   -0.339,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 21,
+   "z_relative_percentiles_5_50_95": [
+    2.22,
+    2.33,
+    3.07
+   ]
+  }
+ }
+}

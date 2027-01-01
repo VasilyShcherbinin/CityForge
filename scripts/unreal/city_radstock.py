@@ -49,6 +49,10 @@ def blockers():
     result = []
     for item in STUDY.values():
         s = item["design"]
+        if s["style"] == "buriton":
+            _width, cent, axes = locality(s)
+            for u in np.linspace(2.889, 10.001, 24):
+                result.append([*(cent + axes @ np.array([u, -2.595])), 0.212])
         if "wall" not in s:
             continue
         _w, cen, ax = locality(s)
@@ -206,7 +210,7 @@ def buriton(m, w, z, h):
             trim(
                 m,
                 x,
-                0.143,
+                0.427 if abs(x) < 3 else 0.143,
                 z + i * 0.387,
                 0.663 if i % 2 else 0.396,
                 0.371,
@@ -215,8 +219,15 @@ def buriton(m, w, z, h):
                 "brick",
             )
     trim(m, 0, 0.132, z + 2.774, w, 0.177, BRICK, 0.199, "brick")
-    trim(m, 0, 0.334, z - 0.338, 5.323, h + 0.466, PAINT["buff"], 0.376, "brick")
-    gable(m, 0, 0.335, z + h - 0.094, 5.554, 1.522, PAINT["buff"])
+    trim(m, 0, 0.361, z - 0.338, 5.323, h + 0.371, PAINT["buff"], 0.376, "brick")
+    trim(m, 0, 0.436, z + 2.774, 5.367, 0.189, BRICK, 0.163, "brick")
+    gable(m, 0, 0.466, z + h - 0.056, 5.661, 1.775, PAINT["buff"])
+    trim(m, 0, 0.492, z + h + 0.614, 0.469, 0.331, BRICK, 0.099, "brick")
+    # The narrow return window faces the side path below the hip.
+    m.angles.append((np.pi * 0.5, w * 0.5, 3.727))
+    win(m, 0, z + 0.842, 1.249, 1.404, 2, 1, OAK, 0.139)
+    trim(m, 0, 0.068, z + 2.774, 7.422, 0.176, BRICK, 0.137, "brick")
+    m.angles.pop()
     for j in (0.798, h - 1.943):
         for i, x in enumerate((-7.39, -4.441, -1.674, 1.674, 4.446, 7.39)):
             win(
@@ -353,6 +364,8 @@ def build(m, key):
         u = w * 0.357 if s["door"] >= 0 else -w * 0.357
         stack(m, u, split * 0.482, ridge)
     garden(m, s)
+    if style == "buriton":
+        garden(m, dict(s, wall=[6.445, 7.112, 2.595]))
     for a, b in pairwise(q):
         if b[0] - a[0] > -2.446 or min(a[1], b[1]) < t - 1.1:
             continue

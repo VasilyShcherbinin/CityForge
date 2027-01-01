@@ -1,0 +1,993 @@
+{
+  "way/183691401": {
+    "title": "1-4 Winkle Street, St Julian's almshouses",
+    "unit": "1314",
+    "scope": "direct",
+    "face": "Winkle Street",
+    "secondary": "https://historicengland.org.uk/listing/the-list/list-entry/1340034",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "EA 7 May 2024, Vantor 2 May 2025 and OS OpenMap Local 2026-10.",
+    "anchor": "BL",
+    "reference": "BL",
+    "url": "https://britishlistedbuildings.co.uk/101340034-1-4-winkle-street-bargate-ward/photos/228032",
+    "image_url": "https://s3.britishlistedbuildings.co.uk/lbimg/101/340/034/101340034-228032-800.jpg",
+    "author": "Peter Barton, 1-4 Winkle Street, British Listed Buildings",
+    "photo_sha256": "1211ab2f61127248d418adad6aeff468fd3287cf196342a4578a13583f1f3f4b",
+    "additional": [
+      {
+        "reference": "t130050-87879",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156211.07987085346%2C6603003.76855286&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87879/130050",
+        "author": "Vantor via Esri World Imagery",
+        "photo_sha256": "8fd62be0ca3c40a8769e83e34eb23c08ef947462997f9fb9e05bfcd1a28bcd22",
+        "source": {
+          "OBJECTID": 2024103,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130050.17142178754,
+          87879.55834778177
+        ]
+      }
+    ],
+    "front": 0,
+    "height": 10.162,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4210_P_13093_20240507_20240507.laz"
+      ],
+      "n": 487,
+      "classes": {
+        "1": 36,
+        "2": 8,
+        "3": 1,
+        "4": 8,
+        "5": 12,
+        "6": 422
+      },
+      "odn_q05_q50_q95_m": [
+        8.29,
+        12.26,
+        14.24
+      ]
+    },
+    "observed": "MSH2028 places Nos 1-4 at SU 42064 10948. Barton's street photograph shows the taller left flue, single stone-headed openings offset to the right, alternating corner stones and a pierced red ridge. Behind the wall a square projection separates two twin stacks. EA shows a flat extra room at local x 5-10 m and y 8.3-10.4 m.",
+    "change": "Construct the steep tile gable, hooded mullions and chimney pairs. Fit the east projection absent from the inherited rectangle. Return the precinct wall beside the gable.",
+    "unknown": "Garden side and door rhythm from listing and related block. Wall length and finials approximate.",
+    "eye": [
+      -887.492,
+      92.663,
+      5.892
+    ],
+    "target": [
+      -896.435,
+      102.106,
+      10.033
+    ],
+    "fov": 82,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C1314",
+        "street": "Winkle Street",
+        "area_m2": 123.908,
+        "overlap_m2": 116.682,
+        "fraction": 0.94168,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          730637
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            730637,
+            116.682
+          ]
+        ]
+      }
+    },
+    "heritage_gateway": "https://historicengland.org.uk/listing/heritage-gateway/results/record/904ef055-5101-4b4d-a3c1-7382ccfa6c06/MSH2028",
+    "solid_ring": [
+      [
+        -895.01,
+        99.68
+      ],
+      [
+        -902.98,
+        101.87
+      ],
+      [
+        -898.99,
+        116.31
+      ],
+      [
+        -891.01,
+        114.12
+      ],
+      [
+        -892.404846,
+        109.084607
+      ],
+      [
+        -890.363038,
+        108.520423
+      ],
+      [
+        -891.577527,
+        104.125128
+      ],
+      [
+        -893.622163,
+        104.690093
+      ],
+      [
+        -895.01,
+        99.68
+      ]
+    ]
+  },
+  "way/183691409": {
+    "title": "5-8 Winkle Street, St Julian's almshouses",
+    "unit": "1375",
+    "scope": "plan",
+    "face": "Winkle Street",
+    "secondary": "https://historicengland.org.uk/listing/the-list/list-entry/1091960",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "EA 7 May 2024, Vantor 2 May 2025 and OS OpenMap Local 2026-10.",
+    "anchor": "t130050-87879",
+    "reference": "t130050-87879",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156229.88407813615%2C6603044.258258219&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+    "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87879/130050",
+    "author": "Vantor via Esri World Imagery",
+    "photo_sha256": "8fd62be0ca3c40a8769e83e34eb23c08ef947462997f9fb9e05bfcd1a28bcd22",
+    "source": {
+      "OBJECTID": 2024103,
+      "SRC_DATE": 20250502,
+      "SRC_RES": 0.5,
+      "SRC_ACC": 8.47,
+      "SRC_DESC": "WV02",
+      "MinMapLevel": 12,
+      "MaxMapLevel": 19,
+      "NICE_NAME": "Vivid Advanced",
+      "DrawOrder": 80,
+      "SRC_DATE2": 1746144000000,
+      "NICE_DESC": "Vantor",
+      "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+      "ReleaseName": "Raster Basemaps 2025.R07"
+    },
+    "anchor_tiles": [
+      130050.04841721956,
+      87879.29349116536
+    ],
+    "additional": [
+      {
+        "reference": "BL",
+        "url": "https://britishlistedbuildings.co.uk/101340034-1-4-winkle-street-bargate-ward/photos/228032",
+        "image_url": "https://s3.britishlistedbuildings.co.uk/lbimg/101/340/034/101340034-228032-800.jpg",
+        "author": "Peter Barton, 1-4 Winkle Street, British Listed Buildings",
+        "photo_sha256": "1211ab2f61127248d418adad6aeff468fd3287cf196342a4578a13583f1f3f4b"
+      }
+    ],
+    "front": 1,
+    "height": 10.166,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4210_P_13093_20240507_20240507.laz"
+      ],
+      "n": 495,
+      "classes": {
+        "1": 62,
+        "2": 2,
+        "3": 2,
+        "4": 16,
+        "5": 4,
+        "6": 409
+      },
+      "odn_q05_q50_q95_m": [
+        7.93,
+        11.99,
+        14.25
+      ]
+    },
+    "observed": "MSH2030 places Nos 5-8 at SU 42051 10974. List entry 1091960 names the red brick, two floors with attic, patterned tiles, stone jambs and pointed arches. The survey shows a long east-west ridge with opposing stacks and a low north projection.",
+    "change": "Build the measured cross-range at right angles to Nos 1-4. Give it its own stepped rear, tile bands, paired lancets and pointed entrances.",
+    "unknown": "The photo of Nos 1-4 is a related example only. The garden and door layout remain inferred.",
+    "eye": [
+      -909.879,
+      115.652,
+      5.972
+    ],
+    "target": [
+      -910.499,
+      129.716,
+      10.064
+    ],
+    "fov": 87,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C1375",
+        "street": "Unnamed service",
+        "area_m2": 134.573,
+        "overlap_m2": 125.946,
+        "fraction": 0.93589,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          730642
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            730642,
+            125.946
+          ]
+        ]
+      }
+    },
+    "heritage_gateway": "https://historicengland.org.uk/listing/heritage-gateway/results/record/904ef055-5101-4b4d-a3c1-7382ccfa6c06/MSH2030"
+  },
+  "way/183691395": {
+    "title": "Notebeme House, 84 High Street",
+    "unit": "1316",
+    "scope": "plan",
+    "face": "High Street",
+    "secondary": "https://www.loopnet.co.uk/listing/84-high-st-southampton/30186363/",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "EA 7 May 2024, Vantor 2 May 2025 and OS OpenMap Local 2026-10.",
+    "anchor": "t130049-87879",
+    "reference": "t130049-87879",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156305.9780031172%2C6603007.11876944&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+    "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87879/130049",
+    "author": "Vantor via Esri World Imagery",
+    "photo_sha256": "2367115c2c88c6101587282ad249cee06d866b8adba315513fc7090eb3164482",
+    "source": {
+      "OBJECTID": 2024103,
+      "SRC_DATE": 20250502,
+      "SRC_RES": 0.5,
+      "SRC_ACC": 8.47,
+      "SRC_DESC": "WV02",
+      "MinMapLevel": 12,
+      "MaxMapLevel": 19,
+      "NICE_NAME": "Vivid Advanced",
+      "DrawOrder": 80,
+      "SRC_DATE2": 1746144000000,
+      "NICE_DESC": "Vantor",
+      "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+      "ReleaseName": "Raster Basemaps 2025.R07"
+    },
+    "anchor_tiles": [
+      130049.55066157228,
+      87879.53643290192
+    ],
+    "additional": [],
+    "front": 0,
+    "height": 15.43,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4010_P_13093_20240507_20240507.laz",
+        "SU4210_P_13093_20240507_20240507.laz"
+      ],
+      "n": 466,
+      "classes": {
+        "1": 10,
+        "2": 1,
+        "4": 1,
+        "6": 454
+      },
+      "odn_q05_q50_q95_m": [
+        17.3,
+        18.77,
+        19.84
+      ]
+    },
+    "observed": "Office marketing confirms the High Street and A33 corner. The survey rises from 17.1 to 19.0 m ODN across the west end and falls again. A squarer plant room near y 10-17 m rises to 19.8 m. The 2025 overhead view shows a pale barrel roof.",
+    "change": "Replace the generic roof with a faceted barrel, raised plant core and four broad window levels. Keep the corner canopy and vertical piers local.",
+    "unknown": "Office bay rhythm, colours, canopy and vehicle entry remain approximate. The letting photograph could not be independently inspected.",
+    "eye": [
+      -987.802,
+      106.445,
+      5.182
+    ],
+    "target": [
+      -964.113,
+      110.976,
+      10.082
+    ],
+    "fov": 78,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C1316",
+        "street": "Winkle Street",
+        "area_m2": 243.604,
+        "overlap_m2": 197.595,
+        "fraction": 0.81113,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          730636
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            730636,
+            197.595
+          ]
+        ]
+      }
+    }
+  },
+  "way/183691399": {
+    "title": "Winkle Street west parking shelter",
+    "unit": "1381",
+    "scope": "plan",
+    "face": "Winkle Street",
+    "secondary": "https://www.openstreetmap.org/way/183691399",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "EA 7 May 2024, Vantor 2 May 2025 and OS OpenMap Local 2026-10.",
+    "anchor": "t130049-87879",
+    "reference": "t130049-87879",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156257.40258045698%2C6603048.068576414&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+    "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87879/130049",
+    "author": "Vantor via Esri World Imagery",
+    "photo_sha256": "2367115c2c88c6101587282ad249cee06d866b8adba315513fc7090eb3164482",
+    "source": {
+      "OBJECTID": 2024103,
+      "SRC_DATE": 20250502,
+      "SRC_RES": 0.5,
+      "SRC_ACC": 8.47,
+      "SRC_DESC": "WV02",
+      "MinMapLevel": 12,
+      "MaxMapLevel": 19,
+      "NICE_NAME": "Vivid Advanced",
+      "DrawOrder": 80,
+      "SRC_DATE2": 1746144000000,
+      "NICE_DESC": "Vantor",
+      "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+      "ReleaseName": "Raster Basemaps 2025.R07"
+    },
+    "anchor_tiles": [
+      130049.86840955222,
+      87879.26856660798
+    ],
+    "additional": [],
+    "front": 0,
+    "height": 3.303,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4210_P_13093_20240507_20240507.laz"
+      ],
+      "n": 195,
+      "classes": {
+        "2": 116,
+        "3": 1,
+        "4": 27,
+        "5": 51
+      },
+      "odn_q05_q50_q95_m": [
+        4.35,
+        4.47,
+        7.45
+      ]
+    },
+    "observed": "OS and 2025 aerial locate the short strip west of the second almshouse. EA has 218 of 232 first returns above 6.5 m with a slope falling east from 7.56 to 6.82 m. Last echoes often reach the ground, consistent with a light-permeable covered parking row.",
+    "change": "Replace the solid block with a framed mono-pitch shelter on short concrete feet, transverse gutters and open bays.",
+    "unknown": "Posts, colours and cladding inferred. Height disagreement with earliest raster tracks multiple returns. No ground photograph or proof of individual bay widths.",
+    "eye": [
+      -936.974,
+      139.632,
+      5.992
+    ],
+    "target": [
+      -927.53,
+      135.372,
+      6.406
+    ],
+    "fov": 77,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C1381",
+        "street": "Unnamed residential",
+        "area_m2": 60.609,
+        "overlap_m2": 46.362,
+        "fraction": 0.76493,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          730643
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            730643,
+            46.362
+          ]
+        ]
+      }
+    },
+    "first_returns": {
+      "inset": 0.25,
+      "n": 232,
+      "classes": {
+        "2": 12,
+        "4": 2,
+        "5": 218
+      },
+      "odn_q05_q50_q95_m": [
+        4.99,
+        7.21,
+        7.56
+      ],
+      "fit": {
+        "cells": 232,
+        "hits": 232,
+        "coverage": 1.0,
+        "over_3m": 10,
+        "fraction_over_3m": 0.043103,
+        "median_abs_m": 0.0237,
+        "mean_abs_m": 0.2047,
+        "mean_signed_m": 0.1718,
+        "abs_quantiles_m": {
+          "p10": 0.0046,
+          "p25": 0.011,
+          "p50": 0.0237,
+          "p75": 0.0385,
+          "p90": 0.0671,
+          "p95": 2.4051,
+          "p99": 3.2365
+        }
+      }
+    }
+  },
+  "way/183691396": {
+    "title": "Winkle Street north parking shelter",
+    "unit": "1403",
+    "scope": "plan",
+    "face": "Winkle Street",
+    "secondary": "https://www.openstreetmap.org/way/183691396",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "EA 7 May 2024, Vantor 2 May 2025 and OS OpenMap Local 2026-10.",
+    "anchor": "t130050-87879",
+    "reference": "t130050-87879",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156229.76190586924%2C6603059.8721515145&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+    "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87879/130050",
+    "author": "Vantor via Esri World Imagery",
+    "photo_sha256": "8fd62be0ca3c40a8769e83e34eb23c08ef947462997f9fb9e05bfcd1a28bcd22",
+    "source": {
+      "OBJECTID": 2024103,
+      "SRC_DATE": 20250502,
+      "SRC_RES": 0.5,
+      "SRC_ACC": 8.47,
+      "SRC_DESC": "WV02",
+      "MinMapLevel": 12,
+      "MaxMapLevel": 19,
+      "NICE_NAME": "Vivid Advanced",
+      "DrawOrder": 80,
+      "SRC_DATE2": 1746144000000,
+      "NICE_DESC": "Vantor",
+      "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+      "ReleaseName": "Raster Basemaps 2025.R07"
+    },
+    "anchor_tiles": [
+      130050.04921638897,
+      87879.19135550124
+    ],
+    "additional": [],
+    "front": 3,
+    "height": 3.262,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4210_P_13093_20240507_20240507.laz"
+      ],
+      "n": 372,
+      "classes": {
+        "2": 137,
+        "3": 11,
+        "4": 43,
+        "5": 181
+      },
+      "odn_q05_q50_q95_m": [
+        4.4,
+        6.36,
+        7.54
+      ]
+    },
+    "observed": "OS and 2025 aerial locate the long strip behind the second almshouse. EA has 404 of 450 first returns above 6.5 m. Roof falls south from 7.69 m to 6.88 m. Lower returns cluster near paving and vehicle height.",
+    "change": "Fit the longer open-sided mono-pitch shelter to the sloping first returns, with separate framed bays.",
+    "unknown": "Post rhythm and translucent roofing inferred. Earliest raster includes ground and vehicle samples. No independent door or enclosure evidence.",
+    "eye": [
+      -899.161,
+      152.343,
+      6.152
+    ],
+    "target": [
+      -909.183,
+      144.132,
+      6.699
+    ],
+    "fov": 84,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C1403",
+        "street": "Unnamed service",
+        "area_m2": 121.037,
+        "overlap_m2": 72.566,
+        "fraction": 0.59954,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          730642
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            730642,
+            72.566
+          ]
+        ]
+      }
+    },
+    "first_returns": {
+      "inset": 0.25,
+      "n": 450,
+      "classes": {
+        "1": 3,
+        "2": 19,
+        "3": 6,
+        "4": 14,
+        "5": 408
+      },
+      "odn_q05_q50_q95_m": [
+        4.61,
+        7.27,
+        7.69
+      ],
+      "fit": {
+        "cells": 450,
+        "hits": 450,
+        "coverage": 1.0,
+        "over_3m": 20,
+        "fraction_over_3m": 0.044444,
+        "median_abs_m": 0.0233,
+        "mean_abs_m": 0.2694,
+        "mean_signed_m": 0.2441,
+        "abs_quantiles_m": {
+          "p10": 0.0039,
+          "p25": 0.0109,
+          "p50": 0.0233,
+          "p75": 0.0423,
+          "p90": 0.4829,
+          "p95": 2.8708,
+          "p99": 3.2062
+        }
+      }
+    }
+  },
+  "way/183691394": {
+    "title": "Back of the Walls, south residential court",
+    "unit": "1449",
+    "scope": "plan",
+    "face": "Back of the Walls",
+    "secondary": "https://www.openstreetmap.org/way/183691394",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "EA 7 May 2024, Vantor 2 May 2025 and OS OpenMap Local 2026-10.",
+    "anchor": "t130050-87879",
+    "reference": "t130050-87879",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156201.18644006367%2C6603085.346256148&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+    "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87879/130050",
+    "author": "Vantor via Esri World Imagery",
+    "photo_sha256": "8fd62be0ca3c40a8769e83e34eb23c08ef947462997f9fb9e05bfcd1a28bcd22",
+    "source": {
+      "OBJECTID": 2024103,
+      "SRC_DATE": 20250502,
+      "SRC_RES": 0.5,
+      "SRC_ACC": 8.47,
+      "SRC_DESC": "WV02",
+      "MinMapLevel": 12,
+      "MaxMapLevel": 19,
+      "NICE_NAME": "Vivid Advanced",
+      "DrawOrder": 80,
+      "SRC_DATE2": 1746144000000,
+      "NICE_DESC": "Vantor",
+      "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+      "ReleaseName": "Raster Basemaps 2025.R07"
+    },
+    "anchor_tiles": [
+      130050.23613800565,
+      87879.02472091846
+    ],
+    "additional": [],
+    "front": 0,
+    "height": 12.218,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4210_P_13093_20240507_20240507.laz"
+      ],
+      "n": 3147,
+      "classes": {
+        "1": 368,
+        "2": 84,
+        "3": 8,
+        "4": 72,
+        "5": 15,
+        "6": 2599,
+        "7": 1
+      },
+      "odn_q05_q50_q95_m": [
+        6.68,
+        14.77,
+        16.82
+      ]
+    },
+    "observed": "Two distinct light ridges are visible on the long west wing. Aerial and EA show a courtyard notch through the south face, with 5.2-6 m returns between taller neighbours over 14 m ODN. The east end has a rounded OSM bay and a lower south return.",
+    "change": "Separate two pitched ranges with a recessed access bay and roof stepping down to two floors by the eastern wall. Place windows on the rounded stair bay and entrances facing the court.",
+    "unknown": "No clear street photograph. Colours, storeys, stair and window details inferred from the roof breaks and nearby residential courts.",
+    "eye": [
+      -872.41,
+      115.47,
+      6.572
+    ],
+    "target": [
+      -874.501,
+      154.679,
+      10.446
+    ],
+    "fov": 71,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C1449",
+        "street": "Back of the Walls",
+        "area_m2": 826.83,
+        "overlap_m2": 732.614,
+        "fraction": 0.88605,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          730645
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            730645,
+            732.614
+          ]
+        ]
+      }
+    },
+    "solid_ring": [
+      [
+        -922.66,
+        161.54
+      ],
+      [
+        -919.17,
+        173.82
+      ],
+      [
+        -883.96,
+        163.73
+      ],
+      [
+        -883.48,
+        165.67
+      ],
+      [
+        -880.92,
+        164.81
+      ],
+      [
+        -880.28,
+        167.2
+      ],
+      [
+        -874.54,
+        165.46
+      ],
+      [
+        -873.36,
+        170.18
+      ],
+      [
+        -865.3,
+        167.75
+      ],
+      [
+        -867.73,
+        159.94
+      ],
+      [
+        -868.4,
+        160.21
+      ],
+      [
+        -870.02,
+        155.1
+      ],
+      [
+        -869.3,
+        154.29
+      ],
+      [
+        -868.84,
+        152.79
+      ],
+      [
+        -869.16,
+        151.24
+      ],
+      [
+        -870.15,
+        150.12
+      ],
+      [
+        -871.37,
+        149.68
+      ],
+      [
+        -872.49,
+        144.41
+      ],
+      [
+        -871.66,
+        144.25
+      ],
+      [
+        -873.81,
+        136.43
+      ],
+      [
+        -881.6,
+        138.59
+      ],
+      [
+        -878.8,
+        149.62
+      ],
+      [
+        -877.03,
+        150.57
+      ],
+      [
+        -878.05,
+        153.1
+      ],
+      [
+        -885.28,
+        155.15
+      ],
+      [
+        -886.24,
+        151.44
+      ],
+      [
+        -901.845135,
+        155.767618
+      ],
+      [
+        -899.953779,
+        162.422589
+      ],
+      [
+        -904.224648,
+        163.636379
+      ],
+      [
+        -906.123746,
+        156.954164
+      ],
+      [
+        -922.66,
+        161.54
+      ]
+    ]
+  },
+  "way/183691406": {
+    "title": "Porters Lane, stepped south garage row",
+    "unit": "1458",
+    "scope": "plan",
+    "face": "Porters Lane",
+    "secondary": "https://www.openstreetmap.org/way/183691406",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "EA 7 May 2024, Vantor 2 May 2025 and OS OpenMap Local 2026-10.",
+    "anchor": "t130048-87878",
+    "reference": "t130048-87878",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156449.96027786145%2C6603090.806294807&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+    "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87878/130048",
+    "author": "Vantor via Esri World Imagery",
+    "photo_sha256": "2a412c7dea20e4395a3b92a83210870e0a04ccc9a5b952168f34c5e6699b46f2",
+    "source": {
+      "OBJECTID": 2024103,
+      "SRC_DATE": 20250502,
+      "SRC_RES": 0.5,
+      "SRC_ACC": 8.47,
+      "SRC_DESC": "WV02",
+      "MinMapLevel": 12,
+      "MaxMapLevel": 19,
+      "NICE_NAME": "Vivid Advanced",
+      "DrawOrder": 80,
+      "SRC_DATE2": 1746144000000,
+      "NICE_DESC": "Vantor",
+      "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+      "ReleaseName": "Raster Basemaps 2025.R07"
+    },
+    "anchor_tiles": [
+      130048.6088256717,
+      87878.98900499138
+    ],
+    "additional": [],
+    "front": 5,
+    "height": 2.664,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4010_P_13093_20240507_20240507.laz"
+      ],
+      "n": 144,
+      "classes": {
+        "6": 144
+      },
+      "odn_q05_q50_q95_m": [
+        6.31,
+        6.36,
+        6.42
+      ]
+    },
+    "observed": "The orthophoto locates a short rectangular covered strip at the south of the service court. All 144 inset EA last returns are class 6, median 6.36 m. The OSM back wall has an 0.8 m jog at the west end.",
+    "change": "Restore the rear step, flat dark cap and five ribbed closures facing the inner apron.",
+    "unknown": "Door count, colours and handles inferred. OS generalises the west end.",
+    "eye": [
+      -1038.327,
+      170.327,
+      5.342
+    ],
+    "target": [
+      -1048.687,
+      163.407,
+      5.761
+    ],
+    "fov": 79,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C1458",
+        "street": "Porters Lane",
+        "area_m2": 80.57,
+        "overlap_m2": 23.689,
+        "fraction": 0.29401,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          730647
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            730647,
+            23.689
+          ]
+        ]
+      }
+    }
+  },
+  "way/183691398": {
+    "title": "Porters Lane, north garage row",
+    "unit": "1505",
+    "scope": "plan",
+    "face": "Porters Lane",
+    "secondary": "https://www.openstreetmap.org/way/183691398",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "EA 7 May 2024, Vantor 2 May 2025 and OS OpenMap Local 2026-10.",
+    "anchor": "t130048-87878",
+    "reference": "t130048-87878",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156458.52896894954%2C6603118.11800848&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+    "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87878/130048",
+    "author": "Vantor via Esri World Imagery",
+    "photo_sha256": "2a412c7dea20e4395a3b92a83210870e0a04ccc9a5b952168f34c5e6699b46f2",
+    "source": {
+      "OBJECTID": 2024103,
+      "SRC_DATE": 20250502,
+      "SRC_RES": 0.5,
+      "SRC_ACC": 8.47,
+      "SRC_DESC": "WV02",
+      "MinMapLevel": 12,
+      "MaxMapLevel": 19,
+      "NICE_NAME": "Vivid Advanced",
+      "DrawOrder": 80,
+      "SRC_DATE2": 1746144000000,
+      "NICE_DESC": "Vantor",
+      "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+      "ReleaseName": "Raster Basemaps 2025.R07"
+    },
+    "anchor_tiles": [
+      130048.55277501617,
+      87878.81034999728
+    ],
+    "additional": [],
+    "front": 1,
+    "height": 2.573,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4010_P_13093_20240507_20240507.laz"
+      ],
+      "n": 119,
+      "classes": {
+        "2": 10,
+        "6": 109
+      },
+      "odn_q05_q50_q95_m": [
+        3.82,
+        6.41,
+        6.46
+      ]
+    },
+    "observed": "North rectangle beside the park, with a visible dark strip in the 2025 aerial. EA has 109 class 6 returns and ten class 2 edge returns. Median roof is 6.41 m. This row is omitted by generalised OS.",
+    "change": "Keep the surveyed roof over four shutter bays facing the south service apron. Fit eave trim and downpipes.",
+    "unknown": "Retain as a plan candidate only. No reliable view of the shutters. OS omission and the edge ground echoes should be checked again.",
+    "eye": [
+      -1059.419,
+      168.142,
+      5.502
+    ],
+    "target": [
+      -1054.603,
+      177.3,
+      5.88
+    ],
+    "fov": 76,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C1505",
+        "street": "Porters Lane",
+        "area_m2": 73.802,
+        "overlap_m2": 0.0,
+        "fraction": 0.0,
+        "nearest_m": 7.918,
+        "nearest_record": [
+          "SU_Building.shp",
+          730647
+        ],
+        "matches": []
+      }
+    }
+  }
+}

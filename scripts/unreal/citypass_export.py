@@ -30,4 +30,17 @@ if __name__ == "__main__":
         c["id"] for c in read(RUN / "poses.json") if "id" in c
     }:
         raise ValueError("Missing or stale cameras")
-    export_study(modules, OUT, RUN, BASE, {**HISTORY, "OldMatch": BASE.name}, "SM_CP",remove_details=True)
+    export_study(
+        modules,
+        OUT,
+        RUN,
+        BASE,
+        {**HISTORY, "OldMatch": BASE.name},
+        "SM_CP",
+        remove_details=True,
+    )
+
+    if "way/1237218979" in {k for m in modules for k in m.KEYS}:
+        from horizon_apron import append_surfaces
+
+        append_surfaces(OUT, BASE)

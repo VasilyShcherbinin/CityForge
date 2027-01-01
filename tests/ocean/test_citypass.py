@@ -277,7 +277,13 @@ def test_terminal_arch_and_yards_preserves_traffic_surfaces(modules):
     count = int(np.prod(drive.SHAPE))
     before = np.frombuffer(parent, "u1", count=count)
     after = np.frombuffer(result, "u1", count=count)
-    assert result[count:] == parent[count:]
+    from horizon_apron import correct
+
+    elevation = (
+        np.frombuffer(parent, "<f4", offset=count).reshape(drive.ELEVATION).copy()
+    )
+    correct(elevation)
+    assert result[count:] == elevation.tobytes()
     assert np.array_equal(before[before > 1], after[before > 1])
     assert (before > after).sum() == 14345 + 218 + 196 + 182 + 61 + sum(MARKET.values())
     assert (before < after).sum() == 77
@@ -301,3 +307,73 @@ def test_sightlines_avoid_intervening_walls_and_trees(modules):
     wall = sh.STRtree([sh.box(-17, -4, 17, -3)])
     assert propose(record, ring, trees, wall, lambda x, y: 0) is None
     assert record["eye"] == [0, -13, 2]
+
+
+def test_ground_at_northam_itchen_florence_and_mayflower(modules):
+    import drive_ground as drive
+    import numpy as np
+    from oldport_ground import (
+        FLORENCE_GATE,
+        ITCHEN_WORKS,
+        MAYFLOWER_PORTAL,
+        PORTMERE,
+        SITES,
+        VICTORIA_YARD,
+        WINKLE,
+        city_ground,
+    )
+
+    folder = Path("unreal/CityForge/Content/CityForge/SurveyOldMatch06")
+    if not (folder / "ground.bin").is_file() or not drive.MAP.is_file():
+        pytest.skip("Requires v2 study and parent drive grid")
+    parent = (folder / "ground.bin").read_bytes()
+    jobs = {
+        key: {"builder": SITES[key], "replaced": True}
+        for key in (
+            MAYFLOWER_PORTAL,
+            VICTORIA_YARD,
+            PORTMERE,
+            ITCHEN_WORKS,
+            FLORENCE_GATE,
+            *WINKLE,
+        )
+    }
+    result = city_ground(parent, jobs)
+    count = int(np.prod(drive.SHAPE))
+    before = np.frombuffer(parent, "u1", count=count)
+    after = np.frombuffer(result, "u1", count=count)
+    assert result[count:] == parent[count:]
+    assert np.array_equal(before[before > 1], after[before > 1])
+    assert (before > after).sum() == 95 + 486 + 76 + 125
+    assert (before < after).sum() == 532 + 4184 + 1 + 40
+    with pytest.raises(ValueError, match="parent grid|yard changed"):
+        city_ground(result, jobs)
+
+
+def test_horizon_regrades_only_the_surveyed_mound(modules):
+    import numpy as np
+    from horizon_apron import SAMPLES, amend, correct, offset
+
+    grid = np.zeros((259, 431), dtype="<f4")
+    for row, col, old, _ in SAMPLES:
+        grid[row, col] = old / 100
+    modified = grid.copy()
+    correct(modified)
+    assert len(SAMPLES) == 11
+    assert np.count_nonzero(modified - grid) == 11
+    assert modified[104, 36] == pytest.approx(3.89)
+    assert offset(-1952, 768) == pytest.approx(-2.38)
+    assert offset(-1956, 772) == pytest.approx((-2.38 - 1.35) / 2)
+    assert offset(-1956, 770) == pytest.approx(-2.38 * 0.5 - 1.35 * 0.25 - 2.22 * 0.25)
+    assert offset(-1954, 772) == pytest.approx(-2.38 * 0.5 - 1.35 * 0.25)
+    assert offset(-1952, 790) == 0
+    xyz = np.array(
+        [[[-195200.0, 76800.0, 628.0], [-195200.0, 79000.0, 361.0], [0.0, 0.0, 0.0]]]
+    )
+    old = xyz.copy()
+    assert amend(xyz) == 1
+    assert xyz[0, 0, 2] == 390
+    assert np.array_equal(xyz[:, :, :2], old[:, :, :2])
+    assert np.array_equal(xyz[:, 1:], old[:, 1:])
+    with pytest.raises(ValueError, match="parent elevation"):
+        correct(modified)

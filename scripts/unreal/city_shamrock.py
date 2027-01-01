@@ -39,8 +39,65 @@ ASH = (124, 121, 116)
 
 class Plot(Terrace):
     def hardstanding(self):
+        # The sale photographs look in opposite directions along the same
+        # narrow path. The old shed stood on the upper slab. The worn lawn
+        # and its two brick risers stop short of the existing lane opening.
         self.yard(-1.592, 1.614, 0.021, 5.064, (158, 152, 143))
-        self.box(0.015, 0.061, -0.311, 3.101, 0.196, 0.451, BRICK, "brick")
+        self.yard(-0.422, 0.227, -4.947, 0.025, (154, 143, 127), 0.084)
+        for a, b in ((-1.916, -0.422), (0.227, 1.874)):
+            for y0, y1 in pairwise(np.linspace(-4.984, 0.026, 9)):
+                for x0, x1 in pairwise(np.linspace(a, b, 4)):
+                    n = int(abs(11.775 * y0 + 3.074 * x0)) % 5
+                    tone = (
+                        (116, 116, 64),
+                        (123, 122, 66),
+                        (112, 121, 61),
+                        (139, 132, 77),
+                        (118, 122, 59),
+                    )[n]
+                    self.poly(
+                        [
+                            (x, y, self.surface(x, y) + 0.112)
+                            for x, y in ((x0, y0), (x1, y0), (x1, y1), (x0, y1))
+                        ],
+                        tone,
+                        "paint",
+                    )
+            for t in (-4.817, -4.439):
+                self.box(
+                    (a + b) * 0.5,
+                    t,
+                    self.surface((a + b) * 0.5, t) - 0.165,
+                    b - a,
+                    0.135,
+                    0.325,
+                    BRICK,
+                    "brick",
+                )
+            self.box((a + b) * 0.5, 0.022, -0.377, b - a, 0.162, 0.336, BRICK, "brick")
+        for i, t in enumerate((-4.871, -4.518)):
+            self.box(
+                -0.098,
+                t,
+                -0.881,
+                0.639,
+                0.351,
+                0.257 + i * 0.095,
+                (158, 152, 143),
+                "stone",
+            )
+        for x in (-1.916, 1.874):
+            for a, b in pairwise(np.linspace(-4.984, 0.039, 11)):
+                self.box(
+                    x,
+                    (a + b) * 0.5,
+                    self.surface(x, a) - 0.272,
+                    0.049,
+                    b - a,
+                    0.389,
+                    BRICK,
+                    "brick",
+                )
         q = np.array(FENCE) - self.origin
         lo, hi = q @ self.u
         y = (q @ self.v).mean()

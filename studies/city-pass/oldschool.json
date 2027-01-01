@@ -1,0 +1,163 @@
+{
+ "way/759907226": {
+  "title": "The Old School, Peartree Road, southwest conversion range",
+  "scope": "direct",
+  "plot": "3352",
+  "face": "Local edge 5",
+  "url": "https://www.rightmove.co.uk/house-prices/details/a10d036c-f422-4818-b2fe-f30740c0fac7",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/2ac4379d9/149960720/2ac4379d9b2553c13028602b2af3b0d0_max_656x437.jpeg",
+  "photo_sha256": "d1c4dbe80d18b2a00d7e6ea2bf0425d165b5a869a9b0f5ed89ed28bb72c7956a",
+  "secondary": "https://www.openstreetmap.org/way/759907226",
+  "anchor": "1a The Old School, Peartree Road, Southampton SO19 7GU",
+  "author": "Sale photographs via Rightmove",
+  "era": "Archive imagery, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/a88f04ade/149514068/a88f04ade4ee4338b8e90d7eaa235262_max_656x437.jpg",
+   "https://media.rightmove.co.uk/dir/property-photo/5e463fa51/54649699/5e463fa51d9d470c6ebc1f9c9c0d1fc7_max_656x437.jpg",
+   "https://media.rightmove.co.uk/dir/property-photo/5542648b8/54649699/5542648b8009d6fdb74074c67861bd00_max_656x437.jpg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175742/260143",
+  "aerial_sha256": "ce3e31c2edc60ae0d3007a1b94761683b2a78188951c738e948a5f34980848f1",
+  "observed": "Limestone rubble under slate with a projected bell gable, four vertical mullioned lights, narrow upper lancet, open bellcote, low gabled right dormer, cream timber porch and iron rail. Left view confirms a trimmed red door under its own gable. The corner has a shallow stone bay.",
+  "change": "Fit the intersecting roofs to the measured returns, front bellcote and stacked vent, high stone mullions, chimney caps, shallow side bay, covered walkway, two doors and street rail.",
+  "unknown": "Check rear garden elevations and internal partitions. Limestone courses, rail finials and tracery simplified.",
+  "rights": "Photography and World Imagery retained locally for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   1137.899,
+   932.033,
+   28.751
+  ],
+  "target": [
+   1156.352,
+   925.031,
+   30.328
+  ],
+  "fov": 71,
+  "style": "bell",
+  "edge": 5,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "3352",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   7.929,
+   4.526,
+   0.98,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 315,
+   "z_relative_percentiles_5_50_95": [
+    4.607,
+    6.341,
+    7.776
+   ]
+  },
+  "map_record": {
+   "camera": "C3352",
+   "street": "Peartree Road",
+   "area_m2": 159.798,
+   "overlap_m2": 158.261,
+   "fraction": 0.99039,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    723234
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     723234,
+     158.261
+    ]
+   ]
+  }
+ },
+ "way/759907225": {
+  "title": "The Old School, Peartree Road at Seaward Road",
+  "scope": "direct",
+  "plot": "3364",
+  "face": "Local edge 7",
+  "url": "https://www.rightmove.co.uk/house-prices/details/e8133150-2c88-4b8e-9ad8-13bc6caa04ce",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/7d57c0fea/146363768/7d57c0fea71be8cce757656eec5028a9_max_656x437.jpeg",
+  "photo_sha256": "3b5f2f7b247e5ec2fceb08b743d166fcee49489d80485deede67a8a382065254",
+  "secondary": "https://www.openstreetmap.org/way/759907225",
+  "anchor": "1e The Old School, Peartree Road, Southampton SO19 7GU",
+  "author": "Sale photographs via Rightmove",
+  "era": "Archive imagery, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/e0dfb3805/172881845/e0dfb380529762a469616e682660a8f7_max_656x437.jpeg",
+   "https://media.rightmove.co.uk/dir/property-photo/0f3b73dec/172881845/0f3b73dec79ad5337cd96b5e79883253_max_656x437.jpeg",
+   "https://media.rightmove.co.uk/dir/property-photo/1dc1e3370/146363768/1dc1e33704827e3ba5f9cc71f1f71dff_max_656x437.jpeg",
+   "https://media.rightmove.co.uk/dir/property-photo/51601ff61/146363768/51601ff61a51947acc22bd627d71b971_max_656x437.jpeg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175742/260143",
+  "aerial_sha256": "ce3e31c2edc60ae0d3007a1b94761683b2a78188951c738e948a5f34980848f1",
+  "observed": "The exposed school end on Seaward Road has pale stone walls and a tall four-part window under a narrow slot. A long slate ridge turns up into a front gable, interrupted by two chimney stacks. Iron fence between brick piers and white lane plate at the end.",
+  "change": "Fit the measured high end, crosswing and lower parallel slopes. Add the end mullions, slot light, projecting stack, fence, stone trims and entrance lane plate.",
+  "unknown": "Confirm exact footprint of the rear return. Mixed low survey points behind the main range. Rear gardens and gate ornament simplified.",
+  "rights": "Photography and World Imagery retained locally for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   1182.784,
+   966.005,
+   28.13
+  ],
+  "target": [
+   1179.374,
+   944.816,
+   29.138
+  ],
+  "fov": 67,
+  "style": "school",
+  "edge": 7,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "3364",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   9.187,
+   3.804,
+   1.126,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 467,
+   "z_relative_percentiles_5_50_95": [
+    -0.2,
+    6.358,
+    8.801
+   ]
+  },
+  "map_record": {
+   "camera": "C3364",
+   "street": "Peartree Road",
+   "area_m2": 220.911,
+   "overlap_m2": 175.819,
+   "fraction": 0.79588,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    723234
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     723234,
+     175.819
+    ]
+   ]
+  }
+ }
+}

@@ -349,7 +349,10 @@ class Bernard(PolygonStreet):
             size = width / count
             b(0, -0.047, 0.041, width, 0.127, dh - 0.12, INK)
             b(0, -0.089, top - 0.242, width, 0.171, 0.201, SLATE)
-            if y > 22:
+            # The north and street-side returns are pale. Red brick faces
+            # the interior, apart from the white central stair bay.
+            inner = (y > 19 and abs(x) < 15 and width > 4) or (y > 35 and width > 4)
+            if inner:
                 b(
                     0,
                     -0.089,
@@ -392,29 +395,34 @@ class Bernard(PolygonStreet):
                                 0.948,
                                 INK,
                             )
-                    elif k > 0 and (j % 3 == 2):
-                        b(u, -0.247, z - 0.061, w, 0.126, 0.387, (146, 165, 69))
+                    elif inner and k > 0 and (j % 3 == 2):
+                        b(u, -0.311, z - 0.061, w, 0.126, 0.387, (142, 163, 76))
+            if not bridge and y < 5:
+                b(width * 0.347, -0.451, 3.674, 2.732, 0.157, 2.416, INK)
+                logo(
+                    self,
+                    "MARKET QUARTER",
+                    width * 0.347,
+                    0.581,
+                    4.166,
+                    2.326,
+                    0.372,
+                    WHITE,
+                    None,
+                )
             if y < 5:
                 b(-width * 0.17, -0.244, 0.126, 4.247, 0.541, 2.718, INK)
                 self.light(-width * 0.17, 0.558, 0.216, 3.885, 2.38, 4)
-                if not bridge:
-                    logo(
-                        self,
-                        "MARKET QUARTER",
-                        -width * 0.17,
-                        0.591,
-                        3.668,
-                        4.623,
-                        0.702,
-                        WHITE,
-                        INK,
-                    )
             self.angles.pop()
-        for x in np.arange(-18.2, 17, 4.918):
-            for y in np.arange(6.012, 19, 4.821):
+        # Two long banks run down the east wing. Limit each pitched
+        # table to a single roof height to avoid ledges at the plant step.
+        for x in np.arange(-19.354, 17, 4.918):
+            for y in np.arange(6.581, 54.216, 4.821):
                 if not self.live.contains(
                     sh.box(x - 2.09, y - 1.89, x + 2.09, y + 1.89)
                 ):
+                    continue
+                if bridge and x < -9 and abs(y - 16) < 1.91:
                     continue
                 h = 21.438 if bridge and x < -9 and y > 16 else self.high
                 b(x, y, h + 0.07, 4.144, 3.76, 0.114, (55, 71, 86))

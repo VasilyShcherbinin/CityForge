@@ -9,7 +9,8 @@ from itertools import pairwise
 
 import numpy as np
 import shapely as sh
-from city_marine import paved
+from city_marine import datum, paved
+from horizon_apron import offset
 from old_holyrood import beam
 from port_harbour import opening
 from precinct_north import logo
@@ -267,6 +268,9 @@ def build(m, key):
     # Colour bands and parallel pedestrian crossing on the covered drop-off.
     world = Site(0, 0, 0)
 
+    def surface(x, y):
+        return datum(x, y) + offset(x, y)
+
     def mark(u, v, w, h, c, z):
         def xy(x, y):
             return ORIGIN + np.array(
@@ -283,17 +287,25 @@ def build(m, key):
             ),
             c,
             z,
+            elevation=surface,
         )
 
-    mark(1.414, 72, 106.169, 33.747, (96, 97, 97), 0.078)
+    mark(1.414, 72, 106.169, 57.106, (86, 88, 89), 0.091)
     for y, c in [
         (85.371, (46, 118, 124)),
         (94.098, (56, 102, 124)),
         (101.153, (56, 112, 126)),
     ]:
-        mark(1.748, y, 105.592, 2.994, c, 0.1)
+        mark(1.748, y, 105.592, 2.994, c, 0.114)
+        for side in (0, 3.091):
+            mark(1.748, y + side, 105.592, 0.106, WHITE, 0.126)
+    # Conspicuous centre crossing, aligned with the gap between the portals.
+    for j in range(10):
+        mark(52.45, 109.751 + 0.981 * j, 4.239, 0.478, WHITE, 0.137)
+    for j in range(18):
+        mark(2.85 + j * 5.849, 116.404, 2.532, 0.122, WHITE, 0.131)
     for j in range(28):
-        mark(52.45, 77.093 + 0.981 * j, 4.239, 0.478, WHITE, 0.119)
+        mark(52.45, 77.093 + 0.981 * j, 4.239, 0.478, WHITE, 0.137)
     for part in [site, world]:
         for role, parts in part.parts.items():
             m.parts[role].extend(parts)

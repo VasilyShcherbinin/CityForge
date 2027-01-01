@@ -71,6 +71,12 @@ def blockers():
         if "wall" not in s:
             continue
         _, cen, ax = locality(s)
+        if s["number"] == "44":
+            for dep in np.linspace(0.11, 2.501, 12):
+                result.append([*(cen + ax @ np.array([2.582, -dep])), 0.164])
+            continue
+        if s["number"] == "42":
+            continue
         if s["number"] == "64":
             for dep in np.linspace(0.256, 3.389, 15):
                 result.append([*(cen + ax @ np.array([2.51, -dep])), 0.174])
@@ -266,10 +272,405 @@ def beeston(m, s, q):
     win(m, -2.276, z + 0.87, 1.227, 1.409, 2, 2, LIGHT)
 
 
+# Evidence-led corrections for the east parade and Bridge Road pairs.
+# Units 4, 6, 6B appear together in the archive of the flat at 6A.
+def east_parade(m, s, w, h):
+    n = s["number"]
+    z = s["ground"]
+    if n == "6B":
+        # Flat infill has a white sign and glazed entrance under the low roof.
+        trim(m, 0, 0.142, z - 0.364, w - 0.065, 2.892, CREAM, 0.16)
+        win(m, 0.294, z + 0.224, 0.844, 2.037, 1, 2, WHITE, 0.18)
+        win(m, -0.515, z + 0.51, 0.533, 1.653, 1, 1, WHITE, 0.191)
+        trim(m, 0, 0.205, z + 2.36, w, 0.447, WHITE, 0.217)
+        sign(m, "K & M", 0, 0.224, z + 2.655, w - 0.282, 0.147, BLUE)
+        sign(m, "DOMESTICS", 0, 0.224, z + 2.482, w - 0.217, 0.143, BLUE)
+        return
+    if n == "8":
+        # The two unambiguous salons stop at 6. Retain a neutral shop at 8.
+        shopfront(m, w, z, -w * 0.281, SLATE, bays=2)
+        for x in (-1.028, 1.038):
+            sash(m, x, z + h - 2.066, 1.119, 0.156, 1.473)
+        return
+    pink = n == "4"
+    c = (208, 124, 159) if pink else (43, 41, 45)
+    text = INK if pink else WHITE
+    dx = -1.328 if pink else 1.488
+    shopfront(m, w, z, dx, c, bays=2 if pink else 1, plinth=0.294 if pink else 0.417)
+    if pink:
+        trim(m, 0, 0.243, z + 2.974, w - 0.354, 0.553, c, 0.123)
+        sign(m, "Younique", -0.158, 0.274, z + 3.177, 3.113, 0.379, text)
+        sign(
+            m,
+            "Nails       Lashes       Sunbed       Hairdresser",
+            0,
+            0.278,
+            z + 2.829,
+            w - 0.222,
+            0.129,
+            text,
+        )
+        trim(m, dx, 0.344, z - 0.029, 1.002, 0.836, WHITE, 0.102)
+        trim(m, dx, 0.366, z + 0.297, 0.266, 0.034, INK, 0.077)
+        trim(m, 0.805, 0.23, z - 0.047, 3.124, 0.312, (138, 81, 102), 0.198)
+    else:
+        sign(m, "The Hair Retreat", 0, 0.278, z + 2.919, w - 0.324, 0.277, text)
+        trim(m, dx, 0.348, z - 0.027, 0.965, 0.526, WHITE, 0.119)
+        trim(m, dx, 0.371, z + 0.281, 0.256, 0.045, DARK, 0.069)
+    for x in (-0.947, 0.936):
+        sash(m, x, z + h - 2.113, 1.032, 0.162, 1.506, 1)
+        trim(m, x, 0.182, z + h - 0.571, 1.457, 0.188, WHITE, 0.184)
+        for i in (-1, 1):
+            trim(m, x + i * 0.616, 0.179, z + h - 0.715, 0.173, 0.189, WHITE, 0.164)
+
+
+def road_return(m, s, w, q):
+    # Two-level long wall at 53, offset service door, three pale upper windows.
+    z = s["ground"]
+    span = frame(m, q[0], q[1])
+    trim(m, 0, 0.039, z - 0.842, span, 0.979, BRICK, 0.071, "brick")
+    for x, width, height in [
+        (-7.182, 1.998, 1.568),
+        (-3.236, 0.886, 1.295),
+        (1.013, 1.108, 1.386),
+    ]:
+        win(m, x, z + 3.383, width, height, 3 if width > 1.6 else 2, 2, WHITE, 0.112)
+    win(m, -6.733, z + 0.849, 1.349, 1.262, 2, 2, WHITE, 0.111)
+    entrance(m, 0.355, z - 0.177, 0.963, WHITE, False)
+    win(m, 5.003, z + 0.784, 1.198, 1.434, 2, 2, WHITE, 0.116)
+    trim(m, -1.358, 0.126, z - 0.28, 0.083, 5.798, GREY, 0.133)
+    trim(m, -2.853, 0.097, z + 0.19, 0.079, 2.231, DARK, 0.099)
+    trim(m, -2.853, 0.176, z + 2.326, 0.296, 0.285, WHITE, 0.181)
+    m.angles.pop()
+    shopfront(m, w, z, w * 0.31, (69, 79, 88), bays=2)
+    sign(m, "WOOLSTON FOOD & WINE", 0, 0.239, z + 2.918, w - 0.299, 0.218, WHITE)
+    win(m, 0, s["eave"] - 2.31, 1.854, 1.482, 2, 2, WHITE)
+
+
+def north_corner(m, s, w, q):
+    z = s["ground"]
+    # The angled shop return above the lower trade frontage is visible
+    # at the left edge of the planning photographs of number 71.
+    shopfront(m, w, z, 0.884, INK)
+    m.angles.append((np.arctan2(*(q[3] - q[2])[::-1]), *list((q[2] + q[3]) * 0.5)))
+    span = np.linalg.norm(q[3] - q[2])
+    shopfront(m, span, z, -0.717, (73, 74, 79), bays=1)
+    projecting(m, 0, z + 3.324, 2.741, 2.296, 0.156, WHITE, apron=BRICK)
+    m.poly(
+        [
+            (-1.464, -0.698, z + 5.728),
+            (1.457, -0.698, z + 5.728),
+            (1.457, 0.118, z + 7.082),
+            (-1.464, 0.118, z + 7.082),
+        ],
+        SLATE,
+        "tile",
+    )
+    m.angles.pop()
+    for x in (-1.107, 1.061):
+        win(m, x, z + 3.652, 1.417, 1.827, 2, 2, WHITE, 0.114)
+
+
+# Relative levels were sampled at each door from the game terrain as well
+# as from the EA point cloud. Retain survey datum for the roof and mass.
+def corrected_house(m, s, w, h):
+    n = s["number"]
+    head = s["eave"]
+    z = s["ground"]
+    hand = s["door"]
+    if n in ("34", "36", "42", "44", "54", "56", "70", "72", "80", "28"):
+        z = {
+            "34": 19.587,
+            "36": 19.659,
+            "42": 20.64,
+            "44": 20.733,
+            "54": 21.958,
+            "56": 22.193,
+            "70": 23.261,
+            "72": 23.428,
+            "80": 23.887,
+            "28": 19.024,
+        }[n]
+    if n in ("34", "36", "28", "63", "80"):
+        x = -hand * w * 0.154
+        dx = hand * w * 0.312
+        entrance(m, dx, z, 0.892, INK if n == "63" else WHITE, False)
+        trim(m, dx, 0.144, z + 2.135, 1.126, 0.218, SILL, 0.184)
+        wbay = 2.648 if n != "80" else 2.352
+        projecting(
+            m, x, z, wbay, 2.564, 0.656, WHITE, apron=WHITE if n == "28" else BRICK
+        )
+        if n == "80":
+            sash(m, x, head - 2.082, 1.14, 0.172, 1.59)
+        else:
+            for t in (-0.514, 0.514):
+                sash(m, x + t, head - 2.061, 0.731, 0.171, 1.484, 1)
+        sash(m, dx, head - 2.102, 0.72, 0.167, 1.453, 1)
+        if n == "63":
+            for j in range(3):
+                trim(
+                    m,
+                    dx,
+                    0.719 + 0.299 * j,
+                    z - 0.886,
+                    1.087,
+                    0.746 - 0.159 * j,
+                    GREY,
+                    0.336,
+                )
+        if n in ("34", "36"):
+            for j in (-1, 1):
+                trim(m, x + 1.35 * j, 0.336, z + 1.227, 0.257, 0.214, OAK, 0.301)
+                trim(
+                    m,
+                    x + 1.35 * j,
+                    0.399,
+                    z + 1.435,
+                    0.371,
+                    0.207,
+                    LEAF,
+                    0.318,
+                    "plain",
+                )
+        return
+    if n in ("42", "44"):
+        # One continuous eave and porch. The timber garden division runs
+        # down the shared drive and no longer crosses either front window.
+        dx = hand * 1.791
+        x = -hand * 0.708
+        entrance(m, dx, z, 0.959, WHITE if n == "44" else DARK, False)
+        win(m, dx, z + 2.085, 0.961, 0.264, 1, 1, WHITE, 0.112)
+        rooflet(m, 0, 23.394, w - 0.049, 1.228, 0.489, (102, 86, 75))
+        from old_holyrood import beam
+
+        trim(m, dx, 0.21, 22.731, 0.087, 0.796, OAK, 0.195)
+        beam(m, (dx, -0.208, 22.908), (dx, -1.202, 23.378), 0.068, OAK, 6)
+        if n == "44":
+            trim(m, x, 0.536, z - 0.212, 3.128, 2.861, LIGHT, 0.586)
+            for j in range(6):
+                trim(m, x, 0.572, z + 0.124 + j * 0.1, 3.135, 0.031, CREAM, 0.119)
+            win(m, x, z + 0.824, 2.769, 1.513, 4, 2, WHITE, 0.623)
+            win(m, x, head - 2.097, 2.136, 1.467, 3, 2, WHITE, 0.166)
+        else:
+            projecting(m, x, z, 2.93, 2.632, 0.622, WHITE, apron=CREAM)
+            for t in (-0.559, 0.559):
+                sash(m, x + t, head - 2.158, 0.721, 0.184, 1.572, 1)
+        return
+    if n in ("54", "56", "70", "72"):
+        dx = hand * (w / 2 - 0.621)
+        x = -hand * 0.787
+        tone = INK if n == "56" else WHITE
+        entrance(m, dx, z, 0.956, tone, True)
+        warm = (190, 141, 101)
+        if n in ("54", "56"):
+            projecting(m, x, z, 2.664, 2.722, 0.659, WHITE)
+            for side in (-1, 1):
+                trim(m, dx + side * 0.566, 0.179, z - 0.025, 0.122, 2.107, CREAM, 0.192)
+        else:
+            win(m, x, z + 0.762, 1.137, 1.597, 1, 2, WHITE, 0.142)
+            trim(
+                m, x, 0.165, z + 2.383, 1.369, 0.236, warm if n == "72" else SILL, 0.164
+            )
+        sash(m, x, head - 2.096, 1.119, 0.151, 1.505, 1)
+        sash(m, dx, head - 2.073, 0.659, 0.151, 1.523, 1)
+        if n == "72":
+            for u, t in ((x, 1.344), (dx, 0.917)):
+                trim(m, u, 0.235, head - 0.536, t, 0.158, warm, 0.212)
+            trim(m, dx, 0.197, z + 2.428, 1.044, 0.122, warm, 0.144)
+        return
+    if n in ("73", "75"):
+        z = 21.364
+        dx = hand * w * 0.322
+        x = -hand * w * 0.172
+        entrance(m, dx, z, 0.918, WHITE, False)
+        trim(m, dx, 0.632, z + 2.29, 1.624, 0.101, WHITE, 0.698)
+        for elev in (0.839, head - z - 1.886):
+            win(
+                m,
+                x,
+                z + elev,
+                2.022 if n == "75" else 1.827,
+                1.337,
+                3 if n == "75" else 2,
+                2,
+                WHITE,
+                0.119,
+            )
+        for j in range(4 if n == "73" else 2):
+            trim(
+                m,
+                dx,
+                0.628 + 0.313 * j,
+                z - 0.808,
+                1.069,
+                0.658 - 0.174 * j,
+                GREY,
+                0.369,
+            )
+        return
+    if n in ("79", "81", "83"):
+        dx = hand * (w / 2 - 0.666)
+        x = -hand * 0.739
+        entrance(
+            m,
+            dx,
+            z,
+            0.894,
+            (126, 138, 107) if n == "81" else (135, 71, 56) if n == "83" else WHITE,
+            True,
+        )
+        for t in (z + 0.719, head - 1.951):
+            win(m, x, t, 1.803, 1.294, 3, 2, WHITE, 0.149)
+            trim(m, x, 0.153, t + 1.347, 1.963, 0.102, SILL, 0.184)
+        # The door landing is raised almost a metre above the footway.
+        # Fit each stair to the road grade rather than burying its lower tread.
+        for j in range(6 if n != "83" else 4):
+            trim(
+                m,
+                dx,
+                0.664 + 0.337 * j,
+                z - 1.215,
+                1.108,
+                1.064 - 0.159 * j,
+                GREY,
+                0.369,
+            )
+        if n == "83":
+            # The return on the right sits below the eaves of the end house.
+            span = frame(m, (2.289, 0.348), (5.735, 0.389))
+            win(m, 0, z + 0.937, span * 0.541, 1.039, 2, 1, WHITE, 0.133)
+            trim(m, 0, 0.121, z + 2.438, span, 0.149, GREY, 0.16)
+            m.angles.pop()
+        return
+    if n == "103":
+        x = -0.779
+        dx = 1.756
+        entrance(m, dx, z, 0.904, (116, 56, 46), True)
+        projecting(m, x, z, 2.532, 2.72, 0.637, WHITE, apron=WHITE)
+        sash(m, x, head - 2.093, 1.239, 0.176, 1.597, 1)
+        sash(m, dx, head - 2.081, 0.674, 0.164, 1.543, 1)
+        for j in range(2):
+            trim(
+                m,
+                dx,
+                0.648 + j * 0.317,
+                z - 0.587,
+                1.072,
+                0.439 - 0.158 * j,
+                GREY,
+                0.327,
+            )
+        return
+    if n == "107A":
+        x = -0.891
+        dx = 1.954
+        c = (213, 189, 180)
+        entrance(m, dx, z, 0.904, OAK, False)
+        trim(m, -0.924, 0.864, z - 0.497, w - 1.856, 3.165, c, 0.913)
+        trim(m, -0.924, 0.948, z + 2.571, w - 1.846, 0.192, DARK, 0.982)
+        win(m, x - 0.171, z + 0.934, 1.849, 1.145, 2, 1, WHITE, 0.989)
+        trim(m, x - 0.171, 1.072, z + 2.089, 2.172, 0.139, WHITE, 0.366)
+        projecting(m, x, z + 3.241, 2.559, 2.171, 0.214, WHITE, apron=c)
+        gable(m, x, 0.811, head - 0.331, 2.984, 0.879, c)
+        win(m, dx, head - 2.063, 1.151, 1.072, 2, 1, WHITE, 0.132)
+        for j in range(2):
+            trim(
+                m,
+                dx,
+                0.644 + 0.31 * j,
+                z - 0.638,
+                1.074,
+                0.515 - 0.165 * j,
+                GREY,
+                0.324,
+            )
+        return
+
+
+def frontage_boundary(m, s):
+    from city_manor import shrub
+
+    n = s["number"]
+    if n == "42":
+        return
+    if n == "44":
+        # Shared timber screen line. Same centre as blockers() above.
+        for depth in (0.284, 1.411, 2.538):
+            trim(m, 2.582, depth, 20.381, 0.119, 1.256, OAK, 0.115)
+        for d in np.linspace(0.194, 2.423, 20):
+            trim(m, 2.585, d, 20.562, 0.055, 0.842, (139, 104, 79), 0.121)
+        for h in (20.791, 21.413):
+            trim(m, 2.591, 2.545, h, 0.103, 0.083, (118, 89, 64), 2.491)
+        return
+    x, b, d = s["wall"]
+    if n in ("73", "75", "79", "81", "83"):
+        # Retaining wall follows the existing collision footprint. The old
+        # frontage floated on a blank plinth with no garden behind it.
+        z = 21.364 if n in ("73", "75") else s["ground"]
+        trim(m, x, d, 19.818, b, z - 19.862, (138, 104, 83), 0.237, "brick")
+        trim(
+            m,
+            x,
+            d - 0.166,
+            19.872,
+            b - 0.123,
+            z - 19.967,
+            (98, 109, 62),
+            d - 0.311,
+            "plain",
+        )
+        trim(m, x, d + 0.039, z - 0.067, b + 0.044, 0.088, (145, 125, 101), 0.301)
+        if n in ("73", "75"):
+            for t in (z + 0.223, z + 0.617):
+                trim(m, x, d - 0.014, t, b, 0.076, OAK, 0.099)
+            for u in np.linspace(x - b * 0.471, x + b * 0.471, 16):
+                trim(m, u, d + 0.062, z, 0.088, 0.783, OAK, 0.092)
+        else:
+            for u in (-0.617, 0.049, 0.644):
+                shrub(
+                    m,
+                    x + u,
+                    1.919,
+                    z - 0.198,
+                    0.293 + 0.091 * abs(u),
+                    0.574 + abs(u) * 0.536,
+                )
+        return
+    if n in ("63", "103", "107A", "80"):
+        z = {"63": 18.363, "103": 23.233, "107A": 23.264, "80": 23.763}[n]
+        h = {"63": 0.608, "103": 0.413, "107A": 0.448, "80": 0.748}[n]
+        if n == "80":
+            for u in np.linspace(x - b * 0.487, x + b * 0.487, 28):
+                trim(m, u, d, z - 0.347, 0.087, h + 0.349, (164, 112, 59), 0.114)
+            for u in (x - b * 0.486, x + b * 0.486):
+                trim(m, u, d + 0.029, z - 0.38, 0.136, h + 0.485, OAK, 0.135)
+        else:
+            trim(m, x, d, z - 0.612, b, h + 0.612, (124, 98, 83), 0.259, "brick")
+            trim(m, x, d + 0.041, z + h, b + 0.036, 0.069, (159, 139, 116), 0.309)
+        if n == "63":
+            for u in (-0.946, 0.931):
+                shrub(m, x + u, d - 0.352, z + h - 0.059, 0.391, 0.734)
+        if n == "103":
+            for u in (2.191, 2.472):
+                shrub(m, u, 1.068, z + 0.062, 0.407, 2.225)
+        if n == "107A":
+            for u in (-1.828, -0.715):
+                trim(m, u, 2.298, z + 0.203, 0.393, 0.762, (42, 71, 55), 0.494)
+                trim(m, u, 2.324, z + 0.931, 0.441, 0.079, (34, 61, 42), 0.531)
+        return
+    garden(m, s)
+
+
 def parade(m, s, w, h, q):
     style = s["style"]
     z = s["ground"]
     dx = s["door"] * (w / 2 - 0.76)
+    if s["number"] in ("4", "6", "6B", "8"):
+        east_parade(m, s, w, h)
+        return
+    if s["number"] == "69":
+        north_corner(m, s, w, q)
+        return
     if style == "kiosk":
         trim(m, 0, 0.089, z - 0.141, w - 0.04, 2.684, SLATE, 0.182)
         for i in range(19):
@@ -312,18 +713,7 @@ def parade(m, s, w, h, q):
             m.angles.pop()
         return
     if style == "flat":
-        a, b = max(pairwise(q), key=lambda seg: np.linalg.norm(seg[1] - seg[0]))
-        span = frame(m, a, b)
-        for j in range(4):
-            u = span * (0.245 - j * 0.207)
-            win(m, u, z + h - 2.038, 1.293 if j == 1 else 1.98, 1.327, 2)
-            if j == 1:
-                entrance(m, u, z, 0.963, WHITE, False)
-            else:
-                win(m, u, z + 0.996, 1.946, 1.308, 2)
-        m.angles.pop()
-        shopfront(m, w, z, dx, WHITE)
-        win(m, 0, z + h - 1.96, 2.037, 1.311)
+        road_return(m, s, w, q)
         return
     palette = {
         "potato": (SLATE, PEACH, "PERFECT SPUD"),
@@ -350,6 +740,8 @@ def parade(m, s, w, h, q):
         plinth=0.884 if style == "vacant" else 0.418,
         facade=framecol,
     )
+    if s["number"] == "55":
+        sign(m, "The Bridge 55", 0, 0.232, z + 2.942, w - 0.452, 0.291, WHITE)
     if name:
         sign(m, name, 0, 0.176, z + 2.939, w - 0.418, 0.343, ink)
     if style == "workshop":
@@ -420,6 +812,28 @@ def homes(m, s, w, h):
     hand = s["door"]
     x = -hand * w * 0.149
     dx = hand * w * 0.31
+    if n in (
+        "34",
+        "36",
+        "42",
+        "44",
+        "54",
+        "56",
+        "70",
+        "72",
+        "80",
+        "28",
+        "63",
+        "103",
+        "107A",
+        "73",
+        "75",
+        "79",
+        "81",
+        "83",
+    ):
+        corrected_house(m, s, w, h)
+        return
     if style == "double":
         for side in (-1, 1):
             entrance(m, side * 0.631, z, 0.807, (123, 41, 35), False)
@@ -566,13 +980,85 @@ def build(m, key):
     eave = s["eave"]
     ridge = s["ridge"]
     h = eave - z
-    c = PAINT[s["colour"]]
+    c = (213, 189, 180) if n == "107A" else PAINT[s["colour"]]
     role = "brick" if s["colour"] in ("red", "orange", "buff") else "paint"
     frame(m, s["a"], s["b"])
     if split >= t - 0.02:
         split = t + 0.025
     bounds = (x - 0.027, y - 0.006, r + 0.017, split)
-    if n == "35":
+    if n in ("34", "36", "70", "72", "42", "44"):
+        # The long axis is common to both halves. Intersect in this
+        # common frame before returning to the individual front axes.
+        group = {
+            "34": ("36", "34"),
+            "36": ("36", "34"),
+            "42": ("44", "42"),
+            "44": ("44", "42"),
+            "70": ("72", "70"),
+            "72": ("72", "70"),
+        }
+        a, b = group[n]
+        plans = {r["design"]["number"]: r["design"] for r in STUDY.values()}
+        full = {"a": plans[a]["a"], "b": plans[b]["b"]}
+        span, centre, axes = locality(full)
+        m.angles.pop()
+        frame(m, full["a"], full["b"])
+        pair_shape = sh.Polygon((outlines()[key] - centre) @ axes)
+        clip = (-span / 2 - 0.337, -0.132, span / 2 + 0.338, 8.941)
+        if n in ("42", "44"):
+            zone(m, pair_shape, clip, z - 1.021, eave, ridge, c, role, 1)
+        else:
+            hipped(m, pair_shape, clip, z - 1.021, eave, ridge, c, role)
+        zone(
+            m,
+            pair_shape,
+            (-10, 8.941, 10, 19.23),
+            z - 0.998,
+            s["rear"],
+            s["rear"],
+            c,
+            role,
+            1,
+        )
+        split = t + 0.048
+        m.angles.pop()
+        frame(m, s["a"], s["b"])
+    elif n == "83":
+        # EA 2024 resolves a narrow 24.3 m side wing well below the
+        # terrace. Clip it from the two-storey shell at the old corner.
+        annex = p.intersection(sh.box(2.304, -1, 7.211, 13))
+        zone(
+            m,
+            annex,
+            (2.303, -0.043, 6.225, 11.127),
+            z - 1.05,
+            24.211,
+            24.557,
+            c,
+            role,
+            0,
+        )
+        p = p.difference(annex)
+        zone(m, p, bounds, z - 0.917, eave, ridge, c, role, 1)
+    elif n == "53":
+        # Separate the flat-topped rear return from the pitched main span.
+        front = p.intersection(sh.box(-11, -0.1, 5, 9.041))
+        zone(m, front, (-11, -0.04, 5, 9.075), z - 1.061, eave, ridge, c, role, 1)
+        middle = p.intersection(sh.box(-11, 9.041, 5, 14.513))
+        zone(
+            m,
+            middle,
+            (-8.031, 9.011, -1.056, 14.557),
+            z - 1.018,
+            23.615,
+            24.581,
+            c,
+            role,
+            0,
+        )
+        zone(m, p, (-10, 14.513, 1, 22.137), z - 1.012, 23.292, 23.292, c, role, 1)
+        split = t + 0.041
+    elif n == "35":
         # Low western rear wing and service bay are separately resolved
         # by the EA cells, dropping to about 3 m next to the main ridge.
         annex = p.intersection(
@@ -672,6 +1158,8 @@ def build(m, key):
         "84",
     ):
         u = w * 0.329 if s["door"] >= 0 else -w * 0.329
+        if n == "72":
+            u = -1.273
         stack(m, u, split * 0.482, ridge)
         if n in ("18", "71"):
             stack(m, -u, split * 0.47, ridge)
@@ -683,6 +1171,8 @@ def build(m, key):
             trim(m, 2.511, depth, z - 0.583, 0.066, 2.283, (84, 67, 56), 0.119)
         for height in (0.329, 1.324):
             trim(m, 2.47, 3.302, z + height, 0.078, 0.105, (104, 78, 53), 3.156)
+    elif n in ("42", "44", "63", "73", "75", "79", "81", "83", "103", "107A", "80"):
+        frontage_boundary(m, s)
     elif n != "62":
         garden(m, s)
     if n == "91":

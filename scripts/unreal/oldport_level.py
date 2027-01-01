@@ -71,11 +71,21 @@ def load(item):
     expected = item["triangles"]
     if "parent_count" in item:
         expected = item["parent_count"] - item["removed"]
-    if mesh.get_num_triangles(0) != expected or (
+    if mesh.get_num_triangles(0) != expected:
+        raise ValueError((item["file"], expected, mesh.get_num_triangles(0)))
+    # As in area_level, the street paving has no colour variation. Unreal
+    # elides its constant white buffer when rebuilding the regraded mesh.
+    white_paving = (
+        item["role"] == "paving"
+        and item.get("replaces") == "SM_R_Areas0_paving"
+        and item.get("mean_rgb") == [1.0, 1.0, 1.0]
+    )
+    if (
         item["role"] not in ("lamp", "pane", "jade")
+        and not white_paving
         and not street.api.has_vertex_colors(mesh)
     ):
-        raise ValueError((item["file"], item["triangles"], mesh.get_num_triangles(0)))
+        raise ValueError(("Missing vertex colours", item["file"]))
     return mesh
 
 

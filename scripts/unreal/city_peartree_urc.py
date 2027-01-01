@@ -259,13 +259,13 @@ class Plot(Terrace):
                 self.box(x, -2.491, -0.37, 0.026, 0.029, 1.531, IRON, "paint")
             for z in (0.357, 0.994):
                 self.box((a + b) / 2, -2.493, z, b - a, 0.044, 0.041, IRON, "paint")
-        self.box(1.397, -2.41, -0.375, 0.169, 0.152, 1.976, WHITE, "paint")
-        self.box(1.397, -2.511, 1.225, 2.125, 0.145, 0.983, IVORY, "paint")
-        logo(self, "PEAR TREE GREEN", 1.397, 2.605, 1.991, 2.032, 0.219, LEAD, None)
+        self.box(-3.316, -2.41, -0.375, 0.169, 0.152, 1.976, WHITE, "paint")
+        self.box(-3.316, -2.511, 1.225, 2.125, 0.145, 0.983, IVORY, "paint")
+        logo(self, "PEAR TREE GREEN", -3.316, 2.605, 1.991, 2.032, 0.219, LEAD, None)
         logo(
             self,
             "UNITED REFORMED CHURCH",
-            1.397,
+            -3.316,
             2.605,
             1.766,
             2.061,

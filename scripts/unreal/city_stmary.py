@@ -448,26 +448,76 @@ class Plot(Terrace):
                 opening(self, x, 0.101, b + 8.17, 2.856, 2.118, 3, 1, IRON)
         self.angles.pop()
 
+    def college_corner(self):
+        # The white gable faces St Mary Street. The brick wing returns
+        # towards the college and has its own smaller projecting gable.
+        b = self.base
+        z = 8.312
+        self.box(0, -0.089, b - 0.391, 8.468, 0.218, z - b + 0.485, WHITE, "paint")
+        self.gable_panel(0, 0.258, z + 0.059, 8.661, 2.204, IVORY, SLATE)
+        for sign in (-1, 1):
+            self.poly(
+                [
+                    (0, -0.304, 10.581),
+                    (4.368 * sign, -0.304, 8.349),
+                    (4.368 * sign, 5.273, 8.349),
+                    (0, 5.273, 10.581),
+                ],
+                SLATE,
+                "tile",
+            )
+        # The upper oriel turns across the corner of the end wall.
+        self.box(-0.922, -0.457, 2.943, 2.658, 0.866, 4.867, IVORY, "paint")
+        self.box(-0.922, -0.517, 7.796, 2.813, 1.034, 0.177, WINE, "paint")
+        for j in range(3):
+            h = b + 0.822 + 2.572 * j
+            if j < 2:
+                for x in (-3.166, 1.996):
+                    opening(self, x, 0.303, h, 1.014, 1.281, 1, 2, FRAME)
+            opening(self, -0.922, 0.923 if j else 0.297, h, 2.171, 1.423, 2, 2, FRAME)
+            if j:
+                for sign in (-1, 1):
+                    self.angles.append((sign * pi / 2, -0.922 + sign * 1.329, -0.562))
+                    opening(self, 0, 0.017, h, 0.514, 1.417, 1, 2, FRAME)
+                    self.angles.pop()
+        self.ring(1.721, -0.329, 6.857, 0.052, 0.441, NAVY)
+        self.ring(1.721, -0.357, 6.857, 0.425, 0.553, ASH)
+        self.ring(1.721, -0.382, 6.857, 0.537, 0.638, CLAY)
+        self.box(1.721, -0.399, 6.422, 0.053, 0.064, 0.887, WHITE)
+        self.box(1.721, -0.398, 6.834, 0.876, 0.066, 0.047, WHITE)
+        for j in np.linspace(-4.204, 4.242, 53):
+            self.box(j, -1.238, b - 0.157, 0.029, 0.034, 1.121, WINE)
+        for h in (0.187, 0.922):
+            self.box(0, -1.238, b + h, 8.481, 0.058, 0.049, WINE)
+        for i in (0, 4):
+            w = self.run(i)
+            for j in range(3):
+                for a in (-1, 1) if w > 4 else (0,):
+                    self.sash(a * 1.647, b + 0.654 + j * 2.567, 1.364, 1.354)
+            self.angles.pop()
+
+        width = self.run(5)
+        for h in (0.122, 2.422, 5.289):
+            self.box(
+                0, -0.058, h, width, 0.167, 0.167 if h > 4 else 0.327, BUFF, "brick"
+            )
+        for x in (-3.636, 3.641):
+            for j in range(3):
+                opening(
+                    self, x, 0.163, b + 0.683 + j * 2.574, 1.208, 1.487, 1, 2, FRAME
+                )
+        self.box(0, -0.297, 2.657, 1.934, 0.706, 5.931, IVORY, "paint")
+        self.gable_panel(0, 0.772, 8.572, 2.201, 0.94, IVORY, WINE)
+        self.box(0, -0.092, -0.112, 2.201, 0.212, 2.947, BLACK, "paint")
+        for j in (1, 2):
+            opening(self, 0, 0.739, b + 0.718 + j * 2.574, 1.694, 1.423, 2, 2, FRAME)
+        opening(self, 0, 0.237, b + 0.174, 1.522, 2.169, 2, 2, DARK)
+        self.angles.pop()
+
     def dwellings(self):
         b, w, n = self.base, self.width, self.number
         if n == "05603":
-            self.box(
-                0, -0.137, b - 0.44, 3.325, 0.326, self.eave - b + 0.489, WHITE, "paint"
-            )
-            for j in range(3):
-                opening(
-                    self, 0, 0.359, b + 0.747 + j * 2.556, 1.883, 1.366, 2, 1, FRAME
-                )
-                for x in (-2.853, 2.853):
-                    self.sash(x, b + 0.679 + j * 2.562, 1.196, 1.342)
-            self.gable_panel(0, 0.328, self.eave, 3.324, 1.356, IVORY, SLATE)
-            self.rail(0, 1.238, b - 0.231, 7.79, 1.051)
-            for edge in (0, 4):
-                span = self.run(edge)
-                for j in range(3):
-                    for a in (-1, 1) if span > 4 else (0,):
-                        self.sash(a * 1.647, b + 0.654 + j * 2.567, 1.364, 1.354)
-                self.angles.pop()
+            self.college_corner()
             return
         if self.style == "twin":
             self.box(

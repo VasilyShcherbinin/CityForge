@@ -431,12 +431,18 @@ def residence(m, s, w, h, q):
     else:
         if n == "21":
             # Crop of 21 in the listing at 19 shows a broad gridded light.
-            win(m, x, z + 0.694, 2.836, 1.576, 5, 3, WHITE, 0.184)
+            win(m, x, z + 0.694, 2.836, 1.576, 6, 4, WHITE, 0.184)
             trim(m, x, 0.222, z + 2.289, 3.014, 0.114, (133, 65, 44), 0.238, "brick")
         else:
             projecting(m, x, z, min(2.918, w * 0.509), 2.614, 0.757, WHITE, apron=WHITE)
         r = 1.877 if style == "ginger" else 1.247
         b = min(4.168, w * 0.619)
+        if n == "21":
+            # The archive of no. 19 shows a steep, white-edged gable
+            # immediately over a gridded sash on the red side.
+            b, r = 3.942, 1.817
+            trim(m, x, 0.106, z + 2.397, 3.136, 0.109, (87, 72, 68), 0.417)
+            trim(m, x, 0.094, z + 2.316, 3.005, 0.071, (104, 82, 72), 0.394)
         gable(m, x, 0.193, z + h - 0.341, b, r, c)
         if style == "ginger":
             for a in np.linspace(-1, 1, 17):
@@ -452,7 +458,7 @@ def residence(m, s, w, h, q):
                 )
             trim(m, x, 0.235, z + h + 0.165, 0.136, 0.617, WHITE, 0.134)
         if n == "21":
-            win(m, x, z + h - 2.147, 1.561, 1.427, 2, 3, WHITE, 0.151)
+            win(m, x, z + h - 2.147, 1.561, 1.427, 4, 4, WHITE, 0.151)
         else:
             sash(m, x, z + h - 2.147, 1.457, 0.151, 1.427)
     win(m, u, z + h - 1.913, 1.227, 1.299)

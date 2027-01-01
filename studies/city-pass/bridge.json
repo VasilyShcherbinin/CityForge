@@ -51,24 +51,24 @@
   "secondary": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/55ca5ea4584a32760cf53dd603be11b7-wa-196258-43a-bridge-road.pdf",
   "era": "Rightmove archive, photo date unavailable",
   "credit": "Rightmove public archive, 6a, Bridge Road, Southampton SO19 7GQ",
-  "sha256": "4f36a2af863063c61a35458c409ddcd7cd8055af7d0c52efd401168774e1a2ad",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/6ef33d0d7/73246408/6ef33d0d715749d61f968bd927f08889_max_296x197.jpg",
-  "scope": "plan",
+  "sha256": "33afbf355b953d4e7d85410033c90121e48f31ab5f0a2377be69e4f26868a9f5",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/6ef33d0d7/73246408/6ef33d0d715749d61f968bd927f08889_max_656x437.jpg",
+  "scope": "direct",
   "face": "West",
   "eye": [
-   921.396,
-   543.599,
-   17.767
+   922.788,
+   544.29,
+   17.841
   ],
   "target": [
-   931.37,
-   539.165,
-   19.574
+   931.691,
+   539.824,
+   19.253
   ],
-  "fov": 74,
-  "observed": "First narrow brick shop in terrace. No verified tenant sign at this plot. EA survey spans 18 samples, median 22.83 m ODN.",
-  "change": "Build 4.99 m principal frontage with glazed shop plinth and paired upper lights. Set roof peak at 23.99 m ODN.",
-  "unknown": "Plot-specific frontage inferred from the named street comparison. Rear openings, planting and small trim estimated. Trading names reflect reference dates only.",
+  "fov": 68,
+  "observed": "The 6A archive shows the pink Younique fascia above a left-hand white entrance and broad display, to the right of The Hair Retreat. The address directory lists 4-6 Bridge Road.",
+  "change": "Place the pink frontage on the right of the paired terrace, over the number 4 parcel. Include the small service lettering under the main sign.",
+  "unknown": "Confirm precise shop divisions and the current trading names. These signs reflect historical archive photography.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
    "a": [
@@ -82,14 +82,15 @@
    "number": "4",
    "style": "shop",
    "colour": "red",
-   "door": 1,
+   "door": -1,
    "boundary": "plain",
    "split": 8.4,
-   "eave": 21.952,
-   "ridge": 23.993,
+   "eave": 21.924,
+   "ridge": 24.036,
    "rear": 20.15,
-   "ground": 16.43
-  }
+   "ground": 16.092
+  },
+  "address_source": "https://southampton.cylex-uk.co.uk/woolston/ladies%27%20hairdressing.html"
  },
  "way/760258624": {
   "title": "6 Bridge Road",
@@ -97,24 +98,24 @@
   "secondary": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/55ca5ea4584a32760cf53dd603be11b7-wa-196258-43a-bridge-road.pdf",
   "era": "Rightmove archive, photo date unavailable",
   "credit": "Rightmove public archive, 6a, Bridge Road, Southampton SO19 7GQ",
-  "sha256": "4f36a2af863063c61a35458c409ddcd7cd8055af7d0c52efd401168774e1a2ad",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/6ef33d0d7/73246408/6ef33d0d715749d61f968bd927f08889_max_296x197.jpg",
+  "sha256": "33afbf355b953d4e7d85410033c90121e48f31ab5f0a2377be69e4f26868a9f5",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/6ef33d0d7/73246408/6ef33d0d715749d61f968bd927f08889_max_656x437.jpg",
   "scope": "direct",
   "face": "West",
   "eye": [
-   922.938,
-   548.2,
-   17.937
+   923.075,
+   545.246,
+   17.884
   ],
   "target": [
-   932.94,
-   543.83,
-   19.614
+   932.956,
+   543.507,
+   19.203
   ],
-  "fov": 74,
-  "observed": "Pink salon band, paired white lintels on flat upper brick face and white frames. Number 6A is represented on the mapped 6 frontage. EA survey spans 39 samples, median 21.07 m ODN.",
-  "change": "Build 4.76 m principal frontage with pink sign band and pale lintels. Set roof peak at 24.08 m ODN.",
-  "unknown": "Rear openings, planting and small trim estimated. Trading names reflect reference dates only.",
+  "fov": 69,
+  "observed": "The Hair Retreat has a charcoal fascia and white door on the right. This is the dark shop between pink Younique and the low white appliance shop. The 6A archive and Yellowtom street address agree.",
+  "change": "Move the dark frontage to number 6 and keep the paired red brick upper room with two sash lintels.",
+  "unknown": "Confirm precise shop divisions and the current trading names. These signs reflect historical archive photography.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
    "a": [
@@ -131,11 +132,12 @@
    "door": 1,
    "boundary": "plain",
    "split": 10.6,
-   "eave": 21.768,
-   "ridge": 24.08,
+   "eave": 21.924,
+   "ridge": 24.036,
    "rear": 19.12,
-   "ground": 16.47
-  }
+   "ground": 16.189
+  },
+  "address_source": "https://www.yellowtom.co.uk/hairdressers/sholing"
  },
  "way/761566043": {
   "title": "6B Bridge Road",
@@ -143,8 +145,8 @@
   "secondary": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/55ca5ea4584a32760cf53dd603be11b7-wa-196258-43a-bridge-road.pdf",
   "era": "Rightmove archive, photo date unavailable",
   "credit": "Rightmove public archive, 6a, Bridge Road, Southampton SO19 7GQ",
-  "sha256": "4f36a2af863063c61a35458c409ddcd7cd8055af7d0c52efd401168774e1a2ad",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/6ef33d0d7/73246408/6ef33d0d715749d61f968bd927f08889_max_296x197.jpg",
+  "sha256": "33afbf355b953d4e7d85410033c90121e48f31ab5f0a2377be69e4f26868a9f5",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/6ef33d0d7/73246408/6ef33d0d715749d61f968bd927f08889_max_656x437.jpg",
   "scope": "plan",
   "face": "West",
   "eye": [
@@ -158,9 +160,9 @@
    18.34
   ],
   "fov": 74,
-  "observed": "Narrow low interposed footprint. Service access, pale trim and recessed single opening inferred. EA survey spans 29 samples, median 19.02 m ODN.",
-  "change": "Build 1.97 m principal frontage with low glazed frontage. Set roof peak at 19.69 m ODN.",
-  "unknown": "Plot-specific frontage inferred from the named street comparison. Rear openings, planting and small trim estimated. Trading names reflect reference dates only.",
+  "observed": "White appliance fascia and partial glazed entrance immediately left of The Hair Retreat. The small shop's address is documented at 6B. May 2024 EA returns show the low flat roof behind it.",
+  "change": "Replace the generic shutter with a light framed doorway and blue appliance shop lettering.",
+  "unknown": "Confirm precise shop divisions and the current trading names. These signs reflect historical archive photography. Insufficient evidence of the complete shopfront.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
    "a": [
@@ -180,8 +182,9 @@
    "eave": 19.689,
    "ridge": 19.689,
    "rear": 18.996,
-   "ground": 16.57
-  }
+   "ground": 16.296
+  },
+  "address_source": "https://www.gumtree.com/p/washing-machines/hotpoint-7-kg-1400-rpm-washing-machine-white-refurbished/1806146860"
  },
  "way/760258626": {
   "title": "8 Bridge Road",
@@ -189,9 +192,9 @@
   "secondary": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/55ca5ea4584a32760cf53dd603be11b7-wa-196258-43a-bridge-road.pdf",
   "era": "Rightmove archive, photo date unavailable",
   "credit": "Rightmove public archive, 6a, Bridge Road, Southampton SO19 7GQ",
-  "sha256": "4f36a2af863063c61a35458c409ddcd7cd8055af7d0c52efd401168774e1a2ad",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/6ef33d0d7/73246408/6ef33d0d715749d61f968bd927f08889_max_296x197.jpg",
-  "scope": "direct",
+  "sha256": "33afbf355b953d4e7d85410033c90121e48f31ab5f0a2377be69e4f26868a9f5",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/6ef33d0d7/73246408/6ef33d0d715749d61f968bd927f08889_max_656x437.jpg",
+  "scope": "plan",
   "face": "West",
   "eye": [
    924.904,
@@ -204,9 +207,9 @@
    20.244
   ],
   "fov": 74,
-  "observed": "Dark band over the unit beside the pink salon, tall upper lights and continuous pale sills. Exact shop extent uncertain. EA survey spans 36 samples, median 20.74 m ODN.",
-  "change": "Build 4.36 m principal frontage with glazed shop plinth and paired upper lights. Set roof peak at 23.75 m ODN.",
-  "unknown": "Oblique or partial view of neighbouring property. Rear openings, planting and small trim estimated. Trading names reflect reference dates only.",
+  "observed": "After locating the dark hair salon at No. 6 and the appliance shop at 6B, the photograph does not establish the frontage of 8. The survey shows its own upper roof.",
+  "change": "Retain a neutral frontage pending a photograph north of the infill. The previous association with the dark salon is withdrawn.",
+  "unknown": "Confirm precise shop divisions and the current trading names. These signs reflect historical archive photography. Insufficient evidence of the complete shopfront.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
    "a": [
@@ -226,7 +229,7 @@
    "eave": 22.398,
    "ridge": 23.754,
    "rear": 20.65,
-   "ground": 17.1
+   "ground": 16.387
   }
  },
  "way/760258625": {
@@ -690,7 +693,7 @@
   ],
   "fov": 74,
   "observed": "Cream half behind the hedge beside 26. Narrow upper light at the joint and two tall lights to its left. EA survey spans 16 samples, median 25.29 m ODN.",
-  "change": "Build 5.18 m principal frontage with low canted bay and stepped return. Set roof peak at 26.16 m ODN.",
+  "change": "Pair the narrow upper sashes on the pale left half viewed from 26, leaving the lower finish provisional behind the hedge.",
   "unknown": "Oblique or partial view of neighbouring property. Rear openings, planting and small trim estimated.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
@@ -832,18 +835,18 @@
   "scope": "direct",
   "face": "West",
   "eye": [
-   958.941,
-   663.49,
-   21.587
+   958.467,
+   665.191,
+   22.487
   ],
   "target": [
-   968.905,
-   659.035,
-   21.994
+   969.169,
+   659.842,
+   22.272
   ],
-  "fov": 74,
+  "fov": 65,
   "observed": "Orange brick with twin white side sashes over the hipped front bay and narrow light over the white inset doorway. Flower baskets flank the window. EA survey spans 16 samples, median 26.01 m ODN.",
-  "change": "Build 5.19 m principal frontage with low canted bay and stepped return. Set roof peak at 27.10 m ODN.",
+  "change": "Use one measured hipped roof over both halves. Raise the bay apron, door and hanging baskets to match the front grade.",
   "unknown": "Rear openings, planting and small trim estimated.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
@@ -861,8 +864,8 @@
    "door": -1,
    "boundary": "plain",
    "split": 8.968,
-   "eave": 25.086,
-   "ridge": 27.1,
+   "eave": 24.991,
+   "ridge": 27.081,
    "rear": 25.395,
    "ground": 18.85
   }
@@ -878,18 +881,18 @@
   "scope": "direct",
   "face": "West",
   "eye": [
-   960.48,
-   668.327,
-   21.777
+   958.996,
+   664.827,
+   23.542
   ],
   "target": [
-   970.49,
-   663.975,
-   22.094
+   970.59,
+   662.755,
+   22.287
   ],
-  "fov": 74,
+  "fov": 68,
   "observed": "Left member of 34 pair, continuous hip, two upper lights and central doorway beside a pale parked car. EA survey spans 17 samples, median 25.76 m ODN.",
-  "change": "Build 5.19 m principal frontage with low canted bay and stepped return. Set roof peak at 26.62 m ODN.",
+  "change": "Fit a continuous hip and common eave with number 34. Raise the door and bay to the measured front grade.",
   "unknown": "Oblique or partial view of neighbouring property. Rear openings, planting and small trim estimated.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
@@ -907,8 +910,8 @@
    "door": 1,
    "boundary": "plain",
    "split": 8.968,
-   "eave": 24.834,
-   "ridge": 26.623,
+   "eave": 24.991,
+   "ridge": 27.081,
    "rear": 24.99,
    "ground": 18.95
   }
@@ -1037,7 +1040,7 @@
   ],
   "fov": 74,
   "observed": "Red upper brick and broad projecting pale bay on right of 44, two narrow window heads beneath dark eaves. EA survey spans 19 samples, median 27.49 m ODN.",
-  "change": "Build 5.19 m principal frontage with low canted bay and stepped return. Set roof peak at 28.97 m ODN.",
+  "change": "Fit the paired narrow sashes over a pale bay and continue the supported tiled hood from number 44. Move the fence to the shared boundary.",
   "unknown": "Oblique or partial view of neighbouring property. Rear openings, planting and small trim estimated.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
@@ -1053,10 +1056,10 @@
    "style": "bay",
    "colour": "red",
    "door": -1,
-   "boundary": "board",
+   "boundary": "shared side boards",
    "split": 8.968,
-   "eave": 26.199,
-   "ridge": 28.966,
+   "eave": 26.206,
+   "ridge": 28.821,
    "rear": 26.535,
    "ground": 19.81,
    "wall": [
@@ -1088,7 +1091,7 @@
   ],
   "fov": 74,
   "observed": "Cream painted upper, broad white-framed lower casement beneath a continuous tiled lean-to with brackets. Gravel drive separated by low timber panels. EA survey spans 18 samples, median 27.57 m ODN.",
-  "change": "Build 5.20 m principal frontage with a full-width tiled hood and shallow plinth. Set roof peak at 28.60 m ODN.",
+  "change": "Match the cream projecting wall, broad multi-light window and brown canopy brackets. Keep the drive open with one side fence.",
   "unknown": "Rear openings, planting and small trim estimated.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
@@ -1104,10 +1107,10 @@
    "style": "canopy",
    "colour": "pale",
    "door": 1,
-   "boundary": "board",
+   "boundary": "shared side boards",
    "split": 8.968,
-   "eave": 26.214,
-   "ridge": 28.602,
+   "eave": 26.206,
+   "ridge": 28.821,
    "rear": 26.795,
    "ground": 20.22,
    "wall": [
@@ -1332,18 +1335,18 @@
   "scope": "direct",
   "face": "West",
   "eye": [
-   980.909,
-   727.704,
-   23.697
+   981.897,
+   729.754,
+   23.593
   ],
   "target": [
-   990.56,
-   722.605,
-   24.814
+   990.763,
+   723.048,
+   24.765
   ],
-  "fov": 74,
+  "fov": 66,
   "observed": "Inner white round arch and external red canted bay with pale frames. Tall single sash above window. Narrow brick wall beside paving. EA survey spans 15 samples, median 28.94 m ODN.",
-  "change": "Build 5.16 m principal frontage with pale entrance arch beside projecting bay. Set roof peak at 29.95 m ODN.",
+  "change": "Bring the two round arches together at the party line and reset the bay and upper sash at the measured grade.",
   "unknown": "Rear openings, planting and small trim estimated.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
@@ -1361,8 +1364,8 @@
    "door": -1,
    "boundary": "wall",
    "split": 8.968,
-   "eave": 27.944,
-   "ridge": 29.952,
+   "eave": 27.774,
+   "ridge": 29.926,
    "rear": 28.25,
    "ground": 21.67,
    "wall": [
@@ -1383,18 +1386,18 @@
   "scope": "direct",
   "face": "West",
   "eye": [
-   982.836,
-   732.517,
-   23.847
+   985.584,
+   732.975,
+   23.749
   ],
   "target": [
-   992.49,
-   727.425,
-   24.974
+   992.395,
+   727.046,
+   24.889
   ],
-  "fov": 74,
+  "fov": 66,
   "observed": "Left member in 54 photo. Cropped bay and matching central arched recess with dark door and slender stair sash. EA survey spans 20 samples, median 28.74 m ODN.",
-  "change": "Build 5.22 m principal frontage with pale entrance arch beside projecting bay. Set roof peak at 29.93 m ODN.",
+  "change": "Fit a recessed dark leaf immediately beside number 54 under linked light-coloured arches.",
   "unknown": "Oblique or partial view of neighbouring property. Rear openings, planting and small trim estimated.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
@@ -1412,8 +1415,8 @@
    "door": 1,
    "boundary": "wall",
    "split": 8.968,
-   "eave": 27.604,
-   "ridge": 29.928,
+   "eave": 27.774,
+   "ridge": 29.926,
    "rear": 26.375,
    "ground": 21.83,
    "wall": [
@@ -1730,18 +1733,18 @@
   "scope": "direct",
   "face": "West",
   "eye": [
-   1001.292,
-   775.979,
-   24.957
+   1001.041,
+   776.802,
+   27.057
   ],
   "target": [
-   1009.75,
-   769.08,
-   26.224
+   1010.643,
+   770.125,
+   26.611
   ],
-  "fov": 74,
+  "fov": 66,
   "observed": "Right half beside 72 is cream-painted with pale round entrance. Terracotta roof crosses the party wall. EA survey spans 17 samples, median 30.21 m ODN.",
-  "change": "Build 5.19 m principal frontage with central paired arch and flush sash. Set roof peak at 31.24 m ODN.",
+  "change": "Carry a common high hip from the red neighbour and keep the pale arch at the centre with one narrow sash at the side.",
   "unknown": "Oblique or partial view of neighbouring property. Rear openings, planting and small trim estimated.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
@@ -1759,8 +1762,8 @@
    "door": -1,
    "boundary": "plain",
    "split": 8.968,
-   "eave": 29.19,
-   "ridge": 31.237,
+   "eave": 29.023,
+   "ridge": 31.243,
    "rear": 28.38,
    "ground": 23.08
   }
@@ -1776,18 +1779,18 @@
   "scope": "direct",
   "face": "West",
   "eye": [
-   1004.046,
-   780.253,
-   25.017
+   1002.398,
+   778.543,
+   27.577
   ],
   "target": [
-   1012.57,
-   773.435,
-   26.364
+   1012.168,
+   772.336,
+   26.834
   ],
-  "fov": 74,
+  "fov": 66,
   "observed": "Red left half under dark hip with end stack. Narrow high light and warm entrance surround over white door. EA survey spans 16 samples, median 29.93 m ODN.",
-  "change": "Build 5.19 m principal frontage with central paired arch and flush sash. Set roof peak at 30.94 m ODN.",
+  "change": "Match the shared hip, outer chimney and warm heads over the narrow outer sashes. Place the pale door under the inner arch.",
   "unknown": "Rear openings, planting and small trim estimated.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
@@ -1805,8 +1808,8 @@
    "door": 1,
    "boundary": "plain",
    "split": 8.968,
-   "eave": 28.916,
-   "ridge": 30.936,
+   "eave": 29.023,
+   "ridge": 31.243,
    "rear": 28.435,
    "ground": 23.22
   }
@@ -1986,7 +1989,7 @@
   ],
   "fov": 74,
   "observed": "Left member in 78 exterior. Broad white sash across lower bay, slender inside light and shared timber boundary. EA survey spans 17 samples, median 30.27 m ODN.",
-  "change": "Build 5.19 m principal frontage with low canted bay and stepped return. Set roof peak at 31.12 m ODN.",
+  "change": "Narrow the front sash, use white framing on the projection and bring the timber screen below the bay lights.",
   "unknown": "Oblique or partial view of neighbouring property. Rear openings, planting and small trim estimated.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
@@ -2002,7 +2005,7 @@
    "style": "bay",
    "colour": "red",
    "door": 1,
-   "boundary": "board",
+   "boundary": "low boards",
    "split": 8.968,
    "eave": 29.122,
    "ridge": 31.12,
@@ -2598,18 +2601,18 @@
   "scope": "direct",
   "face": "East",
   "eye": [
-   934.98,
-   570.609,
-   18.517
+   907.819,
+   571.267,
+   19.033
   ],
   "target": [
-   924.346,
-   580.868,
-   21.044
+   915.639,
+   580.496,
+   20.666
   ],
-  "fov": 74,
-  "observed": "Cream corner return with two levels of broad casements, narrow high window and rear access. Only the long side wall is clearly visible. EA survey spans 31 samples, median 24.61 m ODN.",
-  "change": "Build 4.51 m principal frontage with perpendicular return windows. Set roof peak at 26.10 m ODN.",
+  "fov": 86,
+  "observed": "The long side has three upper lights along the pale section and an offset access. A pitched front and middle return above a flat rear tail are supported by the May 2024 cloud. The business directory places Woolston Food and Wine at number 53.",
+  "change": "Re-cut the side elevation with the surveyed change in level and fit the three upper lights. The shop fascia on Bridge Road is provisional.",
   "unknown": "Rear openings, planting and small trim estimated. Trading names reflect reference dates only.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
@@ -2630,8 +2633,9 @@
    "eave": 23.734,
    "ridge": 26.1,
    "rear": 23.78,
-   "ground": 17.9
-  }
+   "ground": 17.449
+  },
+  "address_source": "https://www.voofla.com/GB/Southampton/281353065053792/Woolston-Food-%26-Wine"
  },
  "way/760258607": {
   "title": "55 Bridge Road",
@@ -2654,8 +2658,8 @@
    21.394
   ],
   "fov": 74,
-  "observed": "Red upper wall and projecting angled bay immediately beside the pale return, lower fascia partly hidden by van. EA survey spans 26 samples, median 24.72 m ODN.",
-  "change": "Build 4.92 m principal frontage with gabled first-floor oriel. Set roof peak at 26.21 m ODN.",
+  "observed": "The front beyond the pale corner is partly obscured. A business listing places The Bridge 55 at this address.",
+  "change": "Use the documented salon name on the dark fascia. Projecting bay form and sign treatment remain provisional.",
   "unknown": "Oblique or partial view of neighbouring property. Rear openings, planting and small trim estimated. Trading names reflect reference dates only.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
@@ -2676,8 +2680,9 @@
    "eave": 23.726,
    "ridge": 26.209,
    "rear": 24.39,
-   "ground": 18.25
-  }
+   "ground": 17.594
+  },
+  "address_source": "https://the-bridge-55.mytreatwell.co.uk/"
  },
  "way/760258608": {
   "title": "57 Bridge Road",
@@ -2844,7 +2849,7 @@
   ],
   "fov": 74,
   "observed": "End of the next pair visible on the left in the 65 image. Pale projecting lower window and second light above. EA survey spans 20 samples, median 25.93 m ODN.",
-  "change": "Build 5.70 m principal frontage with low canted bay and stepped return. Set roof peak at 27.26 m ODN.",
+  "change": "Fit paired upper lights instead of one wide sash, lower the front screening and add the short descending steps.",
   "unknown": "Oblique or partial view of neighbouring property. Rear openings, planting and small trim estimated.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
@@ -2860,7 +2865,7 @@
    "style": "bay",
    "colour": "red",
    "door": -1,
-   "boundary": "hedge",
+   "boundary": "low wall",
    "split": 8.968,
    "eave": 24.93,
    "ridge": 27.255,
@@ -2986,18 +2991,18 @@
   "scope": "direct",
   "face": "East",
   "eye": [
-   947.508,
-   620.115,
-   20.087
+   944.963,
+   629.337,
+   21.41
   ],
   "target": [
-   935.141,
-   625.048,
-   22.214
+   935.017,
+   625.254,
+   22.731
   ],
-  "fov": 74,
-  "observed": "Brick corner at the next side street with upper projecting bay, dark steep roof cheek and lower trade band in the planning photographs. EA survey spans 35 samples, median 26.64 m ODN.",
-  "change": "Build 5.98 m principal frontage with projecting upper bay and steep roof. Set roof peak at 27.56 m ODN.",
+  "fov": 76,
+  "observed": "The 71 planning photograph shows an angled oriel under a dark roof at the southern end of Shamrock Road. May 2024 points include a broad low shop band.",
+  "change": "Articulate the previously blank angled corner and place a small upper projection. Names, precise frontage division and surface finish are uncertain.",
   "unknown": "Oblique or partial view of neighbouring property. Rear openings, planting and small trim estimated. Trading names reflect reference dates only.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
@@ -3019,7 +3024,8 @@
    "ridge": 27.564,
    "rear": 25.188,
    "ground": 19.07
-  }
+  },
+  "address_source": "https://www.bridgeroadsandweetchs.co.uk/contact"
  },
  "way/760258615": {
   "title": "71 Bridge Road",
@@ -3083,18 +3089,18 @@
   "scope": "direct",
   "face": "East",
   "eye": [
-   952.432,
-   653.819,
-   21.217
+   949.417,
+   652.165,
+   22.913
   ],
   "target": [
-   942.495,
-   658.335,
-   24.404
+   942.6,
+   658.978,
+   24.025
   ],
-  "fov": 74,
+  "fov": 76,
   "observed": "Left half on high retaining wall. Flat white casements, centre entrance and weathered brown vertical pickets. EA survey spans 12 samples, median 27.94 m ODN.",
-  "change": "Build 4.40 m principal frontage with sheltered entrance and broad framed openings. Set roof peak at 28.67 m ODN.",
+  "change": "Align ridge, eave, porch and landing with 75, retaining the narrower window of 73 and its sloping stair.",
   "unknown": "Oblique or partial view of neighbouring property. Rear openings, planting and small trim estimated.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
@@ -3112,8 +3118,8 @@
    "door": 1,
    "boundary": "picket",
    "split": 8.968,
-   "eave": 26.558,
-   "ridge": 28.672,
+   "eave": 26.893,
+   "ridge": 28.934,
    "rear": 25.29,
    "ground": 21.26,
    "wall": [
@@ -3134,18 +3140,18 @@
   "scope": "direct",
   "face": "East",
   "eye": [
-   953.855,
-   658.072,
-   21.337
+   953.581,
+   660.832,
+   23.383
   ],
   "target": [
-   943.94,
-   662.635,
-   24.894
+   943.652,
+   662.168,
+   24.69
   ],
-  "fov": 74,
+  "fov": 69,
   "observed": "Brick right half beside white-painted 77. Pale lintel strip, sheltered door, high garden with brown pickets and tall retaining wall. EA survey spans 8 samples, median 28.55 m ODN.",
-  "change": "Build 4.68 m principal frontage with sheltered entrance and broad framed openings. Set roof peak at 29.21 m ODN.",
+  "change": "Extend the porch head to the centre and unify the paired roof. Add the upper pickets to a faced retaining wall.",
   "unknown": "Rear openings, planting and small trim estimated.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
@@ -3163,8 +3169,8 @@
    "door": -1,
    "boundary": "picket",
    "split": 8.968,
-   "eave": 27.236,
-   "ridge": 29.205,
+   "eave": 26.893,
+   "ridge": 28.934,
    "rear": 27.093,
    "ground": 21.75,
    "wall": [
@@ -3236,18 +3242,18 @@
   "scope": "direct",
   "face": "East",
   "eye": [
-   956.802,
-   666.862,
-   21.627
+   953.607,
+   666.557,
+   23.199
   ],
   "target": [
-   946.85,
-   671.345,
-   24.894
+   946.86,
+   671.633,
+   24.598
   ],
-  "fov": 74,
+  "fov": 73,
   "observed": "Left-hand white arch at the seam with white 77 and broad pale lights. Brick retaining wall separated from pavement by steps. EA survey spans 8 samples, median 28.50 m ODN.",
-  "change": "Build 4.79 m principal frontage with arch and grouped casements. Set roof peak at 29.28 m ODN.",
+  "change": "Connect the elevated doorway to pavement by a stair. Fill the garden behind the retaining step and retain the pale arch.",
   "unknown": "Oblique or partial view of neighbouring property. Rear openings, planting and small trim estimated.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
@@ -3265,8 +3271,8 @@
    "door": -1,
    "boundary": "wall",
    "split": 8.968,
-   "eave": 27.384,
-   "ridge": 29.28,
+   "eave": 27.198,
+   "ridge": 29.103,
    "rear": 27.048,
    "ground": 21.75,
    "wall": [
@@ -3287,18 +3293,18 @@
   "scope": "direct",
   "face": "East",
   "eye": [
-   958.308,
-   671.457,
-   21.837
+   958.523,
+   671.804,
+   23.278
   ],
   "target": [
-   948.33,
-   675.88,
-   24.894
+   948.451,
+   676.404,
+   24.469
   ],
-  "fov": 74,
+  "fov": 68,
   "observed": "Two broad white casements with centre stack. White arch on right meets corresponding arch on next house. Garden sits above a long masonry wall. EA survey spans 8 samples, median 28.44 m ODN.",
-  "change": "Build 4.75 m principal frontage with arch and grouped casements. Set roof peak at 29.27 m ODN.",
+  "change": "Tie the three-part lights, stair and raised planting to a common eave with the terrace.",
   "unknown": "Rear openings, planting and small trim estimated.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
@@ -3316,8 +3322,8 @@
    "door": 1,
    "boundary": "wall",
    "split": 8.968,
-   "eave": 27.406,
-   "ridge": 29.272,
+   "eave": 27.198,
+   "ridge": 29.103,
    "rear": 26.988,
    "ground": 21.75,
    "wall": [
@@ -3338,18 +3344,18 @@
   "scope": "direct",
   "face": "East",
   "eye": [
-   959.714,
-   675.767,
-   21.957
+   958.919,
+   675.666,
+   23.212
   ],
   "target": [
-   949.79,
-   680.31,
-   24.884
+   950.111,
+   681.3,
+   24.511
   ],
-  "fov": 74,
+  "fov": 72,
   "observed": "Partner to 81, adjacent white round head, red upper wall and dense tree shielding the right light. Wide rear extension surveyed. EA survey spans 26 samples, median 27.48 m ODN.",
-  "change": "Build 4.58 m principal frontage with arch and grouped casements. Set roof peak at 28.63 m ODN.",
+  "change": "Lower the triangular side wing to match the 24.3 m ODN roof. Continue the terrace eave and fit the warm door and stepped approach.",
   "unknown": "Oblique or partial view of neighbouring property. Rear openings, planting and small trim estimated.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
@@ -3363,12 +3369,12 @@
    ],
    "number": "83",
    "style": "slim",
-   "colour": "orange",
+   "colour": "red",
    "door": -1,
    "boundary": "hedge",
    "split": 8.968,
-   "eave": 27.038,
-   "ridge": 28.628,
+   "eave": 27.198,
+   "ridge": 29.103,
    "rear": 26.023,
    "ground": 21.74,
    "wall": [
@@ -3848,18 +3854,18 @@
   "scope": "direct",
   "face": "East",
   "eye": [
-   986.347,
-   744.843,
-   24.187
+   986.395,
+   748.344,
+   25.201
   ],
   "target": [
-   976.73,
-   750.005,
-   26.884
+   976.692,
+   750.027,
+   26.616
   ],
-  "fov": 74,
+  "fov": 63,
   "observed": "Narrow detached gable-side mass. White lower splayed window under a small dark cap, slim stair opening at right and hedge covering entrance. EA survey spans 14 samples, median 30.45 m ODN.",
-  "change": "Build 5.61 m principal frontage with low canted bay and stepped return. Set roof peak at 31.14 m ODN.",
+  "change": "Use the tall pale bay apron, narrow sash, dark arched door, low boundary and planting at the entrance side.",
   "unknown": "Rear openings, planting and small trim estimated.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
@@ -3875,7 +3881,7 @@
    "style": "bay",
    "colour": "red",
    "door": 1,
-   "boundary": "hedge",
+   "boundary": "low wall",
    "split": 8.968,
    "eave": 29.276,
    "ridge": 31.136,
@@ -3899,18 +3905,18 @@
   "scope": "direct",
   "face": "East",
   "eye": [
-   995.87,
-   762.802,
-   24.657
+   994.989,
+   761.886,
+   25.376
   ],
   "target": [
-   986.305,
-   768.06,
-   27.004
+   986.233,
+   768.135,
+   26.746
   ],
-  "fov": 74,
+  "fov": 68,
   "observed": "Pale first half with small upper gabled bay above the flat entrance extension, lower rectangular window and black iron fence. EA survey spans 19 samples, median 30.67 m ODN.",
-  "change": "Build 5.71 m principal frontage with gable bay and lower entrance. Set roof peak at 32.03 m ODN.",
+  "change": "Lighten the left half, broaden the flat-roofed extension, reduce glazing and lower the retaining wall.",
   "unknown": "Rear openings, planting and small trim estimated.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
@@ -3926,7 +3932,7 @@
    "style": "twin",
    "colour": "pink",
    "door": 1,
-   "boundary": "rail",
+   "boundary": "low wall",
    "split": 12.82,
    "eave": 29.572,
    "ridge": 32.028,

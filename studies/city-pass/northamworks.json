@@ -1,0 +1,716 @@
+{
+ "way/690061550": {
+  "title": "Portmere Rubber, Victoria Street",
+  "plot": 4106,
+  "scope": "direct",
+  "url": "https://www.acuitus.co.uk/property/564/",
+  "secondary": "https://www.acuitus.co.uk/property/565/",
+  "image_url": "https://www.acuitus.co.uk/uploads/30-564/50.jpg",
+  "sha256": "e082f3a872969e4e4501c54c137170e8b7ae9d4b64fd3f6caf86fab25f31fc92",
+  "credit": "Acuitus 24 May 2012 auction, Victoria Street. Lots 50 and 51 mark different premises in a shared photograph.",
+  "eye": [
+   60.709,
+   1348.992,
+   4.413
+  ],
+  "target": [
+   73.768,
+   1359.756,
+   5.776
+  ],
+  "fov": 72,
+  "face": "Victoria Street north frontage",
+  "era": "7 May 2024 EA flight P_13093 and World Imagery. Victoria Street street-level details from 2012.",
+  "rights": "Visual reference only. No third party images redistributed.",
+  "observed": "Red brick office, two uninterrupted bands of white framing, red spandrels, upper vents, recessed glazed doors at left with a black name strip and a second sign above the windows. Alley at left. Surveyed 9.16 m ODN roof with lower rear link.",
+  "change": "Separate the flat office from the pitched connection. Put back the name panels, white mullions, red band, glass entrance, pipe and wall light.",
+  "unknown": "Sign lettering and entrance divisions based on 2012. Rear doors, present tenant livery and vents uncertain.",
+  "aerial": {
+   "coords": [
+    260120.6267976818,
+    175733.47419139696
+   ],
+   "key": "way/690061550",
+   "tiles": [
+    {
+     "file": "175732-260119.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175732/260119",
+     "sha": "c7016348f6db214cd6775c0ece17840f4e352e695368745450f1a1b81c55ff6f"
+    },
+    {
+     "file": "175732-260120.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175732/260120",
+     "sha": "15453ef1d1875065c5d7eaa45383e56f8ed44cc547275d0aeddf2b18f1d2bb01"
+    },
+    {
+     "file": "175732-260121.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175732/260121",
+     "sha": "8e1164588c1cb90d287e8082ae5e118175a21ea1fcfc1534f3339327e4b56414"
+    },
+    {
+     "file": "175733-260119.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175733/260119",
+     "sha": "6e3f613d54e4881759914c222c02d750e82f54e04f03efe44fcacd1d0b6fc683"
+    },
+    {
+     "file": "175733-260120.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175733/260120",
+     "sha": "e8f75e1a2af9ec813e4f67de78a0bbd0aa3354ca6bfedcdcfc5c814f7d2b30e1"
+    },
+    {
+     "file": "175733-260121.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175733/260121",
+     "sha": "a6d33c9ed0e5223592b9410b6e1a8c10a6927fd835b8cabd056f1e779f73c201"
+    },
+    {
+     "file": "175734-260119.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175734/260119",
+     "sha": "803b5246dd42a1a0ba57b84055544173fd7b606ab99167d53ead88855d76923a"
+    },
+    {
+     "file": "175734-260120.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175734/260120",
+     "sha": "028ffa8cdfdf23a1aee382145284b5804ced076c5e84fdeb9e921802c91e5b24"
+    },
+    {
+     "file": "175734-260121.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175734/260121",
+     "sha": "4da72e9e0344a8f366f71ee0c0d822c97ce0d487ba057b729acfd8b8cfec91dc"
+    }
+   ]
+  },
+  "additional_solid": [
+   [
+    69.1124,
+    1373.7718
+   ],
+   [
+    84.754,
+    1369.7111
+   ],
+   [
+    86.8677,
+    1377.8532
+   ],
+   [
+    71.2262,
+    1381.9139
+   ]
+  ]
+ },
+ "way/690061535": {
+  "title": "Pale workshop east of Portmere, Victoria Street",
+  "plot": 4103,
+  "scope": "direct",
+  "url": "https://www.acuitus.co.uk/property/565/",
+  "secondary": "https://www.acuitus.co.uk/property/564/",
+  "image_url": "https://www.acuitus.co.uk/uploads/30-565/51.jpg",
+  "sha256": "07ef980586bb28133fae14fd6acfef4e648d3fe3770a4f90d76a4060a0dfdcdc",
+  "credit": "Acuitus 24 May 2012 auction, Victoria Street. Lots 50 and 51 mark different premises in a shared photograph.",
+  "eye": [
+   81.751,
+   1344.739,
+   4.409
+  ],
+  "target": [
+   89.551,
+   1355.525,
+   5.793
+  ],
+  "fov": 78,
+  "face": "Victoria Street north frontage",
+  "era": "7 May 2024 EA flight P_13093 and World Imagery. Victoria Street street-level details from 2012.",
+  "rights": "Visual reference only. No third party images redistributed.",
+  "observed": "Lot 51 arrow identifies the pale gable immediately to right of the red office. Narrow left door, a small lamp, two groups of low windows, pale bargeboards, open gap east of this building. Flight resolves ridge near 10 m ODN.",
+  "change": "Use a narrower asymmetrical industrial pitch, light trim and buff wall with low openings and a left hand door.",
+  "unknown": "Oblique photo. Mullion count and rear doors uncertain. No assumed tenant branding.",
+  "aerial": {
+   "coords": [
+    260120.6267976818,
+    175733.47419139696
+   ],
+   "key": "way/690061535",
+   "tiles": [
+    {
+     "file": "175732-260119.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175732/260119",
+     "sha": "c7016348f6db214cd6775c0ece17840f4e352e695368745450f1a1b81c55ff6f"
+    },
+    {
+     "file": "175732-260120.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175732/260120",
+     "sha": "15453ef1d1875065c5d7eaa45383e56f8ed44cc547275d0aeddf2b18f1d2bb01"
+    },
+    {
+     "file": "175732-260121.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175732/260121",
+     "sha": "8e1164588c1cb90d287e8082ae5e118175a21ea1fcfc1534f3339327e4b56414"
+    },
+    {
+     "file": "175733-260119.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175733/260119",
+     "sha": "6e3f613d54e4881759914c222c02d750e82f54e04f03efe44fcacd1d0b6fc683"
+    },
+    {
+     "file": "175733-260120.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175733/260120",
+     "sha": "e8f75e1a2af9ec813e4f67de78a0bbd0aa3354ca6bfedcdcfc5c814f7d2b30e1"
+    },
+    {
+     "file": "175733-260121.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175733/260121",
+     "sha": "a6d33c9ed0e5223592b9410b6e1a8c10a6927fd835b8cabd056f1e779f73c201"
+    },
+    {
+     "file": "175734-260119.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175734/260119",
+     "sha": "803b5246dd42a1a0ba57b84055544173fd7b606ab99167d53ead88855d76923a"
+    },
+    {
+     "file": "175734-260120.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175734/260120",
+     "sha": "028ffa8cdfdf23a1aee382145284b5804ced076c5e84fdeb9e921802c91e5b24"
+    },
+    {
+     "file": "175734-260121.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175734/260121",
+     "sha": "4da72e9e0344a8f366f71ee0c0d822c97ce0d487ba057b729acfd8b8cfec91dc"
+    }
+   ]
+  }
+ },
+ "way/690061544": {
+  "title": "Twin loading bays east of the Victoria Street court",
+  "plot": 4096,
+  "scope": "direct",
+  "url": "https://www.acuitus.co.uk/property/565/",
+  "secondary": "https://www.acuitus.co.uk/property/564/",
+  "image_url": "https://www.acuitus.co.uk/uploads/30-565/51.jpg",
+  "sha256": "07ef980586bb28133fae14fd6acfef4e648d3fe3770a4f90d76a4060a0dfdcdc",
+  "credit": "Acuitus 24 May 2012 auction, Victoria Street. Lots 50 and 51 mark different premises in a shared photograph.",
+  "eye": [
+   96.321,
+   1340.036,
+   4.465
+  ],
+  "target": [
+   108.926,
+   1350.495,
+   5.83
+  ],
+  "fov": 78,
+  "face": "Victoria Street north frontage",
+  "era": "7 May 2024 EA flight P_13093 and World Imagery. Victoria Street street-level details from 2012.",
+  "rights": "Visual reference only. No third party images redistributed.",
+  "observed": "Right of the lot 51 arrow the red gable has paired doors with white heads and a pale rectangular board. Daylight separates it from the buff unit. The flight confirms a six metre open strip with 2.4 m ODN ground and a peak around 10.75 m.",
+  "change": "Recess the west side of the mapped mass to expose and pave the court. Add paired shutter bays, light strips, fascia and roof lights.",
+  "unknown": "Only oblique coverage. The white board cannot be read. Unclear whether the east door is a pedestrian door or a narrower bay. Open strip within mapped outline may prevent a reliable grade.",
+  "aerial": {
+   "coords": [
+    260120.6267976818,
+    175733.47419139696
+   ],
+   "key": "way/690061544",
+   "tiles": [
+    {
+     "file": "175732-260119.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175732/260119",
+     "sha": "c7016348f6db214cd6775c0ece17840f4e352e695368745450f1a1b81c55ff6f"
+    },
+    {
+     "file": "175732-260120.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175732/260120",
+     "sha": "15453ef1d1875065c5d7eaa45383e56f8ed44cc547275d0aeddf2b18f1d2bb01"
+    },
+    {
+     "file": "175732-260121.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175732/260121",
+     "sha": "8e1164588c1cb90d287e8082ae5e118175a21ea1fcfc1534f3339327e4b56414"
+    },
+    {
+     "file": "175733-260119.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175733/260119",
+     "sha": "6e3f613d54e4881759914c222c02d750e82f54e04f03efe44fcacd1d0b6fc683"
+    },
+    {
+     "file": "175733-260120.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175733/260120",
+     "sha": "e8f75e1a2af9ec813e4f67de78a0bbd0aa3354ca6bfedcdcfc5c814f7d2b30e1"
+    },
+    {
+     "file": "175733-260121.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175733/260121",
+     "sha": "a6d33c9ed0e5223592b9410b6e1a8c10a6927fd835b8cabd056f1e779f73c201"
+    },
+    {
+     "file": "175734-260119.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175734/260119",
+     "sha": "803b5246dd42a1a0ba57b84055544173fd7b606ab99167d53ead88855d76923a"
+    },
+    {
+     "file": "175734-260120.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175734/260120",
+     "sha": "028ffa8cdfdf23a1aee382145284b5804ced076c5e84fdeb9e921802c91e5b24"
+    },
+    {
+     "file": "175734-260121.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175734/260121",
+     "sha": "4da72e9e0344a8f366f71ee0c0d822c97ce0d487ba057b729acfd8b8cfec91dc"
+    }
+   ]
+  },
+  "clearance": [
+   [
+    94.943,
+    1352.575
+   ],
+   [
+    102.3388,
+    1350.655
+   ],
+   [
+    107.7413,
+    1371.4652
+   ],
+   [
+    100.3454,
+    1373.3852
+   ]
+  ]
+ },
+ "way/690061555": {
+  "title": "West workshop and cross range between Rochester and Victoria",
+  "plot": 4138,
+  "scope": "plan",
+  "url": "https://www.openstreetmap.org/way/690061555",
+  "secondary": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175733/260120",
+  "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175733/260120",
+  "photo_sha256": "e8f75e1a2af9ec813e4f67de78a0bbd0aa3354ca6bfedcdcfc5c814f7d2b30e1",
+  "credit": "Esri World Imagery and EA survey cross sections",
+  "eye": [
+   25.261,
+   1352.471,
+   20.2
+  ],
+  "target": [
+   52.65,
+   1378.177,
+   6.55
+  ],
+  "fov": 79,
+  "face": "Oblique roof and street edge",
+  "era": "7 May 2024 EA flight P_13093 and World Imagery.",
+  "rights": "Visual reference only. No third party images redistributed.",
+  "observed": "Pale long ridge at 10.91 m ODN and darker cross range with a very shallow roof on Rochester Street. Open gap on the Victoria side.",
+  "change": "Separate the two profiles along the change in axis. Leave the recessed court visible.",
+  "unknown": "Frontage and finish estimated. Lot 50 photo faces away from this building.",
+  "aerial": {
+   "coords": [
+    260120.6267976818,
+    175733.47419139696
+   ],
+   "key": "way/690061555",
+   "tiles": [
+    {
+     "file": "175732-260119.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175732/260119",
+     "sha": "c7016348f6db214cd6775c0ece17840f4e352e695368745450f1a1b81c55ff6f"
+    },
+    {
+     "file": "175732-260120.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175732/260120",
+     "sha": "15453ef1d1875065c5d7eaa45383e56f8ed44cc547275d0aeddf2b18f1d2bb01"
+    },
+    {
+     "file": "175732-260121.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175732/260121",
+     "sha": "8e1164588c1cb90d287e8082ae5e118175a21ea1fcfc1534f3339327e4b56414"
+    },
+    {
+     "file": "175733-260119.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175733/260119",
+     "sha": "6e3f613d54e4881759914c222c02d750e82f54e04f03efe44fcacd1d0b6fc683"
+    },
+    {
+     "file": "175733-260120.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175733/260120",
+     "sha": "e8f75e1a2af9ec813e4f67de78a0bbd0aa3354ca6bfedcdcfc5c814f7d2b30e1"
+    },
+    {
+     "file": "175733-260121.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175733/260121",
+     "sha": "a6d33c9ed0e5223592b9410b6e1a8c10a6927fd835b8cabd056f1e779f73c201"
+    },
+    {
+     "file": "175734-260119.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175734/260119",
+     "sha": "803b5246dd42a1a0ba57b84055544173fd7b606ab99167d53ead88855d76923a"
+    },
+    {
+     "file": "175734-260120.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175734/260120",
+     "sha": "028ffa8cdfdf23a1aee382145284b5804ced076c5e84fdeb9e921802c91e5b24"
+    },
+    {
+     "file": "175734-260121.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175734/260121",
+     "sha": "4da72e9e0344a8f366f71ee0c0d822c97ce0d487ba057b729acfd8b8cfec91dc"
+    }
+   ]
+  }
+ },
+ "way/690061552": {
+  "title": "Three roof runs on Rochester Street",
+  "plot": 4132,
+  "scope": "plan",
+  "url": "https://www.openstreetmap.org/way/690061552",
+  "secondary": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175733/260120",
+  "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175733/260120",
+  "photo_sha256": "e8f75e1a2af9ec813e4f67de78a0bbd0aa3354ca6bfedcdcfc5c814f7d2b30e1",
+  "credit": "Esri World Imagery and EA survey cross sections",
+  "eye": [
+   114.19,
+   1396.826,
+   18.4
+  ],
+  "target": [
+   104.38,
+   1382.452,
+   6.522
+  ],
+  "fov": 88,
+  "face": "Oblique roof and street edge",
+  "era": "7 May 2024 EA flight P_13093 and World Imagery.",
+  "rights": "Visual reference only. No third party images redistributed.",
+  "observed": "Southern pitch continues behind the buff gable. Two smaller runs step down to east with a notch at rear and a narrow gap to the west.",
+  "change": "Cut each ridge to the dogleg plan. Use separate loading and window bays.",
+  "unknown": "Roof evidence only. Yard access, brick colours, door positions uncertain.",
+  "aerial": {
+   "coords": [
+    260120.6267976818,
+    175733.47419139696
+   ],
+   "key": "way/690061552",
+   "tiles": [
+    {
+     "file": "175732-260119.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175732/260119",
+     "sha": "c7016348f6db214cd6775c0ece17840f4e352e695368745450f1a1b81c55ff6f"
+    },
+    {
+     "file": "175732-260120.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175732/260120",
+     "sha": "15453ef1d1875065c5d7eaa45383e56f8ed44cc547275d0aeddf2b18f1d2bb01"
+    },
+    {
+     "file": "175732-260121.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175732/260121",
+     "sha": "8e1164588c1cb90d287e8082ae5e118175a21ea1fcfc1534f3339327e4b56414"
+    },
+    {
+     "file": "175733-260119.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175733/260119",
+     "sha": "6e3f613d54e4881759914c222c02d750e82f54e04f03efe44fcacd1d0b6fc683"
+    },
+    {
+     "file": "175733-260120.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175733/260120",
+     "sha": "e8f75e1a2af9ec813e4f67de78a0bbd0aa3354ca6bfedcdcfc5c814f7d2b30e1"
+    },
+    {
+     "file": "175733-260121.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175733/260121",
+     "sha": "a6d33c9ed0e5223592b9410b6e1a8c10a6927fd835b8cabd056f1e779f73c201"
+    },
+    {
+     "file": "175734-260119.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175734/260119",
+     "sha": "803b5246dd42a1a0ba57b84055544173fd7b606ab99167d53ead88855d76923a"
+    },
+    {
+     "file": "175734-260120.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175734/260120",
+     "sha": "028ffa8cdfdf23a1aee382145284b5804ced076c5e84fdeb9e921802c91e5b24"
+    },
+    {
+     "file": "175734-260121.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175734/260121",
+     "sha": "4da72e9e0344a8f366f71ee0c0d822c97ce0d487ba057b729acfd8b8cfec91dc"
+    }
+   ]
+  }
+ },
+ "way/1236619563": {
+  "title": "Photovoltaic workshop, south side of Victoria Street",
+  "plot": 4019,
+  "scope": "plan",
+  "url": "https://www.openstreetmap.org/way/1236619563",
+  "secondary": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175733/260120",
+  "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175733/260120",
+  "photo_sha256": "e8f75e1a2af9ec813e4f67de78a0bbd0aa3354ca6bfedcdcfc5c814f7d2b30e1",
+  "credit": "Esri World Imagery and EA survey cross sections",
+  "eye": [
+   95.156,
+   1348.817,
+   23.237
+  ],
+  "target": [
+   70.657,
+   1334.878,
+   7.271
+  ],
+  "fov": 90,
+  "face": "Oblique roof and street edge",
+  "era": "7 May 2024 EA flight P_13093 and World Imagery.",
+  "rights": "Visual reference only. No third party images redistributed.",
+  "observed": "Long narrow pitched roof with panel fields. L-shaped return has two flat roof heights, 7.1 and 8.97 m ODN.",
+  "change": "Reconstruct the two lower steps and solar fields against the ridge, with separate bays on the street side.",
+  "unknown": "Panel segmentation, glass and door detail inferred. Roof edge differs slightly between flight and plan.",
+  "aerial": {
+   "coords": [
+    260120.6267976818,
+    175733.47419139696
+   ],
+   "key": "way/1236619563",
+   "tiles": [
+    {
+     "file": "175732-260119.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175732/260119",
+     "sha": "c7016348f6db214cd6775c0ece17840f4e352e695368745450f1a1b81c55ff6f"
+    },
+    {
+     "file": "175732-260120.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175732/260120",
+     "sha": "15453ef1d1875065c5d7eaa45383e56f8ed44cc547275d0aeddf2b18f1d2bb01"
+    },
+    {
+     "file": "175732-260121.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175732/260121",
+     "sha": "8e1164588c1cb90d287e8082ae5e118175a21ea1fcfc1534f3339327e4b56414"
+    },
+    {
+     "file": "175733-260119.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175733/260119",
+     "sha": "6e3f613d54e4881759914c222c02d750e82f54e04f03efe44fcacd1d0b6fc683"
+    },
+    {
+     "file": "175733-260120.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175733/260120",
+     "sha": "e8f75e1a2af9ec813e4f67de78a0bbd0aa3354ca6bfedcdcfc5c814f7d2b30e1"
+    },
+    {
+     "file": "175733-260121.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175733/260121",
+     "sha": "a6d33c9ed0e5223592b9410b6e1a8c10a6927fd835b8cabd056f1e779f73c201"
+    },
+    {
+     "file": "175734-260119.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175734/260119",
+     "sha": "803b5246dd42a1a0ba57b84055544173fd7b606ab99167d53ead88855d76923a"
+    },
+    {
+     "file": "175734-260120.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175734/260120",
+     "sha": "028ffa8cdfdf23a1aee382145284b5804ced076c5e84fdeb9e921802c91e5b24"
+    },
+    {
+     "file": "175734-260121.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175734/260121",
+     "sha": "4da72e9e0344a8f366f71ee0c0d822c97ce0d487ba057b729acfd8b8cfec91dc"
+    }
+   ]
+  }
+ },
+ "way/690061533": {
+  "title": "Former sign works at Wilson Street and Rochester Street",
+  "plot": 4229,
+  "scope": "plan",
+  "url": "https://www.openstreetmap.org/way/690061533",
+  "secondary": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175731/260121",
+  "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175731/260121",
+  "photo_sha256": "e82e0c20f16524baa78c3bd45ede3af9d43d21e3396f6ac90dc465700b2703f4",
+  "credit": "Esri World Imagery and EA survey cross sections",
+  "eye": [
+   42.071,
+   1405.1,
+   20.557
+  ],
+  "target": [
+   32.113,
+   1430.849,
+   7.616
+  ],
+  "fov": 80,
+  "face": "Oblique roof and street edge",
+  "era": "7 May 2024 EA flight P_13093 and World Imagery.",
+  "rights": "Visual reference only. No third party images redistributed.",
+  "observed": "Clipped corner on Wilson Street. Twin parallel low pitches near 10.2 m ODN with separated strips of roof lights.",
+  "change": "Reinstate both shallow ridges on the original chamfered footprint. Use subdued sheet and individual roof lights.",
+  "unknown": "No verified frontage. Do not transfer current Zillwoods photographs or signage from the new site. Doors and window positions inferred.",
+  "aerial": {
+   "coords": [
+    260120.21313444976,
+    175731.05855677288
+   ],
+   "key": "way/690061533",
+   "tiles": [
+    {
+     "file": "175729-260119.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175729/260119",
+     "sha": "7c1cbd73e31e62ff53f3d9e0170038c2f66564e336b27106d14adb8fd4bd2f4d"
+    },
+    {
+     "file": "175729-260120.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175729/260120",
+     "sha": "93b0c8e4661bca44d04de36253cc5b371a9626154b7ee4de011b5ced99181301"
+    },
+    {
+     "file": "175729-260121.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175729/260121",
+     "sha": "34a3bd6444da2ded3257547efb63dfdb9cf1fe674db461aa1bcb70a18ea51f71"
+    },
+    {
+     "file": "175730-260119.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175730/260119",
+     "sha": "1b3b777d5b8a2236d14259c7f12457025ef8105977640fcb9f5b9b39ff69e374"
+    },
+    {
+     "file": "175730-260120.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175730/260120",
+     "sha": "9da4dcab377887c8127172043756a2bf7d40eb3fa162048a645606e5c9a80d03"
+    },
+    {
+     "file": "175730-260121.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175730/260121",
+     "sha": "38a439983b57cdc12ed1139502494f5abba209110c1c796c60ca743c4b0d7632"
+    },
+    {
+     "file": "175731-260119.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175731/260119",
+     "sha": "692b1be0a1dda4a963355ef7bf8459eb821d46695c2e42d9ed590999585b9c64"
+    },
+    {
+     "file": "175731-260120.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175731/260120",
+     "sha": "91999072d4a98c76a24f70d33a6f9b2a4bcc58d7b703e69f4862b3f5d6077caf"
+    },
+    {
+     "file": "175731-260121.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175731/260121",
+     "sha": "e82e0c20f16524baa78c3bd45ede3af9d43d21e3396f6ac90dc465700b2703f4"
+    },
+    {
+     "file": "175732-260119.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175732/260119",
+     "sha": "c7016348f6db214cd6775c0ece17840f4e352e695368745450f1a1b81c55ff6f"
+    },
+    {
+     "file": "175732-260120.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175732/260120",
+     "sha": "15453ef1d1875065c5d7eaa45383e56f8ed44cc547275d0aeddf2b18f1d2bb01"
+    },
+    {
+     "file": "175732-260121.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175732/260121",
+     "sha": "8e1164588c1cb90d287e8082ae5e118175a21ea1fcfc1534f3339327e4b56414"
+    }
+   ]
+  }
+ },
+ "way/1236619559": {
+  "title": "Wilson Street works with central barrel roof",
+  "plot": 4329,
+  "scope": "plan",
+  "url": "https://www.openstreetmap.org/way/1236619559",
+  "secondary": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175731/260121",
+  "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175731/260121",
+  "photo_sha256": "e82e0c20f16524baa78c3bd45ede3af9d43d21e3396f6ac90dc465700b2703f4",
+  "credit": "Esri World Imagery and EA survey cross sections",
+  "eye": [
+   31.234,
+   1462.12,
+   57.351
+  ],
+  "target": [
+   86.192,
+   1457.41,
+   10.591
+  ],
+  "fov": 80,
+  "face": "Oblique roof and street edge",
+  "era": "7 May 2024 EA flight P_13093 and World Imagery.",
+  "rights": "Visual reference only. No third party images redistributed.",
+  "observed": "Aerial and EA sections show a pale central vault rising to 20.68 m ODN, stepped pairs of gables facing Wilson Street, long roof lights and a much lower Rochester Street wing with panel rows. The eastern link is level at 10.06 m.",
+  "change": "Replace the averaged block with a separately profiled curved hall, lower sheet roofs, gable pairs and solar field. Leave breaks between lower ranges.",
+  "unknown": "No verified frontage. Loading bays, gaps within the industrial compound, service structures, rooftop equipment and cladding colours approximate. Yard remains private and closed on the drive grid.",
+  "aerial": {
+   "coords": [
+    260120.21313444976,
+    175731.05855677288
+   ],
+   "key": "way/1236619559",
+   "tiles": [
+    {
+     "file": "175729-260119.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175729/260119",
+     "sha": "7c1cbd73e31e62ff53f3d9e0170038c2f66564e336b27106d14adb8fd4bd2f4d"
+    },
+    {
+     "file": "175729-260120.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175729/260120",
+     "sha": "93b0c8e4661bca44d04de36253cc5b371a9626154b7ee4de011b5ced99181301"
+    },
+    {
+     "file": "175729-260121.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175729/260121",
+     "sha": "34a3bd6444da2ded3257547efb63dfdb9cf1fe674db461aa1bcb70a18ea51f71"
+    },
+    {
+     "file": "175730-260119.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175730/260119",
+     "sha": "1b3b777d5b8a2236d14259c7f12457025ef8105977640fcb9f5b9b39ff69e374"
+    },
+    {
+     "file": "175730-260120.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175730/260120",
+     "sha": "9da4dcab377887c8127172043756a2bf7d40eb3fa162048a645606e5c9a80d03"
+    },
+    {
+     "file": "175730-260121.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175730/260121",
+     "sha": "38a439983b57cdc12ed1139502494f5abba209110c1c796c60ca743c4b0d7632"
+    },
+    {
+     "file": "175731-260119.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175731/260119",
+     "sha": "692b1be0a1dda4a963355ef7bf8459eb821d46695c2e42d9ed590999585b9c64"
+    },
+    {
+     "file": "175731-260120.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175731/260120",
+     "sha": "91999072d4a98c76a24f70d33a6f9b2a4bcc58d7b703e69f4862b3f5d6077caf"
+    },
+    {
+     "file": "175731-260121.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175731/260121",
+     "sha": "e82e0c20f16524baa78c3bd45ede3af9d43d21e3396f6ac90dc465700b2703f4"
+    },
+    {
+     "file": "175732-260119.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175732/260119",
+     "sha": "c7016348f6db214cd6775c0ece17840f4e352e695368745450f1a1b81c55ff6f"
+    },
+    {
+     "file": "175732-260120.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175732/260120",
+     "sha": "15453ef1d1875065c5d7eaa45383e56f8ed44cc547275d0aeddf2b18f1d2bb01"
+    },
+    {
+     "file": "175732-260121.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175732/260121",
+     "sha": "8e1164588c1cb90d287e8082ae5e118175a21ea1fcfc1534f3339327e4b56414"
+    }
+   ]
+  }
+ }
+}

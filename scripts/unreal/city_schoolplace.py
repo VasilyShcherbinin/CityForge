@@ -89,7 +89,10 @@ class Plot(Terrace):
         if g:
             # The steep front slopes meet the measured rear slope at the ridge.
             f = mass.intersection(sh.box(-4, d + 0.019, 4, self.peak))
-            prism(self, f, 3.712, h - 0.014, CLAY, "brick", 0, -0.008, 1.143, SLATE)
+            # On the lower end gable the underlying roof reaches only
+            # 3.626 m above its datum. Keep the cross gable below the eave.
+            spring = min(3.712, h - abs(self.peak - d) * self.pitch - 0.124)
+            prism(self, f, spring, h - 0.014, CLAY, "brick", 0, -0.008, 1.143, SLATE)
             for side in (-1, 1):
                 x = side * (w / 2 + 0.063)
                 beam(
@@ -107,7 +110,7 @@ class Plot(Terrace):
                     offset, d - 0.041, z + 1.303, 1.922, 0.12, 0.19, COURSE, "brick"
                 )
         else:
-            side = 1 if self.number == "3339" else -1
+            side = 1 if self.number in ("3339", "3347") else -1
             self.porch(0.674 * side, d)
             opening(self, -0.936 * side, 0.073 - d, 0.946, 1.136, 1.024, 2, 2, FRAME)
             opening(self, -0.936 * side, 0.072 - d, 3.354, 1.179, 1.164, 2, 2, FRAME)

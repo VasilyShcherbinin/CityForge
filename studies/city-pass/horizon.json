@@ -33,19 +33,19 @@
   "era": "Port operator records opening for 2021 season. Check against 7 May 2024 EA flight and 2 May 2025 aerial.",
   "face": "Inland passenger set-down, facing the quay",
   "eye": [
-   -1932.563,
-   821.252,
-   5.003
+   -1943.548,
+   799.913,
+   5.641
   ],
   "target": [
-   -1971.009,
-   746.566,
-   11.821
+   -1972.382,
+   743.899,
+   10.733
   ],
-  "fov": 86,
-  "observed": "Single rising crown centred over two check-in portals with slim dark posts, pairs of raking braces, exposed timber beams and contrasting blue traffic lanes. Long high glass wall on ship side, dark short returns, flanking photovoltaic panels. EA flight P_13093 shows outer canopy around 17.9 m ODN, 22.5 m central crest, 13.9 m valley and 20.4 m quayside.",
-  "change": "Replace periodic roof with measured transverse camber and varying front crest. Add panel banks, deep linear timber ribs, braced drop-off frame, glass doors, quayside openings, guards, crossing and blue lanes. Keep the original quay axes.",
-  "unknown": "Original composite predates terminal. Roof and wall positions tied to flight data, portals, soffit lighting, lane spacing, cabin details and PV module count approximate. Passenger bridges, cruise ships, loose barriers and signs outside the parcel omitted.",
+  "fov": 96,
+  "observed": "Single rising crown centred over two check-in portals with slim dark posts, pairs of raking braces, exposed timber beams and contrasting blue traffic lanes. Long high glass wall on ship side, dark short returns, flanking photovoltaic panels. EA flight P_13093 shows outer canopy around 17.9 m ODN, 22.5 m central crest, 13.9 m valley and 20.4 m quayside. Horizon approach. Eleven 8 m nodes exceed 4.05 m ODN outside the canopy in the composite. EA P_13093 returns within a 6 m square at each sample indicate 3.79 to 4.01 m instead. Sample counts in horizon_apron.SAMPLES order are 69, 70, 70, 62, 73, 70, 75, 64, 81, 78 and 73. No extrapolation beneath the canopy.",
+  "change": "Replace periodic roof with measured transverse camber and varying front crest. Add panel banks, deep linear timber ribs, braced drop-off frame, glass doors, quayside openings, guards, crossing and blue lanes. Keep the original quay axes. Correct the obsolete mound in copies of ground, asphalt, paving and grass and the matching drive grid. Extend set-down paving over the approach with a second marked crossing. Keep the lane alignments provisional.",
+  "unknown": "Original composite predates terminal. Roof and wall positions tied to flight data, portals, soffit lighting, lane spacing, cabin details and PV module count approximate. Passenger bridges, cruise ships, loose barriers and signs outside the parcel omitted. Legacy cell (105,35) at 4.08 m remains under the roof. Surface borders and parking markings uncertain.",
   "aerial": {
    "coords": [
     260077.8899551481,

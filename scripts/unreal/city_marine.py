@@ -87,7 +87,7 @@ def datum(east, north):
     )
 
 
-def paved(model, shape, colour, bias):
+def paved(model, shape, colour, bias, *, elevation=datum):
     west, south, east, north = shape.bounds
     for x in np.arange(8 * math.floor(west / 8), east, 8):
         for y in np.arange(8 * math.floor(south / 8), north, 8):
@@ -98,7 +98,9 @@ def paved(model, shape, colour, bias):
                         continue
                     coords = sh.orient_polygons(patch).exterior.coords[:-1]
                     model.poly(
-                        [(a, b, datum(a, b) + bias) for a, b in coords], colour, "plain"
+                        [(a, b, elevation(a, b) + bias) for a, b in coords],
+                        colour,
+                        "plain",
                     )
 
 
@@ -443,6 +445,29 @@ class Yard(Site):
         dx = width / len(order)
         centre = (a + b) / 2
         self.angles.append((math.atan2(side[1], side[0]), *centre))
+        if self.n == "3398" and j == 3:
+            # MC1: the west opening is blue and the three small windows
+            # are well separated. A short pale panel follows the last light.
+            self.overhead(-5.616, 2.856, 1.934, (137, 172, 193))
+            for x in (-6.132, -5.09):
+                self.box(
+                    x, -0.233, 0.086, 0.031, 0.064, 1.826, (177, 196, 203), "paint"
+                )
+            for x, w in ((-1.907, 1.367), (0.217, 1.324), (2.28, 1.102)):
+                self.box(x, -0.053, 1.036, w, 0.162, 1.031, WHITE, "paint")
+                self.box(
+                    x, -0.127, 1.155, w - 0.223, 0.072, 0.792, (32, 47, 52), "glass"
+                )
+                self.box(x, -0.134, 1.021, w + 0.072, 0.192, 0.094, ASH, "paint")
+            self.box(3.543, -0.071, 0.957, 1.292, 0.158, 1.174, WHITE, "paint")
+            self.box(
+                5.939, -0.051, 0.901, 1.228, 0.164, 1.099, (173, 161, 147), "paint"
+            )
+            for x, z in ((-0.014, 3.596), (6.841, 2.393)):
+                self.box(x, -0.119, z - 0.062, 0.247, 0.243, 0.116, WHITE, "paint")
+                self.box(x, -0.067, 2.082, 0.039, 0.069, z - 2.083, IRON, "paint")
+            self.angles.pop()
+            return
         for i, typ in enumerate(order):
             x = dx * (i - (len(order) - 1) * 0.5)
             lo = min(

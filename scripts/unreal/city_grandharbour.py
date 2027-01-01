@@ -2,6 +2,7 @@
 
 import json
 import math
+from itertools import pairwise
 
 import numpy as np
 import shapely as sh
@@ -47,12 +48,18 @@ def front(m):
                 q.append(point(x, b))
             m.poly(
                 q,
-                (70 + j * 2, 108 + j * 2 + (l % 4) * 3, 125 + j * 2 + (l % 4) * 3),
+                (74 + j * 3, 116 + j * 3 + (l % 4) * 4, 135 + j * 3 + (l % 4) * 4),
                 "glass",
             )
         beam(m, point(-13.55, a), point(13.55, a), 0.047, IRON)
     for j, x in enumerate(np.linspace(-13.55, 13.55, 19)):
-        beam(m, point(x, 0), tip, 0.104 if j in (0, 18) else 0.049, TRIM)
+        beam(
+            m,
+            point(x, 0),
+            tip,
+            0.104 if j in (0, 18) else 0.046,
+            IRON if j % 3 else TRIM,
+        )
     for s in (-1, 1):
         a = point(s * 13.55, 0)
         m.poly([a, tip, (0, 0, GROUND)], GLASS, "glass")
@@ -102,7 +109,7 @@ def rooms(m, x0, x1, y, z0, n):
             opening(m, x, 0.134 - y, z + 0.657, w * 0.798, 1.878, 2, 1, IRON, GLASS)
 
 
-def terrace(m):
+def terrace(m, inner):
     # From the crest down to the circular corner. Build in a local frame
     # facing the lawn. The two wings turn through ninety degrees.
     for i in range(5):
@@ -128,9 +135,47 @@ def terrace(m):
         for sign in (-1, 1):
             m.box(sign * 7.306, (y + 1.18) / 2, z - 0.107, 0.109, 1.19 - y, 0.534, BAND)
 
+    # Glass returns terminate the guest strips one bay back from the steps.
+    m.angles.append((inner * math.pi / 2, inner * 7.29, 0))
+    opening(m, -10.09 * inner, 0.045, 3.405, 14.16, 7.446, 9, 2, IRON, GLASS)
+    for j in range(5):
+        y = -19.124 + j * 2.462
+        z = 11.358 + j * 3.027
+        opening(
+            m, (y + 1.47) * inner, 0.073, z + 0.672, 2.686, 1.938, 2, 1, IRON, GLASS
+        )
+    m.angles.pop()
+
+
+def conservatory(m):
+    centre = np.array([-41.364, -9.785])
+    rings = [(5.192, 2.146), (5.192, 8.019), (2.618, 12.599), (2.618, 15.667)]
+
+    def pt(t, r, z):
+        return (*(centre + r * np.array([math.cos(t), math.sin(t)])), z)
+
+    for j in range(24):
+        a, b = math.tau * j / 24, math.tau * (j + 1) / 24
+        for (r, z), (R, Z) in pairwise(rings):
+            m.poly(
+                [pt(a, r, z), pt(b, r, z), pt(b, R, Z), pt(a, R, Z)],
+                (74, 110, 121),
+                "glass",
+            )
+            beam(m, pt(a, r, z), pt(a, R, Z), 0.063, TRIM)
+            beam(m, pt(a, R, Z), pt(b, R, Z), 0.092, IRON)
+        for r, z in ((5.209, 4.121), (5.209, 7.762), (3.908, 10.312)):
+            beam(m, pt(a, r, z), pt(b, r, z), 0.065, TRIM)
+    m.lathe(*centre, [(2.618, 15.667), (0.02, 15.785)], TOP, 24)
+
 
 def hotel(m, plan):
-    lobby = sh.Polygon([(-47, -19), (-22.4, -19), (-22.4, -47), (-47, -47)])
+    # The cadastral envelope also encloses the veranda and the sloping glass.
+    # Its full-height extrusion would bury both the drum and the lobby returns.
+    lobby = sh.union_all(
+        [sh.box(-47, -47, -30.18, -3.4), sh.box(-30.21, -47, -7.71, -18.936)]
+    )
+    prism(m, plan.intersection(lobby), 1.906, 3.326, STONE, "ashlar", roof=TOP)
     prism(m, plan.difference(lobby), 1.906, 12.242, STONE, "ashlar", roof=TOP)
     # Main guest ranges and the lower ballroom and service wings.
     bodies = [
@@ -189,28 +234,12 @@ def hotel(m, plan):
     m.angles.pop()
     # Guest terraces. The exposed flank of each stair has a continuous band.
     m.angles.append((-math.pi / 2, -22.51, -11.367))
-    terrace(m)
+    terrace(m, 1)
     m.angles.pop()
     m.angles.append((0, -15.02, -19.07))
-    terrace(m)
+    terrace(m, -1)
     m.angles.pop()
-    m.lathe(
-        -41.364,
-        -9.785,
-        [
-            (5.192, 2.146),
-            (5.192, 8.019),
-            (2.618, 12.599),
-            (2.618, 15.667),
-            (0.02, 15.785),
-        ],
-        GLASS,
-        24,
-    )
-    for v in np.linspace(0, math.tau, 24, endpoint=False):
-        u = np.array([math.cos(v), math.sin(v)])
-        p = np.array([-41.364, -9.785])
-        beam(m, (*(p + 5.251 * u), 8.021), (*(p + 2.661 * u), 12.677), 0.069, TRIM)
+    conservatory(m)
     front(m)
 
 
@@ -231,13 +260,13 @@ def build(m, key):
     hotel(site, plan)
     lawn = Site(-1213.31, 410.02, 3.41, -0.053)
     lawn.box(0, 0, -0.345, 4.972, 0.427, 1.596, (97, 100, 94))
-    lawn.box(0, -0.046, -0.318, 2.481, 0.501, 2.827, (165, 24, 44))
+    lawn.box(0, -0.046, -0.318, 2.481, 0.501, 2.827, (166, 13, 29))
     for text, w, z in [
-        ("LEONARDO", 2.259, 1.825),
-        ("ROYAL", 1.337, 1.212),
-        ("Hotel", 0.897, 0.643),
+        ("LEONARDO", 2.384, 1.711),
+        ("ROYAL", 1.602, 1.25),
+        ("Hotel", 0.913, 0.824),
     ]:
-        logo(lawn, text, 0, 0.319, z, w, 0.337, TRIM, None)
+        logo(lawn, text, 0, 0.335, z, w, 0.396, (245, 246, 243), None)
     for role, parts in lawn.parts.items():
         m.parts[role].extend(parts)
     for role, parts in site.parts.items():

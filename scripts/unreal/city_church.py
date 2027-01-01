@@ -157,7 +157,24 @@ class Plot(House):
                 colour,
                 "brick",
             )
-        if kind == "rail":
+        if kind == "patterned":
+            # Open patterned blocks above the brick plinth of the bay.
+            from old_holyrood import beam
+
+            for a, b in pairwise(
+                np.linspace(x - length / 2 + 0.312, x + length / 2 - 0.312, 7)
+            ):
+                for s in (0, 1):
+                    beam(
+                        self,
+                        (a, y, z + 0.575 + 0.236 * s),
+                        (b, y, z + 0.811 - 0.236 * s),
+                        0.031,
+                        ASH,
+                        5,
+                    )
+            self.box(x, y, z + 0.791, length - 0.522, 0.153, 0.068, IVORY, "stone")
+        elif kind == "rail":
             self.box(x, y, z + 0.867, length, 0.036, 0.043, CHARCOAL, "paint")
             for a in np.arange(-length * 0.5 + 0.278, length * 0.5 - 0.262, 0.18):
                 self.box(a + x, y, z + 0.523, 0.028, 0.024, 0.356, CHARCOAL, "paint")
@@ -177,6 +194,27 @@ class Plot(House):
             x = hand * 0.564
             dx = -hand * 2.553
             span = 2.751
+        if n == "5":
+            # Preserve the pale corner return and glazing bars in the side panel.
+            x, span = 0.632, 2.502
+            self.box(
+                2.326,
+                -0.042,
+                z - 0.526,
+                0.656,
+                0.118,
+                self.eave - z + 0.495,
+                (179, 161, 143),
+                "ashlar",
+            )
+            self.box(
+                0.628, -0.199, z - 0.263, 2.769, 0.193, 0.749, (191, 175, 156), "ashlar"
+            )
+            for y0 in (0.853, 1.333):
+                self.box(dx - 0.482, -0.341, z + y0, 0.356, 0.034, 0.04, WHITE)
+            for p in (-0.193, 0.257):
+                self.box(dx + p, -0.322, z + 1.972, 0.045, 0.038, 0.374, WHITE)
+            self.box(dx - 0.483, -0.338, z + 0.371, 0.037, 0.039, 1.52, WHITE)
         if n == "130":
             x = -0.639
             dx = -2.786
@@ -238,7 +276,7 @@ class Plot(House):
                     x,
                     span + 0.336,
                     self.eave,
-                    1.156,
+                    1.337 if n == "5" else 1.156,
                     0.276,
                     self.wall if n != "104" else COLOURS["blue"],
                 )
@@ -407,8 +445,10 @@ class Plot(House):
                 IVORY if n == "29" else CLAY,
                 "picket"
                 if n in ("57", "66")
+                else "patterned"
+                if n == "5"
                 else "rail"
-                if n in ("5", "35")
+                if n == "35"
                 else "wall",
             )
         if n in (

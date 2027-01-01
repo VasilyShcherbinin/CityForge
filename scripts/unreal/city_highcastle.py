@@ -216,6 +216,24 @@ class Street(Row):
 
     def rail(self, x, z, w, d, span):
         self.light(x, z + 0.059, w * 0.847, 2.125, d + 0.031, INK, 2)
+        if self.n == "2093":
+            # Juliet guards on Polymond House are open metalwork.
+            self.box(x, -d - span, z + 0.918, w, 0.051, 0.055, INK, "paint")
+            self.box(x, -d - span, z + 0.104, w, 0.05, 0.045, SLATE, "paint")
+            for j in np.linspace(x - w * 0.5, x + w * 0.5, 12):
+                self.panel(j, d + span, 0.06 + z, 0.022, 0.924, INK)
+            for a in (-1, 1):
+                self.box(
+                    x + a * w * 0.5,
+                    -d - span * 0.5,
+                    z + 0.918,
+                    0.054,
+                    span + 0.048,
+                    0.061,
+                    INK,
+                    "paint",
+                )
+            return
         self.box(x, -d - span * 0.5, z - 0.153, w, span + 0.147, 0.196, SLATE, "paint")
         self.panel(x, d + span, z, w, 0.959, (96, 114, 120), "glass")
         self.box(x, -d - span, z + 0.962, w, 0.064, 0.061, INK, "paint")
@@ -237,7 +255,7 @@ class Street(Row):
     def kimber(self):
         p = self.plan
         left = p.intersection(sh.box(-14, -2, 0, 17))
-        right = p.intersection(sh.box(21.364, -7, 39, 17))
+        right = p.intersection(sh.box(20.895, -7, 39, 17))
         prism(self, left, -0.764, 18.814, PALE)
         prism(self, right, -0.764, 15.162, (180, 160, 132), "brick")
         prism(self, p - left - right, -0.764, 18.16, RED, "brick")
@@ -261,18 +279,47 @@ class Street(Row):
         for x, w in ((-6.362, 8.286), (10.79, 20.531)):
             self.box(x, -0.775, 4.749, w, 1.711, 0.11, GLAZE, "glass")
             self.box(x, -1.615, 4.671, w, 0.147, 0.189, ASH, "paint")
-        self.angles.append((-0.058, 20.906, -4.722))
-        self.panel(6.438, 0.084, 5.673, 12.849, 9.36, PALE)
-        for x in (2.053, 6.568, 10.885):
-            self.light(x, 0.114, 3.997, 5.372, 0.079, INK, 4)
-        for z in (5.875, 8.836, 11.861):
-            self.rail(5.587, z, 3.189, 0.124, 1.386)
-            self.rail(10.653, z, 4.362, 0.134, 0.257)
-            self.light(1.991, z + 0.039, 2.742, 2.191, 0.139, INK, 2)
-        self.angles.pop()
-        self.angles.append((1.469, 33.928, -5.457))
-        for z in (5.821, 8.829, 11.863):
-            self.light(1.331, z + 0.033, 2.286, 2.19, 0.119, INK, 2)
+        # 2EB0 / 2EB9: the last three bays are offset towards the road.
+        # A glazed oriel wraps the corner above the steel shop canopy.
+        self.angles.append((-0.06785, 20.902, -4.66))
+        self.box(6.495, -0.119, 5.536, 12.97, 0.324, 9.651, WHITE, "paint")
+        self.panel(6.495, 0.061, -0.13, 12.944, 5.693, GLAZE, "glass")
+        for x in np.linspace(0.101, 12.877, 13):
+            self.panel(x, 0.113, -0.137, 0.082, 5.682, INK)
+        for z in (2.317, 4.692, 5.398):
+            self.panel(6.491, 0.127, z, 12.927, 0.098, INK)
+        for x in (0.132, 6.976, 12.698):
+            self.pole(x, -0.317, 0.156, -0.729, 5.686, WHITE)
+        self.box(6.466, -0.806, 4.739, 13.12, 1.734, 0.093, GLAZE, "glass")
+        self.box(6.462, -1.63, 4.613, 13.141, 0.17, 0.218, PALE, "paint")
+        for j in range(28):
+            a, b = 0.012 + j * 0.459, 0.471 + j * 0.459
+            left, right = (4.599, 4.339) if j % 2 == 0 else (4.339, 4.599)
+            self.poly(
+                [
+                    (a, -1.684, left),
+                    (b, -1.684, right),
+                    (b, -1.684, right + 0.076),
+                    (a, -1.684, left + 0.076),
+                ],
+                PALE,
+                "paint",
+            )
+        self.box(6.45, -1.662, 4.331, 13.126, 0.102, 0.073, PALE, "paint")
+        for z in (5.736, 8.77, 11.801):
+            self.rail(3.612, z, 3.952, 0.324, 1.396)
+            self.light(6.144, z + 0.082, 0.982, 2.421, 0.319, INK, 1)
+            self.box(10.116, -0.403, z - 0.13, 5.752, 0.992, 2.989, INK, "paint")
+            self.panel(10.116, 0.918, z + 0.015, 5.692, 2.797, (99, 127, 143), "glass")
+            for x in (7.319, 8.962, 10.232, 11.629, 12.907):
+                self.panel(x, 0.939, z + 0.044, 0.064, 2.743, INK)
+            self.panel(10.103, 0.944, z + 1.051, 5.725, 0.063, INK)
+            self.box(10.112, -0.514, z - 0.112, 5.858, 1.199, 0.164, WHITE, "paint")
+            self.angles.append((math.pi / 2, 12.997, -0.922))
+            self.light(1.51, z + 0.012, 3.018, 2.821, 0.058, INK, 2)
+            self.box(1.514, -0.024, z - 0.121, 3.129, 0.208, 0.167, WHITE, "paint")
+            self.angles.pop()
+        self.box(10.091, -0.556, 14.693, 5.859, 1.242, 0.214, WHITE, "paint")
         self.angles.pop()
         self.angles.append((-math.pi / 2, -10.908, 0.189))
         for x in (-1.387, -5.738, -10.979):
@@ -374,20 +421,55 @@ class Street(Row):
         face = segment(13.324, 19.163)
         prism(self, face, -0.85, 14.563, CREAM, ridge=16.247, rise=0.804)
         self.box(16.226, -1.585, 2.659, 5.908, 1.099, 9.321, CREAM, "paint")
-        prism(
-            self,
-            sh.box(12.774, -2.798, 19.697, 3.286),
-            11.387,
-            14.582,
+        # AR1, AR3 and AR26: a timber inset above the third pair of doors,
+        # with an open projecting eave. The wood stops behind the roof edge.
+        self.poly(
+            [(13.29, -2.16, 11.229), (19.164, -2.16, 11.229), (16.248, -2.16, 14.578)],
             (149, 108, 76),
-            ridge=16.248,
-            rise=0.852,
+            "paint",
         )
+        for z in np.arange(11.369, 14.51, 0.157):
+            w = (14.578 - z - 0.024) * 1.749
+            self.panel(16.248, 2.168, z, w, 0.012, (118, 84, 57))
+        for s in (-1, 1):
+            x = 16.248 + s * 3.527
+            z = 11.576
+            self.poly(
+                [
+                    (16.248, -3.37, 14.591),
+                    (x, -3.37, z),
+                    (x, 3.26, z),
+                    (16.248, 3.26, 14.591),
+                ][::s],
+                SLATE,
+                "tile",
+            )
+            self.poly(
+                [
+                    (16.248, -3.37, 14.479),
+                    (x, -3.37, z - 0.112),
+                    (x, 3.26, z - 0.112),
+                    (16.248, 3.26, 14.479),
+                ][::-s],
+                (126, 112, 97),
+                "paint",
+            )
+            self.poly(
+                [
+                    (16.248, -3.37, 14.479),
+                    (x, -3.37, z - 0.112),
+                    (x, -3.37, z),
+                    (16.248, -3.37, 14.591),
+                ][::s],
+                WHITE,
+                "paint",
+            )
+            self.box(x, -0.041, z - 0.126, 0.11, 6.691, 0.127, WHITE, "paint")
         for x in (14.994, 17.595):
             for z in (3.054, 5.906, 8.758):
                 self.rail(x, z, 1.617, 2.177, 0.25)
             self.light(x, 0.678, 1.451, 1.833, 1.831, INK)
-        self.panel(16.239, 2.152, 11.126, 5.927, 0.873, CREAM)
+        self.panel(16.239, 2.173, 11.051, 5.927, 0.322, CREAM)
         right = segment(19.163, 34)
         prism(
             self, right, -0.849, 13.236, RED, "brick", axis=1, ridge=13.039, rise=0.309
