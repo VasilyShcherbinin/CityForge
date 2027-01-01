@@ -1,0 +1,293 @@
+{
+ "way/30914400": {
+  "title": "IKEA Southampton, West Quay Road",
+  "scope": "direct",
+  "url": "https://www.geograph.org.uk/photo/1497923",
+  "secondary": "https://www.accessable.co.uk/ikea/access-guides/ikea-southampton",
+  "canopy": "https://fabricarchitecture.com/projects/ikea-southampton-wave-canopy/",
+  "image_url": "https://s0.geograph.org.uk/geophotos/01/49/79/1497923_262a8732.jpg",
+  "sha256": "0f2278c272183f9bff05de84099bd22e05d46bf8831ad0fdfb2fef323ff03ef8",
+  "credit": "Peter Facey / Geograph",
+  "additional": [
+   {
+    "image_url": "https://s0.geograph.org.uk/geophotos/01/50/27/1502731_e9f8a74c.jpg",
+    "sha256": "f413ca0dd0d2a2f9410d236bede97856d697a7ce2428369a2978d0ab90bc72b1",
+    "credit": "Peter Facey / Geograph"
+   },
+   {
+    "image_url": "https://s0.geograph.org.uk/geophotos/01/49/79/1497904_453a4cb1.jpg",
+    "sha256": "b567adc697e30fc37eb89de297ad261a88ff6e205f032a2149ad49a3edd67be3",
+    "credit": "Peter Facey / Geograph"
+   },
+   {
+    "image_url": "https://phoenixstoragelive.blob.core.windows.net/venueimages/f1b1d316-33df-1c44-90be-41b44882f15c",
+    "sha256": "97d57eca33e20eec53412a5250ff1ea5e4108e26f538916035d69fc3ffb96804",
+    "credit": "AccessAble"
+   },
+   {
+    "image_url": "https://phoenixstoragelive.blob.core.windows.net/sectionimages/6e953a94-8fe0-424c-bd84-20e77f8480cb",
+    "sha256": "4e35dca601e85ecfb9ab050967f3566ab3f1d3745c7c4f11501a22b840f24d4e",
+    "credit": "AccessAble"
+   },
+   {
+    "image_url": "https://fabricarchitecture.com/wp-content/uploads/2024/05/Ikea-Wave-6-scaled.webp",
+    "sha256": "008feedbedaa95586f1144fc461b3be22c46d562463b8e57718bef496e3c61c5",
+    "credit": "Fabric Architecture"
+   }
+  ],
+  "rights": "Reference only, no images redistributed.",
+  "face": "West Quay Road",
+  "era": "2009 Geograph street views, modern access guide and manufacturer photographs. Check against the May 2025 aerial.",
+  "eye": [
+   -1526,
+   801,
+   5.244
+  ],
+  "target": [
+   -1480,
+   837,
+   15.83
+  ],
+  "fov": 84,
+  "observed": "The blue west elevation has two tiers of restaurant glazing to the left and one central yellow sign. Long vertical light near the north end. South end turns into a tall yellow corner with glass strip. Short trees and signal heads by entrance. EA shows a 28.27 m ODN main roof and plant bands near 30 m.",
+  "change": "Follow the original plan. Replace continuous shop windows with blue cladding, panel seams, asymmetric strip glazing, face lettering, entrance marker and measured roof plant. Reconstruct a 72 by 14 m fabric cover. LiDAR along the common wall shows a 12 m period from 29.5 to 30.4 m ODN and a flatter centre.",
+  "unknown": "Trees, signal heads and street furniture outside the parcel unchanged. Back of house lighting, roof plant layouts and service shutters simplified.",
+  "aerial": {
+   "coords": [
+    260089.16331928663,
+    175743.32992468958
+   ],
+   "bng": [
+    441516.4910894619,
+    111704.87949910927
+   ],
+   "key": "way/30914400",
+   "tiles": [
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175741/260087",
+     "file": "175741-260087.jpg",
+     "sha": "2b5c7e04c9aa9b292b7e2854c17a58f61b64df0b441ec3248a4338f385d9cf4a"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175741/260088",
+     "file": "175741-260088.jpg",
+     "sha": "34b736c8c56f0a443f01c82bab97752e683c9e7e03407744ab69ffc413d47ed4"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175741/260089",
+     "file": "175741-260089.jpg",
+     "sha": "62ac4d947868ced4a1f1597678479d1d458251416d68b8fd0288225e55b3e6b7"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175741/260090",
+     "file": "175741-260090.jpg",
+     "sha": "0e17dbd8621126c12d34e077e9285e386c07676c12c90b560ef1f1eb9fa69dd6"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175742/260087",
+     "file": "175742-260087.jpg",
+     "sha": "bcf82bd52a767fca68d139eb1f40482fb8afe30bcf791fb90d4a81a13bc80ff8"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175742/260088",
+     "file": "175742-260088.jpg",
+     "sha": "a6ba9ae51436857e2e905308451a2ad9d1bdc64e55410eb78fe9970a692a7453"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175742/260089",
+     "file": "175742-260089.jpg",
+     "sha": "92ede5ab8a8dcb2025206b9257531bfd773752638a15a74e8a99f14165f093bf"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175742/260090",
+     "file": "175742-260090.jpg",
+     "sha": "16b923e7b7b3d73c7325c7d0458a545ef62ac613ce330c6729ed86cbf5c54f3a"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175743/260087",
+     "file": "175743-260087.jpg",
+     "sha": "942ef89504092d2f0bdb1f8c12e997f27d274623ea72924e084e3cea1ab05a76"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175743/260088",
+     "file": "175743-260088.jpg",
+     "sha": "5ae261d466b4d22cdfa237a504064d36b73c6bdc7139ecdbb95b7d5cac141f57"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175743/260089",
+     "file": "175743-260089.jpg",
+     "sha": "a0ac3aae5487e3edc09ae33ae351e84c9a1a0c310710190a34bc275fd4df66ec"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175743/260090",
+     "file": "175743-260090.jpg",
+     "sha": "a39a20d489169caf2f245f3be54ed7f796b79d0d14fb74f75b781d12248f26c0"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175744/260087",
+     "file": "175744-260087.jpg",
+     "sha": "3db4279b86e8090718ef750720c71096813383c163cf9d178e0cfa43ca3716a6"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175744/260088",
+     "file": "175744-260088.jpg",
+     "sha": "a97635b53cab70b81ab714d445c62ec6a6d24fa56b9c63b02c5d6052b348f462"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175744/260089",
+     "file": "175744-260089.jpg",
+     "sha": "ebeae0c2ade9deac334d910c8e9a3c33801921f485bb3af770105d4e07ec140d"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175744/260090",
+     "file": "175744-260090.jpg",
+     "sha": "2ec0e182f50992e477a2c63bbedb174b2925a73f939de81d1ac63680e91ce8a4"
+    }
+   ],
+   "metadata": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-157065.60948510363%2C6604210.462404685&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false"
+  }
+ },
+ "relation/3367404": {
+  "title": "IKEA parking decks and double spiral",
+  "scope": "direct",
+  "url": "https://www.geograph.org.uk/photo/1497896",
+  "secondary": "https://www.accessable.co.uk/ikea/access-guides/ikea-southampton",
+  "canopy": "https://fabricarchitecture.com/projects/ikea-southampton-wave-canopy/",
+  "image_url": "https://s0.geograph.org.uk/geophotos/01/49/78/1497896_bee99ec1.jpg",
+  "sha256": "e8c38883e6d62f7e18abcc23f17bedb016c9f34a715b70add14ca14a4df07a73",
+  "credit": "Peter Facey / Geograph",
+  "additional": [
+   {
+    "image_url": "https://phoenixstoragelive.blob.core.windows.net/venueimages/62c0e973-496a-324f-8787-28b8c9008037",
+    "sha256": "80e813e5f1f17da08aaa1cdcf2e0a4d7cd48ceba7cc3ac29e36bd222f51e9b8d",
+    "credit": "AccessAble"
+   },
+   {
+    "image_url": "https://fabricarchitecture.com/wp-content/uploads/2024/05/Ikea-Wave-6-scaled.webp",
+    "sha256": "008feedbedaa95586f1144fc461b3be22c46d562463b8e57718bef496e3c61c5",
+    "credit": "Fabric Architecture"
+   },
+   {
+    "image_url": "https://phoenixstoragelive.blob.core.windows.net/venueimages/f1b1d316-33df-1c44-90be-41b44882f15c",
+    "sha256": "97d57eca33e20eec53412a5250ff1ea5e4108e26f538916035d69fc3ffb96804",
+    "credit": "AccessAble"
+   },
+   {
+    "image_url": "https://s0.geograph.org.uk/geophotos/01/49/79/1497904_453a4cb1.jpg",
+    "sha256": "b567adc697e30fc37eb89de297ad261a88ff6e205f032a2149ad49a3edd67be3",
+    "credit": "Peter Facey / Geograph"
+   }
+  ],
+  "rights": "Reference only, no images redistributed.",
+  "face": "South-west spiral at the tapered end",
+  "era": "2009 Geograph street views, modern access guide and manufacturer photographs. Check against the May 2025 aerial.",
+  "eye": [
+   -1440,
+   684,
+   4.93
+  ],
+  "target": [
+   -1398,
+   719,
+   13.493
+  ],
+  "fov": 84,
+  "observed": "Twin spiral ends are caged in narrow timber fins with horizontal rings and smaller dark plates above a mesh base. Five raised decks and an open top. Access guide shows a blue screen beside a yellow entrance under a waving fabric roof. Fabric Architecture gives the cover as 72 by 14 metres. Deck roof 21.29 m ODN.",
+  "change": "Model five slabs, two independent rising spirals, timber guards, circular steels, deck markings, perforated blue screens, glazed entrance under the tensile canopy modelled with the store.",
+  "unknown": "Ramp pitch and internal column grid estimated. Parking levels are visual only and cannot be driven on the single ground surface. Sign typeface, rear lighting, roof truss pitch and exact fabric sag approximate.",
+  "aerial": {
+   "coords": [
+    260090.11751733162,
+    175745.42136158227
+   ],
+   "bng": [
+    441563.3649214582,
+    111604.53858067452
+   ],
+   "key": "relation/3367404",
+   "tiles": [
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175743/260088",
+     "file": "175743-260088.jpg",
+     "sha": "5ae261d466b4d22cdfa237a504064d36b73c6bdc7139ecdbb95b7d5cac141f57"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175743/260089",
+     "file": "175743-260089.jpg",
+     "sha": "a0ac3aae5487e3edc09ae33ae351e84c9a1a0c310710190a34bc275fd4df66ec"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175743/260090",
+     "file": "175743-260090.jpg",
+     "sha": "a39a20d489169caf2f245f3be54ed7f796b79d0d14fb74f75b781d12248f26c0"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175743/260091",
+     "file": "175743-260091.jpg",
+     "sha": "2a4eb0b21e2b401336f70f543d6379f531a26b609b1501a731ef62c52c4e0bd5"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175744/260088",
+     "file": "175744-260088.jpg",
+     "sha": "a97635b53cab70b81ab714d445c62ec6a6d24fa56b9c63b02c5d6052b348f462"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175744/260089",
+     "file": "175744-260089.jpg",
+     "sha": "ebeae0c2ade9deac334d910c8e9a3c33801921f485bb3af770105d4e07ec140d"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175744/260090",
+     "file": "175744-260090.jpg",
+     "sha": "2ec0e182f50992e477a2c63bbedb174b2925a73f939de81d1ac63680e91ce8a4"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175744/260091",
+     "file": "175744-260091.jpg",
+     "sha": "e6d0a5a6e01d19a68c1a6fcb6afe75ae96d19287ef29ede9d2e1a10ebd7e5479"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175745/260088",
+     "file": "175745-260088.jpg",
+     "sha": "33ec9a8edfc008a009d677e9addf7ff571561d03fddbc665ed0239e7cd4c425f"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175745/260089",
+     "file": "175745-260089.jpg",
+     "sha": "2a0117b45f31db35a1e770ae535b83741ee74d9cbd5a1620b058ef874de521ed"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175745/260090",
+     "file": "175745-260090.jpg",
+     "sha": "6e65bae7670e9886212a2963be02a94996bc07db60931417f5120614fb134828"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175745/260091",
+     "file": "175745-260091.jpg",
+     "sha": "8a70b6a93a65f8fafe45f0bd3cf4c79dcddd78f23e1bcba36fb954e676706e7d"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175746/260088",
+     "file": "175746-260088.jpg",
+     "sha": "70ac17100926da8314edac71eae560983a245c940b5f1b35ad4aa4ab091683cc"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175746/260089",
+     "file": "175746-260089.jpg",
+     "sha": "73318436a4231eae58abcaed6e76fd4b693b41541aabbc360c0bd9791acdb69a"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175746/260090",
+     "file": "175746-260090.jpg",
+     "sha": "9e58e5b937dfa9e25fa5bb93683e5b78467e899fda567b36ce0abd94cea6b9d2"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175746/260091",
+     "file": "175746-260091.jpg",
+     "sha": "bdb6ef6c318c5ee02624b6762312de53e16000d264c6d64d76cc981245b01931"
+    }
+   ],
+   "metadata": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156992.6734221516%2C6604050.59918376&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false"
+  }
+ }
+}

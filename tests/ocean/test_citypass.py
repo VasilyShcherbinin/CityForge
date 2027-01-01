@@ -76,6 +76,20 @@ def test_parking_only_replaces_the_assumed_paget_block(modules):
         city_ground(parent, {PAGET: {"builder": "other", "replaced": True}})
 
 
+def test_numbered_study_names(modules, tmp_path):
+    import oldtown_gallery
+
+    study = tmp_path / "city-pass"
+    study.mkdir()
+    active = study / "active.txt"
+    active.write_text("unilife119\n")
+    assert oldtown_gallery.study_files(study) == [study / "unilife119.json"]
+    for invalid in ["../other", "42name", "east.py", "west west", "a/b"]:
+        active.write_text(invalid)
+        with pytest.raises(ValueError, match="Invalid study"):
+            oldtown_gallery.study_files(study)
+
+
 def test_citypass_review(modules):
     _, op = modules
     evidence = op.evidence(STUDY)
@@ -127,7 +141,9 @@ def test_industrial_grid_preserves_roads_and_heights(modules):
     if not (folder / "ground.bin").is_file() or not drive.MAP.is_file():
         pytest.skip("Requires v2 study and parent drive grid")
     parent = (folder / "ground.bin").read_bytes()
-    jobs = {k: {"builder": "city_polystar", "replaced": True} for k in city_polystar.KEYS}
+    jobs = {
+        k: {"builder": "city_polystar", "replaced": True} for k in city_polystar.KEYS
+    }
     jobs[MILLBANK] = {"builder": "city_millbank_yard", "replaced": True}
     count = int(np.prod(drive.SHAPE))
     result = city_ground(parent, jobs)
@@ -153,7 +169,9 @@ def test_open_yards_remove_only_retired_blockers(modules):
     if not (folder / "ground.bin").is_file() or not drive.MAP.is_file():
         pytest.skip("Requires v2 study and parent drive grid")
     parent = (folder / "ground.bin").read_bytes()
-    assert json.loads((STUDY / "openyards.json").read_bytes()).keys() == OPEN_YARDS.keys()
+    assert (
+        json.loads((STUDY / "openyards.json").read_bytes()).keys() == OPEN_YARDS.keys()
+    )
     before = np.frombuffer(parent, "u1")
     for key, cells in OPEN_YARDS.items():
         jobs = {key: {"builder": "city_openyards", "replaced": True}}
@@ -167,3 +185,67 @@ def test_open_yards_remove_only_retired_blockers(modules):
         jobs[key]["replaced"] = False
         with pytest.raises(ValueError, match="replacement"):
             city_ground(parent, jobs)
+
+
+def test_changed_access_preserves_traffic_surfaces(modules):
+    import drive_ground as drive
+    import numpy as np
+    from oldport_ground import (
+        ARCH,
+        CHURCH,
+        HOTEL,
+        SITES,
+        SURREY_YARDS,
+        SWIFT,
+        WING,
+        city_ground,
+    )
+
+    folder = Path("unreal/CityForge/Content/CityForge/SurveyOldMatch06")
+    if not (folder / "ground.bin").is_file() or not drive.MAP.is_file():
+        pytest.skip("Requires v2 study and parent drive grid")
+    parent = (folder / "ground.bin").read_bytes()
+    jobs = {
+        key: {"builder": SITES[key], "replaced": True}
+        for key in (ARCH, HOTEL, WING, *SURREY_YARDS, CHURCH, *SWIFT)
+    }
+    result = city_ground(parent, jobs)
+    count = int(np.prod(drive.SHAPE))
+    before = np.frombuffer(parent, "u1", count=count)
+    after = np.frombuffer(result, "u1", count=count)
+    assert result[count:] == parent[count:]
+    assert np.array_equal(before[before > 1], after[before > 1])
+    assert (before > after).sum() == 39 + 23 + 49 + 413 + 226 + 224 + 16 + 26 + 32 + 561
+    assert (before < after).sum() == 10 + 2 + 1344
+    with pytest.raises(ValueError, match="parent grid"):
+        city_ground(result, jobs)
+
+
+def test_high_street_closes_only_the_old_loop_under_the_new_wings(modules):
+    import drive_ground as drive
+    import numpy as np
+    import shapely as sh
+    from oldport_ground import SITES, UNILIFE, city_ground
+
+    folder = Path("unreal/CityForge/Content/CityForge/SurveyOldMatch06")
+    if not (folder / "ground.bin").is_file() or not drive.MAP.is_file():
+        pytest.skip("Requires v2 study and parent drive grid")
+    parent = (folder / "ground.bin").read_bytes()
+    jobs = {key: {"builder": SITES[key], "replaced": True} for key in UNILIFE}
+    result = city_ground(parent, jobs)
+    count = int(np.prod(drive.SHAPE))
+    before = np.frombuffer(parent, "u1", count=count).reshape(drive.SHAPE)
+    after = np.frombuffer(result, "u1", count=count).reshape(drive.SHAPE)
+    assert result[count:] == parent[count:]
+    wings = json.loads((STUDY / "unilife119.json").read_bytes())
+    occupied = np.zeros(drive.SHAPE, dtype=bool)
+    for key in UNILIFE:
+        drive.stamp(occupied, sh.Polygon(wings[key]["wing"]), True)
+    assert occupied.sum() == 6390
+    assert np.all(after[occupied] == drive.SOLID)
+    assert ((before == drive.ROAD) & (after != before)).sum() == 847
+    assert not np.any((after != before) & (before >= drive.ROAD) & ~occupied)
+    assert ((after == 0) & (before == drive.SOLID)).sum() == 1670
+    del jobs[min(UNILIFE)]
+    with pytest.raises(ValueError, match="replacement"):
+        city_ground(parent, jobs)

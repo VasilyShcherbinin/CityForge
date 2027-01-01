@@ -1,0 +1,901 @@
+{
+  "way/183690160": {
+    "title": "Bowling green south-east store",
+    "unit": "1362",
+    "scope": "plan",
+    "face": "Orchard Place",
+    "secondary": "https://www.openstreetmap.org/way/183690160",
+    "rights": "Private reference only. No photographs redistributed.",
+    "era": "Undated photographic evidence compared with EA 7 May 2024 and Vantor 2 May 2025.",
+    "anchor": "t130051-87879",
+    "reference": "t130051-87879",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156047.66390973394%2C6603033.830481119&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+    "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87879/130051",
+    "author": "Vantor via Esri World Imagery",
+    "photo_sha256": "910e32466f7da135216a84864df1c998389174d1646029cc80f7bf939196444d",
+    "source": {
+      "OBJECTID": 2024103,
+      "SRC_DATE": 20250502,
+      "SRC_RES": 0.5,
+      "SRC_ACC": 8.47,
+      "SRC_DESC": "WV02",
+      "MinMapLevel": 12,
+      "MaxMapLevel": 19,
+      "NICE_NAME": "Vivid Advanced",
+      "DrawOrder": 80,
+      "SRC_DATE2": 1746144000000,
+      "NICE_DESC": "Vantor",
+      "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+      "ReleaseName": "Raster Basemaps 2025.R07"
+    },
+    "anchor_tiles": [
+      130051.240379888,
+      87879.36170272024
+    ],
+    "additional": [
+      {
+        "reference": "B1",
+        "url": "https://www.flickr.com/photos/45676495%40N05/6109091277",
+        "image_url": "https://live.staticflickr.com/6183/6109091277_54b4846312_b.jpg",
+        "author": "Flickr account 45676495@N05",
+        "photo_sha256": "82304f19af2520320f1c96b6ef47f58864db457156dcd2f0221f2c1081634240"
+      },
+      {
+        "reference": "7787882",
+        "url": "https://www.geograph.org.uk/photo/7787882",
+        "image_url": "https://s0.geograph.org.uk/geophotos/07/78/78/7787882_51d667bf.jpg",
+        "author": "David Martin, Geograph",
+        "photo_sha256": "642de76602194105bf27d8d6ea4a5445e87fb426f15e8d2be5797c95d385ee3e"
+      }
+    ],
+    "cloud": {
+      "survey": "Environment Agency P_13093 SU4210 7 May 2024, last returns within 0.4 m inset",
+      "source_file": "SU4210_P_13093_20240507_20240507.laz",
+      "n": 47,
+      "classes": {
+        "3": 1,
+        "4": 2,
+        "6": 44
+      },
+      "odn_q05_q50_q95_m": [
+        4.575,
+        6.15,
+        6.397
+      ]
+    },
+    "observed": "Low dark rectangular roof between the longer south pavilion and the pavement corner. The sign photograph establishes the bowling green only.",
+    "change": "Keep the low store roof with edge capping and a short hedge along the green boundary.",
+    "unknown": "Door, finish, planting and use within the club unconfirmed.",
+    "front": 2,
+    "height": 2.39,
+    "eye": [
+      -781.35,
+      133,
+      7.3
+    ],
+    "target": [
+      -794,
+      127.7,
+      5.12
+    ],
+    "fov": 49
+  },
+  "way/183433984": {
+    "title": "Orchard Place silver panel block",
+    "unit": "1882",
+    "scope": "direct",
+    "face": "Orchard Place",
+    "secondary": "https://www.openstreetmap.org/way/183433984",
+    "rights": "Private reference only. No photographs redistributed.",
+    "era": "Undated photographic evidence compared with EA 7 May 2024 and Vantor 2 May 2025.",
+    "anchor": "P53",
+    "reference": "P53",
+    "url": "https://www.rightmove.co.uk/house-prices/details/d0c29d91-adf3-4f2d-ac80-a6bfa2f594a5",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/c172065b9/93157011/c172065b9a5a34f0afca7723cf89d714_max_656x437.jpeg",
+    "author": "Rightmove listing, 53, Orchard Place, Southampton SO14 3BW",
+    "photo_sha256": "08d2adc37d65c04c8a8c30e51171e21c7be8659de3d7c88151988d2b2c9755b4",
+    "additional": [
+      {
+        "reference": "P87",
+        "url": "https://www.rightmove.co.uk/house-prices/details/5b137fab-2fb4-4d72-a8e7-375c591a5d90",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/827c7e2e9/165880253/827c7e2e9bfa206b386b1b4eb92e73d6_max_656x437.jpeg",
+        "author": "Rightmove listing, 87, Orchard Place, Southampton SO14 3BW",
+        "photo_sha256": "906ada4f45dba2a8d21636599cff4d319d671107fabb7f79db799583af0e6751"
+      },
+      {
+        "reference": "P52",
+        "url": "https://www.rightmove.co.uk/house-prices/details/04d38130-ef1e-4445-b109-1a8f8bd63e98",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/9036d759c/81524512/9036d759c2cdada9e3ea1f32406710f3_max_656x437.jpg",
+        "author": "Rightmove listing, 52, Orchard Place, Southampton SO14 3BW",
+        "photo_sha256": "c9795654efd6075c5045feafeca36a5e80c05354643fb1bcaca17f80280d94d5"
+      },
+      {
+        "reference": "P47",
+        "url": "https://www.rightmove.co.uk/house-prices/details/b606dd10-2322-42ab-91a1-b054d54ad240",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/ea87a543b/75405218/ea87a543b233a90fe447ee19585e4728_max_656x437.jpg",
+        "author": "Rightmove listing, 47, Orchard Place, Southampton SO14 3BW",
+        "photo_sha256": "b8e8f2fec17cc7c16bb60b97504cba8abfef671a7004604e4b0ec06e9f0603f5"
+      },
+      {
+        "reference": "P85",
+        "url": "https://www.rightmove.co.uk/house-prices/details/845c7d89-1a5b-436e-8178-c5272a763f61",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/a235903f3/155697758/a235903f3ac4c96453b789d9c5816f96_max_656x437.jpeg",
+        "author": "Rightmove listing, 85, Orchard Place, Southampton SO14 3BW",
+        "photo_sha256": "d5e44470f149e22883f136d2965bd9cfed4a3a2d94edfa866db0f2b08e9118cf"
+      },
+      {
+        "reference": "t130052-87877",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-155861.806873748%2C6603323.520367327&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87877/130052",
+        "author": "Vantor via Esri World Imagery",
+        "photo_sha256": "0e19221ca984e97270627af8e8b99c8a76650360aba48857add71565d6ef760b",
+        "source": {
+          "OBJECTID": 2024103,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130052.45613251573,
+          87877.46674491833
+        ]
+      }
+    ],
+    "cloud": {
+      "survey": "Environment Agency P_13093 SU4210 7 May 2024, last returns within 0.4 m inset",
+      "source_file": "SU4210_P_13093_20240507_20240507.laz",
+      "n": 2349,
+      "classes": {
+        "1": 232,
+        "2": 148,
+        "3": 2,
+        "4": 11,
+        "5": 76,
+        "6": 1879,
+        "7": 1
+      },
+      "odn_q05_q50_q95_m": [
+        3.63,
+        23.31,
+        23.83
+      ]
+    },
+    "observed": "Beyond the undercroft gate the pale wall has two glazed entrances beneath hoods. A suspended silver grid projects above the bushes and street lamp, with five rows of four openings. Red ends carry stacked glazing and railed decks, with lower roof at the north gate.",
+    "change": "Split low service wings, red brick bays and projecting silver field. Include stair lights, balcony returns, hedging, gate and lighting.",
+    "unknown": "Back court light placement approximate. Gate modelled shut.",
+    "front": 26,
+    "height": 19.96,
+    "eye": [
+      -703.09,
+      315.88,
+      13.371
+    ],
+    "target": [
+      -683.849,
+      311.92,
+      13.427
+    ],
+    "fov": 99
+  },
+  "way/183434006": {
+    "title": "Orchard Place staircase and buff wing",
+    "unit": "1992",
+    "scope": "direct",
+    "face": "Orchard Place",
+    "secondary": "https://www.openstreetmap.org/way/183434006",
+    "rights": "Private reference only. No photographs redistributed.",
+    "era": "Undated photographic evidence compared with EA 7 May 2024 and Vantor 2 May 2025.",
+    "anchor": "P47",
+    "reference": "P47",
+    "url": "https://www.rightmove.co.uk/house-prices/details/b606dd10-2322-42ab-91a1-b054d54ad240",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/ea87a543b/75405218/ea87a543b233a90fe447ee19585e4728_max_656x437.jpg",
+    "author": "Rightmove listing, 47, Orchard Place, Southampton SO14 3BW",
+    "photo_sha256": "b8e8f2fec17cc7c16bb60b97504cba8abfef671a7004604e4b0ec06e9f0603f5",
+    "additional": [
+      {
+        "reference": "P52",
+        "url": "https://www.rightmove.co.uk/house-prices/details/04d38130-ef1e-4445-b109-1a8f8bd63e98",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/9036d759c/81524512/9036d759c2cdada9e3ea1f32406710f3_max_656x437.jpg",
+        "author": "Rightmove listing, 52, Orchard Place, Southampton SO14 3BW",
+        "photo_sha256": "c9795654efd6075c5045feafeca36a5e80c05354643fb1bcaca17f80280d94d5"
+      },
+      {
+        "reference": "P56",
+        "url": "https://www.rightmove.co.uk/house-prices/details/aad10428-7017-4d77-a9b7-95f0f47b1072",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/ab4a4d844/166521872/ab4a4d844c4ba83238a1d0ccd48f1222_max_656x437.jpeg",
+        "author": "Rightmove listing, 56, Orchard Place, Southampton SO14 3BW",
+        "photo_sha256": "9453e38b363ff69e7bf4f27a41303b6d9ada24c3536444f428c7076a7ac2ed21"
+      },
+      {
+        "reference": "P87",
+        "url": "https://www.rightmove.co.uk/house-prices/details/5b137fab-2fb4-4d72-a8e7-375c591a5d90",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/827c7e2e9/165880253/827c7e2e9bfa206b386b1b4eb92e73d6_max_656x437.jpeg",
+        "author": "Rightmove listing, 87, Orchard Place, Southampton SO14 3BW",
+        "photo_sha256": "906ada4f45dba2a8d21636599cff4d319d671107fabb7f79db799583af0e6751"
+      },
+      {
+        "reference": "t130052-87877",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-155851.21766761984%2C6603362.877525701&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87877/130052",
+        "author": "Vantor via Esri World Imagery",
+        "photo_sha256": "0e19221ca984e97270627af8e8b99c8a76650360aba48857add71565d6ef760b",
+        "source": {
+          "OBJECTID": 2024103,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130052.5254000315,
+          87877.20929666806
+        ]
+      }
+    ],
+    "cloud": {
+      "survey": "Environment Agency P_13093 SU4210 7 May 2024, last returns within 0.4 m inset",
+      "source_file": "SU4210_P_13093_20240507_20240507.laz",
+      "n": 642,
+      "classes": {
+        "1": 101,
+        "2": 12,
+        "4": 5,
+        "6": 521,
+        "7": 3
+      },
+      "odn_q05_q50_q95_m": [
+        14.59,
+        17.395,
+        20.756
+      ]
+    },
+    "observed": "The set of tiny punched openings in the narrow buff tower sits between recessed balconies. Yellow brown brick left of the tower and a hedge at the pavement. EA shows an isolated high roof above the stair.",
+    "change": "Separate the raised stair core, set four balcony runs back against its sides and add the paired window stack.",
+    "unknown": "Roof services and internal stairs unknown.",
+    "front": 6,
+    "height": 17.197,
+    "eye": [
+      -696.595,
+      327.59,
+      12.131
+    ],
+    "target": [
+      -676.349,
+      336.389,
+      11.53
+    ],
+    "fov": 84
+  },
+  "way/183434002": {
+    "title": "Orchard Place red end by gated court",
+    "unit": "2043",
+    "scope": "direct",
+    "face": "Orchard Place",
+    "secondary": "https://www.openstreetmap.org/way/183434002",
+    "rights": "Private reference only. No photographs redistributed.",
+    "era": "Undated photographic evidence compared with EA 7 May 2024 and Vantor 2 May 2025.",
+    "anchor": "P47",
+    "reference": "P47",
+    "url": "https://www.rightmove.co.uk/house-prices/details/b606dd10-2322-42ab-91a1-b054d54ad240",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/ea87a543b/75405218/ea87a543b233a90fe447ee19585e4728_max_656x437.jpg",
+    "author": "Rightmove listing, 47, Orchard Place, Southampton SO14 3BW",
+    "photo_sha256": "b8e8f2fec17cc7c16bb60b97504cba8abfef671a7004604e4b0ec06e9f0603f5",
+    "additional": [
+      {
+        "reference": "P86",
+        "url": "https://www.rightmove.co.uk/house-prices/details/84599b64-79e1-4832-8f49-f6e7da62a717",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/da1ee7a5b/156101621/da1ee7a5b089908d9e718957f32f001c_max_656x437.jpeg",
+        "author": "Rightmove listing, 86, Orchard Place, Southampton SO14 3BW",
+        "photo_sha256": "5ed1fc8e271ceef2275762d483fe96182c868210293bc7d8cac206304257681e"
+      },
+      {
+        "reference": "P51",
+        "url": "https://www.rightmove.co.uk/house-prices/details/b16f8d66-3625-4688-8325-b9cce4342d2c",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/8cf7d32ad/138798620/8cf7d32ad23a7f5bdbbacc5284898209_max_656x437.jpg",
+        "author": "Rightmove listing, 51, Orchard Place, Southampton SO14 3BW",
+        "photo_sha256": "39713991e07a25cf75a92c632ed6ef596734f5fdcb2ae4f8dff5047388b32f31"
+      },
+      {
+        "reference": "P52",
+        "url": "https://www.rightmove.co.uk/house-prices/details/04d38130-ef1e-4445-b109-1a8f8bd63e98",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/9036d759c/81524512/9036d759c2cdada9e3ea1f32406710f3_max_656x437.jpg",
+        "author": "Rightmove listing, 52, Orchard Place, Southampton SO14 3BW",
+        "photo_sha256": "c9795654efd6075c5045feafeca36a5e80c05354643fb1bcaca17f80280d94d5"
+      },
+      {
+        "reference": "t130052-87877",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-155847.27380885443%2C6603381.010120906&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87877/130052",
+        "author": "Vantor via Esri World Imagery",
+        "photo_sha256": "0e19221ca984e97270627af8e8b99c8a76650360aba48857add71565d6ef760b",
+        "source": {
+          "OBJECTID": 2024103,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130052.55119812214,
+          87877.09068533787
+        ]
+      }
+    ],
+    "cloud": {
+      "survey": "Environment Agency P_13093 SU4210 7 May 2024, last returns within 0.4 m inset",
+      "source_file": "SU4210_P_13093_20240507_20240507.laz",
+      "n": 359,
+      "classes": {
+        "1": 49,
+        "2": 8,
+        "3": 3,
+        "4": 17,
+        "6": 282
+      },
+      "odn_q05_q50_q95_m": [
+        4.747,
+        15.48,
+        16.683
+      ]
+    },
+    "observed": "Three corner balconies sit above a hedge, with a slender full-height post leading to the large projecting pale roof. Narrow small square windows alternate with broad white pairs in the end brick wall.",
+    "change": "Add the red end, gate-side lights, stacked return decks, pole, roof overhang and hedging.",
+    "unknown": "Inner courtyard window pattern uncertain.",
+    "front": 6,
+    "height": 11.841,
+    "eye": [
+      -677.699,
+      369.511,
+      10.569
+    ],
+    "target": [
+      -671.32,
+      349.58,
+      9.54
+    ],
+    "fov": 72
+  },
+  "way/183492580": {
+    "title": "Orchard Place twin loading gables, south",
+    "unit": "2082",
+    "scope": "direct",
+    "face": "Orchard Place",
+    "secondary": "https://www.openstreetmap.org/way/183492580",
+    "rights": "Private reference only. No photographs redistributed.",
+    "era": "Undated photographic evidence compared with EA 7 May 2024 and Vantor 2 May 2025.",
+    "anchor": "4737176",
+    "reference": "4737176",
+    "url": "https://www.geograph.org.uk/photo/4737176",
+    "image_url": "https://s0.geograph.org.uk/geophotos/04/73/71/4737176_6cd0bfba.jpg",
+    "author": "Stephen Craven, Geograph",
+    "photo_sha256": "620848425048552edfaae0b5b0822550ad055812675df3d5ad730aa8fc50c39b",
+    "additional": [
+      {
+        "reference": "3483448",
+        "url": "https://www.geograph.org.uk/photo/3483448",
+        "image_url": "https://s0.geograph.org.uk/geophotos/03/48/34/3483448_5e96e279.jpg",
+        "author": "Basher Eyre, Geograph",
+        "photo_sha256": "7a3d9a295cb527d2263380140c0f7aa4b83b586a685c13099cb06a196cb9edd1"
+      },
+      {
+        "reference": "8232549",
+        "url": "https://www.geograph.org.uk/photo/8232549",
+        "image_url": "https://s0.geograph.org.uk/geophotos/08/23/25/8232549_13a1be20.jpg",
+        "author": "Hugh Venables, Geograph",
+        "photo_sha256": "809dad85b1888187e081a83f0d100c0b8d28db28535ebfc284ac55a26e086483"
+      },
+      {
+        "reference": "t130052-87876",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-155886.4562637742%2C6603395.044547915&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87876/130052",
+        "author": "Vantor via Esri World Imagery",
+        "photo_sha256": "dcf098ccebb79d0d1784d0fbebae6f57be4855a04beca055b7cb14aa5ddc84f5",
+        "source": {
+          "OBJECTID": 2024103,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130052.29489266523,
+          87876.99888148753
+        ]
+      }
+    ],
+    "cloud": {
+      "survey": "Environment Agency P_13093 SU4210 7 May 2024, last returns within 0.4 m inset",
+      "source_file": "SU4210_P_13093_20240507_20240507.laz",
+      "n": 1012,
+      "classes": {
+        "1": 6,
+        "6": 1006
+      },
+      "odn_q05_q50_q95_m": [
+        8.18,
+        9.245,
+        10.34
+      ]
+    },
+    "observed": "Farther of two low red gables in the view towards Queens Terrace, beside the taller venue. Dark square bay below pale lintel, grey ridged roof and light strips.",
+    "change": "Reinstate asymmetric gable, paired dark bays and pale roof lights on the survey ridge.",
+    "unknown": "Entry details and roof light count partly masked by the next shed.",
+    "front": 2,
+    "height": 6.557,
+    "eye": [
+      -672.33,
+      364.661,
+      9.267
+    ],
+    "target": [
+      -684.137,
+      354.2,
+      7.393
+    ],
+    "fov": 79
+  },
+  "way/183433991": {
+    "title": "Oxford Street mews single garage",
+    "unit": "2089",
+    "scope": "plan",
+    "face": "Orchard Place",
+    "secondary": "https://www.openstreetmap.org/way/183433991",
+    "rights": "Private reference only. No photographs redistributed.",
+    "era": "Undated photographic evidence compared with EA 7 May 2024 and Vantor 2 May 2025.",
+    "anchor": "t130052-87876",
+    "reference": "t130052-87876",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-155828.08005919174%2C6603395.589909009&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+    "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87876/130052",
+    "author": "Vantor via Esri World Imagery",
+    "photo_sha256": "dcf098ccebb79d0d1784d0fbebae6f57be4855a04beca055b7cb14aa5ddc84f5",
+    "source": {
+      "OBJECTID": 2024103,
+      "SRC_DATE": 20250502,
+      "SRC_RES": 0.5,
+      "SRC_ACC": 8.47,
+      "SRC_DESC": "WV02",
+      "MinMapLevel": 12,
+      "MaxMapLevel": 19,
+      "NICE_NAME": "Vivid Advanced",
+      "DrawOrder": 80,
+      "SRC_DATE2": 1746144000000,
+      "NICE_DESC": "Vantor",
+      "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+      "ReleaseName": "Raster Basemaps 2025.R07"
+    },
+    "anchor_tiles": [
+      130052.67675081624,
+      87876.9953140994
+    ],
+    "additional": [
+      {
+        "reference": "P7",
+        "url": "https://www.rightmove.co.uk/house-prices/details/c6bdb1be-fcff-4fee-bf18-1091bd138cc8",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/ef80b3ee2/124045436/ef80b3ee2829af011517a11905971cd2_max_656x437.jpg",
+        "author": "Rightmove listing, Flat 7, 42 Oxford Heights, Orchard Place, Southampton SO14 3LT",
+        "photo_sha256": "620a118a3057e2d13bac3867070773c871084e3d2599f1dff0073a35e2caca00"
+      },
+      {
+        "reference": "3483448",
+        "url": "https://www.geograph.org.uk/photo/3483448",
+        "image_url": "https://s0.geograph.org.uk/geophotos/03/48/34/3483448_5e96e279.jpg",
+        "author": "Basher Eyre, Geograph",
+        "photo_sha256": "7a3d9a295cb527d2263380140c0f7aa4b83b586a685c13099cb06a196cb9edd1"
+      }
+    ],
+    "cloud": {
+      "survey": "Environment Agency P_13093 SU4210 7 May 2024, last returns within 0.4 m inset",
+      "source_file": "SU4210_P_13093_20240507_20240507.laz",
+      "n": 35,
+      "classes": {
+        "4": 2,
+        "6": 33
+      },
+      "odn_q05_q50_q95_m": [
+        5.647,
+        6.44,
+        6.526
+      ]
+    },
+    "observed": "Tiny rectangular roof opposite the white corner building, aligned across the short mews mouth. OSM garage and EA low slab. Trees obscure the direct roadside view.",
+    "change": "Build the narrow roof, restrained shutter and high-level opening.",
+    "unknown": "Garage door, wall colour and ownership inferred.",
+    "front": 3,
+    "height": 2.767,
+    "eye": [
+      -667.298,
+      359.629,
+      8.33
+    ],
+    "target": [
+      -657,
+      356.82,
+      5.162
+    ],
+    "fov": 49
+  },
+  "way/183492575": {
+    "title": "Orchard Place twin loading gables, north",
+    "unit": "2118",
+    "scope": "direct",
+    "face": "Orchard Place",
+    "secondary": "https://www.openstreetmap.org/way/183492575",
+    "rights": "Private reference only. No photographs redistributed.",
+    "era": "Undated photographic evidence compared with EA 7 May 2024 and Vantor 2 May 2025.",
+    "anchor": "4737176",
+    "reference": "4737176",
+    "url": "https://www.geograph.org.uk/photo/4737176",
+    "image_url": "https://s0.geograph.org.uk/geophotos/04/73/71/4737176_6cd0bfba.jpg",
+    "author": "Stephen Craven, Geograph",
+    "photo_sha256": "620848425048552edfaae0b5b0822550ad055812675df3d5ad730aa8fc50c39b",
+    "additional": [
+      {
+        "reference": "3483448",
+        "url": "https://www.geograph.org.uk/photo/3483448",
+        "image_url": "https://s0.geograph.org.uk/geophotos/03/48/34/3483448_5e96e279.jpg",
+        "author": "Basher Eyre, Geograph",
+        "photo_sha256": "7a3d9a295cb527d2263380140c0f7aa4b83b586a685c13099cb06a196cb9edd1"
+      },
+      {
+        "reference": "t130052-87876",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-155879.27511015336%2C6603414.308421163&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87876/130052",
+        "author": "Vantor via Esri World Imagery",
+        "photo_sha256": "dcf098ccebb79d0d1784d0fbebae6f57be4855a04beca055b7cb14aa5ddc84f5",
+        "source": {
+          "OBJECTID": 2024103,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130052.34186697718,
+          87876.87287009174
+        ]
+      }
+    ],
+    "cloud": {
+      "survey": "Environment Agency P_13093 SU4210 7 May 2024, last returns within 0.4 m inset",
+      "source_file": "SU4210_P_13093_20240507_20240507.laz",
+      "n": 819,
+      "classes": {
+        "1": 26,
+        "2": 7,
+        "4": 6,
+        "6": 780
+      },
+      "odn_q05_q50_q95_m": [
+        7.41,
+        9.16,
+        10.31
+      ]
+    },
+    "observed": "The nearer brick gable in the pair has two dark bays under pale headers, a white return with dark window beside them and a broken row of rooflights. Vans often mask the lower openings.",
+    "change": "Model the two bays, piers, side office panel, guttering and daylight strips.",
+    "unknown": "Lettering and vehicle arrangements unresolved.",
+    "front": 2,
+    "height": 6.547,
+    "eye": [
+      -673.142,
+      357.471,
+      8.898
+    ],
+    "target": [
+      -680.912,
+      366.797,
+      6.924
+    ],
+    "fov": 85
+  },
+  "way/183433980": {
+    "title": "Oxford Heights, 42 Orchard Place",
+    "unit": "2138",
+    "scope": "direct",
+    "face": "Orchard Place",
+    "secondary": "https://www.openstreetmap.org/way/183433980",
+    "rights": "Private reference only. No photographs redistributed.",
+    "era": "Undated photographic evidence compared with EA 7 May 2024 and Vantor 2 May 2025.",
+    "anchor": "P7",
+    "reference": "P7",
+    "url": "https://www.rightmove.co.uk/house-prices/details/c6bdb1be-fcff-4fee-bf18-1091bd138cc8",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/ef80b3ee2/124045436/ef80b3ee2829af011517a11905971cd2_max_656x437.jpg",
+    "author": "Rightmove listing, Flat 7, 42 Oxford Heights, Orchard Place, Southampton SO14 3LT",
+    "photo_sha256": "620a118a3057e2d13bac3867070773c871084e3d2599f1dff0073a35e2caca00",
+    "additional": [
+      {
+        "reference": "P9",
+        "url": "https://www.rightmove.co.uk/house-prices/details/9bb6b434-4ffe-4664-bd57-c662d6c3aab2",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/d329bdda3/110513312/d329bdda338dea33fd0bd8b78277dac8_max_656x437.jpg",
+        "author": "Rightmove listing, Flat 9, 42 Oxford Heights, Orchard Place, Southampton SO14 3LT",
+        "photo_sha256": "c5731accc382b4df0ac5f9f5473777690d502af44b447ed398e1e3b4d60ed047"
+      },
+      {
+        "reference": "P1",
+        "url": "https://www.rightmove.co.uk/house-prices/details/e2224ecb-76b0-49f9-93d5-5b59fa1ba90a",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/e1bdf8bc2/131912663/e1bdf8bc2e9b532b17ed006547f53a72_max_656x437.jpg",
+        "author": "Rightmove listing, Flat 1, 42 Oxford Heights, Orchard Place, Southampton SO14 3LT",
+        "photo_sha256": "360e3ffaa184c0d571204bfb4fa042790f8a419d5e08f2a97ab02873229b8f8a"
+      },
+      {
+        "reference": "P2",
+        "url": "https://www.rightmove.co.uk/house-prices/details/2b07232b-d3a6-4354-a33e-e28a96a870c7",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/80bb5a907/102593618/80bb5a907737da0c5e1c77066796e8d5_max_656x437.jpg",
+        "author": "Rightmove listing, Flat 2, 42 Oxford Heights, Orchard Place, Southampton SO14 3LT",
+        "photo_sha256": "6757828e211e6312294870717165e5a48d309eb81e9842df034dbcbdc187580a"
+      },
+      {
+        "reference": "P52",
+        "url": "https://www.rightmove.co.uk/house-prices/details/04d38130-ef1e-4445-b109-1a8f8bd63e98",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/9036d759c/81524512/9036d759c2cdada9e3ea1f32406710f3_max_656x437.jpg",
+        "author": "Rightmove listing, 52, Orchard Place, Southampton SO14 3BW",
+        "photo_sha256": "c9795654efd6075c5045feafeca36a5e80c05354643fb1bcaca17f80280d94d5"
+      },
+      {
+        "reference": "t130052-87876",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-155829.99908029192%2C6603426.300906131&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87876/130052",
+        "author": "Vantor via Esri World Imagery",
+        "photo_sha256": "dcf098ccebb79d0d1784d0fbebae6f57be4855a04beca055b7cb14aa5ddc84f5",
+        "source": {
+          "OBJECTID": 2024103,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130052.6641978616,
+          87876.79442326279
+        ]
+      }
+    ],
+    "cloud": {
+      "survey": "Environment Agency P_13093 SU4210 7 May 2024, last returns within 0.4 m inset",
+      "source_file": "SU4210_P_13093_20240507_20240507.laz",
+      "n": 1231,
+      "classes": {
+        "1": 187,
+        "2": 38,
+        "3": 2,
+        "4": 6,
+        "5": 71,
+        "6": 927
+      },
+      "odn_q05_q50_q95_m": [
+        11.19,
+        16.36,
+        16.57
+      ]
+    },
+    "observed": "Cream former commercial block with dark casements, back-to-back projecting stair windows above the court, contrasting parapet caps and a recessed fourth storey. On Oxford Street the lower narrow windows sit below a regular sequence of taller glazed pairs.",
+    "change": "Set the penthouse in from three edges and glaze both sides of the projecting angular stair. Include the parapets and lower casements.",
+    "unknown": "Roof terrace furniture and precise glazing subdivisions uncertain.",
+    "front": 12,
+    "height": 12.391,
+    "eye": [
+      -679.11,
+      359.65,
+      11.521
+    ],
+    "target": [
+      -663.011,
+      376.019,
+      10.151
+    ],
+    "fov": 85
+  },
+  "way/183492569": {
+    "title": "Orchard Place glazed loading hall",
+    "unit": "2175",
+    "scope": "direct",
+    "face": "Orchard Place",
+    "secondary": "https://www.openstreetmap.org/way/183492569",
+    "rights": "Private reference only. No photographs redistributed.",
+    "era": "Undated photographic evidence compared with EA 7 May 2024 and Vantor 2 May 2025.",
+    "anchor": "4737176",
+    "reference": "4737176",
+    "url": "https://www.geograph.org.uk/photo/4737176",
+    "image_url": "https://s0.geograph.org.uk/geophotos/04/73/71/4737176_6cd0bfba.jpg",
+    "author": "Stephen Craven, Geograph",
+    "photo_sha256": "620848425048552edfaae0b5b0822550ad055812675df3d5ad730aa8fc50c39b",
+    "additional": [
+      {
+        "reference": "3483448",
+        "url": "https://www.geograph.org.uk/photo/3483448",
+        "image_url": "https://s0.geograph.org.uk/geophotos/03/48/34/3483448_5e96e279.jpg",
+        "author": "Basher Eyre, Geograph",
+        "photo_sha256": "7a3d9a295cb527d2263380140c0f7aa4b83b586a685c13099cb06a196cb9edd1"
+      },
+      {
+        "reference": "t130052-87876",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-155878.21345416066%2C6603441.477209513&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87876/130052",
+        "author": "Vantor via Esri World Imagery",
+        "photo_sha256": "dcf098ccebb79d0d1784d0fbebae6f57be4855a04beca055b7cb14aa5ddc84f5",
+        "source": {
+          "OBJECTID": 2024103,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130052.34881162176,
+          87876.69515001969
+        ]
+      }
+    ],
+    "cloud": {
+      "survey": "Environment Agency P_13093 SU4210 7 May 2024, last returns within 0.4 m inset",
+      "source_file": "SU4210_P_13093_20240507_20240507.laz",
+      "n": 989,
+      "classes": {
+        "1": 13,
+        "2": 13,
+        "4": 4,
+        "6": 959
+      },
+      "odn_q05_q50_q95_m": [
+        7.12,
+        8.22,
+        10.38
+      ]
+    },
+    "observed": "Silver gable above a square lattice of glass, brick jambs and a dark loading mouth with yellow-white plaque. A smaller three-window office and low roller bay stand to its left.",
+    "change": "Cut three roof levels using EA. Model silver horizontal siding, framed translucent grid, opening, sign field and office.",
+    "unknown": "Plaque lettering, active tenant and temporary vans excluded.",
+    "front": 4,
+    "height": 6.543,
+    "eye": [
+      -659.889,
+      397.713,
+      9.087
+    ],
+    "target": [
+      -683.181,
+      386.04,
+      7.817
+    ],
+    "fov": 61
+  },
+  "way/183492574": {
+    "title": "Orchard Place low shutter return",
+    "unit": "2219",
+    "scope": "direct",
+    "face": "Orchard Place",
+    "secondary": "https://www.openstreetmap.org/way/183492574",
+    "rights": "Private reference only. No photographs redistributed.",
+    "era": "Undated photographic evidence compared with EA 7 May 2024 and Vantor 2 May 2025.",
+    "anchor": "4737176",
+    "reference": "4737176",
+    "url": "https://www.geograph.org.uk/photo/4737176",
+    "image_url": "https://s0.geograph.org.uk/geophotos/04/73/71/4737176_6cd0bfba.jpg",
+    "author": "Stephen Craven, Geograph",
+    "photo_sha256": "620848425048552edfaae0b5b0822550ad055812675df3d5ad730aa8fc50c39b",
+    "additional": [
+      {
+        "reference": "3483448",
+        "url": "https://www.geograph.org.uk/photo/3483448",
+        "image_url": "https://s0.geograph.org.uk/geophotos/03/48/34/3483448_5e96e279.jpg",
+        "author": "Basher Eyre, Geograph",
+        "photo_sha256": "7a3d9a295cb527d2263380140c0f7aa4b83b586a685c13099cb06a196cb9edd1"
+      },
+      {
+        "reference": "t130052-87876",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-155875.9581624727%2C6603472.344040368&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87876/130052",
+        "author": "Vantor via Esri World Imagery",
+        "photo_sha256": "dcf098ccebb79d0d1784d0fbebae6f57be4855a04beca055b7cb14aa5ddc84f5",
+        "source": {
+          "OBJECTID": 2024103,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130052.36356423408,
+          87876.49323982284
+        ]
+      }
+    ],
+    "cloud": {
+      "survey": "Environment Agency P_13093 SU4210 7 May 2024, last returns within 0.4 m inset",
+      "source_file": "SU4210_P_13093_20240507_20240507.laz",
+      "n": 391,
+      "classes": {
+        "1": 33,
+        "2": 11,
+        "4": 2,
+        "6": 345
+      },
+      "odn_q05_q50_q95_m": [
+        6.81,
+        7.68,
+        10.85
+      ]
+    },
+    "observed": "Just beyond the main silver gable, low white fascia with grey shutter beside a recessed strip of hardstanding. Later part behind the front block shows two shallow levels in the cloud.",
+    "change": "Distinguish the low white roller bay from the slightly raised return.",
+    "unknown": "Glazing behind the front office inferred.",
+    "front": 0,
+    "height": 3.744,
+    "eye": [
+      -664.85,
+      396.399,
+      10.196
+    ],
+    "target": [
+      -684.574,
+      400.737,
+      7.375
+    ],
+    "fov": 54
+  }
+}

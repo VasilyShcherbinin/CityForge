@@ -49,15 +49,23 @@ class Yard(Villa):
             b(sign * 1.407, -0.134, z - 0.136, 0.113, 0.139, 2.427, PALE)
             b(sign * 0.065, -0.212, z + 0.888, 0.043, 0.097, 0.173, BLACK)
         b(0, -0.128, z + 2.195, 2.923, 0.193, 0.113, PALE)
+        # Width at each upper corner follows the same pitch as the verge.
         for j in range(10):
-            b(
-                0,
-                -0.089,
-                2.411 + j * 0.117,
-                (3.661 - 2 * (2.448 + j * 0.117)) / 0.628,
-                0.117,
-                0.107,
+            z0 = 2.411 + j * 0.117
+            z1 = z0 + 0.107
+            lower = (3.631 - z0) * w * 0.526 / 1.228
+            upper = (3.631 - z1) * w * 0.526 / 1.228
+            if not (0 < upper < lower <= w / 2 + 0.117):
+                raise ValueError("Board outside garage gable")
+            self.poly(
+                [
+                    (-lower, -0.148, z0),
+                    (lower, -0.148, z0),
+                    (upper, -0.148, z1),
+                    (-upper, -0.148, z1),
+                ],
                 (168, 157, 135),
+                "paint",
             )
         b(0, -0.154, 2.647, 0.741, 0.106, 0.583, GREY)
         for s in [-1, 1]:

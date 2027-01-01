@@ -653,6 +653,67 @@ Offscreen panning measurements in milliseconds, with local memory in MB.
 | HighStreet | 6.42 | 7.08 | 8.33 | 8.34 | 4810 |
 | Aerial | 12.31 | 12.83 | 13.23 | 14.14 | 4836 |
 
+### SurveyCityPass18
+
+The reopened map covers 3,395 properties and 3,400 paired views. The
+table covers the 95 new records. Eight earlier cameras were retaken.
+The earlier gallery is archived locally in review17.html. The two
+corrected gables were checked against the Pass 17 captures and against
+the parent. This installation replaces Pass 16 on both local shortcuts.
+
+| Group | Reviewed | Recognisable | Still Approximate |
+| --- | ---: | ---: | ---: |
+| Braeside | 2 | 1 | 1 |
+| Carnival House | 1 | 1 | 0 |
+| Eastgate and High Street | 8 | 3 | 5 |
+| Garden stores | 17 | 3 | 14 |
+| IKEA and car park | 2 | 1 | 1 |
+| Novotel | 1 | 1 | 0 |
+| Orchard Place | 10 | 4 | 6 |
+| Surrey Road yards | 3 | 1 | 2 |
+| Swift Road plots | 25 | 2 | 23 |
+| Tower House | 6 | 3 | 3 |
+| Unilife 119 | 3 | 0 | 3 |
+| voco | 1 | 1 | 0 |
+| West Quay retail park | 6 | 5 | 1 |
+| West Quay service yards | 9 | 7 | 2 |
+| Wyndham Court | 1 | 1 | 0 |
+
+The city now has 126 Photographically Matched, 2,277 Recognisable,
+2,575 Approximate and zero Suspect. The net gain is 37
+Recognisable, 34 in the table and 3 in earlier groups.
+Of the 2,575 unresolved IDs, 1,726 have provisional city-pass studies.
+Another 849 await a first study in this series. The total using the
+denser second roof check is 24.
+
+* C1185 now has boards cut to the slope on both sides of the hatch.
+  C4715 retains the previously verified workshop profile with the sign
+  inside both rakes. C2361 and C2393 have clear views of the upper floors.
+* The new West Quay studies include the signed Carnival House atrium,
+  hotel approaches, plant, retail signs and services. C3307 needs heavier
+  lettering. A tree still screens the spiral ramps at C3147. C3447 shows
+  an inherited inland depression in front of the plant. The entrance at
+  voco is partly hidden. C3398 misses the photographed gable.
+* The drive grid now respects the voco drop-off and its piers, the Eastgate
+  arch and wing, and the revised plots in Woolston. The replacement at
+  119 High Street closes 847 former road cells within the new wings only.
+  Height data and traffic surfaces outside the replacement are unchanged.
+  All three wings remain Approximate.
+* Use `-FirstCameras C1185_C4715` on the build command below to capture
+  critical views first. The review still requires every camera and a
+  matching parent before issuing the audit.
+
+The scope check, comparison gallery and 138 tests passed. No prior
+Photographically Matched or Recognisable ID lost its grade.
+
+Offscreen panning measurements in milliseconds, with local memory in MB.
+
+| View | Parent GPU | New GPU | Median frame | 95th percentile | Peak local MB |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Hexham | 5.92 | 6.55 | 8.33 | 8.35 | 4858 |
+| HighStreet | 6.50 | 7.15 | 8.33 | 8.34 | 4890 |
+| Aerial | 12.39 | 12.88 | 13.30 | 13.91 | 4917 |
+
 ## Rebuild
 
 Run from the repository root with the parent study and earlier raw export
@@ -668,7 +729,7 @@ $py = '.venv/Scripts/python.exe'
 $scope = '.agents/skills/cityforge-improve-area/scripts/scope.py'
 & $py $scope --level SurveyOldMatch06 --list
 & $py $scope --level SurveyOldMatch06 --bounds -10000 -10000 10000 10000 --out runs/citypass/baseline.json
-$level = 'SurveyCityPass17'
+$level = 'SurveyCityPass18'
 & scripts/unreal/run_oldwest.ps1 -Level $level -Baseline
 & scripts/unreal/run_oldwest.ps1 -Level $level
 # Inspect paired PNGs, check roof exceptions and record per-ID decisions.
@@ -676,8 +737,7 @@ $level = 'SurveyCityPass17'
 & $py $scope --level $level --verify runs/citypass/baseline.json
 & $py -m pytest tests/ocean -q
 & scripts/unreal/run_oldwest.ps1 -Level $level -Profile
-# Stop here for Pass 17. Deploy only after fixing C1185 in a new build.
-if ($level -eq "SurveyCityPass17") { return }
+# Deploy to the local driving project after reviewing the 3,400 pairs.
 $project = "$HOME/Documents/Unreal Projects/SouthamptonMap/SouthamptonMap.uproject"
 & scripts/unreal/install_finish.ps1 -Level $level -Project $project -CheckDrive -UpdateShortcut
 & scripts/unreal/photo_shortcut.ps1 -Level $level

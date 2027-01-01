@@ -1,0 +1,373 @@
+{
+  "way/183691887": {
+    "title": "Unilife 119 High Street, south bays",
+    "unit": "2158",
+    "scope": "plan",
+    "face": "High Street",
+    "secondary": "https://unilife.co.uk/location/southampton/castle-way/",
+    "operator": "https://unilife.co.uk/location/southampton/",
+    "anchor": "UC12",
+    "reference": "UC12",
+    "url": "https://unilife.co.uk/location/southampton/castle-way/",
+    "image_url": "https://unilife.co.uk/wp-content/uploads/2025/06/ST2301_119-HSS_High-Street_06-1.jpg",
+    "author": "Unilife Castle Way",
+    "photo_sha256": "b2698f351b29520812995edd27dcdaf1ebc8a5b733593f13d7228fa019713d6e",
+    "additional": [
+      {
+        "reference": "S7",
+        "url": "https://docs.planning.org.uk/20250724/71/SZL28POZ08G00/uexek23ebi726lr1.pdf#page=7",
+        "image_url": "https://docs.planning.org.uk/20250724/71/SZL28POZ08G00/uexek23ebi726lr1.pdf",
+        "author": "Stelling Properties, 119 High Street elevation sheets",
+        "photo_sha256": "ca3ca696843bf2d51d6f28d9741dc83507c2216225e8224a148548617e5b44db"
+      },
+      {
+        "reference": "S6",
+        "url": "https://docs.planning.org.uk/20250724/71/SZL28POZ08G00/uexek23ebi726lr1.pdf#page=6",
+        "image_url": "https://docs.planning.org.uk/20250724/71/SZL28POZ08G00/uexek23ebi726lr1.pdf",
+        "author": "Stelling Properties first to fourth floor plan",
+        "photo_sha256": "ca3ca696843bf2d51d6f28d9741dc83507c2216225e8224a148548617e5b44db"
+      },
+      {
+        "reference": "P1",
+        "url": "https://docs.planning.org.uk/20250620/71/SXFEC6OZK5T00/doee9madizhchpb1.pdf#page=1",
+        "image_url": "https://docs.planning.org.uk/20250620/71/SXFEC6OZK5T00/doee9madizhchpb1.pdf",
+        "author": "Turley permission 23/01474/FUL details",
+        "photo_sha256": "40720dbd78cc986ad65972ca092c51be781e185d0376beafb17603c8ef20179a"
+      },
+      {
+        "reference": "t130049-87876",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156319.60193144053%2C6603440.494628794&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87876/130049",
+        "author": "Vantor via Esri World Imagery",
+        "photo_sha256": "682120bd58eba49476f3e478647873498ca009e916705a808535e0030fe57e2e",
+        "source": {
+          "OBJECTID": 2024103,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130049.46154293025,
+          87876.70157740665
+        ]
+      }
+    ],
+    "era": "May 2025 clearance imagery. July 2025 planning package. Operator reports opening in September 2026, 257 bedrooms and six storeys. UC12 is a design visualisation, not photography.",
+    "rights": "Study only. No images distributed.",
+    "observed": "Recessed entrance behind the three pale stone-effect bays with continuous upper window stacks. UC12 shows coloured marks on a thin projecting canopy. Side returns continue the repeated modular rhythm.",
+    "change": "Replace obsolete massing within the shared main range. Heights from ODN markers 6.35, 7.431, 10.667, 13.442, 16.217, 18.992, 21.767 m. Old plot IDs retained as spatial keys. Cover retired internal road locally.",
+    "unknown": "Hold C. Completed finish, exact footway and precise siting need independent photography. The separate eight-unit building would intersect protected C2237 and is omitted. Older roof survey predates development.",
+    "eye": [
+      -932.66,
+      403.812,
+      14.187
+    ],
+    "target": [
+      -947.3,
+      381.966,
+      13.772
+    ],
+    "fov": 76,
+    "front": 5,
+    "height": 17.333,
+    "wing": [
+      [
+        -948.0348,
+        387.8585
+      ],
+      [
+        -996.1561,
+        396.9481
+      ],
+      [
+        -997.6257,
+        389.0192
+      ],
+      [
+        -957.626,
+        381.6056
+      ],
+      [
+        -957.994,
+        375.6083
+      ],
+      [
+        -947.1098,
+        374.8725
+      ],
+      [
+        -946.4965,
+        385.0959
+      ],
+      [
+        -948.179,
+        385.2369
+      ],
+      [
+        -948.0348,
+        387.8585
+      ]
+    ],
+    "delta_m2": {
+      "original": 359.956,
+      "current": 462.499,
+      "added": 282.759,
+      "released": 180.216
+    }
+  },
+  "way/183691883": {
+    "title": "Unilife 119 High Street, north bays",
+    "unit": "2201",
+    "scope": "plan",
+    "face": "High Street",
+    "secondary": "https://unilife.co.uk/location/southampton/castle-way/",
+    "operator": "https://unilife.co.uk/location/southampton/",
+    "anchor": "UC12",
+    "reference": "UC12",
+    "url": "https://unilife.co.uk/location/southampton/castle-way/",
+    "image_url": "https://unilife.co.uk/wp-content/uploads/2025/06/ST2301_119-HSS_High-Street_06-1.jpg",
+    "author": "Unilife Castle Way",
+    "photo_sha256": "b2698f351b29520812995edd27dcdaf1ebc8a5b733593f13d7228fa019713d6e",
+    "additional": [
+      {
+        "reference": "S7",
+        "url": "https://docs.planning.org.uk/20250724/71/SZL28POZ08G00/uexek23ebi726lr1.pdf#page=7",
+        "image_url": "https://docs.planning.org.uk/20250724/71/SZL28POZ08G00/uexek23ebi726lr1.pdf",
+        "author": "Stelling Properties, 119 High Street elevation sheets",
+        "photo_sha256": "ca3ca696843bf2d51d6f28d9741dc83507c2216225e8224a148548617e5b44db"
+      },
+      {
+        "reference": "S6",
+        "url": "https://docs.planning.org.uk/20250724/71/SZL28POZ08G00/uexek23ebi726lr1.pdf#page=6",
+        "image_url": "https://docs.planning.org.uk/20250724/71/SZL28POZ08G00/uexek23ebi726lr1.pdf",
+        "author": "Stelling Properties first to fourth floor plan",
+        "photo_sha256": "ca3ca696843bf2d51d6f28d9741dc83507c2216225e8224a148548617e5b44db"
+      },
+      {
+        "reference": "P1",
+        "url": "https://docs.planning.org.uk/20250620/71/SXFEC6OZK5T00/doee9madizhchpb1.pdf#page=1",
+        "image_url": "https://docs.planning.org.uk/20250620/71/SXFEC6OZK5T00/doee9madizhchpb1.pdf",
+        "author": "Turley permission 23/01474/FUL details",
+        "photo_sha256": "40720dbd78cc986ad65972ca092c51be781e185d0376beafb17603c8ef20179a"
+      },
+      {
+        "reference": "t130049-87876",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156311.59083939%2C6603463.706020765&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87876/130049",
+        "author": "Vantor via Esri World Imagery",
+        "photo_sha256": "682120bd58eba49476f3e478647873498ca009e916705a808535e0030fe57e2e",
+        "source": {
+          "OBJECTID": 2024103,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130049.51394614523,
+          87876.54974397924
+        ]
+      }
+    ],
+    "era": "May 2025 clearance imagery. July 2025 planning package. Operator reports opening in September 2026, 257 bedrooms and six storeys. UC12 is a design visualisation, not photography.",
+    "rights": "Study only. No images distributed.",
+    "observed": "Four red brick upper bays above a pale lintel to the right of the recessed entrance. Dark spandrels at each window, broad double ground lights. Set-back sixth level.",
+    "change": "Replace obsolete massing within the shared main range. Heights from ODN markers 6.35, 7.431, 10.667, 13.442, 16.217, 18.992, 21.767 m. Old plot IDs retained as spatial keys. Cover retired internal road locally.",
+    "unknown": "Hold C. Completed finish, exact footway and precise siting need independent photography. The separate eight-unit building would intersect protected C2237 and is omitted. Older roof survey predates development.",
+    "eye": [
+      -935.688,
+      371.231,
+      13.937
+    ],
+    "target": [
+      -945.786,
+      394.169,
+      13.621
+    ],
+    "fov": 86,
+    "front": 0,
+    "height": 17.113,
+    "wing": [
+      [
+        -946.3217,
+        387.8827
+      ],
+      [
+        -945.555,
+        401.2386
+      ],
+      [
+        -956.3872,
+        401.794
+      ],
+      [
+        -956.5686,
+        398.8375
+      ],
+      [
+        -994.5029,
+        405.8682
+      ],
+      [
+        -996.1561,
+        396.9481
+      ],
+      [
+        -948.0348,
+        387.8585
+      ],
+      [
+        -946.3217,
+        387.8827
+      ]
+    ],
+    "delta_m2": {
+      "original": 447.005,
+      "current": 498.576,
+      "added": 254.545,
+      "released": 202.975
+    }
+  },
+  "way/53562046": {
+    "title": "Unilife 119 High Street, Castle Way range",
+    "unit": "2214",
+    "scope": "plan",
+    "face": "Castle Way",
+    "secondary": "https://unilife.co.uk/location/southampton/castle-way/",
+    "operator": "https://unilife.co.uk/location/southampton/",
+    "anchor": "S7",
+    "reference": "S7",
+    "url": "https://docs.planning.org.uk/20250724/71/SZL28POZ08G00/uexek23ebi726lr1.pdf#page=7",
+    "image_url": "https://docs.planning.org.uk/20250724/71/SZL28POZ08G00/uexek23ebi726lr1.pdf",
+    "author": "Stelling Properties, 119 High Street elevation sheets",
+    "photo_sha256": "ca3ca696843bf2d51d6f28d9741dc83507c2216225e8224a148548617e5b44db",
+    "additional": [
+      {
+        "reference": "S6",
+        "url": "https://docs.planning.org.uk/20250724/71/SZL28POZ08G00/uexek23ebi726lr1.pdf#page=6",
+        "image_url": "https://docs.planning.org.uk/20250724/71/SZL28POZ08G00/uexek23ebi726lr1.pdf",
+        "author": "Stelling Properties first to fourth floor plan",
+        "photo_sha256": "ca3ca696843bf2d51d6f28d9741dc83507c2216225e8224a148548617e5b44db"
+      },
+      {
+        "reference": "P1",
+        "url": "https://docs.planning.org.uk/20250620/71/SXFEC6OZK5T00/doee9madizhchpb1.pdf#page=1",
+        "image_url": "https://docs.planning.org.uk/20250620/71/SXFEC6OZK5T00/doee9madizhchpb1.pdf",
+        "author": "Turley permission 23/01474/FUL details",
+        "photo_sha256": "40720dbd78cc986ad65972ca092c51be781e185d0376beafb17603c8ef20179a"
+      },
+      {
+        "reference": "UC12",
+        "url": "https://unilife.co.uk/location/southampton/castle-way/",
+        "image_url": "https://unilife.co.uk/wp-content/uploads/2025/06/ST2301_119-HSS_High-Street_06-1.jpg",
+        "author": "Unilife Castle Way",
+        "photo_sha256": "b2698f351b29520812995edd27dcdaf1ebc8a5b733593f13d7228fa019713d6e"
+      },
+      {
+        "reference": "t130049-87876",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156366.27893950586%2C6603472.185583942&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87876/130049",
+        "author": "Vantor via Esri World Imagery",
+        "photo_sha256": "682120bd58eba49476f3e478647873498ca009e916705a808535e0030fe57e2e",
+        "source": {
+          "OBJECTID": 2024103,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130049.156213111,
+          87876.49427633897
+        ]
+      }
+    ],
+    "era": "May 2025 clearance imagery. July 2025 planning package. Operator reports opening in September 2026, 257 bedrooms and six storeys. UC12 is a design visualisation, not photography.",
+    "rights": "Study only. No images distributed.",
+    "observed": "Castle Way elevation shows long repeated frames punctuated by projected piers under a set-back dark sixth storey. 2025 overhead shows clearance of the snooker hall. Opening confirmed by the operator.",
+    "change": "Replace obsolete massing within the shared main range. Heights from ODN markers 6.35, 7.431, 10.667, 13.442, 16.217, 18.992, 21.767 m. Old plot IDs retained as spatial keys. Cover retired internal road locally.",
+    "unknown": "Hold C. Completed finish, exact footway and precise siting need independent photography. The separate eight-unit building would intersect protected C2237 and is omitted. Older roof survey predates development.",
+    "eye": [
+      -1024.593,
+      376.928,
+      21.833
+    ],
+    "target": [
+      -1011.983,
+      403.917,
+      14.721
+    ],
+    "fov": 81,
+    "front": 0,
+    "height": 16.033,
+    "wing": [
+      [
+        -1008.9152,
+        420.7559
+      ],
+      [
+        -1015.62,
+        384.58
+      ],
+      [
+        -998.1102,
+        381.3348
+      ],
+      [
+        -997.0999,
+        386.7859
+      ],
+      [
+        -998.0084,
+        386.9543
+      ],
+      [
+        -994.3346,
+        406.7767
+      ],
+      [
+        -993.426,
+        406.6083
+      ],
+      [
+        -991.4054,
+        417.5107
+      ],
+      [
+        -1008.9152,
+        420.7559
+      ]
+    ],
+    "delta_m2": {
+      "original": 636.597,
+      "current": 636.563,
+      "added": 236.6,
+      "released": 236.633
+    }
+  }
+}

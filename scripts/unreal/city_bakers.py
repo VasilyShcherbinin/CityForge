@@ -21,7 +21,6 @@ def surveyed():
     return {r["id"]: r for r in v["extension"] + v["buildings"] if r["id"] in KEYS}
 
 
-
 NAVY = (29, 46, 69)
 BLUE = (42, 73, 116)
 CLAD = (190, 192, 190)
@@ -160,8 +159,14 @@ class Plot(Terrace):
             self.box(0, -0.036, 4.008, 37.018, 0.179, 0.102, SEAM, "paint")
             self.angles.pop()
         elif tall:
-            self.box(1.401, -0.067, 5.676, 4.816, 0.148, 0.535, NAVY, "paint")
-            self.box(1.602, -0.133, 5.794, 3.888, 0.049, 0.159, IVORY, "paint")
+            # Keep the sign below the sloping rake and clear of its trim.
+            center, span = 0.843, 3.182
+            edge = abs(center - self.peak) + span * 0.5
+            top = min(6.211, self.high - edge * self.pitch - 0.211)
+            self.box(center, -0.067, top - 0.535, span, 0.148, 0.535, NAVY, "paint")
+            self.box(
+                center + 0.072, -0.133, top - 0.381, 2.663, 0.049, 0.159, IVORY, "paint"
+            )
             self.box(0.094, 7.13, self.high - 0.321, 0.641, 0.719, 0.563, SEAM, "paint")
             self.box(
                 0.094, 7.13, self.high + 0.173, 0.749, 0.834, 0.162, SLATE, "paint"

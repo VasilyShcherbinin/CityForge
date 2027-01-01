@@ -45,6 +45,14 @@ if selection != "All":
     specs = [s for s in specs if s["name"] in names]
     if len(specs) != len(names):
         raise ValueError(selection)
+# Surface changed sites early while retaining the entire comparison run.
+priority = arg("FirstCameras", "None")
+if priority != "None":
+    labels = priority.split("_")
+    order = {label: i for i, label in enumerate(labels)}
+    if len(labels) != len(order) or not order.keys() <= {s["name"] for s in specs}:
+        raise ValueError(priority)
+    specs.sort(key=lambda s: order.get(s["name"], len(order)))
 if not street.level.load_level(f"/Game/CityForge/{level}/L_{level}"):
     raise RuntimeError(level)
 editor = ue.get_editor_subsystem(ue.UnrealEditorSubsystem)

@@ -2,7 +2,8 @@
 param(
     [Parameter(Mandatory)][ValidatePattern('^SurveyOld(?:West|Core|Match)[A-Za-z0-9]+$|^SurveyCityPass[A-Za-z0-9]+$')][string]$Level,
     [string]$Editor='D:/UE_5.9/Engine/Binaries/Win64/UnrealEditor.exe',
-    [ValidatePattern('^[A-Za-z0-9_]+$')][string]$Cameras='All',[switch]$Recapture,[switch]$Baseline,[switch]$Profile
+    [ValidatePattern('^[A-Za-z0-9_]+$')][string]$Cameras='All',[switch]$Recapture,[switch]$Baseline,[switch]$Profile,
+    [ValidatePattern('^[A-Za-z0-9_]+$')][string]$FirstCameras='None'
 )
 $ErrorActionPreference='Stop'
 $matchStudy=$Level -like 'SurveyOldMatch*'
@@ -17,6 +18,7 @@ function Invoke-OldWestPass($Map,$Script,$Mode,$Success) {
     $options='"'+$project+'" -ExecutePythonScript="'+$python+'" -CFStudy='+$family+' -CFLevel='+$Map+' -Unattended -NoSplash -NoSound -NoSourceControl -RenderOffscreen -NoThrottle -ResX=1600 -ResY=1000 -ini:EditorPerProjectUserSettings:[/Script/ModelContextProtocol.ModelContextProtocolSettings]:bAutoStartServer=False -log='+$log
 
     $options+=" -CFCameras=$Cameras"
+    if ($Mode -eq 'after') { $options+=" -CFFirstCameras=$FirstCameras" }
     Write-Output "Running $Map $Mode"
     $run=Start-Process -FilePath $Editor -ArgumentList $options -WindowStyle Hidden -PassThru -Wait
     $path="unreal/CityForge/Saved/Logs/$log"

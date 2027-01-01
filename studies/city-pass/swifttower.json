@@ -1,0 +1,520 @@
+{
+ "way/808430585": {
+  "title": "Tower House 1 to 6, Swift Road, Woolston",
+  "scope": "direct",
+  "plot": "0354",
+  "face": "Original local survey edge 0",
+  "url": "https://www.rightmove.co.uk/house-prices/details/3649247a-ec5c-4320-a91b-7c450411d945",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/ed6d1d5ee/85050514/ed6d1d5ee77fc96552e15cbe35284484_max_656x437.jpg",
+  "photo_sha256": "4b6fa84a15eb951823fb72a8c46b175bcb87d8c5f48270960966111a5002e3e6",
+  "secondary": "https://www.openstreetmap.org/way/808430585",
+  "anchor": "Flat 3, Tower House, Swift Road, Southampton SO19 9PH",
+  "author": "Public property archive via Rightmove and Environment Agency",
+  "era": "Historic sale imagery, EA 7 May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/1e04e6e17/85050514/1e04e6e17e0cf0bfffb8770a8c248772_max_656x437.jpg",
+   "https://media.rightmove.co.uk/dir/property-photo/da31a29c0/85050514/da31a29c0055077908a0173c3d89e0e9_max_656x437.jpg",
+   "https://media.rightmove.co.uk/dir/property-photo/b20feb013/84725064/b20feb01300191fbe042b8d072c58867_max_656x437.jpg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175768/260141",
+  "aerial_sha256": "cc91c2271fe0ef6c9c160351217aa70adf4e5b87aa0f9c743eeb8892edf57438",
+  "observed": "Buff three-storey block with red brick gable on the drive, two ridge chimneys, white framed corner balconies and single centre doorway. Lawn crossed by a concrete walk with dark bollards.",
+  "change": "Model a separate pair of recessed balcony stacks, return brick gables, entrance canopy, concrete walk and lawn posts. Fit the ridge and chimney positions to the 2024 survey.",
+  "unknown": "Back garden partitions, unreadable number plates and text, individual rails and planting simplified.",
+  "rights": "Photographs and Esri imagery for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   1099.823,
+   -342.268,
+   21.547
+  ],
+  "target": [
+   1109.338,
+   -325.132,
+   23.746
+  ],
+  "fov": 74,
+  "style": "single",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "0354",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   10.641,
+   4.682,
+   0.669,
+   0,
+   0
+  ],
+  "map_record": {
+   "camera": "C0354",
+   "street": "Swift Road",
+   "area_m2": 191.195,
+   "overlap_m2": 187.229,
+   "fraction": 0.97926,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    724678
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     724678,
+     187.229
+    ]
+   ]
+  },
+  "flight_record": {
+   "tile": "SU4410",
+   "flight": "P_13093",
+   "n": 885,
+   "building": 782,
+   "ground": 10,
+   "height": [
+    5.92,
+    8.93,
+    10.31
+   ],
+   "medianODN": 28.33,
+   "maxODN": 31.43
+  },
+  "mask_v16": {
+   "count": 764,
+   "solid": 764,
+   "road": 0
+  }
+ },
+ "way/808430584": {
+  "title": "Tower House 7 to 18, Swift Road, Woolston",
+  "scope": "direct",
+  "plot": "0413",
+  "face": "Original local survey edge 3",
+  "url": "https://www.rightmove.co.uk/house-prices/details/5b6ccceb-197f-4d80-a36b-58ca03e57b16",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/798ecf566/108153452/798ecf5667cbcd8706b8e7360b4081bd_max_656x437.jpg",
+  "photo_sha256": "a0089ddeb6e556ba38a77b817a96a9ca350486328fc9d2f331ee3a5eaf8586bb",
+  "secondary": "https://www.openstreetmap.org/way/808430584",
+  "anchor": "Flat 13, Tower House, Swift Road, Southampton SO19 9PH",
+  "author": "Public property archive via Rightmove and Environment Agency",
+  "era": "Historic sale imagery, EA 7 May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/bd9d633e1/170648273/bd9d633e1db44c6a6d65ab3e4bd795fe_max_656x437.jpeg",
+   "https://media.rightmove.co.uk/dir/property-photo/5a27e20ca/170648273/5a27e20ca83acc9053ecc5e00dce348c_max_656x437.jpeg",
+   "https://media.rightmove.co.uk/dir/property-photo/de8e85c3d/170648273/de8e85c3dfeb0b87e19dddd980b61261_max_656x437.jpeg",
+   "https://media.rightmove.co.uk/dir/property-photo/caa21fd73/108153452/caa21fd7324131da43a9611333b355b0_max_656x437.jpg",
+   "https://media.rightmove.co.uk/dir/property-photo/b20feb013/84725064/b20feb01300191fbe042b8d072c58867_max_656x437.jpg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175767/260142",
+  "aerial_sha256": "8e3e2d0615cd160c8766dbe017ec0f62080298ea3316fbc864d5c5e71e56cc0f",
+  "observed": "Two white recessed entrance surrounds and four stacks of balconies overlooking shared lawn. Buff brick with a red party wall between the central balconies. White casements, dark doors, clipped hedges and short metal posts. Pale blue infill at the back.",
+  "change": "Form the two cores separately and recess the front corners. Add the four surveyed stacks on the ridge, utility screens, rails, front path and bollards.",
+  "unknown": "Exact hedge positions and rear panel changes between flats unresolved. Road-facing end windows obscured.",
+  "rights": "Photographs and Esri imagery for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   1159.973,
+   -307.993,
+   21.694
+  ],
+  "target": [
+   1137.571,
+   -301.589,
+   23.765
+  ],
+  "fov": 87,
+  "style": "west",
+  "edge": 3,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "0413",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   10.634,
+   5.159,
+   0.637,
+   0,
+   0
+  ],
+  "map_record": {
+   "camera": "C0413",
+   "street": "Swift Road",
+   "area_m2": 382.306,
+   "overlap_m2": 337.258,
+   "fraction": 0.88217,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    724495
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     724495,
+     337.258
+    ]
+   ]
+  },
+  "flight_record": {
+   "tile": "SU4410",
+   "flight": "P_13093",
+   "n": 1289,
+   "building": 1156,
+   "ground": 29,
+   "height": [
+    7.75,
+    9.08,
+    10.35
+   ],
+   "medianODN": 28.65,
+   "maxODN": 31.67
+  },
+  "mask_v16": {
+   "count": 1525,
+   "solid": 1525,
+   "road": 0
+  }
+ },
+ "way/808430583": {
+  "title": "Tower House 19 to 30, Swift Road, Woolston",
+  "scope": "direct",
+  "plot": "0433",
+  "face": "Original local survey edge 0",
+  "url": "https://www.rightmove.co.uk/house-prices/details/be947c77-6dfd-4428-8f21-ca4fdffdac41",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/92feecc55/160496930/92feecc55cbebacd70d2e83ade917e3a_max_656x437.jpeg",
+  "photo_sha256": "fffb3ad8c8ca6b032be03936a8cfb005f23879f95b3a46c5db599bc2f1d11209",
+  "secondary": "https://www.openstreetmap.org/way/808430583",
+  "anchor": "Flat 21, Tower House, Swift Road, Southampton SO19 9PH",
+  "author": "Public property archive via Rightmove and Environment Agency",
+  "era": "Historic sale imagery, EA 7 May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/7f287eb75/148470173/7f287eb75dae724832b6765818395937_max_656x437.jpg",
+   "https://media.rightmove.co.uk/dir/property-photo/b20feb013/84725064/b20feb01300191fbe042b8d072c58867_max_656x437.jpg",
+   "https://media.rightmove.co.uk/dir/property-photo/2912dcec3/160496930/2912dcec39dd5081bd52ad4461624d25_max_656x437.jpeg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175767/260143",
+  "aerial_sha256": "57ce01c17d208da76ef9c4ef63b001ac5950137c3584f87773f749ec0dae6450",
+  "observed": "Eastern block fronts the shared green. Four chimney stacks and red brick gable. Two green number plates, white posts and rails, dark recessed doors, a short access rail, parking-edge bollards and border planting.",
+  "change": "Fit the opposite aspect and measured ridgeline. Recess balconies on the west elevation and add a level entrance rail, clipped hedge and paving.",
+  "unknown": "Rear window pattern partly inferred. Exact handrail extent and sign typography uncertain.",
+  "rights": "Photographs and Esri imagery for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   1145.324,
+   -316.801,
+   21.901
+  ],
+  "target": [
+   1162.619,
+   -292.733,
+   24.055
+  ],
+  "fov": 83,
+  "style": "east",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "0433",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   10.72,
+   4.624,
+   0.672,
+   0,
+   0
+  ],
+  "map_record": {
+   "camera": "C0433",
+   "street": "Unnamed footway",
+   "area_m2": 382.394,
+   "overlap_m2": 328.694,
+   "fraction": 0.85957,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    724466
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     724466,
+     250.0
+    ],
+    [
+     "SU_Building.shp",
+     724473,
+     78.694
+    ]
+   ]
+  },
+  "flight_record": {
+   "tile": "SU4410",
+   "flight": "P_13093",
+   "n": 766,
+   "building": 718,
+   "ground": 5,
+   "height": [
+    7.82,
+    9.1,
+    10.42
+   ],
+   "medianODN": 28.8,
+   "maxODN": 31.72
+  },
+  "mask_v16": {
+   "count": 1533,
+   "solid": 1533,
+   "road": 0
+  }
+ },
+ "way/808430598": {
+  "title": "Tower House rear store west, Swift Road, Woolston",
+  "scope": "plan",
+  "plot": "0397",
+  "face": "Original local survey edge 1",
+  "url": "https://www.rightmove.co.uk/house-prices/details/3649247a-ec5c-4320-a91b-7c450411d945",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/ddbef2d85/85050514/ddbef2d859d55316abb1a0719a35d17c_max_656x437.jpg",
+  "photo_sha256": "839aee36aa01b977b29c084c0c824b0a55ea19aa4c20d3e52d12ae64adedee87",
+  "secondary": "https://www.openstreetmap.org/way/808430598",
+  "anchor": "Flat 3, Tower House, Swift Road, Southampton SO19 9PH",
+  "author": "Public property archive via Rightmove and Environment Agency",
+  "era": "Historic sale imagery, EA 7 May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/e125a3954/160496930/e125a395418fa1d63a1272adc4ae2f2d_max_656x437.jpeg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175768/260141",
+  "aerial_sha256": "cc91c2271fe0ef6c9c160351217aa70adf4e5b87aa0f9c743eeb8892edf57438",
+  "observed": "West end beside the perforated wall. Two equal strips form a row north of the first block, flat felt and white fascia. Garden elevation has a high row of square lights against the red brick.",
+  "change": "Set three small lights per section and dark boarded doors on the access side. Retain the gap between the two surveyed rows.",
+  "unknown": "Photo shows the run together. Exact assignment of lights, plinth, trellis and opposite doors uncertain. Context or partial evidence only. Keep provisional.",
+  "rights": "Photographs and Esri imagery for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   1098.966,
+   -312.143,
+   21.52
+  ],
+  "target": [
+   1099.813,
+   -305.734,
+   20.9
+  ],
+  "fov": 79,
+  "style": "garden",
+  "edge": 1,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "0397",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   2.146,
+   0,
+   0,
+   0,
+   0
+  ],
+  "map_record": {
+   "camera": "C0397",
+   "street": "Unnamed service",
+   "area_m2": 21.298,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 9.541,
+   "nearest_record": [
+    "SU_Building.shp",
+    724678
+   ],
+   "matches": []
+  },
+  "flight_record": {
+   "tile": "SU4410",
+   "flight": "P_13093",
+   "n": 56,
+   "building": 0,
+   "ground": 1,
+   "height": [
+    2.13,
+    2.15,
+    2.16
+   ],
+   "medianODN": 21.91,
+   "maxODN": 21.93
+  },
+  "mask_v16": {
+   "count": 85,
+   "solid": 85,
+   "road": 0
+  }
+ },
+ "way/808430599": {
+  "title": "Tower House rear store east, Swift Road, Woolston",
+  "scope": "plan",
+  "plot": "0407",
+  "face": "Original local survey edge 1",
+  "url": "https://www.rightmove.co.uk/house-prices/details/3649247a-ec5c-4320-a91b-7c450411d945",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/ddbef2d85/85050514/ddbef2d859d55316abb1a0719a35d17c_max_656x437.jpg",
+  "photo_sha256": "839aee36aa01b977b29c084c0c824b0a55ea19aa4c20d3e52d12ae64adedee87",
+  "secondary": "https://www.openstreetmap.org/way/808430599",
+  "anchor": "Flat 3, Tower House, Swift Road, Southampton SO19 9PH",
+  "author": "Public property archive via Rightmove and Environment Agency",
+  "era": "Historic sale imagery, EA 7 May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/e125a3954/160496930/e125a395418fa1d63a1272adc4ae2f2d_max_656x437.jpeg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175768/260141",
+  "aerial_sha256": "cc91c2271fe0ef6c9c160351217aa70adf4e5b87aa0f9c743eeb8892edf57438",
+  "observed": "Eastern end by the small access path. Two equal strips form a row north of the first block, flat felt and white fascia. Garden elevation has a high row of square lights against the red brick.",
+  "change": "Set three small lights per section and dark boarded doors on the access side. Retain the gap between the two surveyed rows.",
+  "unknown": "Photo shows the run together. Exact assignment of lights, plinth, trellis and opposite doors uncertain. Context or partial evidence only. Keep provisional.",
+  "rights": "Photographs and Esri imagery for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   1108.001,
+   -309.941,
+   21.49
+  ],
+  "target": [
+   1108.863,
+   -303.534,
+   20.87
+  ],
+  "fov": 79,
+  "style": "garden",
+  "edge": 1,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "0407",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   2.142,
+   0,
+   0,
+   0,
+   0
+  ],
+  "map_record": {
+   "camera": "C0407",
+   "street": "Unnamed service",
+   "area_m2": 21.233,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 9.536,
+   "nearest_record": [
+    "SU_Building.shp",
+    724678
+   ],
+   "matches": []
+  },
+  "flight_record": {
+   "tile": "SU4410",
+   "flight": "P_13093",
+   "n": 62,
+   "building": 0,
+   "ground": 0,
+   "height": [
+    2.13,
+    2.14,
+    2.15
+   ],
+   "medianODN": 21.87,
+   "maxODN": 21.9
+  },
+  "mask_v16": {
+   "count": 85,
+   "solid": 85,
+   "road": 0
+  }
+ },
+ "way/808430587": {
+  "title": "Tower House central garden stores, Swift Road, Woolston",
+  "scope": "plan",
+  "plot": "0404",
+  "face": "Original local survey edge 2",
+  "url": "https://www.rightmove.co.uk/house-prices/details/25b11ade-0ab0-432f-999a-7fa5de32e305",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/80eb9989d/84725064/80eb9989dbd342a382a42493b062c51b_max_656x437.jpg",
+  "photo_sha256": "41babcd35fed0f75a1ab96b18e30d0ecebe2b1214d93a2be6ee3c1397571015d",
+  "secondary": "https://www.openstreetmap.org/way/808430587",
+  "anchor": "Flat 16, Tower House, Swift Road, Southampton SO19 9PH",
+  "author": "Public property archive via Rightmove and Environment Agency",
+  "era": "Historic sale imagery, EA 7 May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/e125a3954/160496930/e125a395418fa1d63a1272adc4ae2f2d_max_656x437.jpeg",
+   "https://media.rightmove.co.uk/dir/property-photo/ddbef2d85/85050514/ddbef2d859d55316abb1a0719a35d17c_max_656x437.jpg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175768/260141",
+  "aerial_sha256": "cc91c2271fe0ef6c9c160351217aa70adf4e5b87aa0f9c743eeb8892edf57438",
+  "observed": "Long narrow roof along the back of the second block gardens. Parallel rows on the complex show flat felt, brown brick, boarded doors, lights and a concrete service path.",
+  "change": "Follow the sixteen metre survey strip. Place six separate high lights and dark doors on the opposite side.",
+  "unknown": "Store ranges have similar finishes. Count, door orientation and garden allocations await closer photographs. Context or partial evidence only. Keep provisional.",
+  "rights": "Photographs and Esri imagery for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   1124.335,
+   -295.939,
+   21.851
+  ],
+  "target": [
+   1117.801,
+   -302.589,
+   20.875
+  ],
+  "fov": 91,
+  "style": "store",
+  "edge": 2,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "0404",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   2.158,
+   0,
+   0,
+   0,
+   0
+  ],
+  "map_record": {
+   "camera": "C0404",
+   "street": "Swift Road",
+   "area_m2": 39.678,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 2.103,
+   "nearest_record": [
+    "SU_Building.shp",
+    724678
+   ],
+   "matches": []
+  },
+  "flight_record": {
+   "tile": "SU4410",
+   "flight": "P_13093",
+   "n": 123,
+   "building": 0,
+   "ground": 2,
+   "height": [
+    2.14,
+    2.16,
+    2.18
+   ],
+   "medianODN": 21.92,
+   "maxODN": 22.2
+  },
+  "mask_v16": {
+   "count": 160,
+   "solid": 160,
+   "road": 0
+  }
+ }
+}

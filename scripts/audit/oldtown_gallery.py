@@ -48,7 +48,7 @@ def study_files(study):
         return sorted(study.glob("*.json"))
     names = (study / "active.txt").read_text().split()
     if len(names) != len(set(names)) or not all(
-        re.fullmatch("[a-z][a-z_]*", name) for name in names
+        re.fullmatch("[a-z][a-z_0-9]*", name) for name in names
     ):
         raise ValueError("Invalid study selection")
     return [study / (name + ".json") for name in names]

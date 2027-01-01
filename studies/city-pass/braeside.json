@@ -1,0 +1,178 @@
+{
+ "way/761695015": {
+  "title": "46 Braeside Road, Gainsford audit sector, Southampton",
+  "scope": "direct",
+  "plot": "4535",
+  "face": "Original local survey edge 3",
+  "url": "https://www.rightmove.co.uk/house-prices/details/6636e20e-05c6-42f3-a631-5a70c631e48a",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/b64e0b1c6/149886158/b64e0b1c62c7fbaf95879b60b9c665b1_max_656x437.jpeg",
+  "photo_sha256": "687ed31f49da50491c294abbf8dd1a4758bff5dc13d05079a884963cb2ebfff7",
+  "secondary": "https://www.openstreetmap.org/way/761695015",
+  "anchor": "46, Braeside Road, Southampton SO19 7AX",
+  "author": "Public property archive via Rightmove and Environment Agency",
+  "era": "Historic sale imagery, EA 7 May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/fed707ffe/149886158/fed707ffeabdc43cfd69bd479887d9dc_max_656x437.jpeg",
+   "https://media.rightmove.co.uk/dir/property-photo/c0a092808/149886158/c0a092808409498cd47d2c2a0fd27e1c_max_656x437.jpeg",
+   "https://media.rightmove.co.uk/dir/property-photo/b491bfd61/149886158/b491bfd610da27bdf6c0cf372de236cc_max_656x437.jpeg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175730/260143",
+  "aerial_sha256": "7f81e3279a0bb948e10d3dca76578262ad0d0a4a41aa71e60f0361f95532c6ca",
+  "observed": "Numbered archive shows pale roughcast over red brick on a steep plot, recessed evergreen door with semicircular fanlight, small square window, wide shallow bow and overlapping hips with front skylight. Rear images show a white dormer, glazed patio door, green striped awnings, raised deck and a falling garden.",
+  "change": "Fit both hip roofs and the rear dormer over the measured outline. Model the bow, stepped approach, rail, front skylight, capped stack, awning and raised timber rear deck. Keep the actual Braeside address in the Gainsford audit sector.",
+  "unknown": "Deck extent, side openings and shrub positions uncertain. Camera looks west from just outside the model edge because the mapped frontage is less than three metres from it. The approach ends at the terrain limit.",
+  "rights": "Photographs and Esri imagery for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   1206.862,
+   1506.782,
+   14.95
+  ],
+  "target": [
+   1196.062,
+   1507.224,
+   14.811
+  ],
+  "fov": 65,
+  "style": "hip",
+  "edge": 3,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "4535",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   6.602,
+   -1.384,
+   0.897,
+   0,
+   0
+  ],
+  "map_record": {
+   "camera": "C4535",
+   "street": "Gainsford Road",
+   "area_m2": 84.745,
+   "overlap_m2": 74.466,
+   "fraction": 0.87872,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    725751
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     725751,
+     74.466
+    ]
+   ]
+  },
+  "flight_record": {
+   "tile": "SU4412",
+   "flight": "P_13093",
+   "n": 387,
+   "building": 206,
+   "ground": 13,
+   "height": [
+    -0.142,
+    4.202,
+    6.06
+   ],
+   "medianODN": 16.242,
+   "maxODN": 19.154
+  },
+  "mask_v16": {
+   "count": 340,
+   "solid": 340,
+   "road": 0
+  }
+ },
+ "way/810506871": {
+  "title": "Surrey Road end house off Holland Road, Woolston",
+  "scope": "plan",
+  "plot": "0925",
+  "face": "Original local survey edge 5",
+  "url": "https://www.rightmove.co.uk/house-prices/details/b76fa9fb-d53f-4b1a-a633-a1eb2266ceeb",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/55c7a1b68/92467953/55c7a1b6821682d7b7e06594f788483a_max_656x437.jpeg",
+  "photo_sha256": "604bfd43bc67414b3cd64debae71521fa8192895a652d497c83811f5051bd7f9",
+  "secondary": "https://www.openstreetmap.org/way/810506871",
+  "anchor": "1, Surrey Road, Southampton SO19 9ED",
+  "author": "Public property archive via Rightmove and Environment Agency",
+  "era": "Historic sale imagery, EA 7 May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/a0a61f78a/56346864/a0a61f78a0be354d9985f96543a8ef3b_max_656x437.jpg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175764/260136",
+  "aerial_sha256": "e31f87e4b30376bf3c6118f68973f25620d293de9b25a98d881cf96be04472fe",
+  "observed": "The survey shows separate north-going ridges at the west end, two chimney groups and a lower pair of additions along the eastern yard. Nearby houses at 1 Surrey and Holland Road have dark tile, pale render and red brick. OSM UPRN 100060704991 no verified house number.",
+  "change": "Shape both gables, the projecting lower western wing and short side structure from measured roof samples. Add sill courses, side access and gutter lines.",
+  "unknown": "Property identity confirmed only at footprint level. No direct photograph of this house. Finish and opening arrangement inferred from nearby houses. Context or partial evidence only. Keep provisional.",
+  "rights": "Photographs and Esri imagery for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   845.491,
+   -144.028,
+   18.968
+  ],
+  "target": [
+   842.26,
+   -126.576,
+   19.05
+  ],
+  "fov": 73,
+  "style": "pair",
+  "edge": 5,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "0925",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   7.743,
+   -3.65,
+   0.807,
+   0,
+   0
+  ],
+  "map_record": {
+   "camera": "C0925",
+   "street": "Surrey Road",
+   "area_m2": 85.885,
+   "overlap_m2": 73.272,
+   "fraction": 0.85314,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    724326
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     724326,
+     73.272
+    ]
+   ]
+  },
+  "flight_record": {
+   "tile": "SU4210",
+   "flight": "P_13093",
+   "n": 362,
+   "building": 292,
+   "ground": 6,
+   "height": [
+    2.17,
+    6.1,
+    7.678
+   ],
+   "medianODN": 21.38,
+   "maxODN": 25.28
+  },
+  "mask_v16": {
+   "count": 341,
+   "solid": 341,
+   "road": 0
+  }
+ }
+}

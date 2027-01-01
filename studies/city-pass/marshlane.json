@@ -474,16 +474,16 @@
     "change": "Rebuild Chapel terrace inner east on EA and OSM with principal roof 11.01 m over v2 datum. Include details of the public edge where visible.",
     "unknown": "Rear and internal court faces, lamps, glazing and exact level transitions partly inferred.",
     "eye": [
-      -479.0,
-      822.0,
-      7.167
+      -474.042,
+      820.989,
+      8.153
     ],
     "target": [
-      -477.0,
-      814.0,
-      8.62
+      -477.119,
+      814.06,
+      8.176
     ],
-    "fov": 104,
+    "fov": 106,
     "aerial": {
       "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-155536.25817251578%2C6604110.752053317&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
       "tiles": [

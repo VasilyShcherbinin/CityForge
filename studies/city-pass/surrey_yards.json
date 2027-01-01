@@ -1,0 +1,246 @@
+{
+ "way/810517511": {
+  "title": "Rear access to 29 Weston Grove Road on Surrey Road, Woolston",
+  "scope": "direct",
+  "plot": "0705",
+  "face": "Original local survey edge 1",
+  "url": "https://www.rightmove.co.uk/house-prices/details/3962b5e8-8817-439f-9263-6eb0dfe646d3",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/3ec1f51ad/167344838/3ec1f51ada11a4e4ec8be29d030e391d_max_656x437.jpeg",
+  "photo_sha256": "5a2d68a41bb13862f6ea763b1166cc5e0c14d7a0fac97dae506563ea04ba66b4",
+  "secondary": "https://www.openstreetmap.org/way/810517511",
+  "anchor": "29, Weston Grove Road, Southampton SO19 9EE",
+  "author": "Public property archive via Rightmove and Environment Agency",
+  "era": "Historic sale imagery, EA 7 May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/4c1775870/167344838/4c17758707400fa83f609b5ec0aef810_max_656x437.jpeg",
+   "https://media.rightmove.co.uk/dir/property-photo/0dee6bd54/167344838/0dee6bd540295af3eff7a0497eeafbb3_max_656x437.jpeg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175765/260135",
+  "aerial_sha256": "b8c780dea967691d17a16f6f3ea4da093013ee9aefda80231b3fd0c78375d720",
+  "observed": "Two white shutter gates supported by concrete posts. Timber panels on both sides, grey fencing and an open gravel parking bay behind. The 36 inset 2024 samples lie within 2 cm of the ground datum. The newer OS building layer has no overlap.",
+  "change": "Replace the former covered bay with ground-following hardstanding. Include closed slatted gates along the east end of the yard and a short drive to the boundary.",
+  "unknown": "No public access implied. Gate span derived from the image and available clearance. Fence extent and yard paving outside the former outline are approximate.",
+  "rights": "Photographs and Esri imagery for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   825.109,
+   -195.096,
+   16.887
+  ],
+  "target": [
+   820.011,
+   -190.982,
+   16.174
+  ],
+  "fov": 72,
+  "style": "gate",
+  "edge": 1,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "0705",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "map_record": {
+   "camera": "C0705",
+   "street": "Surrey Road",
+   "area_m2": 11.539,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 7.602,
+   "nearest_record": [
+    "SU_Building.shp",
+    724556
+   ],
+   "matches": []
+  },
+  "flight_record": {
+   "tile": "SU4210",
+   "flight": "P_13093",
+   "n": 88,
+   "building": 0,
+   "ground": 72,
+   "height": [
+    -0.04,
+    0.0,
+    0.777
+   ],
+   "medianODN": 15.1,
+   "maxODN": 16.8
+  },
+  "mask_v16": {
+   "count": 45,
+   "solid": 45,
+   "road": 0
+  }
+ },
+ "way/810517510": {
+  "title": "Patio at rear of 17 Weston Grove Road near Surrey Road, Woolston",
+  "scope": "plan",
+  "plot": "0747",
+  "face": "Original local survey edge 0",
+  "url": "https://www.rightmove.co.uk/house-prices/details/0cca46fc-dc56-4181-9378-76e40ad51a47",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/956972d14/135210920/956972d14ec58efe9f14225a296a3320_max_656x437.jpeg",
+  "photo_sha256": "28efb462b598705d38491fad8f0fd50716946b642b66315e72fea1231bc3fb37",
+  "secondary": "https://www.openstreetmap.org/way/810517510",
+  "anchor": "17, Weston Grove Road, Southampton SO19 9EE",
+  "author": "Public property archive via Rightmove and Environment Agency",
+  "era": "Historic sale imagery, EA 7 May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/c97d273bb/156416852/c97d273bbf568e77ff146fa6f7bd2b38_max_656x437.jpeg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175765/260135",
+  "aerial_sha256": "b8c780dea967691d17a16f6f3ea4da093013ee9aefda80231b3fd0c78375d720",
+  "observed": "Decked seating area, stone paving, pale green and timber fence panels, pots. Garden at 15 also shows raised paving and the neighbouring wall. Low central survey returns, higher returns concentrated at yard edges.",
+  "change": "Remove the nominal roof in favour of a split timber and stone yard. Add low green boards and a planter along the rear fence.",
+  "unknown": "Exact allocation between fence and planting, current furniture and boundary treatment need another view. Context or partial evidence only. Keep provisional.",
+  "rights": "Photographs and Esri imagery for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   788.592,
+   -181.307,
+   13.862
+  ],
+  "target": [
+   791.547,
+   -176.611,
+   12.476
+  ],
+  "fov": 72,
+  "style": "patio",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "0747",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "map_record": {
+   "camera": "C0747",
+   "street": "Surrey Road",
+   "area_m2": 7.668,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 5.605,
+   "nearest_record": [
+    "SU_Building.shp",
+    724314
+   ],
+   "matches": []
+  },
+  "flight_record": {
+   "tile": "SU4210",
+   "flight": "P_13093",
+   "n": 58,
+   "building": 0,
+   "ground": 44,
+   "height": [
+    -0.08,
+    -0.03,
+    1.694
+   ],
+   "medianODN": 11.79,
+   "maxODN": 14.02
+  },
+  "mask_v16": {
+   "count": 30,
+   "solid": 30,
+   "road": 0
+  }
+ },
+ "way/810517538": {
+  "title": "Deck and lawn to rear of 27 Lake Road near Surrey Road, Woolston",
+  "scope": "direct",
+  "plot": "0825",
+  "face": "Original local survey edge 2",
+  "url": "https://www.rightmove.co.uk/house-prices/details/d926e937-9693-45b0-963c-25a2e65a48c3",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/20af74a3c/79046112/20af74a3cd777ffe2522c214d8a880f6_max_656x437.jpeg",
+  "photo_sha256": "33dc04c43057dfe8ab687a4c7860be9d94b81498d1e35f0a9240da887bd1d0fa",
+  "secondary": "https://www.openstreetmap.org/way/810517538",
+  "anchor": "27, Lake Road, Southampton SO19 9EB",
+  "author": "Public property archive via Rightmove and Environment Agency",
+  "era": "Historic sale imagery, EA 7 May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/585fdf633/79046112/585fdf6334b78ac19770b2ffb3bc1eaa_max_656x437.jpeg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175764/260134",
+  "aerial_sha256": "36e963da92662e64610e4c95765dbb769dd4b297e469e93f1cdee75305430cbc",
+  "observed": "Timber deck off the conservatory, green lawn and fence. Timber store on the far side of the garden. No matching roof on this old outline in the aerial. All 34 inset 2024 returns within 10 cm of the plot ground.",
+  "change": "Fit individual deck courses into the original plot and retain a grass edge. The adjacent storage shed is outside the surveyed open patch.",
+  "unknown": "Exact edge of the installed deck and position of adjacent landscaping uncertain. The side shed should be surveyed independently.",
+  "rights": "Photographs and Esri imagery for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   765.068,
+   -151.08,
+   10.339
+  ],
+  "target": [
+   762.636,
+   -155.151,
+   8.195
+  ],
+  "fov": 83,
+  "style": "deck",
+  "edge": 2,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "0825",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "map_record": {
+   "camera": "C0825",
+   "street": "Surrey Road",
+   "area_m2": 12.523,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 2.214,
+   "nearest_record": [
+    "SU_Building.shp",
+    724310
+   ],
+   "matches": []
+  },
+  "flight_record": {
+   "tile": "SU4210",
+   "flight": "P_13093",
+   "n": 81,
+   "building": 0,
+   "ground": 70,
+   "height": [
+    0.06,
+    0.09,
+    0.84
+   ],
+   "medianODN": 8.22,
+   "maxODN": 9.33
+  },
+  "mask_v16": {
+   "count": 49,
+   "solid": 49,
+   "road": 0
+  }
+ }
+}
