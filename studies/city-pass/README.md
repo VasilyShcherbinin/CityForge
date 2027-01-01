@@ -525,6 +525,74 @@ Offscreen panning measurements in milliseconds, with local memory in MB.
 | HighStreet | 6.52 | 7.05 | 8.33 | 8.34 | 4782 |
 | Aerial | 12.64 | 13.10 | 13.57 | 14.72 | 4808 |
 
+### SurveyCityPass16
+
+The reopened level covers 3,220 IDs in 3,225 paired views. This table
+counts 98 new studies plus C1171, reassigned to the corner at Garnock
+Road. There are 22 retakes. review15.html preserves the earlier pairs.
+The West Park lift enclosures now request an explicit paint material.
+Their inherited material name stopped the first export.
+
+| Group | Reviewed | Recognisable | Still Approximate |
+| --- | ---: | ---: | ---: |
+| Belvidere | 13 | 4 | 9 |
+| Glenmore Centre | 1 | 1 | 0 |
+| Howell Close | 21 | 1 | 20 |
+| Marine Parade | 22 | 11 | 11 |
+| Mayflower Halls | 2 | 2 | 0 |
+| Millbank Street | 1 | 1 | 0 |
+| Millbank yard | 1 | 0 | 1 |
+| Northam Road filling station | 1 | 1 | 0 |
+| Northam Community Centre | 1 | 0 | 1 |
+| 10 Obelisk Road | 1 | 1 | 0 |
+| Peel Street | 2 | 2 | 0 |
+| Polystar parcels | 7 | 0 | 7 |
+| Southampton Central | 4 | 3 | 1 |
+| Roynon and adjoining premises | 3 | 2 | 1 |
+| Southbrook and railway stores | 15 | 9 | 6 |
+| West Park | 4 | 4 | 0 |
+
+The city now has 126 Photographically Matched, 2,192 Recognisable,
+2,655 Approximate and five Suspect. The net gain is 75
+Recognisable, 42 in the table and 33 in earlier groups.
+Of the 2,660 unresolved IDs, 1,636 have provisional city-pass studies.
+Another 1,024 await a first study in this series. The total using the
+denser second roof check is 23.
+
+* Southampton Central C3958 now has the white station entrance,
+  canopy rods, ochre trim, station lettering, steps and rails.
+  The upper window band appears too tall and notices lack graphics.
+* At Obelisk Road the former store has arched windows, shutters and a
+  stepped parapet. The eastern frontage C1123 remains uncertain. At
+  C1071 the measured low annex is opposite the one in the listing.
+* Both stepped stair heads at Winton Street are now visible. C3921
+  remains obstructed by a tree. C3809 needs a less cropped photo.
+  The Golden Grove gallery end is clear but its approach has too much
+  paving. The Andersons Road stair caps no longer spike.
+* Vantage Tower now matches the 83.94 m ODN upper roof. Keep C1031
+  provisional given the mix of deck, roof and construction returns.
+  C3448 at Marine Parade changes from Suspect to Approximate. The low
+  container matches the independent March 2022 and May 2024 heights.
+  Its current appearance lacks confirmation. See [survey history](survey/README.md).
+* Millbank and Peel Street collision updates follow the changed yard
+  and warehouse footprints. Tests check that roads and heights survive.
+  Review historic Polystar parcels separately from the successor store.
+* Northam School C4887 has trim projecting through the gable. The
+  filling station C4929 needs a hard surface under the canopy.
+
+The scope check, comparison gallery and 134 tests passed. The survey
+reader now resolves its default input when invoked, so changing the
+configured path also changes the file checked against the pinned hash. No prior
+Photographically Matched or Recognisable ID lost its grade.
+
+Offscreen panning measurements in milliseconds, with local memory in MB.
+
+| View | Parent GPU | New GPU | Median frame | 95th percentile | Peak local MB |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Hexham | 6.10 | 6.51 | 8.33 | 8.34 | 4797 |
+| HighStreet | 6.85 | 7.40 | 8.33 | 8.34 | 4797 |
+| Aerial | 13.11 | 13.41 | 13.84 | 16.64 | 4822 |
+
 ## Rebuild
 
 Run from the repository root with the parent study and earlier raw export
@@ -540,7 +608,7 @@ $py = '.venv/Scripts/python.exe'
 $scope = '.agents/skills/cityforge-improve-area/scripts/scope.py'
 & $py $scope --level SurveyOldMatch06 --list
 & $py $scope --level SurveyOldMatch06 --bounds -10000 -10000 10000 10000 --out runs/citypass/baseline.json
-$level = 'SurveyCityPass15'
+$level = 'SurveyCityPass16'
 & scripts/unreal/run_oldwest.ps1 -Level $level -Baseline
 & scripts/unreal/run_oldwest.ps1 -Level $level
 # Inspect paired PNGs, check roof exceptions and record per-ID decisions.
@@ -548,7 +616,7 @@ $level = 'SurveyCityPass15'
 & $py $scope --level $level --verify runs/citypass/baseline.json
 & $py -m pytest tests/ocean -q
 & scripts/unreal/run_oldwest.ps1 -Level $level -Profile
-# Deploy to the local driving project after reviewing the 3,127 pairs.
+# Deploy to the local driving project after reviewing the 3,225 pairs.
 $project = "$HOME/Documents/Unreal Projects/SouthamptonMap/SouthamptonMap.uproject"
 & scripts/unreal/install_finish.ps1 -Level $level -Project $project -CheckDrive -UpdateShortcut
 & scripts/unreal/photo_shortcut.ps1 -Level $level

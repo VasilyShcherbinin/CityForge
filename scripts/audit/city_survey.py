@@ -142,7 +142,11 @@ def extract(sites=None):
     return out.getvalue().encode("ascii")
 
 
-def samples(path=CSV, expected=SHA):
+def samples(path=None, expected=None):
+    if path is None:
+        path = CSV
+    if expected is None:
+        expected = SHA
     content = path.read_bytes().replace(b"\r\n", b"\n")
     if hashlib.sha256(content).hexdigest() != expected:
         raise ValueError("EA return sample hash mismatch")
