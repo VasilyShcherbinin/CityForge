@@ -1,28 +1,28 @@
 {
  "way/760258605": {
   "title": "2 Bridge Road",
-  "url": "https://www.rightmove.co.uk/house-prices/details/385d51a7-e1c2-46c3-8645-9b5d5cd5e19b",
-  "secondary": "https://www.restaurants10.com/GB/Southampton/101911815332012/Bridge-Road-Tea-Room",
-  "era": "Rightmove archive, photo date unavailable",
-  "credit": "Rightmove public archive, 6a, Bridge Road, Southampton SO19 7GQ",
-  "sha256": "4f36a2af863063c61a35458c409ddcd7cd8055af7d0c52efd401168774e1a2ad",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/6ef33d0d7/73246408/6ef33d0d715749d61f968bd927f08889_max_296x197.jpg",
+  "url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/55ca5ea4584a32760cf53dd603be11b7-wa-196258-43a-bridge-road.pdf#page=2",
+  "secondary": "https://southampton.cylex-uk.co.uk/clothing-shops/?dst=woolston",
+  "era": "Earlier boutique window, before the appliance shop moved in.",
+  "credit": "Goadsby, WA.196258, interior view through the glazing of 43a Bridge Road",
+  "sha256": "f477ac5295e60696c74e707c74cb0d93e5fbb276f5470e04a4b2ffe19f7afd7a",
+  "image_url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/55ca5ea4584a32760cf53dd603be11b7-wa-196258-43a-bridge-road.pdf#page=2",
   "scope": "plan",
   "face": "West",
   "eye": [
-   916.178,
-   531.243,
-   17.417
+   915.0243,
+   528.0806,
+   17.798
   ],
   "target": [
-   929.33,
-   530.845,
-   19.424
+   929.4882,
+   530.6506,
+   19.371
   ],
-  "fov": 74,
-  "observed": "Large curved corner return, two floors, longer lower service tail. Shop glazing and fascia inferred from row. EA survey spans 136 samples, median 23.84 m ODN.",
-  "change": "Build 9.76 m principal frontage with angled shop end and raised roof. Set roof peak at 25.47 m ODN.",
-  "unknown": "Plot-specific frontage inferred from the named street comparison. Rear openings, planting and small trim estimated. Trading names reflect reference dates only.",
+  "fov": 71,
+  "observed": "A white framed display with dress forms and red brick base lies on the opposite bend in the view out of No 43a. The street normal from that doorway crosses the No 2 shop, consistent with the Cylex address for GG's Dress Boutique. Upper red brick, white sash trim and pale horizontal band only partially visible.",
+  "change": "Keep the unlabelled shop projection and restore the divided white display bays, hanger silhouettes, brick plinth, falling ground and pale strip at the base of the upper storey. Survey shows two transverse ridges, a level centre strip and stepped rear additions.",
+  "unknown": "The association is geometric. Unverified entrance, corner lights, sign, terrace extent and date. The later On Point Appliances relocation to this address does not establish the new frontage.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
    "a": [
@@ -38,12 +38,14 @@
    "colour": "red",
    "door": 0,
    "boundary": "plain",
-   "split": 17.78,
-   "eave": 22.866,
-   "ridge": 25.47,
-   "rear": 20.31,
+   "split": 17.834,
+   "eave": 23.192,
+   "ridge": 25.342,
+   "rear": 20.747,
    "ground": 16.28
-  }
+  },
+  "business_record": "https://onpointappliances.com/contact/",
+  "survey": "Environment Agency SU4210, P_13093, 7 May 2024, last returns in ODN. Datum and measured slopes retained on the original lot."
  },
  "way/760258623": {
   "title": "4 Bridge Road",
@@ -141,28 +143,28 @@
  },
  "way/761566043": {
   "title": "6B Bridge Road",
-  "url": "https://www.rightmove.co.uk/house-prices/details/385d51a7-e1c2-46c3-8645-9b5d5cd5e19b",
-  "secondary": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/55ca5ea4584a32760cf53dd603be11b7-wa-196258-43a-bridge-road.pdf",
-  "era": "Rightmove archive, photo date unavailable",
-  "credit": "Rightmove public archive, 6a, Bridge Road, Southampton SO19 7GQ",
-  "sha256": "33afbf355b953d4e7d85410033c90121e48f31ab5f0a2377be69e4f26868a9f5",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/6ef33d0d7/73246408/6ef33d0d715749d61f968bd927f08889_max_656x437.jpg",
-  "scope": "plan",
+  "url": "https://restaurantguru.com/Jade-Palace-Southampton",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/385d51a7-e1c2-46c3-8645-9b5d5cd5e19b",
+  "era": "Undated restaurant gallery. Historical tenancies shown, not shop status today.",
+  "credit": "Restaurant Guru business gallery for New Jade Palace at No.8",
+  "sha256": "297ded9d4434dee4bac53169b0ec0d332b972e69e7ec3a13bc4905b6aeff5ebd",
+  "image_url": "https://img05.restaurantguru.com/rbdb-facade-New-Jade-Palace.jpg",
+  "scope": "direct",
   "face": "West",
   "eye": [
-   923.966,
-   551.428,
-   18.027
+   927.65749,
+   547.74667,
+   17.812
   ],
   "target": [
-   933.96,
-   547.04,
-   18.34
+   934.160302,
+   546.957179,
+   18.014
   ],
-  "fov": 74,
-  "observed": "White appliance fascia and partial glazed entrance immediately left of The Hair Retreat. The small shop's address is documented at 6B. May 2024 EA returns show the low flat roof behind it.",
-  "change": "Replace the generic shutter with a light framed doorway and blue appliance shop lettering.",
-  "unknown": "Confirm precise shop divisions and the current trading names. These signs reflect historical archive photography. Insufficient evidence of the complete shopfront.",
+  "fov": 64,
+  "observed": "The right edge of No.8 shows K & M in blue on white, a black and white REPAIRS window and manufacturer list on pale lower panel. The photo of the Hair Retreat shows the opposite part of the fascia and white glazed door. Low narrow strip between two shops in the 2024 survey.",
+  "change": "Join the two partial signs into a single white appliance fascia with blue letters, equipment list and pale lower door panels. Restore the low flat roof and successive steps up to the rear.",
+  "unknown": "Each image clips part of the shop. Hinge side, typeface, small lettering and door proportions are inferred.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
    "a": [
@@ -179,37 +181,54 @@
    "door": 1,
    "boundary": "plain",
    "split": 23.578,
-   "eave": 19.689,
-   "ridge": 19.689,
-   "rear": 18.996,
+   "eave": 18.992,
+   "ridge": 18.992,
+   "rear": 20.224,
    "ground": 16.296
   },
-  "address_source": "https://www.gumtree.com/p/washing-machines/hotpoint-7-kg-1400-rpm-washing-machine-white-refurbished/1806146860"
+  "address_source": "https://www.gumtree.com/p/washing-machines/hotpoint-7-kg-1400-rpm-washing-machine-white-refurbished/1806146860",
+  "survey": "Environment Agency P_13093 7 May 2024 classified last returns adjusted to local lot frame, heights ODN.",
+  "anchor": "njpf_3",
+  "also_seen": [
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/385d51a7-e1c2-46c3-8645-9b5d5cd5e19b",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/6ef33d0d7/73246408/6ef33d0d715749d61f968bd927f08889_max_656x437.jpg",
+    "sha256": "33afbf355b953d4e7d85410033c90121e48f31ab5f0a2377be69e4f26868a9f5",
+    "credit": "Rightmove public archive, 6a, Bridge Road, Southampton SO19 7GQ"
+   },
+   {
+    "reference": "njpf_4",
+    "url": "https://restaurantguru.com/Jade-Palace-Southampton",
+    "image_url": "https://img05.restaurantguru.com/rfce-New-Jade-Palace-exterior-2025-08.jpg",
+    "author": "Restaurant Guru business gallery",
+    "photo_sha256": "6b8b594e3f1e755a0c25a8ea7fe2aee5a6f9f2d75c13d1983c80abc89710fd10"
+   }
+  ]
  },
  "way/760258626": {
   "title": "8 Bridge Road",
-  "url": "https://www.rightmove.co.uk/house-prices/details/385d51a7-e1c2-46c3-8645-9b5d5cd5e19b",
-  "secondary": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/55ca5ea4584a32760cf53dd603be11b7-wa-196258-43a-bridge-road.pdf",
-  "era": "Rightmove archive, photo date unavailable",
-  "credit": "Rightmove public archive, 6a, Bridge Road, Southampton SO19 7GQ",
-  "sha256": "33afbf355b953d4e7d85410033c90121e48f31ab5f0a2377be69e4f26868a9f5",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/6ef33d0d7/73246408/6ef33d0d715749d61f968bd927f08889_max_656x437.jpg",
-  "scope": "plan",
+  "url": "https://restaurantguru.com/Jade-Palace-Southampton",
+  "secondary": "https://newjadepalacechinesetakeaway.com/faqs",
+  "era": "Undated restaurant gallery. Historical tenancies shown, not shop status today.",
+  "credit": "Restaurant Guru business gallery for New Jade Palace at No.8",
+  "sha256": "297ded9d4434dee4bac53169b0ec0d332b972e69e7ec3a13bc4905b6aeff5ebd",
+  "image_url": "https://img05.restaurantguru.com/rbdb-facade-New-Jade-Palace.jpg",
+  "scope": "direct",
   "face": "West",
   "eye": [
-   924.904,
-   554.41,
-   18.137
+   925.597976,
+   552.883884,
+   17.922
   ],
   "target": [
-   934.915,
-   550.06,
-   20.244
+   934.996453,
+   550.125562,
+   18.839
   ],
-  "fov": 74,
-  "observed": "After locating the dark hair salon at No. 6 and the appliance shop at 6B, the photograph does not establish the frontage of 8. The survey shows its own upper roof.",
-  "change": "Retain a neutral frontage pending a photograph north of the infill. The previous association with the dark salon is withdrawn.",
-  "unknown": "Confirm precise shop divisions and the current trading names. These signs reflect historical archive photography. Insufficient evidence of the complete shopfront.",
+  "fov": 61,
+  "observed": "No.8 New Jade Palace. Green board, dark scalloped awning, lime jambs, dark left entry, wide right glass, menu and delivery sign. Two individually headed first-floor windows. A pair of ribbed black planters with magenta, white and red flowers stands on the forecourt.",
+  "change": "Fit the return hip and separate the low rear buildings. Add stepped pale window heads, green fascia and projecting cloth, menu, lime base and two planted troughs on the apron.",
+  "unknown": "Exact spacing and plants approximate. Interior, smaller writing and precise planter positions unresolved. Planter blockers kept on clear ground outside the road grid.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
    "a": [
@@ -225,37 +244,101 @@
    "colour": "red",
    "door": -1,
    "boundary": "plain",
-   "split": 10.18,
-   "eave": 22.398,
-   "ridge": 23.754,
-   "rear": 20.65,
+   "split": 12.089,
+   "eave": 21.794,
+   "ridge": 24.017,
+   "rear": 20.706,
    "ground": 16.387
-  }
+  },
+  "survey": "Environment Agency P_13093 7 May 2024 classified last returns adjusted to local lot frame, heights ODN.",
+  "anchor": "njpf_3",
+  "also_seen": [
+   {
+    "reference": "njpf_2",
+    "url": "https://restaurantguru.com/Jade-Palace-Southampton",
+    "image_url": "https://img05.restaurantguru.com/r7d2-exterior-New-Jade-Palace.jpg",
+    "author": "Restaurant Guru business gallery",
+    "photo_sha256": "445588947c18aa3cf7bc46e4b68c9390cfdcb6ac940d020d89b936641adc195b"
+   },
+   {
+    "reference": "njpf_4",
+    "url": "https://restaurantguru.com/Jade-Palace-Southampton",
+    "image_url": "https://img05.restaurantguru.com/rfce-New-Jade-Palace-exterior-2025-08.jpg",
+    "author": "Restaurant Guru business gallery",
+    "photo_sha256": "6b8b594e3f1e755a0c25a8ea7fe2aee5a6f9f2d75c13d1983c80abc89710fd10"
+   }
+  ],
+  "additional_solid_rings": [
+   [
+    [
+     929.424378,
+     552.666538
+    ],
+    [
+     930.109224,
+     552.450877
+    ],
+    [
+     930.591007,
+     553.980812
+    ],
+    [
+     929.90616,
+     554.196473
+    ],
+    [
+     929.424378,
+     552.666538
+    ]
+   ],
+   [
+    [
+     928.740646,
+     549.629678
+    ],
+    [
+     929.425492,
+     549.414017
+    ],
+    [
+     929.907275,
+     550.943953
+    ],
+    [
+     929.222428,
+     551.159613
+    ],
+    [
+     928.740646,
+     549.629678
+    ]
+   ]
+  ]
  },
  "way/760258625": {
   "title": "10 Bridge Road",
-  "url": "https://www.rightmove.co.uk/house-prices/details/385d51a7-e1c2-46c3-8645-9b5d5cd5e19b",
-  "secondary": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/55ca5ea4584a32760cf53dd603be11b7-wa-196258-43a-bridge-road.pdf",
-  "era": "Rightmove archive, photo date unavailable",
-  "credit": "Rightmove public archive, 6a, Bridge Road, Southampton SO19 7GQ",
-  "sha256": "4f36a2af863063c61a35458c409ddcd7cd8055af7d0c52efd401168774e1a2ad",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/6ef33d0d7/73246408/6ef33d0d715749d61f968bd927f08889_max_296x197.jpg",
-  "scope": "plan",
+  "url": "https://restaurantguru.com/Jade-Palace-Southampton",
+  "secondary": "https://independentsonly.com/b/flower-room-southampton",
+  "era": "Undated restaurant gallery. Historical tenancies shown, not shop status today.",
+  "credit": "Restaurant Guru business gallery for New Jade Palace at No.8",
+  "sha256": "445588947c18aa3cf7bc46e4b68c9390cfdcb6ac940d020d89b936641adc195b",
+  "image_url": "https://img05.restaurantguru.com/r7d2-exterior-New-Jade-Palace.jpg",
+  "scope": "direct",
   "face": "West",
   "eye": [
-   926.463,
-   558.999,
-   18.227
+   927.367969,
+   555.558443,
+   18.033
   ],
   "target": [
-   936.425,
-   554.54,
-   19.664
+   936.71478,
+   554.631464,
+   18.913
   ],
-  "fov": 74,
-  "observed": "Five metre frontage on longer return, simple brick and pale heads from adjoining terrace. EA survey spans 14 samples, median 22.67 m ODN.",
-  "change": "Build 4.99 m principal frontage with glazed shop plinth and paired upper lights. Set roof peak at 23.62 m ODN.",
-  "unknown": "Plot-specific frontage inferred from the named street comparison. Rear openings, planting and small trim estimated. Trading names reflect reference dates only.",
+  "fov": 64,
+  "observed": "Left of No.8 on the corner of the alley. Cream sign with green and red Flower Room name, faded pink scalloped shade, glass with white sprays above a rose base, door at right and individual cream heads above. Roughcast lower flank visible from No.12. Low rear roof behind the shared transverse pitch.",
+  "change": "Bring the pink and cream shop to the alley, fit side render and brick upper hip, change to right doorway and individual window heads and add flower display and fabric shade. Step down to 19 m ODN behind the 12 m return.",
+  "unknown": "Flower types, awning angle, individual panes and the age of the painted side wall remain uncertain. Small sign words omitted.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
    "a": [
@@ -271,37 +354,48 @@
    "colour": "red",
    "door": 1,
    "boundary": "plain",
-   "split": 8.54,
-   "eave": 21.818,
-   "ridge": 23.621,
-   "rear": 22.37,
+   "split": 12.089,
+   "eave": 21.806,
+   "ridge": 24.051,
+   "rear": 19.072,
    "ground": 16.52
-  }
+  },
+  "survey": "Environment Agency P_13093 7 May 2024 classified last returns adjusted to local lot frame, heights ODN.",
+  "anchor": "njpf_2",
+  "also_seen": [
+   {
+    "reference": "njpf_3",
+    "url": "https://restaurantguru.com/Jade-Palace-Southampton",
+    "image_url": "https://img05.restaurantguru.com/rbdb-facade-New-Jade-Palace.jpg",
+    "author": "Restaurant Guru business gallery",
+    "photo_sha256": "297ded9d4434dee4bac53169b0ec0d332b972e69e7ec3a13bc4905b6aeff5ebd"
+   }
+  ]
  },
  "way/760258622": {
   "title": "12 Bridge Road",
-  "url": "https://www.rightmove.co.uk/house-prices/details/385d51a7-e1c2-46c3-8645-9b5d5cd5e19b",
-  "secondary": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/55ca5ea4584a32760cf53dd603be11b7-wa-196258-43a-bridge-road.pdf",
-  "era": "Rightmove archive, photo date unavailable",
-  "credit": "Rightmove public archive, 6a, Bridge Road, Southampton SO19 7GQ",
-  "sha256": "4f36a2af863063c61a35458c409ddcd7cd8055af7d0c52efd401168774e1a2ad",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/6ef33d0d7/73246408/6ef33d0d715749d61f968bd927f08889_max_296x197.jpg",
-  "scope": "plan",
+  "url": "https://www.locaji.co.uk/hampshire/southampton/zamanos-pizza/240611/",
+  "secondary": "https://www.openstreetmap.org/way/760258622",
+  "era": "Undated business gallery, appearance tied to photographed tenancy.",
+  "credit": "Locaji, credited to Google",
+  "sha256": "6301b30aff9a3b156f7ffc6c802aa34f4d24aedbc3c2f6cf229e81d723d7d79c",
+  "image_url": "https://cdn8.localdatacdn.com/hampshire/southampton/240611/original/u6OBDsKzdi.jpg",
+  "scope": "direct",
   "face": "West",
   "eye": [
-   927.636,
-   565.809,
-   18.477
+   929.5354,
+   564.1148,
+   18.386
   ],
   "target": [
-   937.61,
-   561.375,
-   19.754
+   937.7766,
+   561.2726,
+   19.295
   ],
-  "fov": 74,
-  "observed": "Shallow shop return after alley. Paired upper openings and a dark recessed entrance assumed. EA survey spans 16 samples, median 23.27 m ODN.",
-  "change": "Build 4.99 m principal frontage with glazed shop plinth and paired upper lights. Set roof peak at 24.44 m ODN.",
-  "unknown": "Plot-specific frontage inferred from the named street comparison. Rear openings, planting and small trim estimated. Trading names reflect reference dates only.",
+  "fov": 65,
+  "observed": "Zamano's Pizza faces the crossing immediately beside the alley. Three upper lights, two menu panels, scored timber fascia with red and green lettering, projecting rounded sign, centre glazed door flanked by two side windows and frosted bands.",
+  "change": "Align the three upper lights and display boards above a central glazed entrance. Replace the generic canopy with two-colour signs. Fit the lower rear shed and the narrow ridged return on the alley plot.",
+  "unknown": "Poster lettering and service flags simplified. Rear openings and traffic signal position unverified.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
    "a": [
@@ -315,39 +409,57 @@
    "number": "12",
    "style": "shop",
    "colour": "red",
-   "door": -1,
+   "door": 0,
    "boundary": "plain",
-   "split": 9.77,
-   "eave": 22.154,
-   "ridge": 24.44,
-   "rear": 21.818,
+   "split": 10.01,
+   "eave": 21.716,
+   "ridge": 24.363,
+   "rear": 19.618,
    "ground": 16.61
-  }
+  },
+  "anchor": "zama_0",
+  "also_seen": [
+   {
+    "reference": "zama_10",
+    "url": "https://www.locaji.co.uk/hampshire/southampton/zamanos-pizza/240611/",
+    "image_url": "https://cdn4.localdatacdn.com/hampshire/southampton/240611/original/pxoBUOe0XQ.jpg",
+    "author": "Locaji, credited to Yell",
+    "photo_sha256": "a37381da51f67d6773a51c6ba8486924c3420a88437eccaac8eacac903e9215b"
+   },
+   {
+    "reference": "zama_12",
+    "url": "https://www.locaji.co.uk/hampshire/southampton/zamanos-pizza/240611/",
+    "image_url": "https://cdn4.localdatacdn.com/hampshire/southampton/240611/original/ZLCIOhWw0u.jpg",
+    "author": "Locaji, credited to Yelp",
+    "photo_sha256": "782c7c8b80259b81934ac147f3a36aa22bdceef305bf01531f855424f32bdac5"
+   }
+  ],
+  "survey": "Environment Agency SU4210, P_13093, 7 May 2024, last returns in ODN. Datum and measured slopes retained on the original lot."
  },
  "way/760258621": {
   "title": "14 Bridge Road",
-  "url": "https://www.rightmove.co.uk/house-prices/details/385d51a7-e1c2-46c3-8645-9b5d5cd5e19b",
-  "secondary": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/55ca5ea4584a32760cf53dd603be11b7-wa-196258-43a-bridge-road.pdf",
-  "era": "Rightmove archive, photo date unavailable",
-  "credit": "Rightmove public archive, 6a, Bridge Road, Southampton SO19 7GQ",
-  "sha256": "4f36a2af863063c61a35458c409ddcd7cd8055af7d0c52efd401168774e1a2ad",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/6ef33d0d7/73246408/6ef33d0d715749d61f968bd927f08889_max_296x197.jpg",
-  "scope": "plan",
+  "url": "https://www.locaji.co.uk/hampshire/southampton/zamanos-pizza/240611/",
+  "secondary": "https://www.openstreetmap.org/way/760258621",
+  "era": "Undated business gallery, appearance tied to photographed tenancy.",
+  "credit": "Locaji, credited to Yell",
+  "sha256": "a37381da51f67d6773a51c6ba8486924c3420a88437eccaac8eacac903e9215b",
+  "image_url": "https://cdn4.localdatacdn.com/hampshire/southampton/240611/original/pxoBUOe0XQ.jpg",
+  "scope": "direct",
   "face": "West",
   "eye": [
-   929.196,
-   570.568,
-   18.637
+   930.6647,
+   567.542,
+   18.533
   ],
   "target": [
-   939.15,
-   566.09,
-   19.854
+   939.2903,
+   565.9501,
+   19.367
   ],
-  "fov": 74,
-  "observed": "The narrower member of pair sits higher on the survey. Simple pale window surrounds and shop fascia inferred. EA survey spans 20 samples, median 22.79 m ODN.",
-  "change": "Build 4.93 m principal frontage with glazed shop plinth and paired upper lights. Set roof peak at 23.72 m ODN.",
-  "unknown": "Plot-specific frontage inferred from the named street comparison. Rear openings, planting and small trim estimated. Trading names reflect reference dates only.",
+  "fov": 66,
+  "observed": "Yell photograph of 12 shows 14 in the door on the adjacent blue shop with right-hand glazed entrance, raised blue panel, transom, open display and white fascia edge. The independent Food Standards Agency entry identifies Quality Fish and Chips at 14.",
+  "change": "Restore strong blue joinery, white edged fascia, right door, transom and shop lettering. Fit the asymmetric upper ridge and service end separately.",
+  "unknown": "The far left display and upper left window are outside the source. Business name expanded from food register, small notice copy omitted.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
    "a": [
@@ -360,40 +472,52 @@
    ],
    "number": "14",
    "style": "shop",
-   "colour": "orange",
+   "colour": "red",
    "door": 1,
    "boundary": "plain",
-   "split": 10.67,
-   "eave": 22.008,
-   "ridge": 23.717,
-   "rear": 22.21,
+   "split": 8.246,
+   "eave": 21.687,
+   "ridge": 24.129,
+   "rear": 19.726,
    "ground": 16.71
-  }
+  },
+  "anchor": "zama_10",
+  "also_seen": [
+   {
+    "reference": "zama_0",
+    "url": "https://www.locaji.co.uk/hampshire/southampton/zamanos-pizza/240611/",
+    "image_url": "https://cdn8.localdatacdn.com/hampshire/southampton/240611/original/u6OBDsKzdi.jpg",
+    "author": "Locaji, credited to Google",
+    "photo_sha256": "6301b30aff9a3b156f7ffc6c802aa34f4d24aedbc3c2f6cf229e81d723d7d79c"
+   }
+  ],
+  "business_record": "https://ratings.food.gov.uk/business/219423",
+  "survey": "Environment Agency SU4210, P_13093, 7 May 2024, last returns in ODN. Datum and measured slopes retained on the original lot."
  },
  "way/760258620": {
   "title": "16 Bridge Road",
-  "url": "https://www.rightmove.co.uk/house-prices/details/385d51a7-e1c2-46c3-8645-9b5d5cd5e19b",
-  "secondary": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/55ca5ea4584a32760cf53dd603be11b7-wa-196258-43a-bridge-road.pdf",
-  "era": "Rightmove archive, photo date unavailable",
-  "credit": "Rightmove public archive, 6a, Bridge Road, Southampton SO19 7GQ",
-  "sha256": "4f36a2af863063c61a35458c409ddcd7cd8055af7d0c52efd401168774e1a2ad",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/6ef33d0d7/73246408/6ef33d0d715749d61f968bd927f08889_max_296x197.jpg",
+  "url": "https://transport.southampton.gov.uk/media/4056/southampton-lwip-full-final.pdf#page=89",
+  "secondary": "https://www.charterboats-uk.co.uk/shop/alstackleandbait/",
+  "era": "Published November 2023, exact exposure date unknown",
+  "credit": "Sustrans and Southampton City Council, Local Walking Infrastructure Plan, Woolston, p.89",
+  "sha256": "38f03cf2c8a6beb13cd372e379711d5bc63c6d44d9330cc45cd6f862bafe650d",
+  "image_url": "https://transport.southampton.gov.uk/media/4056/southampton-lwip-full-final.pdf#page=89",
   "scope": "plan",
   "face": "West",
   "eye": [
-   930.802,
-   582.011,
-   18.947
+   929.713911,
+   583.061209,
+   18.826
   ],
   "target": [
-   940.158,
-   575.448,
-   20.094
+   941.2339,
+   575.299138,
+   20.377
   ],
-  "fov": 74,
-  "observed": "Splayed north-west end, projecting short front with angled return and tall tiled crown. Shop occupancy unresolved. EA survey spans 53 samples, median 24.39 m ODN.",
-  "change": "Build 5.42 m principal frontage with angled shop end and raised roof. Set roof peak at 26.17 m ODN.",
-  "unknown": "Plot-specific frontage inferred from the named street comparison. Rear openings, planting and small trim estimated. Trading names reflect reference dates only.",
+  "fov": 66,
+  "observed": "The corner beyond Zamano and the blue shop. Gilt edge over a dark blue BAIT & TACKLE sign. White upper window and stepped slate hip behind on the splay. Charterboats records Als Tackle and Bait at 16. May 2024 survey confirms a flat 20.9 m ODN shop apron around the corner and a broad hip at 26 m.",
+  "change": "Set the upper storey back above the lower return, restore the gold cap, blue and white sign and raised window, and join two roof directions at the chimney.",
+  "unknown": "Distant photo obscures entrance, base and side. No full side view or independent window count. Keep provisional.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
    "a": [
@@ -410,11 +534,13 @@
    "door": 0,
    "boundary": "plain",
    "split": 12.766,
-   "eave": 23.536,
-   "ridge": 26.17,
+   "eave": 23.584,
+   "ridge": 26.052,
    "rear": 22.938,
    "ground": 16.95
-  }
+  },
+  "survey": "Environment Agency P_13093 7 May 2024 classified last returns adjusted to local lot frame, heights ODN.",
+  "anchor": "walk89_0"
  },
  "way/759983733": {
   "title": "18 Bridge Road",
@@ -2322,28 +2448,28 @@
  },
  "way/760245181": {
   "title": "41 Bridge Road",
-  "url": "https://perfectspud.co.uk/",
-  "secondary": "https://www.zeroinktattooremoval.co.uk/contact/",
-  "era": "Trading names pinned to the cited views. The archive sale image predates the unlettered letting view.",
-  "credit": "Perfect Spud, Woolston. Narrow strip of left neighbour only.",
-  "sha256": "f2812d69a59626c239b64c50231f06a4b101f718a6ad493a20ca8a755b42fcb9",
-  "image_url": "https://perfectspud.co.uk/_astro/storefront.CUWZ7sLE_Z1FcNRt.webp",
-  "scope": "plan",
+  "url": "https://restaurantguru.com/Jade-Palace-Southampton",
+  "secondary": "https://www.southampton.co.uk/hardware-stores/woolston/",
+  "era": "Undated restaurant gallery. Historical tenancies shown, not shop status today.",
+  "credit": "Restaurant Guru business gallery for New Jade Palace at No.8",
+  "sha256": "1068f544797b21b35adae8b7e4ec1dbd0461b4aedfa01c8dd682c9abcff1b0e4",
+  "image_url": "https://img05.restaurantguru.com/r1fc-New-Jade-Palace-facade.jpg",
+  "scope": "direct",
   "face": "East",
   "eye": [
-   915.694,
-   521.909,
-   17.793
+   912.297597,
+   516.831904,
+   17.174
   ],
   "target": [
-   905.868,
-   524.801,
-   19.294
+   905.533973,
+   524.847267,
+   18.679
   ],
-  "fov": 68,
-  "observed": "Red upper brick and part of a dark fascia to the left of Perfect Spud. Zero Ink lists 41 as its address. The earlier B review compared this parcel to the shop at 43.",
-  "change": "Restore the brick upper storey and darker shop band. Use a restrained Zero Ink legend, keeping the Spud gable and tiled plinth at 43.",
-  "unknown": "Withhold the former grade. The shop name is sourced, but the exact lettering, upper window, door and glazing layout are provisional. A full exterior view of 41 is needed.",
+  "fov": 61,
+  "observed": "View from No 8 directly beyond waiting room benches. Red brick, small dark-edged gable, white shallow angled upper, gold trim, light fascia ending in NOR UTILI and closed grey shutter left of 43. Directory lists Manor Utilities. Existing first floor on application 20/00985/PAC3 shows a 4.712 m width and three planes to the window. Upper return narrows twice. A 2024 class 6 return at 13.04 m behind the facade measures 21.76 m ODN. The next clear break is before the class 4 return at 14.07 m and 16.98 m ODN. Set the second step midway between them.",
+  "change": "Replace the provisional Zero Ink treatment with the photographed former hardware shop. Retain the red upper, reduce and straighten the shallow angled bay, add its small gable, lower the ground floor and fit the transverse ridge and stepped service wing.",
+  "unknown": "Right shutter obscured by houseplant, exact lettering and current Zero Ink fascia not confirmed. Old tenancy retained for the comparison. Rear stairs and landing not reconstructed.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
    "a": [
@@ -2359,10 +2485,10 @@
    "colour": "red",
    "door": 1,
    "boundary": "plain",
-   "split": 8.968,
-   "eave": 21.997,
-   "ridge": 23.975,
-   "rear": 22.17,
+   "split": 8.339,
+   "eave": 21.779,
+   "ridge": 23.963,
+   "rear": 21.871,
    "ground": 16.18
   },
   "audit_address": "41 Bridge Road",
@@ -2380,7 +2506,56 @@
    "credit": "Rightmove public archive, 43b, Bridge Road, Southampton SO19 7GP",
    "image_url": "https://media.rightmove.co.uk/dir/property-photo/e74850848/12525018/e74850848c05175da2406604362aecb4_max_656x437.jpg",
    "sha256": "a0958dd9304c18046996badb299cfddd9bc7dc1a2d19e436ff08e4ef0966c130"
-  }
+  },
+  "survey": "Environment Agency P_13093 7 May 2024 classified last returns adjusted to local lot frame, heights ODN.",
+  "anchor": "njpf_1",
+  "also_seen": [
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/2b230789-ba9c-4ab2-bc64-52945a49ebdb",
+    "credit": "Rightmove public archive, 43b, Bridge Road, Southampton SO19 7GP",
+    "description": "Adjoining group. Upper bay and gable as seen from the opposite side of the road."
+   }
+  ],
+  "plan_url": "https://planningpublicaccess.southampton.gov.uk/online-applications/files/F4D05366C632764C965D662C89395F2E/pdf/20_00985_PAC3--1421691.pdf#page=2",
+  "later_use": "https://www.zeroinktattooremoval.co.uk/contact/",
+  "solid_ring": [
+   [
+    906.61,
+    527.08
+   ],
+   [
+    905.1,
+    522.53
+   ],
+   [
+    888.44,
+    527.73
+   ],
+   [
+    889.427163,
+    530.672006
+   ],
+   [
+    893.117851,
+    529.447184
+   ],
+   [
+    893.349043,
+    530.143823
+   ],
+   [
+    898.295751,
+    528.502169
+   ],
+   [
+    898.64604,
+    529.557676
+   ],
+   [
+    906.61,
+    527.08
+   ]
+  ]
  },
  "way/760245180": {
   "title": "43 Bridge Road",
@@ -2653,28 +2828,28 @@
  },
  "way/760245176": {
   "title": "47-51 Bridge Road",
-  "url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/55ca5ea4584a32760cf53dd603be11b7-wa-196258-43a-bridge-road.pdf",
-  "secondary": "https://www.coop.co.uk/store-finder/SO19-7GP/49-51-bridge-road",
-  "era": "Archived trade or planning photography",
-  "credit": "Goadsby, 43a Bridge Road particulars, pp. 1 and 4",
-  "sha256": "91ac4750716c63c03c3c6aa67918cb98ccf98b1458a19cc78831dd943d842867",
-  "image_url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/55ca5ea4584a32760cf53dd603be11b7-wa-196258-43a-bridge-road.pdf",
+  "url": "https://www.locaji.co.uk/hampshire/southampton/grameen-spice/221679/",
+  "secondary": "https://www.openstreetmap.org/way/760245176",
+  "era": "Undated business gallery, appearance tied to photographed tenancy.",
+  "credit": "Locaji, credited to Yell",
+  "sha256": "48b21d6145be1bf1d1a78d3aeb42ecca09a00822a80ae5b704b4e68c6d4b93a9",
+  "image_url": "https://cdn4.localdatacdn.com/hampshire/southampton/221679/original/J19isjuO70.jpg",
   "scope": "plan",
   "face": "East",
   "eye": [
-   933.703,
-   550.246,
-   17.947
+   932.136,
+   547.9494,
+   18.818
   ],
   "target": [
-   915.84,
-   556.82,
-   20.574
+   915.3126,
+   556.182,
+   20.573
   ],
-  "fov": 81,
-  "observed": "Mapped supermarket block with angled corner and high service mass. Chain and address verified, glazing and sign positions inferred. EA survey spans 461 samples, median 23.49 m ODN.",
-  "change": "Build 21.70 m principal frontage with recessed opening and high rear service block. Set roof peak at 25.32 m ODN.",
-  "unknown": "Plot-specific frontage inferred from the named street comparison. Rear openings, planting and small trim estimated. Trading names reflect reference dates only.",
+  "fov": 78,
+  "observed": "Yell photograph of the neighbouring Grameen Spice shows only the southern end of an older lime fascia, a white reveal and short steps above the pavement. Co-op confirms a branch here. The grocer on Johns Road is a separate property.",
+  "change": "Lower the apron and foundation into the measured sloping pavement. Use the lime sign and stepped end visible in the archive. Separate the low southern strip, flat middle, entrance ridge, transverse roof, rear loading store and raised plant from the 7 May 2024 heights.",
+  "unknown": "The branch glazing, upper windows, main entrance and trading date unresolved. Green band is the photographed period, not a claim of current livery.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
    "a": [
@@ -2690,12 +2865,15 @@
    "colour": "red",
    "door": 0,
    "boundary": "plain",
-   "split": 23.95,
-   "eave": 23.11,
-   "ridge": 25.322,
+   "split": 26.443,
+   "eave": 22.871,
+   "ridge": 25.118,
    "rear": 26.56,
    "ground": 17.43
-  }
+  },
+  "anchor": "grm_20",
+  "business_record": "https://www.coop.co.uk/store-finder/SO19-7GP/49-51-bridge-road",
+  "survey": "Environment Agency SU4210, P_13093, 7 May 2024, last returns in ODN. Datum and measured slopes retained on the original lot."
  },
  "way/760258606": {
   "title": "53 Bridge Road",

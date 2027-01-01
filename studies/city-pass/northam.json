@@ -886,9 +886,9 @@
   "title": "Old Northam Road - way/185317869",
   "plot": "17869",
   "scope": "direct",
-  "url": "https://auctionhouselondon.co.uk/lot/49-northam-road-southampton-hampshire-so14-0pd-324254",
-  "secondary": "https://www.openstreetmap.org/way/185317869",
-  "author": "Auction House London",
+  "url": "https://camra.org.uk/pubs/king-alfred-southampton-188715",
+  "secondary": "https://auctionhouselondon.co.uk/lot/49-northam-road-southampton-hampshire-so14-0pd-324254",
+  "author": "CAMRA King Alfred listing. Exterior photograph, left margin.",
   "era": "Archive, date of photograph unresolved.",
   "face": "Northam Road",
   "eye": [
@@ -902,13 +902,13 @@
    10.116
   ],
   "fov": 65,
-  "observed": "Last before pub. Blue green display on white base, broad gridded sash and dentil cornice set under lower hip.",
-  "change": "Rebuild retail front with pilasters, display glazing and accommodation above on a 4.64 m frontage. Set primary roof to 9.12 m relative to the original plot datum.",
-  "unknown": "Mixed dates. Historic signs represent photographed or mapped fits. Current tenant, side and rear treatment, exact paint and street furniture unresolved.",
+  "observed": "Cream plinth, five narrow dark green lights with separate transoms. The aerial shows a single gridded upper light, a dish near the jamb and a dark door in the adjoining cream pub. Window bars also visible in the ground view beside Midship.",
+  "change": "Remove the duplicate door from the display. Add a continuous cream base with green toe, pale fascia, stepped green cornice, five display lights, partitioned upper sash and low dish. Retain the adjoining pub and Midship records.",
+  "unknown": "Window graphics vary across dates. Hip break at the adjoining pub, upper meeting rails and exact jamb depth uncertain.",
   "rights": "Reference only. No photograph redistributed.",
-  "anchor": "imga49-2",
-  "image_url": "https://cdn.eigpropertyauctions.co.uk/ams/images/20/auction/3820/2436063_web_medium",
-  "photo_sha256": "5cd8a21da7f29521f6020e7a2b958047f18e7028c7141a041618fbfd82599e58",
+  "anchor": "King Alfred and the Midship Boat Services shop",
+  "image_url": "https://d2s8km3brsjp0y.cloudfront.net/eyJidWNrZXQiOiJ3aGF0cHViIiwia2V5IjoiSEFTXC9IQVMrMDA0OTMtMjY5OC00MDMyLTMwMjQuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMDAwLCJoZWlnaHQiOjE1MDAsImZpdCI6ImNvdmVyIn0sInJvdGF0ZSI6bnVsbH19",
+  "photo_sha256": "25733f8397dc172661f84bbd918902161870822f844837ef9410398dfd377ff8",
   "finish": [
    "brown",
    "green"
@@ -924,7 +924,8 @@
    4.87
   ],
   "lights": 1,
-  "entry": "R"
+  "entry": "R",
+  "aerial": "https://cdn.eigpropertyauctions.co.uk/ams/images/20/auction/3820/2436063_web_medium"
  },
  "way/185318669": {
   "title": "Old Northam Road - T Bone And Spaghetti House",
@@ -2048,13 +2049,13 @@
   "other_url": "https://www.southampton.gov.uk/media/dyvibtd4/local-list-with-descriptions_tcm63-367456.pdf#page=9"
  },
  "way/185318675": {
-  "title": "Old Northam Road - way/185318675",
+  "title": "Old Northam Road, western half of 74 to 76",
   "plot": "18675",
-  "scope": "direct",
-  "url": "https://hampshire.townandcountrypropertyauctions.co.uk/lot/details/a9a95a89-21a1-4f0d-add7-33e229daad8c",
-  "secondary": "https://www.openstreetmap.org/way/185318675",
-  "author": "Town and Country Property Auctions",
-  "era": "Archive, date of photograph unresolved.",
+  "scope": "plan",
+  "url": "https://planningpublicaccess.southampton.gov.uk/online-applications/applicationDetails.do?activeTab=documents&keyVal=TANGCZOZ0KD00",
+  "secondary": "https://hampshire.townandcountrypropertyauctions.co.uk/lot/details/a9a95a89-21a1-4f0d-add7-33e229daad8c",
+  "author": "Southampton City Council planning register, 26/00180/PA56",
+  "era": "January 2026 block plan and earlier shop photographs",
   "face": "Northam Road",
   "eye": [
    -263.993,
@@ -2067,13 +2068,11 @@
    9.706
   ],
   "fov": 65,
-  "observed": "Adjacent to 78 on west. Olive green console and fascia over multi-pane leaded glazing, brick base and high small pane sash.",
-  "change": "Rebuild retail front with pilasters, display glazing and accommodation above on a 5.48 m frontage. Set primary roof to 11.03 m relative to the original plot datum.",
-  "unknown": "Mixed dates. Historic signs represent photographed or mapped fits. Current tenant, side and rear treatment, exact paint and street furniture unresolved.",
+  "observed": "This is the western half of 74 to 76. The photograph mainly shows the eastern half next to 78. The shared fascia alone does not confirm this western entrance. From west to east the plan shows 72, a double plot at 74 to 76, 78, 80, 82, the arcade at 82A and then 84.",
+  "change": "Correct the assignment and withdraw the unsupported grade pending a new frontage check.",
+  "unknown": "The retained model predates the address correction.",
   "rights": "Reference only. No photograph redistributed.",
-  "anchor": "imgct-7",
-  "image_url": "https://cdn.eigpropertyauctions.co.uk/ams/images/667/auction/0/3002134_web_medium?v=202611121227213230000",
-  "photo_sha256": "69e195db268549e45a942f235dcf75df906686dc6c7b2a864f98f281235e597d",
+  "anchor": "Drawing 02 at 1:500, also 1076/L01 and 1076/L02 in 26/00717/FUL",
   "finish": [
    "cream",
    "green"
@@ -2090,16 +2089,29 @@
   ],
   "lights": 1,
   "entry": "L",
-  "other_url": "https://www.southampton.gov.uk/media/dyvibtd4/local-list-with-descriptions_tcm63-367456.pdf#page=9"
+  "other_url": "https://www.southampton.gov.uk/media/dyvibtd4/local-list-with-descriptions_tcm63-367456.pdf#page=9",
+  "withdrawn_reference": {
+   "title": "Old Northam Road - way/185318675",
+   "observed": "Adjacent to 78 on west. Olive green console and fascia over multi-pane leaded glazing, brick base and high small pane sash.",
+   "change": "Rebuild retail front with pilasters, display glazing and accommodation above on a 5.48 m frontage. Set primary roof to 11.03 m relative to the original plot datum.",
+   "unknown": "Mixed dates. Historic signs represent photographed or mapped fits. Current tenant, side and rear treatment, exact paint and street furniture unresolved.",
+   "url": "https://hampshire.townandcountrypropertyauctions.co.uk/lot/details/a9a95a89-21a1-4f0d-add7-33e229daad8c",
+   "secondary": "https://www.openstreetmap.org/way/185318675",
+   "era": "Archive, date of photograph unresolved.",
+   "author": "Town and Country Property Auctions",
+   "image_url": "https://cdn.eigpropertyauctions.co.uk/ams/images/667/auction/0/3002134_web_medium?v=202611121227213230000",
+   "anchor": "imgct-7",
+   "photo_sha256": "69e195db268549e45a942f235dcf75df906686dc6c7b2a864f98f281235e597d"
+  }
  },
  "way/185318688": {
-  "title": "Old Northam Road - Cobwebs",
+  "title": "Old Northam Road, eastern half of 74 to 76",
   "plot": "18688",
-  "scope": "direct",
-  "url": "https://hampshire.townandcountrypropertyauctions.co.uk/lot/details/a9a95a89-21a1-4f0d-add7-33e229daad8c",
-  "secondary": "https://www.openstreetmap.org/way/185318688",
-  "author": "Town and Country Property Auctions",
-  "era": "Archive, date of photograph unresolved.",
+  "scope": "plan",
+  "url": "https://planningpublicaccess.southampton.gov.uk/online-applications/applicationDetails.do?activeTab=documents&keyVal=TANGCZOZ0KD00",
+  "secondary": "https://hampshire.townandcountrypropertyauctions.co.uk/lot/details/a9a95a89-21a1-4f0d-add7-33e229daad8c",
+  "author": "Southampton City Council planning register, 26/00180/PA56",
+  "era": "January 2026 block plan and earlier shop photographs",
   "face": "Northam Road",
   "eye": [
    -259.199,
@@ -2112,13 +2124,11 @@
    9.794
   ],
   "fov": 65,
-  "observed": "78. Blue pilasters and brackets, pale fascia with blue letters, dark leaded glazing over red brick base, recessed left gate, French doors behind black balcony.",
-  "change": "Rebuild lead light shop with balcony and blue fascia on a 5.39 m frontage. Set primary roof to 10.96 m relative to the original plot datum.",
-  "unknown": "Mixed dates. Historic signs represent photographed or mapped fits. Current tenant, side and rear treatment, exact paint and street furniture unresolved.",
+  "observed": "The blue balcony shop belongs one plot east. This is the eastern portion of the Desk Centre, adjoining Cobwebs. From west to east the plan shows 72, a double plot at 74 to 76, 78, 80, 82, the arcade at 82A and then 84.",
+  "change": "Correct the assignment and withdraw the unsupported grade pending a new frontage check.",
+  "unknown": "The retained model predates the address correction.",
   "rights": "Reference only. No photograph redistributed.",
-  "anchor": "imgct-7",
-  "image_url": "https://cdn.eigpropertyauctions.co.uk/ams/images/667/auction/0/3002134_web_medium?v=202611121227213230000",
-  "photo_sha256": "69e195db268549e45a942f235dcf75df906686dc6c7b2a864f98f281235e597d",
+  "anchor": "Drawing 02 at 1:500, also 1076/L01 and 1076/L02 in 26/00717/FUL",
   "finish": [
    "cream",
    "navy"
@@ -2135,16 +2145,29 @@
   ],
   "lights": 1,
   "entry": "L",
-  "other_url": "https://www.southampton.gov.uk/media/dyvibtd4/local-list-with-descriptions_tcm63-367456.pdf#page=9"
+  "other_url": "https://www.southampton.gov.uk/media/dyvibtd4/local-list-with-descriptions_tcm63-367456.pdf#page=9",
+  "withdrawn_reference": {
+   "title": "Old Northam Road - Cobwebs",
+   "observed": "78. Blue pilasters and brackets, pale fascia with blue letters, dark leaded glazing over red brick base, recessed left gate, French doors behind black balcony.",
+   "change": "Rebuild lead light shop with balcony and blue fascia on a 5.39 m frontage. Set primary roof to 10.96 m relative to the original plot datum.",
+   "unknown": "Mixed dates. Historic signs represent photographed or mapped fits. Current tenant, side and rear treatment, exact paint and street furniture unresolved.",
+   "url": "https://hampshire.townandcountrypropertyauctions.co.uk/lot/details/a9a95a89-21a1-4f0d-add7-33e229daad8c",
+   "secondary": "https://www.openstreetmap.org/way/185318688",
+   "era": "Archive, date of photograph unresolved.",
+   "author": "Town and Country Property Auctions",
+   "image_url": "https://cdn.eigpropertyauctions.co.uk/ams/images/667/auction/0/3002134_web_medium?v=202611121227213230000",
+   "anchor": "imgct-7",
+   "photo_sha256": "69e195db268549e45a942f235dcf75df906686dc6c7b2a864f98f281235e597d"
+  }
  },
  "way/185318673": {
-  "title": "Old Northam Road - way/185318673",
+  "title": "Old Northam Road, 78, Cobwebs",
   "plot": "18673",
-  "scope": "direct",
-  "url": "https://hampshire.townandcountrypropertyauctions.co.uk/lot/details/a9a95a89-21a1-4f0d-add7-33e229daad8c",
-  "secondary": "https://www.openstreetmap.org/way/185318673",
-  "author": "Town and Country Property Auctions",
-  "era": "Archive, date of photograph unresolved.",
+  "scope": "plan",
+  "url": "https://planningpublicaccess.southampton.gov.uk/online-applications/applicationDetails.do?activeTab=documents&keyVal=TANGCZOZ0KD00",
+  "secondary": "https://hampshire.townandcountrypropertyauctions.co.uk/lot/details/a9a95a89-21a1-4f0d-add7-33e229daad8c",
+  "author": "Southampton City Council planning register, 26/00180/PA56",
+  "era": "January 2026 block plan and earlier shop photographs",
   "face": "Northam Road",
   "eye": [
    -254.638,
@@ -2157,13 +2180,11 @@
    10.09
   ],
   "fov": 65,
-  "observed": "East neighbour to 78. Tall white upper with central sash, continuous olive fascia and fine leaded lights just above pavement.",
-  "change": "Rebuild retail front with pilasters, display glazing and accommodation above on a 5.00 m frontage. Set primary roof to 11.05 m relative to the original plot datum.",
-  "unknown": "Mixed dates. Historic signs represent photographed or mapped fits. Current tenant, side and rear treatment, exact paint and street furniture unresolved.",
+  "observed": "The gate at 78 in the photograph is under a blue frontage and a balcony. The current green display belongs on the other side of the boundary. From west to east the plan shows 72, a double plot at 74 to 76, 78, 80, 82, the arcade at 82A and then 84.",
+  "change": "Correct the assignment and withdraw the unsupported grade pending a new frontage check.",
+  "unknown": "The retained model predates the address correction.",
   "rights": "Reference only. No photograph redistributed.",
-  "anchor": "imgct-11",
-  "image_url": "https://cdn.eigpropertyauctions.co.uk/ams/images/667/auction/0/3002155_web_small?v=202611121227213230000",
-  "photo_sha256": "62b39ca3ece6a57b6d1a75b02a74987e81fc148674a43a428d0efdf448c8efd8",
+  "anchor": "Drawing 02 at 1:500, also 1076/L01 and 1076/L02 in 26/00717/FUL",
   "finish": [
    "white",
    "green"
@@ -2180,7 +2201,20 @@
   ],
   "lights": 1,
   "entry": "L",
-  "other_url": "https://www.southampton.gov.uk/media/dyvibtd4/local-list-with-descriptions_tcm63-367456.pdf#page=9"
+  "other_url": "https://www.southampton.gov.uk/media/dyvibtd4/local-list-with-descriptions_tcm63-367456.pdf#page=9",
+  "withdrawn_reference": {
+   "title": "Old Northam Road - way/185318673",
+   "observed": "East neighbour to 78. Tall white upper with central sash, continuous olive fascia and fine leaded lights just above pavement.",
+   "change": "Rebuild retail front with pilasters, display glazing and accommodation above on a 5.00 m frontage. Set primary roof to 11.05 m relative to the original plot datum.",
+   "unknown": "Mixed dates. Historic signs represent photographed or mapped fits. Current tenant, side and rear treatment, exact paint and street furniture unresolved.",
+   "url": "https://hampshire.townandcountrypropertyauctions.co.uk/lot/details/a9a95a89-21a1-4f0d-add7-33e229daad8c",
+   "secondary": "https://www.openstreetmap.org/way/185318673",
+   "era": "Archive, date of photograph unresolved.",
+   "author": "Town and Country Property Auctions",
+   "image_url": "https://cdn.eigpropertyauctions.co.uk/ams/images/667/auction/0/3002155_web_small?v=202611121227213230000",
+   "anchor": "imgct-11",
+   "photo_sha256": "62b39ca3ece6a57b6d1a75b02a74987e81fc148674a43a428d0efdf448c8efd8"
+  }
  },
  "way/185318681": {
   "title": "Old Northam Road - way/185318681",
@@ -2319,13 +2353,13 @@
   "third_url": "https://ripesouthampton.org.uk/wp-content/uploads/2025/09/RIPE-Impact-Report-2024_LR.pdf#page=7"
  },
  "way/185318685": {
-  "title": "Old Northam Road - way/185318685",
+  "title": "Old Northam Road, 84 by Alfred Arcade",
   "plot": "18685",
-  "scope": "direct",
-  "url": "https://ripesouthampton.org.uk/wp-content/uploads/2025/09/RIPE-Impact-Report-2024_LR.pdf#page=7",
-  "secondary": "https://www.openstreetmap.org/way/185318685",
-  "author": "RIPE impact report, page 7",
-  "era": "2024",
+  "scope": "plan",
+  "url": "https://planningpublicaccess.southampton.gov.uk/online-applications/applicationDetails.do?activeTab=documents&keyVal=TANGCZOZ0KD00",
+  "secondary": "https://ripesouthampton.org.uk/wp-content/uploads/2025/09/RIPE-Impact-Report-2024_LR.pdf#page=7",
+  "author": "Southampton City Council planning register, 26/00180/PA56",
+  "era": "January 2026 block plan and earlier shop photographs",
   "face": "Northam Road",
   "eye": [
    -233.863,
@@ -2338,13 +2372,11 @@
    10.288
   ],
   "fov": 65,
-  "observed": "First tall shop immediately east of Alfred Arcade. Faded green lintel over narrow shop entrance and raised white wall.",
-  "change": "Rebuild retail front with pilasters, display glazing and accommodation above on a 4.84 m frontage. Set primary roof to 11.28 m relative to the original plot datum.",
-  "unknown": "Mixed dates. Historic signs represent photographed or mapped fits. Current tenant, side and rear treatment, exact paint and street furniture unresolved.",
+  "observed": "The pub shown in the arcade view is on the west. This taller east plot at 84 is not the narrow green Alfred Arms entrance. From west to east the plan shows 72, a double plot at 74 to 76, 78, 80, 82, the arcade at 82A and then 84.",
+  "change": "Correct the assignment and withdraw the unsupported grade pending a new frontage check.",
+  "unknown": "The retained model predates the address correction.",
   "rights": "Reference only. No photograph redistributed.",
-  "anchor": "ripepdfp7",
-  "image_url": "https://ripesouthampton.org.uk/wp-content/uploads/2025/09/RIPE-Impact-Report-2024_LR.pdf#page=7",
-  "photo_sha256": "c4a77fcd458caff2ec0f507d633c09c0b98ef51f4b082f525ae834bf0eec6bdd",
+  "anchor": "Drawing 02 at 1:500, also 1076/L01 and 1076/L02 in 26/00717/FUL",
   "finish": [
    "white",
    "green"
@@ -2361,7 +2393,20 @@
   ],
   "lights": 1,
   "entry": "L",
-  "other_url": "https://www.southampton.gov.uk/media/dyvibtd4/local-list-with-descriptions_tcm63-367456.pdf#page=9"
+  "other_url": "https://www.southampton.gov.uk/media/dyvibtd4/local-list-with-descriptions_tcm63-367456.pdf#page=9",
+  "withdrawn_reference": {
+   "title": "Old Northam Road - way/185318685",
+   "observed": "First tall shop immediately east of Alfred Arcade. Faded green lintel over narrow shop entrance and raised white wall.",
+   "change": "Rebuild retail front with pilasters, display glazing and accommodation above on a 4.84 m frontage. Set primary roof to 11.28 m relative to the original plot datum.",
+   "unknown": "Mixed dates. Historic signs represent photographed or mapped fits. Current tenant, side and rear treatment, exact paint and street furniture unresolved.",
+   "url": "https://ripesouthampton.org.uk/wp-content/uploads/2025/09/RIPE-Impact-Report-2024_LR.pdf#page=7",
+   "secondary": "https://www.openstreetmap.org/way/185318685",
+   "era": "2024",
+   "author": "RIPE impact report, page 7",
+   "image_url": "https://ripesouthampton.org.uk/wp-content/uploads/2025/09/RIPE-Impact-Report-2024_LR.pdf#page=7",
+   "anchor": "ripepdfp7",
+   "photo_sha256": "c4a77fcd458caff2ec0f507d633c09c0b98ef51f4b082f525ae834bf0eec6bdd"
+  }
  },
  "way/185318678": {
   "title": "Old Northam Road - way/185318678",

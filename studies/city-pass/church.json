@@ -397,30 +397,30 @@
  },
  "way/809699463": {
   "title": "19 Church Road",
-  "scope": "plan",
+  "scope": "direct",
   "url": "https://www.rightmove.co.uk/house-prices/details/df21fc55-752d-41df-b098-50d4cb1719b1",
   "secondary": "https://www.openstreetmap.org/way/809699463",
   "author": "Sale photograph via Rightmove. See listing for agent attribution.",
   "era": "Archived property listing, exposure date not supplied.",
   "face": "Church Road",
   "eye": [
-   746.604,
-   -380.271,
-   13.84
+   745.246,
+   -384.844,
+   13.683
   ],
   "target": [
-   737.404,
-   -377.307,
-   14.736
+   737.261,
+   -377.38,
+   14.67
   ],
-  "fov": 64,
-  "observed": "Area comparison only. Surveyed parcel shape and roof, estimated openings and finishes.",
-  "change": "Rebuild the left cant bay on the 4.58 m mapped span, 12.28 m deep. Fit a 6.97 m main ridge relative to plot datum and a terrain-adjusted entrance level.",
-  "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
+  "fov": 62,
+  "observed": "Immediate right of 17 behind the second car. Red wall, bright cap above a narrow left canted bay, colour-matched upper sash with cross rail and paired pale door heads. Low brick division and bins.",
+  "change": "Complete the pale lintel beside the right entry, restore the high rail and party drainpipe and use the measured plate and ridge shared with 21.",
+  "unknown": "Cars hide most of the lower window. Arch curvature, door and planting unresolved.",
   "rights": "Reference only. No photograph redistributed.",
   "anchor": "17",
-  "photo_sha256": "127da75e39ed8f34e0a2d4f6463dbf21ecb36db6d4202897339708a11f18f7f7",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/e1fb4cfc4/58381447/e1fb4cfc415fe88fea38b816b258e1e5_max_296x197.jpg",
+  "photo_sha256": "ab50dfbd4dde027c64d3688dcc553b4106f2b657067da9561978c9246a9567bf",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/e1fb4cfc4/58381447/e1fb4cfc415fe88fea38b816b258e1e5_max_656x437.jpg",
   "finish": [
    "red",
    "cream",
@@ -433,37 +433,37 @@
  },
  "way/809699462": {
   "title": "21 Church Road",
-  "scope": "plan",
+  "scope": "direct",
   "url": "https://www.rightmove.co.uk/house-prices/details/df21fc55-752d-41df-b098-50d4cb1719b1",
   "secondary": "https://www.openstreetmap.org/way/809699462",
   "author": "Sale photograph via Rightmove. See listing for agent attribution.",
   "era": "Archived property listing, exposure date not supplied.",
   "face": "Church Road",
   "eye": [
-   747.379,
-   -378.83,
-   13.911
+   749.923,
+   -375.323,
+   14.093
   ],
   "target": [
-   739.612,
-   -373.077,
-   14.916
+   739.551,
+   -372.877,
+   14.85
   ],
   "fov": 64,
-  "observed": "Area comparison only. Surveyed parcel shape and roof, estimated openings and finishes.",
-  "change": "Rebuild the right square projection on the 4.96 m mapped span, 12.37 m deep. Fit a 6.60 m main ridge relative to plot datum and a terrain-adjusted entrance level.",
-  "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
+  "observed": "Beyond the second parked car the next half has a tall light at the right and dark tiled ground bay. Paired pale entry heads at the joint with 19.",
+  "change": "Mirror the left entry surround, change the lower box to a tiled cant with a single sash above and use the measured ridge shared with 19.",
+  "unknown": "Oblique view with waste bins. Window divisions and entrance finish provisional.",
   "rights": "Reference only. No photograph redistributed.",
   "anchor": "17",
-  "photo_sha256": "127da75e39ed8f34e0a2d4f6463dbf21ecb36db6d4202897339708a11f18f7f7",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/e1fb4cfc4/58381447/e1fb4cfc415fe88fea38b816b258e1e5_max_296x197.jpg",
+  "photo_sha256": "ab50dfbd4dde027c64d3688dcc553b4106f2b657067da9561978c9246a9567bf",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/e1fb4cfc4/58381447/e1fb4cfc415fe88fea38b816b258e1e5_max_656x437.jpg",
   "finish": [
    "red",
    "cream",
    "white"
   ],
   "tiles": "slate",
-  "style": "square",
+  "style": "bay",
   "hand": "R",
   "plot": "21"
  },
@@ -649,7 +649,7 @@
  },
  "way/809699480": {
   "title": "27 Church Road",
-  "scope": "plan",
+  "scope": "direct",
   "url": "https://www.rightmove.co.uk/house-prices/details/264f1a0c-5689-4396-b0af-1047b2279d51",
   "secondary": "https://www.openstreetmap.org/way/809699480",
   "author": "Sale photograph via Rightmove. See listing for agent attribution.",
@@ -666,13 +666,13 @@
    15.386
   ],
   "fov": 64,
-  "observed": "Area comparison only. Surveyed parcel shape and roof, estimated openings and finishes.",
-  "change": "Rebuild the left cant bay on the 4.86 m mapped span, 14.56 m deep. Fit a 8.25 m main ridge relative to plot datum and a terrain-adjusted entrance level.",
-  "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
+  "observed": "At the left edge of No. 29, exposed red brick with two narrow pale chequer courses, a straight pale lintel over the right entry and dark red tile over a narrow projection. The roughcast wall cuts into the foreground.",
+  "change": "Replace the round-headed door with a straight stone lintel, thread the white brick courses above, reset the red tiled cant and roof height.",
+  "unknown": "The photograph crops the outer bay and almost all of the upper opening. Type of projection and upper light provisional.",
   "rights": "Reference only. No photograph redistributed.",
   "anchor": "29",
-  "photo_sha256": "cfd64ec4171fdd6b90df6a8d4625dc4568ccbc73770dbf226dd0b522bc989a28",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/7fa7691f4/58922364/7fa7691f4d1642d271ca3d2786f0ea7c_max_296x197.jpg",
+  "photo_sha256": "97a05bcf6460131df57e2665a0b16e074a6bd44c9d9fd7c780f3e96cb9623a59",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/7fa7691f4/58922364/7fa7691f4d1642d271ca3d2786f0ea7c_max_656x437.jpg",
   "finish": [
    "red",
    "cream",
@@ -901,7 +901,7 @@
  },
  "way/809942660": {
   "title": "34 Church Road",
-  "scope": "plan",
+  "scope": "direct",
   "url": "https://www.rightmove.co.uk/house-prices/details/34e87697-9604-4d3d-8082-e2a2d5888d64",
   "secondary": "https://www.openstreetmap.org/way/809942660",
   "author": "Sale photograph via Rightmove. See listing for agent attribution.",
@@ -918,13 +918,13 @@
    16.956
   ],
   "fov": 64,
-  "observed": "Area comparison only. Surveyed parcel shape and roof, estimated openings and finishes.",
-  "change": "Rebuild the right cant bay on the 4.58 m mapped span, 14.49 m deep. Fit a 7.41 m main ridge relative to plot datum and a terrain-adjusted entrance level.",
-  "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
+  "observed": "The house immediately right of 36 is exposed red brick, with a tall narrow upper sash and a charcoal canted bay cap on the left. A timber screen cuts across the bottom of the pale entrance arch to the right.",
+  "change": "Reverse the entrance and canted bay, add high vent, separate the rear wing into high and low sections under EA profiles.",
+  "unknown": "Exact door panel, fence, secondary windows and planting unresolved.",
   "rights": "Reference only. No photograph redistributed.",
   "anchor": "36",
-  "photo_sha256": "5410a85b63491666231d87eb9f9d06b77b74f8beb74f730a6f36bd83d374f7d8",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/e5432ee19/58338064/e5432ee19352fb82cdabce8fcf8b941f_max_296x197.jpg",
+  "photo_sha256": "9490a0edb71258d820d7304c1402ecfdf50ad563fce6bcd8d7fbd3e6a1b1f2a8",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/e5432ee19/58338064/e5432ee19352fb82cdabce8fcf8b941f_max_656x437.jpg",
   "finish": [
    "red",
    "cream",
@@ -932,7 +932,7 @@
   ],
   "tiles": "slate",
   "style": "bay",
-  "hand": "R",
+  "hand": "L",
   "plot": "34"
  },
  "way/809699489": {
@@ -1045,7 +1045,7 @@
  },
  "way/809942661": {
   "title": "38 Church Road",
-  "scope": "plan",
+  "scope": "direct",
   "url": "https://www.rightmove.co.uk/house-prices/details/34e87697-9604-4d3d-8082-e2a2d5888d64",
   "secondary": "https://www.openstreetmap.org/way/809942661",
   "author": "Sale photograph via Rightmove. See listing for agent attribution.",
@@ -1062,13 +1062,13 @@
    17.326
   ],
   "fov": 64,
-  "observed": "Area comparison only. Surveyed parcel shape and roof, estimated openings and finishes.",
-  "change": "Rebuild the broad lower casement on the 4.29 m mapped span, 15.83 m deep. Fit a 7.47 m main ridge relative to plot datum and a terrain-adjusted entrance level.",
-  "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
+  "observed": "Left of 36 is a pale buff flat wall with a wider lower light, upper sash with high vent and right-hand arch. Small wall lamp left of the entrance. A pair of shallow white steps onto a narrow paved path.",
+  "change": "Model the lamp, separate widths and recessed right-hand arch. Raise the inner rear above the low measured end return. Clear the low passage between the two returns and fit terrain-following paving.",
+  "unknown": "Window edge and left boundary cropped. Fine divisions and door furniture inferred.",
   "rights": "Reference only. No photograph redistributed.",
   "anchor": "36",
-  "photo_sha256": "5410a85b63491666231d87eb9f9d06b77b74f8beb74f730a6f36bd83d374f7d8",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/e5432ee19/58338064/e5432ee19352fb82cdabce8fcf8b941f_max_296x197.jpg",
+  "photo_sha256": "9490a0edb71258d820d7304c1402ecfdf50ad563fce6bcd8d7fbd3e6a1b1f2a8",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/e5432ee19/58338064/e5432ee19352fb82cdabce8fcf8b941f_max_656x437.jpg",
   "finish": [
    "cream",
    "cream",
@@ -1077,7 +1077,58 @@
   "tiles": "slate",
   "style": "broad",
   "hand": "L",
-  "plot": "38"
+  "plot": "38",
+  "solid_ring": [
+   [
+    788.91,
+    -368.71
+   ],
+   [
+    788.12,
+    -367.6
+   ],
+   [
+    779.53,
+    -355.97
+   ],
+   [
+    782.96,
+    -353.43
+   ],
+   [
+    787.21,
+    -359.37
+   ],
+   [
+    786.32,
+    -360.03
+   ],
+   [
+    786.356477,
+    -360.078732
+   ],
+   [
+    785.593157,
+    -360.642525
+   ],
+   [
+    788.043303,
+    -363.959778
+   ],
+   [
+    788.403561,
+    -364.307828
+   ],
+   [
+    790.632854,
+    -367.326068
+   ],
+   [
+    788.91,
+    -368.71
+   ]
+  ],
+  "survey": "EA SU4210 7 May 2024. Of 29 last returns inside the removed strip, 20 lie 14.18 to 14.33 m ODN (median 14.23, 14 class 2). The other nine are mixed wall and eave returns. Keep all 42 original inset sites. Four are paving and must not be counted as roof. Fixed 42/42 comprises 38 true roof hits (median 0.132 m, zero over 3 m) and four observed passage sites. Prior continuous footprint hit 42/42 with two discrepancies over 3 m."
  },
  "way/809699486": {
   "title": "39 Church Road",
@@ -1837,39 +1888,47 @@
  },
  "way/809699502": {
   "title": "59 Church Road",
-  "scope": "plan",
-  "url": "https://www.rightmove.co.uk/house-prices/details/b7fc10eb-97e7-4b8f-8749-853cf27d4b51",
-  "secondary": "https://www.openstreetmap.org/way/809699502",
+  "scope": "direct",
+  "url": "https://www.rightmove.co.uk/house-prices/details/701a7f4c-3492-4c6e-afb4-f6184ed33555",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/b7fc10eb-97e7-4b8f-8749-853cf27d4b51",
   "author": "Sale photograph via Rightmove. See listing for agent attribution.",
   "era": "Archived property listing, exposure date not supplied.",
   "face": "Church Road",
   "eye": [
-   830.928,
-   -315.136,
-   16.467
+   838.743,
+   -310.747,
+   16.573
   ],
   "target": [
-   827.111,
-   -306.256,
-   18.146
+   827.525,
+   -305.61,
+   18.08
   ],
-  "fov": 64,
-  "observed": "Area comparison only. Surveyed parcel shape and roof, estimated openings and finishes.",
-  "change": "Rebuild the chequered brick course and arched doorway on the 5.57 m mapped span, 14.84 m deep. Fit a 7.35 m main ridge relative to plot datum and a terrain-adjusted entrance level.",
-  "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
+  "fov": 57,
+  "observed": "Left of the gap beside 61, the red end has a pale chequer band, a white single top sash, small dish and pale staggered corner bricks. Right edge of 57 independently shows the left entrance arch, narrow white-framed opening and a dark low timber boundary.",
+  "change": "Retain the checked band and add the exterior drain, stepped edge bricks and cross rail. Match the sloping return profile to EA heights.",
+  "unknown": "No full frontal view. Dish, rear windows, quoin spacing and hedge line approximate.",
   "rights": "Reference only. No photograph redistributed.",
-  "anchor": "57",
-  "photo_sha256": "7db1fafb273a4025008c6b0fa01101894eab1ca6647e75cbeb9fa67254e3fdec",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/bb45ee427/9160196/bb45ee427b0c6b6b28baef643f5e9ff6_max_296x197.jpg",
+  "anchor": "61",
+  "photo_sha256": "55741efbe32ef6307ef5c100c2888c0032e32f499ea1d02f5ccef74290a5d01e",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/af9ce9e17/125570429/af9ce9e17526cd43a599afa7b58ca782_max_656x437.jpg",
   "finish": [
    "red",
    "cream",
-   "white"
+   "brown"
   ],
   "tiles": "slate",
   "style": "band",
   "hand": "R",
-  "plot": "59"
+  "plot": "59",
+  "supporting_photos": [
+   {
+    "anchor": "57",
+    "url": "https://www.rightmove.co.uk/house-prices/details/b7fc10eb-97e7-4b8f-8749-853cf27d4b51",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/bb45ee427/9160196/bb45ee427b0c6b6b28baef643f5e9ff6_max_656x437.jpg",
+    "photo_sha256": "46754d3c8c2edbb4af9183eeaa6788589c04fa761935fefd5aaf96341a80f8b9"
+   }
+  ]
  },
  "way/809962344": {
   "title": "60 Church Road",
@@ -2161,7 +2220,7 @@
  },
  "way/809962348": {
   "title": "68 Church Road",
-  "scope": "plan",
+  "scope": "direct",
   "url": "https://www.rightmove.co.uk/house-prices/details/b680e027-c491-4da9-8a00-06cf66de10ab",
   "secondary": "https://www.openstreetmap.org/way/809962348",
   "author": "Sale photograph via Rightmove. See listing for agent attribution.",
@@ -2178,9 +2237,9 @@
    17.906
   ],
   "fov": 64,
-  "observed": "Area comparison only. Surveyed parcel shape and roof, estimated openings and finishes.",
-  "change": "Rebuild the right square projection on the 4.21 m mapped span, 13.45 m deep. Fit a 7.64 m main ridge relative to plot datum and a terrain-adjusted entrance level.",
-  "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
+  "observed": "Immediately left of the paired cream arches at 66 a red wall carries a broad white top light, white downpipe and long brown pent over a broad box with white lower apron.",
+  "change": "Widen the upper casement and box light, change the base to white, run the pent to the party junction and retain narrow entry at left.",
+  "unknown": "The half away from 66 and precise entrance and garden alignment are cropped.",
   "rights": "Reference only. No photograph redistributed.",
   "anchor": "66",
   "photo_sha256": "11e1fc7e4225dba697d89580c1b09bd261ce81ffa78088d3eefad7cb708357f4",
@@ -2193,7 +2252,15 @@
   "tiles": "slate",
   "style": "square",
   "hand": "R",
-  "plot": "68"
+  "plot": "68",
+  "supporting_photos": [
+   {
+    "anchor": "66",
+    "url": "https://www.rightmove.co.uk/house-prices/details/b680e027-c491-4da9-8a00-06cf66de10ab",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/65a85a255/130258655/65a85a2551cc724e5ea6b38c24863ad3_max_656x437.jpg",
+    "photo_sha256": "8f0a2ea6b47f0d7ee52e5f483a555b6006ccc993804b8bf0d9d0d14f75838646"
+   }
+  ]
  },
  "way/810506882": {
   "title": "69 Church Road",
@@ -2233,7 +2300,7 @@
  },
  "way/809962349": {
   "title": "70 Church Road",
-  "scope": "plan",
+  "scope": "direct",
   "url": "https://www.rightmove.co.uk/house-prices/details/c9da6c1b-3295-4a4b-a74c-b2d506b135a2",
   "secondary": "https://www.openstreetmap.org/way/809962349",
   "author": "Sale photograph via Rightmove. See listing for agent attribution.",
@@ -2250,49 +2317,49 @@
    17.916
   ],
   "fov": 64,
-  "observed": "Area comparison only. Surveyed parcel shape and roof, estimated openings and finishes.",
-  "change": "Rebuild the right square projection on the 4.25 m mapped span, 13.48 m deep. Fit a 7.66 m main ridge relative to plot datum and a terrain-adjusted entrance level.",
-  "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
+  "observed": "Right edge of 72 shows a dark continuous pent below exposed red brick, a narrow upper sash, a white projecting bay and a dark drain along the party boundary. Estate board on the pent.",
+  "change": "Change the left projection to a white-trimmed cant, add the dark vertical outlet and narrow upper sash below measured hip line.",
+  "unknown": "The foreground car masks the plinth. Right hand entrance and extent of pent unverified. Board temporary.",
   "rights": "Reference only. No photograph redistributed.",
   "anchor": "72",
-  "photo_sha256": "c966b70f5b2046cfb4f71323570b7cc666e315b669e14a400c3f8425a575f2a4",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/607d5e6dd/8666064/607d5e6dd83dc7a7f096d85b3152e2f1_max_296x197.jpg",
+  "photo_sha256": "e667a4ea367168f6f3144a268006fef98a7ef290f24e7eecd6ec598e50b9cf85",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/607d5e6dd/8666064/607d5e6dd83dc7a7f096d85b3152e2f1_max_656x437.jpg",
   "finish": [
    "red",
    "cream",
    "white"
   ],
   "tiles": "slate",
-  "style": "square",
-  "hand": "R",
+  "style": "bay",
+  "hand": "L",
   "plot": "70"
  },
  "way/810496709": {
   "title": "71a Church Road",
-  "scope": "plan",
-  "url": "https://www.rightmove.co.uk/house-prices/details/dc2a3311-c713-4305-bc59-5d1ffaaf7ebf",
+  "scope": "direct",
+  "url": "https://www.rightmove.co.uk/house-prices/details/f4505e88-158f-403e-bc52-c5c3bea0a4b1",
   "secondary": "https://www.openstreetmap.org/way/810496709",
   "author": "Sale photograph via Rightmove. See listing for agent attribution.",
   "era": "Archived property listing, exposure date not supplied.",
   "face": "Church Road",
   "eye": [
-   932.822,
-   -116.261,
-   17.638
+   934.012,
+   -114.052,
+   17.423
   ],
   "target": [
-   921.917,
-   -111.546,
-   18.356
+   921.712,
+   -111.705,
+   18.702
   ],
-  "fov": 73,
-  "observed": "Area comparison only. Surveyed parcel shape and roof, estimated openings and finishes. The corner listing does not resolve the split with the adjoining Holland Road parcel.",
-  "change": "Rebuild the detached return on the 10.01 m mapped span, 10.80 m deep. Fit a 6.52 m main ridge relative to plot datum and a terrain-adjusted entrance level.",
-  "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
+  "fov": 68,
+  "observed": "Immediately beyond the cream lean-to is the clipped brick gable with a timber-coloured dormer under a tiny tiled hip. The adjacent red core has a hipped roof, honey-coloured frames and a tiled hood running onto the lower wing. Rear gable is visible in the reverse garden view.",
+  "change": "Build the measured 23.14 m hip, lower outer roof, garage and narrow dormer. Add the tiled entrance hood, warm joinery and paired vertical lights.",
+  "unknown": "Postal allocation uncertain. Retain 71A from survey. Ground-floor frontage partially blocked by cars, garage treatment and opening spacing inferred.",
   "rights": "Reference only. No photograph redistributed.",
-  "anchor": "71",
-  "photo_sha256": "269a85452e13371d950817b7763cb131046e0cb17522bd5685b8a00a4193acc9",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/3c02c56dd/140708546/3c02c56dd837f83bb1929f1a64d03bef_max_296x197.jpg",
+  "anchor": "71B",
+  "photo_sha256": "09ad4555ee27f47ad06bb7e1fd629180e15b8ef1a95be8df371d2efb97325a2d",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/2f6d20f36/139470584/2f6d20f364fd40e29527dd79fa19d8fd_max_656x437.jpeg",
   "finish": [
    "red",
    "cream",
@@ -2301,43 +2368,77 @@
   "tiles": "slate",
   "style": "detached",
   "hand": "R",
-  "plot": "71A"
+  "plot": "71A",
+  "supporting_photos": [
+   {
+    "anchor": "71B",
+    "url": "https://www.rightmove.co.uk/house-prices/details/f4505e88-158f-403e-bc52-c5c3bea0a4b1",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/358de686e/139470584/358de686e967e9ac61cdd63aaed0b8e5_max_656x437.jpeg",
+    "photo_sha256": "4553c25c81bc89c735a4afc30207c08f8089311e27a751bdff96cfbfd8c1fdc7"
+   },
+   {
+    "anchor": "71B",
+    "url": "https://www.rightmove.co.uk/house-prices/details/f4505e88-158f-403e-bc52-c5c3bea0a4b1",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/715f73090/139470584/715f7309021d950ff4e9d51700302a91_max_656x437.jpeg",
+    "photo_sha256": "d876c9ef3fa1cc55d068cd5a8feb51b3052ec64049b3058ce4521b9b7661963d"
+   }
+  ]
  },
  "way/810496711": {
   "title": "71b Church Road",
-  "scope": "plan",
+  "scope": "direct",
   "url": "https://www.rightmove.co.uk/house-prices/details/f4505e88-158f-403e-bc52-c5c3bea0a4b1",
-  "secondary": "https://www.openstreetmap.org/way/810496711",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/dc2a3311-c713-4305-bc59-5d1ffaaf7ebf",
   "author": "Sale photograph via Rightmove. See listing for agent attribution.",
   "era": "Archived property listing, exposure date not supplied.",
   "face": "Church Road",
   "eye": [
-   929.943,
-   -126.663,
-   18.304
+   930.955,
+   -124.1,
+   17.993
   ],
   "target": [
-   919.774,
-   -121.818,
-   18.206
+   919.59,
+   -121.886,
+   18.249
   ],
-  "fov": 73,
-  "observed": "Area comparison only. Surveyed parcel shape and roof, estimated openings and finishes. The corner listing does not resolve the split with the adjoining Holland Road parcel.",
-  "change": "Rebuild the low roof with twin dormers on the 10.17 m mapped span, 4.48 m deep. Fit a 5.39 m main ridge relative to plot datum and a terrain-adjusted entrance level.",
-  "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
+  "fov": 65,
+  "observed": "The dormer wing extends north of a taller clipped cream corner. One broad ground light on the left, dark plinth, a narrow central blank panel between the white dormer windows, satellite dishes and dark front door and a small light below the lean-to. The garden view confirms the matching dormer, white entry and a lower connecting return.",
+  "change": "Rebuild both dormer faces, realign the small glazed return, white fascia, cream sill lights and drain. Separate face below the falling roof and darker entrance.",
+  "unknown": "The dishes, utility cabling and fine finish are unresolved. Driveway head and upper corner belong to separate Holland Road ID C0928.",
   "rights": "Reference only. No photograph redistributed.",
   "anchor": "71B",
-  "photo_sha256": "ca7597e422508e1fd077189cbd9706011ac6b53767e72e11ff41036c0bc13c40",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/358de686e/139470584/358de686e967e9ac61cdd63aaed0b8e5_max_296x197.jpeg",
+  "photo_sha256": "09ad4555ee27f47ad06bb7e1fd629180e15b8ef1a95be8df371d2efb97325a2d",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/2f6d20f36/139470584/2f6d20f364fd40e29527dd79fa19d8fd_max_656x437.jpeg",
   "finish": [
    "cream",
    "cream",
-   "white"
+   "dark"
   ],
   "tiles": "slate",
   "style": "dormer",
   "hand": "R",
-  "plot": "71B"
+  "plot": "71B",
+  "supporting_photos": [
+   {
+    "anchor": "71",
+    "url": "https://www.rightmove.co.uk/house-prices/details/dc2a3311-c713-4305-bc59-5d1ffaaf7ebf",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/3c02c56dd/140708546/3c02c56dd837f83bb1929f1a64d03bef_max_656x437.jpg",
+    "photo_sha256": "d66ca292d9b32b3e79f5452fb798016d41b6cf11c9c607730126f1a8c56e317b"
+   },
+   {
+    "anchor": "71B",
+    "url": "https://www.rightmove.co.uk/house-prices/details/f4505e88-158f-403e-bc52-c5c3bea0a4b1",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/358de686e/139470584/358de686e967e9ac61cdd63aaed0b8e5_max_656x437.jpeg",
+    "photo_sha256": "4553c25c81bc89c735a4afc30207c08f8089311e27a751bdff96cfbfd8c1fdc7"
+   },
+   {
+    "anchor": "71B",
+    "url": "https://www.rightmove.co.uk/house-prices/details/f4505e88-158f-403e-bc52-c5c3bea0a4b1",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/715f73090/139470584/715f7309021d950ff4e9d51700302a91_max_656x437.jpeg",
+    "photo_sha256": "d876c9ef3fa1cc55d068cd5a8feb51b3052ec64049b3058ce4521b9b7661963d"
+   }
+  ]
  },
  "way/809962350": {
   "title": "72 Church Road",
@@ -2378,29 +2479,29 @@
  "way/810496708": {
   "title": "73 Church Road",
   "scope": "plan",
-  "url": "https://www.rightmove.co.uk/house-prices/details/dc2a3311-c713-4305-bc59-5d1ffaaf7ebf",
+  "url": "https://www.rightmove.co.uk/house-prices/details/f4505e88-158f-403e-bc52-c5c3bea0a4b1",
   "secondary": "https://www.openstreetmap.org/way/810496708",
   "author": "Sale photograph via Rightmove. See listing for agent attribution.",
   "era": "Archived property listing, exposure date not supplied.",
   "face": "Church Road",
   "eye": [
-   935.347,
-   -106.388,
-   16.563
+   935.985,
+   -106.619,
+   16.543
   ],
   "target": [
-   924.637,
-   -101.727,
-   17.716
+   924.584,
+   -101.384,
+   18.062
   ],
-  "fov": 73,
-  "observed": "Area comparison only. Surveyed parcel shape and roof, estimated openings and finishes. The corner listing does not resolve the split with the adjoining Holland Road parcel.",
-  "change": "Rebuild the detached return on the 10.01 m mapped span, 10.80 m deep. Fit a 6.97 m main ridge relative to plot datum and a terrain-adjusted entrance level.",
-  "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
+  "fov": 68,
+  "observed": "Beyond the immediately adjoining hip the view shows a second brick house with honey-toned frames and tiled hood. EA records a lower roof and reversed outer wing.",
+  "change": "Fit measured 22.77 m hip and return the lower roof and garage to the north. Continue the warm-framed openings and lower tiled pent.",
+  "unknown": "Oblique image. Dormer size, door placement and allocation of number unconfirmed.",
   "rights": "Reference only. No photograph redistributed.",
-  "anchor": "71",
-  "photo_sha256": "269a85452e13371d950817b7763cb131046e0cb17522bd5685b8a00a4193acc9",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/3c02c56dd/140708546/3c02c56dd837f83bb1929f1a64d03bef_max_296x197.jpg",
+  "anchor": "71B",
+  "photo_sha256": "4553c25c81bc89c735a4afc30207c08f8089311e27a751bdff96cfbfd8c1fdc7",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/358de686e/139470584/358de686e967e9ac61cdd63aaed0b8e5_max_656x437.jpeg",
   "finish": [
    "red",
    "cream",
@@ -2485,30 +2586,30 @@
  },
  "way/809962352": {
   "title": "74 Church Road",
-  "scope": "plan",
+  "scope": "direct",
   "url": "https://www.rightmove.co.uk/house-prices/details/ef9d8cbf-3828-4aa2-8061-ff81abc38767",
-  "secondary": "https://www.openstreetmap.org/way/809962352",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/c9da6c1b-3295-4a4b-a74c-b2d506b135a2",
   "author": "Sale photograph via Rightmove. See listing for agent attribution.",
   "era": "Archived property listing, exposure date not supplied.",
   "face": "Church Road",
   "eye": [
-   851.487,
-   -302.801,
-   16.706
+   850.777,
+   -299.604,
+   16.743
   ],
   "target": [
-   859.018,
-   -308.862,
-   18.206
+   860.369,
+   -308.247,
+   18.14
   ],
   "fov": 64,
-  "observed": "Area comparison only. Surveyed parcel shape and roof, estimated openings and finishes. The No. 74 photo appears to span two mapped units so the precise allocation is unconfirmed.",
-  "change": "Rebuild the paired facade with a tiled panel on the 4.85 m mapped span, 12.45 m deep. Fit a 9.12 m main ridge relative to plot datum and a terrain-adjusted entrance level.",
-  "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
+  "observed": "No. 74 is the right side of the pair, nearest the driveway beside the solid flank of 72. Two broad picture windows with narrow opening sidelights, cream spandrel, reddish-brown hip and stack beside the party line. Low pier and cropped lawn. Rear garden view shows brick and a white garden door.",
+  "change": "Join the party hip at 23.437 m ODN, separate the rear addition at 20.61 m with a flat loft box, align the cream spandrel and model the distinct window divisions and side entry.",
+  "unknown": "Exact side and rear doors, loft construction, planting and garden wall alignment inferred. No driveway or garden collision edits.",
   "rights": "Reference only. No photograph redistributed.",
   "anchor": "74",
-  "photo_sha256": "d2712754e38226af2d4610db63b386b99ecac8ccfe0636d9f1d14ac6861de2b7",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/a246f5778/33963948/a246f57789e899638bfd0d39e68aa4e7_max_296x197.jpg",
+  "photo_sha256": "06b1b3139a55b4994a92a422380d5208c85d287310ebcff13722bd0dc60e0d0a",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/a246f5778/33963948/a246f57789e899638bfd0d39e68aa4e7_max_656x437.jpg",
   "finish": [
    "brown",
    "cream",
@@ -2517,7 +2618,21 @@
   "tiles": "slate",
   "style": "panel",
   "hand": "L",
-  "plot": "74"
+  "plot": "74",
+  "supporting_photos": [
+   {
+    "anchor": "72",
+    "url": "https://www.rightmove.co.uk/house-prices/details/c9da6c1b-3295-4a4b-a74c-b2d506b135a2",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/607d5e6dd/8666064/607d5e6dd83dc7a7f096d85b3152e2f1_max_656x437.jpg",
+    "photo_sha256": "e667a4ea367168f6f3144a268006fef98a7ef290f24e7eecd6ec598e50b9cf85"
+   },
+   {
+    "anchor": "74",
+    "url": "https://www.rightmove.co.uk/house-prices/details/ef9d8cbf-3828-4aa2-8061-ff81abc38767",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/4ca17df7b/33963948/4ca17df7bc66e0b57f3a0045a7bbcb04_max_656x437.jpg",
+    "photo_sha256": "e175b3febcf24b91de4b2073bcbcd1094a355017f0c01f8ab8917077faaf0006"
+   }
+  ]
  },
  "way/810496701": {
   "title": "75 Church Road",
@@ -2557,30 +2672,30 @@
  },
  "way/809962351": {
   "title": "76 Church Road",
-  "scope": "plan",
+  "scope": "direct",
   "url": "https://www.rightmove.co.uk/house-prices/details/ef9d8cbf-3828-4aa2-8061-ff81abc38767",
-  "secondary": "https://www.openstreetmap.org/way/809962351",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/c9da6c1b-3295-4a4b-a74c-b2d506b135a2",
   "author": "Sale photograph via Rightmove. See listing for agent attribution.",
   "era": "Archived property listing, exposure date not supplied.",
   "face": "Church Road",
   "eye": [
-   857.457,
-   -297.488,
-   16.809
+   855.567,
+   -295.043,
+   16.843
   ],
   "target": [
-   862.648,
-   -305.642,
-   18.296
+   862.06,
+   -306.53,
+   18.23
   ],
   "fov": 64,
-  "observed": "Area comparison only. Surveyed parcel shape and roof, estimated openings and finishes. The No. 74 photo appears to span two mapped units so the precise allocation is unconfirmed.",
-  "change": "Rebuild the paired facade with a tiled panel on the 4.85 m mapped span, 15.93 m deep. Fit a 7.35 m main ridge relative to plot datum and a terrain-adjusted entrance level.",
-  "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
+  "observed": "No. 76 is the left side in the No. 74 sale view. Four light windows on both levels, blind cream band below the upper row, brick corner pier and shared hipped roof. The drive beyond 72 and opposite garden view establish orientation.",
+  "change": "Join the party hip at 23.437 m ODN, separate the rear addition at 17.57 m, align the cream spandrel and model the distinct window divisions and side entry.",
+  "unknown": "Exact side and rear doors, loft construction, planting and garden wall alignment inferred. No driveway or garden collision edits.",
   "rights": "Reference only. No photograph redistributed.",
   "anchor": "74",
-  "photo_sha256": "d2712754e38226af2d4610db63b386b99ecac8ccfe0636d9f1d14ac6861de2b7",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/a246f5778/33963948/a246f57789e899638bfd0d39e68aa4e7_max_296x197.jpg",
+  "photo_sha256": "06b1b3139a55b4994a92a422380d5208c85d287310ebcff13722bd0dc60e0d0a",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/a246f5778/33963948/a246f57789e899638bfd0d39e68aa4e7_max_656x437.jpg",
   "finish": [
    "brown",
    "cream",
@@ -2589,7 +2704,21 @@
   "tiles": "slate",
   "style": "panel",
   "hand": "R",
-  "plot": "76"
+  "plot": "76",
+  "supporting_photos": [
+   {
+    "anchor": "72",
+    "url": "https://www.rightmove.co.uk/house-prices/details/c9da6c1b-3295-4a4b-a74c-b2d506b135a2",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/607d5e6dd/8666064/607d5e6dd83dc7a7f096d85b3152e2f1_max_656x437.jpg",
+    "photo_sha256": "e667a4ea367168f6f3144a268006fef98a7ef290f24e7eecd6ec598e50b9cf85"
+   },
+   {
+    "anchor": "74",
+    "url": "https://www.rightmove.co.uk/house-prices/details/ef9d8cbf-3828-4aa2-8061-ff81abc38767",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/4ca17df7b/33963948/4ca17df7bc66e0b57f3a0045a7bbcb04_max_656x437.jpg",
+    "photo_sha256": "e175b3febcf24b91de4b2073bcbcd1094a355017f0c01f8ab8917077faaf0006"
+   }
+  ]
  },
  "way/810496697": {
   "title": "77 Church Road",
@@ -2646,13 +2775,13 @@
    18.406
   ],
   "fov": 64,
-  "observed": "Area comparison only. Surveyed parcel shape and roof, estimated openings and finishes.",
-  "change": "Rebuild the paired facade with a tiled panel on the 4.86 m mapped span, 15.94 m deep. Fit a 7.87 m main ridge relative to plot datum and a terrain-adjusted entrance level.",
-  "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
+  "observed": "Only part of the next pair is visible beyond the hedge at the left of 74. Tiled hip with white trim. No firm details of the front windows.",
+  "change": "Join the party hip at 23.528 m ODN with ridge near 4.6 m back and separate the low tail. Infer horizontal panelled lights from the pair at 74 and 76.",
+  "unknown": "This elevation is inferred. The number, panel pattern, entrance and garden remain unverified.",
   "rights": "Reference only. No photograph redistributed.",
   "anchor": "74",
-  "photo_sha256": "d2712754e38226af2d4610db63b386b99ecac8ccfe0636d9f1d14ac6861de2b7",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/a246f5778/33963948/a246f57789e899638bfd0d39e68aa4e7_max_296x197.jpg",
+  "photo_sha256": "06b1b3139a55b4994a92a422380d5208c85d287310ebcff13722bd0dc60e0d0a",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/a246f5778/33963948/a246f57789e899638bfd0d39e68aa4e7_max_656x437.jpg",
   "finish": [
    "brown",
    "cream",
@@ -2754,13 +2883,13 @@
    18.466
   ],
   "fov": 64,
-  "observed": "Area comparison only. Surveyed parcel shape and roof, estimated openings and finishes.",
-  "change": "Rebuild the paired facade with a tiled panel on the 4.85 m mapped span, 12.44 m deep. Fit a 7.38 m main ridge relative to plot datum and a terrain-adjusted entrance level.",
-  "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
+  "observed": "Only part of the next pair is visible beyond the hedge at the left of 74. Tiled hip with white trim. No firm details of the front windows.",
+  "change": "Join the party hip at 23.528 m ODN with ridge near 4.6 m back and separate the low tail. Infer horizontal panelled lights from the pair at 74 and 76.",
+  "unknown": "This elevation is inferred. The number, panel pattern, entrance and garden remain unverified.",
   "rights": "Reference only. No photograph redistributed.",
   "anchor": "74",
-  "photo_sha256": "d2712754e38226af2d4610db63b386b99ecac8ccfe0636d9f1d14ac6861de2b7",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/a246f5778/33963948/a246f57789e899638bfd0d39e68aa4e7_max_296x197.jpg",
+  "photo_sha256": "06b1b3139a55b4994a92a422380d5208c85d287310ebcff13722bd0dc60e0d0a",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/a246f5778/33963948/a246f57789e899638bfd0d39e68aa4e7_max_656x437.jpg",
   "finish": [
    "brown",
    "cream",

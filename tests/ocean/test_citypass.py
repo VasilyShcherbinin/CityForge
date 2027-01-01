@@ -696,3 +696,84 @@ def test_city_address_correction_preserves_spatial_pin(modules, tmp_path):
     assert item["Property"] == "16 Church Road" and item["Number"] == "C0001"
     with pytest.raises(ValueError):
         op.apply_address(row, entry, {})
+
+
+def test_mayflower_has_both_surveyed_ranges_and_keeps_coleman_street_open(modules):
+    import numpy as np
+    import drive_ground as drive
+    from oldport_ground import city_ground
+
+    parent_path = Path("unreal/CityForge/Content/CityForge/SurveyOldMatch06/ground.bin")
+    if not parent_path.is_file() or not drive.MAP.is_file():
+        pytest.skip("Requires v2 study and parent drive grid")
+    parent = parent_path.read_bytes()
+    result = city_ground(
+        parent, {"way/587470495": {"builder": "city_stmary", "replaced": True}}
+    )
+    n = int(np.prod(drive.SHAPE))
+    before, after = (
+        np.frombuffer(buf, "u1", count=n).reshape(drive.SHAPE)
+        for buf in (parent, result)
+    )
+    changed = before != after
+    assert changed.sum() == 534
+    assert (before[changed] == 0).all()
+    assert (after[changed] == drive.SOLID).all()
+    assert parent[n:] == result[n:]
+    for east, north in [(-411.12, 912.57), (-406.15, 912.93)]:
+        assert changed[int(2 * (drive.NORTH - north)), int(2 * (east - drive.WEST))]
+
+
+def test_retail_park_portals_clear_the_right_bollards():
+    units = {
+        r["design"]["number"]: r["design"]
+        for r in json.loads((STUDY / "retailwest.json").read_bytes()).values()
+    }
+    # Measure from the Argos end of unit 9. A symmetric gap here would
+    # strand the real doorway behind the blue bollards.
+    for name in ("C3361", "C3400", "C3440"):
+        s = units[name]
+        p = s["portal"]
+        x = p["axis"]
+        if name == "C3361":
+            assert units["C3340"]["b"] == s["a"]
+            assert -6.8 < x < -6.4
+        else:
+            assert abs(x) < 0.1
+        assert 20 < p["height"] < 22
+        clear = min(abs(b - x) for b, _ in s["paving"])
+        # The gap between inner faces must continue through the bollard row.
+        assert clear - 0.106 >= p["pitch"] / 2 - 0.109
+        assert len(s["paving"]) >= 12
+
+
+def test_mandela_turning_has_five_separate_garages(modules):
+    import numpy as np
+    import drive_ground as drive
+    from oldport_ground import city_ground
+
+    parent_path = Path("unreal/CityForge/Content/CityForge/SurveyOldMatch06/ground.bin")
+    if not parent_path.is_file() or not drive.MAP.is_file():
+        pytest.skip("Requires v2 study and parent drive grid")
+    data = json.loads((STUDY / "mandela.json").read_bytes())
+    group = {
+        k: {"builder": "city_mandela", "replaced": True}
+        for k, s in data.items()
+        if s["number"] in {"55", "56", "57", "58", "59"}
+    }
+    assert len(group) == 5
+    parent = parent_path.read_bytes()
+    result = city_ground(parent, group)
+    n = int(np.prod(drive.SHAPE))
+    before, after = (
+        np.frombuffer(buf, "u1", count=n).reshape(drive.SHAPE)
+        for buf in (parent, result)
+    )
+    diff = before != after
+    assert diff.sum() == 334
+    assert (before[diff] == 0).all() and (after[diff] == drive.SOLID).all()
+    assert parent[n:] == result[n:]
+    for key in group:
+        (ring,) = data[key]["additional_solid_rings"]
+        x, y = np.mean(ring[:-1], axis=0)
+        assert diff[int(2 * (drive.NORTH - y)), int(2 * (x - drive.WEST))]

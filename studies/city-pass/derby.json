@@ -944,10 +944,10 @@
     "fov": 67
   },
   "way/187714961": {
-    "title": "Derby Road, likely 47",
+    "title": "Derby Road, double frontage beyond 45",
     "url": "https://www.rightmove.co.uk/house-prices/details/4830585e-2c62-49d1-8712-7d5ccb4f19ad",
-    "image_url": "https://media.rightmove.co.uk/dir/property-photo/b1f86a4e3/138704117/b1f86a4e33d8fa57b26d399ed6fe4de6_max_656x437.jpg",
-    "photo_sha256": "639d59f2e06218430cec5e9dca03527d206cc18f4dfe6961d8ba38ee6c0bf58f",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/b1f86a4e3/138704117/b1f86a4e33d8fa57b26d399ed6fe4de6.jpg",
+    "photo_sha256": "8f38bc936c36736e0ec02991921959660dbe5e8ae6dbbc94e35b0fe837de759c",
     "secondary": "https://www.openstreetmap.org/way/187714961",
     "address_source": "https://www.ukpostcodecheck.com/postcode/so14-0dg",
     "anchor": "45",
@@ -965,9 +965,9 @@
       "brown"
     ],
     "tiles": "slate",
-    "observed": "Neighbour seen from 45. Broad site at the end of the narrow row. Immediate neighbour on right shows a second capped bay and high white sash, doorway obscured by pole. Verify flat split.",
-    "change": "Derby Road, likely 47. Build the long corner frontage at the measured 8.90 m frontage with main roof depth 8.32 m and ridge 7.27 m above the site datum.",
-    "unknown": "OSM number absent. Counted fronts by postcode range between side streets. Flat splits or renumbering could shift individual attributions. Confirm numbering, return openings and garden boundaries.",
+    "observed": "Two capped bays beyond the door plaque of 45. A white arch and a dark pole intervene. A second dish, low board fence and pale return at the next block bound the right bay.",
+    "change": "Replace the extra left door and isolated middle bay with two outward bays and arched entries at the centre of this 8.9 m footprint. Add the right dish, low board fence and bins.",
+    "unknown": "Address split and central door detail hidden by pole. Left sash and twin bays visible. Upper right window inferred.",
     "eye": [
       -262.586,
       1552.764,
@@ -1807,8 +1807,8 @@
   "way/190119269": {
     "title": "Derby Road, likely 72",
     "url": "https://www.rightmove.co.uk/house-prices/details/d7c8b5c2-2662-41bd-bc41-1f94974c1e26",
-    "image_url": "https://media.rightmove.co.uk/dir/property-photo/2ab4aef41/156230981/2ab4aef41b43eb2aa3d12fa8256abc60_max_656x437.jpeg",
-    "photo_sha256": "a6fe9e81fa74a45e9ba711157fe516ab8c5b6a5abb662080c415785b2d4960f4",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/2ab4aef41/156230981/2ab4aef41b43eb2aa3d12fa8256abc60.jpeg",
+    "photo_sha256": "8b166f698aaf1879ca44190e9088e386ba4f67161e015cdd10925e2407e586a4",
     "secondary": "https://www.openstreetmap.org/way/190119269",
     "address_source": "https://www.ukpostcodecheck.com/postcode/so14-0dl",
     "anchor": "72",
@@ -1826,8 +1826,8 @@
       "white"
     ],
     "tiles": "slate",
-    "observed": "Property in the 72 view. Left of the letting board, long four-light ground casement, white arch, three upper panes and perforated brick garden wall.",
-    "change": "Derby Road, likely 72. Build the arched head and broad casements at the measured 4.96 m frontage with main roof depth 8.47 m and ridge 7.62 m above the site datum.",
+    "observed": "The frontage beside the lettings board has four tall narrow lights upstairs and a shallow four-light bay below, flared white lintel, weathered arch and four pierced concrete blocks set in the low front wall.",
+    "change": "Use four lights at both levels, shallow projection, pale arch, brown wall with four patterned inserts and bins with blue and green tops.",
     "unknown": "OSM number absent. Counted fronts by postcode range between side streets. Flat splits or renumbering could shift individual attributions. Confirm numbering, return openings and garden boundaries.",
     "eye": [
       -264.212,
@@ -1837,15 +1837,15 @@
     "target": [
       -255.54,
       1577.253,
-      7.685
+      7.21
     ],
     "fov": 67
   },
   "way/190119290": {
     "title": "Derby Road, likely 74",
     "url": "https://www.rightmove.co.uk/house-prices/details/d7c8b5c2-2662-41bd-bc41-1f94974c1e26",
-    "image_url": "https://media.rightmove.co.uk/dir/property-photo/2ab4aef41/156230981/2ab4aef41b43eb2aa3d12fa8256abc60_max_656x437.jpeg",
-    "photo_sha256": "a6fe9e81fa74a45e9ba711157fe516ab8c5b6a5abb662080c415785b2d4960f4",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/2ab4aef41/156230981/2ab4aef41b43eb2aa3d12fa8256abc60.jpeg",
+    "photo_sha256": "8b166f698aaf1879ca44190e9088e386ba4f67161e015cdd10925e2407e586a4",
     "secondary": "https://www.openstreetmap.org/way/190119290",
     "address_source": "https://www.ukpostcodecheck.com/postcode/so14-0dl",
     "anchor": "72",
@@ -1863,8 +1863,8 @@
       "brown"
     ],
     "tiles": "red",
-    "observed": "Neighbour seen from 72. Dark brown glazed neighbour beneath a pitched tiled canopy and white high frame, street name plate at low wall.",
-    "change": "Derby Road, likely 74. Build the wide lower canopy and divided glazing at the measured 5.47 m frontage with main roof depth 8.47 m and ridge 7.68 m above the site datum.",
+    "observed": "Honey-coloured frames under the long tiled hood to the left of 72. The corner of the bay has diamond leading. Black gate beside a red boundary carries the street name plate.",
+    "change": "Lighten both sets of casements, project the lower light under a bracketed canopy and add the plate, supports and black gate.",
     "unknown": "OSM number absent. Counted fronts by postcode range between side streets. Flat splits or renumbering could shift individual attributions. Confirm numbering, return openings and garden boundaries.",
     "eye": [
       -264.109,
@@ -1874,15 +1874,15 @@
     "target": [
       -255.454,
       1582.468,
-      7.741
+      7.266
     ],
     "fov": 67
   },
   "way/190119273": {
     "title": "Derby Road, likely 76",
     "url": "https://www.rightmove.co.uk/house-prices/details/d7c8b5c2-2662-41bd-bc41-1f94974c1e26",
-    "image_url": "https://media.rightmove.co.uk/dir/property-photo/2ab4aef41/156230981/2ab4aef41b43eb2aa3d12fa8256abc60_max_656x437.jpeg",
-    "photo_sha256": "a6fe9e81fa74a45e9ba711157fe516ab8c5b6a5abb662080c415785b2d4960f4",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/2ab4aef41/156230981/2ab4aef41b43eb2aa3d12fa8256abc60.jpeg",
+    "photo_sha256": "8b166f698aaf1879ca44190e9088e386ba4f67161e015cdd10925e2407e586a4",
     "secondary": "https://www.openstreetmap.org/way/190119273",
     "address_source": "https://www.ukpostcodecheck.com/postcode/so14-0dl",
     "anchor": "72",
@@ -1900,8 +1900,8 @@
       "white"
     ],
     "tiles": "slate",
-    "observed": "Neighbour seen from 72. Light patch of brick and white arch adjoining the dark framed porch. White broad opening, bins and pale upper window.",
-    "change": "Derby Road, likely 76. Build the arched head and broad casements at the measured 4.81 m frontage with main roof depth 8.48 m and ridge 7.72 m above the site datum.",
+    "observed": "In the wide 72 photograph, count left from the four-light window past the honey canopy. Number 76 is the right member of two arched doors, with a gridded bay, upright central fan and bins below. The earlier review compared the house on the far side of the canopy.",
+    "change": "Place the white divided opening and gridded projection at the right of the double arch. Fit a buff head and green boundary bin. Keep the earlier door handing.",
     "unknown": "OSM number absent. Counted fronts by postcode range between side streets. Flat splits or renumbering could shift individual attributions. Confirm numbering, return openings and garden boundaries. Original inset has fewer than eight samples.",
     "eye": [
       -264.044,
@@ -1913,13 +1913,14 @@
       1587.609,
       7.768
     ],
-    "fov": 67
+    "fov": 79,
+    "cross_view": "https://www.rightmove.co.uk/house-prices/details/d8ef8963-fed6-4c58-8ac2-992f2fa6865c"
   },
   "way/190119264": {
     "title": "Derby Road, likely 78",
     "url": "https://www.rightmove.co.uk/house-prices/details/d8ef8963-fed6-4c58-8ac2-992f2fa6865c",
-    "image_url": "https://media.rightmove.co.uk/dir/property-photo/aa26ab499/76532172/aa26ab49970b03c9e3ee6f7d93d909cc_max_656x437.jpg",
-    "photo_sha256": "b1fc557ca42f3ab29e6d48242ad1f6a586b36afdf2a73eb010c39542cf3367e0",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/aa26ab499/76532172/aa26ab49970b03c9e3ee6f7d93d909cc.jpg",
+    "photo_sha256": "15f196ecfc25d6af8115e6f58e03a8ff087e6e494bce33f69cb624434ad2dcf6",
     "secondary": "https://www.openstreetmap.org/way/190119264",
     "address_source": "https://www.ukpostcodecheck.com/postcode/so14-0dl",
     "anchor": "80",
@@ -1932,13 +1933,13 @@
     "door": "right",
     "type": "arch",
     "finish": [
-      "cream",
+      "red",
       "white",
       "white"
     ],
     "tiles": "slate",
-    "observed": "Neighbour seen from 80. White painted return beside 80, flush opening with pale head and a white arch to the right. Low brick wall.",
-    "change": "Derby Road, likely 78. Build the arched head and broad casements at the measured 4.93 m frontage with main roof depth 8.42 m and ridge 7.76 m above the site datum.",
+    "observed": "Number 80 is legible on the diamond-glazed property. Its right neighbour is red with a four-part bay and right arch. The pale rendered house at left is beyond 80. The view from 72 confirms the paired arch on the opposite side of the honey porch.",
+    "change": "Correct the previously reversed finish. Use red brick and pale projecting four-light bay below upper fanlights. Restore the green and blue bin lids against the short wall.",
     "unknown": "OSM number absent. Counted fronts by postcode range between side streets. Flat splits or renumbering could shift individual attributions. Confirm numbering, return openings and garden boundaries.",
     "eye": [
       -263.953,
@@ -1950,13 +1951,14 @@
       1592.479,
       7.773
     ],
-    "fov": 67
+    "fov": 67,
+    "cross_view": "https://www.rightmove.co.uk/house-prices/details/d7c8b5c2-2662-41bd-bc41-1f94974c1e26"
   },
   "way/190119292": {
     "title": "Derby Road, likely 80",
     "url": "https://www.rightmove.co.uk/house-prices/details/d8ef8963-fed6-4c58-8ac2-992f2fa6865c",
-    "image_url": "https://media.rightmove.co.uk/dir/property-photo/aa26ab499/76532172/aa26ab49970b03c9e3ee6f7d93d909cc_max_656x437.jpg",
-    "photo_sha256": "b1fc557ca42f3ab29e6d48242ad1f6a586b36afdf2a73eb010c39542cf3367e0",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/aa26ab499/76532172/aa26ab49970b03c9e3ee6f7d93d909cc.jpg",
+    "photo_sha256": "15f196ecfc25d6af8115e6f58e03a8ff087e6e494bce33f69cb624434ad2dcf6",
     "secondary": "https://www.openstreetmap.org/way/190119292",
     "address_source": "https://www.ukpostcodecheck.com/postcode/so14-0dl",
     "anchor": "80",
@@ -1974,8 +1976,8 @@
       "white"
     ],
     "tiles": "red",
-    "observed": "Property in the 80 view. Orange brick, left light door beneath tiled bracketed canopy, upper diamond panes and wider divided ground casement behind brick enclosure.",
-    "change": "Derby Road, likely 80. Build the wide lower canopy and divided glazing at the measured 4.70 m frontage with main roof depth 8.42 m and ridge 7.61 m above the site datum.",
+    "observed": "Door marked 80 in the image. A shallow canted leaded bay sits under the tiled canopy, tied at the wall by two brackets. Orange pavers, dark gate and a raised brick pier stand against the neighbouring white frontage.",
+    "change": "Project the bay and its diamond lattice under the original long roof. Add fascia supports, raised pier, gate and narrow tiled approach.",
     "unknown": "OSM number absent. Counted fronts by postcode range between side streets. Flat splits or renumbering could shift individual attributions. Confirm numbering, return openings and garden boundaries.",
     "eye": [
       -263.894,

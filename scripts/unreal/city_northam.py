@@ -915,6 +915,33 @@ class Plot(Shop):
                     8,
                 )
 
+    def pub_window(self):
+        """The green joinery beside Midship is a display. The pub door is next door."""
+        z, w, b = self.base, self.width, self.box
+        rail = (48, 82, 75)
+        cream = (218, 204, 175)
+        b(0, -0.145, z - 0.731, w - 0.011, 0.33, 1.482, cream)
+        b(0, -0.297, z - 0.144, w - 0.022, 0.094, 0.235, rail)
+        opening(self, 0, 0.266, z + 0.832, w - 0.319, 2.111, 5, 1, rail)
+        for h, t in ((0.759, 0.089), (2.193, 0.122), (2.971, 0.112)):
+            b(0, -0.321, z + h, w - 0.108, 0.173, t, rail)
+        for i in range(6):
+            b((i - 2.5) * (w - 0.303) / 5, -0.291, z + 0.761, 0.081, 0.104, 2.198, rail)
+        b(0, -0.199, z + 3.034, w, 0.395, 0.431, cream)
+        b(0, -0.232, z + 3.444, w, 0.509, 0.099, ASH)
+        self.sash(0.451, self.eave - 2.329, 1.487, 1.692, FRAME, 3, 4)
+        b(-0.552, -0.192, z + 3.748, 0.069, 0.345, 0.423, DARK)
+        for i in range(18):
+            self.poly(
+                [(-0.595, -0.38, z + 3.917)]
+                + [
+                    (-0.595 + 0.33 * cos(a), -0.442, z + 3.917 + 0.247 * sin(a))
+                    for a in (pi * i / 9, pi * (i + 1) / 9)
+                ],
+                ASH,
+                "paint",
+            )
+
     def generate(self):
         self.mass()
         s = self.style
@@ -967,6 +994,8 @@ class Plot(Shop):
                 ASH,
                 8,
             )
+        elif self.number == "17869":
+            self.pub_window()
         elif self.number in ("18684", "18677", "18683", "18680"):
             self.auction_row()
         elif s in ("house", "bayhouse", "bow", "end"):

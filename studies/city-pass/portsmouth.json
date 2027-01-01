@@ -135,48 +135,53 @@
   "entry": "L"
  },
  "way/815529597": {
-  "title": "Portsmouth Road - way/815529597",
+  "title": "Seamshub, 5 Portsmouth Road",
   "plot": "29597",
-  "scope": "plan",
-  "url": "https://www.geograph.org.uk/photo/6581710",
+  "scope": "direct",
+  "url": "https://www.mylocalservices.co.uk/Seamshub-Southampton-3257951.html",
   "secondary": "https://www.openstreetmap.org/way/815529597",
-  "author": "Mr Addlepated via Geograph, CC BY-SA 2.0.",
-  "era": "2018-07-22",
+  "author": "Seamshub, shop photograph via My Local Services.",
+  "era": "Undated fascia and pavement photograph. May 2024 height returns.",
   "face": "Portsmouth Road",
   "eye": [
-   685.96,
-   299.844,
-   7.886
+   681.892,
+   300.484,
+   8.162
   ],
   "target": [
    684.975,
    313.615,
-   11.596
+   10.018
   ],
-  "fov": 65,
-  "observed": "Street context only. Footprint and surveyed roof tied to the individual property. Facade, colours and shop divisions inferred.",
-  "change": "Rebuild shop, sign band and measured upper floors on a 5.26 m frontage. Set primary roof to 12.36 m relative to the original plot datum.",
-  "unknown": "Mixed dates. Historic signs represent photographed or mapped fits. Current tenant, side and rear treatment, exact paint and street furniture unresolved.",
+  "fov": 58,
+  "observed": "The property photograph shows the numeral 5 on a narrow right pane, a glazed off-centre entrance with a low mail slot and a wider left display above opaque white panels. Two white bands are fixed to a graphite surround. EA May 2024 resolves a narrower rear wing with its own ridge beneath the main terrace roof.",
+  "change": "Rebuild the shop window subdivisions, signboards and door. Replace the flat rear with the measured rear gable and a low return.",
+  "unknown": "The upper elevation is cropped so the sash arrangement follows the terrace. The council 05/01847/FUL proposal confirms the address and indicates three storeys but is not proof of construction. Window displays, extra fascia contact details and recent tenant unverified.",
   "rights": "Reference only. No photograph redistributed.",
-  "anchor": "G6581710",
-  "image_url": "https://t0.geograph.org.uk/stamped/6581710_0e6d85c0.jpg",
-  "photo_sha256": "be122f6884d1d873c22c451a3e0a3ada2441012e0cf8bd3639cba352b661129c",
+  "anchor": "5 Portsmouth Road SO19 9BA, numbered glass at the right of the doorway",
+  "image_url": "https://www.mylocalservices.co.uk/premium_images/3257951_9808_top.jpg",
+  "photo_sha256": "a03b087eff18112318ab4a841d593d10f1aab9c9204dcef9a9f298393d008d2b",
   "finish": [
-   "white",
-   "black"
+   "cream",
+   "navy"
   ],
   "style": "high",
   "label": "-",
   "edge": 6,
   "roof": [
-   12.36,
-   5.07,
-   0.541,
-   10.7,
-   8.34
+   12.481,
+   4.943,
+   0.599,
+   10.186,
+   8.824
   ],
-  "lights": 2,
-  "entry": "R"
+  "lights": 1,
+  "entry": "C",
+  "prior_title": "Portsmouth Road - way/815529597",
+  "additional_images": [
+   "https://planningpublicaccess.southampton.gov.uk/online-applications/files/13ACFB21E5FDF4DBC67F4504F9026BC6/pdf/05_01847_FUL-Historic-993323.pdf",
+   "https://planningpublicaccess.southampton.gov.uk/online-applications/applicationDetails.do?activeTab=documents&keyVal=ISMB75OZJD000"
+  ]
  },
  "way/815529596": {
   "title": "Portsmouth Road - way/815529596",
@@ -225,30 +230,30 @@
  "way/815529594": {
   "title": "Parker's Photographic, 11 Portsmouth Road",
   "plot": "29594",
-  "scope": "plan",
-  "url": "https://www.geograph.org.uk/photo/1998064",
+  "scope": "direct",
+  "url": "https://planningpublicaccess.southampton.gov.uk/online-applications/applicationDetails.do?activeTab=documents&keyVal=MSYMQBOZ43000",
   "secondary": "https://www.openstreetmap.org/way/815529594",
-  "author": "Parker's Photographic archive and Rob Candlish via Geograph, CC BY-SA 2.0 on the Geograph photograph only.",
-  "era": "Historical shop views, neighbouring parade in 2010 and May 2024 survey.",
+  "author": "Robert Tutton Town Planning Consultants Ltd. SCC 13/01453/FUL, Planning, Design & Access Statement, p.1.",
+  "era": "September 2013 application photograph. Parker's archive for comparison.",
   "face": "Portsmouth Road",
   "eye": [
-   701.326,
-   298.84,
-   8.839
+   699.693,
+   299.844,
+   8.76
   ],
   "target": [
    700.475,
    312.62,
    12.109
   ],
-  "fov": 65,
-  "observed": "The eastern half adjoins Chefs at 13. The cropped view shows a pale high frontage behind a rolling awning with small lights. The two adjacent lots have near-identical main ridges but the eastern half has a raised intermediate return behind the lower pitch.",
-  "change": "Rebuild the stepped upper roof and narrower rear return above a falling terminal roof. Complete the pale frontage with upper sashes, display shelving and the second half of the fascia.",
-  "unknown": "The shared site address is confirmed. Current signs, the exact division of the early shop photograph between 9 and 11, display stock and the survival of the upper lights are uncertain. The rear portion may be open in places. Hold provisional.",
+  "fov": 58,
+  "observed": "The approach view frames the eastern Parker shop just before Chefs. Over the display and narrow entry at right, a white sign is bordered in dark blue. A broad window with a high transom occupies the first floor, then a narrow single window above a pair of fine horizontal bands.",
+  "change": "Retain the measured stepped roof and display shelves. Set entrance east and display west. Fit two horizontal courses, broad and narrow transom windows and blue-framed white board over the narrow dark valance.",
+  "unknown": "The photo stops at the western boundary of this shop. Retain the provisional treatment at 9. Small service lettering represented by abbreviated descriptions. The rear portion may be open in places.",
   "rights": "Reference only. No photograph redistributed.",
-  "anchor": "Eastern half of 9-11 Portsmouth Road, SO19 9RN",
-  "image_url": "https://t0.geograph.org.uk/stamped/1998064_49646fd3.jpg",
-  "photo_sha256": "dd3ec8aa25f8b3ed476da80f4d067a0223248d0655f99bfa88f216c7890b6700",
+  "anchor": "The approach along Portsmouth Road from the west",
+  "image_url": "https://planningpublicaccess.southampton.gov.uk/online-applications/files/CC81E8A4B470CDFAAF8FE26CE8FE4872/pdf/13_01453_FUL--489910.pdf#page=2",
+  "photo_sha256": "eec709ca84762cc9d36e5784e372a031cbb8ffb42185b8969a36e64a37c6347a",
   "finish": [
    "cream",
    "navy"
@@ -263,8 +268,8 @@
    9.91,
    6.073
   ],
-  "lights": 2,
-  "entry": "L",
+  "lights": 1,
+  "entry": "R",
   "additional_images": [
    "https://www.parkers-photo.com/contact/",
    "https://www.geograph.org.uk/photo/1998064",
@@ -516,30 +521,30 @@
  "way/815529587": {
   "title": "27 Portsmouth Road",
   "plot": "29587",
-  "scope": "plan",
-  "url": "https://www.geograph.org.uk/photo/6581710",
+  "scope": "direct",
+  "url": "https://www.geograph.org.uk/photo/6581704",
   "secondary": "https://www.openstreetmap.org/way/815529587",
-  "author": "Mr Addlepated via Geograph, CC BY-SA 2.0.",
+  "author": "Mr Addlepated, Geograph, CC BY-SA 2.0",
   "era": "2018-07-22",
   "face": "Portsmouth Road",
   "eye": [
-   742.932,
-   296.096,
-   10.844
+   732.176,
+   302.685,
+   10.765
   ],
   "target": [
-   742.065,
-   309.875,
-   14.342
+   741.409,
+   309.854,
+   13.469
   ],
-  "fov": 65,
-  "observed": "Street context only. Footprint and surveyed roof tied to the individual property. Facade, colours and shop divisions inferred.",
-  "change": "Rebuild shop, sign band and measured upper floors on a 4.84 m frontage. Set primary roof to 11.97 m relative to the original plot datum.",
-  "unknown": "Mixed dates. Historic signs represent photographed or mapped fits. Current tenant, side and rear treatment, exact paint and street furniture unresolved.",
+  "fov": 62,
+  "observed": "Third shop after the cinema. In 2013 a red gable with two buff bands and one upper opening. July 2018 shows level eaves, a lighter brick repair, a wider horizontal upper light and two lower sashes above a dark fascia. May 2024 roof reaches about 20.9 m ODN over a flat dormer behind that eave. SCC 21/01633/FUL existing ground plan shows entrance east of shop and narrow private courtyard behind. The survey drops to 9.3 m ODN in this strip. The 2013 frontal application view confirms a narrow entrance right of the former arched shopfront and an earlier gable.",
+  "change": "Keep the later level eaves. Add the set-back dormer, repair patch over two buff bands, paired tall first-storey windows and a pale surround to the plate glass below the dark board. Set the secured eastern passage apart from the display and restore the narrower rear return, with a roof falling eastward towards the yard.",
+  "unknown": "Name unreadable in the 2018 view. Leave only the two visible strokes on the board. Extent of the private passage, current entry finish and dormer depth estimated.",
   "rights": "Reference only. No photograph redistributed.",
-  "anchor": "G6581710",
-  "image_url": "https://t0.geograph.org.uk/stamped/6581710_0e6d85c0.jpg",
-  "photo_sha256": "be122f6884d1d873c22c451a3e0a3ada2441012e0cf8bd3639cba352b661129c",
+  "anchor": "G6581704",
+  "image_url": "https://s0.geograph.org.uk/geophotos/06/58/17/6581704_77fa3768.jpg",
+  "photo_sha256": "1b9952dca7f8ea8cf464e79788188c49a226b447a5919f303a5be269b74a3ed6",
   "finish": [
    "red",
    "black"
@@ -555,35 +560,59 @@
    8.63
   ],
   "lights": 2,
-  "entry": "C"
+  "entry": "C",
+  "additional_images": [
+   {
+    "url": "https://www.geograph.org.uk/photo/3335214",
+    "image_url": "https://s0.geograph.org.uk/geophotos/03/33/52/3335214_4c9fa436.jpg",
+    "photo_sha256": "e24e98d118ef6dfd5aafcae143b43d77b7a05c5b3c863212215c9f87f964965e",
+    "author": "Colin Babb, Geograph, CC BY-SA 2.0",
+    "anchor": "G3335214"
+   },
+   {
+    "url": "https://www.geograph.org.uk/photo/6581710",
+    "image_url": "https://s0.geograph.org.uk/geophotos/06/58/17/6581710_0e6d85c0.jpg",
+    "photo_sha256": "c222fb52badfe4dbf57cd54573f8c611df41ee65d38ec7ca77c8cb4653f518cb",
+    "author": "Mr Addlepated, Geograph, CC BY-SA 2.0",
+    "anchor": "G6581710"
+   },
+   {
+    "url": "https://planningpublicaccess.southampton.gov.uk/online-applications/applicationDetails.do?activeTab=documents&keyVal=MSYMQBOZ43000",
+    "author": "Robert Tutton Town Planning Consultants Ltd. SCC 13/01453/FUL, Planning, Design & Access Statement, p.1.",
+    "anchor": "Application premises viewed from the south",
+    "image_url": "https://planningpublicaccess.southampton.gov.uk/online-applications/files/CC81E8A4B470CDFAAF8FE26CE8FE4872/pdf/13_01453_FUL--489910.pdf#page=2",
+    "photo_sha256": "9874adec5fabce0590209068e23622affab483c62861f9d873083634c4a9fd5d"
+   }
+  ],
+  "plan_url": "https://planningpublicaccess.southampton.gov.uk/online-applications/applicationDetails.do?activeTab=documents&keyVal=R1XUFROZME000"
  },
  "way/815529586": {
   "title": "29 Portsmouth Road - Romans Barbers",
   "plot": "29586",
-  "scope": "plan",
-  "url": "https://www.geograph.org.uk/photo/6581710",
+  "scope": "direct",
+  "url": "https://www.geograph.org.uk/photo/3335214",
   "secondary": "https://www.openstreetmap.org/way/815529586",
-  "author": "Mr Addlepated via Geograph, CC BY-SA 2.0.",
-  "era": "2018-07-22",
+  "author": "Colin Babb, Geograph, CC BY-SA 2.0",
+  "era": "17 February 2013 shopfront and 22 July 2018 upper-storey context.",
   "face": "Portsmouth Road",
   "eye": [
-   748.077,
-   295.732,
-   11.08
+   750.759,
+   296.642,
+   11.24
   ],
   "target": [
    747.38,
    309.52,
    14.454
   ],
-  "fov": 65,
-  "observed": "Street context only. Footprint and surveyed roof tied to the individual property. Facade, colours and shop divisions inferred.",
-  "change": "Rebuild shop, sign band and measured upper floors on a 5.82 m frontage. Set primary roof to 11.69 m relative to the original plot datum.",
-  "unknown": "Mixed dates. Historic signs represent photographed or mapped fits. Current tenant, side and rear treatment, exact paint and street furniture unresolved.",
+  "fov": 61,
+  "observed": "The fourth frontage east of the cinema shows The Hair Emporium with white board, dark base, thin alternating skirt, contrasting triangular surround at first-floor height and red brick above. The July 2018 view places it directly against the three flat-roofed shops. The front-on 2013 application photograph confirms a white recessed door beside the large central pane and the end of the sign.",
+  "change": "Replace the generic four-window frontage with the broad tripartite lights, light projecting surround and 2013 salon sign. Retain the mapped title and OSM node for the later barber. Add the keyed jambs, broad glazing and tall transom.",
+  "unknown": "The narrow western doorway and internal merchandise are simplified. Current barber fit unverified.",
   "rights": "Reference only. No photograph redistributed.",
-  "anchor": "G6581710",
-  "image_url": "https://t0.geograph.org.uk/stamped/6581710_0e6d85c0.jpg",
-  "photo_sha256": "be122f6884d1d873c22c451a3e0a3ada2441012e0cf8bd3639cba352b661129c",
+  "anchor": "G3335214",
+  "image_url": "https://s0.geograph.org.uk/geophotos/03/33/52/3335214_4c9fa436.jpg",
+  "photo_sha256": "e24e98d118ef6dfd5aafcae143b43d77b7a05c5b3c863212215c9f87f964965e",
   "finish": [
    "red",
    "black"
@@ -602,35 +631,51 @@
   "entry": "L",
   "shop_nodes": [
    "https://www.openstreetmap.org/node/11016554110"
+  ],
+  "additional_images": [
+   {
+    "url": "https://www.geograph.org.uk/photo/6581710",
+    "image_url": "https://s0.geograph.org.uk/geophotos/06/58/17/6581710_0e6d85c0.jpg",
+    "photo_sha256": "c222fb52badfe4dbf57cd54573f8c611df41ee65d38ec7ca77c8cb4653f518cb",
+    "author": "Mr Addlepated, Geograph, CC BY-SA 2.0",
+    "anchor": "G6581710"
+   },
+   {
+    "url": "https://planningpublicaccess.southampton.gov.uk/online-applications/applicationDetails.do?activeTab=documents&keyVal=MSYMQBOZ43000",
+    "author": "Robert Tutton Town Planning Consultants Ltd. SCC 13/01453/FUL, Planning, Design & Access Statement, p.1.",
+    "anchor": "Application premises viewed from the south",
+    "image_url": "https://planningpublicaccess.southampton.gov.uk/online-applications/files/CC81E8A4B470CDFAAF8FE26CE8FE4872/pdf/13_01453_FUL--489910.pdf#page=2",
+    "photo_sha256": "9874adec5fabce0590209068e23622affab483c62861f9d873083634c4a9fd5d"
+   }
   ]
  },
  "way/815529585": {
-  "title": "Portsmouth Road - Hyde Insurance",
+  "title": "29A Portsmouth Road - Hyde Insurance Services",
   "plot": "29585",
-  "scope": "plan",
-  "url": "https://www.geograph.org.uk/photo/2580143",
+  "scope": "direct",
+  "url": "https://planningpublicaccess.southampton.gov.uk/online-applications/applicationDetails.do?activeTab=documents&keyVal=MSYMQBOZ43000",
   "secondary": "https://www.openstreetmap.org/way/815529585",
-  "author": "Basher Eyre via Geograph, CC BY-SA 2.0.",
-  "era": "2011-05-27",
+  "author": "Robert Tutton Town Planning Consultants Ltd. SCC 13/01453/FUL, Planning, Design & Access Statement, p.1.",
+  "era": "September 2013 application photograph. Later occupancy unverified.",
   "face": "Portsmouth Road",
   "eye": [
-   753.803,
-   299.254,
-   11.317
+   751.893,
+   296.355,
+   11.29
   ],
   "target": [
    752.84,
    309.12,
    13.127
   ],
-  "fov": 65,
-  "observed": "Street context only. Footprint and surveyed roof tied to the individual property. Facade, colours and shop divisions inferred.",
-  "change": "Rebuild shop, sign band and measured upper floors on a 5.13 m frontage. Set primary roof to 7.88 m relative to the original plot datum.",
-  "unknown": "Mixed dates. Historic signs represent photographed or mapped fits. Current tenant, side and rear treatment, exact paint and street furniture unresolved.",
+  "fov": 54,
+  "observed": "First unit in the flat-roofed row east of 29. White left jamb, navy four-dot sign over a blue-framed display with narrow right door. Two levels of plain windows, broad on the west and narrow on the east. The SCC 02/01084/FUL elevation gives the same wide and narrow upper openings.",
+  "change": "Replace the centred doorway and repeated sashes with the dark blue stall, right door, four sign marks, horizontal brick course and asymmetrical pairs above.",
+  "unknown": "Parked pickup conceals the base of the window. Sign date refers to the photograph, current occupancy unknown.",
   "rights": "Reference only. No photograph redistributed.",
-  "anchor": "G2580143",
-  "image_url": "https://t0.geograph.org.uk/stamped/2580143_5d5eb924.jpg",
-  "photo_sha256": "c4ae5a623adfdf05d02fa836ce510825c666ede8d2b95521ad094b2a5ca92562",
+  "anchor": "Application premises viewed from the south",
+  "image_url": "https://planningpublicaccess.southampton.gov.uk/online-applications/files/CC81E8A4B470CDFAAF8FE26CE8FE4872/pdf/13_01453_FUL--489910.pdf#page=2",
+  "photo_sha256": "9874adec5fabce0590209068e23622affab483c62861f9d873083634c4a9fd5d",
   "finish": [
    "red",
    "navy"
@@ -646,39 +691,40 @@
    0.0
   ],
   "lights": 2,
-  "entry": "C",
+  "entry": "R",
   "occupancy_url": "https://www.southampton.gov.uk/media/qsli5vvx/centres-report-2024-24112025.pdf#page=82",
   "shop_nodes": [
    "https://www.openstreetmap.org/node/11016539511"
-  ]
+  ],
+  "plan_url": "https://planningpublicaccess.southampton.gov.uk/online-applications/applicationDetails.do?activeTab=documents&keyVal=0201084FUL"
  },
  "way/815529584": {
-  "title": "Portsmouth Road - way/815529584",
+  "title": "Western stair, 29B Portsmouth Road",
   "plot": "29584",
-  "scope": "plan",
-  "url": "https://www.geograph.org.uk/photo/2580143",
+  "scope": "direct",
+  "url": "https://planningpublicaccess.southampton.gov.uk/online-applications/applicationDetails.do?activeTab=documents&keyVal=O2SDNMOZ08G00",
   "secondary": "https://www.openstreetmap.org/way/815529584",
-  "author": "Basher Eyre via Geograph, CC BY-SA 2.0.",
-  "era": "2011-05-27",
-  "face": "Portsmouth Road",
+  "author": "Design and Access Statement for conversion at 31 Portsmouth Road. SCC 16/00259/FUL, February 2016.",
+  "era": "February 2016 record and May 2024 EA returns",
+  "face": "Oakbank service court",
   "eye": [
-   758.962,
-   298.887,
-   11.553
+   753.798,
+   335.107,
+   11.8
   ],
   "target": [
-   757.96,
-   308.75,
-   13.292
+   760.543,
+   322.962,
+   13.702
   ],
-  "fov": 65,
-  "observed": "Street context only. Footprint and surveyed roof tied to the individual property. Facade, colours and shop divisions inferred.",
-  "change": "Rebuild shop, sign band and measured upper floors on a 5.13 m frontage. Set primary roof to 7.78 m relative to the original plot datum.",
-  "unknown": "Mixed dates. Historic signs represent photographed or mapped fits. Current tenant, side and rear treatment, exact paint and street furniture unresolved.",
+  "fov": 59,
+  "observed": "Between the eastern stair entrance and the central lightwell is a blank red and buff brick stair wall with a box above the bin line, dark downpipe and narrow coping. Two floors of side windows return to the recessed rear elevation. The stair corresponds to the narrow eastern leg of this parcel in the May 2024 returns.",
+  "change": "Cap this half of the joint shaft, retain the blank back, add the utility box and pipework and step pairs of windows down the side into the recessed rear wall.",
+  "unknown": "The shaft crosses a mapping boundary. Address is based on order in the block plan at No. 27. Bin line omitted to leave access clear. The street tenant and precise ground-floor use are unknown.",
   "rights": "Reference only. No photograph redistributed.",
-  "anchor": "G2580143",
-  "image_url": "https://t0.geograph.org.uk/stamped/2580143_5d5eb924.jpg",
-  "photo_sha256": "c4ae5a623adfdf05d02fa836ce510825c666ede8d2b95521ad094b2a5ca92562",
+  "anchor": "Rear court, page 4, photograph 2",
+  "image_url": "https://planningpublicaccess.southampton.gov.uk/online-applications/files/6645F68C2F5192AFE34309A93EF04EDA/pdf/16_00259_FUL--890590.pdf#page=4",
+  "photo_sha256": "fcae0dbe3654d419a5cdd1e0e25c2551593fe1fdee05ac929c579c52933e6045",
   "finish": [
    "red",
    "white"
@@ -694,35 +740,38 @@
    0.0
   ],
   "lights": 2,
-  "entry": "R"
+  "entry": "R",
+  "prior_title": "Portsmouth Road - way/815529584",
+  "street_reference": "https://www.geograph.org.uk/photo/2580143",
+  "plan_url": "https://planningpublicaccess.southampton.gov.uk/online-applications/applicationDetails.do?activeTab=documents&keyVal=R1XUFROZME000"
  },
  "way/815529583": {
-  "title": "33 Portsmouth Road",
+  "title": "Eastern stair, 29C Portsmouth Road",
   "plot": "29583",
-  "scope": "plan",
-  "url": "https://www.geograph.org.uk/photo/2580143",
+  "scope": "direct",
+  "url": "https://planningpublicaccess.southampton.gov.uk/online-applications/applicationDetails.do?activeTab=documents&keyVal=O2SDNMOZ08G00",
   "secondary": "https://www.openstreetmap.org/way/815529583",
-  "author": "Basher Eyre via Geograph, CC BY-SA 2.0.",
-  "era": "2011-05-27",
-  "face": "Portsmouth Road",
+  "author": "Design and Access Statement for conversion at 31 Portsmouth Road. SCC 16/00259/FUL, February 2016.",
+  "era": "February 2016 record and May 2024 EA returns",
+  "face": "Oakbank service court",
   "eye": [
-   764.075,
-   298.527,
-   11.779
+   764.902,
+   334.326,
+   12.04
   ],
   "target": [
-   763.075,
-   308.39,
-   13.475
+   762.374,
+   322.752,
+   13.765
   ],
-  "fov": 65,
-  "observed": "Street context only. Footprint and surveyed roof tied to the individual property. Facade, colours and shop divisions inferred.",
-  "change": "Rebuild shop, sign band and measured upper floors on a 5.12 m frontage. Set primary roof to 7.70 m relative to the original plot datum.",
-  "unknown": "Mixed dates. Historic signs represent photographed or mapped fits. Current tenant, side and rear treatment, exact paint and street furniture unresolved.",
+  "fov": 59,
+  "observed": "The plan at 27 (SCC 21/01633/FUL) and the neighbouring ground plan at 31 put 29C against the two-storey rear wing. The inherited 33 address duplicates the larger premises east of 31. The 2016 photo shows the eastern stair door, two small casements, wall light and drain opposite the bins. The May 2024 roof runs through both halves of the stair.",
+  "change": "Retain the stepped party line and add the white framed stair door, two narrow upper lights, utility box, coping, downpipe and a return of paired lights.",
+  "unknown": "The stair may serve several units. Verify from the photographed rear court only. The original title is retained as prior_title. Street tenant and hidden lower jamb uncertain.",
   "rights": "Reference only. No photograph redistributed.",
-  "anchor": "G2580143",
-  "image_url": "https://t0.geograph.org.uk/stamped/2580143_5d5eb924.jpg",
-  "photo_sha256": "c4ae5a623adfdf05d02fa836ce510825c666ede8d2b95521ad094b2a5ca92562",
+  "anchor": "Rear court, page 4, photograph 1",
+  "image_url": "https://planningpublicaccess.southampton.gov.uk/online-applications/files/6645F68C2F5192AFE34309A93EF04EDA/pdf/16_00259_FUL--890590.pdf#page=4",
+  "photo_sha256": "99b36b8a76b8a50d34f8f183bd3ec44009809c28f27a1ce038b41d4f52136ede",
   "finish": [
    "red",
    "green"
@@ -738,35 +787,38 @@
    0.0
   ],
   "lights": 2,
-  "entry": "L"
+  "entry": "L",
+  "prior_title": "33 Portsmouth Road",
+  "street_reference": "https://www.geograph.org.uk/photo/2580143",
+  "plan_url": "https://planningpublicaccess.southampton.gov.uk/online-applications/applicationDetails.do?activeTab=documents&keyVal=R1XUFROZME000"
  },
  "way/815529582": {
   "title": "31a Portsmouth Road - Vetala",
   "plot": "29582",
-  "scope": "plan",
-  "url": "https://www.geograph.org.uk/photo/2580143",
+  "scope": "direct",
+  "url": "https://planningpublicaccess.southampton.gov.uk/online-applications/applicationDetails.do?activeTab=documents&keyVal=O2SDNMOZ08G00",
   "secondary": "https://www.openstreetmap.org/way/815529582",
-  "author": "Basher Eyre via Geograph, CC BY-SA 2.0.",
-  "era": "2011-05-27",
-  "face": "Portsmouth Road",
+  "author": "Design and Access Statement for conversion at 31 Portsmouth Road. SCC 16/00259/FUL, February 2016.",
+  "era": "February 2016 record and May 2024 EA returns",
+  "face": "Oakbank service court",
   "eye": [
-   769.502,
-   298.18,
-   12.023
+   754.862,
+   329.948,
+   11.913
   ],
   "target": [
-   768.425,
-   308.035,
-   13.12
+   766.643,
+   322.838,
+   13.276
   ],
-  "fov": 65,
-  "observed": "Street context only. Footprint and surveyed roof tied to the individual property. Facade, colours and shop divisions inferred.",
-  "change": "Rebuild shop, sign band and measured upper floors on a 5.60 m frontage. Set primary roof to 6.30 m relative to the original plot datum.",
-  "unknown": "Mixed dates. Historic signs represent photographed or mapped fits. Current tenant, side and rear treatment, exact paint and street furniture unresolved.",
+  "fov": 59,
+  "observed": "The west wall of the two-storey 31 block faces the service court. Two casements over a pale door and brick service window align with the dark fascia and offset downpipe. Further matching lights extend beside 29C. The southern shop portion is 31a in the 2015 tattoo studio application. The single-storey store in the 2016 view is gone by the May 2024 flight.",
+  "change": "Fit the exposed red brick service face, varied transom windows, low utility door and pipes under a dark roof edge. Show the approved garden openings facing the open yard.",
+  "unknown": "The approved garden doors are inferred. No attempt to restore the former store on newer open ground. The rear domestic and shop divisions are not fully known. Street sign remains based on the mapped tenant.",
   "rights": "Reference only. No photograph redistributed.",
-  "anchor": "G2580143",
-  "image_url": "https://t0.geograph.org.uk/stamped/2580143_5d5eb924.jpg",
-  "photo_sha256": "c4ae5a623adfdf05d02fa836ce510825c666ede8d2b95521ad094b2a5ca92562",
+  "anchor": "Rear court, page 3, photograph 4",
+  "image_url": "https://planningpublicaccess.southampton.gov.uk/online-applications/files/6645F68C2F5192AFE34309A93EF04EDA/pdf/16_00259_FUL--890590.pdf#page=3",
+  "photo_sha256": "937acac98a6f2d96ab1a0e403af71c020066eddc2c85039576c91ff38cfafedc",
   "finish": [
    "cream",
    "taupe"
@@ -785,31 +837,34 @@
   "entry": "C",
   "shop_nodes": [
    "https://www.openstreetmap.org/node/11016537399"
-  ]
+  ],
+  "prior_title": "31a Portsmouth Road - Vetala",
+  "street_reference": "https://www.geograph.org.uk/photo/2580143",
+  "plan_url": "https://planningpublicaccess.southampton.gov.uk/online-applications/applicationDetails.do?activeTab=documents&keyVal=NHR3WHOZHU200"
  },
  "way/815529580": {
   "title": "33 Portsmouth Road - Genio",
   "plot": "29580",
-  "scope": "plan",
+  "scope": "direct",
   "url": "https://www.geograph.org.uk/photo/2580143",
   "secondary": "https://www.openstreetmap.org/way/815529580",
   "author": "Basher Eyre via Geograph, CC BY-SA 2.0.",
   "era": "2011-05-27",
   "face": "Portsmouth Road",
   "eye": [
-   776.884,
-   293.723,
-   12.37
+   779.687,
+   292.123,
+   12.55
   ],
   "target": [
    776.165,
    307.51,
-   15.68
+   15.106
   ],
-  "fov": 71,
-  "observed": "Street context only. Footprint and surveyed roof tied to the individual property. Facade, colours and shop divisions inferred.",
-  "change": "Rebuild shop, sign band and measured upper floors on a 9.91 m frontage. Set primary roof to 11.59 m relative to the original plot datum.",
-  "unknown": "Mixed dates. Historic signs represent photographed or mapped fits. Current tenant, side and rear treatment, exact paint and street furniture unresolved.",
+  "fov": 61,
+  "observed": "Basher Eyre's 2011 view from the junction identifies the red block between the white end gable and the flat-roofed shops. A dark continuous band under the eaves sits over the two unequal groups of deep first-floor openings and a green strip over a broad shop. The SCC 14/01235/FUL existing front elevation resolves 19 narrow upper panes, one group of three then two pairs at first floor, left service entrance and the shop door at the right.",
+  "change": "Recess two unequal first-floor galleries, place the dark ribbon under projecting tiles and separate the left-hand access from the display. Retain the mapped shop name below the galleries.",
+  "unknown": "The letters are from the mapped shop point. Exact lettering, current shop use and depth of the recesses need confirmation. Use only the existing elevation. The May 2024 return shows a continuous slope without new dormers.",
   "rights": "Reference only. No photograph redistributed.",
   "anchor": "G2580143",
   "image_url": "https://t0.geograph.org.uk/stamped/2580143_5d5eb924.jpg",
@@ -828,11 +883,14 @@
    11.8,
    8.19
   ],
-  "lights": 4,
-  "entry": "C",
+  "lights": 19,
+  "entry": "R",
   "shop_nodes": [
    "https://www.openstreetmap.org/node/11016553231"
-  ]
+  ],
+  "plan_url": "https://planningpublicaccess.southampton.gov.uk/online-applications/applicationDetails.do?activeTab=documents&keyVal=N99MOGOZG4U00",
+  "plan_document": "SCC 14/01235/FUL existing elevations, 506647, 22 August 2014",
+  "plan_sha256": "5d41598c3434e3f82230cb8b1309438e26bfdcf466093935b5166aeefadea561"
  },
  "way/815529579": {
   "title": "35,39 Portsmouth Road - Athenas Bazaar And Lissy Hair",
@@ -888,49 +946,62 @@
  "way/815529581": {
   "title": "39b Portsmouth Road - Spitfire Pizza",
   "plot": "29581",
-  "scope": "plan",
-  "url": "https://www.geograph.org.uk/photo/2580143",
+  "scope": "direct",
+  "url": "https://restaurantguru.com/Spitfire-Ice-Creams-Southampton",
   "secondary": "https://www.openstreetmap.org/way/815529581",
-  "author": "Basher Eyre via Geograph, CC BY-SA 2.0.",
-  "era": "2011-05-27",
+  "author": "Restaurant Guru gallery, Spitfire Ice Cream and Pizza, Woolston",
+  "era": "Customer photographs of unknown date. Opposite crossing view in a 2022 image set.",
   "face": "Portsmouth Road",
   "eye": [
-   790.776,
-   296.849,
-   12.979
+   796.532,
+   297.422,
+   13.167
   ],
   "target": [
-   793.995,
-   306.42,
-   12.93
+   793.739,
+   306.58,
+   13.213
   ],
-  "fov": 67,
-  "observed": "Street context only. Footprint and surveyed roof tied to the individual property. Facade, colours and shop divisions inferred.",
-  "change": "Rebuild shop, sign band and measured upper floors on a 5.10 m frontage. Set primary roof to 3.57 m relative to the original plot datum.",
-  "unknown": "Mixed dates. Historic signs represent photographed or mapped fits. Current tenant, side and rear treatment, exact paint and street furniture unresolved.",
+  "fov": 61,
+  "observed": "A narrow single-level white shop with a small doorway to the left, timber hood, wide two-light display, four dark signboards and planted baskets. The second view shows a striped awning, projecting cone sign and side gate.",
+  "change": "Model the two distinct hoods, hanging baskets, coloured poster panels and pale end wall. Set the top to the May 2024 EA profile with a narrow gated strip at right and low rear return within the old footprint.",
+  "unknown": "The gate, rear platform, bright inserts and interior are simplified. Older photograph in the same gallery shows a different shopfront. Omit the freestanding ice cream advert in the walking path.",
   "rights": "Reference only. No photograph redistributed.",
-  "anchor": "G2580143",
-  "image_url": "https://t0.geograph.org.uk/stamped/2580143_5d5eb924.jpg",
-  "photo_sha256": "c4ae5a623adfdf05d02fa836ce510825c666ede8d2b95521ad094b2a5ca92562",
+  "anchor": "Low kiosk at the east end of the red brick parade, next to the crossing pole",
+  "image_url": "https://img02.restaurantguru.com/cdf3-Pizzeria-Spitfire-Ice-Cream-and-Pizza-Woolston-facade.jpg",
+  "photo_sha256": "326c3415afd90ede241b443c8cf9fce11c713168b97f16992f98e3dde1728130",
   "finish": [
-   "brown",
-   "wine"
+   "white",
+   "brown"
   ],
   "style": "kiosk",
   "label": "SPITFIRE PIZZA",
   "edge": 0,
   "roof": [
-   3.566,
-   0.0,
-   0.0,
-   0.0,
-   0.0
+   3.991,
+   0,
+   0.433,
+   3.103,
+   0.691
   ],
   "lights": 0,
-  "entry": "C",
+  "entry": "L",
   "shop_nodes": [
    "https://www.openstreetmap.org/node/11016544321"
-  ]
+  ],
+  "historical": {
+   "url": "https://www.geograph.org.uk/photo/2580143",
+   "era": "2011-05-27",
+   "image_url": "https://t0.geograph.org.uk/stamped/2580143_5d5eb924.jpg",
+   "photo_sha256": "c4ae5a623adfdf05d02fa836ce510825c666ede8d2b95521ad094b2a5ca92562",
+   "author": "Basher Eyre via Geograph, CC BY-SA 2.0."
+  },
+  "alternate": {
+   "url": "https://restaurantguru.com/Spitfire-Ice-Creams-Southampton",
+   "author": "Restaurant Guru gallery, Spitfire Ice Cream and Pizza, Woolston",
+   "image_url": "https://img02.restaurantguru.com/cda5-Pizzeria-Spitfire-Ice-Cream-and-Pizza-Woolston-exterior.jpg",
+   "photo_sha256": "b273d7ed64f012ee1eb1895f698eb65c36628a8771d3799d4c690f00b08d439e"
+  }
  },
  "way/814982175": {
   "title": "2-4 Portsmouth Road - Sami Swoi",
@@ -1079,29 +1150,29 @@
   "title": "Stepwise, 10 Portsmouth Road",
   "plot": "82178",
   "scope": "direct",
-  "url": "https://camra.org.uk/pubs/olafs-tun-southampton-189243",
+  "url": "https://planningpublicaccess.southampton.gov.uk/online-applications/applicationDetails.do?activeTab=documents&keyVal=T9IXBSOZ0KD00",
   "secondary": "https://www.openstreetmap.org/way/814982178",
-  "author": "CAMRA listing for Olaf's Tun",
-  "era": "Archived view. Capture date unresolved.",
+  "author": "Robert Tutton Town Planning Consultants Ltd, SCC 26/00093/FUL, Planning, Design and Access Statement dated 22 January 2026.",
+  "era": "Existing frontage in January 2026 application. Later alterations not assumed.",
   "face": "Portsmouth Road",
   "eye": [
-   751.579,
-   300.953,
-   11.701
+   749.949,
+   301.669,
+   11.18
   ],
   "target": [
    747.195,
    291.85,
    13.17
   ],
-  "fov": 63,
-  "observed": "At the left edge of the pub view, Stepwise carries a pale blue window covering and white fascia with turquoise lettering and a row of small yellow and grey dots. The covered pane abuts the pub side, so the narrow opening is on the other side.",
-  "change": "Reposition the entrance clear of the covered pane and fit a second blue wordmark on the glass with high rectangular lights.",
-  "unknown": "Left threshold and both upper casements are outside the crop. Current signage extent and exact access unverified.",
+  "fov": 56,
+  "observed": "Stepwise is the right neighbour of Walstone. A single grouped white upper light with low transom stands between two dark shutters above a pale fascia. Black-framed glazing includes a left panel, inset door and frosted right pane with three bright lower fields.",
+  "change": "Replace the pair of generic upper windows with the single grouped casement and two shutters. Set the door beside the frosted side panel, add the lower coloured signs, small end strip and teal lettering.",
+  "unknown": "Delivery van masks the lowest threshold. Fine window graphics and lettering are interpreted. The current status of the shutters is unknown.",
   "rights": "Reference only. No photograph redistributed.",
-  "anchor": "cam17",
-  "image_url": "https://d2s8km3brsjp0y.cloudfront.net/eyJidWNrZXQiOiJ3aGF0cHViIiwia2V5IjoiSEFTXC9IQVMrMDA4NDQtMzQ0Ni0xODAyLTEzNTEuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxODAyLCJoZWlnaHQiOjEzNTEsImZpdCI6ImNvdmVyIn0sInJvdGF0ZSI6bnVsbH19",
-  "photo_sha256": "90e5a7ab4ee4dcfb89db32291414548ae1aafb1a8f9007dca3a96add35c08bbd",
+  "anchor": "12/12A street context on page 1",
+  "image_url": "https://planningpublicaccess.southampton.gov.uk/online-applications/files/845EC3F10890B49CE106FF0DCCFE6764/pdf/26_00093_FUL--2247550.pdf#page=1",
+  "photo_sha256": "8ffc83b51a94d505eaf946b87909f6dac218d7f7acff024fe7573e0b24208dc7",
   "finish": [
    "cream",
    "white"
@@ -1116,46 +1187,47 @@
    9.47,
    5.874
   ],
-  "lights": 2,
+  "lights": 1,
   "entry": "L",
   "additional_images": [
    "https://www.stepwiseuk.com/",
    "https://static.wixstatic.com/media/cbf7c8_b01c98a933ec4d0bbc6e31e809eca1b7%7Emv2.png"
-  ]
+  ],
+  "prior_street_url": "https://camra.org.uk/pubs/olafs-tun-southampton-189243"
  },
  "way/814982179": {
-  "title": "12 Portsmouth Road",
+  "title": "12 and 12A Portsmouth Road - Walstone",
   "plot": "82179",
-  "scope": "plan",
-  "url": "https://www.geograph.org.uk/photo/2580176",
+  "scope": "direct",
+  "url": "https://planningpublicaccess.southampton.gov.uk/online-applications/applicationDetails.do?activeTab=documents&keyVal=T9IXBSOZ0KD00",
   "secondary": "https://www.openstreetmap.org/way/814982179",
-  "author": "Basher Eyre via Geograph, CC BY-SA 2.0.",
-  "era": "2011-05-27",
+  "author": "Robert Tutton Town Planning Consultants Ltd, SCC 26/00093/FUL, Planning, Design and Access Statement dated 22 January 2026.",
+  "era": "Existing frontage in January 2026 application. Later alterations not assumed.",
   "face": "Portsmouth Road",
   "eye": [
-   751.447,
-   301.318,
-   11.193
+   753.151,
+   301.412,
+   11.33
   ],
   "target": [
    752.34,
    291.445,
    13.213
   ],
-  "fov": 65,
-  "observed": "Street context only. Footprint and surveyed roof tied to the individual property. Facade, colours and shop divisions inferred.",
-  "change": "Rebuild shop, sign band and measured upper floors on a 5.06 m frontage. Set primary roof to 8.15 m relative to the original plot datum.",
-  "unknown": "Mixed dates. Historic signs represent photographed or mapped fits. Current tenant, side and rear treatment, exact paint and street furniture unresolved.",
+  "fov": 56,
+  "observed": "The Walstone office beside Stepwise has a shallow white board broken by blue and black blocks, white left entrance, three broad panes with smaller transoms, a divided casement, contrasting downpipes and a tiled roof rising behind a narrow fascia.",
+  "change": "Give the shop its white framework, offset entrance, white-blue Walstone sign and the grouped light above. Extend the edge pipes to the eaves and mark the chimney on the shared pitch.",
+  "unknown": "The application for a residential conversion does not demonstrate that the proposed work was built. Lower window and threshold partly hidden by van. Exact stair arrangement to rear unverified.",
   "rights": "Reference only. No photograph redistributed.",
-  "anchor": "G2580176",
-  "image_url": "https://t0.geograph.org.uk/stamped/2580176_2a4275fa.jpg",
-  "photo_sha256": "b3be8312baf07d9e432cd1c068b83116e01bcfaf32715dc35fd2046adcd7b751",
+  "anchor": "12/12A street context on page 1",
+  "image_url": "https://planningpublicaccess.southampton.gov.uk/online-applications/files/845EC3F10890B49CE106FF0DCCFE6764/pdf/26_00093_FUL--2247550.pdf#page=1",
+  "photo_sha256": "8ffc83b51a94d505eaf946b87909f6dac218d7f7acff024fe7573e0b24208dc7",
   "finish": [
    "cream",
    "navy"
   ],
   "style": "row",
-  "label": "-",
+  "label": "WALSTONE",
   "edge": 6,
   "roof": [
    8.149,
@@ -1164,8 +1236,9 @@
    9.136,
    5.766
   ],
-  "lights": 2,
-  "entry": "L"
+  "lights": 1,
+  "entry": "L",
+  "prior_street_url": "https://www.geograph.org.uk/photo/2580176"
  },
  "way/814982180": {
   "title": "14 Portsmouth Road - Annie's",
@@ -1214,90 +1287,104 @@
  "way/814982181": {
   "title": "16 Portsmouth Road - Ocean Blue",
   "plot": "82181",
-  "scope": "plan",
-  "url": "https://www.geograph.org.uk/photo/6581710",
+  "scope": "direct",
+  "url": "https://restaurantguru.com/Ocean-Blue-Fish-and-Chips-Southampton",
   "secondary": "https://www.openstreetmap.org/way/814982181",
-  "author": "Mr Addlepated via Geograph, CC BY-SA 2.0.",
-  "era": "2018-07-22",
+  "author": "Exterior view in the Restaurant Guru photo gallery for Ocean Blue",
+  "era": "Archived customer view, date unknown",
   "face": "Portsmouth Road",
   "eye": [
-   760.838,
-   300.631,
-   11.611
+   764.96,
+   301.533,
+   12.111
   ],
   "target": [
-   761.8,
-   290.765,
-   13.563
+   761.758,
+   290.703,
+   13.376
   ],
-  "fov": 65,
-  "observed": "Street context only. Footprint and surveyed roof tied to the individual property. Facade, colours and shop divisions inferred.",
-  "change": "Rebuild shop, sign band and measured upper floors on a 4.45 m frontage. Set primary roof to 8.07 m relative to the original plot datum.",
-  "unknown": "Mixed dates. Historic signs represent photographed or mapped fits. Current tenant, side and rear treatment, exact paint and street furniture unresolved.",
+  "fov": 62,
+  "observed": "Lit frontage with 16 at the right. Black framing and single recessed door between unequal panes, both carrying lettering above red seats. Three-part light in warm brick above a dark sign and a projecting end blade.",
+  "change": "Replace the broad glazing below two upper windows with a divided opening above the two inscribed displays, a single offset door and an end blade on the left.",
+  "unknown": "Small print and food imagery abstracted. The camera cannot verify kitchen openings, interior layout or current prices. Existing street furniture remains in the public layer.",
   "rights": "Reference only. No photograph redistributed.",
-  "anchor": "G6581710",
-  "image_url": "https://t0.geograph.org.uk/stamped/6581710_0e6d85c0.jpg",
-  "photo_sha256": "be122f6884d1d873c22c451a3e0a3ada2441012e0cf8bd3639cba352b661129c",
+  "anchor": "Portsmouth Road street number 16",
+  "image_url": "https://img02.restaurantguru.com/c525-Restaurant-Ocean-Blue-Fish-and-Chips-exterior.jpg",
+  "photo_sha256": "c3856a0350e88365313729e36c32570c56b5c2e8dddccaecbb2a26dad5706ac0",
   "finish": [
-   "white",
-   "blue"
+   "buffbrick",
+   "black"
   ],
-  "style": "row",
+  "style": "takeaway",
   "label": "OCEAN BLUE",
   "edge": 5,
   "roof": [
-   8.069,
-   4.689,
-   0.462,
-   9.138,
-   5.947
+   8.177,
+   4.546,
+   0.534,
+   8.739,
+   5.521
   ],
-  "lights": 2,
-  "entry": "C"
+  "lights": 1,
+  "entry": "C",
+  "historical": {
+   "url": "https://www.geograph.org.uk/photo/6581710",
+   "era": "2018-07-22",
+   "image_url": "https://t0.geograph.org.uk/stamped/6581710_0e6d85c0.jpg",
+   "photo_sha256": "be122f6884d1d873c22c451a3e0a3ada2441012e0cf8bd3639cba352b661129c",
+   "author": "Mr Addlepated via Geograph, CC BY-SA 2.0."
+  }
  },
  "way/814982182": {
   "title": "18 Portsmouth Road - Kebab Centre",
   "plot": "82182",
-  "scope": "plan",
-  "url": "https://www.geograph.org.uk/photo/6581710",
+  "scope": "direct",
+  "url": "https://restaurantguru.com/Kebab-Centre-Southampton",
   "secondary": "https://www.openstreetmap.org/way/814982182",
-  "author": "Mr Addlepated via Geograph, CC BY-SA 2.0.",
-  "era": "2018-07-22",
+  "author": "Exterior view in the Restaurant Guru photo gallery for Kebab Centre",
+  "era": "Archived customer view, date unknown",
   "face": "Portsmouth Road",
   "eye": [
-   767.551,
-   304.047,
-   11.873
+   771.459,
+   303.295,
+   12.451
   ],
   "target": [
-   768.05,
-   290.25,
-   13.694
+   767.942,
+   290.134,
+   13.609
   ],
-  "fov": 65,
-  "observed": "Street context only. Footprint and surveyed roof tied to the individual property. Facade, colours and shop divisions inferred.",
-  "change": "Rebuild shop, sign band and measured upper floors on a 8.09 m frontage. Set primary roof to 7.78 m relative to the original plot datum.",
-  "unknown": "Mixed dates. Historic signs represent photographed or mapped fits. Current tenant, side and rear treatment, exact paint and street furniture unresolved.",
+  "fov": 64,
+  "observed": "The frontage at 18 shows two upper sashes, a narrow central projector and a dentilled white overhang. The dark illustrated sign carries large pale and red shaded letters. Ochre display frames flank a double entrance with circular handles.",
+  "change": "Align the pitched roof over No. 18 with No. 16, lower the far kitchen roof, add the ochre door pair, paired displays and detailed dark fascia.",
+  "unknown": "Small print and food imagery abstracted. The camera cannot verify kitchen openings, interior layout or current prices. Existing street furniture remains in the public layer.",
   "rights": "Reference only. No photograph redistributed.",
-  "anchor": "G6581710",
-  "image_url": "https://t0.geograph.org.uk/stamped/6581710_0e6d85c0.jpg",
-  "photo_sha256": "be122f6884d1d873c22c451a3e0a3ada2441012e0cf8bd3639cba352b661129c",
+  "anchor": "Portsmouth Road street number 18",
+  "image_url": "https://img02.restaurantguru.com/c3d6-Kebab-Centre-Southampton-picture.jpg",
+  "photo_sha256": "0bfa0e76904ba4d98964d6f0c2d598dc4d3096117031f3aa381aee5e9e45d427",
   "finish": [
    "cream",
-   "scarlet"
+   "black"
   ],
-  "style": "row",
+  "style": "takeaway",
   "label": "KEBAB CENTRE",
   "edge": 7,
   "roof": [
-   7.782,
-   4.224,
-   0.471,
-   8.17,
-   5.156
+   8.047,
+   4.546,
+   0.534,
+   8.739,
+   5.391
   ],
-  "lights": 3,
-  "entry": "R"
+  "lights": 2,
+  "entry": "C",
+  "historical": {
+   "url": "https://www.geograph.org.uk/photo/6581710",
+   "era": "2018-07-22",
+   "image_url": "https://t0.geograph.org.uk/stamped/6581710_0e6d85c0.jpg",
+   "photo_sha256": "be122f6884d1d873c22c451a3e0a3ada2441012e0cf8bd3639cba352b661129c",
+   "author": "Mr Addlepated via Geograph, CC BY-SA 2.0."
+  }
  },
  "way/814926734": {
   "title": "20 Portsmouth Road - Let's Rent",
@@ -1347,48 +1434,56 @@
   "title": "22 Portsmouth Road - Ralph's Barber Shop",
   "plot": "26735",
   "scope": "direct",
-  "url": "https://www.geograph.org.uk/photo/2580123",
+  "url": "https://www.rightmove.co.uk/house-prices/details/4da32a4f-8668-48b8-ba50-a64d3e308487",
   "secondary": "https://www.openstreetmap.org/way/814926735",
-  "author": "Basher Eyre via Geograph, CC BY-SA 2.0.",
-  "era": "2011-05-27",
+  "author": "Rightmove public archive, 22a, Portsmouth Road, Southampton SO19 9AB",
+  "era": "Property archive, original exposure date unresolved.",
   "face": "Portsmouth Road",
   "eye": [
-   835.138,
-   294.132,
-   14.416
+   835.183,
+   294.742,
+   14.939
   ],
   "target": [
-   835.855,
-   284.245,
-   15.334
+   835.844,
+   284.134,
+   16.058
   ],
-  "fov": 65,
-  "observed": "The bay next to Field Palmer has a narrow left stair light, a wider three-section casement and a light fascia. Archive shopkeeper had a pavement display at this location.",
-  "change": "Replace the oversize single upper with the measured pair, reinstate the broad fascia and separate ground lights.",
-  "unknown": "Shop name based on contemporary listing. Historic ground view shows a different retailer. Current signage and entrance arrangement are provisional.",
+  "fov": 64,
+  "observed": "The residential listing above the barber shop shows a dark grey fascia with pale letters, white central doorway set between two panes and barber pole above. There is a thin stair light left of a divided casement between Field Palmer and Lets Rent.",
+  "change": "Replace conjectural left door with a central white framed door, correct the shop lights, add the pole and dark blade sign, and keep the grey upper with narrow and wide lights.",
+  "unknown": "Small registration labels, opening notices, glass treatment and exact current signs remain uncertain. Shop use and sign text follow the identified street image.",
   "rights": "Reference only. No photograph redistributed.",
-  "anchor": "G2580123",
-  "image_url": "https://t0.geograph.org.uk/stamped/2580123_5d637595.jpg",
-  "photo_sha256": "13b704ab0c44de2561092b2f9c00c2c43b9b092a934978684c81cefbb2503dcf",
+  "anchor": "22a_6 named flat exterior",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/fc3aef0b6/155603699/fc3aef0b6204890cd8bb4a2ecc101af8_max_656x437.jpeg",
+  "photo_sha256": "06f2cad89a1662be8212b0e822bfa501ea495de39bd0ad95bfa7ad72c0c52d7e",
   "finish": [
-   "cream",
-   "white"
+   "grey",
+   "black"
   ],
   "style": "broad",
   "label": "RALPHS",
   "edge": 2,
   "roof": [
-   5.791,
+   5.672,
    0.0,
    0.0,
    0.0,
    0.0
   ],
   "lights": 2,
-  "entry": "L",
+  "entry": "C",
   "additional_images": [
    "https://independentsonly.com/b/ralphs-barbershop-southampton"
-  ]
+  ],
+  "historical": {
+   "url": "https://www.geograph.org.uk/photo/2580123",
+   "era": "2011-05-27",
+   "image_url": "https://t0.geograph.org.uk/stamped/2580123_5d637595.jpg",
+   "photo_sha256": "13b704ab0c44de2561092b2f9c00c2c43b9b092a934978684c81cefbb2503dcf",
+   "author": "Basher Eyre via Geograph, CC BY-SA 2.0."
+  },
+  "reference": "22a_6"
  },
  "way/814926736": {
   "title": "24 Portsmouth Road - Field Palmer",
@@ -1571,178 +1666,205 @@
  "way/814926732": {
   "title": "32 Portsmouth Road - KT Nails",
   "plot": "26732",
-  "scope": "plan",
-  "url": "https://www.geograph.org.uk/photo/4137974",
+  "scope": "direct",
+  "url": "https://www.rightmove.co.uk/house-prices/details/f66b3074-425e-4508-a0d3-15185c8baf4b",
   "secondary": "https://www.openstreetmap.org/way/814926732",
-  "author": "Hugh Venables via Geograph, CC BY-SA 2.0.",
-  "era": "2014-08-12",
+  "author": "Rightmove public archive, 34a, Portsmouth Road, Southampton SO19 9AD",
+  "era": "Property archive, original exposure date unresolved.",
   "face": "Portsmouth Road",
   "eye": [
-   905.608,
-   289.332,
-   16.876
+   910.189,
+   289.6,
+   17.538
   ],
   "target": [
-   906.56,
-   279.465,
-   18.862
+   906.552,
+   279.353,
+   18.328
   ],
-  "fov": 65,
-  "observed": "Street context only. Footprint and surveyed roof tied to the individual property. Facade, colours and shop divisions inferred.",
-  "change": "Rebuild shop, sign band and measured upper floors on a 5.46 m frontage. Set primary roof to 8.35 m relative to the original plot datum.",
-  "unknown": "Mixed dates. Historic signs represent photographed or mapped fits. Current tenant, side and rear treatment, exact paint and street furniture unresolved.",
+  "fov": 64,
+  "observed": "On the right of 34, the nail studio has a taller grey weatherboard frontage, two small white upper windows, cream fascia with red lettering and a frosted lower panel beside a dark recess.",
+  "change": "Raise the front parapet, add grey horizontal cladding and black surround, lower the two rear roof levels to the measured profile.",
+  "unknown": "Small registration labels, opening notices, glass treatment and exact current signs remain uncertain. Shop use and sign text follow the identified street image.",
   "rights": "Reference only. No photograph redistributed.",
-  "anchor": "G4137974",
-  "image_url": "https://t0.geograph.org.uk/stamped/4137974_9566d77e.jpg",
-  "photo_sha256": "d24d0c8fa464391ccf59d5f402ec5e7a3f65ac07f96e2dc9bd8e687e0fcbd5f8",
+  "anchor": "34a_7 named flat exterior",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/5513f80a2/143047781/5513f80a22f9edd656111327e759d193_max_656x437.jpeg",
+  "photo_sha256": "a3bd036db5d2ab1d97b3256e642ab5e9aa775838ce7000d08c2334f5b1d9d350",
   "finish": [
-   "white",
-   "navy"
+   "grey",
+   "white"
   ],
   "style": "row",
   "label": "KT NAILS",
   "edge": 0,
   "roof": [
-   8.348,
-   4.583,
-   0.393,
-   9.455,
-   6.891
+   8.177,
+   4.831,
+   0.337,
+   9.611,
+   6.993
   ],
   "lights": 2,
-  "entry": "R"
+  "entry": "R",
+  "historical": {
+   "url": "https://www.geograph.org.uk/photo/4137974",
+   "era": "2014-08-12",
+   "image_url": "https://t0.geograph.org.uk/stamped/4137974_9566d77e.jpg",
+   "photo_sha256": "d24d0c8fa464391ccf59d5f402ec5e7a3f65ac07f96e2dc9bd8e687e0fcbd5f8",
+   "author": "Hugh Venables via Geograph, CC BY-SA 2.0."
+  },
+  "reference": "34a_7"
  },
  "way/814926731": {
   "title": "34 Portsmouth Road - Woolston Eyecare",
   "plot": "26731",
-  "scope": "plan",
-  "url": "https://www.geograph.org.uk/photo/4137974",
+  "scope": "direct",
+  "url": "https://www.rightmove.co.uk/house-prices/details/f66b3074-425e-4508-a0d3-15185c8baf4b",
   "secondary": "https://www.openstreetmap.org/way/814926731",
-  "author": "Hugh Venables via Geograph, CC BY-SA 2.0.",
-  "era": "2014-08-12",
+  "author": "Rightmove public archive, 34a, Portsmouth Road, Southampton SO19 9AD",
+  "era": "Property archive, original exposure date unresolved.",
   "face": "Portsmouth Road",
   "eye": [
-   910.561,
-   288.96,
-   17.048
+   913.606,
+   289.35,
+   17.694
   ],
   "target": [
-   911.535,
-   279.095,
-   18.657
+   911.527,
+   278.983,
+   18.528
   ],
-  "fov": 65,
-  "observed": "Street context only. Footprint and surveyed roof tied to the individual property. Facade, colours and shop divisions inferred.",
-  "change": "Rebuild shop, sign band and measured upper floors on a 4.52 m frontage. Set primary roof to 7.56 m relative to the original plot datum.",
-  "unknown": "Mixed dates. Historic signs represent photographed or mapped fits. Current tenant, side and rear treatment, exact paint and street furniture unresolved.",
+  "fov": 64,
+  "observed": "The door marked 34 is immediately beside the recessed shop entrance at the right of the display. Above it a white canted oriel projects over a dark optician fascia. A brick chimney projects behind the party wall.",
+  "change": "Match the photographed Sefton and Co frontage, deep display blind and paired individual entrances. Preserve the original Woolston Eyecare name in the audit.",
+  "unknown": "Small registration labels, opening notices, glass treatment and exact current signs remain uncertain. Shop use and sign text follow the identified street image.",
   "rights": "Reference only. No photograph redistributed.",
-  "anchor": "G4137974",
-  "image_url": "https://t0.geograph.org.uk/stamped/4137974_9566d77e.jpg",
-  "photo_sha256": "d24d0c8fa464391ccf59d5f402ec5e7a3f65ac07f96e2dc9bd8e687e0fcbd5f8",
-  "finish": [
-   "cream",
-   "blue"
-  ],
-  "style": "row",
-  "label": "WOOLSTON EYECARE",
-  "edge": 0,
-  "roof": [
-   7.561,
-   4.571,
-   0.454,
-   9.6,
-   4.476
-  ],
-  "lights": 2,
-  "entry": "C"
- },
- "way/814926730": {
-  "title": "36 Portsmouth Road - Focus 36",
-  "plot": "26730",
-  "scope": "plan",
-  "url": "https://www.geograph.org.uk/photo/4137974",
-  "secondary": "https://www.openstreetmap.org/way/814926730",
-  "author": "Hugh Venables via Geograph, CC BY-SA 2.0.",
-  "era": "2014-08-12",
-  "face": "Portsmouth Road",
-  "eye": [
-   915.474,
-   288.593,
-   17.238
-  ],
-  "target": [
-   916.365,
-   278.72,
-   18.868
-  ],
-  "fov": 65,
-  "observed": "Street context only. Footprint and surveyed roof tied to the individual property. Facade, colours and shop divisions inferred.",
-  "change": "Rebuild shop, sign band and measured upper floors on a 5.17 m frontage. Set primary roof to 7.62 m relative to the original plot datum.",
-  "unknown": "Mixed dates. Historic signs represent photographed or mapped fits. Current tenant, side and rear treatment, exact paint and street furniture unresolved.",
-  "rights": "Reference only. No photograph redistributed.",
-  "anchor": "G4137974",
-  "image_url": "https://t0.geograph.org.uk/stamped/4137974_9566d77e.jpg",
-  "photo_sha256": "d24d0c8fa464391ccf59d5f402ec5e7a3f65ac07f96e2dc9bd8e687e0fcbd5f8",
+  "anchor": "34a_7 named flat exterior",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/5513f80a2/143047781/5513f80a22f9edd656111327e759d193_max_656x437.jpeg",
+  "photo_sha256": "a3bd036db5d2ab1d97b3256e642ab5e9aa775838ce7000d08c2334f5b1d9d350",
   "finish": [
    "cream",
    "black"
   ],
   "style": "row",
-  "label": "FOCUS",
+  "label": "SEFTON & CO",
   "edge": 0,
   "roof": [
-   7.62,
-   4.465,
-   0.489,
-   9.3,
-   4.603
+   7.563,
+   4.451,
+   0.521,
+   9.412,
+   4.843
   ],
   "lights": 2,
-  "entry": "R"
+  "entry": "R",
+  "historical": {
+   "url": "https://www.geograph.org.uk/photo/4137974",
+   "era": "2014-08-12",
+   "image_url": "https://t0.geograph.org.uk/stamped/4137974_9566d77e.jpg",
+   "photo_sha256": "d24d0c8fa464391ccf59d5f402ec5e7a3f65ac07f96e2dc9bd8e687e0fcbd5f8",
+   "author": "Hugh Venables via Geograph, CC BY-SA 2.0."
+  },
+  "reference": "34a_7"
+ },
+ "way/814926730": {
+  "title": "36 Portsmouth Road - Focus 36",
+  "plot": "26730",
+  "scope": "direct",
+  "url": "https://www.rightmove.co.uk/house-prices/details/f66b3074-425e-4508-a0d3-15185c8baf4b",
+  "secondary": "https://www.openstreetmap.org/way/814926730",
+  "author": "Rightmove public archive, 34a, Portsmouth Road, Southampton SO19 9AD",
+  "era": "Property archive, original exposure date unresolved.",
+  "face": "Portsmouth Road",
+  "eye": [
+   908.787,
+   290.375,
+   17.367
+  ],
+  "target": [
+   916.356,
+   278.608,
+   18.718
+  ],
+  "fov": 56,
+  "observed": "To the left of Sefton and Co, the angled upper window has dark siding, pale frames and light blue advertisements. Gold Focus 36 sign, dark wall, lights and white-edged separate door at the right.",
+  "change": "Model the dark oriel, illuminated shop band and white framed door next to a broad glazed salon.",
+  "unknown": "Represent the dated listing rather than an inferred replacement. Exact current lettering, interior, rear openings and paving unresolved. The farther end of the salon is cropped.",
+  "rights": "Reference only. No photograph redistributed.",
+  "anchor": "34a_7 named flat exterior",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/5513f80a2/143047781/5513f80a22f9edd656111327e759d193_max_656x437.jpeg",
+  "photo_sha256": "a3bd036db5d2ab1d97b3256e642ab5e9aa775838ce7000d08c2334f5b1d9d350",
+  "finish": [
+   "dark",
+   "black"
+  ],
+  "style": "row",
+  "label": "FOCUS 36",
+  "edge": 0,
+  "roof": [
+   7.552,
+   4.468,
+   0.522,
+   8.46,
+   4.763
+  ],
+  "lights": 2,
+  "entry": "R",
+  "historical": {
+   "url": "https://www.geograph.org.uk/photo/4137974",
+   "era": "2014-08-12",
+   "image_url": "https://t0.geograph.org.uk/stamped/4137974_9566d77e.jpg",
+   "photo_sha256": "d24d0c8fa464391ccf59d5f402ec5e7a3f65ac07f96e2dc9bd8e687e0fcbd5f8",
+   "author": "Hugh Venables via Geograph, CC BY-SA 2.0."
+  },
+  "reference": "34a_7"
  },
  "way/303443891": {
   "title": "38 Portsmouth Road - Morris Dibben",
   "plot": "43891",
-  "scope": "plan",
-  "url": "https://www.geograph.org.uk/photo/4137974",
+  "scope": "direct",
+  "url": "https://www.morrisdibben.co.uk/branch/estate-agents/woolston",
   "secondary": "https://www.openstreetmap.org/way/303443891",
-  "author": "Hugh Venables via Geograph, CC BY-SA 2.0.",
-  "era": "2014-08-12",
+  "author": "Morris Dibben, Woolston, branch photograph.",
+  "era": "Agency photograph, undated. The 2014 photo and 2024 EA returns supply gable shape.",
   "face": "Portsmouth Road",
   "eye": [
-   920.423,
-   288.196,
-   17.407
+   924.231,
+   289.653,
+   17.56
   ],
   "target": [
    921.395,
    278.33,
-   19.419
+   19.849
   ],
-  "fov": 65,
-  "observed": "Street context only. Footprint and surveyed roof tied to the individual property. Facade, colours and shop divisions inferred.",
-  "change": "Rebuild shop, sign band and measured upper floors on a 4.92 m frontage. Set primary roof to 8.50 m relative to the original plot datum.",
-  "unknown": "Mixed dates. Historic signs represent photographed or mapped fits. Current tenant, side and rear treatment, exact paint and street furniture unresolved.",
+  "fov": 58,
+  "observed": "The agency photograph identifies 38 between a red unit and the dark oriel of Focus 36. A yellow fascia and projecting lettings board span the brown-framed display. Listing cards hang below short transoms left of the entrance. Dark uprights and braces surround the leaded first-floor light. The 2024 profile rises to 8.5 m over the central gable and drops to about 6.2 m at the edges.",
+  "change": "Swap blue for the documented yellow. Add the blade, card rails and alarm box. Fit the white and charcoal gable over the centre and restore the deeper pitched return.",
+  "unknown": "The upper apex is cropped in the close view and estimated from the survey and wider 2014 photograph. Window cards and blade wording are simplified. Temporary pavement A-boards omitted.",
   "rights": "Reference only. No photograph redistributed.",
-  "anchor": "G4137974",
-  "image_url": "https://t0.geograph.org.uk/stamped/4137974_9566d77e.jpg",
-  "photo_sha256": "d24d0c8fa464391ccf59d5f402ec5e7a3f65ac07f96e2dc9bd8e687e0fcbd5f8",
+  "anchor": "Morris Dibben Woolston, 38 Portsmouth Road SO19 9AD",
+  "image_url": "https://mr0.homeflow-assets.co.uk/files/branch_photo/image/5755/8462/1174x_/12760.jpg",
+  "photo_sha256": "811a69c7356ed2af867f6abb239cb873032dde5faa0167578cd118eb555ed8c4",
   "finish": [
    "cream",
-   "navy"
+   "yellow"
   ],
   "style": "broad",
   "label": "MORRIS DIBBEN",
   "edge": 7,
   "roof": [
-   8.498,
-   4.344,
-   0.343,
+   8.43,
+   4.76,
+   0.544,
    8.978,
    6.174
   ],
-  "lights": 2,
-  "entry": "R"
+  "lights": 1,
+  "entry": "R",
+  "additional_images": [
+   "https://www.geograph.org.uk/photo/4137974"
+  ]
  },
  "way/814926729": {
   "title": "38A Portsmouth Road, former Spice Lounge",
@@ -1868,13 +1990,13 @@
    18.425
   ],
   "fov": 65,
-  "observed": "Plain high white parapet with a low green shopfront beside Mobility. The current takeaway website uses a purple wordmark over a light ground. The EA profile rises behind the parapet into a long narrow pitched roof.",
-  "change": "Replace the flat mass with a 5.47 m crest, low rear and short front screen, retain green surrounds to a lighter sign.",
-  "unknown": "The takeaway logo supports the name, not the installed fascia's lettering. Ground access, current sign size and parapet depth unresolved.",
+  "observed": "The low unit immediately west of Mobility in the 2014 photograph has a high pale horizontally jointed parapet, green fascia with pale end symbols, two pale strips above the glass and a wide left display. The return roof climbs to a long shallow ridge.",
+  "change": "Restore the photographed green fascia and pale end devices. Shift the entrance right of centre and close the pale parapet above the visible ridge. Keep the archive colours independently of the later website palette.",
+  "unknown": "Current lettering and sign colours unknown. Name follows the business record. Shallow strips and window posters simplified.",
   "rights": "Reference only. No photograph redistributed.",
   "anchor": "G4137974",
-  "image_url": "https://t0.geograph.org.uk/stamped/4137974_9566d77e.jpg",
-  "photo_sha256": "d24d0c8fa464391ccf59d5f402ec5e7a3f65ac07f96e2dc9bd8e687e0fcbd5f8",
+  "image_url": "https://s0.geograph.org.uk/geophotos/04/13/79/4137974_9566d77e.jpg",
+  "photo_sha256": "ae5e66159653c0e5e6598325787b0dce8d36818544f683f0fe3ea84c317a1834",
   "finish": [
    "white",
    "green"
@@ -1890,7 +2012,7 @@
    2.884
   ],
   "lights": 0,
-  "entry": "C",
+  "entry": "R",
   "additional_images": [
    "https://dragonsdenchinese.co.uk/about-us",
    "https://dragonsdenchinese.co.uk/media//bannerimages/DRAGONSDEN-BANNER.png",
@@ -2047,21 +2169,21 @@
   "era": "Archived view. Capture date unresolved.",
   "face": "Portsmouth Road",
   "eye": [
-   1156.496,
-   279.142,
-   24.097
+   1140.798,
+   286.18,
+   24.302
   ],
   "target": [
-   1153.535,
-   292.485,
-   25.997
+   1151.311,
+   293.71,
+   26.688
   ],
-  "fov": 71,
-  "observed": "Street context only. Footprint and surveyed roof tied to the individual property. Facade, colours and shop divisions inferred.",
-  "change": "Rebuild presbytery with low garden wall on a 10.13 m frontage. Set primary roof to 7.78 m relative to the original plot datum.",
-  "unknown": "Mixed dates. Historic signs represent photographed or mapped fits. Current tenant, side and rear treatment, exact paint and street furniture unresolved.",
+  "fov": 67,
+  "observed": "Right edge of the parish exterior photograph shows the west wall of the presbytery, buff brick with a red alarm below white eaves. The re-entrant corner and west wing have separate tiled hips. May 2024 EA heights place the main ridge at 9.15 m above the ground datum, the lower hip at 7.73 m and a stack at 9.9 m over the front slope.",
+  "change": "Replace the through pitch and flat return with three hipped roofs. Model the front stack and buff masonry, white eaves and alarm on the visible west flank.",
+  "unknown": "Only the church side is visible. Hold as plan. The entrance, front openings, rear roof junctions and boundary require further verification.",
   "rights": "Reference only. No photograph redistributed.",
-  "anchor": "patrick2",
+  "anchor": "Eastside Church driveway, presbytery to the right of the church",
   "image_url": "https://static.wixstatic.com/media/badc4c_89e0607a7b94412caae0f7435957ead3~mv2.jpg",
   "photo_sha256": "4a952294a1b084283d3f7e2988d9642cf6d2838c071b049858ad580010ce48af",
   "finish": [
@@ -2072,194 +2194,260 @@
   "label": "-",
   "edge": 2,
   "roof": [
-   7.776,
-   4.59,
-   0.378,
-   9.788,
-   5.14
+   9.147,
+   4.295,
+   0.751,
+   8.899,
+   5.682
   ],
   "lights": 3,
   "entry": "C"
  },
  "way/1237512280": {
-  "title": "Portsmouth Road - Cheers",
+  "title": "The Bridgeway - Tandoori and neighbouring shops",
   "plot": "12280",
-  "scope": "plan",
-  "url": "https://www.geograph.org.uk/photo/7305737",
+  "scope": "direct",
+  "url": "https://restaurantguru.com/Tandoori-Southampton",
   "secondary": "https://www.openstreetmap.org/way/1237512280",
-  "author": "JThomas via Geograph, CC BY-SA 2.0.",
-  "era": "2022-04-27",
+  "author": "Tandoori Indian Restaurant and Takeaway photo gallery via Restaurant Guru. Exterior photographs in the upper left of each collage.",
+  "era": "Archive restaurant views of unknown date. Shop positions checked against 2008 and 2012 plans. Roof measured May 2024.",
   "face": "Portsmouth Road",
   "eye": [
-   1114.803,
-   271.642,
-   23.197
+   1117.92,
+   276.248,
+   23.25
   ],
   "target": [
    1112.56,
    258.02,
-   24.32
+   24.127
   ],
-  "fov": 71,
-  "observed": "Street context only. Footprint and surveyed roof tied to the individual property. Facade, colours and shop divisions inferred.",
-  "change": "Rebuild shop, sign band and measured upper floors on a 21.41 m frontage. Set primary roof to 6.17 m relative to the original plot datum.",
-  "unknown": "Mixed dates. Historic signs represent photographed or mapped fits. Current tenant, side and rear treatment, exact paint and street furniture unresolved.",
+  "fov": 73,
+  "observed": "Five fascia sections rising from the dark blue restaurant entrance and its two plate windows to a pale upper floor over the middle shops. A short hip, yellow shutters and eastern stack align with the 2024 returns. The old library immediately right and the 08/00437/ADV site plan locate the newsagent to the left of Tandoori. No. 4 is one more door east per 12/01505/FUL.",
+  "change": "Remove the single continuous Cheers frontage. Step a cream hipped house back above the lower parade and model the five colour bands, restaurant sign, timber door, paired glazing with blinds, subdivided neighbouring newsagent and yellow end unit.",
+  "unknown": "The mapped Cheers off-licence refers to No. 3 within a longer parade. Use the dated plan name Bridge News for that frontage. Lettering on other outlets, signs beside the tills, positions of bollards and forecourt parking remain unresolved.",
   "rights": "Reference only. No photograph redistributed.",
-  "anchor": "G7305737",
-  "image_url": "https://t0.geograph.org.uk/stamped/7305737_86b9e2c9.jpg",
-  "photo_sha256": "00cd12141de317c82ceeb02e18cf8ac32f8f3b09fd1cbd5dc891d91ea573dc6b",
+  "anchor": "The Bridgeway, 48 Portsmouth Road, Woolston",
+  "image_url": "https://img02.restaurantguru.com/cf4e-Tandoori-Indian-Restaurant-and-Takeaway-Indian-view.jpg",
+  "photo_sha256": "4f611296ff4d1b1b45c15c152c02dfdd77b9a17e34b2337dae48d4411e73e7c0",
   "finish": [
-   "red",
+   "cream",
    "blue"
   ],
   "style": "market",
-  "label": "CHEERS",
+  "label": "TANDOORI",
   "edge": 6,
   "roof": [
-   6.173,
-   4.555,
-   0.411,
-   8.831,
-   2.741
+   6.799,
+   3.268,
+   0.39,
+   8.633,
+   2.684
   ],
   "lights": 3,
   "entry": "R",
   "shop_nodes": [
    "https://www.openstreetmap.org/node/1967349978",
    "https://www.openstreetmap.org/node/2449939412"
+  ],
+  "prior_title": "Portsmouth Road - Cheers",
+  "additional_images": [
+   {
+    "image_url": "https://img02.restaurantguru.com/c129-Tandoori-Indian-Restaurant-and-Takeaway-Indian-photo.jpg",
+    "photo_sha256": "c0967185a21a1d5bdee7ca21424f09fbe94c80dde7d83d1539c86f26230f559b"
+   }
+  ],
+  "plan_urls": [
+   "https://planningpublicaccess.southampton.gov.uk/online-applications/applicationDetails.do?activeTab=documents&keyVal=JYR04UOZ43000",
+   "https://planningpublicaccess.southampton.gov.uk/online-applications/applicationDetails.do?activeTab=documents&keyVal=MB9I0NOZ0G700",
+   "https://www.doogal.co.uk/UPRN?postcode=SO19%207PE",
+   "https://onlicence.uk/premises/cheers-off-licence-so19-8c04688911"
   ]
  },
  "way/772929893": {
   "title": "50 Portsmouth Road",
   "plot": "29893",
   "scope": "plan",
-  "url": "https://www.geograph.org.uk/photo/7305737",
+  "url": "https://www.southampton.gov.uk/media/yyncgowi/woolston_conservation_area_appraisal_january_2010_af.pdf#page=70",
   "secondary": "https://www.openstreetmap.org/way/772929893",
-  "author": "JThomas via Geograph, CC BY-SA 2.0.",
-  "era": "2022-04-27",
+  "author": "HGP Architects, Old Woolston and St. Anne's Road Conservation Areas Appraisal for Southampton City Council, photographic appendix",
+  "era": "2010 appraisal, individual photo dates unspecified",
   "face": "Portsmouth Road",
   "eye": [
-   1176.645,
-   255.083,
-   23.804
+   1174.063,
+   259.753,
+   24.481
   ],
   "target": [
-   1174.985,
-   245.31,
-   25.545
+   1175.975,
+   244.706,
+   25.667
   ],
-  "fov": 65,
-  "observed": "Street context only. Footprint and surveyed roof tied to the individual property. Facade, colours and shop divisions inferred.",
-  "change": "Rebuild two-storey house and garden on a 3.00 m frontage. Set primary roof to 7.12 m relative to the original plot datum.",
-  "unknown": "Mixed dates. Historic signs represent photographed or mapped fits. Current tenant, side and rear treatment, exact paint and street furniture unresolved.",
+  "fov": 67,
+  "observed": "Shared hipped roof with stacks at the left and above the central arch. The SCC view labelled 52 shows an arched stair light above the entrance between paired buff casements. The plan records a division at the right edge of that composition. May 2024 EA shows one roof spanning these two audit IDs, with the chimney positions and line of eaves in that view.",
+  "change": "Clip one measured hip to the original parcels. Model the arch and left group on 52, with the two remaining outer windows on the narrow frontage assigned to 50. Use one eave level at 27.986 m ODN.",
+  "unknown": "The photograph labelled 50 shows a stepped facade unlike the present roof. No separate matching building is evident between 52 and Station Motors. Preserve both original addresses pending reconciliation. The ground-level sequence, fences and rear are less certain.",
   "rights": "Reference only. No photograph redistributed.",
-  "anchor": "G7305737",
-  "image_url": "https://t0.geograph.org.uk/stamped/7305737_86b9e2c9.jpg",
-  "photo_sha256": "00cd12141de317c82ceeb02e18cf8ac32f8f3b09fd1cbd5dc891d91ea573dc6b",
+  "anchor": "SCC photographs labelled 50 and 52 and p34 land use plan",
+  "image_url": "https://www.southampton.gov.uk/media/yyncgowi/woolston_conservation_area_appraisal_january_2010_af.pdf#page=70",
+  "photo_sha256": "e3369926f800ac3e782089c92f6a2aef5a3fc48954a3f2e6d51581a4d991964e",
   "finish": [
-   "red",
+   "buffbrick",
    "white"
   ],
-  "style": "house",
+  "style": "villa",
   "label": "-",
   "edge": 0,
   "roof": [
-   7.118,
-   6.4,
-   0.305,
-   13.2,
-   2.974
+   8.068,
+   4.52,
+   0.504,
+   11.022,
+   4.658
   ],
   "lights": 1,
-  "entry": "R"
+  "entry": "L",
+  "historical": {
+   "url": "https://www.geograph.org.uk/photo/7305737",
+   "era": "2022-04-27",
+   "image_url": "https://t0.geograph.org.uk/stamped/7305737_86b9e2c9.jpg",
+   "photo_sha256": "00cd12141de317c82ceeb02e18cf8ac32f8f3b09fd1cbd5dc891d91ea573dc6b",
+   "author": "JThomas via Geograph, CC BY-SA 2.0."
+  },
+  "alternate": {
+   "author": "HGP Architects, Old Woolston and St. Anne's Road Conservation Areas Appraisal for Southampton City Council, photographic appendix",
+   "era": "2010 appraisal, individual photo dates unspecified",
+   "url": "https://www.southampton.gov.uk/media/yyncgowi/woolston_conservation_area_appraisal_january_2010_af.pdf#page=70",
+   "image_url": "https://www.southampton.gov.uk/media/yyncgowi/woolston_conservation_area_appraisal_january_2010_af.pdf#page=70",
+   "photo_sha256": "19b4adc52c4725b284746d48bc564941de25a6754fc70e87399abbfe8938cf34"
+  },
+  "survey_map": "https://www.southampton.gov.uk/media/yyncgowi/woolston_conservation_area_appraisal_january_2010_af.pdf#page=34",
+  "uprn_url": "https://www.doogal.co.uk/UPRN?postcode=SO19%209AF"
  },
  "way/772929892": {
   "title": "52 Portsmouth Road",
   "plot": "29892",
-  "scope": "plan",
-  "url": "https://www.geograph.org.uk/photo/7305737",
+  "scope": "direct",
+  "url": "https://www.southampton.gov.uk/media/yyncgowi/woolston_conservation_area_appraisal_january_2010_af.pdf#page=70",
   "secondary": "https://www.openstreetmap.org/way/772929892",
-  "author": "JThomas via Geograph, CC BY-SA 2.0.",
-  "era": "2022-04-27",
+  "author": "HGP Architects, Old Woolston and St. Anne's Road Conservation Areas Appraisal for Southampton City Council, photographic appendix",
+  "era": "2010 appraisal, individual photo dates unspecified",
   "face": "Portsmouth Road",
   "eye": [
-   1181.135,
-   253.56,
-   23.885
+   1187.54,
+   256.974,
+   24.619
   ],
   "target": [
-   1179.815,
-   243.735,
-   25.886
+   1178.94,
+   243.885,
+   25.792
   ],
-  "fov": 65,
-  "observed": "Street context only. Footprint and surveyed roof tied to the individual property. Facade, colours and shop divisions inferred.",
-  "change": "Rebuild two-storey house and garden on a 7.16 m frontage. Set primary roof to 7.66 m relative to the original plot datum.",
-  "unknown": "Mixed dates. Historic signs represent photographed or mapped fits. Current tenant, side and rear treatment, exact paint and street furniture unresolved.",
+  "fov": 66,
+  "observed": "Shared hipped roof with stacks at the left and above the central arch. The SCC view labelled 52 shows an arched stair light above the entrance between paired buff casements. The plan records a division at the right edge of that composition. May 2024 EA shows one roof spanning these two audit IDs, with the chimney positions and line of eaves in that view.",
+  "change": "Clip one measured hip to the original parcels. Model the arch and left group on 52, with the two remaining outer windows on the narrow frontage assigned to 50. Use one eave level at 27.986 m ODN.",
+  "unknown": "The photograph labelled 50 shows a stepped facade unlike the present roof. No separate matching building is evident between 52 and Station Motors. Preserve both original addresses pending reconciliation. The ground-level sequence, fences and rear are less certain.",
   "rights": "Reference only. No photograph redistributed.",
-  "anchor": "G7305737",
-  "image_url": "https://t0.geograph.org.uk/stamped/7305737_86b9e2c9.jpg",
-  "photo_sha256": "00cd12141de317c82ceeb02e18cf8ac32f8f3b09fd1cbd5dc891d91ea573dc6b",
+  "anchor": "SCC photographs labelled 50 and 52 and p34 land use plan",
+  "image_url": "https://www.southampton.gov.uk/media/yyncgowi/woolston_conservation_area_appraisal_january_2010_af.pdf#page=70",
+  "photo_sha256": "e3369926f800ac3e782089c92f6a2aef5a3fc48954a3f2e6d51581a4d991964e",
   "finish": [
-   "white",
-   "dark"
+   "buffbrick",
+   "white"
   ],
-  "style": "house",
+  "style": "villa",
   "label": "-",
   "edge": 13,
   "roof": [
-   7.661,
-   5.33,
-   0.424,
-   12.32,
-   3.193
+   7.938,
+   4.52,
+   0.504,
+   11.022,
+   4.528
   ],
   "lights": 2,
-  "entry": "L"
+  "entry": "R",
+  "historical": {
+   "url": "https://www.geograph.org.uk/photo/7305737",
+   "era": "2022-04-27",
+   "image_url": "https://t0.geograph.org.uk/stamped/7305737_86b9e2c9.jpg",
+   "photo_sha256": "00cd12141de317c82ceeb02e18cf8ac32f8f3b09fd1cbd5dc891d91ea573dc6b",
+   "author": "JThomas via Geograph, CC BY-SA 2.0."
+  },
+  "alternate": {
+   "author": "HGP Architects, Old Woolston and St. Anne's Road Conservation Areas Appraisal for Southampton City Council, photographic appendix",
+   "era": "2010 appraisal, individual photo dates unspecified",
+   "url": "https://www.southampton.gov.uk/media/yyncgowi/woolston_conservation_area_appraisal_january_2010_af.pdf#page=70",
+   "image_url": "https://www.southampton.gov.uk/media/yyncgowi/woolston_conservation_area_appraisal_january_2010_af.pdf#page=70",
+   "photo_sha256": "19b4adc52c4725b284746d48bc564941de25a6754fc70e87399abbfe8938cf34"
+  },
+  "survey_map": "https://www.southampton.gov.uk/media/yyncgowi/woolston_conservation_area_appraisal_january_2010_af.pdf#page=34",
+  "uprn_url": "https://www.doogal.co.uk/UPRN?postcode=SO19%209AF"
  },
  "way/772929891": {
   "title": "54 Portsmouth Road",
   "plot": "29891",
-  "scope": "plan",
-  "url": "https://www.geograph.org.uk/photo/7305737",
+  "scope": "direct",
+  "url": "https://www.southampton.gov.uk/media/yyncgowi/woolston_conservation_area_appraisal_january_2010_af.pdf#page=70",
   "secondary": "https://www.openstreetmap.org/way/772929891",
-  "author": "JThomas via Geograph, CC BY-SA 2.0.",
-  "era": "2022-04-27",
+  "author": "HGP Architects, Old Woolston and St. Anne's Road Conservation Areas Appraisal for Southampton City Council, photographic appendix",
+  "era": "2010 appraisal, individual photo dates unspecified",
   "face": "Portsmouth Road",
   "eye": [
-   1193.19,
-   253.104,
-   24.053
+   1197.78,
+   252.146,
+   24.722
   ],
   "target": [
-   1190.27,
-   239.61,
-   26.153
+   1190.23,
+   239.497,
+   26.087
   ],
-  "fov": 71,
-  "observed": "Street context only. Footprint and surveyed roof tied to the individual property. Facade, colours and shop divisions inferred.",
-  "change": "Rebuild two-storey house and garden on a 10.74 m frontage. Set primary roof to 7.78 m relative to the original plot datum.",
-  "unknown": "Mixed dates. Historic signs represent photographed or mapped fits. Current tenant, side and rear treatment, exact paint and street furniture unresolved.",
+  "fov": 62,
+  "observed": "The numbered view and p31 identify Westbourne House. Three upper white-edged multi-pane sashes, two broad lower ones and a black central door below a light arched fanlight. Buff main face, low hipped roof and planted margins either side of a paved approach.",
+  "change": "Give this villa its five subdivided sash windows, dark fanlight entry, pale arch surround and deep cornice under a shallow hip. Keep the single-storey rear wing.",
+  "unknown": "Glazing bar count, exact brick bond, rear openings and foreground planting need closer evidence.",
   "rights": "Reference only. No photograph redistributed.",
-  "anchor": "G7305737",
-  "image_url": "https://t0.geograph.org.uk/stamped/7305737_86b9e2c9.jpg",
-  "photo_sha256": "00cd12141de317c82ceeb02e18cf8ac32f8f3b09fd1cbd5dc891d91ea573dc6b",
+  "anchor": "SCC appendix, 54 Portsmouth Road",
+  "image_url": "https://www.southampton.gov.uk/media/yyncgowi/woolston_conservation_area_appraisal_january_2010_af.pdf#page=70",
+  "photo_sha256": "b6a71bba635b1b75e6818e0a4803c28509c65d89254a5c79b13f9c0e70d77066",
   "finish": [
-   "red",
-   "green"
+   "buffbrick",
+   "white"
   ],
-  "style": "house",
+  "style": "villa",
   "label": "-",
   "edge": 0,
   "roof": [
-   7.783,
-   4.646,
-   0.408,
-   8.796,
-   3.016
+   8.177,
+   4.502,
+   0.467,
+   8.812,
+   3.243
   ],
   "lights": 3,
-  "entry": "R"
+  "entry": "C",
+  "historical": {
+   "url": "https://www.geograph.org.uk/photo/7305737",
+   "era": "2022-04-27",
+   "image_url": "https://t0.geograph.org.uk/stamped/7305737_86b9e2c9.jpg",
+   "photo_sha256": "00cd12141de317c82ceeb02e18cf8ac32f8f3b09fd1cbd5dc891d91ea573dc6b",
+   "author": "JThomas via Geograph, CC BY-SA 2.0."
+  },
+  "front_view": {
+   "reference": "54_4",
+   "url": "https://www.rightmove.co.uk/house-prices/details/e352757c-4377-4be0-897f-5c65d754f523",
+   "image_url": "https://media.rightmove.co.uk/dir/property-photo/8c2515a9f/14754667/8c2515a9ff20fffb6f8a5328613ffd6c_max_656x437.jpg",
+   "photo_sha256": "bc9dc933f47d6e43fd5b490d47dff40cb1686f42041910115e4a42d12c4e2102",
+   "author": "Rightmove public archive, 54, Portsmouth Road, Southampton SO19 9AF"
+  },
+  "rear_view": {
+   "reference": "54_0",
+   "url": "https://www.rightmove.co.uk/house-prices/details/e352757c-4377-4be0-897f-5c65d754f523",
+   "image_url": "https://media.rightmove.co.uk/dir/property-photo/48c8c4464/14754667/48c8c4464930cd8feb8ab18ba387d559_max_656x437.jpg",
+   "photo_sha256": "e4877a4e140ba3fa87fe69454fc05d18c049e04910dbe11b665dd63da9111e58",
+   "author": "Rightmove public archive, 54, Portsmouth Road, Southampton SO19 9AF"
+  }
  },
  "way/815529595": {
   "title": "Parker's Photographic, 9 Portsmouth Road",

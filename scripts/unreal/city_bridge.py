@@ -797,10 +797,620 @@ def crafty(m, s, w):
         cafe_table(m, x, z + 0.164)
 
 
+def retail_roof(m, shape, number, ground, colour, role):
+    """Fit the 7 May 2024 survey to the separate Bridge Road sites.
+
+    All planes are ODN here. Preserve the map edge and the fall across the
+    pavement. The Co-op has its own loading block behind the flat centre.
+    """
+    from city_swift import crossing
+    from west_gate import prism
+
+    def part(left=-20, front=-1, right=20, back=39):
+        return shape.intersection(sh.box(left, front, right, back))
+
+    def pitched(q, top, axis, peak, slope):
+        prism(m, q, ground - 1.906, top, colour, role, axis, peak, slope, SLATE)
+
+    def roof(q, peak):
+        prism(m, q, ground - 1.916, peak, colour, role, roof=SLATE)
+
+    def valley(q, first, second, low=21.344):
+        def planes(points):
+            return np.array([(u, v, d - ground) for u, v, d in points])
+
+        # The plinth extends down below the sloping pavement. The roof
+        # helper supplies the upper walls, including intersecting gables.
+        crossing(
+            m,
+            q,
+            ground - 1,
+            low,
+            planes([(u, v, d + 1) for u, v, d in first]),
+            planes([(u, v, d + 1) for u, v, d in second]),
+            colour,
+            SLATE,
+            role,
+        )
+
+    if number == "2":
+        # The slopes meet either side of a central flat strip.
+        side = [(0.724, 0, 22.014), (-0.729, 0, 28.422)]
+        valley(part(back=4.87), [(0, 0.918, 23.192), (0, -0.934, 27.753)], side)
+        valley(part(front=4.87, back=7.456), [(0, 0.012, 23.066)], side)
+        valley(
+            part(front=7.456, back=12.041),
+            [(0, 0.921, 16.253), (0, -0.955, 34.829)],
+            side,
+        )
+        pitched(part(front=12.041, right=0.023, back=17.834), 24.932, 0, -1.744, 0.984)
+        pitched(part(left=0.023, front=12.041, back=17.834), 21.942, 0, 2.493, 0.503)
+        pitched(part(front=17.834), 20.747, 0, 0.518, 0.207)
+    elif number == "12":
+        valley(
+            part(back=10.01),
+            [(0, 0.528, 21.576), (0, -0.524, 27.046), (-0.553, 0, 24.854)],
+            [(-0.641, 0, 22.852), (0.653, 0, 25.013), (0, 0.826, 17.527)],
+        )
+        pitched(part(front=10.01, back=12.995), 24.019, 0, -1.64, 0.717)
+        roof(part(front=12.995), 19.618)
+    elif number == "14":
+        valley(
+            part(back=8.246),
+            [(0, 0.485, 21.617), (0, -0.487, 26.681), (0.583, 0, 23.082)],
+            [(0.606, 0, 22.226), (-0.553, 0, 24.67), (0, 0.804, 15.648)],
+        )
+        pitched(part(front=8.246, back=12.762), 23.359, 0, 1.81, 0.573)
+        roof(part(front=12.762), 19.726)
+
+    elif number in ("8", "10"):
+        # Two handed outer hips meet at the line of Nos 8 and 10.
+        jade = number == "8"
+        k = 1 if jade else -1
+        x0 = 1.052 if jade else -1.201
+        centre = -1.551 if jade else 1.949
+        side = (-k * 0.541, 0, 22.931 if jade else 23.136)
+        tail = [
+            (-k * 0.494, 0, 22.587 if jade else 22.463),
+            (k * 0.512, 0, 24.18 if jade else 24.411),
+            (0, 0.671, 18.79),
+        ]
+        valley(part(back=8.431), [(0, 0.541, 21.637), (0, -0.547, 26.381), side], tail)
+        body = part(front=8.431, back=12.089)
+        core = body.intersection(
+            sh.box(-4, 8, x0, 13) if jade else sh.box(x0, 8, 4, 13)
+        )
+        pitched(core, 23.394, 0, centre, 0.521)
+        roof(
+            body.intersection(sh.box(x0, 8, 4, 13) if jade else sh.box(-4, 8, x0, 13)),
+            18.925,
+        )
+        valley(
+            part(front=12.089, back=14.969),
+            [(0, -0.352, 24.055)],
+            [(0, 0, 18.935)],
+            low=18.859,
+        )
+        pitched(
+            part(front=14.969, back=19.474), 19.461 if jade else 19.167, 0, 1.536, 0.168
+        )
+        if jade:
+            valley(
+                part(front=19.474, back=26.663),
+                [(0, -0.053, 21.016)],
+                [(0, 0.692, 2.522)],
+                low=19.068,
+            )
+            valley(
+                part(front=26.663), [(0, 0.032, 19.784)], [(0, 0, 19.58)], low=19.235
+            )
+            trim(m, 0.513, -4.716, 22.438, 0.622, 2.144, BRICK, 0.772, "brick")
+            trim(m, -1.185, -9.759, 22.747, 0.654, 2.148, BRICK, 0.739, "brick")
+        else:
+            roof(part(front=19.474), 19.072)
+    elif number == "6B":
+        roof(part(back=7.524), 18.981)
+        roof(part(front=7.524, back=14.594), 18.904)
+        roof(part(front=14.594, back=17.441), 19.16)
+        roof(part(front=17.441, back=20.502), 19.548)
+        roof(part(front=20.502), 20.224)
+    elif number == "41":
+        # Stepped first-floor return leaves a narrow lightwell on the north.
+        valley(
+            part(back=8.339),
+            [(0, 0.487, 21.817), (0, -0.537, 26.243)],
+            [(-0.533, 0, 22.208), (0, 0.521, 19.441)],
+        )
+        valley(
+            part(front=8.339, back=13.551).buffer(0),
+            [(-0.475, 0, 22.23)],
+            [(0, -0.052, 22.272)],
+            low=21.128,
+        )
+        valley(
+            part(front=13.551).buffer(0),
+            [(-0.489, -0.032, 22.383), (0, -0.5, 30.266)],
+            [(0, 0, 21.571)],
+            low=21.009,
+        )
+    elif number == "16":
+        # Low flat apron on the crossing wraps the chamfer. The northern
+        # part of the upper storey turns on the axis of the side street.
+        apron = sh.Polygon(
+            [
+                (-8, -1),
+                (8, -1),
+                (8, 2.912),
+                (2.92, 2.912),
+                (2.426, 2.438),
+                (0.878, 2.433),
+                (0.63, 1.191),
+                (-0.829, 1.185),
+                (-1.334, 1.962),
+                (-3.113, 1.923),
+                (-6.279, 4.842),
+                (-8, 4.842),
+            ]
+        )
+        roof(shape.intersection(apron), 20.917)
+        upper = shape.difference(apron)
+        valley(
+            upper,
+            [
+                (0, 0.544, 22.751),
+                (-0.754, 0, 26.437),
+                (0.685, 0, 27.661),
+                (0, -0.668, 29.962),
+            ],
+            [(0.477, 0.48, 23.799), (-0.486, -0.489, 28.076), (0, 0.535, 22.339)],
+            low=22.174,
+        )
+        trim(m, -2.389, -7.529, 25.116, 0.704, 2.313, BRICK, 0.748, "brick")
+    else:
+        # Lower left service strip and long upper shed to the rear,
+        # above which the plant housing stands another 3.4 metres.
+        valley(
+            part(back=8.403),
+            [
+                (0, 0.446, 22.859),
+                (0, -0.496, 27.583),
+                (-0.497, 0, 28.701),
+                (0.165, 0, 26.213),
+            ],
+            [(0.522, 0, 21.145), (-0.522, 0, 28.971), (0, 0.633, 20.378)],
+            low=20.039,
+        )
+        roof(part(front=8.403, right=-9.588, back=17.233), 19.977)
+        roof(part(left=-9.588, front=8.403, right=4.566, back=17.233), 23.354)
+        valley(
+            part(left=4.566, front=8.403, back=17.233),
+            [(0, 0, 23.336)],
+            [(0.563, 0, 20.797), (-0.574, 0, 29.119), (0, -0.612, 30.259)],
+        )
+        pitched(part(front=17.233, right=-4.084, back=26.443), 24.937, 0, -4.039, 0.244)
+        roof(part(left=-4.084, front=17.233, back=26.443), 23.292)
+        roof(part(front=26.443), 26.565)
+        m.box(0.347, 28.59, 26.534, 2.977, 3.374, 3.307, GREY, "paint")
+        m.box(0.347, 28.59, 29.807, 3.123, 3.485, 0.134, SLATE, "paint")
+        m.box(9.689, 6.754, 23.992, 1.847, 1.667, 1.938, BRICK, "brick")
+        m.box(9.689, 6.754, 25.821, 1.994, 1.833, 0.167, WHITE, "paint")
+
+
+def takeaways(m, s, w, h):
+    """Zamano's menu boards and the neighbouring blue shop."""
+    n = s["number"]
+    z = s["ground"]
+    red = (160, 48, 42)
+    blue = (32, 82, 139)
+    if n == "12":
+        timber = (113, 66, 51)
+        trim(m, 0, 0.174, z - 0.421, w - 0.044, 3.019, timber, 0.241)
+        for x in (-1.302, 1.302):
+            win(m, x, z + 0.026, 1.565, 2.416, 1, 1, red, 0.208)
+            trim(m, x, 0.253, z + 0.406, 1.551, 0.619, (167, 179, 172), 0.029)
+            trim(m, x, 0.278, z + 0.601, 0.753, 0.252, (58, 132, 93), 0.034)
+            trim(m, x, 0.291, z + 0.681, 0.859, 0.064, WHITE, 0.024)
+            trim(m, x, 0.264, z + 1.194, 1.324, 0.047, red, 0.037)
+            trim(m, x - 0.415, 0.277, z + 1.992, 0.412, 0.154, (203, 106, 48), 0.041)
+        win(m, 0, z + 0.026, 0.959, 2.421, 1, 1, red, 0.221)
+        trim(m, 0, 0.261, z + 2.132, 1.011, 0.056, red)
+        trim(m, 0, 0.212, z - 0.134, 1.062, 0.149, GREY)
+        for x in (-2.277, 2.277):
+            trim(m, x, 0.261, z - 0.235, 0.277, 2.743, timber, 0.286)
+        trim(m, 0, 0.263, z + 2.494, w - 0.039, 0.881, timber, 0.38)
+        for i in range(11):
+            trim(
+                m,
+                0,
+                0.278,
+                z + 2.502 + i * 0.076,
+                w - 0.078,
+                0.011,
+                (131, 83, 68),
+                0.04,
+            )
+        sign(m, "ZAMANO'S", -0.796, 0.307, z + 3.052, 2.39, 0.31, (230, 69, 53))
+        sign(m, "PIZZA", 1.143, 0.309, z + 3.052, 1.575, 0.31, (54, 179, 82))
+        trim(m, -0.028, 0.315, z + 2.623, 0.882, 0.109, INK)
+        trim(m, 2.278, 0.794, z + 3.117, 0.079, 0.445, GREY, 0.581)
+        trim(m, 2.269, 0.778, z + 3.156, 0.094, 0.367, (68, 127, 88), 0.476)
+        for x in (-1.93, -0.067, 1.821):
+            win(m, x, s["eave"] - 1.747, 0.642, 1.416, 1, 2, WHITE, 0.134)
+        for x in (-1.011, 1.006):
+            trim(m, x, 0.182, z + 3.477, 0.998, 1.123, WHITE, 0.19)
+            trim(m, x, 0.207, z + 4.269, 0.941, 0.269, red)
+            trim(m, x, 0.206, z + 3.521, 0.938, 0.213, (48, 118, 68))
+            for dx in (-0.211, 0.139):
+                trim(m, x + dx, 0.225, z + 3.824, 0.377, 0.297, (186, 136, 84))
+    else:
+        trim(m, 0, 0.153, z - 0.34, w - 0.056, 3.431, blue, 0.222)
+        for dy in np.arange(0.144, 2.316, 0.19):
+            trim(m, 2.204, 0.169, z + dy, 0.338, 0.014, (53, 103, 159))
+        win(m, -0.807, z + 0.519, 2.948, 1.838, 2, 1, blue, 0.214)
+        trim(m, -0.806, 0.232, z + 1.917, 2.924, 0.051, blue)
+        win(m, 1.366, z + 0.046, 0.99, 2.251, 1, 1, blue, 0.219)
+        for dy in (0.528, 1.942):
+            trim(m, 1.366, 0.258, z + dy, 1.069, 0.076, blue)
+        trim(m, 1.653, 0.331, z + 0.823, 0.053, 0.277, GREY)
+        trim(m, 0, 0.283, z + 2.429, w - 0.054, 0.642, WHITE, 0.317)
+        trim(m, 0, 0.297, z + 2.481, w - 0.148, 0.546, blue)
+        sign(m, "QUALITY FISH & CHIPS", 0, 0.324, z + 2.742, w - 0.234, 0.304, WHITE)
+        for x in (-1.113, 1.109):
+            win(m, x, s["eave"] - 1.819, 0.996, 1.355, 1, 2, WHITE)
+
+
+def pavement_flowers(m):
+    # The pair of black troughs on the apron in the photograph of No 8.
+    # Sightline between the boxes remains open. Collision envelopes include
+    # both ribbed faces. Surveyed pavement falls towards the appliance shop.
+    from city_manor import shrub
+
+    for x, d, z, colour in [
+        (-1.639, 5.661, 16.246, (184, 59, 123)),
+        (1.463, 5.401, 16.158, (176, 51, 34)),
+    ]:
+        trim(m, x, d + 0.296, z - 0.151, 1.502, 0.654, INK, 0.593)
+        trim(m, x, d + 0.321, z + 0.422, 1.542, 0.072, SLATE, 0.641)
+        trim(m, x, d + 0.269, z + 0.473, 1.456, 0.035, (61, 48, 40), 0.532)
+        for side in (-1, 1):
+            for j in range(11):
+                trim(
+                    m,
+                    x + (j - 5) * 0.142,
+                    d + (0.317 if side > 0 else -0.282),
+                    z + 0.01,
+                    0.023,
+                    0.416,
+                    SLATE,
+                    0.036,
+                )
+        for j in range(7):
+            u = x - 0.561 + 0.186 * j
+            h = 0.224 + 0.063 * (j % 3)
+            v = d - 0.134 + 0.08 * ((j * 3) % 4)
+            shrub(m, u, v, z + 0.397, 0.227, h)
+            if j % 3 != 1:
+                point = (218, 207, 192) if j == 2 else colour
+                # Small flower heads above the leaves, local to the planter.
+                for a, b in ((-0.046, 0.061), (0.035, 0), (-0.068, -0.051)):
+                    trim(
+                        m,
+                        u + a,
+                        v + b,
+                        z + 0.382 + h,
+                        0.07,
+                        0.065,
+                        point,
+                        0.068,
+                        "plain",
+                    )
+
+
+def short_awning(m, w, z, col):
+    shade = [
+        (-w / 2, -1.193, z + 2.474),
+        (w / 2, -1.193, z + 2.474),
+        (w / 2, -0.181, z + 2.943),
+        (-w / 2, -0.181, z + 2.943),
+    ]
+    m.poly(shade, col, "paint")
+    m.poly(shade[::-1], col, "paint")
+    for j in (0, 1):
+        x = shade[j][0]
+        m.poly([shade[j], (x, -0.182, z + 2.943), (x, -0.182, z + 2.448)], col, "paint")
+    trim(m, 0, 1.211, z + 2.199, w, 0.281, col, 0.057)
+    for j in range(21):
+        a = w * (j / 21 - 0.5)
+        b = a + w / 21
+        face = [
+            (a, -1.209, z + 2.202),
+            ((a + b) * 0.5, -1.209, z + 2.145),
+            (b, -1.209, z + 2.202),
+        ]
+        m.poly(face, col, "paint")
+        m.poly(face[::-1], col, "paint")
+
+
+def east_row(m, s, w, z):
+    """Flower Room, New Jade Palace and K & M. The small kiosk is
+    bounded by a full-height shop at each end, with no upstairs lights."""
+    number = s["number"]
+    if number == "6B":
+        blue = (41, 54, 128)
+        trim(m, 0, 0.088, z - 0.389, w, 2.756, INK, 0.168)
+        for x in (-0.421, 0.417):
+            win(m, x, z + 0.019, 0.714, 2.175, 1, 1, SLATE, 0.148)
+            trim(m, x, 0.182, z + 0.057, 0.743, 0.563, WHITE)
+            trim(m, x, 0.182, z + 1.982, 0.753, 0.157, WHITE)
+            for j in range(6):
+                trim(
+                    m,
+                    x + 0.073,
+                    0.205,
+                    z + 1.153 + 0.126 * j,
+                    0.492 - (j % 3) * 0.074,
+                    0.047,
+                    WHITE,
+                )
+        sign(m, "REPAIRS", -0.421, 0.211, z + 2.063, 0.654, 0.093, INK)
+        trim(m, 0, 0.202, z + 2.318, w, 0.738, WHITE, 0.223)
+        sign(m, "K&M Domestics", 0, 0.227, z + 2.822, w - 0.125, 0.201, blue)
+        sign(m, "Sales - Service", 0, 0.226, z + 2.561, w - 0.328, 0.128, blue)
+        return
+    jade = number == "8"
+    z -= 0.089
+    hue = (197, 208, 83) if jade else (173, 142, 135)
+    green = (23, 81, 54)
+    sand = (169, 150, 129)
+    trim(m, 0, 0.091, z - 0.346, w - 0.005, 3.597, hue, 0.213)
+    for u in (-w * 0.241, w * 0.237):
+        win(m, u, z + 3.529, 0.771, 1.549, 1, 1, WHITE, 0.171)
+        trim(m, u, 0.203, z + 4.687, 0.761, 0.063, WHITE)
+        trim(m, u, 0.204, z + 5.146, 1.243, 0.333, CREAM, 0.235)
+        trim(m, u, 0.217, z + 5.109, 0.962, 0.073, WHITE)
+    if jade:
+        win(m, -1.448, z + 0.051, 0.908, 2.419, 1, 1, green, 0.15)
+        trim(m, -1.456, 0.197, z + 0.104, 0.882, 0.318, (74, 45, 37))
+        trim(m, -1.113, 0.251, z + 0.98, 0.047, 0.438, SILL)
+        win(m, 0.515, z + 0.483, 2.963, 1.988, 1, 1, green, 0.16)
+        trim(m, 1.599, 0.184, z + 0.563, 0.679, 1.164, (233, 232, 204))
+        for j in range(10):
+            trim(
+                m,
+                1.593,
+                0.206,
+                z + 0.609 + 0.107 * j,
+                0.589,
+                0.019,
+                green if j % 4 else PEACH,
+            )
+        sign(m, "DELIVERY", 0.409, 0.214, z + 1.738, 1.06, 0.185, LIGHT)
+        trim(m, 0, 0.217, z + 2.942, w - 0.187, 0.788, WHITE, 0.225)
+        trim(m, 0, 0.235, z + 2.972, w - 0.271, 0.729, green, 0.069)
+        sign(m, "NEW JADE PALACE", 0, 0.252, z + 3.434, w - 0.634, 0.263, WHITE)
+        sign(m, "PEKING & CANTONESE", -0.727, 0.252, z + 3.105, 2.19, 0.102, WHITE)
+        short_awning(m, w - 0.174, z, (28, 74, 56))
+        sign(m, "New Jade Palace", 0, 1.234, z + 2.343, w - 0.936, 0.224, CREAM)
+        pavement_flowers(m)
+    else:
+        cream = (229, 215, 196)
+        red = (131, 54, 56)
+        win(m, 1.807, z + 0.057, 0.824, 2.216, 1, 1, GREY, 0.156)
+        trim(m, 1.817, 0.191, z + 0.861, 0.862, 0.196, SILL)
+        win(m, -0.507, z + 0.531, 3.133, 1.911, 1, 1, cream, 0.186)
+        for j in range(5):
+            x = -1.639 + 0.551 * j
+            h = 0.523 + 0.143 * (j % 3)
+            trim(m, x, 0.226, z + 0.555, 0.26, 0.313, CREAM)
+            trim(m, x, 0.234, z + 0.846, 0.029, h, LEAF)
+            for a in (-0.12, 0.038, 0.127):
+                trim(
+                    m,
+                    x + a,
+                    0.258,
+                    z + 0.772 + h + abs(a),
+                    0.103,
+                    0.114,
+                    (209, 176, 167) if j % 2 else WHITE,
+                )
+        trim(m, 0, 0.217, z + 2.924, w, 0.811, cream, 0.228)
+        for x, text, colour in ((-0.652, "FLOWER", green), (1.034, "ROOM", red)):
+            sign(m, text, x, 0.241, z + 3.471, 1.957 if x < 0 else 1.229, 0.308, colour)
+        sign(m, "FLORAL OCCASIONS", 0, 0.242, z + 3.122, 2.614, 0.113, red)
+        short_awning(m, w - 0.18, z, sand)
+        # Roughcast base and exposed upper brick on the side lane beside 12.
+        trim(
+            m,
+            -w / 2 - 0.033,
+            -0.164,
+            z - 0.367,
+            0.122,
+            3.266,
+            (161, 139, 110),
+            8.035,
+            "stone",
+        )
+        trim(m, -w / 2 - 0.076, -0.205, z + 2.847, 0.068, 0.156, BRICK, 7.959, "brick")
+
+
+def utilities(m, w, z):
+    # Photograph from the dining room opposite, during the hardware tenancy.
+    z -= 0.598
+    trim(m, 0, 0.124, z - 0.364, w - 0.076, 3.476, INK, 0.219)
+    trim(m, 0, 0.151, z - 0.121, w - 0.216, 2.941, (128, 130, 132), 0.063)
+    for j in range(31):
+        trim(m, 0, 0.165, z + j * 0.088, w - 0.259, 0.013, SLATE, 0.049)
+    trim(m, 0, 0.227, z + 2.948, w, 0.639, WHITE, 0.238)
+    trim(m, 0, 0.273, z + 3.501, w - 0.013, 0.119, (173, 144, 62), 0.274)
+    sign(m, "MANOR UTILITIES", 0, 0.252, z + 3.208, w - 0.616, 0.282, (153, 72, 71))
+    for x in (-w * 0.478, w * 0.478):
+        trim(m, x, 0.23, z - 0.422, 0.133, 3.376, WHITE, 0.224)
+    projecting(m, -0.086, z + 3.892, 2.214, 2.221, 0.067, WHITE, apron=BRICK)
+    # The adjacent shop at 43 has broader white trim. This smaller
+    # pediment has a dark bargeboard around a red triangular panel.
+    x0 = -0.475
+    for t, c, d in ((1.0, INK, 0.77), (0.811, BRICK, 0.792)):
+        m.poly(
+            [
+                (x0 - 0.824 * t, -d, z + 6.041),
+                (x0 + 0.824 * t, -d, z + 6.041),
+                (x0, -d, z + 6.041 + 0.789 * t),
+            ],
+            c,
+            "tile",
+        )
+    for side in (-1, 1):
+        face = [
+            (x0 + side * 0.826, -0.799, z + 6.041),
+            (x0, -0.799, z + 6.83),
+            (x0, 2.115, z + 6.83),
+            (x0 + side * 0.826, 2.115, z + 6.041),
+        ]
+        m.poly(face if side < 0 else face[::-1], SLATE, "tile")
+    trim(m, x0, 0.835, z + 5.973, 1.741, 0.087, INK, 0.278)
+
+
+def tackle_shop(m, z, q):
+    # Cornice follows the low shop all the way round the broad splay.
+    # The white oriel rises well behind it at the next change of direction.
+    gold = (174, 135, 54)
+    for j, (a, b) in enumerate(pairwise(q[:5])):
+        span = frame(m, a, b)
+        trim(m, 0, 0.108, z - 0.413, span + 0.013, 4.224, (212, 202, 165), 0.159)
+        trim(m, 0, 0.164, z + 3.321, span + 0.167, 0.432, gold, 0.274)
+        trim(m, 0, 0.188, z + 3.716, span + 0.174, 0.156, CREAM, 0.277)
+        if j == 1:
+            win(m, -0.763, z + 0.481, 3.233, 1.957, 2, 1, WHITE, 0.143)
+            win(m, 1.431, z + 0.123, 0.951, 2.329, 1, 2, SLATE, 0.149)
+            trim(m, -0.318, 0.193, z + 2.448, 4.638, 0.804, (32, 61, 117), 0.265)
+            sign(m, "AL'S", -0.318, 0.209, z + 3.011, 1.446, 0.269, (222, 189, 99))
+            sign(m, "BAIT & TACKLE", -0.318, 0.209, z + 2.676, 4.135, 0.203, WHITE)
+        elif j == 0:
+            win(m, 0, z + 0.493, span - 0.764, 1.953, 3, 1, WHITE, 0.142)
+            trim(m, 0, 0.177, z + 2.476, span - 0.497, 0.754, (36, 63, 108), 0.236)
+        m.angles.pop()
+    span = frame(m, (-0.829, 1.185), (0.63, 1.191))
+    trim(m, 0, 0.051, 20.88, span + 0.033, 2.942, WHITE, 0.179)
+    win(m, 0, 21.237, span - 0.169, 2.243, 1, 2, WHITE, 0.083)
+    trim(m, 0, 0.211, 23.602, span + 0.216, 0.141, INK, 0.316)
+    m.angles.pop()
+    frame(m, (-6.279, 4.842), (-3.113, 1.923))
+    for x in (-1.031, 1.031):
+        win(m, x, 21.285, 0.923, 1.937, 1, 2, CREAM, 0.181)
+    m.angles.pop()
+
+
+def bridge_market(m, w, z, q):
+    """The photo from 45 confirms the steps, white jamb and lime band.
+    The balance of the old shopfront is provisional."""
+    left = -w / 2
+    band = (123, 162, 74)
+    sill = z - 0.566
+    trim(m, 0, 0.089, z - 1.469, w - 0.031, 4.407, (87, 94, 98), 0.246)
+    trim(m, 0, 0.218, z + 2.391, w - 0.036, 0.941, band, 0.276)
+    trim(m, 0, 0.286, z + 3.288, w + 0.017, 0.145, WHITE, 0.315)
+    for i in range(7):
+        x = -7.883 + i * 2.859
+        win(m, x, sill + 0.301, 2.642, 2.416, 2, 1, INK, 0.207)
+        trim(m, x, 0.253, sill + 2.27, 2.708, 0.051, GREY)
+        trim(m, x - 1.403, 0.265, z - 1.42, 0.187, 3.804, WHITE, 0.277)
+    sign(m, "Co-operative", 0.281, 0.248, z + 2.867, 4.862, 0.491, WHITE)
+    trim(m, left + 0.787, 0.176, z - 0.81, 1.411, 3.208, WHITE, 0.24)
+    trim(m, left + 0.783, 0.226, z - 0.642, 0.988, 2.651, GREY, 0.092)
+    trim(m, left + 0.781, 0.263, z + 1.176, 0.768, 0.329, (61, 111, 104))
+    # Restrict treads and cheeks to the already occupied corner line.
+    for j in range(3):
+        trim(
+            m,
+            left + 0.786,
+            0.362 - j * 0.067,
+            z - 1.388,
+            1.027,
+            0.424 + j * 0.151,
+            DARK,
+            0.241,
+        )
+    trim(m, left + 0.788, 0.211, z - 0.612, 1.131, 0.057, SILL, 0.371)
+    for x in (-7.022, -4.114, -1.278, 1.618, 4.341, 7.199):
+        win(m, x, z + 3.779, 1.473, 1.249, 2, 1, WHITE)
+    for a, b in pairwise(q[6:]):
+        span = frame(m, a, b)
+        trim(m, 0, 0.218, z + 2.384, span + 0.174, 0.942, band, 0.224)
+        m.angles.pop()
+
+
+def bridal_shop(m, w, z, h, q):
+    """Older window display visible through 43a. No assumption that
+    the current tenant retains the stock, fascia or the opening sequence."""
+    floor = z - 0.415
+    trim(m, 0, 0.098, z - 1.142, w - 0.029, 3.653, BRICK, 0.222, "brick")
+    win(m, -4.075, floor + 0.032, 1.197, 2.214, 1, 1, WHITE)
+    trim(m, -4.079, 0.188, floor + 1.398, 1.173, 0.842, CREAM)
+    for j in range(3):
+        x = -2.113 + j * 2.763
+        win(m, x, floor + 0.511, 2.516, 1.811, 1, 1, WHITE, 0.203)
+        trim(m, x, 0.238, floor + 1.911, 2.552, 0.062, WHITE)
+        trim(m, x, 0.219, floor + 0.416, 2.639, 0.12, WHITE, 0.253)
+    for x, c in [
+        (-2.364, (43, 45, 74)),
+        (-1.57, (65, 50, 72)),
+        (0.552, (32, 65, 95)),
+        (1.273, (58, 47, 70)),
+        (3.5, (43, 48, 58)),
+    ]:
+        # Faceted display dresses on hangers, with fixed shades below
+        # the pale transom. Do not transfer the subsequent tenant's name.
+        pts = [
+            (-0.267, 0.523),
+            (0.267, 0.523),
+            (0.087, 1.317),
+            (0.202, 1.562),
+            (0, 1.7),
+            (-0.202, 1.562),
+            (-0.087, 1.317),
+        ]
+        for a, b in pairwise(pts + [pts[0]]):
+            m.poly(
+                [
+                    (x, -0.232, floor + 1.121),
+                    (x + a[0], -0.232, floor + a[1]),
+                    (x + b[0], -0.232, floor + b[1]),
+                ],
+                c,
+                "paint",
+            )
+        trim(m, x, 0.242, floor + 1.645, 0.024, 0.258, GREY, 0.029)
+    trim(m, 0, 0.184, floor + 2.429, w, 0.582, CREAM, 0.229)
+    trim(m, 0, 0.279, floor + 2.89, w, 0.127, SLATE, 0.266)
+    trim(m, 0, 0.194, floor + 3.235, w, 0.135, WHITE, 0.206)
+    for x in (-3.719, -1.262, 1.247, 3.711):
+        win(m, x, z + h - 2.441, 1.128, 1.645, 2, 2, WHITE)
+        trim(m, x, 0.193, z + h - 0.726, 1.486, 0.159, WHITE, 0.211)
+    for a, b in pairwise(q[1:4]):
+        span = frame(m, a, b)
+        if span < 2:
+            win(m, 0, floor + 0.548, span - 0.195, 1.706, 1, 1, WHITE)
+            trim(m, 0, 0.183, floor + 2.429, span + 0.149, 0.581, CREAM, 0.221)
+        else:
+            for x in (-2.278, 0, 2.278):
+                win(m, x, z + h - 2.27, 1.112, 1.644, 2, 2, WHITE)
+        m.angles.pop()
+
+
 def parade(m, s, w, h, q):
     style = s["style"]
     z = s["ground"]
     dx = s["door"] * (w / 2 - 0.76)
+    if s["number"] in ("6B", "8", "10"):
+        return east_row(m, s, w, z)
+    if s["number"] == "41":
+        return utilities(m, w, z)
+    if s["number"] == "16":
+        return tackle_shop(m, z, q)
+    if s["number"] in ("12", "14"):
+        return takeaways(m, s, w, h)
+    if s["number"] == "2":
+        return bridal_shop(m, w, z, h, q)
     if style == "crafty":
         return crafty(m, s, w)
     if s["number"] in ("4", "6", "6B", "8"):
@@ -816,19 +1426,7 @@ def parade(m, s, w, h, q):
         trim(m, 0, 0.167, z + 2.521, w, 0.387, WHITE, 0.217)
         return
     if style == "coop":
-        # The 49-51 address is a single stepped parcel in the map.
-        trim(m, 0, 0.171, z - 0.257, w, 3.549, SLATE, 0.207)
-        for j in range(7):
-            x = (j - 3) * 2.739
-            win(
-                m, x, z + (0.436 if j != 3 else 0.115), 2.463, 2.349, 2, 1, SLATE, 0.294
-            )
-            trim(m, x, 0.247, z + 3.307, 2.736, 1.071, (45, 75, 84), 0.301)
-        trim(m, -4.495, 0.411, z + 3.19, 2.081, 1.382, (13, 154, 188), 0.301)
-        sign(m, "Co-op", -4.495, 0.446, z + 3.901, 1.882, 0.463, WHITE)
-        for x in (-9.857, -4.139, 4.125, 9.822):
-            trim(m, x, 0.341, z - 0.221, 0.296, 3.512, BRICK, 0.442, "brick")
-        return
+        return bridge_market(m, w, z, q)
     if style == "corner":
         shopfront(m, w, z, 0, SLATE, bays=4)
         for j in range(3):
@@ -1173,7 +1771,14 @@ def build(m, key):
     if split >= t - 0.02:
         split = t + 0.025
     bounds = (x - 0.027, y - 0.006, r + 0.017, split)
-    if n in ("34", "36", "70", "72", "42", "44"):
+    if n in ("2", "6B", "8", "10", "12", "14", "16", "41", "47-51"):
+        if n == "41":
+            p = sh.Polygon(
+                np.round((np.asarray(STUDY[key]["solid_ring"]) - mid) @ ax, 3)
+            )
+        retail_roof(m, p, n, z, c, role)
+        split = t + 0.091
+    elif n in ("34", "36", "70", "72", "42", "44"):
         # The long axis is common to both halves. Intersect in this
         # common frame before returning to the individual front axes.
         group = {
@@ -1357,7 +1962,9 @@ def build(m, key):
         beeston(m, s, q)
     else:
         homes(m, s, w, h)
-    if n == "35":
+    if n == "16":
+        pass
+    elif n == "35":
         trim(m, 4.79, 0.205, z + h - 0.116, 9.882, 0.131, SLATE, 0.224)
     else:
         trim(m, 0, 0.207, z + h - 0.116, w + 0.014, 0.131, SLATE, 0.224)
@@ -1432,7 +2039,7 @@ def build(m, key):
             (-1.181, 1.821, 0.687, 3.226),
         ):
             shrub(m, x0, d0, z - 0.43, r0, h0)
-    if style not in ("flat", "kiosk", "coop"):
+    if n not in ("8", "10", "16", "41") and style not in ("flat", "kiosk", "coop"):
         for a, b in pairwise(q):
             if b[0] - a[0] > -2.446 or min(a[1], b[1]) < t - 1.1:
                 continue

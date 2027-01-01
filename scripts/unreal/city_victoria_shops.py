@@ -55,6 +55,8 @@ PALETTE = {
     "blue": (32, 91, 147),
     "wine": (121, 40, 43),
     "taupe": (135, 126, 116),
+    "olive": (115, 115, 71),
+    "primrose": (222, 205, 157),
     "sky": (160, 189, 215),
     "purple": (135, 64, 124),
     "yellow": (239, 209, 129),
@@ -161,7 +163,34 @@ class Plot(Church):
                 )
                 else shape.difference(shop)
             )
-            if self.number == "018159":
+            if self.number == "054457":
+                # Only the right-hand strip carries the upper ridge back
+                # above the shallow fall to the one-storey bookshop tail.
+                patch = rear.intersection(sh.box(0.278, 8.291, 5, 10.45))
+                apron = rear.intersection(sh.box(-5, 8.29, 0.278, 10.45))
+                prism(self, patch, -1.72, 7.28, CLAY, "brick", 1, 8.254, 0.476, SLATE)
+                prism(self, apron, -1.72, 4.937, CLAY, "brick", 1, 8.254, 0.381, SLATE)
+                self.body(rear.intersection(sh.box(-5, 10.45, 5, 25)), 4.182)
+            elif self.number == "054458":
+                self.body(rear.intersection(sh.box(-6, 8.11, 5, 9.533)), 2.657)
+                self.body(rear.intersection(sh.box(-2, 9.533, 2.485, 12)), 6.953)
+                # The eastern strip reads low in the 2024 survey.
+                self.court(rear.intersection(sh.box(2.485, 9.533, 3.51, 12)), 1.423)
+            elif self.number == "054460":
+                self.body(rear.intersection(sh.box(-2.469, 8.16, 4, 15)), 6.998)
+                prism(
+                    self,
+                    rear.intersection(sh.box(-4, 8.16, -2.469, 15)),
+                    -2.141,
+                    4.931,
+                    CLAY,
+                    "brick",
+                    1,
+                    8.215,
+                    0.639,
+                    SLATE,
+                )
+            elif self.number == "018159":
                 self.court(rear, 1.712)
             elif self.number == "454489":
                 self.court(rear.intersection(sh.box(-50, 0, -0.742, 30)), 1.598)
@@ -1897,6 +1926,275 @@ class Plot(Church):
         cap = sh.box(-2.03, -0.133, 2.024, 0.215).buffer(0.461, quad_segs=5)
         prism(self, cap, 15.263 - self.z, 15.398 - self.z, cream, "paint", roof=cream)
 
+    def victoria_pair(self):
+        """Nos 25 and 27. Two Locaji business views show the same party line,
+        blue tile reveals and the black and frosted units on the yellow side."""
+        b = self.box
+        z = self.base
+        blue = self.number == "054457"
+        band = (24, 64, 135) if blue else (34, 37, 39)
+        dark = (29, 43, 81) if blue else (38, 39, 41)
+        h = self.eave
+        b(0, -0.049, h - 0.136, self.width, 0.204, 0.155, DARK)
+        b(0, -0.033, h - 0.213, self.width, 0.149, 0.087, IVORY)
+        for x in (-1.891, 1.672) if blue else (-1.681, 1.673):
+            opening(self, x, 0.062, z + 4.133, 1.123, 1.558, 1, 2, WHITE)
+            if blue:
+                b(x, -0.166, z + 4.135, 0.041, 0.056, 1.542, WHITE)
+            b(x, -0.143, z + 4.017, 1.288, 0.218, 0.137, IVORY, "ashlar")
+            b(x, -0.095, z + 5.686, 1.253, 0.187, 0.089, ASH, "ashlar")
+        b(self.width * 0.5 - 0.092, -0.119, z + 3.367, 0.129, 0.131, h - z - 3.379, ASH)
+        b(0, -0.019, z - 0.394, self.width - 0.027, 0.203, 3.771, dark, "paint")
+        b(0, -0.126, z + 3.221, self.width - 0.042, 0.304, 0.111, IRON)
+        b(0, -0.169, z + 2.527, self.width - 0.058, 0.286, 0.712, band, "paint")
+        if blue:
+            # Left recess with dark blue tiles, narrow folded projecting sign,
+            # two upper divided sashes and three separate yellow poster cases.
+            b(-0.979, -0.319, z + 2.619, 1.257, 0.055, 0.533, (166, 49, 52), "paint")
+            logo(self, "BETFRED", -0.171, 0.361, z + 2.893, 3.154, 0.596, WHITE, None)
+            b(2.616, -0.674, z + 2.685, 0.168, 1.135, 0.536, band, "paint")
+            self.angles.append((-math.pi * 0.5, 2.521, -0.689))
+            logo(self, "BETFRED", 0, 0.024, z + 2.945, 1.062, 0.318, WHITE, None)
+            self.angles.pop()
+            b(-0.155, -0.109, z + 3.58, 0.103, 0.189, 1.358, band)
+            b(-0.153, -0.21, z + 4.824, 0.45, 0.096, 0.146, dark)
+            self.shop_panel(-1.914, 1.156, 0.121, z + 0.068, 2.376, band, True)
+            for x in (-2.526, -1.303):
+                b(x, -0.192, z + 0.049, 0.073, 0.213, 2.438, band)
+            b(-1.915, -0.189, z + 2.381, 1.203, 0.21, 0.114, band)
+            for j in range(10):
+                b(-2.849, -0.125, z - 0.117 + j * 0.261, 0.613, 0.071, 0.012, band)
+            b(-2.847, -0.136, z + 1.213, 0.016, 0.052, 2.519, band)
+            for j in range(3):
+                x = -0.289 + j * 1.274
+                self.shop_panel(x, 1.201, 0.143, z + 0.431, 2.022, band)
+                b(x, -0.296, z + 0.533, 1.084, 0.053, 1.575, (38, 74, 118), "paint")
+                # Abstract poster panels. Omit promotions, dated prices and copy.
+                for dz in (0.567, 2.027):
+                    b(x, -0.335, z + dz, 1.082, 0.031, 0.058, GOLD)
+                b(x, -0.331, z + 1.257, 0.733, 0.042, 0.299, (203, 175, 78), "paint")
+                for dz in (0.865, 0.97, 1.108, 1.681):
+                    b(x, -0.335, z + dz, 0.757, 0.036, 0.034, ASH)
+            for j in range(17):
+                b(-1.073 + j * 0.252, -0.146, z + 0.178, 0.018, 0.056, 0.402, band)
+            b(0.993, -0.154, z + 0.189, 4.193, 0.044, 0.017, band)
+        else:
+            # Match the right half and newer twin yellow boards to the
+            # November 2023 Council portrait. Retain the photo's left door.
+            self.shop_panel(-2.365, 0.91, 0.139, z + 0.026, 2.318, dark, True)
+            for i in range(4):
+                x = -1.157 + i * 1.193
+                self.shop_panel(x, 1.041, 0.136, z + 0.049, 2.384, dark)
+                b(x, -0.292, z + 0.139, 0.942, 0.047, 1.558, (164, 170, 166), "paint")
+                for j in range(5):
+                    b(
+                        x + 0.244 * math.sin(i + j),
+                        -0.326,
+                        z + 0.344 + j * 0.261,
+                        0.31,
+                        0.029,
+                        0.078,
+                        (184, 187, 179),
+                    )
+            b(-1.319, -0.305, z + 1.969, 0.716, 0.061, 0.441, IRON)
+            for x in (-2.259, 2.259):
+                b(x, -0.339, z + 2.59, 1.791, 0.072, 0.592, (220, 183, 49), "paint")
+                for dz in (2.786, 2.927):
+                    b(x, -0.397, z + dz, 0.995, 0.052, 0.038, IRON)
+            logo(
+                self,
+                "THE PET PAD",
+                0,
+                0.347,
+                z + 2.887,
+                2.604,
+                0.397,
+                (234, 201, 74),
+                None,
+            )
+
+    def village(self):
+        # The plate and shutter are white in the LWIP street pair. Two
+        # narrow upper openings retain their white reveals on the olive wall.
+        b = self.box
+        z = self.base
+        w = self.width
+        b(0, -0.047, z - 0.383, w - 0.076, 0.186, 3.72, (118, 101, 88), "paint")
+        b(0, -0.117, z - 0.084, w - 0.621, 0.159, 2.384, IRON)
+        for i in range(17):
+            b(
+                0,
+                -0.211,
+                z + 0.053 + i * 0.126,
+                w - 0.735,
+                0.113,
+                0.112,
+                (202, 199, 186),
+            )
+        b(0, -0.227, z + 2.174, w - 0.171, 0.532, 0.422, IVORY, "paint")
+        b(0, -0.527, z + 2.38, w - 0.154, 0.089, 0.122, CHARCOAL)
+        b(0, -0.114, z + 2.588, w - 0.326, 0.229, 0.743, IVORY, "paint")
+        logo(
+            self,
+            "MASTER VILLAGE CHEF",
+            0,
+            0.255,
+            z + 2.929,
+            w - 0.696,
+            0.348,
+            IRON,
+            None,
+        )
+        for x in (-1.493, 1.418):
+            opening(self, x, 0.051, z + 4.096, 1.057, 1.564, 1, 2, IVORY)
+            b(x, -0.189, z + 4.738, 1.047, 0.071, 0.053, WHITE)
+            b(x, -0.141, z + 4.026, 1.238, 0.148, 0.115, IVORY)
+        b(0, -0.083, self.eave - 0.162, w - 0.033, 0.279, 0.158, DARK)
+        b(w * 0.475, -0.075, z + 0.11, 0.092, 0.221, self.eave - z - 0.194, DARK)
+
+    def institute(self):
+        # St Mark's. The depth is over three times the frontage. The first
+        # six metres are low lobby and offices. The pitched hall starts behind.
+        shape = self.shape
+        panel = self.box
+        z = self.base
+        w = self.width
+        brick = (130, 62, 47)
+        stone = (195, 184, 157)
+        self.body(shape.intersection(sh.box(-9, -0.32, 9, 6.722)), 4.429)
+        prism(
+            self,
+            shape.intersection(sh.box(-9, 6.722, 9, 31)),
+            -2.497,
+            8.67,
+            brick,
+            "brick",
+            0,
+            0.318,
+            0.409,
+            SLATE,
+        )
+        prism(
+            self,
+            sh.box(-1.14, 2.567, 2.615, 6.723),
+            4.392,
+            5.698,
+            IRON,
+            "paint",
+            1,
+            4.649,
+            0.385,
+            SLATE,
+        )
+        # Street-facing gable sits above the flat return and the grey door.
+        panel(0, 0.028, z - 0.44, w - 0.049, 0.194, 5.086, brick, "brick")
+        cap = w * 0.5 - 0.036
+        for x, colour in ((0, brick), (0.057, SLATE)):
+            tri = [
+                (-cap, -0.055 + x, z + 4.634),
+                (cap, -0.055 + x, z + 4.634),
+                (0, -0.055 + x, z + 5.987),
+            ]
+            self.poly(tri, colour, "brick" if not x else "tile")
+            if x:
+                self.poly(tri[::-1], colour, "tile")
+        for side in (-1, 1):
+            a = (cap * side, -0.212, z + 4.592)
+            b = (0, -0.212, z + 5.962)
+            e = (0, 0.161, z + 5.962)
+            f = (cap * side, 0.161, z + 4.592)
+            for pts in (
+                (a, b, e, f),
+                (a, b, (0, -0.212, z + 6.109), (cap * side, -0.212, z + 4.739)),
+            ):
+                self.poly(pts, IRON, "stone")
+                self.poly(pts[::-1], IRON, "stone")
+            # Two outer panels, paper notices with no copied artwork.
+            x = 2.757 * side
+            panel(x, -0.098, z - 0.121, 2.166, 0.165, 3.384, (78, 50, 42), "paint")
+            panel(x, -0.183, z + 0.126, 1.921, 0.097, 0.488, IVORY)
+            opening(self, x, 0.152, z + 1.049, 1.532, 1.718, 2, 1, stone)
+            panel(x, -0.286, z + 0.717, 1.875, 0.156, 1.111, (112, 119, 110), "paint")
+            for col in (-1, 1):
+                panel(x + col * 0.429, -0.378, z + 0.824, 0.791, 0.051, 0.897, IVORY)
+                panel(
+                    x + col * 0.429,
+                    -0.41,
+                    z + 1.574,
+                    0.686,
+                    0.029,
+                    0.076,
+                    (143, 135, 94),
+                )
+            panel(x, -0.19, z + 2.949, 1.94, 0.154, 0.269, stone)
+            panel(x, -0.077, z + 3.489, 0.875, 0.081, 0.351, stone)
+        panel(0, -0.114, z - 0.157, 2.372, 0.286, 2.849, DARK)
+        panel(0, -0.239, z - 0.146, 1.934, 0.111, 2.602, (102, 119, 123), "paint")
+        for i in range(21):
+            panel(0, -0.305, z + 0.042 + 0.11 * i, 1.946, 0.041, 0.015, IRON)
+        panel(-0.647, -0.351, z + 1.091, 0.161, 0.085, 0.104, DARK)
+        for d in (-1, 1):
+            panel(1.181 * d, -0.227, z - 0.338, 0.308, 0.174, 2.746, brick, "brick")
+        panel(0, -0.246, z + 2.434, 2.816, 0.263, 0.33, stone, "stone")
+        panel(0, -0.211, z + 3.512, 1.834, 0.188, 0.464, IVORY)
+        logo(self, "ST MARKS", 0, 0.324, z + 3.738, 1.53, 0.223, IRON, None)
+        # Flat segmental head and individual voussoirs.
+        for j in range(15):
+            arc = []
+            for i, u in [
+                (j + 0.038, 0),
+                (j + 0.962, 0),
+                (j + 0.962, 1),
+                (j + 0.038, 1),
+            ]:
+                theta = math.pi * (0.224 + 0.552 * i / 15)
+                arc.append(
+                    (
+                        (1.851 + 0.257 * u) * math.cos(theta),
+                        -0.324,
+                        z + 1.731 + (1.464 + 0.195 * u) * math.sin(theta),
+                    )
+                )
+            self.poly(arc, (99, 51, 45) if j != 7 else stone, "brick")
+        for u in (-0.37, 0.37):
+            panel(u, -0.143, z + 4.241, 0.134, 0.102, 0.146, IRON)
+
+    def beside_institute(self):
+        # The cream shop immediately north of the terminal gable. Narrow
+        # right upper light, paired casement at left. The archived fascia is
+        # pale and unreadable, so no later tenant's artwork is applied.
+        self.body(self.shape.intersection(sh.box(-6, 8.693, 6, 12.756)), 4.132)
+        prism(
+            self,
+            self.shape.intersection(sh.box(-6, -1, 6, 8.693)),
+            -1.861,
+            9.197,
+            IVORY,
+            "paint",
+            1,
+            4.317,
+            0.588,
+            SLATE,
+        )
+        b = self.box
+        w = self.width
+        z = self.base
+        b(0, -0.113, self.eave - 0.137, w + 0.04, 0.276, 0.139, DARK)
+        for x, width, n in ((-1.211, 2.246, 2), (2.082, 0.887, 1)):
+            opening(self, x, 0.097, z + 3.873, width, 1.474, n, 1, WHITE)
+            b(x, -0.223, z + 4.986, width, 0.06, 0.048, WHITE)
+            b(x, -0.156, z + 3.752, width + 0.272, 0.289, 0.098, IVORY)
+        b(w * 0.48, -0.139, z - 0.217, 0.091, 0.139, 6.26, IRON)
+        b(-0.326, -0.028, z - 0.454, 5.857, 0.122, 3.792, (74, 66, 57), "paint")
+        self.shop_panel(-2.498, 1.016, 0.123, z + 0.029, 2.277, IRON, True)
+        for j in range(3):
+            x = -1.064 + j * 1.315
+            self.shop_panel(x, 1.179, 0.117, z + 0.375, 2.014, IRON)
+            b(x, -0.237, z + 1.997, 1.192, 0.11, 0.046, IVORY)
+        b(-0.455, -0.169, z + 2.457, 5.971, 0.306, 0.771, (210, 199, 167), "paint")
+        b(-0.415, -0.306, z + 3.128, 6.114, 0.252, 0.109, ASH)
+        b(2.038, -0.656, z + 2.736, 0.136, 1.06, 0.484, (218, 198, 138))
+
     def generate(self):
         if self.number in ("259859", "259858"):
             return self.strands_pair()
@@ -1919,11 +2217,18 @@ class Plot(Church):
             self.body(self.shape.difference(shop), 5.232)
             self.repairs()
             return
+        if self.number == "259850":
+            return self.institute()
+        if self.number == "259849":
+            return self.beside_institute()
         self.mass()
         special = {
             "454486": self.kookies,
             "454487": self.florist,
             "054459": self.electronics,
+            "054457": self.victoria_pair,
+            "054458": self.victoria_pair,
+            "054460": self.village,
             "054453": self.wearabouts,
             "054452": self.laundrette,
             "018164": self.pharmacy,

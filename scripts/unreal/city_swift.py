@@ -43,6 +43,10 @@ COLOURS = {
 
 # Observed mortared or picketed boundaries, kept off shared driveway throats.
 FENCES = {
+    "70A",
+    "70B",
+    "70C",
+    "70D",
     "9",
     "11",
     "13",
@@ -96,6 +100,8 @@ def locality(s):
 
 
 def wall(s, w):
+    if s["number"] in ("70A", "70B", "70C", "70D"):
+        return -s["door"] * 1.319, 2.562, 2.478
     span = w * 0.551
     return (
         -s["door"] * w * 0.174,
@@ -1371,6 +1377,9 @@ def hollow_arm(m, key, s):
             "tile",
         )
     m.angles.pop()
+    if n == 1:
+        north_hollow_garden(m, s)
+        return
     edge = np.argmin(np.diff((outlines()[key] - mid) @ axes, axis=0)[:, 0])
     a, b = outlines()[key][edge : edge + 2]
     width = frame(m, a, b)
@@ -2230,6 +2239,233 @@ def crossed_lights(m, n, wall, w, bx, step, z, e, g):
         )
 
 
+def north_hollow_garden(m, s):
+    """The roof beyond the mapped wall is visible from No 2's rear garden."""
+    from west_gate import prism
+
+    w, _, _ = locality(s)
+    frame(m, s["a"], s["b"])
+    z = s["ground"]
+    brown = (154, 78, 56)
+    x0, x1 = -0.134, 3.119
+    reach = 11.272
+    body = sh.box(x0, 9.312, x1, reach)
+    prism(m, body, z - 0.241, 14.728, brown, "brick", 1, 9.159, 0.3083, (121, 73, 59))
+    frame(m, (1, 9.36), (-1, 9.36))
+    trim(m, 0, 0.169, 16.025, w + 0.111, 0.179, (90, 61, 53), 0.229)
+    trim(m, -2.874, 0.133, z - 0.151, 0.083, 5.172, DARK, 0.163)
+    for u, span, k in ((-1.692, 1.716, 3), (0.785, 1.178, 2)):
+        win(m, u, 14.839, span, 1.072, k, 1, WHITE, 0.123)
+        c = u if k == 3 else u + 0.283
+        trim(m, c, 0.143, 15.609, span / k, 0.049, WHITE, 0.065)
+    # Raised TV aerial over the tripartite opening.
+    trim(m, -1.737, 0.202, 16.012, 0.032, 1.762, SLATE, 0.252)
+    trim(m, -1.939, 0.236, 17.721, 0.827, 0.035, GREY, 0.094)
+    for k in range(6):
+        trim(m, -2.326 + 0.137 * k, 0.277, 17.574, 0.018, 0.218, GREY, 0.096)
+    win(m, 1.648, z + 0.911, 1.587, 1.168, 2, 1)
+    m.angles.pop()
+    frame(m, (x1, reach), (x0, reach))
+    trim(m, 0, 0.084, 13.979, 3.344, 0.107, GREY, 0.165)
+    win(m, 0.084, z + 0.973, 1.864, 1.173, 2, 1)
+    m.angles.pop()
+    frame(m, (x1, 9.336), (x1, reach))
+    trim(m, -0.851, 0.127, z - 0.139, 0.068, 3.579, DARK, 0.167)
+    m.angles.pop()
+    m.angles.pop()
+
+
+def swift_seventy(m, s, site, w):
+    from city_obelisk import hipped
+    from west_gate import prism
+
+    # Shared hips run across each pair. Keep the original party limits.
+    n = s["number"]
+    z = s["ground"]
+    side = s["door"]
+    e, top, cut, low = (
+        (20.109, 23.426, 10.35, 17.746)
+        if n in ("70A", "70B")
+        else (20.275, 23.563, 10.63, 17.851)
+    )
+    # The party line falls on the long slope, not on the measured peak.
+    # Use the same reference across each pair. The outer ground-floor
+    # limit remains at the original outline, including the shoulder.
+    shoulder = -1.111 if side < 0 else -6.539
+    first = site.intersection(sh.box(shoulder, -0.12, 0.048 if side > 0 else 3.0, cut))
+    hipped(
+        m,
+        first,
+        (shoulder, -0.036, shoulder + 10.947, cut),
+        z - 0.654,
+        e,
+        top,
+        COLOURS["orange"],
+        "brick",
+        hip_run=5.041,
+    )
+    if side < 0:
+        prism(
+            m,
+            site.intersection(sh.box(-3, -0.12, shoulder, cut)),
+            z - 0.654,
+            e,
+            COLOURS["orange"],
+            "brick",
+            roof=SLATE,
+        )
+    else:
+        hipped(
+            m,
+            site.intersection(sh.box(0.048, -0.12, 3.0, cut)),
+            (-7.548, -0.036, 2.763, cut),
+            z - 0.654,
+            e,
+            top,
+            COLOURS["orange"],
+            "brick",
+            hip_run=2.518,
+        )
+    prism(
+        m,
+        site.intersection(sh.box(-3, cut, 3, 11.66)),
+        z - 0.497,
+        low,
+        BRICK,
+        "brick",
+        roof=SLATE,
+    )
+    if side > 0:
+        trim(m, -1.404, -4.322, top - 1.112, 0.687, 1.591, BRICK, 0.941, "brick")
+        trim(m, -1.404, -4.304, top + 0.467, 0.77, 0.118, SILL, 0.987)
+        for off in (-0.188, 0.188):
+            trim(
+                m,
+                -1.404,
+                -4.652 + off,
+                top + 0.573,
+                0.205,
+                0.273,
+                BRICK,
+                0.212,
+                "brick",
+            )
+    x = -side * 1.289
+    u = side * 1.361
+    trim(m, 0, 0.162, e - 0.154, w, 0.156, WHITE, 0.218)
+    trim(m, 0, 0.202, e - 0.014, w, 0.069, INK, 0.132)
+    trim(
+        m,
+        -side * (w / 2 - 0.06),
+        0.156,
+        z - 0.178,
+        0.073,
+        e - z + 0.127,
+        (104, 61, 46),
+        0.161,
+    )
+    entrance(m, u, z + 0.104, 0.959, (52, 48, 42), False)
+    for sign in (-1, 1):
+        trim(m, u + sign * 0.586, 0.127, z - 0.137, 0.214, 2.062, INK, 0.152)
+    arch(m, u, z + 1.889, 1.393, 0.616, 0.189, (145, 70, 49), INK, 0.175)
+    win(m, u, e - 1.732, 0.918, 1.228, 2, 1, WHITE, 0.13)
+    if n == "70B":
+        trim(m, u, 0.167, z + 2.797, 0.291, 0.184, SLATE, 0.213)
+        trim(m, u, 0.209, z + 2.811, 0.204, 0.136, (154, 162, 155), 0.088)
+    if n == "70C":
+        trim(m, u + 0.228, 0.209, z + 1.075, 0.313, 0.306, (160, 153, 61), 0.116)
+    shape = [
+        (x - 1.215, 0.021),
+        (x - 0.812, -0.533),
+        (x + 0.812, -0.533),
+        (x + 1.215, 0.021),
+    ]
+    for j, (a, b) in enumerate(pairwise(shape)):
+        span = frame(m, a, b)
+        trim(m, 0, 0.037, z - 0.491, span + 0.014, e - z + 0.456, WHITE, 0.081)
+        trim(m, 0, 0.052, z - 0.436, span + 0.018, 1.037, BRICK, 0.107, "brick")
+        win(m, 0, z + 0.693, span - 0.139, 1.446, 2 if j == 1 else 1, 1)
+        win(m, 0, e - 1.489, span - 0.139, 1.318, 2 if j == 1 else 1, 1)
+        trim(
+            m,
+            0,
+            0.063,
+            z + 2.213,
+            span + 0.019,
+            e - z - 3.839,
+            (76, 54, 45),
+            0.074,
+            "tile",
+        )
+        for v in range(10):
+            dy = (e - z - 3.862) / 10
+            trim(
+                m,
+                0,
+                0.076,
+                z + 2.217 + v * dy,
+                span + 0.021,
+                dy - 0.006,
+                (98 + v % 3 * 5, 66, 60),
+                0.096,
+                "tile",
+            )
+        m.angles.pop()
+    triangle(m, x, 0.706, e - 0.051, 2.719, 0.956, (150, 56, 43))
+    for i in range(7):
+        panel(
+            m, x, 0.738, e + 0.052 + i * 0.108, 1.969 - 0.285 * i, 0.019, (116, 48, 39)
+        )
+    for sign in (-1, 1):
+        m.poly(
+            [
+                (x, -0.768, e + 0.916),
+                (x + sign * 1.371, -0.768, e - 0.049),
+                (x + sign * 1.371, 0.652, e - 0.049),
+                (x, 0.652, e + 0.916),
+            ],
+            SLATE,
+            "tile",
+        )
+    # Individual low piers leave each arch and the paved drive accessible.
+    a, span, d = wall(s, w)
+    trim(m, a, d, z - 0.756, span, 1.472, BRICK, 0.233, "brick")
+    trim(m, a, d + 0.038, z + 0.694, span + 0.036, 0.091, (126, 61, 46), 0.272, "brick")
+    for i in range(6):
+        trim(
+            m,
+            a + (i - 2.5) * span * 0.164,
+            d + 0.044,
+            z + 0.717,
+            span * 0.191,
+            0.413 + 0.055 * (i % 2),
+            (72 + 4 * (i % 3), 97, 43),
+            0.457,
+        )
+    frame(m, (1, cut), (-1, cut))
+    win(m, 0.611, e - 1.883, 1.446, 1.264, 2, 2)
+    m.angles.pop()
+    frame(m, (1, 11.551), (-1, 11.551))
+    win(m, -0.802, z + 0.727, 1.703, 1.177)
+    m.angles.pop()
+
+
+def sunroom(m, s):
+    # Oblique interior view, with full height garden doors between white casements.
+    z = s["ground"]
+    frame(m, (1, 8.8), (-1, 8.8))
+    for u in (-1.493, 1.493):
+        win(m, u, z + 3.526, 1.226, 1.377, 2, 1)
+    m.angles.pop()
+    frame(m, (1, 11.302), (-1, 11.302))
+    trim(m, 0, 0.075, z + 2.213, 6.326, 0.117, WHITE, 0.151)
+    for sign in (-1, 1):
+        win(m, sign * 0.444, z + 0.218, 0.792, 1.862, 1, 1, WHITE, 0.138)
+        win(m, sign * 1.619, z + 0.918, 1.403, 1.161, 1, 1, WHITE, 0.138)
+        trim(m, sign * 1.619, 0.16, z + 1.792, 1.412, 0.055, WHITE, 0.147)
+    m.angles.pop()
+
+
 def build(m, key):
     s = survey_detail(STUDY[key]["design"])
     if s.get("crossed"):
@@ -2273,6 +2509,10 @@ def build(m, key):
     frame(m, s["a"], s["b"])
     bounds = (x - 0.01, y - 0.001, r + 0.01, split)
     base = z - 0.783
+    if n in ("70A", "70B", "70C", "70D"):
+        swift_seventy(m, s, site, w)
+        m.angles.pop()
+        return
     if n == "81":
         base = z + 2.804
         zone(
@@ -2391,8 +2631,10 @@ def build(m, key):
                 BRICK,
                 "brick",
             )
+    if n == "95":
+        sunroom(m, s)
     m.angles.pop()
-    if n == "82":
+    if n in ("82", "95"):
         return
     # Keep rear openings on exposed back walls, not internal party walls.
     edges = np.diff(q, axis=0)

@@ -254,31 +254,31 @@
  "way/809969856": {
   "title": "East half beside 20C, Obelisk Road",
   "plot": "1111",
-  "scope": "plan",
+  "scope": "direct",
   "number": "OB1111",
   "edge": 3,
   "hand": 1,
   "anchor": "Obelisk Road, 20B context",
   "url": "https://www.rightmove.co.uk/house-prices/details/b485eeb0-d1e7-4a8c-b159-47d7d4a49b53",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/aebc7ac27/158105432/aebc7ac277ba795855f510496e78d2c8_max_296x197.jpeg",
-  "sha256": "957a001f88326fcf5544bb9389643164fb9fbdf5ed461b106c9c4f0c777f89c4",
-  "credit": "Rightmove property archive. Reference only.",
-  "era": "Undated estate photograph. Vantor aerial, 10 May 2025, 46 cm nominal sampling. Use for context against the mapped footprint.",
-  "face": "north-east",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/0e68b9800/158105432/0e68b9800078a08fc2f355420b9a7872_max_656x437.jpeg",
+  "sha256": "d10e34c5f7b500a4a26f22e57dc6090381ae170bb2f4306cd5a12e67479d2a99",
+  "credit": "Rightmove archive, 20b, Obelisk Road, Southampton SO19 9BN",
+  "era": "Historic photographs and undated sales. EA last returns SU4210 / SU4410, 7 May 2024.",
+  "face": "South garden from the plot of No 20B",
   "eye": [
-   1045.296,
-   -23.712,
-   20.763
+   1033.156,
+   -54.77,
+   18.68
   ],
   "target": [
-   1038.47,
-   -34.245,
-   22.209
+   1034.891,
+   -43.733,
+   21.576
   ],
-  "fov": 72,
-  "observed": "Red brown tiled pair near the edge of the road. Image of 20B only shows the back garden of the adjacent house. Ridge runs roughly along the pair.",
-  "change": "Align a single narrow frontage to the road and terminate shared roof near the return.",
-  "unknown": "Ownership, openings beyond those seen and finishes are estimated. Context photographs cannot confirm hidden elevations.",
+  "fov": 70,
+  "observed": "Looking back from 20B, the bright brick upper return at right has a single square white casement beside the darker gable. Paired high lights under a nearly flat white drip line appear above the terrace table. May 2024 last returns show the stepped end of 20C 1.78 m beyond the adjacent wing, with 21.2 m ODN along its low eave.",
+  "change": "Lower the end strip to the measured flat roof, turn the rear ridge through 90 degrees, model the short high casement and two small square openings.",
+  "unknown": "Only the garden faces are directly evidenced. The fence obscures the lower storey and doorway and the street elevation remains inferred.",
   "aerial": {
    "coords": [
     260140.37078193986,
@@ -312,7 +312,48 @@
     }
    ],
    "metadata": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-153151.46321386955%2C6602742.98248335&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false"
-  }
+  },
+  "prior_evidence": {
+   "url": "https://www.rightmove.co.uk/house-prices/details/b485eeb0-d1e7-4a8c-b159-47d7d4a49b53",
+   "secondary": null,
+   "image_url": "https://media.rightmove.co.uk/dir/property-photo/aebc7ac27/158105432/aebc7ac277ba795855f510496e78d2c8_max_296x197.jpeg",
+   "sha256": "957a001f88326fcf5544bb9389643164fb9fbdf5ed461b106c9c4f0c777f89c4",
+   "credit": "Rightmove property archive. Reference only.",
+   "observed": "Red brown tiled pair near the edge of the road. Image of 20B only shows the back garden of the adjacent house. Ridge runs roughly along the pair.",
+   "unknown": "Ownership, openings beyond those seen and finishes are estimated. Context photographs cannot confirm hidden elevations."
+  },
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/b485eeb0-d1e7-4a8c-b159-47d7d4a49b53",
+  "additional_sources": [
+   "https://www.rightmove.co.uk/house-prices/details/b485eeb0-d1e7-4a8c-b159-47d7d4a49b53",
+   "https://www.rightmove.co.uk/house-prices/details/b485eeb0-d1e7-4a8c-b159-47d7d4a49b53",
+   "https://www.rightmove.co.uk/house-prices/details/b485eeb0-d1e7-4a8c-b159-47d7d4a49b53"
+  ],
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/357b7aff5/158105432/357b7aff5de18c49198c299fd10a5d5a_max_656x437.jpeg",
+   "https://media.rightmove.co.uk/dir/property-photo/aebc7ac27/158105432/aebc7ac277ba795855f510496e78d2c8_max_656x437.jpeg",
+   "https://media.rightmove.co.uk/dir/property-photo/de3aff845/158105432/de3aff845db44f317feebbd41f1c6140_max_656x437.jpeg"
+  ],
+  "additional_evidence": [
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/b485eeb0-d1e7-4a8c-b159-47d7d4a49b53",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/357b7aff5/158105432/357b7aff5de18c49198c299fd10a5d5a_max_656x437.jpeg",
+    "sha256": "5887f850e78d7d27a2aaf251b2cf97c4738f316a8ed175640def252be5faae27",
+    "credit": "Rightmove archive, 20b, Obelisk Road, Southampton SO19 9BN"
+   },
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/b485eeb0-d1e7-4a8c-b159-47d7d4a49b53",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/aebc7ac27/158105432/aebc7ac277ba795855f510496e78d2c8_max_656x437.jpeg",
+    "sha256": "05decd2fe40ecda0fdec4627f156b5e6af32aa0f3b057739581e993b7445ae3c",
+    "credit": "Rightmove archive, 20b, Obelisk Road, Southampton SO19 9BN"
+   },
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/b485eeb0-d1e7-4a8c-b159-47d7d4a49b53",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/de3aff845/158105432/de3aff845db44f317feebbd41f1c6140_max_656x437.jpeg",
+    "sha256": "d0865296b69a99c2e0488231dc3b9378ee5c48ebfe415efd7860e0b1c2c66bd2",
+    "credit": "Rightmove archive, 20b, Obelisk Road, Southampton SO19 9BN"
+   }
+  ],
+  "rights": "Local comparison only. No images in the export. Contains Environment Agency copyright and/or database right under Open Government Licence v3.0."
  },
  "way/809969869": {
   "title": "Garden bay north of 71, Obelisk Road",
@@ -441,33 +482,33 @@
   }
  },
  "way/809957141": {
-  "title": "House beside 2 Oak Road, Obelisk Road",
+  "title": "Obelisk Road range behind 2 Oak Road",
   "plot": "1165",
-  "scope": "plan",
+  "scope": "direct",
   "number": "OB1165",
   "edge": 0,
   "hand": 1,
-  "anchor": "Obelisk Road, 59 context",
-  "url": "https://www.rightmove.co.uk/house-prices/details/5b7b9b6f-464d-4bfb-a790-58a1e6623b1b",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/96022a03f/27522533/96022a03f02dd14fae23310c30318297_max_296x197.jpg",
-  "sha256": "0690dae6896067483b454ef761fa9ea196d5f3b49e153d3ea9952ea4bad4d62b",
-  "credit": "Rightmove property archive. Reference only.",
-  "era": "Undated estate photograph. Vantor aerial, 10 May 2025, 46 cm nominal sampling. Use for context against the mapped footprint.",
-  "face": "south-west",
+  "anchor": "2 Oak Road on PDF page 65, upper return on left",
+  "url": "https://www.southampton.gov.uk/media/yyncgowi/woolston_conservation_area_appraisal_january_2010_af.pdf#page=65",
+  "image_url": "https://www.southampton.gov.uk/media/yyncgowi/woolston_conservation_area_appraisal_january_2010_af.pdf#page=65",
+  "sha256": "3d889631fb8e8874ed3a99161460d56f4f95e0ca9f16975486100311c7d2ca8e",
+  "credit": "Southampton City Council, HGP Architects, Woolston conservation area appraisal, January 2010, PDF page 65. Hash of embedded JPEG. Study only.",
+  "era": "January 2010 appraisal, dates of photography unresolved. EA P_13093 7 May 2024.",
+  "face": "Northwest from Oak Road",
   "eye": [
-   1023.34,
-   -21.105,
-   21.17
+   1027.809,
+   11.307,
+   23.467
   ],
   "target": [
-   1027.655,
-   -9.68,
-   23.854
+   1031.482,
+   0.241,
+   23.954
   ],
-  "fov": 72,
-  "observed": "Broad roof in warm brown with one continuous ridge close to the street and a deep notched rear slope. Set behind a long garden.",
-  "change": "Follow the asymmetric ridge, split front lights into two groups, add a stepped entrance and narrower flank lights.",
-  "unknown": "Ownership, openings beyond those seen and finishes are estimated. Context photographs cannot confirm hidden elevations.",
+  "fov": 75,
+  "observed": "The numbered Oak Road photo locates this wing behind the red flank of 2. A short red brick end with white-framed square light is followed by a recessed notch showing the pale return of the grey wing. Three small dark lights and horizontal courses below the low hip. The 2024 EA section confirms the roof falls to about 25.5 m ODN at the two ends.",
+  "change": "Retain the mapped break, reframe the sale-facing elevation as unverified and model the north end with horizontal grey boarding, corner drain, short tiled hip, light return and red masonry bay with a single white light. Keep the main ridge at the southeast side.",
+  "unknown": "Door and glazing at the road-facing end, fence and opening sizes below the hedge, and any physical connection to the villa have not been photographed. Ownership unverified.",
   "aerial": {
    "coords": [
     260140.22741539407,

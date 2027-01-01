@@ -2089,14 +2089,14 @@
   },
   "way/814926739": {
     "title": "Brewers, 30 Portsmouth Road",
-    "url": "https://www.brewers.co.uk/stores/southampton/WSN",
+    "url": "https://www.locaji.co.uk/hampshire/southampton/brewers-decorator-centres/144145/",
     "secondary": "https://www.openstreetmap.org/way/814926739",
-    "anchor": "Brewers",
-    "author": "Retailer branch directory",
+    "anchor": "brw_2",
+    "author": "Locaji, credited to Foursquare",
     "rights": "Study only. No photo redistributed.",
     "face": "Portsmouth Road and John's Road",
-    "era": "Undated shop record",
-    "scope": "plan",
+    "era": "Undated business photographs. Newer grey Co-op signs supersede the lime signage in the earlier Yell photo.",
+    "scope": "direct",
     "unit": "Brewers",
     "door": "right",
     "type": "paintshop",
@@ -2106,31 +2106,57 @@
       "blue"
     ],
     "tiles": "slate",
-    "observed": "Plan and address record. Brewers confirms the decorating branch at 30 Portsmouth Road and front parking. The EA heights show a taller corner store and a long low return. Fascia and glazing layout are estimates.",
-    "change": "Brewers, 30 Portsmouth Road. Reconstruct the long return rising in two steps toward Portsmouth Road. Mapped depth 7.24 m, principal ridge 7.75 m above the original ground.",
-    "unknown": "Rear elevation, age of finishes and garden details remain inferred. Verify the entire elevation.",
+    "observed": "Foursquare locates the projecting blue sign above a chamfered corner with red brick end, cream upper wall and triple casement. Yell confirms the aperture order and dark stall board. Closer gallery views reveal a red patterned pier between glass panes, a white frame across sliding door and an upright display of paint tins. The grey Co-op sign is visible across Johns Road.",
+    "change": "Reface both sides of the corner unit, mitre the navy box fascia, add white lettering on both faces, metallic door rails, display and pale triple casement. EA 7 May 2024 shows a ridge at 8.1 m turning into the Portsmouth Road row, a lower span at 6.7 m and a 4.5 m tail.",
+    "unknown": "Johns Road service shutters, rear door and small openings beyond the corner inferred. Sign lettering simplified. The portable board in the listing has no fixed location.",
     "eye": [
-      876.153,
-      273.57,
-      16.122
+      872.9729,
+      290.8641,
+      16.24
     ],
     "target": [
-      865.725,
-      273.698,
-      17.035
+      865.8756,
+      280.6659,
+      17.102
     ],
-    "fov": 84
+    "fov": 63,
+    "property_record": "https://www.brewers.co.uk/stores/southampton/WSN",
+    "image_url": "https://cdn8.localdatacdn.com/hampshire/southampton/144145/original/HgmQHNsQM9.jpg",
+    "photo_sha256": "dc8611f7c62e2a31caac00caf0e32f876cb9b74114f5268550763305c4f6939c",
+    "also_seen": [
+      {
+        "reference": "brw_3",
+        "url": "https://www.locaji.co.uk/hampshire/southampton/brewers-decorator-centres/144145/",
+        "image_url": "https://cdn4.localdatacdn.com/hampshire/southampton/144145/original/EZOIGiC9tV.jpg",
+        "author": "Locaji, credited to Yell",
+        "photo_sha256": "1e43ea010730178b8bdb2d5070e20cf82c5e88dcedd9735179c12e8f21040f36"
+      },
+      {
+        "reference": "brw_4",
+        "url": "https://www.locaji.co.uk/hampshire/southampton/brewers-decorator-centres/144145/",
+        "image_url": "https://cdn5.localdatacdn.com/hampshire/southampton/144145/original/o2fggI5DNl.jpg",
+        "author": "Locaji, credited to Google",
+        "photo_sha256": "0bebb86be66d965283259d885b11c897db9723bc5683985b8e81ca300edeac9d"
+      },
+      {
+        "reference": "brw_0",
+        "url": "https://www.locaji.co.uk/hampshire/southampton/brewers-decorator-centres/144145/",
+        "image_url": "https://cdn8.localdatacdn.com/hampshire/southampton/144145/original/Cj04YvgGp5.jpg",
+        "author": "Locaji, credited to Google",
+        "photo_sha256": "6c35320cc6f2873ffe9520562496503613981fd236ac6677b3d46a45a7829a9f"
+      }
+    ]
   },
   "way/380000345": {
     "title": "Co-op Food, John's Road",
-    "url": "https://www.coop.co.uk/store-finder/SO19-9BU/johns-road",
+    "url": "https://www.locaji.co.uk/hampshire/southampton/co-op-food/143966/",
     "secondary": "https://www.openstreetmap.org/way/380000345",
-    "anchor": "Coop",
-    "author": "Retailer branch directory",
+    "anchor": "coop_6",
+    "author": "Locaji, credited to Google",
     "rights": "Study only. No photo redistributed.",
     "face": "Portsmouth Road and John's Road",
-    "era": "Undated shop record",
-    "scope": "plan",
+    "era": "Undated business photographs. Newer grey Co-op signs supersede the lime signage in the earlier Yell photo.",
+    "scope": "direct",
     "unit": "Coop",
     "door": "left",
     "type": "grocer",
@@ -2140,20 +2166,84 @@
       "blue"
     ],
     "tiles": "slate",
-    "observed": "Plan and address record. Co-op lists the shop on Johns Road. Broad rectangular raised roof and lower front and rear strips in the height survey. Entrance position and storefront colour inferred.",
-    "change": "Co-op Food, John's Road. Reconstruct the raised central roof and splayed glazed street front. Mapped depth 25.63 m, principal ridge 6.72 m above the original ground.",
-    "unknown": "Rear elevation, age of finishes and garden details remain inferred. Verify the entire elevation.",
+    "observed": "Two Locaji customer views show the dark ribbed fascia over a recessed glass door, blue stacked lettering, cash machine at right, trolley stack and pavement flag. White upper cladding has three unequal window groups. Two box projections face Portsmouth Road. Yell shows the earlier lime livery. Grey signs also appear across the street behind the Brewers display.",
+    "change": "Set the glass entrance under the splayed canopy, add stacked aqua lettering, door rails, ATM and trolley rack, end wall street plate, grey ribs and three window groups over the parapet. Restore L-shaped high range from EA May 2024, above a 3.88 m podium.",
+    "unknown": "Rear delivery details, roof plant use, text sizes, location of movable posters and trolley count remain indicative. Street furniture beyond the lease line omitted.",
     "eye": [
-      866.995,
-      273.581,
-      15.782
+      869.2665,
+      283.6232,
+      15.971
     ],
     "target": [
-      876.134,
-      273.05,
-      17.368
+      879.3553,
+      274.8901,
+      17.321
     ],
-    "fov": 84
+    "fov": 81,
+    "property_record": "https://www.coop.co.uk/store-finder/SO19-9BU/johns-road",
+    "image_url": "https://cdn5.localdatacdn.com/hampshire/southampton/143966/original/i8kBgKTHKd.jpg",
+    "photo_sha256": "b454946eb985f24fefb078d200c01bc356450aa0e27aa28d46c559fea7d0f75f",
+    "also_seen": [
+      {
+        "reference": "coop_0",
+        "url": "https://www.locaji.co.uk/hampshire/southampton/co-op-food/143966/",
+        "image_url": "https://cdn8.localdatacdn.com/hampshire/southampton/143966/original/l2H5qyq34x.jpg",
+        "author": "Locaji, credited to Google",
+        "photo_sha256": "5243f9c357b421059fe6144b0d5acfb32d905d04633b9fb79a81d0ae42f2681b"
+      },
+      {
+        "reference": "coop_7",
+        "url": "https://www.locaji.co.uk/hampshire/southampton/co-op-food/143966/",
+        "image_url": "https://cdn4.localdatacdn.com/hampshire/southampton/143966/original/W1y4z5wmK7.jpg",
+        "author": "Locaji, credited to Yell",
+        "photo_sha256": "a40a038fed6afd460d23556aa455a10425699e7d0683baee283a34e4c56a7e4a"
+      },
+      {
+        "reference": "brw_0",
+        "url": "https://www.locaji.co.uk/hampshire/southampton/brewers-decorator-centres/144145/",
+        "image_url": "https://cdn8.localdatacdn.com/hampshire/southampton/144145/original/Cj04YvgGp5.jpg",
+        "author": "Locaji, credited to Google",
+        "photo_sha256": "6c35320cc6f2873ffe9520562496503613981fd236ac6677b3d46a45a7829a9f"
+      }
+    ],
+    "portal_ring": [
+      [
+        879.2844,
+        272.4497
+      ],
+      [
+        874.7005,
+        272.7391
+      ],
+      [
+        875.3394,
+        282.859
+      ],
+      [
+        879.9233,
+        282.5696
+      ],
+      [
+        879.4263,
+        274.6973
+      ],
+      [
+        877.5371,
+        274.8165
+      ],
+      [
+        877.4846,
+        273.9862
+      ],
+      [
+        879.3739,
+        273.8669
+      ],
+      [
+        879.2844,
+        272.4497
+      ]
+    ]
   },
   "way/810835367": {
     "title": "John's Road shed by 2B",

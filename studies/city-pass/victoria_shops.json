@@ -803,47 +803,56 @@
  },
  "way/815259850": {
   "title": "37 Victoria Road - St Mark's Institute",
-  "scope": "plan",
+  "scope": "direct",
   "url": "https://www.geograph.org.uk/photo/2010648",
-  "secondary": "https://www.openstreetmap.org/way/815259850",
-  "author": "Rob Candlish via Geograph, CC BY-SA 2.0.",
-  "era": "2010-07-28",
+  "secondary": "https://communicareinsouthampton.org.uk/wp-content/uploads/2021/04/Directions-for-our-offices.pdf#page=2",
+  "author": "Rob Candlish, Victoria Road Woolston, Geograph CC BY-SA 2.0",
+  "era": "28 July 2010, larger original street photograph. Roofs adjusted to 7 May 2024 EA P_13093.",
   "face": "Victoria Road",
   "eye": [
-   736.251,
-   161.66,
-   13.783
+   734.1515,
+   163.7029,
+   13.719
   ],
   "target": [
-   744.58,
-   156.33,
-   13.472
+   744.8795,
+   155.9902,
+   14.732
   ],
   "fov": 65,
-  "observed": "Street context only. Measured outline and EA roof returns, shopfront and colours inferred.",
-  "change": "Rebuild the low entrance to deeper tall hall on a 8.58 m front edge at the surveyed tangent. Set the main roof at 4.20 m above plot datum.",
-  "unknown": "Exact rear openings, current tenant, sign lettering, paving and planting unresolved. Occupancy mixed across dates.",
+  "observed": "Larger view already used for No 37B reveals the brick gable, shaded middle shutter, shallow head, white lintel and three plaques, two tall framed notice displays with light lower panels. Communicare directions describe the red brick building opposite The Oven Door. The notice boards also appear reflected in that shop window. The high hall ridge runs back from the approach behind a flat lobby and short raised cap in 2024.",
+  "change": "Replace blue fascia with brick gable and shallow arch over the central entrance. Separate cream notice panels, inset door and individual raised stone plaques. Set the longitudinal hall ridge at 8.67 m relative to the parcel and low front roof at 4.43 m. Preserve the rear projection and neighbour's independent shop.",
+  "unknown": "Sign text by institute name. Streetlight interrupts the photograph, entrance fabric, head profile, opening pattern, notice contents and rear hall details estimated. Exact gable height unresolved on thin return.",
   "rights": "Reference only. No image redistributed.",
-  "anchor": "G2010648",
-  "photo_sha256": "a58a057b7ab29838e1f2cd17f763bc6bdc95f54252051a385993a6f710d9e58d",
-  "image_url": "https://t0.geograph.org.uk/stamped/2010648_6fc45d44.jpg",
+  "anchor": "V37",
+  "photo_sha256": "809123be770f6a80c97021c8ade3de33a81150679c845760f94db0b76cc2320d",
+  "image_url": "https://s0.geograph.org.uk/geophotos/02/01/06/2010648_6fc45d44_1024x1024.jpg",
   "finish": [
    "red",
-   "blue"
+   "taupe"
   ],
   "style": "mission",
   "plot": "259850",
   "label": "ST MARKS",
   "edge": 0,
   "roof": [
-   4.2,
-   0.0,
-   0.0,
-   6.5,
-   8.13
+   4.429,
+   0,
+   0,
+   6.722,
+   8.67
   ],
   "lights": 1,
-  "entry": "C"
+  "entry": "C",
+  "also_seen": [
+   {
+    "reference": "ovnf_0",
+    "url": "https://restaurantguru.com/The-Oven-Door-Southampton",
+    "image_url": "https://img3.restaurantguru.com/rdaf-The-Oven-Door-interior-2025-08.jpg",
+    "author": "Restaurant Guru business gallery",
+    "photo_sha256": "c8f84d80706136af0450a0033ba26c02ce358943f69cd55456b025bc599f5f06"
+   }
+  ]
  },
  "way/815454492": {
   "title": "46 Victoria Road - Liberty Hair",
@@ -936,44 +945,44 @@
  },
  "way/815259849": {
   "title": "37A Victoria Road - OJ's Kitchen",
-  "scope": "plan",
+  "scope": "direct",
   "url": "https://www.geograph.org.uk/photo/2010648",
-  "secondary": "https://www.openstreetmap.org/way/815259849",
-  "author": "Rob Candlish via Geograph, CC BY-SA 2.0.",
-  "era": "2010-07-28",
+  "secondary": "https://mimoji.com/gb-en/listing/o-s-kitchen/660632",
+  "author": "Rob Candlish, Victoria Road Woolston, Geograph CC BY-SA 2.0",
+  "era": "28 July 2010, larger original street photograph. Roofs adjusted to 7 May 2024 EA P_13093.",
   "face": "Victoria Road",
   "eye": [
-   739.801,
-   168.59,
-   13.745
+   739.0722,
+   170.248,
+   13.825
   ],
   "target": [
-   747.79,
-   163.455,
-   14.897
+   747.8345,
+   163.3759,
+   14.923
   ],
-  "fov": 65,
-  "observed": "Street context only. Measured outline and EA roof returns, shopfront and colours inferred.",
-  "change": "Rebuild the shop display, fascia and tall upper lights on a 7.05 m front edge at the surveyed tangent. Set the main roof at 9.10 m above plot datum.",
-  "unknown": "Exact rear openings, current tenant, sign lettering, paving and planting unresolved. Occupancy mixed across dates.",
+  "fov": 63,
+  "observed": "Original full-size Geograph view. The small unit immediately left of St Marks has an off-white first floor, broad left divided window, narrow right opening, dark pipe, light projecting fascia, dark divided display and low shop door. The 2024 survey resolves an independent transverse ridge and a flat range below it.",
+  "change": "Replace the guessed dark OJs board and brick wall with the photographed pale unit. Separate short fascia blade, left door and offset pair of upper lights. Refit the front pitch and lower the back addition.",
+  "unknown": "The picture predates the cited restaurant directory. Occupancy, exact transom locations and rear door uncertain. At right rear a short area returns low in 2024 but its boundary is unresolved.",
   "rights": "Reference only. No image redistributed.",
-  "anchor": "G2010648",
-  "photo_sha256": "a58a057b7ab29838e1f2cd17f763bc6bdc95f54252051a385993a6f710d9e58d",
-  "image_url": "https://t0.geograph.org.uk/stamped/2010648_6fc45d44.jpg",
+  "anchor": "V37",
+  "photo_sha256": "809123be770f6a80c97021c8ade3de33a81150679c845760f94db0b76cc2320d",
+  "image_url": "https://s0.geograph.org.uk/geophotos/02/01/06/2010648_6fc45d44_1024x1024.jpg",
   "finish": [
-   "red",
-   "black"
+   "cream",
+   "taupe"
   ],
   "style": "sash",
   "plot": "259849",
   "label": "OJS KITCHEN",
   "edge": 0,
   "roof": [
-   9.1,
-   4.2,
-   0.5,
-   9.45,
-   4.57
+   9.197,
+   4.317,
+   0.588,
+   8.693,
+   4.132
   ],
   "lights": 2,
   "entry": "L"
@@ -1454,44 +1463,44 @@
  },
  "way/815054460": {
   "title": "31 Victoria Road - Master Village Chef Peri Peri",
-  "scope": "plan",
-  "url": "https://www.geograph.org.uk/photo/2010648",
+  "scope": "direct",
+  "url": "https://transport.southampton.gov.uk/media/4056/southampton-lwip-full-final.pdf#page=11",
   "secondary": "https://www.openstreetmap.org/way/815054460",
-  "author": "Rob Candlish via Geograph, CC BY-SA 2.0.",
-  "era": "2010-07-28",
+  "author": "Southampton City Council and Sustrans. Local Walking Infrastructure Plan p11, Victoria Road photograph.",
+  "era": "November 2023 publication, exposure date unknown.",
   "face": "Victoria Road",
   "eye": [
-   754.466,
-   198.682,
-   14.159
+   750.1717,
+   193.29,
+   14.288
   ],
   "target": [
-   762.21,
-   193.185,
-   15.341
+   762.1752,
+   193.0805,
+   15.642
   ],
-  "fov": 65,
-  "observed": "Street context only. Measured outline and EA roof returns, shopfront and colours inferred.",
-  "change": "Rebuild the shop display, fascia and tall upper lights on a 6.48 m front edge at the surveyed tangent. Set the main roof at 9.35 m above plot datum.",
-  "unknown": "Exact rear openings, current tenant, sign lettering, paving and planting unresolved. Occupancy mixed across dates.",
+  "fov": 59,
+  "observed": "No.31 sits exactly between The Electronics Hub and Beauty Enhanced in the Council photograph. Olive green upper front and two white vertical lights above a broad white fascia and pale closed shutter. Cycle, temporary crossing sign and planting partially obscure the lower left.",
+  "change": "Replace the generic bright glazed entrance with a pale shutter, plain inset sign, olive upper, bright sash reveals, low side strip at rear and flat store below the front ridge. Roof slots from EA May 2024.",
+  "unknown": "Sign text follows the 2024 register, graphic treatment simplified. Door behind shutter, side access and rear details unknown.",
   "rights": "Reference only. No image redistributed.",
-  "anchor": "G2010648",
-  "photo_sha256": "a58a057b7ab29838e1f2cd17f763bc6bdc95f54252051a385993a6f710d9e58d",
-  "image_url": "https://t0.geograph.org.uk/stamped/2010648_6fc45d44.jpg",
+  "anchor": "walk11_9",
+  "photo_sha256": "6d44c7a5c3210eea46948102668ef06b5ae997b50d86bdd0c0e7913f3d5373b9",
+  "image_url": "https://transport.southampton.gov.uk/media/4056/southampton-lwip-full-final.pdf#page=11",
   "finish": [
-   "cream",
-   "red"
+   "olive",
+   "white"
   ],
   "style": "sash",
   "plot": "054460",
   "label": "MASTER VILLAGE CHEF",
   "edge": 0,
   "roof": [
-   9.35,
-   4.4,
-   0.48,
-   9.54,
-   6.82
+   9.579,
+   3.927,
+   0.54,
+   8.16,
+   6.998
   ],
   "lights": 2,
   "entry": "L",
@@ -1683,77 +1692,101 @@
   "other_url": "https://www.geograph.org.uk/photo/1740561"
  },
  "way/815054458": {
-  "title": "Victoria Road - The Pet Pad",
-  "scope": "plan",
-  "url": "https://www.geograph.org.uk/photo/2010648",
+  "title": "27 Victoria Road - The Pet Pad",
+  "scope": "direct",
+  "url": "https://transport.southampton.gov.uk/media/4056/southampton-lwip-full-final.pdf#page=11",
   "secondary": "https://www.openstreetmap.org/way/815054458",
-  "author": "Rob Candlish via Geograph, CC BY-SA 2.0.",
-  "era": "2010-07-28",
+  "author": "Southampton City Council and Sustrans. Local Walking Infrastructure Plan p11, Victoria Road photograph.",
+  "era": "November 2023 publication, exposure date unknown.",
   "face": "Victoria Road",
   "eye": [
-   760.017,
-   209.813,
-   14.275
+   756.6627,
+   203.7328,
+   14.283
   ],
   "target": [
-   767.67,
-   204.19,
-   15.609
+   767.6693,
+   204.1542,
+   15.709
   ],
-  "fov": 65,
-  "observed": "Street context only. Measured outline and EA roof returns, shopfront and colours inferred.",
-  "change": "Rebuild the shop display, fascia and tall upper lights on a 6.75 m front edge at the surveyed tangent. Set the main roof at 9.38 m above plot datum.",
-  "unknown": "Exact rear openings, current tenant, sign lettering, paving and planting unresolved. Occupancy mixed across dates.",
+  "fov": 62,
+  "observed": "Council photo p11 shows the complete yellow two-sash unit between blue Betfred and The Electronics Hub. Black framing, left door, central yellow letters and two yellow end boards match the current shop colours. The older Locaji images show this same entrance and sash with a previous black fascia.",
+  "change": "Keep the tall cream-yellow face, black framing and left entry. Replace the transitional black header with two yellow boards, centre lettering and panel dividers. EA 7 May 2024 shows the low strip before the taller end at rear.",
+  "unknown": "Printed material, lettering style, back door and small projections uncertain. The glazing mixes the Council and neighbouring older photo.",
   "rights": "Reference only. No image redistributed.",
-  "anchor": "G2010648",
-  "photo_sha256": "a58a057b7ab29838e1f2cd17f763bc6bdc95f54252051a385993a6f710d9e58d",
-  "image_url": "https://t0.geograph.org.uk/stamped/2010648_6fc45d44.jpg",
+  "anchor": "walk11_9",
+  "photo_sha256": "6d44c7a5c3210eea46948102668ef06b5ae997b50d86bdd0c0e7913f3d5373b9",
+  "image_url": "https://transport.southampton.gov.uk/media/4056/southampton-lwip-full-final.pdf#page=11",
   "finish": [
-   "cream",
-   "green"
+   "primrose",
+   "black"
   ],
   "style": "sash",
   "plot": "054458",
   "label": "THE PET PAD",
   "edge": 5,
   "roof": [
-   9.38,
-   4.3,
-   0.46,
-   9.0,
-   4.75
+   9.422,
+   4.156,
+   0.493,
+   8.11,
+   6.953
   ],
   "lights": 2,
-  "entry": "C"
+  "entry": "L",
+  "also_seen": [
+   {
+    "reference": "btfd_3",
+    "url": "https://www.locaji.co.uk/hampshire/southampton/betfred/284240/",
+    "image_url": "https://cdn5.localdatacdn.com/hampshire/southampton/284240/original/VApiR309zY.jpg",
+    "author": "Locaji, credited to Google",
+    "photo_sha256": "7f7d9b3fe78701bc77b275e7b7e585a3505cc801ae7ed2b6d2d1761b4e06c54e"
+   },
+   {
+    "reference": "btfd_0",
+    "url": "https://www.locaji.co.uk/hampshire/southampton/betfred/284240/",
+    "image_url": "https://cdn8.localdatacdn.com/hampshire/southampton/284240/original/qm4smBQ2Il.jpg",
+    "author": "Locaji, credited to Google",
+    "photo_sha256": "3bb86cc9b835b1c75aabdbcba02e5db7e7cd1d467b328dd65cf9fc4780e9282a"
+   },
+   {
+    "reference": "btfd_2",
+    "url": "https://www.locaji.co.uk/hampshire/southampton/betfred/284240/",
+    "image_url": "https://cdn7.localdatacdn.com/hampshire/southampton/284240/original/19q6ELfM1u.jpg",
+    "author": "Locaji, credited to Google",
+    "photo_sha256": "96d20b3f19f66ec4c55ad8ad3a231e5247dbc787c4f4c8883388a2a29a2b89b6"
+   }
+  ],
+  "property_record": "https://www.voofla.com/GB/Southampton/102804555839303/The-Pet-Pad"
  },
  "way/815054457": {
-  "title": "Victoria Road - Betfred",
-  "scope": "plan",
-  "url": "https://www.geograph.org.uk/photo/2010648",
+  "title": "25 Victoria Road - Betfred",
+  "scope": "direct",
+  "url": "https://www.locaji.co.uk/hampshire/southampton/betfred/284240/",
   "secondary": "https://www.openstreetmap.org/way/815054457",
-  "author": "Rob Candlish via Geograph, CC BY-SA 2.0.",
-  "era": "2010-07-28",
+  "author": "Locaji, credited to Google",
+  "era": "Undated business gallery. Tenancy from local address registers.",
   "face": "Victoria Road",
   "eye": [
-   763.164,
-   215.697,
-   14.268
+   762.4303,
+   214.8417,
+   14.255
   ],
   "target": [
-   770.755,
-   209.99,
-   15.679
+   770.8694,
+   209.9283,
+   15.796
   ],
-  "fov": 65,
-  "observed": "Street context only. Measured outline and EA roof returns, shopfront and colours inferred.",
-  "change": "Rebuild the shop display, fascia and tall upper lights on a 6.38 m front edge at the surveyed tangent. Set the main roof at 9.36 m above plot datum.",
-  "unknown": "Exact rear openings, current tenant, sign lettering, paving and planting unresolved. Occupancy mixed across dates.",
+  "fov": 66,
+  "observed": "Locaji customer portraits show a blue upper face, two divided sash lights, dark pipes, blue tile jambs around a left door, three poster panels and a slim sign projecting on the right. The middle pole in the photograph stands beside the crossing.",
+  "change": "Shift access from the right to the left, add tiles, display lights, yellow poster borders, narrow projecting fascia, two offset divided sashes and side pipe. Restore the measured low rear slope and the upper strip at right from EA 7 May 2024.",
+  "unknown": "The taller lamp and camera support on the footway are omitted without a surveyed location. Advert copy, panel detail and rear service access remain approximate.",
   "rights": "Reference only. No image redistributed.",
-  "anchor": "G2010648",
-  "photo_sha256": "a58a057b7ab29838e1f2cd17f763bc6bdc95f54252051a385993a6f710d9e58d",
-  "image_url": "https://t0.geograph.org.uk/stamped/2010648_6fc45d44.jpg",
+  "anchor": "btfd_2",
+  "photo_sha256": "96d20b3f19f66ec4c55ad8ad3a231e5247dbc787c4f4c8883388a2a29a2b89b6",
+  "image_url": "https://cdn7.localdatacdn.com/hampshire/southampton/284240/original/19q6ELfM1u.jpg",
   "finish": [
-   "white",
+   "sky",
    "navy"
   ],
   "style": "sash",
@@ -1761,14 +1794,37 @@
   "label": "BETFRED",
   "edge": 0,
   "roof": [
-   9.36,
-   4.6,
-   0.43,
-   9.34,
-   3.9
+   9.368,
+   4.155,
+   0.486,
+   8.291,
+   4.182
   ],
   "lights": 2,
-  "entry": "R"
+  "entry": "L",
+  "also_seen": [
+   {
+    "reference": "btfd_3",
+    "url": "https://www.locaji.co.uk/hampshire/southampton/betfred/284240/",
+    "image_url": "https://cdn5.localdatacdn.com/hampshire/southampton/284240/original/VApiR309zY.jpg",
+    "author": "Locaji, credited to Google",
+    "photo_sha256": "7f7d9b3fe78701bc77b275e7b7e585a3505cc801ae7ed2b6d2d1761b4e06c54e"
+   },
+   {
+    "reference": "btfd_0",
+    "url": "https://www.locaji.co.uk/hampshire/southampton/betfred/284240/",
+    "image_url": "https://cdn8.localdatacdn.com/hampshire/southampton/284240/original/qm4smBQ2Il.jpg",
+    "author": "Locaji, credited to Google",
+    "photo_sha256": "3bb86cc9b835b1c75aabdbcba02e5db7e7cd1d467b328dd65cf9fc4780e9282a"
+   },
+   {
+    "url": "https://transport.southampton.gov.uk/media/4056/southampton-lwip-full-final.pdf#page=11",
+    "image_url": "https://transport.southampton.gov.uk/media/4056/southampton-lwip-full-final.pdf#page=11",
+    "photo_sha256": "6d44c7a5c3210eea46948102668ef06b5ae997b50d86bdd0c0e7913f3d5373b9",
+    "author": "Southampton City Council and Sustrans. Local Walking Infrastructure Plan p11, Victoria Road photograph.",
+    "era": "November 2023 publication, exposure date unknown."
+   }
+  ]
  },
  "way/815054451": {
   "title": "26 Victoria Road - Piggy's Cafe",

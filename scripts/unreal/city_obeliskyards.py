@@ -1,9 +1,11 @@
 """Obelisk Road garden buildings, the corner house and residential returns."""
 
 import json
+import math
 from functools import cache
 from pathlib import Path
 
+import numpy as np
 import shapely as sh
 from city_bryanston import REPORT, WHITE
 from city_garnock import BRICK, BUFF, DARK, PALE, TILE, Villa
@@ -169,14 +171,78 @@ class Yard(Villa):
         self.box(-2.917, 4.178, -0.313, 0.121, 0.142, 6.529, BLACK)
 
     def semi(self):
-        prism(self, self.shape, -1.371, 7.927, BRICK, "brick", 1, 5.44, 0.373, TILE)
+        # The 20B garden photograph shows the two bright square lights
+        # under the lower termination of this half, beside 20C's gable.
+        front = self.shape.intersection(sh.box(-3, -0.1, 3, 5.954))
+        rear = self.shape.intersection(sh.box(-3, 5.954, 3, 9.796))
+        lower = self.shape.intersection(sh.box(-3, 9.796, 3, 10.767))
+        prism(self, front, -1.371, 7.994, BRICK, "brick", 1, 3.694, 0.524, TILE)
+        from city_obelisk import hipped
+
+        hipped(
+            self,
+            rear,
+            (-2.387, -1.146, 2.428, 9.811),
+            -1.371,
+            5.797,
+            7.492,
+            BRICK,
+            "brick",
+            hip_run=2.345,
+        )
+        self.box(0, 9.881, 5.671, self.width + 0.093, 0.213, 0.151, WHITE)
+        prism(self, lower, -1.371, 2.823, (163, 85, 49), "brick", roof=GREY)
         self.lights(0.844, 0, 1.858)
         self.doorcase(-1.341)
-        opening(self, -1.314, 0.117, 3.851, 0.838, 1.015, 1, 2, WHITE)
-        self.box(0, -0.133, 5.719, self.width + 0.046, 0.306, 0.238, WHITE)
+        opening(self, -1.314, 0.063, 3.851, 0.838, 1.015, 1, 2, WHITE)
+        self.box(0, -0.109, 5.872, self.width + 0.053, 0.329, 0.199, WHITE)
+        self.angles.append((math.pi, 0, 9.796))
+        opening(self, -1.144, 0.066, 3.953, 0.762, 0.936, 1, 1, WHITE)
+        self.angles.pop()
+        self.angles.append((math.pi, 0, 10.707))
+        for x in (-0.325, 1.135):
+            opening(self, x, 0.064, 1.905, 0.539, 0.451, 1, 1, WHITE)
+        self.box(0, -0.045, 2.659, self.width + 0.089, 0.217, 0.165, WHITE)
+        self.box(-1.761, -0.037, -0.436, 0.867, 0.096, 2.521, DARK)
+        self.angles.pop()
 
     def oak(self):
-        prism(self, self.shape, -1.083, 7.161, BUFF, "brick", 1, 2.572, 0.323, TILE)
+        from city_swift import crossing
+
+        # Main ridge and shallower return are constrained by EA 2024.
+        # The two northern ends are separated by a notch open to ground.
+        front = np.array([(0, 0.407, 5.954), (0, -0.404, 7.879), (-0.376, 0, 7.599)])
+        return_roof = np.array(
+            [(0.381, 0, 4.918), (-0.367, 0, 6.006), (0, -0.369, 8.633)]
+        )
+        crossing(self, self.shape, 0, 4.341, front, return_roof, BRICK, TILE, "brick")
+        # Inside return next to the grey weatherboards.
+        self.angles.append((-math.pi / 2, -0.881, 9.46))
+        self.box(0, -0.027, -0.73, 2.528, 0.101, 5.549, PALE, "paint")
+        self.angles.pop()
+        for side, (a, b) in enumerate([(self.q[2], self.q[3]), (self.q[6], self.q[7])]):
+            width = np.linalg.norm(b - a)
+            self.angles.append((math.atan2(*(b - a)[::-1]), *((a + b) * 0.5)))
+            if not side:
+                for j in range(34):
+                    self.box(
+                        0,
+                        -0.044,
+                        -0.461 + 0.156 * j,
+                        width - 0.04,
+                        0.121,
+                        0.152,
+                        (134 + j % 2 * 4, 145, 152),
+                        "paint",
+                    )
+                for x in (-1.588, -0.547, 0.734):
+                    opening(self, x, 0.166, 3.161, 0.772, 0.978, 1, 1, WHITE)
+                self.box(2.751, -0.13, -0.273, 0.121, 0.159, 5.004, DARK)
+                self.box(0, -0.107, 4.719, width, 0.199, 0.125, DARK)
+            else:
+                opening(self, -0.103, 0.102, 3.189, 1.074, 1.159, 1, 1, WHITE)
+                self.box(-0.102, -0.193, 4.385, 1.34, 0.167, 0.132, PALE, "ashlar")
+            self.angles.pop()
         for x in (-3.313, -1.563, 3.19):
             self.lights(x, 0, 1.215 if x < 0 else 1.778)
         self.doorcase(0.618)

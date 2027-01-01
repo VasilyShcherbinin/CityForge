@@ -48,6 +48,14 @@ def outlines():
 def front_walls(s):
     if "wall" not in s:
         return []
+    if s.get("boundary") == "historic":
+        return {
+            "2": [(-3.381, 4.791, 5.523), (3.381, 4.791, 5.523)],
+            "8": [(-3.196, 4.475, 5.372), (3.196, 4.475, 5.372)],
+            "10": [(0, 10.248, 5.419), (-4.791, 0.162, 5.89)],
+            "16": [(-3.307, 0.447, 6.667), (3.307, 0.447, 6.667)],
+            "7": [(-1.418, 7.947, 5.375)],
+        }[s["number"]]
     if s["number"] == "6":
         # Keep the path to the central arch clear of brickwork and hedges.
         return [(side * 2.691, 3.416, s["wall"][2]) for side in (-1, 1)]
@@ -63,7 +71,12 @@ def blockers():
         _w, cen, ax = locality(s)
         for x, span, d in front_walls(s):
             for u in np.linspace(x - span / 2, x + span / 2, int(span / 0.326) + 2):
-                result.append([*(cen + ax @ np.array([u, -d])), 0.212])
+                radius = 0.212
+                if s.get("boundary") == "historic":
+                    radius = 0.347 if s["number"] == "16" else 0.287
+                    if s["number"] == "10" and span < 1:
+                        radius = 0.319
+                result.append([*(cen + ax @ np.array([u, -d])), radius])
     return result
 
 
@@ -259,7 +272,170 @@ def bow(m, x, w, z, h, c):
     m.poly([(*v, z - 0.266) for v in reversed(pts)], SLATE, "plain")
 
 
+def record_villa(m, s, w, h, q):
+    """Individual Oak Road photographs in HGP's 2010 appraisal, pp. 65?66."""
+    z = s["ground"]
+    n = s["number"]
+    accent = {
+        "2": (160, 139, 94),
+        "8": (158, 64, 46),
+        "10": (159, 72, 52),
+        "16": (169, 148, 116),
+    }[n]
+    trim(m, 0, 0.035, z - 0.503, w, h + 0.42, accent, 0.082, "brick")
+    if n == "2":
+        for a, b in pairwise(q):
+            if min(a[0], b[0]) < -w * 0.48 and abs(b[1] - a[1]) > 4.63:
+                length = frame(m, a, b)
+                trim(m, 0, 0.047, z - 0.467, length, h + 0.384, BRICK, 0.101, "brick")
+                m.angles.pop()
+        stack(m, 0.657, 2.648, s["ridge"] - 0.275)
+    if n == "8":
+        for side in (-1, 1):
+            stack(m, side * w * 0.437, 3.55, s["ridge"] - 0.552)
+    if n == "10":
+        stack(m, -w * 0.421, 3.463, s["ridge"] - 0.236)
+    spacing = {"2": 0.287, "8": 0.296, "10": 0.288, "16": 0.255}[n] * w
+    for column in (-1, 0, 1):
+        x = spacing * column
+        for upper in (False, True):
+            if not column and not upper:
+                continue
+            wid = 1.189 if column else 1.069
+            ht = 1.575 if upper else 1.698
+            base = z + (h - ht - 0.355 if upper else 0.724)
+            trim(m, x, 0.082, base - 0.072, wid + 0.199, ht + 0.151, CREAM, 0.111)
+            if n == "10" and not column:
+                trim(m, x, 0.145, base, wid, ht, (195, 173, 134), 0.086)
+            else:
+                shade = (207, 203, 189) if n in ("8", "10") else (78, 86, 89)
+                win(m, x, base, wid, ht, 1, 2, WHITE, 0.159, shade)
+            low = base + ht + 0.062
+            a = wid / 2 + 0.048
+            m.poly(
+                [
+                    (x - a, -0.162, low),
+                    (x + a, -0.162, low),
+                    (x + a + 0.146, -0.162, low + 0.194),
+                    (x - a - 0.146, -0.162, low + 0.194),
+                ],
+                WHITE,
+                "ashlar",
+            )
+            trim(m, x, 0.184, low + 0.171, wid + 0.437, 0.061, WHITE, 0.168)
+    leaf = {"2": INK, "8": (103, 29, 30), "10": (54, 48, 40), "16": (37, 79, 63)}[n]
+    entrance(m, 0, z + 0.013, 1.062, leaf, False)
+    arch(
+        m,
+        0,
+        z + 2.125,
+        1.248,
+        0.592,
+        0.174,
+        WHITE if n != "16" else (174, 147, 114),
+        INK,
+        0.167,
+    )
+    for side in (-1, 1):
+        trim(m, side * 0.688, 0.178, z - 0.081, 0.139, 2.209, accent, 0.201, "brick")
+        trim(m, side * 0.686, 0.216, z + 2.071, 0.262, 0.12, CREAM, 0.213)
+    for j in range(2):
+        trim(m, 0, 0.614 + 0.333 * j, z - 0.709, 1.447, 0.699 - j * 0.138, GREY, 0.352)
+    if n == "16":
+        for side in (-1, 1):
+            trim(m, side * 1.248, 0.239, z + 1.731, 0.108, 0.299, DARK, 0.198)
+            trim(m, side * 1.248, 0.272, z + 1.778, 0.087, 0.189, CREAM, 0.112)
+
+
+def old_screen(m, s, x, span, d):
+    n = s["number"]
+    z = s["ground"] - {"2": 0.268, "7": -0.086, "8": 0.463, "10": 0.326, "16": 0.409}[n]
+    if n == "16":
+        trim(m, x, d, z - 0.694, span, 2.073, (171, 163, 142), 0.433, "stone")
+        trim(m, x, d + 0.037, z + 1.372, span + 0.091, 0.143, CREAM, 0.502)
+        return
+    if n == "10":
+        if span < 1:
+            trim(m, x, d, z - 0.412, 0.076, 3.183, INK, 0.084)
+            trim(m, x, d + 0.042, z + 1.794, 0.417, 0.827, WHITE, 0.087)
+            trim(m, x, d + 0.061, z + 2.261, 0.419, 0.409, (227, 185, 46), 0.046)
+            for i in range(20):
+
+                def point(j, r):
+                    angle = j * math.pi / 10
+                    return (
+                        x + r * math.cos(angle),
+                        -d - 0.083,
+                        z + 2.467 + r * math.sin(angle),
+                    )
+
+                m.poly(
+                    [
+                        point(i, 0.138),
+                        point(i, 0.185),
+                        point(i + 1, 0.185),
+                        point(i + 1, 0.138),
+                    ],
+                    (174, 44, 43),
+                    "paint",
+                )
+            sign(m, "20", x, d + 0.102, z + 2.46, 0.215, 0.171, INK)
+            return
+        trim(m, x, d, z - 0.627, span, 1.159, BRICK, 0.207, "brick")
+        trim(m, x, d + 0.021, z + 0.798, span, 0.093, SILL, 0.248)
+        for u in np.linspace(-span / 2, span / 2, 40):
+            trim(m, u, d, z + 0.524, 0.091, 0.281, SILL, 0.16)
+            trim(m, u, d, z + 0.651, 0.184, 0.074, SILL, 0.151)
+        for j in range(5):
+            planting(
+                m,
+                -4.547 + 0.457 * j,
+                d - 0.245,
+                z + 0.47,
+                0.52,
+                0.577 + 0.188 * np.sin(j),
+            )
+        return
+    pitch = span / round(span / 0.168)
+    trim(m, x, d, z - 0.477, span, 0.784, BRICK, 0.166, "brick")
+    for j in range(round(span / 0.168)):
+        hue = {"2": (63, 56, 47), "7": (141, 124, 105), "8": (93, 63, 49)}[n]
+        trim(
+            m,
+            x - span * 0.5 + (j + 0.5) * pitch,
+            d,
+            z + 0.223,
+            pitch - 0.007,
+            1.254 if n != "8" else 0.757,
+            np.array(hue) + j % 4 * 3,
+            0.115,
+        )
+    for side in (-1, 1):
+        trim(
+            m,
+            x + side * span * 0.491,
+            d + 0.062,
+            z - 0.587,
+            0.201,
+            2.335 if n != "8" else 1.816,
+            CREAM if n == "2" else OAK,
+            0.233,
+        )
+    for j in range(4 if n != "7" else 8):
+        off = x + span * (-0.335 + j * (0.213 if n != "7" else 0.104))
+        planting(
+            m,
+            off,
+            d - 0.417,
+            z + 0.682,
+            0.587,
+            1.093 + 0.284 * math.sin(j) + (0.563 if n == "7" else 0),
+        )
+
+
 def villa(m, s, w, h, q):
+    if s.get("boundary") == "historic":
+        return record_villa(m, s, w, h, q)
     z = s["ground"]
     n = s["number"]
     span = min(3.419, w * 0.285)
@@ -1038,6 +1214,15 @@ def build(m, key):
         bounds = (cut, y - 0.022, 6.91, split)
     if n == "3":
         bounds = (-6.91, y - 0.022, 2.37, split)
+    if n == "8":
+        # The north return is the low part of the rear wing.
+        core = p.intersection(sh.box(q[4, 0], -0.084, w * 0.5 + 0.024, split))
+        hipped(m, core, core.bounds, z - 0.917, eave, ridge, c, role, hip_run=3.367)
+        from west_gate import prism
+
+        annex = sh.simplify(p.difference(core), 0.003)
+        prism(m, annex, z - 0.884, 25.074, c, role, 1, split, 0.307, SLATE)
+        split = t + 0.074
     if n == "10":
         bounds = (x - 0.041, y - 0.026, r + 0.113, split + 0.027)
     if style == "lilacs":
@@ -1047,7 +1232,9 @@ def build(m, key):
             r + 5.421 if n == "14" else r + 0.02,
             split,
         )
-    if style in ("villa", "square", "twin", "paired", "coupled", "bow", "lilacs"):
+    if n == "8":
+        pass
+    elif style in ("villa", "square", "twin", "paired", "coupled", "bow", "lilacs"):
         hipped(m, p, bounds, z - 0.917, eave, ridge, c, role)
     else:
         zone(m, p, bounds, z - 0.917, eave, ridge, c, role, 1)
@@ -1071,7 +1258,9 @@ def build(m, key):
         u = w * 0.357 if s["door"] >= 0 else -w * 0.357
         stack(m, u, split * 0.482, ridge)
     for wall in front_walls(s):
-        if n == "5":
+        if s.get("boundary") == "historic":
+            old_screen(m, s, *wall)
+        elif n == "5":
             mid, length, depth = wall
             for x1 in np.linspace(mid - length * 0.476, mid + length * 0.476, 4):
                 trim(m, x1, depth, z - 0.447, 0.091, 1.493, (159, 85, 49), 0.112)
@@ -1122,7 +1311,10 @@ def build(m, key):
         if b[0] - a[0] > -2.446 or min(a[1], b[1]) < t - 1.1:
             continue
         span = frame(m, a, b)
-        high = s["rear"] if split < t else eave
+        if n == "2":
+            m.angles.pop()
+            continue
+        high = s["rear"] if split < t or n == "8" else eave
         count = max(1, round(span / 2.79))
         for j in range(count):
             u = span * ((j + 0.5) / count - 0.5)

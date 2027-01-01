@@ -46,6 +46,9 @@ def masts(s, w):
         return [w / 2 - 3.342]
     if s["number"] == "C3385":
         return [-w / 2 + 3.342]
+    if "portal" in s:
+        p = s["portal"]
+        return [p["axis"] + d * p["pitch"] for d in (-0.5, 0.5)]
     return [-3.634, 3.634]
 
 
@@ -82,7 +85,7 @@ SIGNS = {
     "C3400": ("bensons for beds", (66, 44, 82), PAPER),
     "C3413": ("the food WAREHOUSE", RED, PAPER),
     "C3429": ("currys", (71, 52, 109), PAPER),
-    "C3440": ("SMYTHS", (47, 108, 141), (225, 190, 76)),
+    "C3440": ("SMYTHS", (18, 131, 173), (222, 194, 51)),
 }
 
 
@@ -188,16 +191,14 @@ def store(m, w, s):
                     WHITE,
                     0.066,
                 )
-        elif n in ("C3413", "C3340", "C3440"):
+        elif n in ("C3413", "C3340"):
             for j in range(2):
                 trim(m, x + j * 0.796 - 0.398, 0.267, z + 1.194, 0.719, 1.011, c, 0.056)
             for j in range(3):
                 trim(m, x, 0.313, z + 1.492 + 0.158 * j, 0.982, 0.039, WHITE, 0.097)
-        elif n in ("C3361", "C3385"):
+        elif n == "C3385":
             trim(m, x, 0.285, z + 0.34, width, 0.24, DARK, 0.142)
             trim(m, x, 0.316, z + 2.345, width, 0.054, ALLOY, 0.233)
-    if n == "C3361":
-        win(m, 0, z + 3.369, 5.731, 3.222, 6, 2, ALLOY, 0.267, SEA)
     win(m, 0, z + 0.038, 5.731, 3.319, 6, 1, ALLOY, 0.294, SEA)
     trim(m, 0, 0.349, z + 2.458, 5.76, 0.084, ALLOY, 0.117)
     trim(m, 0, 0.396, z + 3.201, 5.933, 0.678, c, 0.479)
@@ -257,20 +258,150 @@ def store(m, w, s):
         else:
             sign(m, name, 0, 2.436, z + 7.213, 6.627, 1.337, letters)
 
-    if n == "C3400":
-        # Shelter within the paved strip next to the entrance.
-        x = 6.648
-        for a in (x - 1.798, x + 1.798):
-            for b in (0.743, 2.232):
-                trim(m, a, b, z - 0.211, 0.078, 2.427, ALLOY, 0.093)
-            for h in (0.373, 0.961):
-                rod(m, (a, -0.676, z + h), (a, -2.226, z + h), 0.039, ALLOY)
-        trim(m, x, 2.398, z + 2.149, 3.829, 0.089, SEA, 1.864, "glass")
-        trim(m, x, 2.42, z + 2.113, 3.854, 0.159, ALLOY, 0.085)
-        for a in np.linspace(x - 1.135, x + 1.135, 4):
-            for b in (0.734, 1.039, 1.367, 1.704):
-                trim(m, a, b, z + 0.27, 0.537, 0.463, GREY, 0.044)
-                trim(m, a, b + 0.04, z + 0.763, 0.582, 0.048, ALLOY, 0.136)
+
+def portal(m, w, s):
+    """Converted units 4, 6 and 9. All offsets measured along the car park edge."""
+    n, z = s["number"], s["sill"]
+    p = s["portal"]
+    x = p["axis"]
+    matalan = n == "C3361"
+    smyths = n == "C3440"
+    name, fill, ink = SIGNS[n]
+    # Shallow cladding joints above the storefront and dark plinth.
+    trim(m, 0, 0.126, z - 0.51, w - 0.047, 0.95, (62, 59, 55), 0.153)
+    for j in range(5):
+        trim(m, 0, 0.073, z + 3.641 + j * 0.781, w - 0.098, 0.028, ALLOY, 0.094)
+    if matalan:
+        # Full-height glass runs past the mast on the JD side.
+        win(m, 1.21, z + 0.185, 22.7, 5.825, 11, 2, ALLOY, 0.227, SEA)
+        win(m, 12.887, z + 0.071, 1.174, 2.422, 1, 1, ALLOY, 0.234)
+        for a in (-12.811, -11.47):
+            trim(m, a, 0.164, z + 1.123, 0.937, 1.423, PAPER, 0.197)
+            trim(m, a, 0.212, z + 2.214, 0.911, 0.219, RED)
+    else:
+        for side in (-1, 1):
+            span = w * 0.5 - 3.216
+            mid = side * (3.039 + span * 0.5)
+            win(m, mid, z + 0.443, span, 2.548, 4, 1, ALLOY, 0.233, SEA)
+            if smyths:
+                # Window vinyl shown during the conversion. No poster images used.
+                a = mid + side * 0.936
+                trim(m, a, 0.26, z + 0.442, 2.896, 2.568, (29, 97, 108), 0.074)
+                trim(m, a, 0.284, z + 0.48, 1.325, 1.633, fill, 0.069)
+                trim(m, a, 0.301, z + 1.811, 1.013, 0.211, ink)
+            else:
+                for j in (1.255, 2.08):
+                    trim(m, mid, 0.268, z + j, span, 0.09, PAPER, 0.077)
+    win(m, x, z + 0.06, 4.235, 2.428, 4, 1, ALLOY, 0.344)
+    for side in (-1, 1):
+        trim(m, x + side * 0.153, 0.428, z + 0.735, 0.043, 1.083, PAPER, 0.103)
+        trim(m, x + side * 1.045, 0.388, z + 0.082, 0.069, 2.374, ALLOY, 0.092)
+    trim(m, x, 0.402, z + 1.022, 4.243, 0.057, PAPER, 0.128)
+    # A flat span between the posts, then shallow falls to projecting ends.
+    for u in masts(s, w):
+        trim(m, u, 2.295, z - 0.421, 0.167, p["height"] + 0.421, WHITE, 0.174)
+    for h in (5.21, 10.12, p["height"] - 1.37):
+        trim(m, x, 2.258, z + h, p["pitch"], 0.095, ALLOY, 0.105)
+    top = 5.689 if matalan else 4.981
+    for a, b, h, k in (
+        (-5.32, -2.43, top - 0.82, top),
+        (-2.43, 2.43, top, top),
+        (2.43, 5.32, top, top - 0.82),
+    ):
+        m.poly(
+            [
+                (x + a, -3.99, z + h),
+                (x + b, -3.99, z + k),
+                (x + b, 0, z + k),
+                (x + a, 0, z + h),
+            ],
+            (144, 167, 168),
+            "glass",
+        )
+        for dep in (0.228, 2.216, 4.142):
+            rod(m, (x + a, -dep, z + h), (x + b, -dep, z + k), 0.086, WHITE)
+        for f in np.linspace(0, 1, round((b - a) / 1.2), endpoint=False):
+            u = x + a + (b - a) * f
+            v = z + h + (k - h) * f
+            rod(m, (u, -4.394, v), (u, 0.071, v), 0.061, ALLOY)
+    rod(
+        m,
+        (x + 5.32, -4.394, z + top - 0.82),
+        (x + 5.32, 0.071, z + top - 0.82),
+        0.061,
+        ALLOY,
+    )
+    for side in (-1, 1):
+        u = x + side * p["pitch"] * 0.5
+        rod(m, (u, -2.201, z + 8.037), (u, -4.184, z + top), 0.042, ALLOY)
+        # Low returns stop short of the entrance, leaving its upper glazing exposed.
+        a = x + side * 4.834
+        b = side * (w * 0.5 - 0.211)
+        span = abs(b - a)
+        trim(
+            m,
+            (a + b) * 0.5,
+            2.346,
+            z + 3.331,
+            span,
+            0.061,
+            (135, 156, 165),
+            2.428,
+            "glass",
+        )
+        trim(m, (a + b) * 0.5, 2.408, z + 3.294, span, 0.134, ALLOY, 0.122)
+        for q in np.linspace(a, b, round(span / 2) + 1):
+            trim(m, q, 2.46, z + 3.28, 0.081, 0.141, ALLOY, 2.542)
+            rod(m, (q, -2.247, z + 3.413), (q, 0.022, z + 4.137), 0.029, ALLOY)
+    if smyths:
+        trim(m, x, 2.539, z + 5.573, 5.2, 4, fill, 0.27)
+        for i, letter in enumerate(name):
+            u = x + (i - 2.5) * 0.743
+            h = z + 7.742 - 0.147 * abs(i - 2.5)
+            trim(m, u, 2.563, h - 0.695, 0.716, 1.409, ink, 0.096)
+            sign(m, letter, u, 2.595, h, 0.602, 0.752, RED)
+        sign(m, "TOYS SUPERSTORES", x, 2.59, z + 6.293, 3.345, 0.251, ink)
+        trim(m, x, 0.481, z + 3.164, 5.5, 0.8, fill, 0.232)
+        sign(m, "WELCOME", x, 0.516, z + 3.564, 3.916, 0.537, PAPER)
+    elif matalan:
+        trim(m, x, 2.514, z + 7.401, 7.135, 3.594, fill, 0.29)
+        sign(m, name, x, 2.552, z + 9.185, 6.477, 1.391, ink)
+        trim(m, x, 0.469, z + 2.621, 4.257, 0.793, fill, 0.199)
+        sign(m, name, x, 0.503, z + 3.013, 3.927, 0.51, ink)
+    else:
+        trim(m, x, 2.528, z + 5.931, 7.5, 2.4, fill, 0.291)
+        sign(m, "bensons", x, 2.571, z + 7.481, 5.677, 1.012, ink)
+        sign(m, "for beds", x + 1.066, 2.571, z + 6.623, 3.237, 0.608, ink)
+        trim(m, x, 0.487, z + 3.273, 4.4, 1.0, fill, 0.246)
+        sign(m, name, x, 0.514, z + 3.773, 4.141, 0.431, ink)
+
+
+def service_entry(m, s):
+    """Unit 4 rear. Keep the compound fence out until the gate line is surveyed."""
+    z = s["sill"]
+    trim(m, 0, 0.093, z - 0.37, 21.67, 3.696, (103, 95, 91), 0.169)
+    for u, b in ((-6.972, 1.003), (7.671, 1.808)):
+        win(m, u, z + 0.067, b, 2.213, 1 if u < 0 else 2, 1, ALLOY, 0.214, ZINC)
+        trim(m, u, 0.278, z + 1.116, b - 0.085, 0.099, PAPER)
+        trim(m, u, 0.292, z + 3.042, 0.374, 0.168, ALLOY, 0.218)
+    trim(m, 9.166, 0.242, z + 1.194, 0.91, 0.56, SIGNS["C3400"][1], 0.153)
+    sign(m, "Goods In", 9.166, 0.281, z + 1.469, 0.836, 0.206, PAPER)
+
+
+def trolley_shelter(m, z):
+    # Shelter within the paved strip next to the entrance.
+    x = 6.648
+    for a in (x - 1.798, x + 1.798):
+        for b in (0.743, 2.232):
+            trim(m, a, b, z - 0.211, 0.078, 2.427, ALLOY, 0.093)
+        for h in (0.373, 0.961):
+            rod(m, (a, -0.676, z + h), (a, -2.226, z + h), 0.039, ALLOY)
+    trim(m, x, 2.398, z + 2.149, 3.829, 0.089, SEA, 1.864, "glass")
+    trim(m, x, 2.42, z + 2.113, 3.854, 0.159, ALLOY, 0.085)
+    for a in np.linspace(x - 1.135, x + 1.135, 4):
+        for b in (0.734, 1.039, 1.367, 1.704):
+            trim(m, a, b, z + 0.27, 0.537, 0.463, GREY, 0.044)
+            trim(m, a, b + 0.04, z + 0.763, 0.582, 0.048, ALLOY, 0.136)
 
 
 def shared_portal(m, w, s):
@@ -360,10 +491,16 @@ def build(m, key):
     p = sh.Polygon((outlines()[key] - cen) @ ax)
     frame(m, axis["a"], axis["b"])
     shell(m, p, s)
+    if s["number"] == "C3400":
+        service_entry(m, s)
     m.angles.pop()
     w = frame(m, s["a"], s["b"])
     if s["number"] in ("C3371", "C3385"):
         shared_portal(m, w, s)
+    elif "portal" in s:
+        portal(m, w, s)
+        if s["number"] == "C3400":
+            trolley_shelter(m, s["sill"])
     else:
         store(m, w, s)
     posts(m, s)

@@ -60,6 +60,180 @@ class Court(Terrace):
                 "stone",
             )
 
+    def reception(self, n):
+        """Three neighbouring doors and their garden side in the No.16 gallery."""
+        from port_harbour import opening
+
+        b, z, w = self.box, self.base, self.width
+        prism(
+            self,
+            self.shape,
+            -1.59,
+            self.high,
+            self.wall,
+            self.role,
+            1,
+            self.peak,
+            self.pitch,
+            self.tile,
+        )
+        self.court(n)
+        pink = (181, 48, 103)
+        pole = WHITE if n == 16 else DARK
+        b(0, -0.138, self.eave - 0.118, w, 0.205, 0.119, pole)
+        b(-w / 2 + 0.071, -0.202, z - 0.267, 0.082, 0.098, self.eave - z + 0.237, pole)
+        x = w / 2 - 1.483
+        for side in (-1, 1):
+            b(x + side * 0.897, -1.134, z - 0.25, 0.068, 0.071, 2.41, pole)
+        b(x, -1.225, z + 2.075, 2.124, 0.109, 0.097, pole)
+        if n == 16:
+            b(x, -0.233, z + 1.287, 0.411, 0.088, 0.817, (54, 67, 62), "glass")
+            for h in (0.284, 1.493):
+                b(x + 0.983, -0.233, z + h, 0.573, 0.183, 0.723, pink)
+            b(x + 0.446, -0.247, z + 1.436, 0.408, 0.136, 0.291, pink)
+            b(x + 0.446, -0.341, z + 1.702, 0.472, 0.233, 0.062, pink)
+            base = self.surface(x, -3.38)
+            for a in np.linspace(x - 0.66, x + 0.541, 12):
+                b(
+                    a,
+                    -3.393,
+                    base - 0.039,
+                    0.027,
+                    0.032,
+                    0.757 - 0.198 * (a - x) ** 2,
+                    pink,
+                )
+            for h in (0.119, 0.619):
+                b(x - 0.069, -3.384, base + h, 1.267, 0.043, 0.039, pink)
+            for a, c in ((-1.89, DARK), (-0.411, (170, 85, 51))):
+                b(a, -3.347, base + 0.974, 0.942, 0.212, 0.238, c)
+                for j in range(7):
+                    b(
+                        a + (j - 3) * 0.115,
+                        -3.356,
+                        base + 1.198,
+                        0.142,
+                        0.22,
+                        0.104 + 0.112 * (j % 3),
+                        (65 + 9 * j, 95 + 4 * j, 43),
+                    )
+        else:
+            self.dish(2.228 if n == 15 else -2.18, z + 3.627)
+        # West end of the garden photo is No.17. Coordinates reverse here.
+        self.angles.append((np.pi, 0, self.q[:, 1].max()))
+        for h in (2.085, 3.023):
+            b(0, -0.031, z + h, w, 0.118, 0.217, BELT, "brick")
+        b(0, -0.113, self.eave - 0.142, w, 0.245, 0.147, pole)
+        for u in (-1.157, 1.093):
+            opening(
+                self, u, 0.177, z + 3.36, 1.193, 1.117, 1 if n == 16 else 2, 1, WHITE
+            )
+            b(u, -0.176, z + 3.214, 1.261, 0.191, 0.126, (95, 64, 57), "brick")
+        if n == 16:
+            self.door = DARK
+            self.entry(0.175, 0, 0.958, z, False, drain=False, label=False)
+            self.light(-0.855, 0.138, z + 1.153, 0.999, 0.991, 1)
+            self.light(1.647, 0.129, z + 0.812, 1.135, 1.302)
+            b(0.174, -0.249, z + 0.312, 0.443, 0.089, 0.423, WHITE)
+            b(0.174, -0.313, z + 0.357, 0.345, 0.064, 0.328, DARK)
+            b(0.679, -0.172, z, 0.044, 0.14, 2.118, pink)
+        else:
+            self.light(-1.154, 0.151, z + 0.926, 1.952, 1.124)
+            opening(self, 1.064, 0.166, z + 0.03, 1.394, 2.054, 2, 1, WHITE)
+        hood, span = {15: (-0.766, 3.251), 16: (-0.38, 2.602), 17: (-1.179, 2.711)}[n]
+        self.shed(hood, span, z + 2.233)
+        for side in (-1, 1):
+            a = hood + side * (span / 2 - 0.171)
+            for j in range(6):
+                b(
+                    a,
+                    -0.126 - 0.114 * j,
+                    z + 1.728 + 0.08 * j,
+                    0.081,
+                    0.147,
+                    0.129,
+                    DARK,
+                )
+        self.angles.pop()
+
+    def dish(self, x, z):
+        for i in range(16):
+            a, c = np.pi * i / 8, np.pi * (i + 1) / 8
+            self.poly(
+                [
+                    (x, -0.339, z),
+                    (x + 0.317 * np.cos(a), -0.414, z + 0.347 * np.sin(a)),
+                    (x + 0.317 * np.cos(c), -0.414, z + 0.347 * np.sin(c)),
+                ],
+                (67, 69, 78),
+                "paint",
+            )
+        self.box(x, -0.191, z - 0.146, 0.069, 0.41, 0.082, DARK)
+
+    def approach(self, n):
+        """Parallel gables beyond the turning circle at number 5."""
+        r = self.details
+        x, depth = r["garage_axis"], r["garage_depth"]
+        b, z, w = self.box, self.base, self.width
+        self.envelope()
+        if n >= 57:
+            self.studs(0, 0, z + 3.007, w, self.eave - z - 3.007)
+        else:
+            b(0, -0.051, z + 3.018, w, 0.136, 0.237, BELT, "brick")
+            self.dish(-2.196 if n == 55 else -0.621, z + 2.869)
+        b(0, -0.059, z + 2.181, w, 0.145, 0.206, BELT, "brick")
+        self.light(-1.138, 0.162, z + 3.386, 1.216, 1.172)
+        self.light(1.276, 0.169, z + 3.391, 0.572, 1.106, 1)
+        self.light(-1.394, 0.083, z + 0.771, 1.228, 1.281)
+        self.entry(-0.063, 0, 1.049, z, False, drain=False, label=False)
+        self.paved(-0.163, 1.245, depth + 0.394)
+        # A separately pitched garage on each plot, not one long outbuilding.
+        base = self.surface(x, -depth) + 0.047
+        prism(
+            self,
+            sh.box(x - 1.382, -depth, x + 1.382, 0.025),
+            min(z, base) - 0.73,
+            base + 3.091,
+            BRICK,
+            "brick",
+            0,
+            x,
+            0.554,
+            TILES,
+        )
+        self.garage(x, -depth, 2.163, base, WHITE)
+        b(x, -depth - 0.192, base + 2.21, 2.846, 0.127, 0.129, DARK)
+        self.poly(
+            [
+                (x - 1.352, -depth - 0.069, base + 2.289),
+                (x + 1.353, -depth - 0.069, base + 2.289),
+                (x, -depth - 0.069, base + 3.016),
+            ],
+            IVORY,
+            "paint",
+        )
+        b(x, -depth - 0.118, base + 2.257, 0.079, 0.128, 0.799, DARK)
+        for side in (-1, 1):
+            for j in range(18):
+                b(
+                    x + side * (j + 0.5) * 0.077,
+                    -depth - 0.116,
+                    base + 3.039 - 0.0427 * j,
+                    0.09,
+                    0.193,
+                    0.118,
+                    DARK,
+                )
+        b(
+            -w * 0.5 + 0.088,
+            -0.143,
+            z - 0.337,
+            0.076,
+            0.122,
+            self.eave - z + 0.281,
+            DARK,
+        )
+
     def court(self, n):
         b = self.box
         z, w, t = self.base, self.width, self.side
@@ -105,7 +279,7 @@ class Court(Terrace):
             self.entry(door, 0, 1.049, z, False)
             self.light(door + 0.821, 0.076, z + 0.254, 0.529, 1.679, 1)
         else:
-            self.entry(door, 0, 1.063, z, False)
+            self.entry(door, 0, 1.063, z, False, drain=n not in (6, 15, 16, 17))
         b(-w / 2 + 0.07, -0.136, z - 0.282, 0.077, 0.106, self.eave - z + 0.19, DARK)
         if 39 <= n <= 41:
             x = door - 0.204 * t
@@ -154,7 +328,16 @@ class Court(Terrace):
                                 role,
                             )
             return
-        self.shed(door + (0.258 if n == 13 else 0), 2.046, z + 2.143)
+        if n == 6:
+            # The existing elevation in 20/00873/FUL has a long fascia
+            # and entrance to the left of the ground floor light.
+            self.shed(0, w - 0.093, z + 2.336)
+            self.light(door + 0.655, 0.183, z + 0.412, 0.327, 1.466, 1)
+            self.angles.append((np.pi, 0, self.q[:, 1].max()))
+            self.shed(0, w - 0.116, z + 2.28)
+            self.angles.pop()
+        else:
+            self.shed(door + (0.258 if n == 13 else 0), 2.046, z + 2.143)
         if n == 9:
             for i in range(5):
                 b(
@@ -660,7 +843,11 @@ class Court(Terrace):
     def draw(self, n):
         b = self.box
         w, z = self.width, self.base
-        if n in (26, 27, 31, 32):
+        if 15 <= n <= 17:
+            self.reception(n)
+        elif 55 <= n <= 59:
+            self.approach(n)
+        elif n in (26, 27, 31, 32):
             self.stepped(n)
         elif 28 <= n <= 30:
             self.south_row(n)
@@ -682,6 +869,31 @@ class Court(Terrace):
                         z,
                         DARK if n == 4732 else WHITE,
                     )
+                if n == 4732:
+                    for sg in (-1, 1):
+                        b(
+                            x + sg * (w / 2 - 0.077),
+                            -0.154,
+                            z - 0.111,
+                            0.114,
+                            0.146,
+                            2.307,
+                            WHITE,
+                        )
+                    b(x, -0.126, z + 2.094, w, 0.148, 0.112, WHITE)
+                    b(x, -0.086, z + 2.21, w, 0.165, 0.163, BELT, "brick")
+                    b(x + w / 2 - 0.025, -0.217, z - 0.216, 0.069, 0.116, 2.638, DARK)
+                    for j in range(8):
+                        b(
+                            x,
+                            0.312 * j,
+                            z + 2.402 + 0.128 * j,
+                            w,
+                            0.136,
+                            0.084,
+                            TILES,
+                            "tile",
+                        )
                 self.paved(x, w / count - 0.03, 3.53)
         elif 42 <= n <= 46:
             self.single = True
@@ -770,6 +982,7 @@ def build(m, key):
     house.base = house.surface(0, -0.5) + 0.127
     house.tile = TILES if n < 18 or 28 <= n <= 30 or n >= 39 else SLATE
     house.frame = FRAME
+    house.details = s
     house.draw(n)
     for role, parts in house.parts.items():
         m.parts[role].extend(parts)

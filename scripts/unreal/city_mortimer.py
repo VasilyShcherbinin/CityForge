@@ -488,6 +488,86 @@ class Plot(Church):
             self.box(x, -0.186, z + 0.902, 1.369, 0.059, 0.054, trim, "paint")
             self.box(x, -0.186, z + 0.916, 0.044, 0.051, 1.145, trim, "paint")
 
+    def appliance(self):
+        """Euronics showed the former No.4 showroom, before the move.
+        Keep the archive fit here. Do not repeat its sign in Bridge Road."""
+        from port_harbour import opening
+        from precinct_north import logo
+
+        b = self.box
+        z = self.base
+        white = (229, 225, 214)
+        grey = (110, 121, 133)
+        navy = (34, 53, 98)
+        red = (174, 52, 61)
+        a, c = self.q[2:4]
+        self.angles.append((math.atan2(*(c - a)[::-1]), *(a + c) / 2))
+        w = np.linalg.norm(c - a)
+        top = self.site_fit["front_odn"] - self.z
+        b(0, -0.071, top - 0.099, w + 0.079, 0.365, 0.118, DARK)
+        b(0, -0.151, z + 2.731, w - 0.022, 0.284, 0.602, white, "paint")
+        logo(
+            self,
+            "ON POINT APPLIANCES",
+            -0.084,
+            0.314,
+            z + 3.02,
+            2.946,
+            0.369,
+            navy,
+            None,
+        )
+        for x in (-2.459, -2.085, -1.712):
+            b(x, -0.307, z + 2.895, 0.294, 0.067, 0.249, red, "paint")
+            b(x, -0.345, z + 2.957, 0.126, 0.037, 0.093, IVORY)
+        for i in range(2):
+            b(2.179, -0.313, z + 2.916 + i * 0.15, 0.84 - i * 0.15, 0.061, 0.053, navy)
+        b(0.447, -0.104, z + 2.185, 4.781, 0.124, 0.522, grey, "paint")
+        b(0.447, -0.176, z + 2.213, 4.712, 0.071, 0.461, white, "paint")
+        logo(
+            self,
+            "SALES  REPAIRS  SERVICE",
+            1.459,
+            0.219,
+            z + 2.508,
+            2.177,
+            0.196,
+            navy,
+            None,
+        )
+        for i in range(4):
+            for j in range(3):
+                b(
+                    -1.662 + i * 0.539,
+                    -0.223,
+                    z + 2.256 + j * 0.139,
+                    0.353,
+                    0.029,
+                    0.055,
+                    grey if i != 1 else red,
+                )
+        opening(self, -0.13, 0.102, z + 0.296, 3.518, 1.853, 4, 3, grey)
+        opening(self, 2.216, 0.099, z + 0.073, 1.034, 2.079, 2, 4, grey)
+        b(2.21, -0.224, z + 0.141, 0.346, 0.033, 0.071, DARK)
+        b(2.219, -0.224, z + 1.924, 0.947, 0.039, 0.362, white, "paint")
+        b(2.212, -0.263, z + 1.965, 0.649, 0.045, 0.077, red)
+        b(1.791, -0.243, z + 0.792, 0.053, 0.078, 0.257, (194, 162, 105))
+        # Left-hand security panel, camera below the projecting sign
+        # and four display items on the raised brick sill.
+        b(-2.556, -0.079, z + 2.474, 0.272, 0.132, 0.148, white)
+        b(-2.14, -0.177, z + 2.538, 0.112, 0.291, 0.111, ASH)
+        for x, clr, hh in (
+            (-1.422, (125, 48, 52), 0.333),
+            (-0.586, white, 0.482),
+            (0.31, (51, 55, 57), 0.497),
+            (1.146, white, 0.394),
+        ):
+            b(x, -0.197, z + 0.321, 0.543, 0.058, hh, clr, "paint")
+            b(x, -0.237, z + 0.348, 0.371, 0.033, 0.231, DARK, "glass")
+            b(x, -0.246, z + hh + 0.22, 0.323, 0.048, 0.048, ASH)
+        b(-0.136, -0.112, z + 0.203, 3.734, 0.212, 0.067, grey)
+        self.angles.pop()
+
     def shops(self):
         from itertools import combinations
 
@@ -542,15 +622,25 @@ class Plot(Church):
         self.facet_shell(
             upper, planes, list(combinations(range(len(planes)), 2)), height
         )
-        z = self.base
-        self.box(0, 0.063, z - 0.631, w - 0.209, 0.141, 3.669, self.wall, self.role)
-        self.light(-0.629, 0.066, z + 0.433, w - 1.861, 1.832, 3)
-        self.eave = v["front_odn"] - self.z
-        self.entry(w * 0.5 - 0.824, 0, 1.158, z, False)
-        self.box(0, -0.126, z + 2.294, w, 0.321, 0.497, COLOURS["blue"], "paint")
-        self.box(
-            0, -0.091, v["front_odn"] - self.z - 0.086, w, 0.238, 0.103, IVORY, "paint"
-        )
+        if self.plot == "L4":
+            self.appliance()
+        else:
+            z = self.base
+            self.box(0, 0.063, z - 0.631, w - 0.209, 0.141, 3.669, self.wall, self.role)
+            self.light(-0.629, 0.066, z + 0.433, w - 1.861, 1.832, 3)
+            self.eave = v["front_odn"] - self.z
+            self.entry(w * 0.5 - 0.824, 0, 1.158, z, False)
+            self.box(0, -0.126, z + 2.294, w, 0.321, 0.497, COLOURS["blue"], "paint")
+            self.box(
+                0,
+                -0.091,
+                v["front_odn"] - self.z - 0.086,
+                w,
+                0.238,
+                0.103,
+                IVORY,
+                "paint",
+            )
         self.angles.append((0, 0.282 if self.plot == "L4" else 0, v["recess"]))
         for x in (-1.179, 1.179):
             opening(self, x, 0.053, 4.203, 1.169, 1.417, 2, 1, WHITE)

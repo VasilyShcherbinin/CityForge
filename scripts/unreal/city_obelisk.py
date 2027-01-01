@@ -59,6 +59,10 @@ def boundary(s, w):
         return []
     if n == "1-7":
         return [(-6.177, 7.027, 2.419), (6.085, 7.026, 2.419)]
+    if n == "51":
+        return [(-1.389, 1.991, 2.676)]
+    if n == "53":
+        return [(1.374, 2.474, 2.638)]
     if n in ("96", "83,85", "87,87A", "91", "79,81"):
         return [(sign * w * 0.302, w * 0.289, 2.157) for sign in (-1, 1)]
     return [(-s["door"] * w * 0.175, w * 0.517, 1.949)]
@@ -726,6 +730,398 @@ def hipped(m, site, bounds, z, eave, ridge, c, role, *, hip_run=None):
                 )
 
 
+def obelisk_corner(m, s, p, q):
+    # Surveyed chamfer on the church-side corner. The west and east
+    # building IDs split one roof, with different ranges to the south.
+    west = s["number"] == "16"
+    z = s["ground"]
+    brick = (137, 64, 46)
+    x, _y, r, t = p.bounds
+    e = 24.063
+    if west:
+        ends = (-7.88, 4.272)
+        hipped(
+            m,
+            p,
+            (ends[0], -0.095, ends[1], 6.396),
+            z - 0.745,
+            e,
+            25.623,
+            brick,
+            "brick",
+            hip_run=2.63,
+        )
+        # Lower rear falls towards a separate narrow walled yard.
+        zone(
+            m,
+            p,
+            (x - 0.04, 6.396, 1.958, t + 0.043),
+            z - 0.733,
+            21.396,
+            22.864,
+            brick,
+            "brick",
+            1,
+        )
+        zone(
+            m,
+            p,
+            (1.958, 6.396, r + 0.041, t + 0.043),
+            z - 0.731,
+            20.32,
+            20.705,
+            brick,
+            "brick",
+            0,
+        )
+    else:
+        hipped(
+            m,
+            p,
+            (-2.737, -0.102, 9.387, 6.396),
+            z - 0.739,
+            e,
+            25.623,
+            brick,
+            "brick",
+            hip_run=2.63,
+        )
+        hipped(
+            m,
+            p,
+            (-2.737, 6.396, r + 0.118, t + 0.042),
+            z - 0.733,
+            24.064,
+            24.933,
+            brick,
+            "brick",
+        )
+    trim(m, 0, 0.186, e - 0.143, (4.97 if west else 5.3), 0.183, INK, 0.255)
+    for j in (-1, 1):
+        x = j * 1.187
+        win(m, x, 21.747, 1.178, 1.604, 1, 2)
+        trim(m, x, 0.172, 23.398, 1.382, 0.135, SILL, 0.185)
+        trim(m, x, 0.188, 21.595, 1.389, 0.116, SILL, 0.226)
+    trim(m, 0, 0.043, 21.233, 4.973 if west else 5.294, 0.173, (210, 193, 156), 0.079)
+    if not west:
+        entrance(m, -1.167, z + 0.09, 0.945, WHITE, False)
+        win(m, 1.157, z + 0.773, 1.174, 1.544, 1, 2)
+        trim(m, 2.568, 0.127, z - 0.41, 0.089, e - z + 0.313, DARK, 0.149)
+        frame(m, q[1], q[2])
+        win(m, 0.047, 21.78, 1.051, 1.319)
+        m.angles.pop()
+        return
+    win(m, -1.141, z + 0.947, 1.141, 1.5, 1, 2)
+    win(m, 1.138, z + 0.944, 1.18, 1.505, 1, 2)
+    for i in (4, 5):
+        width = frame(m, q[i], q[i + 1])
+        trim(m, 0, 0.167, e - 0.13, width + 0.04, 0.157, INK, 0.216)
+        if i == 4:
+            # Pale infill in the former corner arch with a narrow vent.
+            trim(m, 0, 0.071, z - 0.265, 1.716, 2.413, SILL, 0.094)
+            arch(m, 0, z + 2.143, 1.717, 0.771, 0.089, brick, SILL, 0.117)
+            trim(m, 0, 0.123, z + 2.312, 0.289, 0.362, GREY, 0.113)
+            for j in range(5):
+                trim(m, 0, 0.144, z + 2.333 + 0.069 * j, 0.271, 0.031, SILL, 0.106)
+            trim(m, 0.942, 0.115, z - 0.46, 0.086, e - z + 0.346, INK, 0.148)
+        else:
+            trim(m, 0, 0.082, 21.23, width, 0.187, (210, 193, 156), 0.119)
+            trim(m, -0.313, 0.061, 21.755, 1.493, 1.708, SILL, 0.093)
+            trim(m, -0.313, 0.089, 21.799, 1.249, 1.611, (213, 207, 182), 0.106)
+            for h in (21.641, 23.44):
+                trim(m, -0.313, 0.147, h, 1.618, 0.142, SILL, 0.179)
+            trim(m, -0.313, 0.116, 22.743, 1.324, 0.071, WHITE, 0.127)
+            entrance(m, 1.074, z - 0.038, 0.912, WHITE, False)
+            trim(m, 1.075, 0.188, z + 2.146, 1.196, 0.128, WHITE, 0.224)
+        m.angles.pop()
+    frame(m, q[0], q[1])
+    win(m, 0.913, z + 0.81, 1.278, 1.158)
+    m.angles.pop()
+    frame(m, q[7], q[8])
+    trim(m, 0, 0.092, z - 0.513, 3.041, 2.34, (159, 59, 36), 0.166, "brick")
+    trim(m, 0, 0.125, z + 1.781, 3.102, 0.096, SLATE, 0.196)
+    m.angles.pop()
+
+
+def obelisk_court(m, s, p):
+    z = s["ground"]
+    zone(
+        m,
+        p,
+        (-4.031, -0.005, 4.023, 8.489),
+        z - 0.58,
+        22.678,
+        24.701,
+        BRICK,
+        "brick",
+        1,
+    )
+    zone(
+        m,
+        p,
+        (-4.031, 8.489, 4.023, 11.32),
+        z - 0.551,
+        20.119,
+        20.794,
+        BRICK,
+        "brick",
+        0,
+    )
+    # The last photograph of 20B faces the shared driveway.
+    trim(m, 0, 0.083, z + 2.528, 7.208, 2.472, (57, 55, 58), 0.112)
+    for i in range(19):
+        trim(m, 0, 0.095, z + 2.631 + i * 0.124, 7.213, 0.019, (40, 38, 43), 0.043)
+    for i in (-1, 0, 1):
+        win(m, i * 2.216, z + 3.611, 1.175, 1.099, 2 if i else 1, 1, WHITE, 0.207)
+    trim(m, 0, 0.275, 22.503, 8.068, 0.183, WHITE, 0.384)
+    trim(m, 0, 0.437, z + 2.292, 7.923, 0.233, WHITE, 0.461)
+    win(m, 1.974, z + 0.732, 2.343, 1.431, 3, 1)
+    trim(m, -1.734, 0.084, z - 0.217, 3.844, 2.547, DARK, 0.108)
+    for x in (-3.639, -2.683, -1.818, -0.636, 0.128):
+        trim(m, x, 0.22, z - 0.167, 0.089, 2.49, WHITE, 0.277)
+    win(m, -2.268, z + 0.188, 0.718, 1.941, 1, 2, WHITE, 0.217)
+    win(m, -1.252, z + 1.943, 1.096, 0.213, 1, 1, WHITE, 0.206)
+    trim(m, 0.413, 0.192, z - 0.135, 0.115, 2.474, INK, 0.258)
+    frame(m, (1, 8.489), (-1, 8.489))
+    for x in (-2.131, 1.051):
+        win(m, x, z + 3.378, 1.721, 0.961, 2, 1)
+    m.angles.pop()
+    frame(m, (1, 11.251), (-1, 11.251))
+    win(m, 0.843, z + 0.768, 2.053, 1.384, 2, 1)
+    win(m, -1.879, z + 0.166, 1.863, 1.966, 2, 1)
+    m.angles.pop()
+
+
+def obelisk_stock_pair(m, s, p):
+    z = s["ground"]
+    hand = s["door"]
+    x, _y, r, t = p.bounds
+    left, right = (-2.882, 8.631) if hand > 0 else (-8.642, 2.937)
+    # Both doorways share a portico and one low hip. The wings beyond
+    # step down separately, with the longer tail at 51.
+    hipped(
+        m,
+        p,
+        (left, -0.105, right, 8.261),
+        z - 0.727,
+        25.641,
+        27.736,
+        (188, 150, 92),
+        "brick",
+        hip_run=3.357,
+    )
+    run = min(11.664, t)
+    zone(
+        m,
+        p,
+        (x - 0.038, 8.261, r + 0.067, run),
+        z - 0.673,
+        24.013,
+        25.611,
+        BRICK,
+        "brick",
+        1,
+    )
+    zone(
+        m,
+        p,
+        (x - 0.038, run, r + 0.067, t + 0.054),
+        z - 0.753,
+        21.903,
+        22.926,
+        BRICK,
+        "brick",
+        1,
+    )
+    colour = (115, 71, 42) if hand < 0 else WHITE
+    for x in (-hand * 1.414, hand * 0.863):
+        trim(m, x, 0.056, 23.341, 1.425, 1.938, WHITE, 0.098)
+        for sign in (-1, 1):
+            win(m, x + sign * 0.315, 23.466, 0.457, 1.614, 1, 2, colour, 0.177)
+    trim(m, 0, 0.116, 23.269, 5.668, 0.153, SILL, 0.174)
+    trim(m, 0, 0.146, z - 0.474, 5.671, 0.887, SILL, 0.19)
+    trim(m, 0, 0.354, 25.523, 5.717, 0.182, INK, 0.416)
+    for j in range(9):
+        trim(m, (j - 4) * 0.602, 0.254, 25.342, 0.117, 0.219, SILL, 0.328)
+    x = -hand * 1.417
+    trim(m, x, 0.09, z + 0.377, 1.773, 2.518, SILL, 0.168)
+    win(m, x, z + 0.524, 1.426, 2.193, 2, 1, colour, 0.208)
+    trim(m, x, 0.244, z + 2.287, 1.444, 0.079, colour, 0.144)
+    trim(m, x, 0.212, z + 2.871, 1.975, 0.173, SILL, 0.304)
+    for j in range(15):
+        b = 0.436 if j % 2 == 0 else 0.269
+        trim(
+            m,
+            -hand * (2.813 - 0.5 * b),
+            0.131,
+            z + 0.382 + j * 0.36,
+            b,
+            0.331,
+            SILL,
+            0.163,
+        )
+    u = hand * 1.852
+    entrance(
+        m, u, z + 0.319, 1.095, (148, 162, 164) if hand > 0 else (135, 60, 35), False
+    )
+    win(m, u, z + 2.573, 1.088, 0.369, 2, 1, WHITE, 0.181)
+    trim(m, hand * 1.806, 1.127, 22.806, 2.038, 0.455, SILL, 1.212)
+    for a in (0.962, 2.695):
+        trim(m, hand * a, 1.068, z + 0.29, 0.244, 2.819, SILL, 0.27)
+    for j in range(3):
+        trim(
+            m,
+            u,
+            1.669 - j * 0.239,
+            z - 0.429,
+            1.803,
+            0.584 + j * 0.101,
+            (145, 93, 69),
+            1.72 - j * 0.238,
+        )
+    stack(m, -hand * 2.452, 3.961, 26.774)
+    # Ground-level rear light centred on each measured rear edge.
+    frame(
+        m,
+        (2.873, 17.993) if hand > 0 else (1.555, 14.603),
+        (-0.503, 17.992) if hand > 0 else (-2.687, 14.634),
+    )
+    win(m, 0, z + 0.731, 1.249, 1.139)
+    m.angles.pop()
+    garden(m, s, 5.679)
+
+
+def obelisk_bow(m, s, p):
+    z = s["ground"]
+    brick = (133, 68, 52)
+    hipped(
+        m,
+        p,
+        (-3.478, -0.042, 3.549, 9.847),
+        z - 0.775,
+        22.716,
+        24.781,
+        brick,
+        "brick",
+        hip_run=3.168,
+    )
+    hipped(
+        m,
+        p,
+        (-8.152, 0.598, -3.478, 6.631),
+        z - 0.739,
+        22.703,
+        24.598,
+        brick,
+        "brick",
+        hip_run=1.995,
+    )
+    zone(
+        m,
+        p,
+        (-8.151, 6.631, -3.478, 13.079),
+        z - 0.784,
+        20.292,
+        21.064,
+        brick,
+        "brick",
+        0,
+    )
+    zone(
+        m,
+        p,
+        (-3.478, 9.847, 3.564, 13.079),
+        z - 0.783,
+        20.281,
+        20.582,
+        brick,
+        "brick",
+        0,
+    )
+    # Garage left and two separate arches either side of the step.
+    frame(m, (-8.076, 0.627), (-3.481, 0.627))
+    trim(m, -0.685, 0.095, z - 0.359, 2.539, 2.588, WHITE, 0.142)
+    for j in range(10):
+        trim(m, -0.685, 0.118, z + 0.092 + j * 0.202, 2.477, 0.024, SILL, 0.135)
+    win(m, -0.665, z + 3.141, 2.159, 1.529, 3, 1)
+    trim(m, -0.664, 0.158, z + 4.347, 2.219, 0.065, WHITE, 0.109)
+    win(m, 1.366, z + 3.279, 0.784, 1.333, 1, 2)
+    entrance(m, 1.339, z + 0.126, 0.993, WHITE, True)
+    trim(m, 0, 0.261, 22.588, 4.746, 0.153, SILL, 0.301)
+    m.angles.pop()
+    entrance(m, -2.251, z + 0.124, 0.939, DARK, True)
+    arch(m, -2.251, z + 1.958, 1.492, 0.748, 0.231, brick, INK, 0.186)
+    win(m, -2.178, z + 3.234, 0.854, 1.306, 1, 2)
+    # Tile-hung bow confirmed in the left edge of the No 41 view.
+    curve = [
+        (1.128 + 1.951 * np.sin(a), 0.017 - 0.836 * np.cos(a))
+        for a in np.linspace(-np.pi * 0.5, np.pi * 0.5, 8)
+    ]
+    for a, b in pairwise(curve):
+        span = frame(m, a, b)
+        trim(m, 0, 0.049, z - 0.477, span + 0.036, 5.72, brick, 0.159, "brick")
+        trim(m, 0, 0.073, z + 2.349, span + 0.024, 0.841, (144, 90, 70), 0.136, "tile")
+        for i in range(4):
+            trim(
+                m,
+                0,
+                0.097,
+                z + 2.472 + 0.174 * i,
+                span + 0.026,
+                0.027,
+                (103, 62, 51),
+                0.11,
+            )
+        for h in (0.763, 3.384):
+            win(m, 0, z + h, span - 0.136, 1.459, 1, 1, WHITE, 0.149)
+            trim(m, 0, 0.167, z + h + 1.098, span - 0.092, 0.049, WHITE, 0.121)
+        trim(m, 0, 0.126, 22.54, span + 0.051, 0.165, SILL, 0.277)
+        m.angles.pop()
+    m.poly([(*a, 22.694) for a in curve], SLATE, "tile")
+    trim(m, 0, 0.236, 22.593, 6.992, 0.144, WHITE, 0.31)
+    frame(m, (3.514, 9.803), (-2.721, 9.809))
+    for x in (-1.472, 1.472):
+        win(m, x, z + 0.807, 1.279, 1.248)
+        win(m, x, z + 3.231, 1.171, 1.281)
+    m.angles.pop()
+    frame(m, (-3.999, 12.968), (-8.07, 12.984))
+    win(m, 0, z + 0.787, 1.389, 1.127)
+    m.angles.pop()
+
+
+def garden_gable(m, s, w, p, q):
+    from west_gate import prism
+
+    # No 20C faces the street. Its gable projects nearly 1.8 m beyond
+    # the end of the neighbour's lower garden wing, overlooking 20B.
+    z = s["ground"]
+    front = p.intersection(sh.box(-3, -0.1, 3, 5.954))
+    rear = p.intersection(sh.box(-3, 5.954, 3, 12.6))
+    prism(m, front, z - 0.92, 26.384, BRICK, "brick", 1, 3.694, 0.524, SLATE)
+    prism(m, rear, z - 0.92, 25.655, (121, 76, 59), "brick", 0, -0.156, 0.513, SLATE)
+    detached(m, s, w, 24.45 - z, q)
+    trim(m, 0, 0.194, 24.349, w + 0.082, 0.198, SILL, 0.256)
+    span = frame(m, q[0], q[1])
+    win(m, -1.359, 22.635, 1.097, 1.442, 1, 2, INK)
+    trim(m, -1.355, 0.183, 24.166, 1.372, 0.173, GREY, 0.207)
+    trim(m, 0.819, 0.134, z - 0.727, 0.095, 24.372 - z + 0.698, SILL, 0.167)
+    trim(m, 1.691, 0.134, 24.286, 1.818, 0.081, SILL, 0.164)
+    for sign, offset in ((-1, 0.074), (1, -0.074)):
+        h = 25.649
+        pts = [
+            (0.122, -0.127, h),
+            (sign * span / 2, -0.127, 24.306 + offset),
+            (sign * span / 2, -0.127, 24.435 + offset),
+            (0.122, -0.127, h + 0.125),
+        ]
+        m.poly(pts if sign > 0 else pts[::-1], SILL, "paint")
+    m.angles.pop()
+    frame(m, q[1], q[2])
+    win(m, 0.069, 22.799, 1.167, 1.266, 2, 1)
+    trim(m, 0, 0.212, 24.303, 1.846, 0.207, WHITE, 0.284)
+    m.angles.pop()
+
+
 def build(m, key):
     s = STUDY[key]["design"]
     w, mid, ax = locality(s)
@@ -742,6 +1138,19 @@ def build(m, key):
     c = PAINT[s["colour"]]
     role = "brick" if s["colour"] in ("red", "orange", "buff") else "paint"
     frame(m, s["a"], s["b"])
+    if n in ("16", "16A", "20B", "39", "51", "53", "20C"):
+        if n in ("16", "16A"):
+            obelisk_corner(m, s, p, q)
+        elif n in ("51", "53"):
+            obelisk_stock_pair(m, s, p)
+        elif n == "20B":
+            obelisk_court(m, s, p)
+        elif n == "20C":
+            garden_gable(m, s, w, p, q)
+        else:
+            obelisk_bow(m, s, p)
+        m.angles.pop()
+        return
     if split >= t - 0.02:
         split = t + 0.025
     if n == "59":

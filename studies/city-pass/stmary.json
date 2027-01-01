@@ -88,28 +88,28 @@
   "entry": "L"
  },
  "way/587470495": {
-  "title": "St Mary Street - Mayflower",
+  "title": "Mayflower, City College and the attached No 153 St Mary Street",
   "plot": "70495",
   "scope": "direct",
   "url": "https://www.geograph.org.uk/photo/2583497",
-  "secondary": "https://www.openstreetmap.org/way/587470495",
+  "secondary": "https://historicengland.org.uk/listing/the-list/list-entry/1092007",
   "author": "Basher Eyre via Geograph, CC BY-SA 2.0.",
   "era": "2011-06-23",
-  "face": "St Mary Street",
+  "face": "St Mary Street and the Coleman Street corner, looking south-east",
   "eye": [
-   -429.746,
-   932.488,
-   6.764
+   -429.05,
+   936.197,
+   7.339
   ],
   "target": [
-   -415.765,
-   925.895,
-   8.585
+   -415.291,
+   925.159,
+   9.024
   ],
-  "fov": 77,
-  "observed": "Mayflower at City College. Massive blue end panel framed in cream, inset dark grid window, brick base and corner glazing. Long horizontal return towards college. Street trees, low rails, paving.",
-  "change": "Rebuild blue end wall, banded windows and higher college wing on a 14.89 m frontage. Set primary roof to 7.93 m relative to the original plot datum.",
-  "unknown": "Mixed dates. Historic signs represent photographed or mapped fits. Current tenant, side and rear treatment, exact paint and street furniture unresolved.",
+  "fov": 83,
+  "observed": "Coleman Street plaque below the projected grid window, glass around the corner, bollards, uninterrupted blue west panel, red pier, rising cream canopy and single round column. No 153 has four upper sashes above a pediment, steps and railings. Historic England identifies the attached house with the college. OS OpenMap Local SU_Building 730271 retains the south frontage. EA May 2024 shows two distinct ridges at about 14.38 m ODN and two stacks over 16 m.",
+  "change": "Return projected glazing to Coleman Street. Run the sloping fascia to a recessed end bay. Restore the missing 11.27 m listed frontage as a separate volume within the college assembly, with twin ridges, two dormers, stepped entrance, fence and solid forecourt. Keep original ID, plot and primary survey samples.",
+  "unknown": "2011 fittings. Signage and display graphics simplified. Dormer positions estimated from survey returns, rear garden and connection behind the house undocumented. No separate baseline ID for No 153.",
   "rights": "Reference only. No photograph redistributed.",
   "anchor": "G2583497",
   "image_url": "https://t0.geograph.org.uk/stamped/2583497_ac033acd.jpg",
@@ -129,7 +129,79 @@
    11.43
   ],
   "lights": 3,
-  "entry": "L"
+  "entry": "L",
+  "additional_solid_rings": [
+   [
+    [
+     -414.076,
+     918.692
+    ],
+    [
+     -413.266,
+     907.454
+    ],
+    [
+     -403.262,
+     908.175
+    ],
+    [
+     -404.072,
+     919.413
+    ]
+   ],
+   [
+    [
+     -415.949,
+     918.485
+    ],
+    [
+     -415.144,
+     907.314
+    ],
+    [
+     -413.202,
+     907.454
+    ],
+    [
+     -414.007,
+     918.625
+    ]
+   ],
+   [
+    [
+     -416.632,
+     919.739
+    ],
+    [
+     -416.597,
+     919.25
+    ],
+    [
+     -416.078,
+     919.287
+    ],
+    [
+     -416.113,
+     919.776
+    ]
+   ]
+  ],
+  "references": [
+   {
+    "url": "https://commons.wikimedia.org/wiki/File:Geograph-2339444-by-Basher-Eyre.jpg",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Georgian_house_in_St_Mary%27s_Street.jpg",
+    "photo_sha256": "7b4fa67de6d5c1f77be640fca99e02f8c1065db70f91804e7368e45b5941d1e3",
+    "credit": "Basher Eyre via Geograph and Wikimedia Commons, CC BY-SA 2.0"
+   },
+   {
+    "url": "https://www.geograph.org.uk/photo/2339449",
+    "photo_sha256": "a3f2941374107ff611b2b1575f0f511f742244580050592a7ce0cea56d4f9f55",
+    "credit": "Basher Eyre, Geograph CC BY-SA 2.0"
+   },
+   {
+    "url": "https://www.openstreetmap.org/way/587470495"
+   }
+  ]
  },
  "way/143034033": {
   "title": "St Mary Street - way/143034033",
@@ -220,48 +292,55 @@
   "entry": "C"
  },
  "way/185305561": {
-  "title": "St Mary Street - way/185305561",
+  "title": "Coleman Street flats, paired oriels on St Mary Street",
   "plot": "05561",
-  "scope": "plan",
+  "scope": "direct",
   "url": "https://iwalkalone.co.uk/st-marys-street-a-very-old-new-town/",
   "secondary": "https://www.openstreetmap.org/way/185305561",
   "author": "I Walk Alone",
   "era": "28 January 2016",
-  "face": "St Mary Street",
+  "face": "West elevation beyond the round window at Coleman Street",
   "eye": [
-   -434.875,
-   966.305,
-   6.697
+   -432.471,
+   959.521,
+   6.984
   ],
   "target": [
-   -424.11,
-   969.9,
-   9.94
+   -423.977,
+   969.629,
+   9.78
   ],
-  "fov": 77,
-  "observed": "Street context only. Footprint and surveyed roof tied to the individual property. Facade, colours and shop divisions inferred.",
-  "change": "Rebuild individually measured frontage, roof and window pattern on a 12.54 m frontage. Set primary roof to 10.83 m relative to the original plot datum.",
-  "unknown": "Mixed dates. Historic signs represent photographed or mapped fits. Current tenant, side and rear treatment, exact paint and street furniture unresolved.",
+  "fov": 68,
+  "observed": "Two cream upper oriels under red-trimmed gables in the red brick length after the round-windowed return. Divided side glass, open lower storey behind red railings, green lamp immediately beyond. EA May 2024 resolves front peaks near 5.7 and 11.5 m from the north corner and wall about 0.74 m behind the boundary.",
+  "change": "Remove repeated cream flat and speculative end door. Recess the brick wall, rebuild both hung oriels with return glazing, reinstate red rails and green standard. Stop the pitched volume at the lower rear link.",
+  "unknown": "Street photos are oblique. Lower light widths, rear access and precise rail spacing inferred.",
   "rights": "Reference only. No photograph redistributed.",
   "anchor": "imgwalk-5",
   "image_url": "https://iwalkalone.co.uk/wp-content/uploads/2016/02/image-23.jpeg",
   "photo_sha256": "15a767689fcd89355244d184e8d4af1b7100e451e32c3ece4480febcea7aee89",
   "finish": [
-   "cream",
-   "red"
+   "red",
+   "white"
   ],
   "style": "apartments",
   "label": "-",
   "edge": 9,
   "roof": [
-   10.83,
-   5.15,
-   0.391,
-   0.0,
-   0.0
+   10.784,
+   5.019,
+   0.557,
+   0,
+   0
   ],
   "lights": 4,
-  "entry": "L"
+  "entry": "L",
+  "references": [
+   {
+    "url": "https://www.geograph.org.uk/photo/2339449",
+    "credit": "Basher Eyre, Geograph CC BY-SA 2.0",
+    "photo_sha256": "a3f2941374107ff611b2b1575f0f511f742244580050592a7ce0cea56d4f9f55"
+   }
+  ]
  },
  "way/185305671": {
   "title": "St Mary Street - way/185305671",
@@ -308,7 +387,7 @@
   "entry": "L"
  },
  "way/190393844": {
-  "title": "St Mary Street - way/190393844",
+  "title": "Recessed link north of the Coleman Street oriels",
   "plot": "93844",
   "scope": "plan",
   "url": "https://iwalkalone.co.uk/st-marys-street-a-very-old-new-town/",
@@ -327,9 +406,9 @@
    9.352
   ],
   "fov": 66,
-  "observed": "Street context only. Footprint and surveyed roof tied to the individual property. Facade, colours and shop divisions inferred.",
-  "change": "Rebuild individually measured frontage, roof and window pattern on a 7.24 m frontage. Set primary roof to 9.57 m relative to the original plot datum.",
-  "unknown": "Mixed dates. Historic signs represent photographed or mapped fits. Current tenant, side and rear treatment, exact paint and street furniture unresolved.",
+  "observed": "Oblique street views constrain the red rail and recess after the twin cream oriels. May 2024 returns locate the wall behind the original edge, a strip around 8.9 m ODN and broad roof about 14.35 m ODN.",
+  "change": "Set back the link, model central flat roof with pitched outer margins, reinstate the canopy and red rail.",
+  "unknown": "Lamp and adjoining blocks obscure much of the elevation. Openings and entrance not verified.",
   "rights": "Reference only. No photograph redistributed.",
   "anchor": "imgwalk-5",
   "image_url": "https://iwalkalone.co.uk/wp-content/uploads/2016/02/image-23.jpeg",
@@ -342,14 +421,21 @@
   "label": "-",
   "edge": 5,
   "roof": [
-   9.57,
-   4.38,
-   0.263,
-   0.0,
-   0.0
+   9.121,
+   0,
+   0,
+   0,
+   0
   ],
   "lights": 2,
-  "entry": "L"
+  "entry": "L",
+  "references": [
+   {
+    "url": "https://www.geograph.org.uk/photo/2339449",
+    "credit": "Basher Eyre, Geograph CC BY-SA 2.0",
+    "photo_sha256": "a3f2941374107ff611b2b1575f0f511f742244580050592a7ce0cea56d4f9f55"
+   }
+  ]
  },
  "way/185305652": {
   "title": "St Mary Street - Vape Store",
@@ -445,7 +531,7 @@
   "other_url": "https://iwalkalone.co.uk/st-marys-street-a-very-old-new-town/"
  },
  "way/190393805": {
-  "title": "St Mary Street - way/190393805",
+  "title": "Double range beside the Coleman Street link",
   "plot": "93805",
   "scope": "plan",
   "url": "https://iwalkalone.co.uk/st-marys-street-a-very-old-new-town/",
@@ -464,9 +550,9 @@
    9.24
   ],
   "fov": 77,
-  "observed": "Street context only. Footprint and surveyed roof tied to the individual property. Facade, colours and shop divisions inferred.",
-  "change": "Rebuild individually measured frontage, roof and window pattern on a 10.24 m frontage. Set primary roof to 9.61 m relative to the original plot datum.",
-  "unknown": "Mixed dates. Historic signs represent photographed or mapped fits. Current tenant, side and rear treatment, exact paint and street furniture unresolved.",
+  "observed": "Pale return after the red rail in the street view. EA May 2024 roof section resolves two parallel ridges at about 3.1 and 7.8 m, with a lower rear block.",
+  "change": "Separate the two ranges at the survey valley and restore the higher rear mass.",
+  "unknown": "Only the side edge is visible. Principal elevation, door positions and lower openings provisional.",
   "rights": "Reference only. No photograph redistributed.",
   "anchor": "imgwalk-5",
   "image_url": "https://iwalkalone.co.uk/wp-content/uploads/2016/02/image-23.jpeg",
@@ -479,14 +565,21 @@
   "label": "-",
   "edge": 6,
   "roof": [
-   9.61,
-   4.33,
-   0.293,
-   10.18,
-   7.13
+   9.736,
+   3.107,
+   0.441,
+   10.181,
+   7.991
   ],
   "lights": 3,
-  "entry": "C"
+  "entry": "C",
+  "references": [
+   {
+    "url": "https://www.geograph.org.uk/photo/2339449",
+    "credit": "Basher Eyre, Geograph CC BY-SA 2.0",
+    "photo_sha256": "a3f2941374107ff611b2b1575f0f511f742244580050592a7ce0cea56d4f9f55"
+   }
+  ]
  },
  "way/185305668": {
   "title": "St Mary Street - Kabul Specials",
@@ -537,48 +630,54 @@
   ]
  },
  "way/190393846": {
-  "title": "St Mary Street - way/190393846",
+  "title": "142 St Mary Street, house beside Cumberland Street",
   "plot": "93846",
-  "scope": "plan",
-  "url": "https://www.geograph.org.uk/photo/2583492",
-  "secondary": "https://www.openstreetmap.org/way/190393846",
-  "author": "Basher Eyre via Geograph, CC BY-SA 2.0.",
-  "era": "2011-06-23",
-  "face": "St Mary Street",
+  "scope": "direct",
+  "url": "https://iwalkalone.co.uk/st-marys-street-a-very-old-new-town/",
+  "secondary": "https://www.geograph.org.uk/photo/2583492",
+  "author": "I Walk Alone, second view Basher Eyre via Geograph CC BY-SA 2.0",
+  "era": "January 2016 and June 2011",
+  "face": "North corner across Cumberland Street, beside the Joiners",
   "eye": [
-   -441.437,
-   993.801,
-   6.588
+   -440.27,
+   1004.815,
+   6.944
   ],
   "target": [
-   -430.57,
-   997.075,
-   7.894
+   -430.917,
+   998.257,
+   8.09
   ],
-  "fov": 66,
-  "observed": "Street context only. Footprint and surveyed roof tied to the individual property. Facade, colours and shop divisions inferred.",
-  "change": "Rebuild measured front with adjusted openings and shopfront on a 7.71 m frontage. Set primary roof to 6.66 m relative to the original plot datum.",
-  "unknown": "Mixed dates. Historic signs represent photographed or mapped fits. Current tenant, side and rear treatment, exact paint and street furniture unresolved.",
+  "fov": 68,
+  "observed": "No 142 plate beside a small white lower window and dark entrance at right of the gap beside the Joiners. Dark plinth on plain pale return below a hip and tall red stack. Three flues, dark rainwater pipe.",
+  "change": "Replace the invented blue shop with a two-storey house. Add plinth, divided windows, eaves, number plate and brick stack.",
+  "unknown": "The photo cuts off the southern part of the front. Opening positions on that half are inferred. Rear flat and high party chimney uncertain.",
   "rights": "Reference only. No photograph redistributed.",
-  "anchor": "G2583492",
-  "image_url": "https://t0.geograph.org.uk/stamped/2583492_8da831c7.jpg",
-  "photo_sha256": "4c5f94cf48ba4e27039768ceccffcd252bae8ae0355a3acf5de3fb989287c689",
+  "anchor": "imgwalk-12",
+  "image_url": "https://iwalkalone.co.uk/wp-content/uploads/2016/02/image-30.jpeg",
+  "photo_sha256": "4cc4058decf8b988d960986b420f8a1196ed8303493da9af9bb47e223874a954",
   "finish": [
    "white",
-   "blue"
+   "black"
   ],
   "style": "shop",
   "label": "-",
   "edge": 6,
   "roof": [
-   6.66,
-   3.28,
-   0.416,
+   7.121,
+   3.563,
+   0.516,
    7.05,
-   1.989
+   2.746
   ],
   "lights": 1,
-  "entry": "L"
+  "entry": "L",
+  "references": [
+   {
+    "url": "https://www.geograph.org.uk/photo/2583492",
+    "photo_sha256": "4c5f94cf48ba4e27039768ceccffcd252bae8ae0355a3acf5de3fb989287c689"
+   }
+  ]
  },
  "way/185305650": {
   "title": "St Mary Street - way/185305650",
@@ -716,48 +815,68 @@
   "entry": "C"
  },
  "way/190393764": {
-  "title": "St Mary Street - Parish office",
+  "title": "135 St Mary Street, parish office and former Primitive Methodist Chapel",
   "plot": "93764",
-  "scope": "plan",
-  "url": "https://iwalkalone.co.uk/st-marys-street-a-very-old-new-town/",
+  "scope": "direct",
+  "url": "https://www.myprimitivemethodists.org.uk/content/chapels/hampshire/s-hampshire/southampton-st-mary-street-primitive-methodist-chapel",
   "secondary": "https://www.openstreetmap.org/way/190393764",
-  "author": "I Walk Alone",
-  "era": "28 January 2016",
-  "face": "St Mary Street",
+  "author": "Vicky Green, My Primitive Methodists",
+  "era": "March 2020",
+  "face": "Street elevation, south side and James Street rear",
   "eye": [
-   -445.6,
-   1046.235,
-   6.531
+   -445.132,
+   1047.016,
+   6.601
   ],
   "target": [
-   -434.57,
-   1048.905,
-   8.089
+   -433.067,
+   1049.033,
+   8.381
   ],
   "fov": 66,
-  "observed": "Street context only. Footprint and surveyed roof tied to the individual property. Facade, colours and shop divisions inferred.",
-  "change": "Rebuild individually measured frontage, roof and window pattern on a 8.81 m frontage. Set primary roof to 9.04 m relative to the original plot datum.",
-  "unknown": "Mixed dates. Historic signs represent photographed or mapped fits. Current tenant, side and rear treatment, exact paint and street furniture unresolved.",
+  "observed": "Paired tall lights under shallow arches, circular opening with brick surround, dark central door with three-pane fanlight and a blue plaque. Raised tiled stair with black basement rails. Pale side, brick rear with blue and dark doors and a circular light on the upper wall.",
+  "change": "Recess the white face behind the stair, model the hipped slate roof, both sets of arches, ironwork, south openings and the low separate fall to James Street.",
+  "unknown": "No reproduction of the side artwork. Lower basement, precise stair width, rail spacing and rear door fittings inferred.",
   "rights": "Reference only. No photograph redistributed.",
-  "anchor": "imgwalk-12",
-  "image_url": "https://iwalkalone.co.uk/wp-content/uploads/2016/02/image-30.jpeg",
-  "photo_sha256": "4cc4058decf8b988d960986b420f8a1196ed8303493da9af9bb47e223874a954",
+  "anchor": "chapel0x0",
+  "image_url": "https://d35wuyehavsdko.cloudfront.net/wp-content/uploads/2020/03/SAM_2887-1-658x494.jpg",
+  "photo_sha256": "1f40faf9f9ec25f0767fe82c3acb3027ff7890c4e37fe0895bd1245c54906573",
   "finish": [
-   "red",
-   "dark"
+   "white",
+   "navy"
   ],
   "style": "parish",
-  "label": "-",
+  "label": "PARISH OFFICE",
   "edge": 5,
   "roof": [
-   9.04,
-   0.0,
-   0.0,
-   17.71,
-   3.101
+   9.738,
+   4.292,
+   0.413,
+   18.141,
+   3.774
   ],
   "lights": 3,
-  "entry": "C"
+  "entry": "C",
+  "references": [
+   {
+    "url": "https://www.myprimitivemethodists.org.uk/content/chapels/hampshire/s-hampshire/southampton-st-mary-street-primitive-methodist-chapel",
+    "image_url": "https://d35wuyehavsdko.cloudfront.net/wp-content/uploads/2020/03/SAM_2892-1-316x237.jpg",
+    "photo_sha256": "fbaca72a5c9232f278896fc0c876655d69ced1e720f481d2becf00e2737c1a88",
+    "credit": "Vicky Green"
+   },
+   {
+    "url": "https://www.myprimitivemethodists.org.uk/content/chapels/hampshire/s-hampshire/southampton-st-mary-street-primitive-methodist-chapel",
+    "image_url": "https://d35wuyehavsdko.cloudfront.net/wp-content/uploads/2020/03/SAM_2896-1-316x237.jpg",
+    "photo_sha256": "8b0223b85e1e4fddda57ed1f3f1d0da92e9d49c259e3fb50b3c4e726b96a850d",
+    "credit": "Vicky Green"
+   },
+   {
+    "url": "https://www.myprimitivemethodists.org.uk/content/chapels/hampshire/s-hampshire/southampton-st-mary-street-primitive-methodist-chapel",
+    "image_url": "https://d35wuyehavsdko.cloudfront.net/wp-content/uploads/2020/03/SAM_2897-1-316x237.jpg",
+    "photo_sha256": "0cdcc726bcb98323a2c6b2e23888c7dfd90eab31f3c9ca139059e6520021639f",
+    "credit": "Vicky Green"
+   }
+  ]
  },
  "way/190393839": {
   "title": "St Mary Street - way/190393839",
@@ -804,14 +923,14 @@
   "entry": "R"
  },
  "way/190393781": {
-  "title": "St Mary Street - Fish And Chips",
+  "title": "134 St Mary Street, chippy",
   "plot": "93781",
-  "scope": "plan",
-  "url": "https://www.geograph.org.uk/photo/6741105",
+  "scope": "direct",
+  "url": "https://www.sluurpy.co.uk/southampton/restaurant/1662000/spice-world",
   "secondary": "https://www.openstreetmap.org/way/190393781",
-  "author": "Hugh Venables via Geograph, CC BY-SA 2.0.",
-  "era": "2019-11-14",
-  "face": "St Mary Street",
+  "author": "Public photographs in Sluurpy Spice World gallery. Image contributors not identified. Reference only.",
+  "era": "Undated shop fit in two gallery views, EA roof check May 2024",
+  "face": "West elevation of Nos 131 to 134, facing St Mary Street",
   "eye": [
    -444.289,
    1054.729,
@@ -823,19 +942,19 @@
    8.715
   ],
   "fov": 66,
-  "observed": "Street context only. Footprint and surveyed roof tied to the individual property. Facade, colours and shop divisions inferred.",
-  "change": "Rebuild measured front with adjusted openings and shopfront on a 6.62 m frontage. Set primary roof to 9.37 m relative to the original plot datum.",
-  "unknown": "Mixed dates. Historic signs represent photographed or mapped fits. Current tenant, side and rear treatment, exact paint and street furniture unresolved.",
+  "observed": "Broad red-edged blue fascia and projecting box. Cream painted masonry with one vertically divided window per upper storey. White left door, small service pane and long display.",
+  "change": "Replace the generic openings and former trading fascia with the shop fit in the pair of overlapping photographs. Retain the original plot and measured roof.",
+  "unknown": "The gallery retains a former business name. Tenant choice follows the visible sign. Cars obscure lower joinery. Exact fittings and rear openings unverified.",
   "rights": "Reference only. No photograph redistributed.",
-  "anchor": "G6741105",
-  "image_url": "https://t0.geograph.org.uk/stamped/6741105_fa00f7ec.jpg",
-  "photo_sha256": "377918da4dd95bd43e41a424c718a1bd89baa24ad4d31c714e8f4c4e1a1fe792",
+  "anchor": "sp1large",
+  "image_url": "https://foto1.sluurpy.com/locali/gb/1662000/72656894.jpg",
+  "photo_sha256": "60fcfe2e5b5dec687bad5c02f86fbca644453d1cfd15792d7ef139ee1f610975",
   "finish": [
    "cream",
    "blue"
   ],
   "style": "shop",
-  "label": "FISH AND CHIPS",
+  "label": "FISH & CHIPS",
   "edge": 4,
   "roof": [
    9.37,
@@ -846,17 +965,24 @@
   ],
   "lights": 2,
   "entry": "L",
-  "occupancy_url": "https://www.southampton.gov.uk/media/qsli5vvx/centres-report-2024-24112025.pdf#page=84"
+  "occupancy_url": "https://www.southampton.gov.uk/media/qsli5vvx/centres-report-2024-24112025.pdf#page=84",
+  "references": [
+   {
+    "url": "https://www.sluurpy.co.uk/southampton/restaurant/1662000/spice-world",
+    "image_url": "https://foto1.sluurpy.com/locali/gb/1662000/63865979.thumb.jpg",
+    "photo_sha256": "a2080a75a373ee0cf74effc562fdc6e6260b5e27e6e30646fcc2ba686cbe3fca"
+   }
+  ]
  },
  "way/190393777": {
-  "title": "St Mary Street - Spice World",
+  "title": "133 St Mary Street, shuttered takeaway",
   "plot": "93777",
-  "scope": "plan",
-  "url": "https://www.geograph.org.uk/photo/6741105",
+  "scope": "direct",
+  "url": "https://www.sluurpy.co.uk/southampton/restaurant/1662000/spice-world",
   "secondary": "https://www.openstreetmap.org/way/190393777",
-  "author": "Hugh Venables via Geograph, CC BY-SA 2.0.",
-  "era": "2019-11-14",
-  "face": "St Mary Street",
+  "author": "Public photographs in Sluurpy Spice World gallery. Image contributors not identified. Reference only.",
+  "era": "Undated shop fit in two gallery views, EA roof check May 2024",
+  "face": "West elevation of Nos 131 to 134, facing St Mary Street",
   "eye": [
    -444.477,
    1059.868,
@@ -868,19 +994,19 @@
    8.839
   ],
   "fov": 66,
-  "observed": "Street context only. Footprint and surveyed roof tied to the individual property. Facade, colours and shop divisions inferred.",
-  "change": "Rebuild measured front with adjusted openings and shopfront on a 4.92 m frontage. Set primary roof to 9.25 m relative to the original plot datum.",
-  "unknown": "Mixed dates. Historic signs represent photographed or mapped fits. Current tenant, side and rear treatment, exact paint and street furniture unresolved.",
+  "observed": "Red brick unit, pale lintels and two unequal lights in each upper opening with a horizontal top light on the right. Three-part light lettering on a black fascia, black shutter and chimney.",
+  "change": "Replace the generic openings and former trading fascia with the shop fit in the pair of overlapping photographs. Retain the original plot and measured roof.",
+  "unknown": "The gallery retains a former business name. Tenant choice follows the visible sign. Cars obscure lower joinery. Exact fittings and rear openings unverified.",
   "rights": "Reference only. No photograph redistributed.",
-  "anchor": "G6741105",
-  "image_url": "https://t0.geograph.org.uk/stamped/6741105_fa00f7ec.jpg",
-  "photo_sha256": "377918da4dd95bd43e41a424c718a1bd89baa24ad4d31c714e8f4c4e1a1fe792",
+  "anchor": "sp1large",
+  "image_url": "https://foto1.sluurpy.com/locali/gb/1662000/72656894.jpg",
+  "photo_sha256": "60fcfe2e5b5dec687bad5c02f86fbca644453d1cfd15792d7ef139ee1f610975",
   "finish": [
-   "cream",
-   "green"
+   "red",
+   "black"
   ],
   "style": "shop",
-  "label": "SPICE WORLD",
+  "label": "THE LOADED SPUD",
   "edge": 4,
   "roof": [
    9.25,
@@ -890,7 +1016,14 @@
    7.21
   ],
   "lights": 1,
-  "entry": "R"
+  "entry": "R",
+  "references": [
+   {
+    "url": "https://www.sluurpy.co.uk/southampton/restaurant/1662000/spice-world",
+    "image_url": "https://foto1.sluurpy.com/locali/gb/1662000/63865979.thumb.jpg",
+    "photo_sha256": "a2080a75a373ee0cf74effc562fdc6e6260b5e27e6e30646fcc2ba686cbe3fca"
+   }
+  ]
  },
  "way/190393767": {
   "title": "St Mary Street - Plume Of Feathers",
@@ -939,14 +1072,14 @@
   "other_image": "https://iwalkalone.co.uk/wp-content/uploads/2016/02/image-38.jpeg"
  },
  "way/190393734": {
-  "title": "St Mary Street - Head Start",
+  "title": "132 St Mary Street, Bfluent",
   "plot": "93734",
-  "scope": "plan",
-  "url": "https://www.geograph.org.uk/photo/6741105",
-  "secondary": "https://www.openstreetmap.org/way/190393734",
-  "author": "Hugh Venables via Geograph, CC BY-SA 2.0.",
-  "era": "2019-11-14",
-  "face": "St Mary Street",
+  "scope": "direct",
+  "url": "https://www.sluurpy.co.uk/southampton/restaurant/1662000/spice-world",
+  "secondary": "https://bfluent.co.uk/contact",
+  "author": "Public photographs in Sluurpy Spice World gallery. Image contributors not identified. Reference only.",
+  "era": "Undated shop fit in two gallery views, EA roof check May 2024",
+  "face": "West elevation of Nos 131 to 134, facing St Mary Street",
   "eye": [
    -444.929,
    1065.085,
@@ -958,19 +1091,19 @@
    9.117
   ],
   "fov": 66,
-  "observed": "Street context only. Footprint and surveyed roof tied to the individual property. Facade, colours and shop divisions inferred.",
-  "change": "Rebuild measured front with adjusted openings and shopfront on a 4.78 m frontage. Set primary roof to 9.67 m relative to the original plot datum.",
-  "unknown": "Mixed dates. Historic signs represent photographed or mapped fits. Current tenant, side and rear treatment, exact paint and street furniture unresolved.",
+  "observed": "Single pair of narrow openers at each level on white render over a blue and red lettered board. Centred leaf with notice cards on both dark displays.",
+  "change": "Replace the generic openings and former trading fascia with the shop fit in the pair of overlapping photographs. Retain the original plot and measured roof.",
+  "unknown": "The gallery retains a former business name. Tenant choice follows the visible sign. Cars obscure lower joinery. Exact fittings and rear openings unverified.",
   "rights": "Reference only. No photograph redistributed.",
-  "anchor": "G6741105",
-  "image_url": "https://t0.geograph.org.uk/stamped/6741105_fa00f7ec.jpg",
-  "photo_sha256": "377918da4dd95bd43e41a424c718a1bd89baa24ad4d31c714e8f4c4e1a1fe792",
+  "anchor": "sp1large",
+  "image_url": "https://foto1.sluurpy.com/locali/gb/1662000/72656894.jpg",
+  "photo_sha256": "60fcfe2e5b5dec687bad5c02f86fbca644453d1cfd15792d7ef139ee1f610975",
   "finish": [
-   "red",
+   "white",
    "black"
   ],
   "style": "shop",
-  "label": "HEAD START",
+  "label": "B FLUENT",
   "edge": 7,
   "roof": [
    9.67,
@@ -980,21 +1113,28 @@
    3.29
   ],
   "lights": 2,
-  "entry": "L"
+  "entry": "L",
+  "references": [
+   {
+    "url": "https://www.sluurpy.co.uk/southampton/restaurant/1662000/spice-world",
+    "image_url": "https://foto1.sluurpy.com/locali/gb/1662000/63865979.thumb.jpg",
+    "photo_sha256": "a2080a75a373ee0cf74effc562fdc6e6260b5e27e6e30646fcc2ba686cbe3fca"
+   }
+  ]
  },
  "way/190393774": {
-  "title": "St Mary Street - Basil And Bay",
+  "title": "131 St Mary Street, Double Five",
   "plot": "93774",
-  "scope": "plan",
-  "url": "https://www.geograph.org.uk/photo/6741105",
-  "secondary": "https://www.openstreetmap.org/way/190393774",
-  "author": "Hugh Venables via Geograph, CC BY-SA 2.0.",
-  "era": "2019-11-14",
-  "face": "St Mary Street",
+  "scope": "direct",
+  "url": "https://www.sluurpy.co.uk/southampton/restaurant/1662000/spice-world",
+  "secondary": "https://www.yell.com/biz/double-five-hair-studio-southampton-8779716/",
+  "author": "Public photographs in Sluurpy Spice World gallery. Image contributors not identified. Reference only.",
+  "era": "Undated shop fit in two gallery views, EA roof check May 2024",
+  "face": "West elevation of Nos 131 to 134, facing St Mary Street",
   "eye": [
-   -445.202,
-   1069.914,
-   6.598
+   -446.023,
+   1066.36,
+   6.773
   ],
   "target": [
    -435.405,
@@ -1002,19 +1142,19 @@
    9.07
   ],
   "fov": 66,
-  "observed": "Street context only. Footprint and surveyed roof tied to the individual property. Facade, colours and shop divisions inferred.",
-  "change": "Rebuild measured front with adjusted openings and shopfront on a 5.10 m frontage. Set primary roof to 9.48 m relative to the original plot datum.",
-  "unknown": "130 retail lease assignment, tenant name given in particulars. Sign installation, opening positions and finish inferred.",
+  "observed": "Two broad tripartite lights, narrow centre top panes. Cream wall, blue head and a right white entrance beside the metal security grille.",
+  "change": "Replace the generic openings and former trading fascia with the shop fit in the pair of overlapping photographs. Retain the original plot and measured roof.",
+  "unknown": "The gallery retains a former business name. Tenant choice follows the visible sign. Cars obscure lower joinery. Exact fittings and rear openings unverified.",
   "rights": "Reference only. No photograph redistributed.",
-  "anchor": "G6741105",
-  "image_url": "https://t0.geograph.org.uk/stamped/6741105_fa00f7ec.jpg",
-  "photo_sha256": "377918da4dd95bd43e41a424c718a1bd89baa24ad4d31c714e8f4c4e1a1fe792",
+  "anchor": "sp1large",
+  "image_url": "https://foto1.sluurpy.com/locali/gb/1662000/72656894.jpg",
+  "photo_sha256": "60fcfe2e5b5dec687bad5c02f86fbca644453d1cfd15792d7ef139ee1f610975",
   "finish": [
    "cream",
-   "green"
+   "navy"
   ],
   "style": "shop",
-  "label": "BASIL AND BAY",
+  "label": "DOUBLE FIVE",
   "edge": 3,
   "roof": [
    9.48,
@@ -1025,7 +1165,14 @@
   ],
   "lights": 2,
   "entry": "R",
-  "occupancy_url": "https://media.rightmove.co.uk/96k/95672/145603967/95672_783FH_DOC_00_0002.pdf#page=2"
+  "occupancy_url": "https://media.rightmove.co.uk/96k/95672/145603967/95672_783FH_DOC_00_0002.pdf#page=2",
+  "references": [
+   {
+    "url": "https://www.sluurpy.co.uk/southampton/restaurant/1662000/spice-world",
+    "image_url": "https://foto1.sluurpy.com/locali/gb/1662000/63865979.thumb.jpg",
+    "photo_sha256": "a2080a75a373ee0cf74effc562fdc6e6260b5e27e6e30646fcc2ba686cbe3fca"
+   }
+  ]
  },
  "way/190393789": {
   "title": "St Mary Street - Tehani",
@@ -1162,93 +1309,147 @@
   "third_url": "https://www.geograph.org.uk/photo/1724108"
  },
  "way/190393842": {
-  "title": "St Mary Street - Unique Style",
+  "title": "Blue frontage between No 123 and the Atlantic sign",
   "plot": "93842",
-  "scope": "plan",
-  "url": "https://www.geograph.org.uk/photo/6741105",
-  "secondary": "https://www.openstreetmap.org/way/190393842",
-  "author": "Hugh Venables via Geograph, CC BY-SA 2.0.",
-  "era": "2019-11-14",
-  "face": "St Mary Street",
+  "scope": "direct",
+  "url": "https://www.sluurpy.co.uk/southampton/restaurant/1664007/china-wok",
+  "secondary": "https://www.geograph.org.uk/photo/6741105",
+  "author": "China Wok public photo gallery, Sluurpy. Photographers and exact dates unconfirmed. Reference only.",
+  "era": "Undated gallery views, cross-checked against November 2019 and the May 2024 survey",
+  "face": "West elevation looking across St Mary Street",
   "eye": [
-   -448.756,
-   1123.445,
-   6.751
+   -448.691,
+   1131.247,
+   7.016
   ],
   "target": [
    -438.91,
    1125.49,
    9.008
   ],
-  "fov": 66,
-  "observed": "Street context only. Footprint and surveyed roof tied to the individual property. Facade, colours and shop divisions inferred.",
-  "change": "Rebuild measured front with adjusted openings and shopfront on a 4.78 m frontage. Set primary roof to 8.42 m relative to the original plot datum.",
-  "unknown": "Mixed dates. Historic signs represent photographed or mapped fits. Current tenant, side and rear treatment, exact paint and street furniture unresolved.",
+  "fov": 63,
+  "observed": "Blue fascia continues beyond the single divided upper light and a dark service leaf beside a shutter in the view along No 122. High horizontal blue panel, white reveals.",
+  "change": "Continue the blue commercial front north to the party wall, using one upper window, contrasting shutter and leaf. Model parallel roof pitches.",
+  "unknown": "No independent address confirmed for this part of the laundry frontage.",
   "rights": "Reference only. No photograph redistributed.",
-  "anchor": "G6741105",
-  "image_url": "https://t0.geograph.org.uk/stamped/6741105_fa00f7ec.jpg",
-  "photo_sha256": "377918da4dd95bd43e41a424c718a1bd89baa24ad4d31c714e8f4c4e1a1fe792",
+  "anchor": "cw2x1",
+  "image_url": "https://foto1.sluurpy.com/locali/gb/1664007/72667076.thumb.jpg",
+  "photo_sha256": "8534f7b49b3bd9ee917855b18a5199c1ccb7f55412567ed675f26a5ae1ad0be8",
   "finish": [
-   "cream",
-   "dark"
+   "white",
+   "blue"
   ],
   "style": "shop",
-  "label": "UNIQUE STYLE",
+  "label": "-",
   "edge": 5,
   "roof": [
-   8.42,
-   3.76,
-   0.355,
-   10.16,
-   6.32
+   8.423,
+   2.789,
+   0.439,
+   11.156,
+   6.274
   ],
   "lights": 1,
   "entry": "R",
-  "occupancy_url": "https://www.southampton.gov.uk/media/qsli5vvx/centres-report-2024-24112025.pdf#page=84"
+  "occupancy_url": "https://www.southampton.gov.uk/media/qsli5vvx/centres-report-2024-24112025.pdf#page=84",
+  "references": [
+   {
+    "url": "https://www.geograph.org.uk/photo/6741105",
+    "image_url": "https://t0.geograph.org.uk/stamped/6741105_fa00f7ec.jpg",
+    "photo_sha256": "377918da4dd95bd43e41a424c718a1bd89baa24ad4d31c714e8f4c4e1a1fe792",
+    "author": "Hugh Venables via Geograph, CC BY-SA 2.0.",
+    "era": "2019-11-14"
+   },
+   {
+    "url": "https://www.sluurpy.co.uk/southampton/restaurant/1664007/china-wok",
+    "image_url": "https://foto1.sluurpy.com/locali/gb/1664007/62576226.thumb.jpg",
+    "photo_sha256": "af3b218fd02b61ae415be23b39b214792f337c5b3972439855d3564d29c83af1",
+    "credit": "China Wok public photo gallery, Sluurpy. Photographers and exact dates unconfirmed. Reference only."
+   },
+   {
+    "url": "https://www.sluurpy.co.uk/southampton/restaurant/1664007/china-wok",
+    "image_url": "https://foto1.sluurpy.com/locali/gb/1664007/63874442.thumb.jpg",
+    "photo_sha256": "c736dc643bd6913faf2a16212739bc8fb850a519f9e86d6fe19afcafe28a0d23",
+    "credit": "China Wok public photo gallery, Sluurpy. Photographers and exact dates unconfirmed. Reference only."
+   },
+   {
+    "url": "https://www.sluurpy.co.uk/southampton/restaurant/1664007/china-wok",
+    "image_url": "https://foto1.sluurpy.com/locali/gb/1664007/72667076.jpg",
+    "photo_sha256": "5a7e16a37a8ebf358d018a60fef25abb8543b24118a68644b235d857e4d23152",
+    "credit": "Sluurpy gallery, visible 2023 Google attribution. Secondary reference only."
+   }
+  ]
  },
  "way/190393852": {
-  "title": "St Mary Street - way/190393852",
+  "title": "123 St Mary Street, Unique Style frontage",
   "plot": "93852",
-  "scope": "plan",
-  "url": "https://www.geograph.org.uk/photo/6741105",
-  "secondary": "https://www.openstreetmap.org/way/190393852",
-  "author": "Hugh Venables via Geograph, CC BY-SA 2.0.",
-  "era": "2019-11-14",
-  "face": "St Mary Street",
+  "scope": "direct",
+  "url": "https://www.sluurpy.co.uk/southampton/restaurant/1664007/china-wok",
+  "secondary": "https://www.ukpostcodecheck.com/postcode/so14-1pg",
+  "author": "China Wok public photo gallery, Sluurpy. Photographers and exact dates unconfirmed. Reference only.",
+  "era": "Undated gallery views, cross-checked against November 2019 and the May 2024 survey",
+  "face": "West elevation looking across St Mary Street",
   "eye": [
-   -448.962,
-   1128.124,
-   6.778
+   -449.786,
+   1126.463,
+   7.059
   ],
   "target": [
    -439.145,
    1130.305,
    8.93
   ],
-  "fov": 66,
-  "observed": "Street context only. Footprint and surveyed roof tied to the individual property. Facade, colours and shop divisions inferred.",
-  "change": "Rebuild measured front with adjusted openings and shopfront on a 4.86 m frontage. Set primary roof to 8.18 m relative to the original plot datum.",
-  "unknown": "Mixed dates. Historic signs represent photographed or mapped fits. Current tenant, side and rear treatment, exact paint and street furniture unresolved.",
+  "fov": 63,
+  "observed": "In the gallery's angled shot from 122, a narrow pale upper casement sits between the projecting sash and the blue fascia. Dark lower grille and white sign. The stepped roof and aerial are visible from the fountain.",
+  "change": "Move the light fascia to the narrow cream section, retain the red return with No 122 and reinstate aerial and gutter.",
+  "unknown": "Replacement tenant, letter shapes and precise division between No 123 and 123B uncertain.",
   "rights": "Reference only. No photograph redistributed.",
-  "anchor": "G6741105",
-  "image_url": "https://t0.geograph.org.uk/stamped/6741105_fa00f7ec.jpg",
-  "photo_sha256": "377918da4dd95bd43e41a424c718a1bd89baa24ad4d31c714e8f4c4e1a1fe792",
+  "anchor": "cw2x1",
+  "image_url": "https://foto1.sluurpy.com/locali/gb/1664007/72667076.thumb.jpg",
+  "photo_sha256": "8534f7b49b3bd9ee917855b18a5199c1ccb7f55412567ed675f26a5ae1ad0be8",
   "finish": [
-   "white",
-   "green"
+   "cream",
+   "dark"
   ],
   "style": "shop",
-  "label": "-",
+  "label": "UNIQUE STYLE",
   "edge": 8,
   "roof": [
-   8.18,
-   3.54,
-   0.229,
-   10.31,
-   7.031
+   7.869,
+   2.664,
+   0.278,
+   10.654,
+   6.93
   ],
   "lights": 1,
-  "entry": "R"
+  "entry": "R",
+  "references": [
+   {
+    "url": "https://www.geograph.org.uk/photo/6741105",
+    "image_url": "https://t0.geograph.org.uk/stamped/6741105_fa00f7ec.jpg",
+    "photo_sha256": "377918da4dd95bd43e41a424c718a1bd89baa24ad4d31c714e8f4c4e1a1fe792",
+    "author": "Hugh Venables via Geograph, CC BY-SA 2.0.",
+    "era": "2019-11-14"
+   },
+   {
+    "url": "https://www.sluurpy.co.uk/southampton/restaurant/1664007/china-wok",
+    "image_url": "https://foto1.sluurpy.com/locali/gb/1664007/62576226.thumb.jpg",
+    "photo_sha256": "af3b218fd02b61ae415be23b39b214792f337c5b3972439855d3564d29c83af1",
+    "credit": "China Wok public photo gallery, Sluurpy. Photographers and exact dates unconfirmed. Reference only."
+   },
+   {
+    "url": "https://www.sluurpy.co.uk/southampton/restaurant/1664007/china-wok",
+    "image_url": "https://foto1.sluurpy.com/locali/gb/1664007/63874442.thumb.jpg",
+    "photo_sha256": "c736dc643bd6913faf2a16212739bc8fb850a519f9e86d6fe19afcafe28a0d23",
+    "credit": "China Wok public photo gallery, Sluurpy. Photographers and exact dates unconfirmed. Reference only."
+   },
+   {
+    "url": "https://www.sluurpy.co.uk/southampton/restaurant/1664007/china-wok",
+    "image_url": "https://foto1.sluurpy.com/locali/gb/1664007/72667076.jpg",
+    "photo_sha256": "5a7e16a37a8ebf358d018a60fef25abb8543b24118a68644b235d857e4d23152",
+    "credit": "Sluurpy gallery, visible 2023 Google attribution. Secondary reference only."
+   }
+  ]
  },
  "way/190393737": {
   "title": "St Mary Street - La Pescaderia",
@@ -1295,93 +1496,147 @@
   "entry": "L"
  },
  "way/190393762": {
-  "title": "St Mary Street - Master Fryers",
+  "title": "122 St Mary Street, China Wok",
   "plot": "93762",
-  "scope": "plan",
-  "url": "https://www.geograph.org.uk/photo/6741105",
-  "secondary": "https://www.openstreetmap.org/way/190393762",
-  "author": "Hugh Venables via Geograph, CC BY-SA 2.0.",
-  "era": "2019-11-14",
-  "face": "St Mary Street",
+  "scope": "direct",
+  "url": "https://www.sluurpy.co.uk/southampton/restaurant/1664007/china-wok",
+  "secondary": "https://ratings.food.gov.uk/business/219449",
+  "author": "China Wok public photo gallery, Sluurpy. Photographers and exact dates unconfirmed. Reference only.",
+  "era": "Undated gallery views, cross-checked against November 2019 and the May 2024 survey",
+  "face": "West elevation looking across St Mary Street",
   "eye": [
-   -449.223,
-   1132.567,
-   6.843
+   -451.424,
+   1132.329,
+   7.063
   ],
   "target": [
    -439.465,
    1135.0,
    8.536
   ],
-  "fov": 66,
-  "observed": "Street context only. Footprint and surveyed roof tied to the individual property. Facade, colours and shop divisions inferred.",
-  "change": "Rebuild measured front with adjusted openings and shopfront on a 4.56 m frontage. Set primary roof to 7.24 m relative to the original plot datum.",
-  "unknown": "Mixed dates. Historic signs represent photographed or mapped fits. Current tenant, side and rear treatment, exact paint and street furniture unresolved.",
+  "fov": 63,
+  "observed": "Red brick over a narrow illuminated red fascia and left glass leaf. Right leaf dark. Deep canted sash with white layered cap and alternating quoins. The takeaway is between the flat fish shop and No 123.",
+  "change": "Use the high roof for the takeaway, drop its northern strip to the fish shop level and continue the upper front across the mapped seam. Add projecting red sign.",
+  "unknown": "The OSM name Master Fryers conflicts with this bay. The photograph and point cloud agree on the frontage. Rear uses and internal legal divisions are unknown.",
   "rights": "Reference only. No photograph redistributed.",
-  "anchor": "G6741105",
-  "image_url": "https://t0.geograph.org.uk/stamped/6741105_fa00f7ec.jpg",
-  "photo_sha256": "377918da4dd95bd43e41a424c718a1bd89baa24ad4d31c714e8f4c4e1a1fe792",
+  "anchor": "cw2x1",
+  "image_url": "https://foto1.sluurpy.com/locali/gb/1664007/72667076.thumb.jpg",
+  "photo_sha256": "8534f7b49b3bd9ee917855b18a5199c1ccb7f55412567ed675f26a5ae1ad0be8",
   "finish": [
-   "white",
-   "navy"
+   "red",
+   "scarlet"
   ],
   "style": "shop",
-  "label": "MASTER FRYERS",
+  "label": "CHINA WOK",
   "edge": 3,
   "roof": [
-   7.241,
-   3.24,
-   0.148,
-   8.31,
-   6.667
+   7.528,
+   1.069,
+   0.631,
+   0,
+   0
   ],
   "lights": 2,
   "entry": "L",
-  "occupancy_url": "https://www.southampton.gov.uk/media/qsli5vvx/centres-report-2024-24112025.pdf#page=84"
+  "occupancy_url": "https://www.southampton.gov.uk/media/qsli5vvx/centres-report-2024-24112025.pdf#page=84",
+  "references": [
+   {
+    "url": "https://www.geograph.org.uk/photo/6741105",
+    "image_url": "https://t0.geograph.org.uk/stamped/6741105_fa00f7ec.jpg",
+    "photo_sha256": "377918da4dd95bd43e41a424c718a1bd89baa24ad4d31c714e8f4c4e1a1fe792",
+    "author": "Hugh Venables via Geograph, CC BY-SA 2.0.",
+    "era": "2019-11-14"
+   },
+   {
+    "url": "https://www.sluurpy.co.uk/southampton/restaurant/1664007/china-wok",
+    "image_url": "https://foto1.sluurpy.com/locali/gb/1664007/62576226.thumb.jpg",
+    "photo_sha256": "af3b218fd02b61ae415be23b39b214792f337c5b3972439855d3564d29c83af1",
+    "credit": "China Wok public photo gallery, Sluurpy. Photographers and exact dates unconfirmed. Reference only."
+   },
+   {
+    "url": "https://www.sluurpy.co.uk/southampton/restaurant/1664007/china-wok",
+    "image_url": "https://foto1.sluurpy.com/locali/gb/1664007/63874442.thumb.jpg",
+    "photo_sha256": "c736dc643bd6913faf2a16212739bc8fb850a519f9e86d6fe19afcafe28a0d23",
+    "credit": "China Wok public photo gallery, Sluurpy. Photographers and exact dates unconfirmed. Reference only."
+   },
+   {
+    "url": "https://www.sluurpy.co.uk/southampton/restaurant/1664007/china-wok",
+    "image_url": "https://foto1.sluurpy.com/locali/gb/1664007/72667076.jpg",
+    "photo_sha256": "5a7e16a37a8ebf358d018a60fef25abb8543b24118a68644b235d857e4d23152",
+    "credit": "Sluurpy gallery, visible 2023 Google attribution. Secondary reference only."
+   }
+  ]
  },
  "way/190393851": {
-  "title": "St Mary Street - way/190393851",
+  "title": "121 St Mary Street, Master Fryers",
   "plot": "93851",
-  "scope": "plan",
-  "url": "https://www.geograph.org.uk/photo/6741105",
-  "secondary": "https://www.openstreetmap.org/way/190393851",
-  "author": "Hugh Venables via Geograph, CC BY-SA 2.0.",
-  "era": "2019-11-14",
-  "face": "St Mary Street",
+  "scope": "direct",
+  "url": "https://www.sluurpy.co.uk/southampton/restaurant/1664007/china-wok",
+  "secondary": "https://planning-records.uk/southampton/2025/2500437pa56/",
+  "author": "China Wok public photo gallery, Sluurpy. Photographers and exact dates unconfirmed. Reference only.",
+  "era": "Undated gallery views, cross-checked against November 2019 and the May 2024 survey",
+  "face": "West elevation looking across St Mary Street",
   "eye": [
-   -449.571,
-   1136.751,
-   6.896
+   -451.539,
+   1143.678,
+   7.024
   ],
   "target": [
    -439.865,
    1139.38,
    7.601
   ],
-  "fov": 66,
-  "observed": "Street context only. Footprint and surveyed roof tied to the individual property. Facade, colours and shop divisions inferred.",
-  "change": "Rebuild measured front with adjusted openings and shopfront on a 4.24 m frontage. Set primary roof to 5.04 m relative to the original plot datum.",
-  "unknown": "Mixed dates. Historic signs represent photographed or mapped fits. Current tenant, side and rear treatment, exact paint and street furniture unresolved.",
+  "fov": 63,
+  "observed": "The bakery meets a low flat unit with a broad green-on-white sign. Left entrance, illuminated projecting box, wide right display, cycle stands and street cabinets. Application 25/00437/PA56 ties 121 to UPRN 100060733934. OSM puts the business name one polygon farther south.",
+  "change": "Restore a single shop across the low roof, including the narrow strip beyond the OSM division. Remove the duplicate red unit. Retain a single storey as surveyed.",
+  "unknown": "UPRN supports No 121 here. Rear division with the bakery and exact positions of street furniture remain uncertain.",
   "rights": "Reference only. No photograph redistributed.",
-  "anchor": "G6741105",
-  "image_url": "https://t0.geograph.org.uk/stamped/6741105_fa00f7ec.jpg",
-  "photo_sha256": "377918da4dd95bd43e41a424c718a1bd89baa24ad4d31c714e8f4c4e1a1fe792",
+  "anchor": "cw2x1",
+  "image_url": "https://foto1.sluurpy.com/locali/gb/1664007/72667076.thumb.jpg",
+  "photo_sha256": "8534f7b49b3bd9ee917855b18a5199c1ccb7f55412567ed675f26a5ae1ad0be8",
   "finish": [
-   "cream",
-   "scarlet"
+   "white",
+   "green"
   ],
   "style": "low",
-  "label": "-",
+  "label": "MASTER FRYERS",
   "edge": 7,
   "roof": [
-   5.036,
-   0.0,
-   0.0,
-   0.0,
-   0.0
+   4.928,
+   0,
+   0,
+   0,
+   0
   ],
   "lights": 0,
-  "entry": "L"
+  "entry": "L",
+  "references": [
+   {
+    "url": "https://www.geograph.org.uk/photo/6741105",
+    "image_url": "https://t0.geograph.org.uk/stamped/6741105_fa00f7ec.jpg",
+    "photo_sha256": "377918da4dd95bd43e41a424c718a1bd89baa24ad4d31c714e8f4c4e1a1fe792",
+    "author": "Hugh Venables via Geograph, CC BY-SA 2.0.",
+    "era": "2019-11-14"
+   },
+   {
+    "url": "https://www.sluurpy.co.uk/southampton/restaurant/1664007/china-wok",
+    "image_url": "https://foto1.sluurpy.com/locali/gb/1664007/62576226.thumb.jpg",
+    "photo_sha256": "af3b218fd02b61ae415be23b39b214792f337c5b3972439855d3564d29c83af1",
+    "credit": "China Wok public photo gallery, Sluurpy. Photographers and exact dates unconfirmed. Reference only."
+   },
+   {
+    "url": "https://www.sluurpy.co.uk/southampton/restaurant/1664007/china-wok",
+    "image_url": "https://foto1.sluurpy.com/locali/gb/1664007/63874442.thumb.jpg",
+    "photo_sha256": "c736dc643bd6913faf2a16212739bc8fb850a519f9e86d6fe19afcafe28a0d23",
+    "credit": "China Wok public photo gallery, Sluurpy. Photographers and exact dates unconfirmed. Reference only."
+   },
+   {
+    "url": "https://www.sluurpy.co.uk/southampton/restaurant/1664007/china-wok",
+    "image_url": "https://foto1.sluurpy.com/locali/gb/1664007/72667076.jpg",
+    "photo_sha256": "5a7e16a37a8ebf358d018a60fef25abb8543b24118a68644b235d857e4d23152",
+    "credit": "Sluurpy gallery, visible 2023 Google attribution. Secondary reference only."
+   }
+  ]
  },
  "way/190393740": {
   "title": "St Mary Street - J H Bigland",
@@ -1404,7 +1659,7 @@
   ],
   "fov": 66,
   "observed": "120. Teal pilasters, black fascia with gold letters, multi-pane top lights and stained glass above side door. Red and white corner quoins, pale cornice, Ascupart Street name plate and canted side bay.",
-  "change": "Rebuild teal bakery with gold letters and leaded transom on a 5.36 m frontage. Set primary roof to 7.82 m relative to the original plot datum.",
+  "change": "Rebuild teal bakery with gold letters and leaded transom on a 5.36 m frontage. Set primary roof to 7.82 m relative to the original plot datum. Project the upper sash and return its glazed sides under a stepped white cap as seen from St Mary Street.",
   "unknown": "Historic bakery frontage. Painted gold type and abstract leaded transom. Date of closure or adaptation, detailed flowers and shop interior unverified.",
   "rights": "Reference only. No photograph redistributed.",
   "anchor": "imgwalk-27",
@@ -1427,7 +1682,33 @@
   "lights": 2,
   "entry": "R",
   "other_url": "https://www.southampton.gov.uk/media/dyvibtd4/local-list-with-descriptions_tcm63-367456.pdf#page=14",
-  "other_image": "https://iwalkalone.co.uk/wp-content/uploads/2016/02/image-44.jpeg"
+  "other_image": "https://iwalkalone.co.uk/wp-content/uploads/2016/02/image-44.jpeg",
+  "references": [
+   {
+    "url": "https://www.sluurpy.co.uk/southampton/restaurant/1664007/china-wok",
+    "image_url": "https://foto1.sluurpy.com/locali/gb/1664007/72667076.thumb.jpg",
+    "photo_sha256": "8534f7b49b3bd9ee917855b18a5199c1ccb7f55412567ed675f26a5ae1ad0be8",
+    "credit": "China Wok public photo gallery, Sluurpy. Photographers and exact dates unconfirmed. Reference only."
+   },
+   {
+    "url": "https://www.sluurpy.co.uk/southampton/restaurant/1664007/china-wok",
+    "image_url": "https://foto1.sluurpy.com/locali/gb/1664007/62576226.thumb.jpg",
+    "photo_sha256": "af3b218fd02b61ae415be23b39b214792f337c5b3972439855d3564d29c83af1",
+    "credit": "China Wok public photo gallery, Sluurpy. Photographers and exact dates unconfirmed. Reference only."
+   },
+   {
+    "url": "https://www.sluurpy.co.uk/southampton/restaurant/1664007/china-wok",
+    "image_url": "https://foto1.sluurpy.com/locali/gb/1664007/63874442.thumb.jpg",
+    "photo_sha256": "c736dc643bd6913faf2a16212739bc8fb850a519f9e86d6fe19afcafe28a0d23",
+    "credit": "China Wok public photo gallery, Sluurpy. Photographers and exact dates unconfirmed. Reference only."
+   },
+   {
+    "url": "https://www.sluurpy.co.uk/southampton/restaurant/1664007/china-wok",
+    "image_url": "https://foto1.sluurpy.com/locali/gb/1664007/72667076.jpg",
+    "photo_sha256": "5a7e16a37a8ebf358d018a60fef25abb8543b24118a68644b235d857e4d23152",
+    "credit": "Sluurpy gallery, visible 2023 Google attribution. Secondary reference only."
+   }
+  ]
  },
  "way/190393745": {
   "title": "St Mary Street - Kingsland",

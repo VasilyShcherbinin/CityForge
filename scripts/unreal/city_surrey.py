@@ -113,8 +113,9 @@ def facing_eight(m, z, h, c):
 
 
 def facing_four(m, z, h, w):
-    win(m, 0, z + h - 1.858, 1.542, 1.336, 1, 1, WHITE, 0.137)
-    trim(m, 0.265, 0.167, z + h - 1.857, 0.074, 1.338, WHITE, 0.104)
+    # Three narrow vertical lights, with a slightly stronger outer casement bead.
+    win(m, 0, z + h - 1.937, 1.514, 1.417, 3, 1, WHITE, 0.142)
+    trim(m, 0.253, 0.157, z + h - 1.939, 0.078, 1.422, WHITE, 0.054)
     trim(m, 0, 0.157, z + h - 0.479, 1.924, 0.157, WHITE, 0.224)
     for j in range(42):
         width = 0.23 if j % 2 else 0.115
@@ -129,16 +130,43 @@ def facing_four(m, z, h, w):
             0.075,
             "brick",
         )
-    trim(m, 0, 0.641, z - 0.517, 2.649, 3.041, PAINT["red"], 0.734, "brick")
-    win(m, 0, z + 0.762, 2.185, 1.543, 3, 1, WHITE, 0.708)
-    trim(m, 0, 0.758, z + 2.395, 2.722, 0.188, WHITE, 0.817)
-    a, b, c0, d = [
-        (x, y, z + 2.58)
-        for x, y in [(-1.408, -0.817), (1.408, -0.817), (1.408, 0.035), (-1.408, 0.035)]
+    # Distinct brick corner piers and narrow side lights above the parked car.
+    verts = [(-1.273, 0.042), (-0.831, -0.572), (0.831, -0.572), (1.273, 0.042)]
+    trim(m, 0, 0.366, z - 0.432, 1.923, 2.912, PAINT["red"], 0.414, "brick")
+    for j, (a, b) in enumerate(pairwise(verts)):
+        d = frame(m, a, b)
+        trim(m, 0, 0.041, z - 0.481, d + 0.031, 2.901, PAINT["red"], 0.383, "brick")
+        win(
+            m,
+            0,
+            z + 0.674,
+            d - 0.324 if j == 1 else d - 0.279,
+            1.551,
+            2 if j == 1 else 1,
+            1 if j == 1 else 2,
+            WHITE,
+            0.086,
+        )
+        trim(m, 0, 0.109, z + 2.353, d + 0.089, 0.241, WHITE, 0.247)
+        trim(m, 0, 0.151, z + 2.568, d + 0.146, 0.086, WHITE, 0.205)
+        m.angles.pop()
+    A, B, C, D = [
+        (x, y, z + 2.649)
+        for x, y in [(-1.409, 0.033), (-0.907, -0.729), (0.907, -0.729), (1.409, 0.033)]
     ]
-    e, f = (-0.583, 0.035, z + 3.037), (0.583, 0.035, z + 3.037)
-    for tri in [(a, b, f, e), (b, c0, f), (a, e, d)]:
-        m.poly(tri, (109, 70, 54), "tile")
+    E, F = (-0.582, 0.033, z + 3.082), (0.582, 0.033, z + 3.082)
+    for face in [(B, C, F, E), (C, D, F), (A, B, E)]:
+        m.poly(face, (115, 73, 57), "tile")
+    for x, y in ((B, E), (C, F), (A, B), (C, D), (B, C)):
+        t = np.array(x)
+        u = np.array(y)
+        n = np.array([u[1] - t[1], t[0] - u[0], 0])
+        n *= 0.042 / np.linalg.norm(n)
+        q = (0, 0, 0.057)
+        m.poly([t - n, t + q, u + q, u - n], WHITE, "paint")
+        m.poly([t + q, t + n, u + n, u + q], WHITE, "paint")
+        m.poly([t - n, t + n, t + q], WHITE, "paint")
+        m.poly([u - n, u + q, u + n], WHITE, "paint")
 
 
 def front(m, s, w, h, q):

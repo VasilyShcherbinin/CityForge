@@ -393,10 +393,70 @@ def homes(m, s, w, h, q):
         "31": (164, 49, 34),
         "41": INK,
     }.get(n, WHITE)
+    if n == "24":
+        entrance(m, u, z, 0.888, WHITE)
+        projecting(m, -0.69, z, 2.396, 2.568, 0.582, WHITE, apron=WHITE)
+        sash(m, u, z + h - 2.054, 0.654, 0.157, 1.52, 1)
+        sash(m, -0.69, z + h - 2.02, 1.073, 0.157, 1.592, 1)
+        trim(m, -0.69, 0.218, z + h - 0.432, 1.364, 0.233, CREAM, 0.207)
+        trim(m, -0.69, 0.239, z + h - 0.431, 0.163, 0.235, DARK, 0.215)
+        for j in range(25):
+            width = 0.319 if j % 2 else 0.422
+            trim(
+                m,
+                (width - w) / 2,
+                0.055,
+                z + 0.233 * j,
+                width,
+                0.221,
+                (193, 154, 98),
+                0.119,
+                "brick",
+            )
+        return
     if n == "4":
+        # Mixed buff slips laid at alternately high and low courses.
+        course = 0.0
+        for j in range(20):
+            x0 = -w / 2
+            step = 0.368 if j % 2 else 0.209
+            for i in range(24):
+                width = min(
+                    w / 2 - x0, (0.421, 0.663, 0.203, 0.567, 0.765)[(i * 7 + j * 3) % 5]
+                )
+                if width > 0.04:
+                    colour = (
+                        (208, 181, 142),
+                        (201, 176, 137),
+                        (219, 193, 155),
+                        (215, 184, 138),
+                        (203, 180, 147),
+                    )[(i * 3 + j * j) % 5]
+                    trim(
+                        m,
+                        x0 + width / 2,
+                        0.034,
+                        z + course,
+                        width - 0.014,
+                        step - 0.014,
+                        colour,
+                        0.076,
+                        "paint",
+                    )
+                x0 += width
+                if x0 >= w / 2 - 1e-5:
+                    break
+            course += step
+        # Narrow dark cable and projecting lamp left of the fan.
+        trim(m, 1.029, 0.089, z + 2.433, 0.018, h - 2.487, INK, 0.068)
+        trim(m, 1.029, 0.179, z + 2.422, 0.072, 0.058, INK, 0.224)
+        trim(m, 1.029, 0.248, z + 2.142, 0.114, 0.287, DARK, 0.123)
+        trim(m, 1.029, 0.312, z + 2.191, 0.075, 0.174, CREAM, 0.036)
+        for z0 in (2.127, 2.369):
+            trim(m, 1.029, 0.248, z + z0, 0.171, 0.046, INK, 0.172)
         entrance(m, w * 0.5 - 0.739, z, 0.9, WHITE)
         projecting(m, -0.729, z, 2.419, 2.583, 0.721, WHITE, apron=CREAM)
-        sash(m, -0.729, z + h - 1.998, 1.161, 0.157, 1.497, 1)
+        sash(m, -0.729, z + h - 1.998, 1.014, 0.157, 1.536, 1)
         sash(m, w * 0.5 - 0.717, z + h - 2.004, 0.574, 0.16, 1.509, 1)
         return
     if n == "37":
@@ -530,7 +590,20 @@ def build(m, key):
         )
         bounds = (x - 0.027, y - 0.006, cut, split)
 
-    if n in ("18", "20"):
+    if n in ("4", "24"):
+        # Outside hip falls towards the lane. Continue through to the existing party ridge.
+        hipped(
+            m,
+            p,
+            (bounds[0], bounds[1], r + 6, split),
+            z - 0.917,
+            eave,
+            ridge,
+            c,
+            role,
+            hip_run=3.81,
+        )
+    elif n in ("18", "20"):
         # One hip over the pair. A long clipping box lets the ridge run
         # through the party wall, ending only on the actual outer flank.
         if n == "18":

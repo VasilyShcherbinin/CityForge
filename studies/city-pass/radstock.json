@@ -401,28 +401,28 @@
  },
  "way/760501763": {
   "title": "17 Radstock Road",
-  "url": "https://www.rightmove.co.uk/house-prices/details/4c710333-0f27-47de-b2ae-e6a808532558",
-  "secondary": "https://www.rightmove.co.uk/house-prices/details/412b4614-71fe-4392-99c3-4dce6a1141d6",
-  "era": "Rightmove archive, photo date unavailable",
-  "credit": "Rightmove public archive, 13, Radstock Road, Southampton SO19 2HN",
-  "sha256": "ab252d3e7cb79f0f592af31e9d6ad480e10f4cf732240a69bb8538dfd9f002b2",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/32843ee81/153085937/32843ee814ec3dfddb8de2024ed033fd_max_296x197.jpeg",
-  "scope": "plan",
+  "url": "https://media.onthemarket.com/properties/19344685/1612690244/document-0.pdf#page=1",
+  "secondary": "https://media.onthemarket.com/properties/19344685/1612690244/document-0.pdf#page=4",
+  "era": "Estate brochure, exposure date not supplied.",
+  "credit": "Fox & Sons, Radstock Road SO19 2HN sales particulars via OnTheMarket, page 1 frontage, page 4 plan. SHA256 covers PDF.",
+  "sha256": "5f6d5f205ca4d09deff997a40c3bbfb878b4c20e09000826941e28bab001541c",
+  "image_url": "https://media.onthemarket.com/properties/19344685/1612690244/document-0.pdf#page=1",
+  "scope": "direct",
   "face": "South",
   "eye": [
-   1026.728,
-   506.714,
-   23.117
+   1026.69,
+   505.175,
+   23.011
   ],
   "target": [
-   1028.775,
-   516.68,
-   24.624
+   1029.533,
+   516.731,
+   24.531
   ],
-  "fov": 74,
-  "observed": "High two-storey profile with narrow side recess and deep rear mass. Bay finish inferred. EA survey spans 25 samples, median 29.00 m ODN.",
-  "change": "Build 5.96 m surveyed span with pale walls and stacked polygonal bay and side entry. Set roof peak at 30.37 m ODN.",
-  "unknown": "Plot-specific frontage inferred from street comparator. Rear openings, planting and small trim estimated.",
+  "fov": 63,
+  "observed": "Immediately left of the clear No. 19 numerals. Dark gutter, central stack, paired narrow party lights and curved white double bow over red brick. A smaller satellite dish is mounted above the inner ground light and a worn low wall spans the planted area.",
+  "change": "Join hipped roofs at 30.60 m ODN. Fit individual bow lights and top vents, render, red plinth, wide fascia and outer entry. Align low brick wall, hoops, shrub masses and side path.",
+  "unknown": "Exact finish, concealed rear openings, boundary ends and vegetation date uncertain. Side door placement mirrored from No. 19. Left edge and part of bow cropped.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
    "a": [
@@ -435,40 +435,150 @@
    ],
    "number": "17",
    "style": "twin",
-   "colour": "pale",
+   "colour": "white",
    "door": -1,
-   "boundary": "plain",
-   "split": 13.9,
-   "eave": 28.01,
-   "ridge": 30.37,
-   "rear": 28.72,
-   "ground": 21.48
-  }
+   "boundary": "iron",
+   "split": 13.958,
+   "eave": 27.243,
+   "ridge": 30.597,
+   "rear": 25.057,
+   "ground": 21.48,
+   "bow": [
+    [
+     -1.932206,
+     -0.002
+    ],
+    [
+     -1.574656,
+     -0.394019
+    ],
+    [
+     -1.106192,
+     -0.65177
+    ],
+    [
+     -0.579,
+     -0.741
+    ],
+    [
+     -0.051808,
+     -0.65177
+    ],
+    [
+     0.416656,
+     -0.394019
+    ],
+    [
+     0.774206,
+     -0.002
+    ],
+    [
+     0.774206,
+     0.051
+    ],
+    [
+     -1.932206,
+     0.051
+    ]
+   ],
+   "wall": [
+    0.578,
+    4.098,
+    2.945
+   ]
+  },
+  "solid_ring": [
+   [
+    1025.856,
+    516.923
+   ],
+   [
+    1026.757,
+    526.829
+   ],
+   [
+    1027.974,
+    526.717
+   ],
+   [
+    1028.334,
+    530.735
+   ],
+   [
+    1032.95,
+    530.362
+   ],
+   [
+    1031.69,
+    516.439
+   ],
+   [
+    1029.546623,
+    516.616819
+   ],
+   [
+    1029.546431,
+    516.614479
+   ],
+   [
+    1029.15792,
+    516.253121
+   ],
+   [
+    1028.669886,
+    516.034679
+   ],
+   [
+    1028.13715,
+    515.989009
+   ],
+   [
+    1027.619057,
+    516.121197
+   ],
+   [
+    1027.173322,
+    516.416519
+   ],
+   [
+    1026.849146,
+    516.836554
+   ],
+   [
+    1026.849477,
+    516.840579
+   ],
+   [
+    1025.856,
+    516.923
+   ]
+  ],
+  "survey": "EA SU4410 7 May 2024. Overall hip from 27.1 m ODN to 30.6 m ODN with a low extension on No.19. Original outside edge retained beneath a mixed roof overhang."
  },
  "way/760501766": {
   "title": "19 Radstock Road",
-  "url": "https://www.rightmove.co.uk/house-prices/details/4c710333-0f27-47de-b2ae-e6a808532558",
-  "secondary": "https://www.rightmove.co.uk/house-prices/details/412b4614-71fe-4392-99c3-4dce6a1141d6",
-  "era": "Rightmove archive, photo date unavailable",
-  "credit": "Rightmove public archive, 13, Radstock Road, Southampton SO19 2HN",
-  "sha256": "ab252d3e7cb79f0f592af31e9d6ad480e10f4cf732240a69bb8538dfd9f002b2",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/32843ee81/153085937/32843ee814ec3dfddb8de2024ed033fd_max_296x197.jpeg",
-  "scope": "plan",
+  "url": "https://media.onthemarket.com/properties/19344685/1612690244/document-0.pdf#page=1",
+  "secondary": "https://media.onthemarket.com/properties/19344685/1612690244/document-0.pdf#page=4",
+  "era": "Estate brochure, exposure date not supplied.",
+  "credit": "Fox & Sons, Radstock Road SO19 2HN sales particulars via OnTheMarket, page 1 frontage, page 4 plan. SHA256 covers PDF.",
+  "sha256": "5f6d5f205ca4d09deff997a40c3bbfb878b4c20e09000826941e28bab001541c",
+  "image_url": "https://media.onthemarket.com/properties/19344685/1612690244/document-0.pdf#page=1",
+  "scope": "direct",
   "face": "South",
   "eye": [
-   1032.458,
-   506.23,
-   23.437
+   1034.667,
+   504.488,
+   23.431
   ],
   "target": [
-   1034.58,
-   516.18,
-   25.004
+   1033.842,
+   516.36,
+   24.531
   ],
-  "fov": 74,
-  "observed": "Paired front line but lower profile and falling rear section. Render and openings by comparison. EA survey spans 36 samples, median 28.09 m ODN.",
-  "change": "Build 5.81 m surveyed span with white walls and stacked polygonal bay and side entry. Set roof peak at 29.49 m ODN.",
-  "unknown": "Plot-specific frontage inferred from street comparator. Rear openings, planting and small trim estimated.",
+  "fov": 63,
+  "observed": "The number 19 is legible on the wall beside the right bow. A narrow inner light at each level, two tiers of six individually framed white lights following a curve and a smooth rendered spandrel above a red plinth. Broad ribbed soffit and central stack. Low brick wall, repeated iron hoops, irregular planting and a side path.",
+  "change": "Join hipped roofs at 30.60 m ODN. Fit individual bow lights and top vents, render, red plinth, wide fascia and outer entry. Align low brick wall, hoops, shrub masses and side path. The floor plan shows a 4.75 m room width and right-side entrance, and a low extension behind the dining room.",
+  "unknown": "Exact finish, concealed rear openings, boundary ends and vegetation date uncertain. Garage and high planting beyond the side path belong to adjacent sites.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
    "a": [
@@ -483,18 +593,127 @@
    "style": "twin",
    "colour": "white",
    "door": 1,
-   "boundary": "wall",
-   "split": 11.2,
-   "eave": 27.81,
-   "ridge": 29.49,
-   "rear": 26.64,
+   "boundary": "iron",
+   "split": 13.958,
+   "eave": 27.243,
+   "ridge": 30.597,
+   "rear": 25.057,
    "ground": 21.86,
    "wall": [
-    -1.05,
-    3.0,
-    2.595
+    -0.578,
+    4.098,
+    2.945
+   ],
+   "bow": [
+    [
+     -0.843206,
+     -0.002
+    ],
+    [
+     -0.485656,
+     -0.394019
+    ],
+    [
+     -0.017192,
+     -0.65177
+    ],
+    [
+     0.51,
+     -0.741
+    ],
+    [
+     1.037192,
+     -0.65177
+    ],
+    [
+     1.505656,
+     -0.394019
+    ],
+    [
+     1.863206,
+     -0.002
+    ],
+    [
+     1.863206,
+     0.051
+    ],
+    [
+     -0.843206,
+     0.051
+    ]
    ]
-  }
+  },
+  "solid_ring": [
+   [
+    1032.95,
+    530.362
+   ],
+   [
+    1033.323,
+    534.525
+   ],
+   [
+    1038.334,
+    534.078
+   ],
+   [
+    1037.595,
+    525.887
+   ],
+   [
+    1037.637725,
+    525.883026
+   ],
+   [
+    1036.7473,
+    515.985611
+   ],
+   [
+    1036.435755,
+    516.013541
+   ],
+   [
+    1036.435532,
+    516.011058
+   ],
+   [
+    1036.044295,
+    515.652654
+   ],
+   [
+    1035.55462,
+    515.437916
+   ],
+   [
+    1035.021552,
+    515.396283
+   ],
+   [
+    1034.504476,
+    515.532393
+   ],
+   [
+    1034.060992,
+    515.831083
+   ],
+   [
+    1033.740007,
+    516.253562
+   ],
+   [
+    1033.740155,
+    516.255203
+   ],
+   [
+    1031.69,
+    516.439
+   ],
+   [
+    1032.95,
+    530.362
+   ]
+  ],
+  "survey": "EA SU4410 7 May 2024. Overall hip from 27.1 m ODN to 30.6 m ODN with a low extension on No.19. The original strip local x 2.18 to 2.90 between y 0 and 9.94 m is outside the elevation. 14/14 of the returns beyond x 2.10 are 21.83 to 22.09 m ODN, 13 classified ground."
  },
  "way/760501767": {
   "title": "23 Radstock Road",

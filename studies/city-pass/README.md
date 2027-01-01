@@ -1331,6 +1331,71 @@ closed during profiling and the benchmark editor was uncapped.
 | Aerial | 12.36 | 13.09 | 13.52 | 14.39 | 5004 |
 
 
+### SurveyCityPass28
+
+Reopened the city and checked 122 revised buildings and five
+unchanged models with challenged identifications. Retook 97 parent
+views. The 4,241 comparison pairs include five controls. Earlier
+comparisons are preserved in review27.html.
+
+| Group | Reviewed | C to B | B retained | B to C | C retained |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Bridge Road, Oak Road and nearby streets | 24 | 20 | 0 | 0 | 4 |
+| Portsmouth Road and Florence Road | 27 | 24 | 0 | 0 | 3 |
+| Church, Obelisk, Swift and Peartree areas | 36 | 25 | 4 | 0 | 7 |
+| St Mary Street, retail park, Northam, Mandela and Derby | 35 | 19 | 5 | 0 | 11 |
+| Obelisk and Old Northam address checks | 5 | 0 | 0 | 5 | 0 |
+| Total | 127 | 88 | 9 | 5 | 25 |
+
+Of 4,978 buildings, 126 are Photographically Matched, 2,979 Recognisable
+and 1,873 Approximate. This gives 3,105 at B or better with no Suspects.
+There are 1,710 open plan studies, 143 open direct studies, 12 group
+studies and [eight unresolved plots](unresolved-plots.md).
+
+* Restored [153 St Mary Street](https://historicengland.org.uk/listing/the-list/list-entry/1092007)
+  within the C3356 college parcel. It keeps a separate frontage and
+  pitched roofs. The [Coleman Street photo](https://www.geograph.org.uk/photo/2583497)
+  separates the blue return and glass corner. The [chapel at No 135](https://www.myprimitivemethodists.org.uk/content/chapels/hampshire/s-hampshire/southampton-st-mary-street-primitive-methodist-chapel)
+  now has the paired windows, raised entry, circular opening and rail.
+  C3498 stays open because the lower edge of the Bfluent sign disappears
+  behind the black shop band. C3599 has the low chip shop between
+  [China Wok and Bigland](https://www.sluurpy.co.uk/southampton/restaurant/1664007/china-wok).
+* The [Smyths drawings and photos](https://planningpublicaccess.southampton.gov.uk/online-applications/applicationDetails.do?activeTab=documents&keyVal=SZT5J9OZ08G00)
+  and [window announcement](https://newsquest.newsprints.co.uk/2025/40383242-smyths-west-quay-retail-park-image-cristiano-magaglio-604127368-nqsouthampton-cm-18-sep-2025-smyths/)
+  support C3440. Its lettering is simplified. The [Bensons design](https://planningpublicaccess.southampton.gov.uk/online-applications/applicationDetails.do?activeTab=documents&keyVal=TK2ENNOZHHZ00)
+  and [Unit 9 drawing](https://planningpublicaccess.southampton.gov.uk/online-applications/applicationDetails.do?activeTab=documents&keyVal=SRMOGVOZIET00)
+  help position the signs and entrances. C3400 and C3361 need views of the installed work.
+* Use the number plate, neighbouring ends and floor plan for
+  [16 Mandela Way](https://www.rightmove.co.uk/properties/88888059).
+  Its listing pin falls on the wrong row. Five distinct garage gables
+  are visible at the bend. Hold C4732 because its May sample count
+  falls short of the required density. [Ocean Blue](https://restaurantguru.com/Ocean-Blue-Fish-and-Chips-Southampton)
+  and [the house past the canopy on Derby Road](https://www.rightmove.co.uk/house-prices/details/d7c8b5c2-2662-41bd-bc41-1f94974c1e26)
+  pass using the independent May 2024 roof check at C1800 and C4954.
+  The note at C3544 now records all 42 fixed samples.
+* Withdraw C1198 after comparing [the corner photograph](https://www.geograph.org.uk/photo/1740606)
+  with page 14 of the [design statement for Mirabella Close](https://planningpublicaccess.southampton.gov.uk/online-applications/applicationDetails.do?activeTab=documents&keyVal=NA4SW4OZGBJ00).
+  The dormer pair is wrong. The [block plan for 82 Northam Road](https://planningpublicaccess.southampton.gov.uk/online-applications/applicationDetails.do?activeTab=documents&keyVal=TANGCZOZ0KD00)
+  places the [Alfred Arms](https://camra.org.uk/pubs/alfred-arms-southampton-189370)
+  west of the Arcade. Count back through 80 and 78 from the pub to
+  the double frontage of [74 and 76](https://www.thedeskcentre.co.uk/contact_us.html).
+  Withdraw C4004, C4005, C4006 and C4031. Retain their prior evidence
+  in northam.json. These five models still need work in the next build.
+
+The drive grid opened 203 half-metre cells and closed 1,070 relative to
+Pass 27. No road centres or elevation samples changed. A footprint at
+C0381 clips the corner of one road cell by less than 0.001 square metre.
+All 174 tests, 16 installed driving checks and gallery and scope checks
+passed. Offscreen panning times below are in milliseconds and peak local
+memory in MB. The parent is SurveyOldMatch06.
+
+| View | Parent GPU | New GPU | Median frame | 95th percentile | Peak local MB |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Hexham | 6.00 | 6.83 | 8.33 | 8.44 | 4953 |
+| HighStreet | 6.47 | 7.46 | 8.33 | 8.34 | 4985 |
+| Aerial | 12.32 | 13.05 | 13.51 | 14.29 | 5010 |
+
+
 ## Rebuild
 
 Run from the repository root with the parent study and earlier raw export
@@ -1346,12 +1411,12 @@ $py = '.venv/Scripts/python.exe'
 $scope = '.agents/skills/cityforge-improve-area/scripts/scope.py'
 & $py $scope --level SurveyOldMatch06 --list
 & $py $scope --level SurveyOldMatch06 --bounds -10000 -10000 10000 10000 --out runs/citypass/baseline.json
-$level = 'SurveyCityPass27'
+$level = 'SurveyCityPass28'
 & scripts/unreal/run_oldwest.ps1 -Level $level -Baseline
 & scripts/unreal/run_oldwest.ps1 -Level $level
 # Inspect paired PNGs, check roof exceptions and record per-ID decisions.
 & $py scripts/audit/oldport_review.py $level
-& $py scripts/audit/city_progress.py SurveyCityPass26 $level
+& $py scripts/audit/city_progress.py SurveyCityPass27 $level
 & $py $scope --level $level --verify runs/citypass/baseline.json
 & $py -m pytest tests/ocean -q
 & scripts/unreal/run_oldwest.ps1 -Level $level -Profile

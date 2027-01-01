@@ -217,19 +217,19 @@
   "scope": "direct",
   "face": "East car park",
   "eye": [
-   -1331.54,
-   943.154,
-   4.674
+   -1329.549,
+   946.914,
+   4.98
   ],
   "target": [
-   -1352.578,
-   938.893,
-   8.123
+   -1352.512,
+   937.667,
+   12.61
   ],
-  "fov": 78,
-  "observed": "Broad shopfront with tall paired signage posts, raised glass peak, continuous low rain cover and adjacent bollards. Former Next unit. EA survey spans 952 samples, median 13.50 m ODN.",
-  "change": "Restore 27.51 m shopfront to the east car park, with projecting glazed canopy, signs, doorway and queue protection facing the customer approach. Preserve the original surveyed roof in its service-side frame. Tall central glazing adapted from the older Next photograph. Fascia, door leaves and tenant-specific vinyl remain uncertain.",
-  "unknown": "Unit number and tenancy cross-checked against the site plan. Sign plates use simplified lettering. Later alterations, rear servicing and bollard spacing uncertain.",
+  "fov": 80,
+  "observed": "Unit 9 has a tall curtain wall set well left of the middle, two bays left of the entrance and six right, a low side door and a blank end. Next photographs show the projecting glass wings, overrun of the steel ribs, blue bollards and wall posters.",
+  "change": "Shift the doorway, portal masts and clear bollard gap about 6.6 m towards Argos in the customer frame. Carry two rows of glazing over and beyond the door. Keep the fascia text as a tenancy estimate.",
+  "unknown": "Urban Edge shows the existing shell before the opening. No clear view yet confirms the Matalan sign, display treatment or present location of the end door.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
    "a": [
@@ -259,24 +259,20 @@
      3.236
     ],
     [
-     -8.466,
-     3.241
-    ],
-    [
-     -6.927,
-     3.243
-    ],
-    [
-     -5.388,
-     3.241
-    ],
-    [
      -3.848,
      3.24
     ],
     [
      -2.309,
      3.242
+    ],
+    [
+     -0.77,
+     3.246
+    ],
+    [
+     0.77,
+     3.247
     ],
     [
      2.309,
@@ -320,9 +316,18 @@
      -1389.71,
      914.57
     ]
+   },
+   "portal": {
+    "axis": -6.6,
+    "pitch": 4.5,
+    "height": 21.47
    }
   },
-  "orientation_evidence": "Aviva site plan, September 2026, units 8 to 11 opposite the John Lewis side and 1 to 6 facing the outer parking area. Checked against Esri World Imagery at z18. Both runs back onto the inner servicing yard."
+  "orientation_evidence": "Aviva site plan, September 2026, units 8 to 11 opposite the John Lewis side and 1 to 6 facing the outer parking area. Checked against Esri World Imagery at z18. Both runs back onto the inner servicing yard.",
+  "drawing": "https://planningpublicaccess.southampton.gov.uk/online-applications/files/1D1803AD0C6594C615E3945330759641/pdf/25_00187_FUL--2092845.pdf",
+  "drawing_sha256": "8f4fd7c265ff52220cc5ce9bb2b37cae14c11cdcbdb95464b9b801837de9a7e2",
+  "drawing_credit": "25/00187/FUL. Existing east elevation, sheet 9. Urban Edge Architecture, January 2025.",
+  "opening": "https://westquayretail.com/whats-on/celebrate-your-new-southampton-matalan/"
  },
  "way/191972370": {
   "title": "Mamas & Papas - Unit 8B, West Quay Retail Park",
@@ -831,19 +836,19 @@
   "scope": "direct",
   "face": "North west car park",
   "eye": [
-   -1525.902,
-   1013.467,
-   4.744
+   -1529.674,
+   1019.582,
+   4.98
   ],
   "target": [
-   -1515.717,
-   999.485,
-   8.171
+   -1515.547,
+   999.288,
+   12.61
   ],
-  "fov": 78,
-  "observed": "White shallow gable over paired masts and dark sign panel. Glazed entrance and trolley bay under white frame. Former Wilko unit. EA survey spans 843 samples, median 12.01 m ODN.",
-  "change": "Restore 22.23 m shopfront to the north west car park, with projecting glazed canopy, signs, doorway and queue protection facing the customer approach. Preserve the original surveyed roof in its service-side frame. Include covered trolley stand on the approach. Tenant panel inferred.",
-  "unknown": "Unit number and tenancy cross-checked against the site plan. Sign plates use simplified lettering. Later alterations, rear servicing and bollard spacing uncertain.",
+  "fov": 80,
+  "observed": "Former Wilko gable centred between two tall masts with a flat centre canopy and two falling wings. Drawing gives a 7.5 by 2.4 m purple board on the posts with two lines, a 4.4 by 1 m header, bands across four window sections and a smaller goods-in sign in the service yard.",
+  "change": "Re-space and extend both masts above the ridge, flatten the canopy centre and fit both boards to drawing dimensions. Add rear goods doors and sign in the separate yard frame. Retain the sheltered trolley bay.",
+  "unknown": "Advertising consent and the Aviva plan do not demonstrate installation. Side window graphics, earlier trolley shelter location, service fencing and lamp positions remain estimates.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
    "a": [
@@ -918,9 +923,17 @@
      -1477.75,
      969.68
     ]
+   },
+   "portal": {
+    "axis": 0.0,
+    "pitch": 4.55,
+    "height": 21.47
    }
   },
-  "orientation_evidence": "Aviva site plan, September 2026, units 8 to 11 opposite the John Lewis side and 1 to 6 facing the outer parking area. Checked against Esri World Imagery at z18. Both runs back onto the inner servicing yard."
+  "orientation_evidence": "Aviva site plan, September 2026, units 8 to 11 opposite the John Lewis side and 1 to 6 facing the outer parking area. Checked against Esri World Imagery at z18. Both runs back onto the inner servicing yard.",
+  "drawing": "https://planningpublicaccess.southampton.gov.uk/online-applications/files/387B6FF5D4609BF7AA1BBB3C7A11DDDC/pdf/26_00970_ADV-PROPOSED_ELEVATIONS-2337542.pdf",
+  "drawing_sha256": "b2da6c6bc6d518fef268c546d244000335fbb9ec22c3a2607fe3ccc3873f1c97",
+  "drawing_credit": "26/00970/ADV. Bensons Southampton, job 94538, front and service elevations, 13 August 2026."
  },
  "way/869749087": {
   "title": "The Food Warehouse - Unit 5A, West Quay Retail Park",
@@ -1124,19 +1137,19 @@
   "scope": "direct",
   "face": "North west car park",
   "eye": [
-   -1480.153,
-   1052.943,
-   4.684
+   -1483.636,
+   1057.378,
+   4.98
   ],
   "target": [
-   -1466.139,
-   1040.191,
-   8.178
+   -1465.978,
+   1039.986,
+   12.61
   ],
-  "fov": 78,
-  "observed": "Former Poundland plot. Broad gable with large sign suspended between paired masts, clear canopy and low rain cover on silver posts. EA survey spans 1114 samples, median 12.82 m ODN.",
-  "change": "Restore 24.07 m shopfront to the north west car park, with projecting glazed canopy, signs, doorway and queue protection facing the customer approach. Preserve the original surveyed roof in its service-side frame.",
-  "unknown": "Unit number and tenancy cross-checked against the site plan. Sign plates use simplified lettering. Later alterations, rear servicing and bollard spacing uncertain.",
+  "fov": 80,
+  "observed": "Poundland photographs show the shallow white gable, long thin masts with a high tie, a flat central canopy and sloping extensions on exposed ribs. The proposal shows 5.2 by 4 m and 5.5 by 0.8 m blue boards. A September press photograph of the lower window shows blue-green screening over dark brick and an opening poster.",
+  "change": "Restore the taller masts, stepped canopy profile and braces. Rebuild the entry transoms, bright blue boards, yellow panels and separate welcome sign. Add a blue-green side panel and dark plinth.",
+  "unknown": "Opening publicity verifies conversion, not every sign as built. Lettering uses ordinary type, not the logo artwork. Exact display graphics, mast diameter and side approach bollards estimated.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
    "a": [
@@ -1211,8 +1224,18 @@
      -1423.62,
      1005.82
     ]
+   },
+   "portal": {
+    "axis": 0.0,
+    "pitch": 4.5,
+    "height": 21.47
    }
   },
-  "orientation_evidence": "Aviva site plan, September 2026, units 8 to 11 opposite the John Lewis side and 1 to 6 facing the outer parking area. Checked against Esri World Imagery at z18. Both runs back onto the inner servicing yard."
+  "orientation_evidence": "Aviva site plan, September 2026, units 8 to 11 opposite the John Lewis side and 1 to 6 facing the outer parking area. Checked against Esri World Imagery at z18. Both runs back onto the inner servicing yard.",
+  "drawing": "https://planningpublicaccess.southampton.gov.uk/online-applications/files/41837F01345EA9ED837925EA373D37D4/pdf/25_00951_ADV--2165724.pdf",
+  "drawing_sha256": "986f5beb24551dc014a56e556da814cf6aa68b036239a0a61a90f348383e38a8",
+  "drawing_credit": "25/00951/ADV. Sapphire Signmakers P3 to P5 submitted August 2025. Existing site pictures and dimensioned proposal.",
+  "opening": "https://newsquest.newsprints.co.uk/2025/40383242-smyths-west-quay-retail-park-image-cristiano-magaglio-604127368-nqsouthampton-cm-18-sep-2025-smyths/",
+  "opening_sha256": "0d3843b4b4681d1ac692995ba5d36230b959e0fb531a8ac0447acc9aec608077"
  }
 }

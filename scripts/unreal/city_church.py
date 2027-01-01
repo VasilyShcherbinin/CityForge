@@ -68,6 +68,28 @@ class Plot(House):
         Site.__init__(self, *self.origin, r["ground"], math.atan2(self.u[1], self.u[0]))
         self.rng = np.random.default_rng(int(r["id"][4:]))
         self.shape = sh.Polygon(self.q)
+        if n == "38":
+            revised = sh.orient_polygons(
+                sh.Polygon(
+                    (np.array(s["solid_ring"]) - self.origin)
+                    @ np.column_stack([self.u, self.v])
+                )
+            )
+            # Keep ground triangles distinct from roof evidence in reviews.
+            for face in sh.get_parts(
+                sh.constrained_delaunay_triangles(self.shape.difference(revised))
+            ):
+                if face.area > 0.001:
+                    self.poly(
+                        [
+                            (x, y, self.surface(x, y) + 0.039)
+                            for x, y in sh.orient_polygons(face).exterior.coords[:-1]
+                        ],
+                        ASH,
+                        "stone",
+                    )
+            self.shape = revised
+            self.q = np.array(revised.exterior.coords)
         self.width = np.ptp(self.q[:, 0])
         self.wall, self.panel, self.door = [COLOURS[c] for c in s["finish"]]
         self.frame = DARK if n in ("11", "13", "42") else FRAME
@@ -791,12 +813,12 @@ class Plot(House):
                 self,
                 self.shape.difference(main),
                 -1.618,
-                2.736,
+                3.087,
                 self.wall,
                 self.role,
                 0,
                 1.447,
-                0.154,
+                0.213,
                 self.tile,
             )
 
@@ -1075,8 +1097,441 @@ class Plot(House):
                 )
                 self.pent(1.435, 1.334, z + 2.148, 0.643)
 
+    def paired_hip(self):
+        """Two pairs of linked halves facing across Church Road.
+
+        74 is the right half in the street image, bounded by the driveway.
+        The other half extends further rearwards. Use an absolute roof
+        elevation on each side of the recorded division, even on the slope.
+        """
+        from city_swift import crossing
+
+        n = self.plot
+        right = n in {"74", "78"}
+        first = n in {"74", "76"}
+        side = 1 if right else -1
+        apex, soffit, depth = (
+            (23.437, 20.362, 9.653) if first else (23.528, 20.641, 9.229)
+        )
+        high = apex - self.z
+        eave = soffit - self.z
+        pitch = (high - eave) / (depth * 0.5)
+        edge = self.width * 0.5
+        planes = np.array(
+            [
+                (0, 0, high),
+                (0, pitch, eave),
+                (0, -pitch, high * 2 - eave),
+                (-side * pitch, 0, eave + pitch * edge),
+            ]
+        )
+        body = self.shape.intersection(sh.box(-20, -1, 20, depth))
+        crossing(
+            self,
+            body,
+            0,
+            eave,
+            planes,
+            np.array([(0, 0, 3.172)]),
+            self.wall,
+            (100, 76, 63),
+            self.role,
+        )
+        wing = self.shape.intersection(sh.box(-20, depth, 20, 20))
+        # The 2024 return over 74 includes a box dormer and a two-storey rear
+        # enlargement. The neighbouring garden and the second pair stay low.
+        low = {"74": 20.613, "76": 17.574, "78": 17.676, "80": 18.061}[n] - self.z
+        prism(self, wing, -1.56, low, self.wall, self.role, roof=SLATE)
+        if n == "74":
+            self.box(
+                0.141,
+                6.951,
+                eave - 0.122,
+                4.339,
+                4.239,
+                23.328 - soffit,
+                (83, 77, 75),
+                "tile",
+            )
+            self.box(0.141, 6.951, 23.194 - self.z, 4.426, 4.298, 0.088, SLATE, "tile")
+        if right:
+            self.box(
+                -edge + 0.39,
+                depth * 0.5,
+                high - 0.603,
+                0.704,
+                0.617,
+                1.719,
+                (149, 116, 88),
+                "brick",
+            )
+            self.box(
+                -edge + 0.39, depth * 0.5, high + 1.091, 0.78, 0.69, 0.077, ASH, "stone"
+            )
+            self.pole(
+                -edge + 0.39, depth * 0.5, 0.128, high + 1.142, high + 1.403, CLAY, 9
+            )
+        self.eave = eave
+        self.box(0, -0.044, eave - 0.167, self.width, 0.192, 0.16, FRAME)
+        self.box(0, -0.148, eave - 0.101, self.width, 0.094, 0.078, CHARCOAL)
+        self.box(
+            side * (edge + 0.036), depth / 2, eave - 0.106, 0.142, depth, 0.112, FRAME
+        )
+        # Butter-coloured inset panels, not the same across the central pier.
+        x = -side * 0.286
+        wide = 3.188 if first else 3.076
+        self.box(x, -0.046, 2.281, wide, 0.125, 1.009, (194, 169, 134), "brick")
+        self.box(
+            x, -0.119, 2.249, wide + 0.075, 0.163, 0.064, (141, 124, 102), "ashlar"
+        )
+        for h in (0.754, 3.335):
+            if right:
+                from port_harbour import opening
+
+                opening(self, x, 0.045, h, wide, 1.509, 1, 1, FRAME)
+                for s in [-1, 1]:
+                    self.box(
+                        x + s * (wide * 0.5 - 0.633),
+                        -0.179,
+                        h,
+                        0.069,
+                        0.058,
+                        1.50,
+                        FRAME,
+                    )
+                    self.box(
+                        x + s * (wide * 0.5 - 0.313),
+                        -0.178,
+                        h + 1.132,
+                        0.623,
+                        0.059,
+                        0.056,
+                        FRAME,
+                    )
+                self.box(
+                    x, -0.157, h - 0.083, wide + 0.138, 0.174, 0.071, IVORY, "ashlar"
+                )
+            else:
+                self.light(x, 0.065, h, wide, 1.507, 4)
+        self.angles.append((side * math.pi * 0.5, side * edge, 4.132))
+        self.entry(0, 0, 1.112, self.base, False)
+        self.light(side * 1.867, 0.052, 3.423, 0.724, 1.019, 1)
+        self.angles.pop()
+        self.angles.append((math.pi, 0, self.shape.bounds[3] - 0.012))
+        self.light(-0.671, 0.058, 0.827, 1.947, 1.171, 3)
+        if n == "74":
+            self.light(0.063, 0.049, 3.548, 1.714, 1.069, 2)
+            self.entry(1.325, 0, 1.106, 0.088, False, drain=False, label=False)
+        self.angles.pop()
+
+    def corner_wing(self):
+        # No. 71B is the wing with a dormer on each slope, *between*
+        # the clipped corner return on Holland Road and a tiled house.
+        self.split_return()
+        z = self.base
+        self.light(-3.711, 0.067, z + 0.807, 1.612, 1.277, 2)
+        self.box(-4.981, -0.065, -0.461, 0.081, 0.131, self.eave + 0.454, CHARCOAL)
+        self.box(-1.851, -0.038, self.eave - 0.083, 6.533, 0.182, 0.124, CHARCOAL)
+        self.box(-1.851, -0.053, -0.419, 6.446, 0.172, 0.579, (97, 91, 88), "paint")
+        self.entry(2.19, 0, 1.039, z, False, drain=False, label=False)
+        self.light(3.698, 0.054, z + 0.921, 0.704, 1.074, 1)
+        for rot, y in ((0, 0), (math.pi, 4.466)):
+            self.angles.append((rot, -1.831, y))
+            self.box(
+                0, 1.052, self.eave - 0.168, 2.748, 1.672, 1.548, CHARCOAL, "paint"
+            )
+            self.box(0, 1.062, self.eave + 1.359, 3.01, 1.934, 0.118, SLATE, "tile")
+            self.box(0, 0.1, self.eave + 1.342, 2.994, 0.096, 0.092, FRAME)
+            for s in [-1, 1]:
+                self.light(s * 0.832, -0.173, self.eave + 0.229, 0.991, 0.943, 1)
+            self.angles.pop()
+        self.angles.append((math.pi, 0, 4.467))
+        self.entry(-2.288, 0, 1.062, z, False, drain=False, label=False)
+        self.light(-3.721, 0.044, z + 1.036, 0.859, 0.934, 1)
+        self.light(0.552, 0.04, z + 0.876, 1.668, 1.256, 2)
+        self.angles.pop()
+
+    def terrace(self):
+        """Church Road terrace profiles in the original plot frames."""
+        n = self.plot
+        # Absolute ridge and rear heights follow EA SU4210 last returns.
+        top, peak, rise, cut, tail, low = {
+            "19": (18.667, 4.169, 0.401, 7.925, 17.227, 0),
+            "21": (18.657, 4.169, 0.401, 7.933, 17.336, 0),
+            "27": (20.394, 4.028, 0.423, 7.948, 19.279, 0),
+            "34": (21.81, 3.708, 0.661, 7.962, 19.184, 11.775),
+            "38": (21.81, 3.708, 0.661, 7.367, 19.184, 11.953),
+            "59": (22.184, 4.197, 0.331, 8.051, 20.882, 13.091),
+            "68": (22.48, 4.238, 0.506, 8.382, 20.236, 12.414),
+            "70": (22.48, 4.238, 0.506, 8.418, 20.236, 12.414),
+        }[n]
+        self.high = top - self.z
+        self.eave = self.high - peak * rise
+        self.peak, self.pitch = peak, rise
+        front = self.shape.intersection(sh.box(-12, -1, 12, cut))
+        prism(
+            self,
+            front,
+            -1.597,
+            self.high,
+            self.wall,
+            self.role,
+            1,
+            peak,
+            rise,
+            self.tile,
+        )
+        back = self.shape.intersection(sh.box(-12, cut, 12, low or 23))
+        prism(self, back, -1.596, tail - self.z, self.wall, self.role, roof=self.tile)
+        if low:
+            service = self.shape.intersection(sh.box(-12, low, 12, 23))
+            prism(self, service, -1.594, 2.711, self.wall, self.role, roof=self.tile)
+        a, b = max(
+            pairwise(self.q),
+            key=lambda pair: (pair[0][0] - pair[1][0]) * (pair[0][1] > cut + 0.33),
+        )
+        self.angles.append((math.atan2(*(b - a)[::-1]), *(a + b) / 2))
+        self.light(0, 0.04, 0.763, min(2.091, np.linalg.norm(a - b) - 0.241), 1.176, 2)
+        if not low:
+            self.light(0, 0.04, 3.317, 1.262, 1.165, 2)
+        self.angles.pop()
+        self.box(0, -0.067, self.eave - 0.116, self.width, 0.174, 0.117, DARK)
+        self.box(0, -0.053, -0.593, self.width, 0.146, 0.846, HEATH, "brick")
+        z = self.base
+        if n in {"19", "21", "34", "59"}:
+            self.frontage()
+            if n in {"19", "21"}:
+                side = 1 if n == "19" else -1
+                self.box(
+                    side * (self.width * 0.5 - 0.771),
+                    -0.132,
+                    z + 2.372,
+                    1.488,
+                    0.294,
+                    0.288,
+                    IVORY,
+                )
+                if n == "19":
+                    self.box(-0.739, -0.173, z + 4.782, 1.182, 0.152, 0.044, WHITE)
+                    self.box(
+                        -2.167,
+                        -0.131,
+                        z - 0.488,
+                        0.066,
+                        0.074,
+                        self.eave - 0.049,
+                        WHITE,
+                    )
+            if n == "59":
+                self.box(
+                    2.672, -0.071, -0.262, 0.091, 0.143, self.eave + 0.227, CHARCOAL
+                )
+                self.box(1.011, -0.114, z + 4.666, 1.281, 0.212, 0.077, IVORY, "ashlar")
+                for i in range(23):
+                    self.box(
+                        2.677,
+                        -0.049,
+                        z + 0.212 + i * 0.222,
+                        0.204 if i % 2 else 0.307,
+                        0.138,
+                        0.127,
+                        IVORY,
+                        "ashlar",
+                    )
+            if n == "34":
+                self.box(
+                    2.083, -0.095, z - 0.378, 0.071, 0.093, self.eave - 0.072, CLAY
+                )
+                self.box(
+                    -0.784, -0.173, z + 4.828, 1.297, 0.206, 0.047, IVORY, "ashlar"
+                )
+            return
+        if n == "38":
+            self.light(-0.749, 0.067, z + 0.838, 1.941, 1.281, 2)
+            self.light(-0.749, 0.063, z + 3.389, 1.243, 1.414, 1)
+            self.entry(1.409, 0, 1.102, z, False, drain=False)
+            self.arch(1.409, 0, self.wall)
+            self.box(0.602, -0.139, z + 1.454, 0.137, 0.227, 0.237, CHARCOAL)
+            return
+        if n == "27":
+            self.entry(1.621, 0, 1.121, z, False, drain=False)
+            self.box(1.621, -0.151, z + 2.14, 1.513, 0.321, 0.175, IVORY, "ashlar")
+            self.single = True
+            self.bay(-0.727, 2.611, z + 2.417)
+            self.light(-0.727, 0.075, z + 3.416, 1.211, 1.505, 1)
+            for j in range(2):
+                for x in np.arange(-2.261 + 0.185 * j, 2.367, 0.382):
+                    self.box(
+                        x,
+                        -0.046,
+                        z + 2.936 + j * 0.127,
+                        0.188,
+                        0.125,
+                        0.116,
+                        IVORY,
+                        "ashlar",
+                    )
+            return
+        # Opposite views of 68 and 70 agree on a shared tiled pent.
+        if n == "68":
+            x = 0.654
+            self.box(x, -0.295, z - 0.39, 2.733, 0.636, 2.676, IVORY, "paint")
+            self.light(x, 0.663, z + 0.807, 2.568, 1.328, 3)
+            self.light(x, 0.042, z + 3.387, 2.298, 1.128, 3)
+            self.entry(-1.396, 0, 1.076, z, False, drain=False)
+            self.box(2.008, -0.093, z - 0.218, 0.09, 0.109, self.eave - 0.045, WHITE)
+        else:
+            pts = np.array(
+                [[-2.017, 0.037], [-1.644, -0.573], [-0.043, -0.573], [0.391, 0.037]]
+            )
+            for a, b in pairwise(pts):
+                self.angles.append((math.atan2(*(b - a)[::-1]), *(a + b) / 2))
+                w = np.linalg.norm(a - b)
+                self.box(0, 0.082, z - 0.585, w + 0.062, 0.209, 2.968, IVORY, "paint")
+                self.light(0, 0.073, z + 0.729, w - 0.134, 1.405, 1 if w < 1 else 2)
+                self.angles.pop()
+            self.light(-0.738, 0.063, z + 3.321, 1.063, 1.543, 1)
+            self.entry(1.422, 0, 1.062, z, False, drain=False)
+            self.box(-2.08, -0.081, z - 0.27, 0.064, 0.103, self.eave - 0.098, CHARCOAL)
+        self.pent(0, self.width - 0.035, z + 2.291, 0.857)
+
+    def tiled_pair(self):
+        """Adjacent to the 71B wing. Distinct hipped houses on the falling road."""
+        from city_swift import crossing
+
+        near = self.plot == "71A"
+        side = -1 if near else 1
+        self.frame = (150, 94, 54)
+        self.door = (89, 56, 39)
+        self.tile = (112, 94, 83)
+        apex, soffit, low = (
+            (23.141, 20.247, 21.144) if near else (22.766, 19.871, 20.741)
+        )
+        top = apex - self.z
+        e = soffit - self.z
+        self.eave = e
+        planes = np.array(
+            [
+                (0, 0, top),
+                (0, 0.728, e),
+                (0, -0.728, e + 5.615),
+                (side * 0.829, 0, e + 4.154),
+                (-side * 0.829, 0, e + 1.564),
+            ]
+        )
+        divider = 1.861
+        main = self.shape.intersection(
+            sh.box(-5.45 if not near else -divider, -1, 5.45 if near else divider, 12)
+        )
+        crossing(
+            self,
+            main,
+            0,
+            e,
+            planes,
+            np.array([(0, 0, 3.001)]),
+            self.wall,
+            self.tile,
+            "brick",
+        )
+        wing = self.shape.difference(main)
+        tail = wing.intersection(sh.box(-6, 7.728, 6, 12))
+        prism(
+            self,
+            tail,
+            -1.423,
+            3.042,
+            self.wall,
+            "brick",
+            0,
+            side * 3.43,
+            0.448,
+            self.tile,
+        )
+        front = wing.intersection(sh.box(-6, -1, 6, 7.728))
+        outer = low - self.z
+        end = np.array(
+            [
+                (0, 0, outer),
+                (0, 0.672, outer - 2.486),
+                (0, -0.672, outer + 2.486),
+                (-side * 0.632, 0, outer + 2.56),
+            ]
+        )
+        crossing(
+            self,
+            front,
+            0,
+            outer - 2.716,
+            end,
+            np.array([(0, 0, 2.764)]),
+            self.wall,
+            self.tile,
+            "brick",
+        )
+        # Left dormer in the adjoining garden and in front of the eaves
+        # in the street photograph. The other is its surveyed counterpart.
+        x = side * 3.176
+        self.box(x, 1.979, outer - 1.786, 1.781, 2.274, 1.291, self.frame, "paint")
+        self.light(x, -0.793, outer - 1.675, 1.591, 1.046, 3)
+        cap = outer - 0.534
+        corners = [
+            (x - 1.026, 0.669, cap),
+            (x + 1.026, 0.669, cap),
+            (x + 1.026, 2.689, cap),
+            (x - 1.026, 2.689, cap),
+        ]
+        for a, b in pairwise(corners + [corners[0]]):
+            self.poly([a, b, (x, 1.712, outer - 0.029)], self.tile, "tile")
+        self.box(x, 1.697, cap - 0.053, 2.058, 2.06, 0.055, CHARCOAL)
+        self.box(-side * 1.55, -0.06, e - 0.113, 6.922, 0.232, 0.183, CHARCOAL)
+        self.box(-side * 4.874, -0.06, -0.184, 0.087, 0.148, e + 0.14, CHARCOAL)
+        self.entry(side * 0.807, 0, 1.149, self.base, False, drain=False, label=False)
+        self.box(
+            side * 3.173,
+            -0.047,
+            self.base - 0.317,
+            2.457,
+            0.131,
+            2.543,
+            (100, 65, 47),
+            "paint",
+        )
+        for i in range(12):
+            self.box(
+                side * 3.173,
+                -0.121,
+                self.base + 0.039 + i * 0.182,
+                2.397,
+                0.039,
+                0.036,
+                (139, 89, 51),
+                "paint",
+            )
+        self.pent(side * 2.199, 5.576, self.base + 2.294, 0.811)
+        for x in [side * 0.112, -side * 2.929]:
+            self.light(x, 0.06, self.base + 3.153, 1.121, 1.159, 2)
+        self.light(-side * 2.916, 0.055, self.base + 0.671, 1.632, 1.416, 2)
+        self.angles.append((math.pi, 0, 7.686))
+        self.light(side * 1.73, 0.078, 0.831, 2.102, 1.226, 3)
+        self.light(side * 2.878, 0.078, 3.349, 1.353, 1.114, 2)
+        self.entry(-side * 0.297, 0, 1.113, self.base, False, drain=False, label=False)
+        self.angles.pop()
+
     def generate(self):
         n = self.plot
+        if n in ("74", "76", "78", "80"):
+            self.paired_hip()
+            return
+        if n in {"19", "21", "27", "34", "38", "59", "68", "70"}:
+            self.terrace()
+            return
+        if n in ("71A", "73"):
+            self.tiled_pair()
+            return
+        if n == "71B":
+            self.corner_wing()
+            return
         if n in ("132", "134"):
             self.southern_pair()
             return

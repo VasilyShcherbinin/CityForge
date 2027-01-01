@@ -134,12 +134,26 @@ class Derby(Northumberland):
             self.dish(x - 2.665)
             return
         if n == "47":
-            self.portal(x + 2.609, True)
-            self.window_bay(x + 0.396)
-            self.trim(x + 0.317, 3.517, 1.294, 1.424, 1)
-            self.light(x - 2.646, 0.033, 3.517, 1.493, 1.377)
-            self.portal(x - 2.612, False)
-            self.garden(x, 2.432, 2.429)
+            for sg in (-1, 1):
+                self.portal(x + sg * 0.792, True)
+                self.window_bay(x + sg * 2.756)
+                self.trim(x + sg * 2.756, 3.517, 1.273, 1.406, 1)
+            self.dish(x + 3.817)
+            self.garden(x - 2.778, 2.92, 2.364)
+            for u in np.linspace(x + 1.531, x + 4.197, 19):
+                self.box(
+                    u,
+                    -2.377,
+                    self.surface(u, -2.377) - 0.292,
+                    0.134,
+                    0.093,
+                    1.276,
+                    (103, 91, 81),
+                )
+            for u in (-2.073, -2.716):
+                g = self.surface(u, -1.849)
+                self.box(u, -1.849, g - 0.184, 0.581, 0.536, 1.167, COLOURS["green"])
+                self.box(u, -1.849, g + 0.938, 0.612, 0.569, 0.098, COLOURS["green"])
             return
         if n == "Return":
             self.portal(x, False)
@@ -176,6 +190,145 @@ class Derby(Northumberland):
                 "paint",
             )
 
+    def end_row(self, n, x, dx):
+        from port_harbour import opening
+        from precinct_north import logo
+
+        b = self.box
+        z = self.base
+        canopy = n in ("74", "80")
+        self.frame = (151, 96, 47) if n == "74" else WHITE
+        depth = 0.407 if canopy else 0.182
+        width = 2.381 if n != "72" else 2.586
+        if n in ("72", "78"):
+            opening(self, x, depth, z + 0.77, width, 1.459, 4, 1, self.frame)
+            if n == "78":
+                b(x, -depth - 0.028, z + 1.864, width, 0.093, 0.081, WHITE)
+            b(x, -0.098, z + 2.251, width + 0.241, 0.374, 0.164, WHITE)
+            b(x, -0.105, z + 2.435, width + 0.367, 0.398, 0.089, ASH)
+        else:
+            self.light(x, depth, z + 0.776, width, 1.439, 2 if canopy else 3)
+        b(x, -depth * 0.414, z - 0.228, width + 0.093, depth, 0.995, self.wall, "brick")
+        for sg in (-1, 1):
+            b(
+                x + sg * width * 0.49,
+                -depth * 0.48,
+                z + 0.757,
+                0.109,
+                depth + 0.061,
+                1.496,
+                self.frame,
+            )
+        if n == "76":
+            for h in (1.104, 1.428, 1.745):
+                b(x, -depth - 0.114, z + h, width, 0.052, 0.028, WHITE)
+        if n in ("74", "80"):
+            self.leaded(x, depth + 0.123, z + 0.782, width - 0.053, 1.413)
+        if canopy:
+            self.hood(self.x, self.w * 0.982, z + 2.477)
+            for sg in (-1, 1):
+                a = self.x + sg * (self.w * 0.5 - 0.22)
+                for i in range(9):
+                    b(
+                        a,
+                        -0.133 - 0.1 * i,
+                        z + 1.736 + 0.076 * i,
+                        0.076,
+                        0.147,
+                        0.132,
+                        DARK,
+                    )
+        upper = 2.054 if n != "72" else 2.377
+        if n == "72":
+            opening(self, x, 0.099, 3.494, upper, 1.254, 4, 1, WHITE)
+        else:
+            self.light(x, 0.087, 3.541, upper, 1.239, 3)
+            if n == "80":
+                self.leaded(x, 0.211, 3.551, upper - 0.014, 1.209)
+        g = self.surface(x, -2.37)
+        span = self.w * 0.615
+        b(x, -2.377, g - 0.425, span, 0.227, 1.21, self.wall, "brick")
+        b(x, -2.377, g + 0.766, span + 0.056, 0.249, 0.154, (121, 71, 51), "brick")
+        if n == "72":
+            for u in np.linspace(x - span * 0.38, x + span * 0.38, 4):
+                b(u, -2.499, g + 0.342, 0.356, 0.048, 0.343, DARK)
+                for i in range(12):
+                    a = i * math.pi / 6
+                    b(
+                        u + 0.145 * math.cos(a),
+                        -2.541,
+                        g + 0.515 + 0.137 * math.sin(a),
+                        0.076,
+                        0.071,
+                        0.058,
+                        ASH,
+                    )
+                    b(
+                        u + 0.062 * math.cos(2 * a),
+                        -2.549,
+                        g + 0.515 + 0.065 * math.sin(2 * a),
+                        0.053,
+                        0.069,
+                        0.062,
+                        ASH,
+                    )
+        if n in ("72", "76", "78"):
+            for i in (-1, 1):
+                a = x + i * 0.364
+                b(a, -1.625, g - 0.167, 0.568, 0.581, 1.147, COLOURS["green"])
+                b(
+                    a,
+                    -1.623,
+                    g + 0.953,
+                    0.607,
+                    0.618,
+                    0.084,
+                    COLOURS["green"] if i == 1 else (52, 86, 132),
+                )
+        if canopy:
+            b(
+                x + self.hand * span * 0.456,
+                -2.375,
+                g - 0.117,
+                0.264,
+                0.289,
+                1.19,
+                self.wall,
+                "brick",
+            )
+            for u in np.linspace(dx - 0.607, dx + 0.607, 11):
+                b(u, -2.337, g - 0.062, 0.027, 0.06, 0.885, DARK)
+            for h in (0.13, 0.694):
+                b(dx, -2.337, g + h, 1.243, 0.049, 0.046, DARK)
+            if n == "74":
+                for u in (x - 0.65, x + 0.65):
+                    b(u, -2.593, g - 0.311, 0.055, 0.071, 1.001, DARK)
+                b(x, -2.593, g + 0.471, 1.376, 0.073, 0.297, WHITE)
+                logo(self, "DERBY ROAD", x, 2.649, g + 0.622, 1.251, 0.152, DARK, None)
+            if n == "80":
+                for a in range(9):
+                    y = -0.381 - a * 0.218
+                    b(
+                        dx,
+                        y,
+                        self.surface(dx, y) - 0.351,
+                        1.127,
+                        0.212,
+                        0.38,
+                        (154, 84, 53),
+                        "brick",
+                    )
+        tube(
+            self,
+            self.x - self.hand * (self.w / 2 - 0.066),
+            -0.118,
+            [(-0.376, 0.053), (self.eave, 0.053)],
+            DARK,
+            8,
+        )
+        if self.hand > 0:
+            self.flue(self.x - self.w * 0.398)
+
     def front(self):
         n, k = self.number, self.kind
         x = self.x - self.hand * self.w * 0.174
@@ -186,6 +339,9 @@ class Derby(Northumberland):
         self.portal(
             dx, k in ("bay", "square", "arch", "tall") or k == "shelter" and n != "17"
         )
+        if n in ("72", "74", "76", "78", "80"):
+            self.end_row(n, x, dx)
+            return
         if n == "15":
             self.angles.pop()
             self.box(
@@ -294,14 +450,9 @@ class Derby(Northumberland):
             "38",
             "44",
             "68",
-            "72",
-            "74",
-            "76",
-            "78",
-            "80",
         ):
             self.light(x, 0.042, 3.546, 1.893, 1.231, 3)
-            if n in ("29", "38", "80"):
+            if n in ("29", "38"):
                 self.leaded(x, 0.153, 3.548, 1.892, 1.223)
                 self.leaded(x, 0.164, z + 0.79, 2.319, 1.274)
         elif n == "62":
@@ -367,7 +518,7 @@ class Derby(Northumberland):
             )
         else:
             self.garden(x, self.w * 0.617, 2.377)
-        if n in ("13", "15", "17", "28", "36", "38", "41", "45", "60", "74", "76"):
+        if n in ("13", "15", "17", "28", "36", "38", "41", "45", "60"):
             for j in range(2 if n in ("17", "45", "60") else 1):
                 t = x + (j - 0.5) * 0.603
                 ground = self.surface(t, -1.683)

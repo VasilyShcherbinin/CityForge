@@ -111,28 +111,28 @@
  },
  "way/809957140": {
   "title": "2 Oak Road",
-  "url": "https://www.rightmove.co.uk/house-prices/details/34cd349c-1d2c-4ba9-82c3-f0f99f91cbbc",
-  "secondary": "https://www.rightmove.co.uk/house-prices/details/a78189e4-f172-43e8-83d3-2d528bd065d9",
-  "era": "Rightmove archive, photo date unavailable",
-  "credit": "Rightmove public archive, 4, Oak Road, Southampton SO19 9BR",
-  "sha256": "92e1c8bc7104a9653591cfd18773023fd7f567f020d23ab07dc0de501cbd0f31",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/7b5077785/161228663/7b5077785705b0a37d3a35382b6d7c3c_max_296x197.jpeg",
-  "scope": "plan",
+  "url": "https://www.southampton.gov.uk/media/yyncgowi/woolston_conservation_area_appraisal_january_2010_af.pdf#page=65",
+  "secondary": "https://www.openstreetmap.org/way/809957140",
+  "era": "January 2010 appraisal, dates of photography unresolved. EA P_13093 7 May 2024.",
+  "credit": "Southampton City Council, HGP Architects, Woolston conservation area appraisal, January 2010, PDF page 65. Hash of embedded JPEG. Study only.",
+  "sha256": "3d889631fb8e8874ed3a99161460d56f4f95e0ca9f16975486100311c7d2ca8e",
+  "image_url": "https://www.southampton.gov.uk/media/yyncgowi/woolston_conservation_area_appraisal_january_2010_af.pdf#page=65",
+  "scope": "direct",
   "face": "West",
   "eye": [
-   1006.608,
-   4.911,
-   21.707
+   1006.001,
+   1.58,
+   23.165
   ],
   "target": [
    1020.045,
    -1.08,
    23.664
   ],
-  "fov": 84,
-  "observed": "Short wide detached footprint with shallow crown. Rectangular lights borrowed from nearby detached house. EA survey spans 19 samples, median 27.32 m ODN.",
-  "change": "Build 11.19 m surveyed span with red walls and central portico and stepped sashes. Set roof peak at 27.78 m ODN.",
-  "unknown": "Plot-specific frontage inferred from street comparator. Rear openings, planting and small trim estimated.",
+  "fov": 65,
+  "observed": "No 2 on PDF page 65 is a broad two-storey villa with a warm buff front, red-brown flank, shallow dark hip, high pale heads above three aligned vertical lights, arch at centre and twin pots near the ridge. Pale piers separate dark fencing. The grey rear extension belongs on the neighbouring footprint. The image caption on page 17 instead shows the same red fence and pale stock-brick pair as 12 on page 66.",
+  "change": "Separate the red flank and stock front, add one paired stack, inset dark entrance and high boundary panels.",
+  "unknown": "Fence hides sill datum, entrance colour and front steps. Back of house crosses into C1165 and remains a separate mesh.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
    "a": [
@@ -145,14 +145,19 @@
    ],
    "number": "2",
    "style": "villa",
-   "colour": "red",
+   "colour": "buff",
    "door": 0,
-   "boundary": "plain",
+   "boundary": "historic",
    "split": 5.3,
-   "eave": 26.8,
-   "ridge": 27.78,
+   "eave": 26.42,
+   "ridge": 27.58,
    "rear": 27.24,
-   "ground": 20.52
+   "ground": 20.52,
+   "wall": [
+    0,
+    1,
+    5.545
+   ]
   }
  },
  "way/809957139": {
@@ -259,28 +264,28 @@
  },
  "way/809957133": {
   "title": "8 Oak Road",
-  "url": "https://www.rightmove.co.uk/house-prices/details/a78189e4-f172-43e8-83d3-2d528bd065d9",
-  "secondary": "https://www.rightmove.co.uk/house-prices/details/34cd349c-1d2c-4ba9-82c3-f0f99f91cbbc",
-  "era": "Rightmove archive, photo date unavailable",
-  "credit": "Rightmove public archive, 6, Oak Road, Southampton SO19 9BR",
-  "sha256": "9ac9c6b69ccd9af71d7ebe3f784d260e62fa2d542792ed215b815a5c0fa3fc1d",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/350932bc1/19280627/350932bc127b124aefad71d1ff87ca7d_max_296x197.jpg",
-  "scope": "plan",
+  "url": "https://www.southampton.gov.uk/media/yyncgowi/woolston_conservation_area_appraisal_january_2010_af.pdf#page=65",
+  "secondary": "https://www.openstreetmap.org/way/809957133",
+  "era": "January 2010 appraisal, dates of photography unresolved. EA P_13093 7 May 2024.",
+  "credit": "Southampton City Council, HGP Architects, Woolston conservation area appraisal, January 2010, PDF page 65. Hash of embedded JPEG. Study only.",
+  "sha256": "47d7f51e5fff2f82e0137cec84ec3c31576062ada8f66ba9874ce3a4647dc07c",
+  "image_url": "https://www.southampton.gov.uk/media/yyncgowi/woolston_conservation_area_appraisal_january_2010_af.pdf#page=65",
+  "scope": "direct",
   "face": "West",
   "eye": [
-   1024.509,
-   51.549,
-   22.667
+   1023.735,
+   52.141,
+   24.34
   ],
   "target": [
    1036.645,
    46.055,
    24.754
   ],
-  "fov": 84,
-  "observed": "Detached wide front with low rear. Sale listing headed 8 actually depicts Heather Court, so reference is neighbour. EA survey spans 59 samples, median 27.76 m ODN.",
-  "change": "Build 11.94 m surveyed span with buff walls and central portico and stepped sashes. Set roof peak at 29.17 m ODN.",
-  "unknown": "Plot-specific frontage inferred from street comparator. Rear openings, planting and small trim estimated.",
+  "fov": 64,
+  "observed": "No 8 has three tall evenly spaced pale upper sash openings, a pale semicircular head over a dark red entrance, dark paired stacks and red brick. The timber fence has a low masonry base, dark hedge to the left and a red shrub right. The mislabelled Heather Court photograph is excluded. EA returns at the rear descend from 24.9 m to 24.2 m ODN.",
+  "change": "Model a red brick hip with both stacks, a falling lower wing and separate small side return. Narrow the white openings, add splayed heads and the pale arch over the red door. Add a vertical boarded fence and two contrasting shrub groups.",
+  "unknown": "Interior, shades behind the openings and gate position unseen. The pale upper lights appear covered in this historic view.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
    "a": [
@@ -293,15 +298,29 @@
    ],
    "number": "8",
    "style": "villa",
-   "colour": "buff",
+   "colour": "red",
    "door": 0,
-   "boundary": "plain",
-   "split": 7.23,
-   "eave": 27.27,
-   "ridge": 29.17,
-   "rear": 25.59,
-   "ground": 21.61
-  }
+   "boundary": "historic",
+   "split": 7.37,
+   "eave": 27.09,
+   "ridge": 29.07,
+   "rear": 24.993,
+   "ground": 21.61,
+   "wall": [
+    0,
+    1,
+    5.545
+   ]
+  },
+  "additional": [
+   {
+    "url": "https://www.southampton.gov.uk/media/yyncgowi/woolston_conservation_area_appraisal_january_2010_af.pdf#page=15",
+    "image_url": "https://www.southampton.gov.uk/media/yyncgowi/woolston_conservation_area_appraisal_january_2010_af.pdf#page=15",
+    "sha256": "8fa3f66254a5a71718ee7c8a9de557f36c3ba90747908a8d5cada671c7cd80ff",
+    "credit": "Southampton City Council, HGP Architects, Woolston conservation area appraisal, January 2010, PDF page 15. Hash of embedded JPEG. Study only.",
+    "era": "January 2010 appraisal, dates of photography unresolved. EA P_13093 7 May 2024."
+   }
+  ]
  },
  "way/809957111": {
   "title": "5 Oak Road",
@@ -366,28 +385,28 @@
  },
  "way/809957112": {
   "title": "7 Oak Road",
-  "url": "https://www.rightmove.co.uk/house-prices/details/4a976a71-1d8f-4320-b350-025aca02e150",
-  "secondary": "https://www.rightmove.co.uk/house-prices/details/34cd349c-1d2c-4ba9-82c3-f0f99f91cbbc",
-  "era": "Rightmove archive, photo date unavailable",
-  "credit": "Rightmove public archive, 5, Oak Road, Southampton SO19 9BQ",
-  "sha256": "fa18cd2e3ad61e071605d8e6322fb2e7ddec96005a218f1078fc7b7ca4e8d519",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/0398acc49/33313591/0398acc49cc739728ed7a79b60260cb7_max_656x437.jpg",
+  "url": "https://www.southampton.gov.uk/media/yyncgowi/woolston_conservation_area_appraisal_january_2010_af.pdf#page=65",
+  "secondary": "https://www.openstreetmap.org/way/809957112",
+  "era": "January 2010 appraisal, dates of photography unresolved. EA P_13093 7 May 2024.",
+  "credit": "Southampton City Council, HGP Architects, Woolston conservation area appraisal, January 2010, PDF page 65. Hash of embedded JPEG. Study only.",
+  "sha256": "ea6e05f14aab691022a240edf4bf4904168b4f382c35efce479bdc6fa54b6af4",
+  "image_url": "https://www.southampton.gov.uk/media/yyncgowi/woolston_conservation_area_appraisal_january_2010_af.pdf#page=65",
   "scope": "plan",
   "face": "East",
   "eye": [
    1028.489,
-   62.37,
-   23.507
+   62.371,
+   24.313
   ],
   "target": [
    1016.335,
    63.308,
    24.482
   ],
-  "fov": 61,
-  "observed": "The central setback is visible but part of the right neighbour is screened by trees and hedge.",
-  "change": "Complete the pale base line at the right and adjust the casement over the recess to the central pair.",
-  "unknown": "The lower window and side entrance are partly hidden, so the right half is provisional.",
+  "fov": 68,
+  "observed": "The actual photograph of No 7 shows vertical timber boards and dense foreground foliage across the front, with only a sliver of roof. The No 5 photo catches the recessed centre of the pair.",
+  "change": "Retain the paired house and partial opening details. Move the visual boundary to a longer boarded run with mixed low foliage, keeping the existing side route clear.",
+  "unknown": "The tree screen prevents confirmation of the outer window arrangement, entrance and return. Retain plan status.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
    "a": [
@@ -402,43 +421,52 @@
    "style": "coupled",
    "colour": "buff",
    "door": 1,
-   "boundary": "hedge",
+   "boundary": "historic",
    "split": 11.19,
    "eave": 27.35,
    "ridge": 29.35,
    "rear": 27.87,
    "ground": 21.01,
    "wall": [
-    -1.025,
-    2.928,
-    2.595
+    0,
+    1,
+    5.545
    ]
-  }
+  },
+  "additional": [
+   {
+    "url": "https://www.southampton.gov.uk/media/yyncgowi/woolston_conservation_area_appraisal_january_2010_af.pdf#page=65",
+    "image_url": "https://www.southampton.gov.uk/media/yyncgowi/woolston_conservation_area_appraisal_january_2010_af.pdf#page=65",
+    "sha256": "8bfef07e76bc4d9d478e5830bfb6ad2723443926ba2d821c06b2a1a2e7e1d9e8",
+    "credit": "Southampton City Council, HGP Architects, Woolston conservation area appraisal, January 2010, PDF page 65. Hash of embedded JPEG. Study only.",
+    "era": "January 2010 appraisal, dates of photography unresolved. EA P_13093 7 May 2024."
+   }
+  ]
  },
  "way/809957132": {
   "title": "10 Oak Road",
-  "url": "https://www.rightmove.co.uk/house-prices/details/a78189e4-f172-43e8-83d3-2d528bd065d9",
-  "secondary": "https://www.rightmove.co.uk/house-prices/details/34cd349c-1d2c-4ba9-82c3-f0f99f91cbbc",
-  "era": "Rightmove archive, photo date unavailable",
-  "credit": "Rightmove public archive, 6, Oak Road, Southampton SO19 9BR",
-  "sha256": "9ac9c6b69ccd9af71d7ebe3f784d260e62fa2d542792ed215b815a5c0fa3fc1d",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/350932bc1/19280627/350932bc127b124aefad71d1ff87ca7d_max_296x197.jpg",
-  "scope": "plan",
+  "url": "https://www.southampton.gov.uk/media/yyncgowi/woolston_conservation_area_appraisal_january_2010_af.pdf#page=66",
+  "secondary": "https://www.openstreetmap.org/way/809957132",
+  "era": "January 2010 appraisal, dates of photography unresolved. EA P_13093 7 May 2024.",
+  "credit": "Southampton City Council, HGP Architects, Woolston conservation area appraisal, January 2010, PDF page 66. Hash of embedded JPEG. Study only.",
+  "sha256": "b51b2ae50f31ae9144859350e78cac4a6625ff4b303da65cd94667965907a08b",
+  "image_url": "https://www.southampton.gov.uk/media/yyncgowi/woolston_conservation_area_appraisal_january_2010_af.pdf#page=66",
+  "scope": "direct",
   "face": "West",
   "eye": [
-   1029.167,
-   64.972,
-   22.917
+   1027.136,
+   59.821,
+   24.211
   ],
   "target": [
    1041.51,
    59.515,
    24.824
   ],
-  "fov": 74,
-  "observed": "Broad detached rectangle facing green corner, shallow profile across survey. Sash rhythm from adjacent villa. EA survey spans 31 samples, median 28.02 m ODN.",
-  "change": "Build 9.88 m surveyed span with buff walls and central portico and stepped sashes. Set roof peak at 28.70 m ODN.",
-  "unknown": "Plot-specific frontage inferred from street comparator. Rear openings, planting and small trim estimated.",
+  "fov": 65,
+  "observed": "Two views of 10 at the corner. Detached red brick, three upper openings with a blank middle recess, curved pale entry head, shallow grey hip, one left chimney, two ground sashes with white flared heads, low red perimeter with a pierced concrete course and a 20 sign to the left. The closer photo on PDF page 16 resolves the top course. Survey did not establish a tree in front of the doorway.",
+  "change": "Replace the buff elevation and hedge across the entrance. Fit the left stack, single shuttered fields, blank central opening, dark door and pierced screen wall under clipped shrubs.",
+  "unknown": "Current parking restrictions and exact post location unresolved, sign treated as a historic detail. Rear roof breaks and lower finishes provisional.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
    "a": [
@@ -451,20 +479,29 @@
    ],
    "number": "10",
    "style": "villa",
-   "colour": "buff",
+   "colour": "red",
    "door": 0,
-   "boundary": "hedge",
+   "boundary": "historic",
    "split": 7.65,
-   "eave": 27.59,
-   "ridge": 28.7,
+   "eave": 27.096,
+   "ridge": 28.66,
    "rear": 27.2,
    "ground": 21.68,
    "wall": [
-    0.0,
-    5.103,
-    2.595
+    0,
+    1,
+    5.545
    ]
-  }
+  },
+  "additional": [
+   {
+    "url": "https://www.southampton.gov.uk/media/yyncgowi/woolston_conservation_area_appraisal_january_2010_af.pdf#page=16",
+    "image_url": "https://www.southampton.gov.uk/media/yyncgowi/woolston_conservation_area_appraisal_january_2010_af.pdf#page=16",
+    "sha256": "f3f38b9ecdce294ee9e23600b5973b78027cc87abba35ef7f0b3c4bb5ad7bdaf",
+    "credit": "Southampton City Council, HGP Architects, Woolston conservation area appraisal, January 2010, PDF page 16. Hash of embedded JPEG. Study only.",
+    "era": "January 2010 appraisal, dates of photography unresolved. EA P_13093 7 May 2024."
+   }
+  ]
  },
  "way/809957131": {
   "title": "12 Oak Road",
@@ -679,28 +716,28 @@
  },
  "way/809957129": {
   "title": "16 Oak Road",
-  "url": "https://www.rightmove.co.uk/house-prices/details/5c03d104-767d-480d-bcbe-f91dda8b1f27",
-  "secondary": "https://www.rightmove.co.uk/house-prices/details/34cd349c-1d2c-4ba9-82c3-f0f99f91cbbc",
-  "era": "Rightmove archive, photo date unavailable",
-  "credit": "Rightmove public archive, Flat 1, 18, Oak Road, Southampton SO19 9BR",
-  "sha256": "b907b1db1a3d651f19e0cf315b221ce5ae3f92ae2644afb4930f57a5fe8e615a",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/d128fd3a5/151516997/d128fd3a59284888a53a26ad1fe71955_max_296x197.jpg",
-  "scope": "plan",
+  "url": "https://www.southampton.gov.uk/media/yyncgowi/woolston_conservation_area_appraisal_january_2010_af.pdf#page=66",
+  "secondary": "https://www.openstreetmap.org/way/809957129",
+  "era": "January 2010 appraisal, dates of photography unresolved. EA P_13093 7 May 2024.",
+  "credit": "Southampton City Council, HGP Architects, Woolston conservation area appraisal, January 2010, PDF page 66. Hash of embedded JPEG. Study only.",
+  "sha256": "c7a38ceef8fa3f1aa6c875be87b591b12aaac143aa03d7f5f979da1e46e31442",
+  "image_url": "https://www.southampton.gov.uk/media/yyncgowi/woolston_conservation_area_appraisal_january_2010_af.pdf#page=66",
+  "scope": "direct",
   "face": "West",
   "eye": [
-   1040.717,
-   106.091,
-   23.247
+   1040.115,
+   106.701,
+   24.465
   ],
   "target": [
    1054.875,
    100.585,
    26.507
   ],
-  "fov": 84,
-  "observed": "Detached wide body with two shallow extra rear steps and shallow hip based on next house. EA survey spans 56 samples, median 29.38 m ODN.",
-  "change": "Build 13.70 m surveyed span with buff walls and central portico and stepped sashes. Set roof peak at 30.55 m ODN.",
-  "unknown": "Plot-specific frontage inferred from street comparator. Rear openings, planting and small trim estimated.",
+  "fov": 66,
+  "observed": "No 16 photographed through the trees has pale stock brick, two tall lower sashes below broad chalk-white lintels, a green round-headed door, dark iron lamp and a broad gravel approach between light piers. Dark tree crowns mask parts of the three upper windows. EA indicates low or open ground beyond the back wall.",
+  "change": "Model the green arched door with a dark fan and side lighting, pale sash surrounds and open gate piers instead of a solid hedge. Lower the back step, retain the front hip and tall paired stacks.",
+  "unknown": "Upper sash heads behind overhanging branches, exact rear step and side window arrangement unresolved. Existing street trees are retained.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
    "a": [
@@ -715,16 +752,16 @@
    "style": "villa",
    "colour": "buff",
    "door": 0,
-   "boundary": "hedge",
+   "boundary": "historic",
    "split": 8.98,
-   "eave": 28.51,
-   "ridge": 30.55,
-   "rear": 27.63,
+   "eave": 28.183,
+   "ridge": 30.48,
+   "rear": 24.013,
    "ground": 22.34,
    "wall": [
-    0.0,
-    6.038,
-    2.595
+    0,
+    1,
+    5.545
    ]
   }
  },

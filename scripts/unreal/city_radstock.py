@@ -650,6 +650,160 @@ def homes(m, s, w, h, q):
             trim(m, 2.19, 0.146, z + t, 0.476, 0.521, WHITE, 0.187)
 
 
+def bowed_pair(m, s, w, p):
+    """Fox & Sons photograph and floor plans for Radstock Road No. 19."""
+    from city_swift import crossing
+    from precinct_north import logo
+
+    number = s["number"]
+    side = s["door"]
+    east = number == "19"
+    z = s["ground"]
+    # The 4.75 m room behind No. 19's curved window is narrower than
+    # the parcel. Keep the side entry on the measured strip at this end.
+    inside = -side * w / 2
+    edge = 2.176 if east else -w * 0.5
+    centre = (inside + edge) * 0.5
+    width = abs(edge - inside)
+    main = p.intersection(
+        sh.box(-6, -0.05, 2.176 if east else 5, 13.958 if east else 15)
+    )
+    planes = np.array(
+        [
+            (0, 0, 30.597),
+            (0, 0.698, 27.061),
+            (0, -0.666, 36.386),
+            (-side * 0.704, 0, 28.535),
+            (0, -0.146, 31.387),
+        ]
+    )
+    planes[:, 2] -= z
+    crossing(
+        m,
+        main,
+        z,
+        26.507,
+        planes,
+        np.array([(0, 0, 2.456)]),
+        WHITE,
+        (98, 85, 76),
+        "paint",
+    )
+    if east:
+        extension = p.intersection(sh.box(-6, 13.958, 6, 19))
+        prism(m, extension, z - 1.67, 25.057, WHITE, "paint", 0, -0.445, 0.271, SLATE)
+    else:
+        m.box(2.615, 5.673, 29.455, 0.636, 0.777, 2.262, (189, 178, 158), "paint")
+        m.box(2.615, 5.673, 31.714, 0.693, 0.828, 0.086, SLATE, "paint")
+    base = 21.919 if east else 21.834
+    trim(m, centre, 0.052, z - 1.143, width, base - z + 1.537, BRICK, 0.087, "brick")
+    trim(m, centre, 1.018, 26.816, width, 0.199, WHITE, 1.064)
+    for x in np.arange(centre - width * 0.5 + 0.062, centre + width * 0.5, 0.154):
+        trim(m, x, 1.013, 26.803, 0.022, 0.017, (181, 183, 181), 1.021)
+    trim(m, centre, 1.127, 26.963, width, 0.112, WHITE if east else INK, 0.161)
+    m.box(centre, -0.512, 27.003, width, 1.1, 0.076, (105, 89, 74), "tile")
+    pts = np.array(s["bow"])
+    prism(m, sh.Polygon(pts), z - 1.124, 26.85, WHITE, "paint", roof=WHITE)
+
+    def lights(x, bottom, span):
+        win(m, x, bottom, span, 1.53, 1, 1, WHITE, 0.101)
+        trim(m, x, 0.134, bottom + 1.196, span, 0.051, WHITE, 0.045)
+
+    for a, b in pairwise(pts[:7]):
+        span = frame(m, a, b)
+        trim(
+            m,
+            0,
+            0.047,
+            z - 0.787,
+            span + 0.023,
+            base - z + 1.174,
+            BRICK,
+            0.106,
+            "brick",
+        )
+        for bottom in (base + 0.527, 24.999):
+            lights(0, bottom, span - 0.067)
+        m.angles.pop()
+    x = -side * 1.805
+    for bottom in (base + 0.532, 24.999):
+        lights(x, bottom, 0.489)
+    # Dish mounts and wires are represented by a compact bracket and
+    # shallow curved reflector at the party side, clear of the window.
+    x = -side * 1.927
+    height = 24.387 if east else 24.171
+    rod(m, (x, -0.018, height), (x, -0.282, height + 0.155), 0.037, DARK, 6)
+    ring = [
+        (
+            x + 0.243 * np.cos(t),
+            -0.304 - 0.076 * np.sin(t),
+            height + 0.155 + 0.226 * np.sin(t),
+        )
+        for t in np.linspace(0, np.pi * 2, 13)
+    ]
+    for a, b in pairwise(ring):
+        m.poly([(x, -0.227, height + 0.155), a, b], SILL, "paint")
+    rod(
+        m,
+        (x, -0.281, height - 0.024),
+        (x + 0.046, -0.56, height + 0.115),
+        0.015,
+        INK,
+        5,
+    )
+    logo(
+        m,
+        number,
+        side * (1.956 if east else 2.492),
+        0.085,
+        base + 1.816,
+        0.214,
+        0.157,
+        INK,
+        None,
+    )
+    m.angles.append((side * np.pi / 2, edge, 3.98))
+    entrance(m, 0, base, 0.929, WHITE, False)
+    for a, b in ((side * 1.617, 24.995), (side * 3.51, base + 0.925)):
+        win(m, a, b, 1.091, 1.198, 2, 1, WHITE, 0.112)
+    m.angles.pop()
+    m.angles.append((np.pi, 0, 18.142 if east else 13.952))
+    win(m, 0.78, base + 0.75, 1.678, 1.277, 3)
+    entrance(m, -1.043, base, 0.893, WHITE, False)
+    if not east:
+        win(m, 0.128, 24.872, 1.66, 1.311, 2)
+    m.angles.pop()
+    if east:
+        m.angles.append((np.pi, 0, 13.93))
+        win(m, 0.852, 25.117, 1.428, 1.177, 2)
+        m.angles.pop()
+
+    # Front boundary is registered in blockers(). The side approach
+    # remains clear for both plot entrances.
+    x, w, d = s["wall"]
+    head = 22.19 if east else 22.079
+    trim(m, x, d + 0.117, z - 1.147, w, head - z + 1.144, (133, 90, 68), 0.241, "brick")
+    trim(m, x, d + 0.132, head - 0.054, w + 0.01, 0.071, (165, 121, 91), 0.271, "brick")
+    for off in np.linspace(-1.838, 1.838, 12):
+        loop = [
+            (x + off + 0.167 * np.cos(t), -d, head + 0.143 * np.sin(t))
+            for t in np.linspace(0, np.pi, 7)
+        ]
+        for a, b in pairwise(loop):
+            rod(m, a, b, 0.014, (95, 73, 52), 4)
+    for i, offset in enumerate(np.arange(-1.72, 1.83, 0.405)):
+        shrub(
+            m,
+            x + offset,
+            2.144 + 0.182 * np.sin(4.6 * i),
+            z - 0.362,
+            0.286 + 0.026 * (i % 3),
+            0.902 + 0.144 * (i % 4),
+        )
+    if east:
+        trim(m, -1.037, 0.151, base + 0.087, 0.339, 0.387, (185, 178, 150), 0.183)
+
+
 def build(m, key):
     s = STUDY[key]["design"]
     w, mid, ax = locality(s)
@@ -666,6 +820,10 @@ def build(m, key):
     c = PAINT[s["colour"]]
     role = "brick" if s["colour"] in ("red", "orange", "buff") else "paint"
     frame(m, s["a"], s["b"])
+    if n in {"17", "19"}:
+        bowed_pair(m, s, w, p)
+        m.angles.pop()
+        return
     if split >= t - 0.02:
         split = t + 0.025
     bounds = (x - 0.027, y - 0.006, r + 0.017, split)

@@ -19,6 +19,7 @@ from city_swift import (
     SLATE,
     WHITE,
     bay,
+    crossing,
     entrance,
     locality,
     rooflet,
@@ -51,6 +52,8 @@ def plants(s):
     if n == "R10":
         yield -1.283, 1.271, z, 0.643, 2.384
         yield -1.119, 1.136, z + 1.165, 0.462, 1.753
+    if n == "R11":
+        yield 1.481, 1.635, z, 0.551, 1.467
     if n == "R13":
         yield 0.631, 1.728, z, 0.603, 1.391
     if n == "R8":
@@ -205,7 +208,22 @@ def road(m, s, w, c):
         win(m, x, z + 0.862, 1.299, 1.585, 1, 2)
         win(m, x, e - 2.034, 1.114, 1.47, 1, 2)
         for y in (z + 2.534, e - 0.483):
-            trim(m, x, 0.182, y, 1.462, 0.191, INK if n == "R9" else SILL, 0.207)
+            if n == "R11":
+                # Slightly splayed face to the pale lintel at the third
+                # broad sash from the corner in the No 14 sale view.
+                half = 0.686 if y < z + 3 else 0.618
+                a, b = (x - half, -0.209, y - 0.018), (x + half, -0.209, y - 0.018)
+                c1, d1 = (
+                    (b[0] + 0.102, -0.209, y + 0.192),
+                    (a[0] - 0.102, -0.209, y + 0.192),
+                )
+                m.poly([a, b, c1, d1], WHITE, "paint")
+                for p, q in pairwise((a, b, c1, d1, a)):
+                    m.poly(
+                        [q, p, (p[0], 0.018, p[2]), (q[0], 0.018, q[2])], SILL, "paint"
+                    )
+            else:
+                trim(m, x, 0.182, y, 1.462, 0.191, INK if n == "R9" else SILL, 0.207)
         for a in np.arange(-w * 0.5 + 0.118, w * 0.5, 0.333):
             trim(m, a, 0.189, e - 0.295, 0.112, 0.156, SILL, 0.214)
         if n in ("R10", "R11", "R12", "R13"):
@@ -216,6 +234,11 @@ def road(m, s, w, c):
                 trim(
                     m, w * 0.5 - 0.058, 0.136, z - 0.32, 0.082, h + 0.229, SLATE, 0.148
                 )
+            if n == "R11":
+                # Strap at the string course and a short top vent.
+                for t in (z + 1.891, z + 3.253, e - 0.731):
+                    trim(m, w * 0.5 - 0.058, 0.149, t, 0.116, 0.069, INK, 0.176)
+                trim(m, x, 0.146, e - 0.846, 1.12, 0.058, WHITE, 0.081)
             if n == "R10":
                 for j in range(11):
                     trim(
@@ -513,6 +536,117 @@ def avenue(m, s, w, c):
         m.angles.pop()
 
 
+# Local y of the recessed triple light, y of the projecting paired
+# light and x of the junction. Values follow the May 2024 EA steps.
+REAR_STEPS = {
+    "A4": (8.707, 9.48, -0.138),
+    "A6": (8.617, 9.48, -0.13),
+    "A8": (8.393, 8.578, -0.056),
+}
+
+
+def rear_hips(m, p, s, main, wall, role):
+    """Intersect the two tiled caps above the stepped garden elevation."""
+    n = s["number"]
+    z = s["ground"]
+    near, far, jamb = REAR_STEPS[n]
+    shape = p.intersection(
+        sh.union_all([sh.box(main, -1, 4, near), sh.box(main, near, jamb, far)])
+    )
+    crown = 38.391 if n == "A8" else 38.564
+    e = 35.526 if n == "A8" else 35.701
+    gradient = 0.798 if n == "A8" else 0.887
+    first = np.array(
+        [
+            (0, 0, crown),
+            (0, 0.815, e + 0.109),
+            (0, -gradient, e + gradient * near),
+            (0.871, 0, crown + 0.052),
+            (-0.871, 0, crown + 0.052),
+        ]
+    )
+    fall = 0.975 if n == "A8" else 0.874
+    second = np.array(
+        [
+            (0, 0, e + 1.398),
+            (0, 0.852, e - 0.852 * (far - 4.214)),
+            (0, -fall, e + fall * far),
+            (0.897, 0, e + 0.897 * 3.36),
+            (-0.897, 0, e + 0.897 * jamb),
+        ]
+    )
+    first[:, 2] -= z
+    second[:, 2] -= z
+    crossing(m, shape, z, e, first, second, wall, SLATE, role)
+    # Low brick extension below the recessed half of the garden face.
+    zone(
+        m,
+        p,
+        (jamb, near, 4, 11.2),
+        z - 0.761,
+        s["rear"] - 0.294,
+        s["rear"],
+        BRICK,
+        "brick",
+        1,
+    )
+
+
+def step_lights(m, s):
+    n = s["number"]
+    z = s["ground"]
+    near, far, jamb = REAR_STEPS[n]
+    e = 35.526 if n == "A8" else 35.701
+    level = e - 1.689
+    for y, x, width, cols, centre in (
+        (near, -1.644, 1.855, 3, -1.59),
+        (far, 1.543, 1.301, 2, 1.723),
+    ):
+        frame(m, (1, y), (-1, y))
+        win(m, x, level, width, 1.321, cols, 1)
+        # No 8 opens over one leaf, as seen across the fence from No 10.
+        half = n == "A8" and cols == 2
+        trim(
+            m,
+            x - width * 0.25 if half else x,
+            0.149,
+            level + 0.992,
+            width * 0.5 if half else width,
+            0.069,
+            WHITE,
+            0.105,
+        )
+        span = 3.36 + jamb if cols == 2 else 3.334 - jamb
+        trim(m, centre, 0.091, e - 0.139, span + 0.039, 0.167, WHITE, 0.185)
+        trim(m, centre, 0.164, e - 0.063, span + 0.058, 0.091, INK, 0.171)
+        if cols == 2:
+            win(m, 1.618, z + 0.229, 1.639, 1.913, 2, 2)
+            trim(m, 3.209, 0.118, z - 0.316, 0.074, e - z + 0.231, INK, 0.144)
+        else:
+            trim(
+                m,
+                -3.174,
+                0.119,
+                s["rear"] - 0.195,
+                0.069,
+                e - s["rear"] + 0.139,
+                INK,
+                0.132,
+            )
+        m.angles.pop()
+    frame(m, (jamb, near), (jamb, far))
+    trim(m, 0, 0.139, e - 0.071, far - near + 0.192, 0.091, INK, 0.206)
+    m.angles.pop()
+    if n == "A8":
+        frame(m, (-3.369, 8.578), (-3.369, 6.086))
+        win(m, 0.218, level + 0.238, 0.56, 0.871, 1, 1)
+        m.angles.pop()
+        # Dark coping around the lower side wing and rear parapet.
+        frame(m, (-3.369, 8.78), (-6.326, 8.78))
+        trim(m, 0, 0.084, z + 2.599, 2.998, 0.157, INK, 0.159)
+        m.angles.pop()
+
+
 def gardens(m, s):
     """Backs visible across the fence from 2, 10 and 11 Peartree Avenue."""
     n = s["number"]
@@ -551,15 +685,16 @@ def gardens(m, s):
         m.angles.pop()
         return
     far = {"A2": 11.826, "A4": 10.825, "A6": 10.818, "A8": 10.816}[n]
-    frame(m, (1, split), (-1, split))
-    win(m, -1.644, level, 1.855, 1.368, 3, 1)
-    win(m, 1.543, level, 1.301, 1.267, 2, 1)
-    for x, b in [(-1.644, 1.855), (1.543, 1.301)]:
-        trim(m, x, 0.149, level + 0.942, b, 0.066, WHITE, 0.105)
-    trim(m, 0, 0.151, s["eave"] - 0.073, 6.673, 0.147, INK, 0.205)
-    if n != "A2":
-        win(m, 1.618, z + 0.229, 1.639, 1.913, 2, 2)
-    m.angles.pop()
+    if n in REAR_STEPS:
+        step_lights(m, s)
+    else:
+        frame(m, (1, split), (-1, split))
+        win(m, -1.644, level, 1.855, 1.368, 3, 1)
+        win(m, 1.543, level, 1.301, 1.267, 2, 1)
+        for x, b in [(-1.644, 1.855), (1.543, 1.301)]:
+            trim(m, x, 0.149, level + 0.942, b, 0.066, WHITE, 0.105)
+        trim(m, 0, 0.151, s["eave"] - 0.073, 6.673, 0.147, INK, 0.205)
+        m.angles.pop()
     frame(m, (1, far), (-1, far))
     top = s["rear"] - 0.396
     trim(m, -1.604, 0.037, z - 0.53, 3.315, top - z + 0.51, BRICK, 0.109, "brick")
@@ -571,10 +706,6 @@ def gardens(m, s):
     if n == "A2":
         frame(m, (1, 10.45), (-1, 10.45))
         win(m, 1.675, z + 0.132, 1.655, 2.139, 2, 1)
-        m.angles.pop()
-    if n == "A8":
-        frame(m, (-3.351, 9.469), (-3.351, 6.086))
-        win(m, 0.451, level + 0.282, 0.486, 0.834, 1, 2)
         m.angles.pop()
 
 
@@ -673,7 +804,7 @@ def build(m, key):
             zone(
                 m,
                 p,
-                (x - 0.027, 6.08, main, split),
+                (x - 0.027, 6.08, main, 8.78),
                 z - 0.784,
                 z + 2.54,
                 z + 2.792,
@@ -682,9 +813,19 @@ def build(m, key):
                 0,
             )
         first = len(m.parts.get("tile", []))
-        hipped(
-            m, p, (main, y - 0.006, r + 0.017, split), z - 0.784, eave, ridge, c, role
-        )
+        if n in REAR_STEPS:
+            rear_hips(m, p, s, main, c, role)
+        else:
+            hipped(
+                m,
+                p,
+                (main, y - 0.006, r + 0.017, split),
+                z - 0.784,
+                eave,
+                ridge,
+                c,
+                role,
+            )
         for i in range(first, len(m.parts["tile"])):
             tri, _ = m.parts["tile"][i]
             m.parts["tile"][i] = (tri, (130, 74, 49) if n != "A8" else (115, 78, 61))
@@ -725,7 +866,7 @@ def build(m, key):
         )
     else:
         zone(m, p, bounds, z - 0.789, eave, ridge, c, role, 1)
-    if split < t:
+    if split < t and n not in REAR_STEPS:
         back = 11.831 if n == "R2" else t + 0.041
         zone(
             m,
@@ -773,12 +914,40 @@ def build(m, key):
         "A19",
         "A21",
     ):
-        stack(
-            m,
-            0 if kind == "villa" else w * 0.398,
-            4.174 if kind == "villa" else split * 0.492,
-            ridge,
-        )
+        if n == "R11":
+            # The chimney lies along the party wall. Keep this half and
+            # its corbel inside No 11 rather than extending into No 12.
+            pos = w * 0.5 - 0.437
+            m.box(pos, 4.42, ridge - 1.244, 0.531, 1.382, 2.005, BRICK, "brick")
+            for j in (0, 0.232):
+                m.box(
+                    pos,
+                    4.42,
+                    ridge + 0.411 + j,
+                    0.641,
+                    1.473,
+                    0.126,
+                    (153, 96, 69),
+                    "brick",
+                )
+            for off in (-0.422, 0, 0.422):
+                m.box(
+                    pos,
+                    4.42 + off,
+                    ridge + 0.748,
+                    0.264,
+                    0.246,
+                    0.369,
+                    (188, 121, 80),
+                    "brick",
+                )
+        else:
+            stack(
+                m,
+                0 if kind == "villa" else w * 0.398,
+                4.174 if kind == "villa" else split * 0.492,
+                ridge,
+            )
     for a, b in pairwise(q):
         if n in ("A2", "A4", "A6", "A8", "A13"):
             break

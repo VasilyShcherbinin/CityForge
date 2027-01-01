@@ -70,6 +70,19 @@ PORTMERE = "way/690061550"
 # Counts pin the surveyed parent and selected cells, excluding all traffic.
 PARENT_OVERLAP = {"way/53541759": 31, "way/184117635": 1}
 YARD_CHANGES = {
+    "way/235886230": ("mandela", 0, 66),
+    "way/235886239": ("mandela", 0, 67),
+    "way/235886245": ("mandela", 0, 66),
+    "way/235886279": ("mandela", 0, 68),
+    "way/235886287": ("mandela", 0, 67),
+    "way/380000345": ("johns", 30, 0),
+    "way/587470495": ("stmary", 0, 534),
+    "way/760245181": ("bridge", 49, 0),
+    "way/760258626": ("bridge", 0, 8),
+    "way/760501763": ("radstock", 0, 5),
+    "way/760501766": ("radstock", 28, 5),
+    "way/761483332": ("peartree", 19, 0),
+    "way/809942661": ("church", 31, 0),
     "way/23230406": ("victoria_shops", 1234, 620),
     "way/187160763": ("argyleends", 0, 70),
     "way/758320417": ("norton", 0, 6),
@@ -102,7 +115,7 @@ YARD_CHANGES = {
     "way/189141397": ("wintoncourt", 0, 82),
     "way/241096361": ("carpathia", 87, 0),
     "way/809551865": ("swift", 66, 0),
-    "way/809622045": ("swift", 0, 15),
+    "way/809622045": ("swift", 0, 40),
     "way/814926737": ("portsmouth", 0, 12),
     "way/145391833": ("northamreturns", 61, 20),
     "way/1482370310": ("eastreturn", 0, 109),

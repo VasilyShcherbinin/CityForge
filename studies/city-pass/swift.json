@@ -1506,28 +1506,28 @@
  "way/809622045": {
   "title": "1 Swift Hollow (east arm)",
   "url": "https://www.rightmove.co.uk/house-prices/details/bd990c7b-91dc-41a1-b379-73208ca4af0e",
-  "secondary": "https://www.rightmove.co.uk/house-prices/details/4779a6e7-800b-4559-afa3-d636626299e8",
-  "era": "Rightmove archive, photograph date unknown. Environment Agency SU4210 P_13093, 7 May 2024.",
-  "credit": "Rightmove archive, 2 Swift Hollow",
-  "sha256": "245947e1fa978a9ebe90b9321584d5c1a9bdb9959726b0ced9c374989f80b6fc",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/0679c2d32/71698398/0679c2d3296a6717584cd1245d898fc6_max_656x437.jpg",
-  "scope": "plan",
-  "face": "West",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/bd990c7b-91dc-41a1-b379-73208ca4af0e",
+  "era": "Historic photographs and undated sales. EA last returns SU4210 / SU4410, 7 May 2024.",
+  "credit": "Rightmove archive, Rightmove archive, 2, Swift Hollow, Southampton SO19 9DU",
+  "sha256": "8a7c548ec0cf1ea8e209f8ae5a957e06bced26b354d96914500d909e7c5b80fe",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/405e60fd3/71698398/405e60fd315335109f2875aaf096a3f8_max_656x437.jpg",
+  "scope": "direct",
+  "face": "Eastern garden beside No 2",
   "eye": [
-   790.913,
-   -436.916,
-   12.959
+   819.973,
+   -428.793,
+   14.206
   ],
   "target": [
-   799.273,
-   -436.425,
-   14.452
+   809.186,
+   -432.33,
+   14.213
   ],
-  "fov": 71,
-  "observed": "Only the upper multi-part light, brick flank and white garage across the retaining-wall step appear on the left edge at No 2. The garage roof at the left continues beyond the mapped outline, with clustered last returns at 13.8 m ODN near its front.",
-  "change": "Recess upper house, extend white garage back to the adjoining low blue garage, set ridge to 18.861 m ODN and low roof to 15.323 m.",
-  "unknown": "No 1 frontage outside crop, entrance and side details inferred. Address derived from plot sequence. Rear windows, upper reveals and later boundary changes unverified.",
-  "rights": "Reference only. Image rights remain with the original contributor.",
+  "fov": 65,
+  "observed": "The higher red end immediately right in the garden view at 2 has a brown tiled lean-to with pale fascia behind the fence. White-framed three-part upper casement on the left with a centre top opener and two-part light to the right, dark mast above. The street shot confirms the white garage and head of the bay immediately left of the blue garage.",
+  "change": "Fit the mono-pitch addition and garden window groups to the elevation seen at 2. Retain the earlier front setback, white shutter and link to the adjacent garage.",
+  "unknown": "Garden fence hides the lower frame and all but one street window is outside the front photograph. Number inferred from street position and UPRN. Timbers and rear opening widths approximate.",
+  "rights": "Local comparison only. No images in the export. Contains Environment Agency copyright and/or database right under Open Government Licence v3.0.",
   "design": {
    "a": [
     799.03,
@@ -1609,7 +1609,55 @@
     799.03,
     -432.17
    ]
-  ]
+  ],
+  "additional_solid_rings": [
+   [
+    [
+     808.853784,
+     -432.184646
+    ],
+    [
+     809.885462,
+     -435.269714
+    ],
+    [
+     811.74428,
+     -434.648106
+    ],
+    [
+     810.712601,
+     -431.563038
+    ],
+    [
+     808.853784,
+     -432.184646
+    ]
+   ]
+  ],
+  "prior_evidence": {
+   "url": "https://www.rightmove.co.uk/house-prices/details/bd990c7b-91dc-41a1-b379-73208ca4af0e",
+   "secondary": "https://www.rightmove.co.uk/house-prices/details/4779a6e7-800b-4559-afa3-d636626299e8",
+   "image_url": "https://media.rightmove.co.uk/dir/property-photo/0679c2d32/71698398/0679c2d3296a6717584cd1245d898fc6_max_656x437.jpg",
+   "sha256": "245947e1fa978a9ebe90b9321584d5c1a9bdb9959726b0ced9c374989f80b6fc",
+   "credit": "Rightmove archive, 2 Swift Hollow",
+   "observed": "Only the upper multi-part light, brick flank and white garage across the retaining-wall step appear on the left edge at No 2. The garage roof at the left continues beyond the mapped outline, with clustered last returns at 13.8 m ODN near its front.",
+   "unknown": "No 1 frontage outside crop, entrance and side details inferred. Address derived from plot sequence. Rear windows, upper reveals and later boundary changes unverified."
+  },
+  "additional_sources": [
+   "https://www.rightmove.co.uk/house-prices/details/bd990c7b-91dc-41a1-b379-73208ca4af0e"
+  ],
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/0679c2d32/71698398/0679c2d3296a6717584cd1245d898fc6_max_656x437.jpg"
+  ],
+  "additional_evidence": [
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/bd990c7b-91dc-41a1-b379-73208ca4af0e",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/0679c2d32/71698398/0679c2d3296a6717584cd1245d898fc6_max_656x437.jpg",
+    "sha256": "245947e1fa978a9ebe90b9321584d5c1a9bdb9959726b0ced9c374989f80b6fc",
+    "credit": "Rightmove archive, Rightmove archive, 2, Swift Hollow, Southampton SO19 9DU"
+   }
+  ],
+  "survey": "SU4210 last returns, 7 May 2024. Of 44 returns in addition at local x -0.134 to 3.119 m, y 9.365 to 11.272 m, 39 above 14 m ODN form a coherent slope z = 17.552 - 0.3083y. Ten are class 1 and 29 class 5. This identification relies on the visible tiled roof as well as the plane. Keep the original audit polygon and existing solid ring, add the surveyed projection separately."
  },
  "way/809575648": {
   "title": "60 Swift Road",
@@ -1817,13 +1865,13 @@
  },
  "way/809551860": {
   "title": "70A Swift Road",
-  "url": "https://www.rightmove.co.uk/house-prices/details/9221d598-82c1-4a2e-817b-08eb72fc0a95",
-  "secondary": "https://www.rightmove.co.uk/house-prices/details/3e5a27db-458c-4a40-a806-d046774b65c2",
-  "era": "Rightmove exterior, capture date unavailable",
-  "credit": "Rightmove public archive, 70D Swift Road",
-  "sha256": "2a9dc6ac398620c9077f259502ba08587e76bf4eeb4af66ea056cefaf73a78ba",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/a6b400752/87940968/a6b400752bcfa261348e207d0d998d7a_max_296x197.jpeg",
-  "scope": "plan",
+  "url": "https://www.rightmove.co.uk/house-prices/details/09584ce7-a0f0-4972-8a42-8587084b4dc0",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/9221d598-82c1-4a2e-817b-08eb72fc0a95",
+  "era": "Historic photographs and undated sales. EA last returns SU4210 / SU4410, 7 May 2024.",
+  "credit": "Rightmove archive, 68, Swift Road, Southampton SO19 9FN",
+  "sha256": "9a54f3e6eca7adbff894738b86e012c64d10b2dd555d1e14906780a3ed89c951",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/226e3a0a2/52459608/226e3a0a295c015bdb846641b2f2fa12_max_656x437.jpg",
+  "scope": "direct",
   "face": "North",
   "eye": [
    875.476,
@@ -1836,10 +1884,10 @@
    17.773
   ],
   "fov": 74,
-  "observed": "Repeat of paired modern bays and dark tile infills in this run. Survey at 70A Swift Road spans 21 inset samples with median 22.25 m ODN.",
-  "change": "Build 5.42 m mapped frontage with tiled infill and arched door and a fitted 23.24 m ODN ridge.",
-  "unknown": "Plot-specific openings and colour inferred from the named street comparison. Rear elevations, tenant alterations and boundary planting inferred.",
-  "rights": "Reference only. Image rights remain with the original contributor.",
+  "observed": "Beyond the single-storey house at 68, the red-brick end has an arched right entrance, white soffit, outer downpipe, a narrow pale upper casement and a short red boundary. The line of hip and stair window follow the neighbour at 70B.",
+  "change": "Continue a single hipped roof across the measured pair. Add red horizontal boards to the gable, remodel the canted tiles and outer doorway, separate the flat lower rear wing and add the low garden boundary.",
+  "unknown": "The bay is inferred from the neighbouring pair. Keep the precise glazing and any hidden areas provisional. Rear door and windows, present planting and exact brick bond unverified.",
+  "rights": "Local comparison only. No images in the export. Contains Environment Agency copyright and/or database right under Open Government Licence v3.0.",
   "design": {
    "a": [
     879.82,
@@ -1858,7 +1906,31 @@
    "rear": 21.224,
    "ground": 14.83,
    "number": "70A"
-  }
+  },
+  "prior_evidence": {
+   "url": "https://www.rightmove.co.uk/house-prices/details/9221d598-82c1-4a2e-817b-08eb72fc0a95",
+   "secondary": "https://www.rightmove.co.uk/house-prices/details/3e5a27db-458c-4a40-a806-d046774b65c2",
+   "image_url": "https://media.rightmove.co.uk/dir/property-photo/a6b400752/87940968/a6b400752bcfa261348e207d0d998d7a_max_296x197.jpeg",
+   "sha256": "2a9dc6ac398620c9077f259502ba08587e76bf4eeb4af66ea056cefaf73a78ba",
+   "credit": "Rightmove public archive, 70D Swift Road",
+   "observed": "Repeat of paired modern bays and dark tile infills in this run. Survey at 70A Swift Road spans 21 inset samples with median 22.25 m ODN.",
+   "unknown": "Plot-specific openings and colour inferred from the named street comparison. Rear elevations, tenant alterations and boundary planting inferred."
+  },
+  "additional_sources": [
+   "https://www.rightmove.co.uk/house-prices/details/9221d598-82c1-4a2e-817b-08eb72fc0a95"
+  ],
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/a6b400752/87940968/a6b400752bcfa261348e207d0d998d7a_max_656x437.jpeg"
+  ],
+  "additional_evidence": [
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/9221d598-82c1-4a2e-817b-08eb72fc0a95",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/a6b400752/87940968/a6b400752bcfa261348e207d0d998d7a_max_656x437.jpeg",
+    "sha256": "7071a4873d50971d0abebeca2b839a0fc155506f4b920a5248f90c9ed923dfad",
+    "credit": "Rightmove archive, Rightmove archive, 70d, Swift Road, Southampton SO19 9FN"
+   }
+  ],
+  "survey": "EA 2024 SU4210. Last strip at local y 10.6?11.55 m has median near 17.75 m ODN, consistent with the low rear extension. Off-centre ridge estimated jointly across both original footprints. No sample movement."
  },
  "way/809575642": {
   "title": "66 Swift Road",
@@ -1999,12 +2071,12 @@
  "way/809551861": {
   "title": "70B Swift Road",
   "url": "https://www.rightmove.co.uk/house-prices/details/9221d598-82c1-4a2e-817b-08eb72fc0a95",
-  "secondary": "https://www.rightmove.co.uk/house-prices/details/3e5a27db-458c-4a40-a806-d046774b65c2",
-  "era": "Rightmove exterior, capture date unavailable",
-  "credit": "Rightmove public archive, 70D Swift Road",
-  "sha256": "2a9dc6ac398620c9077f259502ba08587e76bf4eeb4af66ea056cefaf73a78ba",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/a6b400752/87940968/a6b400752bcfa261348e207d0d998d7a_max_296x197.jpeg",
-  "scope": "plan",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/09584ce7-a0f0-4972-8a42-8587084b4dc0",
+  "era": "Historic photographs and undated sales. EA last returns SU4210 / SU4410, 7 May 2024.",
+  "credit": "Rightmove archive, Rightmove archive, 70d, Swift Road, Southampton SO19 9FN",
+  "sha256": "7071a4873d50971d0abebeca2b839a0fc155506f4b920a5248f90c9ed923dfad",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/a6b400752/87940968/a6b400752bcfa261348e207d0d998d7a_max_656x437.jpeg",
+  "scope": "direct",
   "face": "North",
   "eye": [
    878.755,
@@ -2017,10 +2089,10 @@
    17.813
   ],
   "fov": 74,
-  "observed": "Repeat of paired modern bays and dark tile infills in this run. Survey at 70B Swift Road spans 20 inset samples with median 20.72 m ODN.",
-  "change": "Build 5.44 m mapped frontage with tiled infill and arched door and a fitted 21.57 m ODN ridge.",
-  "unknown": "Plot-specific openings and colour inferred from the named street comparison. Rear elevations, tenant alterations and boundary planting inferred.",
-  "rights": "Reference only. Image rights remain with the original contributor.",
+  "observed": "At the far right in the street view of 70D there is a dark door under a recessed red semicircle beside the passage, with a white two-light frame above, a short dark wall and a square security fitting. The opposite side of its paired bay is cropped.",
+  "change": "Continue a single hipped roof across the measured pair. Add red horizontal boards to the gable, remodel the canted tiles and outer doorway, separate the flat lower rear wing and add the low garden boundary.",
+  "unknown": "The bay is inferred from the neighbouring pair. Keep the precise glazing and any hidden areas provisional. Rear door and windows, present planting and exact brick bond unverified.",
+  "rights": "Local comparison only. No images in the export. Contains Environment Agency copyright and/or database right under Open Government Licence v3.0.",
   "design": {
    "a": [
     885.06,
@@ -2039,33 +2111,57 @@
    "rear": 19.547,
    "ground": 14.87,
    "number": "70B"
-  }
+  },
+  "prior_evidence": {
+   "url": "https://www.rightmove.co.uk/house-prices/details/9221d598-82c1-4a2e-817b-08eb72fc0a95",
+   "secondary": "https://www.rightmove.co.uk/house-prices/details/3e5a27db-458c-4a40-a806-d046774b65c2",
+   "image_url": "https://media.rightmove.co.uk/dir/property-photo/a6b400752/87940968/a6b400752bcfa261348e207d0d998d7a_max_296x197.jpeg",
+   "sha256": "2a9dc6ac398620c9077f259502ba08587e76bf4eeb4af66ea056cefaf73a78ba",
+   "credit": "Rightmove public archive, 70D Swift Road",
+   "observed": "Repeat of paired modern bays and dark tile infills in this run. Survey at 70B Swift Road spans 20 inset samples with median 20.72 m ODN.",
+   "unknown": "Plot-specific openings and colour inferred from the named street comparison. Rear elevations, tenant alterations and boundary planting inferred."
+  },
+  "additional_sources": [
+   "https://www.rightmove.co.uk/house-prices/details/09584ce7-a0f0-4972-8a42-8587084b4dc0"
+  ],
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/226e3a0a2/52459608/226e3a0a295c015bdb846641b2f2fa12_max_656x437.jpg"
+  ],
+  "additional_evidence": [
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/09584ce7-a0f0-4972-8a42-8587084b4dc0",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/226e3a0a2/52459608/226e3a0a295c015bdb846641b2f2fa12_max_656x437.jpg",
+    "sha256": "9a54f3e6eca7adbff894738b86e012c64d10b2dd555d1e14906780a3ed89c951",
+    "credit": "Rightmove archive, 68, Swift Road, Southampton SO19 9FN"
+   }
+  ],
+  "survey": "EA 2024 SU4210. Last strip at local y 10.6?11.55 m has median near 17.75 m ODN, consistent with the low rear extension. Off-centre ridge estimated jointly across both original footprints. No sample movement."
  },
  "way/809551862": {
   "title": "70C Swift Road",
   "url": "https://www.rightmove.co.uk/house-prices/details/9221d598-82c1-4a2e-817b-08eb72fc0a95",
-  "secondary": "https://www.rightmove.co.uk/house-prices/details/3e5a27db-458c-4a40-a806-d046774b65c2",
-  "era": "Rightmove exterior, capture date unavailable",
-  "credit": "Rightmove public archive, 70D Swift Road",
-  "sha256": "2a9dc6ac398620c9077f259502ba08587e76bf4eeb4af66ea056cefaf73a78ba",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/a6b400752/87940968/a6b400752bcfa261348e207d0d998d7a_max_296x197.jpeg",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/9221d598-82c1-4a2e-817b-08eb72fc0a95",
+  "era": "Historic photographs and undated sales. EA last returns SU4210 / SU4410, 7 May 2024.",
+  "credit": "Rightmove archive, Rightmove archive, 70d, Swift Road, Southampton SO19 9FN",
+  "sha256": "7071a4873d50971d0abebeca2b839a0fc155506f4b920a5248f90c9ed923dfad",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/a6b400752/87940968/a6b400752bcfa261348e207d0d998d7a_max_656x437.jpeg",
   "scope": "direct",
   "face": "North",
   "eye": [
-   887.094,
-   -403.152,
-   16.709
+   884.295,
+   -402.286,
+   16.266
   ],
   "target": [
-   888.81,
-   -413.365,
-   17.863
+   889.388,
+   -413.306,
+   17.983
   ],
-  "fov": 74,
-  "observed": "Repeating linked pairs of brown tile-hung bays with red pediments, white casements, recessed archways and clipped hedges. Survey at 70C Swift Road spans 21 inset samples with median 22.27 m ODN.",
-  "change": "Build 5.42 m mapped frontage with tiled infill and arched door and a fitted 23.61 m ODN ridge.",
-  "unknown": "Neighbour identified in oblique view. Partial exposure, boundary and handing uncertain. Rear elevations, tenant alterations and boundary planting inferred.",
-  "rights": "Reference only. Image rights remain with the original contributor.",
+  "fov": 65,
+  "observed": "Right half of the central pair in the 70D view has the outer entrance arch with a pale panel on its left cheek. White canted bay with dark brick-red tile hanging, red boards in the triangle and a low brick wall beside the hedge.",
+  "change": "Continue a single hipped roof across the measured pair. Add red horizontal boards to the gable, remodel the canted tiles and outer doorway, separate the flat lower rear wing and add the low garden boundary.",
+  "unknown": "Rear door and windows, present planting and exact brick bond unverified.",
+  "rights": "Local comparison only. No images in the export. Contains Environment Agency copyright and/or database right under Open Government Licence v3.0.",
   "design": {
    "a": [
     891.42,
@@ -2084,33 +2180,57 @@
    "rear": 21.61,
    "ground": 14.92,
    "number": "70C"
-  }
+  },
+  "prior_evidence": {
+   "url": "https://www.rightmove.co.uk/house-prices/details/9221d598-82c1-4a2e-817b-08eb72fc0a95",
+   "secondary": "https://www.rightmove.co.uk/house-prices/details/3e5a27db-458c-4a40-a806-d046774b65c2",
+   "image_url": "https://media.rightmove.co.uk/dir/property-photo/a6b400752/87940968/a6b400752bcfa261348e207d0d998d7a_max_296x197.jpeg",
+   "sha256": "2a9dc6ac398620c9077f259502ba08587e76bf4eeb4af66ea056cefaf73a78ba",
+   "credit": "Rightmove public archive, 70D Swift Road",
+   "observed": "Repeating linked pairs of brown tile-hung bays with red pediments, white casements, recessed archways and clipped hedges. Survey at 70C Swift Road spans 21 inset samples with median 22.27 m ODN.",
+   "unknown": "Neighbour identified in oblique view. Partial exposure, boundary and handing uncertain. Rear elevations, tenant alterations and boundary planting inferred."
+  },
+  "additional_sources": [
+   "https://www.rightmove.co.uk/house-prices/details/9221d598-82c1-4a2e-817b-08eb72fc0a95"
+  ],
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/db5a48651/87940968/db5a48651cbecda210fc14a1ef6fde43_max_656x437.jpeg"
+  ],
+  "additional_evidence": [
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/9221d598-82c1-4a2e-817b-08eb72fc0a95",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/db5a48651/87940968/db5a48651cbecda210fc14a1ef6fde43_max_656x437.jpeg",
+    "sha256": "4191ae00f501abe71aaf6fa2e6a70a14d425505c06896b8c77efbb51b48ed16b",
+    "credit": "Rightmove archive, Rightmove archive, 70d, Swift Road, Southampton SO19 9FN"
+   }
+  ],
+  "survey": "EA 2024 SU4210. Last strip at local y 10.6?11.55 m has median near 17.85 m ODN, consistent with the low rear extension. Off-centre ridge estimated jointly across both original footprints. No sample movement."
  },
  "way/809551863": {
   "title": "70D Swift Road",
   "url": "https://www.rightmove.co.uk/house-prices/details/9221d598-82c1-4a2e-817b-08eb72fc0a95",
-  "secondary": "https://www.rightmove.co.uk/house-prices/details/3e5a27db-458c-4a40-a806-d046774b65c2",
-  "era": "Rightmove exterior, capture date unavailable",
-  "credit": "Rightmove public archive, 70D Swift Road",
-  "sha256": "2a9dc6ac398620c9077f259502ba08587e76bf4eeb4af66ea056cefaf73a78ba",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/a6b400752/87940968/a6b400752bcfa261348e207d0d998d7a_max_296x197.jpeg",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/9221d598-82c1-4a2e-817b-08eb72fc0a95",
+  "era": "Historic photographs and undated sales. EA last returns SU4210 / SU4410, 7 May 2024.",
+  "credit": "Rightmove archive, Rightmove archive, 70d, Swift Road, Southampton SO19 9FN",
+  "sha256": "7071a4873d50971d0abebeca2b839a0fc155506f4b920a5248f90c9ed923dfad",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/a6b400752/87940968/a6b400752bcfa261348e207d0d998d7a_max_656x437.jpeg",
   "scope": "direct",
   "face": "North",
   "eye": [
-   890.345,
-   -402.24,
-   16.729
+   893.378,
+   -399.833,
+   16.466
   ],
   "target": [
-   894.035,
-   -411.9,
-   17.883
+   893.449,
+   -412.174,
+   18.003
   ],
-  "fov": 74,
-  "observed": "Repeating linked pairs of brown tile-hung bays with red pediments, white casements, recessed archways and clipped hedges. Survey at 70D Swift Road spans 22 inset samples with median 20.88 m ODN.",
-  "change": "Build 5.44 m mapped frontage with tiled infill and arched door and a fitted 21.62 m ODN ridge.",
-  "unknown": "Rear elevations, tenant alterations and boundary planting inferred.",
-  "rights": "Reference only. Image rights remain with the original contributor.",
+  "fov": 67,
+  "observed": "Left half of the central pair in the 70D view has the arched entry on the left, contrasting brown tile panels below the white upper bay, red timber in the triangle, low clipped green boundary and a shared chimney. The drive narrows beside a second shrub.",
+  "change": "Continue a single hipped roof across the measured pair. Add red horizontal boards to the gable, remodel the canted tiles and outer doorway, separate the flat lower rear wing and add the low garden boundary.",
+  "unknown": "Rear door and windows, present planting and exact brick bond unverified.",
+  "rights": "Local comparison only. No images in the export. Contains Environment Agency copyright and/or database right under Open Government Licence v3.0.",
   "design": {
    "a": [
     896.65,
@@ -2129,7 +2249,31 @@
    "rear": 19.631,
    "ground": 14.94,
    "number": "70D"
-  }
+  },
+  "prior_evidence": {
+   "url": "https://www.rightmove.co.uk/house-prices/details/9221d598-82c1-4a2e-817b-08eb72fc0a95",
+   "secondary": "https://www.rightmove.co.uk/house-prices/details/3e5a27db-458c-4a40-a806-d046774b65c2",
+   "image_url": "https://media.rightmove.co.uk/dir/property-photo/a6b400752/87940968/a6b400752bcfa261348e207d0d998d7a_max_296x197.jpeg",
+   "sha256": "2a9dc6ac398620c9077f259502ba08587e76bf4eeb4af66ea056cefaf73a78ba",
+   "credit": "Rightmove public archive, 70D Swift Road",
+   "observed": "Repeating linked pairs of brown tile-hung bays with red pediments, white casements, recessed archways and clipped hedges. Survey at 70D Swift Road spans 22 inset samples with median 20.88 m ODN.",
+   "unknown": "Rear elevations, tenant alterations and boundary planting inferred."
+  },
+  "additional_sources": [
+   "https://www.rightmove.co.uk/house-prices/details/9221d598-82c1-4a2e-817b-08eb72fc0a95"
+  ],
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/db5a48651/87940968/db5a48651cbecda210fc14a1ef6fde43_max_656x437.jpeg"
+  ],
+  "additional_evidence": [
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/9221d598-82c1-4a2e-817b-08eb72fc0a95",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/db5a48651/87940968/db5a48651cbecda210fc14a1ef6fde43_max_656x437.jpeg",
+    "sha256": "4191ae00f501abe71aaf6fa2e6a70a14d425505c06896b8c77efbb51b48ed16b",
+    "credit": "Rightmove archive, Rightmove archive, 70d, Swift Road, Southampton SO19 9FN"
+   }
+  ],
+  "survey": "EA 2024 SU4210. Last strip at local y 10.6?11.55 m has median near 17.85 m ODN, consistent with the low rear extension. Off-centre ridge estimated jointly across both original footprints. No sample movement."
  },
  "way/809711737": {
   "title": "6 Church Road",
@@ -4997,29 +5141,29 @@
  },
  "way/809962400": {
   "title": "95 Swift Road",
-  "url": "https://www.rightmove.co.uk/house-prices/details/a72ac580-f95a-4763-8266-523b7195669b",
-  "secondary": "https://www.rightmove.co.uk/house-prices/details/cd703103-a780-4096-92f3-75e418c70098",
-  "era": "Rightmove exterior, capture date unavailable",
-  "credit": "Rightmove public archive, 99 Swift Road",
-  "sha256": "a19e281c194a88421dcb5d6974fddfec08d60bea7caff2f985931f9bf68203a8",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/213b9db39/130102937/213b9db39c5ee6c9afcebd59e0000c51_max_296x197.jpg",
+  "url": "https://www.rightmove.co.uk/house-prices/details/c02b5db3-cfb5-40de-908c-6d59cac9666e",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/c02b5db3-cfb5-40de-908c-6d59cac9666e",
+  "era": "Historic photographs and undated sales. EA last returns SU4210 / SU4410, 7 May 2024.",
+  "credit": "Rightmove archive, 95, Swift Road, Southampton SO19 9FP",
+  "sha256": "7cf9e04189cb44212374977f9c46322e0a137ee858da91747652e06ccecac537",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/3aff695c2/37995753/3aff695c27666b85e2159ed6b329e377_max_656x437.jpg",
   "scope": "plan",
-  "face": "South",
+  "face": "North garden",
   "eye": [
-   947.453,
-   -386.295,
-   17.709
+   938.834,
+   -355.499,
+   17.746
   ],
   "target": [
-   943.38,
-   -376.79,
-   18.863
+   940.322,
+   -366.722,
+   18.983
   ],
-  "fov": 74,
-  "observed": "Gabled red brick dwellings with wide lintels along this more recent three-part group. Survey at 95 Swift Road spans 26 inset samples with median 23.19 m ODN.",
-  "change": "Build 6.31 m mapped frontage with paired tall lights beneath a gable and a fitted 24.45 m ODN ridge.",
-  "unknown": "Plot-specific openings and colour inferred from the named street comparison. Rear elevations, tenant alterations and boundary planting inferred.",
-  "rights": "Reference only. Image rights remain with the original contributor.",
+  "fov": 61,
+  "observed": "Garden room photo looking out shows a pair of full-height glazed white doors, white side casements with high top vents, exposed red brick beneath the sills and a low deck. The roof samples are mixed with low garden-level returns.",
+  "change": "Add the double door and paired flanking top lights to the garden face, retain the survey outline and the provisional street-side gable.",
+  "unknown": "The photograph is from inside, does not establish the street elevation, and leaves the roof material and the extent of the glazed opening uncertain. Do not grade as directly witnessed from outside.",
+  "rights": "Local comparison only. No images in the export. Contains Environment Agency copyright and/or database right under Open Government Licence v3.0.",
   "design": {
    "a": [
     940.38,
@@ -5038,7 +5182,30 @@
    "rear": 18.328,
    "ground": 15.92,
    "number": "95"
-  }
+  },
+  "prior_evidence": {
+   "url": "https://www.rightmove.co.uk/house-prices/details/a72ac580-f95a-4763-8266-523b7195669b",
+   "secondary": "https://www.rightmove.co.uk/house-prices/details/cd703103-a780-4096-92f3-75e418c70098",
+   "image_url": "https://media.rightmove.co.uk/dir/property-photo/213b9db39/130102937/213b9db39c5ee6c9afcebd59e0000c51_max_296x197.jpg",
+   "sha256": "a19e281c194a88421dcb5d6974fddfec08d60bea7caff2f985931f9bf68203a8",
+   "credit": "Rightmove public archive, 99 Swift Road",
+   "observed": "Gabled red brick dwellings with wide lintels along this more recent three-part group. Survey at 95 Swift Road spans 26 inset samples with median 23.19 m ODN.",
+   "unknown": "Plot-specific openings and colour inferred from the named street comparison. Rear elevations, tenant alterations and boundary planting inferred."
+  },
+  "additional_sources": [
+   "https://www.rightmove.co.uk/house-prices/details/c02b5db3-cfb5-40de-908c-6d59cac9666e"
+  ],
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/896522ef3/37995753/896522ef3f42d2b1ae5184d2c747129f_max_656x437.jpg"
+  ],
+  "additional_evidence": [
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/c02b5db3-cfb5-40de-908c-6d59cac9666e",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/896522ef3/37995753/896522ef3f42d2b1ae5184d2c747129f_max_656x437.jpg",
+    "sha256": "966e6c9dcff97ce3d151ba7193f5bfde4cd64575fecbbae0812e9e174faf0838",
+    "credit": "Rightmove archive, 95, Swift Road, Southampton SO19 9FP"
+   }
+  ]
  },
  "way/809962401": {
   "title": "97 Swift Road",

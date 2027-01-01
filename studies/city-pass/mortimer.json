@@ -55,11 +55,11 @@
  },
  "way/760258618": {
   "title": "4 Lower Mortimer Road",
-  "scope": "plan",
-  "url": "https://www.rightmove.co.uk/house-prices/details/594b369c-ebcc-4dd7-9821-269a33252eec",
+  "scope": "direct",
+  "url": "https://www.euronics.co.uk/store/On%20Point%20Appliances%20Ltd%2018872",
   "secondary": "https://www.openstreetmap.org/way/760258618",
-  "author": "Sale photograph via Rightmove. See listing for agent attribution.",
-  "era": "Archive image, exposure date not supplied.",
+  "author": "On Point Appliances via Euronics",
+  "era": "Former showroom before relocation to Bridge Road, exact photograph date unknown.",
   "face": "Lower Mortimer Road",
   "eye": [
    946.184,
@@ -72,13 +72,13 @@
    20.596
   ],
   "fov": 64,
-  "observed": "An almost flat projection at about 21 m ODN meets a recessed two-storey core. The tall rear slope falls toward the side of the footprint. A lower wing wraps the left and rear with 109 returns near the lower level on the back half.",
-  "change": "Move the upper lights onto the recessed wall. Keep the shallow shop front, reposition its parapet and introduce the pitched wing.",
-  "unknown": "Keep plan only. The fascia, display treatment and exact tenant fit-out remain unconfirmed. No branding inferred.",
+  "observed": "The Euronics image shows a red brick end beside a gap at left, with white and blue sign panels, three red badges, four banks of grey metal display panes and a white notice above the right door. Euronics retains the Lower Mortimer description while listing the newer shop at 2 Bridge Road. Checkatrade names No 4 as the earlier showroom. The left-hand gap and brick return fit this plot. The upper reflections are contextual only.",
+  "change": "Keep the independently fitted roof and shallow parapet. Replace the dark header and solid door with twin fascia, glazed right entry, grey rails, sill appliances and security box. Preserve the narrow masonry end.",
+  "unknown": "No verified current tenant. Appearance tied to this archive only. Fine copy, upper wall, rear openings and service details estimated.",
   "rights": "Reference only. No photograph redistributed. Contains Environment Agency copyright and/or database right under Open Government Licence v3.0.",
-  "anchor": "L8",
-  "photo_sha256": "58a81d34ae567c3c3c14dc7ba8c96a5fd57689d0f7544c37b6133466799d21f1",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/eac388fd6/147963404/eac388fd64abb115d37463c29ed1c8bf_max_296x197.jpg",
+  "anchor": "eur_2",
+  "photo_sha256": "e02edc49af3ddd229b64c2a60f1ff2d0745ec266b8bf814c4d8685d5375e0ebd",
+  "image_url": "https://www.euronics.co.uk/medias/18872-store-image.jpg?context=bWFzdGVyfHJldGFpbGVyLXN0b3JlLWltYWdlc3wxMTUwMDh8aW1hZ2UvanBlZ3xhREU0TDJoak5pOHhNRFl3TkRNd01UUTFNVEk1TkM4eE9EZzNNaUJ6ZEc5eVpTQnBiV0ZuWlM1cWNHY3xjNjNiMDFkMDE2OTUwM2ZkZTNkMGJjODNhYzJjMTE4YTFmOGUyY2UxNTUwMTNmMWNkMmFjMTI4NzQ3MDgxNWJl",
   "finish": [
    "red",
    "cream",
@@ -103,7 +103,11 @@
    "back_odn": 20.104,
    "end_z": 25.1329
   },
-  "survey": "7 May 2024 SU4210, elevations from 22.77 to 26.6 m ODN and depth over 1.37 m in a 0.14 m inset. Fit main ridge, intersecting return and rear hip using soft L1 scale 0.043 m."
+  "survey": "7 May 2024 SU4210, elevations from 22.77 to 26.6 m ODN and depth over 1.37 m in a 0.14 m inset. Fit main ridge, intersecting return and rear hip using soft L1 scale 0.043 m.",
+  "additional_sources": [
+   "https://www.checkatrade.com/trades/ONPOINTAPPLIANCESLTD",
+   "https://onpointappliances.com/contact/"
+  ]
  },
  "way/760258639": {
   "title": "6 Lower Mortimer Road",

@@ -554,58 +554,334 @@ class Johns(Northbrook):
             self.box(x, -1.166, base - 0.075, 0.53, 0.572, 1.024, COLOURS["green"])
             self.box(x, -1.166, base + 0.929, 0.572, 0.607, 0.071, DARK)
 
+    def shopface(
+        self, a, b, count, *, sill=0.22, lintel=2.682, frame=DARK, sliding=False
+    ):
+        """Glazing with real lintels and separate mullions along an oblique edge."""
+        a, b = np.asarray(a), np.asarray(b)
+        self.angles.append((math.atan2(*(b - a)[::-1]), *(a + b) / 2))
+        width = np.linalg.norm(b - a)
+        put = self.box
+        put(0, -0.047, sill, width, 0.118, lintel - sill, frame)
+        for i in range(count):
+            step = width / count
+            split = 2.119 if sliding else lintel - 0.124
+            x = (i + 0.5) * step - width / 2
+            put(
+                x,
+                -0.12,
+                sill + 0.092,
+                step - 0.087,
+                0.052,
+                split - sill - 0.172,
+                (57, 75, 78),
+                "glass",
+            )
+            if sliding:
+                put(
+                    x,
+                    -0.118,
+                    split,
+                    step - 0.067,
+                    0.051,
+                    lintel - split - 0.073,
+                    (74, 89, 89),
+                    "glass",
+                )
+                put(
+                    x, -0.173, sill + 0.951, step - 0.061, 0.043, 0.089, (159, 166, 160)
+                )
+                if abs(x) < step:
+                    put(
+                        x - np.sign(x) * step * 0.389,
+                        -0.213,
+                        sill + 0.726,
+                        0.039,
+                        0.061,
+                        0.523,
+                        ASH,
+                    )
+        self.angles.pop()
+
     def business(self):
         if self.number == "Brewers":
-            ranges = ((-20, -3.539, 3.797), (-3.539, 3.124, 5.922), (3.124, 20, 7.748))
-            for start, end, top in ranges:
-                q = self.shape.intersection(sh.box(start, -1, end, 34))
-                prism(
-                    self,
-                    q,
-                    -1.366,
-                    top,
-                    self.wall,
-                    self.role,
-                    1,
-                    3.379,
-                    0.113 if start < 0 else 0.325,
-                    SLATE,
-                )
-            self.angles.append((0.006, -0.136, 0.142))
-            self.box(0, -0.081, 2.717, 30.3, 0.245, 0.693, NAVY, "paint")
-            for x in (-13, -9.14, -5.28):
-                self.box(x, -0.103, -0.061, 3.48, 0.182, 2.594, DARK)
-                for j in range(14):
-                    self.box(x, -0.245, 0.032 + j * 0.173, 3.397, 0.121, 0.146, IVORY)
-            logo(self, "BREWERS", 7.053, 0.259, 3.305, 5.371, 0.519, WHITE, NAVY)
-            for x in (-1.456, 1.876, 5.208, 8.54, 11.872):
-                self.light(x, 0.091, 0.545, 2.987, 1.93, 3)
-                self.light(x, 0.091, 3.852, 1.446, 1.308, 2)
-            self.portal(14.617, False)
-            self.angles.pop()
-            self.angles.append((1.84, 16.119, 4.143))
-            self.box(0, -0.113, 2.733, 4.68, 0.254, 0.71, NAVY)
-            logo(self, "BREWERS", 0, 0.326, 3.354, 4.315, 0.558, WHITE, NAVY)
-            self.light(0, 0.07, 0.697, 3.763, 1.762, 4)
-            self.angles.pop()
+            self.brewers()
         else:
-            for start, end, top in (
-                (-1, 4.686, 4.317),
-                (4.686, 20.84, 6.716),
-                (20.84, 30, 3.688),
-            ):
-                q = self.shape.intersection(sh.box(-30, start, 30, end))
-                prism(self, q, -1.445, top, self.wall, self.role, roof=SLATE)
-            for i, (a, b) in enumerate(pairwise(self.q[:3])):
-                width = np.linalg.norm(b - a)
-                self.angles.append((math.atan2(*(b - a)[::-1]), *(a + b) / 2))
-                self.box(0, -0.11, 3.031, width, 0.349, 0.895, COOP, "paint")
-                for u in (-1, 1):
-                    self.light(u * width * 0.288, 0.051, 0.458, width * 0.381, 2.196, 3)
-                if not i:
-                    self.portal(0, False)
-                    logo(self, "CO OP", 0, 0.361, 3.832, 3.329, 0.698, WHITE, COOP)
-                self.angles.pop()
+            self.grocer()
+
+    def brewers(self):
+        # Unit 30 comprises the corner shop and pitched ranges down John's Road.
+        # The return dies into a much lower roof immediately behind No 28.
+        from city_swift import crossing
+
+        b = self.box
+        ivory = (226, 217, 192)
+        john = (149, 80, 55)
+        blue = (29, 48, 87)
+        first = self.shape.intersection(sh.box(-19, -1, -3.462, 10))
+        rear = self.shape.intersection(sh.box(-3.462, -1, 2.929, 10))
+        end = self.shape.intersection(sh.box(2.929, -1, 19, 10))
+        prism(self, first, -0.95, 4.525, john, "brick", 1, 3.756, 0.594, SLATE)
+        prism(
+            self,
+            rear.intersection(sh.box(-4, -1, 3, 4.871)),
+            -0.976,
+            6.773,
+            john,
+            "brick",
+            1,
+            2.537,
+            0.529,
+            SLATE,
+        )
+        prism(
+            self,
+            rear.intersection(sh.box(-4, 4.871, 3, 10)),
+            -0.944,
+            3.128,
+            john,
+            "brick",
+            roof=SLATE,
+        )
+        # Clipped hip at the chamfered end, with the measured ridge turning
+        # behind the shops, not a continuous flat cap over the whole block.
+        crossing(
+            self,
+            end,
+            0,
+            6.116,
+            np.array(
+                [
+                    [0, 0.498, 6.316],
+                    [0, -0.506, 10.065],
+                    [0.529, 0, 4.578],
+                    [-0.498, 0, 14.956],
+                ]
+            ),
+            np.array([[0.527, 0, 1.611], [-0.506, -0.175, 15.534], [0, 0.481, 6.359]]),
+            john,
+            SLATE,
+            "brick",
+        )
+        a, c = self.q[5:7]
+        self.angles.append((math.atan2(*(c - a)[::-1]), *(a + c) / 2))
+        for x in (-4.31, -0.03, 4.297):
+            b(x, -0.045, -0.241, 3.723, 0.187, 2.621, DARK)
+            for j in range(14):
+                b(x, -0.151, -0.121 + j * 0.17, 3.53, 0.081, 0.145, (176, 176, 168))
+        self.angles.pop()
+        a, c, d = self.q[6:9]
+        angle = math.atan2(*(c - a)[::-1])
+        self.angles.append((angle, *a))
+        for x in (1.791, 4.413, 8.531, 11.553):
+            self.light(x, 0.052, 3.639, 1.286, 1.329)
+        for x in (2.918, 8.596):
+            self.light(x, 0.052, 0.877, 2.349, 1.194, 3)
+        b(13.012, -0.047, 0.041, 1.374, 0.185, 2.391, DARK)
+        b(13.012, -0.154, 0.091, 1.19, 0.067, 2.17, blue)
+        b(12.884, -0.212, 1.035, 0.796, 0.055, 0.811, (66, 88, 88), "glass")
+        b(12.724, -0.056, 6.384, 12.789, 0.172, 0.143, DARK)
+        self.angles.pop()
+        # The blue fascia turns the splayed corner. The street windows
+        # correlate across the Yell photo and the independent Foursquare view.
+        p = self.q[0]
+        t = (p - d) / np.linalg.norm(p - d)
+        self.angles.append((math.atan2(*t[::-1]), *d))
+        length = np.linalg.norm(p - d)
+        b(length / 2, -0.061, 2.866, length, 0.181, 3.669, ivory, "paint")
+        b(length / 2, -0.124, 6.493, length, 0.276, 0.133, DARK)
+        b(length / 2, -0.141, 3.856, 2.834, 0.088, 0.057, WHITE)
+        self.light(length * 0.513, 0.189, 4.133, 2.119, 1.585, 3)
+        b(length * 0.502, -0.151, 4.042, 2.266, 0.207, 0.086, ivory, "ashlar")
+        b(length / 2, -0.222, 2.948, length + 0.14, 0.557, 0.652, blue, "paint")
+        b(length / 2, -0.208, 2.863, length + 0.1, 0.572, 0.084, IVORY)
+        b(length / 2, -0.221, 3.59, length + 0.17, 0.567, 0.061, ASH)
+        logo(self, "Brewers", length * 0.487, 0.517, 3.274, 1.873, 0.486, WHITE, None)
+        for x in (length * 0.133, length * 0.837):
+            for z in (3.257, 3.296):
+                b(x, -0.531, z, 0.747, 0.035, 0.017, IVORY)
+        self.angles.pop()
+        self.angles.append((math.atan2(*(d - c)[::-1]), *(d + c) / 2))
+        span = np.linalg.norm(d - c)
+        b(0, -0.171, 2.954, span + 0.382, 0.55, 0.645, blue, "paint")
+        b(0, -0.462, 3.47, 0.392, 0.023, 0.044, (218, 173, 56))
+        logo(self, "Brewers", 0, 0.469, 3.27, 1.742, 0.437, WHITE, None)
+        b(0, -0.159, 2.862, span + 0.344, 0.54, 0.092, IVORY)
+        self.angles.pop()
+        mid = d + 2.165 * t
+        self.shopface(c, d, 1, sill=0.303, lintel=2.866)
+        self.shopface(d, mid, 1, sill=0.302, lintel=2.865)
+        self.shopface(
+            mid, p, 2, sill=0.158, lintel=2.862, frame=(187, 192, 186), sliding=True
+        )
+        for xy in (c, d, mid):
+            b(*xy, 0.251, 0.236, 0.286, 2.634, ivory, "ashlar")
+        self.angles.append((math.atan2(*(d - c)[::-1]), *(c + d) / 2))
+        for x, color in [
+            (-span * 0.458, (147, 146, 120)),
+            (span * 0.458, (154, 93, 87)),
+        ]:
+            b(x, -0.177, 0.255, 0.221, 0.104, 2.599, color, "paint")
+            for j in range(12):
+                b(
+                    x + 0.048 * math.cos(1.87 * j),
+                    -0.239,
+                    0.366 + 0.197 * j,
+                    0.074,
+                    0.017,
+                    0.034,
+                    (217, 188, 167),
+                )
+        for row in range(3):
+            for j in range(5 - row):
+                x = -0.612 + 0.307 * j
+                z = 0.345 + row * 0.248
+                b(x, -0.154, z, 0.261, 0.046, 0.232, (200, 197, 181))
+                b(x, -0.19, z + 0.066, 0.24, 0.021, 0.092, (80, 114, 143))
+        self.angles.pop()
+        # Paint tins stand on the projecting display ledge behind the glass.
+        self.angles.append((math.atan2(*t[::-1]), *d))
+        b(1.08, -0.177, 0.203, 2.156, 0.318, 0.126, (88, 61, 51))
+        for j in range(6):
+            for i in range((1, 3, 2, 2, 3, 1)[j]):
+                z = 0.327 + i * 0.206
+                x = 0.241 + j * 0.31
+                b(x, -0.207, z, 0.225, 0.146, 0.198, (184, 181, 165))
+                b(
+                    x,
+                    -0.292,
+                    z + 0.04,
+                    0.219,
+                    0.034,
+                    0.088,
+                    (65, 90, 120) if i == 0 else (150, 61, 47),
+                )
+        self.angles.pop()
+        b(3.359, 4.375, 6.562, 0.74, 0.95, 1.316, john, "brick")
+        b(3.359, 4.375, 7.831, 0.864, 1.064, 0.164, (98, 88, 79))
+
+    def grocer(self):
+        b = self.box
+        # May 2024 survey shows a high L above the one-storey podium.
+        # Recess the entrance behind the splayed canopy and restore the ATM
+        # in the deep right reveal. The rear delivery elevation is inferred.
+        shell = self.shop_solid(self.shape)
+        putty = (173, 179, 177)
+        brick = (135, 84, 63)
+        fascia = (59, 65, 75)
+        frame = (47, 52, 57)
+        prism(self, shell, -1.171, 2.792, brick, "brick", roof=None)
+        prism(self, self.shape, 2.784, 3.883, brick, "brick", roof=(103, 106, 104))
+        under = self.shape.difference(shell)
+        for tri in sh.get_parts(sh.constrained_delaunay_triangles(under)):
+            if tri.area < 0.0001:
+                continue
+            self.poly(
+                [
+                    (*v, 2.787)
+                    for v in sh.orient_polygons(tri, exterior_cw=True).exterior.coords[
+                        :-1
+                    ]
+                ],
+                (186, 182, 160),
+                "paint",
+            )
+        upper = self.shape.intersection(
+            sh.box(-9.739, 4.041, 10.41, 20.862)
+        ).difference(sh.box(3.643, 3.7, 11, 8.474))
+        prism(self, upper, 3.862, 6.764, putty, "paint", roof=SLATE)
+        b(8.831, 15.391, 6.724, 2.564, 2.519, 1.783, ASH, "paint")
+        for i in range(70):
+            b(-9.65 + i * 0.191, 4.029, 3.891, 0.028, 0.043, 2.849, (149, 154, 153))
+        b(-3.06, 4.005, 6.689, 13.456, 0.171, 0.138, SLATE)
+        for x, w in ((-6.703, 1.259), (-2.792, 2.118), (1.194, 1.203)):
+            self.angles.append((0, x, 4.032))
+            self.light(0, 0.029, 4.286, w, 1.512, 1 if w < 2 else 2)
+            b(0, -0.063, 5.939, w + 0.223, 0.177, 0.145, IVORY)
+            self.angles.pop()
+        for j in range(5):
+            b(-4.965, 3.757, 4.013 + j * 0.093, 0.66, 0.419, 0.067, ASH)
+        b(-4.965, 3.791, 3.893, 0.851, 0.348, 0.658, DARK)
+        b(-4.96, 3.891, 4.305, 0.055, 0.059, 1.269, DARK)
+        # Upper corridor facing Portsmouth Road with paired box windows.
+        self.angles.append((-math.pi / 2, -9.739, 4.052))
+        for i in range(77):
+            b(-i * 0.216, -0.036, 3.894, 0.031, 0.078, 2.816, (163, 167, 163))
+        b(-8.391, -0.081, 6.68, 16.841, 0.165, 0.138, SLATE)
+        for x in (-3.281, -11.89):
+            b(x, -0.328, 3.9, 2.419, 0.749, 2.578, IVORY, "paint")
+            self.light(x, 0.721, 4.261, 2.26, 1.971, 3)
+            b(x, -0.344, 6.478, 2.652, 0.902, 0.101, DARK)
+        self.angles.pop()
+        self.shopface(
+            (-10.367, 3.9), (-1.193, 3.9), 7, sill=-0.158, lintel=2.781, sliding=True
+        )
+        self.shopface((-10.411, 15.433), (-10.411, 4.033), 7, sill=0.297, lintel=2.734)
+        for x in (-10.184, -1.329):
+            b(x, 3.852, -0.332, 0.308, 0.344, 3.166, frame)
+        self.angles.append((-math.pi / 2, -1.198, 2.445))
+        b(0, -0.129, -0.298, 1.326, 0.345, 2.34, (45, 89, 122), "paint")
+        b(0, -0.341, 1.517, 1.456, 0.481, 0.369, (51, 116, 144), "paint")
+        b(0, -0.301, 0.323, 0.945, 0.105, 1.017, frame)
+        b(0, -0.383, 0.622, 0.595, 0.034, 0.589, (120, 135, 136), "glass")
+        b(0, -0.422, 0.365, 0.498, 0.209, 0.081, ASH)
+        self.angles.pop()
+        b(4.163, -0.035, 0.699, 1.871, 0.181, 1.429, (73, 132, 158), "paint")
+        b(4.163, -0.154, 0.843, 1.664, 0.064, 1.142, IVORY)
+        for x in (1.912, 3.431):
+            b(x, -0.118, -0.497, 0.061, 0.077, 0.937, DARK)
+        b(2.671, -0.189, 0.344, 1.643, 0.066, 0.304, IVORY)
+        logo(self, "JOHNS ROAD", 2.671, 0.228, 0.495, 1.481, 0.227, frame, None)
+        for a, c in ((self.q[0], self.q[1]), (np.array([-10.421, 25.598]), self.q[0])):
+            length = np.linalg.norm(c - a)
+            self.angles.append((math.atan2(*(c - a)[::-1]), *(c + a) / 2))
+            b(0, -0.132, 2.784, length + 0.221, 0.38, 1.129, fascia, "paint")
+            b(0, -0.123, 3.908, length + 0.261, 0.472, 0.079, frame)
+            b(0, -0.129, 2.729, length + 0.262, 0.446, 0.055, frame)
+            for j in range(round(length / 0.245)):
+                b(
+                    -length / 2 + j * 0.245,
+                    -0.319,
+                    2.815,
+                    0.018,
+                    0.028,
+                    1.076,
+                    (68, 72, 85),
+                )
+            for z, label in ((3.555, "co"), (3.133, "op")):
+                logo(self, label, -0.083, 0.357, z, 1.26, 0.668, (48, 157, 192), None)
+            if length < 16:
+                logo(
+                    self,
+                    "Welcome to Johns Road",
+                    3.363,
+                    0.354,
+                    3.121,
+                    5.324,
+                    0.237,
+                    WHITE,
+                    None,
+                )
+            if length > 16:
+                for x in (-8.126, -6.147, -4.147):
+                    b(x, -0.055, 0.924, 1.441, 0.123, 1.472, IVORY)
+            self.angles.pop()
+        # Nested trolley corral, represented only in the photographed recess.
+        for j in range(6):
+            y = 2.121 + j * 0.193
+            for x in (-3.984, -3.423):
+                b(x, y, 0.019, 0.028, 0.681, 0.032, ASH)
+                b(x, y - 0.317, -0.241, 0.061, 0.104, 0.284, DARK)
+                b(x, y + 0.294, -0.212, 0.057, 0.086, 0.279, DARK)
+                b(x, y - 0.307, 0.115, 0.025, 0.033, 0.477, ASH)
+                b(x, y + 0.316, 0.058, 0.037, 0.054, 0.67, ASH)
+                for r in range(4):
+                    b(x, y, 0.305 + r * 0.091, 0.024, 0.682, 0.022, ASH)
+            b(-3.703, y + 0.345, 0.691, 0.631, 0.081, 0.069, (82, 101, 109))
+
+    @staticmethod
+    def shop_solid(shape):
+        return shape.difference(sh.box(-12, -1, -1.193, 3.9))
 
 
 def build(m, key):

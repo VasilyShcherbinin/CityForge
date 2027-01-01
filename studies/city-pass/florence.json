@@ -1179,19 +1179,19 @@
   "scope": "direct",
   "face": "Northeast",
   "eye": [
-   866.748,
-   133.084,
-   15.467
+   863.868,
+   133.206,
+   15.39
   ],
   "target": [
    862.14,
    124.8,
    16.824
   ],
-  "fov": 74,
-  "observed": "Pale brick half with narrow high window over mirrored arch, white angled bay and slender metal gate. EA survey spans 13 samples, median 20.30 m ODN.",
-  "change": "Move the white arch towards No. 2 and set a narrower landing sash over it. Retain the pale projecting bay from the left border of the sale view.",
-  "unknown": "Oblique or partial view of adjacent property, unseen parts estimated. Rear openings, planting and small trim estimated.",
+  "fov": 66,
+  "observed": "The street view west of 2 shows the narrow white sash over the angled bay of 4, a hipped end at the lane, hanging leads and the eaves board. The No. 2 archive confirms the irregular stone slips, tall black hanging lantern, inset pale door, landing light, arched fan and low ironwork.",
+  "change": "Return the roof down over the lane end to meet the existing ridge at No. 2. Lay mixed sizes of pale stone, narrow the principal sash and add the black lantern, wire and gate-side trim.",
+  "unknown": "Blossom conceals the landing light in the 2024 view. Opening heights inferred from the aligned eaves. The outline is retained despite May 2024 roof returns starting 0.5 m behind the mapped frontage.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
    "a": [
@@ -1217,7 +1217,21 @@
     2.771,
     2.595
    ]
-  }
+  },
+  "additional_images": [
+   {
+    "url": "https://www.geograph.org.uk/photo/7753419",
+    "image_url": "https://s0.geograph.org.uk/geophotos/07/75/34/7753419_127107a9.jpg",
+    "credit": "John Lucas, 15 April 2024, Geograph, CC BY-SA 2.0",
+    "sha256": "349051bd3d9bf1cb586e872a23293ed69ced2bfe4e51d119a9b87521c1652786"
+   },
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/f9b13261-39c0-48d4-859b-1e0a9aa60cdf",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/cbe59bfaf/50978692/cbe59bfafbdad6d590c0c617214238b9_max_656x437.jpg",
+    "sha256": "9a2b623113eb8ab37d31c27eda759f5c1ae9783fe7a4e1f71bdc6cf907252952",
+    "credit": "Rightmove public archive, 2, Florence Road, Southampton SO19 9BS"
+   }
+  ]
  },
  "way/810851791": {
   "title": "6 Florence Road",
@@ -1681,28 +1695,28 @@
  },
  "way/810851800": {
   "title": "24 Florence Road",
-  "url": "https://www.rightmove.co.uk/house-prices/details/f6236597-3389-4c54-b2ae-763975d79fcd",
+  "url": "https://www.rightmove.co.uk/house-prices/details/11c24960-dc1e-4488-9bbb-26c109e7f05a",
   "secondary": "https://www.rightmove.co.uk/house-prices/details/769700e0-cf11-49a5-8d03-48d297f2d326",
   "era": "Rightmove archive, photo date unavailable",
-  "credit": "Rightmove public archive, 18, Florence Road, Southampton SO19 9BS",
-  "sha256": "0cc88e4fa060806f0d6a229e8fa6235e2b10e49fe459fc20ccc8f37b12f118fc",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/7fe8bfc67/35694515/7fe8bfc67414e562107ae6d6e3f4257b_max_296x197.jpg",
+  "credit": "Rightmove public archive, 26, Florence Road, Southampton SO19 9BS",
+  "sha256": "4220c02ae0a3cbcbe6642278b8760ed5266fd5f9e9260713b99b9d03baec3a61",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/73b284216/64469644/73b2842164ebfb669004a014ab8bdb2b_max_656x437.jpg",
   "scope": "plan",
   "face": "Northeast",
   "eye": [
-   934.303,
-   107.271,
-   18.077
+   935.917,
+   105.652,
+   18.13
   ],
   "target": [
    929.865,
    98.895,
    20.014
   ],
-  "fov": 74,
-  "observed": "Paired outline with shorter back than east partner. Shallow white bay borrowed from comparison. EA survey spans 13 samples, median 23.75 m ODN.",
-  "change": "Build 5.05 m principal face with pale walls and canted bay beside arch. Set roof peak at 24.81 m ODN.",
-  "unknown": "Plot-specific frontage inferred from street comparator. Rear openings, planting and small trim estimated.",
+  "fov": 68,
+  "observed": "Across the lane beside 26 the next end wall is red with pale corner keys, a light lintel with dark centre, single upper sash and white lower angled bay. EA May 2024 drops from 25.08 m at the party wall to 22.75 m on the outer hip and picks up a narrow lower roof at 19.6 to 19.9 m.",
+  "change": "Take out the pale painted finish. Give 24 its red flank and hips, buff quoins, contrasting key above the single upper sash and narrower bay.",
+  "unknown": "The central arch, inner opening and gate line are not visible. Keep the street comparison provisional. The mapped front edge is about 0.6 m ahead of the May 2024 eaves.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
    "a": [
@@ -1715,7 +1729,7 @@
    ],
    "number": "24",
    "style": "bay",
-   "colour": "pale",
+   "colour": "red",
    "door": 1,
    "boundary": "plain",
    "split": 8.28,

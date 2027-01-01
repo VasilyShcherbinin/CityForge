@@ -46,6 +46,11 @@ def blockers():
             result.append([*(cen + ax @ np.array([x, -d])), r])
         if s["number"] == "D16":
             result.append([*(cen + ax @ np.array([3.113, -0.497])), 0.362])
+        if s["number"] == "D50":
+            for x in (0.279, 0.943):
+                result.append([*(cen + ax @ [x, -2.532]), 0.386])
+            for x in np.linspace(0.085, 2.302, 7):
+                result.append([*(cen + ax @ [x, -0.313]), 0.237])
         if "wall" not in s:
             continue
         x, span, d = s["wall"]
@@ -63,8 +68,9 @@ def plants(s):
         return
     z = h[2][2] - 0.153
     if n == "D50":
-        yield -1.041, 1.622, z, 0.596, 1.69
-        yield -1.426, 1.491, z, 0.376, 1.309
+        yield -0.617, 1.821, z, 0.596, 1.832
+        yield -0.909, 2.11, z + 0.796, 0.529, 1.206
+        yield -0.147, 1.547, z, 0.405, 1.513
         return
     if n == "D52":
         yield x + 0.989, 2.214, z, 0.548, 1.827
@@ -243,10 +249,19 @@ def end_detail(m, s, w):
         return
     entrance(m, -1.981, z, 0.907, SILL, False)
     trim(m, -1.981, 0.427, z + 2.221, 2.132, 0.111, (152, 139, 115), 0.967)
+    # Short vent over the left pane. The adjacent light opens beneath
+    # a fixed top sash. The broader right window has a low crossrail.
     pane(m, -1.948, z + 3.596, 1.194, 1.257, 0.433, (0, 0.433))
-    pane(m, 1.146, z + 3.573, 1.593, 1.241, 0.367, (0.367, 1))
-    trim(m, 1.199, 0.211, z - 0.642, 2.311, 2.926, PAINT["pale"], 0.528)
-    trim(m, 1.199, 0.247, z + 2.251, 2.431, 0.122, WHITE, 0.629)
+    trim(m, -1.689, 0.093, z + 3.951, 0.647, 0.049, WHITE, 0.039)
+    win(m, 1.146, z + 3.573, 1.593, 1.241, 3, 1, WHITE, 0.071)
+    trim(m, 0.615, 0.094, z + 3.948, 0.534, 0.061, WHITE, 0.043)
+    trim(m, 1.403, 0.094, z + 4.488, 1.052, 0.054, WHITE, 0.043)
+    # The returns in the oblique view are part of the same square bay.
+    # Carry the backing wall to the face of the return and turn the head.
+    trim(m, 1.199, 0.483, z - 0.642, 2.311, 2.926, PAINT["pale"], 0.528)
+    trim(m, 1.199, 0.556, z + 2.251, 2.431, 0.122, WHITE, 0.629)
+    for corner in (0.063, 2.334):
+        trim(m, corner, 0.54, z + 0.611, 0.098, 1.641, WHITE, 0.105)
     win(m, 1.199, z + 0.743, 2.041, 1.356, 3, 1, WHITE, 0.552)
     trim(m, 0.531, 0.564, z + 1.127, 0.673, 0.052, WHITE, 0.042)
     trim(m, 1.199, 0.566, z + 1.711, 0.675, 0.052, WHITE, 0.042)
@@ -255,7 +270,15 @@ def end_detail(m, s, w):
         win(m, 0, z + 0.782, 0.344, 1.271, 1, 1, WHITE, 0.064)
         m.angles.pop()
     trim(m, 0, 0.14, s["eave"] - 0.137, w + 0.031, 0.172, SLATE, 0.203)
-    trim(m, 0.11, 0.079, z - 0.313, 0.058, 5.633, SLATE, 0.094)
+    trim(m, -0.041, 0.079, z - 0.313, 0.058, 5.633, SLATE, 0.094)
+    for x, lid in ((0.279, BLUE), (0.943, (58, 86, 56))):
+        trim(m, x, 2.819, z - 0.099, 0.542, 1.044, (54, 78, 45), 0.574)
+        trim(m, x, 2.854, z + 0.938, 0.59, 0.077, lid, 0.636)
+        for dx in (-0.214, 0.214):
+            trim(m, x + dx, 2.456, z - 0.153, 0.104, 0.209, INK, 0.198)
+    x, b, d = s["wall"]
+    for dx in (-0.47, 0.47):
+        trim(m, x + dx * b, d + 0.022, z + 1.038, 0.174, 0.062, SILL, 0.212)
     verge(m, s)
 
 
