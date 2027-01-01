@@ -1,3 +1,4 @@
+import json
 from pathlib import Path
 
 import numpy as np
@@ -18,10 +19,10 @@ def audit(monkeypatch):
 def test_dated_extract(audit, tmp_path, monkeypatch):
     cc, _ = audit
     data = cc.samples()
-    assert len(data) == 5
-    assert sum(len(v["cloud"]) for v in data.values()) == 7475
+    assert len(data) == 7
+    assert sum(len(v["cloud"]) for v in data.values()) == 12762
     assert (
-        sum(len(rows) for v in data.values() for rows in v["flights"].values()) == 2560
+        sum(len(rows) for v in data.values() for rows in v["flights"].values()) == 5274
     )
     for key, v in data.items():
         assert set(v["flights"]) == {cc.FIRST, *cc.SITES[key]}
@@ -102,5 +103,62 @@ def test_dated_pair_requires_proof(audit, key, cam, z, builder):
     ]:
         bad = args.copy()
         bad[index] = value
+        with pytest.raises(ValueError):
+            op.validate_city(*bad)
+
+
+@pytest.mark.parametrize(
+    ("key", "cam"), [("way/284716572", "C4112"), ("way/284716570", "C4189")]
+)
+def test_elmfield_change(audit, key, cam, monkeypatch):
+    cc, op = audit
+    sample = cc.samples()[key]
+    grid = np.asarray(sample["flights"][cc.FIRST])
+    xy, original = grid[:, :2], grid[:, 2]
+    import shapely as sh
+    import sys
+    import types
+
+    monkeypatch.setitem(sys.modules, "bpy", types.ModuleType("bpy"))
+    entry = json.loads(Path("studies/city-pass/elmfield.json").read_bytes())[key]
+    site = cc.rc.inset(sh.Polygon(entry["outline"]))[0].buffer(0.01)  # cm-rounded ring
+    z = np.median(sample["cloud"][sample["cloud"][:, 3] == 6, 2])
+    from union_castle import Geometry
+    import city_elmfield
+
+    m = Geometry()
+    city_elmfield.build(m, key)
+    roof = np.asarray([tri for parts in m.parts.values() for tri, _ in parts])
+    primary = cc.rc.metrics(cc.rc.roof_hits(roof, xy), original)
+    history = cc.compare(site, xy, original, roof, sample)
+    assert not op.ot.sound(primary)
+    decision = {"camera": cam, "grade": "B", "survey": "dated", "reason": "test view"}
+    model = {"replaced": True, "builder": "city_elmfield"}
+    args = [key, cam, decision, entry, primary, model, None, history]
+    assert history["ea2024"]["fit"]["median_abs_m"] < 0.15
+    op.validate_city(*args)
+    for index, invalid in [
+        (2, dict(decision, survey="original")),
+        (3, dict(entry, planning=[])),
+        (3, dict(entry, photo_sha256="")),
+        (4, dict(primary, coverage=0.99)),
+        (5, dict(model, builder="city_bawar")),
+        (7, dict(history, model_plateau_m=z - 0.3)),
+        (7, dict(history, roof_plateau_m=z - 3)),
+        (7, dict(history, original_max_delta_m=0.1)),
+        (7, dict(history, ea2024=dict(history["ea2024"], building_returns=9))),
+        (
+            7,
+            dict(
+                history,
+                ea2024=dict(
+                    history["ea2024"],
+                    fit=dict(history["ea2024"]["fit"], median_abs_m=0.3),
+                ),
+            ),
+        ),
+    ]:
+        bad = args.copy()
+        bad[index] = invalid
         with pytest.raises(ValueError):
             op.validate_city(*bad)

@@ -115,7 +115,7 @@
   "era": "Dated street and archive views checked against EA profiles and the 7 May 2024 cloud. Shop signs identify the photographed period.",
   "scope": "direct",
   "observed": "Four-storey brick corner at the south side of North Front, three storeys behind. Double white sashes on the flank, tall narrow Juliet bays in front. Shallow cream lintels, closed silver shop grille, pale blue hairdressing text turning the corner.",
-  "change": "Rebuild the roof step, corner bay and lower housing wing. Clip the northern edge at the surveyed fall to the pavement. Pair the upper sashes with white courses, a single Juliet guard and silver return shutter.",
+  "change": "Rebuild the roof step, corner bay and lower housing wing. Clip the northern edge at the surveyed fall to the pavement. Pair the upper sashes with white courses, a single Juliet guard and silver return shutter. Taper the pavement down the return, lower the side shutter and step the service thresholds to the falling lane grade.",
   "unknown": "Adjoining house at the southern edge remains a separate ID. Shop name and present use uncertain. Inset survey points include the sloping lane.",
   "face": "north-east",
   "eye": [
@@ -203,20 +203,20 @@
   "era": "Dated street and archive views checked against EA profiles and the 7 May 2024 cloud. Shop signs identify the photographed period.",
   "scope": "direct",
   "observed": "Pale single-level shopfront. Long near-black fascia with weathered Beauty lettering, white barred display windows, narrow glazed door, bare brick on North Front and a surviving red Music City panel on the return.",
-  "change": "Set the facade at street height above the railway rather than the recessed rear ground. Model fine grilles and timber door, black fascia, thin coping, warm brick return, red side sign and low vent.",
-  "unknown": "Historically photographed signage retained for recognition. Current use uncertain. Rail-side lower wall and service door inferred.",
+  "change": "Set the facade at street height above the railway rather than the recessed rear ground. Model fine grilles and timber door, black fascia, thin coping, warm brick return, red side sign and low vent. Open span below 100B over both rails and connect the shop threshold to a local paved deck. The north end meets grade at the turret.",
+  "unknown": "The North Front and back walls are seen only in part. Footway and guard rail dimensions inferred where bridge 185309442 is missing from the terrain mesh. Only the immediate threshold is restored, adjacent carriageway remains at terrain level. Historically photographed signage, current tenant uncertain.",
   "face": "south-east",
   "eye": [
-   -456.51,
-   1286.4,
-   8.59
+   -451.61,
+   1289.18,
+   9.96
   ],
   "target": [
-   -467.45,
-   1295.13,
-   8.74
+   -466.55,
+   1294.98,
+   8.927
   ],
-  "fov": 68,
+  "fov": 60,
   "design": {
    "number": "C3952",
    "style": "music",
@@ -241,8 +241,8 @@
   "era": "Dated street and archive views checked against EA profiles and the 7 May 2024 cloud. Shop signs identify the photographed period.",
   "scope": "direct",
   "observed": "Cream curved bay beneath conical tiled cap and high finial. Corbelled eaves, three upper sashes, shallow festoons, low barred opening, cream hoods, black plinth, white street plaque and green bins. Archive north view has a large gable with half-round light, a smaller dormer, chimney stacks and long railings. The red-brick side wall has light courses in https://iwalkalone.co.uk/wp-content/uploads/2016/02/image-52.jpeg",
-  "change": "Fit a separate turret, rising front cone, segmented eaves, three curved sash bays, scallops, hooded windows, north gable with fanlight, rear dormer and multiple chimney pots. Add low rails, bins and plaque. Preserve the base and railway alignment.",
-  "unknown": "The former Bridge Gallery lettering is historical and omitted. Internal changes, west roof junction and exact radius of the turret estimated. Source masks include part of the path by the railway.",
+  "change": "Fit a separate turret, rising front cone, segmented eaves, three curved sash bays, scallops, hooded windows, north gable with fanlight, rear dormer and multiple chimney pots. Add low rails, bins and plaque. Preserve the base and railway alignment. Ground the street bins at the north end of the adjoining bridge footway and seat the bridge rail on a tapering coping.",
+  "unknown": "The former Bridge Gallery lettering is historical and omitted. Internal changes, west roof junction and exact radius of the turret estimated. Source masks include part of the path by the railway. Separate street terrain dips into the railway cutting immediately south of the turret.",
   "face": "north-east",
   "eye": [
    -453.58,

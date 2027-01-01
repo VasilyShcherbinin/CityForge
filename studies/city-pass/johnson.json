@@ -1,0 +1,302 @@
+{
+ "way/185309013": {
+  "title": "Johnson Street, west garage and shared balcony",
+  "record": 3604,
+  "scope": "direct",
+  "face": "Mapped segment 3 in the local survey frame, see eye and target",
+  "eye": [
+   -491.273,
+   1126.46,
+   6.576
+  ],
+  "target": [
+   -496.76,
+   1137.321,
+   9.265
+  ],
+  "fov": 64,
+  "url": "https://www.rightmove.co.uk/house-prices/details/72dfe909-ecc6-4bae-9af3-da23f49eeb17",
+  "secondary": "https://environment.data.gov.uk/tiles/collections/survey/lidar_point_cloud/2024/NaN/SU4010",
+  "author": "Rightmove Johnson Street SO14 1LT, agent photographs for comparison only.",
+  "era": "EA P_13093 on 7 May 2024. Where the fixed profile is available retain it for comparison.",
+  "rights": "No photographs distributed. Environment Agency LiDAR under OGL v3.0.",
+  "outline": [
+   [
+    -494.52,
+    1137.51
+   ],
+   [
+    -495.25,
+    1145.92
+   ],
+   [
+    -500.37,
+    1145.48
+   ],
+   [
+    -499.61,
+    1137.08
+   ],
+   [
+    -494.52,
+    1137.51
+   ]
+  ],
+  "edge": 3,
+  "observed": "White entrance to the left of the first white up-and-over garage, smaller paired lights on the door axis. Balcony joins the next garage and the tall upper window sits above the French doors.",
+  "change": "Fit garage, entrance and lights to the surveyed parcel. Continue the horizontal stone course and parapet across neighbouring party walls. Recess the rear roof behind the street wall.",
+  "unknown": "Plot identity follows the ordered fronts and the measured east flank. The individual flat numbers in the sale history do not prove postcodes for each bay. Rear lights, car parking and dish positions estimated.",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/37b50e27b/160275572/37b50e27bd9e1d6214d97abac8e85bc7_max_656x437.jpeg",
+  "photo_sha256": "10bda90a8a97ebceb09957fac647dc4ce29a5d77643d57a98f1175db02e2c7db",
+  "additional": [
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/ded5560a-fa5e-45ff-8c98-c453222fe033",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/1a2b79dc9/52046717/1a2b79dc9a0a8dee6e8e98209521aa2c_max_656x437.jpg",
+    "photo_sha256": "a43b320baca8c23691c0215890bbc5a8c20b0ffdafa7a8bb88d0f7c81d1f0b82"
+   },
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/65984349-4b6f-468c-bdca-6a081506556e",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/16788269e/156003956/16788269ef5f894c0606cebb42b2b123_max_656x437.jpeg",
+    "photo_sha256": "541a9d7b767ba8e113dd0619b9160264027f929e2016ce85e466d47d2554189a"
+   },
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/f37d20e1-fc75-4911-ad48-0f71c220ca23",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/eb8071440/108772757/eb8071440a3f23fcead656079276ea90_max_656x437.jpeg",
+    "photo_sha256": "ec2b72b1e774e918b9215e54b938bbcfc00e45fe36a71adc680b0be5f6cad3e6"
+   }
+  ]
+ },
+ "way/185309001": {
+  "title": "Johnson Street, middle garage and shared balcony",
+  "record": 3608,
+  "scope": "direct",
+  "face": "Mapped segment 3 in the local survey frame, see eye and target",
+  "eye": [
+   -493.428,
+   1125.448,
+   6.918
+  ],
+  "target": [
+   -492.348,
+   1137.693,
+   9.349
+  ],
+  "fov": 64,
+  "url": "https://www.rightmove.co.uk/house-prices/details/ded5560a-fa5e-45ff-8c98-c453222fe033",
+  "secondary": "https://environment.data.gov.uk/tiles/collections/survey/lidar_point_cloud/2024/NaN/SU4010",
+  "author": "Rightmove Johnson Street SO14 1LT, agent photographs for comparison only.",
+  "era": "EA P_13093 on 7 May 2024. Where the fixed profile is available retain it for comparison.",
+  "rights": "No photographs distributed. Environment Agency LiDAR under OGL v3.0.",
+  "outline": [
+   [
+    -489.41,
+    1137.94
+   ],
+   [
+    -490.13,
+    1146.37
+   ],
+   [
+    -495.25,
+    1145.92
+   ],
+   [
+    -494.52,
+    1137.51
+   ],
+   [
+    -489.41,
+    1137.94
+   ]
+  ],
+  "edge": 3,
+  "observed": "Right half of the shared balcony. Garage and French windows on the left and smaller panes over the white entrance to the right. Two dishes near the party wall.",
+  "change": "Fit garage, entrance and lights to the surveyed parcel. Continue the horizontal stone course and parapet across neighbouring party walls. Recess the rear roof behind the street wall.",
+  "unknown": "Plot identity follows the ordered fronts and the measured east flank. The individual flat numbers in the sale history do not prove postcodes for each bay. Rear lights, car parking and dish positions estimated.",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/1a2b79dc9/52046717/1a2b79dc9a0a8dee6e8e98209521aa2c_max_656x437.jpg",
+  "photo_sha256": "a43b320baca8c23691c0215890bbc5a8c20b0ffdafa7a8bb88d0f7c81d1f0b82",
+  "additional": [
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/65984349-4b6f-468c-bdca-6a081506556e",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/16788269e/156003956/16788269ef5f894c0606cebb42b2b123_max_656x437.jpeg",
+    "photo_sha256": "541a9d7b767ba8e113dd0619b9160264027f929e2016ce85e466d47d2554189a"
+   },
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/f37d20e1-fc75-4911-ad48-0f71c220ca23",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/eb8071440/108772757/eb8071440a3f23fcead656079276ea90_max_656x437.jpeg",
+    "photo_sha256": "ec2b72b1e774e918b9215e54b938bbcfc00e45fe36a71adc680b0be5f6cad3e6"
+   },
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/72dfe909-ecc6-4bae-9af3-da23f49eeb17",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/37b50e27b/160275572/37b50e27bd9e1d6214d97abac8e85bc7_max_656x437.jpeg",
+    "photo_sha256": "10bda90a8a97ebceb09957fac647dc4ce29a5d77643d57a98f1175db02e2c7db"
+   }
+  ]
+ },
+ "way/185309030": {
+  "title": "Johnson Street, east end and separate balcony",
+  "record": 3610,
+  "scope": "direct",
+  "face": "Mapped segment 3 in the local survey frame, see eye and target",
+  "eye": [
+   -477.569,
+   1125.919,
+   6.862
+  ],
+  "target": [
+   -486.744,
+   1138.169,
+   9.169
+  ],
+  "fov": 64,
+  "url": "https://www.rightmove.co.uk/house-prices/details/f37d20e1-fc75-4911-ad48-0f71c220ca23",
+  "secondary": "https://environment.data.gov.uk/tiles/collections/survey/lidar_point_cloud/2024/NaN/SU4010",
+  "author": "Rightmove Johnson Street SO14 1LT, agent photographs for comparison only.",
+  "era": "EA P_13093 on 7 May 2024. Where the fixed profile is available retain it for comparison.",
+  "rights": "No photographs distributed. Environment Agency LiDAR under OGL v3.0.",
+  "outline": [
+   [
+    -484.29,
+    1138.38
+   ],
+   [
+    -485.02,
+    1146.8
+   ],
+   [
+    -490.13,
+    1146.37
+   ],
+   [
+    -489.41,
+    1137.94
+   ],
+   [
+    -484.29,
+    1138.38
+   ]
+  ],
+  "edge": 3,
+  "observed": "Individual black balcony above the right-hand garage at the end. Recess beside the rainwater pipe, tall and short upper panes and an unpierced brick flank.",
+  "change": "Fit garage, entrance and lights to the surveyed parcel. Continue the horizontal stone course and parapet across neighbouring party walls. Recess the rear roof behind the street wall.",
+  "unknown": "Plot identity follows the ordered fronts and the measured east flank. The individual flat numbers in the sale history do not prove postcodes for each bay. Rear lights, car parking and dish positions estimated.",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/eb8071440/108772757/eb8071440a3f23fcead656079276ea90_max_656x437.jpeg",
+  "photo_sha256": "ec2b72b1e774e918b9215e54b938bbcfc00e45fe36a71adc680b0be5f6cad3e6",
+  "additional": [
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/ded5560a-fa5e-45ff-8c98-c453222fe033",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/1a2b79dc9/52046717/1a2b79dc9a0a8dee6e8e98209521aa2c_max_656x437.jpg",
+    "photo_sha256": "a43b320baca8c23691c0215890bbc5a8c20b0ffdafa7a8bb88d0f7c81d1f0b82"
+   },
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/65984349-4b6f-468c-bdca-6a081506556e",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/16788269e/156003956/16788269ef5f894c0606cebb42b2b123_max_656x437.jpeg",
+    "photo_sha256": "541a9d7b767ba8e113dd0619b9160264027f929e2016ce85e466d47d2554189a"
+   },
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/72dfe909-ecc6-4bae-9af3-da23f49eeb17",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/37b50e27b/160275572/37b50e27bd9e1d6214d97abac8e85bc7_max_656x437.jpeg",
+    "photo_sha256": "10bda90a8a97ebceb09957fac647dc4ce29a5d77643d57a98f1175db02e2c7db"
+   }
+  ]
+ },
+ "way/185308996": {
+  "title": "Johnson Street, green entrance beside Kingsway",
+  "record": 3616,
+  "scope": "direct",
+  "face": "Mapped segment 3 in the local survey frame, see eye and target",
+  "eye": [
+   -495.285,
+   1120.769,
+   6.716
+  ],
+  "target": [
+   -502.359,
+   1134.951,
+   10.229
+  ],
+  "fov": 64,
+  "url": "https://www.rightmove.co.uk/house-prices/details/65984349-4b6f-468c-bdca-6a081506556e",
+  "secondary": "https://environment.data.gov.uk/tiles/collections/survey/lidar_point_cloud/2024/NaN/SU4010",
+  "author": "Rightmove Johnson Street SO14 1LT, agent photographs for comparison only.",
+  "era": "EA P_13093 on 7 May 2024. Where the fixed profile is available retain it for comparison.",
+  "rights": "No photographs distributed. Environment Agency LiDAR under OGL v3.0.",
+  "outline": [
+   [
+    -509.0,
+    1151.77
+   ],
+   [
+    -508.44,
+    1145.62
+   ],
+   [
+    -506.8,
+    1145.76
+   ],
+   [
+    -505.79,
+    1134.53
+   ],
+   [
+    -501.9,
+    1134.88
+   ],
+   [
+    -502.04,
+    1136.35
+   ],
+   [
+    -499.57,
+    1136.57
+   ],
+   [
+    -499.61,
+    1137.08
+   ],
+   [
+    -500.37,
+    1145.48
+   ],
+   [
+    -500.58,
+    1147.79
+   ],
+   [
+    -501.34,
+    1147.72
+   ],
+   [
+    -501.77,
+    1152.42
+   ],
+   [
+    -509.0,
+    1151.77
+   ]
+  ],
+  "edge": 3,
+  "observed": "Pale brick at the foot, green communal door, overhanging green hood, one high stack of white windows on the projecting stair and a recessed stack on its right. Top in pale brick under a narrow black overhang.",
+  "change": "Separate the buff stair tower from the entrance recess. Reconstruct both roof axes and continue the glazed stairs to the top floor.",
+  "unknown": "Plot identity follows the ordered fronts and the measured east flank. The individual flat numbers in the sale history do not prove postcodes for each bay. Rear lights, car parking and dish positions estimated.",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/16788269e/156003956/16788269ef5f894c0606cebb42b2b123_max_656x437.jpeg",
+  "photo_sha256": "541a9d7b767ba8e113dd0619b9160264027f929e2016ce85e466d47d2554189a",
+  "additional": [
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/ded5560a-fa5e-45ff-8c98-c453222fe033",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/1a2b79dc9/52046717/1a2b79dc9a0a8dee6e8e98209521aa2c_max_656x437.jpg",
+    "photo_sha256": "a43b320baca8c23691c0215890bbc5a8c20b0ffdafa7a8bb88d0f7c81d1f0b82"
+   },
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/f37d20e1-fc75-4911-ad48-0f71c220ca23",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/eb8071440/108772757/eb8071440a3f23fcead656079276ea90_max_656x437.jpeg",
+    "photo_sha256": "ec2b72b1e774e918b9215e54b938bbcfc00e45fe36a71adc680b0be5f6cad3e6"
+   },
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/72dfe909-ecc6-4bae-9af3-da23f49eeb17",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/37b50e27b/160275572/37b50e27bd9e1d6214d97abac8e85bc7_max_656x437.jpeg",
+    "photo_sha256": "10bda90a8a97ebceb09957fac647dc4ce29a5d77643d57a98f1175db02e2c7db"
+   }
+  ]
+ }
+}

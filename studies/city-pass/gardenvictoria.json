@@ -1,0 +1,111 @@
+{
+  "way/813252298": {
+    "title": "Garden ranges behind 203 and 205 Victoria Road",
+    "unit": "127",
+    "scope": "plan",
+    "face": "Unnamed footway",
+    "secondary": "https://www.openstreetmap.org/way/813252298",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Street views compared with EA 7 May 2024, Vantor 20250510 and OS OpenMap Local 2026-10.",
+    "anchor": "t130065-87885",
+    "reference": "t130065-87885",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-153857.48637930327%2C6602167.485372212&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+    "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87885/130065",
+    "author": "Vantor via Esri World Imagery",
+    "photo_sha256": "75abeda62663e7b7de8125d725f3f7b642181b136ccf982168b95f8fa5f4eae9",
+    "source": {
+      "OBJECTID": 2024105,
+      "SRC_DATE": 20250510,
+      "SRC_RES": 0.46,
+      "SRC_ACC": 8.47,
+      "SRC_DESC": "GE01",
+      "MinMapLevel": 12,
+      "MaxMapLevel": 19,
+      "NICE_NAME": "Vivid Advanced",
+      "DrawOrder": 80,
+      "SRC_DATE2": 1746835200000,
+      "NICE_DESC": "Vantor",
+      "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+      "ReleaseName": "Raster Basemaps 2025.R07"
+    },
+    "anchor_tiles": [
+      130065.56705885215,
+      87885.02875394099
+    ],
+    "additional": [
+      {
+        "reference": "VC207-15",
+        "url": "https://www.rightmove.co.uk/house-prices/details/ee700df5-dd63-4ff5-beef-badcbc724232",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/a7cfd1e37/118831214/a7cfd1e3788253bdcbd05435eda89d05_max_656x437.jpg",
+        "author": "Rightmove, archived 207 Victoria Road",
+        "photo_sha256": "470039dfd0171a881a70ab1f1ec35da22523c28b7f3ad810f2ff75e409e8568b"
+      },
+      {
+        "reference": "VC207-21",
+        "url": "https://www.rightmove.co.uk/house-prices/details/ee700df5-dd63-4ff5-beef-badcbc724232",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/5a74b30c1/118831214/5a74b30c13ba9ea71933dd2ec3244eff_max_656x437.jpg",
+        "author": "Rightmove, archived 207 Victoria Road",
+        "photo_sha256": "ad6473c9fe09da1e9083dff224399aa9a2782c42de66d4fbbb4191ae5d338847"
+      },
+      {
+        "reference": "VC201-24",
+        "url": "https://www.rightmove.co.uk/house-prices/details/98e796b2-760e-430a-9b53-2ea072057123",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/2c0d3289a/65134371/2c0d3289aa56c81ab83718fad48b42a1_max_656x437.jpg",
+        "author": "Rightmove, archived 201 Victoria Road",
+        "photo_sha256": "354bf1db4f9d6ca088cf65f70591139dddd56a352e6da8ec27860a1b32ba1888"
+      }
+    ],
+    "front": 0,
+    "height": 2.818,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4210_P_13093_20240507_20240507.laz"
+      ],
+      "n": 34,
+      "classes": {
+        "2": 15,
+        "3": 1,
+        "4": 1,
+        "5": 17
+      },
+      "odn_q05_q50_q95_m": [
+        4.75,
+        6.35,
+        7.57
+      ]
+    },
+    "observed": "The 2024 cloud does not classify any returns here as a building. The repeated profile nevertheless rises from 2.4 m at y 0.28 to 2.8 m near y 0.98 then falls to 2.28 m at y 1.71, on the first 2.4 m of the plot. Along its remaining length returns are flat near 2.15 m with ground immediately north. The earlier raster and Vantor tile also show two small parts along this garden boundary. Nos 201 and 207 show the local red outbuildings, tall fences and garden finishes only.",
+    "change": "Split the former rectangular extrusion along the surveyed change. Model a small pitched range ending in a narrower lean-to with a high board fence to the adjoining garden and restrained yard detail. Keep the gap behind the lean-to open to the sky.",
+    "unknown": "No current image looking directly into the two subject plots. Exposure, exact finishes, door position and materials inferred. OS OpenMap Local omits this small structure. The observed ridge may be classified vegetation, so leave provisional regardless of raster fit.",
+    "eye": [
+      597.346,
+      -415.206,
+      8.886
+    ],
+    "target": [
+      594.009,
+      -406.957,
+      6.12
+    ],
+    "fov": 58,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00c2\u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C0127",
+        "street": "Unnamed footway",
+        "area_m2": 14.513,
+        "overlap_m2": 0.0,
+        "fraction": 0.0,
+        "nearest_m": 0.751,
+        "nearest_record": [
+          "SU_Building.shp",
+          724681
+        ],
+        "matches": []
+      }
+    }
+  }
+}

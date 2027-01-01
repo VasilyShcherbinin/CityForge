@@ -472,6 +472,57 @@ class Bernard(PolygonStreet):
         x = self.x
         z = self.base
         dx = x + self.hand * 1.289
+
+        if self.number == "A7":
+            # BLB 204192 and the second view of No 85 agree on a single
+            # window axis on No 83. The bay belongs wholly to No 85.
+            xw = x + 0.801
+            door = x - self.w * 0.5 + 0.744
+            self.portal(door, True)
+            logo(
+                self,
+                "83",
+                door,
+                0.188,
+                self.base + 1.47,
+                0.392,
+                0.227,
+                (213, 189, 105),
+                None,
+            )
+            for sill, w, h in (
+                (0.603, 1.253, 1.741),
+                (3.396, 1.176, 1.885),
+                (6.241, 1.193, 1.677),
+            ):
+                self.sash(xw, sill, w, h, 0.071, 4)
+                for y in (0.249, 0.756):
+                    b(
+                        xw,
+                        -0.163,
+                        sill + h * y,
+                        w - 0.11,
+                        0.051,
+                        0.026,
+                        self.frame,
+                        "paint",
+                    )
+            b(x, -0.052, 3.065, self.w, 0.216, 0.039, (163, 154, 141), "paint")
+            b(
+                x + self.w * 0.477,
+                -0.092,
+                -0.29,
+                0.083,
+                0.081,
+                self.eave + 0.381,
+                INK,
+                "paint",
+            )
+            self.rail(x + 0.728, -1.375, self.w - 1.652, self.surface(x, -1.375))
+            self.wheelies(x + 2.29, -1.768, 1)
+            self.wheelies(x + 0.296, -1.783, 1)
+            return
+
         if self.kind == "pair":
             self.portal(dx, True)
             for j in range(3):
@@ -685,3 +736,14 @@ def build(m, key):
     b.frontage()
     for role, parts in b.parts.items():
         m.parts[role].extend(parts)
+
+
+def blockers():
+    key = "way/183447741"
+    m = Bernard(rows()[key], REGISTER[key])
+    rail = (m.w - 1.652) / 2
+    door = 0.744 - m.w * 0.5
+    points = [(0.296, -1.783, 0.424), (2.29, -1.768, 0.424)]
+    points.extend((0.728 + dx, -1.375, 0.23) for dx in np.linspace(-rail, rail, 17))
+    points.extend((door + dx, -0.584, 0.47) for dx in (-0.446, 0, 0.446))
+    return [(*(m.origin + (m.x + x) * m.u + y * m.v), r) for x, y, r in points]

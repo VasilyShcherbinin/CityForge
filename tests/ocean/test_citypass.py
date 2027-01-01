@@ -502,3 +502,25 @@ def test_tree_pits_do_not_touch_roads_or_elevations(modules):
     road[np.flatnonzero(a < b)[0]] = drive.ROAD
     with pytest.raises(ValueError, match="pit conflict"):
         pits(road, keys)
+
+
+def test_east_lawns_retire_only_listed_solids(modules):
+    import drive_ground as drive
+    import numpy as np
+    from oldport_ground import EAST_LAWNS, city_ground
+
+    folder = Path("unreal/CityForge/Content/CityForge/SurveyOldMatch06")
+    if not (folder / "ground.bin").is_file() or not drive.MAP.is_file():
+        pytest.skip("Requires v2 study and parent drive grid")
+    parent = (folder / "ground.bin").read_bytes()
+    notes = json.loads((STUDY / "eastlawns.json").read_bytes())
+    assert EAST_LAWNS == {k: r["replacement_grid"]["retire"] for k, r in notes.items()}
+    assert len(notes) == 22 and sum(EAST_LAWNS.values()) == 1078
+    jobs = {k: {"builder": "city_eastlawns", "replaced": True} for k in notes}
+    child = city_ground(parent, jobs)
+    before, after = [np.frombuffer(buf, "u1") for buf in (parent, child)]
+    changed = np.flatnonzero(before != after)
+    assert len(changed) == sum(EAST_LAWNS.values())
+    assert changed.max() < np.prod(drive.SHAPE)
+    assert np.all(before[changed] == drive.SOLID)
+    assert np.all(after[changed] == 0)

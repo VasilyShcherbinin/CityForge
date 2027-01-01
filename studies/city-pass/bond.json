@@ -1,0 +1,79 @@
+{
+ "way/184267156": {
+  "title": "Old Bond Store, Back of the Walls",
+  "url": "https://assets.savills.com/properties/GB0457S345723/8a2b665c02060cedff0b077439eb0873-old-bond-store-southampton-marketing-details.pdf",
+  "secondary": "https://assets.savills.com/properties/GB0457S345723/8a2b665c02060cedff0b077439eb0873-old-bond-store-southampton-marketing-details.pdf#page=1",
+  "image_url": "https://assets.savills.com/properties/GB0457S345723/8a2b665c02060cedff0b077439eb0873-old-bond-store-southampton-marketing-details.pdf#page=10",
+  "photo_sha256": "fdf334788f3035c1b91c5d38bb6161a1e80d3fa2a29c93d71e8968eaaa8f243d",
+  "credit": "Savills, Old Bond Store, Southampton page 10, image 313. Reference only. No imagery redistributed.",
+  "era": "Published exterior views, capture dates unavailable, checked against EA profiles and 7 May 2024 last returns.",
+  "scope": "direct",
+  "observed": "The footprint and stair annex match the Savills plan. The warehouse has burnt-orange brick, a near-black plinth, alternating corner blocks, iron-shod double doors below a radial arch and upper timber loading door. White bars to left and paired arched lights above. White verge boards, apex finial, small pendant, side gate, wall lights, lower right empty brick and side arch are visible by day and night.",
+  "change": "Replace the generic street block and prior Old Town skin. Set the ridge at 13.43 m, model both black-edged loading arches and gates, pinned hinges, curved Hardwickes letters, barred windows, corner masonry, slate joints, drainpipes and gate spears. Keep the rear annex on the individual building plan.",
+  "unknown": "Brick coursing, internal stairs, yard gate travel and the top of the rear annex remain estimates. A timber hatch stands for the original loading door.",
+  "face": "south-west",
+  "eye": [
+   -818.532,
+   619.398,
+   8.248
+  ],
+  "target": [
+   -810.34,
+   622.606,
+   9.604
+  ],
+  "fov": 92,
+  "design": {
+   "number": "C2772",
+   "style": "bond",
+   "a": [
+    -810.84,
+    627.95
+   ],
+   "b": [
+    -810.2,
+    617.08
+   ],
+   "ground": 5.87
+  },
+  "pdf_stream": 313
+ },
+ "way/153484338": {
+  "title": "H&T Pawnbrokers, 113A East Street",
+  "url": "https://www.locaji.co.uk/hampshire/southampton/h-t-pawnbrokers/347914/",
+  "secondary": "https://cdn8.localdatacdn.com/hampshire/southampton/347914/original/sJcrSkrL9N.jpg",
+  "image_url": "https://cdn5.localdatacdn.com/hampshire/southampton/347914/original/GPs3qghHGO.jpg",
+  "photo_sha256": "731b72ccdb1bcfe58fc3817c835b41cf53c2bdddb2e99f329d119a511b016564",
+  "credit": "Locaji H&T Southampton gallery. Reference only. No imagery redistributed.",
+  "era": "Published exterior views, capture dates unavailable, checked against EA profiles and 7 May 2024 last returns.",
+  "scope": "direct",
+  "observed": "Locaji shows the blue soffit and white lettering over a stepped right entry. Glazed jewellery display with angled return over pale panels carrying the service strip, tiled recess, lit display counter and hanging currency rates. The glass doors and cash-transfer strip are clear in https://cdn8.localdatacdn.com/hampshire/southampton/347914/original/lZkzWHajHM.jpg. Unit placement is corroborated by the Acuitus property plan on https://www.acuitus.co.uk/uploads/30-523/3.pdf?dt=20150923121200#page=1",
+  "change": "Retain the upper lights and projecting banner arrangement from the OldMatch survey while rebuilding the lower counter, diagonal display glass, recessed right door, overhead lights, display price grids, lending board, rates board and white and red fascia from the street photograph.",
+  "unknown": "The window exhibits and rate cards are representative. No unverified prices. Upper-storey lights retain the prior group dimensions.",
+  "face": "north-west",
+  "eye": [
+   -869.16,
+   700.135,
+   7.933
+  ],
+  "target": [
+   -865.16,
+   690.367,
+   9.155
+  ],
+  "fov": 71,
+  "design": {
+   "number": "C2937",
+   "style": "pawn",
+   "a": [
+    -861.71,
+    690.42
+   ],
+   "b": [
+    -868.59,
+    690.42
+   ],
+   "ground": 6.05
+  }
+ }
+}

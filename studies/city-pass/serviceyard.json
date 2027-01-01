@@ -1,0 +1,62 @@
+{
+ "way/1472467124": {
+  "title": "West Quay Retail Park security and management suite",
+  "url": "https://www.geograph.org.uk/photo/7787831",
+  "secondary": "https://neo.completelyretail.co.uk/media/scheme/3/3286/CG_West_Quay_Retail_Park_Southampton_picture_2017-10-27-17-49-45_p8_1800x1440.jpg",
+  "image_url": "https://s0.geograph.org.uk/geophotos/07/78/78/7787831_fb41b905.jpg",
+  "photo_sha256": "ff28def9512eb0cc71423ae5ae2bb458d6c08321e6cc47676d98553c9ed9a2e6",
+  "credit": "West Quay Retail Park \u00a9 David Martin :: Geograph Britain and Ireland. Reference only. No imagery redistributed.",
+  "era": "Geograph street view and October 2017 retail park aerial, checked against 7 May 2024 returns.",
+  "scope": "direct",
+  "observed": "Under the Furniture Village nameboard, the low white annex has a thin projecting lid, dark foot course, dark horizontal glazing with light dividers on the long face, mostly blind service end and blue bollards on the approach from JD. The October 2017 aerial shows a light flat roof and paved service approach.",
+  "change": "Cut the back wall to the measured flat roof and reinstate the narrow paved strip to the warehouse. Make the shallow edge trim, dark base, divided counter window, return, recessed entry, wall light, small office plaque and approach posts. The fixed 65-point audit includes 54 building and 11 service apron points. Two of the latter have 8.2 m elevated returns.",
+  "unknown": "The Geograph view is partly obscured by a tree. Actual labels, rear door position, spacing and appearance of the small windows estimated. The roof register includes the original yard. Paving must be excluded before drawing conclusions about roof fit.",
+  "face": "south-east",
+  "eye": [
+   -1363.772,
+   994.45,
+   5.381
+  ],
+  "target": [
+   -1379.662,
+   1002.268,
+   5.113
+  ],
+  "fov": 67,
+  "design": {
+   "number": "C3428",
+   "style": "suite",
+   "a": [
+    -1385.8,
+    998.38
+   ],
+   "b": [
+    -1372.95,
+    1001.32
+   ],
+   "ground": 3.3
+  },
+  "solid_ring": [
+   [
+    -1372.954000000027,
+    1001.3190000000031
+   ],
+   [
+    -1385.804999999993,
+    998.3800000000047
+   ],
+   [
+    -1389.2627956012914,
+    1002.5851234868452
+   ],
+   [
+    -1379.6242820014234,
+    1009.2562893188239
+   ],
+   [
+    -1372.954000000027,
+    1001.3190000000031
+   ]
+  ]
+ }
+}

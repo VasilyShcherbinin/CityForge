@@ -52,6 +52,73 @@ class OxfordCourt(Row):
         self.angles.append((math.atan2(dy, dx), *a))
         return math.hypot(dx, dy)
 
+    def paired_bay(self):
+        # The two pairs share the flat white render finish, dark brick
+        # damp-course and centre lock in the No 63 and 65 yard photographs.
+        left = self.n in ("2089", "2045")
+        width = self.w
+        door = min(2.283, width - 0.404)
+        cx = width * 0.5 + (0.055 if left else -0.055)
+        wall = (217, 210, 189) if self.n in ("2031", "2045") else (214, 210, 200)
+        joint = (143, 139, 131)
+        prism(self, self.plan, -0.762, self.h, wall, "paint", roof=(97, 99, 98))
+        for i in range(4):
+            w = self.face(i)
+            self.box(w * 0.5, -0.022, self.h - 0.081, w + 0.033, 0.104, 0.093, NIGHT)
+            self.box(w * 0.5, -0.008, -0.331, w, 0.047, 0.569, CHAR, "brick")
+            if i == 0:
+                for z in (0.081, 0.164):
+                    self.panel(w * 0.5, 0.035, z, w, 0.011, joint)
+            self.angles.pop()
+        self.panel(cx, 0.04, -0.026, door + 0.114, 2.199, joint)
+        self.panel(cx, 0.049, 0.015, door + 0.031, 2.118, (85, 85, 78))
+        self.panel(cx, 0.053, 0.03, door, 2.092, (215, 215, 208))
+        for j in range(20):
+            self.panel(
+                cx, 0.061, 0.119 + j * 0.104, door - 0.029, 0.012, (155, 156, 150)
+            )
+        self.box(cx, -0.135, 2.159, door + 0.237, 0.326, 0.097, wall)
+        for hand in (-1, 1):
+            x = cx + hand * (door * 0.5 + 0.061)
+            self.box(x, -0.076, 0.229, 0.092, 0.158, 1.903, wall)
+        self.box(cx, -0.089, 0.609, 0.053, 0.071, 0.083, INK)
+        self.box(cx, -0.137, 0.663, 0.094, 0.047, 0.034, CHAR)
+        self.box(cx, -0.092, -0.211, door + 0.031, 0.223, 0.248, joint, "stone")
+        if self.n == "2031":
+            # No 63 garden gate against the exposed right cheek.
+            for x in (width + 0.042, width + 1.066, width + 2.09):
+                self.box(x, -0.031, -0.34, 0.09, 0.141, 2.048, BROWN)
+            for j in range(18):
+                x = width + 0.133 + j * 0.11
+                timber = (118 + 7 * (j % 3), 82 + 3 * (j % 4), 53 + j % 5)
+                self.box(
+                    x, -0.075, -0.063, 0.107, 0.063, 1.774 + 0.004 * (j % 3), timber
+                )
+            for z in (0.362, 1.208):
+                self.box(width + 1.07, 0.014, z, 2.023, 0.071, 0.092, TEAK)
+            self.angles.append((math.pi, 2.97, 5.142))
+            self.panel(1.417, 0.046, 0.034, 0.834, 2.073, PALE)
+            self.panel(1.417, 0.073, 1.067, 0.721, 0.913, NIGHT)
+            self.panel(1.417, 0.086, 1.093, 0.658, 0.862, GLASS)
+            self.angles.pop()
+        if self.n == "2089":
+            # Climbing foliage along the blank outside of the north bay.
+            for j in range(24):
+                z = 0.069 + j * 0.105
+                x = -0.204 + 0.113 * math.sin(j * 0.68)
+                y = 0.033 + 0.115 * math.cos(j * 0.83)
+                self.lathe(
+                    x,
+                    y,
+                    [
+                        (0.054, z - 0.182),
+                        (0.214 + 0.059 * (j % 4), z),
+                        (0.084, z + 0.261),
+                    ],
+                    (56 + j % 7 * 4, 91 + j % 4 * 7, 39 + j % 5 * 3),
+                    7,
+                )
+
     def garage(self):
         w = self.w
         h = self.h
@@ -107,8 +174,18 @@ class OxfordCourt(Row):
         for j in range(6):
             z = 0.781 + j * 3.141
             for x in (1.391, 4.333, 7.265, 10.215, 13.147, 16.106):
-                self.panel(x, 0.029, z - 0.069, 1.89, 2.242, TEAK)
-                self.light(x, z, 1.751, 2.066, 0.058, INK, 2)
+                self.panel(x, 0.029, z - 0.069, 2.754, 1.791, NIGHT)
+                self.light(x - 0.461, z, 1.655, 1.644, 0.063, INK, 2)
+                self.panel(x + 0.843, 0.058, z, 0.845, 1.639, (112, 116, 116))
+                for t in range(8):
+                    self.panel(
+                        x + 0.843,
+                        0.074,
+                        z + 0.114 + 0.195 * t,
+                        0.835,
+                        0.023,
+                        (71, 79, 81),
+                    )
         self.angles.pop()
         self.angles.append((math.pi * 0.5, 13.884, 6.786))
         for x in (0.984, 2.569):
@@ -146,37 +223,103 @@ class OxfordCourt(Row):
             logo(self, "STORE", sign, 0.106, 1.716, 0.325, 0.077, NIGHT, None)
             self.box(sign, -0.113, 1.964, 0.378, 0.041, 0.029, INK)
         self.angles.pop()
-        prism(self, yard, -0.661, 0.263, (136, 132, 122), "stone", roof=(146, 142, 132))
+        prism(self, yard, -0.661, 0.333, (136, 132, 122), "stone", roof=(146, 142, 132))
         for j in range(14):
             for t in range(16):
                 x, y = 3.573 + j * 0.658, -3.583 + t * 0.658
                 self.box(
                     x,
                     y,
-                    0.249,
+                    0.319,
                     0.647,
                     0.647,
                     0.029,
                     (184 + (t * 7 + j * 3) % 8, 182, 173),
                     "stone",
                 )
-        self.lathe(3.586, 0.781, [(0.593, 0.282), (0.522, 0.313)], BROWN, 15)
+        self.lathe(3.586, 0.781, [(0.593, 0.352), (0.522, 0.384)], BROWN, 15)
         for j in range(13):
             a = math.tau * j / 13
             x, y = 3.634 + 0.189 * math.cos(a), 0.779 + 0.326 * math.sin(a)
             self.lathe(
                 x,
                 y,
-                [(0.053, 0.288), (0.116, 0.438), (0.02, 0.654 + (j % 4) * 0.047)],
+                [(0.053, 0.353), (0.116, 0.438), (0.02, 0.654 + (j % 4) * 0.047)],
                 (83 + 5 * (j % 3), 101 + j % 7, 48),
                 5,
             )
+
+        # The view to the stores has the bench to the left, inside a
+        # boundary wall. Pale strips separate the lawn from through paths.
+        self.box(7.911, -3.606, -0.757, 9.332, 0.259, 3.441, CLAY, "brick")
+        self.box(7.911, -3.606, 2.679, 9.363, 0.328, 0.096, BROWN)
+        for x in (5.718, 11.64):
+            self.box(x, -1.371, 0.327, 0.084, 3.941, 0.066, PALE, "stone")
+        for y in (-3.316, 0.568):
+            self.box(8.68, y, 0.327, 5.878, 0.076, 0.066, PALE, "stone")
+        self.box(8.68, -1.372, 0.341, 5.851, 3.833, 0.04, (115, 128, 70))
+        # Split-colour planting against the wall and turf.
+        for j in range(24):
+            r = 0.22 + (j % 5) * 0.049
+            x = 3.611 + 0.239 * j
+            y = -3.211 + 0.161 * math.sin(j * 0.87)
+            z = 0.731 + (j % 7) * 0.086
+            self.lathe(
+                x,
+                y,
+                [(r * 0.66, 0.278), (r, z - 0.106), (r * 0.309, z + 0.246)],
+                (75 + j % 5 * 7, 111 + j % 4 * 5, 54 + j % 3 * 5),
+                7,
+            )
+        for j in range(18):
+            x = 3.63 + 0.495 * j
+            z = 2.677 + math.sin(j * 0.92) * 0.173
+            self.lathe(
+                x,
+                -3.582,
+                [(0.136, z - 0.467), (0.448, z + 0.119), (0.139, z + 0.479)],
+                (54 + j % 6 * 6, 79 + j % 5 * 6, 38 + j % 3 * 6),
+                7,
+            )
+        for x in (9.641, 11.019):
+            for y in (-2.843, -2.396):
+                self.box(x, y, 0.354, 0.062, 0.063, 0.412, INK)
+            self.box(x, -2.63, 0.742, 0.069, 0.549, 0.054, CHAR)
+            self.box(x, -2.851, 0.749, 0.063, 0.063, 0.514, INK)
+            self.box(x, -2.634, 0.98, 0.064, 0.479, 0.046, NIGHT)
+            self.box(x, -2.402, 0.73, 0.058, 0.053, 0.259, NIGHT)
+        for j in range(5):
+            self.box(10.331, -2.811 + 0.09 * j, 0.793, 1.515, 0.078, 0.038, TEAK)
+        for j in range(4):
+            self.box(10.331, -2.825, 0.919 + 0.094 * j, 1.506, 0.039, 0.082, BROWN)
+
+
+def blockers():
+    result = []
+    for key, spec in REGISTER.items():
+        if spec["unit"] == "1785":
+            points = [(x, -3.606, 0.34) for x in np.linspace(3.374, 12.41, 43)]
+            points.extend((x, -2.615, 0.423) for x in np.linspace(9.62, 11.05, 8))
+            points.extend((x, -3.089, 0.39) for x in np.linspace(3.58, 9.151, 22))
+            points.append((3.591, 0.781, 0.481))
+        elif spec["unit"] == "2031":
+            points = [(x, -0.045, 0.296) for x in np.linspace(3.029, 5.052, 10)]
+        else:
+            continue
+        m = OxfordCourt(rows()[key], spec)
+        a, b = m.edges[spec["front"]]
+        u = (b - a) / np.linalg.norm(b - a)
+        v = np.array([-u[1], u[0]])
+        result.extend([(*(a + u * x + v * y), r) for x, y, r in points])
+    return result
 
 
 def build(m, key):
     site = OxfordCourt(rows()[key], REGISTER[key])
     if site.n == "1785":
         site.seafarers(REGISTER[key])
+    elif site.n in ("2031", "2045", "2073"):
+        site.paired_bay()
     else:
         site.garage()
     for role, parts in site.parts.items():

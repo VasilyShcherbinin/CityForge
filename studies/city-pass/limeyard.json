@@ -1,0 +1,155 @@
+{
+ "way/184267129": {
+  "title": "Former Paint Pots nursery, 1 Orchard Lane at Lime Street",
+  "url": "https://mavarealestate.co.uk/property/former-paint-pots-1-orchard-lane-southampton-hampshire-so14-3bn/",
+  "secondary": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/pdf/02f27704b9a8764cf0124af0cd855038.pdf#page=7",
+  "image_url": "https://mavarealestate.co.uk/wp-content/uploads/2013/11/e5c87588-11a4-41c7-bf98-38507bdedb72.jpg",
+  "photo_sha256": "327e67a4f695cf41f7a26f9d208eb1be894ac297071bd9d43965b55967069afb",
+  "credit": "Former Paint Pots, 1 Orchard Lane, Southampton, Hampshire, SO14 3BN - Mava Real Estate. Reference only. No imagery redistributed.",
+  "era": "Geograph and letting photographs checked against EA profile and 7 May 2024 last returns.",
+  "scope": "direct",
+  "observed": "The agent photo shows a compact red-brick hall with an offset entrance, a white cross to its left and a white sign over the right-hand door. Projecting gable under a shallow dark roof with deep white verges. Another sign faces Lime Street above a divided double light. Tiny side lights, contrasting drainpipes and a low brick step. The perpendicular approach and yellow striped bollard are visible in Curchod page 7, stream 67.",
+  "change": "Cut the hall roof on the measured longitudinal ridge, hang the two former signs, set in a dark entrance screen with white transom, the cross and the shallow brick step. Return windows pick up the long south flank with Georgian-white frames. Add service fencing by the yard.",
+  "unknown": "Sign colours and lettering simplified, prior tenancy only. The service screen and bins behind the building belong to the wider shopping yard.",
+  "face": "southwest",
+  "eye": [
+   -664.23,
+   648.04,
+   6.57
+  ],
+  "target": [
+   -650.51,
+   658.349,
+   6.569
+  ],
+  "fov": 75,
+  "design": {
+   "number": "C2875",
+   "style": "nursery",
+   "a": [
+    -652.67,
+    664.22
+   ],
+   "b": [
+    -653.29,
+    655.87
+   ],
+   "ground": 4.49
+  }
+ },
+ "way/184267131": {
+  "title": "Lime Street, gabled return immediately behind the Orchard Centre",
+  "url": "https://mavarealestate.co.uk/property/former-paint-pots-1-orchard-lane-southampton-hampshire-so14-3bn/",
+  "secondary": "https://www.openstreetmap.org/way/184267131",
+  "image_url": "https://mavarealestate.co.uk/wp-content/uploads/2013/11/e5c87588-11a4-41c7-bf98-38507bdedb72.jpg",
+  "photo_sha256": "327e67a4f695cf41f7a26f9d208eb1be894ac297071bd9d43965b55967069afb",
+  "credit": "Former Paint Pots, 1 Orchard Lane, Southampton, Hampshire, SO14 3BN - Mava Real Estate. Reference only. No imagery redistributed.",
+  "era": "Geograph and letting photographs checked against EA profile and 7 May 2024 last returns.",
+  "scope": "direct",
+  "observed": "Right-hand end of Mava nursery photograph. Broad blind red brick end gable with a narrow cranked pale stack, two flanking chimneys over a brown tile roof, pale infill on the street corner and a muted red lower surround. Green bins against the party line. Continuous ridge followed by a cross-pitch on the next plot.",
+  "change": "Separate the red end gable and street return from the meeting hall, with two raised stacks, cranked downpipe, red door surround, pale strip, ground bins and dark eaves. Match the measured front-to-back slope.",
+  "unknown": "Front door spacing is inferred from the foreshortened view. No tenancy or number assigned.",
+  "face": "southwest",
+  "eye": [
+   -642.38,
+   643.171,
+   6.788
+  ],
+  "target": [
+   -631.084,
+   650.137,
+   8.08
+  ],
+  "fov": 65,
+  "design": {
+   "number": "C2854",
+   "style": "gable",
+   "a": [
+    -633.68,
+    649.09
+   ],
+   "b": [
+    -624.94,
+    648.4
+   ],
+   "ground": 4.45
+  }
+ },
+ "way/184267141": {
+  "title": "Lime Street cross ridge and rear return",
+  "url": "https://mavarealestate.co.uk/property/former-paint-pots-1-orchard-lane-southampton-hampshire-so14-3bn/",
+  "secondary": "https://www.openstreetmap.org/way/184267141",
+  "image_url": "https://mavarealestate.co.uk/wp-content/uploads/2013/11/e5c87588-11a4-41c7-bf98-38507bdedb72.jpg",
+  "photo_sha256": "327e67a4f695cf41f7a26f9d208eb1be894ac297071bd9d43965b55967069afb",
+  "credit": "Former Paint Pots, 1 Orchard Lane, Southampton, Hampshire, SO14 3BN - Mava Real Estate. Reference only. No imagery redistributed.",
+  "era": "Geograph and letting photographs checked against EA profile and 7 May 2024 last returns.",
+  "scope": "plan",
+  "observed": "The partly hidden street return east of the blank gable is the same red clay range with the chimney and pale upper course. The EA profile separates a contiguous short ridge along Lime Street from a secondary ridge extending into the yard.",
+  "change": "Register the matching red wing and two intersecting pitched ridges. Step the rear lights and place the downpipe over the service wall.",
+  "unknown": "Only an edge of this unit can be seen in the corner view. Openings, precise boundary and rear access not confirmed independently.",
+  "face": "south",
+  "eye": [
+   -618.741,
+   640.093,
+   6.712
+  ],
+  "target": [
+   -622.302,
+   649.845,
+   8.072
+  ],
+  "fov": 72,
+  "design": {
+   "number": "C2861",
+   "style": "turn",
+   "a": [
+    -624.94,
+    648.4
+   ],
+   "b": [
+    -619.73,
+    648.15
+   ],
+   "ground": 4.37
+  }
+ },
+ "way/184267152": {
+  "title": "Orchard Lane corner shop adjoining the former Nicks frontage",
+  "url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/pdf/02f27704b9a8764cf0124af0cd855038.pdf",
+  "secondary": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/pdf/02f27704b9a8764cf0124af0cd855038.pdf#page=7",
+  "image_url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/pdf/02f27704b9a8764cf0124af0cd855038.pdf#page=7",
+  "photo_sha256": "512e8e56be8dc5e49797aca499f052cde765dc5e63af85361cf27195dafa02d3",
+  "credit": "Curchod & Co, 79-80 East Street marketing brochure, page 7, photo stream 68. Reference only. No imagery redistributed.",
+  "era": "Geograph and letting photographs checked against EA profile and 7 May 2024 last returns.",
+  "scope": "direct",
+  "observed": "From the junction, the last brick unit has a taller, flat parapet, three small high windows, dark openings below a deep red fascia and a projecting red board just beside the step in the parapets. Orchard Lane return carries a large grey panel, then pale service doors towards the nursery. Black bollards between the displays and street.",
+  "change": "Taller brick corner fitted to the terminal shop, with black-framed displays, projecting plain red board, pale base panels, service ventilation, downpipe and sidewalk posts. Continue the shop sign tone round the chamfer.",
+  "unknown": "Exact lettering and historical tenant split not legible at this end of the run. The previously modelled lower brick unit to the east remains independent. Rear store doors inferred.",
+  "face": "northwest",
+  "eye": [
+   -659.68,
+   705.64,
+   6.104
+  ],
+  "target": [
+   -651.537,
+   693.227,
+   7.793
+  ],
+  "fov": 68,
+  "design": {
+   "number": "C2979",
+   "style": "nick",
+   "a": [
+    -645.57,
+    695.64
+   ],
+   "b": [
+    -654.09,
+    695.37
+   ],
+   "ground": 4.12
+  },
+  "pdf_stream": 68
+ }
+}

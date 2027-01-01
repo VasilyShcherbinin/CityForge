@@ -1,0 +1,398 @@
+{
+ "way/761323883": {
+  "title": "Supermarine Quay, former Marine Skills Centre, Hazel Road",
+  "scope": "direct",
+  "plot": "2345",
+  "face": "Local edge 7",
+  "url": "https://spitfiremakers.org.uk/march-2026/",
+  "image_url": "https://spitfiremakers.org.uk/wp-content/uploads/2026/03/653844428_1245110734464136_7038449219735430033_n.jpg",
+  "photo_sha256": "54bfe4cad81ce06a949a009f8471588f0485c1a0e24fa344d99bd08320693c91",
+  "secondary": "https://www.openstreetmap.org/way/761323883",
+  "anchor": "Former City College centre next to the Ted Angel slipway. UPRN 100062516692 area, SO19 7GA.",
+  "author": "The Spitfire Makers Charitable Trust, Landau Marine and Peter Trimming via Geograph",
+  "era": "Shell surveyed May 2024, 2025 use change application 25/01280/FUL, March 2026 opening report.",
+  "additional_images": [
+   "https://spitfiremakers.org.uk/wp-content/uploads/2026/03/649975629_1244357794539430_4626079619576685167_n.jpg",
+   "https://www.geograph.org.uk/photo/1734689",
+   "https://www.landauuk.com/property",
+   "https://www.prosperityhampshire.org.uk/sectors-and-clusters/business-spotlight/landau-group",
+   "https://plota.co.uk/application/557tpxnk"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175752/260130",
+  "aerial_sha256": "ce7cae7bda006310af99b7f0262cccb84fd7fe0bc3b0e8eb9f2c17b21a1918ee",
+  "observed": "The older waterfront photograph and the trust slipway view show a light base and darker ribbed upper floor under a pale low-pitched roof. Stair climbs towards the north. The Landau opening article records the renamed premises with a separate exterior detail of the lettering.",
+  "change": "Fit the asymmetric street returns and west roof. Build the two-tone cladding, frame bands, staircase, loading doors, current name and simplified aircraft detail on the quay.",
+  "unknown": "Tenant marketing perspectives are renderings and only support the interpretation of window and shutter layout. The office wing, exact sign position, current stair dimensions and waterfront works need new measured views.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   531.565,
+   436.135,
+   8.512
+  ],
+  "target": [
+   561.298,
+   455.225,
+   6.794
+  ],
+  "fov": 78,
+  "style": "hazelquays",
+  "edge": 7,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "2345",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   6.975,
+   -7.949,
+   0.093,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 6600,
+   "z_relative_percentiles_5_50_95": [
+    2.93,
+    6.23,
+    6.94
+   ]
+  },
+  "map_record": {
+   "camera": "C2345",
+   "street": "Northern Anchorage",
+   "area_m2": 1168.327,
+   "overlap_m2": 1154.049,
+   "fraction": 0.98778,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    723960
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     723960,
+     1154.049
+    ]
+   ]
+  },
+  "additional_photos": [
+   {
+    "url": "https://spitfiremakers.org.uk/wp-content/uploads/2026/03/649975629_1244357794539430_4626079619576685167_n.jpg",
+    "sha256": "c9471d08ee9f1333f084de5f0919372846acc41849073caab3e2f0fdcb85a356"
+   },
+   {
+    "url": "https://t0.geograph.org.uk/stamped/1734689_aaf6acf7.jpg",
+    "sha256": "6b00b3489118bc8cd07a27a9d733092fe9b9c921ce135ad60a23f7b49165ed43"
+   }
+  ]
+ },
+ "way/761698721": {
+  "title": "Southeast production return, Hazel Road waterfront",
+  "scope": "plan",
+  "plot": "3430",
+  "face": "Local edge 0",
+  "url": "https://www.sivagroup.co.uk/",
+  "image_url": "https://images.squarespace-cdn.com/content/v1/63231d81872e2f011936eabc/2a6b8ea0-3ee2-4c0f-91a4-ff425d8e0030/SJ3A5596-Edit-Edit.jpg",
+  "photo_sha256": "ff4cb76f5a9eadd3c2cf2d2ca8926c2ac7ca9083c8adb9287c02efce67f41e21",
+  "secondary": "https://www.openstreetmap.org/way/761698721",
+  "anchor": "Service yards by the Itchen Works and rail sidings. The linked plant photo does not identify the individual unit.",
+  "author": "SIVA Group (adjacent industrial context only), Esri World Imagery and Environment Agency",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175740/260132",
+  "aerial_sha256": "a54574a8adb7d8dbf08f3199d56c12a6b480ef085296cdd98a81a716be202980",
+  "observed": "Two shallow roof falls, a taller west corner and a distinct rise at the change of roof covering face the rail boundary.",
+  "change": "Step the floorplate around the west corner tower and accumulate the two independent falls over the east annex. Add loading doors and south bands.",
+  "unknown": "Site-specific plan and roof only. Wall materials, door hardware and exact tenant occupancy unconfirmed.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   596.765,
+   998.757,
+   11.49
+  ],
+  "target": [
+   623.703,
+   1003.811,
+   7.05
+  ],
+  "fov": 84,
+  "style": "hazelquays",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "3430",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   7.625,
+   27.48,
+   0.053,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 1997,
+   "z_relative_percentiles_5_50_95": [
+    4.96,
+    6.66,
+    9.19
+   ]
+  },
+  "map_record": {
+   "camera": "C3430",
+   "street": "Unnamed service",
+   "area_m2": 480.465,
+   "overlap_m2": 472.132,
+   "fraction": 0.98266,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    723309
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     723309,
+     472.132
+    ]
+   ]
+  }
+ },
+ "way/761698722": {
+  "title": "Elbow workshop, Hazel Road waterfront",
+  "scope": "plan",
+  "plot": "3444",
+  "face": "Local edge 0",
+  "url": "https://www.sivagroup.co.uk/",
+  "image_url": "https://images.squarespace-cdn.com/content/v1/63231d81872e2f011936eabc/2a6b8ea0-3ee2-4c0f-91a4-ff425d8e0030/SJ3A5596-Edit-Edit.jpg",
+  "photo_sha256": "ff4cb76f5a9eadd3c2cf2d2ca8926c2ac7ca9083c8adb9287c02efce67f41e21",
+  "secondary": "https://www.openstreetmap.org/way/761698722",
+  "anchor": "Service yards by the Itchen Works and rail sidings. The linked plant photo does not identify the individual unit.",
+  "author": "SIVA Group (adjacent industrial context only), Esri World Imagery and Environment Agency",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175740/260131",
+  "aerial_sha256": "aee2cdc064e9be652569eef5aa0b2c20b9e33bfaf7a1a2ab8cde327fb9fb154c",
+  "observed": "L-shaped utility roof has two principal axes with transverse rows of darker skylights. The northeast arm climbs above the western workshop.",
+  "change": "Model separate perpendicular ridges and their light runs, three service bays and side entry.",
+  "unknown": "Site-specific plan and roof only. Wall materials, door hardware and exact tenant occupancy unconfirmed.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   550.054,
+   1008.485,
+   18.003
+  ],
+  "target": [
+   575.45,
+   1022.469,
+   6.429
+  ],
+  "fov": 77,
+  "style": "hazelquays",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "3444",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   6.043,
+   -4.84,
+   0.179,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 1490,
+   "z_relative_percentiles_5_50_95": [
+    3.76,
+    4.68,
+    5.975
+   ]
+  },
+  "map_record": {
+   "camera": "C3444",
+   "street": "Unnamed service",
+   "area_m2": 412.962,
+   "overlap_m2": 359.023,
+   "fraction": 0.86939,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    723310
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     723310,
+     359.023
+    ]
+   ]
+  }
+ },
+ "way/761698723": {
+  "title": "Central yard shed, Hazel Road waterfront",
+  "scope": "plan",
+  "plot": "3452",
+  "face": "Local edge 0",
+  "url": "https://www.sivagroup.co.uk/",
+  "image_url": "https://images.squarespace-cdn.com/content/v1/63231d81872e2f011936eabc/2a6b8ea0-3ee2-4c0f-91a4-ff425d8e0030/SJ3A5596-Edit-Edit.jpg",
+  "photo_sha256": "ff4cb76f5a9eadd3c2cf2d2ca8926c2ac7ca9083c8adb9287c02efce67f41e21",
+  "secondary": "https://www.openstreetmap.org/way/761698723",
+  "anchor": "Service yards by the Itchen Works and rail sidings. The linked plant photo does not identify the individual unit.",
+  "author": "SIVA Group (adjacent industrial context only), Esri World Imagery and Environment Agency",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175740/260129",
+  "aerial_sha256": "9b31d43577650394b2f8488c405b4ae474d2b8a2013e6fde01ad5e6c76394f95",
+  "observed": "A shallow central loading nib projects from the higher east gable. Roof returns continue across it.",
+  "change": "Continue the north and south falls above the stepped nib with a high loading shutter on its return.",
+  "unknown": "Site-specific plan and roof only. Wall materials, door hardware and exact tenant occupancy unconfirmed.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   539.383,
+   1020.78,
+   10.65
+  ],
+  "target": [
+   525.435,
+   1027.785,
+   8.212
+  ],
+  "fov": 77,
+  "style": "hazelquays",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "3452",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   9.725,
+   7.36,
+   0.231,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 1251,
+   "z_relative_percentiles_5_50_95": [
+    7.31,
+    8.58,
+    9.63
+   ]
+  },
+  "map_record": {
+   "camera": "C3452",
+   "street": "Unnamed service",
+   "area_m2": 346.809,
+   "overlap_m2": 311.234,
+   "fraction": 0.89742,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    723311
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     723311,
+     311.234
+    ]
+   ]
+  }
+ },
+ "way/761698724": {
+  "title": "Wharf-edge store, Hazel Road waterfront",
+  "scope": "plan",
+  "plot": "3474",
+  "face": "Local edge 0",
+  "url": "https://www.sivagroup.co.uk/",
+  "image_url": "https://images.squarespace-cdn.com/content/v1/63231d81872e2f011936eabc/2a6b8ea0-3ee2-4c0f-91a4-ff425d8e0030/SJ3A5596-Edit-Edit.jpg",
+  "photo_sha256": "ff4cb76f5a9eadd3c2cf2d2ca8926c2ac7ca9083c8adb9287c02efce67f41e21",
+  "secondary": "https://www.openstreetmap.org/way/761698724",
+  "anchor": "Service yards by the Itchen Works and rail sidings. The linked plant photo does not identify the individual unit.",
+  "author": "SIVA Group (adjacent industrial context only), Esri World Imagery and Environment Agency",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175739/260129",
+  "aerial_sha256": "a373f2896a482b662eb4bbc9099e45ccd662157b01af271227503fe9a25615f0",
+  "observed": "Small gabled store on the wharf with three discrete short rooflight strips each side of the ridge and a broad service apron to the east.",
+  "change": "Retain the waterside setback and cut the narrower north and south falls to the survey. Model rooflights and an east shutter.",
+  "unknown": "Site-specific plan and roof only. Wall materials, door hardware and exact tenant occupancy unconfirmed.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   506.86,
+   1038.162,
+   14.278
+  ],
+  "target": [
+   491.837,
+   1052.684,
+   6.35
+  ],
+  "fov": 70,
+  "style": "hazelquays",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "3474",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   6.89,
+   0.005,
+   0.264,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 557,
+   "z_relative_percentiles_5_50_95": [
+    5.01,
+    5.94,
+    6.872
+   ]
+  },
+  "map_record": {
+   "camera": "C3474",
+   "street": "Unnamed service",
+   "area_m2": 160.328,
+   "overlap_m2": 153.594,
+   "fraction": 0.958,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    723471
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     723471,
+     153.594
+    ]
+   ]
+  }
+ }
+}

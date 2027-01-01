@@ -1,0 +1,120 @@
+{
+  "way/815259851": {
+    "title": "37B Victoria Road, shop between St Mark's Institute and 39",
+    "unit": "1400",
+    "scope": "direct",
+    "face": "Victoria Road",
+    "secondary": "https://www.openstreetmap.org/way/815259851",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Street views compared with EA 7 May 2024, Vantor 20250510 and OS OpenMap Local 2026-10.",
+    "anchor": "V37",
+    "reference": "V37",
+    "url": "https://www.geograph.org.uk/photo/2010648",
+    "image_url": "https://s0.geograph.org.uk/geophotos/02/01/06/2010648_6fc45d44_1024x1024.jpg",
+    "author": "Rob Candlish, Victoria Road Woolston, Geograph CC BY-SA 2.0",
+    "photo_sha256": "809123be770f6a80c97021c8ade3de33a81150679c845760f94db0b76cc2320d",
+    "additional": [
+      {
+        "reference": "2010648",
+        "url": "https://www.geograph.org.uk/photo/2010648",
+        "image_url": "https://s0.geograph.org.uk/geophotos/02/01/06/2010648_6fc45d44.jpg",
+        "author": "Victoria Road, Woolston \u00a9 Rob Candlish cc-by-sa/2.0 :: Geograph Britain and Ireland CC BY-SA 2.0",
+        "photo_sha256": "0ff5dfa8f12809177567359b55de02df9cea867582eae91dc19d24cd9304e21a"
+      },
+      {
+        "reference": "SalADM",
+        "url": "https://www.admiralslots.co.uk/venues/woolston/",
+        "image_url": "https://www.admiralslots.co.uk/wp-content/uploads/2022/11/woolston.jpg",
+        "author": "Admiral Slots Woolston",
+        "photo_sha256": "1fd7d3ebd1bf248111ab95d8e67879082ea2c0bd851785132a6c38af959bd5f4"
+      },
+      {
+        "reference": "t130067-87879",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-153597.7191926739%2C6603036.833898482&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87879/130067",
+        "author": "Vantor via Esri World Imagery",
+        "photo_sha256": "2a90fffe26ba51b7856d7f10c0cc62c4bc14ec395f28166972b0195af0d7ceb4",
+        "source": {
+          "OBJECTID": 2024105,
+          "SRC_DATE": 20250510,
+          "SRC_RES": 0.46,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "GE01",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746835200000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130067.2662823336,
+          87879.34205636932
+        ]
+      }
+    ],
+    "front": 0,
+    "height": 8.923,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4210_P_13093_20240507_20240507.laz"
+      ],
+      "n": 736,
+      "classes": {
+        "1": 16,
+        "2": 165,
+        "3": 4,
+        "4": 14,
+        "6": 537
+      },
+      "odn_q05_q50_q95_m": [
+        9.63,
+        13.58,
+        18.84
+      ]
+    },
+    "observed": "Rob Candlish's 2010 Woolston view identifies this pale two-window upper front by the adjoining institute arch to its left and taller amusement shop to its right. A dark hipped roof, plain returns, transoms over a broad display, small left door, raised kickboard and slim dark kerb posts are visible. EA separates a high front shop from a much lower mono-pitched rear range with clear ground in between. The aerial image shows grey courts and the dark leading edge of the rear roof.",
+    "change": "Replace the prior continuous two-plate block with an isolated hipped front plus a sloping rear service building and two open yards. Rebuild the divided display, smaller door, contrasting surround, narrow sash pairs and light soffit. Keep the side gate. Fit grey yard strips to the terrain grid. No claim about the present tenant.",
+    "unknown": "Rear material, yard finish and ground threshold inferred. No reliable current tenant fascia for this specific plot. The Admiral venue photo is context for the right-hand boundary only.",
+    "eye": [
+      728.743,
+      150.26,
+      14.006
+    ],
+    "target": [
+      741.089,
+      148.57,
+      14.778
+    ],
+    "fov": 65,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00c2\u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C1400",
+        "street": "Victoria Road",
+        "area_m2": 190.994,
+        "overlap_m2": 171.733,
+        "fraction": 0.89915,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          723974
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            723974,
+            171.733
+          ]
+        ]
+      }
+    },
+    "previous_label": "Platinum Hair and Beauty, mapped as 37B Victoria Road",
+    "occupancy_caveat": "Fresha now gives No 38 for Platinum. Its green fascia cannot be transferred to this parcel. The older street photograph was used to identify the building. No shop lettering is claimed."
+  }
+}

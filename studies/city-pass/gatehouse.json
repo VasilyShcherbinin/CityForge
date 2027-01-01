@@ -1,0 +1,40 @@
+{
+ "way/677232918": {
+  "title": "Gatehouse Apartments, Queensway, East Street, Orchard Lane and Bell Street",
+  "url": "https://hgp-architects.co.uk/projects/the-gatehouse/",
+  "secondary": "https://s0.geograph.org.uk/geophotos/07/64/06/7640664_9668fe1c.jpg",
+  "image_url": "https://hgp-architects.co.uk/wp-content/uploads/hgp_architects-east_street-6-1800x1013.jpg",
+  "photo_sha256": "a8bb661c25dd0c82f69b2ad2caefa9f4071148092cc5e8f508f6b642a71fa767",
+  "credit": "HGP Architects, The Gatehouse, East Street photograph 6. Reference only. No imagery redistributed.",
+  "era": "Completed building photographs from HGP and Grainger. Reading checked against the EA profiles and the May 2024 point cloud.",
+  "scope": "direct",
+  "observed": "HGP Architects identify the scheme and 15 storeys of the tower. The East Street corner has black rail balconies in open brick frames, inset ground glazing and deep black heads. Pale stock brick along all three streets, a taller buff east section with narrow recessed balconies, red courtyard core and a lit setback crown. Additional HGP views https://hgp-architects.co.uk/projects/the-gatehouse/ include Queensway full elevation east_street-8, the red tower and dark parapet east_street-7 and the entrance east_street-12. Curchod 79-80 East Street page 7 and Geograph 7640664 verify both lower returns. Grainger roof terrace photos at https://www.graingerplc.co.uk/developments/gatehouse-apartments show clear screens on dark posts, light paving, turf rectangles and an open pergola.",
+  "change": "Replace the older two tiers and generic openings with three street elevations, 15 levels at the southern end of the east arm, a lower service end to the west, inset upper loggias, framed bays, projecting decks, a planted terrace and vertical stair lights. Keep the fixed U-shaped parcel and its open yard.",
+  "unknown": "Courtyard windows, tower cutbacks, plant screens and canopy geometry estimated. Wall art omitted. Street tree positions retained. The original survey includes the construction stage crane and lower yard samples.",
+  "face": "northeast",
+  "eye": [
+   -653.001,
+   707.696,
+   7.685
+  ],
+  "target": [
+   -679.573,
+   682.981,
+   18.47
+  ],
+  "fov": 94,
+  "design": {
+   "number": "C2898",
+   "style": "gatehouse",
+   "a": [
+    -669.42,
+    688.89
+   ],
+   "b": [
+    -719.47,
+    686.82
+   ],
+   "ground": 4.49
+  }
+ }
+}

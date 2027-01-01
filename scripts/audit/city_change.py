@@ -34,7 +34,22 @@ FLIGHTS = {
 FIRST = "2020-09-20"
 NINETEENTH = "2022-03-19"
 FOURTH = "2022-03-04"
+ELM_FLIGHTS = {
+    FIRST: (
+        "DSM_D0218130_20200920_20200920.tif",
+        "f374f9c328e9d33c7d9450ce2a9d5843792187de3b39530d1140aed3d9f34b26",
+    ),
+    FOURTH: (
+        "DSM_D0223952_20220304_20220304.tif",
+        "f4b639e4ee97125547f061b5eb4e8f3e5ebe403fb16ddc29ce9c55cc5270341d",
+    ),
+}
+ELM_PHOTOS = {
+    "way/284716572": "7360ed145ad2f6446a4a293635fcfbd4e0c34b2766036aae8620540d3aaf9341",
+    "way/284716570": "cce15b2083f1aa5d2bfc3a30f94999a3999ac824745024a8d0339f3723fa4c83",
+}
 SITES = {
+    **{k: (FOURTH,) for k in ELM_PHOTOS},
     "way/1351664650": (FOURTH, NINETEENTH),
     "way/211762699": (NINETEENTH,),
     "way/185305613": (NINETEENTH,),
@@ -43,8 +58,8 @@ SITES = {
 }
 GRID = cs.STUDY / "dated-dsm.csv"
 CLOUD = cs.STUDY / "dated-cloud.csv"
-GRID_SHA = "db4d90bd99e6664430d7c6fe4f4019c0b42ea2b7e57adfa153333bd16c84a6a2"
-CLOUD_SHA = "5d7456d2cb6d9b59ffc70ee96c3c74514aa11663954e78e610b455a12dd994ca"
+GRID_SHA = "270b4a2b562ce2ea26ac8e122613d38a872dc8a6e0558c15ec62365890117f9e"
+CLOUD_SHA = "ccc8a4f3216473bed0ffa1ccfd4223912329628c92d73066fffd070169125142"
 HEADER = ["id", "date", "east_dm", "north_dm", "odn_mm"]
 CASITA_PHOTOS = {
     "way/185305613": "53f311a2169d4d4100ab7096ec0d329b5c6cad33cfff1a773b39f973770dc5c4",
@@ -81,7 +96,7 @@ def extract():
     text = io.StringIO()
     writer = csv.writer(text, lineterminator="\n")
     writer.writerow(HEADER)
-    for date, (name, sha) in FLIGHTS.items():
+    for date, (name, sha) in (*FLIGHTS.items(), *ELM_FLIGHTS.items()):
         path = cs.CACHE / (date[:4] + "dsm.zip")
         with zipfile.ZipFile(path) as z:
             data = z.read(name)
@@ -92,10 +107,19 @@ def extract():
                 raise ValueError("Changed grid")
             band = ds.read(1, masked=True)
             for k, dates in SITES.items():
+                if (k in ELM_PHOTOS) != (name == ELM_FLIGHTS.get(date, ("",))[0]):
+                    continue
                 if date not in (FIRST, *dates):
                     continue
                 xy, _ = samples[k]
                 i, j = rio.transform.rowcol(ds.transform, *(xy + cs.ORIGIN).T)
+                if (
+                    min(i) < 0
+                    or min(j) < 0
+                    or max(i) >= ds.height
+                    or max(j) >= ds.width
+                ):
+                    raise ValueError("Flight does not cover this site")
                 q = band[i, j]
                 if q.count() != len(xy) or not np.allclose(
                     np.column_stack(ds.xy(i, j)), xy + cs.ORIGIN, rtol=0, atol=0.0001
@@ -162,8 +186,8 @@ def compare(site, xy, original, triangles, sample):
 
 
 def supports(key, record, entry, model, primary, sound):
-    """Two independently documented redevelopments on three formerly bare plots."""
-    if key not in {*CASITA_PHOTOS, "way/1482370313"} or not record:
+    """Require evidence for each change, including dated upper-floor extensions."""
+    if key not in {*CASITA_PHOTOS, *ELM_PHOTOS, "way/1482370313"} or not record:
         return False
     if not (
         entry["scope"] == "direct"
@@ -186,6 +210,29 @@ def supports(key, record, entry, model, primary, sound):
         and recent["building_returns"] >= recent["area_m2"] * 2
     ):
         return False
+    if key in ELM_PHOTOS:
+        # The 2020 and March 2022 flights measure the original three storeys.
+        # Require independent evidence for the new fourth storey, not just a
+        # planning proposal or a surface full of high vegetation returns.
+        early = record["composite_match"]["median_odn_m"]
+        march = record["flights"][FOURTH]["median_odn_m"]
+        measured = record.get("roof_plateau_m", 0)
+        return (
+            model["builder"] == "city_elmfield"
+            and entry.get("photo_sha256") == ELM_PHOTOS[key]
+            and any(
+                doc.get("reference") == "23/00357/MMA"
+                and doc.get("previous") == "20/01413/FUL"
+                and doc.get("url")
+                == "https://www.southampton.gov.uk/moderngov/documents/s62124/panel%20elmfield.pdf"
+                for doc in entry.get("planning", [])
+            )
+            and abs(march - early) < 0.2
+            and 2.8 < measured - march < 3.3
+            and abs(record.get("model_plateau_m", 0) - measured) < 0.25
+            and recent["fit"]["coverage"] == 1
+            and recent["fit"]["median_abs_m"] < 0.25
+        )
     if key == "way/1482370313":
         # Canal House went up after the March 2022 DSM. A planning drawing
         # gives an independent top slab elevation in the same ODN frame.

@@ -42,7 +42,7 @@ Both measurements remain in verified.json and the citywide audit.
 
 ## Changed sites across three surveys
 
-The 2022 composite edition can show the earlier use of a site. For five
+The 2022 composite edition can show the earlier use of a site. For seven
 disputed IDs compare the [2020 DSM](https://environment.data.gov.uk/tiles/collections/survey/lidar_tiles_dsm/2020/1/SU4010),
 [March 2022 flights](https://environment.data.gov.uk/tiles/collections/survey/lidar_tiles_dsm/2022/1/SU4010)
 and the May 2024 point cloud linked above, under the same OGL terms.
@@ -53,8 +53,8 @@ uv run --frozen --with rasterio --with laspy --with lazrs python scripts/audit/c
 
 The script checks each source file's SHA-256, grid centres and coverage.
 It compares two regenerated extracts with the committed measurements.
-The 2,560 grid heights in dated-dsm.csv use **decimetres** east and
-north from the same origin and millimetres ODN. The 7,475 last returns
+The 5,274 grid heights in dated-dsm.csv use **decimetres** east and
+north from the same origin and millimetres ODN. The 12,762 last returns
 in dated-cloud.csv use the point format above. Retain only complete
 flights at a site. At every tested grid centre the flight of 20 September
 2020 matches the composite within 11 mm. This suggests the same source
@@ -67,10 +67,19 @@ surface but does not establish its acquisition date.
   architect's 20.19 m top slab with the median building returns and
   corresponding model hits in May 2024. Require both within 25 cm,
   as well as the usual fit across **all** occupied cells.
+* C4112 and C4189 cover the two Elmfield wings. The September 2020
+  and 4 March 2022 DSMs in SU4012 show the earlier three storeys.
+  The [council report of 27 June 2023](https://www.southampton.gov.uk/moderngov/documents/s62124/panel%20elmfield.pdf)
+  describes the four-storey conversion under 20/01413/FUL and the
+  amendment request 23/00357/MMA. Verify the change independently.
+  Require the early medians to agree within 20 cm and the 2024 class 6
+  median to be 2.8 to 3.3 m higher than in March 2022. Check the
+  identified photographs, the model plateau within 25 cm of the new
+  roof and full 2024 sample coverage with median error below 25 cm.
 * C1031 at Vantage Tower and C3448 at Marine Parade retain all
   measurements for diagnosis. Neither qualifies for this route.
 
-Only the three specified redevelopment plots can use `"survey": "dated"`.
+Only the five specified redevelopment plots can use `"survey": "dated"`.
 They require full intersection with at least eight legacy samples,
 dated redevelopment evidence, the identified photographic reference,
 a replacement model, and a reviewed view from the reopened level.

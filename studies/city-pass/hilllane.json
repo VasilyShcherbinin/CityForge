@@ -1,0 +1,294 @@
+{
+ "way/235886209": {
+  "title": "8 Hill Lane, north of Mandela Way",
+  "record": 4948,
+  "scope": "direct",
+  "face": "Mapped segment 1 in the local survey frame, see eye and target",
+  "eye": [
+   -1793.879,
+   1577.07,
+   16.692
+  ],
+  "target": [
+   -1784.871,
+   1584.165,
+   17.564
+  ],
+  "fov": 63,
+  "url": "https://www.rightmove.co.uk/house-prices/details/46d08335-8c07-4464-88c6-2394aea864bb",
+  "secondary": "https://environment.data.gov.uk/tiles/collections/survey/lidar_point_cloud/2024/NaN/SU4010",
+  "author": "Rightmove sold particulars for 8 Hill Lane. Private visual reference.",
+  "era": "EA P_13093 on 7 May 2024. Where the fixed profile is available retain it for comparison.",
+  "rights": "No photographs distributed. Environment Agency LiDAR under OGL v3.0.",
+  "outline": [
+   [
+    -1777.04,
+    1590.59
+   ],
+   [
+    -1784.63,
+    1586.93
+   ],
+   [
+    -1782.34,
+    1582.22
+   ],
+   [
+    -1774.76,
+    1585.87
+   ],
+   [
+    -1777.04,
+    1590.59
+   ]
+  ],
+  "edge": 1,
+  "observed": "Number 8 in both directions. White up-and-over door, dark brown half-timbered gable and number plaque on the flank. Low white gate with two figure-eight pickets. Slim upper light alongside a wide casement, band course, entrance beside garage. Short tiled porch and stepping stones towards the garden.",
+  "change": "Build a continuous tiled ridge across Nos. 4, 6 and 8, with separate garage, side entry, rear canopy and garden windows for each.",
+  "unknown": "House number plate typography, tile size, garden planting and window mesh simplified.",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/180a05d70/35000651/180a05d700a1532595f310667ceafec9_max_656x437.jpg",
+  "photo_sha256": "92db6abf3c956bcd23ce7893bc820046ba87d5afca405ee9d31586b23916fba4",
+  "secondary_photo": {
+   "image_url": "https://media.rightmove.co.uk/dir/property-photo/1857feb40/35000651/1857feb409f62f49f86a809b35696d4c_max_656x437.jpg",
+   "photo_sha256": "adafc6dfdf3d42297432ba64e16c47ebd2b297c8ee2f5a5ea63c903ad7c85921",
+   "url": "https://www.rightmove.co.uk/house-prices/details/46d08335-8c07-4464-88c6-2394aea864bb"
+  },
+  "additional_solid_rings": [
+   [
+    [
+     -1788.418,
+     1581.696
+    ],
+    [
+     -1783.252,
+     1584.208
+    ],
+    [
+     -1784.512,
+     1586.799
+    ],
+    [
+     -1789.678,
+     1584.288
+    ],
+    [
+     -1788.418,
+     1581.696
+    ]
+   ]
+  ]
+ },
+ "way/235886249": {
+  "title": "6 Hill Lane, north of Mandela Way",
+  "record": 4937,
+  "scope": "plan",
+  "face": "Mapped segment 1 in the local survey frame, see eye and target",
+  "eye": [
+   -1792.633,
+   1574.503,
+   16.692
+  ],
+  "target": [
+   -1782.584,
+   1579.455,
+   17.564
+  ],
+  "fov": 63,
+  "url": "https://www.rightmove.co.uk/house-prices/details/46d08335-8c07-4464-88c6-2394aea864bb",
+  "secondary": "https://environment.data.gov.uk/tiles/collections/survey/lidar_point_cloud/2024/NaN/SU4010",
+  "author": "Rightmove sold particulars for 8 Hill Lane. Private visual reference.",
+  "era": "EA P_13093 on 7 May 2024. Where the fixed profile is available retain it for comparison.",
+  "rights": "No photographs distributed. Environment Agency LiDAR under OGL v3.0.",
+  "outline": [
+   [
+    -1774.76,
+    1585.87
+   ],
+   [
+    -1782.34,
+    1582.22
+   ],
+   [
+    -1780.05,
+    1577.5
+   ],
+   [
+    -1772.46,
+    1581.16
+   ],
+   [
+    -1774.76,
+    1585.87
+   ]
+  ],
+  "edge": 1,
+  "observed": "The brown garage door edge in the right foreground at number 8 and rear glazing at the left in the garden photograph belong to the adjoining unit. Separate garage crest at 17.7 m ODN.",
+  "change": "Build a continuous tiled ridge across Nos. 4, 6 and 8, with separate garage, side entry, rear canopy and garden windows for each.",
+  "unknown": "A partial neighbour view does not verify the entrance, driveway or precise fenestration of number 6.",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/180a05d70/35000651/180a05d700a1532595f310667ceafec9_max_656x437.jpg",
+  "photo_sha256": "92db6abf3c956bcd23ce7893bc820046ba87d5afca405ee9d31586b23916fba4",
+  "secondary_photo": {
+   "image_url": "https://media.rightmove.co.uk/dir/property-photo/1857feb40/35000651/1857feb409f62f49f86a809b35696d4c_max_656x437.jpg",
+   "photo_sha256": "adafc6dfdf3d42297432ba64e16c47ebd2b297c8ee2f5a5ea63c903ad7c85921",
+   "url": "https://www.rightmove.co.uk/house-prices/details/46d08335-8c07-4464-88c6-2394aea864bb"
+  },
+  "additional_solid_rings": [
+   [
+    [
+     -1786.132,
+     1576.989
+    ],
+    [
+     -1780.964,
+     1579.496
+    ],
+    [
+     -1782.222,
+     1582.089
+    ],
+    [
+     -1787.39,
+     1579.582
+    ],
+    [
+     -1786.132,
+     1576.989
+    ]
+   ]
+  ]
+ },
+ "way/235886241": {
+  "title": "4 Hill Lane, north of Mandela Way",
+  "record": 4915,
+  "scope": "plan",
+  "face": "Mapped segment 1 in the local survey frame, see eye and target",
+  "eye": [
+   -1790.343,
+   1569.783,
+   16.692
+  ],
+  "target": [
+   -1780.294,
+   1574.735,
+   17.564
+  ],
+  "fov": 63,
+  "url": "https://www.rightmove.co.uk/house-prices/details/46d08335-8c07-4464-88c6-2394aea864bb",
+  "secondary": "https://environment.data.gov.uk/tiles/collections/survey/lidar_point_cloud/2024/NaN/SU4010",
+  "author": "Rightmove sold particulars for 8 Hill Lane. Private visual reference.",
+  "era": "EA P_13093 on 7 May 2024. Where the fixed profile is available retain it for comparison.",
+  "rights": "No photographs distributed. Environment Agency LiDAR under OGL v3.0.",
+  "outline": [
+   [
+    -1772.46,
+    1581.16
+   ],
+   [
+    -1780.05,
+    1577.5
+   ],
+   [
+    -1777.76,
+    1572.78
+   ],
+   [
+    -1770.17,
+    1576.44
+   ],
+   [
+    -1772.46,
+    1581.16
+   ]
+  ],
+  "edge": 1,
+  "observed": "South end unit on the same uninterrupted ridge. Three short lower parallel ridges along the front parking court, all perpendicular to the main roof. The image filed under number 4 depicts a different block of flats.",
+  "change": "Build a continuous tiled ridge across Nos. 4, 6 and 8, with separate garage, side entry, rear canopy and garden windows for each.",
+  "unknown": "Unable to match published exterior to number 4. Brick and openings extrapolated from the end of the row.",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/180a05d70/35000651/180a05d700a1532595f310667ceafec9_max_656x437.jpg",
+  "photo_sha256": "92db6abf3c956bcd23ce7893bc820046ba87d5afca405ee9d31586b23916fba4",
+  "secondary_photo": {
+   "image_url": "https://media.rightmove.co.uk/dir/property-photo/1857feb40/35000651/1857feb409f62f49f86a809b35696d4c_max_656x437.jpg",
+   "photo_sha256": "adafc6dfdf3d42297432ba64e16c47ebd2b297c8ee2f5a5ea63c903ad7c85921",
+   "url": "https://www.rightmove.co.uk/house-prices/details/46d08335-8c07-4464-88c6-2394aea864bb"
+  },
+  "additional_solid_rings": [
+   [
+    [
+     -1783.842,
+     1572.269
+    ],
+    [
+     -1778.674,
+     1574.776
+    ],
+    [
+     -1779.932,
+     1577.369
+    ],
+    [
+     -1785.1,
+     1574.862
+    ],
+    [
+     -1783.842,
+     1572.269
+    ]
+   ]
+  ]
+ },
+ "way/235886260": {
+  "title": "10 Hill Lane, north of Mandela Way",
+  "record": 4971,
+  "scope": "plan",
+  "face": "Mapped segment 3 in the local survey frame, see eye and target",
+  "eye": [
+   -1799.14,
+   1590.222,
+   16.692
+  ],
+  "target": [
+   -1788.222,
+   1592.735,
+   17.564
+  ],
+  "fov": 63,
+  "url": "https://www.rightmove.co.uk/house-prices/details/46d08335-8c07-4464-88c6-2394aea864bb",
+  "secondary": "https://environment.data.gov.uk/tiles/collections/survey/lidar_point_cloud/2024/NaN/SU4010",
+  "author": "Rightmove sold particulars for 8 Hill Lane. Private visual reference.",
+  "era": "EA P_13093 on 7 May 2024. Where the fixed profile is available retain it for comparison.",
+  "rights": "No photographs distributed. Environment Agency LiDAR under OGL v3.0.",
+  "outline": [
+   [
+    -1786.01,
+    1589.38
+   ],
+   [
+    -1776.07,
+    1591.6
+   ],
+   [
+    -1777.41,
+    1597.58
+   ],
+   [
+    -1787.35,
+    1595.37
+   ],
+   [
+    -1786.01,
+    1589.38
+   ]
+  ],
+  "edge": 3,
+  "observed": "The higher gable left of number 8 is set at a different angle and returns past the back wall of the three lower houses. Low stair-step in the first eaves line. No garage visible in this gap.",
+  "change": "Give the taller detached return its own steeper roof, eaves and recessed entrance on the measured bearing.",
+  "unknown": "Only a cropped neighbour gable. The front entry, colour and glazing still need their own photograph.",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/180a05d70/35000651/180a05d700a1532595f310667ceafec9_max_656x437.jpg",
+  "photo_sha256": "92db6abf3c956bcd23ce7893bc820046ba87d5afca405ee9d31586b23916fba4",
+  "secondary_photo": {
+   "image_url": "https://media.rightmove.co.uk/dir/property-photo/1857feb40/35000651/1857feb409f62f49f86a809b35696d4c_max_656x437.jpg",
+   "photo_sha256": "adafc6dfdf3d42297432ba64e16c47ebd2b297c8ee2f5a5ea63c903ad7c85921",
+   "url": "https://www.rightmove.co.uk/house-prices/details/46d08335-8c07-4464-88c6-2394aea864bb"
+  }
+ }
+}

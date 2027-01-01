@@ -1,0 +1,191 @@
+{
+ "way/734773356": {
+  "title": "Mi Rice Noodle Bar, 52 Commercial Road",
+  "record": 4296,
+  "scope": "plan",
+  "face": "Mapped segment 3 in the local survey frame, see eye and target",
+  "eye": [
+   -1521.044,
+   1466.229,
+   9.144
+  ],
+  "target": [
+   -1519.915,
+   1455.99,
+   9.041
+  ],
+  "fov": 59,
+  "url": "https://www.ryanstanikk.co.uk/blog/where-i-actually-eat-in-southampton/",
+  "secondary": "https://environment.data.gov.uk/tiles/collections/survey/lidar_point_cloud/2024/NaN/SU4010",
+  "author": "Ryan Stanikk, Where I Actually Eat in Southampton. Mi Rice interior. Licence not conveyed.",
+  "era": "EA P_13093 on 7 May 2024. Where the fixed profile is available retain it for comparison.",
+  "rights": "No photographs distributed. Environment Agency LiDAR under OGL v3.0.",
+  "outline": [
+   [
+    -1523.28,
+    1457.09
+   ],
+   [
+    -1523.4,
+    1445.11
+   ],
+   [
+    -1517.45,
+    1445.02
+   ],
+   [
+    -1517.32,
+    1457.06
+   ],
+   [
+    -1523.28,
+    1457.09
+   ]
+  ],
+  "edge": 3,
+  "observed": "The official page locates the restaurant and shows black geometric lettering on white. Ryan Stanikk's photograph looks along the window end with two heights of copper pendant, warm tables, divided bench seat, white ceiling grid and a thin patterned screen. Horizontal safety strips run across the front glass.",
+  "change": "Model the seating bay behind the corner glazing, including dark feet, suspended shades, paired height rows, a framed entrance and sign. Cap only the shop beneath the existing court soffit.",
+  "unknown": "The exterior fascia, menu and exact door location remain estimates. This is a tenant below the separate housing block and has no independent exposed roof.",
+  "image_url": "https://www.ryanstanikk.co.uk/images/blog/where-i-actually-eat-in-southampton/mi-rice-room.jpg",
+  "photo_sha256": "db6541e4d92198503c9e0972400c833e17ec2ae68293bb8b671c299db6b594f1",
+  "address_source": "https://mirice.co.uk/",
+  "sign_source": "https://mirice.co.uk/img/logo.png"
+ },
+ "way/734773348": {
+  "title": "The Nobacconists, 60 Commercial Road",
+  "record": 4288,
+  "scope": "plan",
+  "face": "Mapped segment 4 in the local survey frame, see eye and target",
+  "eye": [
+   -1550.019,
+   1471.977,
+   8.956
+  ],
+  "target": [
+   -1545.851,
+   1456.728,
+   8.616
+  ],
+  "fov": 77,
+  "url": "https://the-nobacconists.co.uk/our-stores/commercial-road/",
+  "secondary": "https://environment.data.gov.uk/tiles/collections/survey/lidar_point_cloud/2024/NaN/SU4010",
+  "author": "Plan via OpenStreetMap contributors. Measurements from Environment Agency, OGL v3.0.",
+  "era": "EA P_13093 on 7 May 2024. Where the fixed profile is available retain it for comparison.",
+  "rights": "No photographs distributed. Environment Agency LiDAR under OGL v3.0.",
+  "outline": [
+   [
+    -1552.77,
+    1447.99
+   ],
+   [
+    -1552.85,
+    1440.43
+   ],
+   [
+    -1541.01,
+    1440.41
+   ],
+   [
+    -1540.94,
+    1445.34
+   ],
+   [
+    -1540.98,
+    1457.19
+   ],
+   [
+    -1545.46,
+    1457.31
+   ],
+   [
+    -1549.84,
+    1457.4
+   ],
+   [
+    -1552.7,
+    1454.83
+   ],
+   [
+    -1552.77,
+    1447.99
+   ]
+  ],
+  "edge": 4,
+  "observed": "Official shop address and monochrome wordmark. The angled return and short corner are under the Wyndham Court deck. Historical views show contrasting signs on otherwise dark window surrounds.",
+  "change": "Add the name, slender piers and inset shop doorway at the northern edge. Turn glazing round the chamfer and along the west face. Retain the external residential slab.",
+  "unknown": "No verified street photograph of the entire tenant. Side panes, advertising and palette inferred. No independent roof observations.",
+  "sign_source": "https://the-nobacconists.co.uk/wp-content/uploads/2018/03/nobacco-sign-Small.jpg",
+  "parade_context": "https://cris.brighton.ac.uk/ws/portalfiles/portal/38163874/Parry_Thesis.pdf#page=91"
+ },
+ "way/194171543": {
+  "title": "Commercial Road corner at Water Lane",
+  "record": 4472,
+  "scope": "plan",
+  "face": "Mapped segment 0 in the local survey frame, see eye and target",
+  "eye": [
+   -1375.348,
+   1474.715,
+   13.884
+  ],
+  "target": [
+   -1363.476,
+   1490.243,
+   15.614
+  ],
+  "fov": 75,
+  "url": "https://www.visitsouthampton.co.uk/listing/k-bap-korean-bbq-restaurant/257879101/",
+  "secondary": "https://environment.data.gov.uk/tiles/collections/survey/lidar_point_cloud/2024/NaN/SU4010",
+  "author": "Plan via OpenStreetMap contributors. Measurements from Environment Agency, OGL v3.0.",
+  "era": "EA P_13093 on 7 May 2024. Where the fixed profile is available retain it for comparison.",
+  "rights": "No photographs distributed. Environment Agency LiDAR under OGL v3.0.",
+  "outline": [
+   [
+    -1370.91,
+    1490.33
+   ],
+   [
+    -1357.02,
+    1490.32
+   ],
+   [
+    -1357.02,
+    1490.73
+   ],
+   [
+    -1357.07,
+    1502.88
+   ],
+   [
+    -1357.08,
+    1505.96
+   ],
+   [
+    -1366.66,
+    1505.69
+   ],
+   [
+    -1366.56,
+    1498.44
+   ],
+   [
+    -1370.78,
+    1498.29
+   ],
+   [
+    -1373.46,
+    1492.27
+   ],
+   [
+    -1370.91,
+    1490.33
+   ]
+  ],
+  "edge": 0,
+  "observed": "A barber pole and white flank just beyond the Pizza Cottage sign in Ryan Stanikk's street photograph. Number 17 appears in the shop directory. The long roof tapers into a chamfered end and the northern service wing drops by a storey.",
+  "change": "Lower the rear service wing and follow the measured local pitch. Turn the glazing at the corner, add a striped marker beside the neighbouring pizza shop and give the upstairs rooms independent windows.",
+  "unknown": "The photograph only just reaches the corner. Tenant widths, door positions and upper wall finish need confirmation.",
+  "context": "https://towncentre.app/southampton/turkish-hairline-male-grooming",
+  "image_url": "https://assets.simpleviewinc.com/simpleview/image/fetch/c_fill%2Ch_396%2Cq_75%2Cw_704/https%3A/tsedmsmedia.newmindmedia.com/wsimgs/K_Bap_credit_Ryan_Stanikk_2035117703.jpg",
+  "photo_sha256": "b585b6e6563c3ff63be6b638cc1b2fc1f19ccbb12b967d358affe5f0f7e80002"
+ }
+}

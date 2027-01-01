@@ -1,0 +1,363 @@
+{
+  "way/314606885": {
+    "title": "Southampton Tram Group shed, Trafalgar dock",
+    "unit": "366",
+    "scope": "direct",
+    "face": "Cunard Road",
+    "secondary": "https://www.openstreetmap.org/way/314606885",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Street views compared with EA 7 May 2024, Vantor 20250502 and OS OpenMap Local 2026-10.",
+    "anchor": "DT3",
+    "reference": "DT3",
+    "url": "https://commons.wikimedia.org/wiki/File:Southampton_Docks%2C_Town_Quay_-_geograph.org.uk_-_5049845.jpg",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Southampton_Docks%2C_Town_Quay_-_geograph.org.uk_-_5049845.jpg",
+    "author": "Wikimedia Commons, see original image credit",
+    "photo_sha256": "e44929bbaf93caf09a4befdef1368239a8820118d956e670119714591b1c0821",
+    "additional": [
+      {
+        "reference": "5457498",
+        "url": "https://www.geograph.org.uk/photo/5457498",
+        "image_url": "https://s0.geograph.org.uk/geophotos/05/45/74/5457498_0b0d4c42.jpg",
+        "author": "Southampton from the Cruise Terminal \u00a9 Tim Marshall cc-by-sa/2.0 :: Geograph Britain and Ireland CC BY-SA 2.0",
+        "photo_sha256": "c8f5909bedd42eeb412db30dd6904f56f3dbf23eeff09838ea3361af1bb7565a"
+      },
+      {
+        "reference": "tra2",
+        "url": "https://www.britishtramsonline.co.uk/news/?p=30104",
+        "image_url": "https://www.britishtramsonline.co.uk/news/wp-content/uploads/2019/09/2.11-rb-550x412.jpg",
+        "author": "Southampton Tram Project photographs, British Trams Online. See original article for credit.",
+        "photo_sha256": "b75797ebe32f144bcdb412a4fa48082866f6bbd68153304c29a19383789846a2"
+      },
+      {
+        "reference": "tra23",
+        "url": "https://www.britishtramsonline.co.uk/news/?p=3682",
+        "image_url": "https://www.britishtramsonline.co.uk/news/wp-content/uploads/2013/05/news-11upper-550x366.jpg",
+        "author": "Southampton Tram Project photographs, British Trams Online. See original article for credit.",
+        "photo_sha256": "c6955e64559604683779983aa56d7b81d244ac90edbb1e67c273c146ff607b07"
+      },
+      {
+        "reference": "t130051-87883",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-155963.5936170764%2C6602327.688344093&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87883/130051",
+        "author": "Vantor via Esri World Imagery",
+        "photo_sha256": "e14f539de4bb524f47dd2132cd841f83e337629a1ac44fbe42d506c8f935a636",
+        "source": {
+          "OBJECTID": 2024103,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130051.79031160659,
+          87883.98081307074
+        ]
+      }
+    ],
+    "front": 0,
+    "height": 5.369,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4210_P_13093_20240507_20240507.laz"
+      ],
+      "n": 1290,
+      "classes": {
+        "1": 45,
+        "2": 8,
+        "4": 6,
+        "5": 2,
+        "6": 1229
+      },
+      "odn_q05_q50_q95_m": [
+        6.09,
+        8.32,
+        8.95
+      ]
+    },
+    "observed": "The west end of the long arched shed stands immediately beside the eastern landing of the gate in the bird's-eye image from Town Quay. Light cladding and narrow translucent strips run around the barrel. The 2013 and 2019 tram workshop photos show matching transverse ribs and a wide dark-framed end. The EA crown is about 8.9 m ODN.",
+    "change": "Fit an elliptical shell with transverse hoop seams over the 26 m mapped length. Add inset ridge lights, end shutters and side returns, galvanized end bands and a separate door.",
+    "unknown": "Exact rooflight distribution, door operation and present occupant unverified. The movable exhibits are not included.",
+    "eye": [
+      -709.129,
+      -300.713,
+      11.433
+    ],
+    "target": [
+      -731.649,
+      -317.408,
+      5.736
+    ],
+    "fov": 68,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00c2\u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C0366",
+        "street": "Cunard Road",
+        "area_m2": 339.497,
+        "overlap_m2": 316.87,
+        "fraction": 0.93335,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_ImportantBuilding.shp",
+          17454
+        ],
+        "matches": [
+          [
+            "SU_ImportantBuilding.shp",
+            17454,
+            316.87
+          ],
+          [
+            "SU_Building.shp",
+            727082,
+            316.87
+          ]
+        ]
+      }
+    }
+  },
+  "way/345043303": {
+    "title": "Trafalgar Dry Dock caisson",
+    "unit": "416",
+    "scope": "direct",
+    "face": "Unnamed service",
+    "secondary": "https://www.openstreetmap.org/way/345043303",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Street views compared with EA 7 May 2024, Vantor 20250502 and OS OpenMap Local 2026-10.",
+    "anchor": "DT3",
+    "reference": "DT3",
+    "url": "https://commons.wikimedia.org/wiki/File:Southampton_Docks%2C_Town_Quay_-_geograph.org.uk_-_5049845.jpg",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Southampton_Docks%2C_Town_Quay_-_geograph.org.uk_-_5049845.jpg",
+    "author": "Wikimedia Commons, see original image credit",
+    "photo_sha256": "e44929bbaf93caf09a4befdef1368239a8820118d956e670119714591b1c0821",
+    "additional": [
+      {
+        "reference": "5457498",
+        "url": "https://www.geograph.org.uk/photo/5457498",
+        "image_url": "https://s0.geograph.org.uk/geophotos/05/45/74/5457498_0b0d4c42.jpg",
+        "author": "Southampton from the Cruise Terminal \u00a9 Tim Marshall cc-by-sa/2.0 :: Geograph Britain and Ireland CC BY-SA 2.0",
+        "photo_sha256": "c8f5909bedd42eeb412db30dd6904f56f3dbf23eeff09838ea3361af1bb7565a"
+      },
+      {
+        "reference": "DT2",
+        "url": "https://commons.wikimedia.org/wiki/File:Southampton_Docks_-_geograph.org.uk_-_6299254.jpg",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Southampton_Docks_-_geograph.org.uk_-_6299254.jpg",
+        "author": "Wikimedia Commons, see original image credit",
+        "photo_sha256": "6e7554798340bbfd749a2fe3f6ebea21a5e8008590d0f8a390482591c949d949"
+      },
+      {
+        "reference": "t130051-87883",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156003.74254269674%2C6602356.612032526&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87883/130051",
+        "author": "Vantor via Esri World Imagery",
+        "photo_sha256": "e14f539de4bb524f47dd2132cd841f83e337629a1ac44fbe42d506c8f935a636",
+        "source": {
+          "OBJECTID": 2024103,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130051.52768414369,
+          87883.79161361413
+        ]
+      }
+    ],
+    "front": 1,
+    "height": 0.119,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4210_P_13093_20240507_20240507.laz"
+      ],
+      "n": 849,
+      "classes": {
+        "1": 35,
+        "2": 3,
+        "4": 28,
+        "6": 783
+      },
+      "odn_q05_q50_q95_m": [
+        2.72,
+        2.76,
+        3.53
+      ]
+    },
+    "observed": "Two cruise-terminal views and the elevated Town Quay photograph resolve the rusty low bar across the mouth. Darker rectangular steel top plates run along its axis, with a pale landing at the east touching the workshop apron. Quay walls run across either end. No vertical building is present.",
+    "change": "Keep the low gate treatment. Drop the central deck to the measured 2.76 m ODN, raise only the end transitions and right-hand abutment. Use segmented rusted side plating, lock bars and edge rails. Preserve the solid driving boundary.",
+    "unknown": "Waterline varies. Safety rails, bollards and tie details simplified. This is a dock structure, with no enclosed storey.",
+    "eye": [
+      -778.22,
+      -329.676,
+      11.462
+    ],
+    "target": [
+      -763.408,
+      -297.993,
+      2.79
+    ],
+    "fov": 70,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00c2\u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C0416",
+        "street": "Unnamed service",
+        "area_m2": 213.981,
+        "overlap_m2": 0.0,
+        "fraction": 0.0,
+        "nearest_m": 2.748,
+        "nearest_record": [
+          "SU_ImportantBuilding.shp",
+          17454
+        ],
+        "matches": []
+      }
+    },
+    "deck_m_odn": 2.76,
+    "survey_note": "Volume is a caisson. Central steel deck EA median 2.76 m ODN. East hinge block about 3.52 m. The drive grid records 856 solid cells, no road or parking. Deck rises near the stone quays to avoid clipping at touchdown."
+  },
+  "way/257972426": {
+    "title": "Pumping station on the western lip of Trafalgar Dry Dock",
+    "unit": "516",
+    "scope": "direct",
+    "face": "Unnamed service",
+    "secondary": "https://www.openstreetmap.org/way/257972426",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Street views compared with EA 7 May 2024, Vantor 20250502 and OS OpenMap Local 2026-10.",
+    "anchor": "DT2",
+    "reference": "DT2",
+    "url": "https://commons.wikimedia.org/wiki/File:Southampton_Docks_-_geograph.org.uk_-_6299254.jpg",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Southampton_Docks_-_geograph.org.uk_-_6299254.jpg",
+    "author": "Wikimedia Commons, see original image credit",
+    "photo_sha256": "6e7554798340bbfd749a2fe3f6ebea21a5e8008590d0f8a390482591c949d949",
+    "additional": [
+      {
+        "reference": "5457498",
+        "url": "https://www.geograph.org.uk/photo/5457498",
+        "image_url": "https://s0.geograph.org.uk/geophotos/05/45/74/5457498_0b0d4c42.jpg",
+        "author": "Southampton from the Cruise Terminal \u00a9 Tim Marshall cc-by-sa/2.0 :: Geograph Britain and Ireland CC BY-SA 2.0",
+        "photo_sha256": "c8f5909bedd42eeb412db30dd6904f56f3dbf23eeff09838ea3361af1bb7565a"
+      },
+      {
+        "reference": "DT3",
+        "url": "https://commons.wikimedia.org/wiki/File:Southampton_Docks%2C_Town_Quay_-_geograph.org.uk_-_5049845.jpg",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Southampton_Docks%2C_Town_Quay_-_geograph.org.uk_-_5049845.jpg",
+        "author": "Wikimedia Commons, see original image credit",
+        "photo_sha256": "e44929bbaf93caf09a4befdef1368239a8820118d956e670119714591b1c0821"
+      },
+      {
+        "reference": "t130051-87883",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156044.9386082056%2C6602433.685352488&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87883/130051",
+        "author": "Vantor via Esri World Imagery",
+        "photo_sha256": "e14f539de4bb524f47dd2132cd841f83e337629a1ac44fbe42d506c8f935a636",
+        "source": {
+          "OBJECTID": 2024103,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130051.25820699084,
+          87883.28745141884
+        ]
+      }
+    ],
+    "front": 1,
+    "height": 5.842,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4210_P_13093_20240507_20240507.laz"
+      ],
+      "n": 1573,
+      "classes": {
+        "1": 12,
+        "2": 7,
+        "3": 1,
+        "4": 4,
+        "6": 1549
+      },
+      "odn_q05_q50_q95_m": [
+        7.18,
+        7.89,
+        9.47
+      ]
+    },
+    "observed": "The close oblique looking past the gate identifies a long single-storey cream and buff base with repeating narrow bays, a dark blue-grey corrugated head at the southern end and a pale sloping roof with narrow rooflights. The stepped outline in the overhead agrees with EA measurements.",
+    "change": "Separate the taller 8.8 m southern plant section from the shallow north roof. Fit the change of slope and the thin strip along the western side. Build the individual inset panels, ribs, rain pipes and loading apron edge.",
+    "unknown": "Pipework, obscured west service entrance and rooflight spacing are estimates. The historic dock listing locates the basin only.",
+    "eye": [
+      -770.465,
+      -272.018,
+      8.871
+    ],
+    "target": [
+      -785.524,
+      -254.736,
+      6.043
+    ],
+    "fov": 81,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00c2\u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C0516",
+        "street": "Unnamed service",
+        "area_m2": 366.231,
+        "overlap_m2": 360.341,
+        "fraction": 0.98392,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_ImportantBuilding.shp",
+          17453
+        ],
+        "matches": [
+          [
+            "SU_ImportantBuilding.shp",
+            17453,
+            360.341
+          ],
+          [
+            "SU_Building.shp",
+            727087,
+            360.341
+          ]
+        ]
+      }
+    },
+    "crosscheck": "https://historicengland.org.uk/listing/the-list/list-entry/1340039"
+  }
+}

@@ -16,6 +16,31 @@ MILLBANK = "way/289406013"
 OPEN_YARDS = {"way/809969858": 137, "way/759907254": 128}
 
 
+EAST_LAWNS = {
+    "way/809469130": 38,
+    "way/809469113": 45,
+    "way/809942673": 68,
+    "way/813252333": 17,
+    "way/813252332": 35,
+    "way/813436789": 41,
+    "way/809288599": 44,
+    "way/810506905": 18,
+    "way/808801711": 63,
+    "way/809288612": 70,
+    "way/808804136": 25,
+    "way/810496707": 21,
+    "way/810835370": 61,
+    "way/810835372": 83,
+    "way/810251059": 53,
+    "way/810851793": 41,
+    "way/809957109": 90,
+    "way/814926733": 49,
+    "way/760501773": 45,
+    "way/761824973": 67,
+    "way/761824971": 65,
+    "way/761824975": 39,
+}
+
 SURREY_YARDS = {"way/810517511": 45, "way/810517510": 30, "way/810517538": 49}
 HOTEL = "way/30074273"
 WING = "way/183772290"
@@ -45,6 +70,10 @@ PORTMERE = "way/690061550"
 # Counts pin the surveyed parent and selected cells, excluding all traffic.
 PARENT_OVERLAP = {"way/53541759": 31, "way/184117635": 1}
 YARD_CHANGES = {
+    "way/1472467124": ("serviceyard", 131, 0),
+    "way/235886209": ("hilllane", 0, 62),
+    "way/235886249": ("hilllane", 0, 66),
+    "way/235886241": ("hilllane", 0, 65),
     "way/1043481071": ("hamwic", 679, 536),
     "way/1043481072": ("hamwic", 277, 275),
     "way/397547291": ("enginerooms", 0, 2219),
@@ -90,6 +119,7 @@ SITES = {
     **dict.fromkeys(MARKET, "city_marketquay"),
     **dict.fromkeys([*SWIFT, CHURCH], "city_swiftplots"),
     **dict.fromkeys(UNILIFE, "city_unilife119"),
+    **dict.fromkeys(EAST_LAWNS, "city_eastlawns"),
     **dict.fromkeys(OPEN_YARDS, "city_openyards"),
     **dict.fromkeys(SURREY_YARDS, "city_surrey_yards"),
     HOTEL: "city_voco",
@@ -192,7 +222,7 @@ def footprint_changes(grid, geometry):
             raise ValueError("Site parent grid changed")
         grid[layer] = 0
 
-    for key, count in (OPEN_YARDS | SURREY_YARDS | SWIFT).items():
+    for key, count in (OPEN_YARDS | EAST_LAWNS | SURREY_YARDS | SWIFT).items():
         if key in rings:
             retire(rings[key], count)
     # Street-side limits of the two enclosed gardens from city_surrey_yards.

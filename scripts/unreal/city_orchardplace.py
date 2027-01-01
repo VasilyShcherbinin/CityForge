@@ -341,7 +341,23 @@ class Place(Row):
 
 
 def build(m, key):
-    site = Place(rows()[key], REGISTER[key])
-    site.frontage()
+    if REGISTER[key]["unit"] == "2089":
+        from city_oxfordmews import OxfordCourt
+
+        site = OxfordCourt(rows()[key], REGISTER[key])
+        site.paired_bay()
+    else:
+        site = Place(rows()[key], REGISTER[key])
+        site.frontage()
     for role, parts in site.parts.items():
         m.parts[role].extend(parts)
+
+
+def blockers():
+    # Form a narrow collision edge to the ivy-clad pier of the No 65 pair.
+    key = "way/183433991"
+    m = Place(rows()[key], REGISTER[key])
+    a, b = m.edges[REGISTER[key]["front"]]
+    u = (b - a) / np.linalg.norm(b - a)
+    v = np.array([-u[1], u[0]])
+    return [(*(a - u * 0.224 + v * 0.053), 0.394)]

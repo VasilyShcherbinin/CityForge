@@ -1003,6 +1003,90 @@ uncapped. The parent was profiled again immediately before this map.
 | HighStreet | 6.49 | 7.34 | 8.33 | 10.82 | 4929 |
 | Aerial | 12.43 | 13.06 | 13.56 | 28.19 | 4956 |
 
+### SurveyCityPass23
+
+The saved and reopened map covers 4,180 properties and 4,185 camera pairs.
+The table counts 331 first studies. We also retook nine earlier pairs
+and inspected three more at existing poses. The previous local gallery
+remains available in review22.html.
+
+| Group | Reviewed | Recognisable | Still Approximate |
+| --- | ---: | ---: | ---: |
+| Wharf Road and Mitchell Close | 4 | 3 | 1 |
+| Old Bond Store | 2 | 2 | 0 |
+| Captains Place | 4 | 3 | 1 |
+| Commercial Road tenants | 3 | 0 | 3 |
+| Jackmans Close | 2 | 1 | 1 |
+| Dukes Keep and Marsh Lane | 2 | 2 | 0 |
+| Eastern garage courts | 15 | 8 | 7 |
+| Garden structures | 95 | 0 | 95 |
+| Eastern docks | 6 | 2 | 4 |
+| Eastern garden clearances | 22 | 0 | 22 |
+| Eastern service bays | 94 | 0 | 94 |
+| Elmfield | 3 | 3 | 0 |
+| Garden stores | 5 | 2 | 3 |
+| Victoria Road rear | 1 | 0 | 1 |
+| Gatehouse Apartments | 1 | 1 | 0 |
+| Supermarine Quay | 5 | 1 | 4 |
+| Hill Lane | 4 | 1 | 3 |
+| Johnson Street | 4 | 4 | 0 |
+| King Street | 5 | 5 | 0 |
+| Lime Street | 4 | 3 | 1 |
+| City West | 11 | 1 | 10 |
+| Olleco | 4 | 2 | 2 |
+| Prive | 1 | 1 | 0 |
+| Berth 101 | 3 | 1 | 2 |
+| Southampton Central | 3 | 1 | 2 |
+| Russell Street | 1 | 1 | 0 |
+| Retail park office | 1 | 1 | 0 |
+| Southern Road | 5 | 0 | 5 |
+| Trafalgar Dock | 3 | 2 | 1 |
+| Upton Close | 2 | 2 | 0 |
+| Victoria Road shop | 1 | 1 | 0 |
+| Woolston yards | 15 | 1 | 14 |
+
+The audit records 126 Photographically Matched, 2,597 Recognisable,
+2,255 Approximate and zero Suspect. Of 64 additional
+Recognisable records, 55 are first studies and 9 are
+revisions. The 2,255 outstanding include 2,191 active studies and
+64 outside the active series.
+
+**Orientation exception found during the next survey.** The West Quay
+Retail Park fronts in this map face the inner service courts. This
+invalidates reliance on eight earlier B grades until those views are
+corrected and rechecked. The totals describe the recorded audit. Keep the
+whole 12-unit group in the review queue, including the four C records.
+See the [site plan](https://neo.completelyretail.co.uk/media/scheme/3/3286/cg_west_quay_retail_park_southampton_site_plan_2026_09_09_14_42_52.pdf).
+
+* Elmfield C4112 and C4189 use a dated check. The older surfaces precede
+  the additional storey. Compare the [panel report](https://www.southampton.gov.uk/moderngov/documents/s62124/panel%20elmfield.pdf)
+  with the 2020 and March 2022 acquisitions. The old test misses heights
+  by around 3 m. The May 2024 medians of 24.079 and 24.460 m ODN agree
+  with 24.091 and 24.521 modelled. All 1,707 and 1,728 points hit,
+  median absolute errors 0.104 and 0.098 m. The garden needs planting.
+* All four Johnson Street properties passed. Commercial Point C4671
+  still misses 223 of the original 1,399 samples. At C3939, C3952 and
+  C3960 the new entrances, supports and bins leave terrain wedges along
+  the rail cutting. Preserve the cutting when fixing the footway.
+* Wyndham Court C4288 and C4296 have unresolved roof coverage. C0416
+  shows grass at the dock caisson. Keep C0483 and C0468 provisional.
+  The 22 east garden clearances retire 1,078 stale solid cells. Across
+  the level 1,209 half-metre cells open and 792 close against Pass 22,
+  with traffic codes and elevations unchanged.
+
+The scope, gallery, 151 tests and 16 installed drive checks passed.
+There were no recorded grade regressions.
+
+Offscreen panning timings in ms, local memory in MB. The separate live
+editor was limited to 6 fps during profiling. The benchmark editor was
+uncapped. The parent was profiled again immediately before this map.
+
+| View | Parent GPU | New GPU | Median frame | 95th percentile | Peak local MB |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Hexham | 5.92 | 6.72 | 8.33 | 8.34 | 4917 |
+| HighStreet | 6.52 | 7.35 | 8.34 | 11.38 | 4917 |
+| Aerial | 12.43 | 13.09 | 13.60 | 23.29 | 4942 |
+
 ## Rebuild
 
 Run from the repository root with the parent study and earlier raw export
@@ -1018,7 +1102,7 @@ $py = '.venv/Scripts/python.exe'
 $scope = '.agents/skills/cityforge-improve-area/scripts/scope.py'
 & $py $scope --level SurveyOldMatch06 --list
 & $py $scope --level SurveyOldMatch06 --bounds -10000 -10000 10000 10000 --out runs/citypass/baseline.json
-$level = 'SurveyCityPass22'
+$level = 'SurveyCityPass23'
 & scripts/unreal/run_oldwest.ps1 -Level $level -Baseline
 & scripts/unreal/run_oldwest.ps1 -Level $level
 # Inspect paired PNGs, check roof exceptions and record per-ID decisions.
@@ -1026,7 +1110,7 @@ $level = 'SurveyCityPass22'
 & $py $scope --level $level --verify runs/citypass/baseline.json
 & $py -m pytest tests/ocean -q
 & scripts/unreal/run_oldwest.ps1 -Level $level -Profile
-# Deploy to the local driving project after reviewing the 3,854 pairs.
+# Deploy to the local driving project after reviewing the 4,185 pairs.
 $project = "$HOME/Documents/Unreal Projects/SouthamptonMap/SouthamptonMap.uproject"
 & scripts/unreal/install_finish.ps1 -Level $level -Project $project -CheckDrive -UpdateShortcut -LargeGeometryPool
 & scripts/unreal/photo_shortcut.ps1 -Level $level

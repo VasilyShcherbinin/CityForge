@@ -468,39 +468,55 @@
     "fov": 79
   },
   "way/183433991": {
-    "title": "Oxford Street mews single garage",
+    "title": "Oxford Street rear court, left bay behind No 65",
     "unit": "2089",
-    "scope": "plan",
+    "scope": "direct",
     "face": "Orchard Place",
     "secondary": "https://www.openstreetmap.org/way/183433991",
     "rights": "Private reference only. No photographs redistributed.",
     "era": "Undated photographic evidence compared with EA 7 May 2024 and Vantor 2 May 2025.",
-    "anchor": "t130052-87876",
-    "reference": "t130052-87876",
-    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-155828.08005919174%2C6603395.589909009&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
-    "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87876/130052",
-    "author": "Vantor via Esri World Imagery",
-    "photo_sha256": "dcf098ccebb79d0d1784d0fbebae6f57be4855a04beca055b7cb14aa5ddc84f5",
-    "source": {
-      "OBJECTID": 2024103,
-      "SRC_DATE": 20250502,
-      "SRC_RES": 0.5,
-      "SRC_ACC": 8.47,
-      "SRC_DESC": "WV02",
-      "MinMapLevel": 12,
-      "MaxMapLevel": 19,
-      "NICE_NAME": "Vivid Advanced",
-      "DrawOrder": 80,
-      "SRC_DATE2": 1746144000000,
-      "NICE_DESC": "Vantor",
-      "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
-      "ReleaseName": "Raster Basemaps 2025.R07"
-    },
-    "anchor_tiles": [
-      130052.67675081624,
-      87876.9953140994
-    ],
+    "anchor": "SE16a0",
     "additional": [
+      {
+        "reference": "SE16a1",
+        "url": "https://www.rightmove.co.uk/house-prices/details/77a7602a-cb79-46cd-bf79-2e5e5a6a14b3",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/f5eded0e2/111359567/f5eded0e27569c455ad8ec2c8eede543_max_656x437.jpg",
+        "author": "Rightmove listing, 65, Oxford Street, Southampton SO14 3DL",
+        "photo_sha256": "628f2abc8b8206b28521bc2d91ebb5fa3b84e606a9fe0d914889ef1a587fbc1f"
+      },
+      {
+        "reference": "SE12a0",
+        "url": "https://www.rightmove.co.uk/house-prices/details/9d404d7b-c0b8-424c-a8f8-d80b5cd876a7",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/1cefc2710/130526024/1cefc27101fa4c84d730dbd128055883_max_656x437.jpg",
+        "author": "Rightmove listing, 63, Oxford Street, Southampton SO14 3DL",
+        "photo_sha256": "5ec02edef9a1cfd3b0dd9ec84e6f12791bf4afd22865346d80f5fbee0fb91be4"
+      },
+      {
+        "reference": "t130052-87876",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-155828.08005919174%2C6603395.589909009&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87876/130052",
+        "author": "Vantor via Esri World Imagery",
+        "photo_sha256": "dcf098ccebb79d0d1784d0fbebae6f57be4855a04beca055b7cb14aa5ddc84f5",
+        "source": {
+          "OBJECTID": 2024103,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130052.67675081624,
+          87876.9953140994
+        ]
+      },
       {
         "reference": "P7",
         "url": "https://www.rightmove.co.uk/house-prices/details/c6bdb1be-fcff-4fee-bf18-1091bd138cc8",
@@ -530,22 +546,27 @@
         6.526
       ]
     },
-    "observed": "Tiny rectangular roof opposite the white corner building, aligned across the short mews mouth. OSM garage and EA low slab. Trees obscure the direct roadside view.",
-    "change": "Build the narrow roof, restrained shutter and high-level opening.",
-    "unknown": "Garage door, wall colour and ownership inferred.",
-    "front": 3,
+    "observed": "Left bay behind No 65. SE16a0 shows ivy and trailing stems beside the left roller door on the same face as the wider right bay. SE16a1 shows dense planting and the left garden wall. The two garage pairs have different end conditions.",
+    "change": "Rebuild the surveyed bay with a cream face, dark low brick course and trim, light shutter with 20 ribs, a single dark lock and a projecting lintel. Reorient the opening off the long end to face the same way as its neighbour. Add climbing foliage along the outside corner.",
+    "unknown": "Paired alignment and order are based on OSM geometry, listing addresses and intervening paths. Garage ownership is unverified. Plinth depth and exact shutter spacing are estimated.",
+    "front": 0,
     "height": 2.767,
     "eye": [
-      -667.298,
-      359.629,
-      8.33
+      -664.386,
+      354.98,
+      5.429
     ],
     "target": [
-      -657,
-      356.82,
-      5.162
+      -659.012,
+      355.161,
+      5.131
     ],
-    "fov": 49
+    "fov": 74,
+    "reference": "SE16a0",
+    "url": "https://www.rightmove.co.uk/house-prices/details/77a7602a-cb79-46cd-bf79-2e5e5a6a14b3",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/f594c657f/111359567/f594c657fe670e57133c5b46ec3f9596_max_656x437.jpg",
+    "author": "Rightmove listing, 65, Oxford Street, Southampton SO14 3DL",
+    "photo_sha256": "30b9ac637146eff152697ce2cd2036efb483a7f69e1477324630a59c7676cb8a"
   },
   "way/183492575": {
     "title": "Orchard Place twin loading gables, north",

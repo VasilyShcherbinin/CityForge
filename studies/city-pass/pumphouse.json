@@ -1,0 +1,310 @@
+{
+  "way/1237518619": {
+    "title": "Berth 101, pumping station by Mayflower Park",
+    "unit": "2105",
+    "scope": "direct",
+    "face": "Pumphouse Road",
+    "secondary": "https://www.openstreetmap.org/way/1237518619",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "EA 7 May 2024 and OS OpenMap Local 2026-10 compared to Vantor satellite imagery dated 2 May 2025.",
+    "anchor": "2247770",
+    "reference": "2247770",
+    "url": "https://www.geograph.org.uk/photo/2247770",
+    "image_url": "https://s0.geograph.org.uk/geophotos/02/24/77/2247770_ba3641bb.jpg",
+    "author": "The MATCO AVON at Berth 101 in the... / Alan Walker cc-by-sa/2.0 :: Geograph Britain and Ireland CC BY-SA 2.0",
+    "photo_sha256": "c07ca7c919ac671fcc56c368ae4862ffa30b2cd5f3267a2a4c2d02bbcb5b89af",
+    "additional": [
+      {
+        "reference": "3835103",
+        "url": "https://www.geograph.org.uk/photo/3835103",
+        "image_url": "https://s0.geograph.org.uk/geophotos/03/83/51/3835103_37107195.jpg",
+        "author": "Mayflower Park, Southampton / Terry Robinson :: Geograph Britain and Ireland CC BY-SA 2.0",
+        "photo_sha256": "a4f670bdcc731e90d1b113ca3a55be1a7389a6ddbf1765389386b8e45e42cd41"
+      },
+      {
+        "reference": "t130044-87876",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-157071.231505825%2C6603413.067846409&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87876/130044",
+        "author": "Vivid Advanced via Esri World Imagery",
+        "photo_sha256": "a24cec3b21fd086b793fbd7f3220af11fab09e3fcd6162ec14c7dfbfd8470c30",
+        "source": {
+          "OBJECTID": 2024087,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130044.54488413772,
+          87876.88098510291
+        ]
+      }
+    ],
+    "front": 0,
+    "height": 11.116,
+    "observed": "Geograph 2247770, May 1976, gives a close oblique view of the quayside elevation with red masonry piers, narrow grouped dark lights, a deep pale panel frieze and low access door. Geograph 3835103, May 2013, shows this corner again at the left edge with a hipped return. Aerial and EA confirm two parallel hips and a lowered middle gutter.",
+    "change": "Fit long ridges at 3.18 and 13.58 m off the north wall in the local frame. Retain the mapped edge and integrate the recessed drain valley, broad frieze with pale inset panels, tall barred lights, brick piers, central leaves and waterside ring.",
+    "unknown": "Both photos are partial and older than the survey. Exact opening count, landward doors, ring retention, end margins and top of the valley are inferred. The EA offsets to the west and southern corners differ from the mapped edges. Keep the original footprint and protective grade if recognition cannot be established.",
+    "eye": [
+      -1484.821,
+      369.021,
+      9.683
+    ],
+    "target": [
+      -1450.107,
+      366.283,
+      8.813
+    ],
+    "fov": 61,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4010_P_13093_20240507_20240507.laz"
+      ],
+      "n": 1116,
+      "classes": {
+        "1": 41,
+        "2": 22,
+        "3": 5,
+        "4": 7,
+        "5": 1,
+        "6": 1040
+      },
+      "odn_q05_q50_q95_m": [
+        3.46,
+        12.38,
+        14.47
+      ]
+    },
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C2105",
+        "street": "Pumphouse Road",
+        "area_m2": 524.131,
+        "overlap_m2": 444.056,
+        "fraction": 0.84722,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_ImportantBuilding.shp",
+          17434
+        ],
+        "matches": [
+          [
+            "SU_ImportantBuilding.shp",
+            17434,
+            444.056
+          ],
+          [
+            "SU_Building.shp",
+            730497,
+            444.056
+          ]
+        ]
+      }
+    },
+    "identity_source": "https://www.southampton.gov.uk/media/w4chexws/cs34_western_docks_af.pdf#page=2"
+  },
+  "way/1237518610": {
+    "title": "Herbert Walker Avenue, small booth by the port entrance",
+    "unit": "2286",
+    "scope": "plan",
+    "face": "Herbert Walker Avenue",
+    "secondary": "https://www.openstreetmap.org/way/1237518610",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "EA 7 May 2024 and OS OpenMap Local 2026-10 compared to Vantor satellite imagery dated 2 May 2025.",
+    "anchor": "t130044-87876",
+    "reference": "t130044-87876",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-157084.26445893056%2C6603527.785298928&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+    "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87876/130044",
+    "author": "Vivid Advanced via Esri World Imagery",
+    "photo_sha256": "a24cec3b21fd086b793fbd7f3220af11fab09e3fcd6162ec14c7dfbfd8470c30",
+    "source": {
+      "OBJECTID": 2024087,
+      "SRC_DATE": 20250502,
+      "SRC_RES": 0.5,
+      "SRC_ACC": 8.47,
+      "SRC_DESC": "WV02",
+      "MinMapLevel": 12,
+      "MaxMapLevel": 19,
+      "NICE_NAME": "Vivid Advanced",
+      "DrawOrder": 80,
+      "SRC_DATE2": 1746144000000,
+      "NICE_DESC": "Vantor",
+      "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+      "ReleaseName": "Raster Basemaps 2025.R07"
+    },
+    "anchor_tiles": [
+      130044.45963126096,
+      87876.13058012843
+    ],
+    "additional": [],
+    "front": 0,
+    "height": 2.928,
+    "observed": "Small pale rectangular roof within the hatched lanes on the aerial, separately mapped as an OS important building. Flat cluster around 2.93 m over the narrow strip near the north side and unroofed returns on the south side.",
+    "change": "Limit the roof to the sampled strip, with the rest a low concrete base. Pale fascia and a short run of narrow lights and service door facing the traffic lanes.",
+    "unknown": "No matching ground photograph. Openings and function uncertain and OS and EA differ in plan. Keep the existing solid footprint including the platform.",
+    "eye": [
+      -1464.431,
+      427.796,
+      5.778
+    ],
+    "target": [
+      -1451.411,
+      434.13,
+      4.929
+    ],
+    "fov": 59,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4010_P_13093_20240507_20240507.laz"
+      ],
+      "n": 59,
+      "classes": {
+        "2": 3,
+        "3": 1,
+        "4": 20,
+        "6": 35
+      },
+      "odn_q05_q50_q95_m": [
+        3.5,
+        6.36,
+        6.38
+      ]
+    },
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C2286",
+        "street": "Herbert Walker Avenue",
+        "area_m2": 30.735,
+        "overlap_m2": 21.268,
+        "fraction": 0.69198,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          730498
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            730498,
+            21.268
+          ],
+          [
+            "SU_ImportantBuilding.shp",
+            17435,
+            21.268
+          ]
+        ]
+      }
+    }
+  },
+  "way/184307274": {
+    "title": "Old Cattle Market, long recessed yard range",
+    "unit": "2241",
+    "scope": "plan",
+    "face": "The Old Cattle Market",
+    "secondary": "https://www.openstreetmap.org/way/184307274",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "EA 7 May 2024 and OS OpenMap Local 2026-10 compared to Vantor satellite imagery dated 2 May 2025.",
+    "anchor": "t130055-87876",
+    "reference": "t130055-87876",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-155352.68121282276%2C6603485.500809166&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+    "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87876/130055",
+    "author": "Vivid Advanced via Esri World Imagery",
+    "photo_sha256": "223ffe957d07f86f68bfb13720746fc4ced93adec922bbd1f6b99500087019bf",
+    "source": {
+      "OBJECTID": 2024103,
+      "SRC_DATE": 20250502,
+      "SRC_RES": 0.5,
+      "SRC_ACC": 8.47,
+      "SRC_DESC": "WV02",
+      "MinMapLevel": 12,
+      "MaxMapLevel": 19,
+      "NICE_NAME": "Vivid Advanced",
+      "DrawOrder": 80,
+      "SRC_DATE2": 1746144000000,
+      "NICE_DESC": "Vantor",
+      "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+      "ReleaseName": "Raster Basemaps 2025.R07"
+    },
+    "anchor_tiles": [
+      130055.7864926327,
+      87876.40717702596
+    ],
+    "additional": [],
+    "front": 0,
+    "height": 5.185,
+    "observed": "Pale continuous strip at the edge of the yard on the aerial. Stepped OSM outline faces scattered materials in the yard. EA has a stable slight pitch across the depth with a narrower lower edge on the north. OS corroborates 77 percent of the mapped outline.",
+    "change": "Fit the shallow fall across the individual stepped compartments, place a folded fascia and lights above the three unequal recesses and give the service bays different opening widths.",
+    "unknown": "Use, colours and doors remain uncertain. No matching elevation yet. Loose yard contents and barriers cannot be placed reliably.",
+    "eye": [
+      -366.243,
+      407.769,
+      5.591
+    ],
+    "target": [
+      -358.894,
+      415.052,
+      4.757
+    ],
+    "fov": 94,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4210_P_13093_20240507_20240507.laz"
+      ],
+      "n": 502,
+      "classes": {
+        "1": 39,
+        "2": 4,
+        "3": 1,
+        "4": 1,
+        "6": 457
+      },
+      "odn_q05_q50_q95_m": [
+        6.381,
+        7.31,
+        7.46
+      ]
+    },
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C2241",
+        "street": "The Old Cattle Market",
+        "area_m2": 94.826,
+        "overlap_m2": 73.119,
+        "fraction": 0.77109,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          730443
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            730443,
+            73.119
+          ]
+        ]
+      }
+    }
+  }
+}
