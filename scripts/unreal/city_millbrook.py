@@ -150,6 +150,121 @@ class Millbrook(Northumberland):
             self.tile,
         )
 
+    def front_hip(self):
+        # Intersect the side and street pitches exactly at both hip lines.
+        planes = [(0.481, 0, 7.947), (-0.481, 0, 7.947), (0, 0.413, 6.127)]
+        for a, b, c in planes:
+            poly = self.shape
+            for other in planes:
+                if other == (a, b, c):
+                    continue
+                dx, dy, dz = np.subtract([a, b, c], other)
+                normal = np.array([dx, dy])
+                origin = -dz * normal / (normal @ normal)
+                v = np.array([-dy, dx]) * 140
+                u = normal * 140
+                poly = poly.intersection(
+                    sh.Polygon([origin + v, origin - v, origin - v - u, origin + v - u])
+                )
+
+            def top(x, y):
+                return a * x + b * y + c
+
+            for face in sh.get_parts(sh.constrained_delaunay_triangles(poly)):
+                self.poly(
+                    [
+                        (x, y, top(x, y))
+                        for x, y in list(sh.orient_polygons(face).exterior.coords)[:-1]
+                    ],
+                    self.tile,
+                    "tile",
+                )
+        for (x, y), (r, t) in pairwise(self.q):
+            zs = [0, 1]
+            for i, (a, b, c) in enumerate(planes):
+                for d, e, f in planes[:i]:
+                    delta = (a - d) * (r - x) + (b - e) * (t - y)
+                    if abs(delta) < 1e-7:
+                        continue
+                    u = ((d - a) * x + (e - b) * y + f - c) / delta
+                    if 0.001 < u < 0.999:
+                        zs.append(u)
+
+            def point(tau):
+                l = x + tau * (r - x)
+                p = y + tau * (t - y)
+                return l, p, min(a * l + b * p + c for a, b, c in planes)
+
+            for l, h in pairwise(sorted(set(zs))):
+                u, v = point(l), point(h)
+                self.poly([(*u[:2], -1.26), (*v[:2], -1.26), v, u], self.wall, "brick")
+
+    def forecourt(self, x0, x1, back):
+        for a, b in pairwise(np.linspace(back, 0.144, 9)):
+            for l, r in pairwise(np.linspace(x0, x1, 5)):
+                self.poly(
+                    [
+                        (x, y, self.surface(x, y) + 0.063)
+                        for x, y in [(l, a), (r, a), (r, b), (l, b)]
+                    ],
+                    (136, 129, 119),
+                    "plain",
+                )
+
+    def workshop_front(self):
+        b = self.box
+        self.forecourt(-15.31, 15.39, -5.427)
+        # The axial shutter and the left roof rise under a tiled gable,
+        # with exposed red brick below the common cladding line.
+        tawny = (163, 125, 98)
+        self.poly(
+            [
+                (-15.776, -0.172, 3.137),
+                (-2.178, -0.172, 3.137),
+                (-2.178, -0.172, 8.742),
+                (-15.776, -0.172, 3.551),
+            ],
+            tawny,
+            "tile",
+        )
+        for j, z in enumerate(np.arange(3.177, 8.709, 0.269)):
+            a = max(-15.776, -2.179 - (8.742 - z) / 0.383)
+            w = -2.178 - a
+            if w < 0.08:
+                continue
+            b(a + w / 2, -0.191, z, w, 0.048, 0.028, (87, 68, 56))
+            for x in np.arange(a + 0.146 + 0.193 * (j % 2), -2.276, 0.409):
+                b(x, -0.192, z, 0.014, 0.035, 0.239, (112, 84, 69))
+        b(-3.493, -0.232, -0.156, 4.684, 0.508, 5.027, (82, 37, 34))
+        b(-3.493, -0.516, -0.108, 4.472, 0.118, 4.861, (118, 44, 44))
+        for z in np.arange(0.072, 4.704, 0.101):
+            b(-3.491, -0.589, z, 4.442, 0.042, 0.021, (79, 34, 35))
+        for x in (-5.953, -1.043):
+            b(x, -0.612, -0.139, 0.123, 0.176, 1.277, (174, 57, 51))
+        b(7.484, -0.449, 2.918, 16.585, 1.083, 0.731, tawny, "tile")
+        for h in (2.918, 3.177, 3.442, 3.642):
+            b(7.484, -0.994, h, 16.617, 0.113, 0.039, DARK)
+        for j in range(4):
+            x = 2.132 + j * 3.401
+            self.pane(x, 0.812, 1.956, 1.907)
+            for s in (-1, 1):
+                b(
+                    x + s * 1.152,
+                    -0.268,
+                    -0.219,
+                    0.285,
+                    0.629,
+                    3.195,
+                    self.wall,
+                    "brick",
+                )
+            b(x, -0.242, 0.793, 0.076, 0.115, 1.919, DARK)
+        for x, w in [(-12.168, 4.826), (6.381, 16.472)]:
+            b(x, -3.077, -1.021, w, 0.309, 1.741, HEATH, "brick")
+            b(x, -3.077, 0.711, w + 0.071, 0.388, 0.101, (116, 87, 71))
+        b(-2.478, -3.279, -0.223, 0.737, 0.682, 1.128, (53, 62, 52))
+        b(-2.478, -3.285, 0.897, 0.796, 0.716, 0.111, DARK)
+
     def volumes(self):
         n = self.number
         if n == "Rise":
@@ -165,6 +280,8 @@ class Millbrook(Northumberland):
             self.region((-17, -1, 17, 9.378), self.high, 1, self.peak, self.pitch)
             self.region((-17, 9.378, 17, 28), 10.026)
 
+        elif n == "48":
+            self.front_hip()
         elif n == "18-20":
             self.region((-17, -2, -2.17, 31), 8.837, 0, -2.231, 0.384)
             self.region((-2.17, -2, 16, 31), 6.812, 1, 14.69, 0.216)
@@ -521,28 +638,9 @@ class Millbrook(Northumberland):
                         (70, 91, 47),
                     )
         else:
-            for j in range(4):
-                self.pane(3.176 + j * 2.866, 0.894, 2.044, 1.622)
-            b(-2.477, -0.178, 0, 3.294, 0.362, 3.019, (111, 48, 34), "brick")
-            self.entry(-2.338, -0.411, 1.264, self.base, False)
-            b(6.822, -0.668, 2.721, 14.741, 1.52, 0.272, DARK)
-            b(0, -3.077, -1.021, 29.116, 0.309, 1.741, HEATH, "brick")
-            for x in (-7.952, 9.285):
-                b(x, -2.083, -1.251, 0.339, 0.387, 7.317, (77, 60, 42))
-                for i in (-1, 0, 1):
-                    self.lathe(
-                        x + i * 1.287,
-                        -2.113 + 0.551 * i,
-                        [
-                            (0.07, 3.2 + 0.56 * abs(i)),
-                            (1.49, 4.591),
-                            (1.768, 5.737 - 0.381 * i),
-                            (1.172, 7.193 - 0.511 * abs(i)),
-                            (0.068, 7.71 - 0.38 * i),
-                        ],
-                        (67, 84 + 9 * i, 48),
-                        9,
-                    )
+            self.workshop_front()
+            # Street trees already occupy the verge. Do not layer extra
+            # proxy crowns over the live planting in front of the shutter.
 
     def flats(self):
         b = self.box
@@ -573,6 +671,15 @@ class Millbrook(Northumberland):
             b(1.342, -0.151, 8.972, 4.645, 0.479, 0.159, DARK)
             b(-3.171, 0.714, -0.312, 3.719, 0.211, 0.741, self.wall, "brick")
         elif n == "48":
+            self.forecourt(-3.521, 3.488, -6.235)
+            b(1.096, -0.253, 5.899, 5.257, 0.789, 0.228, IVORY)
+            b(1.096, -0.295, 6.109, 5.363, 0.892, 0.147, SLATE)
+            b(2.732, 1.781, 6.324, 0.486, 0.827, 0.968, HEATH, "brick")
+            b(2.732, 1.781, 7.24, 0.531, 0.878, 0.112, ASH)
+            b(-3.143, 1.142, -0.121, 0.137, 0.238, 6.369, DARK)
+            b(1.139, -0.16, 0.131, 4.768, 0.374, 0.364, ASH)
+            for j in range(6):
+                b(1.023, -0.32, 2.443 + j * 0.202, 3.354, 0.079, 0.029, (78, 43, 36))
             for i in (0, 1):
                 self.light(-2.342, -1.103, 0.723 + 3.064 * i, 0.811, 1.662, 1)
                 self.light(1.023, 0.159, 0.721 + 3.066 * i, 3.198, 1.678, 4)

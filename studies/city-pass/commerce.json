@@ -1,0 +1,395 @@
+{
+  "way/96995849": {
+    "title": "City Commerce Centre, long range against Central Bridge",
+    "unit": "2341",
+    "scope": "direct",
+    "face": "Central Bridge",
+    "secondary": "https://www.openstreetmap.org/way/96995849",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "EA 7 May 2024 and OS OpenMap Local 2026-10 compared to Vantor satellite imagery dated 2 May 2025.",
+    "anchor": "com3p1",
+    "reference": "com3p1",
+    "url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/pdf/91b78234a589c0aa7f036f8bcf2e4dbd.pdf#page=1",
+    "image_url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/pdf/91b78234a589c0aa7f036f8bcf2e4dbd.pdf",
+    "author": "Vail Williams, Unit 11",
+    "photo_sha256": "1ce48e539fd7bff080a31562ebec94638f290a163588be47bdc876246b29b127",
+    "digest_of": "source PDF",
+    "page": 1,
+    "additional": [
+      {
+        "reference": "com3p5",
+        "url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/pdf/91b78234a589c0aa7f036f8bcf2e4dbd.pdf#page=5",
+        "image_url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/pdf/91b78234a589c0aa7f036f8bcf2e4dbd.pdf",
+        "author": "Vail Williams, Unit 11",
+        "photo_sha256": "1ce48e539fd7bff080a31562ebec94638f290a163588be47bdc876246b29b127",
+        "digest_of": "source PDF",
+        "page": 5
+      },
+      {
+        "reference": "com4p1",
+        "url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/pdf/abd7d8cd5e31c6ef5cd690b3f560501a.pdf#page=1",
+        "image_url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/pdf/abd7d8cd5e31c6ef5cd690b3f560501a.pdf",
+        "author": "Vail Williams, Unit 6",
+        "photo_sha256": "18e1e838045061c47e38aa132bc2d2cc921aa19976b3403d6749dd75fabdac8b",
+        "digest_of": "source PDF",
+        "page": 1
+      },
+      {
+        "reference": "cc15p1",
+        "url": "https://newtonscott.com/wp-content/uploads/2026/10/Sale-of-15-City-Commerce-V2.pdf#page=1",
+        "image_url": "https://newtonscott.com/wp-content/uploads/2026/10/Sale-of-15-City-Commerce-V2.pdf",
+        "author": "Newton Scott, sale of Unit 15",
+        "photo_sha256": "cee074deb754caff493863dde1e2c0c95b9143daecc03f35ae0f8029545e51ce",
+        "digest_of": "source PDF",
+        "page": 1
+      },
+      {
+        "reference": "cc15p3",
+        "url": "https://newtonscott.com/wp-content/uploads/2026/10/Sale-of-15-City-Commerce-V2.pdf#page=3",
+        "image_url": "https://newtonscott.com/wp-content/uploads/2026/10/Sale-of-15-City-Commerce-V2.pdf",
+        "author": "Newton Scott, sale of Unit 15",
+        "photo_sha256": "cee074deb754caff493863dde1e2c0c95b9143daecc03f35ae0f8029545e51ce",
+        "digest_of": "source PDF",
+        "page": 3
+      },
+      {
+        "reference": "unit23-0",
+        "url": "https://www.rightmove.co.uk/properties/768909962186464",
+        "image_url": "https://media.rightmove.co.uk/property-photo/cdd860196/768909962186464/cdd860196f2f7bbe123f588ee8d2749b.jpeg",
+        "author": "Rightmove Unit 23, City Commerce Centre",
+        "photo_sha256": "c9acaf1310a4985078350d60acaaa6cfea2df9b1fd15e23cda495c1cb1839d4d"
+      },
+      {
+        "reference": "t130056-87876",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-155263.2611776817%2C6603543.791546223&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87876/130056",
+        "author": "Vivid Advanced via Esri World Imagery",
+        "photo_sha256": "a24889478a3a07e352c62b7c458913965f0aaadcf55a4d6c0f5c7c28cad5573e",
+        "source": {
+          "OBJECTID": 2024103,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130056.37141879446,
+          87876.0258779464
+        ]
+      }
+    ],
+    "front": 0,
+    "height": 6.938,
+    "observed": "Units 10 and 11 share dark corner glazing and ochre loading doors with dark square lights (Vail Williams). Red shutters and charcoal frames continue to the west, including the Viking sign and gridded windows on 6. Newton Scott documents pink doors, pale panels and the gated side at end Unit 15. The Unit 11 view includes the green Unit 23 across the gap, establishing the orientation of the long row behind Central Bridge.",
+    "change": "Use the stepped hundred metre range with shallow central ridge and rows of rooflights. Split it into the western four, centre seven and eastern three loading bays with mirrored glazing, door furniture and individual fascia colours. Place the sign and number plates on the documented bays. Keep the south side plainer, beside the bridge.",
+    "unknown": "Exact numbering inferred from estate order and quoted floor areas. Western elevations, part of the central fascia, yard bins, signs, maintenance state and shutter positions change by tenant. The side gate on 15 lies outside the site.",
+    "eye": [
+      -287.236,
+      472.631,
+      4.913
+    ],
+    "target": [
+      -277.947,
+      454.544,
+      5.756
+    ],
+    "fov": 82,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4210_P_13093_20240507_20240507.laz"
+      ],
+      "n": 9482,
+      "classes": {
+        "1": 224,
+        "2": 243,
+        "3": 32,
+        "4": 41,
+        "5": 10,
+        "6": 8932
+      },
+      "odn_q05_q50_q95_m": [
+        8.97,
+        9.41,
+        9.75
+      ]
+    },
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C2341",
+        "street": "Central Bridge",
+        "area_m2": 1715.81,
+        "overlap_m2": 1551.013,
+        "fraction": 0.90395,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          730570
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            730570,
+            1551.013
+          ]
+        ]
+      }
+    },
+    "numbering_source": "https://counciltaxrates.info/so143ew"
+  },
+  "way/96995867": {
+    "title": "City Commerce Centre, eastern row at Unit 23",
+    "unit": "2398",
+    "scope": "direct",
+    "face": "Unnamed service",
+    "secondary": "https://www.openstreetmap.org/way/96995867",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "EA 7 May 2024 and OS OpenMap Local 2026-10 compared to Vantor satellite imagery dated 2 May 2025.",
+    "anchor": "unit23-0",
+    "reference": "unit23-0",
+    "url": "https://www.rightmove.co.uk/properties/768909962186464",
+    "image_url": "https://media.rightmove.co.uk/property-photo/cdd860196/768909962186464/cdd860196f2f7bbe123f588ee8d2749b.jpeg",
+    "author": "Rightmove Unit 23, City Commerce Centre",
+    "photo_sha256": "c9acaf1310a4985078350d60acaaa6cfea2df9b1fd15e23cda495c1cb1839d4d",
+    "additional": [
+      {
+        "reference": "unit23-1",
+        "url": "https://www.rightmove.co.uk/properties/768909962186464",
+        "image_url": "https://media.rightmove.co.uk/property-photo/e5ab10537/768909962186464/e5ab10537075a4e976516e9f509355b4.jpeg",
+        "author": "Rightmove Unit 23, City Commerce Centre",
+        "photo_sha256": "7c950f464f1fcfadb2cd7b5db0d2b0e22d8152e5cb5a9eaa710f80ffb4d0a83b"
+      },
+      {
+        "reference": "cc23p1",
+        "url": "https://media.rightmove.co.uk/property-brochure/0ed4db5c8/768909962186464/0ed4db5c826af7c0f0b91420faa28c17.pdf#page=1",
+        "image_url": "https://media.rightmove.co.uk/property-brochure/0ed4db5c8/768909962186464/0ed4db5c826af7c0f0b91420faa28c17.pdf",
+        "author": "Primmer Olds BAS, Unit 23",
+        "photo_sha256": "982851abf02202c268f0f7f089929a9010a30d0e141d9a4ead4ba39c269ddc15",
+        "digest_of": "source PDF",
+        "page": 1
+      },
+      {
+        "reference": "com3p1",
+        "url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/pdf/91b78234a589c0aa7f036f8bcf2e4dbd.pdf#page=1",
+        "image_url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/pdf/91b78234a589c0aa7f036f8bcf2e4dbd.pdf",
+        "author": "Vail Williams, Unit 11",
+        "photo_sha256": "1ce48e539fd7bff080a31562ebec94638f290a163588be47bdc876246b29b127",
+        "digest_of": "source PDF",
+        "page": 1
+      },
+      {
+        "reference": "t130056-87875",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-155184.40833810897%2C6603582.26332035&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87875/130056",
+        "author": "Vivid Advanced via Esri World Imagery",
+        "photo_sha256": "a5d92603df6373051360ddca14a7154bd07fadd1810b0bd18061ea73f7704f2c",
+        "source": {
+          "OBJECTID": 2024103,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130056.8872214188,
+          87875.77422128871
+        ]
+      }
+    ],
+    "front": 0,
+    "height": 6.727,
+    "observed": "The listing at No 23 shows a mint panel end, black door left of the two-storey dark green glazed frame, grey number plate and two floodlights. Adjacent uprights become dark blue. Carpathia Drive flats rise to the north behind the row. The view of No 11 shows this same end across the service lane. Six bays of 7.32 by 14.84 m are consistent with the 101.28 square metre internal ground area.",
+    "change": "Use all six west-facing vehicle and entrance pairs, deep grid glazing to both levels, low central ridge and multiple rooflights. Keep the lighter strip across the roof detected on the aerial. Restore pale narrow end flutes, external lights and 23 plate.",
+    "unknown": "No direct evidence of most northern doors. Their hues and pairing are inferred. Parked stock is temporary and omitted.",
+    "eye": [
+      -275.03,
+      455.58,
+      4.891
+    ],
+    "target": [
+      -261.596,
+      461.034,
+      5.927
+    ],
+    "fov": 77,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4210_P_13093_20240507_20240507.laz"
+      ],
+      "n": 4093,
+      "classes": {
+        "1": 90,
+        "2": 33,
+        "3": 12,
+        "4": 44,
+        "5": 2,
+        "6": 3912
+      },
+      "odn_q05_q50_q95_m": [
+        9.0,
+        9.29,
+        9.58
+      ]
+    },
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C2398",
+        "street": "Unnamed service",
+        "area_m2": 651.894,
+        "overlap_m2": 628.221,
+        "fraction": 0.96369,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          730594
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            730594,
+            628.221
+          ]
+        ]
+      }
+    },
+    "numbering_source": "https://counciltaxrates.info/so143ew"
+  },
+  "way/96995844": {
+    "title": "City Commerce Centre, stepped central island",
+    "unit": "2442",
+    "scope": "plan",
+    "face": "Carpathia Drive",
+    "secondary": "https://www.openstreetmap.org/way/96995844",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "EA 7 May 2024 and OS OpenMap Local 2026-10 compared to Vantor satellite imagery dated 2 May 2025.",
+    "anchor": "t130056-87875",
+    "reference": "t130056-87875",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-155235.96079449938%2C6603609.614685297&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+    "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87875/130056",
+    "author": "Vivid Advanced via Esri World Imagery",
+    "photo_sha256": "a5d92603df6373051360ddca14a7154bd07fadd1810b0bd18061ea73f7704f2c",
+    "source": {
+      "OBJECTID": 2024103,
+      "SRC_DATE": 20250502,
+      "SRC_RES": 0.5,
+      "SRC_ACC": 8.47,
+      "SRC_DESC": "WV02",
+      "MinMapLevel": 12,
+      "MaxMapLevel": 19,
+      "NICE_NAME": "Vivid Advanced",
+      "DrawOrder": 80,
+      "SRC_DATE2": 1746144000000,
+      "NICE_DESC": "Vantor",
+      "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+      "ReleaseName": "Raster Basemaps 2025.R07"
+    },
+    "anchor_tiles": [
+      130056.54999967203,
+      87875.59530692245
+    ],
+    "additional": [
+      {
+        "reference": "com3p1",
+        "url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/pdf/91b78234a589c0aa7f036f8bcf2e4dbd.pdf#page=1",
+        "image_url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/pdf/91b78234a589c0aa7f036f8bcf2e4dbd.pdf",
+        "author": "Vail Williams, Unit 11",
+        "photo_sha256": "1ce48e539fd7bff080a31562ebec94638f290a163588be47bdc876246b29b127",
+        "digest_of": "source PDF",
+        "page": 1
+      },
+      {
+        "reference": "cc15p1",
+        "url": "https://newtonscott.com/wp-content/uploads/2026/10/Sale-of-15-City-Commerce-V2.pdf#page=1",
+        "image_url": "https://newtonscott.com/wp-content/uploads/2026/10/Sale-of-15-City-Commerce-V2.pdf",
+        "author": "Newton Scott, sale of Unit 15",
+        "photo_sha256": "cee074deb754caff493863dde1e2c0c95b9143daecc03f35ae0f8029545e51ce",
+        "digest_of": "source PDF",
+        "page": 1
+      }
+    ],
+    "front": 0,
+    "height": 7.049,
+    "observed": "Two widths with offset returns and stepped ends between the larger ranges on the aerial. EA shows the principal ridge at local y 7.7 m, a valley at y 0 and the beginning of a second pitch west of this. Street-level references identify neighbouring doors and roof trim only.",
+    "change": "Use the stepped envelope and distinct crossing levels of the roof profiles. Add industrial panels, entrance grids, service doors and repeated narrow rooflights within the individual limits.",
+    "unknown": "Roof and overall position supported. No confirmed frontal image of these units. Door orientation, count and finish inferred from surrounding estate.",
+    "eye": [
+      -303.896,
+      511.134,
+      6.261
+    ],
+    "target": [
+      -290.266,
+      496.968,
+      6.121
+    ],
+    "fov": 85,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4210_P_13093_20240507_20240507.laz"
+      ],
+      "n": 2986,
+      "classes": {
+        "1": 143,
+        "2": 101,
+        "3": 27,
+        "4": 33,
+        "5": 4,
+        "6": 2678
+      },
+      "odn_q05_q50_q95_m": [
+        4.152,
+        9.65,
+        10.06
+      ]
+    },
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C2442",
+        "street": "Carpathia Drive",
+        "area_m2": 498.082,
+        "overlap_m2": 402.236,
+        "fraction": 0.80757,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          730587
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            730587,
+            402.236
+          ]
+        ]
+      }
+    },
+    "numbering_source": "https://counciltaxrates.info/so143ew"
+  }
+}

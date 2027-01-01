@@ -223,13 +223,13 @@
   "entry": "C"
  },
  "way/815529594": {
-  "title": "Portsmouth Road - way/815529594",
+  "title": "Parker's Photographic, 11 Portsmouth Road",
   "plot": "29594",
-  "scope": "direct",
+  "scope": "plan",
   "url": "https://www.geograph.org.uk/photo/1998064",
   "secondary": "https://www.openstreetmap.org/way/815529594",
-  "author": "Rob Candlish via Geograph, CC BY-SA 2.0.",
-  "era": "2010-08-06",
+  "author": "Parker's Photographic archive and Rob Candlish via Geograph, CC BY-SA 2.0 on the Geograph photograph only.",
+  "era": "Historical shop views, neighbouring parade in 2010 and May 2024 survey.",
   "face": "Portsmouth Road",
   "eye": [
    701.326,
@@ -242,29 +242,46 @@
    12.109
   ],
   "fov": 65,
-  "observed": "Pale three-storey end of the taller range adjoining Chefs. Small vertically divided lights under a dark parapet.",
-  "change": "Rebuild shop, sign band and measured upper floors on a 5.24 m frontage. Set primary roof to 11.70 m relative to the original plot datum.",
-  "unknown": "Mixed dates. Historic signs represent photographed or mapped fits. Current tenant, side and rear treatment, exact paint and street furniture unresolved.",
+  "observed": "The eastern half adjoins Chefs at 13. The cropped view shows a pale high frontage behind a rolling awning with small lights. The two adjacent lots have near-identical main ridges but the eastern half has a raised intermediate return behind the lower pitch.",
+  "change": "Rebuild the stepped upper roof and narrower rear return above a falling terminal roof. Complete the pale frontage with upper sashes, display shelving and the second half of the fascia.",
+  "unknown": "The shared site address is confirmed. Current signs, the exact division of the early shop photograph between 9 and 11, display stock and the survival of the upper lights are uncertain. The rear portion may be open in places. Hold provisional.",
   "rights": "Reference only. No photograph redistributed.",
-  "anchor": "G1998064",
+  "anchor": "Eastern half of 9-11 Portsmouth Road, SO19 9RN",
   "image_url": "https://t0.geograph.org.uk/stamped/1998064_49646fd3.jpg",
   "photo_sha256": "dd3ec8aa25f8b3ed476da80f4d067a0223248d0655f99bfa88f216c7890b6700",
   "finish": [
    "cream",
-   "white"
+   "navy"
   ],
-  "style": "high",
-  "label": "-",
+  "style": "photographic",
+  "label": "PHOTOGRAPHIC",
   "edge": 3,
   "roof": [
-   11.7,
-   4.2,
-   0.544,
-   8.65,
-   5.76
+   12.273,
+   4.917,
+   0.57,
+   9.91,
+   6.073
   ],
   "lights": 2,
-  "entry": "L"
+  "entry": "L",
+  "additional_images": [
+   "https://www.parkers-photo.com/contact/",
+   "https://www.geograph.org.uk/photo/1998064",
+   "https://happyhousesouthampton.co.uk/",
+   "https://uc.checkmypostcode.uk/so199ba",
+   "https://www.doogal.co.uk/UPRN?postcode=SO19%209BA"
+  ],
+  "additional_photos": [
+   {
+    "image_url": "https://www.parkers-photo.com/wp-content/uploads/2021/02/shop-front-1980.jpg",
+    "photo_sha256": "5fe7dc9193d226493bf5bfc1a4d0b91f0b4b3e15a7265711eb84ab462db5a138"
+   },
+   {
+    "image_url": "https://www.parkers-photo.com/wp-content/uploads/2021/02/ParkersPhotographic1.jpg",
+    "photo_sha256": "df3da2f05ba74d6e3a3faf7fea2ad76db0f793513281f11022ed6b2a8a6fe399"
+   }
+  ]
  },
  "way/815529593": {
   "title": "Portsmouth Road - Chefs",
@@ -2156,5 +2173,66 @@
   ],
   "lights": 3,
   "entry": "R"
+ },
+ "way/815529595": {
+  "title": "Parker's Photographic, 9 Portsmouth Road",
+  "plot": "29595",
+  "scope": "plan",
+  "url": "https://www.parkers-photo.com/contact/",
+  "secondary": "https://www.openstreetmap.org/way/815529595",
+  "author": "Parker's Photographic archive and Rob Candlish via Geograph, CC BY-SA 2.0 on the Geograph photograph only.",
+  "era": "Historical shop views, neighbouring parade in 2010 and May 2024 survey.",
+  "face": "Portsmouth Road",
+  "eye": [
+   693.114,
+   298.412,
+   11.166
+  ],
+  "target": [
+   695.235,
+   312.961,
+   11.836
+  ],
+  "fov": 65,
+  "observed": "The west half lies immediately east of the UPRN group at 7. Historic single-shop imagery shows a four-light first floor below a single sash and a strong horizontal band. The EA last returns have a long stepped profile with a high ridge above the frontage, a lower secondary pitch and a rear wing near 3.4 m.",
+  "change": "Retain the three main levels in the survey replacement, shape the two pitched roofs to the 2024 returns and lower the final covered section. Fit a pale shop front, dark display case and sign joined with the neighbouring shop.",
+  "unknown": "The shared site address is confirmed. Current signs, the exact division of the early shop photograph between 9 and 11, display stock and the survival of the upper lights are uncertain. The rear portion may be open in places. Hold provisional.",
+  "rights": "Reference only. No photograph redistributed.",
+  "anchor": "Western half of 9-11 Portsmouth Road, SO19 9RN",
+  "image_url": "https://www.parkers-photo.com/wp-content/uploads/2021/02/ParkersPhotographic1.jpg",
+  "photo_sha256": "df3da2f05ba74d6e3a3faf7fea2ad76db0f793513281f11022ed6b2a8a6fe399",
+  "finish": [
+   "cream",
+   "navy"
+  ],
+  "style": "photographic",
+  "label": "PARKERS",
+  "edge": 4,
+  "roof": [
+   12.273,
+   4.917,
+   0.592,
+   9.91,
+   3.39
+  ],
+  "lights": 2,
+  "entry": "L",
+  "additional_images": [
+   "https://www.parkers-photo.com/contact/",
+   "https://www.geograph.org.uk/photo/1998064",
+   "https://happyhousesouthampton.co.uk/",
+   "https://uc.checkmypostcode.uk/so199ba",
+   "https://www.doogal.co.uk/UPRN?postcode=SO19%209BA"
+  ],
+  "additional_photos": [
+   {
+    "image_url": "https://www.parkers-photo.com/wp-content/uploads/2021/02/shop-front-1980.jpg",
+    "photo_sha256": "5fe7dc9193d226493bf5bfc1a4d0b91f0b4b3e15a7265711eb84ab462db5a138"
+   },
+   {
+    "image_url": "https://www.parkers-photo.com/wp-content/uploads/2021/02/ParkersPhotographic1.jpg",
+    "photo_sha256": "df3da2f05ba74d6e3a3faf7fea2ad76db0f793513281f11022ed6b2a8a6fe399"
+   }
+  ]
  }
 }

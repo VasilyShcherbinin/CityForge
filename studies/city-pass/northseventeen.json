@@ -1,0 +1,64 @@
+{
+ "way/188329477": {
+  "title": "17 Northumberland Road at Hartington Road",
+  "record": 4271,
+  "scope": "direct",
+  "face": "Mapped segment 3 in the local survey frame, see eye and target",
+  "eye": [
+   -209.224,
+   1457.632,
+   5.913
+  ],
+  "target": [
+   -192.646,
+   1445.474,
+   6.81
+  ],
+  "fov": 75,
+  "url": "https://pearsons.com/documents/catalogues/28th%20September%202022.pdf#page=16",
+  "secondary": "https://environment.data.gov.uk/tiles/collections/survey/lidar_point_cloud/2024/NaN/SU4010",
+  "author": "Pearsons auction catalogue, Lot 12. Map via OpenStreetMap contributors. Elevation from Environment Agency, OGL v3.0.",
+  "era": "September 2022 photograph. Environment Agency last returns of May 2024.",
+  "rights": "No photographs distributed. Environment Agency LiDAR under OGL v3.0.",
+  "outline": [
+   [
+    -184.94,
+    1440.78
+   ],
+   [
+    -184.6,
+    1442.4
+   ],
+   [
+    -177.5,
+    1442.68
+   ],
+   [
+    -177.71,
+    1448.92
+   ],
+   [
+    -195.34,
+    1446.45
+   ],
+   [
+    -196.76,
+    1445.28
+   ],
+   [
+    -196.59,
+    1440.94
+   ],
+   [
+    -184.94,
+    1440.78
+   ]
+  ],
+  "edge": 3,
+  "observed": "Blue engineering brick lozenges on the chamfer and above the white side door. Single windows towards the gas holder, wider pairs over a low wall with two street plates. White lintels on the neighbour contrast with dark brick heads here.",
+  "change": "Restore the chamfer, roof intersection and short rear fall. Place the entrance on the long elevation between singles. Add two facing street names and the low garden wall.",
+  "unknown": "Confirmation of No 17 from Pearsons auction lot 12. The return at the back, street sign typography, door colour today and bins are uncertain.",
+  "image_url": "https://pearsons.com/documents/catalogues/28th%20September%202022.pdf",
+  "photo_sha256": "c32613a7f68fb644e965f0470f00ad0d7140c229e536054c48582d2cd4cc1515"
+ }
+}

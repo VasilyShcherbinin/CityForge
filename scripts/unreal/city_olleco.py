@@ -60,18 +60,56 @@ class Works(Row):
                     self.box(
                         x, -0.042, -0.405, 0.131, 0.093, 3.466, (136, 79, 61), "brick"
                     )
-            if i in (0, 2):
-                self.box(w * 0.5, -0.094, 2.836, w + 0.061, 0.238, 0.152, PALE)
-                for x in (w * 0.072, w * 0.944):
-                    self.box(x, -0.104, -0.116, 0.093, 0.142, 3.048, INK)
-                self.light(w * 0.672, 0.979, 1.628, 1.39, 0.074, WHITE, 3)
-                self.door(w * 0.361, TEAL)
-                self.lamp(w * 0.352, 2.469)
-                if i == 0:
-                    self.light(2.191, 0.836, 1.559, 1.455, 0.073, WHITE, 2)
-                    self.light(6.661, 0.977, 1.238, 1.39, 0.074, WHITE, 2)
-                else:
-                    self.box(w * 0.366, -0.365, 2.339, 1.942, 0.79, 0.10, SLATE)
+            if i == 0:
+                # Figure 11. Dark left head, small pane grid and segmental top.
+                self.box(w * 0.5, -0.102, 2.725, w, 0.234, 0.326, (77, 75, 71))
+                self.box(w * 0.5, -0.101, 2.587, w, 0.219, 0.087, WHITE)
+                for x in (1.109, w - 0.145):
+                    self.box(x, -0.115, -0.193, 0.137, 0.15, 3.239, INK)
+                x = w - 3.128
+                self.light(x, 1.014, 1.296, 1.318, 0.076, WHITE, 2)
+                for dx in (-0.298, 0.298):
+                    self.panel(x + dx, 0.116, 1.061, 0.025, 1.176, WHITE)
+                for z in (1.286, 1.541, 1.806):
+                    self.panel(x, 0.119, z, 1.256, 0.028, WHITE)
+                for n in range(12):
+
+                    def cap(j, x=x):
+                        u = j / 6 - 1
+                        return x + u * 0.648, -0.121, 2.313 + 0.115 * (1 - u * u)
+
+                    self.poly(
+                        [
+                            cap(n + 1),
+                            cap(n),
+                            (cap(n)[0], -0.121, 2.273),
+                            (cap(n + 1)[0], -0.121, 2.273),
+                        ],
+                        WHITE,
+                        "paint",
+                    )
+                self.light(x - 2.399, 1.026, 1.159, 1.292, 0.07, WHITE, 3)
+                self.panel(w - 1.153, 0.05, 0.176, 1.302, 2.329, (49, 52, 48))
+                self.door(w - 1.168, (57, 61, 58), 2.282)
+                for dx in (1.965, 1.71):
+                    self.panel(w - dx, 0.034, 1.477, 0.214, 0.203, (66, 86, 135))
+                self.panel(w - 1.823, 0.034, 1.249, 0.549, 0.174, PALE)
+                self.box(w - 1.105, -0.229, 2.393, 1.888, 0.462, 0.121, SLATE)
+            if i == 2:
+                self.box(w * 0.5, -0.108, 2.859, w, 0.212, 0.128, WHITE)
+                self.panel(w * 0.274, 0.046, 0.927, 2.158, 1.481, WHITE)
+                self.panel(w * 0.274, 0.069, 0.991, 2.023, 1.344, (60, 67, 71), "glass")
+                self.panel(w * 0.274 - 0.551, 0.094, 0.954, 0.093, 1.448, PALE)
+                self.box(4.31, -0.111, -0.173, 0.119, 0.152, 2.996, WHITE)
+                self.panel(5.181, 0.038, -0.056, 1.407, 2.696, (49, 44, 39))
+                self.door(5.333, (41, 47, 48), 2.273)
+                self.box(5.481, -0.347, 2.604, 2.356, 0.75, 0.119, (86, 86, 77))
+                self.box(
+                    6.556, -0.238, -0.148, 0.126, 0.459, 2.825, (123, 73, 53), "brick"
+                )
+                self.light(7.056, 1.033, 0.937, 1.362, 0.06, PALE, 1)
+                for z in (1.775, 1.985):
+                    self.panel(0.905, 0.051, z, 0.432, 0.184, (55, 74, 126))
             self.angles.pop()
 
     def warehouse(self):
@@ -193,11 +231,11 @@ class Works(Row):
 
     def office(self):
         prism(
-            self, self.plan, -0.677, 2.598, (141, 84, 61), "brick", roof=(102, 78, 56)
+            self, self.plan, -0.677, 2.598, (140, 95, 68), "brick", roof=(102, 78, 56)
         )
         # The outer planes of the two intersecting hips cover the whole
         # T including the three splayed faces. Ridge offsets follow EA.
-        tile = (134, 82, 56)
+        tile = (94, 68, 56)
         main = [
             (-0.145, -0.154, 2.638),
             (21.061, -0.154, 2.638),
@@ -235,22 +273,51 @@ class Works(Row):
             w = self.face(i)
             self.box(w * 0.5, -0.069, 2.511, w + 0.043, 0.178, 0.167, WHITE)
             self.box(w * 0.5, -0.166, 2.586, w + 0.08, 0.115, 0.095, PALE)
-            if i in (3, 4, 5, 6, 7):
-                self.light(w * 0.5, 0.699, w - 0.359, 1.612, 0.082, WHITE, 3)
-                self.box(w * 0.5, -0.144, 0.585, w - 0.212, 0.332, 0.113, (92, 78, 69))
-                self.box(0.059, -0.085, -0.044, 0.079, 0.058, 2.624, PALE)
-            elif i in (1, 8):
-                for x in np.arange(1.611, w - 0.68, 3.627):
-                    self.light(x, 1.156, 1.779, 1.113, 0.064, PALE, 2)
-                if i == 8:
-                    self.panel(w - 1.461, 0.056, 0.021, 2.356, 2.316, (96, 69, 61))
-                    self.door(w - 1.46, PALE)
-                    self.panel(w - 1.46, 0.099, 0.884, 0.707, 1.014, TEAL)
-                    self.box(w - 1.422, -0.328, 2.359, 2.304, 0.68, 0.133, WHITE)
-                self.box(0.176, -0.104, -0.291, 0.097, 0.099, 2.899, WHITE)
-            elif i == 2:
-                self.light(w * 0.56, 1.494, 1.645, 0.703, 0.078, WHITE, 2)
+            # Photo 7 faces edges 1 to 4. The wing sits on the right,
+            # the entrance in the shadow immediately before its near corner.
+            self.panel(w / 2, 0.015, -0.363, w, 1.087, (118, 69, 54), "brick")
+            if i in (1, 2, 3, 4, 6, 8, 9):
+                self.box(w - 0.103, -0.12, -0.231, 0.097, 0.136, 2.846, WHITE)
+                self.box(w - 0.103, -0.143, 2.32, 0.143, 0.183, 0.121, PALE)
+            if i in (1, 2):
+                x = 5.201 if i == 1 else 1.429
+                span = 2.274 if i == 1 else 1.491
+                if i == 1:
+                    self.light(1.588, 1.017, 0.966, 1.212, 0.053, PALE, 1)
+                    self.lamp(3.03, 1.963)
+                self.light(x, 1.236, span, 1.098, 0.058, WHITE, 2)
+                for z in np.arange(1.363, 2.25, 0.179):
+                    self.panel(x, 0.118, z, span - 0.148, 0.029, (161, 162, 146))
+                self.box(x, -0.104, 1.16, span + 0.074, 0.229, 0.079, (143, 132, 112))
+                self.box(x, -0.122, 2.294, span + 0.128, 0.227, 0.113, (93, 89, 78))
+                if i == 2:
+                    self.panel(1.783, 0.069, 0.531, 2.429, 0.414, WHITE)
+                    self.panel(0.422, 0.051, 1.699, 0.362, 0.263, (121, 51, 44))
+                    self.light(w - 0.334, 1.868, 0.573, 0.531, 0.061, PALE, 1)
+            elif i == 3:
+                self.panel(1.304, 0.033, -0.322, 2.531, 2.807, (69, 55, 46), "brick")
+                self.panel(1.452, 0.055, -0.092, 1.895, 2.474, (45, 43, 38))
+                self.door(1.472, (103, 104, 92), 2.287, 1.047)
+                self.panel(1.492, 0.107, 1.098, 0.612, 0.999, (50, 57, 52), "glass")
+                self.box(1.387, -0.196, 2.355, 2.571, 0.456, 0.13, (98, 92, 80))
+                self.box(
+                    2.627, -0.141, -0.217, 0.193, 0.266, 2.772, (131, 79, 56), "brick"
+                )
+                self.panel(2.167, 0.097, 1.021, 0.259, 0.301, PALE)
+            elif i in (4, 6, 7):
+                self.light(w * 0.49, 1.719, 1.212, 0.576, 0.072, PALE, 3)
+                for z in np.arange(1.806, 2.263, 0.111):
+                    self.panel(w * 0.49, 0.114, z, 1.107, 0.036, (77, 76, 68))
+            elif i == 8:
+                for x in (1.583, 5.239, 8.261):
+                    self.light(x, 1.337, 1.52, 0.878, 0.062, PALE, 2)
+            elif i == 9:
+                self.door(2.021, (89, 60, 43))
+                self.light(w - 2.12, 1.163, 2.467, 1.032, 0.057, WHITE, 2)
             self.angles.pop()
+        for x in np.arange(4.49, 17.02, 1.323):
+            for offset in (-0.546, 0.591):
+                self.box(x, 3.912 + offset, 3.864, 0.288, 0.121, 0.101, PALE)
 
     def portable(self):
         prism(self, self.plan, -0.741, self.h, (202, 201, 193), roof=(128, 124, 114))

@@ -456,7 +456,7 @@
   "title": "Overcliff, Coopers Lane rear garden room",
   "scope": "direct",
   "plot": "1663",
-  "face": "Local edge 2",
+  "face": "Local edge 0, south garden face",
   "url": "https://www.rightmove.co.uk/house-prices/details/62393a01-680e-420f-ab46-cfd76a20d3a3",
   "image_url": "https://media.rightmove.co.uk/dir/property-photo/b483f4c92/136673975/b483f4c927a3b3624339871e22bc13fb_max_656x437.jpg",
   "photo_sha256": "dcbfba9faa4e04aa2ac33dcca5c34564ca361431ae2fd32213ff030f3689d27c",
@@ -468,22 +468,22 @@
   "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175756/260139",
   "aerial_sha256": "89e8465b2340879fc0927f9bef048355a82947e3cd49dd380a7c6ceff26d005b",
   "observed": "The broad white-framed window sits in a low brick wall at the left of the main rear return. A narrow entry stands beside the glass under flat timber boards.",
-  "change": "Add the three-part front light, pale paving, slim trim and dark entry at the side nearest the house.",
+  "change": "Turn the three-light opening to the southern lawn, with a narrow opening on the right. The old face looked into the 1.3 m space against Overcliff. The sale photograph shows the house beyond the room and the lawn in front.",
   "unknown": "The angle hides the eastern end and part of the garden paving. Check the roof connection.",
   "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
   "eye": [
-   964.008,
-   239.221,
-   19.026
+   969.084,
+   228.604,
+   18.829
   ],
   "target": [
-   969.732,
-   238.226,
-   18.116
+   969.318,
+   235.57,
+   17.982
   ],
-  "fov": 71,
+  "fov": 65,
   "style": "eastbays",
-  "edge": 2,
+  "edge": 0,
   "finish": [
    "red",
    "brown"
@@ -493,7 +493,7 @@
   "entry": "C",
   "roof": [
    2.268,
-   -0.021,
+   2.846,
    0.018,
    0,
    0
@@ -930,20 +930,20 @@
   "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175735/260138",
   "aerial_sha256": "42bc4b177ba081043391e7477d6de99ed3e30493ece86cce61686d871dea3197",
   "observed": "A dark pair of framed leaves is reached by two wheel strips from beside the conservatory. The side elevation in the second view is painted white with a small dark high light.",
-  "change": "Place the double dark door in its pale surround. Run a high window on the garden return. Recess the apron wall by 0.42 m inside the original polygon to keep the fittings off the drive raster. The original collision mask remains unchanged.",
+  "change": "Place the double dark door in its pale surround. Run a high window on the garden return. Recess the apron wall by 0.42 m inside the original polygon to keep the fittings off the drive raster. The original collision mask remains unchanged. Extend the lower stiles below the grade at both sides of the sloping driveway. Keep the measured door head and inset unchanged.",
   "unknown": "Check the sloping threshold and the extreme rear length. Adjacent paving remains generic.",
   "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
   "eye": [
-   935.662,
-   1245.871,
-   15.336
+   935.557,
+   1246.337,
+   14.427
   ],
   "target": [
-   938.43,
-   1250.154,
-   14.426
+   938.491,
+   1250.207,
+   13.936
   ],
-  "fov": 71,
+  "fov": 57,
   "style": "eastbays",
   "edge": 0,
   "finish": [

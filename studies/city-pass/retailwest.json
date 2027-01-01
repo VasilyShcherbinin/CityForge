@@ -9,79 +9,106 @@
   "sha256": "1f0c219de3ba5bc3514aab6605872d492320f517cf6d3f50acd017350e581510",
   "image_url": "https://neo.completelyretail.co.uk/media/scheme/3/3286/CG_West_Quay_Retail_Park_Southampton_picture_2017-10-27-17-50-24_p8_1800x1440.jpg",
   "scope": "direct",
-  "face": "West",
+  "face": "East car park",
   "eye": [
-   -1395.223,
-   881.385,
-   5.026
+   -1320.758,
+   896.381,
+   4.854
   ],
   "target": [
-   -1381.14,
-   883.03,
-   9.067
+   -1340.258,
+   894.243,
+   8.125
   ],
-  "fov": 76,
+  "fov": 78,
   "observed": "Former ScS end with white panel skin, steel masts, glass canopy, upper posters and white doors. Bicycle parking at adjoining return. EA survey spans 858 samples, median 13.53 m ODN.",
-  "change": "Rebuild 24.97 m retail frontage, steel and glazed canopy and frontage signage on the correct side of the parcel.",
+  "change": "Restore 24.92 m shopfront to the east car park, with projecting glazed canopy, signs, doorway and queue protection facing the customer approach. Preserve the original surveyed roof in its service-side frame.",
   "unknown": "Unit number and tenancy cross-checked against the site plan. Sign plates use simplified lettering. Later alterations, rear servicing and bollard spacing uncertain.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
    "a": [
-    -1384.45,
-    895.07
+    -1337.31,
+    882.13
    ],
    "b": [
-    -1377.83,
-    870.99
+    -1343.92,
+    906.16
    ],
    "number": "C3326",
    "style": "west",
    "ridge": 14.59,
    "ground": 3.28,
-   "sill": 3.365,
+   "sill": 3.35,
    "paving": [
     [
-     -11.314,
-     3.18
+     -11.791,
+     3.29
     ],
     [
-     -9.598,
-     3.16
+     -10.219,
+     3.286
     ],
     [
-     -7.882,
-     3.17
+     -8.647,
+     3.283
     ],
     [
-     -6.166,
-     3.16
+     -7.075,
+     3.28
     ],
     [
-     -4.45,
-     3.17
+     -5.503,
+     3.275
     ],
     [
-     4.13,
-     3.18
+     -3.93,
+     3.269
     ],
     [
-     5.846,
-     3.17
+     -2.358,
+     3.263
     ],
     [
-     7.562,
-     3.17
+     2.358,
+     3.254
     ],
     [
-     9.278,
-     3.15
+     3.93,
+     3.26
     ],
     [
-     10.994,
-     3.17
+     5.503,
+     3.258
+    ],
+    [
+     7.075,
+     3.252
+    ],
+    [
+     8.647,
+     3.247
+    ],
+    [
+     10.219,
+     3.246
+    ],
+    [
+     11.791,
+     3.25
     ]
-   ]
-  }
+   ],
+   "shell_axis": {
+    "a": [
+     -1384.45,
+     895.07
+    ],
+    "b": [
+     -1377.83,
+     870.99
+    ]
+   }
+  },
+  "orientation_evidence": "Aviva site plan, September 2026, units 8 to 11 opposite the John Lewis side and 1 to 6 facing the outer parking area. Checked against Esri World Imagery at z18. Both runs back onto the inner servicing yard."
  },
  "way/191972373": {
   "title": "Argos - Unit 10, West Quay Retail Park",
@@ -93,67 +120,90 @@
   "sha256": "4e531d549f196e5c9df49daa9f0362c12a69b5052e678cebe43ff49c7ef5ced9",
   "image_url": "https://neo.completelyretail.co.uk/media/scheme/3/3286/CG_West_Quay_Retail_Park_Southampton_picture_2017-10-27-17-50-39_p8_1800x1440.jpg",
   "scope": "direct",
-  "face": "West",
+  "face": "East car park",
   "eye": [
-   -1402.254,
-   904.135,
-   4.986
+   -1330.881,
+   918.709,
+   4.77
   ],
   "target": [
-   -1387.08,
-   904.82,
-   9.067
+   -1346.253,
+   915.944,
+   8.135
   ],
-  "fov": 76,
+  "fov": 78,
   "observed": "Red Argos panel on pale blue fascia, white canopy frame, tall crossed poles, smaller repeated entrance sign and navy bollards. EA survey spans 669 samples, median 13.54 m ODN.",
-  "change": "Rebuild 20.20 m retail frontage, steel and glazed canopy and frontage signage on the correct side of the parcel.",
+  "change": "Restore 20.10 m shopfront to the east car park, with projecting glazed canopy, signs, doorway and queue protection facing the customer approach. Preserve the original surveyed roof in its service-side frame.",
   "unknown": "Unit number and tenancy cross-checked against the site plan. Sign plates use simplified lettering. Later alterations, rear servicing and bollard spacing uncertain.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
    "a": [
-    -1389.71,
-    914.57
+    -1343.92,
+    906.16
    ],
    "b": [
-    -1384.45,
-    895.07
+    -1349.3,
+    925.53
    ],
    "number": "C3340",
    "style": "west",
    "ridge": 14.57,
    "ground": 3.28,
-   "sill": 3.395,
+   "sill": 3.36,
    "paving": [
     [
-     -8.925,
-     3.16
+     -9.382,
+     3.254
     ],
     [
-     -7.209,
-     3.18
+     -7.818,
+     3.258
     ],
     [
-     -5.493,
-     3.16
+     -6.254,
+     3.261
     ],
     [
-     -3.777,
-     3.18
+     -4.691,
+     3.264
     ],
     [
-     4.803,
-     3.15
+     -3.127,
+     3.267
     ],
     [
-     6.519,
-     3.14
+     3.127,
+     3.266
     ],
     [
-     8.235,
-     3.15
+     4.691,
+     3.263
+    ],
+    [
+     6.254,
+     3.257
+    ],
+    [
+     7.818,
+     3.25
+    ],
+    [
+     9.382,
+     3.243
     ]
-   ]
-  }
+   ],
+   "shell_axis": {
+    "a": [
+     -1389.71,
+     914.57
+    ],
+    "b": [
+     -1384.45,
+     895.07
+    ]
+   }
+  },
+  "orientation_evidence": "Aviva site plan, September 2026, units 8 to 11 opposite the John Lewis side and 1 to 6 facing the outer parking area. Checked against Esri World Imagery at z18. Both runs back onto the inner servicing yard."
  },
  "way/191972371": {
   "title": "Matalan - Unit 9, West Quay Retail Park",
@@ -165,83 +215,114 @@
   "sha256": "1f0c219de3ba5bc3514aab6605872d492320f517cf6d3f50acd017350e581510",
   "image_url": "https://neo.completelyretail.co.uk/media/scheme/3/3286/CG_West_Quay_Retail_Park_Southampton_picture_2017-10-27-17-50-24_p8_1800x1440.jpg",
   "scope": "direct",
-  "face": "West",
+  "face": "East car park",
   "eye": [
-   -1408.05,
-   925.998,
-   4.826
+   -1331.54,
+   943.154,
+   4.674
   ],
   "target": [
-   -1393.305,
-   927.865,
-   9.067
+   -1352.578,
+   938.893,
+   8.123
   ],
-  "fov": 76,
+  "fov": 78,
   "observed": "Broad shopfront with tall paired signage posts, raised glass peak, continuous low rain cover and adjacent bollards. Former Next unit. EA survey spans 952 samples, median 13.50 m ODN.",
-  "change": "Rebuild 27.54 m retail frontage, steel and glazed canopy and frontage signage on the correct side of the parcel.",
+  "change": "Restore 27.51 m shopfront to the east car park, with projecting glazed canopy, signs, doorway and queue protection facing the customer approach. Preserve the original surveyed roof in its service-side frame. Tall central glazing adapted from the older Next photograph. Fascia, door leaves and tenant-specific vinyl remain uncertain.",
   "unknown": "Unit number and tenancy cross-checked against the site plan. Sign plates use simplified lettering. Later alterations, rear servicing and bollard spacing uncertain.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
    "a": [
-    -1396.9,
-    941.16
+    -1349.3,
+    925.53
    ],
    "b": [
-    -1389.71,
-    914.57
+    -1356.57,
+    952.06
    ],
    "number": "C3361",
    "style": "west",
    "ridge": 14.59,
    "ground": 3.28,
-   "sill": 3.375,
+   "sill": 3.348,
    "paving": [
     [
-     -12.599,
-     3.16
+     -13.084,
+     3.237
     ],
     [
-     -10.883,
-     3.18
+     -11.545,
+     3.232
     ],
     [
-     -9.167,
-     3.15
+     -10.005,
+     3.236
     ],
     [
-     -7.451,
-     3.2
+     -8.466,
+     3.241
     ],
     [
-     -5.735,
-     3.17
+     -6.927,
+     3.243
     ],
     [
-     -4.019,
-     3.18
+     -5.388,
+     3.241
     ],
     [
-     4.561,
-     3.18
+     -3.848,
+     3.24
     ],
     [
-     6.277,
-     3.17
+     -2.309,
+     3.242
     ],
     [
-     7.993,
-     3.18
+     2.309,
+     3.249
     ],
     [
-     9.709,
-     3.16
+     3.848,
+     3.252
     ],
     [
-     11.425,
-     3.19
+     5.388,
+     3.253
+    ],
+    [
+     6.927,
+     3.258
+    ],
+    [
+     8.466,
+     3.258
+    ],
+    [
+     10.005,
+     3.258
+    ],
+    [
+     11.545,
+     3.258
+    ],
+    [
+     13.084,
+     3.259
     ]
-   ]
-  }
+   ],
+   "shell_axis": {
+    "a": [
+     -1396.9,
+     941.16
+    ],
+    "b": [
+     -1389.71,
+     914.57
+    ]
+   }
+  },
+  "orientation_evidence": "Aviva site plan, September 2026, units 8 to 11 opposite the John Lewis side and 1 to 6 facing the outer parking area. Checked against Esri World Imagery at z18. Both runs back onto the inner servicing yard."
  },
  "way/191972370": {
   "title": "Mamas & Papas - Unit 8B, West Quay Retail Park",
@@ -253,63 +334,86 @@
   "sha256": "01e0d0c0657be15182bfc984a761fa6562d0a7d91af173072b7e7fc6fb63c702",
   "image_url": "https://neo.completelyretail.co.uk/media/scheme/3/3286/CG_West_Quay_Retail_Park_Southampton_picture_2017-10-27-17-51-29_p8_1800x1440.jpg",
   "scope": "direct",
-  "face": "West",
+  "face": "East car park",
   "eye": [
-   -1413.414,
-   940.362,
-   4.766
+   -1342.028,
+   967.552,
+   4.707
   ],
   "target": [
-   -1398.975,
-   948.85,
-   9.077
+   -1359.78,
+   965.264,
+   8.838
   ],
-  "fov": 76,
-  "observed": "Slim glazed slot in line with JD, continuous clear canopy on white round posts and blue bollards along parking edge. Tenant inferred from plan. EA survey spans 501 samples, median 13.55 m ODN.",
-  "change": "Rebuild 15.93 m retail frontage, steel and glazed canopy and frontage signage on the correct side of the parcel.",
-  "unknown": "Unit number and tenancy cross-checked against the site plan. Sign plates use simplified lettering. Later alterations, rear servicing and bollard spacing uncertain.",
+  "fov": 73,
+  "observed": "A shared double-height entrance with white wing canopy, two adjacent tall square boards, JD on right, two rows of blue posts and pale crossbars to high glazing on the left. JD blade pair along the walkway in earlier leasing photo. Proposed 8B board 5000 by 4900 mm, door plate 2840 by 790 mm.",
+  "change": "Restore 15.92 m shopfront to the east car park, with projecting glazed canopy, signs, doorway and queue protection facing the customer approach. Preserve the original surveyed roof in its service-side frame. Join both ends of the canopy over the party line. Split the upper mast assembly, maintain JD blade signs and model the left display with frosted panes.",
+  "unknown": "Sign design is proposed. Unit and opening confirmed, installation dimensions unverified. Approximate glass tint, logos, light fittings, forecourt cables and pavement spacing.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
    "a": [
-    -1401.05,
-    956.54
+    -1356.57,
+    952.06
    ],
    "b": [
-    -1396.9,
-    941.16
+    -1360.75,
+    967.42
    ],
    "number": "C3371",
    "style": "west",
    "ridge": 14.62,
    "ground": 3.29,
-   "sill": 3.375,
+   "sill": 3.36,
    "paving": [
     [
-     -6.792,
-     3.19
+     -7.289,
+     3.264
     ],
     [
-     -5.076,
-     3.2
+     -5.669,
+     3.267
     ],
     [
-     -3.36,
-     3.19
+     -4.05,
+     3.264
     ],
     [
-     3.504,
-     3.17
+     -2.43,
+     3.262
     ],
     [
-     5.22,
-     3.17
+     -0.81,
+     3.259
     ],
     [
-     6.936,
-     3.17
+     0.81,
+     3.264
+    ],
+    [
+     2.43,
+     3.272
+    ],
+    [
+     4.05,
+     3.279
     ]
-   ]
-  }
+   ],
+   "shell_axis": {
+    "a": [
+     -1401.05,
+     956.54
+    ],
+    "b": [
+     -1396.9,
+     941.16
+    ]
+   }
+  },
+  "orientation_evidence": "Aviva site plan, September 2026, units 8 to 11 opposite the John Lewis side and 1 to 6 facing the outer parking area. Checked against Esri World Imagery at z18. Both runs back onto the inner servicing yard.",
+  "fitout_url": "https://docs.planning.org.uk/20250724/71/SZ6H31OZ08G00/6jo183qpsmihqyk9.pdf#page=2",
+  "fitout_sha256": "e15b844c11a687edd2b58fcbbc552e3bb26930a3b08f037a63b61af58ef86a12",
+  "fitout_author": "360 Signs & VM, Rev D, 8 July 2025. Existing shop photograph with proposed Mamas & Papas signs superimposed. Dimensions on p.3.",
+  "tenancy_url": "https://www.mamasandpapas.com/pages/southampton-west-quay"
  },
  "way/191972368": {
   "title": "JD Sports - Unit 8A, West Quay Retail Park",
@@ -321,59 +425,90 @@
   "sha256": "01e0d0c0657be15182bfc984a761fa6562d0a7d91af173072b7e7fc6fb63c702",
   "image_url": "https://neo.completelyretail.co.uk/media/scheme/3/3286/CG_West_Quay_Retail_Park_Southampton_picture_2017-10-27-17-51-29_p8_1800x1440.jpg",
   "scope": "direct",
-  "face": "West",
+  "face": "East car park",
   "eye": [
-   -1420.308,
-   964.091,
-   4.716
+   -1344.495,
+   976.636,
+   4.685
   ],
   "target": [
-   -1403.295,
-   964.825,
-   9.027
+   -1361.026,
+   969.853,
+   8.825
   ],
-  "fov": 76,
-  "observed": "Double black hanging blades with white JD letters, clear iron-framed walkway cover, glazing and blue bollards with red stripes. EA survey spans 549 samples, median 13.55 m ODN.",
-  "change": "Rebuild 17.17 m retail frontage, steel and glazed canopy and frontage signage on the correct side of the parcel.",
-  "unknown": "Unit number and tenancy cross-checked against the site plan. Sign plates use simplified lettering. Later alterations, rear servicing and bollard spacing uncertain.",
+  "fov": 73,
+  "observed": "A shared double-height entrance with white wing canopy, two adjacent tall square boards, JD on right, two rows of blue posts and pale crossbars to high glazing on the left. JD blade pair along the walkway in earlier leasing photo. Proposed 8B board 5000 by 4900 mm, door plate 2840 by 790 mm.",
+  "change": "Restore 17.17 m shopfront to the east car park, with projecting glazed canopy, signs, doorway and queue protection facing the customer approach. Preserve the original surveyed roof in its service-side frame. Join both ends of the canopy over the party line. Split the upper mast assembly, maintain JD blade signs and model the left display with frosted panes.",
+  "unknown": "Sign design is proposed. Unit and opening confirmed, installation dimensions unverified. Approximate glass tint, logos, light fittings, forecourt cables and pavement spacing.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
    "a": [
-    -1405.54,
-    973.11
+    -1360.75,
+    967.42
    ],
    "b": [
-    -1401.05,
-    956.54
+    -1365.24,
+    983.99
    ],
    "number": "C3385",
    "style": "west",
    "ridge": 14.56,
    "ground": 3.24,
-   "sill": 3.415,
+   "sill": 3.347,
    "paving": [
     [
-     -7.411,
-     3.2
+     -4.748,
+     3.274
     ],
     [
-     -5.695,
-     3.19
+     -3.166,
+     3.271
     ],
     [
-     -3.979,
-     3.21
+     -1.583,
+     3.267
     ],
     [
-     4.601,
-     3.18
+     0.0,
+     3.256
     ],
     [
-     6.317,
-     3.18
+     1.583,
+     3.248
+    ],
+    [
+     3.166,
+     3.24
+    ],
+    [
+     4.748,
+     3.231
+    ],
+    [
+     6.331,
+     3.223
+    ],
+    [
+     7.914,
+     3.214
     ]
-   ]
-  }
+   ],
+   "shell_axis": {
+    "a": [
+     -1405.54,
+     973.11
+    ],
+    "b": [
+     -1401.05,
+     956.54
+    ]
+   }
+  },
+  "orientation_evidence": "Aviva site plan, September 2026, units 8 to 11 opposite the John Lewis side and 1 to 6 facing the outer parking area. Checked against Esri World Imagery at z18. Both runs back onto the inner servicing yard.",
+  "fitout_url": "https://docs.planning.org.uk/20250724/71/SZ6H31OZ08G00/6jo183qpsmihqyk9.pdf#page=2",
+  "fitout_sha256": "e15b844c11a687edd2b58fcbbc552e3bb26930a3b08f037a63b61af58ef86a12",
+  "fitout_author": "360 Signs & VM, Rev D, 8 July 2025. Existing shop photograph with proposed Mamas & Papas signs superimposed. Dimensions on p.3.",
+  "tenancy_url": "https://www.mamasandpapas.com/pages/southampton-west-quay"
  },
  "way/191972369": {
   "title": "Lidl - Unit 1, West Quay Retail Park",
@@ -385,95 +520,122 @@
   "sha256": "a881f14f5f87955ddab1ab7b123c40dc4ba86cdee609eeb30fe40500057028d6",
   "image_url": "https://s.yimg.com/ny/api/res/1.2/510PVrYVNyVLXNYbXqSw8Q--/YXBwaWQ9aGlnaGxhbmRlcjt3PTEyNDI7aD04Mjg7Y2Y9d2VicA--/https%3A/media.zenfs.com/en/daily_echo_904/eab65555c45d127db0d94e6c7ea8f57b",
   "scope": "direct",
-  "face": "Southeast",
+  "face": "North west car park",
   "eye": [
-   -1516.946,
-   885.899,
-   5.326
+   -1585.388,
+   973.506,
+   4.689
   ],
   "target": [
-   -1526.965,
-   909.155,
-   9.137
+   -1566.176,
+   957.64,
+   8.173
   ],
-  "fov": 76,
+  "fov": 78,
   "observed": "Broad white gable blank above projecting frame and red shutter screens at the planned Lidl. Paired white masts, exposed horizontal rails and car park. EA survey spans 1694 samples, median 12.87 m ODN.",
-  "change": "Rebuild 32.22 m retail frontage, steel and glazed canopy and frontage signage on the correct side of the parcel.",
+  "change": "Restore 31.36 m shopfront to the north west car park, with projecting glazed canopy, signs, doorway and queue protection facing the customer approach. Preserve the original surveyed roof in its service-side frame.",
   "unknown": "Unit number and tenancy cross-checked against the site plan. Sign plates use simplified lettering. Later alterations, rear servicing and bollard spacing uncertain.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
    "a": [
-    -1539.9,
-    899.55
+    -1553.85,
+    967.34
    ],
    "b": [
-    -1514.03,
-    918.76
+    -1578.03,
+    947.37
    ],
    "number": "C3360",
    "style": "gable",
    "ridge": 13.49,
    "ground": 3.35,
-   "sill": 3.435,
+   "sill": 3.398,
    "paving": [
     [
-     -14.938,
-     3.39
+     -15.01,
+     3.292
     ],
     [
-     -13.222,
-     3.28
+     -13.43,
+     3.29
     ],
     [
-     -11.506,
-     3.28
+     -11.85,
+     3.275
     ],
     [
-     -9.79,
-     3.28
+     -10.27,
+     3.285
     ],
     [
-     -8.074,
-     3.25
+     -8.69,
+     3.291
     ],
     [
-     -6.358,
-     3.26
+     -7.11,
+     3.295
     ],
     [
-     -4.642,
-     3.27
+     -5.53,
+     3.299
     ],
     [
-     3.938,
-     3.26
+     -3.95,
+     3.303
     ],
     [
-     5.654,
-     3.25
+     -2.37,
+     3.307
     ],
     [
-     7.37,
-     3.24
+     2.37,
+     3.292
     ],
     [
-     9.086,
-     3.25
+     3.95,
+     3.279
     ],
     [
-     10.802,
-     3.24
+     5.53,
+     3.267
     ],
     [
-     12.518,
-     3.24
+     7.11,
+     3.279
     ],
     [
-     14.234,
-     3.23
+     8.69,
+     3.291
+    ],
+    [
+     10.27,
+     3.303
+    ],
+    [
+     11.85,
+     3.316
+    ],
+    [
+     13.43,
+     3.315
+    ],
+    [
+     15.01,
+     3.314
     ]
-   ]
-  }
+   ],
+   "shell_axis": {
+    "a": [
+     -1539.9,
+     899.55
+    ],
+    "b": [
+     -1514.03,
+     918.76
+    ]
+   }
+  },
+  "orientation_evidence": "Aviva site plan, September 2026, units 8 to 11 opposite the John Lewis side and 1 to 6 facing the outer parking area. Checked against Esri World Imagery at z18. Both runs back onto the inner servicing yard."
  },
  "way/191972361": {
   "title": "British Heart Foundation - Unit 2, West Quay Retail Park",
@@ -485,63 +647,82 @@
   "sha256": "a881f14f5f87955ddab1ab7b123c40dc4ba86cdee609eeb30fe40500057028d6",
   "image_url": "https://s.yimg.com/ny/api/res/1.2/510PVrYVNyVLXNYbXqSw8Q--/YXBwaWQ9aGlnaGxhbmRlcjt3PTEyNDI7aD04Mjg7Y2Y9d2VicA--/https%3A/media.zenfs.com/en/daily_echo_904/eab65555c45d127db0d94e6c7ea8f57b",
   "scope": "direct",
-  "face": "Southeast",
+  "face": "North west car park",
   "eye": [
-   -1500.715,
-   923.916,
-   5.026
+   -1555.671,
+   985.661,
+   4.715
   ],
   "target": [
-   -1514.825,
-   933.575,
-   9.117
+   -1547.243,
+   973.373,
+   8.16
   ],
-  "fov": 76,
+  "fov": 78,
   "observed": "Red British Heart Foundation board below pale gable. Deep over-door canopy below horizontal cladding and paired white sign masts. EA survey spans 705 samples, median 11.67 m ODN.",
-  "change": "Rebuild 17.56 m retail frontage, steel and glazed canopy and frontage signage on the correct side of the parcel.",
+  "change": "Restore 17.88 m shopfront to the north west car park, with projecting glazed canopy, signs, doorway and queue protection facing the customer approach. Preserve the original surveyed roof in its service-side frame.",
   "unknown": "Unit number and tenancy cross-checked against the site plan. Sign plates use simplified lettering. Later alterations, rear servicing and bollard spacing uncertain.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
    "a": [
-    -1521.4,
-    927.76
+    -1540.16,
+    978.84
    ],
    "b": [
-    -1508.25,
-    939.39
+    -1553.85,
+    967.34
    ],
    "number": "C3369",
    "style": "gable",
    "ridge": 12.12,
    "ground": 3.33,
-   "sill": 3.425,
+   "sill": 3.385,
    "paving": [
     [
-     -7.605,
-     3.29
+     -8.27,
+     3.25
     ],
     [
-     -5.889,
-     3.29
+     -6.616,
+     3.265
     ],
     [
-     -4.173,
-     3.28
+     -4.962,
+     3.274
     ],
     [
-     4.407,
-     3.27
+     -3.308,
+     3.281
     ],
     [
-     6.123,
-     3.27
+     3.308,
+     3.284
     ],
     [
-     7.839,
-     3.27
+     4.962,
+     3.292
+    ],
+    [
+     6.616,
+     3.293
+    ],
+    [
+     8.27,
+     3.293
     ]
-   ]
-  }
+   ],
+   "shell_axis": {
+    "a": [
+     -1521.4,
+     927.76
+    ],
+    "b": [
+     -1508.25,
+     939.39
+    ]
+   }
+  },
+  "orientation_evidence": "Aviva site plan, September 2026, units 8 to 11 opposite the John Lewis side and 1 to 6 facing the outer parking area. Checked against Esri World Imagery at z18. Both runs back onto the inner servicing yard."
  },
  "way/191972372": {
   "title": "Boots - Unit 3, West Quay Retail Park",
@@ -553,71 +734,90 @@
   "sha256": "094139776653f5891277cc20f14fd5631fdd85a0c6a703e4c29664b6c87f8f36",
   "image_url": "https://neo.completelyretail.co.uk/media/scheme/3/3286/CG_West_Quay_Retail_Park_Southampton_picture_2017-10-27-17-50-54_p8_1800x1440.jpg",
   "scope": "direct",
-  "face": "Southeast",
+  "face": "North west car park",
   "eye": [
-   -1485.794,
-   933.56,
-   5.096
+   -1541.257,
+   999.187,
+   4.794
   ],
   "target": [
-   -1500.115,
-   945.93,
-   9.107
+   -1532.252,
+   985.673,
+   8.139
   ],
-  "fov": 76,
+  "fov": 78,
   "observed": "Navy Boots fascia, blue glazing graphics and broad opening. White gable and canopy with heavy white posts. Row of blue bollards. EA survey spans 852 samples, median 12.09 m ODN.",
-  "change": "Rebuild 20.88 m retail frontage, steel and glazed canopy and frontage signage on the correct side of the parcel.",
+  "change": "Restore 20.89 m shopfront to the north west car park, with projecting glazed canopy, signs, doorway and queue protection facing the customer approach. Preserve the original surveyed roof in its service-side frame.",
   "unknown": "Unit number and tenancy cross-checked against the site plan. Sign plates use simplified lettering. Later alterations, rear servicing and bollard spacing uncertain.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
    "a": [
-    -1508.25,
-    939.39
+    -1523.88,
+    991.93
    ],
    "b": [
-    -1491.98,
-    952.47
+    -1540.16,
+    978.84
    ],
    "number": "C3383",
    "style": "gable",
    "ridge": 12.73,
    "ground": 3.32,
-   "sill": 3.445,
+   "sill": 3.364,
    "paving": [
     [
-     -9.265,
-     3.29
+     -9.775,
+     3.268
     ],
     [
-     -7.549,
-     3.28
+     -8.146,
+     3.274
     ],
     [
-     -5.833,
-     3.3
+     -6.517,
+     3.274
     ],
     [
-     -4.117,
-     3.28
+     -4.887,
+     3.264
     ],
     [
-     4.463,
-     3.26
+     -3.258,
+     3.254
     ],
     [
-     6.179,
-     3.26
+     3.258,
+     3.281
     ],
     [
-     7.895,
-     3.27
+     4.887,
+     3.276
     ],
     [
-     9.611,
-     3.27
+     6.517,
+     3.264
+    ],
+    [
+     8.146,
+     3.251
+    ],
+    [
+     9.775,
+     3.239
     ]
-   ]
-  }
+   ],
+   "shell_axis": {
+    "a": [
+     -1508.25,
+     939.39
+    ],
+    "b": [
+     -1491.98,
+     952.47
+    ]
+   }
+  },
+  "orientation_evidence": "Aviva site plan, September 2026, units 8 to 11 opposite the John Lewis side and 1 to 6 facing the outer parking area. Checked against Esri World Imagery at z18. Both runs back onto the inner servicing yard."
  },
  "way/191972362": {
   "title": "Bensons for Beds - Unit 4, West Quay Retail Park",
@@ -629,71 +829,98 @@
   "sha256": "f196a334c2e54460dca211bf5189fa9161de5aa565a84c7dac70444879326fab",
   "image_url": "https://neo.completelyretail.co.uk/media/scheme/3/3286/CG_West_Quay_Retail_Park_Southampton_picture_2019-11-12-16-32-45_p8_1800x1440.jpg",
   "scope": "direct",
-  "face": "Southeast",
+  "face": "North west car park",
   "eye": [
-   -1468.546,
-   950.807,
-   5.146
+   -1525.902,
+   1013.467,
+   4.744
   ],
   "target": [
-   -1485.955,
-   962.425,
-   9.117
+   -1515.717,
+   999.485,
+   8.171
   ],
-  "fov": 76,
+  "fov": 78,
   "observed": "White shallow gable over paired masts and dark sign panel. Glazed entrance and trolley bay under white frame. Former Wilko unit. EA survey spans 843 samples, median 12.01 m ODN.",
-  "change": "Rebuild 21.90 m retail frontage, steel and glazed canopy and frontage signage on the correct side of the parcel.",
+  "change": "Restore 22.23 m shopfront to the north west car park, with projecting glazed canopy, signs, doorway and queue protection facing the customer approach. Preserve the original surveyed roof in its service-side frame. Include covered trolley stand on the approach. Tenant panel inferred.",
   "unknown": "Unit number and tenancy cross-checked against the site plan. Sign plates use simplified lettering. Later alterations, rear servicing and bollard spacing uncertain.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
    "a": [
-    -1494.16,
-    955.17
+    -1507.07,
+    1006.48
    ],
    "b": [
-    -1477.75,
-    969.68
+    -1523.88,
+    991.93
    ],
    "number": "C3400",
    "style": "gable",
    "ridge": 12.64,
    "ground": 3.33,
-   "sill": 3.485,
+   "sill": 3.396,
    "paving": [
     [
-     -9.779,
-     3.31
+     -10.446,
+     3.322
     ],
     [
-     -8.063,
-     3.31
+     -8.839,
+     3.311
     ],
     [
-     -6.347,
-     3.32
+     -7.232,
+     3.317
     ],
     [
-     -4.631,
-     3.3
+     -5.625,
+     3.315
     ],
     [
-     3.949,
-     3.29
+     -4.018,
+     3.311
     ],
     [
-     5.665,
-     3.3
+     -2.411,
+     3.306
     ],
     [
-     7.381,
-     3.39
+     2.411,
+     3.281
     ],
     [
-     9.097,
-     3.41
+     4.018,
+     3.279
+    ],
+    [
+     5.625,
+     3.269
+    ],
+    [
+     7.232,
+     3.26
+    ],
+    [
+     8.839,
+     3.254
+    ],
+    [
+     10.446,
+     3.262
     ]
-   ]
-  }
+   ],
+   "shell_axis": {
+    "a": [
+     -1494.16,
+     955.17
+    ],
+    "b": [
+     -1477.75,
+     969.68
+    ]
+   }
+  },
+  "orientation_evidence": "Aviva site plan, September 2026, units 8 to 11 opposite the John Lewis side and 1 to 6 facing the outer parking area. Checked against Esri World Imagery at z18. Both runs back onto the inner servicing yard."
  },
  "way/869749087": {
   "title": "The Food Warehouse - Unit 5A, West Quay Retail Park",
@@ -705,71 +932,90 @@
   "sha256": "75fc8199a058fb9a2927f0ca1cda47fb3318f0bf35c1d39126f0803013db6c48",
   "image_url": "https://neo.completelyretail.co.uk/media/scheme/3/3286/CG_West_Quay_Retail_Park_Southampton_picture_2019-11-12-16-38-42_p8_1800x1440.jpg",
   "scope": "direct",
-  "face": "Southeast",
+  "face": "North west car park",
   "eye": [
-   -1446.406,
-   956.738,
-   4.846
+   -1510.16,
+   1029.477,
+   4.744
   ],
   "target": [
-   -1462.775,
-   968.535,
-   9.157
+   -1502.289,
+   1016.323,
+   8.187
   ],
-  "fov": 76,
+  "fov": 78,
   "observed": "Red Food Warehouse sign above dark opening, raised middle roof and shared white truss entrance canopy with Currys, red and blue bollards. EA survey spans 1035 samples, median 13.32 m ODN.",
-  "change": "Rebuild 21.22 m retail frontage, steel and glazed canopy and frontage signage on the correct side of the parcel.",
+  "change": "Restore 19.73 m shopfront to the north west car park, with projecting glazed canopy, signs, doorway and queue protection facing the customer approach. Preserve the original surveyed roof in its service-side frame.",
   "unknown": "Unit number and tenancy cross-checked against the site plan. Sign plates use simplified lettering. Later alterations, rear servicing and bollard spacing uncertain.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
    "a": [
-    -1470.84,
-    961.64
+    -1494.12,
+    1021.87
    ],
    "b": [
-    -1454.71,
-    975.43
+    -1510.02,
+    1010.18
    ],
    "number": "C3413",
    "style": "pair",
    "ridge": 14.23,
    "ground": 3.37,
-   "sill": 3.455,
+   "sill": 3.412,
    "paving": [
     [
-     -9.438,
+     -9.197,
+     3.318
+    ],
+    [
+     -7.665,
+     3.302
+    ],
+    [
+     -6.132,
+     3.286
+    ],
+    [
+     -4.599,
      3.27
     ],
     [
-     -7.722,
-     3.25
+     -3.066,
+     3.265
     ],
     [
-     -6.006,
-     3.25
-    ],
-    [
-     -4.29,
-     3.25
-    ],
-    [
-     4.29,
-     3.23
-    ],
-    [
-     6.006,
+     3.066,
      3.29
     ],
     [
-     7.722,
-     3.27
+     4.599,
+     3.277
     ],
     [
-     9.438,
-     3.25
+     6.132,
+     3.262
+    ],
+    [
+     7.665,
+     3.247
+    ],
+    [
+     9.197,
+     3.248
     ]
-   ]
-  }
+   ],
+   "shell_axis": {
+    "a": [
+     -1470.84,
+     961.64
+    ],
+    "b": [
+     -1454.71,
+     975.43
+    ]
+   }
+  },
+  "orientation_evidence": "Aviva site plan, September 2026, units 8 to 11 opposite the John Lewis side and 1 to 6 facing the outer parking area. Checked against Esri World Imagery at z18. Both runs back onto the inner servicing yard."
  },
  "way/191972363": {
   "title": "Currys - Unit 5B, West Quay Retail Park",
@@ -781,63 +1027,90 @@
   "sha256": "3e3ef53c06974765c2706f043ba7dee3a79ed2128f949fd6a40bc355542ec209",
   "image_url": "https://westquayretail.com/wp-content/uploads/2025/02/Our-Stores-Header-scaled.jpg",
   "scope": "direct",
-  "face": "Southeast",
+  "face": "North west car park",
   "eye": [
-   -1440.13,
-   963.065,
-   4.826
+   -1494.739,
+   1041.295,
+   4.829
   ],
   "target": [
-   -1446.955,
-   980.72,
-   9.137
+   -1486.481,
+   1028.243,
+   8.194
   ],
-  "fov": 76,
+  "fov": 78,
   "observed": "Purple Currys projecting board over glass doors flanked by white panels. Tall white masts and railwork joining the neighbouring food shop. EA survey spans 948 samples, median 13.31 m ODN.",
-  "change": "Rebuild 18.77 m retail frontage, steel and glazed canopy and frontage signage on the correct side of the parcel.",
+  "change": "Restore 19.88 m shopfront to the north west car park, with projecting glazed canopy, signs, doorway and queue protection facing the customer approach. Preserve the original surveyed roof in its service-side frame.",
   "unknown": "Unit number and tenancy cross-checked against the site plan. Sign plates use simplified lettering. Later alterations, rear servicing and bollard spacing uncertain.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
    "a": [
-    -1454.71,
-    975.43
+    -1478.39,
+    1034.03
    ],
    "b": [
-    -1439.2,
-    986.01
+    -1494.12,
+    1021.87
    ],
    "number": "C3429",
    "style": "pair",
    "ridge": 14.19,
    "ground": 3.35,
-   "sill": 3.355,
+   "sill": 3.419,
    "paving": [
     [
-     -8.214,
-     3.23
+     -9.271,
+     3.286
     ],
     [
-     -6.498,
-     3.17
+     -7.726,
+     3.298
     ],
     [
-     -4.782,
-     3.18
+     -6.181,
+     3.304
     ],
     [
-     3.798,
-     3.21
+     -4.636,
+     3.302
     ],
     [
-     5.514,
-     3.2
+     -3.09,
+     3.301
     ],
     [
-     7.23,
-     3.19
+     3.09,
+     3.31
+    ],
+    [
+     4.636,
+     3.309
+    ],
+    [
+     6.181,
+     3.313
+    ],
+    [
+     7.726,
+     3.317
+    ],
+    [
+     9.271,
+     3.321
     ]
-   ]
-  }
+   ],
+   "shell_axis": {
+    "a": [
+     -1454.71,
+     975.43
+    ],
+    "b": [
+     -1439.2,
+     986.01
+    ]
+   }
+  },
+  "orientation_evidence": "Aviva site plan, September 2026, units 8 to 11 opposite the John Lewis side and 1 to 6 facing the outer parking area. Checked against Esri World Imagery at z18. Both runs back onto the inner servicing yard."
  },
  "way/191972365": {
   "title": "Smyths - Unit 6, West Quay Retail Park",
@@ -849,78 +1122,97 @@
   "sha256": "3e3ef53c06974765c2706f043ba7dee3a79ed2128f949fd6a40bc355542ec209",
   "image_url": "https://westquayretail.com/wp-content/uploads/2025/02/Our-Stores-Header-scaled.jpg",
   "scope": "direct",
-  "face": "Southeast",
+  "face": "North west car park",
   "eye": [
-   -1415.969,
-   985.912,
-   5.156
+   -1480.153,
+   1052.943,
+   4.684
   ],
   "target": [
-   -1433.03,
-   997.785,
-   9.117
+   -1466.139,
+   1040.191,
+   8.178
   ],
-  "fov": 76,
+  "fov": 78,
   "observed": "Former Poundland plot. Broad gable with large sign suspended between paired masts, clear canopy and low rain cover on silver posts. EA survey spans 1114 samples, median 12.82 m ODN.",
-  "change": "Rebuild 24.75 m retail frontage, steel and glazed canopy and frontage signage on the correct side of the parcel.",
+  "change": "Restore 24.07 m shopfront to the north west car park, with projecting glazed canopy, signs, doorway and queue protection facing the customer approach. Preserve the original surveyed roof in its service-side frame.",
   "unknown": "Unit number and tenancy cross-checked against the site plan. Sign plates use simplified lettering. Later alterations, rear servicing and bollard spacing uncertain.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
    "a": [
-    -1442.44,
-    989.75
+    -1456.46,
+    1047.35
    ],
    "b": [
-    -1423.62,
-    1005.82
+    -1475.36,
+    1032.45
    ],
    "number": "C3440",
    "style": "gable",
    "ridge": 13.37,
    "ground": 3.33,
-   "sill": 3.635,
+   "sill": 3.403,
    "paving": [
     [
-     -11.201,
-     3.28
+     -11.363,
+     3.274
     ],
     [
-     -9.485,
-     3.27
+     -9.74,
+     3.265
     ],
     [
-     -7.769,
-     3.26
+     -8.117,
+     3.251
     ],
     [
-     -6.053,
-     3.25
+     -6.493,
+     3.242
     ],
     [
-     -4.337,
-     3.26
+     -4.87,
+     3.259
     ],
     [
-     4.243,
-     3.29
+     -3.247,
+     3.264
     ],
     [
-     5.959,
-     3.29
+     3.247,
+     3.305
     ],
     [
-     7.675,
-     3.29
+     4.87,
+     3.3
     ],
     [
-     9.391,
-     3.31
+     6.493,
+     3.302
     ],
     [
-     11.107,
-     3.31
+     8.117,
+     3.297
+    ],
+    [
+     9.74,
+     3.293
+    ],
+    [
+     11.363,
+     3.306
     ]
-   ]
-  }
+   ],
+   "shell_axis": {
+    "a": [
+     -1442.44,
+     989.75
+    ],
+    "b": [
+     -1423.62,
+     1005.82
+    ]
+   }
+  },
+  "orientation_evidence": "Aviva site plan, September 2026, units 8 to 11 opposite the John Lewis side and 1 to 6 facing the outer parking area. Checked against Esri World Imagery at z18. Both runs back onto the inner servicing yard."
  }
 }

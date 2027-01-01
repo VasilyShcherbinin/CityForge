@@ -1,0 +1,175 @@
+{
+ "way/190394405": {
+  "title": "St Mary's School, former Ascupart Council School",
+  "record": 3585,
+  "scope": "direct",
+  "face": "Mapped segment 0 in the local survey frame, see eye and target",
+  "eye": [
+   -254.127,
+   1100.854,
+   6.04
+  ],
+  "target": [
+   -232.92,
+   1127.012,
+   11.35
+  ],
+  "fov": 73,
+  "url": "https://www.walkwheelcycletrust.org.uk/our-blog/projects/st-mary-s-school-street-creating-safer-spaces-for-walking-and-cycling-to-school/",
+  "secondary": "https://environment.data.gov.uk/tiles/collections/survey/lidar_point_cloud/2024/NaN/SU4010",
+  "author": "Walk Wheel Cycle Trust and Sustrans, St Mary's School Street. Southampton City Council local list.",
+  "era": "EA P_13093 on 7 May 2024. Where the fixed profile is available retain it for comparison.",
+  "rights": "No photographs distributed. Environment Agency LiDAR under OGL v3.0.",
+  "outline": [
+   [
+    -245.32,
+    1126.92
+   ],
+   [
+    -218.4,
+    1127.12
+   ],
+   [
+    -218.41,
+    1128.03
+   ],
+   [
+    -202.63,
+    1128.15
+   ],
+   [
+    -202.71,
+    1140.05
+   ],
+   [
+    -201.79,
+    1140.06
+   ],
+   [
+    -201.8,
+    1142.45
+   ],
+   [
+    -203.78,
+    1142.43
+   ],
+   [
+    -203.82,
+    1147.41
+   ],
+   [
+    -210.24,
+    1147.36
+   ],
+   [
+    -210.25,
+    1148.67
+   ],
+   [
+    -219.18,
+    1148.61
+   ],
+   [
+    -219.17,
+    1147.5
+   ],
+   [
+    -238.78,
+    1147.35
+   ],
+   [
+    -238.72,
+    1139.0
+   ],
+   [
+    -245.41,
+    1138.94
+   ],
+   [
+    -245.32,
+    1126.92
+   ]
+  ],
+  "edge": 0,
+  "observed": "Three storeys of red brick. The south elevation starts with three singles, then two groups of four including a close central pair. Pale window dressings, keystones, two horizontal bands and a tall narrow entrance bay with a curved head over the stair window. Railings above parapet, yellow pedestrian rail and purple collection bin visible in November 2021.",
+  "change": "Recover the raised stair on the measured south wall, flat main roof, roof railing, photovoltaics and low east return. Group the white mullions, stone bands and hoppers facing the playground.",
+  "unknown": "Classroom layouts, north-facing glazing, precise stone mouldings and boundary gaps are estimates. Street furniture represents the 2021 report. No current school traffic restrictions asserted.",
+  "image_url": "https://www.walkwheelcycletrust.org.uk/media/10885/cars-parked-outside-st-marys-school-during-school-run.png?width=730&height=410&v=1daef0c381a1390",
+  "photo_sha256": "61d80f0ec3e7de0990d6eb83c31f8552bbd6306e4f32815204cf346030b26b82",
+  "references": [
+   {
+    "url": "https://www.walkwheelcycletrust.org.uk/media/10891/sustrans-st-marys-southampton-report_-data-collection-and-methodology.pdf#page=14",
+    "observed": "South face, 2021. Cover shows the paired recycling bins and steel pedestrian rail in context.",
+    "sha256": "9c6ada1fa06eb6ac78ddd07f0b35bd86191434c11313ea8fcaf50fe3356f18d5"
+   },
+   {
+    "url": "https://www.southampton.gov.uk/media/dyvibtd4/local-list-with-descriptions_tcm63-367456.pdf#page=2",
+    "observed": "Council local list describes 1909 red brick, stone dressings, roof rail and plaque."
+   }
+  ]
+ },
+ "way/190394406": {
+  "title": "Low classroom wing east of St Mary's School",
+  "record": 3596,
+  "scope": "plan",
+  "face": "Mapped segment 0 in the local survey frame, see eye and target",
+  "eye": [
+   -183.292,
+   1108.035,
+   8.36
+  ],
+  "target": [
+   -179.488,
+   1133.065,
+   6.12
+  ],
+  "fov": 81,
+  "url": "https://www.openstreetmap.org/way/190394406",
+  "secondary": "https://environment.data.gov.uk/tiles/collections/survey/lidar_point_cloud/2024/NaN/SU4010",
+  "author": "Plan via OpenStreetMap contributors. Measurements from Environment Agency, OGL v3.0.",
+  "era": "EA P_13093 on 7 May 2024. Where the fixed profile is available retain it for comparison.",
+  "rights": "No photographs distributed. Environment Agency LiDAR under OGL v3.0.",
+  "outline": [
+   [
+    -195.48,
+    1131.94
+   ],
+   [
+    -163.55,
+    1132.19
+   ],
+   [
+    -163.64,
+    1144.19
+   ],
+   [
+    -167.32,
+    1144.16
+   ],
+   [
+    -167.39,
+    1153.1
+   ],
+   [
+    -175.41,
+    1153.04
+   ],
+   [
+    -175.34,
+    1144.12
+   ],
+   [
+    -195.58,
+    1143.97
+   ],
+   [
+    -195.48,
+    1131.94
+   ]
+  ],
+  "edge": 0,
+  "observed": "South-facing long, low wing against the railway. Orthophoto shows light and dark roof sections. Flight profile crests near the south wall at 8.1 m and descends towards the north. Short north spur sits higher than the adjoining eaves.",
+  "change": "Replace high monolithic eaves with asymmetric slopes, a stepped north roof and a lighter strip on the eastern front.",
+  "unknown": "No conclusive street view of the low wing. Window pattern and use inferred. No identification with the council list's 1882 building."
+ }
+}

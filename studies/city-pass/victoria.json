@@ -55,12 +55,12 @@
   ],
   "fov": 64,
   "observed": "Identified neighbour in sale view at 221. Narrow bay below hipped hood at left and narrow high window. Two tall lower sashes and low brick wall at the passage.",
-  "change": "Rebuild the single projecting bay and short boundary across a measured 4.73 m span and 15.87 m depth. Fit the main roof at 7.02 m above plot datum.",
+  "change": "Separate lower sashes with red brick pier below the hipped cap. Shift this bay to the strip centred 0.59 m right of the frontage centre, put the stack at the party line and leave the outer passage open. The entry is inferred at the side.",
   "unknown": "Exact rear openings, present finish, drive details, paving and planting remain unresolved.",
   "rights": "Reference only. No image redistributed.",
   "anchor": "221",
-  "photo_sha256": "5fd51148f94e96627134425f3778d3a015ab2150725fabfd1ba7cb0be44a1ca8",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/56faa41f4/64624263/56faa41f4d168bc3751fcc21f36b184e_max_296x197.jpg",
+  "photo_sha256": "31bfe7b29976b33672fc572b81411b62ecbb0ef60169262129780772ef91d339",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/56faa41f4/64624263/56faa41f4d168bc3751fcc21f36b184e_max_656x437.jpg",
   "finish": [
    "brown",
    "cream",
@@ -270,13 +270,13 @@
    8.213
   ],
   "fov": 64,
-  "observed": "Identified neighbour in sale view at 207. Pale grey neighbouring left frontage, paired dark-framed upper lights and a brick wall. Sale sign obscures the low side.",
-  "change": "Rebuild the brick string, pale lower projection and right window group across a measured 4.86 m span and 12.96 m depth. Fit the main roof at 7.62 m above plot datum.",
+  "observed": "The left neighbour at No 207 has a pale grey face with a broad upper unit divided into short dark red casements, matching dark door and red boundary. The sale sign masks part of the lower projection.",
+  "change": "Split the dark red high casements with white piers, restore the pale cap over the projected lower range and use the dark door colour visible below the sale board.",
   "unknown": "Exact rear openings, present finish, drive details, paving and planting remain unresolved.",
   "rights": "Reference only. No image redistributed.",
   "anchor": "207",
-  "photo_sha256": "4f52e817e79b78ec0f4d7b73f088bb6d7ca481e8d0614d9c86b8ef14df289d16",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/8278d1e89/118831214/8278d1e89445c80bab14901303879af8_max_296x197.jpg",
+  "photo_sha256": "bb80c07a8d4b1b502e5661e161c49cd2b47fb952a88b9ba50430adee6d5f38a1",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/8278d1e89/118831214/8278d1e89445c80bab14901303879af8_max_656x437.jpg",
   "finish": [
    "pale",
    "cream",
@@ -343,12 +343,12 @@
   ],
   "fov": 64,
   "observed": "Numbered sale photograph. Red end with pale blue enclosed porch on right and wide white casements. Paved drive and planters near front wall.",
-  "change": "Rebuild the brick string, pale lower projection and left window group across a measured 5.17 m span and 15.34 m depth. Fit the main roof at 7.67 m above plot datum.",
+  "change": "Return the powder-blue entrance across the right projection. Step the broad four-light lower unit beside the doorway. Add the row of small planters along the plinth.",
   "unknown": "Exact rear openings, present finish, drive details, paving and planting remain unresolved.",
   "rights": "Reference only. No image redistributed.",
   "anchor": "201",
-  "photo_sha256": "8fa3b27e038d89b4940f61b3519ae386b714b2352a23da7f2891728763f9169f",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/ba3225e30/65134371/ba3225e302e2e0605a49f5db28a733c6_max_296x197.jpg",
+  "photo_sha256": "1ef2e530442be8ab1aebbebe3e18197bfed7890d4a9cc3e8e2ab70f4ced98a42",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/ba3225e30/65134371/ba3225e302e2e0605a49f5db28a733c6_max_656x437.jpg",
   "finish": [
    "red",
    "cream",
@@ -415,12 +415,12 @@
   ],
   "fov": 64,
   "observed": "Numbered sale photograph. Pale blue facade and dark blue door at right. Low horizontal window to the upper left, continuous canopy and paved apron.",
-  "change": "Rebuild the brick string, pale lower projection and left window group across a measured 4.97 m span and 15.33 m depth. Fit the main roof at 7.63 m above plot datum.",
+  "change": "Split the horizontal upper and lower casements in two and carry the pale squared porch roof over the blue base and dark right door.",
   "unknown": "Exact rear openings, present finish, drive details, paving and planting remain unresolved.",
   "rights": "Reference only. No image redistributed.",
   "anchor": "197",
-  "photo_sha256": "7c60b53c47de8d431028bf700e70e1b25b858b8a2b67d670c6af6a8aa4b28c0d",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/9c9ccfc10/130614263/9c9ccfc1098283324b7629e9a003632a_max_296x197.jpg",
+  "photo_sha256": "b6cca0f9fc26d473df7cd61b0cfc81848c43ca800a6a1270d55c19e11520f288",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/9c9ccfc10/130614263/9c9ccfc1098283324b7629e9a003632a_max_656x437.jpg",
   "finish": [
    "pale",
    "cream",
@@ -620,9 +620,9 @@
   "era": "Archived property view. Capture date unresolved.",
   "face": "Victoria Road",
   "eye": [
-   595.38,
-   -350.845,
-   7.044
+   598.1,
+   -347.973,
+   7.46
   ],
   "target": [
    604.689,
@@ -631,12 +631,12 @@
   ],
   "fov": 64,
   "observed": "Identified neighbour in sale view at 187. Red left neighbour to the end with pale ground light, broad upper window and a white entrance to the right.",
-  "change": "Rebuild the brick string, pale lower projection and left window group across a measured 4.41 m span and 13.12 m depth. Fit the main roof at 7.62 m above plot datum.",
+  "change": "Rebuild the smaller window group and shared pent edge with a white underside above the door and squared left bay. Clear the sightline between the gate and upper lights.",
   "unknown": "Exact rear openings, present finish, drive details, paving and planting remain unresolved.",
   "rights": "Reference only. No image redistributed.",
   "anchor": "187",
-  "photo_sha256": "a29021bc88190247b5273c6a3f629a6a83d4571e66408dae1276a224f2f006b8",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/4c8145088/86332890/4c814508875a8fcedb4cc5b9b4f6eaa3_max_296x197.jpeg",
+  "photo_sha256": "2b3520d66e5246ede6c08ab3bfc490dfef24b5db457be332a2f2c3c38f62eb45",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/4c8145088/86332890/4c814508875a8fcedb4cc5b9b4f6eaa3_max_656x437.jpeg",
   "finish": [
    "red",
    "cream",
@@ -882,17 +882,17 @@
    9.063
   ],
   "fov": 64,
-  "observed": "Identified neighbour in sale view at 169. Painted white wall beside 169. A left covered doorway and dark hood contrast against the white framed lights behind low hedges.",
-  "change": "Rebuild the brick string, pale lower projection and right window group across a measured 4.38 m span and 13.20 m depth. Fit the main roof at 7.80 m above plot datum.",
-  "unknown": "Exact rear openings, present finish, drive details, paving and planting remain unresolved.",
+  "observed": "The No 169 sale view shows red brick to the right of the doorway, a white gridded light and a dark hedge. A second, white dwelling appears beyond the first window. Two low May returns extend into the left edge of the plot from the porch at No 169.",
+  "change": "Correct the adjacent plot in the No 169 photograph. Extend the shared porch to the left side under its brown sloped cap. Use a brick face with white gridded lights and the clipped hedge below.",
+  "unknown": "The palm masks the gap at the entrance and may conceal a second recessed door. The white frontage is farther along the row. Verify the address transition from the pavement.",
   "rights": "Reference only. No image redistributed.",
   "anchor": "169",
-  "photo_sha256": "9a3b86f214a6b45b5db2440a2cb926fe55112c5730ebcbbd8e88f23d9ae66855",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/78bd6c3fe/146048597/78bd6c3fe3a2eaeae6f809ee5c28a11a_max_296x197.jpg",
+  "photo_sha256": "7034eb918df5d6444d4a0b47a2c376b535a6033b0844df38b8a37db8e76ac2e1",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/78bd6c3fe/146048597/78bd6c3fe3a2eaeae6f809ee5c28a11a_max_656x437.jpg",
   "finish": [
-   "white",
+   "red",
    "cream",
-   "white"
+   "brown"
   ],
   "tiles": "slate",
   "style": "estate",
@@ -991,12 +991,12 @@
   ],
   "fov": 64,
   "observed": "Numbered sale photograph. Red brick and white glazing behind mature trees. Brick wall and greenery near a sale board. Lower details obscured.",
-  "change": "Rebuild the brick string, pale lower projection and right window group across a measured 4.41 m span and 13.12 m depth. Fit the main roof at 7.22 m above plot datum.",
+  "change": "Add the white projecting lower window, left end stack and planting behind the low masonry. The tree obscures the entry in the archive.",
   "unknown": "Exact rear openings, present finish, drive details, paving and planting remain unresolved.",
   "rights": "Reference only. No image redistributed.",
   "anchor": "165",
-  "photo_sha256": "ad492a6371872b0ab90e00b8851a929b73404d04a04b14ee11fcacfc76850e8d",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/8a6261dec/121934936/8a6261deca1dda54ec00da1cf5ad08f2_max_296x197.jpg",
+  "photo_sha256": "53ea101b9156f2e974cf01a357c6eb4e312f2cc51a7c4992d043349fa2f9ba0f",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/8a6261dec/121934936/8a6261deca1dda54ec00da1cf5ad08f2_max_656x437.jpg",
   "finish": [
    "red",
    "cream",
@@ -1027,12 +1027,12 @@
   ],
   "fov": 64,
   "observed": "Numbered sale photograph. Right end has a dark band, enclosed red porch with white entrance, broad pale windows and bins inside wall.",
-  "change": "Rebuild the brick string, pale lower projection and left window group across a measured 4.43 m span and 13.13 m depth. Fit the main roof at 7.62 m above plot datum.",
+  "change": "Place the white glazed entrance at the left under a separate little roof against brick piers. The right pane group has a horizontal lintel. Add paired bins and the concrete-capped pier.",
   "unknown": "Exact rear openings, present finish, drive details, paving and planting remain unresolved.",
   "rights": "Reference only. No image redistributed.",
   "anchor": "163",
-  "photo_sha256": "d8787f5b5d69e316b56b1217344e3fae6941beab2312840e272914dfcd2d8c18",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/65aca6b6b/91394508/65aca6b6b33336bce4a9d0b8567cfeda_max_296x197.jpeg",
+  "photo_sha256": "702a916cac0228eaf457c2bdd7bc8751e7c0ed357492a4ef6dda1553f4f051f2",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/65aca6b6b/91394508/65aca6b6b33336bce4a9d0b8567cfeda_max_656x437.jpeg",
   "finish": [
    "red",
    "cream",
@@ -1423,12 +1423,12 @@
   ],
   "fov": 64,
   "observed": "Identified neighbour in sale view at 143. Left end of the long terrace at the street name board. Upper white casement with hedge partly concealing a pale lower window.",
-  "change": "Rebuild the brick string, pale lower projection and right window group across a measured 4.42 m span and 13.12 m depth. Fit the main roof at 7.93 m above plot datum.",
+  "change": "Install a two-line road plate, low hedge, boundary rails and white door jamb on the right side. Use the paired white lintel over the main ground window.",
   "unknown": "Exact rear openings, present finish, drive details, paving and planting remain unresolved.",
   "rights": "Reference only. No image redistributed.",
   "anchor": "143",
-  "photo_sha256": "60c6cccbee12bd674542a6b236babb92252634307ea699eac374176fba89302d",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/e750405c7/136449749/e750405c70558dbc223193278ae0a728_max_296x197.jpeg",
+  "photo_sha256": "bd213608d67af11cbf181e853fb2cada0ba69e9f4d0ecb0da3479fcf299d6a73",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/e750405c7/136449749/e750405c70558dbc223193278ae0a728_max_656x437.jpeg",
   "finish": [
    "red",
    "cream",
@@ -1917,23 +1917,23 @@
   "era": "Archived property view. Capture date unresolved.",
   "face": "Victoria Road",
   "eye": [
-   670.719,
-   -218.315,
-   9.386
+   679.895,
+   -210.453,
+   9.686
   ],
   "target": [
-   680.236,
-   -221.503,
-   10.173
+   680.814,
+   -220.327,
+   10.562
   ],
-  "fov": 64,
+  "fov": 70,
   "observed": "Identified neighbour in sale view at 125. Right end of the brick terrace adjacent to the pale low group at 125. Broad pent roof, square casements and a smaller pointed hood over the covered front door.",
-  "change": "Rebuild the canopied entrance beneath a gable across a measured 5.01 m span and 9.79 m depth. Fit the main roof at 8.86 m above plot datum.",
+  "change": "Place the larger gabled upper light above the smaller square opening at the end passage. Fit a long canopy with a pointed projection and brick pier to the left side.",
   "unknown": "Exact rear openings, present finish, drive details, paving and planting remain unresolved.",
   "rights": "Reference only. No image redistributed.",
   "anchor": "125",
-  "photo_sha256": "b0db790c2c93baa8bfa2a36a40d97f9d72f35ecc9d18a4e184ba1063a1fc36fb",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/d3acae35b/83156246/d3acae35be472a719b5c71161182513a_max_296x197.jpg",
+  "photo_sha256": "4815fc7c0777271d7a3fe5b11c2d4ee8cd3714b1f3bfa2347cea16d4a39c5e4f",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/d3acae35b/83156246/d3acae35be472a719b5c71161182513a_max_656x437.jpg",
   "finish": [
    "red",
    "cream",
@@ -2812,29 +2812,29 @@
  "way/810726962": {
   "title": "99 Victoria Road",
   "scope": "direct",
-  "url": "https://www.rightmove.co.uk/house-prices/details/7ed12c25-64ae-457b-9a5c-4a3e76eefe30",
+  "url": "https://www.rightmove.co.uk/house-prices/details/36c53246-3027-4c59-90ae-501449d92a5d",
   "secondary": "https://www.openstreetmap.org/way/810726962",
   "author": "Sale photograph via Rightmove. See listing for agent attribution.",
   "era": "Archived property view. Capture date unresolved.",
   "face": "Victoria Road",
   "eye": [
-   706.009,
-   -132.608,
-   10.82
+   731.566,
+   -146.287,
+   9.61
   ],
   "target": [
-   714.446,
-   -138.043,
-   11.813
+   723.459,
+   -142.377,
+   11.267
   ],
-  "fov": 64,
-  "observed": "Identified neighbour in sale view at 101. Red brick strip at the left of the view of 101, paired upper and lower white windows, no canopy, block paving.",
-  "change": "Rebuild the flat terrace frontage and right windows across a measured 5.45 m span and 13.92 m depth. Fit the main roof at 8.22 m above plot datum.",
+  "fov": 61,
+  "observed": "The garden view at No 99 shows a brick side kitchen with chimney, left-hand return window, twin upper white sashes and a rear entry on the right. The neighbouring No 101 listing shows paired white upper and lower window axes at the pavement edge. The EA rear slope follows the photographed return.",
+  "change": "Use the two paired vertical sash axes from the adjacent 101 view. The sale gallery of No 99 confirms the long brick kitchen at the left of the main rear face, offset upper windows and white frames. Fit the kitchen roof to 4.0 m dropping to 2.53 m, with a brick chimney, pipe and narrow garden path.",
   "unknown": "Exact rear openings, present finish, drive details, paving and planting remain unresolved.",
   "rights": "Reference only. No image redistributed.",
-  "anchor": "101",
-  "photo_sha256": "e580d2e1e641f2c69392e163aeea29c76d38b13a56555fbf3e68802c455d7b13",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/0329a3a80/130057061/0329a3a80cb7c6a19dea50840df7068d_max_296x197.jpg",
+  "anchor": "99",
+  "photo_sha256": "98d37298ef02b911b8e982d0f3acdeec35a08c5b44f682d6c628b99b546bb453",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/da41ec6d0/146894534/da41ec6d088dd6b6090285a6d4e9850e_max_656x437.jpg",
   "finish": [
    "red",
    "cream",
@@ -2843,7 +2843,11 @@
   "tiles": "slate",
   "style": "plain",
   "hand": "R",
-  "plot": "99"
+  "plot": "99",
+  "additional_images": [
+   "https://www.rightmove.co.uk/house-prices/details/7ed12c25-64ae-457b-9a5c-4a3e76eefe30",
+   "https://media.rightmove.co.uk/dir/property-photo/0329a3a80/130057061/0329a3a80cb7c6a19dea50840df7068d_max_656x437.jpg"
+  ]
  },
  "way/1148154989": {
   "title": "102 Victoria Road",
@@ -3827,35 +3831,44 @@
   "url": "https://www.rightmove.co.uk/house-prices/details/811c6acb-09c1-4478-af08-d5f5efe56abc",
   "secondary": "https://www.openstreetmap.org/way/810714502",
   "author": "Sale photograph via Rightmove. See listing for agent attribution.",
-  "era": "Archived property view. Capture date unresolved.",
+  "era": "Rightmove listing linked to the September 2025 sale of 77, photograph date unknown. Pearsons December 2025 catalogue of the neighbouring shop and Environment Agency May 2024.",
   "face": "Victoria Road",
   "eye": [
-   724.196,
-   -75.026,
-   11.639
+   725.227,
+   -70.749,
+   12.563
   ],
   "target": [
-   734.339,
-   -71.481,
-   12.444
+   734.335,
+   -70.491,
+   12.843
   ],
-  "fov": 64,
-  "observed": "Identified neighbour in sale view at 77. Pale boarding under the left upper oriel, pale triangular infill, small gridded ground window and inner arch abutting 77.",
-  "change": "Rebuild the projecting gabled upper light and recessed doorway across a measured 5.95 m span and 10.42 m depth. Fit the main roof at 9.24 m above plot datum.",
-  "unknown": "Exact rear openings, present finish, drive details, paving and planting remain unresolved.",
+  "fov": 57,
+  "observed": "Left neighbour in the view of 77 and right neighbour beyond the shop in the photograph of 71 and 73. Both show red brick exposed alongside the white boarded apron, a pale gable, white four-pane oriel and the white arch beside 77. A short pale plinth and sill sit beneath the street light. The 2024 gable lies slightly left of centre.",
+  "change": "Preserve the paired entry arches beside the dark apron of 77 and light boarding on 75. Expose the brick either side, restore the two by two upper panes and short rendered plinth on this plot, and frame the house from north of the lamp.",
+  "unknown": "Door detail, rear elevation and parking surface remain provisional. The extent of the short plinth is based on the adjoining property image.",
   "rights": "Reference only. No image redistributed.",
   "anchor": "77",
   "photo_sha256": "be6a297802e5653bc4e0578217ae8bf0a31997730ba0f117834b10451e3718ff",
   "image_url": "https://media.rightmove.co.uk/dir/property-photo/466055ae3/147044600/466055ae32e577edec4d253b0f039834_max_656x437.jpeg",
   "finish": [
-   "white",
+   "red",
    "cream",
    "white"
   ],
   "tiles": "slate",
   "style": "oriel",
   "hand": "L",
-  "plot": "75"
+  "plot": "75",
+  "additional_images": [
+   "https://pearsons.com/documents/catalogues/Dec%2025.pdf#page=13"
+  ],
+  "additional_photos": [
+   {
+    "url": "https://pearsons.com/documents/catalogues/Dec%2025.pdf#page=13",
+    "photo_sha256": "848640367c780bd49e0a4228adc5cc64196b78c8fcc8c3847ca55a2f35a24f6e"
+   }
+  ]
  },
  "way/1148154973": {
   "title": "70 Victoria Road",
@@ -3895,30 +3908,30 @@
  },
  "way/810714499": {
   "title": "73 Victoria Road",
-  "scope": "plan",
-  "url": "https://www.rightmove.co.uk/house-prices/details/811c6acb-09c1-4478-af08-d5f5efe56abc",
+  "scope": "direct",
+  "url": "https://pearsons.com/documents/catalogues/Dec%2025.pdf#page=13",
   "secondary": "https://www.openstreetmap.org/way/810714499",
-  "author": "Sale photograph via Rightmove. See listing for agent attribution.",
-  "era": "Archived property view. Capture date unresolved.",
+  "author": "Pearsons and Field Palmer, December 2025 property auction, Lot 8",
+  "era": "December 2025 exterior, Environment Agency May 2024 and the July 2026 application decision for residential conversion.",
   "face": "Victoria Road",
   "eye": [
-   723.096,
-   -67.129,
-   11.76
+   724.428,
+   -65.613,
+   12.598
   ],
   "target": [
-   733.801,
-   -66.206,
-   12.914
+   733.706,
+   -65.844,
+   12.847
   ],
-  "fov": 64,
-  "observed": "Street comparison only. Per-plot mapped outline and EA roof. Facade pattern, colours and fittings inferred.",
-  "change": "Rebuild the projecting gabled upper light and recessed doorway across a measured 4.59 m span and 9.84 m depth. Fit the main roof at 8.69 m above plot datum.",
-  "unknown": "Exact rear openings, present finish, drive details, paving and planting remain unresolved.",
+  "fov": 59,
+  "observed": "The right half of the combined shop has the same wide display shutter and lettered strip as 71. A shorter opening above a solid plinth and red shutter box replace the second entrance. The upper gable projects on the right.",
+  "change": "Return the broad shutter beneath its four-pane oriel and the short narrow arch to its left. Keep the paired roofs at a common measured datum and separate the frontage from the red brick at 75.",
+  "unknown": "The approved conversion may since have changed the shutters or signs. The auction view is the last confirmed exterior. Rear projections and conservatory are outside this street study.",
   "rights": "Reference only. No image redistributed.",
-  "anchor": "77",
-  "photo_sha256": "be6a297802e5653bc4e0578217ae8bf0a31997730ba0f117834b10451e3718ff",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/466055ae3/147044600/466055ae32e577edec4d253b0f039834_max_656x437.jpeg",
+  "anchor": "71-73 Victoria Road, SO19 9DZ, south half, No. 73",
+  "photo_sha256": "848640367c780bd49e0a4228adc5cc64196b78c8fcc8c3847ca55a2f35a24f6e",
+  "image_url": "https://pearsons.com/documents/catalogues/Dec%2025.pdf#page=13",
   "finish": [
    "red",
    "cream",
@@ -3927,34 +3940,41 @@
   "tiles": "slate",
   "style": "oriel",
   "hand": "R",
-  "plot": "73"
+  "plot": "73",
+  "reference_page": 13,
+  "reference_image": 0,
+  "reference_sha256": "6c30bfe7f327c316167d534bf903c55c42d730d99581e778dbf5b50834915088",
+  "additional_images": [
+   "https://pearsons.com/documents/catalogues/Oct%2025.pdf#page=15",
+   "https://uhouse.uk/property/austen-heights-centenary-plaza-southampton-5g13h6"
+  ]
  },
  "way/810714496": {
   "title": "71 Victoria Road",
-  "scope": "plan",
-  "url": "https://www.rightmove.co.uk/house-prices/details/811c6acb-09c1-4478-af08-d5f5efe56abc",
+  "scope": "direct",
+  "url": "https://pearsons.com/documents/catalogues/Dec%2025.pdf#page=13",
   "secondary": "https://www.openstreetmap.org/way/810714496",
-  "author": "Sale photograph via Rightmove. See listing for agent attribution.",
-  "era": "Archived property view. Capture date unresolved.",
+  "author": "Pearsons and Field Palmer, December 2025 property auction, Lot 8",
+  "era": "December 2025 exterior, Environment Agency May 2024 and the July 2026 application decision for residential conversion.",
   "face": "Victoria Road",
   "eye": [
-   722.674,
-   -65.227,
-   11.786
+   723.627,
+   -64.887,
+   12.373
   ],
   "target": [
-   732.827,
-   -61.712,
-   13.064
+   732.873,
+   -61.921,
+   12.921
   ],
-  "fov": 64,
-  "observed": "Street comparison only. Per-plot mapped outline and EA roof. Facade pattern, colours and fittings inferred.",
-  "change": "Rebuild the projecting gabled upper light and recessed doorway across a measured 4.60 m span and 9.84 m depth. Fit the main roof at 8.86 m above plot datum.",
-  "unknown": "Exact rear openings, present finish, drive details, paving and planting remain unresolved.",
+  "fov": 57,
+  "observed": "White frontage with a single broad display shutter, narrow shuttered arch to the right and long vertical rainwater pipe. The auction plan and red boundary place the entrance in the left half of the shop. The gabled upper projection has four main panes over horizontal apron boards.",
+  "change": "Add a pale street face, ribbed grey shutters, magenta-red trim and a lettered Batteries & Spares panel below the white projecting oriel. Keep the jamb at the shared boundary.",
+  "unknown": "The approved conversion may since have changed the shutters or signs. The auction view is the last confirmed exterior. Rear projections and conservatory are outside this street study.",
   "rights": "Reference only. No image redistributed.",
-  "anchor": "77",
-  "photo_sha256": "be6a297802e5653bc4e0578217ae8bf0a31997730ba0f117834b10451e3718ff",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/466055ae3/147044600/466055ae32e577edec4d253b0f039834_max_656x437.jpeg",
+  "anchor": "71-73 Victoria Road, SO19 9DZ, north half, No. 71",
+  "photo_sha256": "848640367c780bd49e0a4228adc5cc64196b78c8fcc8c3847ca55a2f35a24f6e",
+  "image_url": "https://pearsons.com/documents/catalogues/Dec%2025.pdf#page=13",
   "finish": [
    "red",
    "cream",
@@ -3963,34 +3983,41 @@
   "tiles": "slate",
   "style": "oriel",
   "hand": "L",
-  "plot": "71"
+  "plot": "71",
+  "reference_page": 13,
+  "reference_image": 0,
+  "reference_sha256": "6c30bfe7f327c316167d534bf903c55c42d730d99581e778dbf5b50834915088",
+  "additional_images": [
+   "https://pearsons.com/documents/catalogues/Oct%2025.pdf#page=15",
+   "https://uhouse.uk/property/austen-heights-centenary-plaza-southampton-5g13h6"
+  ]
  },
  "way/810714497": {
   "title": "69,69a Victoria Road",
-  "scope": "plan",
-  "url": "https://www.rightmove.co.uk/house-prices/details/811c6acb-09c1-4478-af08-d5f5efe56abc",
+  "scope": "direct",
+  "url": "https://pearsons.com/documents/catalogues/Dec%2025.pdf#page=13",
   "secondary": "https://www.openstreetmap.org/way/810714497",
-  "author": "Sale photograph via Rightmove. See listing for agent attribution.",
-  "era": "Archived property view. Capture date unresolved.",
+  "author": "Pearsons and Field Palmer, December 2025 property auction, Lot 8",
+  "era": "December 2025 Pearsons sale catalogue of Nos. 71 and 73 and an undated rear sale photograph at 69A. Environment Agency May 2024.",
   "face": "Victoria Road",
   "eye": [
-   721.17,
-   -58.182,
-   11.918
+   722.773,
+   -58.714,
+   12.275
   ],
   "target": [
-   731.874,
-   -57.245,
-   13.034
+   731.916,
+   -57.319,
+   12.931
   ],
-  "fov": 64,
-  "observed": "Street comparison only. Per-plot mapped outline and EA roof. Facade pattern, colours and fittings inferred.",
-  "change": "Rebuild the projecting gabled upper light and recessed doorway across a measured 4.61 m span and 9.82 m depth. Fit the main roof at 8.96 m above plot datum.",
-  "unknown": "Exact rear openings, present finish, drive details, paving and planting remain unresolved.",
+  "fov": 54,
+  "observed": "The adjoining red frontage at the left edge has pale horizontal boarding under a four-pane upper window, over a subdivided lower window. The rear flat sale at 69A includes a white lower level, two glazed entrances and a tall sash above the sloping garden. The surveyed gable is on the right, 0.73 m past the centre.",
+  "change": "Rebuild the brick oriel with a white gable, fine horizontal apron and the matching upper and lower divisions. Add the rear lower door pair and vertical sash lights on the falling garden datum.",
+  "unknown": "Front door obscured by photo crop. The rear gate and planting may have changed since the sale view. No confirmation of brickwork repairs.",
   "rights": "Reference only. No image redistributed.",
-  "anchor": "77",
-  "photo_sha256": "be6a297802e5653bc4e0578217ae8bf0a31997730ba0f117834b10451e3718ff",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/466055ae3/147044600/466055ae32e577edec4d253b0f039834_max_656x437.jpeg",
+  "anchor": "71-73 Victoria Road, SO19 9DZ, neighbour at left, No. 69",
+  "photo_sha256": "848640367c780bd49e0a4228adc5cc64196b78c8fcc8c3847ca55a2f35a24f6e",
+  "image_url": "https://pearsons.com/documents/catalogues/Dec%2025.pdf#page=13",
   "finish": [
    "red",
    "cream",
@@ -3999,7 +4026,20 @@
   "tiles": "slate",
   "style": "oriel",
   "hand": "R",
-  "plot": "69"
+  "plot": "69",
+  "reference_page": 13,
+  "reference_image": 0,
+  "reference_sha256": "6c30bfe7f327c316167d534bf903c55c42d730d99581e778dbf5b50834915088",
+  "additional_images": [
+   "https://www.rightmove.co.uk/house-prices/details/7ee7a941-6b6c-4ed4-ae86-abf534260449"
+  ],
+  "additional_photos": [
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/7ee7a941-6b6c-4ed4-ae86-abf534260449",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/bb6b8459e/40340205/bb6b8459e680707e80213e2e22489958_max_656x437.jpg",
+    "photo_sha256": "7301450f0ac8f17331b232df6c3398fbc2a74bd26ac67a5fe429cde3d9099737"
+   }
+  ]
  },
  "way/810714494": {
   "title": "67 Victoria Road",
@@ -4111,30 +4151,30 @@
  },
  "way/810714489": {
   "title": "59,61 Victoria Road",
-  "scope": "plan",
-  "url": "https://www.rightmove.co.uk/house-prices/details/811c6acb-09c1-4478-af08-d5f5efe56abc",
+  "scope": "direct",
+  "url": "https://www.geograph.org.uk/photo/1983808",
   "secondary": "https://www.openstreetmap.org/way/810714489",
-  "author": "Sale photograph via Rightmove. See listing for agent attribution.",
-  "era": "Archived property view. Capture date unresolved.",
+  "author": "Rob Candlish and Peter Facey via Geograph, CC BY-SA 2.0",
+  "era": "2010 frontal view and 2007 street context before conversion. Environment Agency 7 May 2024 flight P_13093.",
   "face": "Victoria Road",
   "eye": [
-   714.775,
-   -40.324,
-   12.047
+   716.719,
+   -35.643,
+   13.212
   ],
   "target": [
-   727.145,
-   -36.351,
-   12.313
+   727.251,
+   -36.372,
+   13.192
   ],
-  "fov": 73,
-  "observed": "Street comparison only. Per-plot mapped outline and EA roof. Facade pattern, colours and fittings inferred.",
-  "change": "Rebuild the paired street openings and upper lights across a measured 9.28 m span and 9.93 m depth. Fit the main roof at 9.50 m above plot datum.",
-  "unknown": "Exact rear openings, present finish, drive details, paving and planting remain unresolved.",
+  "fov": 63,
+  "observed": "The second pair of gables south of the old cafe is set further apart than the pair above Victoria News. The historic frontal view has weathered pale bars in the gables, a long blank fascia over the doors and a central pipe. Gable centres from the May survey are -2.27 and +2.87 m along the frontage.",
+  "change": "Retain the wider paired gable spacing with pale trim, cross members, centre pipe and a plain horizontal band. Allow two domestic entrances at the former shopfront.",
+  "unknown": "Current apartments postdate the shop photograph. Conversion details and lower glazing are provisional. The adjoining former cafe site was two plots to the north. No fire damage inferred on this frontage.",
   "rights": "Reference only. No image redistributed.",
-  "anchor": "77",
-  "photo_sha256": "be6a297802e5653bc4e0578217ae8bf0a31997730ba0f117834b10451e3718ff",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/466055ae3/147044600/466055ae32e577edec4d253b0f039834_max_656x437.jpeg",
+  "anchor": "Next pair south of Victoria News, 59-61 Victoria Road",
+  "photo_sha256": "bfc9928873fc339ed705a6cf9a685e1b52c73a1de68d9f4059dc28b3332af539",
+  "image_url": "https://t0.geograph.org.uk/stamped/1983808_6e0ecf6b.jpg",
   "finish": [
    "red",
    "cream",
@@ -4143,34 +4183,44 @@
   "tiles": "slate",
   "style": "shop",
   "hand": "L",
-  "plot": "59"
+  "plot": "59",
+  "additional_photos": [
+   {
+    "url": "https://www.geograph.org.uk/photo/446036",
+    "image_url": "https://t0.geograph.org.uk/stamped/446036_8f461a03.jpg",
+    "photo_sha256": "fc029b17f4620f5bf142350105a3341c7493809754cc75b9df431687a895c89a"
+   }
+  ],
+  "additional_images": [
+   "https://www.192.com/places/so/so19-9/so19-9dz/"
+  ]
  },
  "way/810714491": {
   "title": "55,57 Victoria Road",
-  "scope": "plan",
-  "url": "https://www.geograph.org.uk/photo/1988300",
+  "scope": "direct",
+  "url": "https://www.geograph.org.uk/photo/446036",
   "secondary": "https://www.openstreetmap.org/way/810714491",
-  "author": "Rob Candlish via Geograph, CC BY-SA 2.0.",
-  "era": "Historic street view, see Geograph for capture date.",
+  "author": "Peter Facey via Geograph, CC BY-SA 2.0",
+  "era": "2007 street view and Environment Agency 7 May 2024 flight P_13093. Store identity checked against the March 2024 Food Standards Agency entry.",
   "face": "Victoria Road",
   "eye": [
-   712.316,
-   -28.687,
-   11.943
+   714.801,
+   -24.961,
+   13.25
   ],
   "target": [
-   725.238,
-   -27.338,
-   12.933
+   725.232,
+   -27.315,
+   13.251
   ],
-  "fov": 64,
-  "observed": "Street comparison only. Per-plot mapped outline and EA roof. Facade pattern, colours and fittings inferred.",
-  "change": "Rebuild the paired street openings and upper lights across a measured 9.14 m span and 9.82 m depth. Fit the main roof at 8.68 m above plot datum.",
-  "unknown": "Exact rear openings, present finish, drive details, paving and planting remain unresolved.",
+  "fov": 63,
+  "observed": "The view south from Obelisk Road puts this newsagent immediately beyond the former Victoria Cafe at 53. Two white projecting upper windows under gables, dark corner trims, red fascia with light lettering and a small projecting panel are visible. The survey confirms two gable peaks at -1.75 and +2.03 m from the frontage midpoint.",
+  "change": "Add two separate oriels with inset gable trim, closer to each other than those at 59 and 61. Restore the warm fascia, projecting panel, display cards and the pitched roof measured over the street.",
+  "unknown": "Historic shop colours, window cards and projecting panel graphics require a new view. The reported fire damage concerns the former cafe at 53 on the adjacent plot and is excluded here. Rear lights and chimney inferred.",
   "rights": "Reference only. No image redistributed.",
-  "anchor": "G1988300",
-  "photo_sha256": "9f0d0461bba0fa95396be69877e8d6532f3d0051d27092ede44bd5bce7dfb6bf",
-  "image_url": "https://t0.geograph.org.uk/stamped/1988300_e9cd4358.jpg",
+  "anchor": "First pair after Victoria Cafe, Victoria News 55-57 Victoria Road, SO19 9DZ",
+  "photo_sha256": "fc029b17f4620f5bf142350105a3341c7493809754cc75b9df431687a895c89a",
+  "image_url": "https://t0.geograph.org.uk/stamped/446036_8f461a03.jpg",
   "finish": [
    "red",
    "cream",
@@ -4179,6 +4229,11 @@
   "tiles": "slate",
   "style": "shop",
   "hand": "R",
-  "plot": "55"
+  "plot": "55",
+  "additional_photos": [],
+  "additional_images": [
+   "https://ratings.food.gov.uk/business/336097/victoria-news-southampton",
+   "https://docs.planning.org.uk/20240321/71/SAFMDHOZLPQ00/b8a490fkwpro60cf.pdf#page=13"
+  ]
  }
 }

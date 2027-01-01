@@ -119,33 +119,40 @@ class Plot(Base):
         opening(self, 0.047, 0.083, 1.062, 1.132, 0.834, 2, 1, WHITE)
         self.angles.pop()
 
-        self.bush(-2.131, -0.709, 0.383, 0.442)
         self.bush(1.341, -0.608, 0.479, 0.627)
 
     def studio(self):
+        # The old map records only the right part of the graphite studio.
+        # The 57 returns at 2.64?3.04 m span 5.9 m, and both the patio and
+        # interior listing views locate a continuous three-panel slider.
         carbon = (52, 55, 61)
-        prism(
-            self,
-            self.shape,
-            -1.42,
-            self.high,
-            carbon,
-            "paint",
-            1,
-            self.peak,
-            self.pitch,
+        self.angles.append((-0.088, -1.563, -1.196))
+        self.box(0, 1.85, -1.021, 5.78, 3.70, 3.693, carbon, "paint")
+        for x in np.arange(-2.845, 2.87, 0.125):
+            self.box(x, -0.038, -0.421, 0.031, 0.098, 3.067, (72, 75, 77), "paint")
+        # Fell away to the rear of the studio. The 0.319 m rear overhang
+        # is high above the neighbouring boundary and carries no supports.
+        self.poly(
+            [
+                (-2.96, -0.415, 2.863),
+                (2.96, -0.415, 2.863),
+                (2.96, 4.019, 2.768),
+                (-2.96, 4.019, 2.768),
+            ],
             SLATE,
+            "tile",
         )
-        for x in np.arange(-1.48, 1.48, 0.112):
-            self.box(x, -0.033, -0.973, 0.027, 0.077, 3.492, (67, 70, 75), "paint")
-        self.box(0, -0.181, 2.413, 3.059, 0.398, 0.36, IRON, "paint")
-        for x in (-1.225, -0.417, 0.417, 1.225):
-            self.box(x, -0.271, 2.389, 0.087, 0.085, 0.031, IVORY, "paint")
-        opening(self, 0.121, 0.107, 0.16, 2.172, 2.139, 3, 1, IRON)
-        self.box(-0.274, -0.199, 0.907, 0.041, 0.041, 0.371, IVORY, "paint")
-        for y in np.arange(-1.292, -0.063, 0.133):
-            self.box(0.011, y, -0.21, 2.782, 0.124, 0.303, (134, 105, 75), "paint")
-        self.bush(-1.297, -0.428, 0.198, 0.582)
+        self.box(0, 1.799, 2.61, 5.927, 4.437, 0.152, IRON, "paint")
+        self.box(0, -0.371, 2.553, 5.942, 0.123, 0.303, IRON, "paint")
+        for x in (-2.19, -0.703, 0.703, 2.199):
+            self.box(x, -0.267, 2.529, 0.089, 0.088, 0.033, IVORY, "paint")
+        for x in (-2.957, 2.957):
+            self.box(x, 1.797, 2.646, 0.057, 4.433, 0.148, IRON, "paint")
+        opening(self, 0.248, 0.132, 0.338, 3.139, 2.157, 3, 1, IRON)
+        self.box(-0.282, -0.222, 1.216, 0.04, 0.047, 0.372, IVORY, "paint")
+        for y in np.arange(-0.679, -0.05, 0.137):
+            self.box(0.079, y, 0.157, 5.514, 0.13, 0.218, (134, 105, 75), "paint")
+        self.angles.pop()
 
     def garden(self):
         cream = self.number == "0468"

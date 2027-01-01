@@ -127,27 +127,30 @@
   "way/190393829": {
     "title": "My Superstore, 128 St Mary Street",
     "eye": [
-      -448.21,
-      1092.36,
-      6.89
+      -442.44,
+      1084.58,
+      6.94
     ],
     "target": [
-      -437.32,
-      1101.3,
-      9.27
+      -429.62,
+      1099.01,
+      9.287
     ],
-    "fov": 75,
+    "fov": 74,
     "face": "West facade and south return, St Mary Street",
     "era": "14 November 2019",
     "scope": "direct",
     "url": "https://www.geograph.org.uk/photo/6741105",
     "secondary": "https://www.ukpostcodecheck.com/address/3056d2f0/my-superstore-ltd._128-st.-mary-street_southampton_so14-1pg",
-    "observed": "The cream corner has two upper window levels, brick shop base and continuous return sign over the side display.",
-    "change": "Wrap the shop to face the square, separate the rear drop and model upper windows, side light and fascia.",
-    "unknown": "Smaller vents, recessed door, exact roof pitch, shop displays and street bollards omitted.",
+    "observed": "The cream corner has two upper window levels, brick shop base and continuous return sign over the side display. At the east end are a small vent, recessed door, left cafe display and two pale upper windows under the low slate pitch. The third window is over the next parcel.",
+    "change": "Wrap the shop to face the square, separate the rear drop and model upper windows, side light and fascia. Restore the vent, display edge, small wall panel, upper lights, hood and pitched return on this footprint only. Preserve the corner detail. Shift southwest to include the rear lights beyond the street tree.",
+    "unknown": "The shop contents, door depth and upper window depths are interpreted. The portable displays and pavement bollards are omitted.",
     "credit": "Hugh Venables, Geograph",
     "rights": "Photographs for reference only. Credit and licence on source page.",
-    "sha256": "edaeb9b10168bd1b93a5e7810a0f63619aeec713508185d5f87cb5d4a6da251a"
+    "sha256": "edaeb9b10168bd1b93a5e7810a0f63619aeec713508185d5f87cb5d4a6da251a",
+    "additional_images": [
+      "https://s1.geograph.org.uk/geophotos/06/74/11/6741105_fa00f7ec_1024x1024.jpg"
+    ]
   },
   "way/190393749": {
     "title": "Cafe bay beside My Superstore",

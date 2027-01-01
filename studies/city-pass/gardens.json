@@ -13,19 +13,35 @@
   "era": "Historic sales. Location pins tested against two runs of UPRNs and the return near 16 and 17.",
   "face": "west",
   "eye": [
-   960.309,
-   -421.345,
-   16.591
+   960.318,
+   -415.27,
+   16.976
   ],
   "target": [
-   969.665,
-   -419.755,
-   18.172
+   970.162,
+   -418.832,
+   18.052
   ],
-  "fov": 63,
-  "observed": "Left end with single light on flank, bare brick lower course, pale upper wall, low wall and grass.",
-  "change": "Restore 4.78 m span along the mapped outer edge with a separate projection and side access.",
-  "unknown": "Low wall lengths, flank details, rear roofs and current garden planting not established."
+  "fov": 68,
+  "observed": "No 1 shows a clear pale side over red brick, square upper flank light behind the rain pipe, small tiled side canopy, pale bow, lawn and low planting on the right. The No 2 oblique confirms the low brick plinth and pale left end.",
+  "change": "Use the visible flank as the primary viewing angle. Restore the upper return light and warm tiled porch, two-colour flank, lawn aligned to the approach and lower planting away from the access.",
+  "unknown": "The garden edge and planting are time-specific. Depth of the small side canopy and placement of the rainwater pipe are estimates.",
+  "additional": [
+   {
+    "reference": "sw102",
+    "url": "https://www.rightmove.co.uk/house-prices/details/080d1240-fd9d-461c-9036-c493e142b631",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/4933d3430/56149612/4933d343031bd6bf13a5f47e4fa00a7a_max_656x437.jpg",
+    "author": "Rightmove sale photograph of 1 Swift Gardens. External study only.",
+    "photo_sha256": "96f3ef8087574d5334fc2e33775aab59c9ace51036dd14ae4e749ec9e41d2097"
+   },
+   {
+    "reference": "gard2g5",
+    "url": "https://www.rightmove.co.uk/house-prices/details/ed1740d2-2177-47c2-8420-86223ba2c393",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/1cc5a457e/64962651/1cc5a457e5655b027f00f94635f35009_max_656x437.jpg",
+    "author": "Rightmove gard2",
+    "photo_sha256": "fbc4e911bfbef6dffbe24ada6118de1cdfa50c58fc6752b8b8356ee01cf5837c"
+   }
+  ]
  },
  "way/809469115": {
   "title": "2 Swift Gardens",
@@ -125,19 +141,35 @@
   "era": "Historic sales. Location pins tested against two runs of UPRNs and the return near 16 and 17.",
   "face": "west",
   "eye": [
-   967.13,
-   -444.839,
-   15.755
+   966.331,
+   -440.982,
+   16.11
   ],
   "target": [
-   976.47,
-   -443.16,
-   17.257
+   976.539,
+   -443.351,
+   17.021
   ],
-  "fov": 63,
-  "observed": "Cream left half above red brick low plinth, light upper bow, clipped hedge along the wall to the left of No.6.",
-  "change": "Restore 4.80 m span along the mapped outer edge with a separate projection and side access.",
-  "unknown": "Low wall lengths, flank details, rear roofs and current garden planting not established."
+  "fov": 65,
+  "observed": "The No 6 view shows the cream left half distinct from white boards on No 6. Dark upper glazing, separate ground casements and red plinth are visible beyond low mixed shrubs. The return at right in the No 4 source has a visible 5 and a pale wall over brick.",
+  "change": "Warm the cream upper face, extend brick onto the side, lighten the narrow fascia and break up the tall planting between frontages. Keep the lane to No 4 and side drain in view.",
+  "unknown": "The overgrown and clipped gardens were photographed at different dates. Exact current planting and condition of the paths are uncertain.",
+  "additional": [
+   {
+    "reference": "sw42",
+    "url": "https://www.rightmove.co.uk/house-prices/details/9c9d7160-dd04-404b-8810-b9df3799180a",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/bdf317483/83441005/bdf317483c2f8b4af81c18b393c9573d_max_656x437.jpg",
+    "author": "Rightmove sale photograph of 6 Swift Gardens. External study only.",
+    "photo_sha256": "4eb5c4fcf2a741f21b38723c53c56adddcde21c7746070fedfbedbd4311445ce"
+   },
+   {
+    "reference": "gard4g7",
+    "url": "https://www.rightmove.co.uk/house-prices/details/a8b8ea6d-d120-49eb-8c0c-a5cca540e3e3",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/1463e2cc2/60326783/1463e2cc2bb2ce986268c5e729305e5b_max_656x437.jpg",
+    "author": "Rightmove gard4",
+    "photo_sha256": "33f98ffd6c9befdd82caf56e12e7521996d404c21f73d738f38064b597f93baa"
+   }
+  ]
  },
  "way/809469119": {
   "title": "6 Swift Gardens",
@@ -293,19 +325,35 @@
   "era": "Historic sales. Location pins tested against two runs of UPRNs and the return near 16 and 17.",
   "face": "east",
   "eye": [
-   960.35,
-   -428.374,
-   16.369
+   962.394,
+   -432.444,
+   16.486
   ],
   "target": [
-   950.995,
-   -429.97,
-   17.599
+   951.017,
+   -430.115,
+   17.157
   ],
-  "fov": 63,
-  "observed": "Left of 67 with pale finish, narrower canted upper light and large green hedge below. No.66 listing primarily interior.",
-  "change": "Restore 4.69 m span along the mapped outer edge with a separate projection and side access.",
-  "unknown": "Low wall lengths, flank details, rear roofs and current garden planting not established."
+  "fov": 62,
+  "observed": "No 65 shows No 66 at the right edge with pale roughcast above a red brick foot, a white framed lower casement, a narrow side path and a downpipe below the hip. No 67 shows the upper bow on this side and the high clipped hedge over the lower central section.",
+  "change": "Return red brick across the plinth and side. Set the pale divided windows above it, darken the narrow upper bow sill and lower the left edge of the hedge to expose the confirmed casement. Show the side wall to No 65.",
+  "unknown": "The full right side of the lower window remains behind planting. Garden contents, trim condition and side reveal depth vary or remain inferred.",
+  "additional": [
+   {
+    "reference": "gard65g11",
+    "url": "https://www.rightmove.co.uk/house-prices/details/2ba3f0f7-366f-4587-bc42-7c46c572ffbb",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/7219e2053/49545225/7219e2053acb7d1b48c9f7762f252e45_max_656x437.jpg",
+    "author": "Rightmove gard65",
+    "photo_sha256": "7a0321c67bed35c8311fa769bea703c3fb8b7aa0312b0c360791620e033af81a"
+   },
+   {
+    "reference": "sw70",
+    "url": "https://www.rightmove.co.uk/house-prices/details/f81914dd-e760-46d8-824b-dbe4a5a3c374",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/af9afd541/63842173/af9afd541015e4f1bf3de0b0f93be2ff_max_656x437.jpg",
+    "author": "Rightmove sale photograph of 67 Swift Gardens. External study only.",
+    "photo_sha256": "8a09db50516c0ab3939c51939050d61b94ba5c5aa43dca458b9f500325842cc5"
+   }
+  ]
  },
  "way/809551848": {
   "title": "67 Swift Gardens",

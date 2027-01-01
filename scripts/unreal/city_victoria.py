@@ -30,6 +30,7 @@ from city_bryanston import (
     roof,
 )
 from city_church import Plot as Church
+from port_harbour import opening
 from precinct_north import logo
 from special_sites import Site
 from west_gate import prism
@@ -109,6 +110,25 @@ class Plot(Church):
             self.pitch = 0.485 if n < 89 else 0.318
             self.high = max(8.495, min(9.454, self.high))
             self.eave = self.high - self.peak * self.pitch
+
+        if n in (69, 75):
+            self.peak, self.pitch, self.high = (
+                (4.855, 0.526, 18.102 - self.z)
+                if n == 69
+                else (5.131, 0.491, 17.612 - self.z)
+            )
+            self.eave = self.high - self.peak * self.pitch
+            self.tile = (103, 75, 59)
+        if n in (71, 73):
+            self.peak, self.pitch, self.high = 4.974, 0.484, 17.731 - self.z
+            self.eave = self.high - self.peak * self.pitch
+            self.tile = (101, 69, 49)
+        if self.style == "shop":
+            self.peak, self.pitch, self.high = (
+                (4.863, 0.537, 8.716) if n == 55 else (4.941, 0.557, 9.358)
+            )
+            self.eave = self.high - self.peak * self.pitch
+            self.tile = (95, 76, 61)
 
     def face_axis(self):
         # Align the actual street segment even when the party walls flare.
@@ -517,6 +537,644 @@ class Plot(Church):
             (80, 49, 103),
         )
 
+    def news_and_flats(self):
+        # The projecting gable pairs survive on both properties in the 2024
+        # returns. Their spacing changes between the two plots. The cafe at
+        # 53 lay further north and is outside both of these outlines.
+        shop = self.n == 55
+        z = self.base
+        pairs = ((-1.75, 7.02), (2.03, 7.06)) if shop else ((-2.27, 7.74), (2.87, 7.74))
+        paint = (166, 154, 133)
+        for x, ridge in pairs:
+            depth = 0.567 if shop else 0.509
+            eave = self.eave + (0.004 if shop else (0.075 + 0.016 * x)) * self.pitch
+            width = 2.389 if shop else 2.411
+            bottom = z + 3.103
+            self.box(
+                x, -depth * 0.46, bottom, width, depth, eave - bottom, IVORY, "paint"
+            )
+            self.gable(
+                x,
+                width + 0.273,
+                eave,
+                ridge - eave,
+                depth + 0.079,
+                (122, 75, 58) if shop else paint,
+            )
+            # Pale vertical and diagonals divide the infill over the windows.
+            for side in (-1, 1):
+                w = 0.527 * side
+                self.poly(
+                    [
+                        (x + 0.074 * side, -depth - 0.129, eave + 0.015),
+                        (x + w, -depth - 0.129, eave + 0.435),
+                        (x + w - 0.101 * side, -depth - 0.129, eave + 0.431),
+                        (x - 0.021 * side, -depth - 0.129, eave + 0.019),
+                    ][::side],
+                    WHITE,
+                    "paint",
+                )
+            self.box(
+                x,
+                -depth - 0.128,
+                eave,
+                0.087,
+                0.059,
+                ridge - eave - 0.118,
+                WHITE,
+                "paint",
+            )
+            self.light(x, depth, bottom + 0.154, width - 0.201, eave - bottom - 0.429)
+            for side in (-1, 1):
+                self.box(
+                    x + side * (width * 0.5 - 0.065),
+                    -depth - 0.096,
+                    bottom,
+                    0.084,
+                    0.114,
+                    eave - bottom - 0.037,
+                    DARK if shop else WHITE,
+                    "paint",
+                )
+            self.box(
+                x,
+                -depth + 0.157,
+                bottom - 0.067,
+                width + 0.112,
+                depth * 0.891,
+                0.103,
+                DARK if shop else IVORY,
+                "paint",
+            )
+        self.pole(
+            0.081 if shop else 0.125, -0.078, 0.049, -0.211, self.eave - 0.036, DARK, 8
+        )
+        self.chimney(0.037)
+        if shop:
+            self.box(
+                0, -0.067, z - 0.572, self.span - 0.036, 0.172, 3.418, IVORY, "paint"
+            )
+            for x in (-2.208, 2.513):
+                self.light(x, 0.239, z + 0.491, 2.882, 1.712, 2)
+                self.box(
+                    x, -0.213, z - 0.454, 2.929, 0.296, 0.786, (65, 75, 68), "paint"
+                )
+            self.entry(0.211, -0.156, 1.363, z, False)
+            for x in (-4.176, -0.546, 0.947, 4.193):
+                self.box(
+                    x, -0.208, z - 0.567, 0.149, 0.304, 3.113, (61, 60, 55), "paint"
+                )
+            # Dated warm-coloured fascia and projecting newsagent panel.
+            self.box(
+                0,
+                -0.293,
+                z + 2.331,
+                self.span - 0.071,
+                0.664,
+                0.652,
+                (185, 66, 37),
+                "paint",
+            )
+            for h in (2.321, 2.94):
+                self.box(
+                    0,
+                    -0.634,
+                    z + h,
+                    self.span - 0.052,
+                    0.074,
+                    0.062,
+                    (228, 184, 85),
+                    "paint",
+                )
+            logo(self, "VICTORIA NEWS", 0, 0.641, z + 2.671, 7.616, 0.537, IVORY, None)
+            self.box(-3.896, -0.782, z + 2.806, 0.089, 1.503, 0.728, IVORY, "paint")
+            self.box(-3.896, -0.823, z + 3.518, 0.121, 1.643, 0.061, DARK, "paint")
+            for side in (-1, 1):
+                self.angles.append((side * math.pi / 2, -3.896, -0.948))
+                logo(
+                    self, "NEWS", 0, 0.053, z + 3.067, 1.028, 0.413, (161, 46, 41), None
+                )
+                self.angles.pop()
+            for i, col in enumerate(((43, 84, 168), (218, 173, 77), (157, 62, 48))):
+                self.box(
+                    -1.239,
+                    -0.374,
+                    z + 0.689 + 0.397 * i,
+                    0.633,
+                    0.037,
+                    0.381,
+                    col,
+                    "paint",
+                )
+                self.box(
+                    -1.239,
+                    -0.405,
+                    z + 0.917 + 0.397 * i,
+                    0.517,
+                    0.017,
+                    0.074,
+                    IVORY,
+                    "paint",
+                )
+        else:
+            # The 2010 view predates residential conversion. Keep the
+            # shop proportions and header without reinstating a trading sign.
+            self.box(
+                0,
+                -0.046,
+                z - 0.489,
+                self.span - 0.061,
+                0.166,
+                3.447,
+                (206, 199, 183),
+                "paint",
+            )
+            for side in (-1, 1):
+                self.entry(0.736 * side, -0.173, 1.109, z, False)
+                self.light(2.726 * side, 0.209, z + 0.668, 2.315, 1.629)
+                self.box(
+                    2.728 * side, -0.183, z - 0.229, 2.462, 0.203, 0.686, HEATH, "brick"
+                )
+            self.box(
+                0, -0.257, z + 2.476, self.span - 0.052, 0.549, 0.442, IVORY, "paint"
+            )
+            self.box(
+                0, -0.562, z + 2.886, self.span - 0.029, 0.131, 0.076, STEEL, "paint"
+            )
+            self.box(
+                0, -0.301, z + 2.394, self.span - 0.029, 0.549, 0.071, paint, "paint"
+            )
+
+    def battery_shop(self):
+        # Pearsons December 2025 lot 8 photographs the whole pair. There is
+        # one entrance on the left property. To the right of the downpipe
+        # a short shutter rises from a plinth under a former arch.
+        north = self.n == 71
+        x = -0.351 if north else 0.621
+        z = 9.706 - self.z
+        span = self.span
+        ink = (50, 48, 48)
+        wine = (161, 39, 66)
+        ivory = (221, 219, 208)
+        screen = (116, 126, 125)
+        cap = (197, 194, 182)
+        self.box(
+            0,
+            -0.041,
+            z - 0.734,
+            span - 0.007,
+            0.109,
+            self.eave - z + 0.628,
+            ivory,
+            "paint",
+        )
+        self.box(0, -0.092, z - 0.323, span - 0.013, 0.135, 0.441, cap, "paint")
+        h = self.eave
+        self.shop_oriel(x, h, 16.633 - self.z, z)
+
+        def shutter(c, w, low, top, paint=wine):
+            self.box(
+                c,
+                -0.186,
+                z + low - 0.087,
+                w + 0.172,
+                0.218,
+                top - low + 0.191,
+                paint,
+                "paint",
+            )
+            self.box(c, -0.302, z + low, w, 0.056, top - low, screen, "paint")
+            for a in np.arange(low + 0.051, top - 0.022, 0.081):
+                self.box(c, -0.336, z + a, w, 0.03, 0.018, (91, 103, 103), "paint")
+
+        shutter(x, 2.035, 0.572, 2.338)
+        self.box(x, -0.429, z + 2.296, 2.13, 0.412, 0.132, wine, "paint")
+        self.box(x, -0.364, z + 2.428, 2.171, 0.52, 0.324, (193, 192, 176), "paint")
+        logo(self, "BATTERIES & SPARES", x, 0.631, z + 2.593, 2.153, 0.283, ink, None)
+        if north:
+            c = 1.516
+            self.base = z + 0.301
+            self.arch(c, -0.104, ivory)
+            shutter(c, 0.762, -0.105, 2.17, ivory)
+            self.box(c, -0.374, z + 2.411, 0.189, 0.113, 0.292, cap, "paint")
+            self.pole(2.178, -0.189, 0.054, z - 0.419, h - 0.093, ink, 8)
+            self.chimney(-1.888)
+        else:
+            c = -1.562
+            self.base = z + 0.283
+            self.arch(c, -0.114, ivory)
+            shutter(c, 0.937, 0.579, 2.299)
+            self.box(c, -0.291, z + 2.272, 1.061, 0.432, 0.251, wine, "paint")
+            self.pole(-0.809, -0.153, 0.055, z - 0.409, h - 0.073, ink, 8)
+        self.pole(
+            (-0.5 if north else 0.5) * (span - 0.252),
+            -0.131,
+            0.051,
+            z - 0.276,
+            h - 0.064,
+            ink,
+            8,
+        )
+
+    def shop_oriel(self, x, h, top, z):
+        ivory = (221, 219, 208)
+        cap = (197, 194, 182)
+        # Ribbed board aprons and broad four-pane white surrounds.
+        self.box(x, -0.299, z + 2.787, 2.177, 0.684, h - z - 2.769, ivory, "paint")
+        self.gable(x, 2.424, h, top - h, 0.691, ivory)
+        for y in np.arange(z + 2.824, z + 3.52, 0.107):
+            self.box(x, -0.646, y, 2.144, 0.027, 0.017, cap, "paint")
+        for y in np.arange(0.099, 1.15, 0.121):
+            self.box(
+                x,
+                -0.703,
+                h + y,
+                2.261 * (1 - y / (top - h)),
+                0.038,
+                0.021,
+                cap,
+                "paint",
+            )
+        self.box(x, -0.613, z + 3.577, 2.283, 0.214, 0.08, WHITE, "paint")
+        from port_harbour import opening
+
+        opening(self, x, 0.671, z + 3.771, 1.938, h - z - 4.011, 2, 1, WHITE)
+        self.box(
+            x,
+            -0.821,
+            z + 3.764 + (h - z - 4.011) * 0.5,
+            1.977,
+            0.055,
+            0.111,
+            WHITE,
+            "paint",
+        )
+        for side in (-1, 1):
+            self.box(
+                x + side * 1.029,
+                -0.76,
+                z + 3.636,
+                0.092,
+                0.08,
+                h - z - 3.692,
+                WHITE,
+                "paint",
+            )
+
+    def shop_neighbour(self):
+        # Each adjoining brick plot is independently pinned by the
+        # photograph of the shared white shop.
+        left = self.n == 69
+        x = 0.728 if left else -0.205
+        door = -1.431 if left else 1.213
+        h = self.eave + (0.001 if left else 0.317) * self.pitch
+        z = self.base
+        self.entry(door, 0, 1.067, z, False)
+        self.arch(door, 0, IVORY)
+        if not left:
+            self.box(door, -0.222, z + 2.475, 0.173, 0.121, 0.231, STEEL, "paint")
+        self.light(x, 0.074, z + 0.765, 1.639, 1.558)
+        if not left:
+            self.box(x, -0.056, z - 0.463, 1.922, 0.175, 1.079, IVORY, "paint")
+            self.box(x, -0.124, z + 0.511, 2.015, 0.167, 0.104, ASH, "stone")
+        self.shop_oriel(
+            x, h, 16.748 - self.z if left else 16.533 - self.z, 9.706 - self.z
+        )
+        self.pole(
+            (0.5 if left else -0.5) * (self.span - 0.186),
+            -0.137,
+            0.054,
+            z - 0.468,
+            h - 0.047,
+            DARK,
+            8,
+        )
+        if not left:
+            self.chimney(self.span * 0.5 - 0.457)
+
+    def rear_flat(self):
+        # The drop behind 69 opens up a lower white-painted entrance with
+        # two glazed doors and narrower sash windows in brickwork above.
+        from port_harbour import opening
+
+        prism(
+            self,
+            self.shape,
+            -1.979,
+            self.high,
+            self.wall,
+            self.role,
+            1,
+            self.peak,
+            self.pitch,
+            self.tile,
+        )
+        self.box(0, -0.054, self.eave - 0.131, self.width, 0.156, 0.147, DARK, "paint")
+        a, b = self.q[1:3]
+        self.angles.append((math.atan2(*(b - a)[::-1]), *(a + b) * 0.5))
+        self.box(
+            0,
+            -0.034,
+            -1.885,
+            np.linalg.norm(b - a) - 0.022,
+            0.123,
+            3.121,
+            IVORY,
+            "paint",
+        )
+        opening(self, -1.076, 0.146, -0.411, 0.758, 1.022, 1, 2, WHITE)
+        for x in (0.239, 1.142):
+            self.box(x, -0.131, -1.363, 0.859, 0.118, 2.179, WHITE, "paint")
+            opening(self, x, 0.2, -0.161, 0.526, 0.868, 1, 1, FRAME)
+        for y in (1.764, 4.225):
+            opening(self, -1.077, 0.074, y, 0.816, 1.586, 1, 2, IVORY)
+        self.pole(-2.151, -0.101, 0.057, -1.69, self.eave - 0.121, DARK, 7)
+        self.angles.pop()
+
+    def garden_strip(self, x, y, w, height):
+        # Clipped hedge above the masonry strip. Vary the top and colour
+        # between shrubs while leaving the approach to the door clear.
+        count = max(2, int(w / 0.353))
+        for i in range(count):
+            a = x - w * 0.5 + (i + 0.5) * w / count
+            ground = self.surface(a, y)
+            h = height + 0.056 * math.sin(i + 1.83)
+            colour = [(69, 91, 37), (83, 104, 48), (71, 89, 41)][i % 3]
+            self.box(
+                a,
+                y,
+                ground - 0.136,
+                w / count + 0.012,
+                0.474,
+                h + 0.054,
+                colour,
+                "paint",
+            )
+            self.box(
+                a,
+                y,
+                ground + h - 0.084,
+                w / count - 0.018,
+                0.369,
+                0.126,
+                colour,
+                "paint",
+            )
+
+    def estate_return(self):
+        z, n, w = self.base, self.n, self.span
+        if n == 219:
+            # The left house in the pair has two separate sashes,
+            # substantial masonry between them, and a central stack.
+            self.box(0.587, -0.482, z - 0.693, 2.613, 1.048, 3.024, HEATH, "brick")
+            for x in (-0.053, 1.224):
+                opening(self, x, 1.066, z + 0.284, 0.769, 1.731, 1, 2, FRAME)
+                self.box(x, -1.078, z + 2.065, 1.018, 0.177, 0.181, WHITE, "paint")
+            self.angles.append((math.pi * 0.5, 1.898, -0.489))
+            opening(self, 0, 0.068, z + 0.314, 0.66, 1.707, 1, 2, FRAME)
+            self.angles.pop()
+            self.hip(0.572, -0.556, 2.929, 1.383, z + 2.298, z + 2.814)
+            opening(self, 0.614, 0.086, z + 3.182, 0.844, 1.519, 1, 2, FRAME)
+            self.box(0.614, -0.162, z + 4.407, 0.926, 0.138, 0.081, FRAME, "paint")
+            self.chimney(w / 2 - 0.34)
+            self.boundary(0.606, 3.373, (128, 98, 81))
+            # The photograph only shows the outer passage. Keep the
+            # service entry on the side and clear of the public frontage.
+            self.angles.append((-math.pi * 0.5, -2.366, 2.199))
+            self.entry(0, 0, 1.06, z, False)
+            self.angles.pop()
+            return
+        if n == 123:
+            self.light(0.707, 0.115, z + 0.847, 1.174, 1.011, 2)
+            self.entry(-0.545, 0, 1.103, z, False)
+            self.pent(-1.098, 2.775, z + 2.24, 1.477)
+            self.gable(-1.931, 1.103, z + 2.29, 0.429, 1.639, HEATH, WHITE)
+            self.box(-1.846, -1.217, z - 0.422, 0.295, 0.339, 2.726, HEATH, "brick")
+            self.box(0.156, -0.712, z - 0.505, 0.243, 1.562, 2.934, HEATH, "brick")
+            self.box(0.721, -0.122, z + 4.182, 1.992, 0.285, 1.458, self.wall, "brick")
+            self.gable(0.721, 2.167, z + 5.491, 0.777, 0.285, self.wall, WHITE)
+            self.light(0.721, 0.287, z + 3.865, 1.651, 1.301, 3)
+            # The photo shows a meter box at the right corner and a bin
+            # beneath the common front shelter.
+            self.box(0.313, -0.224, z + 0.364, 0.396, 0.297, 0.591, IVORY, "paint")
+            self.box(
+                -1.759, -1.734, z - 0.15, 0.569, 0.557, 0.975, (40, 84, 50), "paint"
+            )
+            self.box(
+                -1.759, -1.734, z + 0.785, 0.632, 0.614, 0.105, (31, 48, 37), "paint"
+            )
+            return
+        if n == 99:
+            self.entry(-1.787, 0, 1.047, z, False)
+            for x in (0.143, 1.674):
+                for rise in (0.708, 3.418):
+                    opening(self, x, 0.081, z + rise, 0.941, 1.462, 1, 2, FRAME)
+                    self.box(
+                        x, -0.11, z + rise + 1.571, 1.167, 0.172, 0.135, HEATH, "brick"
+                    )
+            return
+        # Former council terrace. Door, window and porch positions are
+        # specific to the photographed plot. Several adjoining caps run
+        # across party lines, but each model stops at its own edge.
+        self.box(0, -0.049, z + 2.725, w - 0.025, 0.125, 0.105, DARK, "paint")
+        if n == 205:
+            self.frame = (102, 47, 53)
+            self.door = self.frame
+            for x in (-0.119, 0.764, 1.646):
+                self.light(x, 0.097, z + 3.397, 0.616, 1.168, 1)
+            self.box(0.749, -0.241, z - 0.543, 2.773, 0.559, 2.714, IVORY, "paint")
+            self.light(0.749, 0.557, z + 0.806, 2.373, 1.173, 3)
+            self.entry(-1.385, 0, 1.109, z, False)
+            self.box(0, -0.463, z + 2.167, w - 0.022, 0.996, 0.141, IVORY, "paint")
+            self.box(0, -0.907, z + 2.179, w - 0.022, 0.102, 0.068, self.frame, "paint")
+            self.boundary(0.829, 2.94, HEATH)
+        elif n == 201:
+            pale = (158, 186, 196)
+            self.light(-0.703, 0.097, z + 3.357, 2.307, 1.172, 4)
+            self.box(0.201, -0.264, z - 0.471, 4.595, 0.632, 2.814, WHITE, "paint")
+            self.box(
+                -0.735, -0.337, z - 0.473, 2.765, 0.667, 1.171, (149, 134, 107), "brick"
+            )
+            self.light(-0.735, 0.667, z + 0.765, 2.49, 1.321, 4)
+            self.box(1.567, -0.427, z - 0.077, 1.786, 0.906, 2.312, pale, "paint")
+            self.door = pale
+            self.entry(1.567, -0.883, 1.567, z, False)
+            self.pent(0.188, 4.708, z + 2.182, 1.093)
+            self.box(0.188, -1.088, z + 2.107, 4.723, 0.132, 0.13, pale, "paint")
+            for i, x in enumerate((-1.692, -1.131, -0.51, 0.084)):
+                self.box(x, -1.098, z - 0.113, 0.32, 0.342, 0.393, CLAY, "brick")
+                self.box(
+                    x,
+                    -1.098,
+                    z + 0.247,
+                    0.399,
+                    0.373,
+                    0.206,
+                    (81, 104, 58) if i != 1 else (143, 65, 71),
+                    "paint",
+                )
+        elif n == 197:
+            self.light(-0.579, 0.082, z + 3.524, 2.129, 1.024, 2)
+            self.box(-0.564, -0.292, z - 0.483, 2.653, 0.687, 2.784, self.wall, "paint")
+            self.light(-0.564, 0.668, z + 0.745, 2.344, 1.274, 2)
+            self.box(0.195, -0.427, z + 2.193, w - 0.415, 1.028, 0.147, WHITE, "paint")
+            self.box(0.195, -0.427, z + 2.325, w - 0.395, 1.049, 0.056, SLATE, "tile")
+            self.entry(1.584, -0.063, 1.077, z, False)
+            self.chimney(-w * 0.5 + 0.361)
+        elif n == 185:
+            self.light(-0.839, 0.083, z + 3.337, 1.817, 1.236, 3)
+            self.box(-0.86, -0.287, z - 0.436, 2.285, 0.731, 2.73, WHITE, "paint")
+            self.light(-0.86, 0.683, z + 0.795, 1.993, 1.257, 3)
+            self.entry(1.29, 0, 1.024, z, False)
+            self.box(0.093, -0.406, z + 2.178, w - 0.205, 0.987, 0.184, WHITE, "paint")
+            self.pent(0.105, w - 0.216, z + 2.305, 1.014)
+            for dx in (-0.813, 0.813):
+                self.box(
+                    1.283 + dx, -0.648, z + 1.924, 0.084, 0.091, 0.369, IVORY, "paint"
+                )
+        elif n in (163, 171):
+            x = 0.757
+            d = -1.411
+            self.light(x, 0.075, z + 3.309, 1.685, 1.191, 3)
+            self.light(x, 0.085, z + 0.836, 1.922, 1.312, 3)
+            self.box(x, -0.189, z + 1.262, 1.935, 0.051, 0.036, FRAME, "paint")
+            self.box(x, -0.117, z + 2.198, 2.197, 0.182, 0.191, WHITE, "paint")
+            self.box(d, -0.413, z - 0.471, 1.516, 0.917, 2.866, HEATH, "brick")
+            self.door = WHITE if n == 163 else (99, 60, 41)
+            self.entry(d, -0.879, 1.113, z, False)
+            self.pent(d, 1.589, z + 2.214, 1.159)
+            if n == 163:
+                self.box(
+                    d, -1.108, z + 1.383, 0.62, 0.053, 0.821, (78, 88, 88), "glass"
+                )
+                for u in (-0.162, 0.162):
+                    self.box(
+                        d + u, -1.148, z + 1.386, 0.034, 0.057, 0.821, WHITE, "paint"
+                    )
+                self.box(d, -1.148, z + 1.763, 0.622, 0.057, 0.032, WHITE, "paint")
+                for i, x in enumerate((-0.232, 0.514)):
+                    y = -2.123 + 0.126 * i
+                    self.box(
+                        x, y, z - 0.173, 0.589, 0.554, 1.068, (54, 103, 56), "paint"
+                    )
+                    self.box(
+                        x,
+                        y,
+                        z + 0.843,
+                        0.651,
+                        0.633,
+                        0.118,
+                        (63, 87, 101) if i else (27, 40, 39),
+                        "paint",
+                    )
+                self.box(
+                    0.94,
+                    -2.988,
+                    z - 0.638,
+                    0.281,
+                    0.294,
+                    1.675,
+                    (145, 131, 116),
+                    "stone",
+                )
+                self.box(0.94, -2.988, z + 1.026, 0.373, 0.37, 0.112, IVORY, "stone")
+            else:
+                self.boundary(0.791, 2.626, HEATH)
+                self.garden_strip(0.779, -2.553, 2.633, 1.393)
+        elif n in (141, 165):
+            x, d = (0.701, -1.329) if n == 165 else (-0.818, 1.458)
+            self.light(x, 0.083, z + 3.295, 1.797, 1.212, 3)
+            self.box(x, -0.217, z - 0.49, 2.438, 0.501, 2.719, WHITE, "paint")
+            self.light(x, 0.502, z + 0.811, 2.11, 1.269, 3)
+            self.box(0.016, -0.311, z + 2.16, w - 0.064, 0.731, 0.187, WHITE, "paint")
+            self.entry(d, 0, 1.028, z, False)
+            self.boundary(x, 2.611, HEATH, "rail")
+            if n == 141:
+                self.garden_strip(-1.711, -2.436, 0.922, 1.633)
+                self.box(-0.578, -3.079, z + 0.647, 1.669, 0.089, 0.596, IVORY, "paint")
+                logo(
+                    self,
+                    "VICTORIA ROAD",
+                    -0.578,
+                    3.151,
+                    z + 1.017,
+                    1.642,
+                    0.313,
+                    CHARCOAL,
+                    None,
+                )
+                logo(
+                    self,
+                    "CITY OF SOUTHAMPTON",
+                    -0.578,
+                    3.15,
+                    z + 0.787,
+                    1.551,
+                    0.114,
+                    CLAY,
+                    None,
+                )
+                for dx in (-0.637, 0.637):
+                    self.box(
+                        -0.578 + dx,
+                        -3.032,
+                        z - 0.534,
+                        0.074,
+                        0.082,
+                        1.573,
+                        ASH,
+                        "paint",
+                    )
+            else:
+                self.garden_strip(1.477, -2.349, 1.223, 1.516)
+                self.chimney(-w / 2 + 0.377)
+        if n in (201, 205):
+            x = w / 2 - 0.145
+            self.box(x, -1.755, z - 0.743, 0.189, 3.158, 1.223, HEATH, "brick")
+            self.box(x, -1.755, z + 0.469, 0.226, 3.221, 0.088, ASH, "stone")
+
+    def kitchen_return(self):
+        # The second garden shot at No 99 looks over the grass towards
+        # the kitchen on the left. The 2024 strip drops ~1.3 m along it.
+        front = self.shape.intersection(sh.box(-4, -2, 4, 8.597))
+        back = self.shape.intersection(sh.box(0.135, 8.597, 4, 14.1))
+        prism(
+            self,
+            front,
+            -1.93,
+            self.high,
+            self.wall,
+            self.role,
+            1,
+            self.peak,
+            self.pitch,
+            self.tile,
+        )
+        prism(self, back, -1.908, 4.015, (134, 88, 62), "brick", 1, 8.597, 0.278, SLATE)
+        self.box(-0.081, 8.662, 5.702, 5.409, 0.173, 0.124, CHARCOAL, "paint")
+        self.box(2.38, 8.228, 3.119, 0.492, 0.692, 4.122, (142, 84, 52), "brick")
+        self.box(2.38, 8.228, 7.166, 0.571, 0.728, 0.144, HEATH, "brick")
+        self.angles.append((math.pi, 0, 8.607))
+        for dx in (-0.083, 1.676):
+            opening(self, dx, 0.064, 3.621, 0.836, 1.194, 1, 2, WHITE)
+        opening(self, 0.126, 0.074, 0.962, 0.839, 1.124, 1, 2, WHITE)
+        self.entry(1.693, 0, 1.00, 0.09, False)
+        self.angles.pop()
+        self.angles.append((-math.pi * 0.5, 0.141, 11.464))
+        opening(self, -0.195, 0.077, 0.996, 1.119, 1.129, 1, 2, IVORY)
+        self.angles.pop()
+        for x, y, h in ((2.157, 13.997, 2.646), (0.035, 11.142, 3.009)):
+            self.box(x, y, -0.687, 0.088, 0.092, h + 0.695, CHARCOAL, "paint")
+        for a, b in pairwise(np.linspace(9.619, 18.026, 24)):
+            self.poly(
+                [
+                    (x, y, self.surface(x, y) + 0.074)
+                    for x, y in ((-1.192, a), (-0.551, a), (-0.551, b), (-1.192, b))
+                ],
+                (166, 122, 93),
+                "stone",
+            )
+
     def generate(self):
         if self.style == "ship":
             self.former_inn()
@@ -531,6 +1189,10 @@ class Plot(Church):
                         side * 0.916, 0.086, 0.736 + j * 2.592, 1.167, 1.46
                     )
             self.angles.pop()
+        elif self.n == 99:
+            self.kitchen_return()
+        elif self.n == 69:
+            self.rear_flat()
         else:
             self.envelope()
         if self.style in ("endshop", "barber"):
@@ -539,33 +1201,18 @@ class Plot(Church):
         self.face_axis()
         if self.style in ("mansard", "flatrow", "pitched"):
             self.quayside()
+        elif self.n in (219, 205, 201, 197, 185, 171, 165, 163, 141, 123, 99):
+            self.estate_return()
+        elif self.n in (69, 75):
+            self.shop_neighbour()
+        elif self.n in (71, 73):
+            self.battery_shop()
         elif self.style == "oriel":
             self.oriel()
         elif self.style == "estate":
             self.estate()
         elif self.style == "shop":
-            z = self.base
-            if self.n == 55:
-                for x in (-2.719, 2.719):
-                    self.light(x, 0.061, z + 0.426, 2.619, 1.655, 3)
-                logo(
-                    self,
-                    "VICTORIA NEWS",
-                    0,
-                    0.152,
-                    z + 2.557,
-                    self.span,
-                    0.559,
-                    IVORY,
-                    COLOURS["blue"],
-                )
-                self.entry(0.212, 0, 1.291, z, False)
-            else:
-                for side in (-1, 1):
-                    self.light(side * 2.554, 0.054, z + 0.774, 1.886, 1.343)
-                    self.entry(side * 0.754, 0, 1.116, z, False)
-            for x in (-3.133, -1.073, 1.073, 3.133):
-                self.light(x, 0.053, z + 3.663, 1.202, 1.591)
+            self.news_and_flats()
         else:
             self.conventional()
         self.angles.pop()

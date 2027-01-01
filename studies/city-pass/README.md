@@ -1087,6 +1087,65 @@ uncapped. The parent was profiled again immediately before this map.
 | HighStreet | 6.52 | 7.35 | 8.34 | 11.38 | 4917 |
 | Aerial | 12.43 | 13.09 | 13.60 | 23.29 | 4942 |
 
+### SurveyCityPass24
+
+The reopened map has 4,234 active property studies and 4,239 pairs of
+images. Four reviewers looked at 123 priority IDs against the source
+material. Of the 69 revisits, 49 needed retaken camera pairs and 20
+used the same poses. The previous gallery with its original views
+remains available locally as review23.html.
+
+| Group | Reviewed | First studies | New B from first studies | C to B on revisit | B retained | C held |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Swift, Gardens, commercial yards and Ocean Quay | 36 | 18 | 5 | 14 | 0 | 17 |
+| Eastern terraces, Breacon House and garages | 39 | 5 | 1 | 24 | 3 | 11 |
+| St Mary, Ascupart and market courts | 19 | 16 | 13 | 1 | 2 | 3 |
+| West Quay, Millbrook, Britannia, school and plant | 29 | 15 | 3 | 3 | 8 | 15 |
+| Total | 123 | 54 | 22 | 42 | 13 | 46 |
+
+The recorded grades are 126 Photographically Matched, 2,661 Recognisable,
+2,191 Approximate and zero Suspect. The 64 additional B grades bring
+the B or better count to 2,787 of 4,978. The 2,191 outstanding consist of
+2,181 active records, C2935 and C3170 awaiting their first studies and
+[eight plot histories](unresolved-plots.md) where some evidence suggests
+a vacant site or a different building. All eight remain in the denominator.
+
+* **West Quay Retail Park.** All 12 shopfronts now face the car park.
+  The [leasing plan](https://neo.completelyretail.co.uk/media/scheme/3/3286/cg_west_quay_retail_park_southampton_site_plan_2026_09_09_14_42_52.pdf)
+  resolves orientation. Compare the [shared canopy and staggered entrances](https://docs.planning.org.uk/20250724/71/SZ6H31OZ08G00/6jo183qpsmihqyk9.pdf#page=2)
+  against C3371. The eight questioned B grades were rechecked. One C
+  passed. C3361, C3400 and C3440 remain C. The available photographs
+  show earlier occupants. A plan cannot establish installed signage.
+* **Millbrook and St Mary.** Compare [18-20 Millbrook Road East](https://assets.savills.com/properties/GB587CPA12487/18-20%20Millbrook%20Road%20East%20Southampton%20Hampshire_SO15%201HY_2018_2.pdf)
+  and [the sale catalogue](https://pearsons.com/documents/catalogues/28th%20September%202022.pdf#page=16)
+  with the revised brickwork, bays and commercial entrances. St Mary's
+  School main range C3585 passes. The low wing C3596 lacks a direct view.
+* **Survey limits.** C0483 had five primary roof hits. Ten independent
+  May 2024 hits and the patio photograph support the studio. C3853 at
+  the plant has 130 of 182 hits. At Ocean Quay C4220 the older raster
+  has 183 of 505 errors over 3 m. The May 2024 comparison has 9,464 hits
+  and a 0.031 m median. The newer data cannot resolve the dock closure
+  and grass crosses the threshold. Both sites stay C.
+* **Next inspections.** The C3881 sill, C0586 gable and clearance at
+  C1061 need work. Review each Gainsford Road address affected by
+  conflicts between mapping and house sale positions, including prior B
+  records. Preserve both identifiers in subsequent evidence.
+
+Relative to Pass 23, 1,354 half-metre cells open and 7,524 close. Traffic
+and parking codes and elevations are unchanged. The scope, gallery,
+164 tests and 16 installed drive checks passed with no recorded grade
+regressions.
+
+The table gives offscreen panning times in milliseconds and peak local
+memory in MB. The live editor was limited to 6 fps during profiling.
+The benchmark editor was uncapped. Parent and revision were timed together.
+
+| View | Parent GPU | New GPU | Median frame | 95th percentile | Peak local MB |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Hexham | 5.97 | 6.82 | 8.33 | 8.53 | 4894 |
+| HighStreet | 6.50 | 7.42 | 8.33 | 12.26 | 4926 |
+| Aerial | 12.44 | 13.15 | 13.64 | 24.38 | 4952 |
+
 ## Rebuild
 
 Run from the repository root with the parent study and earlier raw export
@@ -1102,7 +1161,7 @@ $py = '.venv/Scripts/python.exe'
 $scope = '.agents/skills/cityforge-improve-area/scripts/scope.py'
 & $py $scope --level SurveyOldMatch06 --list
 & $py $scope --level SurveyOldMatch06 --bounds -10000 -10000 10000 10000 --out runs/citypass/baseline.json
-$level = 'SurveyCityPass23'
+$level = 'SurveyCityPass24'
 & scripts/unreal/run_oldwest.ps1 -Level $level -Baseline
 & scripts/unreal/run_oldwest.ps1 -Level $level
 # Inspect paired PNGs, check roof exceptions and record per-ID decisions.
@@ -1110,7 +1169,7 @@ $level = 'SurveyCityPass23'
 & $py $scope --level $level --verify runs/citypass/baseline.json
 & $py -m pytest tests/ocean -q
 & scripts/unreal/run_oldwest.ps1 -Level $level -Profile
-# Deploy to the local driving project after reviewing the 4,185 pairs.
+# Deploy to the local driving project after reviewing the 4,239 pairs.
 $project = "$HOME/Documents/Unreal Projects/SouthamptonMap/SouthamptonMap.uproject"
 & scripts/unreal/install_finish.ps1 -Level $level -Project $project -CheckDrive -UpdateShortcut -LargeGeometryPool
 & scripts/unreal/photo_shortcut.ps1 -Level $level

@@ -105,7 +105,7 @@
   "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175754/260130",
   "aerial_sha256": "c60fd108cf967ab4737ef77cebac8a31afd486476f39e161568bfd2633b156e0",
   "observed": "Three and four levels of mixed red and yellow brick with red courses. Riverside railings and dark green projecting balconies on diagonal supports. Enclosed stair panels alternate with gablets. In the courtyard parking sits below segmental arches.",
-  "change": "Split the rising and falling ranges according to the survey. Reconstruct green balconies, panelled stair and tall paired window groups. Keep the named eastern entry range and model screened parking arches.",
+  "change": "Split the rising and falling ranges according to the survey. Reconstruct green balconies, panelled stair and tall paired window groups. Keep the named eastern entry range and model screened parking arches. Use the multiple sale views across the plaza to position the roundel, stair panel, returned balconies, low planting and right-of-centre hood. Strengthen the red brick band between buff base and head.",
   "unknown": "The open carports are represented by dark recesses and gates. Parking is outside the permanent footprint. Waterside planting, exact balcony count and roof hips remain provisional.",
   "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
   "eye": [
@@ -394,20 +394,20 @@
   "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175753/260131",
   "aerial_sha256": "a97a474a141b2d369ead93f7f3d480fbb2e586ff9f70332a7bc95dd795fb0a91",
   "observed": "Distinct white apartment gables and projecting dark panel bays beneath the bridge. The west and central terraces have tall arched windows over brown doors. Tiled hoods sit above cream garage doors and mixed brick and render on the upper levels. Parking courts in block paving.",
-  "change": "Use the continuous parcel to carry the east apartment range and the connected townhouses. Follow the surveyed turn at the river. Lower the turn to the 5.1 m pitched connecting roof shown by the 2024 survey. Model arched headers, shallow tiled hoods and paving with different treatment at the apartment and terrace entrances.",
-  "unknown": "No complete view of the inner turn or southern gardens. Verify the projecting stair enclosure, dormers and garage colours. Main address numbering derived from plot points, not assigned to individual meshes.",
+  "change": "Set back the left gable behind its low hipped enclosure. The front of the right return has a projecting graphite bay under a small gable and the main ridge runs across that wing. Add the two-line Northern Anchorage street plate, slatted enclosure, green cabinet and low boundary. Keep the prior enclosed apron collision and include the new outer walls.",
+  "unknown": "No complete view of the inner turn or southern gardens. Verify the individual entrance numbers, actual garage doors, side walls and height of the enclosure. The 2024 cloud supports a rounded 3.5 m enclosure roof, with ground at the corner inside the old wall line.",
   "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
   "eye": [
-   606.225,
-   432.58,
-   7.594
+   624.848,
+   431.852,
+   5.119
   ],
   "target": [
-   611.904,
-   411.27,
-   8.371
+   618.8,
+   414.913,
+   8.018
   ],
-  "fov": 80,
+  "fov": 76,
   "style": "anchorage",
   "edge": 19,
   "finish": [
@@ -563,6 +563,144 @@
    }
   ],
   "uprn_count": 29,
-  "bridge": "OSM way 9703382. Only 2.19 square metres of plan overlap with outer deck edge, bridge underside over 20 m above local datum and modeled roof under 12 m. East of nearest pier at deck station 618 m. No grid change."
+  "bridge": "OSM way 9703382. Only 2.19 square metres of plan overlap with outer deck edge, bridge underside over 20 m above local datum and modeled roof under 12 m. East of nearest pier at deck station 618 m. No grid change.",
+  "walls": [
+   [
+    -39.954,
+    -3.833,
+    -36.318,
+    -3.592
+   ],
+   [
+    -39.954,
+    -3.688,
+    -39.731,
+    -2.191
+   ],
+   [
+    -29.396,
+    -5.509,
+    -23.692,
+    -5.264
+   ],
+   [
+    -23.809,
+    -5.29,
+    -23.579,
+    -3.555
+   ]
+  ],
+  "additional_solid_rings": [
+   [
+    [
+     621.53229,
+     416.50574
+    ],
+    [
+     621.55039,
+     412.76478
+    ],
+    [
+     624.66035,
+     412.77983
+    ],
+    [
+     624.64226,
+     416.52078
+    ],
+    [
+     621.53229,
+     416.50574
+    ]
+   ],
+   [
+    [
+     624.60903,
+     416.77363
+    ],
+    [
+     624.6102,
+     416.53263
+    ],
+    [
+     628.24616,
+     416.55022
+    ],
+    [
+     628.24499,
+     416.79121
+    ],
+    [
+     624.60903,
+     416.77363
+    ]
+   ],
+   [
+    [
+     628.0227,
+     416.64514
+    ],
+    [
+     628.02994,
+     415.14815
+    ],
+    [
+     628.25293,
+     415.14923
+    ],
+    [
+     628.24569,
+     416.64621
+    ],
+    [
+     628.0227,
+     416.64514
+    ]
+   ],
+   [
+    [
+     611.97508,
+     418.38853
+    ],
+    [
+     611.97626,
+     418.14354
+    ],
+    [
+     617.68019,
+     418.17113
+    ],
+    [
+     617.67901,
+     418.41612
+    ],
+    [
+     611.97508,
+     418.38853
+    ]
+   ],
+   [
+    [
+     611.86314,
+     418.16899
+    ],
+    [
+     611.87153,
+     416.43401
+    ],
+    [
+     612.10153,
+     416.43512
+    ],
+    [
+     612.09313,
+     418.1701
+    ],
+    [
+     611.86314,
+     418.16899
+    ]
+   ]
+  ]
  }
 }

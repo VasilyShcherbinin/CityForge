@@ -29,7 +29,11 @@ class Gardens(Terrace):
     def hip(self):
         t, w, n = self.side, self.width, self.number
         main = self.shape.intersection(sh.box(-6, -0.1, 6, 9.632))
-        tail = self.shape.difference(main)
+        tail = (
+            self.shape.difference(main)
+            if n != "66"
+            else self.shape.intersection(sh.box(-6, 9.632, 6, 26))
+        )
         self.eave = (
             20.918 if n in ("1", "2") else 20.104 if n in ("5", "6") else 20.076
         ) - self.z
@@ -63,6 +67,17 @@ class Gardens(Terrace):
             opening(self, 0, 0.104, z + 0.109, 0.532, 1.397, 1, 1, self.frame)
             self.angles.pop()
         self.box(x, -0.297, z + 1.567, 2.844, 0.818, 0.086, WHITE)
+        if self.number in ("1", "5", "66"):
+            self.box(x, -0.568, z + 1.219, 1.985, 0.101, 0.047, WHITE)
+            self.box(
+                x,
+                -0.391,
+                z + 0.002,
+                2.375,
+                0.519,
+                0.098,
+                DARK if self.number == "66" else WHITE,
+            )
 
     def garden(self):
         t, w, n, b = self.side, self.width, self.number, self.box
@@ -98,6 +113,27 @@ class Gardens(Terrace):
                 for j in range(5):
                     x = -t * (1.822 - j * 0.633)
                     y = -3.787 + j * 0.174
+                    if n in ("1", "5", "66"):
+                        # Keep the common drive clear. These stay over the existing bed.
+                        sizes = {
+                            "1": (0.29, 0.37, 0.19, 0.29, 0.31),
+                            "5": (0.35, 0.27, 0.31, 0.21, 0.22),
+                            "66": (1.69, 1.72, 1.57, 1.24, 0.67),
+                        }
+                        h = sizes[n][j]
+                        for dx, dy, h0 in (
+                            (-0.14, 0.099, h * 0.827),
+                            (0.113, -0.052, h),
+                        ):
+                            shrub(
+                                self,
+                                x + dx,
+                                -y + dy,
+                                self.surface(x, y) - 0.073,
+                                0.365 if n == "66" else 0.273,
+                                h0,
+                            )
+                        continue
                     shrub(
                         self,
                         x,
@@ -145,7 +181,9 @@ class Gardens(Terrace):
         self.wall = {
             "2": (182, 175, 162),
             "3": (181, 167, 141),
-            "5": (226, 217, 194),
+            "5": (214, 194, 151),
+            "1": (235, 224, 210),
+            "66": (219, 213, 199),
             "64": (219, 195, 144),
             "67": (204, 186, 163),
             "16": (42, 99, 77),
@@ -173,7 +211,7 @@ class Gardens(Terrace):
             deep = n in ("3", "65")
             plinth = (
                 HEATH
-                if n not in ("2", "64", "67", "66")
+                if n not in ("2", "64", "67")
                 else (166, 131, 114)
                 if n == "67"
                 else self.wall
@@ -222,6 +260,16 @@ class Gardens(Terrace):
         if t == 1:
             Plot.chimney(self, -w / 2 + 0.309)
         self.angles.append((t * math.pi / 2, t * w / 2, 3.388))
+        if n in ("1", "5", "66"):
+            # All three have a red brick return. The forward half is visible from the lane.
+            b(t * 1.156, -0.046, z - 0.682, 8.962, 0.141, 1.395, HEATH, "brick")
+            b(t * 2.022, -0.135, z - 0.314, 0.079, 0.095, self.eave - z + 0.317, DARK)
+            if n == "1":
+                from city_swift import rooflet
+
+                rooflet(self, 0, 2.103, 1.753, 0.613, 0.291, (155, 92, 55))
+            if n == "5":
+                b(-2.42, -0.094, z + 1.517, 0.207, 0.111, 0.222, DARK)
         self.entry(0, -0.081, 1.106, 0.099)
         opening(self, 0, 0.126, 3.533, 0.801, 1.091, 1, 1, WHITE)
         self.angles.pop()

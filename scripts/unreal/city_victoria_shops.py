@@ -160,7 +160,12 @@ class Plot(Church):
             return
         if self.cut:
             shop = shape.intersection(sh.box(-90, -10, 90, self.cut))
-            rear = shape.difference(shop)
+            rear = (
+                shape.intersection(sh.box(-90, self.cut, 90, 90))
+                if self.number
+                in ("054459", "054453", "054452", "454486", "018164", "018163")
+                else shape.difference(shop)
+            )
             if self.number == "018159":
                 self.court(rear, 1.712)
             elif self.number == "454489":
@@ -912,8 +917,351 @@ class Plot(Church):
                 "paint",
             )
 
+    def breacon(self):
+        # This OSM polygon includes 2.76 m of pavement and the lower
+        # shoulder at the party wall. Preserve the original plot datum.
+        outline = self.shape
+        apron = outline.intersection(sh.box(-19, -0.2, 19, 2.762))
+        self.paving(apron)
+
+        # Along the back, the 4.8 m roof stops at the private service
+        # court. At the south shoulder the 10.6 m roof steps up at two
+        # smaller enclosures. Keep the lateral wall and its parapet.
+        for x0, x1, y0, y1, h in (
+            (-19, -10.963, 2.762, 10.621, 10.647),
+            (-10.963, 19, 2.762, 10.621, 16.487),
+            (-19, -9.477, 10.621, 18.719, 10.647),
+            (-9.477, 4.131, 10.621, 19.791, 16.487),
+            (4.131, 19, 10.621, 18.483, 16.487),
+            (-19, -9.477, 18.719, 26, 4.837),
+            (-9.477, 4.131, 19.791, 26, 4.837),
+            (11.798, 19, 18.483, 26, 4.827),
+        ):
+            self.body(outline.intersection(sh.box(x0, y0, x1, y1)), h)
+        self.box(-11.721, 5.424, 10.561, 1.481, 2.915, 2.869, IRON, "paint")
+        self.box(-10.108, 15.175, 10.579, 1.226, 2.457, 2.791, IRON, "paint")
+        court = outline.intersection(sh.box(4.131, 18.483, 11.798, 28))
+        self.paving(court)
+        self.angles.append((0, 0, 2.762))
+        z = self.base
+        self.box(0.013, -0.078, z - 0.361, 25.814, 0.214, 4.797, IVORY, "paint")
+        self.box(1.128, -0.042, 13.397, 23.421, 0.183, 3.078, IRON, "paint")
+        # A recessed pale stair breaks the red elevations and separates
+        # the two narrow service lights from the broad glazed shopfront.
+        self.box(-4.096, -0.207, z - 0.317, 2.673, 0.439, 16.993, IVORY, "paint")
+        for h in np.arange(0.379, 16.323, 0.164):
+            self.box(-4.096, -0.425, h, 2.509, 0.035, 0.022, (169, 158, 139), "paint")
+        for x in (-10.576, -7.295):
+            opening(self, x, 0.208, z + 1.518, 2.486, 0.817, 2, 1, IRON)
+        opening(self, 4.15, 0.217, z + 0.182, 13.567, 3.341, 10, 1, IRON)
+        self.box(4.165, -0.717, z + 3.706, 13.711, 1.621, 0.163, IRON, "paint")
+        for j in range(4):
+            floor = 4.17 + j * 3.047
+            opening(self, -4.096, 0.493, floor + 1.072, 1.022, 0.672, 1, 1, ASH)
+            for i, x in enumerate(
+                (-11.725, -9.272, -6.573, -1.367, 1.728, 4.682, 7.684, 10.761)
+            ):
+                if i == 0 and j >= 2:
+                    continue
+                if i in (3, 7) and j < 3:
+                    opening(self, x, 0.131, floor + 0.166, 1.861, 2.217, 2, 1, IRON)
+                    self.balcony(x, floor)
+                else:
+                    opening(self, x, 0.154, floor + 0.597, 1.159, 1.612, 1, 1, IRON)
+        self.box(-3.285, -0.186, 1.811, 0.251, 0.16, 0.686, PALETTE["blue"], "paint")
+        self.angles.pop()
+
+    def shop_panel(self, x, w, d, z, h, glass=IRON, door=False):
+        opening(self, x, d, z, w, h, 1, 1, glass)
+        if door:
+            self.box(x + 0.244, -d - 0.17, z + 0.762, 0.047, 0.069, 0.444, ASH, "paint")
+            self.box(x, -d - 0.088, z - 0.227, w + 0.177, 0.388, 0.224, ASH, "stone")
+
+    def shop_header(self, ink, band):
+        z = self.base
+        w = self.width
+        self.box(0, -0.041, z - 0.613, w - 0.024, 0.126, 3.914, band, "paint")
+        self.box(0, -0.087, z + 3.281, w - 0.036, 0.261, 0.126, IRON, "paint")
+        if ink is not None:
+            logo(self, self.label, 0, 0.247, z + 2.894, w - 0.091, 0.782, ink, band)
+
+    def kookies(self):
+        z = self.base
+        # Autumn 2024 newsletter p13. Divided display, dark left door and
+        # bright butterfly motifs below the sill. No artwork is copied.
+        self.shop_header(IRON, WHITE)
+        self.shop_panel(-1.766, 0.706, 0.172, z + 0.105, 2.232, CHARCOAL, True)
+        opening(self, 0.456, 0.161, z + 0.611, 3.188, 1.808, 4, 1, WHITE)
+        self.box(0.456, -0.298, z + 2.012, 3.217, 0.061, 0.052, IVORY, "paint")
+        self.box(0.456, -0.169, z + 0.055, 3.194, 0.114, 0.461, (61, 166, 192), "paint")
+        for j, col in enumerate(
+            (GOLD, CLAY, PALETTE["purple"], GOLD, PALETTE["scarlet"], (116, 114, 175))
+        ):
+            x = -0.836 + j * 0.516
+            for hand in (-1, 1):
+                self.poly(
+                    [
+                        (x + hand * a, -0.248, z + b)
+                        for a, b in (
+                            (0.015, 0.244),
+                            (0.198, 0.343),
+                            (0.174, 0.438),
+                            (0.075, 0.452),
+                        )
+                    ][::hand],
+                    col,
+                    "paint",
+                )
+                self.poly(
+                    [
+                        (x + hand * a, -0.248, z + b)
+                        for a, b in (
+                            (0.014, 0.267),
+                            (0.118, 0.103),
+                            (0.183, 0.162),
+                            (0.122, 0.241),
+                        )
+                    ][::hand],
+                    col,
+                    "paint",
+                )
+            self.box(x, -0.251, z + 0.133, 0.028, 0.023, 0.211, IRON, "paint")
+        for x, col in ((-0.709, CLAY), (0.221, PALETTE["blue"]), (1.15, CLAY)):
+            self.ring(x, -0.317, z + 1.82, 0.105, 0.152, col, 13)
+            for j in (0, 1):
+                self.box(
+                    x + j * 0.18,
+                    -0.262,
+                    z + 0.671,
+                    0.129,
+                    0.177,
+                    0.209 + j * 0.115,
+                    col,
+                    "paint",
+                )
+        for x in (-1.028, 0.951):
+            opening(self, x, 0.083, z + 4.024, 1.037, 1.642, 2, 1, IVORY)
+        self.dormer(0.107, 1.543, 1.826, 0.526)
+
+    def electronics(self):
+        z = self.base
+        charcoal = (43, 43, 39)
+        self.shop_header(None, charcoal)
+        self.box(0, -0.137, z + 2.518, 5.655, 0.251, 0.784, charcoal, "paint")
+        logo(
+            self,
+            "THE ELECTRONICS HUB",
+            0,
+            0.307,
+            z + 2.916,
+            3.628,
+            0.518,
+            (139, 191, 51),
+            None,
+        )
+        for x, w in ((-1.617, 1.889), (1.184, 1.099)):
+            self.shop_panel(x, w, 0.171, z + 0.192, 2.028, charcoal)
+            self.box(x, -0.304, z + 0.289, w, 0.038, 0.732, IVORY, "paint")
+            for rise in (0.478, 0.681, 0.897):
+                self.box(x, -0.336, z + rise, w - 0.102, 0.038, 0.028, ASH, "paint")
+        self.shop_panel(-0.019, 0.911, 0.165, z + 0.089, 2.154, charcoal, True)
+        self.box(-0.418, -0.198, z + 2.242, 4.6, 0.262, 0.218, IRON, "paint")
+        # Separate residential access with its own transom.
+        self.box(2.296, -0.093, z + 0.024, 0.795, 0.178, 2.01, (28, 27, 27), "paint")
+        self.box(2.296, -0.192, z + 0.884, 0.302, 0.076, 0.038, GOLD, "paint")
+        opening(self, 2.296, 0.132, z + 2.022, 0.663, 0.365, 1, 1, IRON)
+        for x in (-1.531, 1.009):
+            opening(self, x, 0.097, z + 4.097, 1.093, 1.511, 1, 2, IVORY)
+            self.box(x, -0.144, z + 3.932, 1.373, 0.242, 0.138, ASH, "ashlar")
+            for side in (-0.615, 0.615):
+                self.box(
+                    x + side, -0.129, z + 4.024, 0.083, 0.174, 1.701, IVORY, "ashlar"
+                )
+                self.box(
+                    x + side, -0.189, z + 4.243, 0.162, 0.209, 0.211, ASH, "ashlar"
+                )
+
+    def wearabouts(self):
+        z = self.base
+        self.shop_header(PALETTE["blue"], WHITE)
+        for x, w in ((-2.998, 0.681), (2.811, 1.016)):
+            self.shop_panel(x, w, 0.172, z + 0.085, 2.216, IVORY, True)
+        opening(self, -0.161, 0.168, z + 0.426, 4.482, 1.895, 3, 1, IVORY)
+        self.box(
+            -0.161, -0.249, z + 0.053, 4.49, 0.148, 0.287, PALETTE["blue"], "paint"
+        )
+        for x in (-2.349, 2.213):
+            self.box(
+                x, -0.256, z - 0.055, 0.121, 0.133, 2.632, PALETTE["blue"], "paint"
+            )
+        # The projecting upper window has two angled cheeks beneath a
+        # thin flat lid. The taller square in the roof is a separate dormer.
+        self.box(0.089, -0.109, z + 3.594, 1.671, 0.269, 2.627, WHITE, "paint")
+        for a, b, count in (
+            ((-1.466, 0.016), (-0.826, -0.761), 1),
+            ((-0.826, -0.761), (1.019, -0.761), 3),
+            ((1.019, -0.761), (1.663, 0.016), 1),
+        ):
+            dx, dy = b[0] - a[0], b[1] - a[1]
+            w = math.hypot(dx, dy)
+            self.angles.append(
+                (math.atan2(dy, dx), (a[0] + b[0]) / 2, (a[1] + b[1]) / 2)
+            )
+            self.box(0, 0.051, z + 3.393, w, 0.142, 2.864, WHITE, "paint")
+            self.light(0, 0.087, z + 3.722, w - 0.216, 2.186, count)
+            self.angles.pop()
+        for top, col in ((3.392, ASH), (6.263, SLATE)):
+            self.poly(
+                [
+                    (x, y, z + top)
+                    for x, y in (
+                        (-1.686, 0.033),
+                        (-0.942, -0.993),
+                        (1.13, -0.993),
+                        (1.884, 0.033),
+                    )
+                ],
+                col,
+                "tile",
+            )
+        opening(self, -2.74, 0.087, z + 3.839, 0.757, 1.619, 1, 1, WHITE)
+        self.dormer(0.312, 1.407, 1.494, 0.611, False)
+
+    def shutter_front(self):
+        z = self.base
+        self.shop_header(None, WHITE)
+        self.box(-1.416, -0.119, z + 0.048, 0.833, 0.129, 2.243, (101, 58, 38), "paint")
+        for y in (0.392, 1.096):
+            self.box(-1.416, -0.204, z + y, 0.583, 0.047, 0.482, (119, 71, 41), "paint")
+        self.box(-1.416, -0.189, z + 2.127, 0.309, 0.034, 0.089, DARK, "paint")
+        for j in range(31):
+            self.box(
+                0.724,
+                -0.148,
+                z + j * 0.089,
+                3.223,
+                0.117,
+                0.084,
+                (104, 107, 111),
+                "paint",
+            )
+        self.box(0.724, -0.186, z + 2.823, 3.26, 0.193, 0.211, IRON, "paint")
+        self.box(0, -0.164, z + 3.112, 4.907, 0.226, 0.14, IVORY, "paint")
+        opening(self, -0.019, 0.09, z + 3.731, 1.962, 1.715, 2, 1, WHITE)
+        for x in np.linspace(-1.104, 1.066, 21):
+            self.box(x, -0.421, z + 3.493, 0.057, 0.061, 0.879, (132, 109, 84), "paint")
+        for h in (3.511, 4.351):
+            self.box(-0.019, -0.421, z + h, 2.241, 0.065, 0.059, DARK, "paint")
+
+    def beauty(self):
+        z = self.base
+        self.shop_header(None, IVORY)
+        self.box(0, -0.091, z - 0.261, 5.585, 0.116, 2.688, CHARCOAL, "paint")
+        self.box(0, -0.147, z + 2.571, 5.798, 0.17, 0.881, IVORY, "paint")
+        logo(self, "LIMITLESS", -0.195, 0.276, z + 3.022, 2.316, 0.437, DARK, None)
+        logo(self, "BEAUTY", 0.51, 0.274, z + 2.788, 1.002, 0.183, CHARCOAL, None)
+        for dx in (-1.917, -1.529):
+            self.ring(dx, -0.281, z + 2.991, 0.146, 0.232, DARK, 16)
+        for x in (-1.651, 1.651):
+            self.shop_panel(x, 1.889, 0.212, z + 0.164, 2.014, CHARCOAL)
+            self.box(
+                x, -0.351, z + 0.111, 1.871, 0.078, 0.839, (180, 177, 156), "paint"
+            )
+        self.shop_panel(0, 1.032, 0.212, z + 0.082, 2.098, CHARCOAL, True)
+        self.box(0, -0.344, z + 2.324, 5.611, 0.127, 0.298, CHARCOAL, "paint")
+        for x in (-1.406, 1.406):
+            self.frame = CHARCOAL
+            self.light(x, 0.093, z + 3.981, 1.211, 1.487, 2)
+
+    def pharmacy(self):
+        z = self.base
+        self.shop_header(None, IVORY)
+        self.box(0, -0.157, z + 2.541, 10.686, 0.252, 0.855, DARK, "paint")
+        logo(self, "SUPERDRUG", -3.326, 0.34, z + 2.99, 3.243, 0.483, WHITE, None)
+        self.shop_panel(-3.901, 1.261, 0.153, z + 0.071, 2.238, IVORY, True)
+        for x, w in ((-4.92, 0.421), (-0.325, 5.441), (3.825, 2.291)):
+            opening(
+                self, x, 0.158, z + 0.297, w, 2.021, max(1, int(w / 1.222)), 1, IVORY
+            )
+        # The left bay beside No 13 is an actual light, unlike the blind
+        # surrounds by No 19. Both ends are documented from the pavement.
+        opening(self, -3.926, 0.112, z + 4.267, 1.044, 1.731, 1, 2, IVORY)
+        for x in (-1.236, 1.347, 3.947):
+            self.box(x, -0.065, z + 4.242, 1.234, 0.158, 1.763, ASH, "paint")
+            self.box(x, -0.121, z + 4.27, 1.123, 0.095, 1.677, IVORY, "paint")
+
+    def repairs(self):
+        # The 2020 photograph records furniture signage. Only use its
+        # upper facade and the shutter line. The occupier has changed.
+        self.shop_header(IVORY, CHARCOAL)
+        z = self.base
+        opening(self, -0.627, 0.192, z + 0.341, 2.975, 1.943, 3, 1, CHARCOAL)
+        self.shop_panel(1.607, 0.998, 0.181, z + 0.097, 2.197, CHARCOAL, True)
+        self.box(0, -0.216, z + 2.397, 4.88, 0.337, 0.143, CHARCOAL, "paint")
+        self.box(0, -0.164, z + 3.361, 5.009, 0.387, 0.187, IRON, "paint")
+        self.angles.append((0, 0, 2.014))
+        self.box(0, -0.018, 7.776, 4.981, 0.128, 0.204, IVORY, "paint")
+        for x in (-1.32, 1.365):
+            opening(self, x, 0.116, z + 4.199, 1.091, 1.613, 1, 2, WHITE)
+        self.angles.pop()
+
+    def pink_shop(self):
+        self.shop_header(None, IVORY)
+        z = self.base
+        self.box(0, -0.159, z + 2.625, self.width - 0.048, 0.179, 0.674, WHITE, "paint")
+        self.box(0, -0.133, z - 0.311, 0.274, 0.18, 3.012, IVORY, "paint")
+        for x in (-2.441, 2.441):
+            self.shop_panel(x - 1.543, 1.011, 0.175, z + 0.099, 2.323, ASH, True)
+            opening(self, x + 0.626, 0.19, z + 0.218, 2.901, 2.199, 2, 1, IRON)
+            opening(self, x, 0.101, z + 4.123, 1.432, 1.674, 2, 1, IVORY)
+        self.box(-0.305, -0.116, z + 3.381, 0.068, 0.199, 3.749, DARK, "paint")
+
+    def laundrette(self):
+        z = self.base
+        self.shop_header(IRON, IVORY)
+        opening(self, -1.326, 0.189, z + 0.328, 2.328, 1.954, 2, 1, WHITE)
+        self.shop_panel(0.596, 0.936, 0.161, z + 0.085, 2.223, IVORY, True)
+        opening(self, 1.959, 0.189, z + 0.328, 1.163, 1.954, 1, 1, WHITE)
+        for x in (-1.326, 1.959):
+            self.box(
+                x,
+                -0.261,
+                z + 1.961,
+                2.331 if x < 0 else 1.161,
+                0.077,
+                0.039,
+                FRAME,
+                "paint",
+            )
+        for x in (-1.437, 1.152):
+            opening(self, x, 0.099, z + 3.867, 1.182, 1.712, 1, 2, IVORY)
+        self.box(0, -0.038, self.eave - 0.074, self.width, 0.189, 0.131, IRON, "paint")
+
     def generate(self):
+        if self.number == "692981":
+            self.breacon()
+            return
+        if self.number == "054456":
+            shop = self.shape.intersection(sh.box(-20, -2, 20, 14.43))
+            self.body(shop.intersection(sh.box(-20, -2, 20, 2.014)), 4.883)
+            self.body(shop.intersection(sh.box(-20, 2.014, 20, 19)), 7.972)
+            self.body(self.shape.difference(shop), 5.232)
+            self.repairs()
+            return
         self.mass()
+        special = {
+            "454486": self.kookies,
+            "054459": self.electronics,
+            "054453": self.wearabouts,
+            "054452": self.laundrette,
+            "018164": self.pharmacy,
+            "018159": self.beauty,
+            "018156": self.shutter_front,
+            "018163": self.pink_shop,
+        }
+        if self.number in special:
+            special[self.number]()
+            return
         self.trim()
         s = self.style
         if s == "bank":

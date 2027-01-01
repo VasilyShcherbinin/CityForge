@@ -162,9 +162,9 @@ class Plot(Base):
             self.leaf(0, w - 0.624, 1.729, (134, 38, 27))
             self.course(1.798, IVORY)
         elif n == "3881":
-            self.door(0.01, w - 0.304, 1.719, (41, 36, 32), double=True)
+            self.door(0.01, w - 0.304, 1.719, (41, 36, 32), double=True, z=-0.627)
             for x in (-w * 0.47, w * 0.47):
-                self.box(x, -0.052, -0.521, 0.111, 0.138, 2.396, WHITE, "paint")
+                self.box(x, -0.052, -0.702, 0.111, 0.138, 2.577, WHITE, "paint")
             self.angles.pop()
             self.run(3)
             opening(self, -1.141, 0.087, 1.292, 1.027, 0.327, 2, 1, IVORY)

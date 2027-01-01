@@ -1,0 +1,86 @@
+{
+ "way/190393792": {
+  "title": "2 Ascupart Street and rear range of 123 St Mary Street",
+  "url": "https://propertyauctions.io/listings/c093c570cfebcaf2a2b10edb44ce8d05",
+  "secondary": "https://www.barnardmarcusauctions.co.uk/media/319522/629f2f36-68d3-45a4-8865-1ff72b7bb2f6.jpg",
+  "image_url": "https://www.barnardmarcusauctions.co.uk/media/319519/bfdc64ea-d908-4223-bfdd-4ad16bc6c571.jpg",
+  "photo_sha256": "04e9ee9ee667a401956daaa817775804e9d7c51e7d9147b4507aba4f4f6c0d76",
+  "credit": "Barnard Marcus auctions, Southampton. Reference only. No imagery redistributed.",
+  "era": "Barnard Marcus archived auction views of 123 St Mary Street and 2 Ascupart Street, checked against EA profile and 7 May 2024 last returns.",
+  "scope": "direct",
+  "observed": "The 123 St Mary Street auction shows a boarded tall garage bay with remnant painted door, narrow side passage and broad first-floor light. Beyond, the low red-brick east side has a continuous weathered white fascia and six paired upper windows. East-facing lower flats, white door 2F on the north return, high flue, satellite dishes, yellow rails, marked parking and green waste bins are distinguishable.",
+  "change": "Step the southern 5.8 metres up to the high parapet band above the garage, leaving the low white fascia on the remainder. Add the boarded panels, steel door, inset passage impression, paired white casements, weathered brick, aerials, pipework, parking dividers, rails and bins. Number the private flat entrance on the return.",
+  "unknown": "Earlier auction condition with fire damage and boarding. No present occupancy inferred. Interior, obscured doorway, faded markings and number of mobile bins are simplified.",
+  "face": "east",
+  "eye": [
+   -391.09,
+   1134.864,
+   6.829
+  ],
+  "target": [
+   -407.16,
+   1135.47,
+   8.019
+  ],
+  "fov": 87,
+  "design": {
+   "number": "C3576",
+   "style": "court",
+   "a": [
+    -406.35,
+    1123.17
+   ],
+   "b": [
+    -407.94,
+    1148.55
+   ],
+   "ground": 5.18
+  },
+  "additional_images": [
+   "https://www.barnardmarcusauctions.co.uk/media/319520/d4da4b5c-0390-4679-9fe8-b431776d7e10.jpg",
+   "https://www.barnardmarcusauctions.co.uk/media/319611/625d5176-2bca-4b61-a005-3b59d8471592.jpg"
+  ]
+ },
+ "way/190393850": {
+  "title": "Ascupart Street service frontage adjoining 2F",
+  "url": "https://propertyauctions.io/listings/c093c570cfebcaf2a2b10edb44ce8d05",
+  "secondary": "https://www.barnardmarcusauctions.co.uk/media/319519/bfdc64ea-d908-4223-bfdd-4ad16bc6c571.jpg",
+  "image_url": "https://www.barnardmarcusauctions.co.uk/media/319520/d4da4b5c-0390-4679-9fe8-b431776d7e10.jpg",
+  "photo_sha256": "ba46838a8a02d924dad90183b4e0debba5b4856c5ba210715073243b673dba78",
+  "credit": "Barnard Marcus auctions, Southampton. Reference only. No imagery redistributed.",
+  "era": "Barnard Marcus archived auction views of 123 St Mary Street and 2 Ascupart Street, checked against EA profile and 7 May 2024 last returns.",
+  "scope": "direct",
+  "observed": "Directly right of the numbered door across a gated slot is a darker flat-roofed block. Pale two-pane upper casements with high transoms, short lower windows with opaque panels and steel shutter under a thick concrete lintel. Black rainpipe, pale conduit, cable and high exhaust cowl at the left.",
+  "change": "Keep the narrow separation and irregular rear plan, model a projecting shutter box, ribbed metal door, divided upper lights, lower service windows, return stack, cables and rainwater fittings on the darker weathered wall.",
+  "unknown": "Only the left and centre of the north frontage are clear. The right return and rear access arrangement are interpreted. The narrow alley remains open to avoid unverified ground changes.",
+  "face": "north",
+  "eye": [
+   -414.76,
+   1155.19,
+   7.201
+  ],
+  "target": [
+   -416.711,
+   1148.01,
+   8.269
+  ],
+  "fov": 82,
+  "design": {
+   "number": "C3605",
+   "style": "shutter",
+   "a": [
+    -413.83,
+    1148.31
+   ],
+   "b": [
+    -421.17,
+    1147.78
+   ],
+   "ground": 5.23
+  },
+  "additional_images": [
+   "https://www.barnardmarcusauctions.co.uk/media/319522/629f2f36-68d3-45a4-8865-1ff72b7bb2f6.jpg",
+   "https://www.barnardmarcusauctions.co.uk/media/319611/625d5176-2bca-4b61-a005-3b59d8471592.jpg"
+  ]
+ }
+}

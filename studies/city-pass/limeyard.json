@@ -39,16 +39,16 @@
  },
  "way/184267131": {
   "title": "Lime Street, gabled return immediately behind the Orchard Centre",
-  "url": "https://mavarealestate.co.uk/property/former-paint-pots-1-orchard-lane-southampton-hampshire-so14-3bn/",
-  "secondary": "https://www.openstreetmap.org/way/184267131",
-  "image_url": "https://mavarealestate.co.uk/wp-content/uploads/2013/11/e5c87588-11a4-41c7-bf98-38507bdedb72.jpg",
-  "photo_sha256": "327e67a4f695cf41f7a26f9d208eb1be894ac297071bd9d43965b55967069afb",
-  "credit": "Former Paint Pots, 1 Orchard Lane, Southampton, Hampshire, SO14 3BN - Mava Real Estate. Reference only. No imagery redistributed.",
+  "url": "https://www.geograph.org.uk/photo/6733303",
+  "secondary": "https://mavarealestate.co.uk/wp-content/uploads/2013/11/e5c87588-11a4-41c7-bf98-38507bdedb72.jpg",
+  "image_url": "https://s0.geograph.org.uk/geophotos/06/73/33/6733303_4857bb0c.jpg",
+  "photo_sha256": "ad1fad311f00c95e63f65194244353022a96bb1bb187ca54db051940a2c1d239",
+  "credit": "Hugh Venables, Geograph 6733303, Lime Street. Mava lettings view for the return. Reference only. No third-party assets distributed.",
   "era": "Geograph and letting photographs checked against EA profile and 7 May 2024 last returns.",
   "scope": "direct",
-  "observed": "Right-hand end of Mava nursery photograph. Broad blind red brick end gable with a narrow cranked pale stack, two flanking chimneys over a brown tile roof, pale infill on the street corner and a muted red lower surround. Green bins against the party line. Continuous ridge followed by a cross-pitch on the next plot.",
-  "change": "Separate the red end gable and street return from the meeting hall, with two raised stacks, cranked downpipe, red door surround, pale strip, ground bins and dark eaves. Match the measured front-to-back slope.",
-  "unknown": "Front door spacing is inferred from the foreshortened view. No tenancy or number assigned.",
+  "observed": "Right-hand end of Mava nursery photograph. Broad blind red brick end gable with a narrow cranked pale stack, two flanking chimneys over a brown tile roof, pale infill on the street corner and a muted red lower surround. Green bins against the party line. Continuous ridge followed by a cross-pitch on the next plot. The opposite view along Lime Street shows two upper casements in the cream panel, two lower white framed windows and narrow red entrance at the left.",
+  "change": "Separate the red end gable and street return from the meeting hall, with two raised stacks, cranked downpipe, red door surround, pale strip, ground bins and dark eaves. Match the measured front-to-back slope. Set two divided windows on the painted upper storey over the two lower framed bays and shift the entry west.",
+  "unknown": "Door hardware, west pipe fixings and the hidden rear treatment approximate.",
   "face": "southwest",
   "eye": [
    -642.38,
@@ -76,29 +76,29 @@
   }
  },
  "way/184267141": {
-  "title": "Lime Street cross ridge and rear return",
-  "url": "https://mavarealestate.co.uk/property/former-paint-pots-1-orchard-lane-southampton-hampshire-so14-3bn/",
-  "secondary": "https://www.openstreetmap.org/way/184267141",
-  "image_url": "https://mavarealestate.co.uk/wp-content/uploads/2013/11/e5c87588-11a4-41c7-bf98-38507bdedb72.jpg",
-  "photo_sha256": "327e67a4f695cf41f7a26f9d208eb1be894ac297071bd9d43965b55967069afb",
-  "credit": "Former Paint Pots, 1 Orchard Lane, Southampton, Hampshire, SO14 3BN - Mava Real Estate. Reference only. No imagery redistributed.",
+  "title": "Lime Street twin cross-ridges and missing eastern bay",
+  "url": "https://www.geograph.org.uk/photo/6733303",
+  "secondary": "https://mavarealestate.co.uk/wp-content/uploads/2013/11/e5c87588-11a4-41c7-bf98-38507bdedb72.jpg",
+  "image_url": "https://s0.geograph.org.uk/geophotos/06/73/33/6733303_4857bb0c.jpg",
+  "photo_sha256": "ad1fad311f00c95e63f65194244353022a96bb1bb187ca54db051940a2c1d239",
+  "credit": "Hugh Venables, Geograph 6733303, Lime Street. Mava lettings view for the return. Reference only. No third-party assets distributed.",
   "era": "Geograph and letting photographs checked against EA profile and 7 May 2024 last returns.",
-  "scope": "plan",
-  "observed": "The partly hidden street return east of the blank gable is the same red clay range with the chimney and pale upper course. The EA profile separates a contiguous short ridge along Lime Street from a secondary ridge extending into the yard.",
-  "change": "Register the matching red wing and two intersecting pitched ridges. Step the rear lights and place the downpipe over the service wall.",
-  "unknown": "Only an edge of this unit can be seen in the corner view. Openings, precise boundary and rear access not confirmed independently.",
+  "scope": "direct",
+  "observed": "The middle red-brick frontage has three narrow white two-level casements per storey. Directly east, the warmer end range has paired darker frames, upstairs full-height glazing with a guard rail, dark gutter and green bins against the downpipe. A continuous brown roof terminates in a broad red gable above the white works. EA last returns reveal the cross-roof over the apparent map gap.",
+  "change": "Rebuild the middle facade, gutters, lights and bars. Move one bin east along the wall to leave the traffic surface clear. Add an independently measured infill against this frontage for the missing red end. No new audit ID or change to existing inset.",
+  "unknown": "Oblique photo. Rear windows and internal ownership boundary unresolved. Infill recorded under C2861 solely for geometry and driving.",
   "face": "south",
   "eye": [
-   -618.741,
-   640.093,
-   6.712
+   -616.84,
+   639.68,
+   6.355
   ],
   "target": [
-   -622.302,
-   649.845,
-   8.072
+   -619.763,
+   648.81,
+   7.613
   ],
-  "fov": 72,
+  "fov": 82,
   "design": {
    "number": "C2861",
    "style": "turn",
@@ -111,7 +111,32 @@
     648.15
    ],
    "ground": 4.37
-  }
+  },
+  "additional_solid_rings": [
+   [
+    [
+     -619.73,
+     648.15
+    ],
+    [
+     -614.02,
+     648.52
+    ],
+    [
+     -613.2481285551042,
+     659.4883580951158
+    ],
+    [
+     -618.9899852180661,
+     659.763879048233
+    ],
+    [
+     -619.73,
+     648.15
+    ]
+   ]
+  ],
+  "survey": "The 64.62 square metre infill has 241 EA 7 May 2024 last returns on a 0.35 m inset. 234 above 9 m, median 10.96 m ODN and 95th percentile 12.0 m. Rear ridge ends around 11.6 m depth. No ground traffic conflict."
  },
  "way/184267152": {
   "title": "Orchard Lane corner shop adjoining the former Nicks frontage",
@@ -151,5 +176,43 @@
    "ground": 4.12
   },
   "pdf_stream": 68
+ },
+ "way/184267140": {
+  "title": "Corporate Clothing Solutions, Lime Street",
+  "url": "https://www.geograph.org.uk/photo/6733303",
+  "secondary": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175747/260106",
+  "image_url": "https://s0.geograph.org.uk/geophotos/06/73/33/6733303_4857bb0c.jpg",
+  "photo_sha256": "ad1fad311f00c95e63f65194244353022a96bb1bb187ca54db051940a2c1d239",
+  "credit": "Corporate Clothing Solutions, Lime... © Hugh Venables :: Geograph Britain and Ireland. Reference only. No imagery redistributed.",
+  "era": "Hugh Venables, Geograph 6733303, checked against the EA composite and 7 May 2024 last returns.",
+  "scope": "direct",
+  "observed": "The white brick workshop is immediately east of the taller red gable. Dark parapet trim, long blue lettered fascia, white service doors at left and recessed-looking divided windows below a high black security light. Stained blank concrete side with dark blue boundary at the planted end.",
+  "change": "Follow the surveyed long narrow plan and low flat roof. Add a slightly raised roof fixture, cap, rain stains, exterior light, labelled fascia in plain lettering without a logo, white double doors and twin multi-pane lights. Keep the pavement clear, with just the boundary return within the parcel.",
+  "unknown": "Photograph-era business only. Smaller sign text, door hardware and yard beyond the blue gate are not reconstructed. Roof fixture dimensions approximate.",
+  "face": "south-east",
+  "eye": [
+   -602.56,
+   639.891,
+   6.116
+  ],
+  "target": [
+   -609.562,
+   648.47,
+   6.213
+  ],
+  "fov": 77,
+  "design": {
+   "number": "C2863",
+   "style": "cloth",
+   "a": [
+    -614.02,
+    648.52
+   ],
+   "b": [
+    -604.07,
+    647.82
+   ],
+   "ground": 4.05
+  }
  }
 }

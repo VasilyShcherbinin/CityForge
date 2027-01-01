@@ -211,13 +211,12 @@ def gable(m, p, q, g):
     stack(m, 2.617, 4.093)
     trim(m, 0, 0.065, 9.17, 8.817, 0.199, INK, 0.143)
     trim(m, 0, 0.054, 7.006, 8.725, 2.119, CREAM, 0.106)
-    for x in (-3.252, -0.241, 2.747):
-        win(m, x, 7.33, 1.154, 1.222, 2, 1, WHITE, 0.111, DARK)
-        if x > 0:
-            door(m, x, 4.476, DARK)
-        else:
-            trim(m, x, 0.061, 4.397, 2.316, 2.771, PANEL, 0.122)
-            win(m, x, 4.795, 1.805, 2.021, 2, 1, INK, 0.137, NEAR)
+    trim(m, 0, 0.065, 4.327, 8.691, 2.797, PANEL, 0.131)
+    door(m, -3.194, 4.487, PLUM)
+    for x in [-0.953, 2.487]:
+        win(m, x, 7.503, 2.024, 1.203, 3, 1, WHITE, 0.162, DARK)
+        win(m, x, 4.976, 2.413, 1.562, 3, 1, WHITE, 0.184, DARK)
+    rain(m, 4.178, 4.429, 9.35)
     frame(m, q[1], q[2])
     rain(m, -0.446, g, 10.526, PALE)
     rod(m, (-0.443, -0.121, 10.465), (-1.065, -0.121, 10.895), 0.061, PALE)
@@ -263,19 +262,19 @@ def turn(m, p, q, g):
             "brick",
         )
     trim(m, 0, 0.075, 9.169, 5.232, 0.157, INK, 0.141)
-    for x in [-1.094, 1.151]:
-        win(m, x, 7.332, 1.208, 1.193, 2, 1, CREAM, 0.127, DARK)
-        if x < 0:
-            door(m, x, g, GREEN)
-        else:
-            win(m, x, 5.191, 1.214, 1.263, 2, 1, CREAM, 0.123, DARK)
-    for a, b in [(2, 3), (3, 4), (4, 0)]:
+    for x in [-1.475, 0.016, 1.482]:
+        for z in [4.953, 7.434]:
+            win(m, x, z, 0.934, 1.361, 2, 2, CREAM, 0.138, DARK)
+        trim(m, x, 0.061, 8.839, 1.127, 0.156, BROWN, 0.121, "brick")
+    rain(m, 2.427, 4.29, 9.292)
+    strip(m, 7.677, 0.256, 4.183, 0.541, 0.568, 1.067, GREEN)
+    strip(m, 7.677, 0.252, 5.231, 0.563, 0.589, 0.092, INK)
+    infill(m)
+    for a, b in [(3, 4), (4, 0)]:
         w = frame(m, q[a], q[b])
         for i in np.linspace(-w / 2 + 1.504, w / 2 - 1.52, round(w / 3.442)):
             win(m, i, 7.645, 1.337, 1.082, 2, 1, ICE, 0.136, NEAR)
         rain(m, w / 2 - 0.213, g, 9.66)
-        if a == 2:
-            door(m, -1.894, g, NAVY)
         m.angles.pop()
 
 
@@ -309,7 +308,98 @@ def nick(m, p, q, g):
         m.angles.pop()
 
 
-BUILDERS = {"nursery": nursery, "gable": gable, "turn": turn, "nick": nick}
+def infill(m):
+    # Distinct building in the Geograph photograph crossing a gap in OSM.
+    # Preserve the original roof test sites on both adjoining plots.
+    entry = STUDY["way/184267141"]
+    _, mid, ax = locality(entry["design"])
+    ring = (np.array(entry["additional_solid_rings"][0]) - mid) @ ax
+    body = sh.Polygon(ring)
+
+    def line(x, y):
+        main = 12.234 - 0.821 * abs(y - 3.903)
+        return main if y <= 3.903 else max(main, 11.776 - 0.797 * abs(x - 5.491))
+
+    for a, b in [(2, 5.491), (5.491, 9)]:
+        for i, j in [(-1, 3.903), (3.903, 6.861), (6.861, 12)]:
+            roof(m, slice_plan(body, a, i, b, j), 3.872, line, BROWN, CLAY, "brick")
+    rod(m, (2.611, 3.903, 12.259), (8.452, 3.903, 12.259), 0.073, CLAY)
+    rod(m, (5.491, 4.391, 11.794), (5.491, 11.644, 11.794), 0.082, CLAY)
+    w = frame(m, ring[0], ring[1])
+    for x in [-1.083, 1.464]:
+        win(m, x, 4.935, 0.987, 1.286, 1, 2, (81, 75, 71), 0.106, DARK)
+        win(
+            m,
+            x,
+            7.09 if x > 0 else 7.508,
+            1.006,
+            1.808 if x > 0 else 1.39,
+            1,
+            2,
+            (81, 75, 71),
+            0.139,
+            DARK,
+        )
+        trim(m, x, 0.066, 8.936, 1.18, 0.111, SOOT, 0.123, "brick")
+    for z in [7.111, 7.769]:
+        trim(m, 1.464, 0.267, z, 1.244, 0.047, INK, 0.06)
+    for x in np.linspace(0.895, 2.04, 10):
+        trim(m, x, 0.274, 7.123, 0.034, 0.639, INK, 0.034)
+    rain(m, 2.651, 4.211, 9.461)
+    rod(m, (-w / 2, -0.089, 9.089), (w / 2, -0.089, 9.617), 0.08, INK)
+    m.angles.pop()
+    frame(m, ring[2], ring[3])
+    for x in [-1.343, 1.367]:
+        win(m, x, 7.415, 1.063, 1.177, 2, 1, LIGHT, 0.144, DARK)
+    door(m, -1.424, 4.318, NAVY)
+    m.angles.pop()
+
+
+def clothing(m, p, q, g):
+    # Geograph 6733303. Facade lettering only, no reproduction of the mark.
+    roof(m, p, g - 1.04, 8.238, (140, 133, 118), FELT, "brick")
+    trim(m, 0, 0.066, g - 0.438, 9.963, 4.821, (208, 202, 188), 0.144, "brick")
+    trim(m, 0, 0.088, 8.341, 10.061, 0.093, GREY, 0.192)
+    trim(m, -2.812, 0.158, 4.149, 2.606, 2.939, SOFT, 0.137)
+    trim(m, -2.81, 0.234, 4.151, 0.036, 2.788, IRON, 0.047)
+    trim(m, -2.81, 0.247, 5.171, 0.227, 0.062, INK, 0.068)
+    trim(m, -2.811, 0.269, 6.226, 2.692, 0.765, WHITE, 0.083)
+    sign(m, "WORKWEAR", -2.811, 0.327, 6.738, 2.073, 0.143, INK)
+    sign(m, "EMBROIDERY", -2.811, 0.327, 6.455, 1.912, 0.126, INK)
+    for x in [0.517, 2.845]:
+        win(m, x, 5.281, 1.933, 1.894, 3, 4, (138, 148, 135), 0.198, (66, 83, 81))
+    trim(m, 1.731, 0.212, 5.112, 4.831, 0.116, IRON, 0.249)
+    trim(m, 0, 0.155, 7.207, 9.654, 0.812, WHITE, 0.113)
+    sign(
+        m,
+        "Corporate Clothing Solutions",
+        -0.331,
+        0.243,
+        7.719,
+        6.665,
+        0.311,
+        (33, 58, 93),
+    )
+    sign(m, "CORPORATE CLOTHING", -0.329, 0.244, 7.414, 4.162, 0.138, NEAR)
+    trim(m, -4.247, 0.138, 6.926, 0.223, 0.144, LIGHT, 0.251)
+    trim(m, 3.667, 0.188, 6.976, 0.241, 0.158, INK, 0.178)
+    strip(m, -1.126, 12.482, 8.188, 0.776, 0.943, 0.884, IRON)
+    strip(m, -1.126, 12.482, 9.061, 0.913, 1.016, 0.121, LIGHT)
+    w = frame(m, q[2], q[3])
+    trim(m, 0, 0.114, 8.123, w, 0.132, GREY, 0.22)
+    for x, h in [(-7.419, 1.4), (-7.877, 2.73), (-3.441, 1.142), (-7.081, 1.186)]:
+        trim(m, x, 0.034, 8.181 - h, 0.241, h, (114, 110, 94), 0.043, "brick")
+    trim(m, -6.914, 0.076, g - 0.032, 3.07, 2.111, (38, 58, 111), 0.11)
+    m.angles.pop()
+
+
+BUILDERS = {
+    "cloth": clothing,
+    "nursery": nursery,
+    "gable": gable,
+    "turn": turn,
+    "nick": nick,
+}
 
 
 def blockers():
@@ -318,6 +408,7 @@ def blockers():
         s = it["design"]
         _, mid, ax = locality(s)
         pts = {
+            "turn": [(7.677, 0.256, 0.311)],
             "nursery": [(4.687, 1.01, 0.277)]
             + [(-8.664, y, 0.341) for y in np.arange(3.643, 17.886, 0.374)],
             "gable": [(-4.859, 1.981, 0.352), (-4.861, 1.269, 0.352)],

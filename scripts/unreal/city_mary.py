@@ -10,7 +10,7 @@ import shapely as sh
 from match_queens import BLUE, INK, WHITE
 from old_west import lights
 from port_canal import trim
-from precinct_north import logo, panel
+from precinct_north import frame, logo, panel
 from west_bugle import zone
 
 FRONTS = {
@@ -145,13 +145,13 @@ def lucky(m, k, p, w):
         area(m, p, (-0.1, -0.2, 9, 18.94), 12.664, BROWN, 15.044)
         trim(m, w * 0.5, 0.137, 4.604, w, 3.782, CREAM, 0.16)
         for x in (1.754, 4.151, 6.556):
-            m.angles.append((0,0,-.147))
+            m.angles.append((0, 0, -0.147))
             sash(m, x, 5.494, 1.612, 1.887)
             m.angles.pop()
             sash(m, x, 9.419, 1.748, 1.895)
         for x in (1.89, 5.51):
             m.box(x, 1.048, 12.613, 1.823, 2.328, 1.827, BROWN, "brick")
-            m.angles.append((0,0,-.141))
+            m.angles.append((0, 0, -0.141))
             sash(m, x, 12.81, 1.296, 1.351)
             m.angles.pop()
             trim(m, x, 0.276, 14.391, 2.092, 0.147, INK, 2.45)
@@ -204,7 +204,11 @@ def court(m, k, p, w):
         sash(m, w * 0.5, 8.768, 3.421, 1.54)
     elif k in (829, 749):
         area(m, p, (-1, -0.1, 7, 11.37), 13.837, CREAM if k == 829 else (188, 164, 113))
-        area(m, p, (-1, 11.37, 7, 19), 11.966 if k == 829 else 8.546, CREAM)
+        if k == 829:
+            # The south-facing two-storey wing shares its ridge with the adjacent unit.
+            area(m, p, (-0.295, 11.37, 6.289, 19), 9.864, CREAM, 11.73, 0)
+        else:
+            area(m, p, (-1, 11.37, 7, 19), 8.546, CREAM)
         for z in (9.115, 11.88):
             sash(m, w * 0.457, z, 1.672 if k == 829 else 1.334, 1.472)
         shop(
@@ -215,12 +219,16 @@ def court(m, k, p, w):
             BLUE if k == 829 else GREEN,
         )
         if k == 829:
-            m.angles.append((math.pi * 0.5, w, 0))
+            start = np.array([w, 0])
+            opposite = max(p.exterior.coords, key=lambda pt: pt[0] + pt[1])
+            edge = frame(m, start, opposite)
+            m.angles.append((0, -edge / 2, 0))
             for z in (8.981, 11.741):
                 sash(m, 9.58, z, 1.346, 1.464)
             trim(m, 5.456, 0.114, 5.098, 10.89, 2.668, RED, 0.183, "brick")
             logo(m, "MY SUPERSTORE", 5.4, 0.37, 8.046, 10.91, 0.813, INK, WHITE)
             lights(m, 1.499, 0.151, 5.637, 2.446, 1.841, 3, 1, WHITE)
+            m.angles.pop()
             m.angles.pop()
     else:
         area(m, p, (-1, -1, 11, 11.44), 12.427, WHITE)
@@ -283,6 +291,44 @@ def northern(m, k, p, w):
             trim(m, 0.181, 1.112, 8.87, 1.512, 0.182, BLUE, 1.252)
 
 
+def market_return(m, ring):
+    """Only the part of the market-side frontage on 128's mapped plan."""
+    w = frame(m, ring[1], ring[2])
+    rear = w / 2
+    # Use the actual south edge. Keep the street-end sign and display clear.
+    for x in (rear - 4.811, rear - 1.753):
+        lights(m, x, 0.111, 8.568, 1.564, 1.217, 2, 1, WHITE)
+        trim(m, x, 0.153, 8.477, 1.626, 0.115, WHITE, 0.177)
+    trim(m, rear - 2.891, 0.172, 10.035, 5.784, 0.074, INK, 0.179)
+    trim(m, rear - 4.989, 0.072, 4.951, 1.633, 2.829, RED, 0.137, "brick")
+    trim(m, rear - 4.722, 0.122, 6.794, 0.481, 0.632, WHITE, 0.14)
+    trim(m, rear - 4.722, 0.163, 6.822, 0.357, 0.453, ORANGE, 0.087)
+    trim(m, rear - 3.276, 0.079, 4.832, 1.783, 2.937, (89, 83, 75), 0.128)
+    for x in (rear - 4.139, rear - 2.435):
+        trim(m, x, 0.382, 4.864, 0.161, 2.942, WHITE, 0.415)
+    trim(m, rear - 1.167, 0.164, 4.872, 2.322, 2.997, BROWN, 0.217, "brick")
+    lights(m, rear - 0.988, 0.228, 5.817, 1.961, 1.756, 1, 1, BROWN)
+    trim(m, rear - 0.976, 0.308, 5.704, 1.936, 0.123, CREAM, 0.319)
+    for i in range(5):
+        trim(
+            m,
+            rear - 2.947,
+            0.241 + i * 0.218,
+            8.301 - i * 0.123,
+            5.859,
+            0.137,
+            (76, 66, 60),
+            0.291 + i * 0.218,
+            "tile",
+        )
+    trim(m, rear - 2.947, 1.166, 7.688, 5.884, 0.146, INK, 1.185)
+    trim(m, rear - 4.426, 0.186, 5.006, 0.111, 2.731, INK, 0.192)
+    # Vent on the main return below the secondary upper opening.
+    for z in np.arange(8.864, 9.582, 0.112):
+        trim(m, 7.08, 0.164, z, 0.825, 0.073, GREY, 0.169)
+    m.angles.pop()
+
+
 def build(m, key):
     number = int(key[4:])
     k = number % 1000
@@ -305,3 +351,5 @@ def build(m, key):
     else:
         northern(m, k, poly, w)
     m.angles.pop()
+    if k == 829:
+        market_return(m, ring)

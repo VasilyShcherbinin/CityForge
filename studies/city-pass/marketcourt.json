@@ -1,0 +1,119 @@
+{
+ "way/190393827": {
+  "title": "Kingsland Market, east end of the slate-roofed counter",
+  "url": "https://www.geograph.org.uk/photo/6741105",
+  "secondary": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175738/260110",
+  "image_url": "https://s1.geograph.org.uk/geophotos/06/74/11/6741105_fa00f7ec_1024x1024.jpg",
+  "photo_sha256": "4e17b9052452e5faceb781bb09e4763e0b8f55d3a0abd3ecdaa35ce99d6d9bf9",
+  "credit": "Shops on St Mary Street \u00a9 Hugh Venables :: Geograph Britain and Ireland. Reference only. No imagery redistributed.",
+  "era": "Hugh Venables, Geograph 6741105, 14 November 2019. Fixed roof profile checked against 7 May 2024 EA last returns.",
+  "scope": "direct",
+  "observed": "The dark slate strip beside the larger corner carries three pairs of casements across two mapped parcels. The last pair and a red sign with pale oval sit over the timber cafe door and right display. Painted notices, small pavement table, low seats and an ice cream cone stand at the junction of the two hoods.",
+  "change": "Set the party eave against 128 St Mary Street, pitch the dark slate roof along the wall and fit the last white pair. Add timber display, small oval sign panel, projecting canopy, short pale green bench and cone to the individual east parcel.",
+  "unknown": "Cannot read the lettering so none is invented. Displays and bench positions are approximate. The two western lights and the rest of the counter are on the separately mapped corner property.",
+  "face": "south",
+  "eye": [
+   -417.63,
+   1089.65,
+   6.78
+  ],
+  "target": [
+   -417.93,
+   1098.765,
+   8.17
+  ],
+  "fov": 65,
+  "design": {
+   "number": "C3532",
+   "style": "counter",
+   "a": [
+    -419.75,
+    1098.7
+   ],
+   "b": [
+    -416.11,
+    1098.83
+   ],
+   "ground": 5.1
+  },
+  "rights": "Geograph and marketing photographs and Esri World Imagery for visual reference only. No images redistributed."
+ },
+ "way/190393831": {
+  "title": "Kingsland Market, central red-tile return",
+  "url": "https://www.geograph.org.uk/photo/6741105",
+  "secondary": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175738/260110",
+  "image_url": "https://s1.geograph.org.uk/geophotos/06/74/11/6741105_fa00f7ec_1024x1024.jpg",
+  "photo_sha256": "4e17b9052452e5faceb781bb09e4763e0b8f55d3a0abd3ecdaa35ce99d6d9bf9",
+  "credit": "Shops on St Mary Street \u00a9 Hugh Venables :: Geograph Britain and Ireland. Reference only. No imagery redistributed.",
+  "era": "Hugh Venables, Geograph 6741105, 14 November 2019. Fixed roof profile checked against 7 May 2024 EA last returns.",
+  "scope": "direct",
+  "observed": "Recessed two-storey unit between the dark slate roof and a weathered end building. Shallower red overhanging tile hood, wide upper casement, small dish, lower dark framing with pale display. Roof ridge turns into the site behind the frontage.",
+  "change": "Build the north-south ridge behind a cream parapet, pitch the shorter red-tiled hood and add pale upper trim, dish, downpipe, lower display and threshold. Keep the projecting canopy close to the neighbouring counter.",
+  "unknown": "The standard and street furniture obscure the lower frontage. The lower leaf division, rear and sign content are uncertain.",
+  "face": "south",
+  "eye": [
+   -412.8,
+   1090.81,
+   6.806
+  ],
+  "target": [
+   -413.504,
+   1099.78,
+   7.881
+  ],
+  "fov": 67,
+  "design": {
+   "number": "C3534",
+   "style": "middle",
+   "a": [
+    -416.14,
+    1099.76
+   ],
+   "b": [
+    -410.89,
+    1099.87
+   ],
+   "ground": 5.08
+  },
+  "rights": "Geograph and marketing photographs and Esri World Imagery for visual reference only. No images redistributed."
+ },
+ "way/190393849": {
+  "title": "Kingsland Market, weathered east end and rear service range",
+  "url": "https://www.geograph.org.uk/photo/6741105",
+  "secondary": "https://www.barnardmarcusauctions.co.uk/media/319519/bfdc64ea-d908-4223-bfdd-4ad16bc6c571.jpg",
+  "image_url": "https://s1.geograph.org.uk/geophotos/06/74/11/6741105_fa00f7ec_1024x1024.jpg",
+  "photo_sha256": "4e17b9052452e5faceb781bb09e4763e0b8f55d3a0abd3ecdaa35ce99d6d9bf9",
+  "credit": "Shops on St Mary Street \u00a9 Hugh Venables :: Geograph Britain and Ireland. Reference only. No imagery redistributed.",
+  "era": "Hugh Venables, Geograph 6741105, 14 November 2019. Fixed roof profile checked against 7 May 2024 EA last returns.",
+  "scope": "direct",
+  "observed": "At the right edge of Geograph 6741105 a narrow stained rendered end has two pale upper casements, a dish between them and a dark low door. The pitched return at the edge of the parking court has dark rainwater pipe and red-brown brick, visible at the left of the Barnard Marcus garage photograph. The two roof axes are distinct on EA.",
+  "change": "Fit the south gable with a rendered parapet, paired windows and drain stains above the dark door. Keep the east brick wall separate in appearance and turn the ridge west at the service arm. Retain the L-shaped yard.",
+  "unknown": "Only the market end and short section beside the next garage have clear photographs. Most of the service side, lower openings and plaster condition are inferred.",
+  "face": "south-east",
+  "eye": [
+   -404.11,
+   1088.66,
+   6.757
+  ],
+  "target": [
+   -408.218,
+   1099.951,
+   8.257
+  ],
+  "fov": 61,
+  "design": {
+   "number": "C3547",
+   "style": "service",
+   "a": [
+    -405.79,
+    1099.97
+   ],
+   "b": [
+    -406.35,
+    1123.17
+   ],
+   "ground": 5.13
+  },
+  "rights": "Geograph and marketing photographs and Esri World Imagery for visual reference only. No images redistributed."
+ }
+}

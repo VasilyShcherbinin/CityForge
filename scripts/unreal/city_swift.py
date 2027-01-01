@@ -120,7 +120,13 @@ def front(m, s, w, z):
     n = s["number"]
     x, span, d = wall(s, w)
     if n in {"9", "23", "25", "63", "71", "89", "99", "80"}:
-        colour = OAK if n in {"63", "71", "99", "80"} else WHITE
+        colour = (
+            (193, 215, 197)
+            if n == "23"
+            else OAK
+            if n in {"63", "71", "99", "80"}
+            else WHITE
+        )
         for h in (z + 0.198, z + 0.652):
             trim(m, x, d, h, span, 0.067, colour, 0.061)
         for u in np.linspace(x - span * 0.5, x + span * 0.5, round(span / 0.151)):
@@ -859,6 +865,336 @@ def fitted_zone(m, p, bounds, z, eave, ridge, c, role):
     zone(m, p, bounds, z, eave, ridge, c, role, 1)
 
 
+def longitudinal_hip(m, site, bounds, base, s, colour, mat):
+    """Fit the short depthwise ridge at 80 and 82 from the 2024 sections."""
+    n = s["number"]
+    if n == "80":
+        x, r, b, peak, lo, hi = -3.318, 3.314, 8.428, 0.317, 3.199, 5.421
+        side = (164, 77, 51)
+    else:
+        x, r, b, peak, lo, hi = -3.106, 3.118, 8.389, 0.344, 2.949, 5.434
+        side = (129, 83, 57)
+    eave, ridge = s["eave"], s["ridge"]
+    p = np.array(site.exterior.coords)
+    if n == "80":
+        body = sh.Polygon(np.vstack((p[:3], p[5:])))
+        tail = sh.Polygon(p[2:6])
+    else:
+        t = (p[3, 1] - p[0, 1]) / (p[1, 1] - p[0, 1])
+        q = p[0] + t * (p[1] - p[0])
+        body = sh.Polygon(np.vstack((p[0], q, p[3:])))
+        tail = sh.Polygon(np.vstack((q, p[1:4])))
+    zone(m, body, bounds, base, eave, eave, colour, mat)
+    a = (x, -0.197, eave)
+    c = (r, -0.197, eave)
+    d = (r, b, eave)
+    e = (x, b, eave)
+    p = (peak, lo, ridge)
+    q = (peak, hi, ridge)
+    for f in ((a, c, p), (c, d, q, p), (d, e, q), (e, a, p, q)):
+        m.poly(list(f), side, "tile")
+    m.box(
+        peak, (lo + hi) / 2, ridge - 0.049, 0.168, hi - lo + 0.124, 0.108, side, "tile"
+    )
+    for u in (x, r):
+        m.box(u, b / 2 - 0.1, eave - 0.093, 0.094, b + 0.214, 0.127, WHITE, "paint")
+    m.box(0, b, eave - 0.086, r - x, 0.108, 0.127, WHITE, "paint")
+    # A separately surveyed service return, kept inside its own plan.
+    ux = 0 if n == "80" else 1.658
+    top = s["ground"] + (3.026 if n == "80" else 4.041)
+    cut = (b - 0.09 + tail.bounds[3]) / 2
+    from west_gate import prism
+
+    prism(m, tail, base, top, colour, mat, axis=0, ridge=ux, rise=0.287, roof=side)
+    if n == "82":
+        frame(m, (3.01, b - 0.16), (-3.02, b - 0.16))
+        win(m, -1.433, s["ground"] + 4.101, 0.881, 1.169, 1, 2, WHITE, 0.181)
+        win(m, 1.164, s["ground"] + 4.106, 1.623, 1.174, 2, 2, WHITE, 0.181)
+        m.angles.pop()
+    m.box(ux, cut, top - 0.082, 0.112, tail.bounds[3] - b + 0.11, 0.126, side, "tile")
+
+
+def shared_hip(m, site, bounds, base, s, colour, mat, w):
+    """72/74. The two halves meet at the same ridge height."""
+    party = 1 if s["number"] == "74" else -1
+    eave, ridge = s["eave"], s["ridge"]
+    zone(m, site, bounds, base, eave, eave, colour, mat)
+    end = -party * (w * 0.5 + 0.124)
+    centre = party * (w * 0.5 + 0.012)
+    a = (end, -0.162, eave)
+    b = (centre, -0.162, eave)
+    c = (centre, 12.728, eave)
+    d = (end, 12.728, eave)
+    p = (centre, 5.663, ridge)
+    q = (centre, 7.696, ridge)
+    for f in ([a, b, p], [a, p, q, d], [q, c, d]):
+        m.poly(f if party == 1 else f[::-1], (101, 74, 61), "tile")
+    m.box(end, 6.27, eave - 0.087, 0.119, 12.909, 0.129, WHITE, "paint")
+    if party == 1:
+        m.box(centre, 6.675, ridge - 0.092, 0.134, 2.11, 0.133, (116, 78, 65), "tile")
+
+
+def sloping_porch(m, s, w, h):
+    """13 to 15 Swift Hollow. The brick slope of the old screen was artificial."""
+    n = s["number"]
+    z = s["ground"]
+    left = -w * 0.5 + (0.349 if n == "H14" else 0)
+    right = w * 0.5 - (0.588 if n == "H13" else 0)
+    door = right - (1.479 if n == "H13" else 1.344)
+    drain = right - 0.198 if n == "H13" else door - 0.843
+    upper = (
+        [(left + 1.389, 1.224), (right - 1.389, 1.246)]
+        if n == "H13"
+        else [(left + 1.059, 1.037), (right - 1.122, 0.837)]
+    )
+    for x, span in upper:
+        win(m, x, z + h - 1.615, span, 1.178, 2, 1, WHITE, 0.118)
+        if n == "H15":
+            trim(m, x, 0.292, z + h - 1.867, span * 0.75, 0.163, (79, 74, 55), 0.302)
+            trim(
+                m,
+                x,
+                0.305,
+                z + h - 1.716,
+                span * 0.747,
+                0.146,
+                (95, 119, 58),
+                0.285,
+                "plain",
+            )
+    low = left + 1.048 if n != "H13" else left + 1.32
+    win(m, low, z + 0.951, 1.11 if n != "H13" else 1.394, 1.299, 2, 1, WHITE, 0.143)
+    panel(m, low + 0.266, 0.152, z + 1.751, 0.518, 0.057, WHITE)
+    entrance(m, door, z, 0.863, WHITE, False)
+    panel(m, door, 0.127, z + 0.853, 0.651, 1.044, (94, 124, 134), "glass")
+    for dx in (-0.151, 0, 0.151):
+        panel(m, door + dx, 0.132, z + 0.891, 0.018, 0.99, (105, 139, 150))
+    if n == "H13":
+        win(m, door + 0.779, z + 0.309, 0.482, 1.681, 1, 2, WHITE, 0.136)
+    else:
+        trim(m, door + 0.523, 0.147, z - 0.142, 0.173, 2.391, DARK, 0.137)
+        panel(m, right - 0.315, 0.079, z + 0.617, 0.411, 0.535, WHITE)
+    d = 1.168 if n == "H13" else 0.942
+    upperx = door + 0.228
+    rooflet(
+        m, upperx, z + 2.329, 2.177 if n == "H13" else 1.986, d, 0.445, (122, 86, 61)
+    )
+    trim(
+        m,
+        drain,
+        0.187,
+        z - 0.173,
+        0.103,
+        h + 0.122,
+        WHITE if n != "H13" else DARK,
+        0.137,
+    )
+    trim(m, upperx, d + 0.05, z + 2.242, 2.063, 0.095, SILL, 0.104)
+    for sign in (-1, 1):
+        x = upperx + sign * 0.854
+        m.poly(
+            [(x, -0.09, z + 1.617), (x, -d + 0.114, z + 2.249), (x, -0.09, z + 2.249)],
+            WHITE,
+            "paint",
+        )
+        trim(m, x, 0.099, z + 1.611, 0.11, 0.664, WHITE, 0.112)
+    if n in FENCES:
+        front(m, s, w, z)
+
+
+def coated_bay(m, x, z, w, h, panelled):
+    """Canted sash faces with colour changes on all three facets."""
+    poly = [
+        (x - w / 2, 0),
+        (x - w * 0.334, -0.572),
+        (x + w * 0.334, -0.572),
+        (x + w / 2, 0),
+    ]
+    for j, (a, b) in enumerate(pairwise(poly)):
+        span = frame(m, a, b)
+        tint = (161, 77, 60) if panelled else WHITE
+        trim(m, 0, 0.038, z - 0.504, span + 0.017, h + 0.467, WHITE, 0.061)
+        trim(
+            m,
+            0,
+            0.049,
+            z - 0.508,
+            span + 0.021,
+            1.204,
+            tint,
+            0.068,
+            "brick" if panelled else "paint",
+        )
+        courses = 9 if panelled else 7
+        for v in range(courses):
+            base = z + 2.259
+            dy = (h - 4.024) / courses
+            trim(
+                m,
+                0,
+                0.056,
+                base + v * dy,
+                span + 0.016,
+                dy - 0.013,
+                tint,
+                0.089,
+                "tile" if panelled else "paint",
+            )
+        for vh in (z + 0.796, z + h - 1.731):
+            win(
+                m,
+                0,
+                vh,
+                max(0.25, span - 0.119),
+                1.331,
+                3 if j == 1 else 1,
+                1,
+                WHITE,
+                0.129,
+            )
+            panel(m, 0, 0.136, vh + 1.027, span - 0.108, 0.054, WHITE)
+            trim(
+                m,
+                0,
+                0.184,
+                vh - 0.18,
+                span + 0.06,
+                0.091,
+                WHITE if panelled else (167, 182, 129),
+                0.194,
+            )
+        m.angles.pop()
+    top = z + h - 0.029
+    m.poly([(a, b, top) for a, b in poly], (161, 153, 140), "plain")
+    if panelled:
+        triangle(m, x, 0.667, z + h - 0.211, w + 0.286, 1.16, (211, 213, 205))
+        for i in range(7):
+            panel(
+                m,
+                x,
+                0.69,
+                z + h - 0.121 + i * 0.123,
+                w * (0.813 - i * 0.112),
+                0.022,
+                SILL,
+            )
+        for side in (-1, 1):
+            pts = [
+                (x + side * (w / 2 + 0.116), -0.708, z + h - 0.207),
+                (x, -0.708, z + h + 0.953),
+                (x, 1.914, z + h + 0.953),
+                (x + side * (w / 2 + 0.116), 1.914, z + h - 0.207),
+            ]
+            m.poly(pts if side < 0 else pts[::-1], (105, 77, 61), "tile")
+    else:
+        trim(m, x, 0.787, z + h - 0.183, w + 0.079, 0.147, WHITE, 0.839)
+
+
+def revisited(m, s, w, h):
+    n = s["number"]
+    z = s["ground"]
+    if n == "80":
+        x = -1.755
+        coated_bay(m, 1.024, z, 2.907, h, False)
+        entrance(m, x, z, 0.972, (142, 178, 128), False)
+        panel(m, x, 0.137, z + 0.987, 0.763, 0.803, (157, 166, 135), "glass")
+        rooflet(m, x, z + 2.386, 1.744, 0.839, 0.604, (148, 77, 51))
+        win(m, x, z + h - 1.725, 1.281, 1.196, 2, 1, WHITE, 0.108)
+        trim(m, x, 0.161, z + h - 1.854, 1.512, 0.083, (168, 178, 125), 0.153)
+        for u in (x - 0.992, x + 0.992, 2.763):
+            for x0 in (u - 0.113, u + 0.113):
+                trim(m, x0, 0.078, z + 0.157, 0.034, 1.984, (114, 92, 65), 0.056)
+            for dz in np.arange(0.211, 2.11, 0.241):
+                panel(m, u, 0.087, z + dz, 0.358, 0.026, (102, 92, 66))
+        trim(m, 0, 0.302, z + h - 0.134, w + 0.194, 0.086, (173, 179, 127), 0.291)
+        front(m, s, w, z)
+        return
+    if n == "74":
+        trim(m, 0, 0.036, z - 0.458, w, 3.196, BRICK, 0.053, "brick")
+        coated_bay(m, -0.876, z, 2.818, h, True)
+        entrance(m, 1.614, z, 0.992, WHITE, True)
+        single(m, 1.646, z + h - 1.962, 1.021, 0.125)
+        m.angles.append((-np.pi / 2, -w / 2, 4.87))
+        trim(m, 0, 0.021, z - 0.356, 8.365, 3.127, BRICK, 0.067, "brick")
+        trim(m, 0, 0.358, z + 2.782, 3.16, 2.362, WHITE, 0.41)
+        win(m, 0, z + 3.21, 2.121, 1.471, 3, 2, WHITE, 0.421)
+        m.angles.pop()
+        return
+    if n == "23":
+        dx = 1.448
+        entrance(m, dx, z, 1.011, (56, 51, 49))
+        panel(m, dx, 0.132, z + 1.718, 0.887, 0.248, (173, 177, 148), "glass")
+        bay(m, -0.661, z, 2.756, "bay", h - 0.17, WHITE, DARK)
+        win(m, -0.67, z + h - 2.174, 1.348, 1.659, 2, 1, WHITE, 0.13)
+        panel(m, -0.67, 0.151, z + h - 0.939, 1.3, 0.046, WHITE)
+        front(m, s, w, z)
+        return
+    if n == "31A":
+        trim(m, 0, 0.051, z - 0.621, w, 1.412, BRICK, 0.076, "brick")
+        win(m, -0.035, z + h - 1.803, 1.889, 1.255, 3, 1, WHITE, 0.139)
+        panel(m, -0.035, 0.149, z + h - 0.813, 1.881, 0.052, WHITE)
+        entrance(m, -1.732, z, 0.755, SLATE, False)
+        trim(m, 0.058, 0.444, z + 0.664, 2.336, 1.796, WHITE, 0.511)
+        win(m, 0.058, z + 0.836, 2.127, 1.395, 3, 1, WHITE, 0.522)
+        panel(m, 0.058, 0.541, z + 1.907, 2.093, 0.066, WHITE)
+        trim(m, 0.058, 0.558, z + 2.412, 2.566, 0.173, DARK, 0.597)
+        rooflet(m, -1.783, z + 2.251, 1.112, 0.617, 0.184, SLATE)
+        return
+    if n == "57":
+        trim(m, 0, 0.498, z - 0.321, w - 0.046, 3.081, BRICK, 0.539, "brick")
+        win(m, -0.522, z + 1.011, 2.127, 1.427, 2, 2, WHITE, 0.571)
+        m.angles.append((0, 1.349, -0.469))
+        entrance(m, 0, z, 0.946, WHITE, False)
+        m.angles.pop()
+        trim(m, 0, 0.697, z + 2.681, w + 0.011, 0.128, SLATE, 0.733)
+        trim(m, 0, 0.701, z + 2.609, w + 0.031, 0.089, WHITE, 0.714)
+        win(m, -0.524, z + h - 1.912, 1.349, 1.443, 1, 2, WHITE, 0.129)
+        front(m, s, w, z)
+        return
+    if n in ("77", "79", "91"):
+        hand = s["door"]
+        x = -hand * 0.757
+        dx = hand * 1.295
+        entrance(m, dx, z, 0.96, WHITE if n != "79" else DARK, n == "91")
+        win(m, x, z + 0.841, 1.937, 1.371, 3 if n != "91" else 2, 1, WHITE, 0.122)
+        panel(m, x, 0.146, z + 1.876, 1.941, 0.05, WHITE)
+        win(
+            m,
+            x,
+            z + h - 1.944,
+            1.558 if n == "91" else 1.337,
+            1.392,
+            2 if n == "91" else 1,
+            1,
+            WHITE,
+            0.129,
+        )
+        panel(m, x, 0.154, z + h - 0.889, 1.326, 0.043, WHITE)
+        if n == "91":
+            trim(m, 0, 0.08, z + 2.945, w, 0.133, CREAM, 0.098)
+            for j in range(13):
+                panel(m, -1.903 + j * 0.309, 0.096, z + 2.976, 0.119, 0.055, BRICK)
+            front(m, s, w, z)
+        else:
+            rooflet(m, 0, z + 2.397, w - 0.061, 0.811, 0.45, (137, 77, 57))
+            trim(m, 0, 0.876, z + 2.251, w - 0.055, 0.154, WHITE, 0.196)
+            for u in (-1.84, 1.842):
+                m.poly(
+                    [
+                        (u, -0.043, z + 1.662),
+                        (u, -0.745, z + 2.279),
+                        (u, -0.043, z + 2.297),
+                    ],
+                    WHITE,
+                    "paint",
+                )
+            if n == "79":
+                trim(m, w * 0.474, 0.179, z - 0.11, 0.11, h + 0.064, WHITE, 0.141)
+                trim(m, w * 0.474, 0.209, z + h - 0.382, 0.199, 0.176, SILL, 0.168)
+        return
+    raise ValueError(n)
+
+
 def build(m, key):
     s = survey_detail(STUDY[key]["design"])
     w, mid, axes = locality(s)
@@ -870,6 +1206,16 @@ def build(m, key):
     colour = COLOURS[s["colour"]]
     brick = s["colour"] in ("red", "buff", "orange")
     mat = "brick" if brick else "paint"
+    if n in ("H13", "H14"):
+        # Cut opposing side walls, retaining original porch and fence datum.
+        site = site.intersection(
+            sh.box(
+                -w / 2 + 0.349 if n == "H14" else -10,
+                -2,
+                w / 2 - 0.588 if n == "H13" else 10,
+                18,
+            )
+        )
     if n == "35A":
         site = site.intersection(sh.box(-w * 0.5 + 0.398, -0.11, w * 0.5 + 0.1, 20))
     x, y, r, t = site.bounds
@@ -895,7 +1241,11 @@ def build(m, key):
             mat,
         )
         m.box(-2.409, 3.928, base - 0.109, 2.48, 7.94, 0.162, DARK, "plain")
-    if n in ("80", "92"):
+    if n in ("80", "82"):
+        longitudinal_hip(m, site, bounds, base, s, colour, mat)
+    elif n in ("72", "74"):
+        shared_hip(m, site, bounds, base, s, colour, mat, w)
+    elif n == "92":
         side_hip(m, site, bounds, base, eave, ridge, colour, mat, n, w)
     else:
         fitted_zone(m, site, bounds, base, eave, ridge, colour, mat)
@@ -912,7 +1262,11 @@ def build(m, key):
         )
     if style in ("hip", "double") and s["colour"] != "red" and n != "80":
         trim(m, 0, 0.042, z - 0.442, w - 0.017, 3.104, BRICK, 0.073, "brick")
-    if style == "hollow":
+    if n in ("H13", "H14", "H15"):
+        sloping_porch(m, s, w, h)
+    elif n in ("23", "31A", "57", "74", "77", "79", "80", "91"):
+        revisited(m, s, w, h)
+    elif style == "hollow":
         hollow(m, s, w, h)
     elif style == "modern":
         modern(m, s, w, h)
@@ -941,8 +1295,18 @@ def build(m, key):
             ]
             m.poly(pts, c, "plain")
     inset = 0.398 if n == "35A" else 0
-    trim(m, inset / 2, 0.196, z + h - 0.107, w - inset, 0.127, DARK, 0.226)
-    trim(m, inset - w * 0.481, 0.169, z - 0.117, 0.078, h + 0.098, SLATE, 0.096)
+    if n in ("H13", "H14", "H15"):
+        lo = -w / 2 + (0.349 if n == "H14" else 0)
+        hi = w / 2 - (0.588 if n == "H13" else 0)
+        trim(
+            m, (lo + hi) / 2, 0.291, z + h - 0.204, hi - lo + 0.188, 0.186, WHITE, 0.298
+        )
+        trim(
+            m, (lo + hi) / 2, 0.321, z + h - 0.063, hi - lo + 0.207, 0.111, DARK, 0.298
+        )
+    else:
+        trim(m, inset / 2, 0.196, z + h - 0.107, w - inset, 0.127, DARK, 0.226)
+        trim(m, inset - w * 0.481, 0.169, z - 0.117, 0.078, h + 0.098, SLATE, 0.096)
     if n in {
         "7",
         "13",
@@ -979,6 +1343,8 @@ def build(m, key):
                 "brick",
             )
     m.angles.pop()
+    if n == "82":
+        return
     # Keep rear openings on exposed back walls, not internal party walls.
     edges = np.diff(q, axis=0)
     index = np.argmin(edges[:, 0])

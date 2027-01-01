@@ -1,0 +1,129 @@
+{
+ "way/185279827": {
+  "title": "Maryfield flats, rear of the former Chantry Hall site",
+  "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175747/260110",
+  "secondary": "https://www.southampton.gov.uk/moderngov/documents/g1504/Public%20reports%20pack%2020th-Jul-2010%2009.30%20Planning%20and%20Rights%20of%20Way%20Panel%20Prior%20to%2013.05.2014.pdf?T=10#page=143",
+  "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175747/260110",
+  "photo_sha256": "22a4fe0c84c190452f434f5e4bda755744589559c49e6f47b0a40b652585cb38",
+  "credit": "Esri World Imagery, reference tile only. Reference only. No imagery redistributed.",
+  "era": "Esri World Imagery reference, Environment Agency 1 m composite and 7 May 2024 last returns. Context images for orientation only.",
+  "scope": "plan",
+  "observed": "Oblique plot south of the Chantry frontage. Aerial shows the dark roof with a light square detail, diagonal gardens and paved parking to the north. EA 2024 shows a pair of parallel ridges cresting at 12.6 m ODN, with short hip returns at both ends and a low west link. The 2010 Council daylight assessment discusses bedroom and living-room lights on the northeast elevation at 39-51 Maryfield in this position.",
+  "change": "Reconstruct the two ridges, valleys and end hips independently. Leave the lower shoulder setback intact. Model three window levels on the northeast end, separate stair-top lights, overhanging gutters, rainwater pipes and the garden hedge.",
+  "unknown": "Aerial and plan evidence. Flat numbering, arrangement of window bays and position of the door along the parking side are provisional. Appearance of brick, framing and tile derived from other Maryfield homes. No number assumed.",
+  "face": "north",
+  "eye": [
+   -422.551,
+   709.624,
+   19.472
+  ],
+  "target": [
+   -420.76,
+   687.41,
+   7.879
+  ],
+  "fov": 89,
+  "design": {
+   "number": "C2951",
+   "style": "hiploop",
+   "a": [
+    -417.41,
+    673.22
+   ],
+   "b": [
+    -407.56,
+    683.11
+   ],
+   "ground": 3.06
+  },
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/cf62ba381/114293549/cf62ba38151d9b1b19a70571e360f530_max_296x197.jpg"
+  ],
+  "context_only": "Nearby Maryfield sale image via Rightmove for finishes only."
+ },
+ "way/185281240": {
+  "title": "Service wing behind St Mary Street near Cook Street",
+  "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175745/260109",
+  "secondary": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175745/260110",
+  "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175745/260109",
+  "photo_sha256": "7b7330cad60d5204983bc23d848fa8f4749c783df3db5ce1fd3ff9ead3f0ed72",
+  "credit": "Esri World Imagery, reference tile only. Reference only. No imagery redistributed.",
+  "era": "Esri World Imagery reference, Environment Agency 1 m composite and 7 May 2024 last returns. Context images for orientation only.",
+  "scope": "plan",
+  "observed": "Aerial tiles show the clipped western end behind the curved parade, with the roof matching the pale covering on the street side, a rectangular hatch offset towards that junction and the shadowed service drive next to trees. 2024 last returns give a 13.1 to 12.4 m ODN single pitch and a 13.8 m plant box.",
+  "change": "Reproduce the shallow fall from southwest to northeast, square upstand and flashing. Recessed-looking service doors, high-level paired lights, weathered masonry, pipe drops and a wall light facing the paved yard. Keep the neighbouring street frontage unchanged.",
+  "unknown": "No direct court-level photograph. Profiles support the roof step and plant location. The hatch material, upper glazing, utility door, ground opening arrangement and exact use are provisional.",
+  "face": "south-west",
+  "eye": [
+   -452.103,
+   779.562,
+   18.493
+  ],
+  "target": [
+   -441.97,
+   784.428,
+   8.986
+  ],
+  "fov": 88,
+  "design": {
+   "number": "C3178",
+   "style": "hatch",
+   "a": [
+    -446.33,
+    786.26
+   ],
+   "b": [
+    -434.88,
+    779.04
+   ],
+   "ground": 3.81
+  },
+  "additional_images": [
+   "https://s0.geograph.org.uk/geophotos/02/31/13/2311305_e013d0fd.jpg"
+  ],
+  "context_only": "Geograph 2311305 places the access lane only. The foreground commercial block is a different building."
+ },
+ "way/185305621": {
+  "title": "Heritage House, 19-20 St Marys Place",
+  "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175741/260109",
+  "secondary": "https://reports.ofsted.gov.uk/provider/16/2858734",
+  "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175741/260109",
+  "photo_sha256": "e21b8f0d2cc5991ed4d83e91ea3a6baae5429b38af5551418f6772d809203ceb",
+  "credit": "Esri World Imagery, reference tile only. Reference only. No imagery redistributed.",
+  "era": "Esri World Imagery reference, Environment Agency 1 m composite and 7 May 2024 last returns. Context images for orientation only.",
+  "scope": "plan",
+  "observed": "The only low gabled building between Casita Park and the Living Word hall. The side of a dark brick wall capped by a narrow light eaves strip is at the right margin of the adjacent accommodation photograph. Council records describe the site at 19-20. The pale roof has a very slight double pitch on the 2024 returns. The lane north of the building remains open.",
+  "change": "Model the narrow plot separately with projecting verge, a measured 12.5 m ODN ridge, subdued brick side and pale seam roof, rainwater goods and small forecourt door fittings. Preserve the narrow slot beside Casita Park.",
+  "unknown": "The flank only is partly visible. Door and window arrangement, colours of trim, rear treatment and any modern occupier graphics need a direct facade view. No invented branding.",
+  "face": "west",
+  "eye": [
+   -485.54,
+   981.48,
+   6.694
+  ],
+  "target": [
+   -476.09,
+   978.15,
+   8.635
+  ],
+  "fov": 79,
+  "design": {
+   "number": "C3397",
+   "style": "house",
+   "a": [
+    -476.64,
+    981.52
+   ],
+   "b": [
+    -475.4,
+    974.42
+   ],
+   "ground": 4.81
+  },
+  "additional_images": [
+   "https://image.uhzcdn.com/house/49/c1b942c85238742be06286b62d9e13e2e68b0c.jpg"
+  ],
+  "context_only": "uHomes Casita Park, right edge shows a short section of the north side, not a frontage photo.",
+  "council": "https://www.southampton.gov.uk/moderngov/Data/Cabinet/20041129/Agenda/20041129_00C1apdf.pdf#page=6"
+ }
+}

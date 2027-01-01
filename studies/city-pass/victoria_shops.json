@@ -151,9 +151,9 @@
    18.668
   ],
   "fov": 84,
-  "observed": "Red brick flats, cream recessed link, inset grey top level, narrow steel balcony rails above tall undercroft glazing. View along library frontage.",
-  "change": "Rebuild the red brick residential range above glazed plinth with metal guards and strip windows on a 25.84 m front edge at the surveyed tangent. Set the main roof at 16.65 m above plot datum.",
-  "unknown": "Exact rear openings, current tenant, sign lettering, paving and planting unresolved. Occupancy mixed across dates.",
+  "observed": "Red brick flats, cream recessed link, inset grey top level, narrow steel balcony rails above tall undercroft glazing. View along library frontage. The 2024 roof returns start ~2.8 m from the plotted outer limit and drop over the south shoulder.",
+  "change": "Set the red brick upper block behind the public apron and lower the party shoulder. Place the stair slats, three balcony levels, ground glazing and narrow service windows on that building line.",
+  "unknown": "The photograph runs into a second block. Confirm the exact balcony count at the break, rooftop housings and private rear service yard.",
   "rights": "Reference only. No image redistributed.",
   "anchor": "G5262995",
   "photo_sha256": "80e1d7098525fdfc9c5088f39e983c6e99a04f505b3383bd1ea56742d6d78566",
@@ -167,14 +167,40 @@
   "label": "-",
   "edge": 3,
   "roof": [
-   16.65,
-   0.0,
-   0.0,
-   0.0,
-   0.0
+   16.487,
+   0,
+   0,
+   19.784,
+   4.837
   ],
   "lights": 6,
-  "entry": "C"
+  "entry": "C",
+  "solid_ring": [
+   [
+    690.2129999999888,
+    -22.861999999993714
+   ],
+   [
+    688.2480000000214,
+    -23.379000000000815
+   ],
+   [
+    683.1080000000075,
+    2.4459999999962747
+   ],
+   [
+    701.5104287984954,
+    6.091262462987416
+   ],
+   [
+    707.0920478434754,
+    -19.191367430162877
+   ],
+   [
+    690.2129999999888,
+    -22.861999999993714
+   ]
+  ]
  },
  "way/23230406": {
   "title": "Victoria Road - Lidl",
@@ -1240,36 +1266,36 @@
  "way/815454486": {
   "title": "34 Victoria Road - Kookies Crafts",
   "scope": "direct",
-  "url": "https://www.bluealpine.com/wp-content/uploads/2026/01/Blue-Alpine_Southampton-30-Victoria-Road-Woolston-SO19-9DX.pdf#page=1",
+  "url": "https://westend-pc.gov.uk/wp-content/uploads/2023/10/WEPC-Newsletter-Autumn-Winter-2024-2.pdf#page=13",
   "secondary": "https://www.openstreetmap.org/way/815454486",
-  "author": "Blue Alpine marketing brochure. SHA256 identifies the page render.",
-  "era": "Archived property view. Capture date unresolved.",
+  "author": "West End Parish Council, Autumn and Winter 2024, p13. Blue Alpine sale sheet at No 30.",
+  "era": "2024 newsletter, 2026 sale material",
   "face": "Victoria Road",
   "eye": [
-   745.062,
-   174.494,
-   13.913
+   739.115,
+   168.453,
+   14.117
   ],
   "target": [
-   735.95,
-   177.235,
-   14.931
+   735.741,
+   176.806,
+   15.017
   ],
-  "fov": 65,
-  "observed": "Third property from highlighted shoe shop, projecting square light beneath gable and dark dormer run. Oblique view, branding inferred from survey.",
-  "change": "Rebuild the projecting upper window group with gable on a 4.46 m front edge at the surveyed tangent. Set the main roof at 12.01 m above plot datum.",
-  "unknown": "Exact rear openings, current tenant, sign lettering, paving and planting unresolved. Occupancy mixed across dates.",
+  "fov": 72,
+  "observed": "West End Parish Council newsletter, p13, shows the white Kookies Crafts band, dark left entrance, four large display lights with upper transoms and a bright painted plinth. In the aerial the club spans both large hipped oriels at No 32. No 34 has a narrower dormer and a nearly flush upper wall.",
+  "change": "Place white-framed display, left transom, dark lettering and a turquoise base with simplified colourful motifs. Fit upper lights to the narrower shop next to the two club oriels.",
+  "unknown": "Upper distribution is less clear than the display. Decorative motifs are simplified. Check the party line between 34 and 36 Victoria Road.",
   "rights": "Reference only. No image redistributed.",
-  "anchor": "BA1",
-  "photo_sha256": "8d81b1771f0bd78b852d9ecfd7744aed566bbb0df2e9b7daf3c6e0d1f431fd1a",
-  "image_url": "https://www.bluealpine.com/wp-content/uploads/2026/01/Blue-Alpine_Southampton-30-Victoria-Road-Woolston-SO19-9DX.pdf",
+  "anchor": "34",
+  "photo_sha256": "60038e63d68b087cc540eb97a68ea3b6f9eb397c7aa604dcae6cf39a889d2d83",
+  "image_url": "https://westend-pc.gov.uk/wp-content/uploads/2023/10/WEPC-Newsletter-Autumn-Winter-2024-2.pdf#page=13",
   "finish": [
    "white",
-   "navy"
+   "white"
   ],
   "style": "oriel",
   "plot": "454486",
-  "label": "KOOKIES",
+  "label": "KOOKIES CRAFTS",
   "edge": 0,
   "roof": [
    12.01,
@@ -1279,7 +1305,12 @@
    7.8
   ],
   "lights": 1,
-  "entry": "L"
+  "entry": "L",
+  "additional_images": [
+   "https://www.bluealpine.com/wp-content/uploads/2026/01/Blue-Alpine_Southampton-30-Victoria-Road-Woolston-SO19-9DX.pdf#page=1",
+   "https://www.bluealpine.com/wp-content/uploads/2026/01/Blue-Alpine_Southampton-30-Victoria-Road-Woolston-SO19-9DX.pdf",
+   "https://camra.org.uk/pubs/woolston-social-club-southampton-189104"
+  ]
  },
  "way/815054460": {
   "title": "31 Victoria Road - Master Village Chef Peri Peri",
@@ -1419,11 +1450,11 @@
  },
  "way/815054459": {
   "title": "29 Victoria Road - The Electronics Hub",
-  "scope": "plan",
-  "url": "https://www.geograph.org.uk/photo/2010648",
+  "scope": "direct",
+  "url": "https://media.rightmove.co.uk/property-brochure/d7fd86b15/94013451/d7fd86b1556ac816eb5360ffd6d941c3.pdf",
   "secondary": "https://www.openstreetmap.org/way/815054459",
-  "author": "Rob Candlish via Geograph, CC BY-SA 2.0.",
-  "era": "2010-07-28",
+  "author": "Connells sale particulars via Rightmove, first page",
+  "era": "Sale brochure undated. EA survey May 2024.",
   "face": "Victoria Road",
   "eye": [
    757.011,
@@ -1436,30 +1467,35 @@
    15.268
   ],
   "fov": 65,
-  "observed": "Street context only. Measured outline and EA roof returns, shopfront and colours inferred.",
-  "change": "Rebuild the shop display, fascia and tall upper lights on a 5.67 m front edge at the surveyed tangent. Set the main roof at 8.92 m above plot datum.",
+  "observed": "Connells sale particulars show the dark charcoal frontage of The Electronics Hub. Separate flat door with transom at right, broad display to the left, narrow display to the right of the entrance. Two heavy cream stone sills above. The tenant contact page confirms 29 Victoria Road.",
+  "change": "Rebuild the two accesses, stepped plinth, split displays and lime lettering. Use the flat roof and much lower back shown by the survey.",
   "unknown": "Exact rear openings, current tenant, sign lettering, paving and planting unresolved. Occupancy mixed across dates.",
   "rights": "Reference only. No image redistributed.",
-  "anchor": "G2010648",
-  "photo_sha256": "a58a057b7ab29838e1f2cd17f763bc6bdc95f54252051a385993a6f710d9e58d",
-  "image_url": "https://t0.geograph.org.uk/stamped/2010648_6fc45d44.jpg",
+  "anchor": "29",
+  "photo_sha256": "7bfab490aa5abe0e279c820082d856bde8b9638798d52ce79793a04f1961074a",
+  "image_url": "https://media.rightmove.co.uk/property-brochure/d7fd86b15/94013451/d7fd86b1556ac816eb5360ffd6d941c3.pdf",
   "finish": [
    "cream",
-   "blue"
+   "black"
   ],
   "style": "sash",
   "plot": "054459",
-  "label": "ELECTRONICS",
+  "label": "THE ELECTRONICS HUB",
   "edge": 0,
   "roof": [
-   8.92,
-   4.45,
-   0.44,
-   8.97,
-   4.34
+   7.51,
+   0,
+   0,
+   8.19,
+   4.55
   ],
   "lights": 2,
-  "entry": "C"
+  "entry": "C",
+  "additional_images": [
+   "https://www.geograph.org.uk/photo/2010648",
+   "https://t0.geograph.org.uk/stamped/2010648_6fc45d44.jpg",
+   "https://www.tehonline.co.uk/policies/contact-information"
+  ]
  },
  "way/815054453": {
   "title": "28 Victoria Road - Wearabouts",
@@ -1470,18 +1506,18 @@
   "era": "Archived property view. Capture date unresolved.",
   "face": "Victoria Road",
   "eye": [
-   755.291,
-   194.674,
-   14.138
+   760.871,
+   194.069,
+   16.292
   ],
   "target": [
    746.235,
    197.595,
-   15.856
+   16.953
   ],
   "fov": 65,
-  "observed": "Wide canted upper projection and central dormer under red tiled slope beside shoe shop. Blue lettering over wide display.",
-  "change": "Rebuild the projecting casement with roof dormer on a 7.03 m front edge at the surveyed tangent. Set the main roof at 12.52 m above plot datum.",
+  "observed": "The 2026 aerial and adjoining agent close-up show a shallow canted upper projection under a red roof, blue text on a white field, square central dormer and a slim left upper window.",
+  "change": "Separate the three facets of the projecting upper floor from the box dormer. Face the sign and base in blue and white. Include the two outer doors and light centre display.",
   "unknown": "Exact rear openings, current tenant, sign lettering, paving and planting unresolved. Occupancy mixed across dates.",
   "rights": "Reference only. No image redistributed.",
   "anchor": "BA1",
@@ -1489,7 +1525,7 @@
   "image_url": "https://www.bluealpine.com/wp-content/uploads/2026/01/Blue-Alpine_Southampton-30-Victoria-Road-Woolston-SO19-9DX.pdf",
   "finish": [
    "pale",
-   "blue"
+   "white"
   ],
   "style": "flatbay",
   "plot": "054453",
@@ -1658,9 +1694,9 @@
    16.045
   ],
   "fov": 65,
-  "observed": "Sky blue painted upper immediately beyond white commercial terrace, single white light in view above dark lettering band and closed shutter.",
-  "change": "Rebuild the flat parapet, framed pavement display and upper lights on a 5.02 m front edge at the surveyed tangent. Set the main roof at 8.11 m above plot datum.",
-  "unknown": "Exact rear openings, current tenant, sign lettering, paving and planting unresolved. Occupancy mixed across dates.",
+  "observed": "Sky blue upper wall set behind the lower shuttered display. The older agent picture shows furniture lettering here. Current repairer lists No 23. The 2024 strip shows an apron of low roof for two metres before rising to 8 m.",
+  "change": "Separate the low display from the recessed sky-blue range. Retain the tenant name from the address source and OSM, with inferred signage and current entrance.",
+  "unknown": "The 2020 photo supports an earlier tenant. The current shop division, doorway and exact sign at 23 remain provisional. Confirm the boundary with No 19.",
   "rights": "Reference only. No image redistributed.",
   "anchor": "N190",
   "photo_sha256": "6b492f762153fffc1ed3beba243b2c2aa988ef1183c29e1a87f4e18a8e47f1ec",
@@ -1681,7 +1717,11 @@
    5.23
   ],
   "lights": 2,
-  "entry": "C"
+  "entry": "C",
+  "additional_images": [
+   "https://woolstonflashrepairs.co.uk/",
+   "https://www.chetwyndelectronics.co.uk/Flash/contact.html"
+  ]
  },
  "way/815054452": {
   "title": "24 Victoria Road",
@@ -1702,13 +1742,13 @@
    15.376
   ],
   "fov": 65,
-  "observed": "Adjoining right frontage in property view. Pale render and narrow upper windows above a white lettered fascia and broad glazing.",
-  "change": "Rebuild the shop display, fascia and tall upper lights on a 5.59 m front edge at the surveyed tangent. Set the main roof at 10.23 m above plot datum.",
-  "unknown": "Exact rear openings, current tenant, sign lettering, paving and planting unresolved. Occupancy mixed across dates.",
+  "observed": "LAUNDRETTE lettering is independently visible beyond the awning at No 26 in the Blue Alpine aerial. Two narrow pale sash windows and divided glazing are seen beside the cafe in the sale view.",
+  "change": "Use the cream band, pale thin transom, narrower glazed door and sash bars. Fit the shallower roof to the survey.",
+  "unknown": "Entrance location and current machines are unresolved. Confirm the exact spelling and fixture locations from the pavement.",
   "rights": "Reference only. No image redistributed.",
   "anchor": "26A",
-  "photo_sha256": "96eb9e197c2412c5ae21d991f2df0b9d40ded7d3dcf27e728f8abe157beb9b14",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/18217efe4/165768479/18217efe488070631d545db9ecce1209_max_296x197.jpeg",
+  "photo_sha256": "3ef7a8906ac75bd9e190cebb43db170d5df2c95ce62b97297ce60189819c990e",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/18217efe4/165768479/18217efe488070631d545db9ecce1209_max_656x437.jpeg",
   "finish": [
    "white",
    "white"
@@ -1718,15 +1758,18 @@
   "label": "LAUNDRETTE",
   "edge": 0,
   "roof": [
-   10.23,
-   4.45,
-   0.54,
+   9.922,
+   4.24,
+   0.532,
    9.18,
    6.78
   ],
   "lights": 2,
   "entry": "C",
-  "other_url": "https://www.bluealpine.com/wp-content/uploads/2026/01/Blue-Alpine_Southampton-30-Victoria-Road-Woolston-SO19-9DX.pdf#page=1"
+  "other_url": "https://www.bluealpine.com/wp-content/uploads/2026/01/Blue-Alpine_Southampton-30-Victoria-Road-Woolston-SO19-9DX.pdf#page=1",
+  "additional_images": [
+   "https://www.bluealpine.com/wp-content/uploads/2026/01/Blue-Alpine_Southampton-30-Victoria-Road-Woolston-SO19-9DX.pdf"
+  ]
  },
  "way/815054455": {
   "title": "19 Victoria Road",
@@ -1825,18 +1868,18 @@
   "era": "Archived property view. Capture date unresolved.",
   "face": "Victoria Road",
   "eye": [
-   771.618,
-   236.554,
-   14.168
+   770.335,
+   232.197,
+   14.388
   ],
   "target": [
    781.55,
    229.255,
-   16.203
+   15.845
   ],
-  "fov": 75,
-  "observed": "White parapet, blind upper recesses above grey and black retail band. Left edge in agent view, other end at former bank.",
-  "change": "Rebuild the blind panel terrace above glazed shop on a 10.74 m front edge at the surveyed tangent. Set the main roof at 8.18 m above plot datum.",
+  "fov": 67,
+  "observed": "At the bank end a live upper sash, grey trim, black Superdrug fascia and a glazed entrance are visible. The other end has blind recesses and stepped cream brickwork beside the former No 19 storefront. The company directory confirms the double unit.",
+  "change": "Move the doorway to the bank end, follow the real sash and the three blind surrounds, and align the Superdrug name over the left glazing.",
   "unknown": "Exact rear openings, current tenant, sign lettering, paving and planting unresolved. Occupancy mixed across dates.",
   "rights": "Reference only. No image redistributed.",
   "anchor": "N190",
@@ -1858,8 +1901,12 @@
    4.87
   ],
   "lights": 2,
-  "entry": "C",
-  "other_url": "https://www.geograph.org.uk/photo/1988312"
+  "entry": "L",
+  "other_url": "https://www.geograph.org.uk/photo/1988312",
+  "additional_images": [
+   "https://www.geograph.org.uk/photo/1988312",
+   "https://www.superdrug.com/store/woolston"
+  ]
  },
  "way/815054450": {
   "title": "20 Victoria Road - Sublime Tanning",
@@ -1924,20 +1971,20 @@
    15.246
   ],
   "fov": 65,
-  "observed": "Cream two-storey front to left of pink brick, two narrow dark-edged top windows, white fascia and black display frame.",
-  "change": "Rebuild the shop display, fascia and tall upper lights on a 6.05 m front edge at the surveyed tangent. Set the main roof at 10.61 m above plot datum.",
+  "observed": "Two dark casements with high transoms. A loop mark and black text sit on the white panel. The low display has a dark frame around the middle door and a frosted lower band. The pink Carers frontage abuts on the right.",
+  "change": "Use paired dark upper casements, white sign with dark loop and black-framed central door. Set the frosting just below the shop glazing midpoint.",
   "unknown": "Exact rear openings, current tenant, sign lettering, paving and planting unresolved. Occupancy mixed across dates.",
   "rights": "Reference only. No image redistributed.",
   "anchor": "16",
-  "photo_sha256": "a2d0a698a3b7c445ec1478823e9883d3b17f0e4fd70e1bde72ea3967703c0381",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/073ea695e/161730437/073ea695ea99b39832e198f36565cceb_max_296x197.jpeg",
+  "photo_sha256": "b6dd0d596067cd2bb458bcaa5363ae4732851cee21430950f12bf83077e8b8b7",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/073ea695e/161730437/073ea695ea99b39832e198f36565cceb_max_656x437.jpeg",
   "finish": [
    "cream",
-   "black"
+   "white"
   ],
   "style": "sash",
   "plot": "018159",
-  "label": "LIMITLESS",
+  "label": "LIMITLESS BEAUTY",
   "edge": 5,
   "roof": [
    10.61,
@@ -2190,8 +2237,8 @@
    15.146
   ],
   "fov": 65,
-  "observed": "White horizontal cladding with wide upper glazed opening partly boarded over, white flat fascia, grey roller shutter and adjoining dark door.",
-  "change": "Rebuild the horizontal boarding and roller door on a 4.95 m front edge at the surveyed tangent. Set the main roof at 9.36 m above plot datum.",
+  "observed": "The frontage at the left of Peking Gourmet has an independent dark brown left entrance. A closed grey roller occupies the rest of the shop. Vertical slats sit in front of paired upper lights under a continuous white soffit.",
+  "change": "Separate the narrow brown door and large shutter. Replace horizontal boarding with a slim upper guard of vertical slats. Continue the pitched roof down the back.",
   "unknown": "Exact rear openings, current tenant, sign lettering, paving and planting unresolved. Occupancy mixed across dates.",
   "rights": "Reference only. No image redistributed.",
   "anchor": "G7305741",
@@ -2206,11 +2253,11 @@
   "label": "-",
   "edge": 1,
   "roof": [
-   9.36,
-   4.75,
-   0.45,
-   0.0,
-   0.0
+   9.673,
+   4.215,
+   0.516,
+   0,
+   0
   ],
   "lights": 1,
   "entry": "L"
@@ -2234,9 +2281,9 @@
    16.125
   ],
   "fov": 75,
-  "observed": "Pink parapet and two tall narrow upper lights, pale sign band above glazed shop. Number of retail subdivisions uncertain.",
-  "change": "Rebuild the flat parapet, framed pavement display and upper lights on a 9.42 m front edge at the surveyed tangent. Set the main roof at 7.30 m above plot datum.",
-  "unknown": "Exact rear openings, current tenant, sign lettering, paving and planting unresolved. Occupancy mixed across dates.",
+  "observed": "Pink parapet and two tall narrow upper lights, pale sign band above glazed shop. Number of retail subdivisions uncertain. A downpipe between the upper openings separates the two display sections.",
+  "change": "Split the display into two smaller shop bays, with a central pale jamb, paired dark shopfront frames and separate narrow upper lights.",
+  "unknown": "Division of the pink frontage is visible. The photograph does not resolve the exact doors or business names. Do not assign tenants.",
   "rights": "Reference only. No image redistributed.",
   "anchor": "G5263022",
   "photo_sha256": "85efb226adb7ffb51388017a0e13a44279967e62e959f2d27025b86f4450877a",

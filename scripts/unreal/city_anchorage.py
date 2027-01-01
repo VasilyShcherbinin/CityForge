@@ -329,37 +329,79 @@ class Plot(Base):
             self.roof_range(
                 bounds, h, axis, peak, pitch, GOLD, 5.462 if h < 10 else 7.044
             )
-        # Parking court face with paired small upper lights and a tall stair panel.
-        self.gable(-1.577, -0.031, 11.616, 3.619, 1.531, WARM)
-        self.box(-1.577, -0.049, 2.051, 1.788, 0.134, 9.674, LIGHT, "paint")
-        for x in (
-            -10.584,
-            -8.439,
-            -5.863,
-            -4.452,
-            -2.952,
-            -0.073,
-            2.044,
-            4.12,
-            6.887,
-            10.134,
-        ):
-            for z in (0.921, 3.751, 6.644, 9.527):
-                bal = x in (-10.584, 10.134) and z > 0.99
+        # The public square looks north towards the main stair gable. The
+        # balcony at the left is on the return, not on the broad front.
+        self.box(0.011, -0.061, 2.926, 24.68, 0.147, 5.952, RUST, "brick")
+        for z in (2.898, 8.891):
+            self.box(0.011, -0.092, z, 24.737, 0.163, 0.111, RED, "brick")
+        self.gable(1.651, -0.177, 10.934, 3.301, 1.554, WARM)
+        self.box(1.651, -0.103, 2.134, 3.204, 0.222, 8.838, WARM, "brick")
+        self.box(1.651, -0.216, 2.433, 1.174, 0.144, 8.684, LIGHT, "paint")
+
+        # Light circular inset above the stair panel.
+        def pt(t, r):
+            return (1.651 + r * cos(t), -0.339, 11.119 + r * sin(t))
+
+        for a, b in pairwise(np.linspace(0, 2 * pi, 25)):
+            self.poly(
+                [pt(a, 0.526), pt(a, 0.719), pt(b, 0.719), pt(b, 0.526)], DARK, "paint"
+            )
+            self.poly(
+                [(1.651, -0.339, 11.119), pt(a, 0.526), pt(b, 0.526)], LIGHT, "paint"
+            )
+        for x in (-10.663, -7.191, -5.411, -2.172, 0.402, 2.913, 5.551, 7.036, 10.134):
+            for z in (0.921, 3.751, 6.644, 9.289):
+                bal = x == 10.134 and z > 0.99
+                w = 1.708 if bal else 0.684 if 0 < x < 4 else 0.978
                 self.barnlight(
                     x,
                     z - 0.616 if bal else z,
-                    1.694 if bal else 0.871,
-                    1.961 if bal else 1.419,
+                    w,
+                    1.961 if bal else 1.339,
                     BROWN,
                     2 if bal else 1,
+                    0.269 if 0 < x < 4 else 0.177,
                 )
                 if bal:
                     self.metal_balcony(x, z - 0.727)
-        self.door(-1.577, 1.353, 2.175, SMOKE, depth=0.157, boards=False)
-        self.box(-1.577, -0.485, 2.282, 3.578, 1.097, 0.198, TILE, "tile")
-        for z in (2.724, 8.667):
-            self.course(z, RED)
+        self.angles.append((-pi / 2, -12.377, 4.742))
+        for z in (3.751, 6.644, 9.289):
+            self.barnlight(1.683, z - 0.652, 1.693, 1.941, BROWN, 2)
+            self.metal_balcony(1.683, z - 0.74)
+        self.angles.pop()
+        self.door(1.651, 1.361, 2.203, SMOKE, depth=0.298, boards=False)
+        self.poly(
+            [
+                (-0.117, -1.365, 2.386),
+                (3.419, -1.365, 2.386),
+                (3.419, -0.127, 3.171),
+                (-0.117, -0.127, 3.171),
+            ],
+            TILE,
+            "tile",
+        )
+        self.box(1.651, -1.355, 2.291, 3.547, 0.102, 0.152, BROWN, "paint")
+        for x0, x1 in ((-11.537, -0.217), (3.679, 8.819)):
+            self.box(
+                (x0 + x1) / 2,
+                -3.417,
+                -0.721,
+                x1 - x0,
+                0.269,
+                1.032,
+                (126, 116, 99),
+                "stone",
+            )
+            for j, x in enumerate(
+                np.linspace(x0 + 0.284, x1 - 0.216, round((x1 - x0) / 0.694))
+            ):
+                self.bush(x, -2.765, 0.539 + 0.04 * (j % 3), 1.366 + 0.239 * (j % 4))
+            for x in np.arange(x0, x1, 0.63):
+                self.box(x, -3.528, 0.249, 0.057, 0.062, 0.669, GREEN, "paint")
+            self.box(
+                (x0 + x1) / 2, -3.522, 0.895, x1 - x0, 0.057, 0.074, GREEN, "paint"
+            )
+
         for i in (1, 4, 8, 10, 15, 17, 20, 21, 22, 25):
             width = self.run(i)
             if width < 4:
@@ -396,6 +438,11 @@ class Plot(Base):
     def north(self):
         # The single OSM record contains St Mathews Court at the east end
         # and thirteen town houses around the inside of the curve.
+        # May returns at the mapped north corner are mostly ground.
+        # This is the enclosed apron, with the first gable set back in line
+        # with the entrance and a separate hip against the street wall.
+        self.q[11:14, 1] = 0.106
+        self.shape = sh.Polygon(self.q)
         link = self.shape.intersection(sh.box(19.731, 6.728, 27.918, 16))
         prism(
             self,
@@ -409,7 +456,7 @@ class Plot(Base):
         prism(self, link, -1.711, 5.113, BRICK, "brick", 1, 10.657, 0.738, TILE)
         for bounds, axis, peak, h, pitch, col, bottom in (
             ((-42, -5, -31.362, 18), 0, -36.34, 11.427, 0.616, IVORY, 5.799),
-            ((-31.362, -5, -19.764, 3.861), 0, -25.949, 10.581, 0.698, BRICK, 5.781),
+            ((-31.362, -5, -19.764, 3.861), 1, 1.989, 10.915, 0.802, BRICK, 5.781),
             ((-31.362, 3.861, -19.764, 18), 1, 8.168, 10.634, 0.557, IVORY, 5.783),
             ((-19.764, -2, 19.731, 13), 1, 4.942, 11.168, 0.665, BRICK, 5.777),
             ((27.918, -16, 41, 14), 0, 32.512, 10.879, 0.597, BRICK, 5.752),
@@ -497,7 +544,7 @@ class Plot(Base):
                 "tile",
             )
         self.angles.pop()
-        for i in (0, 10, 11, 15):
+        for i in (0, 10):
             width = self.run(i)
             for j, x in enumerate(
                 np.linspace(
@@ -519,16 +566,74 @@ class Plot(Base):
                         )
                         d = 0.437
                     self.barnlight(x, z, 1.316, 1.359, DARK, 2, d)
-            if i == 11:
-                self.gable(0, 0, 8.627, 7.936, 2.864, IVORY)
-            if i == 15:
-                self.gable(-1.317, -0.237, 7.725, 2.237, 1.377, DARK)
             self.pipe(width / 2 - 0.139, -0.117, 7.772)
             self.angles.pop()
+        # Two apartment returns ahead of the main terrace. They have
+        # different gable directions and different types of projecting bay.
+        self.run(11)
+        for x, w in ((-1.732, 1.693), (2.143, 0.862)):
+            for z in (0.839, 3.561, 6.384):
+                if x < 0 and z == 3.561:
+                    self.box(x, -0.229, 2.748, w + 0.434, 0.591, 2.884, DARK, "paint")
+                    self.barnlight(x, 3.215, w, 1.974, DARK, 2, 0.531)
+                    self.poly(
+                        [
+                            (x - 1.197, -0.841, 5.571),
+                            (x + 1.197, -0.841, 5.571),
+                            (x + 1.197, 0.025, 6.112),
+                            (x - 1.197, 0.025, 6.112),
+                        ],
+                        TILE,
+                        "tile",
+                    )
+                else:
+                    self.barnlight(x, z, w, 1.296, BROWN, 2 if x < 0 else 1)
+        self.pipe(-3.823, -0.134, 8.148)
+        self.angles.pop()
+        self.run(15)
+        x = 1.185
+        self.box(x, -0.229, 2.806, 1.869, 0.53, 5.399, DARK, "paint")
+        self.gable(x, -0.388, 8.104, 2.021, 1.337, DARK)
+        for z in (0.681, 3.474, 6.489):
+            self.barnlight(x, z, 1.448, 1.561, DARK, 2, 0.518 if z > 2 else 0.083)
+        self.pipe(-3.387, -0.147, 6.612)
+        self.angles.pop()
+        self.run(14)
+        for z in (0.914, 3.715):
+            opening(self, 0.229, 0.087, z, 0.998, 1.264, 1, 1, BROWN)
+        self.angles.pop()
         self.run(13)
+        self.gable(-1.156, -0.015, 6.913, 1.786, 1.147, DARK)
+        self.box(-1.156, -0.221, 5.086, 1.513, 0.569, 1.894, DARK, "paint")
+        opening(self, -1.156, 0.51, 5.68, 1.213, 1.241, 2, 1, DARK)
         self.door(0, 1.291, 2.341, DARK)
         self.box(0, -0.588, 2.361, 3.234, 1.276, 0.164, TILE, "tile")
         self.angles.pop()
+        # Low hipped enclosure, red boundary and a two-line street plate.
+        self.box(-34.795, -1.709, -0.834, 3.11, 3.742, 3.263, WARM, "brick")
+        self.hip(-36.581, -3.775, -33.014, 0.224, 2.401, 3.771)
+        self.box(-34.795, -3.608, 1.186, 0.648, 0.068, 0.286, IVORY, "paint")
+        for a, b, c, d in REGISTER["way/460205755"]["walls"]:
+            self.box(
+                (a + c) / 2, (b + d) / 2, -0.821, c - a, d - b, 1.613, WARM, "brick"
+            )
+            self.box(
+                (a + c) / 2,
+                (b + d) / 2,
+                0.762,
+                c - a + 0.039,
+                d - b + 0.04,
+                0.151,
+                RED,
+                "brick",
+            )
+        self.box(-37.327, -3.887, 0.169, 1.721, 0.129, 0.504, IVORY, "paint")
+        for dx in (-0.864, 0.864):
+            self.box(-37.327 + dx, -3.884, -0.566, 0.061, 0.067, 1.299, DARK, "paint")
+        for word, z in (("NORTHERN", 0.523), ("ANCHORAGE", 0.31)):
+            logo(self, word, -37.327, 3.972, z, 1.697, 0.232, IRON, None)
+        self.box(-34.717, -3.825, -0.672, 0.459, 0.377, 1.611, GREEN, "paint")
+        self.yard(-33.097, -29.533, -5.511, -0.106, (152, 133, 102))
 
     def generate(self):
         {

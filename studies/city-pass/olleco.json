@@ -46,20 +46,20 @@
     ],
     "front": 4,
     "height": 3.177,
-    "observed": "Figure 11 shows two low red sections with white lights, flat fascia and a recessed door facing barrels in the yard. Figure 12 shows the other side as a continuous blank wall with a marked lower band. Ecology paragraph 4.30 describes the felt roof. EA confirms a near-level datum across both depths.",
-    "change": "Keep stepped west face and street boundary, roof trim, white cross lights, utility doors and small projecting canopy. Keep temporary yard stock out of the circulation path.",
-    "unknown": "Openings behind stacked bins cannot be counted. Exact door width, skirting colour and date of last occupation unknown.",
+    "observed": "Figure 11 shows the masonry step behind the barrels. Enlarged, the darker left fascia covers a round-headed grid window followed by two blue plates and a shadowed doorway. Past the roof step a broader dark light with a narrow left opening precedes a gutter, canopy and small transomed light. Figure 12 confirms a marked lower band on the reverse. EA indicates a level roof over the two depths.",
+    "change": "Use the stepped yard wall as the reference for the two different window groups. Add the shallow arch grid, small plates, white rain pipe, shaded door recess, broad panes, white fascia and transom. Keep the road wall plain above its masonry base.",
+    "unknown": "Service equipment masks the lower part of the door and arch. Roof and wall thickness and outermost left opening estimated. The temporary stack of barrels and movable delivery equipment are outside the building reconstruction.",
     "eye": [
-      -221.861,
-      423.845,
-      5.48
+      -223.364,
+      418.009,
+      5.392
     ],
     "target": [
-      -207.026,
-      416.3,
-      5.102
+      -208.551,
+      413.72,
+      5.1
     ],
-    "fov": 74,
+    "fov": 71,
     "cloud": {
       "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
       "source_file": [
@@ -273,20 +273,20 @@
     ],
     "front": 0,
     "height": 4.105,
-    "observed": "Photographs 7 to 9 show a brown hipped tile office, white gutters, brick base, large light frames beneath awnings, canted window bay and entry recess. Figure 6 from the footbridge shows the long hip and projecting arm. EA gives a main ridge 3.9 m inward and a separate hip on the extension.",
-    "change": "Restore both hipped volumes, angled window faces, threshold, light gutters and associated exposed downpipes beside the lower portable building.",
-    "unknown": "Final glazing count, entry depth, signs and obscured north wall are inferred. The transition at the ridge is simplified.",
+    "observed": "Photograph 7 places a louvred two-light window and the downpipe near the left brick corner. One white board and a smaller blind follow on the return. The shaded entrance is under the second hip before the high light above the right splay. Figure 6 from the bridge places a high horizontal light on the opposite return and shows dark ridged tiles, pale vents, corner drain and white gutters.",
+    "change": "Align to the two visible ridge ends and four eaves in photograph 7. Replace the speculative wraparound glazing with individual recessed lights, horizontal blinds, restrained white board, recessed dark entrance in the elbow and a high screened opening. Keep each EA hip and the original ground outline.",
+    "unknown": "The photo is oblique. Door reveals, vent count and panel widths remain estimates. The original photo has a parked car and a chair hiding the threshold. The older lettering is not reproduced and current use is unknown.",
     "eye": [
-      -206.156,
-      457.868,
-      5.635
+      -214.845,
+      453.626,
+      5.19
     ],
     "target": [
-      -219.592,
-      473.649,
-      5.25
+      -222.287,
+      470.627,
+      5.704
     ],
-    "fov": 65,
+    "fov": 47,
     "cloud": {
       "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
       "source_file": [
@@ -328,6 +328,82 @@
           ]
         ]
       }
+    },
+    "photo_alignment": {
+      "anchor": "ecol29, photograph 7",
+      "projection": "Fit local eye and field of view by least squares on ten approximate pixel landmarks, rescaled to 412 by 310. Mean absolute coordinate residual 4.83 pixels. Distortion and photographic cropping unknown.",
+      "local_xy_height_m_and_uv": [
+        [
+          20.86,
+          0,
+          2.6,
+          31,
+          150
+        ],
+        [
+          20.91,
+          6.95,
+          2.6,
+          159,
+          149
+        ],
+        [
+          20.91,
+          6.95,
+          0,
+          159,
+          222
+        ],
+        [
+          17.2,
+          7,
+          2.6,
+          234,
+          151
+        ],
+        [
+          17.2,
+          10.6,
+          2.6,
+          310,
+          150
+        ],
+        [
+          17.2,
+          10.6,
+          0,
+          310,
+          216
+        ],
+        [
+          15.5,
+          12.3,
+          2.6,
+          396,
+          149
+        ],
+        [
+          15.5,
+          12.3,
+          0,
+          396,
+          217
+        ],
+        [
+          17.66,
+          3.914,
+          4.17,
+          154,
+          110
+        ],
+        [
+          14.16,
+          9.59,
+          3.87,
+          317,
+          112
+        ]
+      ]
     }
   },
   "way/185005948": {

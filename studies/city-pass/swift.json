@@ -145,19 +145,19 @@
   "scope": "direct",
   "face": "North",
   "eye": [
-   742.718,
-   -438.754,
-   10.839
+   745.632,
+   -439.741,
+   11.2
   ],
   "target": [
    744.725,
    -447.695,
-   11.993
+   11.72
   ],
-  "fov": 74,
-  "observed": "Corner house has two upper window groups, shallow tile porch and angled lawn. Next continues the stepped red brick eaves. Survey at 15 Swift Hollow spans 9 inset samples with median 15.53 m ODN.",
-  "change": "Build 4.42 m mapped frontage with staggered red brick entrance porch and a fitted 16.22 m ODN ridge.",
-  "unknown": "Neighbour identified in oblique view. Partial exposure, boundary and handing uncertain. Rear elevations, tenant alterations and boundary planting inferred.",
+  "fov": 69,
+  "observed": "No 14 shows the next brick step up on the right with narrow white window pairs, two green plant troughs, an offset pale downpipe and white triangular porch cheek. No 16 places it to the left of the end wall.",
+  "change": "Remove the continuous wedge above the eaves. Fit two white upper frames and troughs, narrow lower light, right hood, pale post and pipe using the stagger between Nos 14 and 16.",
+  "unknown": "The hedge obscures the door leaf and part of the wall in both views. Opening width, lower frame count and plant colour are approximate.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
    "a": [
@@ -177,7 +177,23 @@
    "rear": 14.209,
    "ground": 9.05,
    "number": "H15"
-  }
+  },
+  "additional": [
+   {
+    "reference": "sw8",
+    "url": "https://www.rightmove.co.uk/house-prices/details/442bc5ad-130f-4a75-993f-ca107aaabe2f",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/9032a44ca/51930311/9032a44ca1a0c5cf1d28efea1b4e2329_max_656x437.jpg",
+    "author": "Rightmove public archive, 14 Swift Hollow",
+    "photo_sha256": "e0720b8fbe7f2ef12d7a9c9bdc3812932786604ee1d4d6cb19418ba702227c7d"
+   },
+   {
+    "reference": "sw6",
+    "url": "https://www.rightmove.co.uk/house-prices/details/4a62d92a-329a-4f83-8fbe-54880fc86481",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/5d6b93dbe/158745839/5d6b93dbe61b636c9dc80e516e0943b4_max_656x437.jpeg",
+    "author": "Rightmove public archive, 16 Swift Hollow",
+    "photo_sha256": "6a411665b2a967e778bab09051c59e44e68c1ec6b8c00e0fdb5b34af16ffc7b4"
+   }
+  ]
  },
  "way/809622063": {
   "title": "14 Swift Hollow",
@@ -190,19 +206,19 @@
   "scope": "direct",
   "face": "North",
   "eye": [
-   745.312,
-   -438.759,
-   11.445
+   748.021,
+   -438.079,
+   11.18
   ],
   "target": [
-   749.205,
-   -447.035,
-   11.743
+   750.126,
+   -447.754,
+   11.363
   ],
-  "fov": 74,
-  "observed": "Offset two-level red brick fronts with shallow tiled porch brackets and paired white frames along sloping lawns. Survey at 14 Swift Hollow spans 8 inset samples with median 15.50 m ODN.",
-  "change": "Build 4.42 m mapped frontage with staggered red brick entrance porch and a fitted 16.02 m ODN ridge.",
-  "unknown": "Rear elevations, tenant alterations and boundary planting inferred.",
+  "fov": 58,
+  "observed": "The sale photograph of No 14 shows a clear passage at left, long dark porch roof, offset downpipe, small asymmetric lower light and right-hand pale door behind a triangular white cheek. EA returns in the adjoining passage drop below either pitched roof.",
+  "change": "Trim the left wall by 0.349 m in the local frame, preserving the original approach. Restore the narrow passage in conjunction with No 13. Rebuild the separate paired upper lights, storm hood, service panel and contrasting dark jamb.",
+  "unknown": "The bushes obscure some lower brickwork. Passage width below roof level and positions of service covers are estimates from the oblique front.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
    "a": [
@@ -222,6 +238,65 @@
    "rear": 14.03,
    "ground": 8.8,
    "number": "H14"
+  },
+  "additional": [
+   {
+    "reference": "sw8",
+    "url": "https://www.rightmove.co.uk/house-prices/details/442bc5ad-130f-4a75-993f-ca107aaabe2f",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/9032a44ca/51930311/9032a44ca1a0c5cf1d28efea1b4e2329_max_656x437.jpg",
+    "author": "Rightmove public archive, 14 Swift Hollow",
+    "photo_sha256": "e0720b8fbe7f2ef12d7a9c9bdc3812932786604ee1d4d6cb19418ba702227c7d"
+   },
+   {
+    "reference": "sw6",
+    "url": "https://www.rightmove.co.uk/house-prices/details/4a62d92a-329a-4f83-8fbe-54880fc86481",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/5d6b93dbe/158745839/5d6b93dbe61b636c9dc80e516e0943b4_max_656x437.jpeg",
+    "author": "Rightmove public archive, 16 Swift Hollow",
+    "photo_sha256": "6a411665b2a967e778bab09051c59e44e68c1ec6b8c00e0fdb5b34af16ffc7b4"
+   }
+  ],
+  "solid_ring": [
+   [
+    750.13,
+    -456.24
+   ],
+   [
+    749.85,
+    -455.45
+   ],
+   [
+    747.12,
+    -447.77
+   ],
+   [
+    750.9608527,
+    -446.4160304
+   ],
+   [
+    753.9464822,
+    -454.8854692
+   ],
+   [
+    750.13,
+    -456.24
+   ]
+  ],
+  "cloud": {
+   "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset of original mapped surface",
+   "source_file": [
+    "SU4210_P_13093_20240507_20240507.laz"
+   ],
+   "n": 140,
+   "classes": {
+    "1": 2,
+    "4": 1,
+    "6": 137
+   },
+   "odn_q05_q50_q95_m": [
+    13.82,
+    14.905,
+    15.974
+   ]
   }
  },
  "way/809622062": {
@@ -235,19 +310,19 @@
   "scope": "direct",
   "face": "North",
   "eye": [
-   752.404,
-   -437.144,
-   11.659
+   749.704,
+   -438.529,
+   11.529
   ],
   "target": [
-   754.32,
-   -446.105,
-   11.723
+   753.486,
+   -447.161,
+   11.453
   ],
-  "fov": 74,
-  "observed": "Offset two-level red brick fronts with shallow tiled porch brackets and paired white frames along sloping lawns. Survey at 13 Swift Hollow spans 16 inset samples with median 15.32 m ODN.",
-  "change": "Build 5.85 m mapped frontage with staggered red brick entrance porch and a fitted 16.07 m ODN ridge.",
-  "unknown": "Neighbour identified in oblique view. Partial exposure, boundary and handing uncertain. Rear elevations, tenant alterations and boundary planting inferred.",
+  "fov": 63,
+  "observed": "The left neighbour on the No 14 sale view ends at a visible pedestrian gap. The brown hood covers a pale door with a narrow sidelight towards the pipe on the right, beneath a divided upper light. EA last returns drop between the roofs along the shared boundary.",
+  "change": "Clip the right edge by 0.588 m in local x. Retain the street setback and leave the passage visible to the rear. Replace the high wedge with a slim fascia and shift the hood, entry and narrow sidelight to the right edge.",
+  "unknown": "The far left of this property is outside the source. The other two windows and complete passage dimensions are not fully documented.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
    "a": [
@@ -267,6 +342,56 @@
    "rear": 14.062,
    "ground": 8.78,
    "number": "H13"
+  },
+  "additional": [
+   {
+    "reference": "sw8",
+    "url": "https://www.rightmove.co.uk/house-prices/details/442bc5ad-130f-4a75-993f-ca107aaabe2f",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/9032a44ca/51930311/9032a44ca1a0c5cf1d28efea1b4e2329_max_656x437.jpg",
+    "author": "Rightmove public archive, 14 Swift Hollow",
+    "photo_sha256": "e0720b8fbe7f2ef12d7a9c9bdc3812932786604ee1d4d6cb19418ba702227c7d"
+   }
+  ],
+  "solid_ring": [
+   [
+    757.09,
+    -445.16
+   ],
+   [
+    760.06,
+    -453.58
+   ],
+   [
+    754.9685692,
+    -455.2494728
+   ],
+   [
+    752.1065061,
+    -446.860145
+   ],
+   [
+    757.09,
+    -445.16
+   ]
+  ],
+  "cloud": {
+   "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset of original mapped surface",
+   "source_file": [
+    "SU4210_P_13093_20240507_20240507.laz"
+   ],
+   "n": 205,
+   "classes": {
+    "1": 7,
+    "2": 2,
+    "3": 1,
+    "4": 2,
+    "6": 193
+   },
+   "odn_q05_q50_q95_m": [
+    12.892,
+    14.9,
+    15.996
+   ]
   }
  },
  "way/813211173": {
@@ -955,19 +1080,19 @@
   "scope": "direct",
   "face": "South",
   "eye": [
-   689.231,
-   -456.329,
-   9.079
+   692.418,
+   -454.389,
+   9.09
   ],
   "target": [
-   687.61,
-   -446.1,
-   10.233
+   688.132,
+   -445.96,
+   10.14
   ],
-  "fov": 74,
-  "observed": "Red brick, raised cream belt and hedge below the ground bay. Pale rendered neighbours with a tiled bay at right. Survey at 23 Swift Road spans 12 inset samples with median 14.18 m ODN.",
-  "change": "Build 4.95 m mapped frontage with canted bay and shallow hood and a fitted 14.76 m ODN ridge.",
-  "unknown": "Neighbour identified in oblique view. Partial exposure, boundary and handing uncertain. Rear elevations, tenant alterations and boundary planting inferred.",
+  "fov": 63,
+  "observed": "The No 25 photograph places the gate and arched black door between a wide bay on the left and the neighbour with two small upper lights on the right. No 21 shows the pale green fence and left half of the shuttered bay. The upper glazing has three vertical panes and a transom.",
+  "change": "Reverse the previous left door and pickets together. Model a dark inset door, central split above the bay, narrow letter flap, cream reveal, shallow red canopy and a pale green fence below the bay.",
+  "unknown": "Exact front path width, exterior paint date and metal gate latch are unknown. The short fence follows the earlier setback.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
    "a": [
@@ -980,14 +1105,30 @@
    ],
    "style": "bay",
    "colour": "pale",
-   "door": -1,
+   "door": 1,
    "split": 7.84,
    "eave": 13.098,
    "ridge": 14.758,
    "rear": 12.769,
    "ground": 7.29,
    "number": "23"
-  }
+  },
+  "additional": [
+   {
+    "reference": "sr25",
+    "url": "https://www.rightmove.co.uk/house-prices/details/adf47844-e962-429d-933d-e99b01ece1d2",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/26ffb97b4/144096680/26ffb97b4834579439dd631c10fed738_max_656x437.jpg",
+    "author": "Rightmove public archive, 25 Swift Road",
+    "photo_sha256": "332be5fae041b804e951ccadc2a85d88e23b6fc6ae32a35f6940b9ff9a033dbb"
+   },
+   {
+    "reference": "sw45",
+    "url": "https://www.rightmove.co.uk/house-prices/details/6b1fdb8f-0d0a-4bab-9a67-f648b3272dbd",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/b45e79549/86080134/b45e795494bab9579a1b2c66990dae85_max_656x437.jpeg",
+    "author": "Rightmove public archive, 21 Swift Road",
+    "photo_sha256": "d73f9dfc0a46ce7c8bf7b85674038537de80710e52c9047d6ea0782f1ebbeb06"
+   }
+  ]
  },
  "way/813211164": {
   "title": "25 Swift Road",
@@ -1810,19 +1951,19 @@
   "scope": "direct",
   "face": "South",
   "eye": [
-   780.518,
-   -431.036,
-   13.299
+   785.893,
+   -429.983,
+   13.45
   ],
   "target": [
-   778.79,
-   -420.825,
-   14.453
+   779.429,
+   -420.584,
+   14.349
   ],
-  "fov": 74,
-  "observed": "Pebbledash pair over a red plinth, large white shutters beside a wide split casement and hipped roof. Survey at 31A Swift Road spans 17 inset samples with median 18.02 m ODN.",
-  "change": "Build 4.65 m mapped frontage with pebbledash shutters and a fitted 18.70 m ODN ridge.",
-  "unknown": "Neighbour identified in oblique view. Partial exposure, boundary and handing uncertain. Rear elevations, tenant alterations and boundary planting inferred.",
+  "fov": 59,
+  "observed": "The left half of the No 31B photograph has a lower outlined window and a flat narrow canopy extending to the shaded opening on its left. It has a dish and plain upper glazing. The slatted shutters belong to the photographed right half.",
+  "change": "Use warmer roughcast with brick below the sill. Remove the repeated pair of shutters, shade the left entry, add the projecting lower frame and dark canopy, and use one pale upper group.",
+  "unknown": "The boundary wall and bush screen the door and lower sill. The photograph establishes neither threshold width nor door colour.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
    "a": [
@@ -1834,7 +1975,7 @@
     -420.2
    ],
    "style": "rough",
-   "colour": "grey",
+   "colour": "slate",
    "door": -1,
    "split": 9.28,
    "eave": 17.044,
@@ -1842,7 +1983,16 @@
    "rear": 16.84,
    "ground": 11.51,
    "number": "31A"
-  }
+  },
+  "additional": [
+   {
+    "reference": "sw108",
+    "url": "https://www.rightmove.co.uk/house-prices/details/4a5100cb-dd8b-4c2d-84aa-150d93b80057",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/d761e7698/38543945/d761e769804f4d44ae1b7f40eb7b18ec_max_656x437.jpg",
+    "author": "Rightmove public archive, 31B Swift Road",
+    "photo_sha256": "0579e368d45d29e2e33012141b613690d1d97755d9165bd5045c206dd6b3af12"
+   }
+  ]
  },
  "way/809551865": {
   "title": "70F Swift Road",
@@ -2045,9 +2195,9 @@
    17.933
   ],
   "fov": 74,
-  "observed": "A pale projecting bay and tiled pediment repeat in the earlier pair. Survey at 72 Swift Road spans 23 inset samples with median 21.93 m ODN.",
-  "change": "Build 5.33 m mapped frontage with jettied gable bay and contrasting trim and a fitted 23.13 m ODN ridge.",
-  "unknown": "Plot-specific openings and colour inferred from the named street comparison. Rear elevations, tenant alterations and boundary planting inferred.",
+  "observed": "EA 7 May 2024 places the high point on the mapped seam with No 74. The crest reaches about 24.50 m ODN above the shared wall and the outer side falls towards the street return.",
+  "change": "Continue the same hip over the right half at the measured party line. Keep the former openings and the plot as drawn.",
+  "unknown": "Only a roof correction. No independently verified street opening, door arrangement or finish.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
    "a": [
@@ -2062,11 +2212,30 @@
    "colour": "white",
    "door": -1,
    "split": 12.596,
-   "eave": 20.341,
-   "ridge": 23.131,
+   "eave": 20.253,
+   "ridge": 24.503,
    "rear": 21.023,
    "ground": 14.99,
    "number": "72"
+  },
+  "cloud": {
+   "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset of original mapped surface",
+   "source_file": [
+    "SU4210_P_13093_20240507_20240507.laz"
+   ],
+   "n": 378,
+   "classes": {
+    "1": 36,
+    "2": 1,
+    "3": 10,
+    "4": 14,
+    "6": 317
+   },
+   "odn_q05_q50_q95_m": [
+    15.932,
+    21.35,
+    23.662
+   ]
   }
  },
  "way/809942669": {
@@ -2170,19 +2339,19 @@
   "scope": "direct",
   "face": "North",
   "eye": [
-   913.928,
-   -393.755,
-   16.779
+   914.388,
+   -392.551,
+   17.701
   ],
   "target": [
-   917.54,
-   -403.445,
-   17.933
+   918.203,
+   -404.01,
+   18.26
   ],
-  "fov": 74,
-  "observed": "Pale rendered pair with brick arch and blue quoin details, broad pitched gable over full-height bays. Survey at 74 Swift Road spans 22 inset samples with median 21.84 m ODN.",
-  "change": "Build 5.33 m mapped frontage with jettied gable bay and contrasting trim and a fitted 22.75 m ODN ridge.",
-  "unknown": "Neighbour identified in oblique view. Partial exposure, boundary and handing uncertain. Rear elevations, tenant alterations and boundary planting inferred.",
+  "fov": 63,
+  "observed": "The right neighbour in the No 76 view stands across the timber garage. A broad bay includes a red hung panel and lower brickwork. Pale boards fill the gable. The return has a projecting upper light. No 78 independently identifies the opposite side of the pair at No 76. EA confirms a roof rising towards No 72.",
+  "change": "Rebuild the paired hip to its 24.50 m ODN shared crest. Turn the canted bay to the left and use segmented red panels, cream render and white gable boards. Add a side light over the warm lower wall.",
+  "unknown": "Entry, chimney and garage detail are cropped, and the gate by No 76 lies outside this footprint.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
    "a": [
@@ -2195,13 +2364,48 @@
    ],
    "style": "gable",
    "colour": "white",
-   "door": 1,
+   "door": -1,
    "split": 12.606,
-   "eave": 20.555,
-   "ridge": 22.755,
+   "eave": 20.253,
+   "ridge": 24.503,
    "rear": 20.733,
    "ground": 14.99,
    "number": "74"
+  },
+  "additional": [
+   {
+    "reference": "sw120",
+    "url": "https://www.rightmove.co.uk/house-prices/details/897ecfd7-2ae2-433a-8f5e-3391139b9c6e",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/9b113abae/50102982/9b113abae34bc4d7b3b0a8495d384439_max_656x437.jpg",
+    "author": "Rightmove public archive, 76 Swift Road",
+    "photo_sha256": "fd2d05d4d193bb6dd1dbf7db2a49a55b7f3387f3fbddc417d57a53b1138dbec0"
+   },
+   {
+    "reference": "sr78",
+    "url": "https://www.rightmove.co.uk/house-prices/details/3e5a27db-458c-4a40-a806-d046774b65c2",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/ae0fdffed/47498997/ae0fdffedfd4b18e31beebbe151b1003_max_656x437.jpg",
+    "author": "Rightmove public archive, 78 Swift Road",
+    "photo_sha256": "3bfcddbda35fc6de9099b5827c9989ddbefadc4c58de1a1367d13aad7953de4b"
+   }
+  ],
+  "cloud": {
+   "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset of original mapped surface",
+   "source_file": [
+    "SU4210_P_13093_20240507_20240507.laz"
+   ],
+   "n": 343,
+   "classes": {
+    "1": 45,
+    "2": 9,
+    "3": 8,
+    "4": 12,
+    "6": 269
+   },
+   "odn_q05_q50_q95_m": [
+    15.095,
+    21.21,
+    23.31
+   ]
   }
  },
  "way/809942671": {
@@ -2575,19 +2779,19 @@
   "scope": "direct",
   "face": "North",
   "eye": [
-   939.553,
-   -387.749,
-   17.079
+   937.372,
+   -385.447,
+   18.72
   ],
   "target": [
-   941.255,
-   -397.965,
-   18.233
+   941.391,
+   -398.459,
+   19.284
   ],
-  "fov": 74,
-  "observed": "Pale detached elevation with hipped roof, projecting right bay, small entrance hood and picket fence. Survey at 80 Swift Road spans 24 inset samples with median 22.32 m ODN.",
-  "change": "Build 6.42 m mapped frontage with two-storey facets and a fitted 23.24 m ODN ridge.",
-  "unknown": "Rear elevations, tenant alterations and boundary planting inferred.",
+  "fov": 50,
+  "observed": "No 80 shows a detached red pyramidal front cap, mint door on the left with a small pitched hood and timber trellis strips, paired canted white lights separated by white boards with green trim, and a tall timber picket boundary. The 2024 ridge is just right of centre and runs away from the viewer.",
+  "change": "Turn the hip to follow the depth. Fit a short ridge at about 23.4 m ODN, retaining the lower rear projection. Introduce a pale mint leaf, trellis, white boarded bay, narrow green fascias and weathered timber gate line.",
+  "unknown": "The side reveals, pitch of the back projection, hedge height and actual position of the gate vary across photographs or remain hidden.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
    "a": [
@@ -2602,11 +2806,40 @@
    "colour": "pale",
    "door": -1,
    "split": 10.348,
-   "eave": 21.04,
-   "ridge": 23.24,
+   "eave": 20.739,
+   "ridge": 23.433,
    "rear": 21.227,
    "ground": 15.29,
    "number": "80"
+  },
+  "additional": [
+   {
+    "reference": "sw142",
+    "url": "https://www.rightmove.co.uk/house-prices/details/67e0dcc6-6194-43f3-8d0e-209fc5ea275f",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/128aa8046/61960312/128aa80460532c06a29c13b1d5b9827b_max_656x437.jpg",
+    "author": "Rightmove public archive, 80 Swift Road",
+    "photo_sha256": "dc861e51dd5536d38a408f0799e897c0cd3b6a4d04af49ef90f1c34de80870b1"
+   }
+  ],
+  "cloud": {
+   "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset of original mapped surface",
+   "source_file": [
+    "SU4210_P_13093_20240507_20240507.laz"
+   ],
+   "n": 335,
+   "classes": {
+    "1": 41,
+    "2": 1,
+    "3": 3,
+    "4": 18,
+    "5": 4,
+    "6": 268
+   },
+   "odn_q05_q50_q95_m": [
+    16.466,
+    21.58,
+    22.992
+   ]
   }
  },
  "way/809711741": {
@@ -2935,19 +3168,19 @@
   "scope": "direct",
   "face": "North",
   "eye": [
-   963.087,
-   -381.613,
-   17.689
+   976.441,
+   -412.277,
+   19.056
   ],
   "target": [
-   964.62,
-   -391.855,
-   18.843
+   966.494,
+   -399.623,
+   20.533
   ],
-  "fov": 74,
-  "observed": "White render upper and brick base with two broad bay windows and cropped gable. White-gabled pair on left. Survey at 82 Swift Road spans 16 inset samples with median 23.37 m ODN.",
-  "change": "Build 6.03 m mapped frontage with jettied gable bay and contrasting trim and a fitted 24.03 m ODN ridge.",
-  "unknown": "Neighbour identified in oblique view. Partial exposure, boundary and handing uncertain. Rear elevations, tenant alterations and boundary planting inferred.",
+  "fov": 46,
+  "observed": "The garden photograph from No 84 locates a pale detached upper floor left of the dormer at the lower-numbered neighbour. Its red-brown hip, single left light, wider right light and low tiled rear projection agree with the EA longitudinal ridge and distinct return. The street photograph alone had shown only the far edge.",
+  "change": "Orient the roof along the depth. Shape the lower projecting roof to the south and align the two rear upper windows against the hip and rear plot break. Show the documented rear from a nearby angle.",
+  "unknown": "The rear is partly behind a garden shed at No 84. No reliable view of the entrance or street bay. The private rear boundary itself is not reconstructed.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
    "a": [
@@ -2962,11 +3195,46 @@
    "colour": "red",
    "door": -1,
    "split": 10.061,
-   "eave": 22.37,
-   "ridge": 24.03,
+   "eave": 21.808,
+   "ridge": 24.192,
    "rear": 22.03,
    "ground": 15.9,
    "number": "82"
+  },
+  "additional": [
+   {
+    "reference": "swift84g1",
+    "url": "https://www.rightmove.co.uk/house-prices/details/b5b47052-01fb-4669-9f9f-9cc9dc5ba538",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/ca62cdbaa/157500602/ca62cdbaab454811f87758c692a3583b_max_656x437.jpeg",
+    "author": "Rightmove swift84",
+    "photo_sha256": "b16e3c2ffafa448a32cd0c0cb86609c20e88c35bb3895e1519df17f9978d9502"
+   },
+   {
+    "reference": "sw159",
+    "url": "https://www.rightmove.co.uk/house-prices/details/b5b47052-01fb-4669-9f9f-9cc9dc5ba538",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/55204060a/157500602/55204060a31aa55b24964f2e8d251790_max_656x437.jpeg",
+    "author": "Rightmove public archive, 84 Swift Road",
+    "photo_sha256": "30c37b7cbf1e21466d1a1f30529fc2e7b5382c62135a7bdcc3d4a53954c5c9e2"
+   }
+  ],
+  "cloud": {
+   "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset of original mapped surface",
+   "source_file": [
+    "SU4210_P_13093_20240507_20240507.laz"
+   ],
+   "n": 276,
+   "classes": {
+    "1": 17,
+    "2": 3,
+    "3": 1,
+    "4": 7,
+    "6": 248
+   },
+   "odn_q05_q50_q95_m": [
+    18.698,
+    22.57,
+    23.855
+   ]
   }
  },
  "way/809962380": {
@@ -3205,19 +3473,19 @@
   "scope": "direct",
   "face": "South",
   "eye": [
-   856.25,
-   -410.327,
-   16.139
+   856.917,
+   -408.737,
+   16.21
   ],
   "target": [
    852.67,
    -400.625,
-   17.293
+   17.005
   ],
-  "fov": 74,
-  "observed": "White shop-width porch with dark inset door and shallow tiles, beside an enlarged brick-box window with white door. Survey at 57 Swift Road spans 39 inset samples with median 20.41 m ODN.",
-  "change": "Build 4.25 m mapped frontage with rectangular projection and a fitted 21.71 m ODN ridge.",
-  "unknown": "Neighbour identified in oblique view. Partial exposure, boundary and handing uncertain. Rear elevations, tenant alterations and boundary planting inferred.",
+  "fov": 62,
+  "observed": "The shots at 55 and 59 show opposite sides of the same infill. Both resolve a light warm upper wall with a single sash above a flat brick projection. The narrow white door with two inserts sits to the right of a broad two-by-two window.",
+  "change": "Preserve the measured body and swap the dark upper face for cream render. Continue the red masonry across the square entrance projection with a white rectangular leaf and narrow letter flap. Match the flat dark cap and short white drip.",
+  "unknown": "The low garden wall and bins in the adjoining plots obscure the bottom few rows. The door threshold and the garden fence line remain approximate.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
    "a": [
@@ -3229,7 +3497,7 @@
     -400.07
    ],
    "style": "square",
-   "colour": "red",
+   "colour": "pale",
    "door": 1,
    "split": 8.32,
    "eave": 19.574,
@@ -3237,7 +3505,23 @@
    "rear": 17.14,
    "ground": 14.35,
    "number": "57"
-  }
+  },
+  "additional": [
+   {
+    "reference": "sw168",
+    "url": "https://www.rightmove.co.uk/house-prices/details/d07d41a0-884f-4f3d-9088-57b79eaf616f",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/08614067d/59515696/08614067dc28a3119e96ec5eb79f3ed0_max_656x437.jpg",
+    "author": "Rightmove public archive, 55 Swift Road",
+    "photo_sha256": "a3ef0f0b48290aa672902519ef64d8f78ec205eef38c14536aeb6d0142743006"
+   },
+   {
+    "reference": "sr59",
+    "url": "https://www.rightmove.co.uk/house-prices/details/4081bb3a-1d89-4e45-88e7-25a11cf9dd2c",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/683c18496/67648491/683c184969ff90b9736ece30ca865e8e_max_656x437.jpg",
+    "author": "Rightmove public archive, 59 Swift Road",
+    "photo_sha256": "7ac5216cdc7f5b15e54c7fa2eb1b0e2838c625b87a3e284b6a061baac5dfca69"
+   }
+  ]
  },
  "way/809962371": {
   "title": "61 Swift Road",
@@ -3790,19 +4074,19 @@
   "scope": "direct",
   "face": "South",
   "eye": [
-   899.447,
-   -398.677,
-   16.789
+   902.498,
+   -395.889,
+   16.915
   ],
   "target": [
-   897.815,
-   -388.45,
-   17.943
+   898.227,
+   -388.318,
+   17.715
   ],
-  "fov": 74,
-  "observed": "Ground passage under the left side of the building. Pale string panels, simple white framed opening and red brick wall. Survey at 79 Swift Road spans 30 inset samples with median 21.16 m ODN.",
-  "change": "Build 4.24 m mapped frontage with full-width porch hood and a fitted 22.23 m ODN ridge.",
-  "unknown": "Neighbour identified in oblique view. Partial exposure, boundary and handing uncertain. Rear elevations, tenant alterations and boundary planting inferred.",
+  "fov": 69,
+  "observed": "No 81 shows the clipped end of the red front on the other side of the carriageway. A short red-tiled canopy reaches a pale downpipe, and the lower light beneath it is narrowly divided. No 83 places the passage west of No 81.",
+  "change": "Fit a shallow hood and defined rainwater head by the arch. Restore the finer window divisions near the edge and change viewpoint to include the passage.",
+  "unknown": "The photograph truncates the left side. The entrance and the width of the canopy to the left are unresolved. Keep provisional.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
    "a": [
@@ -3822,7 +4106,23 @@
    "rear": 18.05,
    "ground": 15.0,
    "number": "79"
-  }
+  },
+  "additional": [
+   {
+    "reference": "sw195",
+    "url": "https://www.rightmove.co.uk/house-prices/details/e9b2b7cd-2094-4c97-bfb8-df1d0f3b6b07",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/7e715eea0/123167942/7e715eea086641db951e8c0c56e2b667_max_656x437.jpg",
+    "author": "Rightmove public archive, 81 Swift Road",
+    "photo_sha256": "6f99891feab1d89504aa260948f1de911eb80652b31c9d71f97ca463a1fe2c82"
+   },
+   {
+    "reference": "sr83",
+    "url": "https://www.rightmove.co.uk/house-prices/details/1bd2ac3d-87b4-42b8-b07d-ae08abaaf302",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/baf561c0c/126463460/baf561c0c38f5a800c81c4b963e4bcf2_max_656x437.jpg",
+    "author": "Rightmove public archive, 83 Swift Road",
+    "photo_sha256": "aab730aa109fb13a586d795e3c2f0a5cfafe49b5154ee8ebbecb727c4b6a7cb0"
+   }
+  ]
  },
  "way/809962378": {
   "title": "77 Swift Road",
@@ -3835,19 +4135,19 @@
   "scope": "direct",
   "face": "South",
   "eye": [
-   897.322,
-   -399.254,
-   16.759
+   891.163,
+   -396.416,
+   16.965
   ],
   "target": [
-   893.72,
-   -389.56,
-   17.913
+   893.524,
+   -389.499,
+   17.568
   ],
-  "fov": 74,
-  "observed": "Paired upper light, narrow white entrance arch and wide cream canted projection. Shallow tiled porch continues on right. Survey at 77 Swift Road spans 12 inset samples with median 21.05 m ODN.",
-  "change": "Build 4.25 m mapped frontage with full-width porch hood and a fitted 22.12 m ODN ridge.",
-  "unknown": "Neighbour identified in oblique view. Partial exposure, boundary and handing uncertain. Rear elevations, tenant alterations and boundary planting inferred.",
+  "fov": 69,
+  "observed": "The right edge of the photograph at No 75 shows the adjacent warm white house with a long low tiled roof, three grouped lower panes, diagonal white bracket and right door with a tall upper insert. The upper sash has a short pale head.",
+  "change": "Rebuild the long porch roof, light casements, slanted cheek, right-hand pale entrance and upper sash. Preserve the wall across the approach and inspect from the side of the tree.",
+  "unknown": "Part of the right doorway and the garden edge remain cropped. The low boundary wall is attributed to the garden next to No 75 but its position cannot be independently surveyed.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
    "a": [
@@ -3867,7 +4167,23 @@
    "rear": 19.465,
    "ground": 14.97,
    "number": "77"
-  }
+  },
+  "additional": [
+   {
+    "reference": "sw197",
+    "url": "https://www.rightmove.co.uk/house-prices/details/f7a8c180-033c-4c09-89de-95711d4c94bd",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/2d4a5b4d4/91647716/2d4a5b4d41e1a97233615b7a75efe6da_max_656x437.jpg",
+    "author": "Rightmove public archive, 75 Swift Road",
+    "photo_sha256": "a1fccd87ea4817121a961817e6010fb3a7f3d7b7db9cb9cf5d19469fbc0b0897"
+   },
+   {
+    "reference": "sw195",
+    "url": "https://www.rightmove.co.uk/house-prices/details/e9b2b7cd-2094-4c97-bfb8-df1d0f3b6b07",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/7e715eea0/123167942/7e715eea086641db951e8c0c56e2b667_max_656x437.jpg",
+    "author": "Rightmove public archive, 81 Swift Road",
+    "photo_sha256": "6f99891feab1d89504aa260948f1de911eb80652b31c9d71f97ca463a1fe2c82"
+   }
+  ]
  },
  "way/809962390": {
   "title": "81 Swift Road",
@@ -4105,19 +4421,19 @@
   "scope": "direct",
   "face": "South",
   "eye": [
-   927.384,
-   -391.37,
-   17.149
+   931.409,
+   -385.563,
+   17.333
   ],
   "target": [
-   925.705,
-   -381.15,
-   18.303
+   925.58,
+   -381.184,
+   18.074
   ],
-  "fov": 74,
-  "observed": "Very shallow canted bay with flat top and arch against the neighbouring white door. Decorative cream brick belt. Survey at 91 Swift Road spans 41 inset samples with median 21.13 m ODN.",
-  "change": "Build 4.24 m mapped frontage with flush casements and a fitted 22.60 m ODN ridge.",
-  "unknown": "Neighbour identified in oblique view. Partial exposure, boundary and handing uncertain. Rear elevations, tenant alterations and boundary planting inferred.",
+  "fov": 72,
+  "observed": "The right portion of the No 89 photograph shows No 91 with the next white door under a white semicircular arch. A thin patterned upper belt continues past the paired openings to the broad flat wall. Light frames have shallow top lights.",
+  "change": "Use a white arched entry, broad white window below a short high transom and a wider upper frame. Leave the former fence at its current depth. Move west along the street to clear the foreground tree.",
+  "unknown": "The far side of the opening and the actual fence return are cropped. The view from 89 establishes only the shared edge.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
    "a": [
@@ -4137,7 +4453,16 @@
    "rear": 19.71,
    "ground": 15.36,
    "number": "91"
-  }
+  },
+  "additional": [
+   {
+    "reference": "sw220",
+    "url": "https://www.rightmove.co.uk/house-prices/details/0ac67f7d-84ab-4a67-b684-8da302cc0f8d",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/cdce05092/46397723/cdce050921002c3fba1a7ae8731e5884_max_656x437.jpg",
+    "author": "Rightmove public archive, 89 Swift Road",
+    "photo_sha256": "7b131e0e680a9f18ec1a00126488acfda27cb0507cbfe9d7023dea9a88f2d9ed"
+   }
+  ]
  },
  "way/809962398": {
   "title": "93A Swift Road",

@@ -181,20 +181,20 @@
   "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175767/260142",
   "aerial_sha256": "8e3e2d0615cd160c8766dbe017ec0f62080298ea3316fbc864d5c5e71e56cc0f",
   "observed": "The listing views span the patio to a dark grey studio set below a broad brick gable. It has an off-centre glazed entrance, wide horizontal fascia, white interior lining and small recessed soffit spots.",
-  "change": "Match the graphite frame and glazed studio doors to the measured part, with timber deck, eaves and small white downlights.",
-  "unknown": "The survey patch is narrower than the studio in the photograph. Do not absorb the adjacent outbuilding into it without better boundaries. Seven inset points limit profile confidence.",
+  "change": "Reconstruct the full 5.78 m frontage using the 57 May 2024 points at 2.64-3.04 m above local ground. Use a 3.70 m wall depth and an overhanging rear eave. Dark vertical graphite boarding, a three-panel glazed opening offset to the right and four white soffit lights. The neighbouring 2.3 m shed remains separate.",
+  "unknown": "The earlier outline covers only the right part of the studio. The new camera includes part of the broad brick gable beyond, which belongs to Swift Road. Confirm the deck width, lights and fence. Keep the lawn private.",
   "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
   "eye": [
-   1152.581,
-   -263.973,
-   22.336
+   1152.981,
+   -260.456,
+   22.087
   ],
   "target": [
-   1155.442,
-   -268.194,
-   21.426
+   1156.749,
+   -267.429,
+   21.461
   ],
-  "fov": 71,
+  "fov": 61,
   "style": "gardenfaces",
   "edge": 3,
   "finish": [
@@ -254,7 +254,42 @@
     "url": "https://media.rightmove.co.uk/dir/property-photo/1b1b092fc/89046009/1b1b092fcf269a339b85e8a76daee60a_max_656x437.jpeg",
     "sha256": "bde64bc35f7e803edbb14bdc617976d3b6c310546212c649ae33e46f52a8700e"
    }
-  ]
+  ],
+  "solid_ring": [
+   [
+    1153.70323,
+    -267.11159
+   ],
+   [
+    1154.54139,
+    -270.71541
+   ],
+   [
+    1160.17113,
+    -269.40605
+   ],
+   [
+    1159.33297,
+    -265.80224
+   ],
+   [
+    1153.70323,
+    -267.11159
+   ]
+  ],
+  "survey_extension": {
+   "points": 57,
+   "minimum_height": 2.64,
+   "maximum_height": 3.04,
+   "local_bounds": [
+    -6,
+    -2,
+    2,
+    4
+   ],
+   "removed": 5,
+   "stamped": 56
+  }
  },
  "way/761558244": {
   "title": "21 Peartree Avenue side garage",
@@ -359,7 +394,7 @@
   "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175736/260143",
   "aerial_sha256": "6dd6fd45447160cfed7025022796475a7e4e9dfb04031a2424329e1debd1df0b",
   "observed": "The green masonry store closes the lower garden on the right. A narrow offset darker door and a short white side light sit below a corrugated eave beside the birch. The service lane separates it from Peartree Avenue.",
-  "change": "Model the green garden wall, offset maroon door and small side light. Use a slight ridge behind a low corrugated edge.",
+  "change": "Model the green garden wall, offset maroon door and small side light. Use a slight ridge behind a low corrugated edge. Remove the shrub across the narrow entrance. Keep the planter on the right.",
   "unknown": "The photograph covers the garden end. Ridge behind the eave comes from the May strip and may include a separate adjoining garage. Lane-side opening is unconfirmed and omitted.",
   "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
   "eye": [

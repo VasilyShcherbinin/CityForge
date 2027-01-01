@@ -572,8 +572,99 @@ class Plot(Shop):
                 -w / 2 + 0.327, -0.898, 2.867, 0.126, 0.875, 0.676, self.sign, "paint"
             )
 
+    def photographic(self):
+        # Parker's occupies 9 and 11. Keep both original party walls and
+        # three roof zones. The May 2024 cross sections show two near
+        # identical ridge heights, and a narrow high return on each rear.
+        west = self.number == "29595"
+        split = -0.852 if west else -0.661
+        self.section(-5, 5, -1, 5.389, self.high, axis=1, r=self.peak, s=self.pitch)
+        self.section(-5, split, 5.389, 9.91, self.high, axis=1, r=self.peak, s=0.618)
+        self.section(split, 5, 5.389, 9.91, 8.693, axis=1, r=5.389, s=0.537)
+        if west:
+            self.section(-5, 5, 9.91, 15.351, 3.39)
+            self.section(-5, 5, 15.351, 20, 2.977, axis=1, r=15.351, s=0.095)
+        else:
+            self.section(-5, 0.754, 9.91, 13.29, 6.073, axis=1, r=9.91, s=0.198)
+            self.section(0.754, 5, 9.91, 13.29, 2.661)
+            self.section(-5, 5, 13.29, 20, 2.847, axis=0, r=-2.613, s=0.098)
+        self.box(0, -0.081, self.eave - 0.107, self.width, 0.246, 0.151, IRON, "paint")
+        self.box(
+            0,
+            -0.077,
+            self.eave + 0.044,
+            self.width + 0.031,
+            0.211,
+            0.107,
+            IVORY,
+            "stone",
+        )
+        self.box(0, -0.066, 6.296, self.width + 0.017, 0.201, 0.119, IVORY, "stone")
+        if west:
+            opening(self, 0, 0.087, 3.983, 2.257, 1.894, 4, 2, WHITE)
+            opening(self, 0, 0.088, 6.933, 1.167, 1.816, 2, 2, WHITE)
+        else:
+            for x in (-1.265, 1.258):
+                for z in (4.013, 6.971):
+                    opening(self, x, 0.082, z, 1.296, 1.691, 2, 2, WHITE)
+                    self.box(x, -0.125, z + 1.745, 1.502, 0.228, 0.131, IVORY, "stone")
+        self.pole(
+            -self.width / 2 + 0.103, -0.091, 0.061, -0.524, self.eave - 0.093, IRON, 8
+        )
+        # Adjacent display cases and entry. The dark base, broad left
+        # display and narrow right door follow the archival photograph.
+        z = 6.903 - self.z
+        self.box(
+            0, -0.084, z - 0.721, self.width - 0.014, 0.204, 3.812, CHARCOAL, "paint"
+        )
+        c = -0.691 if west else 0.698
+        opening(self, c, 0.237, z + 0.422, 3.443, 2.146, 1, 1, WHITE)
+        for row in range(3):
+            h = z + 0.594 + row * 0.54
+            self.box(c, -0.401, h, 3.283, 0.101, 0.047, IRON, "paint")
+            for j in range(6):
+                x = c + 0.508 * (j - 2.5)
+                shade = (DARK, (68, 86, 97), ASH)[(row + j) % 3]
+                self.box(x, -0.413, h + 0.043, 0.341, 0.098, 0.191, shade, "paint")
+                self.box(
+                    x - 0.066, -0.429, h + 0.227, 0.137, 0.048, 0.069, DARK, "paint"
+                )
+                self.box(x, -0.494, h + 0.079, 0.124, 0.077, 0.119, IRON, "paint")
+                self.box(x, -0.538, h + 0.094, 0.085, 0.037, 0.083, NAVY, "glass")
+        ent = 1.794 if west else -1.788
+        self.box(ent, -0.212, z - 0.306, 1.256, 0.133, 2.974, IVORY, "paint")
+        opening(self, ent, 0.299, z + 0.636, 0.932, 1.827, 1, 1, WHITE)
+        self.box(ent, -0.335, z - 0.093, 0.929, 0.096, 0.648, IRON, "paint")
+        self.box(ent, -0.344, z - 0.187, 1.268, 0.691, 0.185, ASH, "stone")
+        self.box(
+            ent + (0.341 if west else -0.341),
+            -0.424,
+            z + 0.852,
+            0.049,
+            0.051,
+            0.377,
+            WHITE,
+            "paint",
+        )
+        self.box(0, -0.302, z + 2.761, self.width - 0.009, 0.669, 0.809, NAVY, "paint")
+        self.box(0, -0.311, z + 2.605, self.width - 0.009, 0.737, 0.138, IVORY, "paint")
+        logo(
+            self,
+            "PARKERS" if west else "PHOTOGRAPHIC",
+            0,
+            0.655,
+            z + 3.16,
+            self.width - 0.295,
+            0.566,
+            IVORY,
+            None,
+        )
+        self.box(0, -0.311, z + 3.572, self.width - 0.003, 0.761, 0.08, IRON, "paint")
+
     def generate(self):
-        if self.style == "cliff":
+        if self.style == "photographic":
+            self.photographic()
+        elif self.style == "cliff":
             self.cliff()
         elif self.style == "cinema":
             self.cinema()

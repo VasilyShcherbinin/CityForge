@@ -41,6 +41,14 @@ ZINC = (115, 116, 121)
 AMBER = (191, 139, 74)
 
 
+def masts(s, w):
+    if s["number"] == "C3371":
+        return [w / 2 - 3.342]
+    if s["number"] == "C3385":
+        return [-w / 2 + 3.342]
+    return [-3.634, 3.634]
+
+
 def blockers():
     return [
         [*(cen + ax @ np.array([x, -2.738])), 0.106]
@@ -51,8 +59,8 @@ def blockers():
     ] + [
         [*(cen + ax @ np.array([x, -2.208])), 0.109]
         for item in STUDY.values()
-        for _, cen, ax in [locality(item["design"])]
-        for x in (-3.634, 3.634)
+        for w, cen, ax in [locality(item["design"])]
+        for x in masts(item["design"], w)
     ]
 
 
@@ -188,6 +196,8 @@ def store(m, w, s):
         elif n in ("C3361", "C3385"):
             trim(m, x, 0.285, z + 0.34, width, 0.24, DARK, 0.142)
             trim(m, x, 0.316, z + 2.345, width, 0.054, ALLOY, 0.233)
+    if n == "C3361":
+        win(m, 0, z + 3.369, 5.731, 3.222, 6, 2, ALLOY, 0.267, SEA)
     win(m, 0, z + 0.038, 5.731, 3.319, 6, 1, ALLOY, 0.294, SEA)
     trim(m, 0, 0.349, z + 2.458, 5.76, 0.084, ALLOY, 0.117)
     trim(m, 0, 0.396, z + 3.201, 5.933, 0.678, c, 0.479)
@@ -246,13 +256,97 @@ def store(m, w, s):
             sign(m, b, 0, 2.431, z + 6.745, 6.573, 0.877, letters)
         else:
             sign(m, name, 0, 2.436, z + 7.213, 6.627, 1.337, letters)
-    if n == "C3385":
-        for side in (-1, 1):
-            x = side * 6.198
-            frame(m, (x, -0.107), (x, -2.107))
+
+    if n == "C3400":
+        # Shelter within the paved strip next to the entrance.
+        x = 6.648
+        for a in (x - 1.798, x + 1.798):
+            for b in (0.743, 2.232):
+                trim(m, a, b, z - 0.211, 0.078, 2.427, ALLOY, 0.093)
+            for h in (0.373, 0.961):
+                rod(m, (a, -0.676, z + h), (a, -2.226, z + h), 0.039, ALLOY)
+        trim(m, x, 2.398, z + 2.149, 3.829, 0.089, SEA, 1.864, "glass")
+        trim(m, x, 2.42, z + 2.113, 3.854, 0.159, ALLOY, 0.085)
+        for a in np.linspace(x - 1.135, x + 1.135, 4):
+            for b in (0.734, 1.039, 1.367, 1.704):
+                trim(m, a, b, z + 0.27, 0.537, 0.463, GREY, 0.044)
+                trim(m, a, b + 0.04, z + 0.763, 0.582, 0.048, ALLOY, 0.136)
+
+
+def shared_portal(m, w, s):
+    """Unit 8 splits one tall wing canopy and central entrance across two parcels."""
+    left = s["number"] == "C3371"
+    hand = -1 if left else 1
+    z = s["sill"]
+    edge = -hand * w * 0.5
+
+    def x(offset):
+        return edge + hand * offset
+
+    tint = (99, 133, 126) if left else SEA
+    board = (56, 61, 62) if left else INK
+    trim(m, 0, 0.156, z - 0.384, w - 0.043, 0.756, GREY, 0.224)
+    width = w - 3.494
+    mid = x(3.374 + width / 2)
+    if left:
+        win(m, mid, z + 0.39, width, 6.217, 3, 6, ALLOY, 0.249, tint)
+        for j, t in enumerate(("mamas", "&papas")):
+            sign(m, t, x(8.698), 0.336, z + 5.293 - 0.389 * j, 2.121, 0.409, PAPER)
+    else:
+        win(m, mid, z + 0.413, width, 2.661, 8, 1, ALLOY, 0.247, SEA)
+        trim(m, x(5.119), 0.263, z + 0.402, 3.188, 2.662, INK, 0.092)
+        sign(m, "JD", x(5.119), 0.289, z + 1.787, 1.778, 1.125, PAPER)
+        for j in range(4):
+            trim(m, x(9.377 + 1.535 * j), 0.312, z + 1.157, 0.814, 1.204, PAPER, 0.132)
+            trim(m, x(9.377 + 1.535 * j), 0.345, z + 1.222, 0.707, 0.513, RED, 0.114)
+    win(m, x(1.594), z + 0.021, 3.028, 6.486, 3, 4, board, 0.308, tint)
+    win(m, x(1.655), z + 0.046, 2.781, 2.313, 2, 1, ALLOY, 0.378, tint)
+    for u in (1.491, 1.704):
+        trim(m, x(u), 0.471, z + 0.611, 0.042, 1.181, PAPER, 0.136)
+    trim(m, x(1.561), 0.428, z + 2.401, 2.84, 0.79, board, 0.171)
+    trim(m, x(2.558), 2.436, z + 7.217, 5, 4.9, board, 0.269)
+    if left:
+        for j, t in enumerate(("mamas", "&papas")):
+            sign(m, t, x(2.558), 2.477, z + 10.172 - 1.015 * j, 4.237, 0.969, PAPER)
+            sign(m, t, x(1.56), 0.47, z + 2.994 - 0.363 * j, 1.664, 0.333, PAPER)
+    else:
+        sign(m, "JD", x(2.558), 2.479, z + 9.636, 3.675, 2.267, PAPER)
+        sign(m, "JD", x(1.56), 0.486, z + 2.81, 1.162, 0.526, PAPER)
+        for offset in (5.637, 10.784):
+            a = x(offset)
+            frame(m, (a, -0.107), (a, -2.107))
             trim(m, 0, 0.084, z + 2.784, 1.941, 0.526, INK, 0.176)
             sign(m, "JD", 0, 0.119, z + 3.056, 0.839, 0.381, WHITE)
             m.angles.pop()
+    trim(m, x(3.342), 2.314, z - 0.431, 0.217, 12.997, WHITE, 0.23)
+    for h in (7.09, 11.969):
+        trim(m, x(2.519), 2.233, z + h, 5.039, 0.119, ALLOY, 0.145)
+    # Two slopes meet above the party wall. Carry the outer spars
+    # beyond the glass to form the distinctive projecting tips.
+    for j in range(5):
+        a = x(j * 1.306)
+        b = x((j + 1) * 1.306)
+        za = z + 6.986 - j * 0.286
+        zb = za - 0.286
+        m.poly(
+            [(a, -4.637, za), (b, -4.637, zb), (b, 0.082, zb), (a, 0.082, za)][::hand],
+            (151, 176, 175),
+            "glass",
+        )
+        for d in (0.236, 2.22, 4.731):
+            rod(m, (a, -d, za), (b, -d, zb), 0.083, WHITE)
+        rod(m, (b, -5.317, zb), (b, 0.165, zb), 0.069, ALLOY)
+    rod(m, (x(3.342), -2.211, z + 11.965), (x(6.53), -4.727, z + 5.571), 0.027, GREY)
+    span = w - 5.714
+    u = x(w - span / 2)
+    trim(m, u, 2.312, z + 3.431, span, 0.074, (129, 153, 162), 2.368, "glass")
+    trim(m, u, 2.372, z + 3.371, span, 0.142, WHITE, 0.13)
+    for a in np.linspace(5.718, w - 0.052, 7):
+        trim(m, x(a), 2.419, z + 3.316, 0.087, 0.121, ALLOY, 2.456)
+        rod(m, (x(a), -2.163, z + 3.418), (x(a), -0.043, z + 4.36), 0.036, GREY)
+
+
+def posts(m, s):
     for x, g in s["paving"]:
         trim(m, x, 2.825, g - 0.364, 0.139, 1.212, (42, 63, 96), 0.146)
         trim(m, x, 2.834, g + 0.741, 0.154, 0.051, RED, 0.161)
@@ -260,9 +354,17 @@ def store(m, w, s):
 
 def build(m, key):
     s = STUDY[key]["design"]
-    w, cen, ax = locality(s)
+    # Preserve roof samples. The old frame follows the service yard.
+    axis = s["shell_axis"]
+    _, cen, ax = locality(axis)
     p = sh.Polygon((outlines()[key] - cen) @ ax)
-    frame(m, s["a"], s["b"])
+    frame(m, axis["a"], axis["b"])
     shell(m, p, s)
-    store(m, w, s)
+    m.angles.pop()
+    w = frame(m, s["a"], s["b"])
+    if s["number"] in ("C3371", "C3385"):
+        shared_portal(m, w, s)
+    else:
+        store(m, w, s)
+    posts(m, s)
     m.angles.pop()
