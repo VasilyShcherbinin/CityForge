@@ -142,3 +142,28 @@ def test_industrial_grid_preserves_roads_and_heights(modules):
     del jobs[city_polystar.LEAD]
     with pytest.raises(ValueError, match="replacement"):
         city_ground(parent, jobs)
+
+
+def test_open_yards_remove_only_retired_blockers(modules):
+    import drive_ground as drive
+    import numpy as np
+    from oldport_ground import OPEN_YARDS, city_ground
+
+    folder = Path("unreal/CityForge/Content/CityForge/SurveyOldMatch06")
+    if not (folder / "ground.bin").is_file() or not drive.MAP.is_file():
+        pytest.skip("Requires v2 study and parent drive grid")
+    parent = (folder / "ground.bin").read_bytes()
+    assert json.loads((STUDY / "openyards.json").read_bytes()).keys() == OPEN_YARDS.keys()
+    before = np.frombuffer(parent, "u1")
+    for key, cells in OPEN_YARDS.items():
+        jobs = {key: {"builder": "city_openyards", "replaced": True}}
+        result = city_ground(parent, jobs)
+        after = np.frombuffer(result, "u1")
+        changed = np.flatnonzero(before != after)
+        assert len(changed) == cells
+        assert changed.max() < np.prod(drive.SHAPE)
+        assert np.all(before[changed] == drive.SOLID)
+        assert np.all(after[changed] == 0)
+        jobs[key]["replaced"] = False
+        with pytest.raises(ValueError, match="replacement"):
+            city_ground(parent, jobs)

@@ -13,7 +13,10 @@ PAGET_RING = [(-98.09, 648.96), (-100.54, 633.91), (-84.86, 631.37), (-82.41, 64
 MILLBANK = "way/289406013"
 
 
-def industrial(grid, geometry):
+OPEN_YARDS = {"way/809969858": 137, "way/759907254": 128}
+
+
+def footprint_changes(grid, geometry):
     """Restore the surveyed yard and replacement warehouse, in the v2 grid frame."""
     import city_polystar
     import drive_ground as drive
@@ -21,7 +24,7 @@ def industrial(grid, geometry):
     import shapely as sh
     from shapely.affinity import translate
 
-    expected = {}
+    expected = {k: "city_openyards" for k in OPEN_YARDS if k in geometry}
     if MILLBANK in geometry:
         expected[MILLBANK] = "city_millbank_yard"
     if city_polystar.KEYS & geometry.keys():
@@ -29,7 +32,7 @@ def industrial(grid, geometry):
     for key, builder in expected.items():
         row = geometry.get(key, {})
         if row.get("builder") != builder or not row.get("replaced"):
-            raise ValueError(f"Missing industrial replacement {key}")
+            raise ValueError(f"Missing site replacement {key}")
     # The report rounds to centimetres. Use the original polygons for cell edges.
     rings = {
         f["id"]: translate(sh.geometry.shape(f["geometry"]), -442960, -110840)
@@ -37,21 +40,24 @@ def industrial(grid, geometry):
         if f["id"] in expected
     }
     if rings.keys() != expected.keys():
-        raise ValueError("Incomplete industrial footprints")
+        raise ValueError("Incomplete original footprints")
 
     def mask(shape, count):
         layer = np.zeros_like(grid, dtype=bool)
         drive.stamp(layer, shape, True)
         if layer.sum() != count or (grid[layer] > drive.SOLID).any():
-            raise ValueError("Industrial footprint or traffic surface changed")
+            raise ValueError("Site footprint or traffic surface changed")
         return layer
 
     def retire(shape, count):
         layer = mask(shape, count)
         if (grid[layer] != drive.SOLID).any():
-            raise ValueError("Industrial parent grid changed")
+            raise ValueError("Site parent grid changed")
         grid[layer] = 0
 
+    for key, count in OPEN_YARDS.items():
+        if key in rings:
+            retire(rings[key], count)
     if MILLBANK in rings:
         retire(rings[MILLBANK], 462)
         # Bent palisade and closed gate in city_millbank_yard.Plot.generate.
@@ -70,8 +76,10 @@ def industrial(grid, geometry):
 
 def city_ground(parent, geometry):
     """Apply only the footprint changes backed by replacement meshes."""
-    yards = MILLBANK in geometry or any(
-        v.get("builder") == "city_polystar" for v in geometry.values()
+    yards = (
+        MILLBANK in geometry
+        or bool(geometry.keys() & OPEN_YARDS.keys())
+        or any(v.get("builder") == "city_polystar" for v in geometry.values())
     )
     if PAGET not in geometry and not yards:
         return parent
@@ -84,7 +92,7 @@ def city_ground(parent, geometry):
         drive.SHAPE
     )
     if yards:
-        industrial(grid, geometry)
+        footprint_changes(grid, geometry)
     if PAGET in geometry:
         span = geometry[PAGET]
         if span["builder"] != "city_paget" or not span["replaced"]:

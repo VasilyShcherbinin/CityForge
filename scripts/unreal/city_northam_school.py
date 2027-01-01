@@ -144,12 +144,24 @@ class Plot(Terrace):
                     4,
                 )
 
-    def gable(self, x, h, w, white=False):
+    def gable(self, x, h, w, slope, white=False):
+        # Each lintel course must finish within the actual pitched face.
+        # Measure its clear width at the top of the course. The gables
+        # have different pitches, including the cross-wing on Kent Street.
+        def reach(z):
+            return min(w * 0.5, (h - z) / slope) - 0.062
+
+        span = reach(5.829)
+
         self.box(x, -0.054, 0.378, w, 0.129, 0.131, STONE, "stone")
         self.box(x, -0.049, 1.625, w, 0.109, 0.147, BLUE, "brick")
-        self.box(x, -0.05, 5.702, w - 0.826, 0.112, 0.127, STONE, "brick")
-        self.box(x, -0.056, h - 2.632, 3.715, 0.114, 0.115, STONE, "brick")
-        self.box(x, -0.056, h - 1.602, 2.15, 0.112, 0.153, STONE, "brick")
+        self.box(x, -0.05, 5.702, 2 * span, 0.112, 0.127, STONE, "brick")
+        self.box(
+            x, -0.056, h - 2.632, 2 * reach(h - 2.517), 0.114, 0.115, STONE, "brick"
+        )
+        self.box(
+            x, -0.056, h - 1.602, 2 * reach(h - 1.449), 0.112, 0.153, STONE, "brick"
+        )
         for j in range(-1, 2):
             self.lancet(
                 x + 1.617 * j,
@@ -165,14 +177,14 @@ class Plot(Terrace):
         for side in (-1, 1):
             beam(
                 self,
-                (x + side * w * 0.501, -0.038, h - 4.815),
+                (x + side * w * 0.501, -0.038, h - w * 0.501 * slope),
                 (x, -0.038, h + 0.021),
                 0.087,
                 STONE,
                 4,
             )
             self.box(
-                x + side * (w * 0.5 - 0.383),
+                x + side * (reach(4.568) - 0.196),
                 -0.08,
                 4.362,
                 0.376,
@@ -182,8 +194,8 @@ class Plot(Terrace):
                 "stone",
             )
             self.box(
-                x + side * (w * 0.5 - 0.308),
-                -0.054,
+                x + side * (span - 0.117),
+                -0.083,
                 5.711,
                 0.219,
                 0.091,
@@ -214,16 +226,16 @@ class Plot(Terrace):
         opening(self, x, 0.229, 2.14, 1.673, 0.31, 5, 1, FRAME)
         # Side entrance beneath the pointed Kent Street gable.
         self.run(12)
-        self.gable(-0.356, 9.226, 7.393)
+        self.gable(-0.356, 9.226, 7.393, 1.251)
         self.box(-0.356, -0.231, -0.355, 1.821, 0.351, 2.916, REVEAL, "paint")
         self.box(-0.356, -0.431, 2.423, 1.994, 0.124, 0.154, REVEAL, "paint")
         self.angles.pop()
 
     def generate(self):
         self.mass()
-        self.gable(-26.075, 9.41, 7.441)
-        self.gable(-0.201, 9.472, 7.28)
-        self.gable(10.372, 8.922, 6.787, True)
+        self.gable(-26.075, 9.41, 7.441, 1.289)
+        self.gable(-0.201, 9.472, 7.28, 1.332)
+        self.gable(10.372, 8.922, 6.787, 1.219, True)
         self.details()
 
 

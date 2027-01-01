@@ -1,0 +1,84 @@
+{
+ "way/190393796": {
+  "title": "Kingsland Market - corner facing St Mary's Place",
+  "url": "https://www.geograph.org.uk/photo/6692968",
+  "secondary": "https://iwalkalone.co.uk/wp-content/uploads/2016/02/image-36.jpeg",
+  "stop": "https://www.openstreetmap.org/node/1071065101",
+  "era": "Lewis Clarke 14 October 2020, St Mary Street market panorama published 2016. EA SU4210 May 2024.",
+  "credit": "Lewis Clarke, Geograph, CC BY-SA 2.0",
+  "sha256": "fc85f08dbf8540728dc2f9a9ad8eca032f8f55f113c756944ba75e88fdff40a1",
+  "image_url": "https://s0.geograph.org.uk/geophotos/06/69/29/6692968_1ce2f919_1024x1024.jpg",
+  "scope": "direct",
+  "face": "West",
+  "eye": [
+   -514.174,
+   1033.06,
+   6.353
+  ],
+  "target": [
+   -494.742,
+   1050.893,
+   8.842
+  ],
+  "fov": 70,
+  "observed": "The nearer two-storey red wing has six pairs of white windows on the long elevation and dark hipped ends. Ochre entrance tower with three long lights, red lettering and metal canopy. Blue-green bus shelter visible at right. EA survey spans 244 inset samples, median 11.80 m ODN.",
+  "change": "Fit the hipped tower, low wing, pitched market return and entry shade. Restore the shelter canopy 22 m south of frontage centre with 55 returns over 7.1 m on the May 2024 cloud.",
+  "unknown": "Canopy sign lettering unreadable. Omit presumed name. Rear court openings estimated. Shelter glazing subdivision and bench inferred.",
+  "rights": "Reference only. No image redistributed.",
+  "design": {
+   "a": [
+    -497.78,
+    1064.41
+   ],
+   "b": [
+    -494.69,
+    1041.99
+   ],
+   "number": "C3478",
+   "style": "corner",
+   "ridge": 14.721,
+   "ground": 4.88
+  }
+ },
+ "way/190393841": {
+  "title": "Kingsland Market - service roof west of Plume of Feathers",
+  "url": "https://iwalkalone.co.uk/st-marys-street-a-very-old-new-town/",
+  "secondary": "https://s0.geograph.org.uk/geophotos/06/69/29/6692968_1ce2f919_1024x1024.jpg",
+  "stop": "https://www.openstreetmap.org/node/1071065101",
+  "era": "Lewis Clarke 14 October 2020, St Mary Street market panorama published 2016. EA SU4210 May 2024.",
+  "credit": "I Walk Alone, St Mary's Street, market panorama",
+  "sha256": "9bdabc07b496b28ba964d4547b928810f1a089115650e606b95a3df432e08d57",
+  "image_url": "https://iwalkalone.co.uk/wp-content/uploads/2016/02/image-36.jpeg",
+  "scope": "plan",
+  "face": "North",
+  "eye": [
+   -467.292,
+   1077.282,
+   6.643
+  ],
+  "target": [
+   -472.595,
+   1066.251,
+   7.143
+  ],
+  "fov": 67,
+  "observed": "The market panorama shows a low red service return between the pub and taller market block. A tree canopy and parked cars obscure the frontage. Parcel has a single sloping roof and a notch beside the pub. EA survey spans 42 inset samples, median 9.04 m ODN.",
+  "change": "Fit the continuous rising shed plane over the original stepped footprint and add red return, loading doors and eaves trim.",
+  "unknown": "Part of the wall visible at a distance only. Cannot confirm the separate parcel, finishes or door position from this angle. Retain Approximate.",
+  "rights": "Reference only. No image redistributed.",
+  "design": {
+   "a": [
+    -470.47,
+    1060.83
+   ],
+   "b": [
+    -471.31,
+    1067.02
+   ],
+   "number": "C3480",
+   "style": "store",
+   "ridge": 9.906,
+   "ground": 4.93
+  }
+ }
+}

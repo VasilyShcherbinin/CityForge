@@ -1,0 +1,154 @@
+{
+ "way/185765703": {
+  "title": "Lumpy Lane flats facing Northam Road",
+  "scope": "plan",
+  "plot": "4830",
+  "url": "https://www.onthemarket.com/details/18793177/",
+  "author": "Connells via OnTheMarket, Lumpy Lane",
+  "era": "Sale listing and EA 7 May 2024",
+  "eye": [
+   15.719,
+   1544.725,
+   8.331
+  ],
+  "target": [
+   -7.823,
+   1560.463,
+   10.919
+  ],
+  "fov": 77,
+  "face": "Northam Road, looking back from Wilson Street",
+  "observed": "Pale end panels and projecting balconies on the Lumpy Lane side in the end house photograph. Glenmore agent view shows red brick, square casements, cream panel and stacked recessed bays on Northam Road. EA cloud gives three stepped roof sections at about 10, 13 and 16 m above datum.",
+  "change": "Step the three masses independently. Add metal eaves, glazed stair strip, narrow lights and balcony stacks. Pull the body behind the service edge where the cloud returns are at ground level.",
+  "unknown": "At the service edge EA 2024 suggests an approximately 1.7 m lateral offset compared with the v2 OSM ring. Keep the back edge within the old ring and recheck with independent measured mapping. Photographs cover only parts of each face, so extent and fenestration are provisional.",
+  "rights": "Reference only. Photographs not redistributed.",
+  "anchor": "End of the terrace, above driveway opposite the service lane",
+  "secondary": "https://www.openstreetmap.org/way/185765703",
+  "image_url": "https://media.onthemarket.com/properties/18793177/1595925176/image-13-1024x1024.jpg",
+  "additional_images": [
+   "https://media.onthemarket.com/properties/18793177/1595925176/image-0-1024x1024.jpg",
+   "https://media.onthemarket.com/properties/18793177/1595925176/image-7-1024x1024.jpg",
+   "https://media.onthemarket.com/properties/18793177/1595925176/image-12-1024x1024.jpg"
+  ],
+  "photo_sha256": "3423f735cf03bf7c44f588d251500ac57f325f6e03b67e7800211a1eb839e1f3",
+  "edge": 0,
+  "style": "flats",
+  "label": "-",
+  "finish": [
+   "red",
+   "black"
+  ],
+  "roof": [
+   10.119,
+   0,
+   0.093,
+   3.34,
+   15.782
+  ],
+  "lights": 2,
+  "entry": "R",
+  "cloud": "SU4212_P_13093_20240507_20240507.laz",
+  "street_photo": "https://hi-m.co.uk/wp-content/uploads/2024/09/6-Glenmore-Centre.jpg",
+  "street_author": "Holloway Iliffe and Mitchell"
+ },
+ "way/1508655782": {
+  "title": "1 Lumpy Lane, Southampton",
+  "scope": "direct",
+  "plot": "4942",
+  "url": "https://www.onthemarket.com/details/18793177/",
+  "author": "Connells via OnTheMarket, Lumpy Lane",
+  "era": "Sale listing and EA 7 May 2024",
+  "eye": [
+   14.158,
+   1589.908,
+   5.626
+  ],
+  "target": [
+   3.335,
+   1585.15,
+   7.134
+  ],
+  "fov": 61,
+  "face": "Lumpy Lane",
+  "observed": "End home at corner of short access lane. Red brick bay and screened balcony left of white entrance pier, grey front door, timber canopy panel and long timber soffit. Brick rear and garden gate. Number 2 bin and neighbouring balcony to right.",
+  "change": "Use measured wedge and single slope to garden. Separate brick recess from rendered entry, form projecting timber soffit, steel balcony, canopy with ties, wheelie bins and boundary.",
+  "unknown": "Plant positions, side lights and rear gate finishes unresolved. Front number assignments follow OSM and adjacent bin. No identifiable people or vehicle plates.",
+  "rights": "Reference only. Photographs not redistributed.",
+  "anchor": "End of the terrace, above driveway opposite the service lane",
+  "secondary": "https://www.openstreetmap.org/way/1508655782",
+  "image_url": "https://media.onthemarket.com/properties/18793177/1595925176/image-0-1024x1024.jpg",
+  "additional_images": [
+   "https://media.onthemarket.com/properties/18793177/1595925176/image-7-1024x1024.jpg",
+   "https://media.onthemarket.com/properties/18793177/1595925176/image-12-1024x1024.jpg",
+   "https://media.onthemarket.com/properties/18793177/1595925176/image-13-1024x1024.jpg"
+  ],
+  "photo_sha256": "406a77b0e1d45d3b128e69b131d1d69b960c337a7aa66a65253860029c2be3bf",
+  "edge": 2,
+  "style": "end",
+  "label": "1",
+  "finish": [
+   "red",
+   "black"
+  ],
+  "roof": [
+   7.978,
+   0,
+   0.215,
+   0,
+   0
+  ],
+  "lights": 2,
+  "entry": "R",
+  "cloud": "SU4212_P_13093_20240507_20240507.laz"
+ },
+ "way/185765683": {
+  "title": "2 Lumpy Lane, Southampton",
+  "scope": "direct",
+  "plot": "4963",
+  "url": "https://www.onthemarket.com/details/18793177/",
+  "author": "Connells via OnTheMarket, Lumpy Lane",
+  "era": "Sale listing and EA 7 May 2024",
+  "eye": [
+   14.5,
+   1587.78,
+   5.666
+  ],
+  "target": [
+   3.125,
+   1590.1,
+   7.174
+  ],
+  "fov": 61,
+  "face": "Lumpy Lane",
+  "observed": "Immediately right of photographed end plot, number 2 visible on bin. White corner pier, timber panel and grey door, open metal balcony with white satellite, brick wall and steel eaves. Marked drive and timber bollards.",
+  "change": "Use measured wedge and single slope to garden. Separate brick recess from rendered entry, form projecting timber soffit, steel balcony, canopy with ties, wheelie bins and boundary.",
+  "unknown": "Plant positions, side lights and rear gate finishes unresolved. Front number assignments follow OSM and adjacent bin. No identifiable people or vehicle plates.",
+  "rights": "Reference only. Photographs not redistributed.",
+  "anchor": "End of the terrace, above driveway opposite the service lane",
+  "secondary": "https://www.openstreetmap.org/way/185765683",
+  "image_url": "https://media.onthemarket.com/properties/18793177/1595925176/image-13-1024x1024.jpg",
+  "additional_images": [
+   "https://media.onthemarket.com/properties/18793177/1595925176/image-0-1024x1024.jpg",
+   "https://media.onthemarket.com/properties/18793177/1595925176/image-7-1024x1024.jpg",
+   "https://media.onthemarket.com/properties/18793177/1595925176/image-12-1024x1024.jpg"
+  ],
+  "photo_sha256": "3423f735cf03bf7c44f588d251500ac57f325f6e03b67e7800211a1eb839e1f3",
+  "edge": 0,
+  "style": "end",
+  "label": "2",
+  "finish": [
+   "red",
+   "black"
+  ],
+  "roof": [
+   7.932,
+   0,
+   0.216,
+   0,
+   0
+  ],
+  "lights": 2,
+  "entry": "R",
+  "cloud": "SU4212_P_13093_20240507_20240507.laz"
+ }
+}

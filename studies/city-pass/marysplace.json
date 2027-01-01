@@ -1,0 +1,122 @@
+{
+ "way/185305595": {
+  "title": "Roman Landing, 35-37 St Mary's Place",
+  "url": "https://www.keygrove.com/the-romans-have-landed-as-office-workers-return/",
+  "secondary": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/pdf/7721710e0328c292deece6a71786ce44.pdf#page=1",
+  "era": "Keygrove and Vail Williams external photos, dates not given.",
+  "credit": "THE ROMANS HAVE LANDED AS OFFICE WORKERS RETURN | Keygrove Chartered Surveyors - Commercial Property Consultants So",
+  "sha256": "9f5aa55bab70a5481360b54567171f48548e52a2b0a2ccf3045b412f34d20b7d",
+  "image_url": "https://www.keygrove.com/wp-content/uploads/2021/07/Roman-Landing-Southampton.jpg",
+  "scope": "direct",
+  "face": "South",
+  "eye": [
+   -477.645,
+   884.745,
+   6.69
+  ],
+  "target": [
+   -470.564,
+   907.334,
+   12.054
+  ],
+  "fov": 75,
+  "observed": "Four stacks to the west, three on the east, with a dark stair ribbon in the raised gable. Yellow upper brick crossed by red courses and barred openings below. Three white columns and black/yellow parking stops in the forecourt. EA survey spans 269 inset samples, median 22.05 m ODN.",
+  "change": "Match the portico, ground-floor security grilles, red lintels, two wing widths, upper-level paired lights, dormers and column bases.",
+  "unknown": "North wall and eastern projections estimated. No tenant branding. Portico recessed inside original parcel as drive lane overlaps photographic parking area. Wheel stops omitted.",
+  "rights": "Reference only. No image redistributed.",
+  "design": {
+   "a": [
+    -482.64,
+    905.64
+   ],
+   "b": [
+    -457.2,
+    908.86
+   ],
+   "number": "C3346",
+   "style": "office",
+   "ridge": 24.31,
+   "ground": 4.62
+  }
+ },
+ "way/185305669": {
+  "title": "Living Word Liberation Centre, 21-25 St Mary's Place",
+  "url": "https://www.hallshire.com/halls/view/2876/lwlc",
+  "secondary": "https://www.livingwordcentre.org/wisdom-2026",
+  "era": "Hallshire entrance photograph undated. Current occupancy corroborated by the congregation.",
+  "credit": "LWLC for Hire in Southampton, Hampshire | Hallshire",
+  "sha256": "98507253517081ee723908908196a7d5cb130d014ac7ea5f60037086833c9d1b",
+  "image_url": "https://cdn.hallshire.com/large_2876_2876-mtqzmzqyndm1ng.webp",
+  "scope": "direct",
+  "face": "West",
+  "eye": [
+   -489.58,
+   964.519,
+   6.63
+  ],
+  "target": [
+   -475.12,
+   961.777,
+   7.064
+  ],
+  "fov": 78,
+  "observed": "Brick hall with individual white lettering, yellow notice case, grouped white windows over pale panels, cycle rack, double aluminium doors and handrails on shallow ramp. EA survey spans 221 inset samples, median 9.61 m ODN.",
+  "change": "Fit the strongly asymmetric pitched hall to EA heights. Include congregation name, railings, front windows, mail box and poster case.",
+  "unknown": "Photo covers only part of the front. Roof peak and window count inferred from LiDAR, interior photo and surveyed width. Entrance recessed within parcel to protect mapped drive lane. Rear not documented.",
+  "rights": "Reference only. No image redistributed.",
+  "design": {
+   "a": [
+    -476.61,
+    969.68
+   ],
+   "b": [
+    -474.19,
+    953.62
+   ],
+   "number": "C3380",
+   "style": "church",
+   "ridge": 10.92,
+   "ground": 4.9
+  }
+ },
+ "way/190393784": {
+  "title": "St Mary's Surgery, Kingsway",
+  "url": "https://www.phpgroup.co.uk/media/cydlpdcy/php_annual-report-2010.pdf#page=95",
+  "secondary": "https://seacitypartnershipsouthampton.nhs.uk/news/practice-merger",
+  "era": "Building completed in 2003 per 2010 annual report. Street photo published 2010.",
+  "credit": "Primary Health Properties plc Annual Report 2010 p.95, St Mary's Surgery in Southampton",
+  "sha256": "eaf8c4c3792b76e69c45e005bb902bb9fd7ddfbb81d26af546ee9782d189d8a8",
+  "image_url": "https://www.phpgroup.co.uk/media/cydlpdcy/php_annual-report-2010.pdf#page=95",
+  "scope": "direct",
+  "face": "Southwest",
+  "eye": [
+   -511.201,
+   1081.876,
+   6.87
+  ],
+  "target": [
+   -498.461,
+   1092.946,
+   8.711
+  ],
+  "fov": 78,
+  "observed": "High overhanging mono-pitch above west entrance meets a projecting barrel-roofed wing. Buff brick, dark horizontal courses, small windows and a two-storey glazed slot. Rounded black rail fence, low bed and spherical bollard. EA survey spans 409 inset samples, median 12.08 m ODN.",
+  "change": "Preserve the stepped footprint and low north wing. Restore roof sections, multi-storey glazing, rhythmic brick reveals, surgery lettering, railings, planting and bollard.",
+  "unknown": "East wall and northern extension inferred. Planting approximate. Signage reflects the earlier surgery identity before merger.",
+  "rights": "Reference only. No image redistributed.",
+  "design": {
+   "a": [
+    -502.02,
+    1104.49
+   ],
+   "b": [
+    -500.54,
+    1092.67
+   ],
+   "number": "C3531",
+   "style": "surgery",
+   "ridge": 13.91,
+   "ground": 4.97
+  }
+ }
+}

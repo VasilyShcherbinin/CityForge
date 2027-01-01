@@ -18,9 +18,9 @@
    19.124
   ],
   "fov": 79,
-  "observed": "Seven former buildings were cleared. Ground-level survey returns on the former parcels in May 2024. May 2025 overhead image shows one pale roof in four parallel bays, with a clipped west corner. October 2026 OS record 725822 delineates one store. A June 2025 view from Northam Road shows pale horizontal cladding, blue trims and an edge rail. SRE identifies the site and the operator.",
-  "change": "Replace the previous body with one non-overlapping portion of the successor warehouse. Preserve historical parcel IDs for comparison, allocate any unclaimed area once to C4758 and build only the outer walls.",
-  "unknown": "One provisional store across seven obsolete records. Approved height 19 m, shallow pitches and cladding diagrammatic. No clear images of entrances, signs, gates or parking. Only parts of two elevations visible. Do not grade historic parcels as seven extant buildings.",
+  "observed": "Seven former buildings were cleared. Ground-level survey returns on the former parcels in May 2024. May 2025 overhead image shows one pale roof in four parallel bays, with a clipped west corner. October 2026 OS record 725822 delineates one store. A June 2025 view from Northam Road shows pale horizontal cladding, blue trims and an edge rail. SRE identifies the site and the operator. A Lumpy Lane balcony view resolves one high blue sign on the diagonal wall facing Northam Road above the smaller units. BEAT Solutions shows the Peel Street loading elevation. Two large blue shutters, red brick plinth, two blue exits, lamps, protective posts and white parking stripes. Street plaque beside the exit in the Cable Street chamfer.",
+  "change": "Replace the previous body with one non-overlapping portion of the successor warehouse. Preserve historical parcel IDs for comparison, allocate any unclaimed area once to C4758 and build only the outer walls. Correct the plinth, add exits, shutters, bollards, a small street plate and ground markings on the east apron.",
+  "unknown": "One provisional store across seven obsolete records. Approved height 19 m, shallow pitches and cladding diagrammatic. Loading doors shown closed. Exact aperture positions, parking bay count, gate details and other walls are uncertain. Temporary equipment omitted. The sign dimensions, type and roundel are approximate. Do not grade historic parcels as seven extant buildings.",
   "rights": "Contains OS data \u00a9 Crown copyright and database right 2026, Open Government Licence v3.0. Vantor aerial and planning documents for visual reference only. No imagery redistributed.",
   "anchor": "21/01050/FUL",
   "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87864/130060",
@@ -34,7 +34,20 @@
   "street_photo": "https://live.staticflickr.com/65535/54824688743_41ac34474f_b.jpg",
   "street_author": "The Chris Barker Collection, 13 June 2025",
   "old_area_m2": 420.17,
-  "clipped_area_m2": 412.73
+  "clipped_area_m2": 412.73,
+  "balcony_view": "https://www.onthemarket.com/details/18793177/",
+  "balcony_photo": "https://media.onthemarket.com/properties/18793177/1595925176/image-7-1024x1024.jpg",
+  "balcony_author": "Connells via OnTheMarket, Lumpy Lane listing",
+  "balcony_sha256": "8df45e339500e9af19800c9e8a2bfa1435c628fa1fdde726ed6ff86d66d3d1a4",
+  "identity": "Balcony photograph confirms the signed Polystar building behind the Glenmore workshops. It does not provide current cadastral boundaries or identify seven surviving units.",
+  "contractor_source": "https://www.beatsolutions.co.uk/projects/southampton-warehouse",
+  "contractor_photo": "https://static.wixstatic.com/media/d5dd18_1a0a270dc13f4ca5a8c1a9b23209b43a~mv2.jpg",
+  "contractor_closeup": "https://static.wixstatic.com/media/d5dd18_dee7444dde524349a5326669b997ece4~mv2.jpg",
+  "contractor_sha256": [
+   "37cf0159aaad03aaeb2eece53cc382e14a730c1581725e1f2f199e32142695b6",
+   "878de72846e1082bce7dc01deb6a6aae57ce129bcfec6a9a4c31a499ad8379e3"
+  ],
+  "contractor_author": "BEAT Solutions, Southampton Warehouse air test"
  },
  "way/220308566": {
   "title": "Polystar Plastics raw materials store, historic parcel C4650",
@@ -55,9 +68,9 @@
    20.644
   ],
   "fov": 79,
-  "observed": "Seven former buildings were cleared. Ground-level survey returns on the former parcels in May 2024. May 2025 overhead image shows one pale roof in four parallel bays, with a clipped west corner. October 2026 OS record 725822 delineates one store. A June 2025 view from Northam Road shows pale horizontal cladding, blue trims and an edge rail. SRE identifies the site and the operator.",
-  "change": "Replace the previous body with one non-overlapping portion of the successor warehouse. Preserve historical parcel IDs for comparison, allocate any unclaimed area once to C4758 and build only the outer walls.",
-  "unknown": "One provisional store across seven obsolete records. Approved height 19 m, shallow pitches and cladding diagrammatic. No clear images of entrances, signs, gates or parking. Only parts of two elevations visible. Do not grade historic parcels as seven extant buildings.",
+  "observed": "Seven former buildings were cleared. Ground-level survey returns on the former parcels in May 2024. May 2025 overhead image shows one pale roof in four parallel bays, with a clipped west corner. October 2026 OS record 725822 delineates one store. A June 2025 view from Northam Road shows pale horizontal cladding, blue trims and an edge rail. SRE identifies the site and the operator. A Lumpy Lane balcony view resolves one high blue sign on the diagonal wall facing Northam Road above the smaller units. BEAT Solutions shows the Peel Street loading elevation. Two large blue shutters, red brick plinth, two blue exits, lamps, protective posts and white parking stripes. Street plaque beside the exit in the Cable Street chamfer.",
+  "change": "Replace the previous body with one non-overlapping portion of the successor warehouse. Preserve historical parcel IDs for comparison, allocate any unclaimed area once to C4758 and build only the outer walls. Correct the plinth, add exits, shutters, bollards, a small street plate and ground markings on the east apron.",
+  "unknown": "One provisional store across seven obsolete records. Approved height 19 m, shallow pitches and cladding diagrammatic. Loading doors shown closed. Exact aperture positions, parking bay count, gate details and other walls are uncertain. Temporary equipment omitted. The sign dimensions, type and roundel are approximate. Do not grade historic parcels as seven extant buildings.",
   "rights": "Contains OS data \u00a9 Crown copyright and database right 2026, Open Government Licence v3.0. Vantor aerial and planning documents for visual reference only. No imagery redistributed.",
   "anchor": "21/01050/FUL",
   "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87864/130060",
@@ -71,7 +84,20 @@
   "street_photo": "https://live.staticflickr.com/65535/54824688743_41ac34474f_b.jpg",
   "street_author": "The Chris Barker Collection, 13 June 2025",
   "old_area_m2": 147.57,
-  "clipped_area_m2": 147.57
+  "clipped_area_m2": 147.57,
+  "balcony_view": "https://www.onthemarket.com/details/18793177/",
+  "balcony_photo": "https://media.onthemarket.com/properties/18793177/1595925176/image-7-1024x1024.jpg",
+  "balcony_author": "Connells via OnTheMarket, Lumpy Lane listing",
+  "balcony_sha256": "8df45e339500e9af19800c9e8a2bfa1435c628fa1fdde726ed6ff86d66d3d1a4",
+  "identity": "Balcony photograph confirms the signed Polystar building behind the Glenmore workshops. It does not provide current cadastral boundaries or identify seven surviving units.",
+  "contractor_source": "https://www.beatsolutions.co.uk/projects/southampton-warehouse",
+  "contractor_photo": "https://static.wixstatic.com/media/d5dd18_1a0a270dc13f4ca5a8c1a9b23209b43a~mv2.jpg",
+  "contractor_closeup": "https://static.wixstatic.com/media/d5dd18_dee7444dde524349a5326669b997ece4~mv2.jpg",
+  "contractor_sha256": [
+   "37cf0159aaad03aaeb2eece53cc382e14a730c1581725e1f2f199e32142695b6",
+   "878de72846e1082bce7dc01deb6a6aae57ce129bcfec6a9a4c31a499ad8379e3"
+  ],
+  "contractor_author": "BEAT Solutions, Southampton Warehouse air test"
  },
  "way/220308567": {
   "title": "Polystar Plastics raw materials store, historic parcel C4719",
@@ -82,19 +108,19 @@
   "era": "Planning 2022, EA 7 May 2024, aerial 10 May 2025, OS October 2026",
   "face": "Peel Street",
   "eye": [
-   144.863,
-   1527.718,
-   4.112
+   145.728,
+   1561.847,
+   4.183
   ],
   "target": [
-   129.711,
-   1545.271,
-   10.411
+   129.362,
+   1546.153,
+   10.631
   ],
-  "fov": 79,
-  "observed": "Seven former buildings were cleared. Ground-level survey returns on the former parcels in May 2024. May 2025 overhead image shows one pale roof in four parallel bays, with a clipped west corner. October 2026 OS record 725822 delineates one store. A June 2025 view from Northam Road shows pale horizontal cladding, blue trims and an edge rail. SRE identifies the site and the operator.",
-  "change": "Replace the previous body with one non-overlapping portion of the successor warehouse. Preserve historical parcel IDs for comparison, allocate any unclaimed area once to C4758 and build only the outer walls.",
-  "unknown": "One provisional store across seven obsolete records. Approved height 19 m, shallow pitches and cladding diagrammatic. No clear images of entrances, signs, gates or parking. Only parts of two elevations visible. Do not grade historic parcels as seven extant buildings.",
+  "fov": 80,
+  "observed": "Seven former buildings were cleared. Ground-level survey returns on the former parcels in May 2024. May 2025 overhead image shows one pale roof in four parallel bays, with a clipped west corner. October 2026 OS record 725822 delineates one store. A June 2025 view from Northam Road shows pale horizontal cladding, blue trims and an edge rail. SRE identifies the site and the operator. A Lumpy Lane balcony view resolves one high blue sign on the diagonal wall facing Northam Road above the smaller units. BEAT Solutions shows the Peel Street loading elevation. Two large blue shutters, red brick plinth, two blue exits, lamps, protective posts and white parking stripes. Street plaque beside the exit in the Cable Street chamfer.",
+  "change": "Replace the previous body with one non-overlapping portion of the successor warehouse. Preserve historical parcel IDs for comparison, allocate any unclaimed area once to C4758 and build only the outer walls. Correct the plinth, add exits, shutters, bollards, a small street plate and ground markings on the east apron.",
+  "unknown": "One provisional store across seven obsolete records. Approved height 19 m, shallow pitches and cladding diagrammatic. Loading doors shown closed. Exact aperture positions, parking bay count, gate details and other walls are uncertain. Temporary equipment omitted. The sign dimensions, type and roundel are approximate. Do not grade historic parcels as seven extant buildings.",
   "rights": "Contains OS data \u00a9 Crown copyright and database right 2026, Open Government Licence v3.0. Vantor aerial and planning documents for visual reference only. No imagery redistributed.",
   "anchor": "21/01050/FUL",
   "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87864/130060",
@@ -108,7 +134,20 @@
   "street_photo": "https://live.staticflickr.com/65535/54824688743_41ac34474f_b.jpg",
   "street_author": "The Chris Barker Collection, 13 June 2025",
   "old_area_m2": 148.03,
-  "clipped_area_m2": 128.78
+  "clipped_area_m2": 128.78,
+  "balcony_view": "https://www.onthemarket.com/details/18793177/",
+  "balcony_photo": "https://media.onthemarket.com/properties/18793177/1595925176/image-7-1024x1024.jpg",
+  "balcony_author": "Connells via OnTheMarket, Lumpy Lane listing",
+  "balcony_sha256": "8df45e339500e9af19800c9e8a2bfa1435c628fa1fdde726ed6ff86d66d3d1a4",
+  "identity": "Balcony photograph confirms the signed Polystar building behind the Glenmore workshops. It does not provide current cadastral boundaries or identify seven surviving units.",
+  "contractor_source": "https://www.beatsolutions.co.uk/projects/southampton-warehouse",
+  "contractor_photo": "https://static.wixstatic.com/media/d5dd18_1a0a270dc13f4ca5a8c1a9b23209b43a~mv2.jpg",
+  "contractor_closeup": "https://static.wixstatic.com/media/d5dd18_dee7444dde524349a5326669b997ece4~mv2.jpg",
+  "contractor_sha256": [
+   "37cf0159aaad03aaeb2eece53cc382e14a730c1581725e1f2f199e32142695b6",
+   "878de72846e1082bce7dc01deb6a6aae57ce129bcfec6a9a4c31a499ad8379e3"
+  ],
+  "contractor_author": "BEAT Solutions, Southampton Warehouse air test"
  },
  "way/220308561": {
   "title": "Polystar Plastics raw materials store, historic parcel C4722",
@@ -119,19 +158,19 @@
   "era": "Planning 2022, EA 7 May 2024, aerial 10 May 2025, OS October 2026",
   "face": "Cable Street",
   "eye": [
-   54.712,
-   1547.226,
-   5.517
+   64.586,
+   1563.228,
+   11.995
   ],
   "target": [
-   74.332,
-   1535.673,
-   10.227
+   76.583,
+   1549.781,
+   13.623
   ],
-  "fov": 79,
-  "observed": "Seven former buildings were cleared. Ground-level survey returns on the former parcels in May 2024. May 2025 overhead image shows one pale roof in four parallel bays, with a clipped west corner. October 2026 OS record 725822 delineates one store. A June 2025 view from Northam Road shows pale horizontal cladding, blue trims and an edge rail. SRE identifies the site and the operator.",
-  "change": "Replace the previous body with one non-overlapping portion of the successor warehouse. Preserve historical parcel IDs for comparison, allocate any unclaimed area once to C4758 and build only the outer walls.",
-  "unknown": "One provisional store across seven obsolete records. Approved height 19 m, shallow pitches and cladding diagrammatic. No clear images of entrances, signs, gates or parking. Only parts of two elevations visible. Do not grade historic parcels as seven extant buildings.",
+  "fov": 77,
+  "observed": "Seven former buildings were cleared. Ground-level survey returns on the former parcels in May 2024. May 2025 overhead image shows one pale roof in four parallel bays, with a clipped west corner. October 2026 OS record 725822 delineates one store. A June 2025 view from Northam Road shows pale horizontal cladding, blue trims and an edge rail. SRE identifies the site and the operator. A Lumpy Lane balcony view resolves one high blue sign on the diagonal wall facing Northam Road above the smaller units. BEAT Solutions shows the Peel Street loading elevation. Two large blue shutters, red brick plinth, two blue exits, lamps, protective posts and white parking stripes. Street plaque beside the exit in the Cable Street chamfer.",
+  "change": "Replace the previous body with one non-overlapping portion of the successor warehouse. Preserve historical parcel IDs for comparison, allocate any unclaimed area once to C4758 and build only the outer walls. Correct the plinth, add exits, shutters, bollards, a small street plate and ground markings on the east apron.",
+  "unknown": "One provisional store across seven obsolete records. Approved height 19 m, shallow pitches and cladding diagrammatic. Loading doors shown closed. Exact aperture positions, parking bay count, gate details and other walls are uncertain. Temporary equipment omitted. The sign dimensions, type and roundel are approximate. Do not grade historic parcels as seven extant buildings.",
   "rights": "Contains OS data \u00a9 Crown copyright and database right 2026, Open Government Licence v3.0. Vantor aerial and planning documents for visual reference only. No imagery redistributed.",
   "anchor": "21/01050/FUL",
   "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87864/130060",
@@ -145,7 +184,20 @@
   "street_photo": "https://live.staticflickr.com/65535/54824688743_41ac34474f_b.jpg",
   "street_author": "The Chris Barker Collection, 13 June 2025",
   "old_area_m2": 63.2,
-  "clipped_area_m2": 53.9
+  "clipped_area_m2": 53.9,
+  "balcony_view": "https://www.onthemarket.com/details/18793177/",
+  "balcony_photo": "https://media.onthemarket.com/properties/18793177/1595925176/image-7-1024x1024.jpg",
+  "balcony_author": "Connells via OnTheMarket, Lumpy Lane listing",
+  "balcony_sha256": "8df45e339500e9af19800c9e8a2bfa1435c628fa1fdde726ed6ff86d66d3d1a4",
+  "identity": "Balcony photograph confirms the signed Polystar building behind the Glenmore workshops. It does not provide current cadastral boundaries or identify seven surviving units.",
+  "contractor_source": "https://www.beatsolutions.co.uk/projects/southampton-warehouse",
+  "contractor_photo": "https://static.wixstatic.com/media/d5dd18_1a0a270dc13f4ca5a8c1a9b23209b43a~mv2.jpg",
+  "contractor_closeup": "https://static.wixstatic.com/media/d5dd18_dee7444dde524349a5326669b997ece4~mv2.jpg",
+  "contractor_sha256": [
+   "37cf0159aaad03aaeb2eece53cc382e14a730c1581725e1f2f199e32142695b6",
+   "878de72846e1082bce7dc01deb6a6aae57ce129bcfec6a9a4c31a499ad8379e3"
+  ],
+  "contractor_author": "BEAT Solutions, Southampton Warehouse air test"
  },
  "way/220308574": {
   "title": "Polystar Plastics raw materials store, historic parcel C4725",
@@ -166,9 +218,9 @@
    19.748
   ],
   "fov": 79,
-  "observed": "Seven former buildings were cleared. Ground-level survey returns on the former parcels in May 2024. May 2025 overhead image shows one pale roof in four parallel bays, with a clipped west corner. October 2026 OS record 725822 delineates one store. A June 2025 view from Northam Road shows pale horizontal cladding, blue trims and an edge rail. SRE identifies the site and the operator.",
-  "change": "Replace the previous body with one non-overlapping portion of the successor warehouse. Preserve historical parcel IDs for comparison, allocate any unclaimed area once to C4758 and build only the outer walls.",
-  "unknown": "One provisional store across seven obsolete records. Approved height 19 m, shallow pitches and cladding diagrammatic. No clear images of entrances, signs, gates or parking. Only parts of two elevations visible. Do not grade historic parcels as seven extant buildings.",
+  "observed": "Seven former buildings were cleared. Ground-level survey returns on the former parcels in May 2024. May 2025 overhead image shows one pale roof in four parallel bays, with a clipped west corner. October 2026 OS record 725822 delineates one store. A June 2025 view from Northam Road shows pale horizontal cladding, blue trims and an edge rail. SRE identifies the site and the operator. A Lumpy Lane balcony view resolves one high blue sign on the diagonal wall facing Northam Road above the smaller units. BEAT Solutions shows the Peel Street loading elevation. Two large blue shutters, red brick plinth, two blue exits, lamps, protective posts and white parking stripes. Street plaque beside the exit in the Cable Street chamfer.",
+  "change": "Replace the previous body with one non-overlapping portion of the successor warehouse. Preserve historical parcel IDs for comparison, allocate any unclaimed area once to C4758 and build only the outer walls. Correct the plinth, add exits, shutters, bollards, a small street plate and ground markings on the east apron.",
+  "unknown": "One provisional store across seven obsolete records. Approved height 19 m, shallow pitches and cladding diagrammatic. Loading doors shown closed. Exact aperture positions, parking bay count, gate details and other walls are uncertain. Temporary equipment omitted. The sign dimensions, type and roundel are approximate. Do not grade historic parcels as seven extant buildings.",
   "rights": "Contains OS data \u00a9 Crown copyright and database right 2026, Open Government Licence v3.0. Vantor aerial and planning documents for visual reference only. No imagery redistributed.",
   "anchor": "21/01050/FUL",
   "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87864/130060",
@@ -182,7 +234,20 @@
   "street_photo": "https://live.staticflickr.com/65535/54824688743_41ac34474f_b.jpg",
   "street_author": "The Chris Barker Collection, 13 June 2025",
   "old_area_m2": 205.29,
-  "clipped_area_m2": 205.29
+  "clipped_area_m2": 205.29,
+  "balcony_view": "https://www.onthemarket.com/details/18793177/",
+  "balcony_photo": "https://media.onthemarket.com/properties/18793177/1595925176/image-7-1024x1024.jpg",
+  "balcony_author": "Connells via OnTheMarket, Lumpy Lane listing",
+  "balcony_sha256": "8df45e339500e9af19800c9e8a2bfa1435c628fa1fdde726ed6ff86d66d3d1a4",
+  "identity": "Balcony photograph confirms the signed Polystar building behind the Glenmore workshops. It does not provide current cadastral boundaries or identify seven surviving units.",
+  "contractor_source": "https://www.beatsolutions.co.uk/projects/southampton-warehouse",
+  "contractor_photo": "https://static.wixstatic.com/media/d5dd18_1a0a270dc13f4ca5a8c1a9b23209b43a~mv2.jpg",
+  "contractor_closeup": "https://static.wixstatic.com/media/d5dd18_dee7444dde524349a5326669b997ece4~mv2.jpg",
+  "contractor_sha256": [
+   "37cf0159aaad03aaeb2eece53cc382e14a730c1581725e1f2f199e32142695b6",
+   "878de72846e1082bce7dc01deb6a6aae57ce129bcfec6a9a4c31a499ad8379e3"
+  ],
+  "contractor_author": "BEAT Solutions, Southampton Warehouse air test"
  },
  "way/220308569": {
   "title": "Polystar Plastics raw materials store, historic parcel C4745",
@@ -203,9 +268,9 @@
    20.737
   ],
   "fov": 79,
-  "observed": "Seven former buildings were cleared. Ground-level survey returns on the former parcels in May 2024. May 2025 overhead image shows one pale roof in four parallel bays, with a clipped west corner. October 2026 OS record 725822 delineates one store. A June 2025 view from Northam Road shows pale horizontal cladding, blue trims and an edge rail. SRE identifies the site and the operator.",
-  "change": "Replace the previous body with one non-overlapping portion of the successor warehouse. Preserve historical parcel IDs for comparison, allocate any unclaimed area once to C4758 and build only the outer walls.",
-  "unknown": "One provisional store across seven obsolete records. Approved height 19 m, shallow pitches and cladding diagrammatic. No clear images of entrances, signs, gates or parking. Only parts of two elevations visible. Do not grade historic parcels as seven extant buildings.",
+  "observed": "Seven former buildings were cleared. Ground-level survey returns on the former parcels in May 2024. May 2025 overhead image shows one pale roof in four parallel bays, with a clipped west corner. October 2026 OS record 725822 delineates one store. A June 2025 view from Northam Road shows pale horizontal cladding, blue trims and an edge rail. SRE identifies the site and the operator. A Lumpy Lane balcony view resolves one high blue sign on the diagonal wall facing Northam Road above the smaller units. BEAT Solutions shows the Peel Street loading elevation. Two large blue shutters, red brick plinth, two blue exits, lamps, protective posts and white parking stripes. Street plaque beside the exit in the Cable Street chamfer.",
+  "change": "Replace the previous body with one non-overlapping portion of the successor warehouse. Preserve historical parcel IDs for comparison, allocate any unclaimed area once to C4758 and build only the outer walls. Correct the plinth, add exits, shutters, bollards, a small street plate and ground markings on the east apron.",
+  "unknown": "One provisional store across seven obsolete records. Approved height 19 m, shallow pitches and cladding diagrammatic. Loading doors shown closed. Exact aperture positions, parking bay count, gate details and other walls are uncertain. Temporary equipment omitted. The sign dimensions, type and roundel are approximate. Do not grade historic parcels as seven extant buildings.",
   "rights": "Contains OS data \u00a9 Crown copyright and database right 2026, Open Government Licence v3.0. Vantor aerial and planning documents for visual reference only. No imagery redistributed.",
   "anchor": "21/01050/FUL",
   "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87864/130060",
@@ -219,7 +284,20 @@
   "street_photo": "https://live.staticflickr.com/65535/54824688743_41ac34474f_b.jpg",
   "street_author": "The Chris Barker Collection, 13 June 2025",
   "old_area_m2": 150.71,
-  "clipped_area_m2": 150.71
+  "clipped_area_m2": 150.71,
+  "balcony_view": "https://www.onthemarket.com/details/18793177/",
+  "balcony_photo": "https://media.onthemarket.com/properties/18793177/1595925176/image-7-1024x1024.jpg",
+  "balcony_author": "Connells via OnTheMarket, Lumpy Lane listing",
+  "balcony_sha256": "8df45e339500e9af19800c9e8a2bfa1435c628fa1fdde726ed6ff86d66d3d1a4",
+  "identity": "Balcony photograph confirms the signed Polystar building behind the Glenmore workshops. It does not provide current cadastral boundaries or identify seven surviving units.",
+  "contractor_source": "https://www.beatsolutions.co.uk/projects/southampton-warehouse",
+  "contractor_photo": "https://static.wixstatic.com/media/d5dd18_1a0a270dc13f4ca5a8c1a9b23209b43a~mv2.jpg",
+  "contractor_closeup": "https://static.wixstatic.com/media/d5dd18_dee7444dde524349a5326669b997ece4~mv2.jpg",
+  "contractor_sha256": [
+   "37cf0159aaad03aaeb2eece53cc382e14a730c1581725e1f2f199e32142695b6",
+   "878de72846e1082bce7dc01deb6a6aae57ce129bcfec6a9a4c31a499ad8379e3"
+  ],
+  "contractor_author": "BEAT Solutions, Southampton Warehouse air test"
  },
  "way/220308558": {
   "title": "Polystar Plastics raw materials store, historic parcel C4758",
@@ -240,9 +318,9 @@
    12.971
   ],
   "fov": 72,
-  "observed": "Seven former buildings were cleared. Ground-level survey returns on the former parcels in May 2024. May 2025 overhead image shows one pale roof in four parallel bays, with a clipped west corner. October 2026 OS record 725822 delineates one store. A June 2025 view from Northam Road shows pale horizontal cladding, blue trims and an edge rail. SRE identifies the site and the operator.",
-  "change": "Replace the previous body with one non-overlapping portion of the successor warehouse. Preserve historical parcel IDs for comparison, allocate any unclaimed area once to C4758 and build only the outer walls.",
-  "unknown": "One provisional store across seven obsolete records. Approved height 19 m, shallow pitches and cladding diagrammatic. No clear images of entrances, signs, gates or parking. Only parts of two elevations visible. Do not grade historic parcels as seven extant buildings.",
+  "observed": "Seven former buildings were cleared. Ground-level survey returns on the former parcels in May 2024. May 2025 overhead image shows one pale roof in four parallel bays, with a clipped west corner. October 2026 OS record 725822 delineates one store. A June 2025 view from Northam Road shows pale horizontal cladding, blue trims and an edge rail. SRE identifies the site and the operator. A Lumpy Lane balcony view resolves one high blue sign on the diagonal wall facing Northam Road above the smaller units. BEAT Solutions shows the Peel Street loading elevation. Two large blue shutters, red brick plinth, two blue exits, lamps, protective posts and white parking stripes. Street plaque beside the exit in the Cable Street chamfer.",
+  "change": "Replace the previous body with one non-overlapping portion of the successor warehouse. Preserve historical parcel IDs for comparison, allocate any unclaimed area once to C4758 and build only the outer walls. One blue name fascia with pale lettering near the clipped corner, within the C4758 portion of the west wall. Correct the plinth, add exits, shutters, bollards, a small street plate and ground markings on the east apron.",
+  "unknown": "One provisional store across seven obsolete records. Approved height 19 m, shallow pitches and cladding diagrammatic. Loading doors shown closed. Exact aperture positions, parking bay count, gate details and other walls are uncertain. Temporary equipment omitted. The sign dimensions, type and roundel are approximate. Do not grade historic parcels as seven extant buildings.",
   "rights": "Contains OS data \u00a9 Crown copyright and database right 2026, Open Government Licence v3.0. Vantor aerial and planning documents for visual reference only. No imagery redistributed.",
   "anchor": "21/01050/FUL",
   "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87864/130060",
@@ -256,6 +334,19 @@
   "street_photo": "https://live.staticflickr.com/65535/54824688743_41ac34474f_b.jpg",
   "street_author": "The Chris Barker Collection, 13 June 2025",
   "old_area_m2": 498.77,
-  "clipped_area_m2": 498.77
+  "clipped_area_m2": 498.77,
+  "balcony_view": "https://www.onthemarket.com/details/18793177/",
+  "balcony_photo": "https://media.onthemarket.com/properties/18793177/1595925176/image-7-1024x1024.jpg",
+  "balcony_author": "Connells via OnTheMarket, Lumpy Lane listing",
+  "balcony_sha256": "8df45e339500e9af19800c9e8a2bfa1435c628fa1fdde726ed6ff86d66d3d1a4",
+  "identity": "Balcony photograph confirms the signed Polystar building behind the Glenmore workshops. It does not provide current cadastral boundaries or identify seven surviving units.",
+  "contractor_source": "https://www.beatsolutions.co.uk/projects/southampton-warehouse",
+  "contractor_photo": "https://static.wixstatic.com/media/d5dd18_1a0a270dc13f4ca5a8c1a9b23209b43a~mv2.jpg",
+  "contractor_closeup": "https://static.wixstatic.com/media/d5dd18_dee7444dde524349a5326669b997ece4~mv2.jpg",
+  "contractor_sha256": [
+   "37cf0159aaad03aaeb2eece53cc382e14a730c1581725e1f2f199e32142695b6",
+   "878de72846e1082bce7dc01deb6a6aae57ce129bcfec6a9a4c31a499ad8379e3"
+  ],
+  "contractor_author": "BEAT Solutions, Southampton Warehouse air test"
  }
 }

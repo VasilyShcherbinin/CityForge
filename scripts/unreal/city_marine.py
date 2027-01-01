@@ -48,6 +48,60 @@ def rows():
     }
 
 
+# ENU hardstanding extents within the fenced yard, clipped short of the roads.
+APRON = {
+    "3375": [(27.12, 938.641), (42.65, 934.63), (54.24, 973.76), (38.36, 978.523)],
+    "3464": [
+        (45.24, 1036.55),
+        (87.71, 1025.314),
+        (94.381, 1050.541),
+        (51.39, 1062.344),
+        (47.185, 1053.79),
+    ],
+    "3509": [(55.4, 1068.45), (77.5, 1061.72), (85.35, 1079.82), (62.65, 1086.84)],
+    "3628": [
+        (84.756, 1146.738),
+        (104.861, 1139.513),
+        (108.689, 1151.44),
+        (88.167, 1158.89),
+    ],
+}
+
+
+@lru_cache(maxsize=1)
+def terrain():
+    return np.asarray(json.loads(REPORT.read_bytes())["terrain"]["cm"]) * 0.01
+
+
+def datum(east, north):
+    u, v = (east + 2240) / 8, (1600 - north) / 8
+    i, j = int(u), int(v)
+    u -= i
+    v -= j
+    grid = terrain()
+    return (
+        grid[j, i] * (1 - max(u, v))
+        + grid[j + 1, i + 1] * min(u, v)
+        + grid[j, i + 1] * max(0, u - v)
+        + grid[j + 1, i] * max(0, v - u)
+    )
+
+
+def paved(model, shape, colour, bias):
+    west, south, east, north = shape.bounds
+    for x in np.arange(8 * math.floor(west / 8), east, 8):
+        for y in np.arange(8 * math.floor(south / 8), north, 8):
+            for corner in [(x, y), (x + 8, y + 8)]:
+                triangle = sh.Polygon([(x, y + 8), corner, (x + 8, y)])
+                for patch in sh.get_parts(shape.intersection(triangle)):
+                    if patch.area < 0.0001:
+                        continue
+                    coords = sh.orient_polygons(patch).exterior.coords[:-1]
+                    model.poly(
+                        [(a, b, datum(a, b) + bias) for a, b in coords], colour, "plain"
+                    )
+
+
 class Yard(Site):
     curtain = Queens.curtain
 
@@ -122,6 +176,7 @@ class Yard(Site):
     def envelope(self):
         tiles = ROOF
         if self.n in (
+            "3319",
             "3194",
             "3199",
             "3229",
@@ -247,6 +302,13 @@ class Yard(Site):
                 for x in (3.28, 6.81, 15.1, 18.57):
                     for y in np.arange(4.665, 75.33, 6.44):
                         self.lightpatch(x + p * 21.9, y, 1.386, 2.512)
+        elif self.n == "3350":
+            for x in np.linspace(3.117, 18.449, 4):
+                self.lightpatch(x, 7.438, 1.154, 12.321)
+        elif self.n == "3446":
+            for x in (7.813, 11.493, 14.755, 18.523):
+                for y in (2.934, 7.113):
+                    self.lightpatch(x, y, 1.853, 1.079)
         elif self.kind == "light":
             axis = self.axis
             length = self.size[1 - axis]
@@ -342,6 +404,38 @@ class Yard(Site):
                 x + dx * 0.492, -0.243, 5.068, dx * 1.112, 0.271, 0.74, WHITE, "paint"
             )
 
+    def parking(self, width, spacing, distance, length):
+        # Follow the same terrain split as the road mesh. Stay clear of
+        # carriageways, with a further setback for the north warehouse.
+        local, world = self.angles.pop(), self.angles.pop()
+        theta, dx, dy = local
+        phi, ox, oy = world
+        try:
+            for x in np.arange(-width * 0.5 + 0.721, width * 0.5 - 0.619, spacing):
+                pts = []
+                for u, v in [
+                    (x - 0.039, -distance),
+                    (x + 0.039, -distance),
+                    (x + 0.039, -distance - length),
+                    (x - 0.039, -distance - length),
+                ]:
+                    a, b = (
+                        dx + math.cos(theta) * u - math.sin(theta) * v,
+                        dy + math.sin(theta) * u + math.cos(theta) * v,
+                    )
+                    pts.append(
+                        (
+                            ox + math.cos(phi) * a - math.sin(phi) * b,
+                            oy + math.sin(phi) * a + math.cos(phi) * b,
+                        )
+                    )
+                # Site.poly applies self.z, use a plain Site to avoid the double offset.
+                marks = Site(0, 0, 0)
+                paved(marks, sh.Polygon(pts), (204, 194, 164), 0.048)
+                self.parts["plain"].extend(marks.parts["plain"])
+        finally:
+            self.angles.extend([world, local])
+
     def street(self, j, order):
         a, b = self.q[j : j + 2]
         width = np.linalg.norm(b - a)
@@ -380,9 +474,15 @@ class Yard(Site):
                 self.box(x, -0.103, 7.08, dx, 0.215, 0.281, WHITE, "paint")
                 self.box(x, -0.117, 6.788, dx, 0.123, 0.257, ASH, "paint")
             if typ == "g":
-                colour = {"3350": STEEL, "3269": IRON, "3290": IRON, "3446": IRON}.get(
-                    self.n, ASH
-                )
+                colour = {
+                    "3261": (45, 57, 83),
+                    "3319": (46, 44, 41),
+                    "3398": (103, 117, 126),
+                    "3350": STEEL,
+                    "3269": IRON,
+                    "3290": IRON,
+                    "3446": IRON,
+                }.get(self.n, ASH)
                 self.overhead(x, min(dx * 0.801, 5.838), min(lo - 0.552, 4.766), colour)
             elif typ == "d":
                 self.entry(x, min(lo - 0.43, 2.204))
@@ -452,16 +552,12 @@ class Yard(Site):
             self.box(0, -0.817, 2.46, 2.53, 1.67, 0.121, ASH, "paint")
             for end in (-1, 1):
                 self.box(end * 1.12, -1.389, -0.319, 0.091, 0.091, 2.789, IRON, "paint")
-        if self.n in {"3269", "3432", "3398"} and j == (1 if self.n == "3432" else 0):
-            for x in np.arange(-width * 0.5 + 0.285, width * 0.5, 2.637):
-                self.box(
-                    x, -3.219, -0.157, 0.076, 5.12, 0.241, (204, 194, 164), "paint"
-                )
+        if self.n in {"3269", "3398"} and j == 0:
+            self.parking(width, 2.644, 0.597, 2.863 if self.n == "3269" else 3.61)
+        if self.n == "3432" and j == 1:
+            self.parking(width, 2.644, 0.581, 1.261)
         if self.n == "3348" and j == 0:
-            for x in np.arange(-width * 0.5 + 0.511, width * 0.5, 5.548):
-                self.box(
-                    x, -4.677, -0.164, 0.101, 3.817, 0.222, (197, 177, 119), "paint"
-                )
+            self.parking(width, 5.548, 2.123, 3.327)
         self.angles.pop()
 
     def frontage(self):
@@ -480,5 +576,14 @@ class Yard(Site):
 def build(m, key):
     b = Yard(rows()[key], REGISTER[key])
     b.frontage()
+    if b.n in APRON:
+        surface = Site(0, 0, 0)
+        paved(
+            surface,
+            sh.Polygon(APRON[b.n]),
+            (129, 125, 116) if b.n == "3375" else (151, 143, 125),
+            0.043,
+        )
+        m.parts["plain"].extend(surface.parts["plain"])
     for role, parts in b.parts.items():
         m.parts[role].extend(parts)

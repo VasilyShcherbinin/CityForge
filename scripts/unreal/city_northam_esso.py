@@ -83,7 +83,47 @@ class Plot(Terrace):
             self.angles.pop()
         self.angles.pop()
 
+    def apron(self):
+        # The two dispenser rows share one paved apron. The v2 material
+        # mask leaves a patch of lawn under the middle islands. Clip the
+        # paving against the northern edge of the actual 8 m terrain grid.
+        from itertools import pairwise
+
+        def position(x, y):
+            north = self.origin[1] + self.u[1] * x + self.v[1] * y
+            return (x, y, north)
+
+        def clip(poly):
+            out = []
+            for a, b in pairwise(poly + poly[:1]):
+                if a[2] < 1599.94:
+                    out.append(a[:2])
+                if (a[2] < 1599.94) != (b[2] < 1599.94):
+                    q = (1599.94 - a[2]) / (b[2] - a[2])
+                    if 0.0001 < q < 0.9999:
+                        out.append((a[0] + q * (b[0] - a[0]), a[1] + q * (b[1] - a[1])))
+            return out
+
+        for left, right in pairwise(np.linspace(-9.516, 2.495, 19)):
+            for back, front in pairwise(np.linspace(-21.748, -1.196, 32)):
+                ring = clip(
+                    [
+                        position(left, back),
+                        position(right, back),
+                        position(right, front),
+                        position(left, front),
+                    ]
+                )
+                if len(ring) < 3:
+                    continue
+                self.poly(
+                    [(x, y, self.surface(x, y) + 0.073) for x, y in ring],
+                    (130, 126, 117),
+                    "stone",
+                )
+
     def generate(self):
+        self.apron()
         prism(
             self,
             self.shape,

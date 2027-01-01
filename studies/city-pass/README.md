@@ -593,6 +593,66 @@ Offscreen panning measurements in milliseconds, with local memory in MB.
 | HighStreet | 6.85 | 7.40 | 8.33 | 8.34 | 4797 |
 | Aerial | 13.11 | 13.41 | 13.84 | 16.64 | 4822 |
 
+### SurveyCityPass17
+
+The reopened map covers 3,300 properties and 3,305 paired views. The
+table covers the 80 new records. Nine earlier cameras were retaken.
+The earlier gallery is archived locally in review16.html. This was a
+review build only. Keep the driving shortcuts on Pass 16 pending
+another check of the Obelisk garage.
+
+| Group | Reviewed | Recognisable | Still Approximate |
+| --- | ---: | ---: | ---: |
+| Canal House | 1 | 1 | 0 |
+| East Street shops | 5 | 5 | 0 |
+| Marsh Lane and Deanery | 13 | 8 | 5 |
+| Obelisk yards | 12 | 0 | 12 |
+| Former yards | 2 | 0 | 2 |
+| Orchard Lane and King Street | 9 | 7 | 2 |
+| Saxongate and Bernard Street | 3 | 3 | 0 |
+| Westcliff Mews | 9 | 0 | 9 |
+| Casita Park | 2 | 2 | 0 |
+| Cable Street | 5 | 2 | 3 |
+| Engineers | 1 | 1 | 0 |
+| Lumpy Lane | 3 | 2 | 1 |
+| Kingsland Market | 2 | 1 | 1 |
+| St Mary's Place | 3 | 3 | 0 |
+| Bakers | 5 | 4 | 1 |
+| James Street | 3 | 2 | 1 |
+| Wilson Street | 2 | 0 | 2 |
+
+The city now has 126 Photographically Matched, 2,240 Recognisable,
+2,612 Approximate and zero Suspect. The net gain is 48
+Recognisable, 41 in the table and 7 in earlier groups.
+Of the 2,612 unresolved IDs, 1,668 have provisional city-pass studies.
+Another 944 await a first study in this series. The total using the
+denser second roof check is 23.
+
+* The five former Suspect IDs have explicit evidence. C2885, C3411 and
+  C3419 use photographs and the later [flights](survey/README.md).
+  The original grid shows these sites before construction. C1087 and
+  C3182 are open ground. Their surface treatment remains unconfirmed.
+  Removing these false volumes releases 265 drive cells.
+* The East Street corner now shows the former Anchor gable, two shop
+  signs, bollards, white parapet and roller grille. In the Orchard Lane
+  group the banded masonry, red recessed loggias and service screens are
+  visible. Trees still mask C2361 and C2393.
+* At C1185 garage boards project beyond the verge despite a passing
+  height comparison. C3223 clips the neighbour. C3398 is still partly
+  hidden. These remain Approximate. Neither facade identity nor
+  unobstructed camera framing can be inferred from roof checks alone.
+
+The scope check, comparison gallery and 135 tests passed. No prior
+Photographically Matched or Recognisable ID lost its grade.
+
+Offscreen panning measurements in milliseconds, with local memory in MB.
+
+| View | Parent GPU | New GPU | Median frame | 95th percentile | Peak local MB |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Hexham | 5.81 | 6.43 | 8.33 | 8.34 | 4810 |
+| HighStreet | 6.42 | 7.08 | 8.33 | 8.34 | 4810 |
+| Aerial | 12.31 | 12.83 | 13.23 | 14.14 | 4836 |
+
 ## Rebuild
 
 Run from the repository root with the parent study and earlier raw export
@@ -608,7 +668,7 @@ $py = '.venv/Scripts/python.exe'
 $scope = '.agents/skills/cityforge-improve-area/scripts/scope.py'
 & $py $scope --level SurveyOldMatch06 --list
 & $py $scope --level SurveyOldMatch06 --bounds -10000 -10000 10000 10000 --out runs/citypass/baseline.json
-$level = 'SurveyCityPass16'
+$level = 'SurveyCityPass17'
 & scripts/unreal/run_oldwest.ps1 -Level $level -Baseline
 & scripts/unreal/run_oldwest.ps1 -Level $level
 # Inspect paired PNGs, check roof exceptions and record per-ID decisions.
@@ -616,7 +676,8 @@ $level = 'SurveyCityPass16'
 & $py $scope --level $level --verify runs/citypass/baseline.json
 & $py -m pytest tests/ocean -q
 & scripts/unreal/run_oldwest.ps1 -Level $level -Profile
-# Deploy to the local driving project after reviewing the 3,225 pairs.
+# Stop here for Pass 17. Deploy only after fixing C1185 in a new build.
+if ($level -eq "SurveyCityPass17") { return }
 $project = "$HOME/Documents/Unreal Projects/SouthamptonMap/SouthamptonMap.uproject"
 & scripts/unreal/install_finish.ps1 -Level $level -Project $project -CheckDrive -UpdateShortcut
 & scripts/unreal/photo_shortcut.ps1 -Level $level

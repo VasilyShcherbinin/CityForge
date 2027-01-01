@@ -309,18 +309,18 @@
     },
     "observed": "MC1 is the oblique photograph of Central Trading Estate. Narrow white roof at bend on rail boundary, grey-clad flank and small dark link beneath eave. Darker industrial wing and curved access to right.",
     "unknown": "Opening counts, secondary elevations and private yard use inferred. Aerial view only. Exact street finish uncertain.",
-    "change": "Railway return. Profile on mapped plan with local peak 5.11 m above reference datum.",
+    "change": "Railway return. Profile on mapped plan with local peak 5.11 m above reference datum. Show the rail bend with its narrow pale roof in context, placing small grey doors towards the yard. Precise openings obscured in MC1.",
     "eye": [
-      -143.0,
-      801.0,
-      5.934
+      -139.317,
+      800.769,
+      12.824
     ],
     "target": [
-      -160.0,
-      800.0,
-      5.9
+      -159.71,
+      799.563,
+      6.18
     ],
-    "fov": 71,
+    "fov": 64,
     "eave": 3.65,
     "peak": 5.11,
     "axis": 1,
@@ -328,7 +328,7 @@
     "type": "light",
     "finish": "silver",
     "facades": {
-      "2": "owgww",
+      "2": "ogwgo",
       "1": "gw"
     }
   },
@@ -483,18 +483,18 @@
     },
     "observed": "MC1 is the oblique photograph of Central Trading Estate. Cream shed within fenced crane yard south of the tall pale workshop. Dark panel divisions and a low pitch in older view. Recent aerial differs in roof finish, low white roof patch retained.",
     "unknown": "Opening counts, secondary elevations and private yard use inferred. Aerial view only. Exact street finish uncertain.",
-    "change": "Crane yard store. Profile on mapped plan with local peak 5.19 m above reference datum.",
+    "change": "Crane yard store. Profile on mapped plan with local peak 5.19 m above reference datum. Turn the view to the loading side with three blue door panels beside the pale end, as MC1. Exact current openings uncertain.",
     "eye": [
-      -1.0,
-      802.0,
-      6.052
+      6.103,
+      800.231,
+      9.167
     ],
     "target": [
-      10.0,
-      826.0,
-      5.76
+      10.414,
+      820.564,
+      5.636
     ],
-    "fov": 74,
+    "fov": 62,
     "eave": 3.48,
     "peak": 5.19,
     "axis": 1,
@@ -502,9 +502,9 @@
     "type": "pitch",
     "finish": "tan",
     "facades": {
-      "0": "dgg",
-      "3": "gd",
-      "1": "ww"
+      "1": "ww",
+      "2": "owo",
+      "3": "ggg"
     }
   },
   "way/211763501": {
@@ -571,7 +571,7 @@
     },
     "observed": "MC1 is the oblique photograph of Central Trading Estate. Longest of the southern sheds. Continuous grey low pitch with several small roof vents, dark recessed vehicular entrance midway along the long side, clerestory band under south gable. Small car park to street.",
     "unknown": "Opening counts, secondary elevations and private yard use inferred. Aerial view only. Exact street finish uncertain.",
-    "change": "Melbourne south warehouse. Profile on mapped plan with local peak 7.39 m above reference datum.",
+    "change": "Melbourne south warehouse. Profile on mapped plan with local peak 7.39 m above reference datum. Set the parking markings flush with terrain.",
     "eye": [
       -129.0,
       808.0,
@@ -748,18 +748,18 @@
     },
     "observed": "MC1 is the oblique photograph of Central Trading Estate. Dark lengthwise industrial shed. Broad dark-grey pitched roof with isolated vents and deep shadowed open loading bay at south end. Cars stand on tarmac directly outside.",
     "unknown": "Opening counts, secondary elevations and private yard use inferred. Aerial view only. Exact street finish uncertain.",
-    "change": "Grey workshop. Profile on mapped plan with local peak 7.53 m above reference datum.",
+    "change": "Grey workshop. Profile on mapped plan with local peak 7.53 m above reference datum. Show central dark bay at the south end from across the service apron. Light roof reflects recent overhead, by comparison with earlier grey material in MC1.",
     "eye": [
-      -121.0,
-      860.0,
-      11.268
+      -130,
+      851,
+      12.3
     ],
     "target": [
-      -143.0,
-      877.0,
-      7.28
+      -146,
+      876.7,
+      5.806
     ],
-    "fov": 78,
+    "fov": 73,
     "eave": 4.51,
     "peak": 7.53,
     "axis": 0,
@@ -767,8 +767,8 @@
     "type": "pitch",
     "finish": "charcoal",
     "facades": {
-      "0": "oggo",
-      "1": "ggdw",
+      "0": "ogo",
+      "1": "ogdw",
       "3": "owow"
     }
   },
@@ -842,7 +842,7 @@
     },
     "observed": "MC1 is the oblique photograph of Central Trading Estate. Large four-ridge brick range, rows of small rectangular rooflights and half reroofed in pale sheets. Repeating brick gables over metal shutter bays either side of a banded two-level frontage. Blue and white bays to south, red and blue visible in MC8. Servicing road loops round block.",
     "unknown": "Opening counts, secondary elevations and private yard use inferred. Aerial view only. Exact street finish uncertain.",
-    "change": "Central Trading Estate. Profile on mapped plan with local peak 7.31 m above reference datum.",
+    "change": "Central Trading Estate. Profile on mapped plan with local peak 7.31 m above reference datum. Set the parking markings flush with terrain.",
     "eye": [
       -72.0,
       862.0,
@@ -931,7 +931,7 @@
     },
     "observed": "MC1 is the oblique photograph of Central Trading Estate. Low red brick workshop with two large pale doors between strips of white-framed windows and four rooflight ribbons on mono-pitched white sheet roof. Isolated behind wide paved apron.",
     "unknown": "Opening counts, secondary elevations and private yard use inferred. Aerial view only. Exact street finish uncertain.",
-    "change": "White roof shop. Profile on mapped plan with local peak 5.04 m above reference datum.",
+    "change": "White roof shop. Profile on mapped plan with local peak 5.04 m above reference datum. Include separate rooflight groups on each visible plane following MC1.",
     "eye": [
       -133.0,
       895.0,
@@ -1106,7 +1106,7 @@
     },
     "observed": "MC1 is the oblique photograph of Central Trading Estate. Long narrow two-storey buff office range with regularly paired dark windows and bright parapet edge, recessed centre and dark projecting canopy facing works car park. Parking at eastern frontage and conveyor below.",
     "unknown": "Opening counts, secondary elevations and private yard use inferred. Aerial view only. Exact street finish uncertain.",
-    "change": "Hanson Aggregates. Profile on mapped plan with local peak 7.40 m above reference datum.",
+    "change": "Hanson Aggregates. Profile on mapped plan with local peak 7.40 m above reference datum. Replace grass locally with a terrain-following paved apron confined to the wharf yard behind the carriageway.",
     "eye": [
       60.0,
       934.0,
@@ -1262,18 +1262,18 @@
     },
     "observed": "MC1 is the oblique photograph of Central Trading Estate. Small wide gable facing service court between tall grey shed and longer warehouse, brick walls with blue grey metal doors near rail side and small white frames. Dark paved parking strip and row of cars outside.",
     "unknown": "Opening counts, secondary elevations and private yard use inferred. Aerial view only. Exact street finish uncertain.",
-    "change": "Short railway works. Profile on mapped plan with local peak 4.26 m above reference datum.",
+    "change": "Short railway works. Profile on mapped plan with local peak 4.26 m above reference datum. Look along the southern corner at the end lights and blue-grey bays. Use 2025 light roof, openings based on MC1. Set the parking markings flush with terrain.",
     "eye": [
-      -117.0,
-      967.0,
-      6.479
+      -114.427,
+      961.861,
+      11.65
     ],
     "target": [
-      -138.0,
-      974.0,
-      6.24
+      -134.704,
+      974.837,
+      5.748
     ],
-    "fov": 72,
+    "fov": 64,
     "eave": 2.69,
     "peak": 4.26,
     "axis": 1,
@@ -1282,7 +1282,7 @@
     "finish": "tan",
     "facades": {
       "0": "wwgd",
-      "3": "wwdg"
+      "3": "wggw"
     }
   },
   "way/211763496": {
@@ -1349,7 +1349,7 @@
     },
     "observed": "MC1 is the oblique photograph of Central Trading Estate. Wide low-pitched northern shed with small pale corner windows, long shadowed service openings towards road, trees beside tracks. Vantor shows new light roof in place of the darker old roof in MC1.",
     "unknown": "Opening counts, secondary elevations and private yard use inferred. Aerial view only. Exact street finish uncertain.",
-    "change": "Melbourne north warehouse. Profile on mapped plan with local peak 6.14 m above reference datum.",
+    "change": "Melbourne north warehouse. Profile on mapped plan with local peak 6.14 m above reference datum. Set the parking markings flush with terrain.",
     "eye": [
       -102.0,
       1000.0,
@@ -1437,7 +1437,7 @@
     },
     "observed": "MC1 is the oblique photograph of Central Trading Estate. Pale workshop outside the aggregate enclosure, opposed rooflight bands on two pitched spans, attached low southern extension, single broad loading door opening to dusty apron. Old aerial and 2025 differ in adjacent plant.",
     "unknown": "Opening counts, secondary elevations and private yard use inferred. Aerial view only. Exact street finish uncertain.",
-    "change": "Aggregate stores. Profile on mapped plan with local peak 7.61 m above reference datum.",
+    "change": "Aggregate stores. Profile on mapped plan with local peak 7.61 m above reference datum. Include separate rooflight groups on each visible plane following MC1.",
     "eye": [
       16.0,
       1004.0,
@@ -1601,7 +1601,7 @@
     },
     "observed": "MC1 shows the industrial context only. EA 7 May 2024 grid shows a stockpile crest near 12.2 m ODN between 3.3 m access strips, also visible as loose aggregate on 2 May 2025 imagery. OS October 2026 reports no building. Stock levels are transient. Old pitch-roofed volume not supported by newer evidence.",
     "unknown": "Opening counts, secondary elevations and private yard use inferred. No reliable direct proof of current frontage.",
-    "change": "Wharf stockpile. Profile on mapped plan with local peak 9.31 m above reference datum.",
+    "change": "Wharf stockpile. Profile on mapped plan with local peak 9.31 m above reference datum. Replace grass locally with a terrain-following paved apron confined to the wharf yard behind the carriageway.",
     "eye": [
       29.0,
       1069.0,
@@ -2078,7 +2078,7 @@
     },
     "observed": "MC1 shows the industrial context only. Small high pitched rectangular housing beside north boundary track. Dark top in satellite imagery and pale aggregate around it. Narrow opening arrangement inferred.",
     "unknown": "Opening counts, secondary elevations and private yard use inferred. No reliable direct proof of current frontage.",
-    "change": "Conveyor base. Profile on mapped plan with local peak 7.02 m above reference datum.",
+    "change": "Conveyor base. Profile on mapped plan with local peak 7.02 m above reference datum. Replace grass locally with a terrain-following paved apron confined to the wharf yard behind the carriageway.",
     "eye": [
       45.0,
       1072.0,
@@ -2147,7 +2147,7 @@
     },
     "observed": "MC1 shows the industrial context only. Small square-ended structure near entrance to upper yard beside aggregate processing equipment. Survey shows lower eastern projection. Equipment access doors inferred.",
     "unknown": "Opening counts, secondary elevations and private yard use inferred. No reliable direct proof of current frontage.",
-    "change": "Plant kiosk. Profile on mapped plan with local peak 5.14 m above reference datum.",
+    "change": "Plant kiosk. Profile on mapped plan with local peak 5.14 m above reference datum. Replace grass locally with a terrain-following paved apron confined to the wharf yard behind the carriageway.",
     "eye": [
       71.0,
       1138.0,

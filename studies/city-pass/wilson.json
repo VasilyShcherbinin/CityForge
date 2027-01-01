@@ -1,0 +1,92 @@
+{
+ "way/1236619560": {
+  "title": "Peel Street and Rochester Street industrial roofs",
+  "plot": "4279",
+  "scope": "plan",
+  "url": "https://www.openstreetmap.org/way/1236619560",
+  "author": "EA and Vantor via Esri",
+  "era": "EA 7 May 2024, aerial 10 May 2025",
+  "eye": [
+   102.843,
+   1444.504,
+   40.418
+  ],
+  "target": [
+   150.698,
+   1448.062,
+   5.587
+  ],
+  "fov": 82,
+  "face": "Peel Street looking east",
+  "observed": "Four parallel older factory gables toward the north, stepped rear wings, narrow flat front and roof lights. Southern double-height hall under a much shallower roof. Dark regular panel array on the southern pitch. An open strip between the last two buildings has scattered low returns.",
+  "change": "Replace the former averaged perimeter and roof with fitted gables. Retain the surveyed outline and mark the low strip with paving. Model the raised front office and individual roof panel rows.",
+  "unknown": "No verified street photograph. Colours, doors, office openings, panel count and use uncertain. The aerial and heights identify the roofs only. The enclosed yard remains outside the drive network. Do not infer a current tenant from the neighbouring Polystar site.",
+  "rights": "Visual reference only. No marketing or aerial images redistributed.",
+  "anchor": "Rochester Street solar array and gable spacing",
+  "secondary": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175731/260122",
+  "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175731/260122",
+  "photo_sha256": "37b6f76b7688ba2a1046e5eb7bf339b089cad2fa3f02b395f9feb7a1131d5291",
+  "edge": 0,
+  "style": "unit",
+  "label": "4279",
+  "finish": [
+   "brown",
+   "navy"
+  ],
+  "roof": [
+   9.366,
+   34.236,
+   0.106,
+   0,
+   0
+  ],
+  "lights": 2,
+  "entry": "L",
+  "cloud": "SU4212_P_13093_20240507_20240507.laz"
+ },
+ "way/690062825": {
+  "title": "Glenmore units 8, 9 and 10 and workshops on Wilson Street",
+  "plot": "4456",
+  "scope": "plan",
+  "url": "https://glenmore-group.co.uk/industrial/southampton/the-glenmore-centre/",
+  "author": "Glenmore Group and Environment Agency",
+  "era": "EA 7 May 2024, aerial 10 May 2025",
+  "eye": [
+   56.229,
+   1487.505,
+   10.554
+  ],
+  "target": [
+   39.732,
+   1488.646,
+   6.505
+  ],
+  "fov": 94,
+  "face": "Industrial court near Wilson Street",
+  "observed": "Developer plan identifies Unit 8 on the north side of a small parking court. Units 9 and 10 to the south, with 10 at the street. Shallow grey gable roofs to both sides. Three tighter ridges behind, a long rear flat section and an older pitched return along Wilson Street. Yard-facing blue shutters and horizontal light panels visible on related units 5 to 7.",
+  "change": "Retain one surveyed lot. Resolve the facing loading bays and numbered entrances, separated white parking stripes, distinct roof folds and rear workshop heights.",
+  "unknown": "The marketing photo shows units 5 to 7 across Wilson Street, not these exact doors. Locations inferred from the developer plan, roof heights and related elevations. OSM business label insufficient to identify front or occupants. Rear wall treatments and tenant signage unconfirmed.",
+  "rights": "Visual reference only. No marketing or aerial images redistributed.",
+  "anchor": "Developer unit plan, Wilson Street and Guilford Street corner",
+  "secondary": "https://glenmore-group.co.uk/img/Hatp2ARkjT-500.jpeg",
+  "image_url": "https://glenmore-group.co.uk/img/JGOMFcuJHq-3388.jpeg",
+  "photo_sha256": "1ba79791248a8976e63fa4fe13f63723de7dad2b2d81eae2e0b97b1d62dc15d6",
+  "edge": 13,
+  "style": "unit",
+  "label": "4456",
+  "finish": [
+   "brown",
+   "navy"
+  ],
+  "roof": [
+   6.765,
+   -0.182,
+   0.113,
+   0,
+   0
+  ],
+  "lights": 2,
+  "entry": "L",
+  "cloud": "SU4212_P_13093_20240507_20240507.laz"
+ }
+}
