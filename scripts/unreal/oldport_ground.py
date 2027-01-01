@@ -10,24 +10,90 @@ PAGET = "way/185010586"
 PAGET_RING = [(-98.09, 648.96), (-100.54, 633.91), (-84.86, 631.37), (-82.41, 646.43)]
 
 
+MILLBANK = "way/289406013"
+
+
+def industrial(grid, geometry):
+    """Restore the surveyed yard and replacement warehouse, in the v2 grid frame."""
+    import city_polystar
+    import drive_ground as drive
+    import numpy as np
+    import shapely as sh
+    from shapely.affinity import translate
+
+    expected = {}
+    if MILLBANK in geometry:
+        expected[MILLBANK] = "city_millbank_yard"
+    if city_polystar.KEYS & geometry.keys():
+        expected.update(dict.fromkeys(city_polystar.KEYS, "city_polystar"))
+    for key, builder in expected.items():
+        row = geometry.get(key, {})
+        if row.get("builder") != builder or not row.get("replaced"):
+            raise ValueError(f"Missing industrial replacement {key}")
+    # The report rounds to centimetres. Use the original polygons for cell edges.
+    rings = {
+        f["id"]: translate(sh.geometry.shape(f["geometry"]), -442960, -110840)
+        for f in json.loads(drive.MAP.read_bytes())["features"]
+        if f["id"] in expected
+    }
+    if rings.keys() != expected.keys():
+        raise ValueError("Incomplete industrial footprints")
+
+    def mask(shape, count):
+        layer = np.zeros_like(grid, dtype=bool)
+        drive.stamp(layer, shape, True)
+        if layer.sum() != count or (grid[layer] > drive.SOLID).any():
+            raise ValueError("Industrial footprint or traffic surface changed")
+        return layer
+
+    def retire(shape, count):
+        layer = mask(shape, count)
+        if (grid[layer] != drive.SOLID).any():
+            raise ValueError("Industrial parent grid changed")
+        grid[layer] = 0
+
+    if MILLBANK in rings:
+        retire(rings[MILLBANK], 462)
+        # Bent palisade and closed gate in city_millbank_yard.Plot.generate.
+        line = [
+            (303.684, 1562.946),
+            (297.509, 1553.909),
+            (296.921, 1551.181),
+            (290.531, 1542.015),
+            (288.674, 1541.293),
+        ]
+        grid[mask(sh.LineString(line).buffer(0.411), 91)] = drive.SOLID
+    if city_polystar.KEYS & rings.keys():
+        retire(sh.union_all([rings[k] for k in city_polystar.KEYS]), 6538)
+        grid[mask(city_polystar.footprint(), 11071)] = drive.SOLID
+
+
 def city_ground(parent, geometry):
-    """Remove only the proven phantom footprint, before adding new fixtures."""
-    if PAGET not in geometry:
+    """Apply only the footprint changes backed by replacement meshes."""
+    yards = MILLBANK in geometry or any(
+        v.get("builder") == "city_polystar" for v in geometry.values()
+    )
+    if PAGET not in geometry and not yards:
         return parent
-    span = geometry[PAGET]
-    if span["builder"] != "city_paget" or not span["replaced"]:
-        raise ValueError("Missing Paget Street parking mesh")
     import drive_ground as drive
     import numpy as np
     import shapely as sh
 
     data = bytearray(parent)
-    grid = np.frombuffer(data, "u1", count=int(np.prod(drive.SHAPE))).reshape(drive.SHAPE)
-    mask = np.zeros_like(grid, dtype=bool)
-    drive.stamp(mask, sh.Polygon(PAGET_RING), True)
-    if mask.sum() != 970 or not (grid[mask] == drive.SOLID).all():
-        raise ValueError("Paget Street parent grid changed")
-    grid[mask] = drive.PARKING
+    grid = np.frombuffer(data, "u1", count=int(np.prod(drive.SHAPE))).reshape(
+        drive.SHAPE
+    )
+    if yards:
+        industrial(grid, geometry)
+    if PAGET in geometry:
+        span = geometry[PAGET]
+        if span["builder"] != "city_paget" or not span["replaced"]:
+            raise ValueError("Missing Paget Street parking mesh")
+        mask = np.zeros_like(grid, dtype=bool)
+        drive.stamp(mask, sh.Polygon(PAGET_RING), True)
+        if mask.sum() != 970 or not (grid[mask] == drive.SOLID).all():
+            raise ValueError("Paget Street parent grid changed")
+        grid[mask] = drive.PARKING
     return bytes(data)
 
 

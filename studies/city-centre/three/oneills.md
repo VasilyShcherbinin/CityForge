@@ -1,0 +1,16 @@
+# O’Neill’s, 130–132 Above Bar Street
+
+C202, way/396970862. The [Three.js model](../../../demo/grove/centre/oneills.js) covers the west elevation of the pub as shown in 2019. The [operator](https://www.oneills.co.uk/national-search/south-east/southampton/) confirms the address. The earlier B grade described an unresolved red strip beside a partial pub. Two generations of pub frontage between the salon and the southern brick neighbour establish that the full width belongs to the same office block.
+
+## Photo evidence
+
+Photos inspected 31 December 2026. Photographers retain rights. No photographic pixels are embedded in the scene. These references informed the reconstruction. Digests identify the local copies in `runs/three/Centre01/oneills/`.
+
+- [Pete Horn, CAMRA, 29 November 2019](https://camra.org.uk/pubs/oneills-southampton-188644). The principal photograph shows teal-framed windows, broad turquoise spandrels and pale piers above a charcoal fascia. Two black awnings with white rollers shade dark timber screens. The recessed central doors have pale tiled jambs and paired lights. Round projecting sign, terrace screens, yellow steel chairs and small tables follow this view. `camra.jpg` SHA-256 `23b666a3eeeb6ded4eb0802f2c3f5fc84f7f4391411a3aeb64683a928658f642`.
+- [paulof horsham, Pubs Galore 418119](https://www.pubsgalore.co.uk/images/large/13501_14000/13765_c77855d6.jpg?w=2), [submitted 21 August 2023](https://www.pubsgalore.co.uk/pubpictures/13765/), exposure date unknown. The opposite angle confirms full-width fascia, script lettering, dark door divisions, left and right seating, central light column and a small parking plate. The retractable awnings are closed here. `pg.jpg` SHA-256 `0aa10ba568766f52cc01e7d7613e7fee4b37a2e95458d32fedd45aa353fc68b1`.
+- [peter ashworth, Pubs Galore 338893](https://www.pubsgalore.co.uk/images/large/13501_14000/13765_07032960.jpg?w=2), submitted 25 June 2018, exposure date unknown. The Spitfire period establishes three bays of three lights on each of two main upper floors. The outer lights have high transoms and the centre light has a low transom. A separate light green upper structure appears above the pale parapet. The salon sits directly against the north pier. `pg2.jpg` SHA-256 `71a4f5fe28413543aad995b6383e219c72f2cee40f6c6036226a6f84fb565fb9`.
+- [CAMRA’s archive](https://camra.org.uk/pubs/oneills-southampton-188644) supplies an earlier check on the same frame in the Flares period, Gary Tull, 26 June 2005, `fl.jpg` SHA-256 `52effd1ddfa88f29d8981d84ea329890122085360ec31ced1aebb622bdaddbca`. Pete Horn’s Revival and Spitfire views on 30 October 2012 and 25 July 2014 show the evolution of the central entrance before the refit.
+
+## Scope and uncertainty
+
+The front and oblique camera names are `oneills` and `oneills-side`. The 14.52 m front spans both mapped wall segments. The 13.8 m ledge and 2.2 m setback of the ribbed upper level are estimates constrained by the earlier height. The fit covers the two main upper floors and trading front. Penthouse proportions, roof and side elevations need further evidence. The lettering, blinds, furniture and lighting are interpretations. The lamp obscures part of the lettering straight on as it does in the earlier photograph. The plate preserves colours only because the restrictions are illegible.

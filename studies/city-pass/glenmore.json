@@ -1,0 +1,48 @@
+{
+ "way/220308571": {
+  "title": "Unit 1, Glenmore Centre, Cable Street",
+  "scope": "direct",
+  "plot": "4909",
+  "url": "https://www.onthemarket.com/details/14432131/",
+  "author": "Hellier Langston via OnTheMarket",
+  "era": "Letting photograph and EA survey of 7 May 2024",
+  "eye": [
+   100.431,
+   1567.998,
+   4.243
+  ],
+  "target": [
+   115.421,
+   1574.97,
+   5.751
+  ],
+  "fov": 69,
+  "face": "Cable Street west loading apron and south return",
+  "observed": "Brick plinth, horizontal silver metal weatherboards with navy ribs, tall gable to the right of tapering lean-to, personnel door and shutter, RBM wall notice and boundary with blue palisade. Upper paired lights and drainage stacks along Cable Street. Former Northam School gables at end of street.",
+  "change": "Divide the OSM polygon at the EA roof break into a pitched workshop and single slope annex. Set rear service door on the lower section. Five marked spaces and half-open gate clear of the road.",
+  "unknown": "Office mezzanine and interior unmodelled. Current business signs, gate position and east wall openings unverified.",
+  "rights": "Reference only. No photographs redistributed.",
+  "anchor": "Peel Street junction opposite the former Northam School",
+  "secondary": "https://www.openstreetmap.org/way/220308571",
+  "image_url": "https://media.onthemarket.com/properties/14432131/1491237692/image-0-1024x1024.jpg",
+  "additional_image": "https://media.onthemarket.com/properties/14432131/1491237692/image-3-1024x1024.jpg",
+  "photo_sha256": "7c7c21594b9d0bc0efdfc775ce900a4f6d0133e05bb6f2bb388c571f3ee7a130",
+  "edge": 0,
+  "style": "warehouse",
+  "label": "RBM",
+  "finish": [
+   "brown",
+   "navy"
+  ],
+  "roof": [
+   7.865,
+   4.053,
+   0.573,
+   7.728,
+   5.167
+  ],
+  "lights": 6,
+  "entry": "L",
+  "cloud": "SU4212_P_13093_20240507_20240507.laz"
+ }
+}

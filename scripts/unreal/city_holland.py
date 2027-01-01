@@ -154,16 +154,18 @@ class Plot(Terrace):
         if self.style == "short":
             opening(self, x, 0.132, b + 3.332, 1.446, 1.647, 2, 1, FRAME)
             self.box(x, -0.247, b + 4.577, 1.435, 0.084, 0.049, FRAME, "paint")
-        self.box(
-            s * (w / 2 - 0.094),
-            -0.153,
-            b - 0.265,
-            0.099,
-            0.174,
-            self.peak - b + 0.203,
-            FRAME if self.style == "short" else BLACK,
-            "paint",
-        )
+        # A single common downpipe along each party line.
+        if s < 0:
+            self.box(
+                s * (w / 2 - 0.094),
+                -0.153,
+                b - 0.265,
+                0.099,
+                0.174,
+                self.peak - b + 0.203,
+                FRAME if self.style == "short" else BLACK,
+                "paint",
+            )
         if self.number in ("06878", "06879"):
             # Vertical buff corner toothed into the red street wall.
             self.box(
@@ -222,7 +224,7 @@ class Plot(Terrace):
         if self.number in ("06879", "06876"):
             for j in range(5):
                 x = -s * (w / 2 - 0.5)
-                y = -1.314 - 0.612 * j
+                y = -1.104 - 0.433 * j
                 shrub(
                     self,
                     x,
@@ -265,9 +267,9 @@ class Plot(Terrace):
         opening(self, -0.082, 0.117, b + 0.719, 1.628, 1.6, 2, 1, FRAME)
         opening(self, 0.199, 0.121, b + 3.66, 0.875, 1.353, 1, 2, FRAME)
         self.angles.pop()
-        self.box(-2.91, -1.613, b - 0.753, 3.009, 0.226, 1.552, CLAY, "brick")
+        self.box(-2.91, -0.693, b - 0.753, 3.009, 0.226, 1.552, CLAY, "brick")
         for x in (-4.37, -1.453, 0.489):
-            self.box(x, -1.608, b - 0.537, 0.374, 0.36, 1.535, CLAY, "brick")
+            self.box(x, -0.69, b - 0.537, 0.298, 0.271, 1.535, CLAY, "brick")
         self.box(-0.343, -0.394, b - 0.434, 1.237, 0.798, 0.476, ASH, "stone")
 
     def buff(self):
@@ -291,22 +293,24 @@ class Plot(Terrace):
         w = self.width
         self.box(0, -0.073, b + 2.856, w, 0.192, h - b - 2.801, IVORY, "paint")
         self.box(0, -0.124, b + 2.741, w, 0.269, 0.182, FRAME, "paint")
-        self.box(
-            s * (w / 2 - 0.136),
-            -0.228,
-            b - 0.385,
-            0.076,
-            0.144,
-            h - b + 0.282,
-            BLACK,
-            "paint",
-        )
+        # A single common downpipe along each party line.
+        if s < 0:
+            self.box(
+                s * (w / 2 - 0.136),
+                -0.228,
+                b - 0.385,
+                0.076,
+                0.144,
+                h - b + 0.282,
+                BLACK,
+                "paint",
+            )
         opening(self, -s * 0.291, 0.212, b + 3.517, 1.042, 1.502, 1, 2, FRAME)
         if self.number == "06867":
             self.sash(-s * 0.293, b + 0.658, 1.188, 1.521)
-            self.box(0, -1.272, b - 0.617, 3.62, 0.248, 1.302, self.wall, "brick")
+            self.box(0, -0.744, b - 0.617, 3.62, 0.248, 1.302, self.wall, "brick")
             for x in (-1.722, 1.762):
-                self.box(x, -1.274, b - 0.428, 0.375, 0.352, 1.231, self.wall, "brick")
+                self.box(x, -0.748, b - 0.428, 0.317, 0.272, 1.231, self.wall, "brick")
             self.box(
                 1.925, 2.754, b + 2.847, 0.129, 5.565, h - b - 2.821, IVORY, "paint"
             )
@@ -324,7 +328,7 @@ class Plot(Terrace):
             self.paving(sh.box(3.273, -1.094, 6.202, 5.494))
         else:
             self.bay(-0.198, b, False)
-            self.box(0.283, -1.337, b - 0.449, 3.756, 0.214, 1.014, self.wall, "paint")
+            self.box(0.283, -0.904, b - 0.449, 3.756, 0.166, 1.014, self.wall, "paint")
             self.box(
                 1.657, 4.611, self.high - 0.592, 0.854, 0.823, 1.407, YELLOW, "brick"
             )
@@ -396,6 +400,10 @@ class Plot(Terrace):
                     self, x + i * w * 0.288, 0.127, b + z, 1.532, 1.407, 2, 2, FRAME
                 )
         opening(self, x, 0.122, b + 3.637, 0.832, 1.121, 1, 1, FRAME)
+        if n == "06870":
+            # The service lane approaches the original wall closely.
+            self.box(x, -0.051, b + 2.224, 1.647, 0.221, 0.164, CHARCOAL, "paint")
+            return
         self.box(x, -0.282, b + 2.224, 1.647, 0.947, 0.164, CHARCOAL, "paint")
         self.paving(sh.box(x - 0.574, -2.166, x + 0.574, -0.156))
 

@@ -93,19 +93,27 @@ class Villa(Terrace):
             "glass" if blue else "paint",
         )
         for t in (-1, 1):
-            for j in range(6):
-                px = x + t * w * (j + 0.5) / 12
-                b(
-                    px,
-                    -0.838,
-                    z + 2.975 - j * 0.144,
-                    w / 11,
-                    1.728,
-                    0.102,
-                    glass if blue else TILE,
-                    "glass" if blue else "tile",
-                )
-                b(px, -1.697, z + 2.949 - j * 0.144, w / 10, 0.128, 0.168, WHITE)
+            edge = x + t * (w * 0.5 + 0.127)
+            self.poly(
+                [
+                    (x, -1.731, z + 3.122),
+                    (edge, -1.731, z + 2.179),
+                    (edge, 0.076, z + 2.179),
+                    (x, 0.076, z + 3.122),
+                ],
+                glass if blue else TILE,
+                "glass" if blue else "tile",
+            )
+            self.poly(
+                [
+                    (x, -1.75, z + 3.151),
+                    (edge, -1.75, z + 2.209),
+                    (edge, -1.75, z + 2.059),
+                    (x, -1.75, z + 3.001),
+                ],
+                WHITE,
+                "paint",
+            )
             if blue:
                 for i in range(3):
                     b(
@@ -283,7 +291,15 @@ class Villa(Terrace):
                         continue
                     if (i + j * 3) % 11 == 0:
                         continue
-                    shrub(self, px, 0.104, pz - 0.26, 0.383, 0.746)
+                    phase = math.sin(i * 7.351 + j * 43.116)
+                    shrub(
+                        self,
+                        px + 0.141 * phase,
+                        0.153 + 0.057 * phase,
+                        pz - 0.268 + 0.107 * math.sin(i * 12 + j * 29),
+                        0.325 + 0.083 * phase,
+                        0.646 + 0.186 * phase,
+                    )
         for t in (-1, 1):
             px = x + t * (2.747 if white else 2.931)
             opening(
@@ -332,18 +348,41 @@ class Villa(Terrace):
         front = self.shape.intersection(sh.box(-3, -0.01, 2.455, 13))
         prism(self, front, -1.237, 7.751, BRICK, "brick", 0, 0, 0.81, (139, 68, 43))
         rear = self.shape.difference(front)
-        prism(self, rear, -1.437, 7.459, BRICK, "brick", 1, 6.797, 0.348, (139, 68, 43))
+        # Shallow return behind the forward gable. Keep a projecting
+        # eave so the tile slope remains visible from the driveway.
+        prism(self, rear, -1.437, 7.507, BRICK, "brick", 1, 4.976, 0.483, (139, 68, 43))
+        b(4.943, 1.514, 5.641, 5.242, 0.388, 0.243, DARK)
+        self.poly(
+            [
+                (2.277, 1.295, 5.741),
+                (7.604, 1.295, 5.741),
+                (7.604, 4.976, 7.541),
+                (2.277, 4.976, 7.541),
+            ],
+            (134, 65, 39),
+            "tile",
+        )
         for t in (-1, 1):
-            for j in range(14):
-                b(
-                    t * (j + 0.5) * 0.186,
-                    -0.097,
-                    7.696 - j * 0.151,
-                    0.236,
-                    0.233,
-                    0.181,
-                    WHITE,
-                )
+            self.poly(
+                [
+                    (0, -0.216, 7.891),
+                    (t * 2.641, -0.216, 5.754),
+                    (t * 2.641, -0.216, 5.516),
+                    (0, -0.216, 7.653),
+                ],
+                WHITE,
+                "paint",
+            )
+            self.poly(
+                [
+                    (0, -0.224, 7.901),
+                    (t * 2.649, -0.224, 5.753),
+                    (t * 2.649, 0.139, 5.753),
+                    (0, 0.139, 7.901),
+                ],
+                (98, 55, 38),
+                "tile",
+            )
         for px, y in [(0, 0), (5.529, 1.721)]:
             self.angles.append((0, px, y))
             for h in (z + 0.803, z + 3.499):

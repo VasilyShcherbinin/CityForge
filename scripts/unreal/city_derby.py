@@ -184,10 +184,36 @@ class Derby(Northumberland):
         self.portal(dx, k in ("bay", "square", "arch", "tall", "shelter"))
         if k == "bay" or k == "shelter":
             self.window_bay(x)
+            if n == "30":
+                # Wrap the dark green band along the three faces of the cap.
+                points = [
+                    (-1.316, 0.028),
+                    (-0.799, -0.677),
+                    (0.799, -0.677),
+                    (1.316, 0.028),
+                ]
+                for a, c in pairwise(points):
+                    u, v = np.subtract(c, a)
+                    self.angles.append(
+                        (math.atan2(v, u), x + (a[0] + c[0]) / 2, (a[1] + c[1]) / 2)
+                    )
+                    self.box(
+                        0,
+                        -0.166,
+                        z + 2.334,
+                        math.hypot(u, v) + 0.173,
+                        0.166,
+                        0.128,
+                        (42, 89, 59),
+                    )
+                    self.angles.pop()
             if k == "shelter":
                 self.hood(self.x, self.w * 0.986, z + 2.754)
         elif k == "square":
             self.square_bay(x, z, 2.299)
+            if n == "42":
+                self.tile = (145, 76, 49)
+                self.hood(x, 2.617, z + 2.571)
         else:
             self.light(x, 0.057, z + 0.788, 2.336, 1.281, 3)
             if k == "hood":
@@ -204,7 +230,6 @@ class Derby(Northumberland):
             "34",
             "38",
             "44",
-            "62",
             "68",
             "72",
             "74",
@@ -216,6 +241,8 @@ class Derby(Northumberland):
             if n in ("15", "29", "38", "80"):
                 self.leaded(x, 0.153, 3.548, 1.892, 1.223)
                 self.leaded(x, 0.164, z + 0.79, 2.319, 1.274)
+        elif n == "62":
+            self.light(x, 0.047, 3.557, 1.204, 1.158, 2)
         elif n in ("13", "70"):
             self.trim(x, 3.491, 1.237, 1.476, 1)
             self.light(dx, 0.036, 3.527, 0.716, 1.37, 1)
@@ -260,8 +287,24 @@ class Derby(Northumberland):
         )
         if self.hand > 0:
             self.flue(self.x - self.w * 0.398)
-        self.garden(x, self.w * 0.617, 2.377)
-        if n in ("13", "15", "28", "36", "38", "41", "45", "60", "62", "74", "76"):
+        if n in ("42", "36", "62"):
+            wall = self.wall if n == "42" else WHITE if n == "36" else (106, 108, 107)
+            g = self.surface(x, -2.377)
+            width = self.w * (0.766 if n == "62" else 0.64)
+            self.box(x, -2.377, g - 0.359, width, 0.189, 1.163, wall)
+            self.box(x, -2.377, g + 0.802, width + 0.047, 0.222, 0.064, ASH)
+            self.box(
+                x - self.hand * (width / 2 - 0.064),
+                -1.231,
+                g - 0.299,
+                0.157,
+                2.343,
+                1.135,
+                wall,
+            )
+        else:
+            self.garden(x, self.w * 0.617, 2.377)
+        if n in ("13", "15", "28", "36", "38", "41", "45", "60", "74", "76"):
             for j in range(2 if n in ("45", "60") else 1):
                 t = x + (j - 0.5) * 0.603
                 ground = self.surface(t, -1.683)

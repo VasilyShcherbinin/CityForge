@@ -1,0 +1,147 @@
+{
+  "way/1482370313": {
+    "title": "Canal House",
+    "unit": "2885",
+    "scope": "direct",
+    "face": "Canal Walk",
+    "secondary": "https://www.openstreetmap.org/way/1482370313",
+    "rights": "Image and planning documents are reference only, not redistributed.",
+    "era": "Construction and completed exterior, AWA photographs of uncertain capture date. Compare Vantor imagery from 2 May 2025 and EA last returns from 7 May 2024.",
+    "anchor": "CH3",
+    "url": "https://awaengineers.com/project/canal-house/",
+    "author": "AWA Consulting Engineers",
+    "reference": "CH3",
+    "image_url": "https://awaengineers.com/wp-content/uploads/2026/09/canal-house-3.jpg",
+    "photo_sha256": "66aee07a7d85bd1ecf3bf656382989226a9c22a9733ebb3bf869797cb8e4dcb9",
+    "additional": [
+      {
+        "url": "https://awaengineers.com/project/canal-house/",
+        "author": "AWA Consulting Engineers",
+        "reference": "CH1",
+        "image_url": "https://awaengineers.com/wp-content/uploads/2026/09/canal-house-1.jpg",
+        "photo_sha256": "e8614eed917c30fdcdc25f14e547714dc06d927587c239c1959c6d79f856ad98"
+      },
+      {
+        "url": "https://awaengineers.com/project/canal-house/",
+        "author": "AWA Consulting Engineers",
+        "reference": "CH2",
+        "image_url": "https://awaengineers.com/wp-content/uploads/2026/09/canal-house-2.jpg",
+        "photo_sha256": "110d27e50a7e8b3cf9382419937ea2389534ea3e3625da0c5b39c18135a10b84"
+      }
+    ],
+    "planning": [
+      {
+        "title": "22/00733/DIS 1720005. Birch Architects revised materials 18 October 2022 pages 3 and 4. Front and floor levels.",
+        "record": "https://planningpublicaccess.southampton.gov.uk/online-applications/applicationDetails.do?activeTab=documents&keyVal=RBTH9AOZLBF00",
+        "doc_sha256": "b3010d12a749aa2e68f2b8053bc70170d90f678f3cee6f74f4425fc801c535dd"
+      },
+      {
+        "title": "19/00348/FUL 1289764. Tony Oldfield Architects south elevation. Earlier scheme for reference.",
+        "record": "https://planningpublicaccess.southampton.gov.uk/online-applications/applicationDetails.do?activeTab=documents&keyVal=PNL9OCOZJ5C00",
+        "doc_sha256": "12ca262bd7d88e82021aa59ce46861c26bd1b3cfa7a5320dcb010dc1531a38dd"
+      },
+      {
+        "title": "19/00348/FUL 1289765. Tony Oldfield Architects west elevation. Earlier scheme for reference.",
+        "record": "https://planningpublicaccess.southampton.gov.uk/online-applications/applicationDetails.do?activeTab=documents&keyVal=PNL9OCOZJ5C00",
+        "doc_sha256": "860c2840b6e4e89b23c9fa6cff71e298709ca394c2b2e37024d7d4da3e622d06"
+      },
+      {
+        "title": "19/00348/FUL 1289766. Tony Oldfield Architects north elevation. Earlier scheme for reference.",
+        "record": "https://planningpublicaccess.southampton.gov.uk/online-applications/applicationDetails.do?activeTab=documents&keyVal=PNL9OCOZJ5C00",
+        "doc_sha256": "2584a0c95aa1a7e5d1918a06e3601ae09fa752e9d4b693b0205cb90c24e35f06"
+      },
+      {
+        "title": "19/00348/FUL 1289767. Tony Oldfield Architects east elevation. Earlier scheme for reference.",
+        "record": "https://planningpublicaccess.southampton.gov.uk/online-applications/applicationDetails.do?activeTab=documents&keyVal=PNL9OCOZJ5C00",
+        "doc_sha256": "35001e36d3f2c6d1206d6d0e55d792d1d1eb1f58bc3c70866f194b65cdb16add"
+      }
+    ],
+    "survey": {
+      "uri": "https://environment.data.gov.uk/tiles/collections/survey/lidar_point_cloud/2024/NaN/SU4010",
+      "date": "2024-05-07",
+      "source": "SU4210_P_13093_20240507_20240507.laz",
+      "license": "Contains Environment Agency information \u00a9 Environment Agency and/or database right 2024, Open Government Licence v3.0.",
+      "returns": 1473,
+      "classes": {
+        "1": 259,
+        "2": 76,
+        "3": 20,
+        "4": 70,
+        "5": 256,
+        "6": 792
+      },
+      "median_z_odn": 17.69
+    },
+    "os_check": {
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "camera": "C2885",
+      "street": "Canal Walk",
+      "area_m2": 334.537,
+      "overlap_m2": 0.419,
+      "fraction": 0.00125,
+      "nearest_m": 0.0,
+      "nearest_record": [
+        "SU_Building.shp",
+        730450
+      ],
+      "matches": [
+        [
+          "SU_Building.shp",
+          730450,
+          0.419
+        ]
+      ]
+    },
+    "overhead": {
+      "coords": [
+        260102.4859080608,
+        175747.64019659912
+      ],
+      "bng": [
+        442161.3956985109,
+        111502.49664382562
+      ],
+      "key": "way/1482370313",
+      "tiles": [
+        {
+          "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175747/260101",
+          "file": "175747-260101.jpg",
+          "sha": "dcc9b84f6872fb6fb4aea0d3f8a00d087d3d4aaa2d1ec84702baf788ec17aa25"
+        },
+        {
+          "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175747/260102",
+          "file": "175747-260102.jpg",
+          "sha": "033837a37353dda732e80e01fd37e1f00d09350f3a40587a49ed1c7cffadd3d4"
+        },
+        {
+          "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175748/260101",
+          "file": "175748-260101.jpg",
+          "sha": "0e4d511e76c6718f8f2b5737ae547e1774d3ce7d25ba8bc7cea0754658dad12b"
+        },
+        {
+          "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175748/260102",
+          "file": "175748-260102.jpg",
+          "sha": "0da0605ab3080b3e393e64dea454808a208ffb0c1c40f973b795ff121487ef55"
+        }
+      ],
+      "metadata": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156047.27039014135%2C6603880.9980288185&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false"
+    },
+    "observed": "CH3 opposite the southwest corner shows two pale variegated brick bays framing darker recessed balconies. Stacked glass guards on three axes. Dark aluminium spandrels along the first-floor windows wrapping west. Louvered east service door, brick boundary wall with railings, street lamp and narrow double yellow kerb lines. A mature tree screens the raised western end wall. CH1 and CH2 locate the projecting slabs beside the retained brick boundary. Rear of 104-106 East Street per SCC 19/00348/FUL. CH3 shows no text on the entry balcony.",
+    "change": "Model the wall returns, signless entrance, street railings and lamps, stepped balcony guards, recessed penthouse and roof overhang. Birch Architects floor levels 5.640, 8.640, 11.565, 14.490, 17.415 and top slab 20.190 m ODN agree with the stepped EA roof where the old composite survey saw low ground. Use the 2022 material samples and the completed facade photo in preference to older drawings.",
+    "unknown": "Working position of lower margins, rear recesses, penthouse plant and side openings inferred. Primary evidence for the upper floor is the May 2024 survey. OSM and EA differ on the depth of the west and north setbacks. Street tree, road lines and existing town wall context left to the street layers.",
+    "height": 14.94,
+    "eye": [
+      -815.5,
+      642,
+      7.67
+    ],
+    "target": [
+      -799,
+      656,
+      11.88
+    ],
+    "fov": 87
+  }
+}

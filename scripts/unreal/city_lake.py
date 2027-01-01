@@ -122,7 +122,7 @@ def pier_bay(m, n, z, c):
             1.624,
             1,
             2,
-            INK if n == "5" else WHITE,
+            (201, 197, 179) if n == "5" else WHITE,
             0.148,
         )
         for level, span in ((0.554, side - 0.11), (2.406, side + 0.042)):

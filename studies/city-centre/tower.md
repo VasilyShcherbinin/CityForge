@@ -1,5 +1,7 @@
 # Kimber's Tower and the former courts
 
+[Explore SurveyTower02 in Three.js](../../runs/three/SurveyTower02/index.html) · [Materials and Gaussian splats](../../docs/THREE.md#surveytower02)
+
 SurveyPrecinct03 to SurveyTower02, 30 December 2026. [Compare eight cameras](../../runs/tower/index.html) or open [the tower in the city audit](../../runs/quality/SurveyTower02/index.html#way/251430771).
 
 ## What the cameras show

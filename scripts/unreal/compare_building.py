@@ -33,7 +33,7 @@ if study == "station":
 out = dest / level
 if study in ("oldtown", "oldport", "oldwest", "oldcore", "oldmatch", "citypass"):
     study = "centre"
-if study in ("portrait", "grove", "precinct", "tower", "station"):
+if study in ("portrait", "grove", "precinct", "tower", "station", "parade"):
     study = "benchmark"  # Share exposure, capture timing and scene inventory.
 if study == "finish" and "-CFShadowDetail" in cmd:
     out = out / "detail"
@@ -74,7 +74,9 @@ if study in (
             c.get_material(0).get_path_name(),
             c.static_mesh.get_num_triangles(0),
         ]
-    if level.startswith(("SurveyPortrait", "SurveyGrove", "SurveyPrecinct")):
+    if level.startswith(
+        ("SurveyPortrait", "SurveyGrove", "SurveyPrecinct", "SurveyParade")
+    ):
         volumes = [
             a
             for a in street.actors.get_all_level_actors()

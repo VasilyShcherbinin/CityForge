@@ -1,0 +1,657 @@
+{
+  "way/185279830": {
+    "title": "Deanery eastern wing",
+    "unit": "2651",
+    "scope": "plan",
+    "face": "Marsh Lane",
+    "secondary": "https://www.openstreetmap.org/way/185279830",
+    "rights": "Reference only. No images redistributed.",
+    "era": "2 May 2025. Adjacent halls photos for context only.",
+    "anchor": "Vantor 2025",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-155323.95823309198%2C6603751.838702798&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+    "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87874/130055",
+    "photo_sha256": "1528cb6eecb4de14ded387ae8e276478380da569d46fcf6196cb9d2b3aadb3b5",
+    "reference": "Vantor 2025",
+    "author": "Vantor via Esri World Imagery",
+    "additional": [
+      {
+        "url": "https://www.solent.ac.uk/accommodation/find-a-home/deanery",
+        "image_url": "https://www.solent.ac.uk/cms/media-library/images/accommodation/deanery-external-1.x9d79db80.jpg?w=1920&q=75&f=webp",
+        "photo_sha256": "0e3be9f12c644df94faa11e4426fa2524b499eba556a38fe09e7d0d2045b48be",
+        "reference": "HB33",
+        "author": "Solent University"
+      },
+      {
+        "url": "https://www.solent.ac.uk/accommodation/find-a-home/deanery",
+        "image_url": "https://www.solent.ac.uk/cms/media-library/images/accommodation/deanery-external-2.x883dce5a.jpg?w=1920&q=75&f=webp",
+        "photo_sha256": "317d501661b619cc89e9de292b3523a887175f16f6d9697168b70b0d0139e164",
+        "reference": "HB35",
+        "author": "Solent University"
+      }
+    ],
+    "height": 21.47,
+    "observed": "EA reveals a high western section and lower bar returning up the courtyard. Vantor 2025 records a white roof, red end zone and vegetation. HB35 shows part of a glazed court return. Exact faces and entrance unresolved.",
+    "change": "Rebuild Deanery eastern wing on EA and OSM with principal roof 21.47 m over v2 datum. Include details of the public edge where visible.",
+    "unknown": "Rear and internal court faces, lamps, glazing and exact level transitions partly inferred.",
+    "eye": [
+      -359.0,
+      548.0,
+      6.818
+    ],
+    "target": [
+      -348.0,
+      576.0,
+      11.86
+    ],
+    "fov": 85,
+    "aerial": {
+      "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-155323.95823309198%2C6603751.838702798&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+      "tiles": [
+        130055.974379187,
+        87874.66497236674
+      ],
+      "source": {
+        "OBJECTID": 2024103,
+        "SRC_DATE": 20250502,
+        "SRC_RES": 0.5,
+        "SRC_ACC": 8.47,
+        "SRC_DESC": "WV02",
+        "MinMapLevel": 12,
+        "MaxMapLevel": 19,
+        "NICE_NAME": "Vivid Advanced",
+        "DrawOrder": 80,
+        "SRC_DATE2": 1746144000000,
+        "NICE_DESC": "Vantor",
+        "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+        "ReleaseName": "Raster Basemaps 2025.R07"
+      },
+      "image": [
+        "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87874/130055",
+        "1528cb6eecb4de14ded387ae8e276478380da569d46fcf6196cb9d2b3aadb3b5"
+      ]
+    }
+  },
+  "way/185279842": {
+    "title": "Deanery tall slab",
+    "unit": "2719",
+    "scope": "direct",
+    "face": "Marsh Lane",
+    "secondary": "https://www.openstreetmap.org/way/185279842",
+    "rights": "Reference only. No images redistributed.",
+    "era": "University or Geograph photography linked below. Verify dates per source.",
+    "anchor": "HB35",
+    "url": "https://www.solent.ac.uk/accommodation/find-a-home/deanery",
+    "image_url": "https://www.solent.ac.uk/cms/media-library/images/accommodation/deanery-external-2.x883dce5a.jpg?w=1920&q=75&f=webp",
+    "photo_sha256": "317d501661b619cc89e9de292b3523a887175f16f6d9697168b70b0d0139e164",
+    "reference": "HB35",
+    "author": "Solent University",
+    "additional": [
+      {
+        "url": "https://www.solent.ac.uk/accommodation/find-a-home/deanery",
+        "image_url": "https://www.solent.ac.uk/cms/media-library/images/accommodation/deanery-external-1.x9d79db80.jpg?w=1920&q=75&f=webp",
+        "photo_sha256": "0e3be9f12c644df94faa11e4426fa2524b499eba556a38fe09e7d0d2045b48be",
+        "reference": "HB33",
+        "author": "Solent University"
+      }
+    ],
+    "height": 25.48,
+    "observed": "Tallest Deanery block. HB35 shows nine levels with narrow horizontal corner slits, dark ground brick, deep shade over narrow square windows, trimmed hedges and trees. Raised cap above tall central stair seam.",
+    "change": "Rebuild Deanery tall slab on EA and OSM with principal roof 25.48 m over v2 datum. Include details of the public edge where visible.",
+    "unknown": "Rear and internal court faces, lamps, glazing and exact level transitions partly inferred.",
+    "eye": [
+      -407.0,
+      575.0,
+      7.075
+    ],
+    "target": [
+      -378.0,
+      594.0,
+      13.74
+    ],
+    "fov": 84
+  },
+  "way/185279837": {
+    "title": "Deanery middle",
+    "unit": "2770",
+    "scope": "direct",
+    "face": "Marsh Lane",
+    "secondary": "https://www.openstreetmap.org/way/185279837",
+    "rights": "Reference only. No images redistributed.",
+    "era": "University or Geograph photography linked below. Verify dates per source.",
+    "anchor": "HB33",
+    "url": "https://www.solent.ac.uk/accommodation/find-a-home/deanery",
+    "image_url": "https://www.solent.ac.uk/cms/media-library/images/accommodation/deanery-external-1.x9d79db80.jpg?w=1920&q=75&f=webp",
+    "photo_sha256": "0e3be9f12c644df94faa11e4426fa2524b499eba556a38fe09e7d0d2045b48be",
+    "reference": "HB33",
+    "author": "Solent University",
+    "additional": [
+      {
+        "url": "https://www.solent.ac.uk/accommodation/find-a-home/deanery",
+        "image_url": "https://www.solent.ac.uk/cms/media-library/images/accommodation/deanery-external-2.x883dce5a.jpg?w=1920&q=75&f=webp",
+        "photo_sha256": "317d501661b619cc89e9de292b3523a887175f16f6d9697168b70b0d0139e164",
+        "reference": "HB35",
+        "author": "Solent University"
+      }
+    ],
+    "height": 22.04,
+    "observed": "Middle of three blades behind the brick street wall. Dark boxed glazing stacked at the near corner and enlarged at the highest two levels. Orange brick and strongly projecting slate cap. Side openings follow HB35.",
+    "change": "Rebuild Deanery middle on EA and OSM with principal roof 22.04 m over v2 datum. Include details of the public edge where visible.",
+    "unknown": "Rear and internal court faces, lamps, glazing and exact level transitions partly inferred.",
+    "eye": [
+      -413.0,
+      590.0,
+      7.098
+    ],
+    "target": [
+      -402.0,
+      613.0,
+      13.43
+    ],
+    "fov": 86
+  },
+  "way/185279844": {
+    "title": "Deanery west",
+    "unit": "2829",
+    "scope": "direct",
+    "face": "Marsh Lane",
+    "secondary": "https://www.openstreetmap.org/way/185279844",
+    "rights": "Reference only. No images redistributed.",
+    "era": "University or Geograph photography linked below. Verify dates per source.",
+    "anchor": "HB33",
+    "url": "https://www.solent.ac.uk/accommodation/find-a-home/deanery",
+    "image_url": "https://www.solent.ac.uk/cms/media-library/images/accommodation/deanery-external-1.x9d79db80.jpg?w=1920&q=75&f=webp",
+    "photo_sha256": "0e3be9f12c644df94faa11e4426fa2524b499eba556a38fe09e7d0d2045b48be",
+    "reference": "HB33",
+    "author": "Solent University",
+    "additional": [
+      {
+        "url": "https://www.solent.ac.uk/accommodation/find-a-home/chantry",
+        "image_url": "https://www.solent.ac.uk/cms/media-library/images/accommodation/chantry-external.xeb7618cf.jpg?w=1920&q=75&f=webp",
+        "photo_sha256": "cf2feb069b82cc3a95dd4db6c17febad8f37d6698717ba8bf64c3f1b3c5d5075",
+        "reference": "HA45",
+        "author": "Solent University"
+      }
+    ],
+    "height": 22.01,
+    "observed": "Nearest of three brick blocks in HB33, beside Chantry. Glass corner box widens at the top beneath a black oversail. Dark slit windows on the long flank and tall buff perimeter wall. Trees partially obscure the side.",
+    "change": "Rebuild Deanery west on EA and OSM with principal roof 22.01 m over v2 datum. Include details of the public edge where visible.",
+    "unknown": "Rear and internal court faces, lamps, glazing and exact level transitions partly inferred.",
+    "eye": [
+      -445.0,
+      617.0,
+      7.292
+    ],
+    "target": [
+      -422.0,
+      637.0,
+      13.68
+    ],
+    "fov": 83
+  },
+  "way/185279843": {
+    "title": "Chantry Halls",
+    "unit": "2868",
+    "scope": "direct",
+    "face": "Marsh Lane",
+    "secondary": "https://www.openstreetmap.org/way/185279843",
+    "rights": "Reference only. No images redistributed.",
+    "era": "University or Geograph photography linked below. Verify dates per source.",
+    "anchor": "HA45",
+    "url": "https://www.solent.ac.uk/accommodation/find-a-home/chantry",
+    "image_url": "https://www.solent.ac.uk/cms/media-library/images/accommodation/chantry-external.xeb7618cf.jpg?w=1920&q=75&f=webp",
+    "photo_sha256": "cf2feb069b82cc3a95dd4db6c17febad8f37d6698717ba8bf64c3f1b3c5d5075",
+    "reference": "HA45",
+    "author": "Solent University",
+    "additional": [
+      {
+        "url": "https://www.solent.ac.uk/accommodation/find-a-home/deanery",
+        "image_url": "https://www.solent.ac.uk/cms/media-library/images/accommodation/deanery-external-1.x9d79db80.jpg?w=1920&q=75&f=webp",
+        "photo_sha256": "0e3be9f12c644df94faa11e4426fa2524b499eba556a38fe09e7d0d2045b48be",
+        "reference": "HB33",
+        "author": "Solent University"
+      }
+    ],
+    "height": 18.08,
+    "observed": "Paired windows in six arched yellow panels on red brick over a dark ground recess, garage and glazed entrance. Fifth storey ribbon below slate mansard with rooflights. Narrow grey gate and low wall towards the trees.",
+    "change": "Rebuild Chantry Halls on EA and OSM with principal roof 18.08 m over v2 datum. Include details of the public edge where visible.",
+    "unknown": "Rear and internal court faces, lamps, glazing and exact level transitions partly inferred.",
+    "eye": [
+      -470.0,
+      623.0,
+      7.978
+    ],
+    "target": [
+      -454.0,
+      650.0,
+      11.43
+    ],
+    "fov": 84
+  },
+  "way/31748809": {
+    "title": "Former Chantry Hall site",
+    "unit": "3077",
+    "scope": "direct",
+    "face": "Chapel Road",
+    "secondary": "https://www.openstreetmap.org/way/31748809",
+    "rights": "Reference only. No images redistributed.",
+    "era": "University or Geograph photography linked below. Verify dates per source.",
+    "anchor": "T7640658",
+    "url": "https://commons.wikimedia.org/wiki/File:End_of_Chapel_Rd_-_geograph.org.uk_-_7640658.jpg",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/End_of_Chapel_Rd_-_geograph.org.uk_-_7640658.jpg/500px-End_of_Chapel_Rd_-_geograph.org.uk_-_7640658.jpg",
+    "photo_sha256": "289de6a27a7b1db685a463ad48550eeba1c7ef595913091146446e9b0a9a8ba8",
+    "reference": "T7640658",
+    "author": "Geograph photographer per Wikimedia Commons source",
+    "additional": [],
+    "height": 18.06,
+    "observed": "Front opposite churchyard rises to six storeys around the angle at St Mary Street. Vertical cream cladding with widened central stack of railed balconies between paired side lights. Brick base, low wall and entrance sign. Side hidden by temporary works. Council report supports lower eastern wing.",
+    "change": "Rebuild Former Chantry Hall site on EA and OSM with principal roof 18.06 m over v2 datum. Include details of the public edge where visible.",
+    "unknown": "Rear and internal court faces, lamps, glazing and exact level transitions partly inferred.",
+    "eye": [
+      -410.0,
+      765.0,
+      6.998
+    ],
+    "target": [
+      -417.0,
+      740.0,
+      12.38
+    ],
+    "fov": 85,
+    "planning": "https://www.southampton.gov.uk/moderngov/documents/s19921/7%20-%20St%20Mary%20Street.pdf#page=9"
+  },
+  "way/185281230": {
+    "title": "Chapel terrace west",
+    "unit": "3217",
+    "scope": "plan",
+    "face": "Chapel Street",
+    "secondary": "https://www.openstreetmap.org/way/185281230",
+    "rights": "Reference only. No images redistributed.",
+    "era": "2 May 2025. Adjacent halls photos for context only.",
+    "anchor": "Vantor 2025",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-155553.33956951648%2C6604109.404661253&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+    "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87872/130054",
+    "photo_sha256": "8769524535683d44ce4d8138773b6f1385ca1aaccca594954e83ab3dc08a0df3",
+    "reference": "Vantor 2025",
+    "author": "Vantor via Esri World Imagery",
+    "additional": [
+      {
+        "url": "https://www.solent.ac.uk/accommodation/find-a-home/kimber",
+        "image_url": "https://www.solent.ac.uk/cms/media-library/images/accommodation/kimber-external-1b.x9ff78687.jpg?w=1920&q=75&f=webp",
+        "photo_sha256": "be681f3dc5386704569ca3b6628777a548c8cc8ae2fd5ba0056f298db3aa7195",
+        "reference": "HD41",
+        "author": "Solent University"
+      }
+    ],
+    "height": 11.36,
+    "observed": "First roof on west of freestanding group of four. Vantor and EA show a short slate-like pitch above a garden. Exposed end. Windows and brick finish inferred from surroundings.",
+    "change": "Rebuild Chapel terrace west on EA and OSM with principal roof 11.36 m over v2 datum. Include details of the public edge where visible.",
+    "unknown": "Rear and internal court faces, lamps, glazing and exact level transitions partly inferred.",
+    "eye": [
+      -492.0,
+      821.0,
+      7.073
+    ],
+    "target": [
+      -488.0,
+      813.0,
+      8.18
+    ],
+    "fov": 104,
+    "aerial": {
+      "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-155553.33956951648%2C6604109.404661253&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+      "tiles": [
+        130054.47391964815,
+        87872.32601462284
+      ],
+      "source": {
+        "OBJECTID": 2024103,
+        "SRC_DATE": 20250502,
+        "SRC_RES": 0.5,
+        "SRC_ACC": 8.47,
+        "SRC_DESC": "WV02",
+        "MinMapLevel": 12,
+        "MaxMapLevel": 19,
+        "NICE_NAME": "Vivid Advanced",
+        "DrawOrder": 80,
+        "SRC_DATE2": 1746144000000,
+        "NICE_DESC": "Vantor",
+        "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+        "ReleaseName": "Raster Basemaps 2025.R07"
+      },
+      "image": [
+        "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87872/130054",
+        "8769524535683d44ce4d8138773b6f1385ca1aaccca594954e83ab3dc08a0df3"
+      ]
+    }
+  },
+  "way/185281238": {
+    "title": "Chapel terrace inner west",
+    "unit": "3220",
+    "scope": "plan",
+    "face": "Chapel Street",
+    "secondary": "https://www.openstreetmap.org/way/185281238",
+    "rights": "Reference only. No images redistributed.",
+    "era": "2 May 2025. Adjacent halls photos for context only.",
+    "anchor": "Vantor 2025",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-155544.80184224248%2C6604110.07516464&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+    "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87872/130054",
+    "photo_sha256": "8769524535683d44ce4d8138773b6f1385ca1aaccca594954e83ab3dc08a0df3",
+    "reference": "Vantor 2025",
+    "author": "Vantor via Esri World Imagery",
+    "additional": [
+      {
+        "url": "https://www.solent.ac.uk/accommodation/find-a-home/kimber",
+        "image_url": "https://www.solent.ac.uk/cms/media-library/images/accommodation/kimber-external-1b.x9ff78687.jpg?w=1920&q=75&f=webp",
+        "photo_sha256": "be681f3dc5386704569ca3b6628777a548c8cc8ae2fd5ba0056f298db3aa7195",
+        "reference": "HD41",
+        "author": "Solent University"
+      }
+    ],
+    "height": 11.04,
+    "observed": "Second property after the gap. Ridge between two shared walls, narrow garden on southern side seen from above. No clear elevation. Position of entrance unverified.",
+    "change": "Rebuild Chapel terrace inner west on EA and OSM with principal roof 11.04 m over v2 datum. Include details of the public edge where visible.",
+    "unknown": "Rear and internal court faces, lamps, glazing and exact level transitions partly inferred.",
+    "eye": [
+      -485.0,
+      821.0,
+      7.057
+    ],
+    "target": [
+      -483.0,
+      813.0,
+      8.45
+    ],
+    "fov": 104,
+    "aerial": {
+      "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-155544.80184224248%2C6604110.07516464&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+      "tiles": [
+        130054.5297677591,
+        87872.3216286374
+      ],
+      "source": {
+        "OBJECTID": 2024103,
+        "SRC_DATE": 20250502,
+        "SRC_RES": 0.5,
+        "SRC_ACC": 8.47,
+        "SRC_DESC": "WV02",
+        "MinMapLevel": 12,
+        "MaxMapLevel": 19,
+        "NICE_NAME": "Vivid Advanced",
+        "DrawOrder": 80,
+        "SRC_DATE2": 1746144000000,
+        "NICE_DESC": "Vantor",
+        "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+        "ReleaseName": "Raster Basemaps 2025.R07"
+      },
+      "image": [
+        "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87872/130054",
+        "8769524535683d44ce4d8138773b6f1385ca1aaccca594954e83ab3dc08a0df3"
+      ]
+    }
+  },
+  "way/185281243": {
+    "title": "Chapel Street gable",
+    "unit": "3221",
+    "scope": "direct",
+    "face": "Chapel Street",
+    "secondary": "https://www.openstreetmap.org/way/185281243",
+    "rights": "Reference only. No images redistributed.",
+    "era": "University or Geograph photography linked below. Verify dates per source.",
+    "anchor": "T2311241",
+    "url": "https://commons.wikimedia.org/wiki/File:St_Mary_Street_in_early_March_-_geograph.org.uk_-_2311241.jpg",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/St_Mary_Street_in_early_March_-_geograph.org.uk_-_2311241.jpg/500px-St_Mary_Street_in_early_March_-_geograph.org.uk_-_2311241.jpg",
+    "photo_sha256": "ca83a34ed3697318160ac363d924300b0a9b3498cdfcf37b8eee08746dfdfac0",
+    "reference": "T2311241",
+    "author": "Geograph photographer per Wikimedia Commons source",
+    "additional": [],
+    "height": 5.948,
+    "observed": "Low brick gable and light rectangular sign just before Kimber in T2311241 behind pedestrian rail. EA resolves the long ridge along Chapel Street. Door opening, lettering and use not established.",
+    "change": "Rebuild Chapel Street gable on EA and OSM with principal roof 5.95 m over v2 datum. Include details of the public edge where visible.",
+    "unknown": "Rear and internal court faces, lamps, glazing and exact level transitions partly inferred.",
+    "eye": [
+      -411.0,
+      793.0,
+      6.809
+    ],
+    "target": [
+      -424.0,
+      811.0,
+      6.75
+    ],
+    "fov": 76,
+    "aerial": {
+      "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-155477.56070092693%2C6604109.9317571595&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+      "tiles": [
+        130054.96961440689,
+        87872.32256671338
+      ],
+      "source": {
+        "OBJECTID": 2024103,
+        "SRC_DATE": 20250502,
+        "SRC_RES": 0.5,
+        "SRC_ACC": 8.47,
+        "SRC_DESC": "WV02",
+        "MinMapLevel": 12,
+        "MaxMapLevel": 19,
+        "NICE_NAME": "Vivid Advanced",
+        "DrawOrder": 80,
+        "SRC_DATE2": 1746144000000,
+        "NICE_DESC": "Vantor",
+        "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+        "ReleaseName": "Raster Basemaps 2025.R07"
+      },
+      "image": [
+        "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87872/130054",
+        "8769524535683d44ce4d8138773b6f1385ca1aaccca594954e83ab3dc08a0df3"
+      ]
+    }
+  },
+  "way/185281236": {
+    "title": "Chapel terrace inner east",
+    "unit": "3223",
+    "scope": "plan",
+    "face": "Chapel Street",
+    "secondary": "https://www.openstreetmap.org/way/185281236",
+    "rights": "Reference only. No images redistributed.",
+    "era": "2 May 2025. Adjacent halls photos for context only.",
+    "anchor": "Vantor 2025",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-155536.25817251578%2C6604110.752053317&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+    "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87872/130054",
+    "photo_sha256": "8769524535683d44ce4d8138773b6f1385ca1aaccca594954e83ab3dc08a0df3",
+    "reference": "Vantor 2025",
+    "author": "Vantor via Esri World Imagery",
+    "additional": [
+      {
+        "url": "https://www.solent.ac.uk/accommodation/find-a-home/kimber",
+        "image_url": "https://www.solent.ac.uk/cms/media-library/images/accommodation/kimber-external-1b.x9ff78687.jpg?w=1920&q=75&f=webp",
+        "photo_sha256": "be681f3dc5386704569ca3b6628777a548c8cc8ae2fd5ba0056f298db3aa7195",
+        "reference": "HD41",
+        "author": "Solent University"
+      }
+    ],
+    "height": 11.013,
+    "observed": "Third parcel in west to east sequence. Narrow repeated footprint and moderate shared roof pitch along the lane. Openings and door finish have no separate ground-level evidence.",
+    "change": "Rebuild Chapel terrace inner east on EA and OSM with principal roof 11.01 m over v2 datum. Include details of the public edge where visible.",
+    "unknown": "Rear and internal court faces, lamps, glazing and exact level transitions partly inferred.",
+    "eye": [
+      -479.0,
+      822.0,
+      7.167
+    ],
+    "target": [
+      -477.0,
+      814.0,
+      8.62
+    ],
+    "fov": 104,
+    "aerial": {
+      "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-155536.25817251578%2C6604110.752053317&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+      "tiles": [
+        130054.58565474162,
+        87872.31720088366
+      ],
+      "source": {
+        "OBJECTID": 2024103,
+        "SRC_DATE": 20250502,
+        "SRC_RES": 0.5,
+        "SRC_ACC": 8.47,
+        "SRC_DESC": "WV02",
+        "MinMapLevel": 12,
+        "MaxMapLevel": 19,
+        "NICE_NAME": "Vivid Advanced",
+        "DrawOrder": 80,
+        "SRC_DATE2": 1746144000000,
+        "NICE_DESC": "Vantor",
+        "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+        "ReleaseName": "Raster Basemaps 2025.R07"
+      },
+      "image": [
+        "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87872/130054",
+        "8769524535683d44ce4d8138773b6f1385ca1aaccca594954e83ab3dc08a0df3"
+      ]
+    }
+  },
+  "way/185281231": {
+    "title": "Chapel terrace east",
+    "unit": "3225",
+    "scope": "plan",
+    "face": "Chapel Street",
+    "secondary": "https://www.openstreetmap.org/way/185281231",
+    "rights": "Reference only. No images redistributed.",
+    "era": "2 May 2025. Adjacent halls photos for context only.",
+    "anchor": "Vantor 2025",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-155527.71124852076%2C6604111.434918771&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+    "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87872/130054",
+    "photo_sha256": "8769524535683d44ce4d8138773b6f1385ca1aaccca594954e83ab3dc08a0df3",
+    "reference": "Vantor 2025",
+    "author": "Vantor via Esri World Imagery",
+    "additional": [
+      {
+        "url": "https://www.solent.ac.uk/accommodation/find-a-home/kimber",
+        "image_url": "https://www.solent.ac.uk/cms/media-library/images/accommodation/kimber-external-1b.x9ff78687.jpg?w=1920&q=75&f=webp",
+        "photo_sha256": "be681f3dc5386704569ca3b6628777a548c8cc8ae2fd5ba0056f298db3aa7195",
+        "reference": "HD41",
+        "author": "Solent University"
+      }
+    ],
+    "height": 11.059,
+    "observed": "Eastern free gable by the narrow access before the low range. Three-level silhouette inferred from EA roofline. Garden edge and street end of row in Vantor. No verified openings.",
+    "change": "Rebuild Chapel terrace east on EA and OSM with principal roof 11.06 m over v2 datum. Include details of the public edge where visible.",
+    "unknown": "Rear and internal court faces, lamps, glazing and exact level transitions partly inferred.",
+    "eye": [
+      -466.0,
+      823.0,
+      7.148
+    ],
+    "target": [
+      -471.0,
+      814.0,
+      8.5
+    ],
+    "fov": 104,
+    "aerial": {
+      "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-155527.71124852076%2C6604111.434918771&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+      "tiles": [
+        130054.64156301139,
+        87872.31273403383
+      ],
+      "source": {
+        "OBJECTID": 2024103,
+        "SRC_DATE": 20250502,
+        "SRC_RES": 0.5,
+        "SRC_ACC": 8.47,
+        "SRC_DESC": "WV02",
+        "MinMapLevel": 12,
+        "MaxMapLevel": 19,
+        "NICE_NAME": "Vivid Advanced",
+        "DrawOrder": 80,
+        "SRC_DATE2": 1746144000000,
+        "NICE_DESC": "Vantor",
+        "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+        "ReleaseName": "Raster Basemaps 2025.R07"
+      },
+      "image": [
+        "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87872/130054",
+        "8769524535683d44ce4d8138773b6f1385ca1aaccca594954e83ab3dc08a0df3"
+      ]
+    }
+  },
+  "way/185305606": {
+    "title": "Kimber Halls",
+    "unit": "3270",
+    "scope": "direct",
+    "face": "Chapel Street",
+    "secondary": "https://www.openstreetmap.org/way/185305606",
+    "rights": "Reference only. No images redistributed.",
+    "era": "University or Geograph photography linked below. Verify dates per source.",
+    "anchor": "HD41",
+    "url": "https://www.solent.ac.uk/accommodation/find-a-home/kimber",
+    "image_url": "https://www.solent.ac.uk/cms/media-library/images/accommodation/kimber-external-1b.x9ff78687.jpg?w=1920&q=75&f=webp",
+    "photo_sha256": "be681f3dc5386704569ca3b6628777a548c8cc8ae2fd5ba0056f298db3aa7195",
+    "reference": "HD41",
+    "author": "Solent University",
+    "additional": [
+      {
+        "url": "https://www.solent.ac.uk/accommodation/find-a-home/kimber",
+        "image_url": "https://www.solent.ac.uk/cms/media-library/images/accommodation/kimber-external-1a.x71b652c4.jpg?w=1920&q=75&f=webp",
+        "photo_sha256": "f7c26c4101ef564a48b7f32ff4f100a484d8d53c0206c34b3e83b5a09b198c65",
+        "reference": "HD39",
+        "author": "Solent University"
+      }
+    ],
+    "height": 14.67,
+    "observed": "Student hall with tiled hip, pale floor bands and raised central gable with contrasting brick quoins. White framed stair glazing and repeating inset square openings. Metal guardrails along St Marys Place and clipped hedge. Paved parking court behind.",
+    "change": "Rebuild Kimber Halls on EA and OSM with principal roof 14.67 m over v2 datum. Include details of the public edge where visible.",
+    "unknown": "Rear and internal court faces, lamps, glazing and exact level transitions partly inferred.",
+    "eye": [
+      -545.0,
+      853.0,
+      6.947
+    ],
+    "target": [
+      -513.0,
+      847.0,
+      10.49
+    ],
+    "fov": 70
+  },
+  "way/185305611": {
+    "title": "David Moxon Halls",
+    "unit": "3312",
+    "scope": "direct",
+    "face": "Harrison's Cut",
+    "secondary": "https://www.openstreetmap.org/way/185305611",
+    "rights": "Reference only. No images redistributed.",
+    "era": "University or Geograph photography linked below. Verify dates per source.",
+    "anchor": "HE27",
+    "url": "https://www.solent.ac.uk/accommodation/find-a-home/david-moxon",
+    "image_url": "https://www.solent.ac.uk/cms/media-library/images/accommodation/david-moxon-external-1.x37129586.jpg?w=1920&q=75&f=webp",
+    "photo_sha256": "d49779f1dfadccf358079372267aa7332864810e677d4779afcb02fd08ddd1ba",
+    "reference": "HE27",
+    "author": "Solent University",
+    "additional": [
+      {
+        "url": "https://www.solent.ac.uk/accommodation/find-a-home/david-moxon",
+        "image_url": "https://www.solent.ac.uk/cms/media-library/images/accommodation/david-moxon-external-2.x75ca5bb5.jpg?w=1920&q=75&f=webp",
+        "photo_sha256": "6de3361938fa5708a6ad2bdedad956593f13971a072e2c14ca114013e14b3df3",
+        "reference": "HE29",
+        "author": "Solent University"
+      }
+    ],
+    "height": 14.42,
+    "observed": "Cream and brick gable with recessed arch panel and circular lights beside a glazed corner return. Dark brick base, projecting red bays, pale upper storey, black fence and barrier at the court. Height reduces to the east.",
+    "change": "Rebuild David Moxon Halls on EA and OSM with principal roof 14.42 m over v2 datum. Include details of the public edge where visible.",
+    "unknown": "Rear and internal court faces, lamps, glazing and exact level transitions partly inferred.",
+    "eye": [
+      -499.0,
+      849.0,
+      7.44
+    ],
+    "target": [
+      -490.0,
+      867.0,
+      10.78
+    ],
+    "fov": 88
+  }
+}

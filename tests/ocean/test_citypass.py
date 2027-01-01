@@ -115,3 +115,30 @@ def test_citypass_exceptions_are_local(modules):
     ]:
         with pytest.raises(ValueError):
             op.validate_city(*variants)
+
+
+def test_industrial_grid_preserves_roads_and_heights(modules):
+    import city_polystar
+    import drive_ground as drive
+    import numpy as np
+    from oldport_ground import MILLBANK, city_ground
+
+    folder = Path("unreal/CityForge/Content/CityForge/SurveyOldMatch06")
+    if not (folder / "ground.bin").is_file() or not drive.MAP.is_file():
+        pytest.skip("Requires v2 study and parent drive grid")
+    parent = (folder / "ground.bin").read_bytes()
+    jobs = {k: {"builder": "city_polystar", "replaced": True} for k in city_polystar.KEYS}
+    jobs[MILLBANK] = {"builder": "city_millbank_yard", "replaced": True}
+    count = int(np.prod(drive.SHAPE))
+    result = city_ground(parent, jobs)
+    before = np.frombuffer(parent, "u1", count=count)
+    after = np.frombuffer(result, "u1", count=count)
+    assert result[count:] == parent[count:]
+    assert np.array_equal(before[before > 1], after[before > 1])
+    assert (before > after).sum() == 433 + 144
+    assert (before < after).sum() == 61 + 4677
+    with pytest.raises(ValueError, match="parent grid"):
+        city_ground(result, jobs)
+    del jobs[city_polystar.LEAD]
+    with pytest.raises(ValueError, match="replacement"):
+        city_ground(parent, jobs)

@@ -38,7 +38,7 @@ def rows():
 
 
 def breaks(n):
-    """Cut roof plateaux in order. Only Vantage uses the post-survey design."""
+    """Cut roof plateaux in order. Vantage uses the EA May 2024 survey."""
     return {
         "477": [
             (
@@ -63,7 +63,11 @@ def breaks(n):
             (sh.Polygon([(490, -81), (570, -125), (570, -65), (490, -65)]), 8.46, 2)
         ],
         "1031": [
-            (sh.Polygon([(488, -100), (467, -60), (430, -60), (430, -110)]), 85, 27)
+            (
+                sh.Polygon([(490.89, -100), (469.49, -60), (430, -60), (430, -110)]),
+                79.23,
+                27,
+            )
         ],
         "1090": [
             (sh.Polygon([(591, -54), (610, -54), (610, -20), (592, -20)]), 0.31, 0),
@@ -85,10 +89,10 @@ FRONTS = {
     "477": {0: "BWWCBBWWBSBP", 1: "PBBWWSBWBBC"},
     "487": {0: "WBWBWWBBWBBWBB", 2: "WWBBWBWBWBWBB"},
     "609": {1: "BBWWBWWBBWWBWBSWBW", 10: "WBWCBWBBWBBWWBB"},
-    "655": {5: "BWBCCB", 2: "BBW"},
-    "729": {3: "BWWBCWBSBP"},
-    "819": {2: "PBWSBWWB"},
-    "885": {2: "BWCWBB", 3: "BBWW"},
+    "655": {1: "BWBWBD", 2: "WQ", 5: "BWBWCB"},
+    "729": {1: "PPBWSBWQDW", 3: "BWWBCWBSBP"},
+    "819": {0: "QWBWSBWQP", 2: "PBWSBWWB"},
+    "885": {0: "QWCBWBD", 2: "BWCWBB", 3: "WWWD"},
     "803": {1: "BWBBWWLBWWWBBBWWLBWWBBBW", 3: "WWWBBBBWLWWWBWLBWBWWB"},
     "951": {
         1: "WBW",
@@ -133,9 +137,9 @@ FRONTS = {
     "998": {0: "BCB"},
     "1025": {0: "B", 1: "BC"},
     "1050": {0: "BCB"},
-    "1106": {0: "BWWWCBPPBBBCWBW"},
-    "1166": {5: "WWBCWB", 7: "WB", 9: "BB", 11: "BCBWW", 0: "WBBB"},
-    "1186": {1: "BCWBB", 3: "BCWB", 4: "BWCBW"},
+    "1106": {0: "WWWWCBPPBBWCWBB"},
+    "1166": {5: "WWBCWB", 7: "WB", 9: "CW", 11: "BWCWW", 0: "WWD"},
+    "1186": {1: "BCWBB", 3: "BCWB", 4: "BWCBW", 5: "DWWBW", 7: "CW", 9: "BW"},
     "1206": {
         0: "BBWWBWWBB",
         4: "BWBCBWB",
@@ -170,9 +174,11 @@ class Quay(Site):
         for zone, height, floors in breaks(self.n):
             self.parts3.append((p.intersection(zone), height, floors))
             p = p.difference(zone)
-        height, floors = {"477": (12.28, 4), "1031": (74, 23), "1090": (14.01, 4)}.get(
-            self.n, (self.h, info["levels"])
-        )
+        height, floors = {
+            "477": (12.28, 4),
+            "1031": (67.79, 23),
+            "1090": (14.01, 4),
+        }.get(self.n, (self.h, info["levels"]))
         self.parts3.append((p, height, floors))
 
     def panel(self, x, d, z, w, h, colour, role="paint"):
@@ -280,7 +286,7 @@ class Quay(Site):
 
     def material(self, h):
         if self.n == "1031":
-            return BRONZE if h > 80 else WHITE
+            return BRONZE if h > 75 else WHITE
         if self.n in ("951", "977", "1090", "1166"):
             return WHITE
         if self.n in ("609", "477", "1134"):
@@ -478,7 +484,7 @@ class Quay(Site):
         # The ends of the two leaves have a solid central spine with two
         # balcony banks. White shoulder and bronze core keep a common datum.
         for j, w, h, floors, bottom, _, _, _ in self.faces():
-            finish = BRONZE if h > 80 else WHITE
+            finish = BRONZE if h > 75 else WHITE
             self.box(0, -0.054, h - 0.21, w, 0.181, 0.208, finish, "paint")
             pitch = (h - 4.21) / (floors - 1)
             if not bottom:
@@ -552,7 +558,7 @@ class Quay(Site):
                 for k in range(size):
                     width = dx * 0.43
                     x = (k - (size - 1) * 0.5) * dx
-                    if h < 80 and (i // 2) % 2:
+                    if h < 75 and (i // 2) % 2:
                         x += dx * 0.088
                     if j in (2, 6) and w > 9.4 and abs(x - bank) < 2.32:
                         continue
@@ -610,6 +616,39 @@ class Quay(Site):
             if n == "977" and j == 3 and h < 9:
                 self.parker_arcade(w, h)
                 continue
+            picture = n in {"998", "1050"} and j == 0
+            corner = (
+                n in {"655", "885"} and main and j in ({1, 2} if n == "655" else {0, 3})
+            )
+            roadside = (n == "1166" and j in {0, 7, 9, 11}) or (
+                n == "1186" and j in {5, 7, 9}
+            )
+            if picture:
+                # Deep continuous spandrel and returns like JL21 and JC75.
+                self.frame(0, w, h, 0.62)
+            if roadside:
+                self.panel(0, 0.006, 0, w, h - 0.19, RUSSET, "brick")
+                self.panel(0, 0.013, 4 * pitch, w, h - 4 * pitch - 0.19, SLATE)
+            if corner:
+                self.panel(0, 0.011, -0.26, w, pitch + 0.23, CREAM)
+                self.box(0, -0.098, pitch - 0.142, w, 0.239, 0.137, ASH, "paint")
+            if n == "1106" and j == 0:
+                # Single balcony stack centred over the paired opening.
+                centre_bay = -dx * 0.5
+                self.panel(
+                    centre_bay, 0.014, clearance, 2 * dx, h - clearance - 0.19, WHITE
+                )
+                for level in range(1, 4):
+                    z = clearance + 0.173 + (level - 1) * (h - clearance - 0.33) / 3
+                    self.window(centre_bay, 2.06, z + 0.155, 1.93, 0.067, True)
+                    self.deck(centre_bay, z, 2.362)
+                    for side in (-1, 1):
+                        self.window(
+                            centre_bay + side * dx * 0.703, 0.922, z + 0.337, 1.62
+                        )
+                self.box(
+                    centre_bay, 0, -0.1, 0.148, 0.31, clearance + 0.114, ASH, "paint"
+                )
             for i, typ in enumerate(order):
                 x = (i - (len(order) - 1) * 0.5) * dx
                 point = centre + x * u
@@ -649,6 +688,12 @@ class Quay(Site):
                         )
                 if typ == "P" and order[i : i + 2] == "PP":
                     self.passage(x + dx * 0.5, dx * 2, 0, clearance)
+                if n == "1106" and typ == "P":
+                    continue
+                if typ == "D" and (corner or roadside):
+                    self.frame(x, dx, h, 0.35, base=(pitch if corner else 0))
+                if (n, j, i) in {("729", 1, 3), ("819", 0, 4)}:
+                    self.panel(x, 0.013, 0, dx * 0.87, h - 0.19, CREAM)
                 if bottom > 0 and typ in "CSRLY":
                     self.panel(
                         x, 0.024, bottom, dx * 0.77, h - bottom, self.colour(typ)
@@ -683,7 +728,51 @@ class Quay(Site):
                     elif not k and shop:
                         self.quay_lobby(x, dx, pitch, i)
                     else:
-                        self.apartment(x, dx, z, pitch, typ, k, k == floors - 1)
+                        if typ == "Q":
+                            self.panel(
+                                x,
+                                0.029,
+                                z + 0.528,
+                                dx * 0.825,
+                                pitch - 0.98,
+                                (178, 164, 132),
+                            )
+                            for offset in (-0.294, 0.294):
+                                self.window(
+                                    x + dx * offset,
+                                    dx * 0.238,
+                                    z + 0.603,
+                                    pitch - 1.131,
+                                )
+                        elif corner and typ == "D" and not k:
+                            self.window(x, dx * 0.332, 0.096, pitch - 0.228)
+                        else:
+                            self.apartment(
+                                x,
+                                dx * 0.83
+                                if typ == "D" and (corner or roadside)
+                                else dx,
+                                z,
+                                pitch,
+                                typ,
+                                k,
+                                k == floors - 1,
+                            )
+                if corner or roadside:
+                    self.kerb(x, dx)
+                    if n == "655":
+                        for offs in (-0.27, 0.27):
+                            self.box(
+                                x + dx * offs,
+                                -2.623,
+                                -0.278,
+                                0.094,
+                                0.094,
+                                1.195,
+                                ASH,
+                                "paint",
+                            )
+                    continue
                 if (
                     main
                     and not bottom
@@ -708,6 +797,21 @@ class Quay(Site):
                         self.kerb(x, dx)
                     if n == "655":
                         self.kerb(x, dx, True)
+
+    def frame(self, x, w, h, t, base=-0.19):
+        for side in (-1, 1):
+            self.box(
+                x + side * (w - t) * 0.5,
+                -0.67,
+                base,
+                t,
+                1.422,
+                h - base - 0.11,
+                RUSSET,
+                "brick",
+            )
+        self.box(x, -0.68, h - 0.642, w - 2 * t, 1.401, 0.534, RUSSET, "brick")
+        self.box(x, -0.688, h - 0.709, w - 2 * t, 1.369, 0.059, SLATE, "paint")
 
     def parker_arcade(self, w, h):
         # JQ79, VQ7_0. Retail arcade and off-white planter walls at plaza.

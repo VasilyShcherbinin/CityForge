@@ -15,10 +15,11 @@ a{color:var(--accent);font-weight:600}small,.sub{font-size:12px;color:var(--dim)
 header,.line,nav,.tools{display:flex;align-items:center;gap:10px}header{background:#13293a;color:white;padding:14px 22px}
 header svg{width:31px}header b{font-size:16px;letter-spacing:.25px}header span{color:#a8bfcd}
 header button{background:#243f52;border-color:#436075;font-size:13px}header button:hover{background:#355668}
+header a{color:#b9eee1;font-size:13px;margin-left:12px;text-underline-offset:3px}
 header .brand{margin-right:8px;border-right:1px solid #486070;padding-right:20px}
 .push{margin-left:auto}#version{color:#a4ded1;font-size:12px;font-weight:600}
 nav{padding:12px 20px;gap:9px;background:white;border-bottom:1px solid var(--line);overflow:auto;flex-shrink:0}
-nav button{display:flex;align-items:center;gap:10px;flex:1;white-space:nowrap;font-weight:500;border-color:var(--line)}
+nav button{display:flex;align-items:center;gap:10px;flex:1 0 auto;white-space:nowrap;font-weight:500;border-color:var(--line)}
 nav strong{font-weight:700;font-size:18px;margin-left:auto;font-variant-numeric:tabular-nums}
 nav button[aria-pressed=true]{background:#eef5f6;box-shadow:inset 0 0 0 1px var(--accent);border-color:var(--accent)}
 .badge{display:inline-grid;place-items:center;border-radius:6px;min-width:26px;height:26px;font-size:14px;font-weight:700;background:var(--chip);color:white}
@@ -50,7 +51,7 @@ dialog p{margin:12px 0}dialog label{display:grid;gap:5px;font-weight:600;margin:
 #notice{position:fixed;bottom:45px;left:50%;transform:translateX(-50%);background:#102635;color:white;padding:10px 16px;border-radius:8px;z-index:4}
 [hidden]{display:none!important}
 @media(max-width:1050px){nav button{gap:6px;font-size:12px;padding:7px}nav strong{font-size:15px}header .brand{display:none}nav{padding:10px}#hint{display:none}}
-@media(max-width:760px){header{padding:10px;gap:6px}h1{font-size:15px}header button{font-size:12px;padding:6px}header svg,#version,header span,footer{display:none}
+@media(max-width:760px){header{padding:10px;gap:6px}h1{font-size:15px}header button{font-size:12px;padding:6px}header svg,header a,#version,header span,footer{display:none}
 main{display:flex;flex-direction:column-reverse}aside{height:50%}#map{flex:1}.tools{padding:9px;gap:6px}.tools input,.tools select{padding:5px}
 #detail{padding:11px}#controls{top:10px;right:10px}#areas{top:10px;left:10px}#controls button{width:33px;height:33px}}
 </style>

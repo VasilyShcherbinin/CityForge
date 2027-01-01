@@ -2,11 +2,29 @@
 
 [Compare 15 street repairs](demo/ocean-village/repairs/index.html) · [Evidence and height checks](studies/ocean-village/repairs.md) · [Local photo audit workflow](scripts/audit/README.md)
 
-Download the [offline Southampton viewer](https://github.com/VasilyShcherbinin/CityForge/releases/download/southampton-ue-v2/Southampton-Viewer.zip), extract it and open `CityForge/index.html` in a WebGL browser. Open `repairs/index.html` for the latest before-and-after comparisons.
+CityForge builds an evidence-guided model of Southampton. Three.js generates the surface textures and renders the city in a WebGL 2 browser. The viewers run offline after packaging.
 
-[Start on the Unreal PC](docs/UNREAL_HANDOVER.md) · [Download the projects and model](https://github.com/VasilyShcherbinin/CityForge/releases/tag/southampton-ue-v2)
+**[City Centre audit](runs/quality/SurveyParade01/index.html)** · [Compare 20 Unreal frontages](runs/parade/SurveyParade01/compare.html) · [SurveyParade01 build notes](studies/city-centre/parade.md)
 
-CityForge builds an evidence-guided model of Southampton. To activate the local map links below, download [Southampton-GLB.zip](https://github.com/VasilyShcherbinin/CityForge/releases/download/southampton-ue-v2/Southampton-GLB.zip), extract it under `runs/preview` in the clone, then run `npm ci --prefix demo --ignore-scripts` and `node demo/ocean-village/bundle.mjs runs/preview/CityForge` from the repository root. Open the generated `demo/ocean-village/index.html` locally for the map and 96 comparisons. The Unreal project generates its assets and levels in the editor on first use.
+**[Compare 20 Three.js frontages](runs/three/Centre01/compare.html)** · [Explore the updated city in Three.js](runs/three/Centre01/index.html) · [Photographic review](studies/city-centre/three/README.md)
+
+[Original SurveyTower02 conversion](runs/three/SurveyTower02/index.html) · [Preview the clock tower](runs/three/SurveyTower02/viewer.jpg) · [Build the full scene](docs/THREE.md#surveytower02)
+
+The full local scene includes all 155 static meshes, 76 instance groups and 49 camera positions. Toggle Gaussian splats to compare the detail from matched renders with the underlying Three.js materials. The full build needs the prepared survey workspace.
+
+[Open the city map](demo/ocean-village/index.html) · [Explore Above Bar Street](runs/three/index.html) · [Three.js build guide](docs/THREE.md)
+
+To build from a fresh checkout, extract [Southampton-GLB.zip](https://github.com/VasilyShcherbinin/CityForge/releases/download/southampton-ue-v2/Southampton-GLB.zip) under `runs/preview`. Run these commands from the repository root with Node 22.20 or newer.
+
+```sh
+npm ci --prefix demo --ignore-scripts
+node demo/ocean-village/bundle.mjs runs/preview/CityForge
+node demo/ocean-village/export-textures.mjs
+```
+
+Open `demo/ocean-village/index.html` for the map and 96 comparisons. The last command also saves twelve sets of tileable PNG maps under `runs/three/textures`. The [Above Bar study](docs/THREE.md#above-bar-street) uses additional local geometry and texture sources.
+
+[Earlier packaged viewer](https://github.com/VasilyShcherbinin/CityForge/releases/download/southampton-ue-v2/Southampton-Viewer.zip) · [Archived Unreal workflow](docs/UNREAL_HANDOVER.md)
 
 [Window details](studies/ocean-village/home-details.md) · [Landmark changes](studies/ocean-village/landmark-details.md) · [Materials](studies/ocean-village/material-pass.md)
 

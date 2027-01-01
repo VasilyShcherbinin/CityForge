@@ -72,7 +72,7 @@
       },
       "explanation": "EA cells predate the completed envelope. OS generalised polygons support presence only. Compare developer evidence and keep EA discrepancy visible."
     },
-    "observed": "Measured plan. VQ0_13 context only. South affordable wing by the turning head follows the taper of the waterfront site. Four-level brick and dark balconies borrowed from the parallel north wing, no independent close view. Post-LiDAR development. Retain v2 height from the existing model. OS OpenMap Local confirms new footprint.",
+    "observed": "Southernmost by termination of river walk near treatment works. Vantor shows a roof and scaffolding or screens along south.",
     "change": "Hyatt House. Rebuild facade, deck stacks and roof profile on the v2 local datum with principal roof at 12.40 m.",
     "unknown": "Approximate bay spacing and deck depth. Reverse faces, infill, private and public realm details partly inferred. Require separate photo verification.",
     "eye": [
@@ -85,7 +85,37 @@
       -326.0,
       12.81
     ],
-    "fov": 72
+    "fov": 72,
+    "planning_ref": "Southampton Planning and Rights of Way Panel, 11 October 2022, 22/00588/REM p.4",
+    "planning_url": "https://www.southampton.gov.uk/moderngov/documents/s57887/2200588REM%20CQ%20Phase%206%20Panel.docx.pdf#page=4",
+    "likely_block": "F",
+    "findings": "River walk terminates at F. Landscaping between F and H2, parking between H2 and I2. All three four storeys with external balconies, I2 also with lower ground. Block names inferred from positions. Actual ODN unverified.",
+    "aerial": {
+      "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-154024.06410516426%2C6602292.329646025&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+      "tiles": [
+        130064.47741859795,
+        87884.21210606303
+      ],
+      "source": {
+        "OBJECTID": 2024103,
+        "SRC_DATE": 20250502,
+        "SRC_RES": 0.5,
+        "SRC_ACC": 8.47,
+        "SRC_DESC": "WV02",
+        "MinMapLevel": 12,
+        "MaxMapLevel": 19,
+        "NICE_NAME": "Vivid Advanced",
+        "DrawOrder": 80,
+        "SRC_DATE2": 1746144000000,
+        "NICE_DESC": "Vantor",
+        "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+        "ReleaseName": "Raster Basemaps 2025.R07"
+      },
+      "image": [
+        "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87884/130064",
+        "bf25ef7418b4f23692b716a5e26f2bcb43d59425be06a0349b2182208f983786"
+      ]
+    }
   },
   "way/1187552918": {
     "title": "Adonia and Arcadia",
@@ -219,7 +249,7 @@
       "sha256": "ab03a2094cde9fc4ce57bf570b4f6398a60113f1df41046deff6a434263ad06b",
       "author": "Crest Nicholson"
     },
-    "observed": "Measured plan. VQ0_13 context only. Middle residential bar north of the turning head. Crest Nicholson brochure p.12 depicts the named four-level brick block, external steel balcony frames with vertical posts and narrow dark lights. This is a CGI reference. No direct photograph. Post-LiDAR development. Retain v2 height from the existing model. OS OpenMap Local confirms new footprint.",
+    "observed": "Middle block between parking court and landscaped vista. Vantor appears to show early slab work only.",
     "change": "Hamwick House. Rebuild facade, deck stacks and roof profile on the v2 local datum with principal roof at 12.40 m.",
     "unknown": "Approximate bay spacing and deck depth. Reverse faces, infill, private and public realm details partly inferred. Require separate photo verification.",
     "eye": [
@@ -232,7 +262,37 @@
       -265.0,
       12.64
     ],
-    "fov": 79
+    "fov": 79,
+    "planning_ref": "Southampton Planning and Rights of Way Panel, 11 October 2022, 22/00588/REM p.4",
+    "planning_url": "https://www.southampton.gov.uk/moderngov/documents/s57887/2200588REM%20CQ%20Phase%206%20Panel.docx.pdf#page=4",
+    "likely_block": "H2",
+    "findings": "River walk terminates at F. Landscaping between F and H2, parking between H2 and I2. All three four storeys with external balconies, I2 also with lower ground. Block names inferred from positions. Actual ODN unverified.",
+    "aerial": {
+      "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-154022.50196616724%2C6602390.383399792&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+      "tiles": [
+        130064.48763706819,
+        87883.570703879
+      ],
+      "source": {
+        "OBJECTID": 2024103,
+        "SRC_DATE": 20250502,
+        "SRC_RES": 0.5,
+        "SRC_ACC": 8.47,
+        "SRC_DESC": "WV02",
+        "MinMapLevel": 12,
+        "MaxMapLevel": 19,
+        "NICE_NAME": "Vivid Advanced",
+        "DrawOrder": 80,
+        "SRC_DATE2": 1746144000000,
+        "NICE_DESC": "Vantor",
+        "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+        "ReleaseName": "Raster Basemaps 2025.R07"
+      },
+      "image": [
+        "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87883/130064",
+        "c59ee1b03cf691c2227e2b6628a0d5b50466ac2792fddf8e69ed6f1afd5f7e90"
+      ]
+    }
   },
   "way/1359088680": {
     "title": "Pembrook House",
@@ -323,7 +383,7 @@
       },
       "explanation": "EA cells predate the completed envelope. OS generalised polygons support presence only. Compare developer evidence and keep EA discrepancy visible."
     },
-    "observed": "Photographed frontage in JT6. Long red brick apartment frontage faces playground and paved footway with timber seats. Four levels of narrow paired dark framed openings. Balconies in clustered stacks with black balustrades. Post-LiDAR development. Retain v2 height from the existing model. OS OpenMap Local confirms new footprint.",
+    "observed": "Northern block abutting play courts. Vantor shows a green-grey flat roof and broad shadow on west, with southern scaffolding or screens. JT6 and JT7 support four above-grade floors by playground.",
     "change": "Pembrook House. Rebuild facade, deck stacks and roof profile on the v2 local datum with principal roof at 12.40 m.",
     "unknown": "Approximate bay spacing and deck depth. Reverse faces, infill, private and public realm details partly inferred.",
     "eye": [
@@ -336,7 +396,37 @@
       -211.0,
       13.24
     ],
-    "fov": 88
+    "fov": 88,
+    "planning_ref": "Southampton Planning and Rights of Way Panel, 11 October 2022, 22/00588/REM p.4",
+    "planning_url": "https://www.southampton.gov.uk/moderngov/documents/s57887/2200588REM%20CQ%20Phase%206%20Panel.docx.pdf#page=4",
+    "likely_block": "I2",
+    "findings": "River walk terminates at F. Landscaping between F and H2, parking between H2 and I2. All three four storeys with external balconies, I2 also with lower ground. Block names inferred from positions. Actual ODN unverified.",
+    "aerial": {
+      "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-153995.8939810209%2C6602469.403475277&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+      "tiles": [
+        130064.66168874013,
+        87883.05380730898
+      ],
+      "source": {
+        "OBJECTID": 2024103,
+        "SRC_DATE": 20250502,
+        "SRC_RES": 0.5,
+        "SRC_ACC": 8.47,
+        "SRC_DESC": "WV02",
+        "MinMapLevel": 12,
+        "MaxMapLevel": 19,
+        "NICE_NAME": "Vivid Advanced",
+        "DrawOrder": 80,
+        "SRC_DATE2": 1746144000000,
+        "NICE_DESC": "Vantor",
+        "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+        "ReleaseName": "Raster Basemaps 2025.R07"
+      },
+      "image": [
+        "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87883/130064",
+        "c59ee1b03cf691c2227e2b6628a0d5b50466ac2792fddf8e69ed6f1afd5f7e90"
+      ]
+    }
   },
   "way/226438330": {
     "title": "Otago House",
@@ -370,16 +460,17 @@
     "change": "Otago House. Rebuild facade, deck stacks and roof profile on the v2 local datum with principal roof at 11.78 m.",
     "unknown": "Approximate bay spacing and deck depth. Reverse faces, infill, private and public realm details partly inferred.",
     "eye": [
-      602.0,
-      -212.0,
-      11.637
+      546,
+      -214,
+      11.5
     ],
     "target": [
-      583.0,
-      -206.0,
-      13.98
+      566.3,
+      -204,
+      14
     ],
-    "fov": 74
+    "fov": 75,
+    "revision": "Otago street face and southeast return from JC3 and JC15. Shifted camera onto John Thornycroft Road side to check the end frame, shorter fly balconies, bollards and hedge."
   },
   "way/226438326": {
     "title": "Grafton House",
@@ -421,16 +512,17 @@
     "change": "Grafton House. Rebuild facade, deck stacks and roof profile on the v2 local datum with principal roof at 15.29 m.",
     "unknown": "Approximate bay spacing and deck depth. Reverse faces, infill, private and public realm details partly inferred.",
     "eye": [
-      617.0,
-      -180.0,
-      12.652
+      565,
+      -162,
+      12.4
     ],
     "target": [
-      598.0,
-      -179.0,
-      15.62
+      585,
+      -172,
+      15.3
     ],
-    "fov": 82
+    "fov": 83,
+    "revision": "Joiners Mews western portal and Grafton stair pier to its right. JC13 from the road side, JC15 looking south toward Otago."
   },
   "way/809973636": {
     "title": "Fairbourne Court and Anson Place",
@@ -535,16 +627,17 @@
     "change": "Ardent House. Rebuild facade, deck stacks and roof profile on the v2 local datum with principal roof at 15.10 m.",
     "unknown": "Approximate bay spacing and deck depth. Reverse faces, infill, private and public realm details partly inferred.",
     "eye": [
-      617.0,
-      -170.0,
-      12.886
+      572,
+      -148,
+      12.24
     ],
     "target": [
-      608.0,
-      -160.0,
-      15.89
+      596,
+      -154.5,
+      15.8
     ],
-    "fov": 96
+    "fov": 82,
+    "revision": "JC16 on John Thornycroft Road. New view towards projecting red stair, narrow buff bay and return of portal."
   },
   "way/226438319": {
     "title": "Amazon House",
@@ -578,16 +671,17 @@
     "change": "Amazon House. Rebuild facade, deck stacks and roof profile on the v2 local datum with principal roof at 11.80 m.",
     "unknown": "Approximate bay spacing and deck depth. Reverse faces, infill, private and public realm details partly inferred.",
     "eye": [
-      634.0,
-      -147.0,
-      12.668
+      603.8,
+      -112,
+      12.1
     ],
     "target": [
-      620.0,
-      -140.0,
-      15.14
+      610,
+      -131,
+      15
     ],
-    "fov": 78
+    "fov": 69,
+    "revision": "JC4 taken from the north near the crossing. Red corner with paired light and buff panel on the street face and stacked decks at the return."
   },
   "way/391466493": {
     "title": "Hawke House",
@@ -795,16 +889,17 @@
     "change": "Hurworth House. Rebuild facade, deck stacks and roof profile on the v2 local datum with principal roof at 12.05 m.",
     "unknown": "Approximate bay spacing and deck depth. Reverse faces, infill, private and public realm details partly inferred.",
     "eye": [
-      615.0,
-      -85.0,
-      12.432
+      621,
+      -85.9,
+      11.95
     ],
     "target": [
-      634.0,
-      -95.0,
+      633,
+      -94,
       14.75
     ],
-    "fov": 70
+    "fov": 89,
+    "revision": "Brick picture frame around the grey stair and paired steel decks in JL21. Shift clear of the tree opposite."
   },
   "way/386089647": {
     "title": "Acasta House",
@@ -872,7 +967,7 @@
     "scope": "direct",
     "unit": "1031",
     "locator": "Vantage_Tower",
-    "height": 85.0,
+    "height": 79.23,
     "levels": 27,
     "additional": [
       {
@@ -948,9 +1043,9 @@
       "studies/ocean-village/photos/block-check.json",
       "https://www.southampton.gov.uk/moderngov/documents/s29983/16.148%20-%20CQ4b%20-%20Panel%20Report%20-%2012.07.16%20ed.pdf#page=5"
     ],
-    "observed": "Photographed frontage in VQcomp_0. Faceted two-tone waterfront tower, bronze tall element on river side and shorter pale shoulder with long dark vertical slots, stacked balcony seams at opposing corners. Exposed walkway below. Post-LiDAR development. Retain v2 height from the existing model. OS OpenMap Local confirms new footprint.",
-    "change": "Vantage Tower. Rebuild facade, deck stacks and roof profile on the v2 local datum with principal roof at 85.00 m.",
-    "unknown": "Approximate bay spacing and deck depth. Reverse faces, infill, private and public realm details partly inferred.",
+    "observed": "Photographed frontage in VQcomp_0. Faceted two-tone waterfront tower, bronze tall element on river side and shorter pale shoulder with long dark vertical slots, stacked balcony seams at opposing corners. Exposed walkway below. May 2024 EA last returns support both roof plateaux. V2 raster predates the completed tower.",
+    "change": "Correct Vantage Tower bronze and pale roof heights to class 6 medians and shift the seam. Preserve original mapped outer plan and base.",
+    "unknown": "Floor counts from architectural study. Raised parapets, roof plant above 84 m ODN and recessed returns simplified.",
     "eye": [
       467.0,
       31.0,
@@ -961,7 +1056,31 @@
       -84.0,
       45.71
     ],
-    "fov": 81
+    "fov": 81,
+    "survey": {
+      "uri": "https://environment.data.gov.uk/tiles/collections/survey/lidar_point_cloud/2024/NaN/SU4010",
+      "date": "2024-05-07",
+      "source": "SU4210_P_13093_20240507_20240507.laz",
+      "license": "Contains Environment Agency information \u00a9 Environment Agency and/or database right 2024, Open Government Licence v3.0.",
+      "returns": 7129,
+      "classes": {
+        "1": 1033,
+        "2": 760,
+        "3": 66,
+        "4": 251,
+        "5": 2678,
+        "6": 2341
+      },
+      "upper_class6_count": 2111,
+      "lower_class6_count": 230,
+      "roof_z_odn": [
+        83.94,
+        72.5
+      ],
+      "v2_ground_z_odn": 4.71,
+      "fit": "Medians per class 6 roof partition above and below 80m ODN. Stepped edge at x + 0.535*(y+80) = 480.19 local ENU. Fitted over last returns within 0.20 m of either plateau. Four of 2,341 class 6 points are assigned to the other height by the linear split."
+    },
+    "shoulder": 67.79
   },
   "way/386089645": {
     "title": "Crossbow House",
@@ -1003,16 +1122,17 @@
     "change": "Crossbow House. Rebuild facade, deck stacks and roof profile on the v2 local datum with principal roof at 12.08 m.",
     "unknown": "Approximate bay spacing and deck depth. Reverse faces, infill, private and public realm details partly inferred.",
     "eye": [
-      615.0,
-      -79.0,
-      12.465
+      621,
+      -76.4,
+      11.71
     ],
     "target": [
-      638.0,
-      -76.0,
+      637,
+      -76.45,
       14.74
     ],
-    "fov": 66
+    "fov": 75,
+    "revision": "Brick surround of grey stair and balconies. JC75. Camera clears balcony in foreground."
   },
   "way/386094119": {
     "title": "Mitchell House",
@@ -1183,16 +1303,17 @@
     "change": "Ledbury House. Rebuild facade, deck stacks and roof profile on the v2 local datum with principal roof at 10.87 m.",
     "unknown": "Approximate bay spacing and deck depth. Reverse faces, infill, private and public realm details partly inferred.",
     "eye": [
-      616.0,
-      -47.0,
-      11.484
+      614,
+      -50,
+      12.26
     ],
     "target": [
-      631.0,
-      -46.0,
-      14.48
+      631,
+      -46,
+      14.65
     ],
-    "fov": 91
+    "fov": 86,
+    "revision": "JC67. Three centrally stacked balconies on a cream field immediately above the drive. Brick picture frames and hedge either side."
   },
   "way/809973630": {
     "title": "Azera Apartments",
@@ -1262,22 +1383,31 @@
         "author": "Rightmove listing photographer",
         "listing_address": "13, Duchess House, John Thornycroft Road, Southampton SO19 9SX",
         "reference": "JC54"
+      },
+      {
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/bcf1868c9/168467465/bcf1868c9db53587fc0c7402f657e1ed_max_656x437.jpeg",
+        "photo_sha256": "123810ca6a6fb04218fd86a86d2e44d1b2cf6e317e3f5e797a434c40d72d7831",
+        "url": "https://www.rightmove.co.uk/house-prices/details/8d315755-2309-4cf7-bef6-dca129901e63",
+        "author": "Rightmove listing photographer",
+        "listing_address": "12, Juno House, John Thornycroft Road, Southampton SO19 9SW",
+        "reference": "JC49"
       }
     ],
-    "observed": "Photographed frontage in JC53. Light grey field and darker top cladding, stacks of grey balconies with metal rails flanking a broad plain pier, shrubs and terraced planters in front.",
+    "observed": "Photographed court elevation in JC53, light grey field with dark upper storey and metal rails flanking a broad plain pier. Shrubs and terraced planters. Approximate street corner in JC49.",
     "change": "Duchess House. Rebuild facade, deck stacks and roof profile on the v2 local datum with principal roof at 13.79 m.",
     "unknown": "Approximate bay spacing and deck depth. Reverse faces, infill, private and public realm details partly inferred.",
     "eye": [
-      603.0,
-      15.0,
-      12.548
+      606,
+      8,
+      12.04
     ],
     "target": [
-      634.0,
-      4.0,
-      16.27
+      628,
+      -1,
+      16.25
     ],
-    "fov": 77
+    "fov": 78,
+    "revision": "JC53 shows court side. Red end and dark grey cap visible on street face at right of JC49 opposite crossing, based on contiguous Juno and Duchess geometry. End assignment inferred from nearby Ledbury and library."
   },
   "way/367512477": {
     "title": "Juno House",
@@ -1319,16 +1449,17 @@
     "change": "Juno House. Rebuild facade, deck stacks and roof profile on the v2 local datum with principal roof at 15.55 m.",
     "unknown": "Approximate bay spacing and deck depth. Reverse faces, infill, private and public realm details partly inferred.",
     "eye": [
-      681.0,
-      -17.0,
-      15.929
+      636,
+      30,
+      13.9
     ],
     "target": [
-      664.0,
-      3.0,
-      18.3
+      656,
+      20,
+      17.4
     ],
-    "fov": 78
+    "fov": 85,
+    "revision": "JC49 and JC50 seen from John Thornycroft Road, pale projecting stair cores break dark top. Western end at road junction in JC49 likely belongs to adjoining Duchess. Exact boundary between blocks uncertain."
   },
   "way/815055531": {
     "title": "Spenser and Ventura",

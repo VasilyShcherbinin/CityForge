@@ -1,0 +1,52 @@
+{
+ "way/289406013": {
+  "title": "Former structure in the fenced industrial yard, Millbank Street",
+  "plot": "4794",
+  "scope": "direct",
+  "url": "https://www.rightmove.co.uk/properties/155812862",
+  "author": "Rightmove commercial archive",
+  "era": "Listing checked against May 2024 Environment Agency point survey",
+  "face": "Millbank Street",
+  "eye": [
+   288.309,
+   1563.751,
+   4.356
+  ],
+  "target": [
+   305.219,
+   1551.157,
+   4.731
+  ],
+  "fov": 75,
+  "observed": "OSM footprint lies on open hardstanding at right of the office, behind steel palisade fencing and a closed vehicle gate. Aerial and two street views confirm a clear yard. EA 7 May 2024 has 359 of 363 points below 0.5 m above the plot datum within a 0.55 m inset. Four high returns flank the adjacent workshop.",
+  "change": "Retire obsolete block. Drape a hardstanding patch over the terrain. Reconstruct the angled steel palisade boundary and closed gate across the private entrance. No access from Millbank Street.",
+  "unknown": "Former building no longer visible. Survey ground offset, exact gate mechanism and changes since the listing remain uncertain. Do not count as a surviving building.",
+  "rights": "Reference only. No photograph redistributed.",
+  "anchor": "Millbank Street commercial listing 155812862",
+  "image_url": "https://media.rightmove.co.uk/property-photo/508090568/155812862/508090568474e0d7724e80b229a04f4a.jpeg",
+  "photo_sha256": "08a686d3a7bd733d4393d7c77591a3bb510125a881590e4d781f0da9a7978b06",
+  "secondary": "https://www.openstreetmap.org/way/289406013",
+  "additional_images": [
+   "https://media.rightmove.co.uk/property-photo/c90a6df46/155812862/c90a6df46275779f1552930a7638b4e5.jpeg",
+   "https://media.rightmove.co.uk/property-photo/ff4a1f730/155812862/ff4a1f730f85303f26c71a2e40165163.jpeg",
+   "https://media.rightmove.co.uk/property-photo/8dcb2ab83/155812862/8dcb2ab83e815b12458a67563b3e6fc2.jpeg"
+  ],
+  "finish": [
+   "red",
+   "black"
+  ],
+  "style": "yard",
+  "label": "-",
+  "edge": 6,
+  "roof": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "lights": 4,
+  "entry": "C",
+  "alignment": "way/289405947"
+ }
+}

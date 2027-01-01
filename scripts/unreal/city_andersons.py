@@ -138,7 +138,7 @@ class Anderson(Albert):
         b(x, -0.251, base, 1.151, 0.608, top - base + 0.126, GREY)
         b(x, -0.589, base + 0.127, 0.997, 0.081, top - base - 0.163, (108, 119, 126))
         b(x, -0.511, top - 0.133, 1.273, 0.738, 0.306, SLATE)
-        b(x, -0.387, base + (top - base) * 0.5, 0.044, 0.574, top - base, BASE)
+        b(x, -0.387, base, 0.044, 0.574, top - base, BASE)
 
     def houses(self, count, w, start=0):
         b = self.box
@@ -248,7 +248,9 @@ class Anderson(Albert):
             )
         self.angles.pop()
         self.angles.append(self.edge)
-        self.flank(self.w, 2, 3)
+        # End canopy stops where the inset longer elevation starts.
+        inset = self.w * 0.5 - (5.743 if south else 5.118)
+        self.flank(self.w - inset, 2, 3, -inset * 0.5)
         self.angles.pop()
 
     def school(self):

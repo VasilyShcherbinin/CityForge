@@ -1,0 +1,52 @@
+{
+ "way/185769629": {
+  "title": "Northam Community Centre, formerly Northam Public Elementary School (1889)",
+  "scope": "direct",
+  "plot": "4887",
+  "url": "https://iwalkalone.co.uk/memory-lane/",
+  "author": "I Walk Alone, Memory Lane",
+  "era": "2021 photographs and EA survey of 7 May 2024",
+  "eye": [
+   146.438,
+   1597.516,
+   4.711
+  ],
+  "target": [
+   152.966,
+   1583.893,
+   6.79
+  ],
+  "fov": 83,
+  "face": "Peel Street, from Kent Street",
+  "observed": "Steep brick gables with pale courses, dark bands, three louvred slots and four lancets in three pointed openings. Dark green reveals to northern and central gables, white trim to south. Recessed classroom strip under small gables, stepped buttresses and railings. Northam Community Centre board at northern corner, paired red doors at south and dated 1889 plaque.",
+  "change": "Partition the EA roof into three street gables, classroom range with paired and flanking subordinate gables, chimney, service roofs and rear school hall. Add separate railings, gates and signboard to the original OSM school plot.",
+  "unknown": "Eastern and northern gable placement partly inferred from LiDAR and Kent Street photo. Some rear courts and windows masked by trees. Chimney trim, lettering below centre name, small ancillary openings, finials and access controls simplified. Internal use not inferred.",
+  "rights": "Reference only. No photographs redistributed.",
+  "anchor": "Former school between Kent Street and Peel Street, seen across Cable Street from the Glenmore Centre",
+  "secondary": "https://www.onthemarket.com/details/14432131/",
+  "image_url": "https://iwalkalone.co.uk/wp-content/uploads/2021/10/IMG_3208-1024x754.jpg",
+  "additional_image": "https://media.onthemarket.com/properties/14432131/1491237692/image-3-1024x1024.jpg",
+  "detail_views": [
+   "https://iwalkalone.co.uk/wp-content/uploads/2021/10/IMG_3210-768x1024.jpg",
+   "https://iwalkalone.co.uk/wp-content/uploads/2021/10/IMG_3214-768x1024.jpg"
+  ],
+  "photo_sha256": "feb1a9bdf4d8d6e97ecc9d749d9f77157b74506b554b9b501c8a4ad5fa8e2179",
+  "edge": 1,
+  "style": "school",
+  "label": "NORTHAM COMMUNITY CENTRE",
+  "finish": [
+   "red",
+   "black"
+  ],
+  "roof": [
+   9.368,
+   5.188,
+   1.317,
+   9.32,
+   4.916
+  ],
+  "lights": 3,
+  "entry": "R",
+  "cloud": "SU4212_P_13093_20240507_20240507.laz"
+ }
+}

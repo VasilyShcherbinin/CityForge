@@ -170,6 +170,7 @@ class Court(Terrace):
             for h in (z + 3.674, z + 6.527):
                 self.sash(px, py - 0.087, h, 1.143, 1.208)
         self.sash(0, -0.148, z + 1.091, 1.134, 1.122)
+        self.sash(0, -0.163, top - 2.397, 0.984, 0.647)
         self.sash(x, y - 0.093, top - 2.181, 0.977, 1.237)
         b(x, y - 0.153, z - 0.073, 1.243, 0.184, 2.235, colour)
         b(x, y - 0.472, z + 2.316, 2.427, 1.038, 0.182, colour)
@@ -252,7 +253,9 @@ class Court(Terrace):
         Villa.hip(self, self.shape, 8.884, 10.943, MID)
         for i in range(4):
             x = (i - 1.5) * 5.332
-            opening(self, x, 0.092, 0.425, 4.837, 2.174, 4, 1, DARK)
+            opening(self, x + 0.511, 0.092, 0.425, 3.459, 2.174, 3, 1, DARK)
+            opening(self, x - 1.886, 0.13, 0.194, 1.027, 2.413, 1, 2, WHITE)
+            b(x - 1.245, -0.119, 0.077, 0.122, 0.287, 2.55, WHITE)
             b(
                 x,
                 -0.185,

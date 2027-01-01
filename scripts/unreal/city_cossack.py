@@ -40,6 +40,8 @@ class Green(Terrace):
         top = (13.288 if n % 2 else 13.142) - self.z
         z = self.surface(0, -0.624) + 0.112
         wall = COLOURS[REGISTER[self.key]["shade"]]
+        if n == 24:
+            wall = (225, 205, 162)
         prism(self, self.shape, -1.037, top, wall, "paint", roof=DARK)
         b(0, -0.019, top - 0.052, w + 0.009, 0.197, 0.093, DARK)
         b(0, -0.019, top - 0.115, w + 0.011, 0.139, 0.103, wall)
@@ -78,7 +80,7 @@ class Green(Terrace):
             for s in (-1, 1):
                 b(x + s * 0.684, -1.126, z, 0.091, 0.109, 2.173, WOOD)
             self.frame = self.door = WOOD
-        if n == 30:
+        if n in (24, 30):
             self.door = DARK
         depth = 1.114 if n in (6, 8) else 0.012
         self.entry(x, -depth, 1.047, z, False)

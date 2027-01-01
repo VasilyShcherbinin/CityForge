@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Above Bar Street · CityForge</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#123138;color:#f9f8f3;font:14px/1.4 system-ui;display:grid;grid-template-rows:auto 1fr auto;height:100dvh}
+header,footer,nav{display:flex;align-items:center;gap:8px}
+header,footer{justify-content:space-between;padding:14px 2.4vw;flex-wrap:wrap}
+header{background:#f8f8f2;color:#14383f}
+h1{margin:0;font:26px Georgia,serif}
+small{display:block;font:600 10px monospace;color:#126463;letter-spacing:1.6px;margin-bottom:4px}
+button,select{font:inherit;padding:8px 12px;border:1px solid #b3c9c7;border-radius:6px;background:transparent;color:inherit;cursor:pointer}
+button:hover,select:hover{background:#e0eeeb}
+#save{color:white;background:#0b5e64;border-color:#0b5e64}
+main{position:relative;min-height:0}
+canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+#loader{position:absolute;top:46%;width:100%;text-align:center}
+footer{color:#d8e6e4;font-size:12px}
+a{color:inherit}
+@media(max-width:730px){header,footer{padding:8px 12px}h1{font-size:21px}button,select{padding:7px}nav{max-width:100%}select{min-width:0;flex:1}footer span:first-child{display:none}}
+</style>
+<header>
+<div><small>CITYFORGE / SOUTHAMPTON</small><h1>Above Bar Street</h1></div>
+<nav aria-label="Street views">
+<button id="prev" aria-label="Previous view">←</button>
+<select aria-label="Camera"></select>
+<button id="next" aria-label="Next view">→</button>
+<button id="reset">Reset</button>
+<button id="save">Save PNG</button>
+</nav>
+</header>
+<main><div id="loader">Preparing the street and materials…</div></main>
+<footer>
+<span>Drag to orbit · Right-drag to pan · Scroll to zoom · ← → to change view</span>
+<span>Map © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> · Elevation © Environment Agency 2022, <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">OGL v3</a> · Scans CC0, Poly Haven &amp; ambientCG</span>
+</footer>
+<script>window.DATA=__SCENE__;</script>
+<script>__APP__</script>
+</html>

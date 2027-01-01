@@ -1,5 +1,9 @@
 # Phase 3 | Above Bar, Guildhall Square and the western edge of East Park
 
+[Open the Three.js street viewer](../../runs/three/index.html) · [Rebuild and render the twelve views](../../docs/THREE.md#above-bar-street)
+
+The browser build uses the same staged geometry and cameras. The measurements and replay instructions below describe the earlier Unreal version.
+
 [Interactive comparison](../../runs/grove/index.html) | [All twelve views](../../runs/grove/before-after.jpg) | [Above Bar](../../runs/grove/canopy.jpg) | [Guildhall Square](../../runs/grove/guildhall.jpg) | [East Park](../../runs/grove/east-park.jpg) | [Verification](../../runs/grove/SurveyGrove04/verified.json)
 
 SurveyGrove04 is a separate UE level based on [SurveyPortrait02](portrait.md). The links to local outputs work after the study runs. The release, building grades, browser model and earlier maps remain unchanged.

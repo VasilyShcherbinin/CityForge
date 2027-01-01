@@ -230,8 +230,30 @@ class Plot(House):
         elif kind in ("square", "porch"):
             self.box(x, -0.358, z - 0.662, span, 0.782, 3.04, self.wall, self.role)
             self.light(x, 0.806, z + 0.813, span - 0.254, 1.337, 3)
-            self.pent(x, span + 0.137, z + 2.313, 0.893)
+            if n == "60":
+                # The extension sits under one continuous lean-to and has
+                # painted masonry below the full-width window.
+                self.box(
+                    x, -0.776, z - 0.521, span + 0.024, 0.111, 1.242, IVORY, "paint"
+                )
+                self.pent(0, w - 0.059, z + 2.298, 0.946)
+                for j in range(4):
+                    self.box(
+                        0,
+                        -0.875 + j * 0.213,
+                        z + 2.319 + j * 0.101,
+                        w - 0.052,
+                        0.077,
+                        0.043,
+                        (100, 70, 51),
+                        "tile",
+                    )
+                self.door = (58, 48, 44)
+            else:
+                self.pent(x, span + 0.137, z + 2.313, 0.893)
             upper_w = 1.278 if n in ("26", "48") else min(span - 0.352, 1.95)
+            if n == "60":
+                upper_w = 1.374
             self.light(x, 0.064, z + 3.359, upper_w, 1.313)
             if kind == "porch":
                 self.gable(dx, 1.341, z + 2.169, 0.612, 0.653, WHITE)
@@ -277,6 +299,29 @@ class Plot(House):
                         IVORY,
                         "ashlar",
                     )
+        if n == "60":
+            for j in range(29):
+                px = w * (0.5 - (j + 0.5) / 29)
+                h = self.surface(px, -1.957)
+                self.box(
+                    px,
+                    -1.957,
+                    h - 0.176,
+                    w / 29 - 0.013,
+                    0.086,
+                    1.135 + (j % 3) * 0.016,
+                    (84 + j % 4 * 4, 57, 44),
+                )
+            for px in (-w * 0.48, -w * 0.213, w * 0.48):
+                self.box(
+                    px,
+                    -1.918,
+                    self.surface(px, -1.918) - 0.159,
+                    0.12,
+                    0.133,
+                    1.217,
+                    (71, 49, 39),
+                )
         if n in ("45", "53", "60"):
             for j in range(25):
                 width = 0.252 if j % 2 else 0.409
@@ -308,7 +353,6 @@ class Plot(House):
             "46",
             "47",
             "57",
-            "60",
             "66",
         ):
             self.boundary(

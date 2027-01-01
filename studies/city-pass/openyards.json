@@ -1,0 +1,104 @@
+{
+ "way/809969858": {
+  "title": "End of service lane east of Church Mews, off Obelisk Road",
+  "scope": "direct",
+  "face": "south down the lane",
+  "era": "10 May 2025 Vantor GE01, checked against 7 May 2024 EA last returns and October 2026 OS OpenMap Local SU.",
+  "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-153176.22484250247%2C6602719.894201158&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+  "tiles": [
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175762/260139",
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175762/260140",
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175763/260139",
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175763/260140"
+  ],
+  "secondary": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+  "credit": "Esri World Imagery, Vantor GE01. 0.46 m pixels, reported accuracy 8.47 m. External references only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right 2019. Open Government Licence v3.0.",
+  "map_record": {
+   "camera": "C1087",
+   "street": "Unnamed service",
+   "area_m2": 34.404,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 1.186,
+   "nearest_record": [
+    "SU_Building.shp",
+    724163
+   ],
+   "matches": []
+  },
+  "flight_record": {
+   "count": 125,
+   "median_ODN_m": 17.46,
+   "max_ODN_m": 19.05,
+   "class6": 0,
+   "tile": "SU4210",
+   "flight": "P_13093",
+   "url": "https://environment.data.gov.uk/tiles/collections/survey/lidar_point_cloud/2024/NaN/SU4010"
+  },
+  "observed": "Pale lane ends at a low, mottled open surface alongside the long pitched roof to the west. Darker vegetation around the south and east edges. No garage roof visible. All 9 original samples differ from assumed height by about 6 m. No class 6 building returns among 125 newer survey points. Closest OS building is 1.186 m outside the polygon.",
+  "change": "Remove assumed six-metre volume and window features. Restore a terrain-following apron on the original parcel. Keep its source ID as an open site.",
+  "unknown": "Hard surface material and exact edge treatment uncertain. No claim of vehicular rights, ownership, parking allocation or demolition date.",
+  "eye": [
+   1024.935,
+   -45.636,
+   24.761
+  ],
+  "target": [
+   1021.15,
+   -53.968,
+   18.422
+  ],
+  "fov": 63
+ },
+ "way/759907254": {
+  "title": "Open plot southwest of 75 Mortimer Road",
+  "scope": "direct",
+  "face": "looking north-west from Mortimer Road",
+  "era": "10 May 2025 Vantor GE01, checked against 7 May 2024 EA last returns and October 2026 OS OpenMap Local SU.",
+  "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-152955.48072168554%2C6604052.09704048&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+  "tiles": [
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175744/260142",
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175744/260143",
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175745/260142",
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175745/260143"
+  ],
+  "secondary": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+  "credit": "Esri World Imagery, Vantor GE01. 0.46 m pixels, reported accuracy 8.47 m. External references only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right 2019. Open Government Licence v3.0.",
+  "map_record": {
+   "camera": "C3182",
+   "street": "Mortimer Road",
+   "area_m2": 31.769,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 1.265,
+   "nearest_record": [
+    "SU_Building.shp",
+    723323
+   ],
+   "matches": []
+  },
+  "flight_record": {
+   "count": 74,
+   "median_ODN_m": 23.149,
+   "max_ODN_m": 23.876,
+   "class6": 0,
+   "tile": "SU4410",
+   "flight": "P_13093",
+   "url": "https://environment.data.gov.uk/tiles/collections/survey/lidar_point_cloud/2024/NaN/SU4010"
+  },
+  "observed": "Unroofed hard surface on the street side between the Poole Road return and Mortimer Road terrace. No discernible facade, roof ridge or cast shadow from a wall. All 25 original samples differ from assumed height by about 6 m. No class 6 building returns among 74 newer survey points. Closest OS building is 1.265 m outside the polygon.",
+  "change": "Remove assumed six-metre volume and window features. Restore a terrain-following apron on the original parcel. Keep its source ID as an open site.",
+  "unknown": "Hard surface material and exact edge treatment uncertain. No claim of vehicular rights, ownership, parking allocation or demolition date.",
+  "eye": [
+   1160.674,
+   781.527,
+   29.867
+  ],
+  "target": [
+   1153.492,
+   786.55,
+   23.461
+  ],
+  "fov": 63
+ }
+}

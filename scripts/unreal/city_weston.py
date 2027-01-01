@@ -398,7 +398,16 @@ class Weston(Northbrook):
             "56",
             "58",
         ):
-            self.garden(x, w * 0.773, 2.65)
+            if n in ("15", "17"):
+                y = -2.65
+                span = w * 0.778
+                h = self.surface(x, y)
+                self.box(x, y, h - 0.259, span, 0.239, 1.051, IVORY, "paint")
+                for px in (x - span * 0.49, x + span * 0.49):
+                    self.box(px, y, h - 0.321, 0.282, 0.306, 1.393, WHITE)
+                    self.box(px, y, h + 1.068, 0.314, 0.357, 0.119, WHITE)
+            else:
+                self.garden(x, w * 0.773, 2.65)
         if n in ("19", "21", "23", "25", "31", "33", "58"):
             self.hedge(x, -2.135, w * 0.786, 1.56 if n == "58" else 0.993)
         if n in ("58", "48"):

@@ -33,7 +33,7 @@ from itertools import pairwise
 
 
 class Block(Terrace):
-    def access(self, red):
+    def access(self, red, n):
         b, w, z = self.box, self.width, self.base
         count = 8 if red else 7 if w > 36 else 6
         h = 2.609
@@ -57,6 +57,14 @@ class Block(Terrace):
         b(0, -0.822, z + h * (4 if red else 3) - 0.233, w, 1.709, 0.209, FRAME)
         for i in range(count):
             x = (i + 0.5) * step - w / 2
+            if n == 3786 and i == count - 1:
+                # Pale end screen and two ranks of dark stair lights.
+                b(w / 2 - 1.357, -1.699, z - 0.354, 2.778, 0.167, 10.571, FRAME)
+                for j in range(4):
+                    self.light(
+                        w / 2 - 1.357, 1.846, z + 0.481 + 2.609 * j, 2.391, 1.742, 2
+                    )
+                continue
             if red:
                 b(x - step / 2, -1.612, z - 0.561, 0.109, 0.126, 11.141, WHITE)
             for j in range(4 if red else 3):
@@ -69,7 +77,7 @@ class Block(Terrace):
                     1.053,
                     0.07,
                     2.011,
-                    (65, 78, 85) if red else WHITE,
+                    (65, 78, 85) if red else (75, 109, 128) if n == 3786 else WHITE,
                 )
                 for f in [-1, 1]:
                     b(
@@ -110,7 +118,7 @@ class Block(Terrace):
                     1.55,
                     0.083,
                     0.679,
-                    (159, 185, 167) if j == 0 and i % 2 else PALE,
+                    (159, 185, 167) if j == 0 and (i % 2 or n == 3909) else PALE,
                 )
                 self.light(a, 0.256, l + 0.799, 1.441, 1.447, 2)
                 if j < 2:
@@ -194,7 +202,7 @@ class Block(Terrace):
             elif side == "plain":
                 self.plain(n)
             else:
-                self.access(side == "red")
+                self.access(side == "red", n)
             if reverse:
                 self.angles.pop()
 

@@ -1,0 +1,94 @@
+{
+ "way/185769661": {
+  "title": "34 Peel Street, Northam",
+  "plot": "4945",
+  "scope": "direct",
+  "url": "https://www.rightmove.co.uk/house-prices/details/8f5c2789-5849-43ce-929b-d9836c831c01",
+  "author": "Rightmove archived property photograph",
+  "era": "Historic sale and EA survey 7 May 2024",
+  "face": "Peel Street",
+  "eye": [
+   150.88,
+   1578.232,
+   4.548
+  ],
+  "target": [
+   141.009,
+   1582.283,
+   5.33
+  ],
+  "fov": 67,
+  "observed": "Number visible beside right-hand white door. Pale painted brick with exposed red headers. White casements, satellite, short red front wall. Rear photograph confirms inset corner and two-storey wing. Blue garage door and pale horizontal cladding to left.",
+  "change": "Use both forward and return ridge measurements. White brick and sills, individual white doors and casements, red headers and boundary. Add missing adjoining garage in the measured gap to the factory, independently from the house footprint.",
+  "unknown": "Current bin positions, garden planting and repainting unresolved. Garage ownership and internal use not established. Parcel coordinates unchanged.",
+  "rights": "Reference only. No photographs redistributed.",
+  "anchor": "34 Peel Street",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/0dcdb00cc/164813093/0dcdb00cc779f16d087e4561e86f9671_max_656x437.jpeg",
+  "photo_sha256": "71decd4f1c0d0d774168db356235bb1e9ea8936d33d28f0e992bbe3e59539068",
+  "secondary": "https://www.openstreetmap.org/way/185769661",
+  "additional_image": "https://media.rightmove.co.uk/dir/property-photo/c0b22e50a/164813093/c0b22e50a6d1f30b52ad584907f786ab_max_656x437.jpeg",
+  "finish": [
+   "cream",
+   "black"
+  ],
+  "style": "white",
+  "label": "-",
+  "edge": 4,
+  "roof": [
+   7.514,
+   3.92,
+   0.562,
+   7.554,
+   6.894
+  ],
+  "lights": 2,
+  "entry": "R",
+  "cloud": "SU4212_P_13093_20240507_20240507.laz"
+ },
+ "way/185769660": {
+  "title": "White house adjoining 34 Peel Street, Northam",
+  "plot": "4956",
+  "scope": "direct",
+  "url": "https://www.rightmove.co.uk/house-prices/details/8f5c2789-5849-43ce-929b-d9836c831c01",
+  "author": "Rightmove archived property photograph",
+  "era": "Historic sale and EA survey 7 May 2024",
+  "face": "Peel Street",
+  "eye": [
+   153.098,
+   1585.427,
+   4.508
+  ],
+  "target": [
+   142.375,
+   1586.72,
+   5.29
+  ],
+  "fov": 67,
+  "observed": "Immediate attached neighbour on right in number 34 photo. Painted brick, white frames and red headers, glazed left door, dark pipe on end corner and green bins.",
+  "change": "Use both forward and return ridge measurements. White brick and sills, individual white doors and casements, red headers and boundary. Set the rear projection on the correct half.",
+  "unknown": "Current bin positions, garden planting and repainting unresolved. Number unverified. The rear is only partly visible.",
+  "rights": "Reference only. No photographs redistributed.",
+  "anchor": "34 Peel Street",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/0dcdb00cc/164813093/0dcdb00cc779f16d087e4561e86f9671_max_656x437.jpeg",
+  "photo_sha256": "71decd4f1c0d0d774168db356235bb1e9ea8936d33d28f0e992bbe3e59539068",
+  "secondary": "https://www.openstreetmap.org/way/185769660",
+  "additional_image": "https://media.rightmove.co.uk/dir/property-photo/c0b22e50a/164813093/c0b22e50a6d1f30b52ad584907f786ab_max_656x437.jpeg",
+  "finish": [
+   "cream",
+   "black"
+  ],
+  "style": "white",
+  "label": "-",
+  "edge": 1,
+  "roof": [
+   7.547,
+   3.92,
+   0.562,
+   7.521,
+   6.926
+  ],
+  "lights": 2,
+  "entry": "L",
+  "cloud": "SU4212_P_13093_20240507_20240507.laz"
+ }
+}
