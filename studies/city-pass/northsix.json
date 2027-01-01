@@ -1,0 +1,484 @@
+{
+ "way/236552634": {
+  "title": "Auto Wheels, 65 Millbrook Road East",
+  "scope": "direct",
+  "plot": "4858",
+  "face": "Local edge 1",
+  "url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/pdf/f7671ea5bef1330a9c8beef25ce3620b.pdf",
+  "image_url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/pdf/f7671ea5bef1330a9c8beef25ce3620b.pdf#page=1",
+  "photo_sha256": "9a4177a7d279063dc641c254112aa0140b303a377d34c5c04b656faf76293dd2",
+  "secondary": "https://www.openstreetmap.org/way/236552634",
+  "anchor": "65 Millbrook Road East sale document, 490.90 sqm, p.1 and p.4",
+  "author": "Vail Williams",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/pdf/f7671ea5bef1330a9c8beef25ce3620b.pdf#page=4",
+   "https://docs.planning.org.uk/20251114/71/T5B7P1OZ00D00/634ham04120qysf5.pdf"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175728/260074",
+  "aerial_sha256": "ac518d9353dfff8aa80a9920caf31086e2c40de1535d758e8aee776e3fdbd220",
+  "observed": "Very shallow gable over a brick plinth. Vertical silver sheeting, left personnel door and offset loading door, right office and green lettering on a narrow charcoal fascia. Paved yard with side parking.",
+  "change": "Model the shutter and individual ribs, two office lights, sign board and six rooflight strips against the surveyed west slope. Keep the vehicle approach open.",
+  "unknown": "Sale offered vacant possession. Tenant lettering records the photographed period. Vehicles, small signs, roller opening and fit-out not replicated.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   -2175.406,
+   1533.558,
+   14.911
+  ],
+  "target": [
+   -2171.956,
+   1550.7,
+   14.962
+  ],
+  "fov": 66,
+  "style": "northsix",
+  "edge": 1,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "4858",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   5.641,
+   -0.504,
+   0.102,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 1246,
+   "z_relative_percentiles_5_50_95": [
+    4.923,
+    5.25,
+    5.587
+   ]
+  },
+  "map_record": {
+   "camera": "C4858",
+   "street": "Unnamed service",
+   "area_m2": 476.433,
+   "overlap_m2": 461.451,
+   "fraction": 0.96855,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    730015
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     730015,
+     461.451
+    ]
+   ]
+  },
+  "source_hash_note": "Hash covers the full seven-page brochure."
+ },
+ "way/235883883": {
+  "title": "West Hill Court, Hill Lane",
+  "scope": "direct",
+  "plot": "4900",
+  "face": "Local edge 8",
+  "url": "https://www.onthemarket.com/details/20719544/",
+  "image_url": "https://media.onthemarket.com/properties/20719544/1657495105/image-0-1024x1024.jpg",
+  "photo_sha256": "93ba3dd4c330efb8325774acbfb26ef0b1f2cf98db591bfcaccf9695ede5e597",
+  "secondary": "https://www.openstreetmap.org/way/235883883",
+  "anchor": "West Hill Court, Hill Lane. Hill Lane elevation has lettering. Parking-side elevation faces east.",
+  "author": "Leaders via OnTheMarket",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.onthemarket.com/properties/20719544/1657495105/image-9-1024x1024.jpg",
+   "https://media.onthemarket.com/properties/20719544/1657495105/image-8-1024x1024.jpg",
+   "https://media.onthemarket.com/properties/20719544/1657495105/image-10-1024x1024.jpg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175728/260083",
+  "aerial_sha256": "a28f46c6b6416fdebc1914f106cd814e6c6c45018e4dcd14b7fc21e89bf2e3aa",
+  "observed": "The front lawn conceals the fourth level which is exposed at the parking court downhill. Similar paired red brick wings have individual railings on the end bays, one small recessed balcony, brown and ivory frames, deep soffits and intersecting tiled hips.",
+  "change": "Split the wings either side of a narrow spine as measured from the 2024 last returns. Model the slope, balconies, alternating windows, name on Hill Lane and bracketed roof ends.",
+  "unknown": "Side entrances and courtyard walls unseen. Verify setbacks, ground-floor access and trees on the parking side. The v2 collision footprint includes the gaps either side of the spine.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   -1685.067,
+   1577.828,
+   14.216
+  ],
+  "target": [
+   -1710.561,
+   1574.975,
+   16.794
+  ],
+  "fov": 64,
+  "style": "northsix",
+  "edge": 8,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "4900",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   12.192,
+   5.537,
+   0.516,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 869,
+   "z_relative_percentiles_5_50_95": [
+    0.192,
+    10.824,
+    12.158
+   ]
+  },
+  "map_record": {
+   "camera": "C4900",
+   "street": "Hill Lane",
+   "area_m2": 470.822,
+   "overlap_m2": 408.061,
+   "fraction": 0.8667,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    730105
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     730105,
+     408.061
+    ]
+   ]
+  }
+ },
+ "way/236552635": {
+  "title": "Croxley House and rear workshop, 63 Millbrook Road East",
+  "scope": "plan",
+  "plot": "4811",
+  "face": "Local edge 6",
+  "url": "https://docs.planning.org.uk/20251114/71/T5B7P1OZ00D00/634ham04120qysf5.pdf",
+  "image_url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/pdf/f7671ea5bef1330a9c8beef25ce3620b.pdf#page=1",
+  "photo_sha256": "9a4177a7d279063dc641c254112aa0140b303a377d34c5c04b656faf76293dd2",
+  "secondary": "https://www.openstreetmap.org/way/236552635",
+  "anchor": "63 Millbrook Road East between timber and alloy wheel works",
+  "author": "PC Environmental site description and Vail Williams side view",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/pdf/f7671ea5bef1330a9c8beef25ce3620b.pdf"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175728/260074",
+  "aerial_sha256": "ac518d9353dfff8aa80a9920caf31086e2c40de1535d758e8aee776e3fdbd220",
+  "observed": "The office is taller than its rear industrial shed with a short connecting neck. Auto Wheels view includes the west flank, grey wall, black eaves, pale external stair and adjacent brick wall. The 2025 noise report confirms the address and office conversion proposal.",
+  "change": "Separate the pitched office roof and shallow north shed. Include the west stair and row of rooflights.",
+  "unknown": "Partial side view only. Front elevation, stair length and current conversion status remain provisional.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   -2171.632,
+   1524.415,
+   15.324
+  ],
+  "target": [
+   -2159.891,
+   1536.3,
+   15.464
+  ],
+  "fov": 65,
+  "style": "northsix",
+  "edge": 6,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "4811",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   7.519,
+   1.524,
+   0.233,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 1241,
+   "z_relative_percentiles_5_50_95": [
+    3.236,
+    4.855,
+    7.329
+   ]
+  },
+  "map_record": {
+   "camera": "C4811",
+   "street": "Unnamed service",
+   "area_m2": 620.003,
+   "overlap_m2": 597.704,
+   "fraction": 0.96403,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    730015
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     730015,
+     597.704
+    ]
+   ]
+  },
+  "source_hash_note": "Full Vail Williams PDF hash. The PC Environmental report is used for its text only."
+ },
+ "way/236552637": {
+  "title": "The Works, 55 Millbrook Road East and glass workshop behind 53",
+  "scope": "direct",
+  "plot": "4760",
+  "face": "Local edge 7",
+  "url": "https://www.rightmove.co.uk/house-prices/details/64f7c64f-4d67-4903-8592-f5e3f842941b",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/068d750e1/64202195/068d750e1a3c22fc8ac3f1cffacbbd1d_max_656x437.jpg",
+  "photo_sha256": "5bea00504da681615b854f302500033b53639774ac674a5d96bc5d99bc592e00",
+  "secondary": "https://www.openstreetmap.org/way/236552637",
+  "anchor": "R/O 53 Millbrook Road East per embedded listing under a different 57-59 page heading. See survey notes.",
+  "author": "Rightmove 2017 listing, Basher Eyre and Peter Facey via Geograph",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://www.geograph.org.uk/photo/1680922",
+   "https://www.geograph.org.uk/photo/3209079"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175729/260075",
+  "aerial_sha256": "f34605915ca1b0187152505a9ace328e648a02bc8d8b49c6ccf18f5a162868d0",
+  "observed": "Rear of 53. Red brick shallow south gable with large pale folding door left of centre below WRIGHTS. Two pedestrian doors, irregular white windows, yellow yard paint and lower pale return on its left. Toward the street a taller hipped roof and single-storey flat-roof return occupy the gap between the Wedderburn premises and Portman House.",
+  "change": "Place loading elevation on the rear east wing. Preserve the long pale ridge, flat rear strip and pitched hipped office cluster as distinct roofs. Include a short unobstructed loading apron. Paint LOADING BAY in white on the sloping paving. Add the white strip with blue chevrons pointing towards the pedestrian door.",
+  "unknown": "The 2017 letting photograph documents the historic sign. Occupancy and later repainting unresolved. Generic treatment on the lower unphotographed returns.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   -2082.748,
+   1534.792,
+   14.541
+  ],
+  "target": [
+   -2080.085,
+   1540.909,
+   15.001
+  ],
+  "fov": 100,
+  "style": "northsix",
+  "edge": 7,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "4760",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   7.907,
+   -1.001,
+   0.372,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 2173,
+   "z_relative_percentiles_5_50_95": [
+    2.937,
+    5.225,
+    7.59
+   ]
+  },
+  "map_record": {
+   "camera": "C4760",
+   "street": "Unnamed service",
+   "area_m2": 1076.545,
+   "overlap_m2": 1002.56,
+   "fraction": 0.93128,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    730023
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     730023,
+     1002.56
+    ]
+   ]
+  },
+  "survey_note": "2017 advert describes 5.59 m eave and 6.62 m ridge. The separate east bay runs from 21.08 m to 43.18-45.20 m in the front frame, measured eaves 5.8 m and ridge 6.6 m along the north axis. Geograph 1680922 locates the Wrights yard beside Portman House. Way 236552636 lies one plot west and its 6.7 m flat parapet and transverse sawteeth conflict with that photograph."
+ },
+ "way/187420361": {
+  "title": "Razvia Masjid, 5 Rowlands Buildings",
+  "scope": "direct",
+  "plot": "4753",
+  "face": "Local edge 0, Rowlands passage",
+  "url": "https://www.mosquepay.co.uk/5890/razvia-dar-ul-uloom-and-masjid",
+  "image_url": "https://www.mosquepay.co.uk/mosques/image_storage/medium/659eab6a39a681.jpg",
+  "photo_sha256": "e8e565d2963f2bdb4bda211cd8fc8de33c81ee431e1a1a541978a7d9de8b3380",
+  "secondary": "https://www.openstreetmap.org/way/187420361",
+  "anchor": "No. 5 Rowlands Building inscription over the double entrance. In the lane view Medina Mosque is across the far end.",
+  "author": "MosquePay exterior gallery photos 2 and 3. Ignore the unrelated pharmacy in its first image.",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://www.mosquepay.co.uk/mosques/image_storage/medium/659eab6aedba82.jpg",
+   "https://praysalat.com/assets/images/mosque/67cc5acf1c1df88.jpg",
+   "https://www.razviamosque.co.uk/"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175729/260106",
+  "aerial_sha256": "87f66d8e27e685c4be4d5499f6777bb0857c73f83a366f9a9ebaa3931287bfbe",
+  "observed": "Buff brick and dark red courses with light contrasting headers, two red-brick lobed entry arches and dark glazed doors under transoms. Small barred pair between the doors, larger upper lights, sloped threshold, black postbox, posters, drainpipe and grey block paving.",
+  "change": "Turn the principal elevation into the narrow passage, southwest toward Medina Mosque from the survey eye. Add two sizes of double-lobed arch, lower and upper details and measured near-flat roof slope.",
+  "unknown": "No legible copy of the doorway inscriptions or posters in the model. Passage gate, projecting sign, rear openings, exact span and colour of the hidden return require further views.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   -619.913,
+   1555.63,
+   10.923
+  ],
+  "target": [
+   -623.67,
+   1551.116,
+   11.473
+  ],
+  "fov": 77,
+  "style": "northsix",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "4753",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   6.261,
+   -4.457,
+   0.046,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 791,
+   "z_relative_percentiles_5_50_95": [
+    5.206,
+    5.995,
+    6.265
+   ]
+  },
+  "map_record": {
+   "camera": "C4753",
+   "street": "Unnamed service",
+   "area_m2": 151.49,
+   "overlap_m2": 124.42,
+   "fraction": 0.82131,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    730126
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     730126,
+     124.42
+    ],
+    [
+     "SU_ImportantBuilding.shp",
+     16134,
+     124.42
+    ]
+   ]
+  }
+ },
+ "way/236552633": {
+  "title": "Equity Court, 73-75 Millbrook Road East",
+  "scope": "plan",
+  "plot": "4837",
+  "face": "Local edge 1",
+  "url": "https://www.dpmhampshire.co.uk/inews/21099-change-of-office.html",
+  "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175728/260073",
+  "photo_sha256": "53de3c3311017b99a813cdc4581e35ce71505cffe07e3b354fbc31c05aaf65fa",
+  "secondary": "https://www.openstreetmap.org/way/236552633",
+  "anchor": "Equity Court, 73-75 Millbrook Road East",
+  "author": "Esri World Imagery and site address",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://ico.org.uk/ESDWebPages/Entry/ZB267974"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175728/260073",
+  "aerial_sha256": "53de3c3311017b99a813cdc4581e35ce71505cffe07e3b354fbc31c05aaf65fa",
+  "observed": "A long dark flat slab with a distinct 12.4 m lift or stair enclosure near the south third. The former commercial tenant confirms relocation in February 2026.",
+  "change": "Trace the principal flat roof at 9.03 m. Add the raised plant core, projecting entrance, framed office lights and pedestrian approach. Omit the former tenant sign.",
+  "unknown": "No direct elevation photo. Three levels, materials, entrance and external fittings are provisional.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   -2218.101,
+   1526.47,
+   17.934
+  ],
+  "target": [
+   -2226.253,
+   1546.43,
+   16.964
+  ],
+  "fov": 69,
+  "style": "northsix",
+  "edge": 1,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "4837",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   9.029,
+   0,
+   0,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 2457,
+   "z_relative_percentiles_5_50_95": [
+    0.001,
+    9.029,
+    12.397
+   ]
+  },
+  "map_record": {
+   "camera": "C4837",
+   "street": "Unnamed service",
+   "area_m2": 536.659,
+   "overlap_m2": 460.285,
+   "fraction": 0.85769,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    730066
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     730066,
+     460.285
+    ]
+   ]
+  }
+ }
+}

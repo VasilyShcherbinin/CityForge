@@ -740,9 +740,86 @@ class Oxford(Bernard):
         self.angles.pop()
 
 
+def terminus_return(m, r):
+    """Carry the south portico courses around the east face of the north wing."""
+    from city_terminus import CHAR, FACING, PALE, SLATE as TILE_GREY, Terminus
+
+    t = Terminus(r, dict(unit="1739", front=0, height=13.922))
+    for side in (0, 1):
+        w = t.face(side)
+        u = w * 0.5
+        t.box(u, -0.014, -0.72, w, 0.092, 4.192, FACING, "stone")
+        t.box(u, -0.086, -0.518, w, 0.191, 0.822, CHAR)
+        for j in range(9):
+            t.panel(u, 0.068, j * 0.378 + 0.04, w, 0.024, (157, 147, 134))
+            for x in np.arange(0.211 + 0.512 * (j % 2), w, 1.023):
+                t.panel(x, 0.071, j * 0.378 + 0.051, 0.022, 0.361, (157, 147, 134))
+        for z, d, h in [
+            (3.333, 0.229, 0.266),
+            (3.553, 0.342, 0.138),
+            (7.641, 0.172, 0.182),
+            (10.418, 0.188, 0.234),
+            (10.603, 0.337, 0.138),
+        ]:
+            t.box(u, -d * 0.5 + 0.012, z, w + 0.047, d + 0.043, h, PALE, "stone")
+        # Slate apron on the existing gable. Leave every Oxford Street
+        # triangle in place, including the original end ridge and roof.
+        profile = (
+            [(0, 13.399), (w, 12.291)]
+            if side
+            else [(0, 11.585), (5.461, 13.922), (w, 13.399)]
+        )
+        for (x0, z0), (x1, z1) in pairwise(profile):
+            t.poly(
+                [
+                    (x0, -0.292, 10.724),
+                    (x1, -0.292, 10.724),
+                    (x1, -0.032, z1),
+                    (x0, -0.032, z0),
+                ],
+                TILE_GREY,
+                "tile",
+            )
+        for x in [1.539, 4.873] if not side else [u]:
+            t.sash(x, 0.181, 4.258, 1.447, 2.324)
+            t.sash(x, 0.121, 8.162, 1.329, 1.748)
+            t.box(x, -0.197, 6.647, 1.899, 0.446, 0.226, WHITE, "stone")
+            for sign in (-1, 1):
+                t.box(
+                    x + sign * 0.825, -0.179, 6.362, 0.136, 0.304, 0.359, PALE, "stone"
+                )
+            if not side:
+                t.box(x, 0.318, 10.792, 1.611, 1.341, 1.588, TILE_GREY, "tile")
+                t.light(x, 10.913, 1.261, 1.292, 0.393, WHITE)
+                t.box(x, 0.311, 12.341, 1.744, 1.504, 0.143, (153, 145, 137))
+        # Wider middle window occupies the former carriage arch.
+        span = 4.973 if not side else 1.43
+        t.light(u, 0.791, span, 1.972, 0.14, WHITE, 3 if not side else 2)
+        t.box(u, -0.155, 0.641, span + 0.326, 0.322, 0.168, PALE, "stone")
+        t.box(u, -0.14, 2.811, span + 0.519, 0.332, 0.154, PALE, "stone")
+        if not side:
+            for j in range(4):
+                t.box(
+                    u - 2.157 + j * 1.441,
+                    -0.181,
+                    2.962,
+                    0.346,
+                    0.311,
+                    0.316,
+                    FACING,
+                    "stone",
+                )
+            t.rail(0.06, w - 0.115, 1.289, -0.022, 4)
+        t.angles.pop()
+    for role, parts in t.parts.items():
+        m.parts[role].extend(parts)
+
+
 def build(m, key):
     b = Oxford(rows()[key], REGISTER[key])
     b.masonry()
     b.frontage()
     for role, parts in b.parts.items():
         m.parts[role].extend(parts)
+    if key == "way/183440541":
+        terminus_return(m, rows()[key])

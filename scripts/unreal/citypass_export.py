@@ -46,6 +46,14 @@ if __name__ == "__main__":
         revise_retained=revise,
     )
 
+    import json
+    from street_planting import MOVES
+
+    site = read(OUT / "site.json")
+    rows = read(OUT / "geometry.json")
+    site["planting"] = sorted({key for key, *_ in MOVES if key in rows})
+    (OUT / "site.json").write_text(json.dumps(site, indent=1))
+
     if revise is not None:
         from horizon_apron import append_surfaces
 

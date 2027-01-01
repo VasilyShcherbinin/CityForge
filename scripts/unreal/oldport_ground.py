@@ -43,7 +43,25 @@ VICTORIA_YARD = "way/690061544"
 PORTMERE = "way/690061550"
 # Surface replacements for the shared service yards and overhanging blocks.
 # Counts pin the surveyed parent and selected cells, excluding all traffic.
+PARENT_OVERLAP = {"way/53541759": 31, "way/184117635": 1}
 YARD_CHANGES = {
+    "way/1043481071": ("hamwic", 679, 536),
+    "way/1043481072": ("hamwic", 277, 275),
+    "way/397547291": ("enginerooms", 0, 2219),
+    "way/184117635": ("buglewest", 500, 1),
+    "way/171622992": ("southfront", 584, 0),
+    "way/184122074": ("tradeyards", 963, 0),
+    "way/184122060": ("tradeyards", 340, 0),
+    "way/184120208": ("upperpair", 0, 33),
+    "way/184120214": ("upperpair", 0, 28),
+    "way/183497593": ("britonflats", 62, 0),
+    "way/164432696": ("point", 1500, 0),
+    "way/183691884": ("churchwalk", 79, 0),
+    "way/183691885": ("churchwalk", 74, 0),
+    "way/184117629": ("churchwalk", 79, 0),
+    "way/190393833": ("northfront", 163, 0),
+    "way/185308994": ("northfront", 192, 0),
+    "way/184118532": ("cement", 392, 0),
     "way/761323893": ("hazel", 0, 85),
     "way/761698729": ("itchenworks", 181, 115),
     "way/146620419": ("britonflats", 282, 0),
@@ -275,11 +293,9 @@ def footprint_changes(grid, geometry):
         revised = sh.union_all([revised, *extras])
         retire(previous.difference(revised), opened)
         extension = mask(revised.difference(previous), added)
-        # The Friary House ramp overlaps a previously solid strip.
+        # Friary House and Bugle Street touch existing solid cells.
         # Reject any other overlap instead of silently double-counting.
-        if (grid[extension] == drive.SOLID).sum() != (
-            31 if key == "way/53541759" else 0
-        ):
+        if (grid[extension] == drive.SOLID).sum() != (PARENT_OVERLAP.get(key, 0)):
             raise ValueError("Unexpected existing solid at yard extension")
         grid[extension] = drive.SOLID
     if ITCHEN_WORKS in rings:
@@ -434,6 +450,9 @@ if __name__ == "__main__":
     parent = src.read_bytes()
     if "--citypass" in sys.argv:
         parent = city_ground(parent, json.loads((out / "geometry.json").read_bytes()))
+        from street_planting import pits
+
+        parent = pits(parent, json.loads((out / "site.json").read_bytes())["planting"])
     (out / "ground.bin").write_bytes(
         update(parent, json.loads((out / "site.json").read_bytes())["obstacles"])
     )

@@ -1,0 +1,382 @@
+{
+ "way/185305642": {
+  "title": "Three homes facing Coleman Street",
+  "url": "https://www.geograph.org.uk/photo/2583494",
+  "secondary": "https://s0.geograph.org.uk/geophotos/02/53/25/2532509_a7cdce9e.jpg",
+  "image_url": "https://s0.geograph.org.uk/geophotos/02/58/34/2583494_d1263a12.jpg",
+  "photo_sha256": "498fb854b2ae88087eeff22e75322de706aa423517f4478855b22f511949b578",
+  "credit": "Coleman Street in June 2011 \u00a9 Basher Eyre cc-by-sa/2.0 :: Geograph Britain and Ireland. Reference only. No imagery redistributed.",
+  "era": "Geograph and letting photographs checked against EA profile and 7 May 2024 last returns.",
+  "scope": "direct",
+  "observed": "Short brown brick terrace of three with a red-brick diamond in the west gable, white upper window band, brown frames, three lean-to entrance hoods, low red planters, bins and short bollards.",
+  "change": "Set a tiled ridge, continuous red course, white panel band and three entrances beneath small sloping tiled hoods. Add west diamond, white street plaques, shallow planters and bins.",
+  "unknown": "Numbering and rear door arrangement unconfirmed. Street text illegible.",
+  "face": "south-west",
+  "eye": [
+   -401.1,
+   940.45,
+   6.4
+  ],
+  "target": [
+   -383.61,
+   948.45,
+   7.62
+  ],
+  "fov": 72,
+  "design": {
+   "number": "C3367",
+   "style": "court",
+   "a": [
+    -389.73,
+    947.76
+   ],
+   "b": [
+    -374.02,
+    948.09
+   ],
+   "ground": 4.52
+  }
+ },
+ "way/185305612": {
+  "title": "Coleman Street rear garage range",
+  "url": "https://www.geograph.org.uk/photo/2583494",
+  "secondary": "https://s0.geograph.org.uk/geophotos/02/33/94/2339454_17f0ed45.jpg",
+  "image_url": "https://s0.geograph.org.uk/geophotos/02/58/34/2583494_d1263a12.jpg",
+  "photo_sha256": "498fb854b2ae88087eeff22e75322de706aa423517f4478855b22f511949b578",
+  "credit": "Coleman Street in June 2011 \u00a9 Basher Eyre cc-by-sa/2.0 :: Geograph Britain and Ireland. Reference only. No imagery redistributed.",
+  "era": "Geograph and letting photographs checked against EA profile and 7 May 2024 last returns.",
+  "scope": "plan",
+  "observed": "The first low tiled garage roof and brick end are visible behind the diamond gable, close to the parking and short garden. Six-bay width and pitch match the returns north of the houses.",
+  "change": "Build the lower lengthwise ridge and dark headers over six garage-width openings. Warm brick, dark rainwater goods and cream corner plaque.",
+  "unknown": "Vehicle opening direction, count and colours inferred. Only the roof and one return appear, insufficient to verify the facade.",
+  "face": "north-west",
+  "eye": [
+   -396.64,
+   972.2,
+   7.8
+  ],
+  "target": [
+   -384.6,
+   966.51,
+   6.38
+  ],
+  "fov": 79,
+  "design": {
+   "number": "C3382",
+   "style": "yard",
+   "a": [
+    -389.98,
+    961.88
+   ],
+   "b": [
+    -374.24,
+    962.09
+   ],
+   "ground": 4.52
+  }
+ },
+ "way/185305615": {
+  "title": "Gabled terrace at the Coleman Street turn",
+  "url": "https://www.geograph.org.uk/photo/2583494",
+  "secondary": "https://s0.geograph.org.uk/geophotos/02/53/25/2532507_86ebd999.jpg",
+  "image_url": "https://s0.geograph.org.uk/geophotos/02/58/34/2583494_d1263a12.jpg",
+  "photo_sha256": "498fb854b2ae88087eeff22e75322de706aa423517f4478855b22f511949b578",
+  "credit": "Coleman Street in June 2011 \u00a9 Basher Eyre cc-by-sa/2.0 :: Geograph Britain and Ireland. Reference only. No imagery redistributed.",
+  "era": "Geograph and letting photographs checked against EA profile and 7 May 2024 last returns.",
+  "scope": "direct",
+  "observed": "South return to the longer arm behind the three entrances. Yellow-brown brick gable with a high paired light, red belt and pitched tiled cap. Short approach and green refuse bins. Six-unit terrace proportion in the laser survey.",
+  "change": "Follow the north-south ridge and south window placement. Add a red belt, white band, paired windows, lean-to tiled hoods and green bins at the service end.",
+  "unknown": "Only the gable is clearly visible on Coleman Street. Rear garden doors and the arrangement along the path inferred from the shorter arm.",
+  "face": "south-west",
+  "eye": [
+   -379.42,
+   942.12,
+   6.83
+  ],
+  "target": [
+   -364.2,
+   953.6,
+   7.72
+  ],
+  "fov": 79,
+  "design": {
+   "number": "C3384",
+   "style": "court",
+   "a": [
+    -367.88,
+    984.83
+   ],
+   "b": [
+    -367.17,
+    948.65
+   ],
+   "ground": 4.52
+  }
+ },
+ "way/185305639": {
+  "title": "Second short lockup row off Coleman Street",
+  "url": "https://www.geograph.org.uk/photo/2583494",
+  "secondary": "https://s0.geograph.org.uk/geophotos/02/33/94/2339454_17f0ed45.jpg",
+  "image_url": "https://s0.geograph.org.uk/geophotos/02/58/34/2583494_d1263a12.jpg",
+  "photo_sha256": "498fb854b2ae88087eeff22e75322de706aa423517f4478855b22f511949b578",
+  "credit": "Coleman Street in June 2011 \u00a9 Basher Eyre cc-by-sa/2.0 :: Geograph Britain and Ireland. Reference only. No imagery redistributed.",
+  "era": "Geograph and letting photographs checked against EA profile and 7 May 2024 last returns.",
+  "scope": "plan",
+  "observed": "The survey resolves a second independent low longitudinal pitch north of the first group. Shorter four-bay length with eaves to the south. The street view gives the local garage materials.",
+  "change": "Separate the ridge and four shorter shutter bays from the neighbouring homes, with a dark tile cap and corner leaders.",
+  "unknown": "Neighbourhood evidence only. No reliable close view of the doors, colours or service use.",
+  "face": "south-west",
+  "eye": [
+   -390.45,
+   969.5,
+   6.52
+  ],
+  "target": [
+   -379.4,
+   975.8,
+   6.15
+  ],
+  "fov": 77,
+  "design": {
+   "number": "C3395",
+   "style": "yard",
+   "a": [
+    -385.08,
+    974.94
+   ],
+   "b": [
+    -374.5,
+    975.26
+   ],
+   "ground": 4.42
+  }
+ },
+ "way/185305596": {
+  "title": "James Street, four-storey north-south range",
+  "url": "https://www.rightmove.co.uk/house-prices/details/d8d1742d-e531-4b2c-9766-0c7bc0234f0e",
+  "secondary": "https://s0.geograph.org.uk/geophotos/02/53/25/2532507_86ebd999.jpg",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/8f143ee45/41154854/8f143ee45cb95c85a85495090cf5c772_max_656x437.jpg",
+  "photo_sha256": "401f66cdc83d91713d4e3646cd38ccb10610a1729e5ad0e847fe1d37749c565d",
+  "credit": "Rightmove archive, 5 Golden Grove, Southampton SO14 1PS. Reference only. No imagery redistributed.",
+  "era": "Geograph and letting photographs checked against EA profile and 7 May 2024 last returns.",
+  "scope": "direct",
+  "observed": "Behind the yellow terrace at 5 Golden Grove, white horizontal lights break very dark horizontal facing at each storey. The same dark panels and pale end cheeks are visible at the left of James Street in Geograph 2532507. The range steps at the north end.",
+  "change": "Retain both offset lengths. Add four levels of dark textured panels and varying white framed window strips, contrasting brick ends and the narrow recess beside the northern bay. A low clipped hedge edges the return. Additional eastern view in Geograph 2532507.",
+  "unknown": "Vertical circulation and western entrances inferred. Rear garden fences to Golden Grove remain separate.",
+  "face": "north-east",
+  "eye": [
+   -289.05,
+   1028.68,
+   7.6
+  ],
+  "target": [
+   -303.3,
+   1003,
+   9.3
+  ],
+  "fov": 77,
+  "design": {
+   "number": "C3406",
+   "style": "side",
+   "a": [
+    -300.24,
+    951.69
+   ],
+   "b": [
+    -300.74,
+    990.2
+   ],
+   "ground": 4.13
+  }
+ },
+ "way/185305665": {
+  "title": "James Street service garages beside the flats",
+  "url": "https://www.geograph.org.uk/photo/2532509",
+  "secondary": "https://s0.geograph.org.uk/geophotos/02/53/25/2532507_86ebd999.jpg",
+  "image_url": "https://s0.geograph.org.uk/geophotos/02/53/25/2532509_a7cdce9e.jpg",
+  "photo_sha256": "5af0628a8942663656db1854c641db615b8c342227133a9df99533afab2c1276",
+  "credit": "A short walk around the St Mary's Estate... \u00a9 Basher Eyre :: Geograph Britain and Ireland. Reference only. No imagery redistributed.",
+  "era": "Geograph and letting photographs checked against EA profile and 7 May 2024 last returns.",
+  "scope": "direct",
+  "observed": "Low pale brick wall at the side of the parking cut-through. Pale metal bays face the grass in front of a deeper four-storey block, with a flat roof, dark coping and brick end.",
+  "change": "Set the garage height and align the service side. Model six pale door panels and piers along the parking edge. Add narrow corner downpipes and strip along the foot of the doors.",
+  "unknown": "Panel count and exact colours partly hidden by parked vans. The yellow hatch box and van positions are outside this study.",
+  "face": "north-west",
+  "eye": [
+   -335,
+   1017.5,
+   6.6
+  ],
+  "target": [
+   -326.2,
+   1003,
+   5.74
+  ],
+  "fov": 70,
+  "design": {
+   "number": "C3422",
+   "style": "lock",
+   "a": [
+    -326.38,
+    1007.82
+   ],
+   "b": [
+    -326.07,
+    989.52
+   ],
+   "ground": 4.09
+  }
+ },
+ "way/185305594": {
+  "title": "James Street maisonettes, blue gallery side",
+  "url": "https://www.rightmove.co.uk/house-prices/details/23c43e66-e13e-44cb-9fe2-ce84a2abd6ac",
+  "secondary": "https://s0.geograph.org.uk/geophotos/02/53/25/2532509_a7cdce9e.jpg",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/7df984da3/135022247/7df984da3f2a796d1510d708e9dd2463_max_656x437.jpg",
+  "photo_sha256": "ca9e0fa78c91826ede0ca2a26efbadbe1bee160ef11b91ce5417c4a3965696a7",
+  "credit": "Rightmove archive, 28 James Street, Southampton SO14 1PJ. Reference only. No imagery redistributed.",
+  "era": "Geograph and letting photographs checked against EA profile and 7 May 2024 last returns.",
+  "scope": "direct",
+  "observed": "Rightmove 28 James Street, SO14 1PJ. Five-storey block with access galleries at ground, first and third above ground. Blue central rails, white soffits and posts, paired white lights with high slots between and a projecting dark brick stair with three indigo window rows.",
+  "change": "Build stepped stairs and access galleries on their mapped sides. Model bright white posts, deep blue strips, alternating yellow brick levels, short windows and path boundary.",
+  "unknown": "Ground openings and number of internal stair flights unknown. Rear wall lights based on Geograph from the adjoining court.",
+  "face": "west",
+  "eye": [
+   -380.52,
+   997.76,
+   7.22
+  ],
+  "target": [
+   -355.85,
+   1001.1,
+   10.26
+  ],
+  "fov": 87,
+  "design": {
+   "number": "C3423",
+   "style": "access",
+   "a": [
+    -355.89,
+    1011.43
+   ],
+   "b": [
+    -355.5,
+    984.05
+   ],
+   "ground": 4.45
+  }
+ },
+ "way/185305659": {
+  "title": "Low wall and link on James Street",
+  "url": "https://www.rightmove.co.uk/house-prices/details/8db64092-0c26-4b6c-8f32-280305ab0872",
+  "secondary": "https://media.rightmove.co.uk/dir/property-photo/bb03a8e1e/121516412/bb03a8e1e846b1565ee24095ce71765a_max_656x437.jpg",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/3193c6c43/158973671/3193c6c43dc4ecfad3a7f5f2972bcc9e_max_656x437.jpeg",
+  "photo_sha256": "2482ec3bd72dff981e565951ae7d3ff4f05b6a452c45b7391b5b2b49f818f681",
+  "credit": "Rightmove archive, 93 James Street, Southampton SO14 1PP. Reference only. No imagery redistributed.",
+  "era": "Geograph and letting photographs checked against EA profile and 7 May 2024 last returns.",
+  "scope": "direct",
+  "observed": "The low flat roof spans the gap between tall paired housing blocks, with dark coping, recessed left end, high pale road plate on the buff wall and a green hoop fence between two lawns.",
+  "change": "Replace isolated flat house with the low linking wall and covered entry. Add the metal arch fence, thin coping and white sign aligned with the adjacent James Street photograph.",
+  "unknown": "Depth of the dark opening uncertain. Keep the mapped collision and fenced entrance closed.",
+  "face": "south",
+  "eye": [
+   -288.1,
+   1042.46,
+   5.74
+  ],
+  "target": [
+   -289.05,
+   1054.1,
+   5.72
+  ],
+  "fov": 64,
+  "design": {
+   "number": "C3481",
+   "style": "link",
+   "a": [
+    -291.65,
+    1053.87
+   ],
+   "b": [
+    -285.71,
+    1053.89
+   ],
+   "ground": 4.12
+  }
+ },
+ "way/185305598": {
+  "title": "Western James Street range, SO14 1PN",
+  "url": "https://www.rightmove.co.uk/house-prices/details/e0de6b2e-6d76-4c51-844e-b5ec4f45a599",
+  "secondary": "https://media.rightmove.co.uk/dir/property-photo/e39581f0c/165118094/e39581f0c8539cac273e1347247e8f08_max_656x437.jpeg",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/bb03a8e1e/121516412/bb03a8e1e846b1565ee24095ce71765a_max_656x437.jpg",
+  "photo_sha256": "f8d6df8b91800cd2b5d0b37a292d8613719337cb4fa44414085b1ed7b8ef87d3",
+  "credit": "Rightmove archive, 31 James Street, Southampton SO14 1PN. Reference only. No imagery redistributed.",
+  "era": "Geograph and letting photographs checked against EA profile and 7 May 2024 last returns.",
+  "scope": "direct",
+  "observed": "Photos for numbers 31 and 41. Six bays of paired broad white lights linked to higher horizontal and narrow side windows. Four levels in pale yellow brick with dark vertical rain pipes. Repeated ground gallery band. Low green wire arch fence, grass strip and bollards.",
+  "change": "Fit six bays below pale fascia and black cap, detail the asymmetric openings and pipe rhythm. Add thin railing and lawn edge along the raised footway.",
+  "unknown": "Northern decks and stair lights inferred. No tenant hardware or parked vehicles reproduced.",
+  "face": "south-east",
+  "eye": [
+   -283.46,
+   1033.23,
+   6.74
+  ],
+  "target": [
+   -309.6,
+   1053.7,
+   9.45
+  ],
+  "fov": 84,
+  "design": {
+   "number": "C3484",
+   "style": "flats",
+   "a": [
+    -328.55,
+    1053.72
+   ],
+   "b": [
+    -291.65,
+    1053.87
+   ],
+   "ground": 4.19
+  }
+ },
+ "way/185305601": {
+  "title": "Eastern James Street range, SO14 1PP",
+  "url": "https://www.rightmove.co.uk/house-prices/details/8db64092-0c26-4b6c-8f32-280305ab0872",
+  "secondary": "https://media.rightmove.co.uk/dir/property-photo/9f567cf91/35290015/9f567cf919a9e2a07e6bca39715b4a03_max_656x437.jpg",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/3193c6c43/158973671/3193c6c43dc4ecfad3a7f5f2972bcc9e_max_656x437.jpeg",
+  "photo_sha256": "2482ec3bd72dff981e565951ae7d3ff4f05b6a452c45b7391b5b2b49f818f681",
+  "credit": "Rightmove archive, 93 James Street, Southampton SO14 1PP. Reference only. No imagery redistributed.",
+  "era": "Geograph and letting photographs checked against EA profile and 7 May 2024 last returns.",
+  "scope": "direct",
+  "observed": "Numbers 93 and 79. Five matching bays extend from the blank yellow-brick gable. White top opening windows with shallow bridging lights. Dark downpipes, horizontal ground strip and arch fence. Separate low James Street link to west.",
+  "change": "Use five repeated bays at the measured height, blank western gable, white four-light groups and dark drains. Place the wire arches on the same line as the next block.",
+  "unknown": "Rear circulation interpreted from the neighbouring block. Parking, yellow hatching and satellites are simplified.",
+  "face": "south-west",
+  "eye": [
+   -286.46,
+   1036.84,
+   6.25
+  ],
+  "target": [
+   -272.38,
+   1054,
+   9.46
+  ],
+  "fov": 88,
+  "design": {
+   "number": "C3485",
+   "style": "flats",
+   "a": [
+    -285.71,
+    1053.89
+   ],
+   "b": [
+    -255.01,
+    1054.01
+   ],
+   "ground": 3.99
+  }
+ }
+}

@@ -1,0 +1,156 @@
+{
+ "way/338771748": {
+  "title": "Church Mews, 136 Church Road, south range including 1",
+  "scope": "direct",
+  "plot": "1065",
+  "face": "Local edge 5",
+  "url": "https://1-content-s3-estateweb.s3.amazonaws.com/assets/9038/of/4/pro/33429985/documents/1.pdf",
+  "image_url": "https://1-content-s3-estateweb.s3.amazonaws.com/assets/9038/of/4/pro/33429985/documents/1.pdf#page=1",
+  "photo_sha256": "e184033d15799489002811f7f9ae638eb0231d746bb3de15c2993b84e1a3ffbd",
+  "secondary": "https://www.openstreetmap.org/way/338771748",
+  "anchor": "1 Church Mews, 136 Church Road, Southampton SO19 9FX",
+  "author": "Questmap, advertisement for 1 Church Mews, listing 33429985",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175763/260139",
+  "aerial_sha256": "cd152173acdc1aa0e6be9c341db551f0ee9855c5b6787d62e678ccc7809c2c26",
+  "observed": "Offset brick pair with four white gabled dormers, white two-light casements and soldier courses. Shared dark tiled hoods with black brackets, paired white doors, low shrub beds and parking on pale aggregate. Solar modules visible on the opposite roof plane.",
+  "change": "Follow each offset ridge and the low rear addition under the panels. Fit the four front dormers at the measured offsets and reproduce both double entrance bays with the light masonry bands.",
+  "unknown": "The parking layout and rear conservatories need further coverage. Unit division inferred from the double entrances.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   999.369,
+   -49.495,
+   20.441
+  ],
+  "target": [
+   993.9,
+   -61.643,
+   22.449
+  ],
+  "fov": 85,
+  "style": "churchmews",
+  "edge": 5,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "1065",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   9.075,
+   4.493,
+   0.712,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 723,
+   "z_relative_percentiles_5_50_95": [
+    2.911,
+    7.78,
+    8.89
+   ]
+  },
+  "map_record": {
+   "camera": "C1065",
+   "street": "Unnamed residential",
+   "area_m2": 200.982,
+   "overlap_m2": 184.613,
+   "fraction": 0.91855,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    724157
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     724157,
+     184.613
+    ]
+   ]
+  },
+  "source_hash_note": "SHA-256 covers the complete Questmap PDF, main photograph on page 1."
+ },
+ "way/338771745": {
+  "title": "Church Mews, 136 Church Road, north range",
+  "scope": "plan",
+  "plot": "1092",
+  "face": "Local edge 1",
+  "url": "https://1-content-s3-estateweb.s3.amazonaws.com/assets/9038/of/4/pro/33429985/documents/1.pdf",
+  "image_url": "https://1-content-s3-estateweb.s3.amazonaws.com/assets/9038/of/4/pro/33429985/documents/1.pdf#page=1",
+  "photo_sha256": "e184033d15799489002811f7f9ae638eb0231d746bb3de15c2993b84e1a3ffbd",
+  "secondary": "https://www.openstreetmap.org/way/338771745",
+  "anchor": "1 Church Mews, 136 Church Road, Southampton SO19 9FX",
+  "author": "Questmap, advertisement for 1 Church Mews, listing 33429985",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175762/260139",
+  "aerial_sha256": "351329436f591d89a61444faadb82a57a8a214ee88c21c64210e566cb9793a91",
+  "observed": "Two short pitched roofs with clear low central break. The adjacent higher range shows red brick, dark roof, white casements and hooded entrances. The lower block has no matching row of high dormer returns.",
+  "change": "Separate the two shallow ridges with a narrow private side path. Keep the two-storey envelope and simpler entrance bays on the inward face.",
+  "unknown": "The 1 Church Mews photograph shows its taller neighbour. Opening count and exact finish remain provisional. Check whether the middle gap is gated.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   1008.361,
+   -67.005,
+   20.628
+  ],
+  "target": [
+   1008.15,
+   -55.35,
+   21.709
+  ],
+  "fov": 82,
+  "style": "churchmews",
+  "edge": 1,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "1092",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   7.794,
+   4.219,
+   0.556,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 480,
+   "z_relative_percentiles_5_50_95": [
+    0.945,
+    6.535,
+    7.59
+   ]
+  },
+  "map_record": {
+   "camera": "C1092",
+   "street": "Unnamed residential",
+   "area_m2": 145.423,
+   "overlap_m2": 114.808,
+   "fraction": 0.78948,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    724163
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     724163,
+     114.808
+    ]
+   ]
+  },
+  "source_hash_note": "SHA-256 covers the complete Questmap PDF, main photograph on page 1."
+ }
+}

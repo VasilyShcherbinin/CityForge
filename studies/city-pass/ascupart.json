@@ -1,0 +1,116 @@
+{
+ "way/185281245": {
+  "title": "Cook Street and St Mary Street noodle bar",
+  "url": "https://www.geograph.org.uk/photo/2311229",
+  "secondary": "https://s0.geograph.org.uk/geophotos/02/31/13/2311305_e013d0fd.jpg",
+  "image_url": "https://s0.geograph.org.uk/geophotos/02/31/12/2311229_ea7cf882.jpg",
+  "photo_sha256": "250d7ada4bd83fd44acdfe8e8bac5f84b847cabc20b5fab917b703923c2810e3",
+  "credit": "Looking north-eastwards up St Mary's... \u00a9 Basher Eyre :: Geograph Britain and Ireland. Reference only. No imagery redistributed.",
+  "era": "2011 Geograph views checked against EA heights and 7 May 2024 last returns.",
+  "scope": "direct",
+  "observed": "Photographs from St Mary and Cook show a three-storey brown brick corner, white upper window pairs, large heads on the middle row, angled black shop entrance, glazed returns, cream door brackets, waste bin and a white door on the side.",
+  "change": "Make the pitched L-shaped corner, contrasting first-floor heads and two black fascias with splayed entrance, menu board, Cook Street plate, delivery bin, dark rainpipes and small spotlights.",
+  "unknown": "The fascia is for the archive date. The return roof valley, back windows and text details are simplified.",
+  "face": "south-west",
+  "eye": [
+   -452.93,
+   742.5,
+   5.41
+  ],
+  "target": [
+   -448.35,
+   760.33,
+   8.72
+  ],
+  "fov": 63,
+  "design": {
+   "number": "C3151",
+   "style": "corner",
+   "a": [
+    -448.82,
+    756.66
+   ],
+   "b": [
+    -439.65,
+    762.23
+   ],
+   "ground": 3.45
+  }
+ },
+ "way/190393809": {
+  "title": "Ascupart Street west entrance flats",
+  "url": "https://www.geograph.org.uk/photo/2532451",
+  "secondary": "https://s0.geograph.org.uk/geophotos/02/53/24/2532440_b5886c6e.jpg",
+  "image_url": "https://s0.geograph.org.uk/geophotos/02/53/24/2532451_0d0abea9.jpg",
+  "photo_sha256": "1ff575e19109a64010ef49d7ba5e504900e69c8a0521a294524cb728148c3e7c",
+  "credit": "A short walk around the St Mary's Estate... \u00a9 Basher Eyre :: Geograph Britain and Ireland. Reference only. No imagery redistributed.",
+  "era": "2011 Geograph views checked against EA heights and 7 May 2024 last returns.",
+  "scope": "direct",
+  "observed": "The two approaches pin the corner to the delivery yard of the St Mary shop and the blue galleries opposite. Warm orange brick below dark tiled gables, broad white string over the shorter ground windows, pale heads and grey guards across Juliet doors on the upper floors. Dark gate to service lane. The corner and rear return are also visible in https://s0.geograph.org.uk/geophotos/02/53/24/2532484_48bda8a5.jpg",
+  "change": "Set individual pitched roofs across the two narrow slots, lower the rear roof, grey gutters, return windows, dark Juliet guards, sunken entries, pale bands and gate.",
+  "unknown": "Repetition towards St Mary Street, rear join, entry detailing and obscured west pitch estimated from cloud and end bays.",
+  "face": "south-east",
+  "eye": [
+   -376.32,
+   1150.85,
+   6.84
+  ],
+  "target": [
+   -400.53,
+   1162.4,
+   11.54
+  ],
+  "fov": 67,
+  "design": {
+   "number": "C3665",
+   "style": "flats",
+   "a": [
+    -411.96,
+    1158.55
+   ],
+   "b": [
+    -399.85,
+    1158.69
+   ],
+   "ground": 5.15
+  }
+ },
+ "way/185305604": {
+  "title": "Ascupart Street blue access galleries",
+  "url": "https://www.geograph.org.uk/photo/2474384",
+  "secondary": "https://s0.geograph.org.uk/geophotos/02/53/24/2532440_b5886c6e.jpg",
+  "image_url": "https://s0.geograph.org.uk/geophotos/02/47/43/2474384_39c6c325.jpg",
+  "photo_sha256": "af97ed3bbf4b5e6ae8a2f45c9a628e4ee514b0c689cd4005ff563cd8be53985c",
+  "credit": "Taxi in Ascupart Street \u00a9 Basher Eyre cc-by-sa/2.0 :: Geograph Britain and Ireland. Reference only. No imagery redistributed.",
+  "era": "2011 Geograph views checked against EA heights and 7 May 2024 last returns.",
+  "scope": "direct",
+  "observed": "The dark blank stair wall, blue rails with light edges and three exposed access decks, ribbon lights and small white end windows are visible beside the tall tower. The other view shows the western stair and gated undercroft. The eastward end and roadside hedge can also be checked against https://s0.geograph.org.uk/geophotos/02/47/42/2474260_540ec132.jpg",
+  "change": "Model 15.25 m roof over a 12.46 m access deck, two stepped stairs on the north side, exposed gallery bands, rails, lit end slots, entry posts, undercroft opening, planted edge and bin store.",
+  "unknown": "Archive views show both ends. Flat doors and south-facing garden bays interpolated. Canopy hides the middle and the amount of open parking beneath is uncertain.",
+  "face": "north-east",
+  "eye": [
+   -297.72,
+   1157.58,
+   6.58
+  ],
+  "target": [
+   -331.46,
+   1142.85,
+   10.04
+  ],
+  "fov": 68,
+  "design": {
+   "number": "C3588",
+   "style": "decks",
+   "a": [
+    -390.33,
+    1132.1
+   ],
+   "b": [
+    -329.65,
+    1133.13
+   ],
+   "ground": 4.72
+  }
+ }
+}

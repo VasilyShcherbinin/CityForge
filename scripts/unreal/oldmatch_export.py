@@ -99,6 +99,17 @@ def export_study(modules, out, run, base, history, prefix, *, remove_details=Fal
             raise ValueError("Ambiguous treatment history")
         done.update(previous[folder])
         bodies.update(k for k in previous[folder] if index[k]["replaced"])
+    # The west office is still the OldTown05 body. Do not include the
+    # whole Old Town study in history: many of its overlays were superseded.
+    office = "way/184117635"
+    if prefix == "SM_CP" and office in keys and office not in done:
+        old = Path("runs/oldtown/SurveyOldTown05")
+        row = read(old / "geometry.json")[office]
+        if row != dict(builder="old_west", replaced=True, start=56973, end=58339):
+            raise ValueError("Unexpected west office history")
+        previous[old] = {office}
+        done.add(office)
+        bodies.add(office)
     if not bodies <= replace:
         raise ValueError("Cannot remove an earlier body to apply a facade")
     templates = read(base / "surfaces.json")

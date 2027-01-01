@@ -1,0 +1,162 @@
+{
+ "way/814982173": {
+  "title": "Hip-roofed building at Woolston interchange",
+  "scope": "direct",
+  "plot": "1867",
+  "face": "Local edge 0",
+  "url": "https://www.geograph.org.uk/photo/5796528",
+  "image_url": "https://t0.geograph.org.uk/stamped/5796528_468cad51.jpg",
+  "photo_sha256": "d605bb5f207bab68e0b6c2adc6fd9c8dc8f0660b8efc145937c4d58e805e5664",
+  "secondary": "https://www.openstreetmap.org/way/814982173",
+  "anchor": "Aerial facing east along Itchen Bridge",
+  "author": "David Dixon, Geograph, 6 May 2018, CC BY-SA 2.0",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://www.geograph.org.uk/photo/1984053",
+   "https://www.doogal.co.uk/UPRN?postcode=SO19%209AD"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175755/260138",
+  "aerial_sha256": "cae1a9ebf54ea0117cab59385b80ce435fd60149607d215f26505201c531ee1a",
+  "observed": "The 2018 aerial shows dark hipped tiles at the corner beside the bus stands. A shorter wing extends toward the carriageway. Deep eaves shade the west wall behind a white-capped shelter.",
+  "change": "Fit a network of three hipped planes to the laser returns. Recess the dark brick walls below the eaves and add the bus shelter facing west.",
+  "unknown": "Photographic coverage mainly shows roof, west face and roadside shelter. Other openings, exact shelter fittings, signage and current use remain unverified. No bus routing changes.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   927.164,
+   289.778,
+   27.866
+  ],
+  "target": [
+   950.227,
+   303.512,
+   19.007
+  ],
+  "fov": 62,
+  "style": "interchange",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "1867",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   5.739,
+   0,
+   0,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 871,
+   "z_relative_percentiles_5_50_95": [
+    3.0,
+    4.05,
+    5.64
+   ]
+  },
+  "map_record": {
+   "camera": "C1867",
+   "street": "Portsmouth Road",
+   "area_m2": 220.101,
+   "overlap_m2": 165.517,
+   "fraction": 0.752,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    723759
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     723759,
+     165.517
+    ]
+   ]
+  },
+  "uprn": "100062517538"
+ },
+ "way/814982174": {
+  "title": "Low building immediately south of the Itchen Bridge toll booths",
+  "scope": "direct",
+  "plot": "1941",
+  "face": "Local edge 0",
+  "url": "https://www.geograph.org.uk/photo/5796528",
+  "image_url": "https://t0.geograph.org.uk/stamped/5796528_468cad51.jpg",
+  "photo_sha256": "d605bb5f207bab68e0b6c2adc6fd9c8dc8f0660b8efc145937c4d58e805e5664",
+  "secondary": "https://www.openstreetmap.org/way/814982174",
+  "anchor": "Aerial facing east along Itchen Bridge",
+  "author": "David Dixon, Geograph, 6 May 2018, CC BY-SA 2.0",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://www.geograph.org.uk/photo/1984053",
+   "https://www.doogal.co.uk/UPRN?postcode=SO19%209AD"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175754/260138",
+  "aerial_sha256": "c3ad8b0f641ca49a92858f4db40fae2227ace8277017a0c6ee4f890052138702",
+  "observed": "The flat dark cover carries several light equipment boxes. The west face has a pale upper section and short window at the south end. A white-capped shelter faces the bus stands.",
+  "change": "Use two levels split at the higher northern wing. Preserve the offset corner, west window band, small roof equipment and neighbouring shelter.",
+  "unknown": "Photographic coverage mainly shows roof, west face and roadside shelter. Other openings, exact shelter fittings, signage and current use remain unverified. No bus routing changes.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   931.199,
+   314.709,
+   27.609
+  ],
+  "target": [
+   951.229,
+   324.284,
+   19.627
+  ],
+  "fov": 64,
+  "style": "interchange",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "1941",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   3.481,
+   0,
+   0,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 484,
+   "z_relative_percentiles_5_50_95": [
+    3.41,
+    3.49,
+    4.618
+   ]
+  },
+  "map_record": {
+   "camera": "C1941",
+   "street": "Itchen Bridge",
+   "area_m2": 134.326,
+   "overlap_m2": 120.842,
+   "fraction": 0.89961,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    723764
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     723764,
+     120.842
+    ]
+   ]
+  },
+  "uprn": "100062517580"
+ }
+}

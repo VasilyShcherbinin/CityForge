@@ -1,0 +1,543 @@
+{
+ "way/810517516": {
+  "title": "Weston Grove Road, narrow garden roof to the rear of No. 5",
+  "scope": "plan",
+  "plot": "0814",
+  "face": "Local edge 0",
+  "url": "https://www.rightmove.co.uk/house-prices/details/d926e937-9693-45b0-963c-25a2e65a48c3",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/20af74a3c/79046112/20af74a3cd777ffe2522c214d8a880f6_max_656x437.jpeg",
+  "photo_sha256": "33dc04c43057dfe8ab687a4c7860be9d94b81498d1e35f0a9240da887bd1d0fa",
+  "secondary": "https://www.openstreetmap.org/way/810517516",
+  "anchor": "27, Lake Road, Southampton SO19 9EB, context only",
+  "author": "Rightmove listing photographer",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175764/260134",
+  "aerial_sha256": "36e963da92662e64610e4c95765dbb769dd4b297e469e93f1cdee75305430cbc",
+  "observed": "Strong transverse ridge with falling returns to both short edges behind the hipped Weston Grove roofs. No matching OS small feature.",
+  "change": "Fit a cross pitch and use a plain garden entrance under the south eave. Inset the wall at the service edge to keep low features clear of the vehicle path.",
+  "unknown": "Underlying object is not certain. 2024 points are all class 5 and may include a trained hedge. Do not infer use from the height. Listing used for setting only.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   748.269,
+   -167.299,
+   12.34
+  ],
+  "target": [
+   750.068,
+   -158.532,
+   9.585
+  ],
+  "fov": 59,
+  "style": "lakereturns",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "0814",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   3.927,
+   2.184,
+   0.536,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 49,
+   "z_relative_percentiles_5_50_95": [
+    2.704,
+    3.34,
+    3.856
+   ],
+   "class_counts": {
+    "5": 49
+   }
+  },
+  "map_record": {
+   "camera": "C0814",
+   "street": "Lake Road",
+   "area_m2": 14.452,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 1.32,
+   "nearest_record": [
+    "SU_Building.shp",
+    724393
+   ],
+   "matches": []
+  }
+ },
+ "way/810517537": {
+  "title": "Lake Road, end of garden near No. 29",
+  "scope": "plan",
+  "plot": "0817",
+  "face": "Local edge 0",
+  "url": "https://www.rightmove.co.uk/house-prices/details/d926e937-9693-45b0-963c-25a2e65a48c3",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/20af74a3c/79046112/20af74a3cd777ffe2522c214d8a880f6_max_656x437.jpeg",
+  "photo_sha256": "33dc04c43057dfe8ab687a4c7860be9d94b81498d1e35f0a9240da887bd1d0fa",
+  "secondary": "https://www.openstreetmap.org/way/810517537",
+  "anchor": "27, Lake Road, Southampton SO19 9EB, context only",
+  "author": "Rightmove listing photographer",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/585fdf633/79046112/585fdf6334b78ac19770b2ffb3bc1eaa_max_656x437.jpeg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175764/260134",
+  "aerial_sha256": "36e963da92662e64610e4c95765dbb769dd4b297e469e93f1cdee75305430cbc",
+  "observed": "Low east-west strip. Adjacent garden photograph shows a timber pent store at No. 27 and green panel fencing.",
+  "change": "Use a shallow pent roof, lap boards, simple flush hinged door and felt edge.",
+  "unknown": "The photographed store is one plot over. All 22 last returns flagged as high vegetation. Listing used for setting only.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   760.211,
+   -152.628,
+   11.576
+  ],
+  "target": [
+   757.074,
+   -156.797,
+   9.086
+  ],
+  "fov": 61,
+  "style": "lakereturns",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "0817",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   2.157,
+   -0.05,
+   0.112,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 22,
+   "z_relative_percentiles_5_50_95": [
+    1.932,
+    2.045,
+    2.148
+   ],
+   "class_counts": {
+    "5": 22
+   }
+  },
+  "map_record": {
+   "camera": "C0817",
+   "street": "Lake Road",
+   "area_m2": 8.33,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 6.339,
+   "nearest_record": [
+    "SU_Building.shp",
+    724399
+   ],
+   "matches": []
+  }
+ },
+ "way/810517539": {
+  "title": "Lake Road works yard, long west range next to 31-35",
+  "scope": "plan",
+  "plot": "0871",
+  "face": "Local edge 0",
+  "url": "https://www.rightmove.co.uk/house-prices/details/d926e937-9693-45b0-963c-25a2e65a48c3",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/4805128be/79046112/4805128be25edaab39f288168547006f_max_656x437.jpeg",
+  "photo_sha256": "93824909a1de21622333b854624caa6e41f3ed0d8e01f43396c6a9560b469c6a",
+  "secondary": "https://www.openstreetmap.org/way/810517539",
+  "anchor": "27, Lake Road, Southampton SO19 9EB, context only",
+  "author": "Rightmove listing photographer",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://find-and-update.company-information.service.gov.uk/company/08136468"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175764/260134",
+  "aerial_sha256": "36e963da92662e64610e4c95765dbb769dd4b297e469e93f1cdee75305430cbc",
+  "observed": "Long red pitched roof south of the street in the open yard beyond No. 29. Dense western workshop strip has a continuous off-centre ridge.",
+  "change": "Place a high shutter at the court end with a run of industrial lights on the long side. Fit gutter and downpipes below the east eave.",
+  "unknown": "The archived business address is not proof of continuing occupation. Signage omitted. High lights and gate sizes inferred. Listing used for setting only.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   753.127,
+   -135.942,
+   13.992
+  ],
+  "target": [
+   741.523,
+   -139.79,
+   9.94
+  ],
+  "fov": 72,
+  "style": "lakereturns",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "0871",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   4.987,
+   -0.208,
+   0.451,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 523,
+   "z_relative_percentiles_5_50_95": [
+    3.7,
+    4.3,
+    4.9
+   ],
+   "class_counts": {
+    "6": 523
+   }
+  },
+  "map_record": {
+   "camera": "C0871",
+   "street": "Lake Road",
+   "area_m2": 104.533,
+   "overlap_m2": 99.579,
+   "fraction": 0.95261,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    724394
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     724394,
+     99.579
+    ]
+   ]
+  }
+ },
+ "way/810517540": {
+  "title": "Lake Road works yard, roadside strip next to 31-35",
+  "scope": "plan",
+  "plot": "0902",
+  "face": "Local edge 0",
+  "url": "https://www.rightmove.co.uk/house-prices/details/d926e937-9693-45b0-963c-25a2e65a48c3",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/4805128be/79046112/4805128be25edaab39f288168547006f_max_656x437.jpeg",
+  "photo_sha256": "93824909a1de21622333b854624caa6e41f3ed0d8e01f43396c6a9560b469c6a",
+  "secondary": "https://www.openstreetmap.org/way/810517540",
+  "anchor": "27, Lake Road, Southampton SO19 9EB, context only",
+  "author": "Rightmove listing photographer",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://find-and-update.company-information.service.gov.uk/company/08136468"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175764/260134",
+  "aerial_sha256": "36e963da92662e64610e4c95765dbb769dd4b297e469e93f1cdee75305430cbc",
+  "observed": "A separate 10 m flat cover fronts the road across the top of the yard. The aerial shows blue-grey covers immediately to its south.",
+  "change": "Build the measured low rectangular volume, face the door and broad lights into the yard and carry rainwater trim along the road edge.",
+  "unknown": "No direct street view of this strip. Exact opening widths, finish and active use unknown. Listing used for setting only.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   754.126,
+   -142.719,
+   11.372
+  ],
+  "target": [
+   755.901,
+   -132.579,
+   8.51
+  ],
+  "fov": 69,
+  "style": "lakereturns",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "0902",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   2.561,
+   0,
+   0,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 123,
+   "z_relative_percentiles_5_50_95": [
+    2.51,
+    2.55,
+    2.59
+   ],
+   "class_counts": {
+    "6": 123
+   }
+  },
+  "map_record": {
+   "camera": "C0902",
+   "street": "Lake Road",
+   "area_m2": 30.899,
+   "overlap_m2": 24.973,
+   "fraction": 0.80822,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    724398
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     724398,
+     24.973
+    ]
+   ]
+  }
+ },
+ "way/810711547": {
+  "title": "Lake Road, mixed planted strip behind No. 10",
+  "scope": "plan",
+  "plot": "0953",
+  "face": "Local edge 0",
+  "url": "https://www.rightmove.co.uk/house-prices/details/73c62410-1cb3-4f52-b3ba-9f1953459fe8",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/ec1c2a4b1/79935849/ec1c2a4b1e2f7f3d8cd63cf7d2f9b093_max_656x437.jpg",
+  "photo_sha256": "8847dd708354fdbcd0a86ed7120b1e2bd27c57412c2c01c8e2b604b92f75a370",
+  "secondary": "https://www.openstreetmap.org/way/810711547",
+  "anchor": "18, Lake Road, Southampton SO19 9EB, context only",
+  "author": "Rightmove listing photographer",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/6ca163e0b/126783524/6ca163e0b6c1052adf932703509c0a46_max_656x437.jpeg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175764/260135",
+  "aerial_sha256": "afb0b7a7addd18a0cd0552d06230db562356116837425f76bf12689c4a974e1c",
+  "observed": "Irregular west vegetation, low ground visible to the east and no mapped OS roof. Enclosed rear boundaries and planting are visible in the same row.",
+  "change": "Remove the unsupported full-width box. Keep the vegetation against the west fence and open the rest of the garden surface.",
+  "unknown": "No direct rear image. The higher west returns could conceal a short shed. Keep the private boundary and reassess with leaf-off coverage. Listing used for setting only.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   798.451,
+   -123.079,
+   14.573
+  ],
+  "target": [
+   803.639,
+   -118.26,
+   11.325
+  ],
+  "fov": 67,
+  "style": "lakereturns",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "0953",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 26,
+   "z_relative_percentiles_5_50_95": [
+    0.203,
+    2.065,
+    3.48
+   ],
+   "class_counts": {
+    "2": 6,
+    "4": 8,
+    "5": 12
+   }
+  },
+  "map_record": {
+   "camera": "C0953",
+   "street": "Thornycroft Avenue",
+   "area_m2": 14.759,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 6.614,
+   "nearest_record": [
+    "SU_Building.shp",
+    724318
+   ],
+   "matches": []
+  }
+ },
+ "way/810711548": {
+  "title": "Lake Road, low return behind No. 22 towards Thornycroft Avenue",
+  "scope": "plan",
+  "plot": "0980",
+  "face": "Local edge 0",
+  "url": "https://www.rightmove.co.uk/house-prices/details/950fe2ac-c2c6-4a02-b327-254d922b6cbb",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/6ca163e0b/126783524/6ca163e0b6c1052adf932703509c0a46_max_656x437.jpeg",
+  "photo_sha256": "d14760b826bd52bddd5e8cd43261ab38fb76516c6b40aebdf097d7d9835576b1",
+  "secondary": "https://www.openstreetmap.org/way/810711548",
+  "anchor": "22, Lake Road, Southampton SO19 9EB, context only",
+  "author": "Rightmove listing photographer",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/95148010a/50077674/95148010a70327a2ce44d38fb2bddcc7_max_656x437.jpg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175763/260134",
+  "aerial_sha256": "8dd1442aa4edb11c480db42f4d59b5faf9eae29d10a2caf91dcafee3b082879a",
+  "observed": "Low rectangular form at the division with Thornycroft Avenue. Dark timber panels, rear gardens and small planted beds in both archive views.",
+  "change": "Use a low pent with a timber wicket and lapped finish. Preserve the narrow mapped depth.",
+  "unknown": "No class 6 hits and no roof in OS. The low cover is provisional where a tree and a parked vehicle interfere. Listing used for setting only.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   773.915,
+   -111.679,
+   12.539
+  ],
+  "target": [
+   774.738,
+   -104.641,
+   9.029
+  ],
+  "fov": 55,
+  "style": "lakereturns",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "0980",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   2.176,
+   -0.067,
+   0.12,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 18,
+   "z_relative_percentiles_5_50_95": [
+    1.878,
+    2.03,
+    2.12
+   ],
+   "class_counts": {
+    "4": 4,
+    "5": 14
+   }
+  },
+  "map_record": {
+   "camera": "C0980",
+   "street": "Thornycroft Avenue",
+   "area_m2": 7.089,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 3.465,
+   "nearest_record": [
+    "SU_Building.shp",
+    724312
+   ],
+   "matches": []
+  }
+ },
+ "way/810714510": {
+  "title": "Thornycroft Avenue, parking behind 75 Victoria Road",
+  "scope": "plan",
+  "plot": "1063",
+  "face": "Local edge 0",
+  "url": "https://www.rightmove.co.uk/house-prices/details/e249c4fd-eae6-448d-b5b3-c5005a404582",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/2cdc757af/11051144/2cdc757af63029b70f9da4ad1e7e0974_max_656x437.jpg",
+  "photo_sha256": "44b40ebf53119b0344784ad2337f89a04cd1bd5a2ce73cfe8482c61d05e0127e",
+  "secondary": "https://www.openstreetmap.org/way/810714510",
+  "anchor": "5, Thornycroft Avenue, Southampton SO19 9EA, context only",
+  "author": "Rightmove listing photographer",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/95148010a/50077674/95148010a70327a2ce44d38fb2bddcc7_max_656x437.jpg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175763/260134",
+  "aerial_sha256": "8dd1442aa4edb11c480db42f4d59b5faf9eae29d10a2caf91dcafee3b082879a",
+  "observed": "Aerial shows the pale end of a vehicle in a row of open bays. Ground and vegetation returns in the inset with a short high band toward Victoria Road. OS shows no roof.",
+  "change": "Keep a private separation fence and terrain-following parking apron. No roof assumed over the parking bay.",
+  "unknown": "Paving colour and fence construction are indicative. The bay is private. Do not infer through access. Listing used for setting only.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   759.777,
+   -70.821,
+   12.49
+  ],
+  "target": [
+   755.612,
+   -68.897,
+   7.945
+  ],
+  "fov": 59,
+  "style": "lakereturns",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "1063",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 20,
+   "z_relative_percentiles_5_50_95": [
+    -0.0,
+    0.515,
+    2.28
+   ],
+   "class_counts": {
+    "2": 5,
+    "3": 2,
+    "4": 5,
+    "5": 8
+   }
+  },
+  "map_record": {
+   "camera": "C1063",
+   "street": "Thornycroft Avenue",
+   "area_m2": 10.024,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 6.515,
+   "nearest_record": [
+    "SU_Building.shp",
+    724397
+   ],
+   "matches": []
+  }
+ }
+}

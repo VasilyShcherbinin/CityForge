@@ -1,0 +1,421 @@
+{
+ "way/808540787": {
+  "title": "59 College Road",
+  "scope": "direct",
+  "plot": "0624",
+  "face": "Local edge 1",
+  "url": "https://www.rightmove.co.uk/house-prices/details/4dc4e99f-8bbd-45b8-af16-b1517b4f01dc",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/fc3d291fc/109071197/fc3d291fc060de3850b54c2de6afdd4b_max_656x437.jpeg",
+  "photo_sha256": "fb0137e96a8a802520e6e252d6d82cd93b7887c1f74cd0084b281da4e438b3dc",
+  "secondary": "https://www.openstreetmap.org/way/808540787",
+  "anchor": "59, College Road, Southampton SO19 9GD",
+  "author": "Rightmove listing photographer",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/60a8a9be9/109071197/60a8a9be993ae5a971fdb40c1513c848_max_656x437.jpeg",
+   "https://media.rightmove.co.uk/dir/property-photo/765f3f75e/109071197/765f3f75ec76d62f5abfc001dd024542_max_656x437.jpeg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175766/260142",
+  "aerial_sha256": "8ad346d76c68a36090354b16a391bfbdbc614d4b8e0b0efc8d47d8901d242fcc",
+  "observed": "Number 59 on the brick pier at right. Two slim white casements per floor, a white planked front gable, twin yellow string courses, white lintels and a side approach. The garden view shows a narrower rear wing and a white lower wall.",
+  "change": "Retain the party edge and move the east wall inside the surveyed passage. Reconstruct the cross roof and narrower tail, white verge and paired upper and lower lights with top openers.",
+  "unknown": "The side entry and inner junction of the gable and the main pitch are inferred. The eastern metre is open at the eaves in the later EA capture.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   1168.692,
+   -227.385,
+   23.467
+  ],
+  "target": [
+   1163.482,
+   -218.371,
+   24.224
+  ],
+  "fov": 65,
+  "style": "eastreturns",
+  "edge": 1,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "0624",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   7.646,
+   -2.524,
+   0.558,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 199,
+   "z_relative_percentiles_5_50_95": [
+    1.48,
+    6.191,
+    7.084
+   ]
+  },
+  "map_record": {
+   "camera": "C0624",
+   "street": "Bloomsbury Walk",
+   "area_m2": 61.514,
+   "overlap_m2": 37.703,
+   "fraction": 0.61291,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    724490
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     724490,
+     37.703
+    ]
+   ]
+  },
+  "approximate_listing_pin_enu_m": [
+   1160.66,
+   -210.44
+  ]
+ },
+ "way/762337933": {
+  "title": "20 Cheddar Close",
+  "scope": "direct",
+  "plot": "2316",
+  "face": "Local edge 5",
+  "url": "https://www.rightmove.co.uk/house-prices/details/453461f2-3718-4c91-89fe-01e7a331907a",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/8b810a921/125226890/8b810a921df1a081e9c0b773f1f633b0_max_656x437.jpg",
+  "photo_sha256": "9d5d1128b158ad1b444ce91830bf67984ca2399ec17df3371c01b1a3cfcdd30c",
+  "secondary": "https://www.openstreetmap.org/way/762337933",
+  "anchor": "20, Cheddar Close, Southampton SO19 2EZ",
+  "author": "Rightmove listing photographer",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/794537dba/125226890/794537dbab6ba2d173fc6bb43f47e61c_max_656x437.jpg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175752/260143",
+  "aerial_sha256": "23249ace6fa6b99c0e907fcdbc44fc60f2c80fcab53882c67d1762e211411ffa",
+  "observed": "The bins are marked 20 in the listing. Yellow brick, white fascia and stacked windows above green lower panels. A short wall lies in front of the right light.",
+  "change": "Rebuild the paired windows, pane hierarchy, lower panels, bin wall and bins. Use the measured shallow cross roof and leave the rear projection open where last returns are on the ground.",
+  "unknown": "Rear doors and paving at the shared fence need confirmation. The source ends before the rest of the row to the east.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   1197.864,
+   459.66,
+   26.825
+  ],
+  "target": [
+   1194.208,
+   449.885,
+   27.682
+  ],
+  "fov": 63,
+  "style": "eastreturns",
+  "edge": 5,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "2316",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   6.754,
+   4.421,
+   0.368,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 151,
+   "z_relative_percentiles_5_50_95": [
+    0.309,
+    5.993,
+    6.723
+   ]
+  },
+  "map_record": {
+   "camera": "C2316",
+   "street": "Cheddar Close",
+   "area_m2": 54.403,
+   "overlap_m2": 50.097,
+   "fraction": 0.92087,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    723744
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     723744,
+     50.097
+    ]
+   ]
+  },
+  "approximate_listing_pin_enu_m": [
+   1193.79,
+   443.76
+  ]
+ },
+ "way/762337932": {
+  "title": "21 Cheddar Close",
+  "scope": "direct",
+  "plot": "2320",
+  "face": "Local edge 1",
+  "url": "https://www.rightmove.co.uk/house-prices/details/a7118e93-8911-4f96-80ed-78b7296be7b2",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/cc15838de/114236180/cc15838de534583f0692d6e6e0f6acc5_max_656x437.jpg",
+  "photo_sha256": "5a473ec874a122277bbdfe63352ec3c02936d49a1d9ae2bb658c7a46877924d2",
+  "secondary": "https://www.openstreetmap.org/way/762337932",
+  "anchor": "21, Cheddar Close, Southampton SO19 2EZ",
+  "author": "Rightmove listing photographer",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/1c0625600/114236180/1c0625600206e01c16e3dd559311c955_max_656x437.jpg",
+   "https://media.rightmove.co.uk/dir/property-photo/3f15f02a0/114236180/3f15f02a083b34270e81e2d495f12a86_max_656x437.jpg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175752/260143",
+  "aerial_sha256": "23249ace6fa6b99c0e907fcdbc44fc60f2c80fcab53882c67d1762e211411ffa",
+  "observed": "End of the buff brick row with white double casements, short glazed porch on a brick plinth, white door, small number panel and red block driveway. A low ancillary structure is visible in the rear garden.",
+  "change": "Rebuild the end bay with a projecting glazed porch, white return frames and dark coping. Give the rear projection its own lower cover.",
+  "unknown": "Far rear extension and exact apron boundary are uncertain. The existing drive surface is retained.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   1187.181,
+   461.025,
+   27.093
+  ],
+  "target": [
+   1188.373,
+   450.737,
+   27.425
+  ],
+  "fov": 61,
+  "style": "eastreturns",
+  "edge": 1,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "2320",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   6.818,
+   4.421,
+   0.365,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 141,
+   "z_relative_percentiles_5_50_95": [
+    2.655,
+    6.097,
+    6.786
+   ]
+  },
+  "map_record": {
+   "camera": "C2320",
+   "street": "Cheddar Close",
+   "area_m2": 54.241,
+   "overlap_m2": 50.345,
+   "fraction": 0.92817,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    723744
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     723744,
+     50.345
+    ]
+   ]
+  },
+  "approximate_listing_pin_enu_m": [
+   1188.87,
+   443.72
+  ]
+ },
+ "way/810271763": {
+  "title": "Overcliff, Coopers Lane",
+  "scope": "direct",
+  "plot": "1695",
+  "face": "Local edge 4",
+  "url": "https://www.rightmove.co.uk/house-prices/details/62393a01-680e-420f-ab46-cfd76a20d3a3",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/5e0f63c62/136673975/5e0f63c621bd9d2d74bed1ea51093ea5_max_656x437.jpg",
+  "photo_sha256": "1fce1a892a50720eae2546fa4c781a73d05f8d3f4430716ed4d3fefc6766f83a",
+  "secondary": "https://www.openstreetmap.org/way/810271763",
+  "anchor": "Overcliff, Coopers Lane, Southampton SO19 9AE",
+  "author": "Rightmove listing photographer",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/b483f4c92/136673975/b483f4c927a3b3624339871e22bc13fb_max_656x437.jpg",
+   "https://media.rightmove.co.uk/dir/property-photo/9bbbaf1e1/136673975/9bbbaf1e1a348e7bfdfc0d4b1f081b04_max_656x437.jpg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175756/260139",
+  "aerial_sha256": "89e8465b2340879fc0927f9bef048355a82947e3cd49dd380a7c6ceff26d005b",
+  "observed": "Detached orange brick house with greenish casements, unequal jambs and a dark red door in a tiled gable porch. The garden side steps down to a white corner and lower red brick range.",
+  "change": "Use the mapped Coopers Lane footprint and a survey-fitted ridge, pale casements, a projecting brick porch and a low roof on the garden side. Keep adjoining detached service buildings distinct.",
+  "unknown": "Rear gate, return door and narrow spaces near neighbouring outbuildings need field dimensions.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   963.505,
+   255.165,
+   20.206
+  ],
+  "target": [
+   968.985,
+   246.205,
+   19.914
+  ],
+  "fov": 64,
+  "style": "eastreturns",
+  "edge": 4,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "1695",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   6.371,
+   2.513,
+   0.442,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 218,
+   "z_relative_percentiles_5_50_95": [
+    2.658,
+    5.45,
+    6.243
+   ]
+  },
+  "map_record": {
+   "camera": "C1695",
+   "street": "Cooper's Lane",
+   "area_m2": 63.294,
+   "overlap_m2": 50.93,
+   "fraction": 0.80466,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    723751
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     723751,
+     50.93
+    ]
+   ]
+  },
+  "approximate_listing_pin_enu_m": [
+   967.65,
+   240.56
+  ]
+ },
+ "way/759985761": {
+  "title": "Tankerville Road southern range, including 5 and 55",
+  "scope": "direct",
+  "plot": "2572",
+  "face": "Local edge 0",
+  "url": "https://www.rightmove.co.uk/house-prices/details/c47fe539-a5e4-4787-a1ca-282debdc98fa",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/414ec42e2/116527160/414ec42e28c18f7937a834e62c0a4c05_max_656x437.jpg",
+  "photo_sha256": "42f36d41e9f05596420c5cbf8d312b5a076899628b067a77d27591e83d48e7d9",
+  "secondary": "https://www.openstreetmap.org/way/759985761",
+  "anchor": "5, Tankerville Road, Southampton SO19 7GL",
+  "author": "Rightmove listing photographer",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/8173c4003/116527160/8173c40037551014b24502d481d9c015_max_656x437.jpg",
+   "https://media.rightmove.co.uk/dir/property-photo/aea98cf73/116527160/aea98cf73d59bf5311102ca7b6ff7c2f_max_656x437.jpg",
+   "https://media.rightmove.co.uk/dir/property-photo/4a1b37b63/22092504/4a1b37b634e4ed32e16f0b1b22926eff_max_656x437.jpg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175750/260136",
+  "aerial_sha256": "c8f527cc69b0f7d336ae944d477d9acd69e48973e4f0efd4fc7b8952c04ded65",
+  "observed": "No. 5 has a red lower wall, pale cream upper panels, white doors, continuous upper access deck with two tones of blue infill, repeated exposed piers and meter boxes. The western photograph shows red brick stair windows and a blue door. EA shows taller ends, central flat deck and a raised service head.",
+  "change": "Divide the long footprint at the two measured steps. Recess the eastern access gallery, add exposed piers, blue railing panels, paired entrances and shrubs. Recess the three-storey gallery and fit a green railing around the blue west entrance.",
+  "unknown": "The detailed image covers the eastern bays. The return fa\u00e7ades and unseen ground-level access gaps remain estimates. Check planting against current access paths.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   863.503,
+   575.914,
+   22.311
+  ],
+  "target": [
+   868.467,
+   557.599,
+   24.501
+  ],
+  "fov": 72,
+  "style": "eastreturns",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "2572",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   7.936,
+   0,
+   0,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 2562,
+   "z_relative_percentiles_5_50_95": [
+    7.81,
+    7.935,
+    10.96
+   ]
+  },
+  "map_record": {
+   "camera": "C2572",
+   "street": "Tankerville Road",
+   "area_m2": 596.935,
+   "overlap_m2": 591.555,
+   "fraction": 0.99099,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    723524
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     723524,
+     591.555
+    ]
+   ]
+  },
+  "approximate_listing_pin_enu_m": [
+   871.49,
+   551.14
+  ],
+  "west_pin_enu_m": [
+   815.94,
+   550.67
+  ]
+ }
+}

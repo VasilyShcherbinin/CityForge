@@ -220,19 +220,19 @@
       ]
     },
     "observed": "RHp14 identifies the projecting sixth bay as the entrance with the first bay of the north wing on this same plot. RBp1 and TW0 confirm bright corner blocks, one pediment over the tall middle light and a triangular crown with semicircular light. Two pale porch posts flank the entrance below the sign.",
-    "change": "Separate the higher centre ridge from the south wing. Add the projecting lintel and paired portico columns, triangular head, arched inset, repeated quoins, raised HOUSE letters, the seventh bay with matching dormer and low rail returns.",
+    "change": "Separate the higher centre ridge from the south wing. Add the projecting lintel and paired portico columns, triangular head, arched inset, repeated quoins, raised HOUSE letters, the seventh bay with matching dormer and low rail returns. Lower the triangular crown towards the 0.38 rise to width ratio in heritage figure 13. Retain the fan light, radial bars and surveyed main ridge.",
     "unknown": "The private entrance doors are partly shaded. The already-modelled northern corner remains separate. Exact width at the break between the sixth and seventh bays inferred.",
     "eye": [
-      -455.023,
-      241.349,
-      4.83
+      -449.81,
+      241.651,
+      5.363
     ],
     "target": [
-      -471.221,
-      244.584,
-      8.977
+      -470.81,
+      248.654,
+      8.651
     ],
-    "fov": 76,
+    "fov": 75,
     "os_plan": {
       "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
       "version": "2026-10",
@@ -442,16 +442,16 @@
     "change": "Recreate the chamfer canopy, paired round-headed storefronts, divided upper casements, contrasting lintels and dark plaque. Separate the long lower John Street return, low rear service roof and taller street range.",
     "unknown": "The older XOXO at Bedford Place is unrelated. Roof detail, upper window spacing, seating and rear service use are uncertain.",
     "eye": [
-      -518.145,
-      279.476,
-      4.914
+      -507.275,
+      283.728,
+      4.23
     ],
     "target": [
-      -515.564,
-      293.905,
-      7.976
+      -512.398,
+      292.767,
+      6.627
     ],
-    "fov": 78,
+    "fov": 77,
     "os_plan": {
       "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
       "version": "2026-10",

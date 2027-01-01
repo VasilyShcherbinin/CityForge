@@ -1,0 +1,236 @@
+{
+  "way/184117994": {
+    "title": "Lansdowne House, Castle Lane",
+    "unit": "2781",
+    "scope": "direct",
+    "face": "Castle Lane",
+    "secondary": "https://www.openstreetmap.org/way/184117994",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Street views and property images compared with EA 7 May 2024, Vantor 2 May 2025 and OS OpenMap Local 2026-10.",
+    "anchor": "2312633",
+    "reference": "2312633",
+    "url": "https://www.geograph.org.uk/photo/2312633",
+    "image_url": "https://s0.geograph.org.uk/geophotos/02/31/26/2312633_bd3b9397.jpg",
+    "author": "Looking east in Castle Lane \u00a9 Basher Eyre :: Geograph Britain and Ireland CC BY-SA 2.0",
+    "photo_sha256": "ba49594c46aed2171cc84ee206496e38cf1e41e8e66cf4619db9a2ddd05a95b2",
+    "additional": [
+      {
+        "reference": "4318844",
+        "url": "https://www.geograph.org.uk/photo/4318844",
+        "image_url": "https://s0.geograph.org.uk/geophotos/04/31/88/4318844_354ffbf7.jpg",
+        "author": "Castle House flats from Castle Way,... \u00a9 Robin Stott cc-by-sa/2.0 :: Geograph Britain and Ireland CC BY-SA 2.0",
+        "photo_sha256": "243a58171a83f04b595dc8d467cb28624c8f7d9ac2a76aebd01613db19022f05"
+      },
+      {
+        "reference": "A303B",
+        "url": "https://www.rightmove.co.uk/house-prices/details/6c1b9c96-c963-4811-9fb6-453e4be57ba5",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/5350bf1c5/130972451/5350bf1c5f0a012ef9188e5b585e031f_max_656x437.jpg",
+        "author": "Flat 1, Cerberus House, Castle Lane, Southampton SO14 2BU - Rightmove property details",
+        "photo_sha256": "bcc4fe7d5d3301595d24e85a87397e45c1484e59b2a719d6698df2d668f63a85"
+      },
+      {
+        "reference": "t130048-87874",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156421.02036521165%2C6603829.108467422&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87874/130048",
+        "author": "Vantor via Esri World Imagery",
+        "photo_sha256": "0307beb2cae6f1686f63100115c06679dccfe2723f2c9485491fd16edc383fd7",
+        "source": {
+          "OBJECTID": 2024103,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130048.79813125632,
+          87874.15952516216
+        ]
+      }
+    ],
+    "front": 7,
+    "height": 12.759,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4010_P_13093_20240507_20240507.laz"
+      ],
+      "n": 1313,
+      "classes": {
+        "1": 209,
+        "2": 11,
+        "3": 1,
+        "4": 18,
+        "5": 21,
+        "6": 1053
+      },
+      "odn_q05_q50_q95_m": [
+        15.47,
+        18.4,
+        23.55
+      ]
+    },
+    "observed": "MSH2036 Block A resolves six openings across the upper storeys of the long plum range adjacent to the white Cerberus house. The Geograph view east along Castle Lane matches the pale door with a pediment on the third axis from the east, iron points, a grey string under each storey and smaller attic sashes. The EA ridge stands above several lower rear pitches.",
+    "change": "Replace the seven-bay assumption with six. Push the front back behind the iron area rail. Add the columned doorcase, fan, raised stone reveals, fine pickets, parapet, grey banding and shorter top lights. Refit the lower roofs behind.",
+    "unknown": "Exact spacing of the Doric detail, basement and the join to the rear service range remain approximate. Cerberus House is separate and unchanged.",
+    "eye": [
+      -1051.264,
+      637.611,
+      12.644
+    ],
+    "target": [
+      -1039.871,
+      634.676,
+      16.122
+    ],
+    "fov": 84,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00c2\u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C2781",
+        "street": "Castle Lane",
+        "area_m2": 351.948,
+        "overlap_m2": 339.41,
+        "fraction": 0.96438,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          730508
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            730508,
+            339.41
+          ]
+        ]
+      }
+    },
+    "heritage": "https://historicengland.org.uk/listing/the-list/list-entry/1092076",
+    "blocks": "https://historicengland.org.uk/listing/heritage-gateway/results/record/904ef055-5101-4b4d-a3c1-7382ccfa6c06/MSH2036"
+  },
+  "way/184117991": {
+    "title": "Former office on Castle Lane at Lansdowne Hill",
+    "unit": "2784",
+    "scope": "direct",
+    "face": "Lansdowne Hill",
+    "secondary": "https://www.openstreetmap.org/way/184117991",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Street views and property images compared with EA 7 May 2024, Vantor 2 May 2025 and OS OpenMap Local 2026-10.",
+    "anchor": "2312633",
+    "reference": "2312633",
+    "url": "https://www.geograph.org.uk/photo/2312633",
+    "image_url": "https://s0.geograph.org.uk/geophotos/02/31/26/2312633_bd3b9397.jpg",
+    "author": "Looking east in Castle Lane \u00a9 Basher Eyre :: Geograph Britain and Ireland CC BY-SA 2.0",
+    "photo_sha256": "ba49594c46aed2171cc84ee206496e38cf1e41e8e66cf4619db9a2ddd05a95b2",
+    "additional": [
+      {
+        "reference": "4736387",
+        "url": "https://www.geograph.org.uk/photo/4736387",
+        "image_url": "https://s0.geograph.org.uk/geophotos/04/73/63/4736387_3dc521cf.jpg",
+        "author": "The Juniper Berry, Cement Terrace,... \u00a9 Stephen Craven :: Geograph Britain and Ireland CC BY-SA 2.0",
+        "photo_sha256": "c9cbd8e75f7da434040616f1e037e3907e0730d669d86263751497da1fbbde3e"
+      },
+      {
+        "reference": "A010G0",
+        "url": "https://www.rightmove.co.uk/house-prices/details/4c3af244-0976-477d-b3f4-b922e7ff4129",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/2d72b21ba/152567261/2d72b21ba707de08ce0bf7c79a5fd0b3_max_656x437.jpeg",
+        "author": "10, Maddison Street, Southampton SO14 2BN via Rightmove",
+        "photo_sha256": "c639d104c98f289d9c011dbc0490644c08e7ed1f31c3bafe866f1fa56c17a986"
+      },
+      {
+        "reference": "t130048-87874",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156440.39081529013%2C6603830.147645589&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87874/130048",
+        "author": "Vantor via Esri World Imagery",
+        "photo_sha256": "0307beb2cae6f1686f63100115c06679dccfe2723f2c9485491fd16edc383fd7",
+        "source": {
+          "OBJECTID": 2024103,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130048.67142270607,
+          87874.15272755249
+        ]
+      }
+    ],
+    "front": 5,
+    "height": 7.29,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4010_P_13093_20240507_20240507.laz"
+      ],
+      "n": 224,
+      "classes": {
+        "1": 22,
+        "4": 3,
+        "6": 199
+      },
+      "odn_q05_q50_q95_m": [
+        16.8,
+        17.88,
+        18.32
+      ]
+    },
+    "observed": "The near right side of 2312633 and MSH2036 Block C agree on the two-storey red corner beyond Lansdowne House. Three groups of two pale sashes sit behind red piers and grey capitals, with an eroded inscription band on the first-floor string. The oblique from Cement Terrace shows the red wall turning downhill.",
+    "change": "Keep a lower back section behind the flat office. Return the red piers and pale sill through the splay, separate the broad stone band and cornice, model the taller lower paired windows and narrow upper reveals and omit modern lettering.",
+    "unknown": "Rear entry location and window count around the western turn are inferred. The old company name has been lost. No current street tenant assumed.",
+    "eye": [
+      -1053.1,
+      636.989,
+      12.414
+    ],
+    "target": [
+      -1047.132,
+      632.007,
+      14.034
+    ],
+    "fov": 89,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00c2\u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C2784",
+        "street": "Lansdowne Hill",
+        "area_m2": 70.385,
+        "overlap_m2": 70.385,
+        "fraction": 1.0,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          730508
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            730508,
+            70.385
+          ]
+        ]
+      }
+    },
+    "heritage": "https://historicengland.org.uk/listing/heritage-gateway/results/record/904ef055-5101-4b4d-a3c1-7382ccfa6c06/MSH2036"
+  }
+}

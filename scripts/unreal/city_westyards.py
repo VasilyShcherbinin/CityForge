@@ -81,7 +81,7 @@ def showroom(m, p, q, g):
     )
     # Bronze-wrapped lintel. Taller end panel carries the dealership name.
     trim(m, 0, 0.266, g - 0.463, 22.849, 6.203, BRONZE, 0.343)
-    win(m, 0, g + 0.134, 22.232, 3.969, 16, 2, (107, 102, 96), 0.353, SEA)
+    win(m, 0, g + 0.134, 22.232, 3.969, 16, 2, (107, 102, 96), 0.353, (120, 143, 145))
     for x in np.linspace(-11.101, 11.101, 9):
         trim(m, x, 0.479, g + 0.012, 0.103, 4.147, (70, 72, 74), 0.192)
     trim(m, 0, 0.419, g + 2.973, 22.335, 0.093, GREY, 0.112)
@@ -102,7 +102,7 @@ def showroom(m, p, q, g):
     sign(m, "H", -9.966, 0.611, g + 4.971, 0.774, 0.499, WHITE)
     x = 2.296
     trim(m, x, 0.803, g - 0.349, 3.276, 3.482, BRONZE, 0.511)
-    win(m, x, g + 0.083, 2.353, 2.647, 4, 1, INK, 0.874, SEA)
+    win(m, x, g + 0.083, 2.353, 2.647, 4, 1, INK, 0.874, (102, 122, 124))
     trim(m, x, 0.919, g + 2.254, 2.386, 0.087, SILVER, 0.224)
     sign(m, "Motability", -7.664, 0.524, g + 2.584, 2.552, 0.285, WHITE)
     for i, j in [(1, 2), (3, 0)]:
@@ -152,11 +152,95 @@ def riding(m, p, q, g):
     trim(m, -2.234, 0.266, g + 3.964, 1.476, 1.438, RED, 0.185)
     sign(m, "DAINESE", -5.114, 0.297, g + 4.866, 3.757, 0.364, WHITE)
     sign(m, "Pro Store Southampton", -5.114, 0.295, g + 4.418, 3.451, 0.191, PALE)
-    for x, c in [(3.947, ZINC), (6.585, (139, 151, 163))]:
-        trim(m, x, 0.211, g + 3.952, 2.421, 1.678, c, 0.141)
-        trim(m, x, 0.25, g + 4.053, 2.386, 0.239, INK, 0.102)
-        for dx in (-0.854, 0.417, 0.946):
-            strip(m, x + dx, -0.257, g + 4.376, 0.241, 0.056, 0.66, SHALE)
+    # The two advertising panels have a low horizon with a large side-on
+    # motorcycle at the left, and a pair of narrower riders on the right.
+    # Original silhouettes only. No campaign artwork or photographs.
+    for j, x in enumerate([3.947, 6.585]):
+        trim(m, x, 0.244, g + 3.952, 2.452, 1.738, (185, 193, 196), 0.126)
+        trim(
+            m,
+            x,
+            0.259,
+            g + 3.966,
+            2.381,
+            0.465,
+            (153, 126, 87) if not j else (136, 140, 118),
+            0.046,
+        )
+        sign(
+            m,
+            "J&S",
+            x + (-0.872 if j == 0 else 0.869),
+            0.324,
+            g + 5.459,
+            0.513,
+            0.176,
+            NAVY,
+        )
+        for dx, scale in [(0, 0.996)] if not j else [(-0.545, 0.53), (0.531, 0.57)]:
+            mid = x + dx
+
+            def line(a, b, r, colour=INK, mid=mid, scale=scale):
+                rod(
+                    m,
+                    (mid + scale * a[0], -0.351, g + 4.063 + a[1]),
+                    (mid + scale * b[0], -0.351, g + 4.063 + b[1]),
+                    r,
+                    colour,
+                    6,
+                )
+
+            for u in (-0.572, 0.572):
+                for r, w, c in [(0.224, 0.056, INK), (0.139, 0.021, SILVER)]:
+                    for i in range(12):
+                        t = i * np.pi / 6
+                        v = t + np.pi / 6
+                        line(
+                            (u + r * np.cos(t), 0.268 + r * np.sin(t)),
+                            (u + r * np.cos(v), 0.268 + r * np.sin(v)),
+                            w,
+                            c,
+                        )
+                line((u, 0.265), (0.156, 0.56), 0.059)
+            line((-0.632, 0.525), (0.256, 0.621), 0.118)
+            line((0.571, 0.273), (0.371, 0.869), 0.048)
+            line((0.202, 0.778), (0.507, 0.853), 0.077)
+            line((-0.168, 0.608), (0.033, 1.016), 0.114)
+            line((0.019, 0.936), (0.384, 0.812), 0.061)
+            line((0.028, 1.064), (0.103, 1.181), 0.121)
+            line((0.098, 1.113), (0.191, 1.124), 0.031, PALE)
+            line((-0.151, 0.61), (0.139, 0.457), 0.071)
+            line((0.142, 0.46), (-0.12, 0.282), 0.056)
+    # Door labels, entry transom, brick plinth, red triangular motif.
+    for side in (-1, 1):
+        trim(m, side * 4.311, 0.322, g + 1.577, 0.347, 0.182, PALE)
+        trim(m, side * 4.311, 0.304, g + 2.452, 1.216, 0.093, WHITE, 0.235)
+        trim(m, side * 5.021, 0.278, g - 0.097, 5.825, 0.418, BROWN, 0.171, "brick")
+    trim(m, 0.348, 0.365, g + 1.012, 3.921, 0.093, WHITE, 0.076)
+    for x in (-6.96, -2.21):
+        for a, b in [
+            ((-0.23, 0.165), (0.226, 0.171)),
+            ((0.226, 0.171), (0.02, -0.218)),
+            ((0.02, -0.218), (-0.23, 0.165)),
+        ]:
+            rod(
+                m,
+                (x + a[0], -0.383, g + 4.974 + a[1]),
+                (x + b[0], -0.383, g + 4.974 + b[1]),
+                0.039,
+                INK if x > -4 else RED,
+                4,
+            )
+    sign(
+        m,
+        "MOTORCYCLE CLOTHING & ACCESSORIES",
+        0.348,
+        0.47,
+        g + 5.264,
+        3.108,
+        0.126,
+        WHITE,
+    )
 
 
 def lodge(m, p, q, g):

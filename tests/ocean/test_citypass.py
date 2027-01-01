@@ -405,7 +405,7 @@ def test_horizon_stone_changes_only_surviving_corners(modules):
 def test_yard_replacements_preserve_traffic_and_datum(modules):
     import drive_ground as drive
     import numpy as np
-    from oldport_ground import SITES, YARD_CHANGES, city_ground
+    from oldport_ground import PARENT_OVERLAP, SITES, YARD_CHANGES, city_ground
 
     folder = Path("unreal/CityForge/Content/CityForge/SurveyOldMatch06")
     if not (folder / "ground.bin").is_file() or not drive.MAP.is_file():
@@ -419,8 +419,10 @@ def test_yard_replacements_preserve_traffic_and_datum(modules):
     assert result[count:] == parent[count:]
     assert np.array_equal(before[before > drive.SOLID], after[before > drive.SOLID])
     assert (before > after).sum() == sum(r[1] for r in YARD_CHANGES.values())
-    # Friary House has 450 extension cells of which 31 were already solid.
-    assert (before < after).sum() == sum(r[2] for r in YARD_CHANGES.values()) - 31
+    # Friary House and Bugle Street overlap existing solid cells.
+    assert (before < after).sum() == sum(r[2] for r in YARD_CHANGES.values()) - sum(
+        PARENT_OVERLAP.values()
+    )
     with pytest.raises(ValueError, match="parent grid"):
         city_ground(result, jobs)
 
@@ -452,3 +454,51 @@ def test_briton_house_clipping_at_fbx_precision(modules):
         check_faces(tri, "way/146620419", "brick")
     tri[0, 1:, 0] -= 0.001
     check_faces(tri, "way/146620419", "brick")
+
+
+def test_relocated_trees_pair_the_meshes_and_retain_scales(modules):
+    from street_planting import MOVES, targets, verify
+
+    keys = {r[0] for r in MOVES}
+    before = {}
+    after = {}
+    for name, moves in targets(keys).items():
+        fixed = [1.0, 2.0, 3.0, 1.0, 1.0, 1.0]
+        before[name] = [fixed] + [[*xy, 4.0, 1.0, 1.0, 1.2] for xy in moves]
+        after[name] = [[*xyz, 1.0, 1.0, 1.2] for xyz in moves.values()] + [fixed.copy()]
+    verify(before, after, keys)
+    trunk = "SM_CF_Tree3_bark_0"
+    crown = "SM_CF_Tree3_foliage_0"
+    with pytest.raises(ValueError):
+        verify(before, after | {crown: before[crown]}, keys)
+    after[trunk][0][-1] = 1.25
+    with pytest.raises(ValueError):
+        verify(before, after, keys)
+    after[trunk][0][-1] = 1.2
+    after[trunk][-1][0] += 0.00001
+    with pytest.raises(ValueError):
+        verify(before, after, keys)
+
+
+def test_tree_pits_do_not_touch_roads_or_elevations(modules):
+    import drive_ground as drive
+    import numpy as np
+    from street_planting import MOVES, pits
+
+    source = Path("unreal/CityForge/Content/CityForge/SurveyOldMatch06/ground.bin")
+    if not source.is_file():
+        pytest.skip("Requires the parent drive grid")
+    keys = {r[0] for r in MOVES}
+    parent = source.read_bytes()
+    child = pits(parent, keys)
+    count = int(np.prod(drive.SHAPE))
+    a, b = [np.frombuffer(buf, "u1", count=count) for buf in (parent, child)]
+    assert (a > b).sum() == (a < b).sum() == 12
+    assert parent[count:] == child[count:]
+    assert np.array_equal(a[a > drive.SOLID], b[a > drive.SOLID])
+    with pytest.raises(ValueError, match="pit conflict"):
+        pits(child, keys)
+    road = bytearray(parent)
+    road[np.flatnonzero(a < b)[0]] = drive.ROAD
+    with pytest.raises(ValueError, match="pit conflict"):
+        pits(road, keys)

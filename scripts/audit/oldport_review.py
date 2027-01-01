@@ -105,12 +105,20 @@ def inventory(level):
         trees[k] = [r for r in trees[k] if r not in t]
         instances[k][0] -= len(t)
     actual = read(folder / "trees.json")
-    if (
-        count != (0 if west else 15)
-        or instances != read(folder / "instances.json")
-        or trees.keys() != actual.keys()
-        or any(sorted(actual[k]) != sorted(t) for k, t in trees.items())
+    planting = read(folder / "site.json").get("planting")
+    if key == "CityPass" and planting is not None:
+        sys.path.insert(0, str(Path("scripts/unreal").resolve()))
+        from street_planting import MOVES, verify
+
+        jobs = read(folder / "geometry.json")
+        if planting != sorted({k for k, *_ in MOVES if k in jobs}):
+            raise ValueError("Tree move coverage")
+        verify(trees, actual, planting)
+    elif actual.keys() != trees.keys() or any(
+        sorted(actual[k]) != sorted(t) for k, t in trees.items()
     ):
+        raise ValueError("Tree inventory")
+    if count != (0 if west else 15) or instances != read(folder / "instances.json"):
         raise ValueError("Tree or instance inventory")
     content = ot.PROJECT / "Content/CityForge"
     if west:
@@ -123,6 +131,10 @@ def inventory(level):
             from oldport_ground import city_ground
 
             before = city_ground(before, read(folder / "geometry.json"))
+            if planting is not None:
+                from street_planting import pits
+
+                before = pits(before, planting)
         if update(before, read(folder / "site.json")["obstacles"]) != after:
             raise ValueError("Unexpected drive grid changes")
         return ot.packages(level, folder, ot.PROJECT / "Saved" / key), count

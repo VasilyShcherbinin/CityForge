@@ -116,6 +116,10 @@ def build():
         for i in reversed(remove):
             if not h.remove_instance(i):
                 raise ValueError(label)
+    if study == "CityPass":
+        from street_planting import relocate
+
+        relocate(actors, ue, read(src / "site.json")["planting"])
     changes = {}
     for item in read(src / "manifest.json"):
         role = item["role"]

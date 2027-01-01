@@ -1,0 +1,718 @@
+{
+  "way/183691884": {
+    "title": "Provision House, 4 St Michael's Street",
+    "unit": "2295",
+    "scope": "direct",
+    "face": "St Michael's Street",
+    "secondary": "https://www.openstreetmap.org/way/183691884",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Street views and property images compared with EA 7 May 2024, Vantor 2 May 2025 and OS OpenMap Local 2026-10.",
+    "anchor": "A505B",
+    "reference": "A505B",
+    "url": "https://www.rightmove.co.uk/house-prices/details/2f13a2ef-d105-48a6-8200-356c86b85bee",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/fc34cf180/156677531/fc34cf180a4e02c188b766f295e807ef_max_656x437.jpeg",
+    "author": "Flat 7, 4 Provision House, St Michaels Street, Southampton SO14 2EF - Rightmove property details",
+    "photo_sha256": "4ab0aa9221849b02e10551cb4e064e408455456f41a5bf759d6eba542aec0fbd",
+    "additional": [
+      {
+        "reference": "A500B",
+        "url": "https://www.rightmove.co.uk/house-prices/details/33853104-2bb6-44a0-9876-44605c991b41",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/b9e7944b6/142640246/b9e7944b66367f97227dd3085f580774_max_656x437.jpg",
+        "author": "Flat 4, Provision House, St Michaels Street, Southampton SO14 2EF - Rightmove property details",
+        "photo_sha256": "a61f577b5b40e39ac2dbe0b4f9182d321da2531cef6d3404d0a89f1a6df2b722"
+      },
+      {
+        "reference": "A504B",
+        "url": "https://www.rightmove.co.uk/house-prices/details/3ad5b895-4639-47a9-9cfe-0e93e4513ba7",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/00cec0a4f/146067602/00cec0a4f13eca3c6754970e438d6e70_max_656x437.jpg",
+        "author": "Flat 1, 4 Provision House, St Michaels Street, Southampton SO14 2EF - Rightmove property details",
+        "photo_sha256": "7584811bd9dd8a244d8abf510ea06fc5a8330a1231be0ed51a78718e460ff460"
+      },
+      {
+        "reference": "6742193",
+        "url": "https://www.geograph.org.uk/photo/6742193",
+        "image_url": "https://s0.geograph.org.uk/geophotos/06/74/21/6742193_28c2bead.jpg",
+        "author": "George's Restaurant, St Michael's Street \u00a9 Hugh Venables :: Geograph Britain and Ireland CC BY-SA 2.0",
+        "photo_sha256": "00551155ba14ed5d772c9e8bb254972ec3637a23631303722ff2506fd56f0d57"
+      },
+      {
+        "reference": "2408658",
+        "url": "https://www.geograph.org.uk/photo/2408658",
+        "image_url": "https://s0.geograph.org.uk/geophotos/02/40/86/2408658_8135c099.jpg",
+        "author": "St Michael's church, Southampton \u00a9 Paul Gillett cc-by-sa/2.0 :: Geograph Britain and Ireland CC BY-SA 2.0",
+        "photo_sha256": "4dc18886eec42ed98f3ec73e78032d381d448026bf3ede9b1dfb771518206298"
+      },
+      {
+        "reference": "WMS",
+        "url": "https://commons.wikimedia.org/wiki/File:St_Michael%27s_Street_and_Church%2C_Southampton.jpg",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/14/St_Michael%27s_Street_and_Church%2C_Southampton.jpg",
+        "author": "Wikimedia Commons, see original image credit",
+        "photo_sha256": "73311df86eb0fdba914b069854fa34afe7da428d8cf6d0c8810321d416703c6d"
+      },
+      {
+        "reference": "t130049-87876",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156339.2420492451%2C6603524.760300396&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87876/130049",
+        "author": "Vantor via Esri World Imagery",
+        "photo_sha256": "682120bd58eba49476f3e478647873498ca009e916705a808535e0030fe57e2e",
+        "source": {
+          "OBJECTID": 2024103,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130049.33307039381,
+          87876.15036764946
+        ]
+      }
+    ],
+    "front": 1,
+    "height": 12.59,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4010_P_13093_20240507_20240507.laz"
+      ],
+      "n": 755,
+      "classes": {
+        "1": 30,
+        "2": 52,
+        "3": 1,
+        "4": 13,
+        "6": 659
+      },
+      "odn_q05_q50_q95_m": [
+        8.27,
+        20.17,
+        20.87
+      ]
+    },
+    "observed": "Historic England 1302059 gives SU 41980 11275 within this polygon. The photograph beside Georges confirms brick corner blocks, four sash axes bounding a white projecting hoist, two rows of pale segmental heads and a straight top storey. A triangular cap with two dark openings breaks the cornice.",
+    "change": "Set the wall behind the pavement returns and reinstate the central arch, hoist leaves and gabled cap. Model stepped end quoins, segmented reveals, fascia panels, slate and the rear high roof.",
+    "unknown": "Spacing of the Cooksey, Son and Burch lettering simplified. The legacy grid in the older description conflicts with the current National Grid Reference and is disregarded. Interior infill and the back are conjectural.",
+    "eye": [
+      -983.167,
+      450.38,
+      9.94
+    ],
+    "target": [
+      -980.561,
+      438.727,
+      13.7
+    ],
+    "fov": 82,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00c2\u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C2295",
+        "street": "St Michael's Street",
+        "area_m2": 126.565,
+        "overlap_m2": 101.312,
+        "fraction": 0.80048,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          730518
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            730518,
+            101.312
+          ]
+        ]
+      }
+    },
+    "solid_ring": [
+      [
+        -973.94,
+        430.63
+      ],
+      [
+        -987.8,
+        431.53
+      ],
+      [
+        -987.6158,
+        438.8904
+      ],
+      [
+        -973.4493,
+        438.4222
+      ],
+      [
+        -973.94,
+        430.63
+      ]
+    ],
+    "heritage": "https://historicengland.org.uk/listing/the-list/list-entry/1302059"
+  },
+  "way/183691885": {
+    "title": "6 St Michael's Street",
+    "unit": "2292",
+    "scope": "direct",
+    "face": "St Michael's Street",
+    "secondary": "https://www.openstreetmap.org/way/183691885",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Street views and property images compared with EA 7 May 2024, Vantor 2 May 2025 and OS OpenMap Local 2026-10.",
+    "anchor": "A503B",
+    "reference": "A503B",
+    "url": "https://www.rightmove.co.uk/house-prices/details/6191d184-ef7c-44d6-a986-c6c053bb184f",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/4826f9352/167863049/4826f9352f72361bee650b4ef6bf2c7b_max_656x437.jpeg",
+    "author": "Flat 3, 6, St Michaels Street, Southampton SO14 2AB - Rightmove property details",
+    "photo_sha256": "88b737ccf8cec5cc627ae39771b98ed12cd5ab165ae5bb92958153ed5aadad89",
+    "additional": [
+      {
+        "reference": "A511B",
+        "url": "https://www.rightmove.co.uk/house-prices/details/f78dcffb-26c7-4d26-b2ff-5eaa10f2329b",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/7f2bbcd2b/90303027/7f2bbcd2b6896384bfb34b7561018b92_max_656x437.jpeg",
+        "author": "Flat 2, 6, St Michaels Street, Southampton SO14 2AB - Rightmove property details",
+        "photo_sha256": "14cf19ae60eb31d6eb483c3a736fbe3377ecdf05ab64d36a88f8878f129a4b93"
+      },
+      {
+        "reference": "A505B",
+        "url": "https://www.rightmove.co.uk/house-prices/details/2f13a2ef-d105-48a6-8200-356c86b85bee",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/fc34cf180/156677531/fc34cf180a4e02c188b766f295e807ef_max_656x437.jpeg",
+        "author": "Flat 7, 4 Provision House, St Michaels Street, Southampton SO14 2EF - Rightmove property details",
+        "photo_sha256": "4ab0aa9221849b02e10551cb4e064e408455456f41a5bf759d6eba542aec0fbd"
+      },
+      {
+        "reference": "WMS",
+        "url": "https://commons.wikimedia.org/wiki/File:St_Michael%27s_Street_and_Church%2C_Southampton.jpg",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/14/St_Michael%27s_Street_and_Church%2C_Southampton.jpg",
+        "author": "Wikimedia Commons, see original image credit",
+        "photo_sha256": "73311df86eb0fdba914b069854fa34afe7da428d8cf6d0c8810321d416703c6d"
+      },
+      {
+        "reference": "7625745",
+        "url": "https://www.geograph.org.uk/photo/7625745",
+        "image_url": "https://s0.geograph.org.uk/geophotos/07/62/57/7625745_7539e3e1.jpg",
+        "author": "129, High St \u00a9 N Chadwick :: Geograph Britain and Ireland CC BY-SA 2.0",
+        "photo_sha256": "082469de447b3c6fc48901d8b057edde49282f170c82ecea2630eaeeb8e43eb3"
+      },
+      {
+        "reference": "6742193",
+        "url": "https://www.geograph.org.uk/photo/6742193",
+        "image_url": "https://s0.geograph.org.uk/geophotos/06/74/21/6742193_28c2bead.jpg",
+        "author": "George's Restaurant, St Michael's Street \u00a9 Hugh Venables :: Geograph Britain and Ireland CC BY-SA 2.0",
+        "photo_sha256": "00551155ba14ed5d772c9e8bb254972ec3637a23631303722ff2506fd56f0d57"
+      },
+      {
+        "reference": "t130049-87876",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156319.06325723784%2C6603523.613003795&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87876/130049",
+        "author": "Vantor via Esri World Imagery",
+        "photo_sha256": "682120bd58eba49476f3e478647873498ca009e916705a808535e0030fe57e2e",
+        "source": {
+          "OBJECTID": 2024103,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130049.4650665772,
+          87876.15787249774
+        ]
+      }
+    ],
+    "front": 1,
+    "height": 12.27,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4010_P_13093_20240507_20240507.laz"
+      ],
+      "n": 670,
+      "classes": {
+        "1": 63,
+        "2": 44,
+        "4": 10,
+        "6": 553
+      },
+      "odn_q05_q50_q95_m": [
+        7.78,
+        18.9,
+        20.11
+      ]
+    },
+    "observed": "The Flat 2 and Flat 3 views of No 6 bound this buff-brick house against the contrasting corner shop. Narrow arched doorway at left, then two groups of triplets, with pairs above, heavy grey lintels and a dentil cornice. The tiled roof ridge in EA is roughly 20.1 m ODN.",
+    "change": "Rebuild on the setback revealed by last returns. Correct the entrance from right to left and replace generic round-headed openings with shouldered dark stone groups. Add chimney pots, boot scrapers and paired sash groups.",
+    "unknown": "Rear elevation and roof plant inferred from the block context.",
+    "eye": [
+      -969.437,
+      449.305,
+      9.62
+    ],
+    "target": [
+      -967.924,
+      438.267,
+      13.54
+    ],
+    "fov": 75,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00c2\u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C2292",
+        "street": "St Michael's Street",
+        "area_m2": 109.661,
+        "overlap_m2": 89.617,
+        "fraction": 0.81722,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          730518
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            730518,
+            89.617
+          ]
+        ]
+      }
+    },
+    "solid_ring": [
+      [
+        -961.88,
+        430.76
+      ],
+      [
+        -966.7,
+        429.97
+      ],
+      [
+        -973.94,
+        430.63
+      ],
+      [
+        -973.4569,
+        438.3014
+      ],
+      [
+        -962.1197,
+        438.1089
+      ],
+      [
+        -961.88,
+        430.76
+      ]
+    ]
+  },
+  "way/183692907": {
+    "title": "Service wing west of the former bank, 129 High Street",
+    "unit": "2352",
+    "scope": "direct",
+    "face": "St Michael's Street",
+    "secondary": "https://www.openstreetmap.org/way/183692907",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Street views and property images compared with EA 7 May 2024, Vantor 2 May 2025 and OS OpenMap Local 2026-10.",
+    "anchor": "WMS",
+    "reference": "WMS",
+    "url": "https://commons.wikimedia.org/wiki/File:St_Michael%27s_Street_and_Church%2C_Southampton.jpg",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/14/St_Michael%27s_Street_and_Church%2C_Southampton.jpg",
+    "author": "Wikimedia Commons, see original image credit",
+    "photo_sha256": "73311df86eb0fdba914b069854fa34afe7da428d8cf6d0c8810321d416703c6d",
+    "additional": [
+      {
+        "reference": "3387015",
+        "url": "https://www.geograph.org.uk/photo/3387015",
+        "image_url": "https://s0.geograph.org.uk/geophotos/03/38/70/3387015_f645ba67.jpg",
+        "author": "St Michael's Street, Southampton \u00a9 Graham Robson :: Geograph Britain and Ireland CC BY-SA 2.0",
+        "photo_sha256": "0ca8a8fd974fe55edb6cde2ee595f29a8036314861bd773fa7c4f2feec27ebd2"
+      },
+      {
+        "reference": "2292304",
+        "url": "https://www.geograph.org.uk/photo/2292304",
+        "image_url": "https://s0.geograph.org.uk/geophotos/02/29/23/2292304_6d5c45bb.jpg",
+        "author": "Junction of St Michael's Street with the... \u00a9 Basher Eyre cc-by-sa/2.0 :: Geograph Britain and Ireland CC BY-SA 2.0",
+        "photo_sha256": "164001cb3fdd9b04365cdb482d29d884dc236a12a683910715b8bd73f3798448"
+      },
+      {
+        "reference": "t130049-87875",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156354.5136995343%2C6603561.370641719&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87875/130049",
+        "author": "Vantor via Esri World Imagery",
+        "photo_sha256": "0364c0ca20b9071fb746c6710cdc5e17d22eda8c942839514f381a147f5a0a7e",
+        "source": {
+          "OBJECTID": 2024103,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130049.23317345491,
+          87875.91088724224
+        ]
+      }
+    ],
+    "front": 1,
+    "height": 4.82,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4010_P_13093_20240507_20240507.laz"
+      ],
+      "n": 482,
+      "classes": {
+        "1": 88,
+        "5": 58,
+        "6": 336
+      },
+      "odn_q05_q50_q95_m": [
+        13.71,
+        13.79,
+        16.64
+      ]
+    },
+    "observed": "The high resolution St Michael's Street and Church view resolves the low stone wall west of the three-arch extension, distinct from the bank. A small horizontal group of lights sits below blank, mottled facing stone and a thin parapet edge. Street lamp immediately beyond the end pier. EA gives two rectangular features on a 13.8 m ODN slab.",
+    "change": "Rebuild pale ashlar in offset courses with darker areas, projecting sill and parapet, horizontal grouped opening and recessed returns. Use EA boxes for the high rear services.",
+    "unknown": "Glazing divisions and roof equipment use inferred. The larger arched return is a separate protected property.",
+    "eye": [
+      -991.75,
+      444.178,
+      10.66
+    ],
+    "target": [
+      -990.35,
+      451.494,
+      11.279
+    ],
+    "fov": 67,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00c2\u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C2352",
+        "street": "St Michael's Street",
+        "area_m2": 86.104,
+        "overlap_m2": 86.104,
+        "fraction": 1.0,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          730523
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            730523,
+            86.104
+          ]
+        ]
+      }
+    }
+  },
+  "way/184117629": {
+    "title": "St Joseph's yard, range behind Bugle Street",
+    "unit": "2205",
+    "scope": "direct",
+    "face": "Unnamed service",
+    "secondary": "https://www.openstreetmap.org/way/184117629",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Street views and property images compared with EA 7 May 2024, Vantor 2 May 2025 and OS OpenMap Local 2026-10.",
+    "anchor": "WJG",
+    "reference": "WJG",
+    "url": "https://commons.wikimedia.org/wiki/File:St_Joseph%27s_Catholic_Church%2C_Bugle_Street.jpg",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/58/St_Joseph%27s_Catholic_Church%2C_Bugle_Street.jpg",
+    "author": "Wikimedia Commons, see original image credit",
+    "photo_sha256": "e245b2512511bb11636b275ce2db4e3090692d2678dec4d9301c552b8ce38f46",
+    "additional": [
+      {
+        "reference": "7609852",
+        "url": "https://www.geograph.org.uk/photo/7609852",
+        "image_url": "https://s0.geograph.org.uk/geophotos/07/60/98/7609852_cd44b78e.jpg",
+        "author": "St Joseph's Church \u00a9 N Chadwick cc-by-sa/2.0 :: Geograph Britain and Ireland CC BY-SA 2.0",
+        "photo_sha256": "c1fe22c9c2a966baddcf0e58178071a756792bb0e7ce4a49a93904f356832777"
+      },
+      {
+        "reference": "StJS0",
+        "url": "https://taking-stock.org.uk/building/southampton-st-joseph/",
+        "image_url": "https://taking-stock.org.uk/wp-content/uploads/sites/7/2019/03/St-Joseph-Southampton-image-1.jpg",
+        "author": "StJS",
+        "photo_sha256": "b1afedb99369005cd0e6d05df033ddeec9e815fafe1f2249a91466730e84a6d6"
+      },
+      {
+        "reference": "t130048-87876",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156468.5191466534%2C6603467.100006348&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87876/130048",
+        "author": "Vantor via Esri World Imagery",
+        "photo_sha256": "f3084cf513504e55f90e1c0055da2c0b852b0e116797f2711f3dfdb613261a71",
+        "source": {
+          "OBJECTID": 2024103,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130048.48742594433,
+          87876.52754279181
+        ]
+      }
+    ],
+    "front": 2,
+    "height": 8.37,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4010_P_13093_20240507_20240507.laz"
+      ],
+      "n": 897,
+      "classes": {
+        "1": 45,
+        "2": 64,
+        "3": 4,
+        "4": 49,
+        "6": 735
+      },
+      "odn_q05_q50_q95_m": [
+        8.79,
+        15.31,
+        17.52
+      ]
+    },
+    "observed": "The Bugle Street courtyard sightline past the Gothic doorway reveals a buff rear wall, long grey pitched roof and pale upper glazing above a dark red door. The EA scan resolves a 22 metre ridged wing and a lower rear strip. The north-west corner of the mapped wing has ground returns.",
+    "change": "Retain a steep ridge behind the church. Add a high glazed entrance, clerestory lights, rainwater system, painted notice and green bin. Step the rear strip down to the measured slab and omit the vacant notch.",
+    "unknown": "Number of bays hidden behind St Joseph's. Only the southern portion and change of roof can be reconstructed directly. Colour of the east slope unclear.",
+    "eye": [
+      -1082.07,
+      388.01,
+      10.82
+    ],
+    "target": [
+      -1067.0,
+      389.42,
+      12.67
+    ],
+    "fov": 64,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00c2\u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C2205",
+        "street": "Unnamed service",
+        "area_m2": 239.995,
+        "overlap_m2": 136.901,
+        "fraction": 0.57043,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          730563
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            730563,
+            136.901
+          ]
+        ]
+      }
+    },
+    "solid_ring": [
+      [
+        -1061.15,
+        409.97
+      ],
+      [
+        -1060.42,
+        417.79
+      ],
+      [
+        -1058.69,
+        417.62
+      ],
+      [
+        -1058.91,
+        415.29
+      ],
+      [
+        -1056.6,
+        415.07
+      ],
+      [
+        -1058.22,
+        397.63
+      ],
+      [
+        -1059.23,
+        386.74
+      ],
+      [
+        -1059.55,
+        383.29
+      ],
+      [
+        -1067.6,
+        384.02
+      ],
+      [
+        -1065.6116,
+        405.4609
+      ],
+      [
+        -1061.6187,
+        405.0906
+      ],
+      [
+        -1061.166,
+        409.9714
+      ],
+      [
+        -1061.15,
+        409.97
+      ]
+    ]
+  },
+  "way/184117662": {
+    "title": "Cross wing behind St Joseph's towards Castle Way",
+    "unit": "2184",
+    "scope": "plan",
+    "face": "Unnamed service",
+    "secondary": "https://www.openstreetmap.org/way/184117662",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Street views and property images compared with EA 7 May 2024, Vantor 2 May 2025 and OS OpenMap Local 2026-10.",
+    "anchor": "t130048-87876",
+    "reference": "t130048-87876",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156446.60405008623%2C6603453.044294085&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+    "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87876/130048",
+    "author": "Vantor via Esri World Imagery",
+    "photo_sha256": "f3084cf513504e55f90e1c0055da2c0b852b0e116797f2711f3dfdb613261a71",
+    "source": {
+      "OBJECTID": 2024103,
+      "SRC_DATE": 20250502,
+      "SRC_RES": 0.5,
+      "SRC_ACC": 8.47,
+      "SRC_DESC": "WV02",
+      "MinMapLevel": 12,
+      "MaxMapLevel": 19,
+      "NICE_NAME": "Vivid Advanced",
+      "DrawOrder": 80,
+      "SRC_DATE2": 1746144000000,
+      "NICE_DESC": "Vantor",
+      "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+      "ReleaseName": "Raster Basemaps 2025.R07"
+    },
+    "anchor_tiles": [
+      130048.63077987278,
+      87876.61948587606
+    ],
+    "additional": [
+      {
+        "reference": "WJG",
+        "url": "https://commons.wikimedia.org/wiki/File:St_Joseph%27s_Catholic_Church%2C_Bugle_Street.jpg",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/58/St_Joseph%27s_Catholic_Church%2C_Bugle_Street.jpg",
+        "author": "Wikimedia Commons, see original image credit",
+        "photo_sha256": "e245b2512511bb11636b275ce2db4e3090692d2678dec4d9301c552b8ce38f46"
+      },
+      {
+        "reference": "7609852",
+        "url": "https://www.geograph.org.uk/photo/7609852",
+        "image_url": "https://s0.geograph.org.uk/geophotos/07/60/98/7609852_cd44b78e.jpg",
+        "author": "St Joseph's Church \u00a9 N Chadwick cc-by-sa/2.0 :: Geograph Britain and Ireland CC BY-SA 2.0",
+        "photo_sha256": "c1fe22c9c2a966baddcf0e58178071a756792bb0e7ce4a49a93904f356832777"
+      }
+    ],
+    "front": 1,
+    "height": 8.03,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4010_P_13093_20240507_20240507.laz"
+      ],
+      "n": 833,
+      "classes": {
+        "1": 122,
+        "2": 18,
+        "3": 1,
+        "4": 18,
+        "5": 57,
+        "6": 617
+      },
+      "odn_q05_q50_q95_m": [
+        12.73,
+        15.41,
+        17.23
+      ]
+    },
+    "observed": "The aerial view shows a pale pitched cross roof, a lower apron next to the Castle Way backs and a row of interruptions in the slope. EA fixes the pitch north and south and the fall to a very low eave in the courtyard. The Bugle Street entrance images show only the preceding range.",
+    "change": "Separate the long gable from the low service section and add rooflights, pale reveals, service doors and weathered eaves. Preserve the existing offset and return.",
+    "unknown": "No ground-level identification of openings on this wing. Rooflight count, material and use inferred.",
+    "eye": [
+      -1042.85,
+      405.58,
+      16.5
+    ],
+    "target": [
+      -1047.11,
+      392.18,
+      13.35
+    ],
+    "fov": 84,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00c2\u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C2184",
+        "street": "Unnamed service",
+        "area_m2": 224.822,
+        "overlap_m2": 185.472,
+        "fraction": 0.82497,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          730563
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            730563,
+            185.472
+          ]
+        ]
+      }
+    }
+  }
+}

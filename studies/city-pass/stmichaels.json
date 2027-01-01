@@ -1,0 +1,474 @@
+{
+  "way/184117636": {
+    "title": "4 St Michael's Square facing Church Walk",
+    "unit": "2285",
+    "scope": "direct",
+    "face": "Church Walk",
+    "secondary": "https://www.openstreetmap.org/way/184117636",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Street views and property images compared with EA 7 May 2024, Vantor 2 May 2025 and OS OpenMap Local 2026-10.",
+    "anchor": "A600",
+    "reference": "A600",
+    "url": "https://www.rightmove.co.uk/house-prices/details/671aa5f9-b8c0-4551-b0a5-206193592ed0",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/d05ac2211/154393838/d05ac2211d594ca53e496f664b446955_max_296x197.jpeg",
+    "author": "5, St Michaels Square, Southampton SO14 2AD",
+    "photo_sha256": "66e0113183ac9da90c2a0aa109c699ac1c677400e6ebe19f645be52af69af668",
+    "additional": [
+      {
+        "reference": "2408673",
+        "url": "https://www.geograph.org.uk/photo/2408673",
+        "image_url": "https://s0.geograph.org.uk/geophotos/02/40/86/2408673_f5bb323f.jpg",
+        "author": "St Michael's church, Southampton \u00a9 Paul Gillett :: Geograph Britain and Ireland CC BY-SA 2.0",
+        "photo_sha256": "368602429c9cd135824a267614a97852af45256751355d9c23e479beb1b625d5"
+      },
+      {
+        "reference": "7609846",
+        "url": "https://www.geograph.org.uk/photo/7609846",
+        "image_url": "https://s0.geograph.org.uk/geophotos/07/60/98/7609846_203dd098.jpg",
+        "author": "Church of St Michael \u00a9 N Chadwick cc-by-sa/2.0 :: Geograph Britain and Ireland CC BY-SA 2.0",
+        "photo_sha256": "769a8133303bfefc8625f8801de1ab4268acf77d2d6545252d012af9f7deea1d"
+      },
+      {
+        "reference": "7631268",
+        "url": "https://www.geograph.org.uk/photo/7631268",
+        "image_url": "https://s0.geograph.org.uk/geophotos/07/63/12/7631268_0eb5edfe.jpg",
+        "author": "Church of St Michael \u00a9 N Chadwick cc-by-sa/2.0 :: Geograph Britain and Ireland CC BY-SA 2.0",
+        "photo_sha256": "95fa2f4749d3de61e5fc108b5e3e7c20e181528308e108a187d01366212193f7"
+      },
+      {
+        "reference": "t130048-87876",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156445.07759023408%2C6603522.208834977&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87876/130048",
+        "author": "Vantor via Esri World Imagery",
+        "photo_sha256": "f3084cf513504e55f90e1c0055da2c0b852b0e116797f2711f3dfdb613261a71",
+        "source": {
+          "OBJECTID": 2024103,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130048.64076495387,
+          87876.16705763256
+        ]
+      }
+    ],
+    "front": 3,
+    "height": 7.55,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4010_P_13093_20240507_20240507.laz"
+      ],
+      "n": 446,
+      "classes": {
+        "1": 26,
+        "2": 17,
+        "3": 1,
+        "4": 13,
+        "6": 389
+      },
+      "odn_q05_q50_q95_m": [
+        9.31,
+        15.52,
+        16.5
+      ]
+    },
+    "observed": "No 5 sale image places two tiers of multi-pane lights immediately left of the black and white timber end. Three western approaches show the same red brick and cream divided sashes between the timber framing of No 5 and the big blank brick block. Two orders of windows remain visible along the lane, with a dark ground door and no gables.",
+    "change": "Retain measured double pitch and add doorway toward the recessed end. Differentiate sash heads, sill returns, coping and downpipe.",
+    "unknown": "Listed windowless description conflicts with recent photos. Door bay and return details inferred from the obliques.",
+    "eye": [
+      -1054.0,
+      443.92,
+      11.07
+    ],
+    "target": [
+      -1047.0,
+      438.0,
+      12.95
+    ],
+    "fov": 81,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00c2\u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C2285",
+        "street": "Church Walk",
+        "area_m2": 87.504,
+        "overlap_m2": 76.832,
+        "fraction": 0.87804,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          730563
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            730563,
+            76.832
+          ]
+        ]
+      }
+    }
+  },
+  "way/184117988": {
+    "title": "11-20 St Michael's Square, south arcade",
+    "unit": "2389",
+    "scope": "direct",
+    "face": "St Michael's Square",
+    "secondary": "https://www.openstreetmap.org/way/184117988",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Street views and property images compared with EA 7 May 2024, Vantor 2 May 2025 and OS OpenMap Local 2026-10.",
+    "anchor": "A601B",
+    "reference": "A601B",
+    "url": "https://www.rightmove.co.uk/house-prices/details/dc905fe3-4521-4216-9bb5-0ad5ab87aa28",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/9178b398e/136506815/9178b398ef616e5a27cfe5b05b2de264_max_656x437.jpg",
+    "author": "16, St Michaels Square, Southampton SO14 2AD - Rightmove property details",
+    "photo_sha256": "5c9d5af2ecad4354ec033bd28b8e013fdc9394762fbdb1fc82fa5a9770c0ce21",
+    "additional": [
+      {
+        "reference": "2245995",
+        "url": "https://www.geograph.org.uk/photo/2245995",
+        "image_url": "https://s0.geograph.org.uk/geophotos/02/24/59/2245995_992fe557.jpg",
+        "author": "St Michael's Church, Southampton \u00a9 Alexander P Kapp :: Geograph Britain and Ireland CC BY-SA 2.0",
+        "photo_sha256": "f03d14cbc68ecc9ff932182b03667f6e86cb66941bca980ed31a0666e9992ba2"
+      },
+      {
+        "reference": "7625797",
+        "url": "https://www.geograph.org.uk/photo/7625797",
+        "image_url": "https://s0.geograph.org.uk/geophotos/07/62/57/7625797_17434a1d.jpg",
+        "author": "Church of St Michael \u00a9 N Chadwick :: Geograph Britain and Ireland CC BY-SA 2.0",
+        "photo_sha256": "2fad9c5cacdff4b6147d3690a47c7a2de877a6a5cfea9d6c360521d198f4fabc"
+      },
+      {
+        "reference": "5050285",
+        "url": "https://www.geograph.org.uk/photo/5050285",
+        "image_url": "https://s0.geograph.org.uk/geophotos/05/05/02/5050285_dc0b50fd.jpg",
+        "author": "St Michael's Church, Southampton \u00a9 David Dixon :: Geograph Britain and Ireland CC BY-SA 2.0",
+        "photo_sha256": "f60b68548ef0f2cf2c5c4d3c0cfad6b2e585381cf70199ff87694d6bf0f4da9b"
+      },
+      {
+        "reference": "2311097",
+        "url": "https://www.geograph.org.uk/photo/2311097",
+        "image_url": "https://s0.geograph.org.uk/geophotos/02/31/10/2311097_2984b696.jpg",
+        "author": "St Michael's spire as seen from Simnel... \u00a9 Basher Eyre :: Geograph Britain and Ireland CC BY-SA 2.0",
+        "photo_sha256": "1b6cca64a699d45df220347df4a6db3a27f9bdd1253eacebc178ec0e99c32895"
+      },
+      {
+        "reference": "t130048-87875",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156442.0813691617%2C6603587.530440092&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87875/130048",
+        "author": "Vantor via Esri World Imagery",
+        "photo_sha256": "e636d7f4ef2e91b6e1ca77d120b558da770a851ad3b8a4944555cb36cbb7c733",
+        "source": {
+          "OBJECTID": 2024103,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130048.66036423147,
+          87875.73976730887
+        ]
+      }
+    ],
+    "front": 1,
+    "height": 9.1,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4010_P_13093_20240507_20240507.laz"
+      ],
+      "n": 1010,
+      "classes": {
+        "1": 155,
+        "2": 6,
+        "4": 1,
+        "5": 3,
+        "6": 845
+      },
+      "odn_q05_q50_q95_m": [
+        13.01,
+        18.74,
+        19.28
+      ]
+    },
+    "observed": "The No 16 listing resolves five wide window pairs on each upper floor, no front entrances, a plain brick gable, aerial dish, shrubs and dark pipework. The western bays to the left of the square entrance in 2245995 have pairs of tiny high lights below the cantilever. Paired openers over larger casements on the first floor change to lower rectangular pairs near the flat coping. Vertical pipes divide the masonry. The view from Simnel shows square openings on the rear.",
+    "change": "Reconstruct the sheltered base, brick plinth and upper skin with the observed alternating window sizes, dark uprights and pale fascia. Preserve rear rhythm. Add eastern shrubs, pipework, utility box and satellite dish.",
+    "unknown": "Rear entry positions, shrub species and satellite dish age uncertain.",
+    "eye": [
+      -1030.1,
+      463.42,
+      11.79
+    ],
+    "target": [
+      -1039.0,
+      471.1,
+      14.71
+    ],
+    "fov": 86,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00c2\u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C2389",
+        "street": "St Michael's Square",
+        "area_m2": 187.38,
+        "overlap_m2": 187.38,
+        "fraction": 1.0,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          730565
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            730565,
+            187.38
+          ]
+        ]
+      }
+    }
+  },
+  "way/184117989": {
+    "title": "Simnel Street service court by St Michael's Square",
+    "unit": "2439",
+    "scope": "plan",
+    "face": "Simnel Street",
+    "secondary": "https://www.openstreetmap.org/way/184117989",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Street views and property images compared with EA 7 May 2024, Vantor 2 May 2025 and OS OpenMap Local 2026-10.",
+    "anchor": "t130048-87875",
+    "reference": "t130048-87875",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156439.30372515332%2C6603617.680690959&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+    "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87875/130048",
+    "author": "Vantor via Esri World Imagery",
+    "photo_sha256": "e636d7f4ef2e91b6e1ca77d120b558da770a851ad3b8a4944555cb36cbb7c733",
+    "source": {
+      "OBJECTID": 2024103,
+      "SRC_DATE": 20250502,
+      "SRC_RES": 0.5,
+      "SRC_ACC": 8.47,
+      "SRC_DESC": "WV02",
+      "MinMapLevel": 12,
+      "MaxMapLevel": 19,
+      "NICE_NAME": "Vivid Advanced",
+      "DrawOrder": 80,
+      "SRC_DATE2": 1746144000000,
+      "NICE_DESC": "Vantor",
+      "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+      "ReleaseName": "Raster Basemaps 2025.R07"
+    },
+    "anchor_tiles": [
+      130048.67853372387,
+      87875.54254449983
+    ],
+    "additional": [
+      {
+        "reference": "2311097",
+        "url": "https://www.geograph.org.uk/photo/2311097",
+        "image_url": "https://s0.geograph.org.uk/geophotos/02/31/10/2311097_2984b696.jpg",
+        "author": "St Michael's spire as seen from Simnel... \u00a9 Basher Eyre :: Geograph Britain and Ireland CC BY-SA 2.0",
+        "photo_sha256": "1b6cca64a699d45df220347df4a6db3a27f9bdd1253eacebc178ec0e99c32895"
+      },
+      {
+        "reference": "2245995",
+        "url": "https://www.geograph.org.uk/photo/2245995",
+        "image_url": "https://s0.geograph.org.uk/geophotos/02/24/59/2245995_992fe557.jpg",
+        "author": "St Michael's Church, Southampton \u00a9 Alexander P Kapp :: Geograph Britain and Ireland CC BY-SA 2.0",
+        "photo_sha256": "f03d14cbc68ecc9ff932182b03667f6e86cb66941bca980ed31a0666e9992ba2"
+      }
+    ],
+    "front": 1,
+    "height": 2.13,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4010_P_13093_20240507_20240507.laz"
+      ],
+      "n": 453,
+      "classes": {
+        "2": 20,
+        "3": 1,
+        "4": 13,
+        "6": 419
+      },
+      "odn_q05_q50_q95_m": [
+        10.28,
+        11.9,
+        12.03
+      ]
+    },
+    "observed": "The Simnel view locates one pale shutter on the service side below the lighter rear of 11-20. A brick enclosure and barrier obstruct the rest. Blue and yellow bins are visible on the street beyond the wall. EA last returns confirm a level low strip ending at the Simnel boundary.",
+    "change": "Keep the five inferred doors and improve lintels, jambs, shutter handles and a rainwater edge on the rear. Add a compact yellow bin tucked against the short return in the court.",
+    "unknown": "OS generalisation omits this block despite a low strip in the 2024 EA survey and the pale oblong on 2025 Vantor imagery. Single visible shutter and no clear division count. Bin position and shutter widths inferred.",
+    "eye": [
+      -1058.783,
+      481.32,
+      11.62
+    ],
+    "target": [
+      -1049.061,
+      491.012,
+      10.95
+    ],
+    "fov": 74,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00c2\u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C2439",
+        "street": "Simnel Street",
+        "area_m2": 90.197,
+        "overlap_m2": 0.0,
+        "fraction": 0.0,
+        "nearest_m": 4.88,
+        "nearest_record": [
+          "SU_Building.shp",
+          730565
+        ],
+        "matches": []
+      }
+    }
+  },
+  "way/184120202": {
+    "title": "Castle Square mews, west wing",
+    "unit": "2654",
+    "scope": "plan",
+    "face": "Castle Square",
+    "secondary": "https://www.openstreetmap.org/way/184120202",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Street views and property images compared with EA 7 May 2024, Vantor 2 May 2025 and OS OpenMap Local 2026-10.",
+    "anchor": "t130048-87874",
+    "reference": "t130048-87874",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156518.46523415679%2C6603765.260342371&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+    "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87874/130048",
+    "author": "Vantor via Esri World Imagery",
+    "photo_sha256": "0307beb2cae6f1686f63100115c06679dccfe2723f2c9485491fd16edc383fd7",
+    "source": {
+      "OBJECTID": 2024103,
+      "SRC_DATE": 20250502,
+      "SRC_RES": 0.5,
+      "SRC_ACC": 8.47,
+      "SRC_DESC": "WV02",
+      "MinMapLevel": 12,
+      "MaxMapLevel": 19,
+      "NICE_NAME": "Vivid Advanced",
+      "DrawOrder": 80,
+      "SRC_DATE2": 1746144000000,
+      "NICE_DESC": "Vantor",
+      "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+      "ReleaseName": "Raster Basemaps 2025.R07"
+    },
+    "anchor_tiles": [
+      130048.16071199022,
+      87874.57717696315
+    ],
+    "additional": [
+      {
+        "reference": "2311107",
+        "url": "https://www.geograph.org.uk/photo/2311107",
+        "image_url": "https://s0.geograph.org.uk/geophotos/02/31/11/2311107_b5c24c44.jpg",
+        "author": "Flats in Castle Square \u00a9 Basher Eyre :: Geograph Britain and Ireland CC BY-SA 2.0",
+        "photo_sha256": "9a52e2a0caed4ae292c80192d32a804f4ce25f5417f18bdfa6c978f0c1b1ff1a"
+      },
+      {
+        "reference": "2311106",
+        "url": "https://www.geograph.org.uk/photo/2311106",
+        "image_url": "https://s0.geograph.org.uk/geophotos/02/31/11/2311106_9b0bc88b.jpg",
+        "author": "Upper Bugle Street housing \u00a9 Basher Eyre cc-by-sa/2.0 :: Geograph Britain and Ireland CC BY-SA 2.0",
+        "photo_sha256": "d04338698b324739ad642f3dedc877c2139965a44ae03699c96b2f3380a31a60"
+      },
+      {
+        "reference": "2311086",
+        "url": "https://www.geograph.org.uk/photo/2311086",
+        "image_url": "https://s0.geograph.org.uk/geophotos/02/31/10/2311086_9e11d1a3.jpg",
+        "author": "A dull February day in Upper Bugle... \u00a9 Basher Eyre cc-by-sa/2.0 :: Geograph Britain and Ireland CC BY-SA 2.0",
+        "photo_sha256": "af1122d096f3df907cd40303c23ed2dad9b300315e115caa0934961dab0305b6"
+      }
+    ],
+    "front": 8,
+    "height": 10.99,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4010_P_13093_20240507_20240507.laz"
+      ],
+      "n": 751,
+      "classes": {
+        "1": 101,
+        "2": 41,
+        "3": 2,
+        "4": 26,
+        "5": 25,
+        "6": 556
+      },
+      "odn_q05_q50_q95_m": [
+        8.24,
+        17.25,
+        18.93
+      ]
+    },
+    "observed": "The courtyard group beneath Castle House has brick, cream-framed single and paired lights, small circular lights, red doors and dark projecting brick bands along corners. Fine black rails border the neighbouring path. Plan and EA show the projecting end and lower rear wing.",
+    "change": "Carry the observed bands through the entry projections, add red door leaves with vertical glass, service boxes, eaves trim and a differentiated short return. Preserve the low roofed wing and existing rails.",
+    "unknown": "Courtyard photo faces towards Castle House, not a positive frontal identification of this wing. Individual bays and door sequence inferred.",
+    "eye": [
+      -1077.9,
+      585.0,
+      10.17
+    ],
+    "target": [
+      -1091.18,
+      587.2,
+      12.82
+    ],
+    "fov": 85,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00c2\u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C2654",
+        "street": "Castle Square",
+        "area_m2": 171.978,
+        "overlap_m2": 167.712,
+        "fraction": 0.97519,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          730558
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            730558,
+            167.712
+          ]
+        ]
+      }
+    }
+  }
+}

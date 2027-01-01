@@ -1332,16 +1332,16 @@
   },
   "way/656622848": {
     "title": "Portman House, Millbrook Road East",
-    "url": "https://www.rightmove.co.uk/house-prices/details/64f7c64f-4d67-4903-8592-f5e3f842941b",
-    "image_url": "https://media.rightmove.co.uk/dir/property-photo/068d750e1/64202195/068d750e1a3c22fc8ac3f1cffacbbd1d_max_296x197.jpg",
-    "photo_sha256": "491ab5bfd389869233d7c60ceafedbc2e1750d007ba1735aea5be744e1c04542",
+    "url": "https://www.geograph.org.uk/photo/1680922",
+    "image_url": "https://t0.geograph.org.uk/stamped/1680922_401b8d25.jpg",
+    "photo_sha256": "ebcd019294edab735d06fb5abad5b47add8a77aa6ff264351bd8f2ab6966601e",
     "secondary": "https://www.openstreetmap.org/way/656622848",
-    "anchor": "57-59",
-    "author": "Listing photographer via Rightmove",
+    "anchor": "Facing north-east from the forecourt. Name on the buff front. The flank and entrance are to the west.",
+    "author": "Peter Facey, Geograph (CC BY-SA 2.0)",
     "rights": "Study only. No photo redistributed.",
     "face": "Millbrook Road East",
-    "era": "Historic marketing view, exposure date unknown",
-    "scope": "plan",
+    "era": "26 January 2010",
+    "scope": "direct",
     "unit": "Portman",
     "door": "right",
     "type": "flats",
@@ -1351,32 +1351,36 @@
       "dark"
     ],
     "tiles": "slate",
-    "observed": "Measured plan. View of 57-59 for context only. Two narrow shoulders lead to a centred raised tail behind a broader frontage. Street-side finishes unverified.",
-    "change": "Portman House, Millbrook Road East. Reconstruct the projecting frontage, openings and parapets. Plan depth 15.37 m, main roof maximum 8.88 m relative to original ground.",
-    "unknown": "Rear elevations, exact finishes, garden extents and current use inferred. Verify the full frontage.",
+    "observed": "Two paired tall windows at each level, stone quoins and cornices, PORTMAN HOUSE lettering centred between the upper pairs. Dark hip with two chimney stacks. A side entry beneath a round arch.",
+    "change": "Replace the three-level flat frontage with buff two-storey masonry. Preserve the tall rear volume, use perimeter ridges around a shallow roof well and add the arched west entrance and carved surrounds.",
+    "unknown": "No independent modern view of frontage. Rear elevation concealed. The return openings and decorative stonework are simplified.",
     "eye": [
-      -2079.765,
-      1508.11,
-      13.572
+      -2090.149,
+      1504.674,
+      14.152
     ],
     "target": [
-      -2079.749,
-      1517.607,
-      15.586
+      -2080.635,
+      1517.641,
+      15.825
     ],
-    "fov": 84
+    "fov": 63,
+    "additional_images": [
+      "https://www.geograph.org.uk/photo/3209079"
+    ],
+    "survey_note": "May 2024 last returns place street eaves around +7.1 m, side ridges around +8.7 m, central depression around +7.5 m, tail around +9.2 m. Relative to the v2 ground."
   },
   "way/236552636": {
-    "title": "57-59 Millbrook Road East",
-    "url": "https://www.rightmove.co.uk/house-prices/details/64f7c64f-4d67-4903-8592-f5e3f842941b",
-    "image_url": "https://media.rightmove.co.uk/dir/property-photo/068d750e1/64202195/068d750e1a3c22fc8ac3f1cffacbbd1d_max_296x197.jpg",
-    "photo_sha256": "491ab5bfd389869233d7c60ceafedbc2e1750d007ba1735aea5be744e1c04542",
+    "title": "57-59 Millbrook Road East, Wedderburn shopfitting frontage",
+    "url": "https://www.geograph.org.uk/photo/3209079",
+    "image_url": "https://t0.geograph.org.uk/stamped/3209079_c087a864.jpg",
+    "photo_sha256": "bfec24cd066c7c494cf05c8e8166522e242f4a7693c1c1093fdf910aac6a2a32",
     "secondary": "https://www.openstreetmap.org/way/236552636",
-    "anchor": "57-59",
-    "author": "Listing photographer via Rightmove",
+    "anchor": "West of the lower annex and the pale offices. Former Wedderburn Shop Fitting address and fa\u00e7ade.",
+    "author": "Basher Eyre via Geograph",
     "rights": "Study only. No photo redistributed.",
     "face": "Millbrook Road East",
-    "era": "Historic marketing view, exposure date unknown",
+    "era": "30 October 2012",
     "scope": "direct",
     "unit": "57-59",
     "door": "left",
@@ -1387,19 +1391,25 @@
       "dark"
     ],
     "tiles": "slate",
-    "observed": "Marketing view. Red brick industrial front with a tall pale folding loading door, blue WRIGHTS letters, narrow left access and irregular white-framed windows to the right. Yellow loading markings in the yard.",
-    "change": "57-59 Millbrook Road East. Reconstruct the loading opening and surveyed volumes. Plan depth 33.24 m, main roof maximum 6.92 m relative to original ground.",
-    "unknown": "Rear elevations, exact finishes, garden extents and current use inferred.",
+    "observed": "A brick two-storey parapet office, symmetrical four-bay steel windows in two pairs flanking a raised brick stair entrance. Red lettering in two runs. Tall crosswise industrial gables recede on the left.",
+    "change": "Restore the historic frontage and the sawtooth roofs measured immediately behind the office. Keep the deeper shallow pitched factory with two rooflight strips. Move the WRIGHTS loading face to the distinct rear workshop behind 53 on C4760.",
+    "unknown": "No modern tenant elevation found. The reconstructed double sign is historic. Forecourt railing and current occupancy unverified.",
     "eye": [
-      -2122.017,
-      1514.152,
-      13.023
+      -2128.941,
+      1509.287,
+      13.854
     ],
     "target": [
-      -2119.963,
-      1526.594,
-      14.703
+      -2120.041,
+      1526.493,
+      15.382
     ],
-    "fov": 84
+    "fov": 69,
+    "additional_images": [
+      "https://www.geograph.org.uk/photo/1680922",
+      "https://www.yell.com/biz/wedderburn-southampton-331544/"
+    ],
+    "survey_note": "2024 EA last returns show a flat +6.7 m office, then transverse crests at depths 12 and 18.5 m, dropping to +3.5 m in between. Two rows of roof lights top the rear shallow span on Esri World Imagery. Distinctive geometry fixes the photographed office to the western building. The Wrights photograph embedded under this same Rightmove heading is for a different workshop. Its advertised display address is R/O 53 and its quoted 6.62 m north-running ridge matches way/236552637.",
+    "rejected_assignment": "https://www.rightmove.co.uk/house-prices/details/64f7c64f-4d67-4903-8592-f5e3f842941b"
   }
 }

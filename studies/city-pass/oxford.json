@@ -1481,12 +1481,25 @@
         "image_url": "https://media.rightmove.co.uk/dir/property-photo/db3dbed12/125090837/db3dbed12cbeb5d80a81ddf56ef2bde5_max_656x437.jpg",
         "photo_sha256": "23a7312fb9c7614d51aebcbd8f582f335d513fd219608364883705fd02741a0b",
         "author": "Listing photographer via Rightmove"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Royal_Mail_House.JPG",
+        "author": "Wikimedia Commons, see original image credit",
+        "photo_sha256": "0f28d3e0915c36b20840a08866413f3d48ea0843b91e275959179e25b5aa03bb",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Royal_Mail_House.JPG"
+      },
+      {
+        "reference": "RHp14",
+        "url": "https://img1.wsimg.com/blobby/go/66de2303-ecff-4821-b3ff-9395b4eda29e/downloads/Royal%20Mail%20House%20Heritage%20Statement%20May%202020.pdf?ver=1634124440229#page=14",
+        "image_url": "https://img1.wsimg.com/blobby/go/66de2303-ecff-4821-b3ff-9395b4eda29e/downloads/Royal%20Mail%20House%20Heritage%20Statement%20May%202020.pdf?ver=1634124440229",
+        "author": "Royal Mail House Heritage Statement, May 2020",
+        "photo_sha256": "cd3ecc2510c1348d24b78835c18f041d6642daae1f49ef11016310ec6f9322e5"
       }
     ],
     "address_source": "https://www.southampton.gov.uk/media/xngbo1og/oxford_street_conservation_area_appraisal_af.pdf#page=26",
-    "observed": "Photographed frontage in M0. Royal Mail House corner. Pale rusticated base below red upper walls and pale architraves. Upper lettering, roof dormers, outdoor screens under a light canopy.",
-    "change": "37A Oxford Street. Rebuild striped base, sash surrounds, canopies and street screens on the mapped plan of depth 10.47 m. Primary roof 13.92 m above the original datum.",
-    "unknown": "Rear windows, materials, private and street details partly inferred.",
+    "observed": "Photographed frontage in M0. Royal Mail House corner. Pale rusticated base below red upper walls and pale architraves. Upper lettering, roof dormers, outdoor screens under a light canopy. Royal Mail House east elevation (heritage statement and TW0) continues along this northern part with three more sash axes, two dormers, broad carriage opening converted to a display and railings.",
+    "change": "37A Oxford Street. Rebuild striped base, sash surrounds, canopies and street screens on the mapped plan of depth 10.47 m. Primary roof 13.92 m above the original datum. Retain all Oxford Street geometry. Carry the portico cornices onto the previously blank Terminus Terrace wall and dress the gable in slate with a two-bay opening and stepped side lights.",
+    "unknown": "Rear windows, materials, private and street details partly inferred. East turn faceted on the old plan and west roof slope simplified.",
     "eye": [
       -464.395,
       272.509,

@@ -1,0 +1,354 @@
+{
+  "way/128360614": {
+    "title": "Town Quay, road wing at the landward end of the Red Jet crossing",
+    "unit": "1042",
+    "scope": "plan",
+    "face": "Town Quay",
+    "secondary": "https://www.openstreetmap.org/way/128360614",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Street views and property images compared with EA 7 May 2024, Vantor 2 May 2025 and OS OpenMap Local 2026-10.",
+    "anchor": "t130048-87881",
+    "reference": "t130048-87881",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156488.65098250052%2C6602709.146223856&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+    "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87881/130048",
+    "author": "Vantor via Esri World Imagery",
+    "photo_sha256": "49697225755b41087a2c6997a106fbab6575143cf39eeae2f0a6f578ecf3f4d4",
+    "source": {
+      "OBJECTID": 2024103,
+      "SRC_DATE": 20250502,
+      "SRC_RES": 0.5,
+      "SRC_ACC": 8.47,
+      "SRC_DESC": "WV02",
+      "MinMapLevel": 12,
+      "MaxMapLevel": 19,
+      "NICE_NAME": "Vivid Advanced",
+      "DrawOrder": 80,
+      "SRC_DATE2": 1746144000000,
+      "NICE_DESC": "Vantor",
+      "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+      "ReleaseName": "Raster Basemaps 2025.R07"
+    },
+    "anchor_tiles": [
+      130048.35573691678,
+      87881.48557033093
+    ],
+    "additional": [
+      {
+        "reference": "tqa3",
+        "url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets/b06bd28c4fdfe10c64ded569c289c13c-TQ%20BROCHURE%20-%20Ariadne.pdf#page=3",
+        "image_url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets/b06bd28c4fdfe10c64ded569c289c13c-TQ%20BROCHURE%20-%20Ariadne.pdf#page=3",
+        "author": "Letting brochure 3",
+        "photo_sha256": "73faaf44f9748fa0f077d049503560a292fc1a0f357cca812a3b320f85bcc77c"
+      },
+      {
+        "reference": "5049845",
+        "url": "https://www.geograph.org.uk/photo/5049845",
+        "image_url": "https://s0.geograph.org.uk/geophotos/05/04/98/5049845_f3a528c6.jpg",
+        "author": "Southampton Docks, Town Quay \u00a9 David Dixon :: Geograph Britain and Ireland CC BY-SA 2.0",
+        "photo_sha256": "e44929bbaf93caf09a4befdef1368239a8820118d956e670119714591b1c0821"
+      },
+      {
+        "reference": "387819",
+        "url": "https://www.geograph.org.uk/photo/387819",
+        "image_url": "https://s0.geograph.org.uk/photos/38/78/387819_ddd4ff61.jpg",
+        "author": "Town Quay, Southampton \u00a9 Gillian Thomas :: Geograph Britain and Ireland CC BY-SA 2.0",
+        "photo_sha256": "6b235d0d2552c38e54335d9f11fda73a22a59a1db231a46581b2d8d815f3f7cc"
+      },
+      {
+        "reference": "3013868",
+        "url": "https://www.geograph.org.uk/photo/3013868",
+        "image_url": "https://s0.geograph.org.uk/geophotos/03/01/38/3013868_13a7b19c.jpg",
+        "author": "Southampton, Town Quay \u00a9 Mike Faherty cc-by-sa/2.0 :: Geograph Britain and Ireland CC BY-SA 2.0",
+        "photo_sha256": "3383439df759fe7c6cb1855e1147b70617ba7ebde893490fd70a2649a9cf9387"
+      }
+    ],
+    "front": 3,
+    "height": 18.96,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4010_P_13093_20240507_20240507.laz"
+      ],
+      "n": 536,
+      "classes": {
+        "1": 16,
+        "2": 87,
+        "3": 3,
+        "4": 1,
+        "5": 4,
+        "6": 425
+      },
+      "odn_q05_q50_q95_m": [
+        4.36,
+        16.4,
+        18.88
+      ]
+    },
+    "observed": "The oblique aerial picks out a high section crossing the main ridge. In pier axes relative to (-1062.9,-61.58), 2024 returns on the road side drop to deck at x below -1.7 m. The tall ridge at x 4.7 and transverse ridge at y -26.5 both exceed 19 m ODN. The office brochure shows pale gables, rectangular framed screens over brick and slender handrails.",
+    "change": "Keep the OldPort deck datum, original outline at driving level, brick bands, upper painted faces and metal trim. Recess the tall road facade behind the podium edge. Intersect transverse and longitudinal ridges at the measured location. Step down at y -14.05 m.",
+    "unknown": "Street view is a precedent elsewhere on the quay. Offices, crossing lights, railings, gable rhythm and canopy details approximated. Legacy drivable level is below the true quay deck.",
+    "eye": [
+      -1092.123,
+      -48.771,
+      6.99
+    ],
+    "target": [
+      -1074.085,
+      -75.771,
+      9.38
+    ],
+    "fov": 68,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C1042",
+        "street": "Town Quay",
+        "area_m2": 251.828,
+        "overlap_m2": 145.484,
+        "fraction": 0.57771,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          730629
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            730629,
+            145.484
+          ]
+        ]
+      }
+    }
+  },
+  "way/677239939": {
+    "title": "Town Quay, cross ridge and inner link",
+    "unit": "1052",
+    "scope": "plan",
+    "face": "Town Quay",
+    "secondary": "https://www.openstreetmap.org/way/677239939",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Street views and property images compared with EA 7 May 2024, Vantor 2 May 2025 and OS OpenMap Local 2026-10.",
+    "anchor": "t130048-87881",
+    "reference": "t130048-87881",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156468.2952149835%2C6602717.601539603&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+    "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87881/130048",
+    "author": "Vantor via Esri World Imagery",
+    "photo_sha256": "49697225755b41087a2c6997a106fbab6575143cf39eeae2f0a6f578ecf3f4d4",
+    "source": {
+      "OBJECTID": 2024103,
+      "SRC_DATE": 20250502,
+      "SRC_RES": 0.5,
+      "SRC_ACC": 8.47,
+      "SRC_DESC": "WV02",
+      "MinMapLevel": 12,
+      "MaxMapLevel": 19,
+      "NICE_NAME": "Vivid Advanced",
+      "DrawOrder": 80,
+      "SRC_DATE2": 1746144000000,
+      "NICE_DESC": "Vantor",
+      "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+      "ReleaseName": "Raster Basemaps 2025.R07"
+    },
+    "anchor_tiles": [
+      130048.48889075579,
+      87881.43026130114
+    ],
+    "additional": [
+      {
+        "reference": "5049845",
+        "url": "https://www.geograph.org.uk/photo/5049845",
+        "image_url": "https://s0.geograph.org.uk/geophotos/05/04/98/5049845_f3a528c6.jpg",
+        "author": "Southampton Docks, Town Quay \u00a9 David Dixon :: Geograph Britain and Ireland CC BY-SA 2.0",
+        "photo_sha256": "e44929bbaf93caf09a4befdef1368239a8820118d956e670119714591b1c0821"
+      },
+      {
+        "reference": "387819",
+        "url": "https://www.geograph.org.uk/photo/387819",
+        "image_url": "https://s0.geograph.org.uk/photos/38/78/387819_ddd4ff61.jpg",
+        "author": "Town Quay, Southampton \u00a9 Gillian Thomas :: Geograph Britain and Ireland CC BY-SA 2.0",
+        "photo_sha256": "6b235d0d2552c38e54335d9f11fda73a22a59a1db231a46581b2d8d815f3f7cc"
+      },
+      {
+        "reference": "tqa3",
+        "url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets/b06bd28c4fdfe10c64ded569c289c13c-TQ%20BROCHURE%20-%20Ariadne.pdf#page=3",
+        "image_url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets/b06bd28c4fdfe10c64ded569c289c13c-TQ%20BROCHURE%20-%20Ariadne.pdf#page=3",
+        "author": "Letting brochure 3",
+        "photo_sha256": "73faaf44f9748fa0f077d049503560a292fc1a0f357cca812a3b320f85bcc77c"
+      }
+    ],
+    "front": 0,
+    "height": 19,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4010_P_13093_20240507_20240507.laz"
+      ],
+      "n": 780,
+      "classes": {
+        "1": 86,
+        "2": 19,
+        "6": 675
+      },
+      "odn_q05_q50_q95_m": [
+        7.29,
+        13.16,
+        18.17
+      ]
+    },
+    "observed": "The elevated view shows several wider gables alternating with runs of smaller paired gables. Survey stations confirm that the ridge at y -26.5 continues across the plot seam. At y -14.05 the eastern half drops to a low flat connector behind the adjacent ridge. The western end of the link drops again where the quay road turns.",
+    "change": "Tie the roof to its western half rather than keeping the disjoint older crest. Keep the narrow stepped upper arm, recessed low link, matching pale screens and brick deck perimeter. Avoid a balcony projecting through any adjoining office block.",
+    "unknown": "Exact connector elevations, light wells and internal use are unresolved. No street elevation or attendance at the mapped amenity independently established.",
+    "eye": [
+      -1084.381,
+      -69.696,
+      45.68
+    ],
+    "target": [
+      -1061.678,
+      -80.607,
+      12.1
+    ],
+    "fov": 64,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C1052",
+        "street": "Town Quay",
+        "area_m2": 400.209,
+        "overlap_m2": 359.127,
+        "fraction": 0.89735,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          730629
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            730629,
+            359.127
+          ]
+        ]
+      }
+    }
+  },
+  "way/183691404": {
+    "title": "Four-bay red frontage east of the Platform Tavern",
+    "unit": "1281",
+    "scope": "direct",
+    "face": "Town Quay",
+    "secondary": "https://www.openstreetmap.org/way/183691404",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Street views and property images compared with EA 7 May 2024, Vantor 2 May 2025 and OS OpenMap Local 2026-10.",
+    "anchor": "UP33B",
+    "reference": "UP33B",
+    "url": "https://www.rightmove.co.uk/house-prices/details/cf46aad7-8776-416a-b50b-ba112bffb1bc",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/fbbb1ce8a/55789720/fbbb1ce8aa8998cc251895cf44a58622_max_656x437.jpg",
+    "author": "Rightmove Flat 3, Eastgate House, Town Quay, Southampton SO14 2NY",
+    "photo_sha256": "c767fec9edcb8dac38f76d9ab41f53be82bc3d86e2f3af140fe3f6c141fa11e2",
+    "additional": [
+      {
+        "reference": "7687559",
+        "url": "https://www.geograph.org.uk/photo/7687559",
+        "image_url": "https://s0.geograph.org.uk/geophotos/07/68/75/7687559_eb17ef90.jpg",
+        "author": "Platform Tavern \u00a9 N Chadwick :: Geograph Britain and Ireland CC BY-SA 2.0",
+        "photo_sha256": "b67015ebcd00f21eff3c0fbf0d58a00cfd08002565bcd62db55aed26d7b01cb7"
+      },
+      {
+        "reference": "t130050-87879",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156216.18186108183%2C6602976.105004047&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87879/130050",
+        "author": "Vantor via Esri World Imagery",
+        "photo_sha256": "8fd62be0ca3c40a8769e83e34eb23c08ef947462997f9fb9e05bfcd1a28bcd22",
+        "source": {
+          "OBJECTID": 2024103,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130050.13804797421,
+          87879.73930424641
+        ]
+      }
+    ],
+    "front": 3,
+    "height": 12.31,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4210_P_13093_20240507_20240507.laz"
+      ],
+      "n": 326,
+      "classes": {
+        "1": 63,
+        "2": 7,
+        "4": 2,
+        "5": 96,
+        "6": 158
+      },
+      "odn_q05_q50_q95_m": [
+        12.24,
+        14.62,
+        15.58
+      ]
+    },
+    "observed": "The named Flat 3 Eastgate House sale photo shows the full red building next to the pub extension. The reverse street view confirms its western junction. Four dormers and hooded sash axes above three segmental windows and an arched right door. Alternating red and stone wedges, dark courses, a plinth with vents, close dentils, end finials and pavement bollards.",
+    "change": "Keep the roof and underlying survey shell. Rebuild the old four-bay relief with a distinct right entry and fanlight, high red and pale arches, small capitals, vents and sash heads. Four boxed dormers, chimney, shadow courses and pavement posts.",
+    "unknown": "Eastgate House sale records also contain a different pale building. Use photograph by morphology and adjoining context without relying on the address for the name. Rear, internal use, rail and door inscriptions unverified.",
+    "eye": [
+      -904.025,
+      67.127,
+      5.36
+    ],
+    "target": [
+      -901.415,
+      86.673,
+      8.7
+    ],
+    "fov": 54,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C1281",
+        "street": "Town Quay",
+        "area_m2": 88.557,
+        "overlap_m2": 87.001,
+        "fraction": 0.98243,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_ImportantBuilding.shp",
+          17452
+        ],
+        "matches": [
+          [
+            "SU_ImportantBuilding.shp",
+            17452,
+            0.661
+          ],
+          [
+            "SU_Building.shp",
+            730636,
+            87.001
+          ]
+        ]
+      }
+    }
+  }
+}

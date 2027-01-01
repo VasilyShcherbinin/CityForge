@@ -1,0 +1,574 @@
+{
+  "way/183692906": {
+    "title": "132 High Street between Coriander Lounge and the bay",
+    "unit": "2380",
+    "scope": "direct",
+    "face": "High Street",
+    "secondary": "https://www.openstreetmap.org/way/183692906",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Street views and property images compared with EA 7 May 2024, Vantor 2 May 2025 and OS OpenMap Local 2026-10.",
+    "anchor": "7625745",
+    "reference": "7625745",
+    "url": "https://www.geograph.org.uk/photo/7625745",
+    "image_url": "https://s0.geograph.org.uk/geophotos/07/62/57/7625745_7539e3e1.jpg",
+    "author": "129, High St \u00a9 N Chadwick :: Geograph Britain and Ireland CC BY-SA 2.0",
+    "photo_sha256": "082469de447b3c6fc48901d8b057edde49282f170c82ecea2630eaeeb8e43eb3",
+    "additional": [
+      {
+        "reference": "h26120",
+        "url": "https://www.geograph.org.uk/photo/26120",
+        "image_url": "https://s0.geograph.org.uk/photos/02/61/026120_0e54489d.jpg",
+        "author": "GaryReggae CC BY-SA 2.0",
+        "photo_sha256": "0feeab91bebb8664ed27618485846308b18dd99ffa3b84ec749419637648b9c3"
+      },
+      {
+        "reference": "t130049-87875",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156310.2927761496%2C6603581.796318886&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87875/130049",
+        "author": "Vantor via Esri World Imagery",
+        "photo_sha256": "0364c0ca20b9071fb746c6710cdc5e17d22eda8c942839514f381a147f5a0a7e",
+        "source": {
+          "OBJECTID": 2024103,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130049.5224372082,
+          87875.77727610097
+        ]
+      }
+    ],
+    "front": 1,
+    "height": 8.96,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4010_P_13093_20240507_20240507.laz",
+        "SU4210_P_13093_20240507_20240507.laz"
+      ],
+      "n": 436,
+      "classes": {
+        "1": 36,
+        "4": 34,
+        "6": 366
+      },
+      "odn_q05_q50_q95_m": [
+        9.49,
+        15.91,
+        16.09
+      ]
+    },
+    "observed": "In the northward view the brick interval between the three-light parapet and the tall white oriel has a dark glazed lower row and tiny top openings. Two pale round signs overlap the lower fascia. Looking back from the Dolphin confirms the oriel is a separate bay.",
+    "change": "Retain west_high wall registration and the narrow shop opening. Reframe the tall lights on the first floor with dark transoms, add the round blade and pale menu panel. Keep tenant wording address based.",
+    "unknown": "Door handing and current wording obscured behind the green awning and road traffic. The upper window count remains uncertain.",
+    "eye": [
+      -938.127,
+      466.112,
+      9.39
+    ],
+    "target": [
+      -950.719,
+      471.869,
+      11.57
+    ],
+    "fov": 62,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C2380",
+        "street": "High Street",
+        "area_m2": 110.673,
+        "overlap_m2": 91.552,
+        "fraction": 0.82723,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          730523
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            730523,
+            91.552
+          ]
+        ]
+      }
+    },
+    "listing": "https://ratings.food.gov.uk/business/1384541/indos-peri-peri-also-trading-as-just-chicken/online-ratings"
+  },
+  "way/183692909": {
+    "title": "133 High Street, Victory Newsagents",
+    "unit": "2392",
+    "scope": "direct",
+    "face": "High Street",
+    "secondary": "https://www.openstreetmap.org/way/183692909",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Street views and property images compared with EA 7 May 2024, Vantor 2 May 2025 and OS OpenMap Local 2026-10.",
+    "anchor": "h26120",
+    "reference": "h26120",
+    "url": "https://www.geograph.org.uk/photo/26120",
+    "image_url": "https://s0.geograph.org.uk/photos/02/61/026120_0e54489d.jpg",
+    "author": "GaryReggae CC BY-SA 2.0",
+    "photo_sha256": "0feeab91bebb8664ed27618485846308b18dd99ffa3b84ec749419637648b9c3",
+    "additional": [
+      {
+        "reference": "7625745",
+        "url": "https://www.geograph.org.uk/photo/7625745",
+        "image_url": "https://s0.geograph.org.uk/geophotos/07/62/57/7625745_7539e3e1.jpg",
+        "author": "129, High St \u00a9 N Chadwick :: Geograph Britain and Ireland CC BY-SA 2.0",
+        "photo_sha256": "082469de447b3c6fc48901d8b057edde49282f170c82ecea2630eaeeb8e43eb3"
+      },
+      {
+        "reference": "t130049-87875",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156303.3652504695%2C6603589.163834214&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87875/130049",
+        "author": "Vantor via Esri World Imagery",
+        "photo_sha256": "0364c0ca20b9071fb746c6710cdc5e17d22eda8c942839514f381a147f5a0a7e",
+        "source": {
+          "OBJECTID": 2024103,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130049.5677524555,
+          87875.72908273518
+        ]
+      }
+    ],
+    "front": 1,
+    "height": 9.51,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4010_P_13093_20240507_20240507.laz",
+        "SU4210_P_13093_20240507_20240507.laz"
+      ],
+      "n": 229,
+      "classes": {
+        "1": 9,
+        "2": 3,
+        "6": 217
+      },
+      "odn_q05_q50_q95_m": [
+        15.89,
+        16.53,
+        16.69
+      ]
+    },
+    "observed": "Opposing obliques agree on the white and black two-storey rectangular oriel immediately south of a shallower window. Narrow double lights on either side of the corner, deep white cornice, braced fascia, yellow shop strip and blade below in the later view.",
+    "change": "Retain the projected stacked bay, strengthen the head and shoulder braces, close both upper returns in ivory trim, add contrasting side lights at first floor and frame the shop posters below.",
+    "unknown": "Lettering and sightlines into shop unconfirmed. Ten legacy raster samples only. A business record corroborates 133, not the oriel assignment by itself.",
+    "eye": [
+      -939.399,
+      483.27,
+      9.0
+    ],
+    "target": [
+      -950.877,
+      476.769,
+      11.59
+    ],
+    "fov": 66,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C2392",
+        "street": "High Street",
+        "area_m2": 67.517,
+        "overlap_m2": 67.099,
+        "fraction": 0.99381,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          730523
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            730523,
+            67.099
+          ]
+        ]
+      }
+    },
+    "listing": "https://onlicence.uk/premises/victory-newsagents-so14-c3ecd2460f"
+  },
+  "way/183692904": {
+    "title": "High Street recessed entrance immediately south of the former FYEO club",
+    "unit": "2428",
+    "scope": "direct",
+    "face": "High Street",
+    "secondary": "https://www.openstreetmap.org/way/183692904",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Street views and property images compared with EA 7 May 2024, Vantor 2 May 2025 and OS OpenMap Local 2026-10.",
+    "anchor": "bar13",
+    "reference": "bar13",
+    "url": "https://camra.org.uk/pubs/bar-med-southampton-188532",
+    "image_url": "https://d2s8km3brsjp0y.cloudfront.net/eyJidWNrZXQiOiJ3aGF0cHViIiwia2V5IjoiSEFTXC9IQVMrMDAzODgtMjAyOS0yNTQxLTE5MDUuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMDAwLCJoZWlnaHQiOjE0OTksImZpdCI6ImNvdmVyIn0sInJvdGF0ZSI6bnVsbH19",
+    "author": "CAMRA",
+    "photo_sha256": "784c7f6ccaa0e8c8be0347a782e5a96816fbfdb00ff84ced127e1800b27902d2",
+    "additional": [
+      {
+        "reference": "bar1",
+        "url": "https://camra.org.uk/pubs/bar-med-southampton-188532",
+        "image_url": "https://d2s8km3brsjp0y.cloudfront.net/eyJidWNrZXQiOiJ3aGF0cHViIiwia2V5IjoiSEFTXC9IQVMrMDAzODgtMjAzMC0zNTg5LTI2OTEuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMDAwLCJoZWlnaHQiOjE0OTksImZpdCI6ImNvdmVyIn0sInJvdGF0ZSI6bnVsbH19",
+        "author": "CAMRA",
+        "photo_sha256": "8709b007a8ba8cede0245e58e094522c9e97fd8fcc2285656fdfd4b3c2a9ff1c"
+      },
+      {
+        "reference": "h26120",
+        "url": "https://www.geograph.org.uk/photo/26120",
+        "image_url": "https://s0.geograph.org.uk/photos/02/61/026120_0e54489d.jpg",
+        "author": "GaryReggae CC BY-SA 2.0",
+        "photo_sha256": "0feeab91bebb8664ed27618485846308b18dd99ffa3b84ec749419637648b9c3"
+      },
+      {
+        "reference": "t130049-87875",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156310.11875637056%2C6603608.568505233&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87875/130049",
+        "author": "Vantor via Esri World Imagery",
+        "photo_sha256": "0364c0ca20b9071fb746c6710cdc5e17d22eda8c942839514f381a147f5a0a7e",
+        "source": {
+          "OBJECTID": 2024103,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130049.5235755294,
+          87875.6021503344
+        ]
+      }
+    ],
+    "front": 1,
+    "height": 10.04,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4010_P_13093_20240507_20240507.laz",
+        "SU4210_P_13093_20240507_20240507.laz"
+      ],
+      "n": 828,
+      "classes": {
+        "1": 69,
+        "2": 3,
+        "4": 2,
+        "6": 754
+      },
+      "odn_q05_q50_q95_m": [
+        15.49,
+        17.64,
+        17.99
+      ]
+    },
+    "observed": "Opposite CAMRA angles distinguish three white-framed stacks and a timber door under an anthracite panel from the four projecting brown balconies north of the joint. The lettered iron panel and twin steps are in the recessed blue interval. The older reverse view confirms the door against the next shop. A glazed shelter and pole obscure part of the approach.",
+    "change": "Reset the white section to three tall lights and three top-opening squares. Give the brown door a tall transom under its own board. Retain a deep blue header over a dark entry, shallow stone steps, square lamp, FYEO initials and spear rail. Leave adjacent brown balconies intact.",
+    "unknown": "Only a historical reconstruction of this business. Current entrance use, exact depth of recess and division of club lease unknown. No extra shelter across the pavement.",
+    "eye": [
+      -936.171,
+      486.06,
+      9.61
+    ],
+    "target": [
+      -952.32,
+      488.583,
+      12.37
+    ],
+    "fov": 67,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C2428",
+        "street": "High Street",
+        "area_m2": 207.761,
+        "overlap_m2": 201.009,
+        "fraction": 0.9675,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          730523
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            730523,
+            201.009
+          ]
+        ]
+      }
+    }
+  },
+  "way/183760333": {
+    "title": "153 High Street, Coffee 8",
+    "unit": "2645",
+    "scope": "plan",
+    "face": "High Street",
+    "secondary": "https://www.openstreetmap.org/way/183760333",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Street views and property images compared with EA 7 May 2024, Vantor 2 May 2025 and OS OpenMap Local 2026-10.",
+    "anchor": "t130049-87874",
+    "reference": "t130049-87874",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156318.1624227195%2C6603759.045378136&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+    "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87874/130049",
+    "author": "Vantor via Esri World Imagery",
+    "photo_sha256": "2342473ea375fe0868a156f7926bc37a563165709b45d54d13e1b799139c5283",
+    "source": {
+      "OBJECTID": 2024103,
+      "SRC_DATE": 20250502,
+      "SRC_RES": 0.5,
+      "SRC_ACC": 8.47,
+      "SRC_DESC": "WV02",
+      "MinMapLevel": 12,
+      "MaxMapLevel": 19,
+      "NICE_NAME": "Vivid Advanced",
+      "DrawOrder": 80,
+      "SRC_DATE2": 1746144000000,
+      "NICE_DESC": "Vantor",
+      "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+      "ReleaseName": "Raster Basemaps 2025.R07"
+    },
+    "anchor_tiles": [
+      130049.47095923511,
+      87874.61783110928
+    ],
+    "additional": [
+      {
+        "reference": "4318835",
+        "url": "https://www.geograph.org.uk/photo/4318835",
+        "image_url": "https://s0.geograph.org.uk/geophotos/04/31/88/4318835_16c0df82.jpg",
+        "author": "View across High Street from the top... \u00a9 Robin Stott :: Geograph Britain and Ireland CC BY-SA 2.0",
+        "photo_sha256": "93d50b23b158b59b4f431cfddd2e6752e703ad53eb1eec0fced0a47a23044796"
+      },
+      {
+        "reference": "26118",
+        "url": "https://www.geograph.org.uk/photo/26118",
+        "image_url": "https://s0.geograph.org.uk/photos/02/61/026118_247f5a21.jpg",
+        "author": "High Street, Southampton \u00a9 GaryReggae cc-by-sa/2.0 :: Geograph Britain and Ireland CC BY-SA 2.0",
+        "photo_sha256": "fe1949b37a3a85ca67fe412e79232057db5702841fde1adc72f17f441f3525a7"
+      },
+      {
+        "reference": "coff4",
+        "url": "https://restaurantguru.com/Coffee-8-Southampton",
+        "image_url": "https://img02.restaurantguru.com/c74f-Restaurant-Coffee-8-interior.jpg",
+        "author": "Restaurant Guru",
+        "photo_sha256": "c5cb79169e5722e1d3ecd1cb55381d0ee988243117ac281f45949e1adeefc379"
+      },
+      {
+        "reference": "coff0",
+        "url": "https://restaurantguru.com/Coffee-8-Southampton",
+        "image_url": "https://img.restaurantguru.com/w550/h367/r355-Coffee-8-design-2023-03.jpg",
+        "author": "Restaurant Guru",
+        "photo_sha256": "69825e723dc5ff180f6f649d82bb5e023e02643d5f5209d78cccf85a3f0709d9"
+      }
+    ],
+    "front": 1,
+    "height": 10.66,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4010_P_13093_20240507_20240507.laz"
+      ],
+      "n": 274,
+      "classes": {
+        "1": 24,
+        "5": 4,
+        "6": 246
+      },
+      "odn_q05_q50_q95_m": [
+        15.57,
+        18.47,
+        18.89
+      ]
+    },
+    "observed": "The hotel view shows a smooth chalk upper strip and wide transomed office glazing. Reverse street view confirms the rhythm before the blue bank. Restaurant interior has orange chairs around black tables under warm pendants, dark ceiling grid and high fanlights facing the street. Address by FSA 1628411.",
+    "change": "Retain core_high upper screen and shop. Pick out narrow upper fanlights, warm highlights, orange chair silhouettes and dark tables behind the existing glass. Add narrow door reveals.",
+    "unknown": "Interior images do not confirm the exterior coffee fascia or the precise window break. No independently identifiable full shop photograph.",
+    "eye": [
+      -949.843,
+      588.487,
+      9.84
+    ],
+    "target": [
+      -961.539,
+      583.513,
+      12.39
+    ],
+    "fov": 73,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C2645",
+        "street": "High Street",
+        "area_m2": 83.929,
+        "overlap_m2": 83.05,
+        "fraction": 0.98952,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          730517
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            730517,
+            83.05
+          ]
+        ]
+      }
+    },
+    "listing": "https://ratings.food.gov.uk/business/1628411"
+  },
+  "way/183760338": {
+    "title": "154 High Street, bakery below the ribbon windows",
+    "unit": "2666",
+    "scope": "plan",
+    "face": "High Street",
+    "secondary": "https://www.openstreetmap.org/way/183760338",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Street views and property images compared with EA 7 May 2024, Vantor 2 May 2025 and OS OpenMap Local 2026-10.",
+    "anchor": "t130049-87874",
+    "reference": "t130049-87874",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156319.07112104617%2C6603768.520343717&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+    "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87874/130049",
+    "author": "Vantor via Esri World Imagery",
+    "photo_sha256": "2342473ea375fe0868a156f7926bc37a563165709b45d54d13e1b799139c5283",
+    "source": {
+      "OBJECTID": 2024103,
+      "SRC_DATE": 20250502,
+      "SRC_RES": 0.5,
+      "SRC_ACC": 8.47,
+      "SRC_DESC": "WV02",
+      "MinMapLevel": 12,
+      "MaxMapLevel": 19,
+      "NICE_NAME": "Vivid Advanced",
+      "DrawOrder": 80,
+      "SRC_DATE2": 1746144000000,
+      "NICE_DESC": "Vantor",
+      "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+      "ReleaseName": "Raster Basemaps 2025.R07"
+    },
+    "anchor_tiles": [
+      130049.46501513742,
+      87874.55585221114
+    ],
+    "additional": [
+      {
+        "reference": "4318835",
+        "url": "https://www.geograph.org.uk/photo/4318835",
+        "image_url": "https://s0.geograph.org.uk/geophotos/04/31/88/4318835_16c0df82.jpg",
+        "author": "View across High Street from the top... \u00a9 Robin Stott :: Geograph Britain and Ireland CC BY-SA 2.0",
+        "photo_sha256": "93d50b23b158b59b4f431cfddd2e6752e703ad53eb1eec0fced0a47a23044796"
+      },
+      {
+        "reference": "26118",
+        "url": "https://www.geograph.org.uk/photo/26118",
+        "image_url": "https://s0.geograph.org.uk/photos/02/61/026118_247f5a21.jpg",
+        "author": "High Street, Southampton \u00a9 GaryReggae cc-by-sa/2.0 :: Geograph Britain and Ireland CC BY-SA 2.0",
+        "photo_sha256": "fe1949b37a3a85ca67fe412e79232057db5702841fde1adc72f17f441f3525a7"
+      },
+      {
+        "reference": "bake0",
+        "url": "https://www.ebakehouse.com/",
+        "image_url": "https://static.wixstatic.com/media/573f52_8a3d7966553648d2b845fd088132ebe3~mv2.jpg",
+        "author": "E Bakehouse",
+        "photo_sha256": "24b4d9accdb51f1f269e0a45867880612bc197e1c4c545caee2d0a69a104aa33"
+      }
+    ],
+    "front": 1,
+    "height": 10.83,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4010_P_13093_20240507_20240507.laz"
+      ],
+      "n": 266,
+      "classes": {
+        "1": 21,
+        "2": 3,
+        "5": 5,
+        "6": 237
+      },
+      "odn_q05_q50_q95_m": [
+        15.58,
+        18.47,
+        18.74
+      ]
+    },
+    "observed": "Immediately before the bank is a pale interval with broad paired office lights. The bakery page identifies 154 with a chalkboard, green strokes and foliage under the header, and a wall of cup cubbies.",
+    "change": "Rebuild core_high display with the pale fascia, extend the chalkboard in its timber frame, include the coloured lines and trailing planting in a high tray and the narrow fanlights above.",
+    "unknown": "Interior and street context only. Placement of menu and planting in the display is an interpretation. Precise business dates and signage unconfirmed.",
+    "eye": [
+      -948.635,
+      595.2,
+      9.43
+    ],
+    "target": [
+      -962.118,
+      589.681,
+      12.61
+    ],
+    "fov": 65,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C2666",
+        "street": "High Street",
+        "area_m2": 83.528,
+        "overlap_m2": 83.031,
+        "fraction": 0.99405,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          730517
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            730517,
+            83.031
+          ]
+        ]
+      }
+    },
+    "listing": "https://ratings.food.gov.uk/business/1730595"
+  }
+}

@@ -785,20 +785,20 @@
         19.29
       ]
     },
-    "observed": "The south-west corner in GH19 has paired white heads, offset cream gables over last-floor balconies, red brick base and three dark balcony frames on continuous round posts. GH24 turns to a narrow gabled stair between the wider ranges, with shuttered garage openings to the right. GH17 shows ground garden doors, cut hedging and cone vent in the inner court. EA crest positions identify the south gable, north terminal and staggered garden projections.",
-    "change": "Use separate surveyed pitches and stack the gables over the actual balcony posts. Return the double band and pale attic around both wings. Add narrow stair sidelights, lintels, garage fronts, drainpipes and low planting on the inner side.",
-    "unknown": "Later listing photos include neighbouring development views. Exact service openings and inaccessible north face remain inferred. Shuttered garages are closed.",
+    "observed": "The south-west corner in GH19 has paired white heads, offset cream gables over last-floor balconies, red brick base and three dark balcony frames on continuous round posts. GH24 turns to a narrow gabled stair between the wider ranges, with shuttered garage openings to the right. GH17 shows ground garden doors, cut hedging and cone vent in the inner court. EA crest positions identify the south gable, north terminal and staggered garden projections. GH19-0 and GH21 resolve the west garage doors inside a shared recess, with a deep shadow line under the head beam. The EA cloud penetrates the front line by 1.42 m near station 3.1 m and by 1.85 m near 9.7 m measured from the south end of the west wall.",
+    "change": "Use separate surveyed pitches and stack the gables over the actual balcony posts. Return the double band and pale attic around both wings. Add narrow stair sidelights, lintels, garage fronts, drainpipes and low planting on the inner side. Recess the two southern garage doors together by 2.43 m behind the outer pier. Keep the rear shutters closed, with no through route implied.",
+    "unknown": "Later listing photos include neighbouring development views. Exact service openings and inaccessible north face remain inferred. Shuttered garages are closed. Recess depth, actual lane width, internal lighting and second recess beneath the next balcony are uncertain.",
     "eye": [
-      -913.069,
-      317.452,
-      8.274
+      -911.978,
+      318.086,
+      8.252
     ],
     "target": [
-      -898.042,
-      330.62,
-      12.294
+      -900.683,
+      330.443,
+      11.9
     ],
-    "fov": 73,
+    "fov": 74,
     "os_plan": {
       "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
       "version": "2026-10",
@@ -822,7 +822,29 @@
           ]
         ]
       }
-    }
+    },
+    "portal_ring": [
+      [
+        -900.34225,
+        329.52918
+      ],
+      [
+        -899.73805,
+        336.0151
+      ],
+      [
+        -902.95811,
+        336.31507
+      ],
+      [
+        -903.56231,
+        329.82915
+      ],
+      [
+        -900.34225,
+        329.52918
+      ]
+    ]
   },
   "way/183497588": {
     "title": "Chandlers Court, Briton Street",

@@ -150,7 +150,25 @@ class Briton(Row):
         guild = self.n == "2020"
         cut = sh.box(1.9, 41.15, 12.1, 44.92)
         if guild:
-            prism(self, self.plan, -1.017, 8.553, CLAY, "brick", roof=None)
+            # GH19-0: white west shutters sit behind the corner pier.
+            recess = sh.box(-0.8, 0.477, 2.434, 6.991)
+            prism(self, self.plan - recess, -1.017, 2.521, CLAY, "brick", roof=None)
+            prism(self, self.plan, 2.521, 8.553, CLAY, "brick", roof=None)
+            self.box(1.218, 3.732, 2.492, 2.504, 6.519, 0.057, PALE, "paint")
+            self.box(
+                1.195, 3.732, -0.413, 2.497, 6.522, 0.437, (140, 128, 104), "stone"
+            )
+            self.box(-0.048, 3.732, 2.403, 0.173, 6.667, 0.126, PALE, "paint")
+            self.box(0.319, 7.186, -0.448, 0.757, 0.421, 2.942, CLAY, "brick")
+            self.panel(0.746, 0.066, 1.782, 0.377, 0.312, PALE)
+            self.angles.append((-math.pi / 2, 2.434, 6.991))
+            for x in (1.747, 4.817):
+                self.panel(x, 0.047, -0.031, 2.722, 2.37, BROWN)
+                self.panel(x, 0.068, 0.076, 2.466, 2.186, (178, 171, 151))
+                for z in np.arange(0.134, 2.172, 0.197):
+                    self.panel(x, 0.081, z, 2.457, 0.017, (139, 129, 112))
+                self.panel(x, 0.099, 0.856, 0.124, 0.051, CHAR)
+            self.angles.pop()
         else:
             prism(self, self.plan - cut, -1.487, 2.613, CLAY, "brick", roof=None)
             prism(self, self.plan, 2.613, 8.553, CLAY, "brick", roof=None)
@@ -270,7 +288,9 @@ class Briton(Row):
                 for j in range(count):
                     x = (j + 0.5) * w / count
                     if guild and i == 4:
-                        x = (3.213, 8.442, 17.673, 21.881, 25.801)[j]
+                        if j >= 3:
+                            continue
+                        x = (3.213, 8.442, 17.673)[j]
                     width = min(2.611, w / count - 0.361)
                     self.panel(x, 0.058, -0.211, width + 0.259, 2.529, BROWN)
                     self.panel(x, 0.072, -0.084, width, 2.255, (163, 155, 136))

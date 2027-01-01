@@ -224,7 +224,7 @@ class Terminus(Row):
                     )
             self.sash(x, 0.112, 8.122, ww - 0.072, 1.748)
         if centre:
-            self.pediment(w * 0.5, 0.163, 10.812, w - 0.264, 3.559)
+            self.pediment(w * 0.5, 0.163, 10.812, w - 0.126, 2.228)
             self.round_head(w * 0.5, 0.411, 10.916, 1.347, WHITE, SLATE, 0.186)
             for t in np.linspace(0.174, math.pi - 0.174, 9):
                 self.poly(

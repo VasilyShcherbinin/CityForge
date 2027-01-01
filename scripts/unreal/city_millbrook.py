@@ -27,6 +27,7 @@ from city_bryanston import (
 from city_college import frame
 from city_northbrook import Northbrook
 from city_northumberland import Northumberland
+from port_harbour import opening
 from precinct_north import logo
 from special_sites import Site
 from west_gate import prism
@@ -156,20 +157,6 @@ class Millbrook(Northumberland):
             self.region((-12.44, -2, -5.31, 40), 19.434)
             self.region((-5.31, 20.698, 40, 41), 18.516, 1, 30.69, 0.274)
             self.region((-5.31, -2, 40, 20.698), 10.486, 0, 20.931, 0.339)
-        elif n == "57-59":
-            for a, b, h in (
-                (-1, 7.31, 6.916),
-                (7.31, 13.366, 5.674),
-                (13.366, 19.65, 5.622),
-                (19.65, 33.391, 6.376),
-            ):
-                self.region(
-                    (-19, a, 19, b),
-                    h,
-                    1,
-                    (a + b) / 2,
-                    0.667 if a in (7.31, 13.366) else 0.094,
-                )
         elif n == "16":
             self.region((-17, -1, 3.194, 12.64), 11.812, 1, 7.1, 0.736)
             self.region((-17, 12.64, 3.194, 37), 9.266, 0, -8.11, 0.389)
@@ -279,39 +266,214 @@ class Millbrook(Northumberland):
             x = -12.6 + j * 4.542
             self.box(x, 3.94, self.surface(x, 3.94) - 0.033, 0.094, 5.187, 0.042, IVORY)
 
+    def portman(self):
+        # The paired openings, central name, quoins and the west-side entrance
+        # follow the Peter Facey photograph, corroborated in Basher Eyre's view.
+        buff = (174, 143, 93)
+        stone = (211, 191, 153)
+        dark = (53, 50, 46)
+        prism(
+            self,
+            self.shape.intersection(sh.box(-12, -1, 12, 11.593)),
+            -1.539,
+            7.126,
+            buff,
+            "brick",
+            roof=None,
+        )
+        prism(
+            self,
+            self.shape.intersection(sh.box(-12, 11.593, 12, 17)),
+            -1.536,
+            9.186,
+            buff,
+            "brick",
+            0,
+            -0.831,
+            0.594,
+            SLATE,
+        )
+        a, b, c, d = [
+            (x, y, 7.119)
+            for x, y in (
+                (-5.673, -0.182),
+                (5.652, -0.182),
+                (5.652, 11.768),
+                (-5.673, 11.768),
+            )
+        ]
+        e, f, g, h = [
+            (x, y, 8.772)
+            for x, y in (
+                (-2.854, 2.663),
+                (2.843, 2.663),
+                (2.843, 8.962),
+                (-2.854, 8.962),
+            )
+        ]
+        i, j, k, l = [
+            (x, y, 7.552)
+            for x, y in (
+                (-1.312, 4.061),
+                (1.298, 4.061),
+                (1.298, 7.549),
+                (-1.312, 7.549),
+            )
+        ]
+        for face in (
+            [a, b, f, e],
+            [b, c, g, f],
+            [c, d, h, g],
+            [d, a, e, h],
+            [e, f, j, i],
+            [f, g, k, j],
+            [g, h, l, k],
+            [h, e, i, l],
+            [i, j, k, l],
+        ):
+            self.poly(face, SLATE, "tile")
+        for x, y in ((-0.155, 3.082), (-2.352, 7.523)):
+            self.box(x, y, 7.571, 1.322, 0.621, 2.277, buff, "brick")
+            self.box(x, y, 9.752, 1.431, 0.726, 0.186, stone, "stone")
+            for t in (-0.387, 0, 0.387):
+                self.box(x + t, y, 9.909, 0.23, 0.251, 0.297, (126, 79, 60), "brick")
+        for x in (-5.228, 5.211):
+            for j in range(20):
+                self.box(
+                    x,
+                    -0.001,
+                    0.194 + j * 0.339,
+                    0.491 if j % 2 else 0.706,
+                    0.122,
+                    0.303,
+                    stone,
+                    "stone",
+                )
+        for z, col, w in (
+            (0.211, stone, 0.197),
+            (3.529, stone, 0.179),
+            (6.759, stone, 0.135),
+            (6.967, dark, 0.142),
+        ):
+            self.box(0, -0.022, z, 10.989, 0.219, w, col, "paint")
+            self.box(-5.464, 5.799, z, 0.199, 11.739, w, col, "paint")
+        for x in (-2.687, 2.687):
+            # Two ground-floor lights divided by a stone pier and bracketed cornice.
+            for dx in (-0.592, 0.592):
+                opening(self, x + dx, 0.119, 0.464, 0.976, 2.093, 1, 1, IVORY)
+                self.box(x + dx, -0.276, 2.027, 1.005, 0.047, 0.067, IVORY, "paint")
+                self.box(x + dx, -0.087, 2.708, 0.657, 0.135, 0.199, stone, "stone")
+            for dx in (-1.269, 0, 1.269):
+                self.box(x + dx, -0.102, 0.322, 0.153, 0.304, 2.389, stone, "stone")
+                self.box(x + dx, -0.127, 2.652, 0.251, 0.353, 0.229, stone, "stone")
+                self.box(x + dx, -0.144, 2.901, 0.298, 0.336, 0.238, stone, "stone")
+            self.box(x, -0.176, 3.117, 3.171, 0.477, 0.15, stone, "stone")
+            for dx in (-0.504, 0.504):
+                opening(self, x + dx, 0.047, 4.537, 0.772, 1.619, 1, 1, IVORY)
+                self.box(x + dx, -0.194, 5.692, 0.823, 0.054, 0.051, IVORY, "paint")
+                self.box(x + dx, -0.068, 3.884, 0.914, 0.185, 0.428, stone, "stone")
+                self.box(x + dx, -0.181, 3.958, 0.682, 0.063, 0.293, buff, "brick")
+                self.box(x + dx, -0.072, 6.249, 0.963, 0.208, 0.117, stone, "stone")
+                self.box(x + dx, -0.143, 6.218, 0.178, 0.207, 0.206, stone, "stone")
+        logo(self, "PORTMAN", 0, 0.084, 5.154, 2.259, 0.356, dark, None)
+        logo(self, "HOUSE", 0, 0.084, 4.744, 1.51, 0.348, dark, None)
+        self.angles.append((-math.pi / 2, -5.467, 5.82))
+        for x in (-3.789, 0.097, 3.514):
+            opening(self, x, 0.052, 4.512, 0.993, 1.573, 1, 1, IVORY)
+        self.box(0.075, -0.068, -0.66, 1.479, 0.205, 3.104, dark, "paint")
+        for x in (-0.732, 0.88):
+            self.box(x, -0.092, -0.612, 0.139, 0.198, 2.781, stone, "stone")
+        for a, b in pairwise(np.linspace(0, math.pi, 14)):
+            self.poly(
+                [
+                    (0.075 + r * math.cos(t), -0.186, 2.163 + r * math.sin(t))
+                    for t, r in ((a, 0.746), (a, 0.884), (b, 0.884), (b, 0.746))
+                ],
+                stone,
+                "stone",
+            )
+            self.poly(
+                [
+                    (0.075, -0.15, 2.161),
+                    (0.075 + 0.747 * math.cos(a), -0.15, 2.163 + 0.747 * math.sin(a)),
+                    (0.075 + 0.747 * math.cos(b), -0.15, 2.163 + 0.747 * math.sin(b)),
+                ],
+                DARK,
+                "paint",
+            )
+        self.angles.pop()
+
+    def wedderburn(self):
+        # The loading door previously modelled here is on the Works rear
+        # range behind Portman House. This street elevation faces the apron.
+        brick = (128, 72, 55)
+        burgundy = (109, 41, 44)
+        steel = (111, 125, 124)
+        for a, b, h, mid, rate in (
+            (-1.0, 7.372, 6.729, None, 0),
+            (7.372, 14.147, 5.617, 11.982, 0.542),
+            (14.147, 19.94, 5.699, 18.537, 0.543),
+            (19.94, 34.0, 6.538, 26.393, 0.113),
+        ):
+            prism(
+                self,
+                self.shape.intersection(sh.box(-20, a, 20, b)),
+                -1.449,
+                h,
+                brick,
+                "brick",
+                1,
+                mid,
+                rate,
+                SLATE,
+            )
+        self.box(0.601, -0.057, 3.209, 17.912, 0.164, 3.708, brick, "brick")
+        self.box(0.601, -0.067, 6.91, 17.965, 0.196, 0.141, DARK, "paint")
+        self.box(0.618, -0.192, 2.072, 2.821, 0.397, 4.973, brick, "brick")
+        self.box(0.618, -0.315, 2.714, 2.389, 0.33, 4.696, brick, "brick")
+        for x in (-6.141, -2.441, 3.719, 7.329):
+            for z in (0.777, 4.014):
+                opening(self, x, 0.14, z, 2.225, 1.692, 4, 3, steel)
+                self.box(
+                    x, -0.112, z - 0.211, 2.512, 0.241, 0.159, (105, 61, 52), "brick"
+                )
+            self.box(x, -0.175, 5.989, 0.232, 0.211, 0.143, DARK, "paint")
+        opening(self, 0.618, 0.48, 3.913, 1.043, 1.912, 1, 3, burgundy)
+        self.box(0.618, -0.108, -0.538, 1.721, 0.234, 2.746, burgundy, "paint")
+        opening(self, 0.618, 0.236, 0.093, 1.326, 1.916, 2, 1, burgundy)
+        self.box(0.618, -0.218, 2.127, 1.952, 0.352, 0.266, IVORY, "paint")
+        logo(self, "WEDDERBURN", -4.237, 0.172, 3.11, 5.768, 0.639, (166, 39, 37), None)
+        logo(self, "SHOPFITTING", 5.577, 0.172, 3.11, 5.523, 0.621, (166, 39, 37), None)
+        self.box(0.618, -0.526, 2.796, 1.246, 0.123, 0.356, burgundy, "paint")
+        for x in (-8.102, 9.35):
+            self.box(x, -0.169, -0.548, 0.076, 0.104, 7.406, IVORY, "paint")
+        self.angles.append((-math.pi / 2, -8.338, 3.54))
+        for x in (-1.062, 1.953):
+            opening(self, x, 0.063, 1.509, 1.378, 0.954, 3, 2, steel)
+        self.angles.pop()
+        # Rooflight rows match the aerial over the shallow rear span.
+        for x in (-4.918, -1.343, 2.328, 5.87, 9.678, 12.419):
+            for y in (23.156, 29.873):
+                self.poly(
+                    [
+                        (x + dx, y + dy, 6.57 - abs(y + dy - 26.393) * 0.113)
+                        for dx, dy in (
+                            (-0.372, -1.55),
+                            (0.372, -1.55),
+                            (0.372, 1.55),
+                            (-0.372, 1.55),
+                        )
+                    ],
+                    (141, 154, 153),
+                    "paint",
+                )
+
     def works(self):
         b = self.box
         z = self.base
-        if self.number == "57-59":
-            b(-2.896, -0.033, z, 4.91, 0.146, 5.026, IVORY, "paint")
-            for j in range(9):
-                b(-5.05 + j * 0.536, -0.141, z, 0.054, 0.072, 5.026, ASH)
-            b(-2.901, -0.198, 5.436, 6.495, 0.353, 1.208, WHITE)
-            logo(
-                self, "WRIGHTS", -2.901, 0.392, 6.414, 6.231, 0.869, (32, 63, 95), WHITE
-            )
-            self.entry(-6.574, -0.014, 1.094, z, False)
-            self.entry(2.487, -0.014, 1.084, z, False)
-            for x, w, h in (
-                (4.033, 1.936, 1.102),
-                (7.931, 1.794, 1.109),
-                (3.633, 1.831, 3.911),
-            ):
-                self.light(x, 0.072, h, w, 1.095)
-            for s in (-1, 1):
-                b(
-                    -2.91 + s * 3.4,
-                    -3.265,
-                    self.surface(-2.91 + s * 3.4, -3.265) - 0.003,
-                    0.112,
-                    6.513,
-                    0.048,
-                    (232, 189, 84),
-                )
-        else:
-            b(self.x, -0.071, z, self.w - 0.442, 0.18, 2.29, SLATE)
-            for j in range(11):
-                b(self.x, -0.179, z + j * 0.212, self.w - 0.506, 0.064, 0.052, ASH)
+        b(self.x, -0.071, z, self.w - 0.442, 0.18, 2.29, SLATE)
+        for j in range(11):
+            b(self.x, -0.179, z + j * 0.212, self.w - 0.506, 0.064, 0.052, ASH)
 
     def office(self):
         b = self.box
@@ -566,7 +728,11 @@ class Millbrook(Northumberland):
 
 def build(m, key):
     b = Millbrook(rows()[key], REGISTER[key])
-    if b.kind in ("arch", "plain", "court", "bay", "gable", "square"):
+    if b.number == "Portman":
+        b.portman()
+    elif b.number == "57-59":
+        b.wedderburn()
+    elif b.kind in ("arch", "plain", "court", "bay", "gable", "square"):
         b.domestic()
     else:
         b.volumes()

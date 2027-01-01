@@ -1,0 +1,463 @@
+{
+ "way/810306451": {
+  "title": "Longmore Crescent, eastern small roof south of Church Mews",
+  "scope": "plan",
+  "plot": "1029",
+  "face": "Local edge 0",
+  "url": "https://www.rightmove.co.uk/house-prices/details/c1f9ac9e-03ef-4e6c-ae3f-1427c921e999",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/3ab9d7134/120252215/3ab9d71345860eeadfe6e58092f1ac67_max_656x437.jpg",
+  "photo_sha256": "fbb5bdc2d58e54ab0e418b641b490cc08df843d1fe13a5f3abbbcd0efb760b23",
+  "secondary": "https://www.openstreetmap.org/way/810306451",
+  "anchor": "1, Longmore Crescent, Southampton SO19 9FY, context only",
+  "author": "Rightmove listing photographer",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175763/260139",
+  "aerial_sha256": "cd152173acdc1aa0e6be9c341db551f0ee9855c5b6787d62e678ccc7809c2c26",
+  "observed": "Small rectangle against the tree line with a weak central high band. Nearby concrete garden garage has a dark segmented door.",
+  "change": "Adopt a dark shutter and restrained cross-section at the mapped opening. Inset the wall at the service edge to keep low features clear of the vehicle path.",
+  "unknown": "The identified garage at No. 1 is a different plot. Most returns are vegetation. A separate structure cannot be confirmed. Listing used for setting only.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   981.105,
+   -88.842,
+   19.982
+  ],
+  "target": [
+   983.145,
+   -85.256,
+   17.9
+  ],
+  "fov": 74,
+  "style": "mewsplots",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "1029",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   2.833,
+   -0.096,
+   0.335,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 31,
+   "z_relative_percentiles_5_50_95": [
+    2.095,
+    2.51,
+    2.855
+   ],
+   "class_counts": {
+    "1": 3,
+    "5": 27,
+    "6": 1
+   }
+  },
+  "map_record": {
+   "camera": "C1029",
+   "street": "Unnamed service",
+   "area_m2": 12.959,
+   "overlap_m2": 0.141,
+   "fraction": 0.01091,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    724156
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     724156,
+     0.141
+    ]
+   ]
+  }
+ },
+ "way/810306450": {
+  "title": "Longmore Crescent, western small roof south of Church Mews",
+  "scope": "plan",
+  "plot": "1030",
+  "face": "Local edge 0",
+  "url": "https://www.rightmove.co.uk/house-prices/details/c1f9ac9e-03ef-4e6c-ae3f-1427c921e999",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/b5b020778/120252215/b5b020778ba658184d1a23ce848fb74f_max_656x437.jpg",
+  "photo_sha256": "733927baa1e9f51ebdd406feecbb13f13eb15d3df57aa0afc304aea2ae2ae392",
+  "secondary": "https://www.openstreetmap.org/way/810306450",
+  "anchor": "1, Longmore Crescent, Southampton SO19 9FY, context only",
+  "author": "Rightmove listing photographer",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175763/260139",
+  "aerial_sha256": "cd152173acdc1aa0e6be9c341db551f0ee9855c5b6787d62e678ccc7809c2c26",
+  "observed": "Most garden returns form a low level cover near 1.85 m, with high returns through the tree behind it.",
+  "change": "Keep the shallow plane, small low door and a single garden light. Do not lift the roof to canopy level. Inset the wall at the service edge to keep low features clear of the vehicle path.",
+  "unknown": "The roof is obscured from the aerial and the returns are class 4 or 5. Presence and use are uncertain. Listing used for setting only.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   972.148,
+   -90.024,
+   20.12
+  ],
+  "target": [
+   974.197,
+   -85.177,
+   17.49
+  ],
+  "fov": 58,
+  "style": "mewsplots",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "1030",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   1.948,
+   -0.021,
+   0.035,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 28,
+   "z_relative_percentiles_5_50_95": [
+    1.78,
+    1.87,
+    7.213
+   ],
+   "class_counts": {
+    "4": 3,
+    "5": 25
+   }
+  },
+  "map_record": {
+   "camera": "C1030",
+   "street": "Unnamed service",
+   "area_m2": 12.7,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 0.516,
+   "nearest_record": [
+    "SU_Building.shp",
+    724307
+   ],
+   "matches": []
+  }
+ },
+ "way/810306441": {
+  "title": "Church Road, west-facing return beside the mews boundary behind No. 126",
+  "scope": "plan",
+  "plot": "1047",
+  "face": "Local edge 0",
+  "url": "https://www.rightmove.co.uk/house-prices/details/5131c774-9613-4b8d-9b9e-a43b9faeadd1",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/5974d43eb/23459174/5974d43ebd4e6e3571632326c461514c_max_656x437.jpg",
+  "photo_sha256": "58753b88e9c85fa51e60989b5be5ab03060b898cfea2c2528bde9740adadd82d",
+  "secondary": "https://www.openstreetmap.org/way/810306441",
+  "anchor": "130, Church Road, Southampton SO19 9FX, context only",
+  "author": "Rightmove listing photographer",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/d97c02e43/53654453/d97c02e43317c7732c55a0af7f6059ab_max_656x437.jpg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175763/260139",
+  "aerial_sha256": "cd152173acdc1aa0e6be9c341db551f0ee9855c5b6787d62e678ccc7809c2c26",
+  "observed": "Rectangular roof behind the Church Road houses, with a distinct lower projection at the middle of its west side and a north-south ridge.",
+  "change": "Separate the west lean-to, place its door on the Church Road side and fit the longer gabled roof behind.",
+  "unknown": "Opening placement and wall material unverified. Archive garden outbuilding is farther north. Listing used for setting only.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   963.632,
+   -71.789,
+   23.561
+  ],
+  "target": [
+   970.915,
+   -74.522,
+   19.069
+  ],
+  "fov": 65,
+  "style": "mewsplots",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "1047",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   3.397,
+   -0.352,
+   0.461,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 140,
+   "z_relative_percentiles_5_50_95": [
+    2.448,
+    2.91,
+    3.34
+   ],
+   "class_counts": {
+    "4": 2,
+    "6": 138
+   }
+  },
+  "map_record": {
+   "camera": "C1047",
+   "street": "Unnamed service",
+   "area_m2": 46.076,
+   "overlap_m2": 44.918,
+   "fraction": 0.97487,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    724306
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     724306,
+     44.918
+    ]
+   ]
+  }
+ },
+ "way/810306443": {
+  "title": "130 Church Road, white garden shelter",
+  "scope": "direct",
+  "plot": "1070",
+  "face": "Local edge 0",
+  "url": "https://www.rightmove.co.uk/house-prices/details/5131c774-9613-4b8d-9b9e-a43b9faeadd1",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/5974d43eb/23459174/5974d43ebd4e6e3571632326c461514c_max_656x437.jpg",
+  "photo_sha256": "58753b88e9c85fa51e60989b5be5ab03060b898cfea2c2528bde9740adadd82d",
+  "secondary": "https://www.openstreetmap.org/way/810306443",
+  "anchor": "130, Church Road, Southampton SO19 9FX, garden shelter",
+  "author": "Rightmove listing photographer",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/1af1708bb/23459174/1af1708bb3504a174b25f7198679dca8_max_656x437.jpg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175763/260139",
+  "aerial_sha256": "cd152173acdc1aa0e6be9c341db551f0ee9855c5b6787d62e678ccc7809c2c26",
+  "observed": "White lap boards, red glazed door at the left end, one dark two-light window, ivy spilling over the eaves and plants in front. Narrow north-south roof directly behind the house.",
+  "change": "Match the red end door, glazed top, side casement, low dark roof and ivy. Align the long white boarded side with the lawn.",
+  "unknown": "Approximate ivy and flower border. Roof masked by foliage in plan and all fifteen EA returns are class 5. Confirm full garden layout and door swing.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   972.162,
+   -59.01,
+   20.51
+  ],
+  "target": [
+   975.597,
+   -63.159,
+   19.447
+  ],
+  "fov": 55,
+  "style": "mewsplots",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "1070",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   2.437,
+   1.776,
+   0.029,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 15,
+   "z_relative_percentiles_5_50_95": [
+    2.387,
+    2.41,
+    2.43
+   ],
+   "class_counts": {
+    "5": 15
+   }
+  },
+  "map_record": {
+   "camera": "C1070",
+   "street": "Unnamed residential",
+   "area_m2": 7.655,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 4.827,
+   "nearest_record": [
+    "SU_Building.shp",
+    724297
+   ],
+   "matches": []
+  }
+ },
+ "way/810306442": {
+  "title": "Church Road, secondary low roof behind 130 and 132",
+  "scope": "plan",
+  "plot": "1073",
+  "face": "Local edge 0",
+  "url": "https://www.rightmove.co.uk/house-prices/details/f8f57742-33b9-4811-a83a-938cc7dc0eab",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/255ceccf2/15193561/255ceccf2a2fb749d3f04b1382af9506_max_656x437.jpg",
+  "photo_sha256": "d510709545671017255e2cbee3ad294d4ce3397af046b289e00c5de614e86ba7",
+  "secondary": "https://www.openstreetmap.org/way/810306442",
+  "anchor": "132, Church Road, Southampton SO19 9FX, context only",
+  "author": "Rightmove listing photographer",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/5974d43eb/23459174/5974d43ebd4e6e3571632326c461514c_max_656x437.jpg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175762/260139",
+  "aerial_sha256": "351329436f591d89a61444faadb82a57a8a214ee88c21c64210e566cb9793a91",
+  "observed": "Distinct low sloping cover beside the white store. Grey-blue boards and white-painted garden masonry occur in the adjacent gravel garden.",
+  "change": "Keep this piece separate from the taller vine-covered store. Use a low timber door under the higher eave.",
+  "unknown": "This image does not identify the shed. Property boundary, true material and degree of vegetation cover unresolved. Listing used for setting only.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   974.512,
+   -58.744,
+   22.597
+  ],
+  "target": [
+   979.167,
+   -61.864,
+   19.305
+  ],
+  "fov": 63,
+  "style": "mewsplots",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "1073",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   2.149,
+   -0.842,
+   0.175,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 19,
+   "z_relative_percentiles_5_50_95": [
+    1.716,
+    1.97,
+    2.121
+   ],
+   "class_counts": {
+    "4": 3,
+    "5": 16
+   }
+  },
+  "map_record": {
+   "camera": "C1073",
+   "street": "Unnamed residential",
+   "area_m2": 8.392,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 3.87,
+   "nearest_record": [
+    "SU_Building.shp",
+    724157
+   ],
+   "matches": []
+  }
+ },
+ "way/810306444": {
+  "title": "134 Church Road, service edge beside Church Mews",
+  "scope": "plan",
+  "plot": "1096",
+  "face": "Local edge 0",
+  "url": "https://www.rightmove.co.uk/house-prices/details/086c6f58-f50b-4cc5-b8fc-af3298316847",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/c891918ed/114858359/c891918ed096f0d1d9fe4755fbdd7a1c_max_656x437.jpg",
+  "photo_sha256": "456103794289c46466c74ee1a8f3b802fff4a12e8c34c6f54371e2437bd14cef",
+  "secondary": "https://www.openstreetmap.org/way/810306444",
+  "anchor": "134, Church Road, Southampton SO19 9FX, context only",
+  "author": "Rightmove listing photographer",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175762/260139",
+  "aerial_sha256": "351329436f591d89a61444faadb82a57a8a214ee88c21c64210e566cb9793a91",
+  "observed": "Low short rectangular form at the left hand side of the lane. Aerial visibly crowded by shrubs and rear buildings.",
+  "change": "Adopt a shallow fall with plain double garden doors. Keep the service edge clear. Inset the wall at the service edge to keep low features clear of the vehicle path.",
+  "unknown": "Class 5 returns only. Exact layout and external colour provisional. Listing used for setting only.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   985.882,
+   -50.909,
+   22.067
+  ],
+  "target": [
+   978.589,
+   -50.857,
+   19.505
+  ],
+  "fov": 62,
+  "style": "mewsplots",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "1096",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   2.487,
+   -0.1,
+   0.096,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 33,
+   "z_relative_percentiles_5_50_95": [
+    2.216,
+    2.36,
+    2.454
+   ],
+   "class_counts": {
+    "5": 33
+   }
+  },
+  "map_record": {
+   "camera": "C1096",
+   "street": "Unnamed residential",
+   "area_m2": 13.877,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 4.272,
+   "nearest_record": [
+    "SU_Building.shp",
+    724154
+   ],
+   "matches": []
+  }
+ }
+}

@@ -1,0 +1,265 @@
+{
+  "way/262730624": {
+    "title": "Water Gate Tower and the surviving drum, Porters Lane",
+    "unit": "1393",
+    "scope": "direct",
+    "face": "Porters Lane",
+    "secondary": "https://www.openstreetmap.org/way/262730624",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Street views and property images compared with EA 7 May 2024, Vantor 2 May 2025 and OS OpenMap Local 2026-10.",
+    "anchor": "6200569",
+    "reference": "6200569",
+    "url": "https://www.geograph.org.uk/photo/6200569",
+    "image_url": "https://s0.geograph.org.uk/geophotos/06/20/05/6200569_3976303d.jpg",
+    "author": "Southampton - Watergate Tower (remains) \u00a9 Rob Farrow :: Geograph Britain and Ireland CC BY-SA 2.0",
+    "photo_sha256": "58b562c1658bccb35ab0e30eb64f3924477244a3ee7318d9ae221a57ec5db68b",
+    "additional": [
+      {
+        "reference": "1428569",
+        "url": "https://www.geograph.org.uk/photo/1428569",
+        "image_url": "https://s0.geograph.org.uk/geophotos/01/42/85/1428569_0a31c441.jpg",
+        "author": "Porter's Lane \u00a9 Graham Horn :: Geograph Britain and Ireland CC BY-SA 2.0",
+        "photo_sha256": "f3956c2de3c24524643c64dee2804764036a6023b2a3c5467cacf493ca78bed3"
+      },
+      {
+        "reference": "5050581",
+        "url": "https://www.geograph.org.uk/photo/5050581",
+        "image_url": "https://s0.geograph.org.uk/geophotos/05/05/05/5050581_84771dd0.jpg",
+        "author": "Southampton Water Gate Tower \u00a9 David Dixon :: Geograph Britain and Ireland CC BY-SA 2.0",
+        "photo_sha256": "9d229d50deb91d110acb42226e43f2c1b24611a774d2c97e0a7fd39584163de3"
+      },
+      {
+        "reference": "t130049-87879",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156351.65829124255%2C6603054.683760528&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87879/130049",
+        "author": "Vantor via Esri World Imagery",
+        "photo_sha256": "2367115c2c88c6101587282ad249cee06d866b8adba315513fc7090eb3164482",
+        "source": {
+          "OBJECTID": 2024103,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130049.25185162932,
+          87879.22529449064
+        ]
+      }
+    ],
+    "front": 0,
+    "height": 10.136,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4010_P_13093_20240507_20240507.laz"
+      ],
+      "n": 252,
+      "classes": {
+        "2": 133,
+        "3": 4,
+        "4": 35,
+        "5": 80
+      },
+      "odn_q05_q50_q95_m": [
+        2.83,
+        3.03,
+        12.53
+      ]
+    },
+    "observed": "6200569 places the broken curved curtain behind a waist-high northern return. A lower arch with a second narrow recess below staggered openings and a large upper gap. 1428569 confirms the street plate, light paving and recess heads. 5050581 records the corbelled southern front and stepped drum crown.",
+    "change": "Retain the original wall alignment and fractured masonry technique. Open the principal drum apertures and lower the intervening crest. Articulate the two basal niches, southern blind corbels, tiny high slits and the Porters Lane sign. Reduce uniform block depth and vary the stone faces.",
+    "unknown": "Roofless monument, so conventional roof tests cannot be used. The position of concealed outer returns, recess depths and lost surfaces is approximate. Current paving and ground levels remain unchanged.",
+    "eye": [
+      -978.969,
+      152.873,
+      5.494
+    ],
+    "target": [
+      -986.249,
+      136.07,
+      7.125
+    ],
+    "fov": 66,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C1393",
+        "street": "Porters Lane",
+        "area_m2": 140.524,
+        "overlap_m2": 0.0,
+        "fraction": 0.0,
+        "nearest_m": 0.012,
+        "nearest_record": [
+          "SU_Building.shp",
+          730644
+        ],
+        "matches": []
+      }
+    },
+    "monument": "https://historicengland.org.uk/listing/the-list/list-entry/1091977",
+    "survey_note": "Open ruin, assess the perimeter, silhouettes and openings separately. See studies/ocean-village/watergate.md.",
+    "perimeter_check": {
+      "buffer_m": 0.21,
+      "returns": 309,
+      "classes": {
+        "1": 1,
+        "2": 148,
+        "3": 6,
+        "4": 50,
+        "5": 104
+      },
+      "ground_points": 148,
+      "ground_median_above_datum_m": -0.43
+    }
+  },
+  "way/262730631": {
+    "title": "Canute's Palace, Porters Lane",
+    "unit": "1457",
+    "scope": "direct",
+    "face": "Porters Lane",
+    "secondary": "https://www.openstreetmap.org/way/262730631",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Street views and property images compared with EA 7 May 2024, Vantor 2 May 2025 and OS OpenMap Local 2026-10.",
+    "anchor": "6200561",
+    "reference": "6200561",
+    "url": "https://www.geograph.org.uk/photo/6200561",
+    "image_url": "https://s0.geograph.org.uk/geophotos/06/20/05/6200561_39b620ab.jpg",
+    "author": "Southampton - Canute's Palace \u00a9 Rob Farrow :: Geograph Britain and Ireland CC BY-SA 2.0",
+    "photo_sha256": "70fb65162cc23d271fb1e33f92b1e246d782cc2a8e9971ad1ca9c6625fd8b716",
+    "additional": [
+      {
+        "reference": "QW7",
+        "url": "https://commons.wikimedia.org/wiki/File:West_Facing_View_inside_Canute%27s_Palace%2C_Southampton.jpg",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/West_Facing_View_inside_Canute%27s_Palace%2C_Southampton.jpg",
+        "author": "Ethan Doyle White, 5 May 2019 CC BY-SA 4.0",
+        "photo_sha256": "cc3b579dec82541056c743b1988b8ce72d308000b26f748ec45737fc112fece2"
+      },
+      {
+        "reference": "P4",
+        "url": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Southern_Wall_of_Canute%27s_Palace.jpg",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Interior_of_the_Southern_Wall_of_Canute%27s_Palace.jpg",
+        "author": "Ethan Doyle White, 5 May 2019 CC BY-SA 4.0",
+        "photo_sha256": "2e97c193891a78a1ba2430d5252725f739581d75a0c09c52bc2c54cb7340f95f"
+      },
+      {
+        "reference": "P3",
+        "url": "https://commons.wikimedia.org/wiki/File:Northern_Wall_of_Canute%27s_Palace%2C_Southampton.jpg",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Northern_Wall_of_Canute%27s_Palace%2C_Southampton.jpg",
+        "author": "Ethan Doyle White, 5 May 2019 CC BY-SA 4.0",
+        "photo_sha256": "512d093039b4ec0e30bf2fa2150e77377bb5d493459c00d7443c2745bb8fc962"
+      },
+      {
+        "reference": "7625778",
+        "url": "https://www.geograph.org.uk/photo/7625778",
+        "image_url": "https://s0.geograph.org.uk/geophotos/07/62/57/7625778_30153a50.jpg",
+        "author": "Canute's Palace \u00a9 N Chadwick cc-by-sa/2.0 :: Geograph Britain and Ireland CC BY-SA 2.0",
+        "photo_sha256": "ec2bbe337fe7bb9584023b36e37992bc0378efe8ab93c67953746e477ac70b30"
+      },
+      {
+        "reference": "t130049-87878",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156386.33938864197%2C6603090.054624398&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87878/130049",
+        "author": "Vantor via Esri World Imagery",
+        "photo_sha256": "933f7471c4d8f420dfd53cc0aa6a4c1ded3e15a00411b3a5c43d37003eb57f03",
+        "source": {
+          "OBJECTID": 2024103,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130049.02499104763,
+          87878.99392191727
+        ]
+      }
+    ],
+    "front": 0,
+    "height": 10.1,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4010_P_13093_20240507_20240507.laz"
+      ],
+      "n": 473,
+      "classes": {
+        "1": 27,
+        "2": 376,
+        "3": 6,
+        "4": 52,
+        "5": 12
+      },
+      "odn_q05_q50_q95_m": [
+        2.92,
+        3.01,
+        6.16
+      ]
+    },
+    "observed": "6200561 faces the divided Norman light in the early warehouse gable. QW7 shows that same axis through the broken cross wall. P3 and P4 record coarse irregular flint and light stone, strong jambs, short worn steps, one square opening in the north wall and the broken lintel in the south.",
+    "change": "Retain the open nave-like court, measured wall alignments, gable, real openings and stair cuts of the Survey replacement. Reduce the block relief and vary weathering and stone faces. Restore the broken lintel and the worn threshold edges below it.",
+    "unknown": "Roofless monument. Its open centre must stay clear. The EA returns above the western wall include tree cover. The exact ground depression, wear and missing fabric are not reconstructed.",
+    "eye": [
+      -1005.821,
+      160.724,
+      5.743
+    ],
+    "target": [
+      -1023.291,
+      165.761,
+      7.387
+    ],
+    "fov": 64,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C1457",
+        "street": "Porters Lane",
+        "area_m2": 262.89,
+        "overlap_m2": 0.0,
+        "fraction": 0.0,
+        "nearest_m": 5.56,
+        "nearest_record": [
+          "SU_Building.shp",
+          730644
+        ],
+        "matches": []
+      }
+    },
+    "monument": "https://historicengland.org.uk/listing/the-list/list-entry/1340013",
+    "survey_note": "Open ruin, assess the perimeter, silhouettes and openings separately. See studies/ocean-village/watergate.md.",
+    "perimeter_check": {
+      "buffer_m": 0.21,
+      "returns": 576,
+      "classes": {
+        "1": 36,
+        "2": 392,
+        "3": 8,
+        "4": 119,
+        "5": 21
+      },
+      "ground_points": 392,
+      "ground_median_above_datum_m": -0.63
+    }
+  }
+}

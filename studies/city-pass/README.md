@@ -917,6 +917,92 @@ uncapped. The parent was profiled again immediately before this map.
 | HighStreet | 6.48 | 7.33 | 8.33 | 8.82 | 4885 |
 | Aerial | 12.37 | 13.02 | 13.51 | 22.75 | 4912 |
 
+### SurveyCityPass22
+
+The saved and reopened map covers 3,849 properties and 3,854 camera pairs.
+The table shows the 128 first studies. We also retook 16 earlier pairs and
+reviewed two more earlier properties from their existing cameras. The
+previous gallery remains available locally in review21.html.
+
+| Group | Reviewed | Recognisable | Still Approximate |
+| --- | ---: | ---: | ---: |
+| Engine Rooms and neighbour | 3 | 1 | 2 |
+| Ocean House and Chapel Quay | 2 | 1 | 1 |
+| Woolston halls | 3 | 3 | 0 |
+| Church Mews | 2 | 1 | 1 |
+| Challis Court | 1 | 0 | 1 |
+| Lake and Weston Grove roads | 7 | 0 | 7 |
+| Longmore Crescent | 6 | 0 | 6 |
+| Tranby and Poole roads | 10 | 0 | 10 |
+| Capital House and Evans Street | 4 | 3 | 1 |
+| Hoglands Park | 1 | 0 | 1 |
+| New Road | 2 | 2 | 0 |
+| Bugle and French streets | 3 | 1 | 2 |
+| Town Quay | 3 | 1 | 2 |
+| Porters Lane | 2 | 0 | 2 |
+| High Street shops | 5 | 2 | 3 |
+| South Front and Cossack Green | 2 | 2 | 0 |
+| West Quay workshops | 12 | 0 | 12 |
+| Upper Bugle Street | 2 | 2 | 0 |
+| College Road and Cheddar Close | 5 | 5 | 0 |
+| Blue Anchor Lane | 2 | 1 | 1 |
+| Woolston interchange | 2 | 2 | 0 |
+| Coleman Street and surrounds | 10 | 8 | 2 |
+| Commercial Road | 3 | 2 | 1 |
+| Woolston corners | 4 | 0 | 4 |
+| St Michael's Square | 4 | 2 | 2 |
+| St Michael's Street | 5 | 4 | 1 |
+| Clifford Street | 5 | 2 | 3 |
+| Cement Terrace | 2 | 2 | 0 |
+| Millbrook Road East and Hill Lane | 6 | 4 | 2 |
+| Ascupart and Cook streets | 3 | 3 | 0 |
+| Maddison Street | 5 | 5 | 0 |
+| Castle Lane | 2 | 2 | 0 |
+
+City totals are 126 Photographically Matched, 2,533 Recognisable,
+2,319 Approximate and zero Suspect. Of 67 additional
+Recognisable IDs, 61 are first studies and 6 are
+revisions. The remaining 2,319 include 1,924 provisional studies
+and 395 buildings outside the active series. The denser second survey
+supports 24 decisions across the series.
+
+* Paired tree moves at Buriton Court (C2467), Pear Tree Church
+  (C3376) and the Richmond showroom (C2737) clear the main windows
+  and entrance signs. Check all four trunks and their matching foliage,
+  preserve scale and rotation, and verify both old and new tree pits.
+  The churchyard stones are illustrative. Richmond still needs a brighter
+  interior and some parked display vehicles.
+* Complete the east return linking Royal Mail House and the Mail Room
+  (C1717 and C1739). Retain the Oxford Street screens. Restore the
+  missing unit beside Engine Rooms, including the continuous high glazing.
+  The tenant pin at C2592 remains unresolved.
+* At Millbrook Road East distinguish the former Wrights frontage
+  behind Portman House from the Wedderburn premises. Keep dates with
+  the photographs. None of the signs establishes a current tenancy.
+* Commercial Point (C4671) has a legible roof silhouette and curved
+  corner but only 1,176 of 1,399 legacy samples hit the revised shape.
+  Preserve the parking area and report the full shortfall. C1759 replaces
+  older west detail and still misses 38 of 170 samples. At C3040 the
+  primary test has 26 errors above 3 m in 78 samples. A proposed shifted
+  outline has no independent validation. All three remain Approximate.
+* C3939, C3952 and C3960 need pavement and doorway checks at the
+  railway cutting. Windows and loading doors in the plan-only service
+  ranges are hypotheses. The grid opens 5,893 half-metre cells and
+  closes 3,675 relative to Pass 21. All traffic codes and elevations agree.
+
+The scope check, gallery, 148 tests and 16 installed drive checks passed. No earlier Recognisable
+or Photographically Matched ID lost its grade.
+
+Offscreen panning timings in ms, local memory in MB. The separate live
+editor was limited to 6 fps during profiling. The benchmark editor was
+uncapped. The parent was profiled again immediately before this map.
+
+| View | Parent GPU | New GPU | Median frame | 95th percentile | Peak local MB |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Hexham | 6.02 | 6.74 | 8.33 | 11.21 | 4897 |
+| HighStreet | 6.49 | 7.34 | 8.33 | 10.82 | 4929 |
+| Aerial | 12.43 | 13.06 | 13.56 | 28.19 | 4956 |
+
 ## Rebuild
 
 Run from the repository root with the parent study and earlier raw export
@@ -932,7 +1018,7 @@ $py = '.venv/Scripts/python.exe'
 $scope = '.agents/skills/cityforge-improve-area/scripts/scope.py'
 & $py $scope --level SurveyOldMatch06 --list
 & $py $scope --level SurveyOldMatch06 --bounds -10000 -10000 10000 10000 --out runs/citypass/baseline.json
-$level = 'SurveyCityPass21'
+$level = 'SurveyCityPass22'
 & scripts/unreal/run_oldwest.ps1 -Level $level -Baseline
 & scripts/unreal/run_oldwest.ps1 -Level $level
 # Inspect paired PNGs, check roof exceptions and record per-ID decisions.
@@ -940,7 +1026,7 @@ $level = 'SurveyCityPass21'
 & $py $scope --level $level --verify runs/citypass/baseline.json
 & $py -m pytest tests/ocean -q
 & scripts/unreal/run_oldwest.ps1 -Level $level -Profile
-# Deploy to the local driving project after reviewing the 3,726 pairs.
+# Deploy to the local driving project after reviewing the 3,854 pairs.
 $project = "$HOME/Documents/Unreal Projects/SouthamptonMap/SouthamptonMap.uproject"
 & scripts/unreal/install_finish.ps1 -Level $level -Project $project -CheckDrive -UpdateShortcut -LargeGeometryPool
 & scripts/unreal/photo_shortcut.ps1 -Level $level

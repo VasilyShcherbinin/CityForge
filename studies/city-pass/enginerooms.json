@@ -1,0 +1,101 @@
+{
+ "way/397547291": {
+  "record": 2762,
+  "title": "Engine Rooms, Unit K",
+  "observed": "Black shutter and dark ground floor. Five framed bills, right recessed door, white lettering, pale upper frames. Thin brick piers with lights above. The neighbouring J offices have clear entrance glazing, shallow white concrete beams and high narrow ribbon.",
+  "change": "Register the black bays under a ten-light upper floor, add a raised name panel, poster cases, shutter slats, brick edges and lights. Restore the separate Unit J to its left as unnumbered context.",
+  "unknown": "Poster contents, exact logo, light housings and rear of K inferred. Unit J is context and is not part of the K rating.",
+  "face": "north-east yard entrance",
+  "era": "CAMRA archive, 7 May 2024 EA last returns, Rapleys J and M letting particulars 2025.",
+  "credit": "Reference only. No imagery distributed.",
+  "scope": "direct",
+  "url": "https://camra.org.uk/pubs/engine-rooms-southampton-197700",
+  "secondary": "https://rapleys.com/wp-content/uploads/2025/11/Property-Particulars-West-Quay-Road-Southampton.pdf",
+  "image_url": "https://d2s8km3brsjp0y.cloudfront.net/eyJidWNrZXQiOiJ3aGF0cHViIiwia2V5IjoiSEFTXC9IQVMrMDA5NjEtMzkxMC01MTUyLTM4NjQuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMDAwLCJoZWlnaHQiOjE1MDAsImZpdCI6ImNvdmVyIn0sInJvdGF0ZSI6bnVsbH19",
+  "photo_sha256": "5fa4fabc5c0d7393a312bc35a1c538e021fa4ba0c6b0eca56250a542f4d00c21",
+  "eye": [
+   -1502.770744,
+   653.315976,
+   5.37
+  ],
+  "target": [
+   -1495.407578,
+   638.429559,
+   5.977
+  ],
+  "fov": 64,
+  "additional_solid_rings": [
+   [
+    [
+     -1479.981354,
+     648.40467
+    ],
+    [
+     -1490.42,
+     641.6
+    ],
+    [
+     -1466.09,
+     604.23
+    ],
+    [
+     -1455.660884,
+     610.981393
+    ]
+   ]
+  ],
+  "context": "J fills a gap in the base register. The extra bay shares K's party wall. An independent EA section in the row frame, y -38 to -17, has maxima at x 34, 46 and 58 with valleys at 40 and 52. Return to ground at 65. Cross-check against the Rapleys plan page 1 and J office photo page 2."
+ },
+ "way/397547292": {
+  "record": 2748,
+  "title": "Western bay beside Engine Rooms",
+  "observed": "The photograph shows a blue-black MOT fascia and neighbouring door behind the party pier. EA sections indicate a separate office deck at 9.32 m ODN above the two end bays.",
+  "change": "Restore the higher strip and the western pitched bay, grey shutter pair and glazed lights above a dark panel.",
+  "unknown": "Only the east edge is visible. Two openings and division assumed, no business attribution.",
+  "face": "north-east yard entrance",
+  "era": "CAMRA archive, 7 May 2024 EA last returns, Rapleys J and M letting particulars 2025.",
+  "credit": "Reference only. No imagery distributed.",
+  "scope": "plan",
+  "url": "https://camra.org.uk/pubs/engine-rooms-southampton-197700",
+  "secondary": "https://rapleys.com/wp-content/uploads/2025/11/Property-Particulars-West-Quay-Road-Southampton.pdf",
+  "image_url": "https://d2s8km3brsjp0y.cloudfront.net/eyJidWNrZXQiOiJ3aGF0cHViIiwia2V5IjoiSEFTXC9IQVMrMDA5NjEtMzkxMC01MTUyLTM4NjQuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMDAwLCJoZWlnaHQiOjE1MDAsImZpdCI6ImNvdmVyIn0sInJvdGF0ZSI6bnVsbH19",
+  "photo_sha256": "5fa4fabc5c0d7393a312bc35a1c538e021fa4ba0c6b0eca56250a542f4d00c21",
+  "eye": [
+   -1518.441055,
+   641.566922,
+   5.36
+  ],
+  "target": [
+   -1506.340376,
+   631.389812,
+   5.911
+  ],
+  "fov": 73
+ },
+ "way/184122070": {
+  "record": 2634,
+  "title": "Unit M and rear annexe",
+  "observed": "Rapleys marks M south of J with twin shutter access and an internal wash area. EA confirms two parallel shallow pitched ridges at about 9.3 m ODN and a taller flat return.",
+  "change": "Reinstate two roof runs, a taller rectangular return, two shutter heads and lighting.",
+  "unknown": "The brochure depicts the interior and site, not a frontal view. Door positions and colours inferred. Adjacent return has its own uncertain use.",
+  "face": "north-east yard entrance",
+  "era": "CAMRA archive, 7 May 2024 EA last returns, Rapleys J and M letting particulars 2025.",
+  "credit": "Reference only. No imagery distributed.",
+  "scope": "plan",
+  "url": "https://rapleys.com/wp-content/uploads/2025/11/Property-Particulars-West-Quay-Road-Southampton.pdf",
+  "secondary": "https://environment.data.gov.uk/survey",
+  "image_url": "https://rapleys.com/wp-content/uploads/2025/11/Property-Particulars-West-Quay-Road-Southampton.pdf",
+  "photo_sha256": "d8d709ce69a7dfd843e6d0adbd3c20885b854f606660d4091dfd5387c78c1a33",
+  "eye": [
+   -1466.152243,
+   600.040412,
+   6.787
+  ],
+  "target": [
+   -1457.973432,
+   591.168459,
+   5.743
+  ],
+  "fov": 98
+ }
+}

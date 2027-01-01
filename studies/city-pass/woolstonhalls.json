@@ -1,0 +1,244 @@
+{
+ "way/772944397": {
+  "title": "St Patrick's Church Hall, Porchester Road, Woolston",
+  "scope": "direct",
+  "plot": "2064",
+  "face": "Local edge 7",
+  "url": "https://planningpublicaccess.southampton.gov.uk/online-applications/applicationDetails.do?activeTab=documents&keyVal=TP3SS2OZ08G00",
+  "image_url": "https://planningpublicaccess.southampton.gov.uk/online-applications/files/789A67297CE6E47633E8401E6A4C571A/pdf/26_01359_FUL--2388210.pdf#page=8",
+  "photo_sha256": "2b547d155b30057fa95fbfe74bc242b8309152545d31503610ea668d9b89ccc7",
+  "secondary": "https://www.openstreetmap.org/way/772944397",
+  "anchor": "As-existing west wall, entrance and eastern windows, design statement pp. 7-8, existing plan and elevations EXT100 and EXT200",
+  "author": "EP Architects, Southampton application 26/01359/FUL, November 2026",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://planningpublicaccess.southampton.gov.uk/online-applications/files/789A67297CE6E47633E8401E6A4C571A/pdf/26_01359_FUL--2388210.pdf#page=7",
+   "https://planningpublicaccess.southampton.gov.uk/online-applications/files/ACC3257DE5839A27C996FF59EEBCE8E3/pdf/26_01359_FUL--2388209.pdf#page=2",
+   "https://planningpublicaccess.southampton.gov.uk/online-applications/files/ACC3257DE5839A27C996FF59EEBCE8E3/pdf/26_01359_FUL--2388209.pdf#page=4"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175754/260142",
+  "aerial_sha256": "54a59dfea7d0a1740cd29c0d7e7bd9b77210c91cf987e318ab9727da53b0468f",
+  "observed": "Grey brick with narrow pilasters, two tall divided black lights on the car park side and three on the far side. White gabled canopy above green-trimmed red entrance, blue-cased notice board, individual high service lights and free-standing shrubs. The old north strip is open and treed in the last returns.",
+  "change": "Use the existing elevation counts and lower outer pitches. Fit a separate entry canopy and signage. Return the surplus northern strip inside the old parcel to a fenced private surface. Include the two secondary exits.",
+  "unknown": "No proposed nursery alteration is modelled. Recheck the secondary doors, exact depth of side piers and tree spread. Preserve the original private parcel collision.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   1136.724,
+   368.065,
+   25.667
+  ],
+  "target": [
+   1148.993,
+   354.766,
+   25.636
+  ],
+  "fov": 75,
+  "style": "woolstonhalls",
+  "edge": 7,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "2064",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   5.069,
+   7.281,
+   0.336,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 1951,
+   "z_relative_percentiles_5_50_95": [
+    -0.001,
+    3.676,
+    4.972
+   ]
+  },
+  "map_record": {
+   "camera": "C2064",
+   "street": "Porchester Road",
+   "area_m2": 488.216,
+   "overlap_m2": 352.899,
+   "fraction": 0.72283,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    723740
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     723740,
+     352.899
+    ]
+   ]
+  },
+  "source_hash_note": "SHA-256 covers the complete design statement PDF. References are to the current building only."
+ },
+ "way/774629949": {
+  "title": "Woolston Masonic Hall, Manor Road South at Porchester Road",
+  "scope": "direct",
+  "plot": "2191",
+  "face": "Local edge 2",
+  "url": "https://iwalkalone.co.uk/woolston-a-walk-down-memory-lane/",
+  "image_url": "https://iwalkalone.co.uk/wp-content/uploads/2016/01/image-311.jpeg",
+  "photo_sha256": "4c1edf433aa41a63810b91afb674b7149bfbb45993210cf5e36dfb75498ee339",
+  "secondary": "https://www.openstreetmap.org/way/774629949",
+  "anchor": "Woolston walk, red gable and Clausentum tablet",
+  "author": "Marie Keates, I Walk Alone, 20 January 2016",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://iwalkalone.co.uk/wp-content/uploads/2016/01/image-312.jpeg",
+   "https://iwalkalone.co.uk/wp-content/uploads/2016/01/image-313.jpeg",
+   "https://hallmatch.co.uk/api/images/venues/04345868-4cda-4baf-bc39-8fa1259c329b/1786435756899-IMG_4288.jpeg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175753/260142",
+  "aerial_sha256": "d5d6e0ea6383c9978348ab616e25fe180f8f6d5a899a9814b2450ff5be4db77e",
+  "observed": "Red brick, broad low gable over a blind circular opening with four light stone keys, carved eagle and CLAUSENTUM below. Narrow cream door behind a short hipped return, white hood over a tall sash, projecting lintels, iron finial and two green bins at the wooden fence. Aerial and EA returns show intersecting high roofs and a lower rear hall.",
+  "change": "Rebuild the gable at the west face with concentric stone surrounds, stylised relief and lettered plaque. Fit the high returns to the crossing ridge. Complete the low rear roofs independently and add the stepped plinth, setbacks, rainpipes and corner fence.",
+  "unknown": "The frieze is simplified rather than a facsimile. Confirm any changes since the dated photo, exact rear windows and roof equipment. Parking arrangements may differ.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   1111.366,
+   387.523,
+   25.95
+  ],
+  "target": [
+   1130.664,
+   394.601,
+   27.936
+  ],
+  "fov": 69,
+  "style": "woolstonhalls",
+  "edge": 2,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "2191",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   7.979,
+   -4.41,
+   0.891,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 2762,
+   "z_relative_percentiles_5_50_95": [
+    3.053,
+    4.831,
+    7.286
+   ]
+  },
+  "map_record": {
+   "camera": "C2191",
+   "street": "Porchester Road",
+   "area_m2": 675.419,
+   "overlap_m2": 611.932,
+   "fraction": 0.906,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    723738
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     723738,
+     611.932
+    ]
+   ]
+  },
+  "location_check": "https://www.hamtun7083.org/"
+ },
+ "way/211762742": {
+  "title": "SSS Enterprise, 25th Southampton Sea Scouts, Crosshouse Hard",
+  "scope": "direct",
+  "plot": "2547",
+  "face": "Local edge 4",
+  "url": "https://hpc-notes.soton.ac.uk/25th/hall_hire.html",
+  "image_url": "https://hpc-notes.soton.ac.uk/25th/site_pics/hq_and_hard.jpg",
+  "photo_sha256": "6b3eb0aa109cc9261e0036bc430d53ef0d6f8ae2c0fb2a0a5a00b16e09a5b999",
+  "secondary": "https://www.openstreetmap.org/way/211762742",
+  "anchor": "River side of headquarters at Crosshouse Hard",
+  "author": "25th Southampton Sea Scout Group hall hire archive",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://hpc-notes.soton.ac.uk/25th/site_pics/hq_and_grass.jpg",
+   "https://hpc-notes.soton.ac.uk/25th/site_pics/entrance.jpg",
+   "https://25th.southamptoncityscouts.org.uk/home"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175750/260123",
+  "aerial_sha256": "345e3ad66a417c74b2148ac42bb7b7bf6bc5cdec413f90013c026ed4f5e2a454",
+  "observed": "Pale painted walls, steel-blue ribbed roof with deep bargeboards, narrow dark windows, crest, ENTERPRISE name and high rectangular vent at the slipway. A flag mast stands on the grass. The brick retaining wall carries blue steel palisades.",
+  "change": "Retain the L footprint and set the ridge through the offset west return. Add the observed sequence of grouped lights, emblem, name plates, vent, cable mast and short railing return against the building.",
+  "unknown": "Archive images predate the latest airborne survey. Check any alterations to the west door, exact letter forms and the offset between blue railing and wall.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   214.791,
+   525.427,
+   5.033
+  ],
+  "target": [
+   205.677,
+   541.825,
+   5.06
+  ],
+  "fov": 73,
+  "style": "woolstonhalls",
+  "edge": 4,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "2547",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   6.051,
+   -0.451,
+   0.34,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 572,
+   "z_relative_percentiles_5_50_95": [
+    3.47,
+    4.65,
+    5.78
+   ]
+  },
+  "map_record": {
+   "camera": "C2547",
+   "street": "Unnamed service",
+   "area_m2": 160.098,
+   "overlap_m2": 130.148,
+   "fraction": 0.81293,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    723951
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     723951,
+     130.148
+    ]
+   ]
+  }
+ }
+}

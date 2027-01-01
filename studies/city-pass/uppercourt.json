@@ -1,0 +1,264 @@
+{
+  "way/184120206": {
+    "title": "Blue Anchor Lane corner on St Michael's Square",
+    "unit": "2426",
+    "scope": "direct",
+    "face": "Upper Bugle Street",
+    "secondary": "https://www.openstreetmap.org/way/184120206",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Street views and property images compared with EA 7 May 2024, Vantor 2 May 2025 and OS OpenMap Local 2026-10.",
+    "anchor": "2286204",
+    "reference": "2286204",
+    "url": "https://www.geograph.org.uk/photo/2286204",
+    "image_url": "https://s0.geograph.org.uk/geophotos/02/28/62/2286204_56905a2d.jpg",
+    "author": "Junction of Bugle Street and St... \u00a9 Basher Eyre cc-by-sa/2.0 :: Geograph Britain and Ireland CC BY-SA 2.0",
+    "photo_sha256": "20476804eb141b7ee1c9fd76e2dbee38a8d0a32c2bc22c16e197aa25d66ad378",
+    "additional": [
+      {
+        "reference": "5050266",
+        "url": "https://www.geograph.org.uk/photo/5050266",
+        "image_url": "https://s0.geograph.org.uk/geophotos/05/05/02/5050266_976f0093.jpg",
+        "author": "St Michael's Square \u00a9 David Dixon cc-by-sa/2.0 :: Geograph Britain and Ireland CC BY-SA 2.0",
+        "photo_sha256": "b3dfe14ee1437644291cc4300ac4ca1cad224ac5bf1357054003cb4aa2ce4b71"
+      },
+      {
+        "reference": "2246019",
+        "url": "https://www.geograph.org.uk/photo/2246019",
+        "image_url": "https://s0.geograph.org.uk/geophotos/02/24/60/2246019_0156edd6.jpg",
+        "author": "Bugle Street, Southampton \u00a9 Alexander P Kapp :: Geograph Britain and Ireland CC BY-SA 2.0",
+        "photo_sha256": "7c342137424a0466df8c48777a7e8b8537bc42bc2afe2052f0ad7acd503765cd"
+      },
+      {
+        "reference": "4058789",
+        "url": "https://www.geograph.org.uk/photo/4058789",
+        "image_url": "https://s0.geograph.org.uk/geophotos/04/05/87/4058789_cdf75caa.jpg",
+        "author": "Blue Anchor Lane \u00a9 DS Pugh :: Geograph Britain and Ireland CC BY-SA 2.0",
+        "photo_sha256": "37365e262c49f237f8d629172d114e925893a2a4acfbce5ac26478e17ad5222e"
+      },
+      {
+        "reference": "4736394",
+        "url": "https://www.geograph.org.uk/photo/4736394",
+        "image_url": "https://s0.geograph.org.uk/geophotos/04/73/63/4736394_acf4cebb.jpg",
+        "author": "Blue Anchor Lane, Southampton \u00a9 Stephen Craven cc-by-sa/2.0 :: Geograph Britain and Ireland CC BY-SA 2.0",
+        "photo_sha256": "1710eb6a1ea5bbae7fe9c95895d13042a838aa66abfccbbd7319e1923cd7b483"
+      },
+      {
+        "reference": "t130048-87875",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156541.26714085395%2C6603610.145092086&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87875/130048",
+        "author": "Vantor via Esri World Imagery",
+        "photo_sha256": "e636d7f4ef2e91b6e1ca77d120b558da770a851ad3b8a4944555cb36cbb7c733",
+        "source": {
+          "OBJECTID": 2024087,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130048.01155714205,
+          87875.59183735593
+        ]
+      }
+    ],
+    "front": 31,
+    "height": 13.14,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4010_P_13093_20240507_20240507.laz"
+      ],
+      "n": 6229,
+      "classes": {
+        "1": 934,
+        "2": 258,
+        "3": 17,
+        "4": 140,
+        "5": 272,
+        "6": 4606,
+        "7": 2
+      },
+      "odn_q05_q50_q95_m": [
+        7.69,
+        16.37,
+        19.02
+      ]
+    },
+    "observed": "The pair of views at the square fixes the projection on the red corner immediately beside Tudor House. Paired buff-edged lights, shallow bands, a black plinth beneath white door panels, a broad tile lean-to hood and a second, lower gable. From the opposite end, 2246019 places a smaller tiled porch and rails opposite the Titanic. The Blue Anchor Lane photo shows brick steps, a street plate and metal posts.",
+    "change": "Preserve the surveyed OldCore walls, court and stepped roofs. Replace just the earlier generic east and tip terraces by matching their triangles exactly. Form the high two-sided corner bay, continuous tile entrance roofs, recessed pale door panels, planting and dark rails. Keep the adjacent Tudor House fabric untouched.",
+    "unknown": "Door labels and planter positions are approximate. The inner court, exact chimney locations and internal floor steps are not resolved by the three public views.",
+    "eye": [
+      -1074.62,
+      463.79,
+      10.86
+    ],
+    "target": [
+      -1089.72,
+      473.311,
+      13.946
+    ],
+    "fov": 77,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C2426",
+        "street": "Upper Bugle Street",
+        "area_m2": 1059.3,
+        "overlap_m2": 897.729,
+        "fraction": 0.84747,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          730551
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            730551,
+            273.972
+          ],
+          [
+            "SU_Building.shp",
+            730554,
+            623.757
+          ]
+        ]
+      }
+    }
+  },
+  "relation/2451927": {
+    "title": "Upper Bugle Street housing opposite the parking hoops",
+    "unit": "2552",
+    "scope": "direct",
+    "face": "Upper Bugle Street",
+    "secondary": "https://www.openstreetmap.org/relation/2451927",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Street views and property images compared with EA 7 May 2024, Vantor 2 May 2025 and OS OpenMap Local 2026-10.",
+    "anchor": "2247256",
+    "reference": "2247256",
+    "url": "https://www.geograph.org.uk/photo/2247256",
+    "image_url": "https://s0.geograph.org.uk/geophotos/02/24/72/2247256_f5f126a7.jpg",
+    "author": "Bugle Street, Southampton \u00a9 Alexander P Kapp cc-by-sa/2.0 :: Geograph Britain and Ireland CC BY-SA 2.0",
+    "photo_sha256": "c3d3eb026a855d1300e4ec9b174c568b89b37e1b8f65398761644bb1ff1744d4",
+    "additional": [
+      {
+        "reference": "2311087",
+        "url": "https://www.geograph.org.uk/photo/2311087",
+        "image_url": "https://s0.geograph.org.uk/geophotos/02/31/10/2311087_3e2b8fda.jpg",
+        "author": "Town houses in Upper Bugle Street \u00a9 Basher Eyre :: Geograph Britain and Ireland CC BY-SA 2.0",
+        "photo_sha256": "55b17a41bc81ccaf56a50c0a60c0e4b4a548109476fb6f7047a5cfc9383dce64"
+      },
+      {
+        "reference": "2311106",
+        "url": "https://www.geograph.org.uk/photo/2311106",
+        "image_url": "https://s0.geograph.org.uk/geophotos/02/31/11/2311106_9b0bc88b.jpg",
+        "author": "Upper Bugle Street housing \u00a9 Basher Eyre cc-by-sa/2.0 :: Geograph Britain and Ireland CC BY-SA 2.0",
+        "photo_sha256": "d04338698b324739ad642f3dedc877c2139965a44ae03699c96b2f3380a31a60"
+      },
+      {
+        "reference": "2311101",
+        "url": "https://www.geograph.org.uk/photo/2311101",
+        "image_url": "https://s0.geograph.org.uk/geophotos/02/31/11/2311101_719174a0.jpg",
+        "author": "Junction of Simnel Street and Upper... \u00a9 Basher Eyre :: Geograph Britain and Ireland CC BY-SA 2.0",
+        "photo_sha256": "cca298e5bb636c7f315aadfe82aaff5bb85bed24ca0d16189a700f3f0fa8943a"
+      },
+      {
+        "reference": "t130048-87874",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156540.0593195605%2C6603703.2880629795&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87874/130048",
+        "author": "Vantor via Esri World Imagery",
+        "photo_sha256": "0307beb2cae6f1686f63100115c06679dccfe2723f2c9485491fd16edc383fd7",
+        "source": {
+          "OBJECTID": 2024103,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130048.01945790245,
+          87874.98255823439
+        ]
+      }
+    ],
+    "front": 18,
+    "height": 13.123,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4010_P_13093_20240507_20240507.laz"
+      ],
+      "n": 11167,
+      "classes": {
+        "1": 1395,
+        "2": 2381,
+        "3": 116,
+        "4": 678,
+        "5": 1231,
+        "6": 5365,
+        "7": 1
+      },
+      "odn_q05_q50_q95_m": [
+        3.56,
+        14.28,
+        17.79
+      ]
+    },
+    "observed": "Looking towards Tudor House, the long parking strip with green hoops is on the left. The opposite front shows a paired cream-lit red range, a projecting gable and two white street panels near the pavement corner. The next section steps back to black and white entrance panels under tiles. The view approaching the Titanic confirms the alignment and the dividing access. The closer housing photograph is a local reference for rails and door type only.",
+    "change": "Keep match_castle and the intact v2 shell. Continue the missing south interval between the projecting range and the corner with paired ivory frames, string courses, surveyed east gable, tiled lean-to entrance, planting strips, dark posts and two street panels.",
+    "unknown": "Street wording and door positions are inferred. Aerial and street evidence constrain the public face. No direct assignments inside the multi-entrance rear court.",
+    "eye": [
+      -1078.7,
+      554.54,
+      9.89
+    ],
+    "target": [
+      -1092.03,
+      534.5,
+      12.56
+    ],
+    "fov": 69,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C2552",
+        "street": "Upper Bugle Street",
+        "area_m2": 1739.127,
+        "overlap_m2": 882.757,
+        "fraction": 0.50759,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          730553
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            730553,
+            882.757
+          ]
+        ]
+      }
+    }
+  }
+}
