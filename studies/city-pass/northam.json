@@ -1015,32 +1015,32 @@
   "entry": "R"
  },
  "way/185318689": {
-  "title": "Old Northam Road - way/185318689",
+  "title": "Barber shop beside 10 Northam Road",
   "plot": "18689",
-  "scope": "plan",
-  "url": "https://auctions.savills.co.uk/auctions/24--25-february-2026-218/12-12a-northam-road-southampton-hampshire-so14-0pa-21694",
+  "scope": "direct",
+  "url": "https://www.rightmove.co.uk/house-prices/details/14fab4ff-899f-4371-8c4d-3b41f7a47d06",
   "secondary": "https://www.openstreetmap.org/way/185318689",
-  "author": "Savills",
-  "era": "Archive, date of photograph unresolved.",
+  "author": "Rightmove property archive, 10-10a, Northam Road, Southampton SO14 0PA",
+  "era": "10-10A sale archive",
   "face": "Northam Road",
   "eye": [
-   -422.825,
-   1320.855,
-   8.427
+   -425.94,
+   1322.15,
+   8.411
   ],
   "target": [
-   -419.24,
-   1311.385,
-   10.083
+   -419.71,
+   1311.32,
+   9.606
   ],
-  "fov": 65,
-  "observed": "Street context only. Footprint and surveyed roof tied to the individual property. Facade, colours and shop divisions inferred.",
-  "change": "Rebuild retail front with pilasters, display glazing and accommodation above beside the George V pillar box and cycle rack on a 7.63 m frontage. Set primary roof to 8.32 m relative to the original plot datum.",
-  "unknown": "Mixed dates. Historic signs represent photographed or mapped fits. Current tenant, side and rear treatment, exact paint and street furniture unresolved.",
+  "fov": 66,
+  "observed": "Immediately right of 10, black paired doors and display, striped barber pole with domed cap, black fascia below a tall cream-framed window. The red postbox is a mapped object.",
+  "change": "Set double dark entrance and striped pole against a low black shop band. Retain postbox and rail.",
+  "unknown": "The shop is cropped before the right edge. Right window and generic trade lettering are an inference. Business name and continuity not verified.",
   "rights": "Reference only. No photograph redistributed.",
-  "anchor": "imgsav-0",
-  "image_url": "https://resize.auctions.savills.co.uk/resized/images/w1500/lots/216/20926/e3763ba04828952a3c052b8a572560e9.jpeg",
-  "photo_sha256": "08f17c91ca84d95477d09a5a0420840b20664dd60328cf8546eb0b232566fb34",
+  "anchor": "10-10a, Northam Road, Southampton SO14 0PA",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/86e23744b/171154331/86e23744b70fd000dab7e7eb35e1dae5.jpeg",
+  "photo_sha256": "84cbca0dbce4a2e4c337b1a9b27ce5b4bf83e2993309d68cbe6108819e3a29d8",
   "finish": [
    "cream",
    "black"
@@ -1059,7 +1059,8 @@
   "entry": "L",
   "other_url": "https://www.openstreetmap.org/node/11100241282",
   "third_url": "https://www.geograph.org.uk/photo/7308495",
-  "reference": "George V pillar box and cycle stand in https://www.geograph.org.uk/photo/7308498, opposite side of road from gallery steps."
+  "reference": "George V pillar box and cycle stand in https://www.geograph.org.uk/photo/7308498, opposite side of road from gallery steps.",
+  "additional": []
  },
  "way/185318672": {
   "title": "Old Northam Road - way/185318672",
@@ -1150,35 +1151,35 @@
   "entry": "C"
  },
  "way/185318684": {
-  "title": "Old Northam Road - way/185318684",
+  "title": "Red brick shop pair between Barnett and 20",
   "plot": "18684",
-  "scope": "plan",
-  "url": "https://auctions.savills.co.uk/auctions/24--25-february-2026-218/12-12a-northam-road-southampton-hampshire-so14-0pa-21694",
+  "scope": "direct",
+  "url": "https://www.rightmove.co.uk/house-prices/details/fe95531f-1e1f-4aa1-9780-af96af0174da",
   "secondary": "https://www.openstreetmap.org/way/185318684",
-  "author": "Savills",
-  "era": "Archive, date of photograph unresolved.",
+  "author": "Rightmove property archive, 24, Northam Road, Southampton SO14 0PA",
+  "era": "Archived shop photographs at 20 and 24. Different trading dates. No assumption that the signs are current.",
   "face": "Northam Road",
   "eye": [
-   -397.405,
-   1326.077,
-   7.883
+   -394.325,
+   1325.195,
+   8.101
   ],
   "target": [
-   -393.89,
-   1314.325,
-   9.232
+   -393.913,
+   1314.488,
+   8.924
   ],
-  "fov": 65,
-  "observed": "Street context only. Footprint and surveyed roof tied to the individual property. Facade, colours and shop divisions inferred.",
-  "change": "Rebuild retail front with pilasters, display glazing and accommodation above on a 9.04 m frontage. Set primary roof to 9.65 m relative to the original plot datum.",
-  "unknown": "Mixed dates. Historic signs represent photographed or mapped fits. Current tenant, side and rear treatment, exact paint and street furniture unresolved.",
+  "fov": 66,
+  "observed": "Two red brick upper bays beyond the black rails at 20, buff corner strip, pale shop surrounds, curved brick arches, second doorway at the right. A vent and drain sit above the left display.",
+  "change": "Replace the rendered front with brick, stagger the two shop lights, use the recessed dark green door and the grille in the left display.",
+  "unknown": "The 24 oblique records Hijama and Cupping Therapy but the 20 oblique shows a different sign. Rightmost shop partly cropped. Derive spacing from the mapped double width.",
   "rights": "Reference only. No photograph redistributed.",
-  "anchor": "imgsav-0",
-  "image_url": "https://resize.auctions.savills.co.uk/resized/images/w1500/lots/216/20926/e3763ba04828952a3c052b8a572560e9.jpeg",
-  "photo_sha256": "08f17c91ca84d95477d09a5a0420840b20664dd60328cf8546eb0b232566fb34",
+  "anchor": "24, Northam Road, Southampton SO14 0PA",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/4e62113e2/167987645/4e62113e24f6c645c7e7583077dfc35f.jpeg",
+  "photo_sha256": "dc28ab7b5a91e8666ed98a199f79ec820b9c0b3f302d3ec7bfab0e1cc4917cd5",
   "finish": [
-   "white",
-   "dark"
+   "red",
+   "black"
   ],
   "style": "shop",
   "label": "-",
@@ -1191,38 +1192,75 @@
    2.32
   ],
   "lights": 2,
-  "entry": "C"
+  "entry": "C",
+  "additional": [
+   {
+    "anchor": "20, Northam Road, Southampton SO14 0PA",
+    "url": "https://www.rightmove.co.uk/house-prices/details/e1cfed5a-584c-4f14-acd1-2da77d7c5363",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/54dc8c1df/95356158/54dc8c1df775a5a6701d5d08da072447.png",
+    "author": "Rightmove property archive, 20, Northam Road, Southampton SO14 0PA",
+    "photo_sha256": "3fe8caef28cc95ae1314e3d72a7d38ac9501cc7f4091b4457c45bde7402224ec"
+   },
+   {
+    "anchor": "24, Northam Road, Southampton SO14 0PA",
+    "url": "https://www.rightmove.co.uk/house-prices/details/fe95531f-1e1f-4aa1-9780-af96af0174da",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/704e5b103/167987645/704e5b1037889ee9c8db816418c0f8c0_max_656x437.jpeg",
+    "author": "Rightmove property archive, 24, Northam Road, Southampton SO14 0PA",
+    "photo_sha256": "410d7dc416352bed9b8453821302d63e60ac6cc85c8ff8a2be3751c54c0258fe"
+   },
+   {
+    "anchor": "24, Northam Road, Southampton SO14 0PA",
+    "url": "https://www.rightmove.co.uk/house-prices/details/fe95531f-1e1f-4aa1-9780-af96af0174da",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/0292ad67c/167987645/0292ad67c199c3ce3dea4276d207a01b_max_656x437.jpeg",
+    "author": "Rightmove property archive, 24, Northam Road, Southampton SO14 0PA",
+    "photo_sha256": "59dba2986b5429259928878306b10a2aaf75180b0879b032df00976c8e3e5600"
+   },
+   {
+    "anchor": "24, Northam Road, Southampton SO14 0PA",
+    "url": "https://www.rightmove.co.uk/house-prices/details/fe95531f-1e1f-4aa1-9780-af96af0174da",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/d770bdb9d/167987645/d770bdb9d7fc7f6482b55506a656927c_max_656x437.jpeg",
+    "author": "Rightmove property archive, 24, Northam Road, Southampton SO14 0PA",
+    "photo_sha256": "3ef4cafd1411f654c0325147a8226c5b6d9b64b29dc6b1c9548dd7aef1368e24"
+   },
+   {
+    "anchor": "24, Northam Road, Southampton SO14 0PA",
+    "url": "https://www.rightmove.co.uk/house-prices/details/fe95531f-1e1f-4aa1-9780-af96af0174da",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/3febb5a1f/167987645/3febb5a1fae62e463bb5b9ff01a49258_max_656x437.jpeg",
+    "author": "Rightmove property archive, 24, Northam Road, Southampton SO14 0PA",
+    "photo_sha256": "68b35234cd0b7cf7771a8478635753f4373d8b7497416a57ac2ad5f272b7ada3"
+   }
+  ]
  },
  "way/185318677": {
-  "title": "Old Northam Road - way/185318677",
+  "title": "20 Northam Road",
   "plot": "18677",
-  "scope": "plan",
-  "url": "https://auctions.savills.co.uk/auctions/24--25-february-2026-218/12-12a-northam-road-southampton-hampshire-so14-0pa-21694",
+  "scope": "direct",
+  "url": "https://www.rightmove.co.uk/house-prices/details/e1cfed5a-584c-4f14-acd1-2da77d7c5363",
   "secondary": "https://www.openstreetmap.org/way/185318677",
-  "author": "Savills",
-  "era": "Archive, date of photograph unresolved.",
+  "author": "Rightmove property archive, 20, Northam Road, Southampton SO14 0PA",
+  "era": "Archived shop photographs at 20 and 24. Different trading dates. No assumption that the signs are current.",
   "face": "Northam Road",
   "eye": [
-   -390.919,
-   1324.848,
-   8.148
+   -384.046,
+   1325.327,
+   8.403
   ],
   "target": [
-   -387.2,
-   1315.43,
-   9.867
+   -387.053,
+   1315.401,
+   9.073
   ],
-  "fov": 65,
-  "observed": "Street context only. Footprint and surveyed roof tied to the individual property. Facade, colours and shop divisions inferred.",
-  "change": "Rebuild retail front with pilasters, display glazing and accommodation above on a 4.53 m frontage. Set primary roof to 9.52 m relative to the original plot datum.",
-  "unknown": "Mixed dates. Historic signs represent photographed or mapped fits. Current tenant, side and rear treatment, exact paint and street furniture unresolved.",
+  "fov": 66,
+  "observed": "One dark framed upper sash over a black vertically fluted display box with three large panes. Black right door with two slim panes and glazed head, white stepped plinth, iron spike rail with paired scrolls and dark lamp standard to left.",
+  "change": "Replace green shop. Rebuild the black bay, entrance, black sash, fence, lamp and white plinth.",
+  "unknown": "Lower window film varies between views. Wordmarks, tiny office decals and cable runs omitted.",
   "rights": "Reference only. No photograph redistributed.",
-  "anchor": "imgsav-0",
-  "image_url": "https://resize.auctions.savills.co.uk/resized/images/w1500/lots/216/20926/e3763ba04828952a3c052b8a572560e9.jpeg",
-  "photo_sha256": "08f17c91ca84d95477d09a5a0420840b20664dd60328cf8546eb0b232566fb34",
+  "anchor": "20, Northam Road, Southampton SO14 0PA",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/54dc8c1df/95356158/54dc8c1df775a5a6701d5d08da072447.png",
+  "photo_sha256": "3fe8caef28cc95ae1314e3d72a7d38ac9501cc7f4091b4457c45bde7402224ec",
   "finish": [
    "white",
-   "green"
+   "black"
   ],
   "style": "shop",
   "label": "-",
@@ -1235,38 +1273,75 @@
    4.13
   ],
   "lights": 1,
-  "entry": "L"
+  "entry": "L",
+  "additional": [
+   {
+    "anchor": "24, Northam Road, Southampton SO14 0PA",
+    "url": "https://www.rightmove.co.uk/house-prices/details/fe95531f-1e1f-4aa1-9780-af96af0174da",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/4e62113e2/167987645/4e62113e24f6c645c7e7583077dfc35f.jpeg",
+    "author": "Rightmove property archive, 24, Northam Road, Southampton SO14 0PA",
+    "photo_sha256": "dc28ab7b5a91e8666ed98a199f79ec820b9c0b3f302d3ec7bfab0e1cc4917cd5"
+   },
+   {
+    "anchor": "24, Northam Road, Southampton SO14 0PA",
+    "url": "https://www.rightmove.co.uk/house-prices/details/fe95531f-1e1f-4aa1-9780-af96af0174da",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/704e5b103/167987645/704e5b1037889ee9c8db816418c0f8c0_max_656x437.jpeg",
+    "author": "Rightmove property archive, 24, Northam Road, Southampton SO14 0PA",
+    "photo_sha256": "410d7dc416352bed9b8453821302d63e60ac6cc85c8ff8a2be3751c54c0258fe"
+   },
+   {
+    "anchor": "24, Northam Road, Southampton SO14 0PA",
+    "url": "https://www.rightmove.co.uk/house-prices/details/fe95531f-1e1f-4aa1-9780-af96af0174da",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/0292ad67c/167987645/0292ad67c199c3ce3dea4276d207a01b_max_656x437.jpeg",
+    "author": "Rightmove property archive, 24, Northam Road, Southampton SO14 0PA",
+    "photo_sha256": "59dba2986b5429259928878306b10a2aaf75180b0879b032df00976c8e3e5600"
+   },
+   {
+    "anchor": "24, Northam Road, Southampton SO14 0PA",
+    "url": "https://www.rightmove.co.uk/house-prices/details/fe95531f-1e1f-4aa1-9780-af96af0174da",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/d770bdb9d/167987645/d770bdb9d7fc7f6482b55506a656927c_max_656x437.jpeg",
+    "author": "Rightmove property archive, 24, Northam Road, Southampton SO14 0PA",
+    "photo_sha256": "3ef4cafd1411f654c0325147a8226c5b6d9b64b29dc6b1c9548dd7aef1368e24"
+   },
+   {
+    "anchor": "24, Northam Road, Southampton SO14 0PA",
+    "url": "https://www.rightmove.co.uk/house-prices/details/fe95531f-1e1f-4aa1-9780-af96af0174da",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/3febb5a1f/167987645/3febb5a1fae62e463bb5b9ff01a49258_max_656x437.jpeg",
+    "author": "Rightmove property archive, 24, Northam Road, Southampton SO14 0PA",
+    "photo_sha256": "68b35234cd0b7cf7771a8478635753f4373d8b7497416a57ac2ad5f272b7ada3"
+   }
+  ]
  },
  "way/185318683": {
-  "title": "Old Northam Road - way/185318683",
+  "title": "A.R. Coaches, right half beside 20",
   "plot": "18683",
-  "scope": "plan",
-  "url": "https://auctions.savills.co.uk/auctions/24--25-february-2026-218/12-12a-northam-road-southampton-hampshire-so14-0pa-21694",
+  "scope": "direct",
+  "url": "https://www.rightmove.co.uk/house-prices/details/fe95531f-1e1f-4aa1-9780-af96af0174da",
   "secondary": "https://www.openstreetmap.org/way/185318683",
-  "author": "Savills",
-  "era": "Archive, date of photograph unresolved.",
+  "author": "Rightmove property archive, 24, Northam Road, Southampton SO14 0PA",
+  "era": "Archived shop photographs at 20 and 24. Different trading dates. No assumption that the signs are current.",
   "face": "Northam Road",
   "eye": [
-   -386.068,
-   1325.81,
-   8.271
+   -388.624,
+   1327.395,
+   8.041
   ],
   "target": [
-   -382.605,
-   1316.295,
-   10.065
+   -383.876,
+   1315.873,
+   9.038
   ],
-  "fov": 65,
-  "observed": "Street context only. Footprint and surveyed roof tied to the individual property. Facade, colours and shop divisions inferred.",
-  "change": "Rebuild retail front with pilasters, display glazing and accommodation above on a 4.82 m frontage. Set primary roof to 9.08 m relative to the original plot datum.",
-  "unknown": "Mixed dates. Historic signs represent photographed or mapped fits. Current tenant, side and rear treatment, exact paint and street furniture unresolved.",
+  "fov": 66,
+  "observed": "The 24 photo looks across the gap at a double-width blue fascia bridging two white upper bays. Shallow display panes run to the corner with the recessed black door beside 20. Green bins and dark kerb street furniture in front.",
+  "change": "Join the blue fascia over the party line at one ODN level, align the lettering and glazing bars, add end pier, shallow plinth, two pairs of bins and a parking post.",
+  "unknown": "Sign shown as in the archived 24 photograph. The image for 20 shows a different fascia colour. Door handing, sign date and exact bin positions estimated.",
   "rights": "Reference only. No photograph redistributed.",
-  "anchor": "imgsav-0",
-  "image_url": "https://resize.auctions.savills.co.uk/resized/images/w1500/lots/216/20926/e3763ba04828952a3c052b8a572560e9.jpeg",
-  "photo_sha256": "08f17c91ca84d95477d09a5a0420840b20664dd60328cf8546eb0b232566fb34",
+  "anchor": "24, Northam Road, Southampton SO14 0PA",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/4e62113e2/167987645/4e62113e24f6c645c7e7583077dfc35f.jpeg",
+  "photo_sha256": "dc28ab7b5a91e8666ed98a199f79ec820b9c0b3f302d3ec7bfab0e1cc4917cd5",
   "finish": [
-   "white",
-   "dark"
+   "cream",
+   "black"
   ],
   "style": "shop",
   "label": "-",
@@ -1279,35 +1354,72 @@
    3.71
   ],
   "lights": 1,
-  "entry": "R"
+  "entry": "R",
+  "additional": [
+   {
+    "anchor": "20, Northam Road, Southampton SO14 0PA",
+    "url": "https://www.rightmove.co.uk/house-prices/details/e1cfed5a-584c-4f14-acd1-2da77d7c5363",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/54dc8c1df/95356158/54dc8c1df775a5a6701d5d08da072447.png",
+    "author": "Rightmove property archive, 20, Northam Road, Southampton SO14 0PA",
+    "photo_sha256": "3fe8caef28cc95ae1314e3d72a7d38ac9501cc7f4091b4457c45bde7402224ec"
+   },
+   {
+    "anchor": "24, Northam Road, Southampton SO14 0PA",
+    "url": "https://www.rightmove.co.uk/house-prices/details/fe95531f-1e1f-4aa1-9780-af96af0174da",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/704e5b103/167987645/704e5b1037889ee9c8db816418c0f8c0_max_656x437.jpeg",
+    "author": "Rightmove property archive, 24, Northam Road, Southampton SO14 0PA",
+    "photo_sha256": "410d7dc416352bed9b8453821302d63e60ac6cc85c8ff8a2be3751c54c0258fe"
+   },
+   {
+    "anchor": "24, Northam Road, Southampton SO14 0PA",
+    "url": "https://www.rightmove.co.uk/house-prices/details/fe95531f-1e1f-4aa1-9780-af96af0174da",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/0292ad67c/167987645/0292ad67c199c3ce3dea4276d207a01b_max_656x437.jpeg",
+    "author": "Rightmove property archive, 24, Northam Road, Southampton SO14 0PA",
+    "photo_sha256": "59dba2986b5429259928878306b10a2aaf75180b0879b032df00976c8e3e5600"
+   },
+   {
+    "anchor": "24, Northam Road, Southampton SO14 0PA",
+    "url": "https://www.rightmove.co.uk/house-prices/details/fe95531f-1e1f-4aa1-9780-af96af0174da",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/d770bdb9d/167987645/d770bdb9d7fc7f6482b55506a656927c_max_656x437.jpeg",
+    "author": "Rightmove property archive, 24, Northam Road, Southampton SO14 0PA",
+    "photo_sha256": "3ef4cafd1411f654c0325147a8226c5b6d9b64b29dc6b1c9548dd7aef1368e24"
+   },
+   {
+    "anchor": "24, Northam Road, Southampton SO14 0PA",
+    "url": "https://www.rightmove.co.uk/house-prices/details/fe95531f-1e1f-4aa1-9780-af96af0174da",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/3febb5a1f/167987645/3febb5a1fae62e463bb5b9ff01a49258_max_656x437.jpeg",
+    "author": "Rightmove property archive, 24, Northam Road, Southampton SO14 0PA",
+    "photo_sha256": "68b35234cd0b7cf7771a8478635753f4373d8b7497416a57ac2ad5f272b7ada3"
+   }
+  ]
  },
  "way/185318680": {
-  "title": "Old Northam Road - way/185318680",
+  "title": "A.R. Coaches, left half at the end of the row",
   "plot": "18680",
-  "scope": "plan",
-  "url": "https://auctions.savills.co.uk/auctions/24--25-february-2026-218/12-12a-northam-road-southampton-hampshire-so14-0pa-21694",
+  "scope": "direct",
+  "url": "https://www.rightmove.co.uk/house-prices/details/fe95531f-1e1f-4aa1-9780-af96af0174da",
   "secondary": "https://www.openstreetmap.org/way/185318680",
-  "author": "Savills",
-  "era": "Archive, date of photograph unresolved.",
+  "author": "Rightmove property archive, 24, Northam Road, Southampton SO14 0PA",
+  "era": "Archived shop photographs at 20 and 24. Different trading dates. No assumption that the signs are current.",
   "face": "Northam Road",
   "eye": [
-   -381.174,
-   1326.655,
-   8.355
+   -379.45,
+   1329.76,
+   8.201
   ],
   "target": [
-   -377.85,
-   1317.09,
-   10.146
+   -379.518,
+   1316.868,
+   9.219
   ],
-  "fov": 65,
-  "observed": "Street context only. Footprint and surveyed roof tied to the individual property. Facade, colours and shop divisions inferred.",
-  "change": "Rebuild retail front with pilasters, display glazing and accommodation above on a 4.82 m frontage. Set primary roof to 8.47 m relative to the original plot datum.",
-  "unknown": "Mixed dates. Historic signs represent photographed or mapped fits. Current tenant, side and rear treatment, exact paint and street furniture unresolved.",
+  "fov": 66,
+  "observed": "The 24 photo looks across the gap at a double-width blue fascia bridging two white upper bays. Shallow display panes run to the corner with the recessed black door beside 20. Green bins and dark kerb street furniture in front.",
+  "change": "Join the blue fascia over the party line at one ODN level, align the lettering and glazing bars, add end pier, shallow plinth, two pairs of bins and a parking post.",
+  "unknown": "Sign shown as in the archived 24 photograph. The image for 20 shows a different fascia colour. Door handing, sign date and exact bin positions estimated.",
   "rights": "Reference only. No photograph redistributed.",
-  "anchor": "imgsav-0",
-  "image_url": "https://resize.auctions.savills.co.uk/resized/images/w1500/lots/216/20926/e3763ba04828952a3c052b8a572560e9.jpeg",
-  "photo_sha256": "08f17c91ca84d95477d09a5a0420840b20664dd60328cf8546eb0b232566fb34",
+  "anchor": "24, Northam Road, Southampton SO14 0PA",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/4e62113e2/167987645/4e62113e24f6c645c7e7583077dfc35f.jpeg",
+  "photo_sha256": "dc28ab7b5a91e8666ed98a199f79ec820b9c0b3f302d3ec7bfab0e1cc4917cd5",
   "finish": [
    "cream",
    "black"
@@ -1323,7 +1435,44 @@
    1.41
   ],
   "lights": 1,
-  "entry": "L"
+  "entry": "L",
+  "additional": [
+   {
+    "anchor": "20, Northam Road, Southampton SO14 0PA",
+    "url": "https://www.rightmove.co.uk/house-prices/details/e1cfed5a-584c-4f14-acd1-2da77d7c5363",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/54dc8c1df/95356158/54dc8c1df775a5a6701d5d08da072447.png",
+    "author": "Rightmove property archive, 20, Northam Road, Southampton SO14 0PA",
+    "photo_sha256": "3fe8caef28cc95ae1314e3d72a7d38ac9501cc7f4091b4457c45bde7402224ec"
+   },
+   {
+    "anchor": "24, Northam Road, Southampton SO14 0PA",
+    "url": "https://www.rightmove.co.uk/house-prices/details/fe95531f-1e1f-4aa1-9780-af96af0174da",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/704e5b103/167987645/704e5b1037889ee9c8db816418c0f8c0_max_656x437.jpeg",
+    "author": "Rightmove property archive, 24, Northam Road, Southampton SO14 0PA",
+    "photo_sha256": "410d7dc416352bed9b8453821302d63e60ac6cc85c8ff8a2be3751c54c0258fe"
+   },
+   {
+    "anchor": "24, Northam Road, Southampton SO14 0PA",
+    "url": "https://www.rightmove.co.uk/house-prices/details/fe95531f-1e1f-4aa1-9780-af96af0174da",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/0292ad67c/167987645/0292ad67c199c3ce3dea4276d207a01b_max_656x437.jpeg",
+    "author": "Rightmove property archive, 24, Northam Road, Southampton SO14 0PA",
+    "photo_sha256": "59dba2986b5429259928878306b10a2aaf75180b0879b032df00976c8e3e5600"
+   },
+   {
+    "anchor": "24, Northam Road, Southampton SO14 0PA",
+    "url": "https://www.rightmove.co.uk/house-prices/details/fe95531f-1e1f-4aa1-9780-af96af0174da",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/d770bdb9d/167987645/d770bdb9d7fc7f6482b55506a656927c_max_656x437.jpeg",
+    "author": "Rightmove property archive, 24, Northam Road, Southampton SO14 0PA",
+    "photo_sha256": "3ef4cafd1411f654c0325147a8226c5b6d9b64b29dc6b1c9548dd7aef1368e24"
+   },
+   {
+    "anchor": "24, Northam Road, Southampton SO14 0PA",
+    "url": "https://www.rightmove.co.uk/house-prices/details/fe95531f-1e1f-4aa1-9780-af96af0174da",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/3febb5a1f/167987645/3febb5a1fae62e463bb5b9ff01a49258_max_656x437.jpeg",
+    "author": "Rightmove property archive, 24, Northam Road, Southampton SO14 0PA",
+    "photo_sha256": "68b35234cd0b7cf7771a8478635753f4373d8b7497416a57ac2ad5f272b7ada3"
+   }
+  ]
  },
  "way/185318676": {
   "title": "Old Northam Road - way/185318676",

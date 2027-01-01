@@ -264,6 +264,50 @@ class Weston(Northbrook):
                 "paint",
             )
 
+    def low_pair(self):
+        """7 and 9 share one hip. The stepped canopy belongs below the upper lights."""
+        from city_swift import BRICK, crossing
+
+        b = self.box
+        s = self.hand
+        z = 8.5 - self.z
+        # EA P_13093: low tiled skirt to v=1.19, ridge from
+        # v=6.11 to 7.58, then down to the eaves at v=12.61.
+        front = self.shape.intersection(sh.box(-4, -1, 4, 1.183))
+        body = self.shape.difference(front)
+        first = np.array(
+            [
+                (0, 0, 8.279 + z),
+                (-s * 0.627, 0, 6.953 + z),
+                (0, 0.554, 4.789 + z),
+                (0, -0.575, 12.687 + z),
+            ]
+        )
+        # The front canopy is modelled separately. The main roof has no valleys.
+        crossing(
+            self,
+            body,
+            0,
+            5.042 + z,
+            first,
+            np.array([(0, 0, 4.072 + z)]),
+            BRICK,
+            self.tile,
+        )
+        prism(self, front, -0.836, 3.754 + z, HEATH, "brick", 1, 1.183, 0.594, TILES)
+        b(self.x, -0.017, 2.934 + z, self.w, 0.185, 0.149, IVORY)
+        b(self.x, -0.139, 3.073 + z, self.w, 0.137, 0.119, TILES, "tile")
+        b(self.x, 1.139, 5.312 + z, self.w, 0.197, 0.123, IVORY)
+        b(s * 2.527, 5.886, 2.722 + z, 0.141, 11.71, 0.183, (193, 147, 91), "brick")
+        self.side(4.217)
+        self.light(0.226 * s, 0.084, 0.879 + z, 2.403, 1.395, 3)
+        self.light(0.361 * s, -1.104, 3.797 + z, 2.073, 1.195, 3)
+        self.angles.append((math.pi, self.x, 13.12))
+        self.light(-s * 0.83, 0.044, 3.63 + z, 1.672, 1.227, 2)
+        self.light(s * 0.91, 0.059, 0.951 + z, 1.746, 1.231, 3)
+        self.portal(-s * 1.091, False)
+        self.angles.pop()
+
     def villa(self):
         n = self.number
         x = self.x
@@ -778,6 +822,11 @@ class Weston(Northbrook):
 
 def build(m, key):
     b = Weston(rows()[key], REGISTER[key])
+    if b.number in ("7", "9"):
+        b.low_pair()
+        for role, parts in b.parts.items():
+            m.parts[role].extend(parts)
+        return
     b.shell()
     if b.kind in ("villa", "modern", "peak"):
         b.villa()

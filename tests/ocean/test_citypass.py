@@ -495,12 +495,17 @@ def test_tree_pits_do_not_touch_roads_or_elevations(modules):
     a, b = [np.frombuffer(buf, "u1", count=count) for buf in (parent, child)]
     # Original four trees exchange twelve cells each way. Portsmouth
     # Road exchanges four for three and Obelisk exchanges two for two.
-    assert (a > b).sum() == 18
-    assert (a < b).sum() == 17
-    previous = pits(parent, keys - {"way/814926737", "way/809291651"})
+    # The College Road move exchanges another two in each direction.
+    assert (a > b).sum() == 20
+    assert (a < b).sum() == 19
+    prior_keys = keys - {"way/808509746"}
+    prior = np.frombuffer(pits(parent, prior_keys), "u1", count=count)
+    assert (a > prior).sum() == 18 and (a < prior).sum() == 17
+    assert (prior > b).sum() == (prior < b).sum() == 2
+    previous = pits(parent, prior_keys - {"way/814926737", "way/809291651"})
     old = np.frombuffer(previous, "u1", count=count)
     assert (old > a).sum() == (a > old).sum() == 12
-    assert (old > b).sum() == 6 and (old < b).sum() == 5
+    assert (old > prior).sum() == 6 and (old < prior).sum() == 5
     obelisk = np.frombuffer(pits(parent, {"way/809291651"}), "u1", count=count)
     assert (a > obelisk).sum() == (obelisk > a).sum() == 2
     assert parent[count:] == child[count:]
@@ -596,3 +601,27 @@ def test_poole_requires_both_floors_of_street_glass(modules):
     for missing in ([], door_and_rear, door_and_rear + bay, door_and_rear + upper, bay[2:] + upper):
         with pytest.raises(ValueError, match="Missing bay or upper glazing"):
             check(missing)
+
+
+def test_saxon_service_passage_and_shirley_annexe(modules):
+    import drive_ground as drive
+    import numpy as np
+    import shapely as sh
+    from oldport_ground import YARD_CHANGES
+
+    saxon = json.loads((STUDY / "saxon.json").read_bytes())
+    key = "way/692992425"
+    portal = sh.Polygon(saxon[key]["portal_ring"])
+    assert YARD_CHANGES[key] == ("saxon", 109, 0)
+    # OSM 692992427 follows this centre line between the party walls.
+    assert portal.contains(sh.LineString([(-2214.04, 1354.86), (-2212.48, 1361.96)]))
+    assert not portal.contains(sh.Point(-2215.96, 1355.44))
+
+    fronts = json.loads((STUDY / "shirley.json").read_bytes())
+    office = "way/284526643"
+    wing = sh.Polygon(fronts[office]["additional_solid_rings"][0])
+    assert wing.is_valid
+    mask = np.zeros(drive.SHAPE, dtype=bool)
+    drive.stamp(mask, wing, True)
+    assert YARD_CHANGES[office] == ("shirley", 0, 183)
+    assert mask.sum() == 183

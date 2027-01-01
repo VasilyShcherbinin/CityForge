@@ -111,14 +111,14 @@
   "way/810517512": {
     "title": "7 Weston Grove Road",
     "url": "https://www.rightmove.co.uk/house-prices/details/3eebd6a9-c57c-4433-9563-c9b0821adb57",
-    "image_url": "https://media.rightmove.co.uk/dir/property-photo/db08d7ffe/137136968/db08d7ffe7870bc1a9d8af2563d068f2_max_296x197.jpeg",
-    "photo_sha256": "d7bc8992e3a908d1d7a2b5364b6687eb4914665844952e58ad05335eae11455f",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/db08d7ffe/137136968/db08d7ffe7870bc1a9d8af2563d068f2_max_656x437.jpeg",
+    "photo_sha256": "073ff81c76382dce103a655274e85406083841a27a93d070e9b6f77f455f2cc4",
     "secondary": "https://www.openstreetmap.org/way/810517512",
-    "anchor": "5",
-    "author": "Listing photographer via Rightmove",
+    "anchor": "wr5_14",
+    "author": "Rightmove archive, 5, Weston Grove Road, Southampton SO19 9EE",
     "rights": "Study only. No photo redistributed.",
     "face": "Weston Grove Road",
-    "era": "Historic sale view, exposure date unknown",
+    "era": "Rightmove archive, exposure dates unknown. EA P_13093, 7 May 2024.",
     "scope": "plan",
     "unit": "7",
     "door": "left",
@@ -129,32 +129,59 @@
       "dark"
     ],
     "tiles": "slate",
-    "observed": "Plan and EA profile only. Photograph of 5 for context. Similar street spacing to the pair at 5 but a deeper site. Pediment shape and window finish inferred.",
-    "change": "7 Weston Grove Road. Rebuild the low gable over casements on the 5.09 m front with a 10.38 m high section depth and ridge 6.90 m above the original datum.",
-    "unknown": "Rear openings, planting and weathering are estimates. Street elevation remains inferred.",
+    "observed": "At the right edge of the 5 photo, across the fenced passage, the exposed flank of 7 has a horizontal pale brick course, red walls and low tiled projection. The 2024 survey measures the low stepped projection and the shared broad hipped ridge consistently on this pair. The opposing full-height bays in the archive labelled 9 disagree.",
+    "change": "Model the pale course along the flank, red ground storey with tiled slope over its front, upper-storey setback and newly measured half of the common hip.",
+    "unknown": "Only the flank is confirmed, the window arrangement is inferred.",
     "eye": [
-      741.928,
-      -184.433,
-      10.71
+      738.258,
+      -183.983,
+      10.961
     ],
     "target": [
-      747.178,
-      -176.592,
-      11.572
+      746.886,
+      -176.653,
+      11.839
     ],
-    "fov": 67
+    "fov": 65,
+    "additional": [
+      {
+        "reference": "wr9_10",
+        "url": "https://www.rightmove.co.uk/house-prices/details/ac6eeabd-243b-407b-bae1-8267c395e35d",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/41c1e5e6e/155020790/41c1e5e6ef5c51671530026a1588bdf0_max_656x437.jpeg",
+        "author": "Rightmove archive, 9, Weston Grove Road, Southampton SO19 9EE",
+        "photo_sha256": "72968d04970e5c66069a84297b528888e000ff8fceb70e4337a13bb13091526a"
+      }
+    ],
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within the OSM outline inset by 315 mm.",
+      "source_file": [
+        "SU4210_P_13093_20240507_20240507.laz"
+      ],
+      "n": 366,
+      "classes": {
+        "1": 24,
+        "3": 1,
+        "4": 5,
+        "6": 336
+      },
+      "odn_q05_q50_q95_m": [
+        11.922,
+        14.885,
+        16.348
+      ]
+    }
   },
   "way/810517513": {
     "title": "9 Weston Grove Road",
     "url": "https://www.rightmove.co.uk/house-prices/details/3eebd6a9-c57c-4433-9563-c9b0821adb57",
-    "image_url": "https://media.rightmove.co.uk/dir/property-photo/db08d7ffe/137136968/db08d7ffe7870bc1a9d8af2563d068f2_max_296x197.jpeg",
-    "photo_sha256": "d7bc8992e3a908d1d7a2b5364b6687eb4914665844952e58ad05335eae11455f",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/db08d7ffe/137136968/db08d7ffe7870bc1a9d8af2563d068f2_max_656x437.jpeg",
+    "photo_sha256": "073ff81c76382dce103a655274e85406083841a27a93d070e9b6f77f455f2cc4",
     "secondary": "https://www.openstreetmap.org/way/810517513",
-    "anchor": "5",
-    "author": "Listing photographer via Rightmove",
+    "anchor": "wr5_14",
+    "author": "Rightmove archive, 5, Weston Grove Road, Southampton SO19 9EE",
     "rights": "Study only. No photo redistributed.",
     "face": "Weston Grove Road",
-    "era": "Historic sale view, exposure date unknown",
+    "era": "Rightmove archive, exposure dates unknown. EA P_13093, 7 May 2024.",
     "scope": "plan",
     "unit": "9",
     "door": "right",
@@ -165,20 +192,48 @@
       "dark"
     ],
     "tiles": "slate",
-    "observed": "Plan and EA profile only. Photograph of 5 for context. The sales view is of the kitchen only. There is a matching rectangular plan adjoining 7. Assume a secondary entrance down the side.",
-    "change": "9 Weston Grove Road. Rebuild the low gable over casements on the 5.07 m front with a 10.38 m high section depth and ridge 6.86 m above the original datum.",
-    "unknown": "Rear openings, planting and weathering are estimates. Street elevation remains inferred.",
+    "observed": "Evidence conflict. The archive listing labelled 9 shows a pair of full-height forward gables and canted bays. A different profile is measured at this exact site. The 2024 survey shows a common hip above 7 and 9 with a low projection circa 3 m at the street edge. At the far right of the photograph of 5 the low tile skirt and red side wall of 7 agree with the measured section.",
+    "change": "Fit one rising roof slope to the common hip, including the low eave projection and an upper window behind the tile strip. Remove the unsupported small front gable.",
+    "unknown": "No positive front photograph for this plot. The conflicting image is recorded only for disambiguation. External colours and windows are provisional.",
     "eye": [
-      748.981,
-      -187.784,
-      11.093
+      745.218,
+      -187.671,
+      11.082
     ],
     "target": [
-      751.769,
-      -178.77,
-      11.692
+      751.635,
+      -179.272,
+      12.119
     ],
-    "fov": 67
+    "fov": 67,
+    "additional": [
+      {
+        "reference": "wr9_10",
+        "url": "https://www.rightmove.co.uk/house-prices/details/ac6eeabd-243b-407b-bae1-8267c395e35d",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/41c1e5e6e/155020790/41c1e5e6ef5c51671530026a1588bdf0_max_656x437.jpeg",
+        "author": "Rightmove archive, 9, Weston Grove Road, Southampton SO19 9EE",
+        "photo_sha256": "72968d04970e5c66069a84297b528888e000ff8fceb70e4337a13bb13091526a"
+      }
+    ],
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within the OSM outline inset by 315 mm.",
+      "source_file": [
+        "SU4210_P_13093_20240507_20240507.laz"
+      ],
+      "n": 373,
+      "classes": {
+        "1": 25,
+        "2": 7,
+        "3": 1,
+        "4": 2,
+        "6": 338
+      },
+      "odn_q05_q50_q95_m": [
+        11.842,
+        14.89,
+        16.542
+      ]
+    }
   },
   "way/810517505": {
     "title": "11 Weston Grove Road",

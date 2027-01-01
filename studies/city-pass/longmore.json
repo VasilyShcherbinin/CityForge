@@ -27,29 +27,42 @@
  },
  "way/810306414": {
   "title": "2 Longmore Avenue",
-  "url": "https://www.rightmove.co.uk/house-prices/details/5d1099ab-2265-4641-9e16-c3e96637d9e2",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/58ca7794f/97611971/58ca7794fbd6180097d9898bcf423f06_max_656x437.jpg",
+  "url": "https://www.rightmove.co.uk/house-prices/details/7abf1714-c0ab-4d9a-bbf0-39f14a5a22ab",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/91b61f80b/167156516/91b61f80b5f76cb01096376cfa357ffa_max_656x437.jpeg",
   "secondary": "https://www.openstreetmap.org/way/810306414",
-  "credit": "Rightmove public sales archive for 4 Longmore Avenue, reference only.",
-  "anchor": 4,
+  "credit": "Rightmove public archive, 2, Longmore Avenue, Southampton SO19 9FZ",
+  "anchor": 2,
   "number": 2,
-  "scope": "plan",
+  "scope": "direct",
   "era": "Archive exterior of unconfirmed date. Use the measured roof and original plot.",
   "face": "East",
   "eye": [
-   1057.142,
-   -78.736,
-   20.616
+   1058.463,
+   -76.114,
+   20.587
   ],
   "target": [
-   1045.819,
-   -73.562,
-   20.976
+   1045.641,
+   -73.94,
+   21.623
   ],
-  "fov": 68,
-  "observed": "The adjacent right half of the photographed pair has warm render and brown bay tiles beneath a hipped roof. The drive cuts the view of the lower lights.",
-  "change": "Use the mapped 9.30 m envelope at 2, front setbacks and ridge fitted near 25.77 m ODN. Rebuild bay and porch on the east elevation.",
-  "unknown": "Current paint and front boundary, rear windows and extension details are estimates. Confirm the entrance hand if the view is partial."
+  "fov": 62,
+  "observed": "Right half of a pair with warm cream face, red tiled bay apron, broad stone edged brick arch, three-section light over red brick in a sloping side wing, and a shallow brown hip continuing to No. 4. The other sales view shows the full-width low rear return.",
+  "change": "Lower the right wing to the single slope in the photograph. Add the orange tiled bay face, arched white entrance with oval pane and light-framed side opening.",
+  "unknown": "Rear openings and exact brick tone remain estimates.",
+  "photo_sha256": "fc6c1f610aed545dd677750fb81e77566e43d5020c5476448185984766dece89",
+  "rights": "For study reference only. No images redistributed.",
+  "uprn_url": "https://www.doogal.co.uk/UPRN?postcode=SO19%209FZ",
+  "uprns": [
+   "100060711500"
+  ],
+  "support": {
+   "reference": "2_0",
+   "url": "https://www.rightmove.co.uk/house-prices/details/7abf1714-c0ab-4d9a-bbf0-39f14a5a22ab",
+   "image_url": "https://media.rightmove.co.uk/dir/property-photo/91e191cba/167156516/91e191cba6a714a023b7f1b9d3301cd3_max_656x437.jpeg",
+   "photo_sha256": "4307523e6669942c0e75ade9cd9e9c4e0d9b2cad3ae822cadae925dad9b6664a",
+   "author": "Rightmove public archive, 2, Longmore Avenue, Southampton SO19 9FZ"
+  }
  },
  "way/809288629": {
   "title": "3 Longmore Avenue",
@@ -420,26 +433,32 @@
   "url": "https://www.rightmove.co.uk/house-prices/details/aab3634e-9678-408b-9618-d4db548a9ade",
   "image_url": "https://media.rightmove.co.uk/dir/property-photo/3d21e2c91/138765986/3d21e2c9143360b652bfcd14d24c6993_max_656x437.jpeg",
   "secondary": "https://www.openstreetmap.org/way/809288604",
-  "credit": "Rightmove public sales archive for 19 Longmore Avenue, reference only.",
+  "credit": "Rightmove public archive, 19, Longmore Avenue, Southampton SO19 9GA",
   "anchor": 19,
   "number": 17,
-  "scope": "plan",
+  "scope": "direct",
   "era": "Archive exterior of unconfirmed date. Use the measured roof and original plot.",
   "face": "West",
   "eye": [
-   1039.48,
-   -162.708,
-   21.916
+   1039.636,
+   -165.298,
+   22.731
   ],
   "target": [
-   1051.922,
-   -162.291,
-   23.636
+   1052.441,
+   -162.319,
+   23.632
   ],
-  "fov": 68,
-  "observed": "Left neighbour of the blue entrance has a white gable, terracotta tiles and red brick return against the taller hedge.",
-  "change": "Use the mapped 6.85 m envelope at 17, front setbacks and ridge fitted near 28.16 m ODN. Rebuild bay and porch on the west elevation.",
-  "unknown": "Current paint and front boundary, rear windows and extension details are estimates. Confirm the entrance hand if the view is partial."
+  "fov": 62,
+  "observed": "At left of 19, the white upper bay sits under a plain triangular white gable. A single high right window is above a glazed, shallow roofed entrance against the long brick side. A hedge hides the lower sills.",
+  "change": "Remove dark diagonal boarding. Give the bay a red hanging tile apron and fit the shallow entrance roof, sidelights and upper casements.",
+  "unknown": "The door colour, entrance framing widths and bottom part of the bay remain obscured. The drive raster passes through the porch zone. Keep the glazed door and sidelights behind the photographed overhang until the lane can be checked.",
+  "photo_sha256": "48756539d5abedf2ad22dd704128da410f6022d9307f50aa5ac873677a12cb1b",
+  "rights": "For study reference only. No images redistributed.",
+  "uprn_url": "https://www.doogal.co.uk/UPRN?postcode=SO19%209GA",
+  "uprns": [
+   "100060711515"
+  ]
  },
  "way/810306400": {
   "title": "18 Longmore Avenue",
@@ -524,26 +543,32 @@
   "url": "https://www.rightmove.co.uk/house-prices/details/aab3634e-9678-408b-9618-d4db548a9ade",
   "image_url": "https://media.rightmove.co.uk/dir/property-photo/3d21e2c91/138765986/3d21e2c9143360b652bfcd14d24c6993_max_656x437.jpeg",
   "secondary": "https://www.openstreetmap.org/way/809288600",
-  "credit": "Rightmove public sales archive for 19 Longmore Avenue, reference only.",
+  "credit": "Rightmove public archive, 19, Longmore Avenue, Southampton SO19 9GA",
   "anchor": 19,
   "number": 21,
   "scope": "direct",
   "era": "Archive exterior of unconfirmed date. Use the measured roof and original plot.",
   "face": "West",
   "eye": [
-   1042.962,
-   -181.297,
-   21.855
+   1042.942,
+   -180.125,
+   22.687
   ],
   "target": [
-   1055.41,
-   -181.25,
-   23.366
+   1055.521,
+   -180.636,
+   23.559
   ],
-  "fov": 68,
-  "observed": "Right neighbour by the blue gate, projecting red tile bay under a gable with grey stripes. Entrance out of view.",
-  "change": "Use the mapped 6.84 m envelope at 21, front setbacks and ridge fitted near 27.77 m ODN. Rebuild bay and porch on the west elevation.",
-  "unknown": "Current paint and front boundary, rear windows and extension details are estimates. Confirm the entrance hand if the view is partial."
+  "fov": 60,
+  "observed": "Next to the blue gate at 19, a broad red apron spans the white bay. Three grey bars drop down the white gable to a plain white head. There are additional small white braces at the ends.",
+  "change": "Fit the framing to the red tile bands and add short white barge brackets beneath the gable.",
+  "unknown": "The entrance itself lies outside the crop. Only the elevation within the existing footprint is certain.",
+  "photo_sha256": "48756539d5abedf2ad22dd704128da410f6022d9307f50aa5ac873677a12cb1b",
+  "rights": "For study reference only. No images redistributed.",
+  "uprn_url": "https://www.doogal.co.uk/UPRN?postcode=SO19%209GA",
+  "uprns": [
+   "100060711519"
+  ]
  },
  "way/810306391": {
   "title": "22 Longmore Avenue",
@@ -599,29 +624,35 @@
  },
  "way/810306390": {
   "title": "24 Longmore Avenue",
-  "url": "https://www.rightmove.co.uk/house-prices/details/cc17f090-5b1c-4f03-ab7e-a69837bf5810",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/19e089bd0/86613350/19e089bd04d7d1bdb317025f7f86c7ef_max_296x197.jpg",
+  "url": "https://www.rightmove.co.uk/house-prices/details/ff640522-5173-4adc-93cf-17990138c96a",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/bc24e24b5/68500533/bc24e24b580c52ef9f23fc322db0586a_max_656x437.jpg",
   "secondary": "https://www.openstreetmap.org/way/810306390",
-  "credit": "Rightmove public sales archive for 22 Longmore Avenue, reference only.",
-  "anchor": 22,
+  "credit": "Rightmove public archive, 26, Longmore Avenue, Southampton SO19 9FZ",
+  "anchor": 26,
   "number": 24,
-  "scope": "plan",
+  "scope": "direct",
   "era": "Archive exterior of unconfirmed date. Use the measured roof and original plot.",
   "face": "South",
   "eye": [
-   1003.598,
-   -191.815,
-   21.601
+   1000.687,
+   -189.523,
+   22.59
   ],
   "target": [
-   1006.213,
-   -179.644,
-   23.446
+   1005.724,
+   -179.562,
+   23.465
   ],
-  "fov": 68,
-  "observed": "No independent image of 24. The nearest photographed plot in this run at 22 informs only the colour family and typical features.",
-  "change": "Use the mapped 6.58 m envelope at 24, front setbacks and ridge fitted near 27.40 m ODN. Rebuild bay and porch on the south elevation.",
-  "unknown": "Current paint and front boundary, rear windows and extension details are estimates. Confirm the entrance hand if the view is partial."
+  "fov": 60,
+  "observed": "At the end of the right driveway wall in the No. 26 photograph, the taller brick wing has a square two-storey projection, grey-brown boards, wide white divided windows and a narrow dark trellis. A stack is visible behind it.",
+  "change": "Match the measured roof without the unsupported timber gable. Fit a square lower bay and its grey-brown boards.",
+  "unknown": "The door and the right part of the garden are outside the crop. The rear opens behind a partial return in the survey.",
+  "photo_sha256": "d5826cd1fb20e5529652ea89637c56dcb2c117fd89c9751c3e99b9bf79688a20",
+  "rights": "For study reference only. No images redistributed.",
+  "uprn_url": "https://www.doogal.co.uk/UPRN?postcode=SO19%209FZ",
+  "uprns": [
+   "100060711522"
+  ]
  },
  "way/809288591": {
   "title": "25 Longmore Avenue",
@@ -703,55 +734,74 @@
  },
  "way/810306388": {
   "title": "28 Longmore Avenue",
-  "url": "https://www.rightmove.co.uk/house-prices/details/ff640522-5173-4adc-93cf-17990138c96a",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/bc24e24b5/68500533/bc24e24b580c52ef9f23fc322db0586a_max_296x197.jpg",
+  "url": "https://www.rightmove.co.uk/house-prices/details/94fb3a10-76d4-40f4-9ef7-e54fef16c206",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/d03f07352/7562175/d03f073522788076cdbb1450a2fd7b3f_max_656x437.jpg",
   "secondary": "https://www.openstreetmap.org/way/810306388",
-  "credit": "Rightmove public sales archive for 26 Longmore Avenue, reference only.",
-  "anchor": 26,
+  "credit": "Rightmove public archive, 28, Longmore Avenue, Southampton SO19 9FZ",
+  "anchor": 28,
   "number": 28,
-  "scope": "plan",
+  "scope": "direct",
   "era": "Archive exterior of unconfirmed date. Use the measured roof and original plot.",
   "face": "South",
   "eye": [
-   980.774,
-   -188.232,
-   21.325
+   982.826,
+   -189.159,
+   21.995
   ],
   "target": [
-   985.938,
-   -176.905,
-   23.106
+   985.665,
+   -176.75,
+   22.982
   ],
-  "fov": 68,
-  "observed": "No independent image of 28. The nearest photographed plot in this run at 26 informs only the colour family and typical features.",
-  "change": "Use the mapped 7.13 m envelope at 28, front setbacks and ridge fitted near 27.51 m ODN. Rebuild bay and porch on the south elevation.",
-  "unknown": "Current paint and front boundary, rear windows and extension details are estimates. Confirm the entrance hand if the view is partial."
+  "fov": 61,
+  "observed": "No. 28 has a plain white gable, two tiers of divided projecting windows with clay-brown tile hanging, a blue door under a brick arch, and a small three-light oriel on a tapered pale base at right. A curved wall with a tall gatepost bounds the garden.",
+  "change": "Seat the bright oriel between arch and hip. Restore pane bars, horizontal hanging tiles, modulated brick coping and a low lean-to across the rear.",
+  "unknown": "Steps and garage edge, planting and exact wall curvature remain approximate.",
+  "photo_sha256": "77286629bba16e56f7ce06307aff7c24c2cc78651724b56d1d1c1c8a1c10aa30",
+  "rights": "For study reference only. No images redistributed.",
+  "uprn_url": "https://www.doogal.co.uk/UPRN?postcode=SO19%209FZ",
+  "uprns": [
+   "100060711526"
+  ],
+  "support": {
+   "reference": "28_0",
+   "url": "https://www.rightmove.co.uk/house-prices/details/94fb3a10-76d4-40f4-9ef7-e54fef16c206",
+   "image_url": "https://media.rightmove.co.uk/dir/property-photo/f0e42ba47/7562175/f0e42ba47196549ea6854bf404119ef7_max_656x437.jpg",
+   "photo_sha256": "7c78e9b0f04ab529fe5720262738390352552c3a7dfe4b8257313f9edb480eeb",
+   "author": "Rightmove public archive, 28, Longmore Avenue, Southampton SO19 9FZ"
+  }
  },
  "way/809288590": {
   "title": "29 Longmore Avenue",
   "url": "https://www.rightmove.co.uk/house-prices/details/cdd6e741-fe0d-4ace-8c2b-b570a025b78c",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/5eec24631/40358247/5eec2463177f190704a9f3b149f26edd_max_296x197.jpg",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/5eec24631/40358247/5eec2463177f190704a9f3b149f26edd_max_656x437.jpg",
   "secondary": "https://www.openstreetmap.org/way/809288590",
-  "credit": "Rightmove public sales archive for 27 Longmore Avenue, reference only.",
+  "credit": "Rightmove public archive, 27, Longmore Avenue, Southampton SO19 9GA",
   "anchor": 27,
   "number": 29,
-  "scope": "plan",
+  "scope": "direct",
   "era": "Archive exterior of unconfirmed date. Use the measured roof and original plot.",
   "face": "North",
   "eye": [
-   1030.822,
-   -188.226,
-   21.715
+   1035.782,
+   -187.983,
+   22.388
   ],
   "target": [
-   1034.317,
-   -200.174,
-   23.176
+   1034.497,
+   -200.224,
+   23.353
   ],
-  "fov": 68,
-  "observed": "Narrow right neighbour with dark diagonal gable bars and tall brick chimney alongside the gable. Glazing partly obscured.",
-  "change": "Use the mapped 7.57 m envelope at 29, front setbacks and ridge fitted near 27.45 m ODN. Rebuild bay and porch on the north elevation.",
-  "unknown": "Current paint and front boundary, rear windows and extension details are estimates. Confirm the entrance hand if the view is partial."
+  "fov": 65,
+  "observed": "The right neighbour of 27 has an upright and diagonal dark timber pattern under the gable with a warm tiled panel between two tiers of glazing. A white-framed porch sits below a small casement on the return. The chimney is on the long exposed flank.",
+  "change": "Use a covered glazed entry, dark vertical and diagonal boards, red-brown apron and taller stack beside the lower hip.",
+  "unknown": "Right jamb and upper casement are partly cropped in the No. 27 photograph. The drive raster passes through the porch zone. Keep the glazed door and sidelights behind the photographed overhang until the lane can be checked.",
+  "photo_sha256": "b65facda6c9506b3367401827cb92ee029e37b1bce2d095be330d880855fe7c2",
+  "rights": "For study reference only. No images redistributed.",
+  "uprn_url": "https://www.doogal.co.uk/UPRN?postcode=SO19%209GA",
+  "uprns": [
+   "100060711527"
+  ]
  },
  "way/810306387": {
   "title": "30 Longmore Avenue",
@@ -911,29 +961,36 @@
  },
  "way/810306384": {
   "title": "36 Longmore Avenue",
-  "url": "https://www.rightmove.co.uk/house-prices/details/ff640522-5173-4adc-93cf-17990138c96a",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/bc24e24b5/68500533/bc24e24b580c52ef9f23fc322db0586a_max_296x197.jpg",
+  "url": "https://www.onthemarket.com/details/19316358/",
+  "image_url": "https://media.onthemarket.com/properties/19316358/1609591132/image-0-1024x1024.jpg",
   "secondary": "https://www.openstreetmap.org/way/810306384",
-  "credit": "Rightmove public sales archive for 26 Longmore Avenue, reference only.",
-  "anchor": 26,
+  "credit": "Austin and Wyatt via OnTheMarket, property 19316358",
+  "anchor": 36,
   "number": 36,
   "scope": "plan",
   "era": "Archive exterior of unconfirmed date. Use the measured roof and original plot.",
   "face": "South",
   "eye": [
-   947.016,
-   -172.916,
-   20.442
+   949.022,
+   -175.028,
+   21.342
   ],
   "target": [
-   951.598,
-   -161.341,
-   22.326
+   951.396,
+   -161.162,
+   22.081
   ],
-  "fov": 68,
-  "observed": "No independent image of 36. The nearest photographed plot in this run at 26 informs only the colour family and typical features.",
-  "change": "Use the mapped 14.14 m envelope at 36, front setbacks and ridge fitted near 25.49 m ODN. Rebuild bay and porch on the south elevation.",
-  "unknown": "Current paint and front boundary, rear windows and extension details are estimates. Confirm the entrance hand if the view is partial."
+  "fov": 73,
+  "observed": "The unnumbered sale plan has a wide south-facing block with front corner, central setback and an elongated integral garage to the right. The stepped plan and unusually shallow roof correspond to No. 36 and the May 2024 returns. The sale map marker lies near No. 16 and does not agree with the floorplan.",
+  "change": "Build the low cross ridge over the broad front, deep garage wing with shallow upper return, sage boarded panel, entry canopy, brown brick at left and grey retaining wall.",
+  "unknown": "The sale pin is inconsistent with the only matching survey outline. Hold until a second source confirms the precise address. The garage depth, fenestration and plantings remain provisional.",
+  "floorplan_url": "https://media.onthemarket.com/properties/19316358/1609591132/floor-plan-0-1024x1024.jpg",
+  "photo_sha256": "e8fed8126934b9e4bd80ac0bb07d4669940a5712a7c88b00695a374bc7f81e28",
+  "rights": "For study reference only. No images redistributed.",
+  "uprn_url": "https://www.doogal.co.uk/UPRN?postcode=SO19%209FZ",
+  "uprns": [
+   "100060711534"
+  ]
  },
  "way/809288569": {
   "title": "37 Longmore Avenue",

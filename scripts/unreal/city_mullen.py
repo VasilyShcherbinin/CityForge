@@ -22,6 +22,7 @@ from port_harbour import opening
 from west_gate import prism
 
 REGISTER = json.loads(Path("studies/city-pass/mullen.json").read_bytes())
+REGISTER_BY_PLOT = {v["plot"]: v for v in REGISTER.values()}
 KEYS = REPLACE = set(REGISTER)
 
 
@@ -197,6 +198,36 @@ class Plot(Terrace):
             self.box(-1.356, y, -0.169, 4.16, 0.157, 0.543, WOOD, "paint")
         self.yard(-4.486, -1.857, 6.515, 8.943)
 
+    def canopy(self, survey, bays):
+        # The low return strip continues between the stair entrances.
+        reach, top = survey["reach_m"], survey["relative_top_m"]
+        span = self.width - 0.48
+        self.box(0, -reach / 2, top - 0.142, span, reach + 0.038, 0.111, IVORY, "paint")
+        self.box(
+            0,
+            -reach / 2,
+            top - 0.036,
+            span + 0.037,
+            reach + 0.052,
+            0.036,
+            IRON,
+            "paint",
+        )
+        self.box(
+            0, -reach - 0.028, top - 0.063, span + 0.043, 0.039, 0.055, FRAME, "paint"
+        )
+        for i in range(bays):
+            x = (i + 0.5 - bays * 0.5) * self.width / bays
+            for dx in (-0.72, 0.72):
+                beam(
+                    self,
+                    (x + dx, 0.012, top - 0.43),
+                    (x + dx, -reach * 0.7, top - 0.121),
+                    0.042,
+                    IRON,
+                    5,
+                )
+
     def flats(self):
         brick = (146, 123, 101) if self.number == "2982" else (129, 102, 87)
         prism(
@@ -253,7 +284,6 @@ class Plot(Terrace):
                 if end == 3:
                     self.door(x, 0.951, 2.134, (64, 81, 92), boards=False, z=-0.062)
                     opening(self, x, 0.214, 0.873, 0.539, 1.079, 1, 1, FRAME)
-                    self.box(x, -0.31, 2.236, 1.587, 0.754, 0.109, IVORY, "paint")
                     opening(self, x, 0.075, 3.763, 0.982, 0.557, 1, 1, IVORY)
                 else:
                     for z in (1.433, 3.797):
@@ -268,6 +298,8 @@ class Plot(Terrace):
                     IVORY,
                     "paint",
                 )
+            if end == 3:
+                self.canopy(REGISTER_BY_PLOT[self.number]["canopy"], bays)
             self.angles.pop()
         for i in range(bays):
             x = (i + 0.5 - bays * 0.5) * step

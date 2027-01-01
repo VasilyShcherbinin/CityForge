@@ -585,6 +585,7 @@ HIPS = {
     "40": (1, 8.491, 5.242, 6.918, 0.775, 0.0),
     "44": (1, 9.721, 5.436, 7.112, 0.651, 0.0),
     "46": (-1, 9.721, 5.416, 7.092, 0.657, 0.0),
+    "60": (1, 8.299, 5.783, 7.824, 1.075, 0.0),
     "68": (1, 8.688, 5.352, 7.911, 1.81, 0.603),
     "70": (-1, 8.688, 5.352, 7.911, 1.81, 0.603),
     "75": (1, 8.358, 6.912, 8.875, 0.597, 0.0),
@@ -915,7 +916,42 @@ class ArchiveGlen(Glen):
         if n == "25a":
             # Brick vestibule, offset white entry, short tiled lean-to.
             b(x - 1.09, -0.301, z - 0.441, 2.513, 0.633, 2.899, CLAY, "brick")
-            self.entry(x - 0.745, -0.642, 1.063, z + 0.002, False)
+            door = x - 0.745
+            b(door, -0.655, z - 0.021, 1.049, 0.146, 2.157, WHITE)
+            b(door, -0.733, z + 0.045, 0.893, 0.085, 1.973, IVORY)
+            b(door, -0.879, z - 1.194, 1.037, 0.63, 1.173, ASH, "stone")
+
+            # A single oval pane under a raised bead, not two transom lights.
+            def oval(t, r):
+                return (
+                    door + r * 0.239 * math.cos(t),
+                    -0.788,
+                    z + 1.341 + r * 0.38 * math.sin(t),
+                )
+
+            for a, beta in pairwise(np.linspace(0, math.tau, 25)):
+                self.poly(
+                    [oval(a, 0), oval(a, 1), oval(beta, 1)], (63, 75, 77), "glass"
+                )
+                self.poly(
+                    [oval(a, 1), oval(a, 1.119), oval(beta, 1.119), oval(beta, 1)],
+                    WHITE,
+                    "paint",
+                )
+            b(door, -0.81, z + 0.725, 0.267, 0.079, 0.061, DARK)
+            b(door + 0.362, -0.813, z + 0.857, 0.042, 0.09, 0.125, WHITE)
+            for dx in [-0.183, 0.183]:
+                b(door + dx, -0.79, z + 0.168, 0.286, 0.057, 0.419, WHITE)
+            tube(self, x + 0.1, -0.7, [(-0.451, 0.043), (z + 2.34, 0.043)], DARK, 8)
+            tube(
+                self,
+                x + self.w * 0.5 - 0.113,
+                -0.093,
+                [(-0.543, 0.047), (e - 0.032, 0.047)],
+                DARK,
+                8,
+            )
+            b(x + 0.423, -0.072, z + 0.802, 0.293, 0.174, 0.516, WHITE)
             opening(self, x - 1.676, 0.657, z + 1.241, 0.526, 0.771, 1, 1, WHITE)
             for j in range(6):
                 b(
@@ -987,37 +1023,99 @@ class ArchiveGlen(Glen):
             for h in (0.954, e - 1.372):
                 self.light(x - 0.667, 0.071, 1.015 if h < 2 else h, 1.764, 1.078, 3)
             b(x - 2.317, -0.112, -0.621, 0.086, 0.104, e + 0.568, WHITE)
+        elif n == "60":
+            # The driveway to 60a sees the end return. The other sale
+            # photograph shows the left edge of this white entrance.
+            self.entry(-1.983, 0, 1.032, z, False, drain=False)
+            self.light(-1.988, 0.061, e - 1.639, 0.914, 1.098, 1)
+            for y in (0.891, e - 1.671):
+                self.light(0.667, 0.073, y, 2.126, 1.149, 3)
+                b(0.667, -0.065, y + 1.149, 2.241, 0.157, 0.167, HEATH, "brick")
+                b(0.667, -0.097, y - 0.058, 2.19, 0.158, 0.074, WHITE)
+            tube(
+                self,
+                self.w * 0.5 - 0.183,
+                -0.111,
+                [(-0.553, 0.051), (e - 0.037, 0.051)],
+                DARK,
+                8,
+            )
+            b(1.921, -0.209, e - 0.823, 0.326, 0.372, 0.086, DARK)
+            disc = 1.96
+            for t, u in pairwise(np.linspace(0, math.tau, 13)):
+                self.poly(
+                    [
+                        (disc, -0.39, e - 0.702),
+                        (
+                            disc + 0.258 * math.cos(t),
+                            -0.384,
+                            e - 0.702 + 0.209 * math.sin(t),
+                        ),
+                        (
+                            disc + 0.258 * math.cos(u),
+                            -0.384,
+                            e - 0.702 + 0.209 * math.sin(u),
+                        ),
+                    ],
+                    ASH,
+                    "paint",
+                )
         elif n == "62":
-            self.entry(x - 2.047, 0, 1.074, z, False)
-            b(x - 2.047, -0.171, 2.233, 1.442, 0.347, 0.287, IVORY)
-            self.sash_window(x - 2.047, e - 1.991, 0.862, 1.601)
-            self.sash_window(x + 0.475, e - 2.064, 1.307, 1.658, 2)
-            for a, d in pairwise(
-                [(-0.895, 0), (-0.425, -0.557), (1.357, -0.557), (1.826, 0)]
-            ):
+            # Three photographed vertical stacks straddle the mapped
+            # title boundary. Preserve the white entry on this mesh.
+            self.entry(-2.276, 0, 1.044, z, False, drain=False, label=False)
+            b(-2.231, -0.158, 2.059, 1.303, 0.319, 0.332, IVORY, "ashlar")
+            for dx in (-2.236, 2.126):
+                self.sash_window(dx, e - 2.167, 0.603, 1.721)
+                b(dx, -0.101, e - 2.283, 0.754, 0.221, 0.117, IVORY, "ashlar")
+                b(dx, -0.083, e - 0.438, 0.899, 0.204, 0.233, IVORY, "ashlar")
+            self.sash_window(-0.054, e - 2.097, 1.226, 1.684)
+            b(-0.054, -0.093, e - 0.431, 1.473, 0.232, 0.224, IVORY, "ashlar")
+            # Worn blue fanlight door with overpanel and pale lintel.
+            self.door = (80, 108, 144)
+            self.entry(2.156, 0, 1.111, z, False, drain=False)
+            b(2.156, -0.159, z + 1.998, 1.107, 0.139, 0.394, (104, 126, 157))
+            b(2.156, -0.098, z + 2.392, 1.266, 0.219, 0.288, IVORY, "ashlar")
+            for j in range(4):
+                a0 = math.pi * j / 4 + 0.04
+                a1 = math.pi * (j + 1) / 4 - 0.04
+                self.poly(
+                    [
+                        (2.156, -0.228, z + 1.56),
+                        (
+                            2.156 + 0.393 * math.cos(a0),
+                            -0.228,
+                            z + 1.56 + 0.354 * math.sin(a0),
+                        ),
+                        (
+                            2.156 + 0.393 * math.cos(a1),
+                            -0.228,
+                            z + 1.56 + 0.354 * math.sin(a1),
+                        ),
+                    ],
+                    DARK,
+                    "glass",
+                )
+            pts = [(-1.436, 0), (-0.875, -0.613), (0.76, -0.613), (1.335, 0)]
+            for a, d in pairwise(pts):
                 w = np.linalg.norm(np.subtract(d, a))
                 self.angles.append(
                     (math.atan2(*(np.subtract(d, a))[::-1]), *np.mean([a, d], axis=0))
                 )
-                b(0, 0.042, z - 0.693, w + 0.036, 0.144, 3.019, CLAY, "brick")
-                opening(
-                    self,
-                    0,
-                    0.091,
-                    z + 0.682,
-                    w - 0.153,
-                    1.451,
-                    2 if w > 1 else 1,
-                    1,
-                    WHITE,
-                )
-                b(0, -0.074, z + 2.245, w + 0.136, 0.238, 0.143, WHITE)
+                b(0, 0.046, z - 0.931, w + 0.041, 0.133, 3.415, CLAY, "brick")
+                opening(self, 0, 0.065, z + 0.601, w - 0.089, 1.65, 1, 1, WHITE)
+                b(0, -0.119, z + 1.966, w + 0.067, 0.096, 0.077, WHITE)
+                b(0, -0.059, z + 0.502, w + 0.063, 0.218, 0.089, STONE, "ashlar")
+                b(0, -0.089, z + 2.281, w + 0.12, 0.237, 0.226, WHITE)
+                b(0, -0.122, z + 2.511, w + 0.167, 0.263, 0.073, DARK)
                 self.angles.pop()
+            for a, d in pairwise(pts):
                 self.poly(
-                    [(*a, z + 2.342), (*d, z + 2.342), (0.433, 0.074, z + 2.696)],
-                    SLATE,
+                    [(*a, z + 2.558), (*d, z + 2.558), (-0.064, 0.052, z + 2.94)],
+                    (105, 69, 54),
                     "tile",
                 )
+            self.flue(-1.114)
         else:
             for h in (0.796, e - 1.758):
                 self.light(x, 0.042, h, 1.958, 1.267, 3 if n == "64" else 2)

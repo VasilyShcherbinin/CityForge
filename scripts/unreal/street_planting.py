@@ -1,4 +1,4 @@
-"""Planting corrections at Buriton, Pear Tree, Richmond, Obelisk and Portsmouth Road.
+"""Planting corrections at Buriton, Pear Tree, Richmond, Obelisk, Portsmouth and College Roads.
 
 Keep both HISM halves and their original rotations and scales. The first
 three trunk radii come from drive_ground.add_props, the rest from area_layout.
@@ -9,6 +9,9 @@ from collections import defaultdict
 
 # ID, variant, inherited xy, new xyz, collision radius, original and new cells
 MOVES = (
+    # No. 5 College Road has a bare driveway. The verge behind the
+    # sign near No. 1 has a surveyed crown in the May 2024 flight.
+    ("way/808509746", 1, (999.102, -282.686), (973.132, -302.217, 18.017), 0.4608702, 2, 2),
     ("way/760501785", 0, (1094.799, 509.101), (1090.83, 510.56, 23.809), 0.4886, 3, 3),
     ("way/760501785", 3, (1100.078, 508.501), (1105.52, 509.43, 24.118), 0.44968, 4, 4),
     ("way/66084295", 3, (1119.374, 969.979), (1117.68, 974.34, 29.157), 0.41838, 2, 1),

@@ -72,6 +72,180 @@ class Johns(Northbrook):
         self.high = {"S1": 2.65, "S2": 2.58, "Brewers": 7.748, "Coop": 6.716}[n]
         self.eave = self.high - 0.081
 
+    def numbered_pairs(self):
+        from city_swift import crossing
+
+        n = self.number
+        b = self.box
+        z = self.base
+        if n == "15":
+            self.shell()
+        else:
+            axis, height, slope, gradient, datum = {
+                "12": (4.235, 7.593, 0.478, 0.531, 6.618),
+                "10": (4.235, 7.643, 0.478, -0.504, 7.237),
+                "5,5a": (4.263, 7.623, 0.481, 0.524, 7.007),
+                "13": (4.039, 7.557, 0.527, 0.53, 6.93),
+            }[n]
+            self.eave = height - axis * slope
+            shape = self.shape
+            if n != "13":
+                # Follow the party line back to the mapped neck so the
+                # longitudinal return cannot overlap its neighbour.
+                q = self.q
+                idx = 3 if n == "10" else 1 if n == "12" else 2
+                a, b0 = (q[0], q[5]) if n == "12" else (q[0], q[1])
+                t = (q[idx + 1, 1] - a[1]) / (b0[1] - a[1])
+                seam = a + (b0 - a) * t
+                if n == "12":
+                    shape = sh.Polygon([seam, *q[2:6]])
+                    rear = sh.Polygon([seam, *q[:3]])
+                    prism(
+                        self,
+                        rear,
+                        -1.125,
+                        6.948,
+                        self.wall,
+                        self.role,
+                        0,
+                        2.757,
+                        0.565,
+                        SLATE,
+                    )
+                elif n == "10":
+                    shape = sh.Polygon([seam, *q[1:5]])
+                    rear = sh.Polygon([seam, *q[4:]])
+                    prism(
+                        self,
+                        rear,
+                        -1.125,
+                        6.998,
+                        self.wall,
+                        self.role,
+                        0,
+                        -2.739,
+                        0.472,
+                        SLATE,
+                    )
+                else:
+                    shape = sh.Polygon([seam, *q[3:]])
+                    rear = sh.Polygon([seam, *q[1:4]])
+                    prism(
+                        self,
+                        rear,
+                        -1.125,
+                        6.894,
+                        self.wall,
+                        self.role,
+                        0,
+                        2.843,
+                        0.53,
+                        SLATE,
+                    )
+            planes = np.array(
+                [
+                    (0, slope, height - axis * slope),
+                    (0, -slope, height + axis * slope),
+                    (gradient, 0, datum),
+                ]
+            )
+            crossing(
+                self,
+                shape,
+                0,
+                3.134 if n == "13" else 5.113,
+                planes,
+                np.array([(0, 0, 2.876)]),
+                self.wall,
+                SLATE,
+                self.role,
+            )
+            b(self.x, -0.061, self.eave - 0.115, self.w, 0.191, 0.141, WHITE)
+            b(self.x, -0.123, self.eave + 0.029, self.w, 0.179, 0.077, DARK)
+            for a, a1 in pairwise(self.q):
+                if a[0] - a1[0] < 1.546 or min(a[1], a1[1]) < 7:
+                    continue
+                self.angles.append((math.atan2(*(a1 - a)[::-1]), *(a + a1) * 0.5))
+                self.light(0, 0.064, 0.781, 1.12, 1.107)
+                if n != "13":
+                    self.light(0, 0.052, 3.461, 1.135, 1.181)
+                self.angles.pop()
+        if n == "12":
+            self.door = (83, 76, 135)
+            self.portal(1.874, False)
+            self.light(-0.954, 0.044, z + 0.813, 1.987, 1.411, 3)
+            b(-0.954, -0.116, z + 2.301, 2.248, 0.236, 0.152, IVORY)
+            self.light(-0.923, 0.053, z + 3.537, 0.986, 1.344, 1)
+            self.light(1.793, 0.051, z + 3.537, 0.644, 1.344, 1)
+            for u, span, level in ((-0.923, 1.213, 4.972), (1.866, 1.577, 2.316)):
+                b(u, -0.129, z + level, span, 0.219, 0.127, (206, 165, 92), "brick")
+            logo(self, "12", 1.874, 0.317, z + 2.21, 0.423, 0.16, DARK, (206, 165, 92))
+            b(2.756, -1.408, -0.423, 0.183, 2.604, 1.07, HEATH, "brick")
+            b(2.756, -1.408, 0.638, 0.212, 2.634, 0.09, (181, 112, 74), "brick")
+            return
+        if n == "10":
+            # The small bracketed hood belongs to 10, on the viewer's
+            # left when standing in front of its three-part light.
+            self.portal(-1.823, False)
+            self.canopy(-1.792, 1.463, z + 2.291)
+            self.light(0.899, 0.043, z + 0.813, 1.893, 1.411, 3)
+            b(0.899, -0.114, z + 2.301, 2.196, 0.241, 0.156, IVORY)
+            self.light(0.912, 0.053, z + 3.537, 0.983, 1.344, 1)
+            b(0.912, -0.129, z + 4.972, 1.157, 0.219, 0.118, (206, 165, 92), "brick")
+            b(0.912, -0.145, z + 4.844, 1.015, 0.165, 0.072, WHITE)
+            tube(self, 2.564, -0.084, [(-0.488, 0.054), (self.eave, 0.054)], IVORY, 8)
+            return
+        hand = self.hand
+        dx = hand * (self.w / 2 - 0.83)
+        x = -hand * (0.733 if n == "13" else 1.058)
+        self.portal(dx, True)
+        if n == "13":
+            self.arch_band(dx, z)
+            self.flue(1.634)
+            # White parapet at the drive with a gap on the left.
+            y = -2.227
+            h = self.surface(0.715, y)
+            b(0.793, y, h - 0.226, 3.061, 0.211, 0.994, WHITE, "paint")
+            b(0.793, y, h + 0.757, 3.074, 0.238, 0.071, IVORY)
+            b(-0.137, -0.147, z + 1.468, 0.324, 0.108, 0.116, DARK)
+        for level in (0.795, 3.468):
+            w = 1.211 if n != "5,5a" else 1.113
+            self.light(x, 0.074, z + level, w, 1.464, 1)
+            colour = (87, 89, 96) if n == "13" else IVORY
+            b(x, -0.199, z + level - 0.124, w + 0.256, 0.164, 0.083, colour)
+            b(x, -0.13, z + level + 1.536, w + 0.209, 0.148, 0.178, colour)
+            if n == "13":
+                for i in (-1, 1):
+                    b(x + i * 0.198, -0.231, z + level, 0.025, 0.028, 1.471, WHITE)
+                for j in (0.36, 0.733, 1.102):
+                    b(x, -0.232, z + level + j, w, 0.029, 0.025, WHITE)
+        if n == "5,5a":
+            # The front marker is behind a rounded shrub, not a rigid wall.
+            h = self.surface(x, -1.482)
+            for j in (-1, 0, 1):
+                tube(
+                    self,
+                    x + 0.317 * j,
+                    -1.45,
+                    [
+                        (h - 0.166, 0.19),
+                        (h + 0.822, 0.641),
+                        (h + 1.535, 0.448),
+                        (h + 1.834, 0.238),
+                    ],
+                    (70 + 9 * j, 98, 52),
+                    8,
+                    "paint",
+                )
+        tube(
+            self,
+            2.227 if n == "13" else self.x + self.w / 2 - 0.143,
+            -0.073,
+            [(-0.548, 0.056), (self.eave, 0.055)],
+            DARK,
+            8,
+        )
+
     def home(self):
         n = self.number
         k = self.kind
@@ -432,7 +606,9 @@ class Johns(Northbrook):
 
 def build(m, key):
     b = Johns(rows()[key], REGISTER[key])
-    if b.kind == "shed":
+    if b.number in ("10", "12", "5,5a", "13", "15"):
+        b.numbered_pairs()
+    elif b.kind == "shed":
         prism(b, b.shape, -0.847, b.high, b.wall, b.role, 1, b.peak, 0.119, SLATE)
         College.shutters(b)
     elif b.kind in ("paintshop", "grocer"):

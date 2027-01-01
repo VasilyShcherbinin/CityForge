@@ -29,6 +29,7 @@ from city_bryanston import (
 from city_college import College, frame
 from city_glen import STONE, Glen
 from old_landmarks import tube
+from port_harbour import opening
 from special_sites import Site
 from west_gate import prism
 
@@ -68,6 +69,8 @@ class Northbrook(Glen):
         self.base = max(
             0.052, self.surface(self.x, -0.41) + (0.22 if n == "7" else 0.118)
         )
+        if n == "SE18":
+            self.wall = (185, 161, 126)
         self.profile(r)
 
     def profile(self, row):
@@ -332,10 +335,72 @@ class Northbrook(Glen):
                     "paint",
                 )
 
+    def last_pair(self, x, dx):
+        # Full street elevation from the third photograph in the 32B
+        # archive. Both leaves sit well behind their white arched heads.
+        z = self.base
+        self.window_bay(x)
+        self.box(dx, -0.066, z - 0.145, 1.217, 0.144, 2.273, DARK, "paint")
+        self.box(dx, -0.145, z, 0.931, 0.046, 2.053, WHITE, "paint")
+        self.box(dx, -0.181, z + 0.721, 0.127, 0.031, 1.069, (62, 69, 73), "glass")
+        self.box(dx + 0.216, -0.213, z + 0.911, 0.079, 0.048, 0.208, ASH, "paint")
+        self.box(dx, -0.231, z - 0.272, 1.124, 0.512, 0.285, STONE, "stone")
+        College.arch_trim(self, dx, IVORY, 0.765)
+        if self.number == "SE17":
+            self.trim(x, 3.498, 1.236, 1.461, 1)
+            self.box(x, -0.103, 5.019, 1.556, 0.222, 0.183, IVORY, "paint")
+            self.box(dx - 0.696, -0.123, z + 1.594, 0.244, 0.156, 0.173, DARK, "paint")
+            self.flue(self.x - self.w * 0.396)
+        else:
+            for side in (-1, 1):
+                u = self.x + side * 1.163
+                opening(self, u, 0.054, 3.714, 1.092, 1.174, 2, 1, WHITE)
+                self.box(
+                    u + 0.274 * side, -0.159, 4.529, 0.553, 0.044, 0.063, WHITE, "paint"
+                )
+            self.box(dx + 0.787, -0.169, z + 0.61, 0.411, 0.238, 0.581, WHITE, "paint")
+            self.box(
+                dx + 0.91, -1.721, z - 0.117, 0.565, 0.603, 0.967, (66, 76, 69), "paint"
+            )
+            self.box(
+                dx + 0.91, -1.726, z + 0.839, 0.595, 0.619, 0.108, (59, 94, 72), "paint"
+            )
+            # Shallow X screens with genuine voids above the low brick wall.
+            y = -2.724
+            v = self.surface(x, y)
+            self.box(x, y, v - 0.39, 2.839, 0.19, 0.786, HEATH, "brick")
+            for h in (0.383, 0.718):
+                self.box(x, y, v + h, 2.853, 0.166, 0.051, IVORY, "stone")
+            for i in range(8):
+                a = x + (i - 3.5) * 0.351
+                self.box(a - 0.17, y, v + 0.392, 0.021, 0.125, 0.354, IVORY, "stone")
+                for side in (-1, 1):
+                    self.poly(
+                        [
+                            (a - 0.167, y - 0.063, v + 0.538 - 0.15 * side),
+                            (a + 0.167, y - 0.063, v + 0.538 + 0.15 * side),
+                            (a + 0.167, y - 0.063, v + 0.59 + 0.15 * side),
+                            (a - 0.167, y - 0.063, v + 0.59 - 0.15 * side),
+                        ],
+                        IVORY,
+                        "stone",
+                    )
+        tube(
+            self,
+            self.x - self.hand * (self.w / 2 - 0.071),
+            -0.094,
+            [(-0.4, 0.058), (self.eave, 0.058)],
+            DARK,
+            8,
+        )
+
     def front(self):
         n = self.number
         x = self.x - self.hand * self.w * 0.178
         dx = self.x + self.hand * (self.w * 0.5 - 0.806)
+        if n in ("SE17", "SE18"):
+            self.last_pair(x, dx)
+            return
         self.portal(dx, self.kind != "flat" and n != "60")
         self.window_bay(x)
         if self.kind == "flat" or n in ("8", "64", "67"):

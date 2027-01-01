@@ -5474,41 +5474,42 @@
   "cover": "dark"
  },
  "way/759983716": {
-  "title": "Yard range near Mullen Close (3030)",
-  "scope": "plan",
+  "title": "Timber gable behind 23 Mullen Close",
+  "scope": "direct",
   "plot": "3030",
-  "face": "Local edge 2",
-  "url": "https://www.openstreetmap.org/way/759983716",
-  "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175746/260140",
-  "photo_sha256": "b700381ea2696183eacd4893d823d8be1c248236cd08318be3bb7180e724bbbb",
+  "face": "Gable toward Brook Cottage, OSM edge 1",
+  "url": "https://www.rightmove.co.uk/house-prices/details/9cf25592-79dd-4524-9689-0acdfe2de2ff",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/b3bf0363c/110189456/b3bf0363c55a4e85b061360455df24e0_max_656x437.jpg",
+  "photo_sha256": "b628aa411b4084dc0485dc7636c7e89056dedb3b68f98108be0380245b7cb030",
   "secondary": "https://www.openstreetmap.org/way/759983716",
-  "anchor": "Survey plot near Mullen Close",
-  "author": "Esri World Imagery, Environment Agency, OpenStreetMap and OS OpenMap Local",
+  "anchor": "23 Mullen Close, Peartree, Southampton SO19 2DR",
+  "author": "Rightmove sale archive for 23 Mullen Close, Environment Agency, OS OpenMap Local",
   "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
   "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/914d38857/110189456/914d388578ea64a31e2050254424e476_max_656x437.jpg",
+   "https://media.rightmove.co.uk/dir/property-photo/4cbd27bca/110189456/4cbd27bca81962635fa5951c62b71a9b_max_656x437.jpg",
    "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175746/260139",
    "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175746/260140",
    "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175747/260139",
-   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175747/260140",
-   "https://www.rightmove.co.uk/house-prices/details/4a488f51-9747-4422-9be7-1b558392b435"
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175747/260140"
   ],
   "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175746/260140",
   "aerial_sha256": "b700381ea2696183eacd4893d823d8be1c248236cd08318be3bb7180e724bbbb",
-  "observed": "The footprint nearest Mullen Close has a 8.50 m edge with 5.33 m depth. May 2024 includes 63 building-classified and 0 ground out of 82 inset samples. October 2026 OS overlap 94.6 percent. The sale view at 56 Bridge Road is neighbourhood evidence only.",
-  "change": "Retain the mapped polygon and fit a paired falls roof to the supported heights, peak 2.662 m relative to local v2 datum. Model a door and side lights at the clear edge.",
-  "unknown": "Plan and roof support do not identify an elevation. Door placement, wall material and property allocation are inferred. No access assumed.",
+  "observed": "Facing the back corner of Brook Cottage across its side lawn, the grey and white playhouse is in front of a different broad timber gable. A shallow boarded triangle above cream aggregate and a dark blue-grey panel are visible behind reddish vertical fencing. In the cottage frame this end spans (-13.82,9.19) to (-8.55,10.02) metres. The garage across the street lies at (24,-3) and cannot be this gable.",
+  "change": "Restore the gable rake, horizontal fascia and weatherboards, upper dark panel, pale infill and brown boundary boards at the garden end. Keep the long-side door and lights provisional and the fence tangent to the building.",
+  "unknown": "The lower gable, opposite side, use and ownership are unresolved. The neighbouring playhouse is outside this ID and omitted. The exact fence offset and depth of the dark opening are uncertain.",
   "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
   "eye": [
-   1020.83,
-   722.092,
-   22.132
+   1029.349,
+   708.565,
+   20.591
   ],
   "target": [
-   1019.728,
-   713.09,
-   20.506
+   1022.6,
+   708.988,
+   20.321
   ],
-  "fov": 71,
+  "fov": 68,
   "style": "eastservice",
   "edge": 2,
   "finish": [
@@ -5519,9 +5520,9 @@
   "lights": 1,
   "entry": "C",
   "roof": [
-   2.662,
-   3.156,
-   0.157,
+   2.725,
+   3.074,
+   0.245,
    0,
    0
   ],
@@ -5563,7 +5564,9 @@
   "frontage_m": 8.5,
   "depth_m": 5.33,
   "service_samples": 0,
-  "cover": "grey"
+  "cover": "grey",
+  "sha256": "b628aa411b4084dc0485dc7636c7e89056dedb3b68f98108be0380245b7cb030",
+  "survey": "May 2024 SU4210. Fit z = ridge - slope * abs(y-axis) in metres from OSM edge 2, with robust soft L1 scale 0.04 m on returns inside local |x| <4.21, 0.01<y<5.28, 20.55<z<22.17. Ridge 21.795 m ODN, axis 3.074 m, pitch 0.245, 0.032 m median residual. A perspective fit using the gable, right eave, fence and near house corner in the 656 pixel garden view gives a plausible wide lens from (-7.46,3.98) in the cottage frame, weighted residual 3.54 pixels. This checks orientation, not ownership."
  },
  "way/760026701": {
   "title": "Yard range near 5 Peartree Road (3089)",

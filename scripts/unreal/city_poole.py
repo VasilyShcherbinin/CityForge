@@ -23,9 +23,11 @@ from city_swift import (
     rooflet,
     triangle,
 )
+from old_high import arch
 from port_canal import trim
 from precinct_north import frame, rod
 from west_bugle import zone
+from west_gate import prism
 from west_high import win
 
 STUDY = json.loads(Path("studies/city-pass/poole.json").read_bytes())
@@ -319,6 +321,7 @@ def row_front(m, s, w, h):
             lights(m, x, z + h - 1.938, 1.723, 3, (64, 52, 49))
         else:
             lights(m, x, z + h - 1.987, 0.824, 1)
+            trim(m, x, 0.132, z + h - 0.575, 1.087, 0.116, WHITE, 0.236)
     else:
         if n == "20":
             trim(m, 0, 0.067, z - 0.571, w - 0.035, 1.031, WHITE, 0.138)
@@ -488,7 +491,7 @@ def rear_view(m, s, w, p, bounds, z, c, role):
     if n == "25":
         zone(m, p, (x, y, x0, t), z - 0.969, 25.087, 25.568, BRICK, role, 1)
         frame(m, (-2.048, 7.198), (-2.048, 2.877))
-        win(m, 0, 26.172, 1.006, 0.828, 2, 1, WHITE, 0.18)
+        win(m, 0, 26.418, 1.138, 0.862, 2, 1, WHITE, 0.104)
         m.angles.pop()
     zone(m, p, (x, t, r, p.bounds[3] + 0.027), z - 0.926, s["rear"], s["rear"], c, role)
     m.angles.append((np.pi, 0, t))
@@ -581,22 +584,6 @@ def homes(m, s, w, h, q):
                 win(m, x + side * 0.867, z + h - 1.722, 0.719, 1.186, 1, 2)
             rooflet(m, x, z + 2.342, 3.424, 0.631, 0.41, SLATE)
         return
-    if style == "corner":
-        projecting(m, -2.341, z, 3.625, 2.916, 0.54, WHITE, apron=PAINT["grey"])
-        win(m, -2.31, z + 3.414, 2.679, 1.564, 3)
-        entrance(m, 0.546, z, 0.989, INK, False)
-        for v in (0.921, 3.376):
-            win(m, 2.689, z + v, 1.444, 1.526)
-        for a, b in pairwise(q):
-            if b[1] - a[1] < 2.1:
-                continue
-            span = frame(m, a, b)
-            count = max(1, round(span / 3.135))
-            for i in range(count):
-                for v in (0.922, 3.421):
-                    win(m, span * ((i + 0.5) / count - 0.5), z + v, 1.374, 1.367)
-            m.angles.pop()
-        return
     x = -d * w * 0.154
     u = d * (w * 0.5 - 0.792)
     if style == "modern":
@@ -665,6 +652,203 @@ def homes(m, s, w, h, q):
         return
 
 
+def shared_end(m, s, p):
+    # One gable shared across the surveyed party line. At 2 the
+    # pitched section stops short of the pale external store.
+    first = s["number"] == "2"
+    x, _y, r, t = p.bounds
+    ridge = -2.579 if first else 2.662
+    half = 3.407
+    edge = 13.387 if first else 13.401
+    body = p.intersection(
+        sh.box(
+            x - 0.041 if first else -0.734, 4.112, 0.863 if first else r + 0.059, edge
+        )
+    )
+    zone(
+        m,
+        body,
+        (ridge - half, 4.111, ridge + half, edge),
+        24.827,
+        31.314,
+        33.617,
+        BRICK,
+        "brick",
+    )
+    if first:
+        # Low service return behind a closed passage door. The original
+        # ground mask remains valid at the threshold.
+        zone(
+            m,
+            p,
+            (0.827, 8.037, r + 0.03, edge),
+            24.73,
+            28.055,
+            28.184,
+            SILL,
+            "paint",
+            1,
+        )
+        zone(
+            m,
+            p,
+            (x - 0.03, edge, r + 0.03, t + 0.031),
+            24.73,
+            28.116,
+            28.319,
+            (161, 153, 137),
+            "paint",
+            1,
+        )
+        m.angles.append((np.pi, -0.043, t))
+        win(m, 0.057, 26.69, 1.387, 1.251, 2, 1, WHITE, 0.146)
+        trim(m, 0, 0.183, 28.032, 2.679, 0.149, WHITE, 0.246)
+        entrance(m, -1.846, 25.826, 0.836, (186, 202, 197), False)
+        m.angles.pop()
+    m.angles.append((np.pi, ridge, edge))
+    u = -1.671 if first else 1.652
+    win(m, u, 29.195, 0.822, 1.658, 1, 2, WHITE, 0.182)
+    trim(m, u, 0.218, 29.038, 1.022, 0.138, SLATE, 0.219)
+    trim(m, u, 0.168, 30.938, 1.08, 0.172, (182, 96, 65), 0.183, "brick")
+    if not first:
+        win(m, u, 26.868, 1.382, 1.254, 2, 1, WHITE, 0.173)
+        aerial(m, 2.591, 0.35, 29.688)
+    rod(
+        m,
+        ((-0.123 if first else 0.123), -0.109, 33.592),
+        ((-3.337 if first else 3.337), -0.109, 31.356),
+        0.053,
+        SLATE,
+    )
+    m.angles.pop()
+
+
+def cut_plane(p, n, k):
+    # Intersect this facade-local shape with n dot xy <= k.
+    unit = n / np.linalg.norm(n)
+    u = unit * k / np.linalg.norm(n)
+    v = 100 * np.array([-unit[1], unit[0]])
+    return p.intersection(
+        sh.Polygon([u - v, u + v, u + v - unit * 100, u - v - unit * 100])
+    )
+
+
+def corner_roof(m, p):
+    # Three planes on the main volume. The northern party wall has a
+    # straight rake, never a second hip. Equations fitted to 2024 returns.
+    planes = np.array(
+        [[0, 0.634, 32.502], [0, -0.616, 40.798], [-0.977, -0.351, 39.189]]
+    )
+    upper = cut_plane(p, np.array([1.0, 0.36]), 6.423)
+    prism(m, p, 24.72, 29.519, BRICK, "brick", roof=(138, 131, 117))
+    for i, plane in enumerate(planes):
+        part = upper
+        for j, other in enumerate(planes):
+            if j != i:
+                delta = plane - other
+                part = cut_plane(part, delta[:2], -delta[2])
+
+        def lift(v, f=plane):
+            return (*v, float(f[:2] @ v + f[2]))
+
+        part = sh.orient_polygons(part)
+        for a, b in pairwise(part.exterior.coords):
+            if upper.boundary.distance(sh.Point(np.add(a, b) * 0.5)) > 0.01:
+                continue
+            west = max(a[1], b[1]) < 0.1
+            m.poly(
+                [(*a, 29.428), (*b, 29.428), lift(b), lift(a)],
+                (147, 131, 116) if west else BRICK,
+                "paint" if west else "brick",
+            )
+            rod(m, lift(a), lift(b), 0.072, SLATE)
+        for face in sh.get_parts(sh.constrained_delaunay_triangles(part)):
+            m.poly(
+                [lift(q) for q in list(sh.orient_polygons(face).exterior.coords)[:3]],
+                SLATE,
+                "tile",
+            )
+    # Small triangular dormer towards the rear with a ridge parallel to
+    # the party wall and a semicircular upper light.
+    zone(m, p, (-5.854, 8.263, 0.441, 13.341), 29.451, 32.918, 35.384, BRICK, "brick")
+    m.angles.append((np.pi, -2.704, 13.199))
+    trim(m, 0, 0.139, 32.757, 3.817, 0.121, SILL, 0.164)
+    trim(m, 0, 0.145, 32.879, 3.771, 0.066, SLATE, 0.103)
+    win(m, 0, 33.071, 0.813, 0.784, 1, 1, (159, 158, 149), 0.173)
+    arch(m, 0, 33.838, 0.783, 0.412, 0.197, (198, 186, 165), (68, 82, 93), 0.147)
+    trim(m, 0, 0.212, 33.849, 0.055, 0.387, (162, 174, 165), 0.058)
+    trim(m, 0, 0.206, 33.779, 0.867, 0.071, SILL, 0.061)
+    win(m, -0.267, 30.026, 1.729, 1.311, 2, 1, WHITE, 0.167)
+    win(m, 0.389, 26.835, 1.524, 1.416, 1, 2, WHITE, 0.204)
+    trim(m, 0, 0.229, 33.002, 1.074, 0.102, SILL, 0.201)
+    rod(m, (-1.356, -0.221, 26.124), (-1.356, -0.221, 32.792), 0.049, INK)
+    rod(m, (-1.356, -0.233, 29.768), (-0.839, -0.229, 29.419), 0.042, INK)
+    for side, length in ((1, 1.896), (-1, 3.054)):
+        rod(
+            m,
+            (0, -0.094, 35.397),
+            (side * length, -0.094, 35.397 - length * 0.784),
+            0.047,
+            SLATE,
+        )
+    m.angles.pop()
+    stack(m, -0.612, 3.371, 35.512)
+
+
+def corner_wall(m, s, p, q):
+    z = s["ground"]
+    c = (148, 133, 116)
+    trim(m, 0, 0.047, z - 0.911, 9.221, 4.614, c, 0.114)
+    # The shallow bay has masonry between the broad centre window and
+    # narrower sash returns, visible on the edge of the photo at number 2.
+    x = -2.559
+    corners = [
+        (x - 1.619, 0.026),
+        (x - 1.062, -0.68),
+        (x + 1.052, -0.68),
+        (x + 1.664, 0.026),
+    ]
+    prism(m, sh.Polygon(corners), z - 0.914, 29.219, c, "paint", roof=SLATE)
+    for j, (a, b) in enumerate(pairwise(corners)):
+        width = frame(m, a, b)
+        win(
+            m,
+            0,
+            26.791,
+            1.622 if j == 1 else 0.529,
+            2.129,
+            2 if j == 1 else 1,
+            2,
+            WHITE,
+            0.118,
+        )
+        trim(m, 0, 0.174, 26.665, width - 0.159, 0.103, SILL, 0.193)
+        trim(m, 0, 0.124, 29.022, width + 0.048, 0.193, WHITE, 0.157)
+        trim(m, 0, 0.152, 29.183, width + 0.065, 0.094, SLATE, 0.184)
+        m.angles.pop()
+    top = (x, 0.1, 29.894)
+    for a, b in pairwise(corners):
+        m.poly([(*a, 29.231), (*b, 29.231), top], SLATE, "tile")
+    win(m, x, 30.008, 2.595, 1.514, 2, 1, WHITE, 0.158)
+    entrance(m, 0.164, z, 0.949, INK, False)
+    for a in (z + 0.93, 30.021):
+        win(m, 2.707, a, 1.61, 1.557, 2, 2, WHITE, 0.179)
+    # Retain the mapped corner and oblique return. Windows along this side
+    # are estimates. The canopy step comes from the 29.5 m run above it.
+    for j in (1, 2):
+        a, b = q[j], q[j + 1]
+        width = frame(m, a, b)
+        count = 1 if j == 1 else 3
+        for i in range(count):
+            u = width * ((i + 0.5) / count - 0.5)
+            win(m, u, z + 0.949, 1.312, 1.674, 2, 2, WHITE, 0.181)
+            if j == 2:
+                win(m, u, 29.994, 1.372, 1.443, 2, 2, WHITE, -0.478)
+        trim(m, 0, 0.079, 29.361, width, 0.151, SILL, 0.169)
+        m.angles.pop()
+    garden(m, s)
+
+
 def build(m, key):
     s = STUDY[key]["design"]
     w, mid, ax = locality(s)
@@ -729,10 +913,15 @@ def build(m, key):
         )
         west_gable(m, s, p, z)
     elif n == "C2989":
-        hipped(m, p, bounds, z - 0.917, eave, ridge, c, role)
+        corner_roof(m, p)
+        corner_wall(m, s, p, q)
+        m.angles.pop()
+        return
     else:
         zone(m, p, bounds, z - 0.917, eave, ridge, c, role, 1)
-    if split < t and n not in ("21", "23"):
+    if n in ("2", "4"):
+        shared_end(m, s, p)
+    elif split < t and n not in ("21", "23"):
         zone(
             m,
             p,
@@ -758,7 +947,7 @@ def build(m, key):
         u = w * 0.357 if s["door"] >= 0 else -w * 0.357
         stack(m, u, split * 0.482, ridge)
     garden(m, s)
-    if n in ("21", "23"):
+    if n in ("2", "4", "21", "23"):
         if n == "23":
             aerial(m, -0.493, 0.407, z + 2.973)
         m.angles.pop()

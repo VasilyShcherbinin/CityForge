@@ -891,8 +891,8 @@
    "white"
   ],
   "tiles": "grey",
-  "observed": "Detached red infill by the offset terrace of 27. Small white upper light left, larger right. Broad left porch with dark tiled hood and small side light. Low dividing walls along the open drive.",
-  "change": "Replace the presumed terrace panel with two upper openings, one lower light and projecting brick porch under a lean-to cap.",
+  "observed": "Detached red infill by the offset terrace of 27. Small white upper light left, larger right. Broad left porch with dark tiled hood and small side light. Low dividing walls along the open drive. The dedicated frontal view shows a white door with oval glazing, short drain from the right edge of the porch, and full-height pipe at the right corner of the main facade.",
+  "change": "Replace the presumed terrace panel with two upper openings, one lower light and projecting brick porch under a lean-to cap. Leave the upper narrow light clear, fit the two separate drains, the oval panel and the white wall box beside the porch.",
   "unknown": "The photograph date and unshown rear openings are uncertain. Garden planting and site levels are approximate.",
   "eye": [
    638.757,
@@ -2287,39 +2287,71 @@
  },
  "way/813436803": {
   "title": "60 Glen Road",
-  "url": "https://www.rightmove.co.uk/house-prices/details/31bf8ced-d4e0-497a-aa76-1bcb8a87e29a",
+  "url": "https://www.onthemarket.com/details/20160166/",
   "secondary": "https://www.openstreetmap.org/way/813436803",
-  "anchor": "24",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/7825f5942/84708593/7825f5942208539ff4b6342429102a0f_max_296x197.jpg",
-  "photo_sha256": "aab08dab240d6e46481f1f723250d83b5084960f1ff54f15e04f0d7db1b89833",
-  "author": "Listing photographer via Rightmove. See original record.",
+  "anchor": "x20160166_3",
+  "image_url": "https://media.onthemarket.com/properties/20160166/1657510738/image-3-1024x1024.jpg",
+  "photo_sha256": "231800c00675efcd074b0f1947eaf5356fcfc90bff69fb719315edcfd6460aff",
+  "author": "OnTheMarket, Glen Road, Southampton",
   "rights": "Photograph for reference only. No copy included.",
   "face": "Glen Road",
-  "era": "Sales listing, exposure date unknown",
-  "scope": "plan",
+  "era": "Sales archive, capture dates unknown. Environment Agency P_13093, 7 May 2024.",
+  "scope": "direct",
   "unit": "60",
-  "door": "right",
+  "door": "left",
   "type": "brick row",
   "finish": [
-   "brown",
-   "cream",
+   "red",
+   "white",
    "white"
   ],
   "tiles": "grey",
-  "observed": "Street context only. The reference for no.24 shows the following. Grey entrance with shallow dark hood, square casement to the left and a narrow top window above an elevated threshold in the brick range.",
-  "change": "60 Glen Road. Rebuild the brick row on the recorded 5.68 m span, 8.30 m deep with roof maximum 7.50 m above the site datum. Locate the right entrance and model relief at the window heads and sills.",
-  "unknown": "No independent finish match. The photographed precedent supplies colour and opening rhythm. Rear openings, surface ageing and entry details remain inferred.",
+  "observed": "Three frames of the same red end beside the side driveway at 60a. Three-light white groups aligned vertically, dark corner pipe, plain brick return, small dish at the eaves. The opposite view from 64 shows the edge of the narrow white entrance and upper light beyond the blue door.",
+  "change": "Change from a guessed right entry to a left one, keep both white casements near the hip, fit the end slope, pipe and dish facing the side gap.",
+  "unknown": "The section between photo crops is short but hidden. The exact door panel and left light are simplified. Low planting and wall unmodelled.",
   "eye": [
-   723.273,
-   -290.021,
-   10.442
+   721.446,
+   -289.605,
+   11.296
   ],
   "target": [
-   728.207,
-   -296.705,
-   13.054
+   728.088,
+   -296.547,
+   12.243
   ],
-  "fov": 67
+  "fov": 58,
+  "additional": [
+   {
+    "reference": "x18907596_2",
+    "url": "https://www.onthemarket.com/details/18907596/",
+    "image_url": "https://media.onthemarket.com/properties/18907596/1645493128/image-2-1024x1024.png",
+    "author": "OnTheMarket, Glen Road, Southampton",
+    "photo_sha256": "1bc7f1730de20b396e3465ad634e2a5adf17294d0f2e5147c7cc9b06d9edc5c2"
+   },
+   {
+    "reference": "x19450866_7",
+    "url": "https://www.onthemarket.com/details/19450866/",
+    "image_url": "https://media.onthemarket.com/properties/19450866/1628456205/image-7-1024x1024.jpg",
+    "author": "OnTheMarket, Glen Road, Southampton",
+    "photo_sha256": "79435bc813ff74a67cfaea2fdde33086a9d0720609104e0caec6ab3dbd9d3a5c"
+   }
+  ],
+  "revised": true,
+  "cloud": {
+   "survey": "Environment Agency P_13093 7 May 2024, last returns within the model footprint inset by 315 mm.",
+   "source_file": [
+    "SU4210_P_13093_20240507_20240507.laz"
+   ],
+   "n": 251,
+   "classes": {
+    "6": 251
+   },
+   "odn_q05_q50_q95_m": [
+    15.305,
+    16.01,
+    17.2
+   ]
+  }
  },
  "way/813178712": {
   "title": "51 Glen Road",
@@ -2359,16 +2391,16 @@
  },
  "way/813436804": {
   "title": "62 Glen Road",
-  "url": "https://www.rightmove.co.uk/house-prices/details/9948ac9d-fc43-4cb0-86ad-45e2109b8cfd",
+  "url": "https://www.onthemarket.com/details/18907596/",
   "secondary": "https://www.openstreetmap.org/way/813436804",
-  "anchor": "gh64_16",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/00c98e499/77268164/00c98e49910a2bc3639834a4e15ea5b7_max_656x437.jpg",
-  "photo_sha256": "4525eb40012857914ba0f8de976316a73bc82fbe468105ffce0c889088684ce2",
-  "author": "Rightmove public archive, 64, Glen Road, Southampton SO19 9EH",
+  "anchor": "x18907596_2",
+  "image_url": "https://media.onthemarket.com/properties/18907596/1645493128/image-2-1024x1024.png",
+  "photo_sha256": "1bc7f1730de20b396e3465ad634e2a5adf17294d0f2e5147c7cc9b06d9edc5c2",
+  "author": "OnTheMarket, Glen Road, Southampton",
   "rights": "Photograph for reference only. No copy included.",
   "face": "Glen Road",
-  "era": "Rightmove sale archive, photograph date unknown. Environment Agency P_13093, 7 May 2024.",
-  "scope": "plan",
+  "era": "Sales archive, capture dates unknown. Environment Agency P_13093, 7 May 2024.",
+  "scope": "direct",
   "unit": "62",
   "door": "left",
   "type": "brick row",
@@ -2378,32 +2410,40 @@
    "white"
   ],
   "tiles": "grey",
-  "observed": "Immediately right of 64 a red brick front has a narrow upper sash over a tall pale entablature. A lower canted window with a dark cap is visible beside the door.",
-  "change": "Use a white transom and narrow sash over a left entry and shape the projecting bay. The right extent is cropped.",
-  "unknown": "Incomplete framing. Keep provisional. The photograph date and unshown rear openings are uncertain. Garden planting and site levels are approximate.",
+  "observed": "The complete dark-tiled canted bay sits between two narrow upper sashes above the white and blue doors. The blue door has a blocked overlight, fan glazing and a pale head, unlike the white door abutting 64. Cream splayed heads and a tall stack behind.",
+  "change": "Model the right door and sash missing from the cropped study, centre the projecting ground window below a broad sash, give the cap more overhang and place the chimney behind the opening. Keep the white entry on this geometry at the adjoining boundary.",
+  "unknown": "Mapped splits do not resolve ownership of the doors. Exact material wear, planting, walls and levels need closer views.",
   "eye": [
-   725.899,
-   -285.827,
-   10.925
+   726.962,
+   -285.501,
+   11.596
   ],
   "target": [
-   732.62,
-   -293.038,
-   12.4
+   732.688,
+   -293.129,
+   12.543
   ],
-  "fov": 59,
-  "additional": [],
+  "fov": 58,
+  "additional": [
+   {
+    "reference": "x20160166_3",
+    "url": "https://www.onthemarket.com/details/20160166/",
+    "image_url": "https://media.onthemarket.com/properties/20160166/1657510738/image-3-1024x1024.jpg",
+    "author": "OnTheMarket, Glen Road, Southampton",
+    "photo_sha256": "231800c00675efcd074b0f1947eaf5356fcfc90bff69fb719315edcfd6460aff"
+   }
+  ],
   "revised": true,
   "cloud": {
-   "survey": "Environment Agency P_13093 7 May 2024, last returns within the OSM outline inset by 315 mm.",
+   "survey": "Environment Agency P_13093 7 May 2024, last returns within the model footprint inset by 315 mm.",
    "source_file": [
     "SU4210_P_13093_20240507_20240507.laz"
    ],
    "n": 253,
    "classes": {
-    "1": 2,
     "4": 1,
-    "6": 250
+    "6": 250,
+    "1": 2
    },
    "odn_q05_q50_q95_m": [
     15.32,

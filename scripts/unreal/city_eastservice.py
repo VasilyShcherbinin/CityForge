@@ -88,6 +88,72 @@ class Plot(Base):
             self.strip(x + dx, top - h, 0.047, h, IVORY, 0.037)
         self.strip(x, top - h - 0.044, w + 0.071, 0.052, GREY, 0.031)
 
+    def cottage_boundary(self):
+        """Gable facing the garden of 23. Keep the close-boarded return against the wall."""
+        self.angles.append((-np.pi / 2, -4.247, 2.664))
+        b = self.box
+        left, right = -2.655, 2.654
+        peak = 2.664 - self.peak
+        for a, t in ((left, peak), (peak, right)):
+            za = self.high - self.pitch * abs(a - peak)
+            zt = self.high - self.pitch * abs(t - peak)
+            c = (151, 93, 66)
+            self.poly(
+                [
+                    (a, -0.036, 1.897),
+                    (t, -0.036, 1.897),
+                    (t, -0.036, zt),
+                    (a, -0.036, za),
+                ],
+                c,
+                "paint",
+            )
+            self.poly(
+                [
+                    (a, -0.069, za - 0.095),
+                    (t, -0.069, zt - 0.095),
+                    (t, -0.069, zt + 0.032),
+                    (a, -0.069, za + 0.032),
+                ],
+                (107, 67, 53),
+                "paint",
+            )
+            for z in np.arange(2.029, self.high - 0.105, 0.157):
+                offset = (self.high - z - 0.096) / self.pitch
+                lo, hi = max(a, peak - offset), min(t, peak + offset)
+                if hi - lo > 0.047:
+                    b(
+                        (lo + hi) / 2,
+                        -0.047,
+                        z,
+                        hi - lo,
+                        0.027,
+                        0.016,
+                        (119, 69, 47),
+                        "paint",
+                    )
+        b(0.123, -0.043, 0.232, 5.01, 0.126, 1.699, (171, 157, 147), "paint")
+        b(0.981, -0.115, 0.302, 1.315, 0.081, 1.586, (35, 56, 62), "paint")
+        b(0.977, -0.158, 0.309, 0.046, 0.059, 1.569, DARK, "paint")
+        b(0.113, -0.116, 1.899, 5.083, 0.097, 0.092, (112, 69, 47), "paint")
+        for x in (-2.339, -0.711, 0.982, 2.506):
+            b(x, -0.201, -0.729, 0.132, 0.149, 2.433, (114, 62, 44), "paint")
+        for j in range(38):
+            x = -2.303 + 0.128 * j
+            b(
+                x,
+                -0.189,
+                -0.684,
+                0.123,
+                0.073,
+                2.307,
+                (132 + (j % 4) * 5, 70 + (j % 3) * 6, 45),
+                "paint",
+            )
+        for z in (-0.03, 1.601):
+            b(0.078, -0.231, z, 4.913, 0.058, 0.064, (126, 65, 43), "paint")
+        self.angles.pop()
+
     def generate(self, spec):
         typ = spec["unit"]
         axis = spec["axis"]
@@ -108,6 +174,8 @@ class Plot(Base):
             self.pitch,
             COVERS[finish],
         )
+        if spec["plot"] == "3030":
+            self.cottage_boundary()
         left, right = -self.width * 0.5, self.width * 0.5
         top = self.high - self.pitch * max(
             abs((x if not axis else 0) - self.peak) for x in (left, right)

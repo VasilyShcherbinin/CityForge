@@ -1205,6 +1205,64 @@ editor was uncapped.
 | HighStreet | 6.43 | 7.38 | 8.33 | 8.34 | 4969 |
 | Aerial | 12.31 | 13.02 | 13.47 | 14.28 | 4995 |
 
+### SurveyCityPass26
+
+Revisited 145 buildings with 98 new camera pairs and 47 unchanged
+poses. The reopened level produced 4,241 pairs in the complete gallery.
+The previous gallery retains its original views in review25.html.
+The exported meshes changed for 142 of the 4,236 active records.
+
+| Group | Reviewed | C to B | B retained | B to C | C retained |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| College, Swift, Bryanston and nearby streets | 39 | 18 | 6 | 0 | 15 |
+| Bridge, Oak, Longmore and neighbouring streets | 38 | 21 | 9 | 1 | 7 |
+| Swanage, Poole, Mullen and service buildings | 43 | 10 | 16 | 0 | 17 |
+| Northam, Saxon, Obelisk, Mandela and western streets | 25 | 14 | 2 | 0 | 9 |
+| Total | 145 | 63 | 33 | 1 | 48 |
+
+Of 4,978 IDs, 126 are Photographically Matched and 2,828 Recognisable.
+That makes 2,954 at B or better. The 2,024 Approximate records include
+2,016 active C grades and [eight unresolved plots](unresolved-plots.md).
+No records are Suspect.
+
+* **Bridge Road.** The [business address](https://perfectspud.co.uk/)
+  puts Perfect Spud at No 43, C2519. The [letting particulars](https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/55ca5ea4584a32760cf53dd603be11b7-wa-196258-43a-bridge-road.pdf)
+  distinguish 43a. Retain both at B after correcting the assignment.
+  C2501, No 41, loses its B because the previous review used the shop
+  at 43 and the visible part of 41 is insufficient.
+* **Northam and Saxon roads.** Match the [double coach office](https://www.rightmove.co.uk/house-prices/details/fe95531f-1e1f-4aa1-9780-af96af0174da)
+  across C3978 and C3979. The black display, rail and lamp separate
+  it from the red pair. Restore the [staggered entrances](https://www.rightmove.co.uk/house-prices/details/cf06dcd0-5a13-42ae-916d-a0341416d22b)
+  beside the [rendered pair](https://www.rightmove.co.uk/house-prices/details/deda7574-ab88-4cf4-846e-b5d89b02942e).
+  The service lane through C4092 now passes beneath the upper room.
+  The opening follows [way 692992427](https://www.openstreetmap.org/way/692992427).
+  The window over the passage is unverified.
+* **Mandela Way.** Correct the handedness of No 27 and remove the
+  speculative garage at [No 31](https://www.rightmove.co.uk/house-prices/details/a30f3fad-c280-4860-84e3-9fe1f9a2f91d).
+  The neighbouring garden view confirms the stepped roofline but
+  provides only partial evidence of ground floors.
+* **Remaining issues.** Keep C0521 at C. The open light well at
+  [17 College Road](https://www.rightmove.co.uk/house-prices/details/30f3135a-6e19-48f4-8a6c-4394c96bf450)
+  leaves two of the 18 primary samples uncovered. Keep the real void.
+  C4076 needs a landing that clears the bow. C3923 has a detached eave.
+  C1158 has a later addition above the photographed side lobby.
+  Its current side openings remain unknown.
+
+Relative to Pass 25, 195 half-metre cells open and 595 close. Terrain
+heights, roads and parking are unchanged. Scope and gallery checks,
+169 tests and 16 installed driving checks passed.
+
+Offscreen panning times in milliseconds and peak local memory in MB
+follow. The parent is SurveyOldMatch06. The interactive editor was
+closed during profiling and the benchmark editor was uncapped.
+
+| View | Parent GPU | New GPU | Median frame | 95th percentile | Peak local MB |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Hexham | 5.87 | 6.78 | 8.33 | 8.34 | 4946 |
+| HighStreet | 6.46 | 7.38 | 8.33 | 8.34 | 4979 |
+| Aerial | 12.34 | 13.04 | 13.46 | 14.16 | 5004 |
+
+
 ## Rebuild
 
 Run from the repository root with the parent study and earlier raw export
@@ -1220,12 +1278,12 @@ $py = '.venv/Scripts/python.exe'
 $scope = '.agents/skills/cityforge-improve-area/scripts/scope.py'
 & $py $scope --level SurveyOldMatch06 --list
 & $py $scope --level SurveyOldMatch06 --bounds -10000 -10000 10000 10000 --out runs/citypass/baseline.json
-$level = 'SurveyCityPass25'
+$level = 'SurveyCityPass26'
 & scripts/unreal/run_oldwest.ps1 -Level $level -Baseline
 & scripts/unreal/run_oldwest.ps1 -Level $level
 # Inspect paired PNGs, check roof exceptions and record per-ID decisions.
 & $py scripts/audit/oldport_review.py $level
-& $py scripts/audit/city_progress.py SurveyCityPass24 $level
+& $py scripts/audit/city_progress.py SurveyCityPass25 $level
 & $py $scope --level $level --verify runs/citypass/baseline.json
 & $py -m pytest tests/ocean -q
 & scripts/unreal/run_oldwest.ps1 -Level $level -Profile

@@ -1,37 +1,80 @@
 {
  "way/810251038": {
-  "title": "Inkerman Road",
-  "scope": "plan",
+  "title": "74 Inkerman Road",
+  "scope": "direct",
   "url": "https://www.rightmove.co.uk/house-prices/details/c4bcab68-1539-421d-89d6-71da8f8ca4ab",
   "secondary": "https://www.openstreetmap.org/way/810251038",
-  "author": "Sale photograph via Rightmove. See listing for agent attribution.",
+  "author": "Rightmove public archive, 74, Inkerman Road, Southampton SO19 9DA",
   "era": "Archived property listing, exposure date not supplied.",
-  "face": "Inkerman Road",
+  "face": "West Road return near the Inkerman Road junction",
   "eye": [
-   1173.143,
-   126.028,
-   24.21
+   1182.186,
+   100.212,
+   23.751
   ],
   "target": [
-   1170.451,
-   116.767,
-   25.403
+   1170.804,
+   109.292,
+   25.88
   ],
-  "fov": 62,
-  "observed": "Unnumbered eastern corner plot following 72. The No. 74 sales view shows an oblique brick return with a chimney behind a high wall. Identity and principal elevation remain unconfirmed.",
-  "change": "Rebuild the end return with paired storeys and a stack across a 7.43 m mapped span, 16.86 m deep. Model a 7.28 m main peak and 5.51 m street eave relative to the plot datum.",
-  "unknown": "Rear finishes, boundary treatments, vegetation, exact joinery and dates of alterations unresolved.",
+  "fov": 70,
+  "observed": "An oblique view from West Road shows a high brick wall bending toward a grey timber gate, a red brick two-storey return with a broad white panel beneath the upper light, brown tiled hips and chimney above. The main stack and change of width follow May 2024 elevation returns. Sale 74 at [50.89632, -1.37394] falls 2.36 m inside this survey outline.",
+  "change": "Turn the view to the West Road side, split the hips over the long rear and the wider main body, place the main stack at the observed high returns and pick out the pale first-floor panel. A stepped gate and wall follow the bend of the pavement.",
+  "unknown": "The lower doorway and the elevation on Inkerman Road are mostly hidden. The precise position of the side door and gate, timber finish and rear joinery remain estimates.",
   "rights": "Reference only. No photograph redistributed.",
   "anchor": "74",
-  "photo_sha256": "9458b8a56099b18fad8b387509e179816f602e0f36eab17527dc224dddfbb983",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/97c777411/139317308/97c777411bc54046860988598e65b233_max_296x197.jpg",
+  "photo_sha256": "9dd7d08efe46f2ade54ce14d1174910de9d4daeb2237cfb698ce7cd4cb51f9b9",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/97c777411/139317308/97c777411bc54046860988598e65b233_max_656x437.jpg",
   "finish": [
    "red",
    "cream",
    "white"
   ],
-  "tiles": "slate",
-  "plot": "END"
+  "tiles": "red",
+  "plot": "END",
+  "reference": "74",
+  "additional_solid_rings": [
+   [
+    [
+     1175.091,
+     101.936
+    ],
+    [
+     1174.813,
+     97.198
+    ],
+    [
+     1174.264,
+     97.23
+    ],
+    [
+     1174.543,
+     101.988
+    ],
+    [
+     1176.115,
+     114.094
+    ],
+    [
+     1176.66,
+     114.023
+    ]
+   ]
+  ],
+  "pin": {
+   "label": "74, Inkerman Road, Southampton SO19 9DA",
+   "enu": [
+    1165.05,
+    107.47
+   ],
+   "lat_lon": [
+    50.89632,
+    -1.37394
+   ],
+   "inset": 2.36,
+   "url": "https://www.rightmove.co.uk/house-prices/so19-9da.html"
+  },
+  "audit_address": "Inkerman Road"
  },
  "way/810251051": {
   "title": "72 Inkerman Road",
@@ -766,8 +809,8 @@
    25.68
   ],
   "fov": 62,
-  "observed": "Flat 3 shows the paired windows, narrow outer light, right porch, four bins, boundary fence and tree. Flat 1 shows the pale door and braced canopy close up. Flat 2 shows the rear gable and second door. Its sale pin lands 3.15 m inside this outline. The red flank on the right also matches the 51 image.",
-  "change": "Fit the lower front pitch and level centre of the roof. Add gable bracing, pale entrance and covered rear door. Move the four bins inward from the generated driving lane.",
+  "observed": "Flat 3 shows the paired windows, narrow outer light, right porch, four bins, boundary fence and tree. Flat 1 shows the pale door and braced canopy close up. Flat 2 shows the rear gable and second door. Its sale pin lands 3.15 m inside this outline. The red flank on the right also matches the 51 image. A close inspection of Flat 3 shows a rectangular pale grey panel within the front gable, different from the diagonal braces visible at the back of Flat 1. Glazing or solid infill is unresolved.",
+  "change": "Fit the pale inset in the front gable and the white bracing on the rear. Retain the lighter entrance with dark brick arch, covered rear door and inward bin positions.",
   "unknown": "Window trim, brick tones and exact fence offset remain approximate. Boundary fence omitted where the driving grid reaches the edge of the approach. The rear photograph predates the current porch finish.",
   "rights": "Reference only. No photograph redistributed.",
   "anchor": "FLAT3",

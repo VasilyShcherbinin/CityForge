@@ -163,11 +163,19 @@ class Plot(House):
             0.167,
             SLATE,
         )
-        self.arch(-2.776, 0, WHITE)
-        self.door(-2.776, 0.883, self.base + 1.891, OAK, boards=False)
-        for x in (-0.586, 2.106):
-            self.sash_window(x, 3.597, 1.037, 1.234)
-            self.sash_window(x, 0.898, 1.111, 1.302)
+        # Northbrook side of the corner in the No 32B exterior.
+        self.box(-3.591, -0.042, -0.75, 0.458, 0.185, 6.648, IVORY, "paint")
+        opening(self, -1.758, 0.102, 4.378, 2.647, 1.044, 4, 1, WHITE)
+        self.box(-1.758, -0.257, 4.998, 1.33, 0.084, 0.071, WHITE, "paint")
+        self.box(-2.973, -0.19, 3.215, 0.287, 0.425, 0.198, DARKGREY, "paint")
+        self.box(-1.962, -0.136, 2.879, 0.249, 0.207, 0.377, IVORY, "paint")
+        self.box(0.984, -0.058, -0.382, 2.795, 0.171, 2.954, DARKGREY, "paint")
+        for j in range(20):
+            self.box(
+                0.984, -0.152, -0.272 + j * 0.142, 2.636, 0.083, 0.139, FRAME, "paint"
+            )
+        self.box(0.984, -0.167, 2.554, 2.862, 0.288, 0.149, WHITE, "paint")
+        self.sash_window(2.598, 3.954, 1.132, 1.441)
         self.pipe(3.609, 5.631, colour=INK)
         self.box(0, -0.086, 5.673, 7.652, 0.168, 0.116, IVORY, "paint")
         self.run(6)

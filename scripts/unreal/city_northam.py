@@ -7,6 +7,7 @@ where attributable. The register distinguishes the inferred continuations.
 
 import json
 from functools import lru_cache
+from itertools import pairwise
 from math import atan2, cos, pi, sin
 from pathlib import Path
 
@@ -703,6 +704,217 @@ class Plot(Shop):
             self.box(x, y - 0.256, g + 1.117, 0.337, 0.036, 0.073, BLACK)
             self.box(x, y - 0.254, g + 0.688, 0.182, 0.041, 0.239, IVORY)
 
+    def auction_row(self):
+        n = self.number
+        b = self.base
+        w = self.width
+        cap = self.eave
+        if n in ("18680", "18683"):
+            left = n == "18680"
+            blue = (51, 100, 158)
+            # The terrain rises towards the corner. Set the shared sign
+            # in absolute levels so neither the fascia nor text steps.
+            z = 9.318 - self.z
+            opening(self, 0, 0.141, cap - 2.09, 1.139, 1.71, 1, 2, WHITE)
+            self.box(0, -0.295, z, w + 0.015, 0.621, 0.706, blue, "paint")
+            logo(
+                self,
+                "A.R." if left else "COACHES",
+                0.98 if left else -0.754,
+                0.618,
+                z + 0.361,
+                1.826 if left else 3.141,
+                0.412,
+                WHITE,
+                None,
+            )
+            a = -w / 2 + 0.071
+            end = w / 2 - (0.079 if left else 1.147)
+            x = (a + end) / 2
+            self.box(x, -0.148, -0.42, end - a, 0.329, b + 1.182, IVORY, "paint")
+            opening(
+                self,
+                x,
+                0.35,
+                b + 0.803,
+                end - a - 0.083,
+                z - b - 0.926,
+                5 if left else 4,
+                1,
+                blue,
+            )
+            if not left:
+                for j, u in enumerate((0.023, 0.911)):
+                    y = -1.966 - j * 0.174
+                    ground = self.surface(u, y)
+                    self.box(
+                        u, y, ground - 0.129, 0.67, 0.753, 1.218, (61, 86, 55), "paint"
+                    )
+                    self.box(
+                        u, y, ground + 1.084, 0.703, 0.793, 0.086, (58, 91, 57), "paint"
+                    )
+                self.door_leaf(w / 2 - 0.604, b, BLACK, True)
+                opening(
+                    self,
+                    w / 2 - 0.604,
+                    0.115,
+                    b + 2.1,
+                    0.882,
+                    z - b - 2.227,
+                    1,
+                    1,
+                    BLACK,
+                )
+            else:
+                for u in (-1.352, -0.36):
+                    ground = self.surface(u, -1.183)
+                    self.box(
+                        u,
+                        -1.183,
+                        ground - 0.169,
+                        0.662,
+                        0.723,
+                        1.214,
+                        (51, 87, 65),
+                        "paint",
+                    )
+                    self.box(
+                        u,
+                        -1.183,
+                        ground + 1.034,
+                        0.706,
+                        0.761,
+                        0.103,
+                        (52, 79, 58),
+                        "paint",
+                    )
+                self.box(-2.129, -0.698, b - 0.354, 0.119, 0.119, 3.736, SLATE, "paint")
+                self.box(-2.129, -0.723, b + 2.681, 0.378, 0.126, 0.468, IVORY, "paint")
+                self.box(-2.129, -0.796, b + 2.692, 0.315, 0.039, 0.138, NAVY, "paint")
+            return
+        if n == "18677":
+            x = -0.579
+            opening(self, x, 0.09, cap - 2.274, 1.305, 1.846, 1, 2, BLACK)
+            self.box(x, -0.27, b - 0.473, 3.211, 0.679, 1.418, WHITE, "paint")
+            opening(self, x, 0.656, b + 0.871, 3.012, 1.816, 3, 1, BLACK)
+            self.box(x, -0.319, b + 2.831, 3.264, 0.769, 0.587, BLACK, "paint")
+            for i in range(27):
+                self.box(
+                    x - 1.544 + i * 0.119,
+                    -0.713,
+                    b + 2.841,
+                    0.016,
+                    0.034,
+                    0.563,
+                    (56, 56, 57),
+                    "paint",
+                )
+            self.door_leaf(1.619, b, BLACK, True)
+            self.box(1.62, -0.311, b + 0.473, 0.052, 0.08, 1.22, BLACK, "paint")
+            opening(self, 1.62, 0.114, b + 2.123, 0.978, 0.694, 1, 1, BLACK)
+            self.box(0.01, -0.864, b - 0.442, 4.474, 1.789, 0.466, WHITE, "stone")
+            for i in range(21):
+                u = -2.132 + i * 0.158
+                tube(
+                    self,
+                    u,
+                    -1.705,
+                    [
+                        (b, 0.013),
+                        (b + 0.966, 0.013),
+                        (b + 1.036, 0.043),
+                        (b + 1.137, 0.008),
+                    ],
+                    BLACK,
+                    5,
+                )
+            for v in (0.126, 0.883, 0.986):
+                self.box(-0.541, -1.705, b + v, 3.203, 0.036, 0.038, BLACK, "paint")
+            for i in (-1, 1):
+                for sign in (-1, 1):
+                    for a, c in pairwise(np.linspace(0, 2 * pi, 10)):
+                        self.poly(
+                            [
+                                (
+                                    -0.54 + i * 0.765 + sign * 0.092 + r * cos(t),
+                                    -1.722,
+                                    b + 0.682 + r * 1.644 * sin(t),
+                                )
+                                for t, r in (
+                                    (a, 0.079),
+                                    (a, 0.097),
+                                    (c, 0.097),
+                                    (c, 0.079),
+                                )
+                            ],
+                            BLACK,
+                            "paint",
+                        )
+            u = -1.938
+            tube(
+                self,
+                u,
+                -1.915,
+                [
+                    (b - 0.781, 0.117),
+                    (b + 1.004, 0.112),
+                    (b + 1.306, 0.071),
+                    (b + 4.41, 0.061),
+                    (b + 4.531, 0.178),
+                ],
+                BLACK,
+                10,
+            )
+            tube(self, u, -1.915, [(b + 4.532, 0.161), (b + 4.877, 0.273)], IVORY, 6)
+            tube(self, u, -1.915, [(b + 4.867, 0.311), (b + 5.13, 0.027)], BLACK, 6)
+            return
+        for i in (-1, 1):
+            x = i * w * 0.25
+            self.sash(x, cap - 2.18, 1.158, 1.673, WHITE)
+            self.arch(x + 1.389, 0, HEATH)
+            self.door_leaf(x + 1.389, b, WHITE if i < 0 else (42, 78, 54), i < 0)
+            opening(self, x - 0.663, 0.23, b + 0.894, 2.684, 1.902, 3, 1, IVORY)
+            self.box(x - 0.663, -0.199, b + 2.786, 2.999, 0.436, 0.432, WHITE, "paint")
+            if i < 0:
+                for text, z in (("HIJAMA & CUPPING", 3.096), ("THERAPY", 2.904)):
+                    logo(
+                        self,
+                        text,
+                        x - 0.663,
+                        0.424,
+                        b + z,
+                        2.51 if z > 3 else 1.29,
+                        0.159,
+                        (139, 27, 31),
+                        None,
+                    )
+                self.box(
+                    x - 0.01,
+                    -0.344,
+                    b + 0.193,
+                    3.938,
+                    0.74,
+                    0.624,
+                    (48, 53, 60),
+                    "paint",
+                )
+                for u in np.linspace(x - 2.17, x + 0.798, 18):
+                    self.box(u, -1.099, b - 0.314, 0.023, 0.031, 1.283, BLACK, "paint")
+                for z in (0.08, 0.821):
+                    self.box(
+                        x - 0.685, -1.099, b + z, 3.008, 0.035, 0.038, BLACK, "paint"
+                    )
+                for u in np.linspace(x - 1.898, x + 0.565, 14):
+                    self.box(u, -0.421, b + 0.921, 0.023, 0.031, 1.831, ASH, "paint")
+                tube(
+                    self,
+                    x - 0.959,
+                    -0.16,
+                    [(cap - 1.332, 0.122), (cap - 1.036, 0.122)],
+                    DARK,
+                    8,
+                )
+
     def generate(self):
         self.mass()
         s = self.style
@@ -711,7 +923,53 @@ class Plot(Shop):
             return
         if s != "endpair":
             self.trim()
-        if s in ("house", "bayhouse", "bow", "end"):
+        if self.number == "18689":
+            for x in (-2.023, 1.823):
+                self.sash(x, self.eave - 2.281, 1.379, 1.664, WHITE, 2, 2)
+            self.door_leaf(-2.936, self.base, BLACK, True)
+            self.door_leaf(-0.427, self.base, BLACK, True)
+            opening(self, -1.921, 0.219, self.base + 0.44, 0.887, 2.012, 1, 1, BLACK)
+            opening(self, 1.867, 0.266, self.base + 0.491, 3.304, 2.022, 2, 1, BLACK)
+            self.box(
+                0, -0.209, self.base + 2.585, self.width, 0.511, 0.654, BLACK, "paint"
+            )
+            logo(
+                self,
+                "BARBERS",
+                1.436,
+                0.477,
+                self.base + 2.919,
+                1.884,
+                0.231,
+                WHITE,
+                None,
+            )
+            for j in range(14):
+                self.box(
+                    -1.204,
+                    -0.519,
+                    self.base + 2.467 + 0.083 * j,
+                    0.186,
+                    0.204,
+                    0.084,
+                    (WHITE, RED, WHITE, NAVY)[j % 4],
+                    "paint",
+                )
+            tube(
+                self,
+                -1.204,
+                -0.517,
+                [
+                    (self.base + 3.621, 0.114),
+                    (self.base + 3.697, 0.101),
+                    (self.base + 3.731, 0.021),
+                ],
+                ASH,
+                8,
+            )
+        elif self.number in ("18684", "18677", "18683", "18680"):
+            self.auction_row()
+        elif s in ("house", "bayhouse", "bow", "end"):
             self.victorian()
         elif s == "triplet":
             self.grouped()

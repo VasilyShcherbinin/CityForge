@@ -359,6 +359,83 @@ class Court(Terrace):
             )
         b(self.width / 2 - 0.12, -2.341, z - 0.415, 0.184, 4.542, 1.169, BRICK, "brick")
 
+    def stepped(self, n):
+        # Nos 26 and 27 face the same court from a different alignment.
+        # The last house reverses the tower and uses a glazed garage leaf.
+        from port_harbour import opening
+
+        z, b = self.base, self.box
+        self.high, self.pitch, self.peak = {
+            26: (9.069, 0.904, 2.297),
+            27: (9.13, 0.956, 3.478),
+            31: (9.211, 0.952, 2.814),
+            32: (9.081, 0.951, 2.847),
+        }[n]
+        self.eave = self.high - self.peak * self.pitch
+        self.envelope()
+        centre = -1.537 if n == 27 else 0.096
+        sign = -1 if n == 27 else 1
+        tower = centre + sign * 2.369
+        window = centre - sign * 2.112
+        self.paved(centre, 1.34, 5.918)
+        self.paved(tower, 2.334, 5.896)
+        if n == 27:
+            b(tower, 0.617, z - 0.923, 2.5, 1.598, 7.861, BRICK, "brick")
+            self.garage(tower, -0.191, 2.27, z, WHITE)
+            opening(self, tower, 0.408, z + 1.239, 1.887, 0.606, 4, 1, WHITE)
+        else:
+            b(tower, -0.353, z - 0.929, 2.279, 0.849, 3.314, BRICK, "brick")
+            self.light(tower, 0.797, z + 0.698, 1.564, 1.268, 3)
+        self.shed(tower, 2.382, z + 2.214)
+        # Exposed overhang at the high window beside the arch.
+        b(tower, -0.104, z + 2.677, 2.226, 0.353, 4.355, BRICK, "brick")
+        for elev in (3.256, 5.547):
+            opening(self, tower, 0.31, z + elev, 1.284, 1.112, 2, 1, WHITE)
+            b(tower, -0.306, z + elev - 0.087, 1.397, 0.227, 0.093, BELT, "stone")
+        b(tower, -0.205, z + 6.986, 2.374, 0.591, 0.187, TILES, "tile")
+        b(tower, 0.788, z + 6.402, 2.226, 1.63, 0.682, BRICK, "brick")
+        b(centre, -0.037, z + 0.018, 1.974, 0.131, 2.32, DARK)
+        self.door = DARK if n == 27 else (177, 181, 181)
+        self.entry(centre - 0.339 * sign, -0.092, 1.031, z, False)
+        opening(
+            self, centre + 0.553 * sign, 0.133, z + 1.133, 0.595, 0.786, 1, 1, WHITE
+        )
+        b(centre, -0.109, z + 2.348, 2.092, 0.318, 0.207, BELT, "stone")
+        opening(self, centre, 0.077, z + 3.313, 0.727, 1.216, 1, 1, WHITE)
+        self.arch_head(centre, z + 4.443, WHITE)
+        b(window, -0.049, z + 2.858, 1.609, 0.384, 1.936, WHITE)
+        opening(self, window, 0.253, z + 3.031, 1.534, 1.636, 2, 1, WHITE)
+        b(window, -0.138, z + 4.783, 1.701, 0.481, 0.118, (106, 68, 53), "tile")
+        for i in (-1, 1):
+            b(window + i * 0.47, -0.082, z + 2.683, 0.113, 0.278, 0.272, (77, 57, 45))
+        opening(self, window, 0.082, z + 0.85, 1.532, 1.212, 2, 1, WHITE)
+        for x, w in [(window, 1.403), (centre, 0.982)]:
+            b(x, 0.991, z + 5.981, w, 2.034, 1.214, WHITE)
+            opening(
+                self,
+                x,
+                0.079,
+                z + 6.072,
+                w - 0.159,
+                1.057,
+                2 if x == window else 1,
+                1,
+                WHITE,
+            )
+            b(x, 0.949, z + 7.182, w + 0.111, 2.097, 0.087, SLATE, "tile")
+        if n == 31:
+            for j in range(12):
+                b(
+                    3.458 - 0.178 * np.cos(j * 1.33),
+                    -0.331,
+                    z + j * 0.453,
+                    0.525,
+                    0.666,
+                    0.73,
+                    (72, 90, 54),
+                    "paint",
+                )
+
     def loft(self, n):
         z = self.base
         b = self.box
@@ -391,10 +468,205 @@ class Court(Terrace):
         if n == 38:
             self.outer()
 
+    def south_row(self, n):
+        # Rear of 28-30 seen above the boundary from 40. Do not retain
+        # the centred, single bank of first-floor windows on this side.
+        from port_harbour import opening
+
+        self.high = 22.26 - self.z
+        self.peak = 4.735
+        self.pitch = 0.589
+        self.eave = self.high - self.peak * self.pitch
+        prism(
+            self,
+            self.shape,
+            -1.59,
+            self.high,
+            self.wall,
+            self.role,
+            1,
+            self.peak,
+            self.pitch,
+            TILES,
+        )
+        self.court(n)
+        self.angles.append((np.pi, 0, 8.552))
+        base = 18.03 - self.z
+        self.studs(0, 0, base, self.width, 5.043 - base)
+        centres = {28: (-1.134, 1.315), 29: (-1.176, 1.039), 30: (-1.275, 1.203)}
+        for i, x in enumerate(centres[n]):
+            opening(
+                self, x, 0.156, base + 0.313, 1.391 if i else 1.181, 1.167, 2, 1, WHITE
+            )
+            self.box(x, -0.195, base + 0.196, 1.588, 0.209, 0.101, BELT, "stone")
+            self.box(x, -0.049, base - 0.416, 1.661, 0.125, 0.226, BELT, "brick")
+        self.box(0, -0.109, 4.954, self.width, 0.196, 0.151, DARK)
+        self.box(2.413, -0.093, -0.295, 0.111, 0.159, 5.267, DARK)
+        opening(self, 0, 0.052, 0.827, 2.4, 1.257, 3, 1, FRAME)
+        for x in {28: (0.207,), 29: (-1.126,), 30: (-1.144, 1.314)}[n]:
+            self.box(
+                x,
+                0.846,
+                self.high - 1.847,
+                0.293,
+                0.245,
+                0.162,
+                (164, 146, 122),
+                "stone",
+            )
+        self.angles.pop()
+
+    def mews(self, n):
+        # Four-house terrace continues beyond the north edge of the study.
+        # Dark frames, herringbone infills, shallow window gables and porches.
+        from old_holyrood import beam
+        from port_harbour import opening
+
+        z, b = self.base, self.box
+        hand = 1 if n == 53 else -1
+        wood = (69, 48, 43)
+        # EA P_13093, first returns inset 24 cm. Fit the two roof
+        # pitches above each offset in the front wall independently.
+        self.high, self.pitch, self.peak = {
+            52: (7.892, 0.822, 4.806),
+            53: (7.852, 0.812, 4.523),
+            54: (7.795, 0.807, 4.720),
+        }[n]
+        self.eave = self.high - self.pitch * self.peak
+        self.frame = wood
+        self.door = (106, 53, 43)
+        self.tile = (113, 95, 76)
+        self.envelope()
+        w = self.width
+        x, d = hand * 0.764, -hand * 1.448
+        self.entry(d, 0, 1.085, z, False)
+        self.paved(d, 1.185, 1.832)
+        self.shed(d, 1.402, z + 2.231)
+        for side in (-1, 1):
+            beam(
+                self,
+                (d + side * 0.54, -0.097, z + 1.866),
+                (d + side * 0.54, -0.936, z + 2.244),
+                0.054,
+                wood,
+                4,
+            )
+        opening(self, x, 0.087, z + 0.809, 1.939, 1.368, 3, 1, wood)
+        b(x, -0.104, z + 0.691, 2.031, 0.245, 0.117, wood)
+        for j in range(19):
+            b(
+                x + (j - 9) * 0.107,
+                -0.019,
+                z + 2.235,
+                0.091,
+                0.056,
+                0.237,
+                (153 + (j % 4) * 8, 78, 44),
+                "brick",
+            )
+        b(0, -0.073, z + 2.546, w, 0.139, 0.148, wood)
+        for xx in (-w / 2 + 0.086, -hand * 0.787, x - 0.801, x + 0.801, w / 2 - 0.086):
+            b(xx, -0.079, z + 2.636, 0.104, 0.148, 1.201, wood)
+        b(0, -0.091, self.eave - 0.107, w, 0.207, 0.173, wood)
+        b(x, -0.091, z + 3.475, 1.667, 0.201, 1.648, BRICK, "brick")
+        opening(self, x, 0.217, z + 3.599, 1.4, 1.458, 2, 1, wood)
+        # Extend the cross gable back into the main roof to close both cheeks.
+        l, r = x - 0.857, x + 0.857
+        self.poly(
+            [(l, -0.231, z + 5.036), (r, -0.231, z + 5.036), (x, -0.231, z + 5.786)],
+            (159, 125, 98),
+            "paint",
+        )
+        b(x, 0.722, z + 3.776, 1.667, 1.691, 1.281, BRICK, "brick")
+        for j in range(11):
+            b(
+                x,
+                -0.249,
+                z + 5.018 + j * 0.062,
+                1.588 - j * 0.14,
+                0.047,
+                0.064,
+                (154, 118, 94),
+            )
+        for xx in (l, r):
+            self.poly(
+                [
+                    (xx, -0.231, z + 5.035),
+                    (xx, 0.561, z + 5.035),
+                    (xx, -0.231, z + 3.829),
+                ],
+                BRICK,
+                "brick",
+            )
+            self.poly(
+                [
+                    (xx, -0.313, z + 5.061),
+                    (x, -0.313, z + 5.842),
+                    (x, 2.706, z + 5.842),
+                    (xx, 2.706, z + 5.061),
+                ],
+                self.tile,
+                "tile",
+            )
+            beam(self, (xx, -0.321, z + 5.052), (x, -0.321, z + 5.843), 0.082, wood, 4)
+        for centre, width, height in [(d, 1.108, 1.031), (x, 1.348, 0.773)]:
+            # Use short alternating painted joints over the brick infill.
+            for j in range(5):
+                left = centre + width * (j / 5 - 0.5)
+                deep = -0.045 if centre == d else -0.049
+                for t in np.arange(0.042, height - 0.2, 0.237):
+                    a, c = t, t + 0.171
+                    if j % 2:
+                        a, c = c, a
+                    beam(
+                        self,
+                        (left, deep, z + 2.667 + a),
+                        (left + width * 0.2, deep, z + 2.667 + c),
+                        0.011,
+                        (177, 134, 96),
+                        4,
+                    )
+        if n == 53:
+            for j in range(5):
+                b(
+                    x + (j - 2) * 0.338,
+                    -0.233,
+                    z + 0.554,
+                    0.267,
+                    0.199,
+                    0.147,
+                    (143, 65, 37),
+                    "paint",
+                )
+            b(d - 0.692, -0.173, z + 1.728, 0.152, 0.225, 0.315, (189, 142, 86))
+            b(-0.677, -0.117, z + 0.316, 0.332, 0.25, 0.481, (148, 123, 96))
+            for i, col in enumerate(((36, 64, 86), (64, 97, 58))):
+                xx = -1.941 + i * 0.552
+                b(xx, -1.403, z - 0.245, 0.498, 0.561, 1.133, col)
+                b(xx, -1.402, z + 0.886, 0.535, 0.592, 0.084, col)
+        if n == 54:
+            for j in range(5):
+                b(
+                    -1.906 + 0.526 * j,
+                    -0.723,
+                    z - 0.219,
+                    0.584,
+                    0.636,
+                    0.445 + j % 2 * 0.119,
+                    (83, 95, 56),
+                )
+        b(-w / 2 + 0.075, -0.158, z - 0.432, 0.085, 0.11, self.eave - z + 0.349, wood)
+
     def draw(self, n):
         b = self.box
         w, z = self.width, self.base
-        if n > 4000:
+        if n in (26, 27, 31, 32):
+            self.stepped(n)
+        elif 28 <= n <= 30:
+            self.south_row(n)
+        elif 52 <= n <= 54:
+            self.mews(n)
+        elif n > 4000:
             peak = self.cut * 0.5
             prism(self, self.shape, -1.207, 3.573, BRICK, "brick", 1, peak, 0.41, TILES)
             count = round(w / 2.71)

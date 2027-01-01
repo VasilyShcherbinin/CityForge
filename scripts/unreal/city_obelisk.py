@@ -440,6 +440,8 @@ def yellow_pair(m, s, w, h):
         for u in (-0.713, 0.813):
             win(m, u, z + h - 2.064, 0.586, 1.347, 1, 2, WHITE)
         m.angles.pop()
+    trim(m, -w / 2 + 0.065, 0.15, z - 0.339, 0.108, h + 0.38, (166, 157, 135), 0.174)
+    trim(m, 0, 0.163, z + h - 0.209, w, 0.137, GREY, 0.366)
     for t in (0.899, h - 2.139):
         if yellow:
             for x in (-0.716, 0.716):
@@ -692,12 +694,12 @@ def detached(m, s, w, h, q):
             win(m, 5.357, z + t, 1.613, 1.337, 2, 2, WHITE, -0.237)
 
 
-def hipped(m, site, bounds, z, eave, ridge, c, role):
+def hipped(m, site, bounds, z, eave, ridge, c, role, *, hip_run=None):
     # Subdivide each face of the hip at every surveyed corner instead of
     # stretching a rectangular roof across open access or a dropped wing.
     x, y, r, t = bounds
     mid = (y + t) * 0.5
-    cut = min((r - x) * 0.273, (t - y) * 0.447)
+    cut = hip_run or min((r - x) * 0.273, (t - y) * 0.447)
     a, b, d, f = (x, y), (r, y), (r, t), (x, t)
     u, v = (x + cut, mid), (r - cut, mid)
 
@@ -743,23 +745,49 @@ def build(m, key):
     if split >= t - 0.02:
         split = t + 0.025
     if n == "59":
-        # The white garage and brick lobby have a short low front.
-        # Behind them the scan climbs sharply to the main roof height.
-        annexe = p.intersection(
-            sh.box(x - 0.03, -0.01, -2.365, 4.246).union(
-                sh.box(x - 0.03, -0.01, -5.972, split)
-            )
+        # The sold view predates application 10/01206/FUL. In 2024 a
+        # transverse hip extends over the lobby, leaving a low strip at
+        # the outer end of the garage. Keep the original plan perimeter.
+        garage = p.intersection(sh.box(x - 0.04, 3.92, -2.35, split))
+        low = garage.intersection(sh.box(x - 0.05, 3.91, -5.943, split))
+        upper = garage.difference(low)
+        zone(m, low, low.bounds, z - 0.729, z + 2.629, z + 2.837, BRICK)
+        hipped(
+            m,
+            upper,
+            (-5.975, 3.975, -0.552, 10.874),
+            z - 0.746,
+            26.042,
+            27.716,
+            BRICK,
+            "brick",
+            hip_run=2.564,
         )
-        trim(m, -4.17, -4.207, z - 0.292, 3.492, 5.934, BRICK, 0.118, "brick")
-        m.box(-2.354, 2.125, z - 0.508, 0.052, 4.249, h + 0.469, BRICK, "brick")
-        zone(m, annexe, annexe.bounds, z - 0.722, z + 2.778, z + 3.29, BRICK)
-        x = -5.972
-        p = p.difference(annexe)
+        # Exposed red flank with the two historic stair lights.
+        m.box(-2.366, 2.032, z - 0.502, 0.075, 4.064, 26.412 - z, BRICK, "brick")
+        trim(m, -4.132, -3.962, 25.876, 3.682, 0.198, SILL, 0.231)
+        trim(m, -5.942, -3.914, z + 2.707, 0.107, 3.351, DARK, 0.119)
+        p = p.difference(garage)
+        x = -2.35
     bounds = (x - 0.02, y - 0.003, r + 0.01, split)
-    if n in (
+    if n in ("59", "61,61A"):
+        # Shared ridge and cornice run across the party line, despite
+        # separate local bases and the 18 cm difference in ground datum.
+        ends = (-2.388, 7.193) if n == "59" else (-7.161, 2.432)
+        hipped(
+            m,
+            p,
+            (ends[0], -0.02, ends[1], 10.853),
+            z - 0.754,
+            25.932,
+            28.259,
+            c,
+            role,
+            hip_run=4.59,
+        )
+        h = 25.932 - z
+    elif n in (
         "79,81",
-        "59",
-        "61,61A",
         "6",
         "29,31",
         "37",

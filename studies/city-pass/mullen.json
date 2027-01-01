@@ -16,9 +16,9 @@
   ],
   "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175747/260140",
   "aerial_sha256": "4d4b52c2c93c1dab9a789a212e5f486e7d5fec1c4e6e5e4508a113f162ddcfa5",
-  "observed": "Southwest block across the lawn. Low pitched roof and broad rectangular outline with two floors. Nearby Swanage Close uses white framed horizontal windows, pale panels and low brickwork.",
-  "change": "Fit the individual ridge and block length to the May survey. Set a pair of floors, grouped doors, repeated window bays and entrance pads toward the shared grounds.",
-  "unknown": "Neighbourhood photo only. Verify brick and panel colours, number of stair cores, entrance side and both main elevations. Context or partial evidence only. Keep provisional.",
+  "observed": "Southwest block across the lawn. Low pitched roof and broad rectangular outline with two floors. Nearby Swanage Close uses white framed horizontal windows, pale panels and low brickwork. EA last returns on 7 May 2024 show 43 points in a continuous low strip at median 24.418 m ODN between x = -10.20 and 9.97 m. At least one per metre. Use edge 3, within the frontage width, -1.60 < y < 0.95 and height 2.62 +/- 0.13 m above datum.",
+  "change": "Fit the individual ridge and block length to the May survey. Set a pair of floors, grouped doors, repeated window bays and entrance pads toward the shared grounds. Replace short caps over individual entries with one shared canopy at the observed height. Model a 0.76 m projection from the retained footprint, with pale soffit, dark drip edge and small brackets.",
+  "unknown": "Neighbourhood photo only. Verify brick and panel colours, number of stair cores, entrance side and both main elevations. Context or partial evidence only. Keep provisional. The canopy interpretation, projection, brackets and colours are provisional. Some of the measured strip falls inside the retained footprint.",
   "rights": "Photographs and Esri imagery for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
   "eye": [
    1073.745,
@@ -84,6 +84,18 @@
    "count": 795,
    "solid": 795,
    "road": 0
+  },
+  "canopy": {
+   "reach_m": 0.76,
+   "relative_top_m": 2.598,
+   "top_odn": 24.418,
+   "count": 43,
+   "bounds": [
+    -10.197,
+    9.968,
+    -0.684,
+    0.234
+   ]
   }
  },
  "way/758320327": {
@@ -103,9 +115,9 @@
   ],
   "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175746/260141",
   "aerial_sha256": "15bcdb7b09c6c7c84f01552d4d697e6db49626092aae41ffccc786b265ef05dc",
-  "observed": "Middle range opposite the south block. Low pitched roof and broad rectangular outline with two floors. Nearby Swanage Close uses white framed horizontal windows, pale panels and low brickwork.",
-  "change": "Fit the individual ridge and block length to the May survey. Set a pair of floors, grouped doors, repeated window bays and entrance pads toward the shared grounds.",
-  "unknown": "Neighbourhood photo only. Verify brick and panel colours, number of stair cores, entrance side and both main elevations. Context or partial evidence only. Keep provisional.",
+  "observed": "Middle range opposite the south block. Low pitched roof and broad rectangular outline with two floors. Nearby Swanage Close uses white framed horizontal windows, pale panels and low brickwork. EA last returns on 7 May 2024 show 44 points in a continuous low strip at median 25.120 m ODN between x = -10.49 and 10.12 m. At least one per metre. Use edge 3, within the frontage width, -1.60 < y < 0.95 and height 2.62 +/- 0.13 m above datum.",
+  "change": "Fit the individual ridge and block length to the May survey. Set a pair of floors, grouped doors, repeated window bays and entrance pads toward the shared grounds. Replace short caps over individual entries with one shared canopy at the observed height. Model a 0.37 m projection from the retained footprint, with pale soffit, dark drip edge and small brackets.",
+  "unknown": "Neighbourhood photo only. Verify brick and panel colours, number of stair cores, entrance side and both main elevations. Context or partial evidence only. Keep provisional. The canopy interpretation, projection, brackets and colours are provisional. Some of the measured strip falls inside the retained footprint.",
   "rights": "Photographs and Esri imagery for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
   "eye": [
    1093.878,
@@ -171,6 +183,18 @@
    "count": 795,
    "solid": 795,
    "road": 0
+  },
+  "canopy": {
+   "reach_m": 0.37,
+   "relative_top_m": 2.67,
+   "top_odn": 25.12,
+   "count": 44,
+   "bounds": [
+    -10.493,
+    10.116,
+    -0.27,
+    0.647
+   ]
   }
  },
  "way/758320331": {
@@ -190,9 +214,9 @@
   ],
   "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175746/260141",
   "aerial_sha256": "15bcdb7b09c6c7c84f01552d4d697e6db49626092aae41ffccc786b265ef05dc",
-  "observed": "Long northeast block beside the approach. Low pitched roof and broad rectangular outline with two floors. Nearby Swanage Close uses white framed horizontal windows, pale panels and low brickwork.",
-  "change": "Fit the individual ridge and block length to the May survey. Set a pair of floors, grouped doors, repeated window bays and entrance pads toward the shared grounds.",
-  "unknown": "Neighbourhood photo only. Verify brick and panel colours, number of stair cores, entrance side and both main elevations. Context or partial evidence only. Keep provisional.",
+  "observed": "Long northeast block beside the approach. Low pitched roof and broad rectangular outline with two floors. Nearby Swanage Close uses white framed horizontal windows, pale panels and low brickwork. EA last returns on 7 May 2024 show 73 points in a continuous low strip at median 25.180 m ODN between x = -17.28 and 17.93 m. At least one per metre. Use edge 3, within the frontage width, -1.60 < y < 0.95 and height 2.62 +/- 0.13 m above datum.",
+  "change": "Fit the individual ridge and block length to the May survey. Set a pair of floors, grouped doors, repeated window bays and entrance pads toward the shared grounds. Replace short caps over individual entries with one shared canopy at the observed height. Model a 1.10 m projection from the retained footprint, with pale soffit, dark drip edge and small brackets.",
+  "unknown": "Neighbourhood photo only. Verify brick and panel colours, number of stair cores, entrance side and both main elevations. Context or partial evidence only. Keep provisional. The canopy interpretation, projection, brackets and colours are provisional. Some of the measured strip falls inside the retained footprint.",
   "rights": "Photographs and Esri imagery for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
   "eye": [
    1082.47,
@@ -258,6 +282,18 @@
    "count": 1285,
    "solid": 1285,
    "road": 0
+  },
+  "canopy": {
+   "reach_m": 1.1,
+   "relative_top_m": 2.61,
+   "top_odn": 25.18,
+   "count": 73,
+   "bounds": [
+    -17.277,
+    17.935,
+    -1.079,
+    0.477
+   ]
   }
  },
  "way/759983717": {

@@ -292,17 +292,326 @@ def villa(m, s, w, h, q):
         trim(m, 0, 0.681, z + 2.643, 1.891, 0.192, WHITE, 0.713)
 
 
+def garden_row(m, s, p, w, z, bounds, h, c):
+    """Oak Road gardens face west. The smaller kitchen windows face the service road."""
+    from west_gate import prism
+
+    n = int(s["number"])
+    length = p.bounds[3]
+    # The survey shows lean-to porches at the service side. The generated
+    # road abuts the existing outline. Build the lobby against a recessed
+    # wall inside it until the lane width is resurveyed.
+    inset = s["entry_setback"]
+    lower = p.intersection(sh.box(-10, -1, 10, length - inset))
+    level = z + 2.631
+    prism(m, lower, z - 1.312, level + 0.018, c, "brick", roof=None)
+    zone(m, p, bounds, level, s["eave"], s["ridge"], c, "brick", 1)
+    soffit = p.intersection(sh.box(-10, length - inset, 10, 15))
+    for face in sh.get_parts(sh.constrained_delaunay_triangles(soffit)):
+        if face.area > 0.001:
+            m.poly(
+                [
+                    (*v, level)
+                    for v in list(sh.orient_polygons(face).exterior.coords)[:3][::-1]
+                ],
+                SILL,
+                "paint",
+            )
+    # The view across the lawn at No 26 shows pale alternating upper
+    # panels, broad sitting-room windows and opposite-handed patio doors.
+    sign_side = 1 if n in (22, 26, 30) else -1
+    if sign_side < 0:
+        trim(m, 0, 0.073, z + 2.359, w - 0.023, h - 2.39, WHITE, 0.133, "paint")
+    trim(m, 0, 0.086, z + h - 0.131, w - 0.05, 0.117, WHITE, 0.177)
+    trim(m, -w * 0.5 + 0.071, 0.124, z - 0.357, 0.083, h + 0.322, SLATE, 0.123)
+    win(m, -sign_side * 0.331, z + h - 1.493, 2.284, 1.144, 3, 1, WHITE, 0.179)
+    win(m, -sign_side * 0.367, z + 0.808, 2.759, 1.438, 3, 1, WHITE, 0.096)
+    entry_garden = sign_side * 1.561
+    trim(m, entry_garden, 0.103, z - 0.111, 0.989, 2.373, WHITE, 0.123)
+    win(m, entry_garden, z + 0.491, 0.816, 1.572, 1, 1, WHITE, 0.204)
+    if n in (22, 26, 30):
+        stack(m, -w / 2 + 0.375, length * 0.494, s["ridge"])
+    if n == 26:
+        for i in range(3):
+            trim(
+                m,
+                entry_garden,
+                0.421 + 0.237 * i,
+                z - 0.413,
+                1.177,
+                0.415 - 0.116 * i,
+                (147, 116, 88),
+                0.337,
+            )
+    # Reverse the local x-axis as well as the outward normal on the
+    # eastern face. No 28 sits to the left of 30 when seen from the lane.
+    m.angles.append((math.pi, 0, length))
+    door_side = -1 if n in (20, 24, 28, 32) else 1
+    lobby = door_side * 1.266
+    trim(m, lobby, 0.038, level, 1.923, h - 2.635, WHITE, 0.083, "paint")
+    win(m, -door_side * 0.977, z + h - 1.425, 1.973, 1.028, 3, 1, WHITE, 0.061)
+    trim(m, 0, 0.105, z + h - 0.114, w - 0.042, 0.128, WHITE, 0.174)
+    m.angles.pop()
+    m.angles.append((math.pi, 0, length - inset))
+    if n in (28, 30):
+        win(m, -door_side * 0.743, z + 0.997, 1.343, 0.919, 2, 1, WHITE, 0.064)
+    elif n not in (22, 24):
+        win(m, -door_side * 0.877, z + 0.952, 1.476, 1.011, 2, 1, WHITE, 0.063)
+    if n in (22, 24, 28, 32):
+        d = {22: 0.827, 24: 0.836, 28: 0.963, 32: 0.952}[n]
+        width = 3.652 if n in (22, 24) else 2.112
+        centre = 0.014 if n in (22, 24) else lobby
+        # Brick sill and glazed returns on 28. The end house has white
+        # boarding around the paired porch openings, with a brick plinth.
+        trim(
+            m,
+            centre,
+            d,
+            z - 0.691,
+            width,
+            1.342 if n == 28 else 0.951,
+            c,
+            d + 0.023,
+            "brick",
+        )
+        trim(
+            m,
+            centre,
+            d + 0.028,
+            z + (0.638 if n == 28 else 0.237),
+            width,
+            1.741 if n == 28 else 2.173,
+            WHITE,
+            d + 0.048,
+        )
+        rooflet(m, centre, z + 2.341, width + 0.041, d + 0.102, 0.195, SLATE)
+        m.angles.append((0, 0, -d - 0.035))
+        entrance(m, lobby, z + 0.136, 0.89, WHITE, False)
+        if n == 28:
+            for off in (-0.718, 0.719):
+                win(m, lobby + off, z + 0.818, 0.426, 1.368, 1, 1, WHITE, 0.087)
+            m.angles.append((math.pi * 0.5, centre + width * 0.5, 0.486))
+            win(m, 0, z + 0.818, 0.682, 1.323, 1, 1, WHITE, 0.059)
+            m.angles.pop()
+        elif n == 32:
+            win(m, lobby + 0.714, z + 0.986, 0.42, 0.767, 1, 1, WHITE, 0.081)
+            trim(m, lobby + 0.519, 0.081, z + 0.064, 0.07, 2.124, SILL, 0.057)
+            trim(m, lobby - 0.141, 0.262, z - 0.385, 1.226, 0.491, GREY, 0.326)
+        else:
+            win(m, -door_side * 0.551, z + 0.917, 1.631, 1.128, 2, 1, WHITE, 0.073)
+        m.angles.pop()
+    else:
+        entrance(m, lobby, z + 0.129, 0.943, WHITE, False)
+        if n == 30:
+            for i in range(3):
+                trim(
+                    m,
+                    lobby,
+                    0.249 + i * 0.316,
+                    z - 0.492,
+                    1.141,
+                    0.604 - 0.143 * i,
+                    GREY,
+                    0.358,
+                )
+            for side in (-1, 1):
+                trim(
+                    m,
+                    lobby + side * 0.629,
+                    0.925,
+                    z - 0.61,
+                    0.244,
+                    0.987,
+                    PAINT["buff"],
+                    1.048,
+                    "brick",
+                )
+                trim(
+                    m, lobby + side * 0.629, 0.935, z + 0.352, 0.288, 0.102, GREY, 1.119
+                )
+                trim(
+                    m, lobby + side * 0.596, 1.084, z + 0.411, 0.046, 0.379, INK, 0.047
+                )
+                trim(m, lobby + side * 0.596, 0.661, z + 0.775, 0.051, 0.046, INK, 0.91)
+    m.angles.pop()
+
+
+def planting(m, x, d, z, r, h):
+    """Tapered clipped shrubs along the photographed garden edge."""
+    for j in range(9):
+        pts = [j * math.tau / 9, (j + 1) * math.tau / 9]
+        for i, ((t, a), (t1, b)) in enumerate(
+            pairwise([(0.038, 0.43), (0.32, 1), (0.84, 0.823), (1.0, 0.412)])
+        ):
+            m.poly(
+                [
+                    (
+                        x + r * scale * math.cos(p),
+                        -d + r * scale * math.sin(p),
+                        z + height * h,
+                    )
+                    for p, scale, height in (
+                        (pts[0], a, t),
+                        (pts[1], a, t),
+                        (pts[1], b, t1),
+                        (pts[0], b, t1),
+                    )
+                ],
+                (59 + 6 * i, 78 + 4 * (j % 3) + 7 * i, 37 + 7 * i),
+                "paint",
+            )
+    m.poly(
+        [
+            (x + 0.412 * r * math.cos(p), -d + 0.412 * r * math.sin(p), z + h)
+            for p in np.arange(9) * math.tau / 9
+        ],
+        (88, 121, 62),
+        "paint",
+    )
+
+
+def side_drive(m, s):
+    """Follow the sloping drive at No 1, leaving the tree pit clear."""
+    from city_bryanston import House
+
+    _, origin, axes = locality(s)
+    surface = House.__new__(House)
+    surface.origin = origin
+    surface.u, surface.v = axes.T
+    surface.z = 0
+    for a, b, c in ((-4.169, -2.222, (140, 70, 52)), (-2.222, 1.913, (179, 168, 150))):
+        for x, r in pairwise(np.linspace(a, b, 7)):
+            for y, t in pairwise(np.linspace(-6.279, -0.074, 14)):
+                m.poly(
+                    [
+                        (xx, yy, surface.surface(xx, yy) + 0.088)
+                        for xx, yy in ((x, y), (r, y), (r, t), (x, t))
+                    ],
+                    c,
+                    "stone",
+                )
+
+
+def lilacs(m, s, w, h):
+    """Nos. 12 and 14 retain the shared central entrance head."""
+    z = s["ground"]
+    left = s["number"] == "14"
+    sign = 1 if left else -1
+    dx = sign * (w / 2 - 0.778)
+    outside = -sign * 0.988
+    sash(m, outside, z + 0.754, 1.472, 0.249, 1.722, 1)
+    trim(m, outside, 0.36, z + 2.568, 1.874, 0.145, SILL, 0.437)
+    for i in (-1, 1):
+        trim(m, outside + i * 0.821, 0.31, z + 0.476, 0.164, 2.142, WHITE, 0.289)
+        sash(m, outside + i * 0.398, z + h - 2.144, 0.565, 0.179, 1.624, 1)
+    entrance(m, dx, z, 0.944, WHITE, True)
+    trim(m, dx, 0.534, z + 2.594, 1.549, 0.204, SILL, 0.596)
+    sash(m, dx, z + h - 2.146, 0.643, 0.166, 1.608, 1)
+    for i in (-1, 1):
+        trim(m, dx + i * 0.649, 0.438, z - 0.163, 0.184, 2.812, WHITE, 0.404)
+    if left:
+        # Red brick side face alongside the car, with ivy at the shoulder.
+        m.angles.append((-math.pi * 0.5, -w * 0.5, 4.174))
+        trim(m, 0, 0.065, z - 0.428, 8.347, h + 0.391, BRICK, 0.157, "brick")
+        for floor in (0.859, h - 2.111):
+            sash(m, -2.32, z + floor, 1.016, 0.184, 1.487, 1)
+        m.angles.pop()
+        for i in range(17):
+            trim(
+                m,
+                -w * 0.5 + 0.071 + 0.045 * math.sin(i),
+                0.239,
+                z + 0.224 + i * 0.321,
+                0.322 + 0.122 * (i % 3),
+                0.391,
+                (62, 82 + 6 * (i % 4), 43),
+                0.34,
+            )
+        for i in range(6):
+            planting(
+                m,
+                -2.368 + i * 0.482,
+                1.017,
+                z - 0.161,
+                0.476,
+                1.198 + 0.086 * math.cos(i),
+            )
+        stack(m, -w * 0.5 + 0.375, s["split"] * 0.485, s["ridge"])
+
+
+def red_cottage(m, s, w, h):
+    z = s["ground"]
+    # The side entrance of 42 is on the setback, not in the bow.
+    m.angles.append((0, -3.284, 2.422))
+    entrance(m, 0, z, 0.947, INK, False)
+    arch(m, 0, z + 2.085, 1.206, 0.203, 0.121, WHITE, INK, 0.094)
+    trim(m, 0, 0.205, z + 2.421, 1.542, 0.113, WHITE, 0.249)
+    sash(m, 0, z + h - 2.123, 0.926, 0.144, 1.429, 1)
+    m.angles.pop()
+    x = 0.074
+    h1 = h - 0.813
+    trim(m, x, 0.523, z - 0.371, 2.997, h1 + 0.387, BRICK, 0.531, "brick")
+    for base in (0.768, h1 - 1.925):
+        win(m, x, z + base, 2.31, 1.561, 3, 2, WHITE, 0.683)
+        trim(m, x, 0.709, z + base - 0.144, 2.556, 0.129, WHITE, 0.272)
+    trim(m, x, 0.711, z + 2.751, 3.052, 0.227, WHITE, 0.231)
+    gable(m, x, 0.799, z + h1, 4.239, 1.722, BRICK)
+    for side in (-1, 1):
+        m.poly(
+            [
+                (x, -0.878, z + h1 + 1.757),
+                (x + side * 2.165, -0.878, z + h1),
+                (x + side * 2.165, -0.878, z + h1 - 0.165),
+                (x, -0.878, z + h1 + 1.593),
+            ][::side],
+            WHITE,
+            "paint",
+        )
+
+
+def oaklea(m, s, h, c):
+    # One faceted projection is visible at the property line in the photograph
+    # of 35. The other face in the old twin-bay design had obscured the door.
+    z = s["ground"]
+    x = 4.358
+    baystack(m, x, z, 3.301, h, c, "26")
+    trim(m, x, 0.617, z + 2.546, 2.336, 0.204, SILL, 0.253)
+    for a in (-1.189,):
+        for b in (0.784, h - 2.189):
+            sash(m, a, z + b, 1.073, 0.139, 1.599, 1)
+    entrance(m, 1.195, z, 1.003, CREAM, False)
+    sash(m, 1.193, z + h - 2.184, 0.978, 0.147, 1.589, 1)
+    trim(m, 1.192, 0.334, z + 2.449, 1.623, 0.182, SILL, 0.497)
+
+
 def residence(m, s, w, h, q):
     z = s["ground"]
     d = s["door"]
     n = s["number"]
     style = s["style"]
     c = PAINT[s["colour"]]
+    if n in ("12", "14"):
+        lilacs(m, s, w, h)
+        return
+    if n == "42":
+        red_cottage(m, s, w, h)
+        return
+    if n == "29":
+        oaklea(m, s, h, c)
+        return
     if style == "villa":
         villa(m, s, w, h, q)
         return
     if style == "bow":
         bow(m, 0, 3.737, z, h, WHITE)
+        if n == "1":
+            side_drive(m, s)
+            for a, b in pairwise(np.linspace(-1, 1, 8)):
+                p = (a * 1.8685, 0.016 - 0.779 * (1 - a * a))
+                r = (b * 1.8685, 0.016 - 0.779 * (1 - b * b))
+                span = frame(m, p, r)
+                trim(m, 0, 0.066, z - 0.475, span + 0.019, 1.023, BRICK, 0.076, "brick")
+                m.angles.pop()
         if n == "3":
             stack(m, -1.862, 4.771, s["ridge"])
         for a, b in pairwise(q):
@@ -327,9 +636,26 @@ def residence(m, s, w, h, q):
     if style == "coupled":
         for v in (0.883, h - 2.116):
             sash(m, 0, z + v, 1.214, 0.169, 1.582)
-        for u in (-0.881, 0.881):
-            sash(m, -d * 4.482 + u, z + h - 2.068, 0.919, -0.493, 1.55)
-        sash(m, -d * 4.201, z + 0.813, 1.117, -0.485, 1.532)
+        trim(
+            m,
+            0.275 if n == "5" else 0,
+            0.081,
+            z - 0.427,
+            w - (0.601 if n == "5" else 0.051),
+            0.742,
+            WHITE,
+            0.117,
+        )
+        if n == "5":
+            m.angles.append((0, 4.317, 0.637))
+            entrance(m, 0, z, 0.961, INK, False)
+            win(m, 0, z + 2.207, 0.924, 0.417, 2, 1, WHITE, 0.153)
+            m.angles.pop()
+            for i in range(4):
+                planting(m, 5.13 + 0.25 * i, 0.459, z - 0.086, 0.423, 1.499 + 0.131 * i)
+        sash(m, -d * 4.854, z + h - 2.094, 1.025, -0.488, 1.516, 1)
+        if n == "7":
+            sash(m, -d * 4.252, z + 0.811, 1.038, -0.489, 1.507, 1)
         for a, b in pairwise(q):
             if a[0] * d < 2.73 or abs(a[1] - b[1]) < 10.4:
                 continue
@@ -483,6 +809,10 @@ def build(m, key):
     if split >= t - 0.02:
         split = t + 0.025
     bounds = (x - 0.027, y - 0.006, r + 0.017, split)
+    if "entry_setback" in s:
+        garden_row(m, s, p, w, z, bounds, h, c)
+        m.angles.pop()
+        return
     if style in ("library", "heather"):
         (library if style == "library" else heather)(m, s, p, q)
         m.angles.pop()
@@ -501,12 +831,35 @@ def build(m, key):
         )
         bounds = (x - 0.037, y - 0.013, 3.611, split)
     if n == "1":
-        bounds = (-2.37, y - 0.022, 6.91, split)
+        # Keep the main hip aligned to No 3. The side store is a separate
+        # low volume, previously omitted where the hip clipped the plan.
+        cut = -2.37
+        store = p.intersection(sh.box(-12, 0, cut, 24))
+        zone(
+            m,
+            store,
+            (x - 0.119, 6.602, cut + 0.053, t + 0.123),
+            z - 1.284,
+            z + 2.398,
+            z + 2.574,
+            c,
+            "brick",
+            0,
+        )
+        p = p.intersection(sh.box(cut, -1, 19, 24))
+        bounds = (cut, y - 0.022, 6.91, split)
     if n == "3":
         bounds = (-6.91, y - 0.022, 2.37, split)
     if n == "10":
         bounds = (x - 0.041, y - 0.026, r + 0.113, split + 0.027)
-    if style in ("villa", "square", "twin", "paired", "coupled", "bow"):
+    if style == "lilacs":
+        bounds = (
+            x - 5.419 if n == "12" else x - 0.02,
+            y - 0.01,
+            r + 5.421 if n == "14" else r + 0.02,
+            split,
+        )
+    if style in ("villa", "square", "twin", "paired", "coupled", "bow", "lilacs"):
         hipped(m, p, bounds, z - 0.917, eave, ridge, c, role)
     else:
         zone(m, p, bounds, z - 0.917, eave, ridge, c, role, 1)
@@ -530,7 +883,19 @@ def build(m, key):
         u = w * 0.357 if s["door"] >= 0 else -w * 0.357
         stack(m, u, split * 0.482, ridge)
     for wall in front_walls(s):
-        garden(m, {**s, "wall": wall})
+        if n == "5":
+            mid, length, depth = wall
+            for x1 in np.linspace(mid - length * 0.476, mid + length * 0.476, 4):
+                trim(m, x1, depth, z - 0.447, 0.091, 1.493, (159, 85, 49), 0.112)
+            for y1 in (0.123, 0.376, 0.678, 0.985):
+                trim(m, mid, depth + 0.029, z + y1, length, 0.076, (178, 93, 48), 0.068)
+        elif n == "42":
+            for off in (-0.538, 0.534):
+                planting(
+                    m, wall[0] + off, wall[2], z - 0.194, 0.713, 2.523 + off * 0.303
+                )
+        else:
+            garden(m, {**s, "wall": wall})
     if n == "6":
         for j in range(3):
             trim(
@@ -558,6 +923,13 @@ def build(m, key):
                 )
     if n in ("6", "18"):
         stack(m, -u, split * 0.48, ridge)
+    if n == "1":
+        m.angles.append((math.pi, 0, t))
+        win(m, -0.317, z + 0.658, 1.636, 1.244)
+        win(m, 3.316, z + 1.08, 0.811, 0.746)
+        m.angles.pop()
+        m.angles.pop()
+        return
     for a, b in pairwise(q):
         if b[0] - a[0] > -2.446 or min(a[1], b[1]) < t - 1.1:
             continue

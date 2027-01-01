@@ -20,9 +20,9 @@
    28.954
   ],
   "fov": 74,
-  "observed": "White right half, tall paired upper lights, glazed door under continuous russet tiled hood beside a shallow polygonal bay. Red stepped wall with black rails. EA survey spans 27 samples, median 32.23 m ODN.",
-  "change": "Build 5.22 m surveyed span with white walls and tile band and twin sashes. Set roof peak at 33.73 m ODN.",
-  "unknown": "Rear openings, planting and small trim estimated.",
+  "observed": "White right half, tall paired upper lights, glazed door under continuous russet tiled hood beside a shallow polygonal bay. Red stepped wall with black rails. EA survey spans 27 samples, median 32.23 m ODN. The garden view of number 2 shows a shared brick end gable centred on the party wall with separate high sashes. A dish stands to the right viewed from the garden. A narrow lower white return sits at the foot of number 2.",
+  "change": "Build 5.22 m surveyed span with white walls and tile band and twin sashes. Set roof peak at 33.73 m ODN. Retain the numbered front and rebuild this half of the garden gable. EA profile across both shows a ridge near 33.6 m ODN above the party wall and lower returns around 28.2 m at 2.",
+  "unknown": "Low rear wall extents, storage roofs, side passage and ground floor openings estimated within the original closed plot.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
    "a": [
@@ -41,14 +41,21 @@
    "split": 8.1,
    "eave": 31.74,
    "ridge": 33.73,
-   "rear": 31.25,
+   "rear": 33.61,
    "ground": 25.81,
    "wall": [
     0.94,
     2.685,
     2.595
    ]
-  }
+  },
+  "details": [
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/e02bf885-3fa2-40ce-bf12-1250136dab92",
+    "image": "https://media.rightmove.co.uk/dir/property-photo/931bd49c3/159612089/931bd49c3c4fc0ea58104081f357b341_max_656x437.jpeg",
+    "sha256": "05940b33db61fe0b98c0f6f3c822dcb05a826d4730809ba8e6d5815fb047cfa6"
+   }
+  ]
  },
  "way/759013478": {
   "title": "4 Poole Road",
@@ -71,9 +78,9 @@
    28.784
   ],
   "fov": 74,
-  "observed": "Left red half with dark lower plinth, narrow paired sashes and right door under shared tiled band. Low brick front. EA survey spans 13 samples, median 32.56 m ODN.",
-  "change": "Build 5.11 m surveyed span with red walls and tile band and twin sashes. Set roof peak at 33.56 m ODN.",
-  "unknown": "Rear openings, planting and small trim estimated.",
+  "observed": "Left red half with dark lower plinth, narrow paired sashes and right door under shared tiled band. Low brick front. EA survey spans 13 samples, median 32.56 m ODN. The garden view of number 2 shows a shared brick end gable centred on the party wall with separate high sashes. A dish stands to the right viewed from the garden. A narrow lower white return sits at the foot of number 2.",
+  "change": "Build 5.11 m surveyed span with red walls and tile band and twin sashes. Set roof peak at 33.56 m ODN. Retain the numbered front and rebuild this half of the garden gable. EA profile across both shows a ridge near 33.6 m ODN above the party wall and lower returns around 28.2 m at 2.",
+  "unknown": "Low rear wall extents, storage roofs, side passage and ground floor openings estimated within the original closed plot.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
    "a": [
@@ -92,14 +99,21 @@
    "split": 8.1,
    "eave": 31.57,
    "ridge": 33.56,
-   "rear": 31.69,
+   "rear": 33.61,
    "ground": 25.64,
    "wall": [
     -0.877,
     2.504,
     2.595
    ]
-  }
+  },
+  "details": [
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/e02bf885-3fa2-40ce-bf12-1250136dab92",
+    "image": "https://media.rightmove.co.uk/dir/property-photo/931bd49c3/159612089/931bd49c3c4fc0ea58104081f357b341_max_656x437.jpeg",
+    "sha256": "05940b33db61fe0b98c0f6f3c822dcb05a826d4730809ba8e6d5815fb047cfa6"
+   }
+  ]
  },
  "way/759013477": {
   "title": "6 Poole Road",
@@ -427,18 +441,18 @@
   "scope": "direct",
   "face": "West",
   "eye": [
-   1156.969,
-   719.781,
-   26.271
+   1150.968,
+   731.763,
+   25.755
   ],
   "target": [
-   1164.718,
-   730.368,
-   28.068
+   1164.322,
+   731.202,
+   28.201
   ],
-  "fov": 70,
+  "fov": 62,
   "observed": "Red end on the far left of the sale view at 12. Narrow upper white sash with high transom, dark short canopy and broad lower white lights over brick sill. Clipped vegetation at the end. Rear red gable and tall window right of 14 in the garden photo of 10.",
-  "change": "Expose the red end from along the road, with narrow upper light, white glazed lower projection and partial end hedge.",
+  "change": "Expose the red end from along the road, with narrow upper light, white glazed lower projection and partial end hedge. Align the narrow upper sash and white head and take the street view clear of the tree.",
   "unknown": "Entrance and lower return cropped. Unseen returns and garden dimensions estimated.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
@@ -1185,18 +1199,18 @@
   "scope": "direct",
   "face": "Northwest",
   "eye": [
-   1091.987,
-   790.31,
-   23.387
+   1089.619,
+   784.418,
+   23.426
   ],
   "target": [
-   1099.889,
-   804.132,
-   25.938
+   1100.228,
+   804.347,
+   26.025
   ],
-  "fov": 61,
+  "fov": 48,
   "observed": "Beyond the white garage at 23, a red gable is seen in the back garden photo of 21. Horizontal flank window, two upright white rear windows and a broad lower white band over the addition. EA returns put the garage below the flank.",
-  "change": "Replace hip with through pitch, lower the garage and back extension, model the flank light, upright frames and white soffit.",
+  "change": "Replace hip with through pitch, lower the garage and back extension, model the flank light, upright frames and white soffit. Raise the small white flank vent above the low roof on the gable. Survey looking up from the lower garden using 2.48 m eye height to see over the eaves.",
   "unknown": "Street elevation and glazing below the white band largely hidden. Unseen returns and garden dimensions estimated.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
@@ -1521,29 +1535,29 @@
   }
  },
  "way/759013473": {
-  "title": "South corner by 2 Poole Road",
+  "title": "Manor Road North flats, Poole Road corner",
   "url": "https://www.rightmove.co.uk/house-prices/details/e02bf885-3fa2-40ce-bf12-1250136dab92",
-  "secondary": "https://www.rightmove.co.uk/house-prices/details/ce1584ff-7bc2-479d-b924-11e7cf7100fd",
-  "era": "Rightmove archive, photo date unavailable",
+  "secondary": "https://www.doogal.co.uk/UPRN?postcode=SO19%202DT",
+  "era": "Rightmove public archive from 2 Poole Road. OSM, OS UPRN and EA last returns, 7 May 2024 SU4410.",
   "credit": "Rightmove public archive, 2, Poole Road, Southampton SO19 2HD",
-  "sha256": "c8a13d24a86a20a918c7039a487821f0070682b788f1f0c6a7ed3f3952a179e0",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/885567462/159612089/885567462ad53b6d9c9214e5366d60ca_max_476x317.jpeg",
+  "sha256": "05940b33db61fe0b98c0f6f3c822dcb05a826d4730809ba8e6d5815fb047cfa6",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/931bd49c3/159612089/931bd49c3c4fc0ea58104081f357b341_max_656x437.jpeg",
   "scope": "direct",
-  "face": "West",
+  "face": "East",
   "eye": [
-   1169.38,
-   688.74,
-   26.807
+   1198.619,
+   709.004,
+   28.288
   ],
   "target": [
-   1181.515,
-   693.08,
-   28.964
+   1191.745,
+   702.542,
+   30.898
   ],
-  "fov": 74,
-  "observed": "Tall corner rising to right of number 2. Pebbled grey wall, broad high light and splayed white framed bay behind iron rail. EA survey spans 60 samples, median 35.05 m ODN.",
-  "change": "Build 10.99 m surveyed span with grey walls and splayed corner bay. Set roof peak at 36.75 m ODN.",
-  "unknown": "Oblique or partial view of adjacent property, unseen parts estimated. Only the northern portion visible. Hipped return and southern window count inferred. Rear openings, planting and small trim estimated.",
+  "fov": 77,
+  "observed": "Three Manor Road North UPRNs coincide inside this footprint at project x 1186 y 697. Behind 2 Poole Road the higher orange brick return has a broad two-light window, a pale cordon, dark pipe and small round-headed attic sash in a red gable. Its surveyed ridge is at local x -2.7 m and 35.3 m ODN. The west image shows pebble dash, iron railing, broad upper pane and angled bay with a very narrow side sash.",
+  "change": "Clip the main pitch to the oblique southern hip. Separate the lower eaves and folded rear gable, model arched sash, brickwork, broad upper light and rainwater pipe, and narrow the pebbled front bay glazing. Keep the ground outline.",
+  "unknown": "Rear ground level screened. Southern and far western openings are estimates. Address group from UPRNs, no flat numbering inferred. Low adjoining structures east of the outline not included.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
    "a": [
@@ -1560,16 +1574,28 @@
    "door": 1,
    "boundary": "rail",
    "split": 13.4,
-   "eave": 33.01,
-   "ridge": 36.75,
-   "rear": 34.03,
+   "eave": 32.783,
+   "ridge": 36.683,
+   "rear": 35.384,
    "ground": 25.82,
    "wall": [
     -2.321,
     3.391,
     2.595
    ]
-  }
+  },
+  "details": [
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/e02bf885-3fa2-40ce-bf12-1250136dab92",
+    "image": "https://media.rightmove.co.uk/dir/property-photo/885567462/159612089/885567462ad53b6d9c9214e5366d60ca_max_656x437.jpeg",
+    "sha256": "9fa52ef9230e93af8da2f766e2db7124692e5e95d5aff087cc71feff068cbf41"
+   }
+  ],
+  "uprns": [
+   "100060713857",
+   "100060713858",
+   "100060713859"
+  ]
  },
  "way/757854221": {
   "title": "Southern range, Poole Road area",

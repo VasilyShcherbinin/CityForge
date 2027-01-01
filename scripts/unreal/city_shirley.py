@@ -284,7 +284,101 @@ class Plot(Terrace):
                 )
         self.box(0, -0.136, self.eave - 0.187, w - 0.013, 0.378, 0.193, IRON, "paint")
 
+    def sales_office(self):
+        # The 2024 wing lies beyond the v2 ring. Derive mesh and drive
+        # footprint from the same ENU points on the Bourne Road side.
+        from city_swiftplots import Plot as Home
+
+        ring = REGISTER["way/284526643"]["additional_solid_rings"][0]
+        local = (np.array(ring) - self.origin) @ np.column_stack((self.u, self.v))
+        annex = sh.Polygon(local)
+        grey = (162, 166, 173)
+        charcoal = (39, 41, 47)
+        pale = (209, 210, 210)
+        b = self.box
+        prism(self, self.shape, -1.514, 6.081, grey, "paint", roof=None)
+        Home.hip(self, -6.735, -0.14, 5.801, 7.044, 6.054, 7.813, 0, SLATE)
+        for x in (-3.371, 0.1, 3.582):
+            for z in (0.956, 4.106):
+                b(x, -0.077, z - 0.164, 1.604, 0.198, 1.795, charcoal, "paint")
+                opening(self, x, 0.198, z, 1.223, 1.419, 1, 2, WHITE)
+        b(3.582, -0.321, 1.534, 0.665, 0.064, 0.143, charcoal, "paint")
+        b(5.115, -0.268, 3.736, 0.426, 0.531, 0.115, charcoal, "paint")
+        b(5.115, -0.538, 3.781, 0.41, 0.067, 0.138, IVORY, "paint")
+        self.run(4)
+        self.display(0, 5.161, charcoal, "-", self.hand)
+        opening(self, 0, 0.129, 3.952, 2.118, 1.569, 2, 1, FRAME)
+        self.angles.pop()
+        # A passage connects two ranges with different roof ridges.
+        b(6.071, 1.952, -0.694, 1.174, 0.278, 3.292, charcoal, "paint")
+        b(6.087, 1.778, 0.023, 0.834, 0.127, 2.176, BLACK, "paint")
+        b(6.167, 1.686, 1.047, 0.219, 0.068, 0.055, IVORY, "paint")
+        b(6.087, 1.431, 2.588, 1.273, 1.481, 0.181, charcoal, "tile")
+        prism(self, annex, -1.612, 3.142, EARTH, "brick", roof=None)
+        prism(self, annex, 3.142, 6.23, pale, "paint", roof=None)
+        # Carry the roof up from both eaves to the common short ridge.
+        Home.hip(self, 6.487, -0.67, 13.838, 5.512, 6.212, 8.673, 1, SLATE)
+        Home.hip(self, 9.855, -1.934, 13.823, 2.292, 6.214, 7.436, 1, SLATE)
+        b(11.831, -1.879, 6.162, 3.986, 0.209, 0.149, charcoal, "paint")
+        for x, d in ((8.623, 0.538), (11.621, 1.822)):
+            for z in (1.115, 3.977):
+                opening(self, x, d + 0.046, z, 1.266, 1.356, 2, 2, WHITE)
+            for j in range(15):
+                t = (j - 7) * 0.094
+                b(
+                    x + t,
+                    -d - 0.032,
+                    5.394 - 0.118 * t * t,
+                    0.087,
+                    0.086,
+                    0.214,
+                    EARTH,
+                    "brick",
+                )
+        self.angles.append((np.pi / 2, 13.72, 1.533))
+        opening(self, -1.541, 0.106, 0.109, 1.964, 2.313, 2, 1, WHITE)
+        for x in (0.776, 2.651):
+            opening(self, x, 0.075, 1.295, 0.697, 0.912, 1, 1, WHITE)
+        self.angles.pop()
+        for x, y, col in [
+            (4.007, -0.452, TEAL),
+            (4.627, -0.491, (57, 86, 54)),
+            (7.772, -1.064, (51, 76, 47)),
+            (8.392, -1.047, (60, 79, 55)),
+            (9.027, -1.103, (67, 83, 57)),
+        ]:
+            z = self.surface(x, y)
+            b(x, y, z - 0.047, 0.548, 0.611, 1.048, col, "paint")
+            b(
+                x,
+                y,
+                z + 0.999,
+                0.577,
+                0.664,
+                0.086,
+                (39, 98, 131) if x < 4.28 else col,
+                "paint",
+            )
+            b(x, y - 0.316, z + 0.743, 0.137, 0.026, 0.116, IVORY, "paint")
+        for i in range(9):
+            for j in range(6):
+                x, y = 5.457 + i * 0.491, -0.837 - j * 0.49
+                if x < 6.52 or y < -0.571:
+                    b(
+                        x,
+                        y,
+                        self.surface(x, y) - 0.121,
+                        0.485,
+                        0.484,
+                        0.166,
+                        (171, 165, 151) if (i + j) % 2 else (148, 146, 141),
+                        "stone",
+                    )
+
     def generate(self):
+        if self.style == "sales":
+            self.sales_office()
+            return
         front = self.shape
         if self.cut:
             mask = sh.box(-36, -1, 36, self.cut)

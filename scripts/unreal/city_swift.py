@@ -3,6 +3,7 @@ survey roof break, ridge, eave, rear return and observed or inferred detailing.
 """
 
 import json
+import math
 from functools import lru_cache
 from itertools import pairwise
 from pathlib import Path
@@ -1819,6 +1820,7 @@ def eighty_two(m, s):
     for a, b in pairwise(bayline):
         w = frame(m, a, b)
         trim(m, 0, 0.021, z - 0.386, w + 0.028, e - z + 0.336, COLOURS["pale"], 0.067)
+        trim(m, 0, 0.045, z - 0.613, w + 0.03, 1.269, (129, 70, 52), 0.089, "brick")
         trim(m, 0, 0.064, e - 0.142, w + 0.038, 0.124, WHITE, 0.113)
         for t in [z + 0.778, e - 1.689]:
             win(m, 0, t, w - 0.083, 1.292, 1, 1, WHITE, 0.112)
@@ -1830,7 +1832,19 @@ def eighty_two(m, s):
     win(m, x, e - 1.815, 0.923, 1.282, 1, 1, WHITE, 0.121)
     panel(m, x, 0.144, e - 0.817, 0.904, 0.057, WHITE)
     entrance(m, x, z + 0.034, 0.953, WHITE, False)
-    rooflet(m, x, z + 2.266, 1.724, 0.851, 0.423, (134, 78, 53))
+    for a, b in [(-3.009, -2.329), (0.337, 1.078), (2.068, 3.009)]:
+        trim(
+            m,
+            (a + b) / 2,
+            0.036,
+            z - 0.613,
+            b - a,
+            1.269,
+            (129, 70, 52),
+            0.074,
+            "brick",
+        )
+    rooflet(m, x, z + 2.266, 1.724, 0.851, 0.423, (95, 68, 54))
     for u in (x - 0.683, x + 0.683):
         trim(m, u, 0.127, z + 1.646, 0.091, 0.631, WHITE, 0.151)
         for dx in [u - 0.041, u + 0.041]:
@@ -1855,8 +1869,345 @@ def eighty_two(m, s):
     m.angles.pop()
 
 
+# Detached houses on the uphill north frontage and the small bungalow
+# in the gap at 68. Eaves and peak above the local datum, return start,
+# lower return, depthwise ridge X, front gable X and gable peak.
+CROSS_ROOFS = {
+    "56": (5.694, 7.975, 10.211, 3.141, -0.649, 0.087, 7.193),
+    "58": (5.551, 7.751, 9.841, 2.431, -0.614, 0.348, 7.157),
+    "60": (5.668, 7.853, 9.356, 2.967, -0.427, 0.377, 7.156),
+    "62": (5.419, 7.835, 9.64, 2.817, -0.948, -0.141, 6.57),
+    "66": (5.381, 8.024, 9.526, 2.843, 1.148, 0.294, 6.384),
+    "68": (2.681, 4.685, 9.967, 2.334, -1.27, 0.114, 3.565),
+}
+
+
+def under(plane):
+    # Intersect a roof region with ax + by + c <= 0. Coordinates in
+    # this block lie well within the local 50 metre clipping extent.
+    a, b, c = plane
+    r = math.hypot(a, b)
+    if r < 1e-9 or abs(c) > r * 49:
+        return sh.box(-50, -50, 50, 50) if c <= 0 else sh.Polygon()
+    outward = np.array([a, b]) / r
+    tangent = np.array([-b, a]) / r
+    o = -c / r * outward
+    return sh.Polygon(
+        [
+            o + u * tangent - v * outward
+            for u, v in [(-60, 0), (60, 0), (60, 240), (-60, 240)]
+        ]
+    )
+
+
+def slopes(shape, planes):
+    # Lower envelope of the four roof slopes and the ridge cap.
+    for i, p in enumerate(planes):
+        part = shape
+        for j, q in enumerate(planes):
+            if i != j:
+                part = part.intersection(under(p - q))
+        if part.area > 0.00003:
+            yield p, part
+
+
+def crossing(m, shape, z, eave, first, second, wall, tile, finish=None):
+    """Trim both roofs along their actual valley. No coincident top covers."""
+    from west_gate import prism
+
+    prism(
+        m,
+        shape,
+        z - 0.861,
+        eave - 0.691,
+        wall,
+        finish or ("brick" if wall == BRICK else "paint"),
+        roof=None,
+    )
+
+    def emit(p, area):
+        def height(x, y):
+            return z + p[0] * x + p[1] * y + p[2]
+
+        for face in sh.get_parts(sh.set_precision(area, 0.0005)):
+            if face.area < 0.00002:
+                continue
+            face = sh.orient_polygons(face)
+            for t in sh.get_parts(sh.constrained_delaunay_triangles(face)):
+                if t.area > 0.00001:
+                    m.poly(
+                        [
+                            (x, y, height(x, y))
+                            for x, y in sh.orient_polygons(t).exterior.coords[:-1]
+                        ],
+                        tile,
+                        "tile",
+                    )
+            for a, b in pairwise(face.exterior.coords):
+                if math.dist(a, b) < 0.001:
+                    continue
+                if not all(
+                    shape.boundary.distance(sh.Point(x)) < 0.001
+                    for x in (a, b, np.mean([a, b], axis=0))
+                ):
+                    continue
+                m.poly(
+                    [
+                        (*a, eave - 0.691),
+                        (*b, eave - 0.691),
+                        (*b, height(*b)),
+                        (*a, height(*a)),
+                    ],
+                    wall,
+                    finish or ("brick" if wall == BRICK else "paint"),
+                )
+
+    for p, a in slopes(shape, first):
+        for q, b in slopes(a, second):
+            emit(p, b.intersection(under(q - p)))
+            emit(q, b.intersection(under(p - q)))
+
+
+def crossed(m, key, s):
+    from west_gate import prism
+
+    n = s["number"]
+    z = s["ground"]
+    e, ridge, limit, return_h, rx, bx, g = CROSS_ROOFS[n]
+    w, mid, axes = locality(s)
+    q = (outlines()[key] - mid) @ axes
+    plot = sh.Polygon(q)
+    frame(m, s["a"], s["b"])
+    front = plot.intersection(sh.box(-10, -1, 10, limit))
+    tail = plot.intersection(sh.box(-10, limit, 10, 18))
+    step = {
+        "56": 0.957,
+        "58": 0.921,
+        "60": 0.71,
+        "62": 0.646,
+        "66": 1.089,
+        "68": 1.313,
+    }[n]
+    left, right = front.bounds[0], front.bounds[2]
+    wall = {
+        "56": (213, 203, 175),
+        "58": (181, 187, 151),
+        "60": (224, 222, 216),
+        "62": (217, 207, 190),
+        "66": BRICK,
+        "68": WHITE,
+    }[n]
+    cap = SLATE if n not in ("68", "62", "56") else (109, 77, 61)
+    fl = (ridge - e) / max(0.741, rx - left)
+    fr = (ridge - e) / max(0.734, right - rx)
+    fp = (ridge - e) / (2.89 if n == "68" else 3.641)
+    bp = (ridge - e) / (2.795 if n != "66" else 3.129)
+    first = np.array(
+        [
+            (fl, 0, e - fl * left),
+            (-fr, 0, e + fr * right),
+            (0, fp, e - fp * step),
+            (0, -bp, e + bp * limit),
+            (0, 0, ridge),
+        ]
+    )
+    # Fall quickly behind the front ridge to avoid a second exposed gable
+    # through the rear face. The lower entrance to 68 has its own hip.
+    slope = (g - e) / (w * 0.5 - 0.164)
+    other = [
+        (slope, 0, g - slope * bx),
+        (-slope, 0, g + slope * bx),
+        (0, -1.28, g + 1.28 * 3.471),
+    ]
+    if n == "68":
+        other.append((0, 0.782, e + 0.012))
+    crossing(m, front, z, z + e, first, np.array(other), wall, cap)
+    prism(
+        m,
+        tail,
+        z - 0.673,
+        z + return_h,
+        wall,
+        "brick" if n == "66" else "paint",
+        roof=SLATE,
+    )
+    # Street eaves above the setback and down each long side.
+    trim(
+        m,
+        (left - w * 0.5) * 0.5,
+        -step + 0.112,
+        z + e - 0.134,
+        -w * 0.5 - left + 0.184,
+        0.132,
+        WHITE,
+        0.29,
+    )
+    for x in (left, right):
+        m.box(
+            x,
+            (limit + step) * 0.5,
+            z + e - 0.129,
+            0.118,
+            limit - step + 0.197,
+            0.138,
+            WHITE,
+            "paint",
+        )
+    if n != "68":
+        for side in (-1, 1):
+            u = bx + side * w * 0.526
+            points = [
+                (bx, -0.412, z + g + 0.079),
+                (u, -0.412, z + g + 0.079 - abs(u - bx) * slope),
+            ]
+            m.poly(
+                [*points, (u, 0.054, points[1][2]), (bx, 0.054, points[0][2])][::side],
+                cap,
+                "tile",
+            )
+            for x, y, w0, c in [
+                (-0.441, 0.101, 0.168, WHITE),
+                (-0.463, 0.127, 0.046, cap),
+            ]:
+                m.poly(
+                    [(a, x, b + y - 0.121) for a, _, b in points]
+                    + [(a, x, b + y - 0.121 - w0) for a, _, b in points[::-1]],
+                    c,
+                    "paint",
+                )
+    if n == "68":
+        # Red entrance projection to the right of a rendered window wall.
+        trim(m, 0, 0.048, z - 0.41, 2.641, e + 0.412, BRICK, 0.117, "brick")
+        trim(m, 0, 0.122, z + e - 0.102, 2.831, 0.081, WHITE, 0.225)
+        win(m, 0.08, z + 1.153, 0.679, 0.79, 1, 1, WHITE, 0.174)
+        m.angles.append((0, 0, step))
+        win(m, -2.728, z + 0.968, 1.903, 1.171, 3, 1, WHITE, 0.114)
+        m.angles.pop()
+        m.angles.append((-math.pi / 2, -1.339, 0.657))
+        entrance(m, 0, z + 0.026, 0.784, WHITE, False)
+        m.angles.pop()
+        trim(m, 1.161, 0.129, z - 0.476, 0.078, e + 0.416, WHITE, 0.086)
+    else:
+        crossed_lights(m, n, wall, w, bx, step, z, e, g)
+    # Exposed low back wall only, away from either party edge.
+    for a, b in pairwise(q):
+        if a[0] - b[0] > 2.174 and min(a[1], b[1]) > limit + 0.152:
+            width = frame(m, a, b)
+            win(m, 0, z + 0.786, min(width - 0.551, 1.907), 1.214, 2, 2, WHITE, 0.068)
+            m.angles.pop()
+    m.angles.pop()
+
+
+def crossed_lights(m, n, wall, w, bx, step, z, e, g):
+    # Boarded gable above a square hanging bay. No. 58 has visible
+    # white vertical battens. No. 60 has narrow horizontal courses.
+    pale = WHITE if n == "60" else (206, 205, 189)
+    frame_c = WHITE
+    x = bx * 0.527
+    side = {"56": 1.213, "58": 1.341, "60": 1.364, "62": 1.304, "66": 1.205}[n]
+    z0 = z + 0.736
+    upper = z + e - 1.714
+    plinth = BRICK if n != "60" else (61, 66, 71)
+    trim(m, 0, 0.039, z - 0.516, w - 0.048, 1.197, plinth, 0.104, "brick")
+    if n in ("56", "58", "60", "62"):
+        m.angles.append((0, 0, -0.19))
+        trim(m, x, 0.147, z - 0.494, 2 * side + 0.281, 1.163, plinth, 0.407, "brick")
+        trim(m, x, 0.094, z + 0.661, 2 * side + 0.277, e - 0.728, wall, 0.329)
+        trim(m, x, 0.161, z + e - 0.102, 2 * side + 0.371, 0.14, WHITE, 0.421)
+        for hand in (-1, 1):
+            trim(
+                m,
+                x + hand * (side + 0.071),
+                0.156,
+                z + 0.636,
+                0.094,
+                e - 0.744,
+                WHITE,
+                0.157,
+            )
+    for t in (z0, upper):
+        win(
+            m,
+            x,
+            t,
+            side * 2,
+            1.433 if n != "66" else 1.323,
+            4 if n != "66" else 3,
+            1,
+            frame_c,
+            0.147,
+        )
+        panel(m, x, 0.153, t + 1.073, 2 * side, 0.061, frame_c)
+        trim(m, x, 0.204, t - 0.083, side * 2 + 0.158, 0.094, frame_c, 0.19)
+    if n in ("56", "58", "60", "62"):
+        m.angles.pop()
+        for j in range(4):
+            u = x + (j - 1.5) * side * 0.508
+            rise = (g - e) * max(0.1, 1 - abs(u - x) / (w * 0.5 - 0.178))
+            if n in ("56", "58"):
+                trim(m, u, 0.074, z + e + 0.005, 0.077, rise * 0.791, WHITE, 0.116)
+        if n in ("60", "62"):
+            for j in range(9):
+                width = (w * 0.778) * (1 - j / 9)
+                trim(
+                    m,
+                    x,
+                    0.058,
+                    z + e - 0.091 + j * (g - e) * 0.102,
+                    width,
+                    0.079,
+                    pale,
+                    0.13,
+                )
+    # The front door belongs in the set-back left reveal rather than
+    # underneath the high bay.
+    dx = {"56": -3.191, "58": -3.271, "60": -3.109, "62": -3.269, "66": -3.014}[n]
+    m.angles.append((0, 0, step))
+    if n == "56":
+        win(m, dx, z + e - 1.768, 0.951, 1.212, 2, 1, WHITE, 0.143)
+        trim(m, dx, 0.22, z + e - 1.873, 1.161, 0.11, DARK, 0.17)
+        win(m, dx, z + 0.849, 0.975, 1.217, 2, 1, WHITE, 0.145)
+    else:
+        shade = {
+            "58": (119, 129, 81),
+            "60": (36, 42, 51),
+            "62": WHITE,
+            "66": (65, 64, 61),
+        }[n]
+        trim(m, dx, 0.076, z - 0.343, 1.551, 2.261, DARK, 0.123)
+        entrance(m, dx, z + 0.014, 0.911, shade, False)
+        for hand in [-1, 1]:
+            win(m, dx + hand * 0.611, z + 0.662, 0.201, 1.137, 1, 1, WHITE, 0.152)
+        arch(
+            m,
+            dx,
+            z + 1.963,
+            1.45,
+            0.723,
+            0.164,
+            BRICK if n in ("58", "66") else wall,
+            DARK,
+            0.155,
+        )
+        win(m, dx, z + e - 1.674, 0.631, 1.232, 1, 2, WHITE, 0.121)
+    m.angles.pop()
+    for end in (-w * 0.5 + 0.113, w * 0.5 - 0.097):
+        trim(
+            m,
+            end,
+            0.119,
+            z - 0.349,
+            0.061,
+            e + 0.179,
+            DARK if n == "60" else WHITE,
+            0.117,
+        )
+
+
 def build(m, key):
     s = survey_detail(STUDY[key]["design"])
+    if s.get("crossed"):
+        return crossed(m, key, s)
     if s.get("arm"):
         return hollow_arm(m, key, s)
     if s.get("bend"):

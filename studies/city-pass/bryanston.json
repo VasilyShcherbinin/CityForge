@@ -67,36 +67,65 @@
  },
  "way/761744056": {
   "title": "16 Bryanston Road",
-  "url": "https://www.rightmove.co.uk/house-prices/details/a7f1b41d-96e2-4de2-a29f-59dce45eea6d",
+  "url": "https://www.rightmove.co.uk/house-prices/details/f82cf7fd-0328-4302-84a8-2eae7add4179",
   "secondary": "https://www.openstreetmap.org/way/761744056",
-  "author": "Listing photograph via Rightmove. Publisher credit on the linked record.",
-  "era": "Archived sale listing. Exposure date not supplied.",
+  "author": "Rightmove archive, 15, Bryanston Road, Southampton SO19 7AP",
+  "era": "Rightmove archive, exposure dates unknown. EA P_13093, 7 May 2024.",
   "face": "Bryanston Road",
-  "scope": "plan",
+  "scope": "direct",
   "eye": [
-   1002.147,
-   1155.498,
-   18.87
+   998.948,
+   1154.727,
+   18.935
   ],
   "target": [
-   1003.6,
-   1144.651,
-   21.06
+   1003.602,
+   1144.642,
+   21.077
   ],
   "fov": 63,
-  "observed": "No. 17 supplies a street precedent only. The specific mapped outline and EA section establish this form. The comparison at no. 17 shows the following. Red brick end with white two-storey bay, covered doorway at left, chimney and square upper side window. The bay projects toward the turn.",
-  "change": "16 Bryanston Road. Model left two-storey bay on a 5.86 m plan span, 11.73 m deep. Fit a 7.43 m ridge at 5.13 m from the street edge and model the entry and drainage.",
-  "unknown": "Finishes, window divisions and entry details inferred from the named precedent. Rear extensions and fenestration, entry fittings, garden walls and precise date remain uncertain.",
+  "observed": "Contiguous right half of 15 before the fall and driveway to 17. White leaf with red brick below pale roughcast, cream band in the two-storey bay, pale side reveal. Narrow planted strip and white van. The side immediately left of 17 shows the change to a dark red base.",
+  "change": "Drop the brick upper treatment and brown frame. Continue the cream elevation, red running base and white door with a shallow head, and cut the measured return hip.",
+  "unknown": "Boundary and fence geometry masked in part by a van.",
   "rights": "Reference only. No photograph redistributed.",
-  "anchor": "17",
-  "photo_sha256": "f0c49a19867d0a89a2bdb1a865bbe1e9e1df2a0b817c8ab70c85c185980b58ee",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/b648971c0/170778767/b648971c0a49b4d81347662d50995f88_max_296x197.jpeg",
+  "anchor": "br15_1",
+  "photo_sha256": "6854ca3e8ca97fb97fc45746c51f10ada1912304c29289615fba323aa3973d83",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/bdaa8de45/42285515/bdaa8de4570af39a3a9e245672af4e8e_max_656x437.jpg",
   "finish": [
-   "brown",
+   "cream",
    "cream",
    "white"
   ],
-  "tiles": "grey"
+  "tiles": "slate",
+  "additional": [
+   {
+    "reference": "br17_16",
+    "url": "https://www.rightmove.co.uk/house-prices/details/a7f1b41d-96e2-4de2-a29f-59dce45eea6d",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/b648971c0/170778767/b648971c0a49b4d81347662d50995f88_max_656x437.jpeg",
+    "author": "Rightmove archive, 17, Bryanston Road, Southampton SO19 7AP",
+    "photo_sha256": "4f1812906402f76c52561f1cb989fce25c4f5af4d25962b1e27e40605c4322dd"
+   }
+  ],
+  "cloud": {
+   "survey": "Environment Agency P_13093 7 May 2024, last returns within the OSM outline inset by 315 mm.",
+   "source_file": [
+    "SU4210_P_13093_20240507_20240507.laz"
+   ],
+   "n": 270,
+   "classes": {
+    "1": 30,
+    "2": 7,
+    "3": 8,
+    "4": 15,
+    "5": 5,
+    "6": 205
+   },
+   "odn_q05_q50_q95_m": [
+    17.784,
+    23.93,
+    25.701
+   ]
+  }
  },
  "way/761824977": {
   "title": "19 Bryanston Road",
@@ -892,36 +921,56 @@
  },
  "way/761744029": {
   "title": "61 Bryanston Road",
-  "url": "https://www.rightmove.co.uk/house-prices/details/40330ce5-6110-47c2-a9c8-3f2289c59313",
+  "url": "https://www.rightmove.co.uk/house-prices/details/972a0741-f393-45ee-8cfc-65760d27a7f0",
   "secondary": "https://www.openstreetmap.org/way/761744029",
-  "author": "Listing photograph via Rightmove. Publisher credit on the linked record.",
-  "era": "Archived sale listing. Exposure date not supplied.",
+  "author": "Rightmove archive, 62, Bryanston Road, Southampton SO19 7AN",
+  "era": "Rightmove archive, exposure dates unknown. EA P_13093, 7 May 2024.",
   "face": "Bryanston Road",
-  "scope": "plan",
+  "scope": "direct",
   "eye": [
-   1040.558,
-   1160.657,
-   23.33
+   1043.979,
+   1160.528,
+   24.345
   ],
   "target": [
-   1039.051,
-   1171.871,
-   26.16
+   1039.261,
+   1172.018,
+   26.569
   ],
-  "fov": 63,
-  "observed": "No. 6 supplies a street precedent only. The specific mapped outline and EA section establish this form. The comparison at no. 6 shows the following. Roughcast upper floor over brickwork below, brown hanging tiles, a raised entrance on the right, stepped path and hedge.",
-  "change": "61 Bryanston Road. Model left two-storey bay on a 5.57 m plan span, 9.38 m deep. Fit a 8.31 m ridge at 4.41 m from the street edge and model the entry and drainage.",
-  "unknown": "Finishes, window divisions and entry details inferred from the named precedent. Rear extensions and fenestration, entry fittings, garden walls and precise date remain uncertain.",
+  "fov": 67,
+  "observed": "Last half before 62 in the numbered photograph. Pale rendered side and upper, white door with side panels on the right, a blue-grey plinth across the flank, matching blue-grey hanging tile and white lights on the tall left bay. Raised garden strip beside driveway.",
+  "change": "Refit the higher hip on this end, restore the blue-grey base and tiled band and introduce the narrow side light on the exposed return.",
+  "unknown": "Planting clips the foot of the central window and the lowest step. Rear details not seen.",
   "rights": "Reference only. No photograph redistributed.",
-  "anchor": "6",
-  "photo_sha256": "0107ca0c9524633b8b1a94c54f4fe2d8da7cd0d9765c65e6286fd3e7998c5a08",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/74e61b7ea/143974595/74e61b7ea3b747568fc4929df5458fcb_max_296x197.jpeg",
+  "anchor": "br62_21",
+  "photo_sha256": "5e7c95d45a62f4d98ebec90f94428bed651dca588e4be87319e8f85846b6ef3c",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/ce3e439eb/171945566/ce3e439eb444b103843c4d3e6cd79192_max_656x437.jpeg",
   "finish": [
-   "buff",
-   "plum",
+   "cream",
+   "blue",
    "white"
   ],
-  "tiles": "grey"
+  "tiles": "slate",
+  "additional": [],
+  "cloud": {
+   "survey": "Environment Agency P_13093 7 May 2024, last returns within the OSM outline inset by 315 mm.",
+   "source_file": [
+    "SU4212_P_13093_20240507_20240507.laz",
+    "SU4412_P_13093_20240507_20240507.laz"
+   ],
+   "n": 197,
+   "classes": {
+    "1": 11,
+    "2": 1,
+    "5": 3,
+    "6": 182
+   },
+   "odn_q05_q50_q95_m": [
+    29.027,
+    29.933,
+    31.433
+   ]
+  }
  },
  "way/167657966": {
   "title": "1 Bryanston Road",
@@ -991,36 +1040,64 @@
  },
  "way/761744028": {
   "title": "60 Bryanston Road",
-  "url": "https://www.rightmove.co.uk/house-prices/details/40330ce5-6110-47c2-a9c8-3f2289c59313",
+  "url": "https://www.rightmove.co.uk/house-prices/details/972a0741-f393-45ee-8cfc-65760d27a7f0",
   "secondary": "https://www.openstreetmap.org/way/761744028",
-  "author": "Listing photograph via Rightmove. Publisher credit on the linked record.",
-  "era": "Archived sale listing. Exposure date not supplied.",
+  "author": "Rightmove archive, 62, Bryanston Road, Southampton SO19 7AN",
+  "era": "Rightmove archive, exposure dates unknown. EA P_13093, 7 May 2024.",
   "face": "Bryanston Road",
   "scope": "plan",
   "eye": [
-   1035.158,
-   1159.932,
-   22.67
+   1031.876,
+   1159.314,
+   22.891
   ],
   "target": [
-   1033.546,
-   1171.197,
-   25.36
+   1033.652,
+   1171.284,
+   25.571
   ],
-  "fov": 63,
-  "observed": "No. 6 supplies a street precedent only. The specific mapped outline and EA section establish this form. The comparison at no. 6 shows the following. Roughcast upper floor over brickwork below, brown hanging tiles, a raised entrance on the right, stepped path and hedge.",
-  "change": "60 Bryanston Road. Model right two-storey bay on a 5.58 m plan span, 12.35 m deep. Fit a 8.32 m ridge at 4.81 m from the street edge and model the entry and drainage.",
-  "unknown": "Finishes, window divisions and entry details inferred from the named precedent. Rear extensions and fenestration, entry fittings, garden walls and precise date remain uncertain.",
+  "fov": 67,
+  "observed": "Across the side path from the raised house at 62, the pair down the hill ends with a blue bay and an adjoining bright red band to its left. Only this right portion of 60 is visible. Both roofs slope away from the shared hip.",
+  "change": "Replace the flat roof end with a measured hip and red horizontal tile courses under the upper bay.",
+  "unknown": "Left door and approach obscured. Only a partial identification.",
   "rights": "Reference only. No photograph redistributed.",
-  "anchor": "6",
-  "photo_sha256": "0107ca0c9524633b8b1a94c54f4fe2d8da7cd0d9765c65e6286fd3e7998c5a08",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/74e61b7ea/143974595/74e61b7ea3b747568fc4929df5458fcb_max_296x197.jpeg",
+  "anchor": "br62_21",
+  "photo_sha256": "5e7c95d45a62f4d98ebec90f94428bed651dca588e4be87319e8f85846b6ef3c",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/ce3e439eb/171945566/ce3e439eb444b103843c4d3e6cd79192_max_656x437.jpeg",
   "finish": [
-   "buff",
-   "plum",
+   "cream",
+   "red",
    "white"
   ],
-  "tiles": "grey"
+  "tiles": "slate",
+  "additional": [
+   {
+    "reference": "br58_7",
+    "url": "https://www.rightmove.co.uk/house-prices/details/855d7722-1513-4c06-aa6d-465f410a6ffe",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/0bf545a56/9014997/0bf545a56758feea452b67e261101b87_max_656x437.jpg",
+    "author": "Rightmove archive, 58, Bryanston Road, Southampton SO19 7AN",
+    "photo_sha256": "a0b9850f634a2415da788abc5ab9cc48ddba07412139a504b330f5c8129a7cdb"
+   }
+  ],
+  "cloud": {
+   "survey": "Environment Agency P_13093 7 May 2024, last returns within the OSM outline inset by 315 mm.",
+   "source_file": [
+    "SU4212_P_13093_20240507_20240507.laz"
+   ],
+   "n": 273,
+   "classes": {
+    "1": 26,
+    "2": 3,
+    "4": 8,
+    "5": 9,
+    "6": 227
+   },
+   "odn_q05_q50_q95_m": [
+    25.225,
+    28.613,
+    30.418
+   ]
+  }
  },
  "way/761744031": {
   "title": "62 Bryanston Road",
@@ -1189,36 +1266,56 @@
  },
  "way/761824988": {
   "title": "29 Bryanston Road",
-  "url": "https://www.rightmove.co.uk/house-prices/details/c0addb2a-06c0-45ed-8d33-ef092dc41423",
+  "url": "https://www.rightmove.co.uk/house-prices/details/8a2eef1d-a16e-405a-b76b-f9692b0c746a",
   "secondary": "https://www.openstreetmap.org/way/761824988",
-  "author": "Listing photograph via Rightmove. Publisher credit on the linked record.",
-  "era": "Archived sale listing. Exposure date not supplied.",
+  "author": "Rightmove archive, 31, Bryanston Road, Southampton SO19 7AP",
+  "era": "Rightmove archive, exposure dates unknown. EA P_13093, 7 May 2024.",
   "face": "Bryanston Road",
   "scope": "plan",
   "eye": [
-   942.705,
-   1198.045,
-   13.69
+   945.45,
+   1197.795,
+   14.447
   ],
   "target": [
-   935.517,
-   1191.902,
-   14.34
+   935.61,
+   1191.986,
+   14.261
   ],
-  "fov": 72,
-  "observed": "No. 25 supplies a street precedent only. The specific mapped outline and EA section establish this form. The comparison at no. 25 shows the following. Red brick end, prominent white bay with brick under the sill and white part-glazed entrance.",
-  "change": "29 Bryanston Road. Model right two-storey bay on a 5.67 m plan span, 12.20 m deep. Fit a 8.26 m ridge at 5.67 m from the street edge and model the entry and drainage.",
-  "unknown": "Finishes, window divisions and entry details inferred from the named precedent. Rear extensions and fenestration, entry fittings, garden walls and precise date remain uncertain.",
+  "fov": 64,
+  "observed": "Two positions to the left of the foreground door of 31. A cream or grey bay is visible behind the white bay of the immediate neighbour. The angle and branch obscure the outer door. The survey records a falling outer roof at this end.",
+  "change": "Fit the measured outer hip and pale bay panel and carry the terrace lintel over the left door.",
+  "unknown": "The entrance itself remains an inference. Foreshortening prevents confirming the full outer edge.",
   "rights": "Reference only. No photograph redistributed.",
-  "anchor": "25",
-  "photo_sha256": "f3ad80d289cc3af39e444ffa0cca02f2fac39c466d1875e3fd0df75900b1af8e",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/ce5f2734e/74438414/ce5f2734e1d6cfa32515f191db0ebb6c_max_296x197.jpg",
+  "anchor": "br31_13",
+  "photo_sha256": "4a784ae2431ec9f055fd99858bee0106b0821a614480c27884b1b0a39461e7da",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/8ffdca821/57427820/8ffdca821ab2d427ff28280ed2faf551_max_656x437.jpg",
   "finish": [
-   "red",
-   "white",
+   "brown",
+   "pale",
    "white"
   ],
-  "tiles": "grey"
+  "tiles": "slate",
+  "additional": [],
+  "cloud": {
+   "survey": "Environment Agency P_13093 7 May 2024, last returns within the OSM outline inset by 315 mm.",
+   "source_file": [
+    "SU4212_P_13093_20240507_20240507.laz"
+   ],
+   "n": 261,
+   "classes": {
+    "1": 25,
+    "2": 8,
+    "4": 33,
+    "5": 18,
+    "6": 177
+   },
+   "odn_q05_q50_q95_m": [
+    11.417,
+    17.621,
+    19.23
+   ]
+  }
  },
  "way/761558268": {
   "title": "64 Bryanston Road",
@@ -1255,36 +1352,56 @@
  },
  "way/761824989": {
   "title": "30 Bryanston Road",
-  "url": "https://www.rightmove.co.uk/house-prices/details/c0addb2a-06c0-45ed-8d33-ef092dc41423",
+  "url": "https://www.rightmove.co.uk/house-prices/details/8a2eef1d-a16e-405a-b76b-f9692b0c746a",
   "secondary": "https://www.openstreetmap.org/way/761824989",
-  "author": "Listing photograph via Rightmove. Publisher credit on the linked record.",
-  "era": "Archived sale listing. Exposure date not supplied.",
+  "author": "Rightmove archive, 31, Bryanston Road, Southampton SO19 7AP",
+  "era": "Rightmove archive, exposure dates unknown. EA P_13093, 7 May 2024.",
   "face": "Bryanston Road",
-  "scope": "plan",
+  "scope": "direct",
   "eye": [
-   939.114,
-   1202.17,
-   13.46
+   934.285,
+   1207.789,
+   13.553
   ],
   "target": [
-   931.692,
-   1196.094,
-   14.05
+   931.58,
+   1196.497,
+   14.004
   ],
-  "fov": 72,
-  "observed": "No. 25 supplies a street precedent only. The specific mapped outline and EA section establish this form. The comparison at no. 25 shows the following. Red brick end, prominent white bay with brick under the sill and white part-glazed entrance.",
-  "change": "30 Bryanston Road. Model left two-storey bay on a 5.68 m plan span, 12.23 m deep. Fit a 8.40 m ridge at 5.67 m from the street edge and model the entry and drainage.",
-  "unknown": "Finishes, window divisions and entry details inferred from the named precedent. Rear extensions and fenestration, entry fittings, garden walls and precise date remain uncertain.",
+  "fov": 67,
+  "observed": "Immediately left of the closest door and its squared frame in the 31 photograph. A pair of close white doors under the continuous pale lintel, brown facing brick, white window stack to the left with smooth pale panel, white upper casement over the right door and bins near the step.",
+  "change": "Fit the brown brick face, pale bay with brown foot, white entry and common lintel line at the correct side of the opening.",
+  "unknown": "The doorway and approach are partly concealed by bins. Approximate sills and gate.",
   "rights": "Reference only. No photograph redistributed.",
-  "anchor": "25",
-  "photo_sha256": "f3ad80d289cc3af39e444ffa0cca02f2fac39c466d1875e3fd0df75900b1af8e",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/ce5f2734e/74438414/ce5f2734e1d6cfa32515f191db0ebb6c_max_296x197.jpg",
+  "anchor": "br31_13",
+  "photo_sha256": "4a784ae2431ec9f055fd99858bee0106b0821a614480c27884b1b0a39461e7da",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/8ffdca821/57427820/8ffdca821ab2d427ff28280ed2faf551_max_656x437.jpg",
   "finish": [
-   "red",
-   "pale",
+   "brown",
+   "white",
    "white"
   ],
-  "tiles": "grey"
+  "tiles": "slate",
+  "additional": [],
+  "cloud": {
+   "survey": "Environment Agency P_13093 7 May 2024, last returns within the OSM outline inset by 315 mm.",
+   "source_file": [
+    "SU4212_P_13093_20240507_20240507.laz"
+   ],
+   "n": 235,
+   "classes": {
+    "1": 17,
+    "2": 8,
+    "4": 16,
+    "5": 4,
+    "6": 190
+   },
+   "odn_q05_q50_q95_m": [
+    11.44,
+    17.638,
+    19.194
+   ]
+  }
  },
  "way/761558269": {
   "title": "65 Bryanston Road",
@@ -2377,36 +2494,65 @@
  },
  "way/761558287": {
   "title": "85 Bryanston Road",
-  "url": "https://www.rightmove.co.uk/house-prices/details/7aec2d1c-435e-4b44-9ef8-23c72a6d764e",
+  "url": "https://www.rightmove.co.uk/house-prices/details/005a1a86-d311-4ace-9bd6-1d74ee8330ca",
   "secondary": "https://www.openstreetmap.org/way/761558287",
-  "author": "Listing photograph via Rightmove. Publisher credit on the linked record.",
-  "era": "Archived sale listing. Exposure date not supplied.",
+  "author": "Rightmove archive, 84, Bryanston Road, Southampton SO19 7AL",
+  "era": "Rightmove archive, exposure dates unknown. EA P_13093, 7 May 2024.",
   "face": "Bryanston Road",
   "scope": "plan",
   "eye": [
-   1138.548,
-   1257.102,
-   34.26
+   1138.584,
+   1260.025,
+   34.909
   ],
   "target": [
-   1145.952,
-   1251.515,
-   36.12
+   1146.04,
+   1251.713,
+   36.123
   ],
-  "fov": 72,
-  "observed": "No. 87 supplies a street precedent only. The specific mapped outline and EA section establish this form. The comparison at no. 87 shows the following. Lavender-grey painted end with white frames, clean white shallow bay and white entrance on the right.",
-  "change": "85 Bryanston Road. Model left two-storey bay on a 5.58 m plan span, 11.87 m deep. Fit a 8.02 m ridge at 5.13 m from the street edge and model the entry and drainage.",
-  "unknown": "Finishes, window divisions and entry details inferred from the named precedent. Rear extensions and fenestration, entry fittings, garden walls and precise date remain uncertain.",
+  "fov": 63,
+  "observed": "The adjoining right-hand bay next to 84 has the same dark brown hung tiles with a pair of white-framed lights, brick foot and pale cornice. A timber dividing fence separates the drives.",
+  "change": "Remove the light grey wall and repeated pale panel and restore the darker courses around both facets of the bay.",
+  "unknown": "Right doorway out of frame. The available view of 87 does not resolve it.",
   "rights": "Reference only. No photograph redistributed.",
-  "anchor": "87",
-  "photo_sha256": "ca61b2ca10c7232a3e64b09f99429cc1508a6d74ffa2c7eaad96a5152ab0bbde",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/40defd1e1/71078294/40defd1e1607ad285eb076cfa904ebdb_max_296x197.jpg",
+  "anchor": "br84_11",
+  "photo_sha256": "b84d1f891741bcb8c25a00160332e848556c926885b592bebba2fd976ab1b1a0",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/36454c8c9/31968132/36454c8c924a585a1aaccbe0a5e07d88_max_656x437.jpg",
   "finish": [
-   "grey",
-   "pale",
+   "brown",
+   "plum",
    "white"
   ],
-  "tiles": "grey"
+  "tiles": "slate",
+  "additional": [
+   {
+    "reference": "br87_17",
+    "url": "https://www.rightmove.co.uk/house-prices/details/7aec2d1c-435e-4b44-9ef8-23c72a6d764e",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/40defd1e1/71078294/40defd1e1607ad285eb076cfa904ebdb_max_656x437.jpg",
+    "author": "Rightmove archive, 87, Bryanston Road, Southampton SO19 7AL",
+    "photo_sha256": "3716e977a1b07d8c44f7b2a0c31fa2345aea8aada7dbf6231a7783ec87666334"
+   }
+  ],
+  "cloud": {
+   "survey": "Environment Agency P_13093 7 May 2024, last returns within the OSM outline inset by 315 mm.",
+   "source_file": [
+    "SU4412_P_13093_20240507_20240507.laz"
+   ],
+   "n": 131,
+   "classes": {
+    "1": 5,
+    "2": 12,
+    "3": 1,
+    "4": 13,
+    "5": 1,
+    "6": 99
+   },
+   "odn_q05_q50_q95_m": [
+    32.871,
+    39.054,
+    40.863
+   ]
+  }
  },
  "way/761558260": {
   "title": "72A Bryanston Road",
@@ -2575,36 +2721,57 @@
  },
  "way/761558296": {
   "title": "83 Bryanston Road",
-  "url": "https://www.rightmove.co.uk/house-prices/details/7aec2d1c-435e-4b44-9ef8-23c72a6d764e",
+  "url": "https://www.rightmove.co.uk/house-prices/details/005a1a86-d311-4ace-9bd6-1d74ee8330ca",
   "secondary": "https://www.openstreetmap.org/way/761558296",
-  "author": "Listing photograph via Rightmove. Publisher credit on the linked record.",
-  "era": "Archived sale listing. Exposure date not supplied.",
+  "author": "Rightmove archive, 84, Bryanston Road, Southampton SO19 7AL",
+  "era": "Rightmove archive, exposure dates unknown. EA P_13093, 7 May 2024.",
   "face": "Bryanston Road",
-  "scope": "plan",
+  "scope": "direct",
   "eye": [
-   1146.138,
-   1267.203,
-   34.63
+   1144.557,
+   1264.347,
+   34.925
   ],
   "target": [
-   1154.775,
-   1260.569,
-   36.32
+   1154.617,
+   1260.438,
+   36.302
   ],
-  "fov": 63,
-  "observed": "No. 87 supplies a street precedent only. The specific mapped outline and EA section establish this form. The comparison at no. 87 shows the following. Lavender-grey painted end with white frames, clean white shallow bay and white entrance on the right.",
-  "change": "83 Bryanston Road. Model left two-storey bay on a 5.73 m plan span, 11.21 m deep. Fit a 8.31 m ridge at 4.81 m from the street edge and model the entry and drainage.",
-  "unknown": "Finishes, window divisions and entry details inferred from the named precedent. Rear extensions and fenestration, entry fittings, garden walls and precise date remain uncertain.",
+  "fov": 65,
+  "observed": "The end across the narrow gap to the left of 84. A red brick wing with a dark door to the right, white bar above and white lining to both sides. Pale infill in the left window stack, hipped end, glimpse of rendered flank and prominent clipped shrubs.",
+  "change": "Fit the edge hip, warm brown front and cream bay apron, dark entrance with white side panels and narrow top casement.",
+  "unknown": "Left edge of the bay is cropped, and the entry panels are partially screened by shrubs.",
   "rights": "Reference only. No photograph redistributed.",
-  "anchor": "87",
-  "photo_sha256": "ca61b2ca10c7232a3e64b09f99429cc1508a6d74ffa2c7eaad96a5152ab0bbde",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/40defd1e1/71078294/40defd1e1607ad285eb076cfa904ebdb_max_296x197.jpg",
+  "anchor": "br84_11",
+  "photo_sha256": "b84d1f891741bcb8c25a00160332e848556c926885b592bebba2fd976ab1b1a0",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/36454c8c9/31968132/36454c8c924a585a1aaccbe0a5e07d88_max_656x437.jpg",
   "finish": [
-   "grey",
+   "brown",
    "pale",
-   "white"
+   "dark"
   ],
-  "tiles": "grey"
+  "tiles": "slate",
+  "additional": [],
+  "cloud": {
+   "survey": "Environment Agency P_13093 7 May 2024, last returns within the OSM outline inset by 315 mm.",
+   "source_file": [
+    "SU4412_P_13093_20240507_20240507.laz"
+   ],
+   "n": 123,
+   "classes": {
+    "1": 7,
+    "2": 3,
+    "3": 2,
+    "4": 14,
+    "5": 3,
+    "6": 94
+   },
+   "odn_q05_q50_q95_m": [
+    33.523,
+    39.629,
+    41.082
+   ]
+  }
  },
  "way/761558259": {
   "title": "73 Bryanston Road",
@@ -2674,36 +2841,63 @@
  },
  "way/761558297": {
   "title": "82 Bryanston Road",
-  "url": "https://www.rightmove.co.uk/house-prices/details/60c7c403-fa72-4c56-b036-44105a46244f",
+  "url": "https://www.rightmove.co.uk/house-prices/details/5958d963-d66b-43d5-9898-5a1006a7eb4c",
   "secondary": "https://www.openstreetmap.org/way/761558297",
-  "author": "Listing photograph via Rightmove. Publisher credit on the linked record.",
-  "era": "Archived sale listing. Exposure date not supplied.",
+  "author": "Rightmove archive, 81, Bryanston Road, Southampton SO19 7AL",
+  "era": "Rightmove archive, exposure dates unknown. EA P_13093, 7 May 2024.",
   "face": "Bryanston Road",
   "scope": "plan",
   "eye": [
-   1149.505,
-   1271.686,
-   34.75
+   1146.862,
+   1267.895,
+   35.131
   ],
   "target": [
-   1158.177,
-   1265.198,
-   36.47
+   1158.072,
+   1265.111,
+   36.394
   ],
-  "fov": 63,
-  "observed": "No. 78 supplies a street precedent only. The specific mapped outline and EA section establish this form. The comparison at no. 78 shows the following. Honey brick, paired white bays, plain cream interstorey panel and white door beside a narrow side light.",
-  "change": "82 Bryanston Road. Model right two-storey bay on a 5.77 m plan span, 9.72 m deep. Fit a 8.34 m ridge at 5.25 m from the street edge and model the entry and drainage.",
-  "unknown": "Finishes, window divisions and entry details inferred from the named precedent. Rear extensions and fenestration, entry fittings, garden walls and precise date remain uncertain.",
+  "fov": 64,
+  "observed": "The bay on the right of the red door of 81 is pale with a low eave and narrow bright frames, behind a large shrub. The driveway pier is capped in a dark tone.",
+  "change": "Carry the light band above the entry, install a pale panel and warm brick foot at this bay.",
+  "unknown": "The doorway and left approach lie behind the tree.",
   "rights": "Reference only. No photograph redistributed.",
-  "anchor": "78",
-  "photo_sha256": "3711160862c4cb9be16b4adb41df3e9e20b49a6a407cd2bbe06d691091907d10",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/c9900a775/151950809/c9900a7751850219d5bd559562feda2c_max_296x197.jpeg",
+  "anchor": "br81_13",
+  "photo_sha256": "efb6d679dfb29bdf8d2cb4644e0ba266dcaf48db0d6ce4eef914bf6e4b3a1af2",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/bc3c7bfdd/92276958/bc3c7bfdd7349328a5e0c064bdaf2e3e_max_656x437.jpeg",
   "finish": [
-   "buffbrick",
+   "brown",
    "cream",
    "white"
   ],
-  "tiles": "grey"
+  "tiles": "slate",
+  "additional": [
+   {
+    "reference": "br84_11",
+    "url": "https://www.rightmove.co.uk/house-prices/details/005a1a86-d311-4ace-9bd6-1d74ee8330ca",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/36454c8c9/31968132/36454c8c924a585a1aaccbe0a5e07d88_max_656x437.jpg",
+    "author": "Rightmove archive, 84, Bryanston Road, Southampton SO19 7AL",
+    "photo_sha256": "b84d1f891741bcb8c25a00160332e848556c926885b592bebba2fd976ab1b1a0"
+   }
+  ],
+  "cloud": {
+   "survey": "Environment Agency P_13093 7 May 2024, last returns within the OSM outline inset by 315 mm.",
+   "source_file": [
+    "SU4412_P_13093_20240507_20240507.laz"
+   ],
+   "n": 109,
+   "classes": {
+    "1": 4,
+    "2": 1,
+    "4": 6,
+    "6": 98
+   },
+   "odn_q05_q50_q95_m": [
+    34.518,
+    40.067,
+    41.561
+   ]
+  }
  },
  "way/761558257": {
   "title": "73A Bryanston Road",
@@ -2806,36 +3000,55 @@
  },
  "way/761558299": {
   "title": "80 Bryanston Road",
-  "url": "https://www.rightmove.co.uk/house-prices/details/60c7c403-fa72-4c56-b036-44105a46244f",
+  "url": "https://www.rightmove.co.uk/house-prices/details/5958d963-d66b-43d5-9898-5a1006a7eb4c",
   "secondary": "https://www.openstreetmap.org/way/761558299",
-  "author": "Listing photograph via Rightmove. Publisher credit on the linked record.",
-  "era": "Archived sale listing. Exposure date not supplied.",
+  "author": "Rightmove archive, 81, Bryanston Road, Southampton SO19 7AL",
+  "era": "Rightmove archive, exposure dates unknown. EA P_13093, 7 May 2024.",
   "face": "Bryanston Road",
-  "scope": "plan",
+  "scope": "direct",
   "eye": [
-   1156.325,
-   1280.763,
-   34.94
+   1157.579,
+   1282.832,
+   35.433
   ],
   "target": [
-   1164.899,
-   1274.344,
-   36.7
+   1164.95,
+   1274.577,
+   36.614
   ],
   "fov": 63,
-  "observed": "No. 78 supplies a street precedent only. The specific mapped outline and EA section establish this form. The comparison at no. 78 shows the following. Honey brick, paired white bays, plain cream interstorey panel and white door beside a narrow side light.",
-  "change": "80 Bryanston Road. Model right two-storey bay on a 5.63 m plan span, 11.68 m deep. Fit a 7.54 m ridge at 4.81 m from the street edge and model the entry and drainage.",
-  "unknown": "Finishes, window divisions and entry details inferred from the named precedent. Rear extensions and fenestration, entry fittings, garden walls and precise date remain uncertain.",
+  "observed": "Left of the numbered red door and pale bay at 81. Dark blue leaf with light sidelights, white band at first floor and pale projecting right stack behind tall planting. Low red boundary and buff pier beside a block-paved drive.",
+  "change": "Fit the measured falling end, blue leaf, light sidelights and band, red-brown brick plinth and buff bay panels.",
+  "unknown": "Foliage obscures part of the stacked windows and the drive and masonry boundary are approximate.",
   "rights": "Reference only. No photograph redistributed.",
-  "anchor": "78",
-  "photo_sha256": "3711160862c4cb9be16b4adb41df3e9e20b49a6a407cd2bbe06d691091907d10",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/c9900a775/151950809/c9900a7751850219d5bd559562feda2c_max_296x197.jpeg",
+  "anchor": "br81_13",
+  "photo_sha256": "efb6d679dfb29bdf8d2cb4644e0ba266dcaf48db0d6ce4eef914bf6e4b3a1af2",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/bc3c7bfdd/92276958/bc3c7bfdd7349328a5e0c064bdaf2e3e_max_656x437.jpeg",
   "finish": [
-   "buffbrick",
+   "brown",
    "cream",
-   "white"
+   "blue"
   ],
-  "tiles": "grey"
+  "tiles": "slate",
+  "additional": [],
+  "cloud": {
+   "survey": "Environment Agency P_13093 7 May 2024, last returns within the OSM outline inset by 315 mm.",
+   "source_file": [
+    "SU4412_P_13093_20240507_20240507.laz"
+   ],
+   "n": 121,
+   "classes": {
+    "1": 11,
+    "4": 3,
+    "5": 16,
+    "6": 91
+   },
+   "odn_q05_q50_q95_m": [
+    36.047,
+    39.406,
+    41.076
+   ]
+  }
  },
  "way/761558300": {
   "title": "79 Bryanston Road",
@@ -2905,36 +3118,71 @@
  },
  "way/761558256": {
   "title": "73B Bryanston Road",
-  "url": "https://www.rightmove.co.uk/house-prices/details/0d66f553-97f0-4b7a-85ff-fcd86f76f98e",
+  "url": "https://www.rightmove.co.uk/house-prices/details/09540f31-15c1-40c3-98da-af60fb6c722b",
   "secondary": "https://www.openstreetmap.org/way/761558256",
-  "author": "Listing photograph via Rightmove. Publisher credit on the linked record.",
-  "era": "Archived sale listing. Exposure date not supplied.",
+  "author": "Rightmove archive, 73b, Bryanston Road, Southampton SO19 7AN",
+  "era": "Rightmove archive, exposure dates unknown. EA P_13093, 7 May 2024.",
   "face": "Bryanston Road",
-  "scope": "plan",
+  "scope": "direct",
   "eye": [
-   1150.972,
-   1271.884,
-   34.79
+   1148.377,
+   1267.68,
+   34.834
   ],
   "target": [
-   1141.692,
-   1277.467,
-   33.93
+   1141.719,
+   1277.46,
+   34.069
   ],
-  "fov": 75,
-  "observed": "No. 73C supplies a street precedent only. The specific mapped outline and EA section establish this form. The comparison at no. 73C shows the following. Split-level house, shallow eaves with broad white fascia, white double entrance, wide turquoise garage and brick drive.",
-  "change": "73B Bryanston Road. Model split-level garage inferred from the matching neighbouring plan on a 12.98 m plan span, 11.70 m deep. Fit a 7.11 m ridge at 6.32 m from the street edge and model the entry and drainage.",
-  "unknown": "Finishes, window divisions and entry details inferred from the named precedent. Rear extensions and fenestration, entry fittings, garden walls and precise date remain uncertain.",
+  "fov": 69,
+  "observed": "The street image shows a single storey, buff masonry, white door to the left, two broad glazed openings almost to the floor, dark tile, continuous white fascia and paved drive. The water-facing side has three visible levels with a white lower wall, low horizontal light, broad brick spandrel and glazed projecting balcony.",
+  "change": "Remove the inferred garage, place the two wide window groups onto the drive, lower and refit the transverse ridge and carry the foundation down the steep bank to the three-storey garden elevation. Add the balcony rail, masonry band and dark side gutter.",
+  "unknown": "The date of the sale photographs and exact balcony projection are uncertain. Glazing divisions, apron and curved ground transitions provisional.",
   "rights": "Reference only. No photograph redistributed.",
-  "anchor": "73C",
-  "photo_sha256": "a314d0d9f7c5eb67217f01814a28fad8725e0b158fdceac1cf5c88561c57bd29",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/e711d8f19/121560050/e711d8f1970a44a2d3d66ba7afcc31c8_max_656x437.jpg",
+  "anchor": "br73b_14",
+  "photo_sha256": "35bf2222bd82ff383de87b292138098c91c69ae8dc2e98ac68974a70b423de3c",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/4025cfcd3/41461390/4025cfcd3f278ae34ada9ced78a5a483_max_656x437.jpg",
   "finish": [
    "buffbrick",
    "white",
    "white"
   ],
-  "tiles": "grey"
+  "tiles": "slate",
+  "additional": [
+   {
+    "reference": "br73b_0",
+    "url": "https://www.rightmove.co.uk/house-prices/details/09540f31-15c1-40c3-98da-af60fb6c722b",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/619fcdec6/41461390/619fcdec6ac490c3b8c5fc6a84510ce4_max_656x437.jpg",
+    "author": "Rightmove archive, 73b, Bryanston Road, Southampton SO19 7AN",
+    "photo_sha256": "e8cbb638e9fc4e6e6d8b8cb3b2328431d12f7ada501d4b0de6e3eeb4d8de812f"
+   },
+   {
+    "reference": "br73b_15",
+    "url": "https://www.rightmove.co.uk/house-prices/details/09540f31-15c1-40c3-98da-af60fb6c722b",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/1cd6c1caa/41461390/1cd6c1caa38117bd029aa57183368ae7_max_656x437.jpg",
+    "author": "Rightmove archive, 73b, Bryanston Road, Southampton SO19 7AN",
+    "photo_sha256": "c6df3d62e0ffa1e02de0ef76176abc747dd3c77763b8906f62dff4a23241aff6"
+   }
+  ],
+  "cloud": {
+   "survey": "Environment Agency P_13093 7 May 2024, last returns within the OSM outline inset by 315 mm.",
+   "source_file": [
+    "SU4412_P_13093_20240507_20240507.laz"
+   ],
+   "n": 325,
+   "classes": {
+    "1": 12,
+    "2": 21,
+    "3": 2,
+    "4": 14,
+    "6": 276
+   },
+   "odn_q05_q50_q95_m": [
+    28.733,
+    36.495,
+    37.434
+   ]
+  }
  },
  "way/761558302": {
   "title": "77 Bryanston Road",

@@ -308,22 +308,53 @@ class Plot(House):
         z = self.base
 
         def paired(x, front):
-            self.gable(x, 3.668, 5.859, 1.952, 0.181, IVORY, WHITE)
-            self.box(x, -0.214, 5.906, 0.109, 0.074, 1.627, WHITE, "paint")
-            for i in (-1, 1):
-                self.poly(
-                    [
-                        (x + i * xx, -0.239, h)
-                        for xx, h in (
-                            (0.015, 5.881),
-                            (0.162, 5.881),
-                            (0.989, 6.712),
-                            (0.921, 6.787),
-                        )
-                    ],
-                    WHITE,
-                    "paint",
+            # Flat 3 shows a rectangular front infill. The diagonal bracing
+            # visible on the rear at Flat 1 does not continue round the house.
+            self.gable(
+                x,
+                3.668,
+                5.859,
+                1.952,
+                0.181,
+                (168, 171, 170) if front else IVORY,
+                WHITE,
+            )
+            if front:
+                self.box(x, -0.216, 5.918, 1.078, 0.084, 0.912, WHITE, "paint")
+                self.box(
+                    x, -0.272, 5.997, 0.921, 0.034, 0.741, (137, 148, 151), "paint"
                 )
+                for side in (-1, 1):
+                    self.poly(
+                        [
+                            (x + side * dx, -0.292, h)
+                            for dx, h in (
+                                (0.004, 7.481),
+                                (0.004, 7.618),
+                                (1.543, 5.988),
+                                (1.429, 5.988),
+                            )
+                        ][::side],
+                        SLATE,
+                        "paint",
+                    )
+            else:
+                self.box(x, -0.214, 5.906, 0.109, 0.074, 1.627, WHITE, "paint")
+            for i in (-1, 1):
+                if not front:
+                    self.poly(
+                        [
+                            (x + i * xx, -0.239, h)
+                            for xx, h in (
+                                (0.015, 5.881),
+                                (0.162, 5.881),
+                                (0.989, 6.712),
+                                (0.921, 6.787),
+                            )
+                        ],
+                        WHITE,
+                        "paint",
+                    )
                 for h in (0.753, 3.449):
                     mid = x + i * 0.837
                     self.light(mid, 0.052, z + h, 1.057, 1.367, 1)
@@ -665,7 +696,97 @@ class Plot(House):
             self.light(1.362, 0.068, 3.525, 1.387, 1.282)
             self.light(-3.218, -0.361, 0.728, 3.527, 1.398, 4)
 
+    def west_road(self):
+        # The sales photograph faces the eastern return from West Road.
+        from city_gainsford import long_hip
+
+        tile = (147, 99, 76)
+        b = self.box
+        long_hip(self, -1, 9.512, 3.571, 5.177, 7.428, self.wall, "brick", tile)
+        long_hip(self, 9.512, 18, 2.438, 5.173, 6.831, self.wall, "brick", tile)
+        b(-0.621, 4.782, 6.37, 0.912, 0.896, 1.945, self.wall, "brick")
+        b(-0.621, 4.782, 8.264, 1.059, 0.989, 0.128, HEATH, "brick")
+        b(0.997, 13.091, 6.474, 0.549, 0.465, 0.931, self.wall, "brick")
+        b(0.997, 13.091, 7.371, 0.678, 0.571, 0.118, IVORY)
+        # Broad bedroom opening over a white panel and concealed doorway.
+        self.angles.append((-math.pi * 0.5, -3.705, 5.741))
+        b(0, -0.179, -0.191, 3.731, 0.455, 5.385, self.wall, "brick")
+        b(0, -0.469, 2.291, 3.246, 0.263, 1.122, IVORY, "paint")
+        self.light(0, 0.511, 3.453, 3.124, 1.507, 5)
+        b(0, -0.378, 5.089, 3.852, 0.893, 0.178, IVORY)
+        b(0, -0.796, 5.221, 4.028, 0.162, 0.106, CHARCOAL)
+        for a in (-1, 1):
+            self.poly(
+                [
+                    (a * 2.051, -0.823, 5.293),
+                    (a * 2.051, 0.551, 5.293),
+                    (0, 0.547, 6.064),
+                ][::a],
+                tile,
+                "tile",
+            )
+        self.poly(
+            [(-2.051, -0.823, 5.293), (2.051, -0.823, 5.293), (0, 0.547, 6.064)],
+            tile,
+            "tile",
+        )
+        b(0.724, -0.467, 0.032, 1.116, 0.193, 2.184, WHITE)
+        b(0.724, -0.572, 0.083, 0.968, 0.082, 2.051, CHARCOAL)
+        b(0.724, -0.633, 1.32, 0.719, 0.041, 0.694, (72, 88, 90), "glass")
+        self.light(-0.861, 0.415, 0.882, 1.416, 1.189)
+        for i in (-2.489, 3.638):
+            for z in (0.852, 3.452):
+                self.light(i, 0.081, z, 1.02, 1.237)
+        self.angles.pop()
+        self.angles.append((-math.pi * 0.5, -1.616, 10.613))
+        self.light(0.018, 0.084, 3.569, 1.392, 1.041)
+        self.light(0.021, 0.082, 0.923, 1.357, 1.173)
+        self.angles.pop()
+        for z in (0.847, 3.416):
+            self.light(-0.178, 0.088, z, 2.377, 1.399, 3)
+        self.angles.append((math.pi, 0.98, 16.853))
+        self.light(0, 0.084, 1.123, 1.551, 0.926)
+        self.angles.pop()
+        # Two wall runs follow the surveyed bend. The gate is on the longer
+        # garden return, with a small timber cap below the brick piers.
+        for i, (p, q) in enumerate(
+            pairwise([(-6.523, 0.18), (-9.792, 11.932), (-11.387, 16.413)])
+        ):
+            length = math.dist(p, q)
+            self.angles.append((math.atan2(q[1] - p[1], q[0] - p[0]), *p))
+            z = self.surface(*p) - 0.368
+            if not i:
+                b(length * 0.5, 0, z, length, 0.337, 1.621 - z, (126, 75, 56), "brick")
+                b(length * 0.5, 0, 1.571, length, 0.385, 0.091, (103, 80, 70), "brick")
+            else:
+                for j in range(26):
+                    b(
+                        (j + 0.5) * length / 26,
+                        0,
+                        z,
+                        length / 26 - 0.011,
+                        0.172,
+                        1.437 - z,
+                        (143 + 3 * (j % 3), 135, 122),
+                        "paint",
+                    )
+                for j in (1, 12, 24):
+                    b(
+                        (j + 0.5) * length / 26,
+                        -0.097,
+                        z,
+                        0.082,
+                        0.119,
+                        1.467 - z,
+                        HEATH,
+                    )
+                b(length - 0.141, 0, z, 0.281, 0.446, 1.774 - z, self.wall, "brick")
+            b(0.155, 0, z, 0.351, 0.456, 1.773 - z, self.wall, "brick")
+            self.angles.pop()
+
     def generate(self):
+        if self.plot == "END":
+            return self.west_road()
         if self.plot in ("2", "56"):
             self.mixed()
             return
@@ -680,10 +801,6 @@ class Plot(House):
             self.knightwood()
         elif self.plot in ("45", "47"):
             self.semis()
-        elif self.plot == "END":
-            self.light(0, 0.067, 0.824, 2.154, 1.328, 3)
-            self.light(0, 0.068, 3.445, 2.224, 1.289, 3)
-            self.chimney(-2.751)
         else:
             self.court()
 

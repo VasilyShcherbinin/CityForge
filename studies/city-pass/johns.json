@@ -80,39 +80,72 @@
   },
   "way/810835334": {
     "title": "5,5a John's Road",
-    "url": "https://www.rightmove.co.uk/house-prices/details/cc7d32fe-54b4-4ef8-9127-97ceac2fb7bd",
-    "image_url": "https://media.rightmove.co.uk/dir/property-photo/73485826c/151366715/73485826cf6741859f80638ac0ab2caa_max_296x197.jpeg",
-    "photo_sha256": "27ec4f4136b2ebec493f2432433ab9eec26a6bb12bda1f118a9f478e5c7591c2",
+    "url": "https://www.rightmove.co.uk/house-prices/details/9dd59226-6085-4ac9-bc8b-c63b2bc4b968",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/e05a36395/15486169/e05a3639555551b26c2fb9019835e645_max_656x437.jpg",
+    "photo_sha256": "5de2f38f64e9a1f8f07512ffc664a7713104c4ba4e1b6bce30279d41470f527d",
     "secondary": "https://www.openstreetmap.org/way/810835334",
-    "anchor": "7",
-    "author": "Listing photographer via Rightmove",
+    "anchor": "jr5a_0",
+    "author": "Rightmove archive, 5a, Johns Road, Southampton SO19 9BW",
     "rights": "Study only. No photo redistributed.",
     "face": "John's Road",
-    "era": "Historic sale view, exposure date unknown",
+    "era": "Undated listing photographs. EA P_13093, 7 May 2024.",
     "scope": "direct",
     "unit": "5,5a",
     "door": "right",
     "type": "plain",
     "finish": [
-      "cream",
       "white",
-      "dark"
+      "cream",
+      "white"
     ],
     "tiles": "slate",
-    "observed": "Neighbour visible in 7 view. Left half linked to 7 in its image. Painted render with white upright sash and low planting by the gate. The interior listing of 5A cannot identify door details.",
-    "change": "5,5a John's Road. Reconstruct the sash group and arched head. Mapped depth 17.67 m, principal ridge 7.56 m above the original ground.",
-    "unknown": "Rear elevation, age of finishes and garden details remain inferred.",
+    "observed": "Numbered 5A archive and the opposing views from 7 and 3A identify the rendered half of the hip-roofed pair. Narrow sash above and below at left, light arch on the right by the central pipe. A rounded shrub and bins, with a low timber boundary toward 3A.",
+    "change": "Remove the unsupported masonry wall, add a rounded planted screen, narrow paired lights and the pale arch beside 7. Model the hip and narrow longitudinal rear return.",
+    "unknown": "Exact leaf behind the shrub, bins and extent of timber boundary uncertain.",
     "eye": [
-      808.146,
-      121.499,
-      14.72
+      808.232,
+      117.741,
+      14.946
     ],
     "target": [
-      800.074,
-      124.267,
-      15.663
+      800.325,
+      124.171,
+      15.694
     ],
-    "fov": 67
+    "fov": 64,
+    "additional": [
+      {
+        "reference": "jr7_9",
+        "url": "https://www.rightmove.co.uk/house-prices/details/cc7d32fe-54b4-4ef8-9127-97ceac2fb7bd",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/73485826c/151366715/73485826cf6741859f80638ac0ab2caa_max_656x437.jpeg",
+        "author": "Rightmove archive, 7, Johns Road, Southampton SO19 9BW",
+        "photo_sha256": "a6352c4b4221f2b85640b8db5262d54935d75510cf8aa350860ac7bf0803d4bb"
+      },
+      {
+        "reference": "jr3a_9",
+        "url": "https://www.rightmove.co.uk/house-prices/details/04beeeb2-bb3f-4c29-9ca1-eccabb49ec39",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/9a5f79f91/87088173/9a5f79f91dadc49b5f1676c3e6a18f7d_max_656x437.jpeg",
+        "author": "Rightmove archive, 3a, Johns Road, Southampton SO19 9BW",
+        "photo_sha256": "c8c04fa1fc2be08c497cfd72be10cf232403f5d05325cbd8a4ac6e6cdfcecfdf"
+      }
+    ],
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within the OSM outline inset by 315 mm.",
+      "source_file": [
+        "SU4210_P_13093_20240507_20240507.laz"
+      ],
+      "n": 309,
+      "classes": {
+        "1": 3,
+        "2": 1,
+        "6": 305
+      },
+      "odn_q05_q50_q95_m": [
+        17.578,
+        18.59,
+        19.762
+      ]
+    }
   },
   "way/810835333": {
     "title": "7,7a John's Road",
@@ -224,75 +257,207 @@
   },
   "way/810835330": {
     "title": "13 John's Road",
-    "url": "https://www.rightmove.co.uk/house-prices/details/a7bb2635-a399-4cb3-a7af-5e0a0e2a0153",
-    "image_url": "https://media.rightmove.co.uk/dir/property-photo/2146f720c/157193201/2146f720c7f17fbb6f778b96b0f5ecca_max_296x197.jpeg",
-    "photo_sha256": "fba116d3b2ce708e97f174ccb14c0e13c242e03fe4a5be495d9127a41868b8b8",
+    "url": "https://marcoharris.co.uk/property/johns-road-woolston/",
+    "image_url": "https://marcoharris.co.uk/wp-content/uploads/2024/02/bbdf77df-86be-4259-67a0-08d88b1296315C7195CExternal.jpeg",
+    "photo_sha256": "224a6533e26d91e149334db9792a4eac6c79ba50ed36626239bfe6030a7d3016",
     "secondary": "https://www.openstreetmap.org/way/810835330",
-    "anchor": "11",
-    "author": "Listing photographer via Rightmove",
+    "anchor": "marco",
+    "author": "Marco Harris, Johns Road, Woolston, Southampton SO19 9BW",
     "rights": "Study only. No photo redistributed.",
     "face": "John's Road",
-    "era": "Historic sale view, exposure date unknown",
-    "scope": "plan",
+    "era": "Undated listing photographs. EA P_13093, 7 May 2024.",
+    "scope": "direct",
     "unit": "13",
-    "door": "right",
-    "type": "plain",
-    "finish": [
-      "pale",
-      "white",
-      "dark"
-    ],
-    "tiles": "slate",
-    "observed": "Measured plan. Photograph of 11 for context. Painted return visible across the gap from 11. The orientation of the next entrance is inferred.",
-    "change": "13 John's Road. Reconstruct the sash group and arched head. Mapped depth 12.29 m, principal ridge 7.29 m above the original ground.",
-    "unknown": "Rear elevation, age of finishes and garden details remain inferred. Verify the entire elevation.",
-    "eye": [
-      817.584,
-      144.19,
-      14.685
-    ],
-    "target": [
-      809.484,
-      146.878,
-      15.569
-    ],
-    "fov": 67
-  },
-  "way/810835329": {
-    "title": "15 John's Road",
-    "url": "https://www.rightmove.co.uk/house-prices/details/5ae47e35-d526-4058-a8f3-3e44908a50c1",
-    "image_url": "https://media.rightmove.co.uk/dir/property-photo/25b4dad37/52525487/25b4dad3713b6693f8f4ddec9376ab99_max_296x197.jpg",
-    "photo_sha256": "b964f9bcabce82243157a71c0efe754f3a9f9d2f3f693c91e8f1483718b31b7b",
-    "secondary": "https://www.openstreetmap.org/way/810835329",
-    "anchor": "23",
-    "author": "Listing photographer via Rightmove",
-    "rights": "Study only. No photo redistributed.",
-    "face": "John's Road",
-    "era": "Historic sale view, exposure date unknown",
-    "scope": "plan",
-    "unit": "15",
     "door": "left",
     "type": "plain",
     "finish": [
-      "brown",
       "white",
+      "dark",
+      "green"
+    ],
+    "tiles": "slate",
+    "observed": "The white end immediately to the right of 11 has a green door under a dark arched band, split white sashes under grey heads and a white low wall to the right of a paved side entrance. The side fence, eave, left arch and grey wall are visible again from 11.",
+    "change": "Move the doorway to the left recess, apply grey sill and arch borders and vertical white window bars. Rebuild the outer hip, side chimney and plain forecourt wall.",
+    "unknown": "Address inferred from the matching boundary of 11, tiled bay and intervening gap. Bin enclosure and extent of rear slope uncertain.",
+    "eye": [
+      817.57,
+      139.731,
+      15.064
+    ],
+    "target": [
+      809.553,
+      146.596,
+      15.74
+    ],
+    "fov": 62,
+    "additional": [
+      {
+        "reference": "jr11_13",
+        "url": "https://www.rightmove.co.uk/house-prices/details/a7bb2635-a399-4cb3-a7af-5e0a0e2a0153",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/2146f720c/157193201/2146f720c7f17fbb6f778b96b0f5ecca_max_656x437.jpeg",
+        "author": "Rightmove archive, 11, Johns Road, Southampton SO19 9BW",
+        "photo_sha256": "cbbf5656e5e2835546916114ba30c10be52aa7c64b012120437875a8f2616d60"
+      }
+    ],
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within the OSM outline inset by 315 mm.",
+      "source_file": [
+        "SU4210_P_13093_20240507_20240507.laz"
+      ],
+      "n": 185,
+      "classes": {
+        "1": 12,
+        "2": 3,
+        "3": 2,
+        "5": 1,
+        "6": 167
+      },
+      "odn_q05_q50_q95_m": [
+        14.6,
+        18.54,
+        19.878
+      ]
+    },
+    "additional_solid_rings": [
+      [
+        [
+          812.5596,
+          148.0846
+        ],
+        [
+          812.624,
+          148.1781
+        ],
+        [
+          812.7193,
+          148.2399
+        ],
+        [
+          812.831,
+          148.2605
+        ],
+        [
+          812.942,
+          148.2368
+        ],
+        [
+          813.0355,
+          148.1724
+        ],
+        [
+          813.0973,
+          148.0771
+        ],
+        [
+          813.1179,
+          147.9654
+        ],
+        [
+          813.0942,
+          147.8544
+        ],
+        [
+          811.8833,
+          145.0431
+        ],
+        [
+          811.8189,
+          144.9496
+        ],
+        [
+          811.7236,
+          144.8878
+        ],
+        [
+          811.6119,
+          144.8672
+        ],
+        [
+          811.5009,
+          144.8909
+        ],
+        [
+          811.4074,
+          144.9553
+        ],
+        [
+          811.3456,
+          145.0506
+        ],
+        [
+          811.325,
+          145.1623
+        ],
+        [
+          811.3487,
+          145.2733
+        ],
+        [
+          812.5596,
+          148.0846
+        ]
+      ]
+    ]
+  },
+  "way/810835329": {
+    "title": "15 John's Road",
+    "url": "https://marcoharris.co.uk/property/johns-road-woolston/",
+    "image_url": "https://marcoharris.co.uk/wp-content/uploads/2024/02/bbdf77df-86be-4259-67a0-08d88b1296315C7195CExternal.jpeg",
+    "photo_sha256": "224a6533e26d91e149334db9792a4eac6c79ba50ed36626239bfe6030a7d3016",
+    "secondary": "https://www.openstreetmap.org/way/810835329",
+    "anchor": "marco",
+    "author": "Marco Harris, Johns Road, Woolston, Southampton SO19 9BW",
+    "rights": "Study only. No photo redistributed.",
+    "face": "John's Road",
+    "era": "Undated listing photographs. EA P_13093, 7 May 2024.",
+    "scope": "plan",
+    "unit": "15",
+    "door": "right",
+    "type": "plain",
+    "finish": [
+      "red",
+      "cream",
       "white"
     ],
     "tiles": "slate",
-    "observed": "Measured plan. Photograph of 23 for context. Deeper side wing than 13. The brick and lintel proportions are borrowed from the terrace near 23.",
-    "change": "15 John's Road. Reconstruct the sash group and arched head. Mapped depth 14.16 m, principal ridge 7.77 m above the original ground.",
-    "unknown": "Rear elevation, age of finishes and garden details remain inferred. Verify the entire elevation.",
+    "observed": "Unbroken party line at the right edge of the photographed white end beside 11. The next red brick frontage has narrow white-framed openings at left with white lintels and two aerial dishes. Its right edge is cropped.",
+    "change": "Move the opening stack to the left and add pale square heads. Retain the narrow measured roof over the stepped garden return.",
+    "unknown": "The right entry is outside both photographs. Door type, exact boundary and aerial fixings inferred.",
     "eye": [
-      818.876,
-      147.164,
-      14.687
+      821.899,
+      148.963,
+      15.058
     ],
     "target": [
-      811.322,
-      151.134,
-      15.674
+      811.6,
+      151.175,
+      15.634
     ],
-    "fov": 67
+    "fov": 61,
+    "additional": [
+      {
+        "reference": "jr11_13",
+        "url": "https://www.rightmove.co.uk/house-prices/details/a7bb2635-a399-4cb3-a7af-5e0a0e2a0153",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/2146f720c/157193201/2146f720c7f17fbb6f778b96b0f5ecca_max_656x437.jpeg",
+        "author": "Rightmove archive, 11, Johns Road, Southampton SO19 9BW",
+        "photo_sha256": "cbbf5656e5e2835546916114ba30c10be52aa7c64b012120437875a8f2616d60"
+      }
+    ],
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within the OSM outline inset by 315 mm.",
+      "source_file": [
+        "SU4210_P_13093_20240507_20240507.laz"
+      ],
+      "n": 197,
+      "classes": {
+        "6": 197
+      },
+      "odn_q05_q50_q95_m": [
+        15.052,
+        18.68,
+        20.156
+      ]
+    }
   },
   "way/810835328": {
     "title": "17 John's Road",
@@ -1311,51 +1476,82 @@
   },
   "way/810835359": {
     "title": "10 John's Road",
-    "url": "https://www.rightmove.co.uk/house-prices/details/194e8e66-f4a9-4388-beda-f11882bef8a5",
-    "image_url": "https://media.rightmove.co.uk/dir/property-photo/f7d63e531/172566809/f7d63e5310bcec52c63e80839194eece_max_296x197.jpeg",
-    "photo_sha256": "6f4cf1b453b5f0373169f8b373933585beb7c983f71e3604ce4351f0431ff7e5",
+    "url": "https://fieldpalmer.com/properties/john-s-road-woolston/FPWCC_703097",
+    "image_url": "https://propertyconsolidation.s3.amazonaws.com/media/images/FPWCC/703097_1_013.jpg",
+    "photo_sha256": "7eb5c9cbaccc49812fb3b17d92073af5b1fd49b4a1c39f5c8917990b4140c206",
     "secondary": "https://www.openstreetmap.org/way/810835359",
-    "anchor": "12",
-    "author": "Listing photographer via Rightmove",
+    "anchor": "field",
+    "author": "Field Palmer, John's Road, Woolston, FPWCC_703097",
     "rights": "Study only. No photo redistributed.",
     "face": "John's Road",
-    "era": "Historic sale view, exposure date unknown",
+    "era": "Undated listing photographs. EA P_13093, 7 May 2024.",
     "scope": "direct",
     "unit": "10",
     "door": "left",
     "type": "wide",
     "finish": [
       "coral",
-      "pale",
-      "dark"
+      "white",
+      "white"
     ],
     "tiles": "slate",
-    "observed": "Neighbour visible in 12 view. Right bay adjacent to 12, simple brick front with larger white casements at top and bottom and brick boundary to the parking pad.",
-    "change": "10 John's Road. Reconstruct the broad ground casement and individual door. Mapped depth 15.90 m, principal ridge 7.62 m above the original ground.",
-    "unknown": "Rear elevation, age of finishes and garden details remain inferred.",
+    "observed": "Right half of the pair beside the visible number 12, confirmed independently from the gap beside 8. Three lights under a pale head below one narrow upper sash, warm brick, low pitched porch above the inner door and a divided driveway.",
+    "change": "Rebuild the small hood at 10, remove the superfluous upper window beside it, fit the tall narrow first floor sash and shallow hip. Keep the open drive.",
+    "unknown": "Parked car masks the foot of the ground light. Party drive division and steps simplified.",
     "eye": [
-      818.778,
-      137.261,
-      14.801
+      811.217,
+      130.857,
+      14.918
     ],
     "target": [
-      822.594,
-      132.55,
-      16.052
+      822.28,
+      132.518,
+      16.128
     ],
-    "fov": 94
+    "fov": 68,
+    "additional": [
+      {
+        "reference": "jr12_15",
+        "url": "https://www.rightmove.co.uk/house-prices/details/194e8e66-f4a9-4388-beda-f11882bef8a5",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/f7d63e531/172566809/f7d63e5310bcec52c63e80839194eece_max_656x437.jpeg",
+        "author": "Rightmove archive, 12, Johns Road, Southampton SO19 9BU",
+        "photo_sha256": "6ce71e58c47a2a6841626f4f068f28abc93c0ebb722b25b108fb0cf9efad8fb0"
+      },
+      {
+        "reference": "jr8_7",
+        "url": "https://www.rightmove.co.uk/house-prices/details/38ff02f2-d9f4-4661-97c1-995b7bd6f0c8",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/61afabe59/29892753/61afabe593e1326d5dff3c0999e2565b_max_656x437.jpg",
+        "author": "Rightmove archive, 8, Johns Road, Southampton SO19 9BU",
+        "photo_sha256": "6a23ae673b34e1354c05f30bfd19ea7068faf0f41240f1f7f275e0ed43e4c2e9"
+      }
+    ],
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within the OSM outline inset by 315 mm.",
+      "source_file": [
+        "SU4210_P_13093_20240507_20240507.laz"
+      ],
+      "n": 285,
+      "classes": {
+        "6": 285
+      },
+      "odn_q05_q50_q95_m": [
+        18.298,
+        19.15,
+        20.196
+      ]
+    }
   },
   "way/810835358": {
     "title": "12 John's Road",
-    "url": "https://www.rightmove.co.uk/house-prices/details/194e8e66-f4a9-4388-beda-f11882bef8a5",
-    "image_url": "https://media.rightmove.co.uk/dir/property-photo/f7d63e531/172566809/f7d63e5310bcec52c63e80839194eece_max_296x197.jpeg",
-    "photo_sha256": "6f4cf1b453b5f0373169f8b373933585beb7c983f71e3604ce4351f0431ff7e5",
+    "url": "https://fieldpalmer.com/properties/john-s-road-woolston/FPWCC_703097",
+    "image_url": "https://propertyconsolidation.s3.amazonaws.com/media/images/FPWCC/703097_1_013.jpg",
+    "photo_sha256": "7eb5c9cbaccc49812fb3b17d92073af5b1fd49b4a1c39f5c8917990b4140c206",
     "secondary": "https://www.openstreetmap.org/way/810835358",
-    "anchor": "12",
-    "author": "Listing photographer via Rightmove",
+    "anchor": "field",
+    "author": "Field Palmer, John's Road, Woolston, FPWCC_703097",
     "rights": "Study only. No photo redistributed.",
     "face": "John's Road",
-    "era": "Historic sale view, exposure date unknown",
+    "era": "Undated listing photographs. EA P_13093, 7 May 2024.",
     "scope": "direct",
     "unit": "12",
     "door": "right",
@@ -1365,21 +1561,135 @@
       "white",
       "blue"
     ],
-    "tiles": "red",
-    "observed": "Numbered sales view. Left half of a hip roof pair with dark blue entry under a small hood, two upper lights and a low brick dividing wall on the gravel drive.",
-    "change": "12 John's Road. Reconstruct the projecting canopy with a separate street door. Mapped depth 15.88 m, principal ridge 7.25 m above the original ground.",
-    "unknown": "Rear elevation, age of finishes and garden details remain inferred.",
+    "tiles": "slate",
+    "observed": "Number 12 is readable over the blue-violet door at the corner on the left. Three-part ground window, two upper lights, warm wedge heads, side fence and brick drive divider. The tiled hood shelters the neighbouring white door of 10, as confirmed again across the gap from 8.",
+    "change": "Correct the earlier reversed canopy assignment, keep the twin upper windows and blue entry at left, refit the measured hipped roof, numbered entrance and low brick drive divider.",
+    "unknown": "Exact gravel boundary and rear glazing provisional. The car masks the continuation of the wall.",
     "eye": [
-      816.451,
-      140.088,
-      14.654
+      815.357,
+      143.967,
+      14.883
     ],
     "target": [
-      824.633,
-      137.663,
-      15.944
+      824.075,
+      137.011,
+      15.874
     ],
-    "fov": 67
+    "fov": 67,
+    "additional": [
+      {
+        "reference": "jr12_15",
+        "url": "https://www.rightmove.co.uk/house-prices/details/194e8e66-f4a9-4388-beda-f11882bef8a5",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/f7d63e531/172566809/f7d63e5310bcec52c63e80839194eece_max_656x437.jpeg",
+        "author": "Rightmove archive, 12, Johns Road, Southampton SO19 9BU",
+        "photo_sha256": "6ce71e58c47a2a6841626f4f068f28abc93c0ebb722b25b108fb0cf9efad8fb0"
+      },
+      {
+        "reference": "jr8_7",
+        "url": "https://www.rightmove.co.uk/house-prices/details/38ff02f2-d9f4-4661-97c1-995b7bd6f0c8",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/61afabe59/29892753/61afabe593e1326d5dff3c0999e2565b_max_656x437.jpg",
+        "author": "Rightmove archive, 8, Johns Road, Southampton SO19 9BU",
+        "photo_sha256": "6a23ae673b34e1354c05f30bfd19ea7068faf0f41240f1f7f275e0ed43e4c2e9"
+      }
+    ],
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within the OSM outline inset by 315 mm.",
+      "source_file": [
+        "SU4210_P_13093_20240507_20240507.laz"
+      ],
+      "n": 289,
+      "classes": {
+        "2": 9,
+        "3": 1,
+        "4": 4,
+        "6": 275
+      },
+      "odn_q05_q50_q95_m": [
+        17.854,
+        18.78,
+        20.006
+      ]
+    },
+    "additional_solid_rings": [
+      [
+        [
+          822.9494,
+          135.6764
+        ],
+        [
+          823.0449,
+          135.615
+        ],
+        [
+          823.1097,
+          135.5218
+        ],
+        [
+          823.134,
+          135.4109
+        ],
+        [
+          823.1139,
+          135.2991
+        ],
+        [
+          823.0525,
+          135.2036
+        ],
+        [
+          822.9593,
+          135.1388
+        ],
+        [
+          822.8484,
+          135.1145
+        ],
+        [
+          822.7366,
+          135.1346
+        ],
+        [
+          820.6814,
+          135.9417
+        ],
+        [
+          820.5859,
+          136.0031
+        ],
+        [
+          820.5211,
+          136.0963
+        ],
+        [
+          820.4968,
+          136.2072
+        ],
+        [
+          820.5169,
+          136.319
+        ],
+        [
+          820.5783,
+          136.4145
+        ],
+        [
+          820.6715,
+          136.4793
+        ],
+        [
+          820.7824,
+          136.5036
+        ],
+        [
+          820.8942,
+          136.4835
+        ],
+        [
+          822.9494,
+          135.6764
+        ]
+      ]
+    ]
   },
   "way/810725610": {
     "title": "14 John's Road",

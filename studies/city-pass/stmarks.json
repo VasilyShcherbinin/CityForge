@@ -239,33 +239,33 @@
   "scope": "plan",
   "plot": "4407",
   "face": "Local edge 5",
-  "url": "https://www.rightmove.co.uk/house-prices/details/df581de1-00ab-4821-bdca-4ad6a9b630fd",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/36230e9af/14995870/36230e9af9d913521e1c030bb3242bbd_max_296x197.jpg",
-  "photo_sha256": "5f3fd3220d1c08081dbd0b504d193f3323cb1d9956aa6396b95bec611a2cde63",
+  "url": "https://www.rightmove.co.uk/house-prices/details/3a7e050b-8af8-4fba-b648-0ca965f285c1",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/942014305/83073839/942014305bfe1bd734d2c5d6e9aa38c9_max_656x437.jpeg",
+  "photo_sha256": "6a92ed7d5c3c875f3935db3498e8015bbdc29bf2d3bb433f00dcc1a2b64883d0",
   "secondary": "https://www.openstreetmap.org/way/187709533",
-  "anchor": "30 northbrook",
-  "author": "Listing photograph via Rightmove",
-  "era": "Archive images, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "anchor": "32B-3",
+  "author": "Rightmove sale archive, 32B Northbrook Road, exterior image 3",
+  "era": "Archived sale view compared with EA May 2024",
   "additional_images": [
    "https://media.rightmove.co.uk/dir/property-photo/d859d50ab/31506506/d859d50ab96a4252c75d0c4befc1b7e7_max_656x437.jpg"
   ],
   "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175730/260111",
   "aerial_sha256": "8ea1ad572bb1c701c2c46b3448a76f576258b21e513d87e45ed4c58012bd96fd",
-  "observed": "Long body at the north corner with an asymmetric roof falling towards Brintons. Nearby houses have brick walls and white hoods over arched doors.",
-  "change": "Restore the steep front fall and long shallow rear slope, street plate, side door and detached window rhythm.",
-  "unknown": "Check the exact number of addresses, bay profile and any later render.",
+  "observed": "The 32B view shows the left part of the broader red end block. It has a full-height white corner, wide upper light with narrow horizontal openers, wall light and blank ground wall to the left of a white roller shutter.",
+  "change": "Remove the invented round-headed entry from this corner. Add the subdivided upper light under a white eave, white corner pier, angled lamp, alarm box and white roller. Retain the St Marks side approach and street plate.",
+  "unknown": "Partial image only. Shutter width and right-hand glazing inferred. Check whether the roller has since been converted.",
   "rights": "Photographs and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
   "eye": [
-   -353.683,
-   1501.845,
-   7.16
+   -351.672,
+   1494.636,
+   7.032
   ],
   "target": [
-   -356.231,
-   1488.044,
-   8.75
+   -355.538,
+   1487.524,
+   8.501
   ],
-  "fov": 77,
+  "fov": 74,
   "style": "dwelling",
   "edge": 5,
   "finish": [
@@ -310,7 +310,8 @@
      117.522
     ]
    ]
-  }
+  },
+  "identity": "The shared postcode pin is not a parcel. Locate from the junction with the broad, taller brick return on the right. The survey shows four terrace plots after 28, with the final two measured widths 4.65 m and 4.98 m before the change of eaves and roof pitch."
  },
  "way/187709496": {
   "title": "Southeast St Marks Road frontage of the pair, southwest half",

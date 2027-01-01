@@ -185,6 +185,28 @@ class College(Glen):
         self.peak = ridge
         self.eave = self.high - self.pitch * (ridge if self.axis else self.w / 2)
 
+        if n == "16":
+            # The garage roof starts at the far end of an open drive.
+            self.annex = self.annex.difference(
+                sh.box(self.x + self.w * 0.5, -1, 5, 7.186)
+            )
+        elif n == "17":
+            # P_13093 on 7 May 2024. Rear well open to ground, between
+            # the narrower descending service roof and the No 19 party wall.
+            self.high, self.peak, self.pitch = 8.549, 5.449, 0.566
+            self.eave = self.high - self.peak * self.pitch
+            self.cut = 10.884
+            plan = self.shape.difference(
+                sh.box(-0.231, 8.584, 2.174, 11.538)
+            ).difference(sh.box(-0.231, 10.86, 0.834, 18.0))
+            self.main = plan.intersection(sh.box(-12, -1, 12, self.cut))
+            self.annex = plan.intersection(sh.box(-12, self.cut, 12, 20))
+        if n == "19":
+            # The return edge has a redundant collinear point at its join.
+            self.annex = self.shape.intersection(sh.box(-35, self.cut, 35, 30))
+        if n in ("14", "16"):
+            self.eave = self.high - self.pitch * self.w
+
     def shell(self):
         prism(
             self,
@@ -229,6 +251,25 @@ class College(Glen):
                 (133, 84, 59),
             )
             self.box(1.135, 17.219, 2.561, 3.076, 0.152, 0.17, WHITE)
+        elif self.number == "17":
+            for lo, hi, height, fall in [
+                (self.cut, 11.948, 5.397, 0.18),
+                (11.948, 14.062, 4.302, 0.73),
+                (14.062, 17.36, 2.192, 0.012),
+            ]:
+                p = self.annex.intersection(sh.box(-12, lo, 12, hi))
+                prism(
+                    self,
+                    p,
+                    -1.432,
+                    height,
+                    self.wall,
+                    self.role,
+                    1,
+                    lo - 0.004,
+                    fall,
+                    SLATE,
+                )
         elif self.annex.area > 0.014:
             prism(self, self.annex, -1.439, self.back, self.wall, self.role, roof=SLATE)
         if self.axis:
@@ -319,7 +360,21 @@ class College(Glen):
         s = self.hand
         w = self.w
         mid = x + s * 0.239
-        self.side(x + s * w * 0.5, 4.116)
+        if self.number == "16":
+            edge = x + w * 0.5
+            tube(
+                self,
+                edge + 0.076,
+                0.339,
+                [(-0.579, 0.044), (self.eave - 0.063, 0.044)],
+                DARK,
+                8,
+            )
+            self.box(edge - 0.043, 5.619, self.eave - 0.133, 0.329, 11.52, 0.145, WHITE)
+            self.box(edge + 0.099, 5.62, self.eave - 0.033, 0.101, 11.576, 0.074, DARK)
+            self.box(edge + 0.066, 2.916, 1.284, 0.167, 0.383, 0.612, IVORY)
+        else:
+            self.side(x + s * w * 0.5, 4.116)
         self.box(
             mid,
             -0.036,
@@ -332,6 +387,12 @@ class College(Glen):
         )
         for z in (0.744, 3.517):
             self.light(mid, 0.103, z, 2.919, 1.328, 3)
+        if self.number == "16":
+            # Glazed white porch recessed behind the main brickwork.
+            self.entry(x + w * 0.5 + 0.713, 7.146, 1.393, self.base, False, drain=False)
+            self.box(x + w * 0.5 + 0.704, 7.094, 2.291, 1.491, 0.336, 0.181, WHITE)
+            self.garden(mid, 2.935, 3.006)
+            return
         dx = x + s * (w * 0.5 + 0.832)
         self.box(dx, 7.46, -0.47, 1.663, 0.211, 2.692, self.wall, self.role)
         self.entry(dx, 7.289, 1.428, 0.122)
@@ -345,6 +406,39 @@ class College(Glen):
         x = self.x - s * 0.179 * w
         dx = self.x + s * w * 0.296
         b = self.box
+        if self.number == "5":
+            # Hamble sale, first house past the narrow gap beside 3A.
+            # The entry returns around the brick cheek of the lower window.
+            b(
+                0,
+                -0.092,
+                2.647,
+                w - 0.158,
+                0.204,
+                self.eave - 2.761,
+                (167, 75, 47),
+                "tile",
+            )
+            for j in range(15):
+                b(0, -0.192, 2.663 + 0.169 * j, w - 0.173, 0.057, 0.029, HEATH, "tile")
+            for xx, yy, zz, ww in [
+                (-1.94, 0.061, 1.136, 1.035),
+                (-1.831, 0.246, 3.582, 1.183),
+                (1.352, 0.246, 3.552, 1.533),
+            ]:
+                self.light(xx, yy, zz, ww, 1.201 if zz > 2 else 0.998, 2)
+            b(1.241, -0.318, -0.446, 3.18, 0.819, 2.963, self.wall, "brick")
+            b(1.422, -0.744, -0.374, 2.514, 0.121, 1.295, WHITE, "paint")
+            for j in range(5):
+                b(1.422, -0.809, 0.049 + 0.147 * j, 2.543, 0.05, 0.029, IVORY)
+            self.light(1.421, 0.823, 0.961, 2.327, 1.291, 3)
+            b(1.421, -0.869, 1.843, 2.279, 0.104, 0.051, WHITE)
+            self.entry(-0.911, 0, 0.996, self.base, False, drain=False)
+            b(0.752, -0.47, 2.482, 4.393, 1.128, 0.159, WHITE)
+            b(0.752, -0.487, 2.626, 4.421, 1.161, 0.066, DARK)
+            b(-1.382, -0.789, -0.234, 0.086, 0.089, 2.788, WHITE)
+            b(-2.873, -0.104, -0.794, 0.071, 0.184, 6.068, DARK)
+            return
         b(self.x, -0.047, 2.642, w, 0.151, self.eave - 2.682, self.panel, "tile")
         for j in range(10):
             b(
@@ -367,9 +461,6 @@ class College(Glen):
             self.light(x, 0.422, 0.777, 2.697, 1.456, 3)
             b(x, -0.277, 2.412, 3.314, 0.728, 0.143, DARK)
         self.entry(dx, 0, 1.547, self.base)
-        if self.number == "5":
-            b(x, -0.431, 0.118, 2.878, 0.124, 0.559, (133, 79, 65), "paint")
-            b(dx, -0.238, 2.164, 1.564, 0.572, 0.141, WHITE, "paint")
         if self.number == "1":
             for t in np.linspace(-2.83, 0.087, 16):
                 b(
@@ -414,12 +505,72 @@ class College(Glen):
                 x + t * (outer - 0.095), -0.054, z - 0.084, 0.188, 0.159, 2.071, trim
             )
 
+    def link_pair(self):
+        # The roof below the open driveway leads to different returns.
+        # 20 extends its own pitch before the hip, 22 turns across the back.
+        from city_swift import crossing
+
+        n = self.number
+        e = 4.932
+        s = self.hand
+        peak = 27.113 - self.z
+        side = self.peak
+        f = np.array(
+            [[s * -0.565, 0, peak + s * 0.565 * side], [0, -0.59, peak + 0.59 * 11.044]]
+        )
+        if n == "22":
+            main = self.shape
+            g = np.array(
+                [[0, 0.603, peak - 0.603 * 11.044], [0, -0.59, peak + 0.59 * 11.044]]
+            )
+        else:
+            main = self.shape.intersection(sh.box(-5, -1, 1.433, 17))
+            extension = self.shape.difference(main)
+            prism(self, extension, -1.119, 2.443, HEATH, "brick", roof=SLATE)
+            g = np.array([[0, 0, 4.651]])
+        crossing(self, main, 0, e, f, g, self.wall, SLATE, "brick")
+        x = self.x + 0.136 * s
+        z = self.base
+        b = self.box
+        b(x, -0.059, z - 0.158, 2.858, 0.219, 4.894, self.panel, "paint")
+        for h in [0.697, 3.26]:
+            self.light(x, 0.198, h, 2.786, 1.251, 3)
+            b(x, -0.248, h + 1.001, 2.77, 0.046, 0.046, WHITE)
+        for a, d in pairwise(sorted([self.peak, self.x + s * self.w * 0.5])):
+
+            def point(u, r):
+                return (u, -0.137, peak - 0.565 * abs(u - side) + r)
+
+            self.poly(
+                [point(a, -0.131), point(d, -0.131), point(d, 0.044), point(a, 0.044)],
+                WHITE,
+                "paint",
+            )
+        edge = self.x + s * self.w * 0.5
+        end = 7.979 if n == "22" else 13.984
+        b(edge, end * 0.5, e - 0.119, 0.189, end + 0.148, 0.131, WHITE)
+        tube(
+            self, edge + s * 0.082, 0.231, [(-0.47, 0.048), (e - 0.061, 0.048)], DARK, 8
+        )
+        door = edge + s * 0.933
+        self.entry(door, 7.454, 1.497, z, False, drain=False)
+        b(door, 7.419, z + 2.172, 1.893, 0.44, 0.133, WHITE)
+        self.angles.append((s * math.pi * 0.5, edge, 4.026))
+        for y, w in [(0, 1.05), (1.479, 0.649), (-1.559, 1.194)]:
+            self.light(y, 0.048, 3.316, w, 1.105, 1 if w < 1 else 2)
+        self.angles.pop()
+
     def forty(self):
         # Match the paired gables in the final frontage view at No 42.
         n = self.number
         s = self.hand
         wall = (166, 154, 134)
-        e, h = 25.81 - self.z, 28.242 - self.z
+        pair32 = n in ("32", "34")
+        if pair32:
+            e, h = 25.304 - self.z, 27.902 - self.z
+            wall = (185, 170, 147)
+        else:
+            e, h = 25.81 - self.z, 28.242 - self.z
         b = self.box
         z = self.base
         x = -s * 1.293
@@ -436,12 +587,64 @@ class College(Glen):
         b(0, -0.087, e - 0.136, self.w + 0.186, 0.272, 0.14, WHITE)
         b(0, -0.224, e - 0.023, self.w + 0.204, 0.102, 0.084, DARK)
         b(a, 4.488, e - 0.112, 0.118, 9.427, 0.144, WHITE)
-        b(0, -0.059, z - 0.531, self.w - 0.028, 0.156, 3.031, (163, 83, 54), "brick")
+        b(
+            0,
+            0.064 if pair32 else -0.059,
+            z - 0.531,
+            self.w - 0.028,
+            0.156,
+            3.031,
+            (163, 83, 54),
+            "brick",
+        )
         self.angles.append((s * math.pi / 2, s * self.w * 0.5, 4.528))
         b(0, -0.042, z - 0.524, 9.083, 0.137, 3.02, (166, 83, 55), "brick")
         self.light(-s * 1.111, 0.052, 3.541, 0.661, 1.218, 1)
         b(-s * 3.41, -0.121, z - 0.627, 0.074, 0.117, e - z + 0.612, DARK)
         self.angles.pop()
+        if pair32:
+            # No 30's wide view includes the porch and roughcast side
+            # of 32. No 34 retains inferred lights beneath its measured hip.
+            b(x, -0.292, -0.822, 3.278, 0.603, e + 0.762, wall, "paint")
+            b(x, -0.343, -0.824, 3.283, 0.593, 3.447, HEATH, "brick")
+            for y in [z + 0.693, e - 1.641]:
+                self.light(x, 0.699, y, 2.852, 1.235, 4)
+                b(x, -0.734, y + 0.973, 2.86, 0.104, 0.058, WHITE)
+                b(x, -0.731, y - 0.061, 3.089, 0.147, 0.099, WHITE)
+            self.gable(x, 3.433, e, e + 1.304, IVORY, WHITE, 0)
+            for j in range(8):
+                b(
+                    x,
+                    -0.903,
+                    e + 0.067 + j * 0.148,
+                    3.174 - j * 0.39,
+                    0.089,
+                    0.033,
+                    WHITE,
+                )
+            self.light(door, 0.066, 3.594, 0.752, 1.008, 1)
+            b(door, -0.112, 3.479, 0.941, 0.208, 0.154, CLAY, "brick")
+            if n == "32":
+                self.entry(door, 0, 1.467, z, False, drain=False)
+                b(door, -0.373, z + 2.123, 2.544, 1.131, 0.118, WHITE)
+                for t in (-1, 1):
+                    b(door + 0.908 * t, -0.159, z + 1.783, 0.079, 0.237, 0.392, WHITE)
+                for j in range(6):
+                    b(
+                        door,
+                        j * 0.158 - 0.883,
+                        z + 2.224 + j * 0.082,
+                        2.536,
+                        0.214,
+                        0.113,
+                        TILES,
+                        "tile",
+                    )
+            else:
+                self.entry(door, 0, 1.251, z, False, drain=False)
+                self.arch_trim(door, CLAY, 0.887)
+                self.flue(self.w * 0.47)
+            return
         # Three canted faces, white casement heads and alternating hung courses.
         for j, (a1, b1) in enumerate(
             pairwise(
@@ -551,13 +754,15 @@ class College(Glen):
         n = self.number
         b = self.box
         if n == "14":
-            self.side(self.x - self.w * 0.5, 4.137)
+            edge = self.x - self.w * 0.5
+            b(edge + 0.032, 5.62, self.eave - 0.105, 0.183, 11.53, 0.116, WHITE)
+            b(edge - 0.077, 5.62, self.eave - 0.029, 0.099, 11.555, 0.083, DARK)
             for y in (0.754, 3.54):
                 self.light(0.645, 0.118, y, 2.823, 1.362, 3)
                 b(0.645, -0.164, y + 1.045, 2.841, 0.068, 0.062, WHITE)
-            b(-1.295, -0.114, -0.337, 0.087, 0.162, 5.159, DARK)
+            b(-1.295, -0.114, -0.337, 0.087, 0.162, self.eave + 0.302, DARK)
             b(-2.345, 7.479, -0.299, 1.843, 0.249, 2.778, HEATH, "brick")
-            self.entry(-2.435, 7.273, 1.316, self.base)
+            self.entry(-2.435, 7.273, 1.316, self.base, drain=False)
             b(-2.394, 7.382, 2.412, 1.966, 0.53, 0.178, WHITE)
         elif n == "17":
             # The shared stone entrance and narrow sash already belong to
@@ -653,11 +858,82 @@ class College(Glen):
             x = self.x
         self.single = True
         self.bay(x, 2.631, 2.864)
-        self.entry(dx, 1.791 if n == "7" else 0, 1.146, self.base, False)
-        if n != "7":
+        if n != "19":
+            self.entry(
+                dx, 1.791 if n == "7" else 0, 1.146, self.base, False, drain=n != "15"
+            )
+        if n not in ("7", "19"):
             self.arch_trim(dx, STONE, 0.805)
             self.trim(dx, 3.716, 0.804, 1.356, 1)
         self.trim(x, 3.611, 1.397, 1.536)
+        if n in ("15", "19"):
+            b = self.box
+            px = 0.402 if n == "15" else -1.982
+            tube(
+                self, px, -0.094, [(-0.46, 0.044), (self.eave - 0.069, 0.044)], DARK, 8
+            )
+            for i in range(15):
+                b(x + (i - 7) * 0.163, -0.801, 2.604, 0.081, 0.103, 0.125, WHITE)
+            for side in [-1, 1]:
+                b(x + side * 0.776, -0.093, 3.529, 0.147, 0.226, 1.694, WHITE, "ashlar")
+            b(x, -0.111, 5.184, 1.758, 0.206, 0.134, WHITE, "ashlar")
+            b(x, -0.088, 3.474, 1.718, 0.288, 0.117, WHITE, "ashlar")
+            if n == "15":
+                b(dx, -0.139, 2.857, 1.874, 0.289, 0.141, IVORY, "ashlar")
+                b(dx, -0.159, 2.987, 2.101, 0.325, 0.077, WHITE, "ashlar")
+                for side in [-1, 1]:
+                    b(
+                        dx + side * 0.727,
+                        -0.143,
+                        2.487,
+                        0.203,
+                        0.307,
+                        0.341,
+                        IVORY,
+                        "ashlar",
+                    )
+                for a in np.linspace(0.167, math.pi - 0.167, 7):
+
+                    def ray(r, s, a=a):
+                        return (
+                            dx + r * math.cos(a) + s * math.sin(a),
+                            -0.165,
+                            self.base + 1.989 + r * math.sin(a) - s * math.cos(a),
+                        )
+
+                    self.poly(
+                        [
+                            ray(0.086, -0.018),
+                            ray(0.625, -0.018),
+                            ray(0.625, 0.018),
+                            ray(0.086, 0.018),
+                        ],
+                        IVORY,
+                        "paint",
+                    )
+                for a, beta in pairwise(np.linspace(0, math.pi, 19)):
+
+                    def cap(t, r):
+                        return (
+                            dx + r * math.cos(t),
+                            -0.16,
+                            5.083 + r * 0.461 * math.sin(t),
+                        )
+
+                    self.poly(
+                        [
+                            cap(a, 0.429),
+                            cap(a, 0.597),
+                            cap(beta, 0.597),
+                            cap(beta, 0.429),
+                        ],
+                        IVORY,
+                        "ashlar",
+                    )
+                b(dx, -0.117, 3.664, 1.087, 0.279, 0.138, IVORY, "ashlar")
+            else:
+                b(x, -0.097, 0.097, 1.777, 0.196, 0.486, DARK)
+
         if n in ("15", "19", "21", "23"):
             trim = DARK if n in ("21", "23") else IVORY
             for j in range(18):
@@ -675,6 +951,104 @@ class College(Glen):
         self.garden(x, 2.776, 2.521)
         if self.hand > 0 or n == "17":
             self.flue(0)
+
+    def corner_pair(self):
+        """37 and the attached 39, looking along College Road from the corner."""
+        from city_swift import BRICK, crossing
+
+        pale = self.number == "37"
+        b = self.box
+        side = self.hand
+        wall = WHITE if pale else BRICK
+        navy = (37, 51, 74)
+        head = navy if pale else IVORY
+        edge = navy if pale else (98, 60, 54)
+        # Fit the common hip and each front gable independently. The narrow
+        # rear pair rises towards a shared longitudinal ridge.
+        q = self.q
+        split = q[2 if pale else 4, 1]
+        cutpoint = q[5 if pale else 1]
+        p = cutpoint + (q[0] - cutpoint) * (
+            (split - cutpoint[1]) / (q[0, 1] - cutpoint[1])
+        )
+        main = sh.Polygon([p, *q[2:6]] if pale else [p, *q[1:5]])
+        rear = sh.Polygon([p, *q[:3]] if pale else [p, *q[4:]])
+        z = 20.05 - self.z
+        top = 7.924 + z
+        a = 2.314
+        peak = 6.817 + z
+        first = np.array(
+            [
+                (0, 0, top),
+                (-0.459 * side, 0, 5.789 + z + 0.459 * a),
+                (0, 0.408, 5.827 + z),
+                (0, -0.455, 10.483 + z),
+            ]
+        )
+        second = np.array(
+            [(0.529, 0, peak), (-0.529, 0, peak), (0, -1.356, peak + 3.585)]
+        )
+        crossing(self, main, 0, 5.731 + z, first, second, wall, SLATE)
+        prism(
+            self, rear, -1.228, 7.082 + z, wall, self.role, 0, -side * a, 0.519, SLATE
+        )
+        # The blue trim stops at the party line. The red neighbour retains
+        # pale paired heads and a thin band on either side of the spandrel.
+        x = self.x
+        b(x, -0.293, -0.474, 3.501, 0.862, 6.198, wall, self.role)
+        for y in (0.817, 3.631):
+            for i in (-1, 1):
+                px = x + i * 0.754
+                self.light(px, 0.767, y, 0.979, 1.47, 1)
+                b(px, -0.903, y - 0.112, 1.199, 0.206, 0.096, head)
+            b(x, -0.807, y + 1.547, 3.517, 0.257, 0.2, head)
+        b(x, -0.821, 5.422, 3.548, 0.226, 0.099, head)
+        if pale:
+            b(x, -0.736, -0.327, 3.533, 0.157, 0.513, DARK)
+            b(-1.739, -0.393, -0.267, 0.144, 0.81, 0.451, DARK)
+            b(-2.29, 5.193, -0.322, 0.151, 10.443, 0.512, DARK)
+            b(-2.291, 5.201, 2.79, 0.075, 10.422, 0.068, IVORY)
+        else:
+            for y in (2.674, 2.974):
+                b(x, -0.781, y, 3.528, 0.135, 0.142, IVORY, "ashlar")
+        self.gable(x, 3.567, 5.696, peak, WHITE if pale else IVORY, edge, -1)
+        if not pale:
+            for s in (-1, 1):
+                self.poly(
+                    [
+                        (x + s * 0.117, -0.937, 5.675),
+                        (x + s * 0.352, -0.937, 5.675),
+                        (x + s * 0.749, -0.937, 6.225),
+                        (x + s * 0.594, -0.937, 6.317),
+                    ],
+                    edge,
+                    "paint",
+                )
+        for s in (-1, 1):
+            b(x + s * 1.644, -0.731, 0.183, 0.105, 0.158, 5.247, wall, self.role)
+        self.angles.append((side * math.pi / 2, side * 2.287, 4.135))
+        b(0, -0.046, -0.113, 1.271, 0.157, 2.329, IVORY)
+        b(0, -0.125, 0.087, 0.967, 0.087, 1.982, WHITE)
+        b(0.314, -0.174, 0.957, 0.081, 0.119, 0.146, DARK)
+        b(0, -0.214, -0.46, 1.273, 0.444, 0.54, ASH, "stone")
+        for u in (-0.198, 0.198):
+            b(u, -0.178, 0.964, 0.307, 0.058, 0.972, (77, 95, 104), "glass")
+        self.light(0.096, 0.057, 3.608, 0.931, 1.343, 1)
+        self.angles.pop()
+        if not pale:
+            self.garden(x, 3.732, 1.921)
+        self.angles.append((math.pi, -side * 0.644, 14.608))
+        self.light(0.29 * side, 0.051, 3.581, 1.12, 1.217, 1)
+        self.light(0.239 * side, 0.044, 0.931, 1.282, 1.252, 2)
+        self.angles.pop()
+        self.angles.append((math.pi, side * 1.611, 10.411))
+        self.light(0.0, 0.035, 3.754, 0.691, 1.02, 1)
+        b(0, -0.119, -0.175, 0.949, 0.193, 2.415, WHITE)
+        b(0, -0.239, 0.991, 0.681, 0.081, 1.017, (77, 95, 104), "glass")
+        self.angles.pop()
+        if pale:
+            b(1.887, 2.892, 6.501, 0.623, 0.819, 1.668, BRICK, "brick")
+            b(1.887, 2.892, 8.098, 0.749, 0.935, 0.123, IVORY)
 
     def villa(self):
         n = self.number
@@ -806,7 +1180,11 @@ class College(Glen):
 
 def build(m, key):
     b = College(rows()[key], REGISTER[key])
-    if b.number in ("40", "42"):
+    if b.number in ("37", "39"):
+        b.corner_pair()
+    elif b.number in ("20", "22"):
+        b.link_pair()
+    elif b.number in ("32", "34", "40", "42"):
         b.forty()
     else:
         b.shell()
@@ -824,7 +1202,7 @@ def build(m, key):
     }
     if b.number in ("14", "17", "25", "27", "49"):
         b.adjoining()
-    elif b.number not in ("40", "42"):
+    elif b.number not in ("20", "22", "32", "34", "37", "39", "40", "42"):
         actions[b.kind]()
     if b.number == "25":
         b.rear()

@@ -44,6 +44,62 @@ def surveyed():
     return {r["id"]: r for r in v["extension"] if r["id"] in KEYS}
 
 
+def long_hip(self, y, t, inset, eave, peak, wall, material, tile, plinth=None):
+    """Clip each hip to the measured, stepped plan at this y interval."""
+    part = self.shape.intersection(sh.box(-8, y, 8, t))
+    x, lo, r, hi = part.bounds
+    x -= 0.118
+    r += 0.096
+    lo -= 0.053
+    hi += 0.084
+    mid = (x + r) * 0.5
+    a, b, c, d = (x, lo), (r, lo), (r, hi), (x, hi)
+    u, v = (mid, lo + inset), (mid, hi - inset)
+
+    def hp(p):
+        return eave + (peak - eave) * max(
+            0,
+            min(
+                (p[1] - lo) / inset,
+                (hi - p[1]) / inset,
+                1 - abs(p[0] - mid) / (r - mid),
+            ),
+        )
+
+    for facet in ((a, b, u), (b, c, v, u), (c, d, v), (d, a, u, v)):
+        for face in sh.get_parts(part.intersection(sh.Polygon(facet))):
+            if face.area < 0.002:
+                continue
+            for tri in sh.get_parts(sh.constrained_delaunay_triangles(face)):
+                self.poly(
+                    [
+                        (*p, hp(p))
+                        for p in list(sh.orient_polygons(tri).exterior.coords)[:3]
+                    ],
+                    tile,
+                    "tile",
+                )
+            for p, q in pairwise(sh.orient_polygons(face).exterior.coords):
+                if (
+                    math.dist(p, q) > 0.002
+                    and part.boundary.distance(sh.Point(np.mean([p, q], axis=0)))
+                    < 1.0e-6
+                ):
+                    base = -1.864
+                    if plinth is not None:
+                        base = 0.706
+                        self.poly(
+                            [(*p, -1.864), (*q, -1.864), (*q, base), (*p, base)],
+                            plinth,
+                            "brick",
+                        )
+                    self.poly(
+                        [(*p, base), (*q, base), (*q, hp(q)), (*p, hp(p))],
+                        wall,
+                        material,
+                    )
+
+
 class Plot(House):
     def __init__(self, r, s):
         self.number = r["address"].split()[0].split(",")[0]
@@ -480,7 +536,29 @@ class Plot(House):
         z = self.base
         # 7 has a deep single-storey extension. Its party wall shares the roof
         # of 5, not the low eave of the bungalow on the far side of the drive.
-        self.envelope()
+        if no == "1A":
+            self.eave = 5.621
+            long_hip(
+                self, -1, 12, 3.608, self.eave, 8.385, self.wall, self.role, self.tile
+            )
+            self.angles.append((math.pi, 0, 9.978))
+            for height in (0.812, 3.554):
+                self.light(-0.437, 0.111, height, 2.461, 1.373, 3)
+            self.angles.pop()
+            # Secondary tiled hip is visible over the detached front bow.
+            h = self.eave
+            a = (bay - 1.958, -0.873, h)
+            b = (bay + 1.958, -0.873, h)
+            p = (bay, 0.973, h + 1.189)
+            v = (bay, 3.15, h + 1.189)
+            self.poly([a, b, p], self.tile, "tile")
+            for point, sign in ((a, -1), (b, 1)):
+                self.poly(
+                    [point, (point[0], 2.189, h), v, p][::sign], self.tile, "tile"
+                )
+            self.box(bay, -0.838, h - 0.076, 3.944, 0.131, 0.132, IVORY, "paint")
+        else:
+            self.envelope()
         if no in ("1A", "1", "3"):
             for offset, x, width in self.edges:
                 self.box(
@@ -547,6 +625,54 @@ class Plot(House):
                     "brick",
                 )
             if no == "1A":
+                for i in range(18):
+                    self.poly(
+                        [
+                            (door, back - 0.258, z + 1.958),
+                            *[
+                                (
+                                    door + 0.532 * math.cos(t),
+                                    back - 0.258,
+                                    z + 1.958 + 0.532 * math.sin(t),
+                                )
+                                for t in (math.pi * i / 18, math.pi * (i + 1) / 18)
+                            ],
+                        ],
+                        IVORY,
+                        "paint",
+                    )
+                self.box(
+                    door,
+                    back - 0.239,
+                    z + 0.741,
+                    0.864,
+                    0.057,
+                    1.021,
+                    (88, 100, 96),
+                    "glass",
+                )
+                for offset in (-0.213, 0, 0.213):
+                    self.box(
+                        door + offset,
+                        back - 0.292,
+                        z + 0.743,
+                        0.034,
+                        0.068,
+                        1.028,
+                        IVORY,
+                        "paint",
+                    )
+                for height in (0.742, 1.043, 1.382, 1.728):
+                    self.box(
+                        door,
+                        back - 0.286,
+                        z + height,
+                        0.911,
+                        0.069,
+                        0.038,
+                        IVORY,
+                        "paint",
+                    )
                 # Narrow additional glazing bars on the detached house.
                 for dz in (0.76, 3.281):
                     for side in (-1, 1):
@@ -706,7 +832,91 @@ class Plot(House):
         self.light(0, 0.065, 1.157, min(np.linalg.norm(b - a) - 0.367, 2.237), 1.301, 3)
         self.angles.pop()
 
+    def hillside_fifty_five(self):
+        # The separate front cap and higher long hip follow the survey break.
+        long_hip(
+            self,
+            -1,
+            2.833,
+            1.181,
+            2.755,
+            3.954,
+            IVORY,
+            "paint",
+            (82, 71, 61),
+            (136, 62, 45),
+        )
+        long_hip(
+            self,
+            2.833,
+            22,
+            2.928,
+            2.693,
+            5.095,
+            IVORY,
+            "paint",
+            (82, 71, 61),
+            (136, 62, 45),
+        )
+        b = self.box
+        x = -0.369
+        red = (136, 62, 45)
+        b(x, -0.057, -1.734, 2.728, 0.131, 2.456, red, "brick")
+        b(2.242, 2.754, -1.525, 2.413, 0.177, 2.227, red, "brick")
+        b(x, -0.135, 2.649, 4.584, 0.338, 0.139, CHARCOAL)
+        b(2.241, 2.687, 2.581, 2.551, 0.377, 0.157, CHARCOAL)
+        b(2.271, 2.757, 0.714, 1.498, 0.166, 1.685, WHITE)
+        self.light(2.27, -2.619, 0.856, 1.264, 1.472)
+        # Shallow bow over the stepped approach. Limit its outer edge to
+        # keep the projecting trim clear of the generated service lane.
+        for a, p in pairwise(
+            [(-1.546, -0.111), (-1.279, -0.419), (0.541, -0.419), (0.821, -0.111)]
+        ):
+            span = math.dist(p, a)
+            self.angles.append(
+                (
+                    math.atan2(p[1] - a[1], p[0] - a[0]),
+                    (a[0] + p[0]) * 0.5,
+                    (a[1] + p[1]) * 0.5,
+                )
+            )
+            b(0, 0.16, -1.723, span + 0.038, 0.423, 2.487, red, "brick")
+            self.light(0, 0.067, 0.823, span - 0.048, 1.509, 3 if span > 1 else 1)
+            b(0, -0.093, 2.355, span + 0.091, 0.218, 0.133, WHITE)
+            self.angles.pop()
+        b(x, -0.262, 2.407, 2.593, 0.614, 0.081, IVORY)
+        b(-0.285, 18.236, -0.786, 3.177, 0.078, 2.992, IVORY)
+        self.angles.append((math.pi, 0.372, 18.247))
+        self.light(0, 0.111, 0.851, 2.052, 1.327, 3)
+        self.angles.pop()
+        # The white stepped retaining wall is clear of the side lane.
+        for a, yy in enumerate(np.linspace(-5.734, -0.262, 14)):
+            z = self.surface(-0.312, yy)
+            top = -1.991 + 0.128 * a
+            b(
+                -0.092,
+                yy,
+                z - 0.289,
+                0.989,
+                0.413,
+                max(0.142, top - z + 0.289),
+                (127, 119, 105),
+                "stone",
+            )
+            b(
+                -0.771,
+                yy,
+                z - 0.391,
+                0.252,
+                0.424,
+                max(0.681, top + 0.924 - z),
+                WHITE,
+                "paint",
+            )
+
     def generate(self):
+        if self.n == 55:
+            return self.hillside_fifty_five()
         if self.frontage_no in ("1A", "1", "3", "5", "7"):
             return self.lower_pair()
         if self.frontage_no in ("9", "11", "13", "15"):

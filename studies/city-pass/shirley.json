@@ -712,39 +712,39 @@
   "address_record": "https://www.ukpostcodecheck.com/postcode/so15-3eu"
  },
  "way/284526643": {
-  "title": "Commercial way/284526643 Shirley Road",
+  "title": "Shirley Road sales office and adjoining 52B",
   "plot": "26643",
-  "scope": "plan",
-  "url": "https://www.geograph.org.uk/photo/3750030",
-  "author": "Jaggery via Geograph, CC BY-SA 2.0",
-  "era": "2013",
-  "face": "Shirley Road",
+  "scope": "direct",
+  "url": "https://www.rightmove.co.uk/house-prices/details/311b5ad6-c38e-473b-adaa-57441c30363a",
+  "author": "Rightmove sale archive",
+  "era": "Undated apartment marketing photographs. Last recorded sale does not date the photograph. Environment Agency P_13093 first returns 7 May 2024.",
+  "face": "Bourne Road return and stepped side wing",
   "eye": [
-   -1979.076,
-   1583.61,
-   16.744
+   -1986.144,
+   1555.861,
+   16.169
   ],
   "target": [
-   -1973.965,
-   1572.48,
-   17.667
+   -1974.231,
+   1559.931,
+   17.881
   ],
-  "fov": 66,
-  "observed": "Local business addresses include West Park Motors at 48-52. EA shows a low forecourt building before the deeper two-level return. The office photo is district context only.",
-  "change": "Model matching return with upper office light.",
-  "unknown": "Rear openings, exact finish, current signage, landscaping and trim inferred. No plot-level front identification. Colours and door order provisional.",
+  "fov": 81,
+  "observed": "The pale grey office has deep charcoal window casings, high security light and small sales office decal. Beside its recessed black leaf, the right hand wing steps forward by a bay, brick base below light grey render, pale divided lights and segmental brick heads, green bins, pale square paving and enclosed tiled side yard.",
+  "change": "Retain original office footprint and add the measured high return beyond its south wall. Set stepped two-tone wall, narrow entrance alley, two sets of bins, high security light, enclosed side glazing, paving, trim, roof and eaves. The combined site uses the existing office ID with the added footprint recorded separately.",
+  "unknown": "The photo and EA roof identify this side of the compound. No separate v2 ID for 52B. Shirley Road end windows and opposite service yard still unconfirmed. Exact address boundary, obscured roof hip, paving extent and colours provisional.",
   "rights": "Reference only. No photograph redistributed.",
-  "anchor": "Anglo City House",
-  "image_url": "https://s0.geograph.org.uk/geophotos/03/75/00/3750030_4ec3e420.jpg",
-  "photo_sha256": "417972a2c4fa66158f6a10d3cd4c937d86c67862a046f5879f5a9a4ff9263324",
+  "anchor": "52b, Shirley Road, Southampton SO15 3EU",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/d2a796e63/104228963/d2a796e63e1d0294d4ecac5ed44022f3.jpg",
+  "photo_sha256": "d0ff9eb6d1029bd6307d06da7d5d08d4f513aa467aac5d058465235ba93376b7",
   "secondary": "https://www.openstreetmap.org/way/284526643",
   "finish": [
-   "red",
+   "grey",
    "black"
   ],
-  "style": "workshop",
+  "style": "sales",
   "label": "-",
-  "edge": 4,
+  "edge": 1,
   "roof": [
    7.176,
    0,
@@ -754,7 +754,39 @@
   ],
   "lights": 2,
   "entry": "R",
-  "address_record": "https://www.ukpostcodecheck.com/postcode/so15-3eu"
+  "address_record": "https://www.ukpostcodecheck.com/postcode/so15-3eu",
+  "additional_solid_rings": [
+   [
+    [
+     -1974.30139,
+     1558.44596
+    ],
+    [
+     -1973.24943,
+     1555.29913
+    ],
+    [
+     -1974.46718,
+     1554.89204
+    ],
+    [
+     -1973.26811,
+     1551.30516
+    ],
+    [
+     -1966.87583,
+     1553.44206
+    ],
+    [
+     -1968.61188,
+     1560.34793
+    ]
+   ]
+  ],
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/f6bc3ed0a/104228963/f6bc3ed0a2af6f54ab311a5664378a6a_max_656x437.jpg",
+   "https://media.rightmove.co.uk/dir/property-photo/567b5b7e4/104228963/567b5b7e41562995144f6b26c62ce742_max_656x437.jpg"
+  ]
  },
  "way/142182910": {
   "title": "Supreme House, 29-33 Shirley Road",
