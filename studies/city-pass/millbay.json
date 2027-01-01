@@ -1,0 +1,440 @@
+{
+  "way/289405998": {
+    "title": "Narrow pitched connecting workshop, Millbank Wharf",
+    "unit": "4328",
+    "scope": "plan",
+    "face": "Unnamed service",
+    "secondary": "https://www.openstreetmap.org/way/289405998",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "EA 7 May 2024 and OS OpenMap Local 2026-10 compared to Vantor satellite imagery dated 10 May 2025.",
+    "anchor": "opl0_11",
+    "reference": "opl0_11",
+    "url": "https://www.ocean-quay.com/",
+    "image_url": "https://www.ocean-quay.com/wp-content/uploads/2023/03/Screenshot-2023-03-23-at-07.46.34.png",
+    "author": "Ocean Quay Group",
+    "photo_sha256": "5a05a4400fd349895b2b212d27cd93704efb888876523e03b29cd0ba1c46bf50",
+    "additional": [
+      {
+        "reference": "MillE2",
+        "url": "https://elliotts.uk/branches/southampton",
+        "image_url": "https://stelliottswebprod.blob.core.windows.net/web/1/root/elliotts-southampton-3.jpg",
+        "author": "Elliotts",
+        "photo_sha256": "b2ec9ccd5a7f301fc5ab19d707589590e85cfd72c1758d1ece2df2daa42fe380"
+      },
+      {
+        "reference": "t130063-87865",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-154233.87183199514%2C6605137.244184305&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87865/130063",
+        "author": "Vivid Advanced via Esri World Imagery",
+        "photo_sha256": "115d255ee0585b8ddb492cc2e37fc4c53442d6c9b817fb8cdf8752981a1301b5",
+        "source": {
+          "OBJECTID": 2024105,
+          "SRC_DATE": 20250510,
+          "SRC_RES": 0.46,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "GE01",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746835200000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130063.10499654323,
+          87865.6025747789
+        ]
+      }
+    ],
+    "front": 0,
+    "height": 7.936,
+    "observed": "The operator view shows a narrow dark roof between the bright square gable and the twin red-edged halls, with roof lights across its pitch. The 2025 image locates the stepped wall beside the red-trimmed hall. EA sections rise steeply from 5 m at the square workshop to just under 8 m along the crest, then drop to about 4.7 m.",
+    "change": "Keep both plan steps and fit the sharp asymmetric roof, pale gable faces, high ventilation strip, folded verge, ridge and individual lights. Retain the narrow service gap alongside the step.",
+    "unknown": "Lower walls obscured. MillE2 shows roof light construction inside this yard without establishing which bay. No confident door or opening count. Hold for a direct view of the end.",
+    "eye": [
+      329.675,
+      1441.122,
+      13.4
+    ],
+    "target": [
+      339.218,
+      1460.338,
+      7.3
+    ],
+    "fov": 67,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4212_P_13093_20240507_20240507.laz"
+      ],
+      "n": 843,
+      "classes": {
+        "1": 5,
+        "3": 1,
+        "4": 3,
+        "6": 834
+      },
+      "odn_q05_q50_q95_m": [
+        7.885,
+        9.279,
+        10.605
+      ]
+    },
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C4328",
+        "street": "Unnamed service",
+        "area_m2": 225.434,
+        "overlap_m2": 200.34,
+        "fraction": 0.88869,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          725807
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            725807,
+            200.34
+          ]
+        ]
+      }
+    }
+  },
+  "way/289405957": {
+    "title": "Square white gable at the inland end of the Millbank Wharf halls",
+    "unit": "4374",
+    "scope": "direct",
+    "face": "Unnamed service",
+    "secondary": "https://www.openstreetmap.org/way/289405957",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "EA 7 May 2024 and OS OpenMap Local 2026-10 compared to Vantor satellite imagery dated 10 May 2025.",
+    "anchor": "opl0_11",
+    "reference": "opl0_11",
+    "url": "https://www.ocean-quay.com/",
+    "image_url": "https://www.ocean-quay.com/wp-content/uploads/2023/03/Screenshot-2023-03-23-at-07.46.34.png",
+    "author": "Ocean Quay Group",
+    "photo_sha256": "5a05a4400fd349895b2b212d27cd93704efb888876523e03b29cd0ba1c46bf50",
+    "additional": [
+      {
+        "reference": "MillE0",
+        "url": "https://elliotts.uk/branches/southampton",
+        "image_url": "https://stelliottswebprod.blob.core.windows.net/web/1/root/elliotts-southampton-1.jpg",
+        "author": "Elliotts",
+        "photo_sha256": "d948027241a7724ac35df3d3792f05e02f3ab1be12ee4aca1bd11c8de3c7802a"
+      },
+      {
+        "reference": "MillE3",
+        "url": "https://elliotts.uk/branches/southampton",
+        "image_url": "https://stelliottswebprod.blob.core.windows.net/web/1/root/elliotts-southampton-4.jpg",
+        "author": "Elliotts",
+        "photo_sha256": "c6df14b7342d39165a5e17e0ea79ba3bf48b6b9996e2b2e0546469c1fa6839e2"
+      },
+      {
+        "reference": "t130062-87865",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-154253.20094489443%2C6605153.049986166&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87865/130062",
+        "author": "Vivid Advanced via Esri World Imagery",
+        "photo_sha256": "9445c9e63e5bf8111750f3140ede6ae0b816c462660aab0bc27d06d3545cd8e3",
+        "source": {
+          "OBJECTID": 2024105,
+          "SRC_DATE": 20250510,
+          "SRC_RES": 0.46,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "GE01",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746835200000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130062.9785583932,
+          87865.49918377708
+        ]
+      }
+    ],
+    "front": 0,
+    "height": 8.56,
+    "observed": "The low pale gable between the darker workshops is clear in the Ocean Quay operator photograph, including the localized dark panel on the right roof face. The EA sections peak 10.2 m from the outside wall at a 0.30 pitch. MillE0 at this address shows red eaves, white steel over red brick and a glazed door below the red sign. The length of eaves, yard width, facing stock racks and van at the corner favour the north-west wall.",
+    "change": "Keep the shallow broad gable next to the much steeper linking hall. Fit a pale lower gable, roof patch, red eaves, grey vertical fencing panels, one framed office light and glazed double entrance on the yard side.",
+    "unknown": "Facade observed on the premises but assignment to this particular eave is less certain than the gable identity. Position and dimensions of advertising, glazing and metal screen are estimated. Leave landscaping, product displays and parked vehicles out of the approach.",
+    "eye": [
+      296.383,
+      1472.286,
+      11.12
+    ],
+    "target": [
+      322.2,
+      1474.079,
+      6.96
+    ],
+    "fov": 75,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4212_P_13093_20240507_20240507.laz"
+      ],
+      "n": 1467,
+      "classes": {
+        "6": 1467
+      },
+      "odn_q05_q50_q95_m": [
+        8.555,
+        9.916,
+        11.278
+      ]
+    },
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C4374",
+        "street": "Unnamed service",
+        "area_m2": 394.132,
+        "overlap_m2": 388.525,
+        "fraction": 0.98578,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          725807
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            725807,
+            388.525
+          ]
+        ]
+      }
+    }
+  },
+  "way/289405992": {
+    "title": "Twin old timber sheds behind the Millbank Street frontage",
+    "unit": "4476",
+    "scope": "direct",
+    "face": "Millbank Street",
+    "secondary": "https://www.openstreetmap.org/way/289405992",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "EA 7 May 2024 and OS OpenMap Local 2026-10 compared to Vantor satellite imagery dated 10 May 2025.",
+    "anchor": "opl0_11",
+    "reference": "opl0_11",
+    "url": "https://www.ocean-quay.com/",
+    "image_url": "https://www.ocean-quay.com/wp-content/uploads/2023/03/Screenshot-2023-03-23-at-07.46.34.png",
+    "author": "Ocean Quay Group",
+    "photo_sha256": "5a05a4400fd349895b2b212d27cd93704efb888876523e03b29cd0ba1c46bf50",
+    "additional": [
+      {
+        "reference": "MillE2",
+        "url": "https://elliotts.uk/branches/southampton",
+        "image_url": "https://stelliottswebprod.blob.core.windows.net/web/1/root/elliotts-southampton-3.jpg",
+        "author": "Elliotts",
+        "photo_sha256": "b2ec9ccd5a7f301fc5ab19d707589590e85cfd72c1758d1ece2df2daa42fe380"
+      },
+      {
+        "reference": "MillE3",
+        "url": "https://elliotts.uk/branches/southampton",
+        "image_url": "https://stelliottswebprod.blob.core.windows.net/web/1/root/elliotts-southampton-4.jpg",
+        "author": "Elliotts",
+        "photo_sha256": "c6df14b7342d39165a5e17e0ea79ba3bf48b6b9996e2b2e0546469c1fa6839e2"
+      },
+      {
+        "reference": "t130062-87865",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-154332.5043914246%2C6605194.409872704&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87865/130062",
+        "author": "Vivid Advanced via Esri World Imagery",
+        "photo_sha256": "9445c9e63e5bf8111750f3140ede6ae0b816c462660aab0bc27d06d3545cd8e3",
+        "source": {
+          "OBJECTID": 2024105,
+          "SRC_DATE": 20250510,
+          "SRC_RES": 0.46,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "GE01",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746835200000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130062.45980819903,
+          87865.22863501644
+        ]
+      }
+    ],
+    "front": 3,
+    "height": 7.44,
+    "observed": "In the operator photograph, the two old grey ridges step down beyond the pale-roofed office. Their staggered translucent sheets align with the 2025 rooftop marks. A blue-green upper band and three light posts face the yard. EA shows peaks at x 9.26 m and 24.69 m, a lower valley between them, and a shallow extension towards the road beyond x 32 m. The timber yard operator shows similar truss lights inside.",
+    "change": "Restore the skewed dual roof, two different pitches at the road edge, longitudinal caps and runs of ageing translucent sheets. Model the yard fascia in teal above brickwork with tall shutters, piers and narrow door. Keep the wall along the office closed.",
+    "unknown": "The flat office hides part of the near pitch in the oblique. Door spacing and street wall materials remain inferred. No assignment of interior images to individual units or present stock to the service path.",
+    "eye": [
+      323.159,
+      1497.371,
+      18.5
+    ],
+    "target": [
+      288.412,
+      1493.638,
+      7.67
+    ],
+    "fov": 68,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4212_P_13093_20240507_20240507.laz"
+      ],
+      "n": 4276,
+      "classes": {
+        "1": 14,
+        "2": 17,
+        "4": 23,
+        "6": 4222
+      },
+      "odn_q05_q50_q95_m": [
+        7.042,
+        8.728,
+        10.117
+      ]
+    },
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C4476",
+        "street": "Millbank Street",
+        "area_m2": 1126.167,
+        "overlap_m2": 1122.403,
+        "fraction": 0.99666,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          725810
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            725810,
+            1122.403
+          ]
+        ]
+      }
+    }
+  },
+  "way/289406007": {
+    "title": "Long dog-leg office with a short pitched end, Millbank Wharf",
+    "unit": "4367",
+    "scope": "direct",
+    "face": "Unnamed service",
+    "secondary": "https://www.openstreetmap.org/way/289406007",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "EA 7 May 2024 and OS OpenMap Local 2026-10 compared to Vantor satellite imagery dated 10 May 2025.",
+    "anchor": "opl0_11",
+    "reference": "opl0_11",
+    "url": "https://www.ocean-quay.com/",
+    "image_url": "https://www.ocean-quay.com/wp-content/uploads/2023/03/Screenshot-2023-03-23-at-07.46.34.png",
+    "author": "Ocean Quay Group",
+    "photo_sha256": "5a05a4400fd349895b2b212d27cd93704efb888876523e03b29cd0ba1c46bf50",
+    "additional": [
+      {
+        "reference": "t130062-87865",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-154330.75738922894%2C6605152.137007286&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87865/130062",
+        "author": "Vivid Advanced via Esri World Imagery",
+        "photo_sha256": "9445c9e63e5bf8111750f3140ede6ae0b816c462660aab0bc27d06d3545cd8e3",
+        "source": {
+          "OBJECTID": 2024105,
+          "SRC_DATE": 20250510,
+          "SRC_RES": 0.46,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "GE01",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746835200000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130062.47123592086,
+          87865.50515587529
+        ]
+      }
+    ],
+    "front": 1,
+    "height": 8.187,
+    "observed": "Behind the crane and blue dock shed in the operator photograph, this L-shaped office has a short sloping end on the left, clustered white window frames above a deep ground floor opening and repeating rectangular lights below the coping of a much longer flat roof. The flat changes direction against the twin dark gables. The 2025 image independently locates the corner step. EA returns over the long wing centre at 6.24 m with a narrow 8.18 m crest at the road.",
+    "change": "Separate the pitched street end from the lower links, step the flat at the southern corner and model two storeys with framed lights, entrance and contrasting dark strips across the inset elevation. Retain the elbow and adjoining long shed wall.",
+    "unknown": "The blue shed, crane and stock obscure the lower elevation beyond the turn. Ground openings there and the corner rainwater details are interpolated. The operator image predates replacement of some neighbouring dock roofs.",
+    "eye": [
+      256.326,
+      1472.485,
+      9.03
+    ],
+    "target": [
+      258.551,
+      1483.72,
+      6.63
+    ],
+    "fov": 92,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4212_P_13093_20240507_20240507.laz"
+      ],
+      "n": 2807,
+      "classes": {
+        "1": 42,
+        "2": 2,
+        "3": 2,
+        "4": 6,
+        "5": 2,
+        "6": 2753
+      },
+      "odn_q05_q50_q95_m": [
+        9.189,
+        9.243,
+        10.313
+      ]
+    },
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C4367",
+        "street": "Unnamed service",
+        "area_m2": 674.76,
+        "overlap_m2": 622.815,
+        "fraction": 0.92302,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          725810
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            725810,
+            622.815
+          ]
+        ]
+      }
+    }
+  }
+}

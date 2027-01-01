@@ -470,11 +470,11 @@ def _arm(m, side, stride, width, slim, shirt, skin, tee):
     )
 
 
-def make_person(index):
+def make_person(index, *, mesh_type=_Mesh):
     """Return triangles (N, 3, 3) in metres and sRGB colours (N, 3)."""
     height, width, slim, stride, turn, *palette, outfit = _LOOKS[index]
     shirt, pants, skin, hair, shoe, trim = map(_colour, palette)
-    m = _Mesh()
+    m = mesh_type()
     hip = 0.174 * width
     shoulders = (0.209 - 0.022 * slim) * width
     dress = outfit == "dress"

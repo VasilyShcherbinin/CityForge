@@ -1,0 +1,224 @@
+{
+ "way/690061541": {
+  "title": "Britannia Road flats opposite St Mary's",
+  "record": 3790,
+  "scope": "direct",
+  "face": "Mapped segment 3 in the local survey frame, see eye and target",
+  "eye": [
+   65.74,
+   1183.211,
+   5.54
+  ],
+  "target": [
+   72.656,
+   1202.276,
+   8.89
+  ],
+  "fov": 65,
+  "url": "https://www.onthemarket.com/details/17078354/",
+  "secondary": "https://environment.data.gov.uk/tiles/collections/survey/lidar_point_cloud/2024/NaN/SU4010",
+  "author": "Listing photograph via OnTheMarket. Separate listing 18212920 corroborates the west face.",
+  "era": "EA P_13093 on 7 May 2024. Where the fixed profile is available retain it for comparison.",
+  "rights": "No photographs distributed. Environment Agency LiDAR under OGL v3.0.",
+  "outline": [
+   [
+    74.56,
+    1195.23
+   ],
+   [
+    80.6,
+    1196.85
+   ],
+   [
+    69.47,
+    1238.08
+   ],
+   [
+    63.42,
+    1236.45
+   ],
+   [
+    74.56,
+    1195.23
+   ]
+  ],
+  "edge": 3,
+  "observed": "Three entrances divide the cream rusticated storey below red tile hanging. Six shallow first-floor bays with grey caps, white sashes and ten projecting dormers. Dark plinth with street sign. The south advertising frame was absent in the other listing.",
+  "change": "Restore the east pitch and the six projecting rear bays. The mapped western half ends under the ridge. Model the street elevation with three paired bays, steps and a plaque per entrance. Retain the dated sign information without an advertisement.",
+  "unknown": "Rear glazing inferred. Exact lettering at first two entrances, tile tone, dormer cheeks and projection depths remain estimates.",
+  "image_url": "https://media.onthemarket.com/properties/17078354/1545942513/image-0-1024x1024.jpg",
+  "photo_sha256": "57149aff6b54deaa9c91d900dcad360b07191bc58ff5d54d699bda8bb0cea6c6",
+  "corroboration": {
+   "url": "https://www.onthemarket.com/details/18212920/",
+   "image_url": "https://media.onthemarket.com/properties/18212920/1587525680/image-0-1024x1024.jpg",
+   "photo_sha256": "387e97eeb9298f6ba022ff61d47a746bcfe1d9e761e86f368e3064dcd72957be"
+  },
+  "solid_ring": [
+   [
+    76.50638,
+    1233.6782
+   ],
+   [
+    75.65586,
+    1236.8253
+   ],
+   [
+    74.01473,
+    1236.38177
+   ],
+   [
+    74.00951,
+    1236.40108
+   ],
+   [
+    72.82211,
+    1236.08018
+   ],
+   [
+    72.08899,
+    1238.79286
+   ],
+   [
+    63.42,
+    1236.45
+   ],
+   [
+    74.56005,
+    1195.22981
+   ],
+   [
+    83.22904,
+    1197.57267
+   ],
+   [
+    82.40748,
+    1200.61261
+   ],
+   [
+    83.59488,
+    1200.93351
+   ],
+   [
+    83.58966,
+    1200.95282
+   ],
+   [
+    85.23078,
+    1201.39635
+   ],
+   [
+    84.38026,
+    1204.54344
+   ],
+   [
+    82.73914,
+    1204.09991
+   ],
+   [
+    81.98775,
+    1206.88017
+   ],
+   [
+    83.62887,
+    1207.3237
+   ],
+   [
+    82.77835,
+    1210.47079
+   ],
+   [
+    81.13723,
+    1210.02727
+   ],
+   [
+    81.13201,
+    1210.04657
+   ],
+   [
+    79.94461,
+    1209.72567
+   ],
+   [
+    78.84101,
+    1213.80917
+   ],
+   [
+    80.02841,
+    1214.13007
+   ],
+   [
+    80.0232,
+    1214.14938
+   ],
+   [
+    81.66432,
+    1214.59291
+   ],
+   [
+    80.81379,
+    1217.74
+   ],
+   [
+    79.17267,
+    1217.29648
+   ],
+   [
+    78.42129,
+    1220.07673
+   ],
+   [
+    80.06241,
+    1220.52026
+   ],
+   [
+    79.21188,
+    1223.66735
+   ],
+   [
+    77.57076,
+    1223.22383
+   ],
+   [
+    77.56554,
+    1223.24313
+   ],
+   [
+    76.37814,
+    1222.92223
+   ],
+   [
+    75.28498,
+    1226.96712
+   ],
+   [
+    76.47238,
+    1227.28802
+   ],
+   [
+    76.46717,
+    1227.30733
+   ],
+   [
+    78.10829,
+    1227.75085
+   ],
+   [
+    77.25776,
+    1230.89795
+   ],
+   [
+    75.61664,
+    1230.45442
+   ],
+   [
+    74.86526,
+    1233.23468
+   ],
+   [
+    76.50638,
+    1233.6782
+   ]
+  ],
+  "plan_note": "The source ends at 6.26 m. May 2024 last returns show a continuous roof to 9 m, stepping to 10.2 m and 11.9 m across three pairs of projecting rear bays."
+ }
+}

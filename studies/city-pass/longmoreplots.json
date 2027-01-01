@@ -1,0 +1,964 @@
+{
+ "way/809288588": {
+  "title": "Low outbuilding behind the red side gates by 33 and 35, Longmore Avenue, Woolston",
+  "scope": "plan",
+  "plot": "0597",
+  "face": "Local edge 3",
+  "url": "https://www.rightmove.co.uk/house-prices/details/2262399b-d320-4ed9-a3b8-3c084ea320d7",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/f4f97d575/10820118/f4f97d5752161d539ee21ede9867cd98_max_656x437.jpg",
+  "photo_sha256": "ea4c2c571a2316dc46439783d8682b3e8b97832d519f84b4ae10dc77a23ac1e8",
+  "secondary": "https://www.openstreetmap.org/way/809288588",
+  "anchor": "33, Longmore Avenue, Southampton SO19 9GA",
+  "author": "Sale photographs via Rightmove",
+  "era": "Archive imagery, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/e86b6d1b0/49235370/e86b6d1b07e98b36348e898f6e575a60_max_656x437.jpg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175766/260139",
+  "aerial_sha256": "805af8143769bbf3dc58395f49ee0f23a5fd8bb38df776ee4255bff594218923",
+  "observed": "An almost level roof set down behind the two red-brick houses. The 33 archive shows red gates in the gap and the 35 garden photograph shows timber boarding.",
+  "change": "Keep the low rearward fall, model the timber leaves with steel straps and a single side light.",
+  "unknown": "The gates conceal the door. Check garage finish and depth. Context only. Hold provisional.",
+  "rights": "Photography and World Imagery retained locally for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   1013.629,
+   -211.872,
+   21.801
+  ],
+  "target": [
+   1014.995,
+   -216.711,
+   21.279
+  ],
+  "fov": 67,
+  "style": "timber",
+  "edge": 3,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "0597",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   1.932,
+   -0.011,
+   -0.028,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 48,
+   "z_relative_percentiles_5_50_95": [
+    1.784,
+    1.845,
+    1.92
+   ]
+  },
+  "map_record": {
+   "camera": "C0597",
+   "street": "Longmore Avenue",
+   "area_m2": 18.969,
+   "overlap_m2": 1.182,
+   "fraction": 0.06234,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    724521
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     724521,
+     1.182
+    ]
+   ]
+  }
+ },
+ "way/809288593": {
+  "title": "Outbuilding between the rear returns of 25 and 27, Longmore Avenue, Woolston",
+  "scope": "plan",
+  "plot": "0634",
+  "face": "Local edge 3",
+  "url": "https://www.rightmove.co.uk/house-prices/details/cdd6e741-fe0d-4ace-8c2b-b570a025b78c",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/0a3c6558e/40358247/0a3c6558e4f0a179c42571874d3b9238_max_656x437.jpg",
+  "photo_sha256": "1e64066a6e7bbd6da9d865ccf239057993947a2fdcf3547ca5b23916e7e78a0d",
+  "secondary": "https://www.openstreetmap.org/way/809288593",
+  "anchor": "27, Longmore Avenue, Southampton SO19 9GA",
+  "author": "Sale photographs via Rightmove",
+  "era": "Archive imagery, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/5eec24631/40358247/5eec2463177f190704a9f3b149f26edd_max_656x437.jpg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175766/260140",
+  "aerial_sha256": "22f854f0708a2796df11bd1f8a23c3dd0a1c4e6610e956de323cd2fef730d863",
+  "observed": "Grey corrugated roof and pale wall alongside a patio. The shallow inclined roof rises towards number 27, with a narrow open strip near the boundary.",
+  "change": "Model the pale wall, dark edge trim, ribbed mono roof and a blue pair of doors as seen in the street.",
+  "unknown": "The garden picture shows part of the roof and a separate white cabin. Confirm ownership and the door faces. Context only. Hold provisional.",
+  "rights": "Photography and World Imagery retained locally for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   1050.806,
+   -203.546,
+   21.696
+  ],
+  "target": [
+   1052.295,
+   -208.617,
+   21.089
+  ],
+  "fov": 67,
+  "style": "plain",
+  "edge": 3,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "0634",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   2.114,
+   0.089,
+   0.005,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 51,
+   "z_relative_percentiles_5_50_95": [
+    -0.049,
+    2.101,
+    2.262
+   ]
+  },
+  "map_record": {
+   "camera": "C0634",
+   "street": "Longmore Avenue",
+   "area_m2": 17.593,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 0.624,
+   "nearest_record": [
+    "SU_Building.shp",
+    724524
+   ],
+   "matches": []
+  }
+ },
+ "way/809288574": {
+  "title": "Splayed garage at the end of the road by 49, Longmore Avenue, Woolston",
+  "scope": "plan",
+  "plot": "0689",
+  "face": "Local edge 2",
+  "url": "https://www.rightmove.co.uk/house-prices/details/3e841a2f-7266-4033-88c7-e9ef4ad9022a",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/c91f6285e/54222829/c91f6285e053673e1ae93fedc2a75759_max_656x437.jpg",
+  "photo_sha256": "96bac69d2ca3d7e49b5f98a7f5bb6a5475ef4dfe4d6e25e16534329533ab2467",
+  "secondary": "https://www.openstreetmap.org/way/809288574",
+  "anchor": "43, Longmore Avenue, Southampton SO19 9GA",
+  "author": "Sale photographs via Rightmove",
+  "era": "Archive imagery, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175765/260138",
+  "aerial_sha256": "0c1641dcff6269017104d8435622136f51bf9720a301ff4317012ccd44f2fe40",
+  "observed": "The southwest garden building has a skew end and a nearly horizontal cap. Nearby 43 has a red garden building and broad white windows.",
+  "change": "Follow the canted rear edge and use a white divided light and red masonry.",
+  "unknown": "Another garden on the same road supplies the finish. Check opening pattern. Context only. Hold provisional.",
+  "rights": "Photography and World Imagery retained locally for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   943.838,
+   -187.556,
+   20.899
+  ],
+  "target": [
+   941.177,
+   -191.666,
+   20.329
+  ],
+  "fov": 67,
+  "style": "range",
+  "edge": 2,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "0689",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   2.346,
+   0.01,
+   -0.006,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 40,
+   "z_relative_percentiles_5_50_95": [
+    2.31,
+    2.33,
+    2.35
+   ]
+  },
+  "map_record": {
+   "camera": "C0689",
+   "street": "Longmore Avenue",
+   "area_m2": 15.189,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 1.375,
+   "nearest_record": [
+    "SU_Building.shp",
+    724298
+   ],
+   "matches": []
+  }
+ },
+ "way/809288610": {
+  "title": "Long outbuilding behind 17 and 19, Longmore Avenue, Woolston",
+  "scope": "plan",
+  "plot": "0776",
+  "face": "Local edge 0",
+  "url": "https://www.rightmove.co.uk/house-prices/details/aab3634e-9678-408b-9618-d4db548a9ade",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/d2ee72a91/138765986/d2ee72a9174690416f3fd111831f5a58_max_656x437.jpeg",
+  "photo_sha256": "60be4261900af46e5b6317900b149ba9cbc88b02e4d53102aa7c0eb16361ab36",
+  "secondary": "https://www.openstreetmap.org/way/809288610",
+  "anchor": "19, Longmore Avenue, Southampton SO19 9GA",
+  "author": "Sale photographs via Rightmove",
+  "era": "Archive imagery, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/3d21e2c91/138765986/3d21e2c9143360b652bfcd14d24c6993_max_656x437.jpeg",
+   "https://media.rightmove.co.uk/dir/property-photo/4215ad72e/138765986/4215ad72e2d8e166e171b302a3da49eb_max_656x437.jpeg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175765/260141",
+  "aerial_sha256": "31eff52ba41c0a8a5f07122c519f97a61c47263950c725aca1dfa661056efc60",
+  "observed": "A shallow ridge extends well beyond the flanking houses, visible above a close boarded fence. The sale archive shows pale pitched side gates and a narrow approach.",
+  "change": "Build the low double pitch, pale trim to a blue panel and the short paving between two houses.",
+  "unknown": "Verify nearest garden and whether the side gate colour continues to the rear building. Context only. Hold provisional.",
+  "rights": "Photography and World Imagery retained locally for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   1062.603,
+   -167.457,
+   21.962
+  ],
+  "target": [
+   1067.302,
+   -167.458,
+   21.579
+  ],
+  "fov": 67,
+  "style": "grey",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "0776",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   2.326,
+   0.093,
+   0.228,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 67,
+   "z_relative_percentiles_5_50_95": [
+    1.895,
+    2.125,
+    2.337
+   ]
+  },
+  "map_record": {
+   "camera": "C0776",
+   "street": "Longmore Avenue",
+   "area_m2": 23.946,
+   "overlap_m2": 0.547,
+   "fraction": 0.02284,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    724251
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     724251,
+     0.547
+    ]
+   ]
+  }
+ },
+ "way/810306408": {
+  "title": "Wide store behind the northern pair by 14, Longmore Avenue, Woolston",
+  "scope": "plan",
+  "plot": "0919",
+  "face": "Local edge 3",
+  "url": "https://www.rightmove.co.uk/house-prices/details/5871e940-b330-4a04-9713-f6ca7f3b6322",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/340c0685d/51594560/340c0685d637eada64c3cbd052ba1560_max_656x437.jpg",
+  "photo_sha256": "eb2b73f2e3db3b008faa16f249f26bbdd443e13c298e76f4b44c07ec79eff2e7",
+  "secondary": "https://www.openstreetmap.org/way/810306408",
+  "anchor": "11, Longmore Avenue, Southampton SO19 9GA",
+  "author": "Sale photographs via Rightmove",
+  "era": "Archive imagery, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175764/260139",
+  "aerial_sha256": "0c9293671f7410a44c20d0196ef9b699f012365daf686eb2f5e0b1e77b3877db",
+  "observed": "Short steep-sided plot behind the pair. Survey returns at the right front are above the opposite edge. The garden opposite is lined in dark boards.",
+  "change": "Use the full sloping cover over a twin leaf door and a narrow band of glazing.",
+  "unknown": "Check this garden from the rear. The opposite photograph does not prove the wall treatment. Context only. Hold provisional.",
+  "rights": "Photography and World Imagery retained locally for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   1017.893,
+   -121.697,
+   21.616
+  ],
+  "target": [
+   1018.871,
+   -127.505,
+   20.819
+  ],
+  "fov": 67,
+  "style": "timber",
+  "edge": 3,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "0919",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   2.416,
+   0.072,
+   0.045,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 31,
+   "z_relative_percentiles_5_50_95": [
+    0.695,
+    2.48,
+    2.71
+   ]
+  },
+  "map_record": {
+   "camera": "C0919",
+   "street": "Longmore Avenue",
+   "area_m2": 12.093,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 0.283,
+   "nearest_record": [
+    "SU_Building.shp",
+    724270
+   ],
+   "matches": []
+  }
+ },
+ "way/809288616": {
+  "title": "Deep side return between 7 and 9, Longmore Avenue, Woolston",
+  "scope": "plan",
+  "plot": "0950",
+  "face": "Local edge 1",
+  "url": "https://www.rightmove.co.uk/house-prices/details/5871e940-b330-4a04-9713-f6ca7f3b6322",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/109353cb4/51594560/109353cb4cc0bc73c4f66ef3cd0fcd6e_max_656x437.jpg",
+  "photo_sha256": "337fdbc1efaba94229909b51f4f421b8db856256ffd614e843a0b75b7352ba30",
+  "secondary": "https://www.openstreetmap.org/way/809288616",
+  "anchor": "11, Longmore Avenue, Southampton SO19 9GA",
+  "author": "Sale photographs via Rightmove",
+  "era": "Archive imagery, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175764/260141",
+  "aerial_sha256": "a51466527d08784f0e5caea460df0a14e25231a4c454cb8d2703b089e0dc84a1",
+  "observed": "This long range rises towards the south and is covered by a continuous OS building. The 11 garden picture shows red brick with pale glazed returns.",
+  "change": "Follow the steep cross-pitch and raised rear section, with a paired garden opening.",
+  "unknown": "Check whether the two pitches belong to one covered passage or two additions. Context only. Hold provisional.",
+  "rights": "Photography and World Imagery retained locally for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   1084.185,
+   -119.634,
+   23.157
+  ],
+  "target": [
+   1077.54,
+   -119.83,
+   22.219
+  ],
+  "fov": 67,
+  "style": "range",
+  "edge": 1,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "0950",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   2.987,
+   -0.243,
+   0.016,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 66,
+   "z_relative_percentiles_5_50_95": [
+    2.599,
+    3.07,
+    3.506
+   ]
+  },
+  "map_record": {
+   "camera": "C0950",
+   "street": "Longmore Avenue",
+   "area_m2": 25.346,
+   "overlap_m2": 21.19,
+   "fraction": 0.83605,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    724274
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     724274,
+     21.19
+    ]
+   ]
+  }
+ },
+ "way/809957136": {
+  "title": "Side plot between the gardens of 6 and 8 Oak Road, Florence Road, Woolston",
+  "scope": "plan",
+  "plot": "1215",
+  "face": "Local edge 1",
+  "url": "https://www.rightmove.co.uk/house-prices/details/0be0f5c6-9ffa-4418-aa0d-b5d4a0d29470",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/b6f14720e/144683546/b6f14720e3a8803bca0fd35a33332fb5_max_656x437.jpg",
+  "photo_sha256": "74bad9a800dd505f42f47e3da8b66474866719f8f71abed5c4fac6a56a9d3a8c",
+  "secondary": "https://www.openstreetmap.org/way/809957136",
+  "anchor": "34, Florence Road, Southampton SO19 9BS",
+  "author": "Sale photographs via Rightmove",
+  "era": "Archive imagery, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175761/260140",
+  "aerial_sha256": "6584416d2a89917783e7d500535dfa1955b48bdef8493e31ca87138193eeb294",
+  "observed": "A low roof falls across this rectangular garden plot. The 34 archive shows pale fascia over a weathered timber pair on a shallow pitch.",
+  "change": "Place the pitched slab on the original axis and use inset leaves with braces and verge trim.",
+  "unknown": "Adjacent street context. Check the entrance side and material. Context only. Hold provisional.",
+  "rights": "Photography and World Imagery retained locally for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   1060.22,
+   33.519,
+   23.278
+  ],
+  "target": [
+   1055.182,
+   33.881,
+   22.813
+  ],
+  "fov": 69,
+  "style": "timber",
+  "edge": 1,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "1215",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   2.286,
+   -0.173,
+   0.008,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 34,
+   "z_relative_percentiles_5_50_95": [
+    2.012,
+    2.341,
+    2.516
+   ]
+  },
+  "map_record": {
+   "camera": "C1215",
+   "street": "Florence Road",
+   "area_m2": 13.867,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 6.068,
+   "nearest_record": [
+    "SU_Building.shp",
+    724170
+   ],
+   "matches": []
+  }
+ },
+ "way/809957137": {
+  "title": "L-shaped range behind 36, Florence Road, Woolston",
+  "scope": "plan",
+  "plot": "1226",
+  "face": "Local edge 2",
+  "url": "https://www.rightmove.co.uk/house-prices/details/0be0f5c6-9ffa-4418-aa0d-b5d4a0d29470",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/1acd7fe98/144683546/1acd7fe98688cac3599d6c1c3433839a_max_656x437.jpg",
+  "photo_sha256": "26c924be0d477490ec4496e060e867ba52ea7df6ae16cdd7c0c2eab0365e40ad",
+  "secondary": "https://www.openstreetmap.org/way/809957137",
+  "anchor": "34, Florence Road, Southampton SO19 9BS",
+  "author": "Sale photographs via Rightmove",
+  "era": "Archive imagery, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175760/260140",
+  "aerial_sha256": "c4999648030f627c8bf50c480c24358ab9888d78d077ed4549e41d377ae0491a",
+  "observed": "The range has a deep block close to the house and a narrow tail. The aerial confirms its long level roof. The adjacent street uses red brick with pale returns.",
+  "change": "Retain both setbacks, white fascia and glazing on the projecting side.",
+  "unknown": "The archive looks away from this building. Confirm door pattern and use. Context only. Hold provisional.",
+  "rights": "Photography and World Imagery retained locally for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   1052.871,
+   41.509,
+   25.762
+  ],
+  "target": [
+   1061.023,
+   45.634,
+   22.833
+  ],
+  "fov": 69,
+  "style": "range",
+  "edge": 2,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "1226",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   2.414,
+   0,
+   -0.018,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 125,
+   "z_relative_percentiles_5_50_95": [
+    2.372,
+    2.41,
+    2.465
+   ]
+  },
+  "map_record": {
+   "camera": "C1226",
+   "street": "Florence Road",
+   "area_m2": 39.446,
+   "overlap_m2": 34.344,
+   "fraction": 0.87066,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    724177
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     724177,
+     34.344
+    ]
+   ]
+  }
+ },
+ "way/809957116": {
+  "title": "Pitched shed behind 34, Florence Road, Woolston",
+  "scope": "plan",
+  "plot": "1229",
+  "face": "Local edge 2",
+  "url": "https://www.rightmove.co.uk/house-prices/details/0be0f5c6-9ffa-4418-aa0d-b5d4a0d29470",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/3d6007cc3/144683546/3d6007cc391b5e9c67198f148b090037_max_656x437.jpg",
+  "photo_sha256": "64f294dec6ed7821bb3e9b3db7eb4a1250429c288942b9bbc626c466b26904fd",
+  "secondary": "https://www.openstreetmap.org/way/809957116",
+  "anchor": "34, Florence Road, Southampton SO19 9BS",
+  "author": "Sale photographs via Rightmove",
+  "era": "Archive imagery, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/1acd7fe98/144683546/1acd7fe98688cac3599d6c1c3433839a_max_656x437.jpg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175760/260139",
+  "aerial_sha256": "b979be8b0b7e6c035e00799e3276e4820e4942961052494d3c0175050fcdf7f6",
+  "observed": "Short pitched roof near the large conifer and boarded garden boundary. A dark garden building is partly visible behind the tree.",
+  "change": "Place the measured ridge parallel to the garden end with a dark fascia and a pair of leaves.",
+  "unknown": "Confirm which of the partly hidden buildings the photograph shows and the exact colour. Context only. Hold provisional.",
+  "rights": "Photography and World Imagery retained locally for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   971.23,
+   56.843,
+   20.914
+  ],
+  "target": [
+   970.127,
+   50.955,
+   20.133
+  ],
+  "fov": 69,
+  "style": "timber",
+  "edge": 2,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "1229",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   3.161,
+   2.303,
+   0.264,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 46,
+   "z_relative_percentiles_5_50_95": [
+    2.652,
+    2.92,
+    3.162
+   ]
+  },
+  "map_record": {
+   "camera": "C1229",
+   "street": "Florence Road",
+   "area_m2": 15.91,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 6.517,
+   "nearest_record": [
+    "SU_Building.shp",
+    724025
+   ],
+   "matches": []
+  }
+ },
+ "way/810851813": {
+  "title": "Wide covered yard east of 34, Florence Road, Woolston",
+  "scope": "plan",
+  "plot": "1256",
+  "face": "Local edge 3",
+  "url": "https://www.rightmove.co.uk/house-prices/details/0be0f5c6-9ffa-4418-aa0d-b5d4a0d29470",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/1acd7fe98/144683546/1acd7fe98688cac3599d6c1c3433839a_max_656x437.jpg",
+  "photo_sha256": "26c924be0d477490ec4496e060e867ba52ea7df6ae16cdd7c0c2eab0365e40ad",
+  "secondary": "https://www.openstreetmap.org/way/810851813",
+  "anchor": "34, Florence Road, Southampton SO19 9BS",
+  "author": "Sale photographs via Rightmove",
+  "era": "Archive imagery, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175760/260139",
+  "aerial_sha256": "b979be8b0b7e6c035e00799e3276e4820e4942961052494d3c0175050fcdf7f6",
+  "observed": "Large trees obscure the rear. A high strip drops to an open rear band, with just over sixty percent OS building overlap.",
+  "change": "Make a higher left bay and a much shallower right lean-to. Leave the last metre of private paving open.",
+  "unknown": "Check vehicle access, roof junction and relationship to the footpath. Context only. Hold provisional.",
+  "rights": "Photography and World Imagery retained locally for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   995.701,
+   81.582,
+   22.278
+  ],
+  "target": [
+   991.339,
+   74.462,
+   21.153
+  ],
+  "fov": 69,
+  "style": "range",
+  "edge": 3,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "1256",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   2.797,
+   -1.228,
+   0.251,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 185,
+   "z_relative_percentiles_5_50_95": [
+    -0.048,
+    2.28,
+    2.8
+   ]
+  },
+  "map_record": {
+   "camera": "C1256",
+   "street": "Florence Road",
+   "area_m2": 45.997,
+   "overlap_m2": 28.666,
+   "fraction": 0.62323,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    724159
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     724159,
+     28.666
+    ]
+   ]
+  }
+ },
+ "way/810851792": {
+  "title": "Former red garage between 8 and 10, Florence Road, Woolston",
+  "scope": "plan",
+  "plot": "1319",
+  "face": "Local edge 2",
+  "url": "https://www.rightmove.co.uk/house-prices/details/c2d81fcf-8256-44c8-b499-5f58e460664a",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/91bbcda2d/47581859/91bbcda2d35f9e91e0ebb8d8946dd2b7_max_656x437.jpg",
+  "photo_sha256": "516bfd735d0ea96b00df42bc29b5c173367670624cd41b977615a70f5216d382",
+  "secondary": "https://www.openstreetmap.org/way/810851792",
+  "anchor": "8, Florence Road, Southampton SO19 9BS",
+  "author": "Sale photographs via Rightmove",
+  "era": "Archive imagery, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175759/260137",
+  "aerial_sha256": "14cf418253dbd5d4cfe6989bf21cb243f947d1193d89863f78826d22f46842d2",
+  "observed": "The 2014 archive shows red leaves, broad glazing, gable and block paving. May 2024 shows five aligned returns 1.65 to 1.70 metres above datum at depth 0.69 to 0.83 metres, ground behind. October 2026 OS has no building overlap.",
+  "change": "Keep red double gates with a glazed strip on a paved drive. Remove the unsupported gabled roof.",
+  "unknown": "Current gate colour and survival of top lights are unknown. The historical image predates the change. Context only. Hold provisional.",
+  "rights": "Photography and World Imagery retained locally for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   887.141,
+   118.75,
+   16.209
+  ],
+  "target": [
+   884.174,
+   113.196,
+   15.673
+  ],
+  "fov": 69,
+  "style": "gate",
+  "edge": 2,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "1319",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   1.673,
+   0,
+   0,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 64,
+   "z_relative_percentiles_5_50_95": [
+    -0.178,
+    -0.15,
+    1.384
+   ]
+  },
+  "map_record": {
+   "camera": "C1319",
+   "street": "Florence Road",
+   "area_m2": 20.691,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 0.654,
+   "nearest_record": [
+    "SU_Building.shp",
+    724003
+   ],
+   "matches": []
+  },
+  "replacement_grid": {
+   "retire": 83,
+   "stamp": 8,
+   "road": 0
+  }
+ },
+ "way/810835360": {
+  "title": "Side strip at the end terrace by 2, Florence Road, Woolston",
+  "scope": "plan",
+  "plot": "1347",
+  "face": "Local edge 0",
+  "url": "https://www.rightmove.co.uk/house-prices/details/f9b13261-39c0-48d4-859b-1e0a9aa60cdf",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/b77b90241/50978692/b77b90241787432a27eb0c096df35d97_max_656x437.jpg",
+  "photo_sha256": "5a113c6dbf6c9cb8c52edeb626cb1bd86166e5fa9fc9f119fc38df9cf9246afa",
+  "secondary": "https://www.openstreetmap.org/way/810835360",
+  "anchor": "2, Florence Road, Southampton SO19 9BS",
+  "author": "Sale photographs via Rightmove",
+  "era": "Archive imagery, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/cbe59bfaf/50978692/cbe59bfafbdad6d590c0c617214238b9_max_656x437.jpg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175759/260136",
+  "aerial_sha256": "6a6a13f72b927d7e9829d148613761e5affabdc50f895ec3274ac4bf4c38a065",
+  "observed": "The archive records a narrow walk between the brick end and boarded fencing. The forward part of the outbuilding now has a steep transverse pitch. Rear points return to ground.",
+  "change": "Shorten the roof to the survey break and use dark timber against the boundary, preserving the rear path.",
+  "unknown": "Check survival of the partial cover, screen and purple-flowering shrub at the street. Context only. Hold provisional.",
+  "rights": "Photography and World Imagery retained locally for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   851.615,
+   128.14,
+   15.077
+  ],
+  "target": [
+   850.391,
+   122.994,
+   14.753
+  ],
+  "fov": 69,
+  "style": "timber",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "1347",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   2.146,
+   0.332,
+   0.016,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 32,
+   "z_relative_percentiles_5_50_95": [
+    0.08,
+    2.015,
+    2.294
+   ]
+  },
+  "map_record": {
+   "camera": "C1347",
+   "street": "Florence Road",
+   "area_m2": 11.981,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 1.766,
+   "nearest_record": [
+    "SU_Building.shp",
+    723994
+   ],
+   "matches": []
+  }
+ },
+ "way/810725616": {
+  "title": "Chamfered return beyond the corner by 1, Florence Road, Woolston",
+  "scope": "plan",
+  "plot": "1474",
+  "face": "Local edge 0",
+  "url": "https://www.rightmove.co.uk/house-prices/details/ddd8dd4d-3dec-4b44-b39d-39da45a7c7fc",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/82afa6dfa/71233646/82afa6dfa203d8245d464f9f58021672_max_656x437.jpg",
+  "photo_sha256": "e2ef15cec1dbe2a85e98e24b9d56e532bbe54a8fdac48523ba5a1f3c9bb9197e",
+  "secondary": "https://www.openstreetmap.org/way/810725616",
+  "anchor": "1, Florence Road, Southampton SO19 9BT",
+  "author": "Sale photographs via Rightmove",
+  "era": "Archive imagery, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175758/260136",
+  "aerial_sha256": "27156df5dc0f7f8225615e0bfb8e50b0178aabeeada34154c9200a99500ccb38",
+  "observed": "The garden archive shows a long boundary of timber panels and a slab at the end. The polygon on the far side has a clipped corner and strong cross-pitch.",
+  "change": "Angle the cover down to the clipped end, retaining the low side. Put the wide access at the higher corner.",
+  "unknown": "The building itself is screened. Confirm finish, access and interference with the trees. Context only. Hold provisional.",
+  "rights": "Photography and World Imagery retained locally for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   865.034,
+   158.054,
+   15.694
+  ],
+  "target": [
+   866.475,
+   164.868,
+   14.663
+  ],
+  "fov": 69,
+  "style": "plain",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "1474",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   2.123,
+   0.171,
+   -0.037,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 125,
+   "z_relative_percentiles_5_50_95": [
+    1.696,
+    2.11,
+    8.204
+   ]
+  },
+  "map_record": {
+   "camera": "C1474",
+   "street": "Florence Road",
+   "area_m2": 28.846,
+   "overlap_m2": 27.272,
+   "fraction": 0.94544,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    723997
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     723997,
+     27.272
+    ]
+   ]
+  }
+ }
+}

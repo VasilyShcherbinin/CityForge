@@ -1,0 +1,542 @@
+{
+ "way/190117928": {
+  "title": "Al Sunnat Cultural Centre at the former Fitrah school, Northumberland Road",
+  "scope": "direct",
+  "plot": "4839",
+  "face": "Local edge 1",
+  "url": "https://app.prayersconnect.com/united-kingdom/southampton/82665959-al-sunnat-cultural-center",
+  "image_url": "https://images.prayersconnect.com/cdn-cgi/image/quality=90/blgh4bef0zl86s2m9glch9ms8jxi",
+  "photo_sha256": "c6ce02636e0e81210712113ee00d3045e393a9e9c2494ca6c9c7ef861dd527ff",
+  "secondary": "https://get-information-schools.service.gov.uk/Establishments/Establishment/Details/136210",
+  "anchor": "Al Sunnat Cultural Center, Northumberland Road",
+  "author": "Prayers Connect public place directory",
+  "era": "Archive imagery, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175729/260115",
+  "aerial_sha256": "4b7f2dd112bea2e5b33fcbc182c403f5259fe29804e553a870a595272c405b5f",
+  "observed": "Ochre facing brick with red geometric string courses, red corner quoins, dark frames, small brick triangular heads, shutters and chamfered corner. Black and gold Cultural Centre board above a historic school sign. Two-tone steps, black rail, litter bin, street plate and short black posts.",
+  "change": "Resolve the cross roof and low east return. Chamfer the corner inside the original footprint. Reinstate the glazed double entrance and two sign boards from the archived view. Follow the observed window count and alternate brick headers along both faces.",
+  "unknown": "Exact brick pattern, shutter states and current signage require confirmation. The historic school at 55 is closed per DfE, while the directory uses 57A. Verify present occupants before treating the older signs as current.",
+  "rights": "Photography and World Imagery retained locally for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   -205.301,
+   1547.121,
+   7.061
+  ],
+  "target": [
+   -191.071,
+   1559.183,
+   8.782
+  ],
+  "fov": 71,
+  "style": "centre",
+  "edge": 1,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "4839",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   10.055,
+   3.171,
+   0.729,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 698,
+   "z_relative_percentiles_5_50_95": [
+    6.694,
+    8.515,
+    9.847
+   ]
+  },
+  "location_check": "https://mapcarta.com/W435508097",
+  "map_record": {
+   "camera": "C4839",
+   "street": "St Alban's Road",
+   "area_m2": 233.844,
+   "overlap_m2": 207.388,
+   "fraction": 0.88686,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_ImportantBuilding.shp",
+    17127
+   ],
+   "matches": [
+    [
+     "SU_ImportantBuilding.shp",
+     17127,
+     203.63
+    ],
+    [
+     "SU_Building.shp",
+     725649,
+     207.333
+    ]
+   ]
+  }
+ },
+ "way/190117819": {
+  "title": "Railway-end residential range, St Alban's Road",
+  "scope": "plan",
+  "plot": "4853",
+  "face": "Local edge 2",
+  "url": "https://app.prayersconnect.com/united-kingdom/southampton/82665959-al-sunnat-cultural-center",
+  "image_url": "https://images.prayersconnect.com/cdn-cgi/image/quality=90/blgh4bef0zl86s2m9glch9ms8jxi",
+  "photo_sha256": "c6ce02636e0e81210712113ee00d3045e393a9e9c2494ca6c9c7ef861dd527ff",
+  "secondary": "https://www.openstreetmap.org/way/190117819",
+  "anchor": "Al Sunnat Cultural Center, Northumberland Road",
+  "author": "Prayers Connect public place directory",
+  "era": "Archive imagery, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/9a467fce0/73243235/9a467fce0da47c4cd1d2d1452f305f8f_max_656x437.jpg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175729/260115",
+  "aerial_sha256": "4b7f2dd112bea2e5b33fcbc182c403f5259fe29804e553a870a595272c405b5f",
+  "observed": "Beyond the centre the street view shows a short line of lower white, red and cream fronts running to the boundary. Upper floors have single windows, with alternating red and light walls. A single pitched roof spans the range on the 2024 profile.",
+  "change": "Group the individual entries and short upper openings below the common roof. Preserve the terminal gable by the fence and the mapped rail offset.",
+  "unknown": "The far end is cropped. Verify doorway count and whether all elevations have been repainted. Context only. Hold provisional.",
+  "rights": "Photography and World Imagery retained locally for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   -163.651,
+   1548.757,
+   6.194
+  ],
+  "target": [
+   -160.004,
+   1559.041,
+   7.964
+  ],
+  "fov": 95,
+  "style": "rail",
+  "edge": 2,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "4853",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   8.696,
+   6.058,
+   0.571,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 906,
+   "z_relative_percentiles_5_50_95": [
+    5.54,
+    7.022,
+    8.479
+   ]
+  },
+  "map_record": {
+   "camera": "C4853",
+   "street": "St Alban's Road",
+   "area_m2": 248.84,
+   "overlap_m2": 209.978,
+   "fraction": 0.84383,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    725649
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     725649,
+     209.978
+    ]
+   ]
+  }
+ },
+ "way/190012066": {
+  "title": "Return on the south side of St Alban's Road",
+  "scope": "plan",
+  "plot": "4729",
+  "face": "Local edge 1",
+  "url": "https://www.rightmove.co.uk/house-prices/details/70005e3c-a117-4878-a382-d2612d0518a2",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/da35bbf42/67386856/da35bbf42244d3e547a177fe803780f6_max_656x437.jpg",
+  "photo_sha256": "6c76ae7548c4abd29aef769c3f40d084a046730cf07546f082828457b113e852",
+  "secondary": "https://www.openstreetmap.org/way/190012066",
+  "anchor": "46, Northumberland Road, Southampton SO14 0FB",
+  "author": "Sale photographs via Rightmove",
+  "era": "Archive imagery, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175729/260115",
+  "aerial_sha256": "4b7f2dd112bea2e5b33fcbc182c403f5259fe29804e553a870a595272c405b5f",
+  "observed": "A short two-storey volume with reduced height rear wing. Nearby terraces use flat brick extensions and white doors.",
+  "change": "Drop the rear to the fitted low plane and separate the upper ridge above the wider frontage.",
+  "unknown": "Current entrances and glazing not visible in the context shot. Context only. Hold provisional.",
+  "rights": "Photography and World Imagery retained locally for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   -169.134,
+   1555.909,
+   6.188
+  ],
+  "target": [
+   -168.385,
+   1546.007,
+   7.293
+  ],
+  "fov": 70,
+  "style": "back",
+  "edge": 1,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "4729",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   7.213,
+   3.134,
+   0.635,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 244,
+   "z_relative_percentiles_5_50_95": [
+    3.098,
+    6.076,
+    7.105
+   ]
+  },
+  "map_record": {
+   "camera": "C4729",
+   "street": "St Alban's Road",
+   "area_m2": 66.38,
+   "overlap_m2": 60.013,
+   "fraction": 0.90408,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    725642
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     725642,
+     60.013
+    ]
+   ]
+  }
+ },
+ "way/188330960": {
+  "title": "Southwest at Northumberland Road, St Alban's Road",
+  "scope": "plan",
+  "plot": "4741",
+  "face": "Local edge 6",
+  "url": "https://www.rightmove.co.uk/house-prices/details/edce9044-9eab-474d-b39b-f051a8358945",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/a25d82222/65065018/a25d82222a41c66cd4ca0d8620dba37e_max_656x437.jpg",
+  "photo_sha256": "8255410ac5fe7744a7c43a6edb0faf3964bd68c9b04a1f725daa6b9cfedd3f9d",
+  "secondary": "https://www.openstreetmap.org/way/188330960",
+  "anchor": "64, Northumberland Road, Southampton SO14 0ER",
+  "author": "Sale photographs via Rightmove",
+  "era": "Archive imagery, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175729/260114",
+  "aerial_sha256": "2ace80c770742707ad036a6329677ef793cad862b64328acf383b9dfd654277c",
+  "observed": "Main mass on the left with a narrow return on the right. No. 64 shows broad cream-framed windows, small side lights and a front wall plate.",
+  "change": "Use the survey ridge and crossfall independently for each wing. Dress the end facing Northumberland Road with brick lintels, white casements and a street plate.",
+  "unknown": "The archive is adjacent. Confirm the exact elevation, colour, entrance side and wing use. Context only. Hold provisional.",
+  "rights": "Photography and World Imagery retained locally for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   -207.972,
+   1557.149,
+   6.681
+  ],
+  "target": [
+   -215.836,
+   1547.185,
+   7.893
+  ],
+  "fov": 78,
+  "style": "left",
+  "edge": 6,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "4741",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   8.67,
+   3.71,
+   0.62,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 288,
+   "z_relative_percentiles_5_50_95": [
+    6.107,
+    7.155,
+    8.363
+   ]
+  },
+  "map_record": {
+   "camera": "C4741",
+   "street": "St Alban's Road",
+   "area_m2": 106.047,
+   "overlap_m2": 86.079,
+   "fraction": 0.81171,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    725811
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     725811,
+     86.079
+    ]
+   ]
+  }
+ },
+ "way/190119328": {
+  "title": "Northwest at Northumberland Road, St Alban's Road",
+  "scope": "plan",
+  "plot": "4831",
+  "face": "Local edge 5",
+  "url": "https://www.rightmove.co.uk/house-prices/details/edce9044-9eab-474d-b39b-f051a8358945",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/a25d82222/65065018/a25d82222a41c66cd4ca0d8620dba37e_max_656x437.jpg",
+  "photo_sha256": "8255410ac5fe7744a7c43a6edb0faf3964bd68c9b04a1f725daa6b9cfedd3f9d",
+  "secondary": "https://www.openstreetmap.org/way/190119328",
+  "anchor": "64, Northumberland Road, Southampton SO14 0ER",
+  "author": "Sale photographs via Rightmove",
+  "era": "Archive imagery, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175729/260114",
+  "aerial_sha256": "2ace80c770742707ad036a6329677ef793cad862b64328acf383b9dfd654277c",
+  "observed": "Stepped corner with a long narrower wing on the left. No. 64 shows broad cream-framed windows, small side lights and a front wall plate.",
+  "change": "Use the survey ridge and crossfall independently for each wing. Dress the end facing Northumberland Road with brick lintels, white casements and a street plate.",
+  "unknown": "The archive is adjacent. Confirm the exact elevation, colour, entrance side and wing use. Context only. Hold provisional.",
+  "rights": "Photography and World Imagery retained locally for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   -208.01,
+   1549.374,
+   6.811
+  ],
+  "target": [
+   -215.617,
+   1559.535,
+   8.023
+  ],
+  "fov": 78,
+  "style": "right",
+  "edge": 5,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "4831",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   8.135,
+   2.685,
+   0.737,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 229,
+   "z_relative_percentiles_5_50_95": [
+    5.837,
+    6.842,
+    8.005
+   ]
+  },
+  "map_record": {
+   "camera": "C4831",
+   "street": "St Alban's Road",
+   "area_m2": 89.379,
+   "overlap_m2": 43.672,
+   "fraction": 0.48861,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    725650
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     725650,
+     43.672
+    ]
+   ]
+  }
+ },
+ "way/188330956": {
+  "title": "Southeast at Derby Road, St Alban's Road",
+  "scope": "plan",
+  "plot": "4746",
+  "face": "Local edge 5",
+  "url": "https://www.rightmove.co.uk/house-prices/details/dff7fc8e-5378-45d0-af3c-46b5837326d0",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/1785bf4d9/66346923/1785bf4d9f0a6a67f0fc2b1e7aac8ac9_max_656x437.jpg",
+  "photo_sha256": "2c8ba5221dfb50a9ee3adbe2ad63540a04f18e7cd287dd37bf0dfc4148769cdc",
+  "secondary": "https://www.openstreetmap.org/way/188330956",
+  "anchor": "135, Derby Road, Southampton SO14 0DU",
+  "author": "Sale photographs via Rightmove",
+  "era": "Archive imagery, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175729/260114",
+  "aerial_sha256": "2ace80c770742707ad036a6329677ef793cad862b64328acf383b9dfd654277c",
+  "observed": "Stepped corner with a long narrower wing on the left. The local row has narrow entrances, paired casements and red brick with pale trim.",
+  "change": "Use the survey ridge and crossfall independently for each wing. Dress the end facing Derby Road with brick lintels, white casements and a street plate.",
+  "unknown": "The archive is adjacent. Confirm the exact elevation, colour, entrance side and wing use. Context only. Hold provisional.",
+  "rights": "Photography and World Imagery retained locally for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   -259.543,
+   1557.586,
+   6.891
+  ],
+  "target": [
+   -251.836,
+   1547.499,
+   8.103
+  ],
+  "fov": 78,
+  "style": "right",
+  "edge": 5,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "4746",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   8.134,
+   2.821,
+   0.673,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 233,
+   "z_relative_percentiles_5_50_95": [
+    5.789,
+    6.987,
+    7.927
+   ]
+  },
+  "map_record": {
+   "camera": "C4746",
+   "street": "St Alban's Road",
+   "area_m2": 84.511,
+   "overlap_m2": 67.648,
+   "fraction": 0.80046,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    730166
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     730166,
+     67.648
+    ]
+   ]
+  }
+ },
+ "way/190119325": {
+  "title": "Northeast at Derby Road, St Alban's Road",
+  "scope": "plan",
+  "plot": "4833",
+  "face": "Local edge 1",
+  "url": "https://www.rightmove.co.uk/house-prices/details/5978ce91-a39b-4132-91fa-6098d0f89f13",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/07c3b5c51/112010579/07c3b5c51e95be568118e37ad3b4bc5b_max_656x437.jpg",
+  "photo_sha256": "2f641b16074f0d0c922dd361a8f5dcd2e607c6ed10929175190de1e18fd0c3f2",
+  "secondary": "https://www.openstreetmap.org/way/190119325",
+  "anchor": "127, Derby Road, Southampton SO14 0DT",
+  "author": "Sale photographs via Rightmove",
+  "era": "Archive imagery, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175729/260114",
+  "aerial_sha256": "2ace80c770742707ad036a6329677ef793cad862b64328acf383b9dfd654277c",
+  "observed": "Main mass on the left with a narrow return on the right. The local row has narrow entrances, paired casements and red brick with pale trim.",
+  "change": "Use the survey ridge and crossfall independently for each wing. Dress the end facing Derby Road with brick lintels, white casements and a street plate.",
+  "unknown": "The archive is adjacent. Confirm the exact elevation, colour, entrance side and wing use. Context only. Hold provisional.",
+  "rights": "Photography and World Imagery retained locally for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   -259.925,
+   1550.281,
+   6.901
+  ],
+  "target": [
+   -251.822,
+   1560.052,
+   8.113
+  ],
+  "fov": 78,
+  "style": "left",
+  "edge": 1,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "4833",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   8.183,
+   2.932,
+   0.738,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 238,
+   "z_relative_percentiles_5_50_95": [
+    5.838,
+    6.986,
+    7.996
+   ]
+  },
+  "map_record": {
+   "camera": "C4833",
+   "street": "St Alban's Road",
+   "area_m2": 85.452,
+   "overlap_m2": 60.36,
+   "fraction": 0.70636,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    725650
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     725650,
+     60.36
+    ]
+   ]
+  }
+ }
+}

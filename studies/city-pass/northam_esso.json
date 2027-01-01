@@ -1,0 +1,48 @@
+{
+ "way/220308565": {
+  "title": "Londis and Esso, 110 Northam Road",
+  "plot": "4929",
+  "scope": "direct",
+  "url": "https://www.flickr.com/photos/131286969@N05/54824688743/",
+  "author": "The Chris Barker Collection, Flickr",
+  "era": "13 June 2025 photograph and 7 May 2024 Environment Agency survey",
+  "face": "Northam Road",
+  "eye": [
+   62.151,
+   1598.979,
+   4.492
+  ],
+  "target": [
+   70.451,
+   1586.153,
+   5.372
+  ],
+  "fov": 86,
+  "observed": "Pale soffit under a white fascia with a red band, marquee lettering at the corner, white columns with red pump hoods, dark glazing below the shop roof. Esso and Londis identified independently by the retailers. The canopy lies north of the shop, not on the separate pitched hall to its south.",
+  "change": "Retain shop footprint and fit its shallow roof. Add the measured open canopy and its six pump pedestals, price totem and storefront. Place pump islands clear of the mapped forecourt lane.",
+  "unknown": "Approximate island centres, signage and column spacing. No changing fuel price figures. The northern edge of the overhanging canopy reaches beyond the survey limit. All supports are within the terrain.",
+  "rights": "Reference only. No photograph redistributed.",
+  "anchor": "110 Northam Road",
+  "image_url": "https://live.staticflickr.com/65535/54824688743_41ac34474f_b.jpg",
+  "photo_sha256": "c24cdab1ebe74d413adee7b49fe8b306cbc0e7fa98a0e5e8a7abc345ecc06b6d",
+  "secondary": "https://www.esso.co.uk/en-gb/find-station/100343545",
+  "additional_view": "https://www.londis.co.uk/our-stores/northam",
+  "finish": [
+   "brown",
+   "black"
+  ],
+  "style": "station",
+  "label": "LONDIS",
+  "edge": 3,
+  "roof": [
+   5.313,
+   2.964,
+   0.462,
+   0,
+   0
+  ],
+  "lights": 6,
+  "entry": "C",
+  "cloud": "SU4212_P_13093_20240507_20240507.laz"
+ }
+}

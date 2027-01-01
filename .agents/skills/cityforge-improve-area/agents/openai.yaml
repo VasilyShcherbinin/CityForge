@@ -1,0 +1,4 @@
+interface:
+  display_name: "CityForge Area Improvements"
+  short_description: "Audit and refine Southampton neighbourhoods in Unreal"
+  default_prompt: "Use $cityforge-improve-area to improve Old Town in CityForge, starting with the building audit and landmark photographs."

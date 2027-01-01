@@ -1,0 +1,698 @@
+{
+  "way/183772300": {
+    "title": "Dolphin yard north-east return",
+    "unit": "2506",
+    "scope": "plan",
+    "face": "Eastgate Street",
+    "secondary": "https://www.openstreetmap.org/way/183772300",
+    "rights": "Private reference only. No photographs redistributed.",
+    "era": "Undated photographic evidence compared with EA 7 May 2024 and Vantor 2 May 2025.",
+    "anchor": "t130050-87875",
+    "reference": "t130050-87875",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156179.6314276325%2C6603670.457737545&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+    "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87875/130050",
+    "author": "Vantor via Esri World Imagery",
+    "photo_sha256": "3e16d64532537d61c69f6bfd31d1aaf98d657df3a214de97a630787d54232e26",
+    "source": {
+      "OBJECTID": 2024103,
+      "SRC_DATE": 20250502,
+      "SRC_RES": 0.5,
+      "SRC_ACC": 8.47,
+      "SRC_DESC": "WV02",
+      "MinMapLevel": 12,
+      "MaxMapLevel": 19,
+      "NICE_NAME": "Vivid Advanced",
+      "DrawOrder": 80,
+      "SRC_DATE2": 1746144000000,
+      "NICE_DESC": "Vantor",
+      "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+      "ReleaseName": "Raster Basemaps 2025.R07"
+    },
+    "anchor_tiles": [
+      130050.37713650415,
+      87875.19731230171
+    ],
+    "additional": [
+      {
+        "reference": "ST1",
+        "url": "https://www.stellingproperties.com/major-milestone-for-historic-building-in-southampton-as-modular-redevelopment-nears-completion-duplicate/",
+        "image_url": "https://www.stellingproperties.com/wp-content/uploads/stelling-web/2024/07/Stelling-Properties-31-High-St-2c-1.jpg.webp",
+        "author": "Stelling Properties",
+        "photo_sha256": "9ae9bd617c2deb9df5db5b442f2124d110ee2ff23c74c29441db2797eeb9a717"
+      }
+    ],
+    "cloud": {
+      "survey": "Environment Agency P_13093 SU4210 7 May 2024, last returns within 0.4 m inset",
+      "source_file": "SU4210_P_13093_20240507_20240507.laz",
+      "n": 425,
+      "classes": {
+        "1": 58,
+        "2": 10,
+        "3": 1,
+        "4": 72,
+        "5": 5,
+        "6": 279
+      },
+      "odn_q05_q50_q95_m": [
+        7.642,
+        18.11,
+        20.198
+      ]
+    },
+    "observed": "Clay and slate pitched roofs in the walled plot beside the new student wing. EA ridge is displaced towards the southern party wall with an abrupt fall to the north. ST1 gives neighbouring wall context only.",
+    "change": "Set back the north eaves, add a narrow lower edge, pale sash wall and returns at the east end.",
+    "unknown": "Exact retained extent, exterior and identity within the hotel yard unresolved.",
+    "front": 3,
+    "height": 13.689,
+    "eye": [
+      -857.301,
+      516.013,
+      24.644
+    ],
+    "target": [
+      -882.019,
+      528.023,
+      13.071
+    ],
+    "fov": 73
+  },
+  "way/183772290": {
+    "title": "Bargate House, 31-33 High Street, student wing",
+    "unit": "2542",
+    "scope": "direct",
+    "face": "Eastgate Street",
+    "secondary": "https://www.openstreetmap.org/way/183772290",
+    "rights": "Private reference only. No photographs redistributed.",
+    "era": "Undated photographic evidence compared with EA 7 May 2024 and Vantor 2 May 2025.",
+    "anchor": "ST3",
+    "reference": "ST3",
+    "url": "https://www.stellingproperties.com/major-milestone-for-historic-building-in-southampton-as-modular-redevelopment-nears-completion-duplicate/",
+    "image_url": "https://www.stellingproperties.com/wp-content/uploads/stelling-web/2024/07/Stelling-Properties-31-High-St-3.jpg.webp",
+    "author": "Stelling Properties",
+    "photo_sha256": "72527a1f02fa386e3d76d9ef20a5bc6e78c496bdb20b8f8d15d757aeae2f0c95",
+    "additional": [
+      {
+        "reference": "ST1",
+        "url": "https://www.stellingproperties.com/major-milestone-for-historic-building-in-southampton-as-modular-redevelopment-nears-completion-duplicate/",
+        "image_url": "https://www.stellingproperties.com/wp-content/uploads/stelling-web/2024/07/Stelling-Properties-31-High-St-2c-1.jpg.webp",
+        "author": "Stelling Properties",
+        "photo_sha256": "9ae9bd617c2deb9df5db5b442f2124d110ee2ff23c74c29441db2797eeb9a717"
+      },
+      {
+        "reference": "UL3",
+        "url": "https://unilife.co.uk/location/southampton/bargate-house/",
+        "image_url": "https://unilife.co.uk/wp-content/uploads/2025/02/Bargate-House-Exterior-LH-Edit-1-e1744208404475.png",
+        "author": "Unilife",
+        "photo_sha256": "3bd035e1b2ebfc3b4b4a232a68bcd0b8a3ba375ba4369b97a0874023334f238b"
+      },
+      {
+        "reference": "t130050-87875",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156203.9992636722%2C6603693.966979379&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87875/130050",
+        "author": "Vantor via Esri World Imagery",
+        "photo_sha256": "3e16d64532537d61c69f6bfd31d1aaf98d657df3a214de97a630787d54232e26",
+        "source": {
+          "OBJECTID": 2024103,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130050.2177383918,
+          87875.04353053938
+        ]
+      }
+    ],
+    "cloud": {
+      "survey": "Environment Agency P_13093 SU4210 7 May 2024, last returns within 0.4 m inset",
+      "source_file": "SU4210_P_13093_20240507_20240507.laz",
+      "n": 803,
+      "classes": {
+        "1": 26,
+        "2": 150,
+        "3": 10,
+        "4": 548,
+        "5": 21,
+        "6": 48
+      },
+      "odn_q05_q50_q95_m": [
+        7.36,
+        8.03,
+        8.777
+      ]
+    },
+    "observed": "Stelling shows installation of modular floors behind the preserved bank and deep slot windows in repeated bays. The operator identifies five floors. The 7 May 2024 cloud shows clearance. 2 May 2025 shows a new continuous dark roof extending towards Eastgate Street.",
+    "change": "Replace the obsolete short service block with a five-level wing along the observed roof axis. Keep the protected former bank west wall junction intact.",
+    "unknown": "Keep provisional. Construction photo supplies module rhythm, final cladding and height estimated. 2024 site clearance and legacy roof are not valid tests for current form.",
+    "front": 0,
+    "height": 15.557,
+    "eye": [
+      -847.795,
+      512.593,
+      27.072
+    ],
+    "target": [
+      -878.166,
+      540.91,
+      15.041
+    ],
+    "fov": 68,
+    "wing": [
+      [
+        -902.4,
+        534.14
+      ],
+      [
+        -864.3,
+        534.1
+      ],
+      [
+        -864.3,
+        547.65
+      ],
+      [
+        -903.03,
+        546.77
+      ],
+      [
+        -902.4,
+        534.14
+      ]
+    ],
+    "delta_m2": {
+      "original": 226.018,
+      "current": 502.985,
+      "added": 334.759,
+      "released": 57.792
+    },
+    "operator": "https://unilife.co.uk/location/southampton/bargate-house/"
+  },
+  "way/183772278": {
+    "title": "Eastgate Street screened service court",
+    "unit": "2578",
+    "scope": "direct",
+    "face": "Eastgate Street",
+    "secondary": "https://www.openstreetmap.org/way/183772278",
+    "rights": "Private reference only. No photographs redistributed.",
+    "era": "Undated photographic evidence compared with EA 7 May 2024 and Vantor 2 May 2025.",
+    "anchor": "4771532",
+    "reference": "4771532",
+    "url": "https://www.geograph.org.uk/photo/4771532",
+    "image_url": "https://s0.geograph.org.uk/geophotos/04/77/15/4771532_4506aeb8.jpg",
+    "author": "Robin Stott, Geograph",
+    "photo_sha256": "bd85797f14cc1db90efdf7b180bff86d04d8a3f0906f5d79aa8a314653a6a3da",
+    "additional": [
+      {
+        "reference": "ST1",
+        "url": "https://www.stellingproperties.com/major-milestone-for-historic-building-in-southampton-as-modular-redevelopment-nears-completion-duplicate/",
+        "image_url": "https://www.stellingproperties.com/wp-content/uploads/stelling-web/2024/07/Stelling-Properties-31-High-St-2c-1.jpg.webp",
+        "author": "Stelling Properties",
+        "photo_sha256": "9ae9bd617c2deb9df5db5b442f2124d110ee2ff23c74c29441db2797eeb9a717"
+      },
+      {
+        "reference": "t130050-87874",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156199.083541039%2C6603718.880690515&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87874/130050",
+        "author": "Vantor via Esri World Imagery",
+        "photo_sha256": "f8424d5fdd356d6f38ef7b40de28633d5fac5b3c1c3511cb46c57e4f365a4b10",
+        "source": {
+          "OBJECTID": 2024103,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130050.24989376692,
+          87874.88056167666
+        ]
+      }
+    ],
+    "cloud": {
+      "survey": "Environment Agency P_13093 SU4210 7 May 2024, last returns within 0.4 m inset",
+      "source_file": "SU4210_P_13093_20240507_20240507.laz",
+      "n": 520,
+      "classes": {
+        "1": 71,
+        "2": 6,
+        "4": 29,
+        "5": 46,
+        "6": 368
+      },
+      "odn_q05_q50_q95_m": [
+        8.04,
+        14.0,
+        14.4
+      ]
+    },
+    "observed": "Immediate right in the Legion photograph, a tall open lattice in front of dark flat roofs, box vents, a short brick wall and blue gate. The low eastern shelf and higher centre are confirmed separately by EA.",
+    "change": "Separate the two tiers and add a full-height open diagonal trellis, service enclosure, vent, low wall and gate.",
+    "unknown": "Grid spacing and exact footprint of plant uncertain.",
+    "front": 7,
+    "height": 6.539,
+    "eye": [
+      -883.89,
+      574.642,
+      14.991
+    ],
+    "target": [
+      -892.06,
+      561.537,
+      10.872
+    ],
+    "fov": 81
+  },
+  "way/183772296": {
+    "title": "Southampton Royal British Legion, Eastgate Street",
+    "unit": "2580",
+    "scope": "direct",
+    "face": "Eastgate Street",
+    "secondary": "https://www.openstreetmap.org/way/183772296",
+    "rights": "Private reference only. No photographs redistributed.",
+    "era": "Undated photographic evidence compared with EA 7 May 2024 and Vantor 2 May 2025.",
+    "anchor": "CR31",
+    "reference": "CR31",
+    "url": "https://camra.org.uk/pubs/southampton-royal-british-legion-southampton-189300",
+    "image_url": "https://d2s8km3brsjp0y.cloudfront.net/eyJidWNrZXQiOiJ3aGF0cHViIiwia2V5IjoiSEFTXC9IQVMrMDA4NzQtMjc1NS0zNTAwLTI2MjQuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMDAwLCJoZWlnaHQiOjE0OTksImZpdCI6ImNvdmVyIn0sInJvdGF0ZSI6bnVsbH19",
+    "author": "CAMRA",
+    "photo_sha256": "680e96320c5fcdbb50abd138306b189586148c94fcae585f828fc69f3f21c14d",
+    "additional": [
+      {
+        "reference": "CR32",
+        "url": "https://camra.org.uk/pubs/southampton-royal-british-legion-southampton-189300",
+        "image_url": "https://d2s8km3brsjp0y.cloudfront.net/eyJidWNrZXQiOiJ3aGF0cHViIiwia2V5IjoiSEFTXC9IQVMrMDA4NzQtMjc1Ni0zODQ1LTI4ODQuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMDAwLCJoZWlnaHQiOjE1MDAsImZpdCI6ImNvdmVyIn0sInJvdGF0ZSI6bnVsbH19",
+        "author": "CAMRA",
+        "photo_sha256": "547bdbd322039caccfdf934a5d21fb7cfcf71be161aa96f4a84a1c99e31e812e"
+      },
+      {
+        "reference": "4771532",
+        "url": "https://www.geograph.org.uk/photo/4771532",
+        "image_url": "https://s0.geograph.org.uk/geophotos/04/77/15/4771532_4506aeb8.jpg",
+        "author": "Robin Stott, Geograph",
+        "photo_sha256": "bd85797f14cc1db90efdf7b180bff86d04d8a3f0906f5d79aa8a314653a6a3da"
+      },
+      {
+        "reference": "RBL1",
+        "url": "https://www.in-common.co.uk/2026/11/06/southampton-royal-british-legion-to-unveil-remembrance-mural/",
+        "image_url": "https://www.in-common.co.uk/wp-content/uploads/2026/11/lest_we_forget_-1.jpg",
+        "author": "In Common Southampton",
+        "photo_sha256": "311033b0f8561e8f5dca2d07a9dc08f77b0c451ce87fddce4e54a675695639c0"
+      },
+      {
+        "reference": "RBL2",
+        "url": "https://www.in-common.co.uk/2026/11/06/southampton-royal-british-legion-to-unveil-remembrance-mural/",
+        "image_url": "https://www.in-common.co.uk/wp-content/uploads/2026/11/historical_service.jpg",
+        "author": "In Common Southampton",
+        "photo_sha256": "bb26a735d771ac027bffc2a15b57a0bb6f4d2f3344b809959aca3f4910e47192"
+      },
+      {
+        "reference": "t130050-87874",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156165.5525158091%2C6603719.112661865&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87874/130050",
+        "author": "Vantor via Esri World Imagery",
+        "photo_sha256": "f8424d5fdd356d6f38ef7b40de28633d5fac5b3c1c3511cb46c57e4f365a4b10",
+        "source": {
+          "OBJECTID": 2024103,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130050.46923134442,
+          87874.87904427499
+        ]
+      }
+    ],
+    "cloud": {
+      "survey": "Environment Agency P_13093 SU4210 7 May 2024, last returns within 0.4 m inset",
+      "source_file": "SU4210_P_13093_20240507_20240507.laz",
+      "n": 853,
+      "classes": {
+        "1": 26,
+        "2": 57,
+        "3": 2,
+        "4": 10,
+        "6": 758
+      },
+      "odn_q05_q50_q95_m": [
+        7.43,
+        11.74,
+        13.69
+      ]
+    },
+    "observed": "CAMRA shows a dark brown two-tier flat roof, narrow white fascia and five high white window pairs. Metal shutter below a navy sign with warm lettering at the stepped south end. Short ramp, no-entry disc and double yellow lines at the turn. In Common records a later commemorative mural.",
+    "change": "Build the low club and raised rear, five high bays, recessed door panel and lettering, handrails and signpost.",
+    "unknown": "The 2026 mural is not reproduced. Its exact wall and visibility need modern wide photographs.",
+    "front": 7,
+    "height": 6.329,
+    "eye": [
+      -856.966,
+      578.061,
+      13.391
+    ],
+    "target": [
+      -870.862,
+      561.094,
+      10.217
+    ],
+    "fov": 66
+  },
+  "way/1482370330": {
+    "title": "Star Hotel car park south shelter",
+    "unit": "2638",
+    "scope": "plan",
+    "face": "Eastgate Street",
+    "secondary": "https://www.openstreetmap.org/way/1482370330",
+    "rights": "Private reference only. No photographs redistributed.",
+    "era": "Undated photographic evidence compared with EA 7 May 2024 and Vantor 2 May 2025.",
+    "anchor": "t130050-87874",
+    "reference": "t130050-87874",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156221.75850320276%2C6603754.634330195&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+    "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87874/130050",
+    "author": "Vantor via Esri World Imagery",
+    "photo_sha256": "f8424d5fdd356d6f38ef7b40de28633d5fac5b3c1c3511cb46c57e4f365a4b10",
+    "source": {
+      "OBJECTID": 2024103,
+      "SRC_DATE": 20250502,
+      "SRC_RES": 0.5,
+      "SRC_ACC": 8.47,
+      "SRC_DESC": "WV02",
+      "MinMapLevel": 12,
+      "MaxMapLevel": 19,
+      "NICE_NAME": "Vivid Advanced",
+      "DrawOrder": 80,
+      "SRC_DATE2": 1746144000000,
+      "NICE_DESC": "Vantor",
+      "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+      "ReleaseName": "Raster Basemaps 2025.R07"
+    },
+    "anchor_tiles": [
+      130050.10156930513,
+      87874.64668523954
+    ],
+    "additional": [
+      {
+        "reference": "4771789",
+        "url": "https://www.geograph.org.uk/photo/4771789",
+        "image_url": "https://s0.geograph.org.uk/geophotos/04/77/17/4771789_e1b2cb33.jpg",
+        "author": "Robin Stott, Geograph",
+        "photo_sha256": "8e0382bdb42928aacc1fb585dd7f02b3772e9b3ba1e710f3f983ae6dedbbee0f"
+      },
+      {
+        "reference": "4771532",
+        "url": "https://www.geograph.org.uk/photo/4771532",
+        "image_url": "https://s0.geograph.org.uk/geophotos/04/77/15/4771532_4506aeb8.jpg",
+        "author": "Robin Stott, Geograph",
+        "photo_sha256": "bd85797f14cc1db90efdf7b180bff86d04d8a3f0906f5d79aa8a314653a6a3da"
+      }
+    ],
+    "cloud": {
+      "survey": "Environment Agency P_13093 SU4210 7 May 2024, last returns within 0.4 m inset",
+      "source_file": "SU4210_P_13093_20240507_20240507.laz",
+      "n": 506,
+      "classes": {
+        "2": 14,
+        "3": 3,
+        "4": 9,
+        "6": 480
+      },
+      "odn_q05_q50_q95_m": [
+        8.978,
+        10.29,
+        10.94
+      ]
+    },
+    "observed": "Low dark shelter alongside the Star car court with a shallow step towards the road. 4771789 shows the parking surface, walls and arch, not the structure directly below the photographer.",
+    "change": "Model a low dark slab with open supports and a brick screen at the road.",
+    "unknown": "Open sides, function, material and number of supports uncertain.",
+    "front": 0,
+    "height": 2.779,
+    "eye": [
+      -883.327,
+      585.827,
+      16.931
+    ],
+    "target": [
+      -908.308,
+      580.531,
+      8.997
+    ],
+    "fov": 61
+  },
+  "way/183772305": {
+    "title": "Star Hotel courtyard arch and dormer wing",
+    "unit": "2664",
+    "scope": "direct",
+    "face": "Eastgate Street",
+    "secondary": "https://www.openstreetmap.org/way/183772305",
+    "rights": "Private reference only. No photographs redistributed.",
+    "era": "Undated photographic evidence compared with EA 7 May 2024 and Vantor 2 May 2025.",
+    "anchor": "4771789",
+    "reference": "4771789",
+    "url": "https://www.geograph.org.uk/photo/4771789",
+    "image_url": "https://s0.geograph.org.uk/geophotos/04/77/17/4771789_e1b2cb33.jpg",
+    "author": "Robin Stott, Geograph",
+    "photo_sha256": "8e0382bdb42928aacc1fb585dd7f02b3772e9b3ba1e710f3f983ae6dedbbee0f",
+    "additional": [
+      {
+        "reference": "4771532",
+        "url": "https://www.geograph.org.uk/photo/4771532",
+        "image_url": "https://s0.geograph.org.uk/geophotos/04/77/15/4771532_4506aeb8.jpg",
+        "author": "Robin Stott, Geograph",
+        "photo_sha256": "bd85797f14cc1db90efdf7b180bff86d04d8a3f0906f5d79aa8a314653a6a3da"
+      },
+      {
+        "reference": "t130050-87874",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156168.31125752805%2C6603766.389870104&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87874/130050",
+        "author": "Vantor via Esri World Imagery",
+        "photo_sha256": "f8424d5fdd356d6f38ef7b40de28633d5fac5b3c1c3511cb46c57e4f365a4b10",
+        "source": {
+          "OBJECTID": 2024103,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130050.45118549818,
+          87874.56978834694
+        ]
+      }
+    ],
+    "cloud": {
+      "survey": "Environment Agency P_13093 SU4210 7 May 2024, last returns within 0.4 m inset",
+      "source_file": "SU4210_P_13093_20240507_20240507.laz",
+      "n": 989,
+      "classes": {
+        "1": 38,
+        "2": 4,
+        "5": 12,
+        "6": 935
+      },
+      "odn_q05_q50_q95_m": [
+        13.404,
+        15.49,
+        17.58
+      ]
+    },
+    "observed": "Four projecting triangular dormers punctuate a brown tile roof with a lower perpendicular arm. Two pairs of wide white windows, smaller central opening and a light rectangular sign above a shallow vehicle arch. Galvanised spiral stair by the south corner, tall lantern posts in the parking court.",
+    "change": "Reconstruct the open arch with a curved soffit and actual cutout, differentiated roof ridges, dormers, yard lights and helical stair.",
+    "unknown": "Through clearance estimated from parked cars, north roof junction and hidden street finish approximate.",
+    "front": 5,
+    "height": 10.874,
+    "eye": [
+      -899.764,
+      585.207,
+      14.124
+    ],
+    "target": [
+      -873.341,
+      584.826,
+      12.035
+    ],
+    "fov": 60
+  },
+  "way/184266759": {
+    "title": "Eastgate Street red ridge beside shops",
+    "unit": "2740",
+    "scope": "direct",
+    "face": "Eastgate Street",
+    "secondary": "https://www.openstreetmap.org/way/184266759",
+    "rights": "Private reference only. No photographs redistributed.",
+    "era": "Undated photographic evidence compared with EA 7 May 2024 and Vantor 2 May 2025.",
+    "anchor": "t130050-87874",
+    "reference": "t130050-87874",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156153.3076419361%2C6603802.869967818&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+    "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87874/130050",
+    "author": "Vantor via Esri World Imagery",
+    "photo_sha256": "f8424d5fdd356d6f38ef7b40de28633d5fac5b3c1c3511cb46c57e4f365a4b10",
+    "source": {
+      "OBJECTID": 2024103,
+      "SRC_DATE": 20250502,
+      "SRC_RES": 0.5,
+      "SRC_ACC": 8.47,
+      "SRC_DESC": "WV02",
+      "MinMapLevel": 12,
+      "MaxMapLevel": 19,
+      "NICE_NAME": "Vivid Advanced",
+      "DrawOrder": 80,
+      "SRC_DATE2": 1746144000000,
+      "NICE_DESC": "Vantor",
+      "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+      "ReleaseName": "Raster Basemaps 2025.R07"
+    },
+    "anchor_tiles": [
+      130050.54932913308,
+      87874.33115990643
+    ],
+    "additional": [
+      {
+        "reference": "8232281",
+        "url": "https://www.geograph.org.uk/photo/8232281",
+        "image_url": "https://s0.geograph.org.uk/geophotos/08/23/22/8232281_7b80781b.jpg",
+        "author": "Hugh Venables, Geograph",
+        "photo_sha256": "13d4b80ea30d70009cf5b84e2c9e53841c299c87cbee1bbb502b99470affef25"
+      }
+    ],
+    "cloud": {
+      "survey": "Environment Agency P_13093 SU4210 7 May 2024, last returns within 0.4 m inset",
+      "source_file": "SU4210_P_13093_20240507_20240507.laz",
+      "n": 308,
+      "classes": {
+        "1": 11,
+        "3": 3,
+        "4": 1,
+        "6": 293
+      },
+      "odn_q05_q50_q95_m": [
+        11.717,
+        12.68,
+        13.51
+      ]
+    },
+    "observed": "The Vantor roof forms the eastern end of a long reddish pitched run beside the lower service lane. May 2024 EA reveals an east-west crest higher than the legacy surface.",
+    "change": "Use the 2024 ridge and dark terracotta finish with a small service opening.",
+    "unknown": "Overhead identity and roof only. Doors, tenant and wall materials are provisional.",
+    "front": 1,
+    "height": 6.836,
+    "eye": [
+      -855.127,
+      599.94,
+      17.181
+    ],
+    "target": [
+      -864.461,
+      611.758,
+      10.523
+    ],
+    "fov": 72
+  },
+  "way/184266755": {
+    "title": "Eastgate Street north return by Lidl",
+    "unit": "2764",
+    "scope": "direct",
+    "face": "Eastgate Street",
+    "secondary": "https://www.openstreetmap.org/way/184266755",
+    "rights": "Private reference only. No photographs redistributed.",
+    "era": "Undated photographic evidence compared with EA 7 May 2024 and Vantor 2 May 2025.",
+    "anchor": "t130050-87874",
+    "reference": "t130050-87874",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156147.78536987444%2C6603816.300710513&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+    "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87874/130050",
+    "author": "Vantor via Esri World Imagery",
+    "photo_sha256": "f8424d5fdd356d6f38ef7b40de28633d5fac5b3c1c3511cb46c57e4f365a4b10",
+    "source": {
+      "OBJECTID": 2024103,
+      "SRC_DATE": 20250502,
+      "SRC_RES": 0.5,
+      "SRC_ACC": 8.47,
+      "SRC_DESC": "WV02",
+      "MinMapLevel": 12,
+      "MaxMapLevel": 19,
+      "NICE_NAME": "Vivid Advanced",
+      "DrawOrder": 80,
+      "SRC_DATE2": 1746144000000,
+      "NICE_DESC": "Vantor",
+      "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+      "ReleaseName": "Raster Basemaps 2025.R07"
+    },
+    "anchor_tiles": [
+      130050.58545214953,
+      87874.24330495577
+    ],
+    "additional": [
+      {
+        "reference": "8232281",
+        "url": "https://www.geograph.org.uk/photo/8232281",
+        "image_url": "https://s0.geograph.org.uk/geophotos/08/23/22/8232281_7b80781b.jpg",
+        "author": "Hugh Venables, Geograph",
+        "photo_sha256": "13d4b80ea30d70009cf5b84e2c9e53841c299c87cbee1bbb502b99470affef25"
+      }
+    ],
+    "cloud": {
+      "survey": "Environment Agency P_13093 SU4210 7 May 2024, last returns within 0.4 m inset",
+      "source_file": "SU4210_P_13093_20240507_20240507.laz",
+      "n": 182,
+      "classes": {
+        "1": 7,
+        "6": 175
+      },
+      "odn_q05_q50_q95_m": [
+        11.731,
+        12.625,
+        13.349
+      ]
+    },
+    "observed": "Dark narrow roof set perpendicular to the red run at the northern service end. The ridge parallels the street and is close to the east eaves.",
+    "change": "Separate the transverse gable with a darker grey roof, narrow service bays and pipework.",
+    "unknown": "Only roof and relative position directly visible. No secure use or openings.",
+    "front": 2,
+    "height": 6.809,
+    "eye": [
+      -854.107,
+      630.894,
+      15.419
+    ],
+    "target": [
+      -860.991,
+      620.558,
+      10.388
+    ],
+    "fov": 74
+  }
+}

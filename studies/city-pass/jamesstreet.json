@@ -1,0 +1,122 @@
+{
+ "way/185305550": {
+  "title": "James Street Church",
+  "url": "https://www.geograph.org.uk/photo/26497",
+  "secondary": "https://s0.geograph.org.uk/geophotos/02/33/94/2339457_eff7c6eb.jpg",
+  "era": "GaryReggae via Geograph, 26 June 2005, CC BY-SA 2.0.",
+  "credit": "GaryReggae via Geograph, 26 June 2005, CC BY-SA 2.0.",
+  "sha256": "98754ca7e51083d2eeaffea594890d82afacbb416d87fe1cef969315500035c6",
+  "image_url": "https://s0.geograph.org.uk/photos/02/64/026497_1fe273c4.jpg",
+  "scope": "direct",
+  "face": "Southwest",
+  "eye": [
+   -401.931,
+   1036.71,
+   6.12
+  ],
+  "target": [
+   -386.51,
+   1054.946,
+   9.101
+  ],
+  "fov": 68,
+  "observed": "Steep green copper roof with white rake trims and fine vertical ribs. Gable filled with narrow panes divided by a teal cross. Low white porte-cochere with dark name, signs and bushes. EA survey spans 167 inset samples, median 7.43 m ODN.",
+  "change": "Fit the high A-frame and gable glazing over the flat low hall. Include lettering, canopy and white supports.",
+  "unknown": "Roof edge projected beyond the west wall to follow the observed pitch. Side and rear wall openings unknown. Blue container omitted.",
+  "rights": "Reference only. No image redistributed.",
+  "design": {
+   "a": [
+    -389.29,
+    1051.08
+   ],
+   "b": [
+    -376.24,
+    1051.32
+   ],
+   "number": "C3489",
+   "style": "church",
+   "ridge": 15.25,
+   "ground": 4.39
+  }
+ },
+ "way/185305654": {
+  "title": "James Street Centre, 2 James Street",
+  "url": "https://www.geograph.org.uk/photo/6741114",
+  "secondary": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/pdf/8d058d89f46727e28ae343ec002eb23a.pdf#page=1",
+  "era": "Hugh Venables via Geograph, 14 November 2019, CC BY-SA 2.0.",
+  "credit": "Hugh Venables via Geograph, 14 November 2019, CC BY-SA 2.0.",
+  "sha256": "ec74d1e19e0d1bf71826351bbbc10dc287b2580512551fdf6a32647d2204cea4",
+  "image_url": "https://s0.geograph.org.uk/geophotos/06/74/11/6741114_d4c412d0.jpg",
+  "scope": "direct",
+  "face": "Northwest",
+  "eye": [
+   -401.529,
+   1033.158,
+   6.13
+  ],
+  "target": [
+   -393.637,
+   1018.602,
+   7.018
+  ],
+  "fov": 72,
+  "observed": "White rendered centre beside a narrow lane. Weatherboard trim on right, banked ground-floor glazing and asymmetrical upper windows. The CLEAR sign sits beside the community plaque. Rail loops outside. EA survey spans 156 inset samples, median 9.88 m ODN.",
+  "change": "Step down the rear wing, place the white entrance pair, white-lined windows, brown boards, lettering and cycle stands.",
+  "unknown": "Historic operator and finish, present occupier uncertain. The rear wing openings are estimates.",
+  "rights": "Reference only. No image redistributed.",
+  "design": {
+   "a": [
+    -385.57,
+    1019.08
+   ],
+   "b": [
+    -400.35,
+    1019.36
+   ],
+   "number": "C3435",
+   "style": "centre",
+   "ridge": 9.91,
+   "ground": 4.31
+  }
+ },
+ "way/190393801": {
+  "title": "St Mary Street corner and store on James Street",
+  "url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/pdf/8d058d89f46727e28ae343ec002eb23a.pdf#page=1",
+  "secondary": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/pdf/8d058d89f46727e28ae343ec002eb23a.pdf#page=6",
+  "era": "Vail Williams, sale particulars undated.",
+  "credit": "Vail Williams, sale particulars undated.",
+  "sha256": "b00d015abc43bfdfcaf03b519e24fd86a6cf43037fb96d91b15a9509ce0c2822",
+  "image_url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/pdf/8d058d89f46727e28ae343ec002eb23a.pdf#page=1",
+  "scope": "plan",
+  "face": "Northeast",
+  "eye": [
+   -404.401,
+   1038.682,
+   6.16
+  ],
+  "target": [
+   -415.57,
+   1026.05,
+   7.326
+  ],
+  "fov": 71,
+  "observed": "Lane view shows the roller door, patch of blank render and white sloping upper fascia opposite James Street Centre. The office site plan confirms the rear wing alongside the gap. EA survey spans 105 inset samples, median 11.58 m ODN.",
+  "change": "Separate the two-storey western building and low store. Retain the open yard as lane-level paving and fit the loading shutter. The paved area contributes ground hits, not a roof.",
+  "unknown": "Only the service lane side is documented. Front openings, colour and signage remain unresolved. Retain Approximate.",
+  "rights": "Reference only. No image redistributed.",
+  "design": {
+   "a": [
+    -417.27,
+    1027.23
+   ],
+   "b": [
+    -429.63,
+    1026.8
+   ],
+   "number": "C3445",
+   "style": "corner",
+   "ridge": 12.53,
+   "ground": 4.84
+  }
+ }
+}

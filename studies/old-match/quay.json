@@ -1,0 +1,54 @@
+{
+  "way/37375880": {
+    "title": "Red Funnel Terminal 1, Town Quay",
+    "scope": "direct",
+    "eye": [
+      -1044.1,
+      102.28,
+      5.12
+    ],
+    "target": [
+      -1028,
+      88.51,
+      6.55
+    ],
+    "fov": 76,
+    "face": "Passenger check-in and apron elevation",
+    "era": "2012 Geograph 3036880 with later Red Funnel accessibility guide",
+    "url": "https://commons.wikimedia.org/wiki/File:Red_Funnel_Ferry_Terminal_1_-_geograph.org.uk_-_3036880.jpg",
+    "secondary": "https://spectrumbreaks.co.uk/mobile/Red%20Funnel%20Accessibility.pdf#page=8",
+    "observed": "A raised two-storey block has three round windows, a narrow rectangular window pair, light grey panels, red roof edge and horizontal red beam. The door under a white sign has a red porch and railings. The waiting-room wing is low with posters along its glazed wall.",
+    "change": "Separate the taller ticket office from the waiting wing and lower boarding end. Add three portholes, red trims, ticket office sign, information panels, rails, a bin, cycle stands and travel posters.",
+    "unknown": "Poster graphics are schematic. Door and railing positions vary between the photographs. The far elevation and enclosed footbridge connection remain estimates.",
+    "additional": [
+      "https://www.geograph.org.uk/photo/1720884",
+      "https://www.geograph.org.uk/photo/8106499",
+      "https://www.geograph.org.uk/photo/8106438"
+    ]
+  },
+  "way/183691397": {
+    "title": "Quilter's Vault, formerly 89 High Street",
+    "scope": "direct",
+    "eye": [
+      -956.68,
+      171.32,
+      5.37
+    ],
+    "target": [
+      -969,
+      174.56,
+      5.38
+    ],
+    "fov": 62,
+    "face": "Eastern end from High Street",
+    "era": "2017 exterior and 2018 archaeological survey",
+    "url": "https://www.flickr.com/photos/47859152%40N05/37476048601/",
+    "secondary": "https://southamptonarchaeology.co.uk/wp-content/uploads/2025/03/Quilters_Vault_survey_summary-KW.pdf#page=1",
+    "observed": "Flat low stone rubble vault with irregular parapet, narrow vertical slit beside an offset dark planked door, broad lintel and spiked iron boundary fence on the north side. The former hotel above was destroyed.",
+    "change": "Remove the generic hipped roof. Model a low surveyed roof, rough stone courses, slit with bars, timber door and iron boundary railings beside the return.",
+    "unknown": "Individual rubble stones, boundary extent, unobserved west wall and roof finish are estimates. The underground vault is not modelled.",
+    "additional": [
+      "https://britishlistedbuildings.co.uk/101339982-quilters-vault-bargate-ward/photos/228306"
+    ]
+  }
+}

@@ -1,0 +1,706 @@
+{
+ "way/460175490": {
+  "title": "Merlin Lodge, 2 Wharf Road",
+  "scope": "direct",
+  "plot": "1938",
+  "face": "Local edge 14",
+  "url": "https://housingcare.org/housing-care/facility-info-6278-merlin-lodge-woolston-england",
+  "image_url": "https://housingcare.org/downloads/facilities/photos/6278.jpg",
+  "photo_sha256": "0c2f65cb8cc7d36535d9d07b3b0bc318333ba204521bc11405831f90225ffd35",
+  "secondary": "https://www.openstreetmap.org/way/460175490",
+  "anchor": "Three-storey brick gables beside Wharf Road, 2 Wharf Road SO19 9DS. Stonewater lists 36 homes.",
+  "author": "HousingCare exterior photograph",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://www.stonewater.org/find-a-home/retirement-living/find-a-retirement-living-scheme/our-retirement-living-schemes/merlin-lodge-southampton/",
+   "https://www.doogal.co.uk/UPRN?postcode=SO19%209DS"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175754/260131",
+  "aerial_sha256": "574852df8a581472dd1585ab3bedc8b88cc0e404704325eb842069e8231d0f1a",
+  "observed": "Road view shows a higher centre range between projecting brick gables. Shallow pale panels alternate with brick. A smaller entrance canopy sits by the ground level centre.",
+  "change": "Fit separate slopes to six ranges, retain the low western link, mix buff and red brick with ivory panels and add the inset entrance and pedestrian paving.",
+  "unknown": "The published elevation is small. The canopy, individual window splits, colour and side walls are provisional. The recessed ramp and planting are unresolved.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   604.792,
+   286.589,
+   8.446
+  ],
+  "target": [
+   624.539,
+   309.365,
+   9.606
+  ],
+  "fov": 78,
+  "style": "anchorage",
+  "edge": 14,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "1938",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   12.386,
+   4.56,
+   0.861,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 6780,
+   "z_relative_percentiles_5_50_95": [
+    1.268,
+    9.55,
+    11.75
+   ]
+  },
+  "map_record": {
+   "camera": "C1938",
+   "street": "Wharf Road",
+   "area_m2": 950.932,
+   "overlap_m2": 761.155,
+   "fraction": 0.80043,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    723763
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     723763,
+     761.155
+    ]
+   ]
+  },
+  "uprn_count": 35
+ },
+ "way/460175487": {
+  "title": "Spitfire Court, Mitchell Close",
+  "scope": "direct",
+  "plot": "2000",
+  "face": "Local edge 13",
+  "url": "https://www.rightmove.co.uk/house-prices/details/7ec407f7-dbf5-4726-9d57-87417efb5827",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/4c190da1c/147580262/4c190da1c7a51600f47df83d32b5c346_max_656x437.jpg",
+  "photo_sha256": "844e4f48aec7009df7a2cd5d0c11c16f6a7bb82290a924e87952d142fbf12af9",
+  "secondary": "https://www.openstreetmap.org/way/460175487",
+  "anchor": "Flat 5, Spitfire Court, Mitchell Close, Southampton SO19 7TN",
+  "author": "Listing photographers via Rightmove",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/8ce43ba77/113065067/8ce43ba77ab0635322e07b7616e74933_max_656x437.jpg",
+   "https://media.rightmove.co.uk/dir/property-photo/99b06236d/86357966/99b06236d1f71d0bf697c7c0280f63c3_max_656x437.jpg",
+   "https://media.rightmove.co.uk/dir/property-photo/b0d975e70/113238695/b0d975e704fcfd8794d74074078fcdd4_max_656x437.jpg",
+   "https://media.rightmove.co.uk/dir/property-photo/54f522fa2/53688834/54f522fa25df3116d788cb1522777d29_max_656x437.jpg",
+   "https://media.rightmove.co.uk/dir/property-photo/2868ded1f/158900294/2868ded1ffb79e4a38aae2420585f9ad_max_656x437.jpeg",
+   "https://media.rightmove.co.uk/dir/property-photo/5fba2c0eb/131189102/5fba2c0eb73e380d9e48dfd825d83ce1_max_656x437.jpg",
+   "https://media.rightmove.co.uk/dir/property-photo/89273ae97/53369577/89273ae97d63dd3d7143ded5f0cd4148_max_656x437.jpg",
+   "https://media.rightmove.co.uk/dir/property-photo/6b8a72b94/41977629/6b8a72b944902785e7c3c54ec9b698a2_max_656x437.jpg",
+   "https://www.doogal.co.uk/UPRN?postcode=SO19%207TN"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175754/260130",
+  "aerial_sha256": "c60fd108cf967ab4737ef77cebac8a31afd486476f39e161568bfd2633b156e0",
+  "observed": "Three and four levels of mixed red and yellow brick with red courses. Riverside railings and dark green projecting balconies on diagonal supports. Enclosed stair panels alternate with gablets. In the courtyard parking sits below segmental arches.",
+  "change": "Split the rising and falling ranges according to the survey. Reconstruct green balconies, panelled stair and tall paired window groups. Keep the named eastern entry range and model screened parking arches. Use the multiple sale views across the plaza to position the roundel, stair panel, returned balconies, low planting and right-of-centre hood. Strengthen the red brick band between buff base and head.",
+  "unknown": "The open carports are represented by dark recesses and gates. Parking is outside the permanent footprint. Waterside planting, exact balcony count and roof hips remain provisional.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   568.136,
+   279.181,
+   8.614
+  ],
+  "target": [
+   580.05,
+   310.775,
+   9.589
+  ],
+  "fov": 68,
+  "style": "anchorage",
+  "edge": 13,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "2000",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   14.83,
+   6.31,
+   0.54,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 7252,
+   "z_relative_percentiles_5_50_95": [
+    1.692,
+    10.93,
+    13.88
+   ]
+  },
+  "map_record": {
+   "camera": "C2000",
+   "street": "Mitchell Close",
+   "area_m2": 1085.736,
+   "overlap_m2": 904.657,
+   "fraction": 0.83322,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    723959
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     723959,
+     904.657
+    ]
+   ]
+  },
+  "details": [
+   {
+    "listing": "https://www.rightmove.co.uk/house-prices/details/7ec407f7-dbf5-4726-9d57-87417efb5827",
+    "address": "Flat 5, Spitfire Court, Mitchell Close, Southampton SO19 7TN",
+    "pin": [
+     584.36,
+     322.97
+    ],
+    "photo": "https://media.rightmove.co.uk/dir/property-photo/4c190da1c/147580262/4c190da1c7a51600f47df83d32b5c346_max_656x437.jpg",
+    "sha256": "844e4f48aec7009df7a2cd5d0c11c16f6a7bb82290a924e87952d142fbf12af9"
+   },
+   {
+    "listing": "https://www.rightmove.co.uk/house-prices/details/f235dc2b-e400-44a6-a86e-6fa2cde23542",
+    "address": "Flat 37, Spitfire Court, Mitchell Close, Southampton SO19 7TN",
+    "pin": null,
+    "photo": "https://media.rightmove.co.uk/dir/property-photo/8ce43ba77/113065067/8ce43ba77ab0635322e07b7616e74933_max_656x437.jpg",
+    "sha256": "9a9ababa1a8916a8d0386182cf0e281d1c3f07304a9f79949e3207e0d9658b74"
+   },
+   {
+    "listing": "https://www.rightmove.co.uk/house-prices/details/0bdf8ec0-eaae-48e2-93f2-7d0ade910f15",
+    "address": "Flat 24, Spitfire Court, Mitchell Close, Southampton SO19 7TN",
+    "pin": null,
+    "photo": "https://media.rightmove.co.uk/dir/property-photo/99b06236d/86357966/99b06236d1f71d0bf697c7c0280f63c3_max_656x437.jpg",
+    "sha256": "c3c434b4772b64764ba16f587268bafe3153cef13873ef386b3709772214ef6c"
+   },
+   {
+    "listing": "https://www.rightmove.co.uk/house-prices/details/2907028e-f8de-44ad-8ff4-04e14a531cc0",
+    "address": "Flat 8, Spitfire Court, Mitchell Close, Southampton SO19 7TN",
+    "pin": null,
+    "photo": "https://media.rightmove.co.uk/dir/property-photo/b0d975e70/113238695/b0d975e704fcfd8794d74074078fcdd4_max_656x437.jpg",
+    "sha256": "5de33a8a5a7d4e58c6c92df14df712de91a88b2d4c5b4bb0a9ace1b249ba9a88"
+   },
+   {
+    "listing": "https://www.rightmove.co.uk/house-prices/details/de78cbe6-5d8a-454a-901f-ab13efda66b4",
+    "address": "Flat 21, Spitfire Court, Mitchell Close, Southampton SO19 7TN",
+    "pin": null,
+    "photo": "https://media.rightmove.co.uk/dir/property-photo/54f522fa2/53688834/54f522fa25df3116d788cb1522777d29_max_656x437.jpg",
+    "sha256": "e006f7545fdbce092d7ce3b81f61f8d8d4f625ac45800bdc4590f371b31fbc6f"
+   },
+   {
+    "listing": "https://www.rightmove.co.uk/house-prices/details/950d8566-287e-4974-a0cc-f9ccd24ef73d",
+    "address": "Flat 20, Spitfire Court, Mitchell Close, Southampton SO19 7TN",
+    "pin": null,
+    "photo": "https://media.rightmove.co.uk/dir/property-photo/2868ded1f/158900294/2868ded1ffb79e4a38aae2420585f9ad_max_656x437.jpeg",
+    "sha256": "cbad706a68c7168b5ec0cfd1a7b3bed7b43a85c1085d31c0e5e095a533a225ab"
+   },
+   {
+    "listing": "https://www.rightmove.co.uk/house-prices/details/42f1b3d9-699b-442a-99d2-74babda70255",
+    "address": "Flat 26, Spitfire Court, Mitchell Close, Southampton SO19 7TN",
+    "pin": null,
+    "photo": "https://media.rightmove.co.uk/dir/property-photo/5fba2c0eb/131189102/5fba2c0eb73e380d9e48dfd825d83ce1_max_656x437.jpg",
+    "sha256": "1e04fc27ab48f7245f159906f6a8299ba54e9558b350858851e69431f09afed8"
+   },
+   {
+    "listing": "https://www.rightmove.co.uk/house-prices/details/de09400f-350b-4cde-ad4e-4a6907df7fef",
+    "address": "Flat 12, Spitfire Court, Mitchell Close, Southampton SO19 7TN",
+    "pin": null,
+    "photo": "https://media.rightmove.co.uk/dir/property-photo/89273ae97/53369577/89273ae97d63dd3d7143ded5f0cd4148_max_656x437.jpg",
+    "sha256": "7cdcfce334bffff7007a2ac05560b844debf0e3e3ceceb7873e37c8694270634"
+   },
+   {
+    "listing": "https://www.rightmove.co.uk/house-prices/details/2e8516ab-d9e7-4d6a-9b2f-e793452ebf0d",
+    "address": "Flat 3, Spitfire Court, Mitchell Close, Southampton SO19 7TN",
+    "pin": null,
+    "photo": "https://media.rightmove.co.uk/dir/property-photo/6b8a72b94/41977629/6b8a72b944902785e7c3c54ec9b698a2_max_656x437.jpg",
+    "sha256": "2390ae5bd4116be32d52e374cd5cf96c5cef10d15a9b1eb65b51e26a95d795bd"
+   }
+  ],
+  "uprn_count": 48
+ },
+ "way/460175491": {
+  "title": "Seafire Court, Mitchell Close",
+  "scope": "direct",
+  "plot": "2104",
+  "face": "Local edge 0",
+  "url": "https://www.rightmove.co.uk/house-prices/details/e736412a-2099-471c-83c0-782b5d871006",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/67cb5ade6/143261672/67cb5ade6533905f961c777521036600_max_656x437.jpeg",
+  "photo_sha256": "3b0ead2af9eed2580c9be7b5bbd55058c293730903c21f59e75f36b0c3e4397a",
+  "secondary": "https://www.openstreetmap.org/way/460175491",
+  "anchor": "Flat 14, 1 Seafire Court, Mitchell Close, Southampton SO19 7SP",
+  "author": "Listing photographers via Rightmove",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/c9b9e3623/174276419/c9b9e36234791841e9cc0fd5eb1a3b00_max_656x437.jpeg",
+   "https://media.rightmove.co.uk/dir/property-photo/9cf45a24b/170994047/9cf45a24b25ab8c658fd31d87ec66807_max_656x437.jpeg",
+   "https://media.rightmove.co.uk/dir/property-photo/f0d5db7a5/149608661/f0d5db7a506e25cdfe3cdc8b6c8ba8c0_max_656x437.jpg",
+   "https://media.rightmove.co.uk/dir/property-photo/196813508/156849842/19681350893c1c7c3ae5e141ae722af2_max_656x437.jpeg",
+   "https://media.rightmove.co.uk/dir/property-photo/db93d4725/142029629/db93d4725681411e4037281fc44dcd3c_max_656x437.jpg",
+   "https://www.doogal.co.uk/UPRN?postcode=SO19%207SP"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175754/260131",
+  "aerial_sha256": "574852df8a581472dd1585ab3bedc8b88cc0e404704325eb842069e8231d0f1a",
+  "observed": "A dark roof above pale and red brick bands, a pitched glass entrance canopy below the tall stair light, pale lintels and gated parking openings. The name appears over the left parking bay. A second view confirms the projecting gable and grouped windows.",
+  "change": "Fit the paired end ridges and the transverse central ridge. Add the entrance, name, three tiers of flat windows over parking bays and project the stair gable.",
+  "unknown": "Parking decks, curved transoms, roof valleys, planting and current railings are simplified. Check bridge edge and entrance visibility.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   608.959,
+   396.369,
+   9.254
+  ],
+  "target": [
+   621.688,
+   371.172,
+   10.084
+  ],
+  "fov": 78,
+  "style": "anchorage",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "2104",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   14.982,
+   5.303,
+   0.716,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 3700,
+   "z_relative_percentiles_5_50_95": [
+    2.668,
+    12.89,
+    14.82
+   ]
+  },
+  "map_record": {
+   "camera": "C2104",
+   "street": "Mitchell Close",
+   "area_m2": 590.409,
+   "overlap_m2": 484.686,
+   "fraction": 0.82093,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    723766
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     723766,
+     484.686
+    ]
+   ]
+  },
+  "details": [
+   {
+    "listing": "https://www.rightmove.co.uk/house-prices/details/e736412a-2099-471c-83c0-782b5d871006",
+    "address": "Flat 14, 1 Seafire Court, Mitchell Close, Southampton SO19 7SP",
+    "pin": null,
+    "photo": "https://media.rightmove.co.uk/dir/property-photo/67cb5ade6/143261672/67cb5ade6533905f961c777521036600_max_656x437.jpeg",
+    "sha256": "3b0ead2af9eed2580c9be7b5bbd55058c293730903c21f59e75f36b0c3e4397a"
+   },
+   {
+    "listing": "https://www.rightmove.co.uk/house-prices/details/23d5dfa6-80bb-4735-bdcf-517c35441933",
+    "address": "Flat 10, 1 Seafire Court, Mitchell Close, Southampton SO19 7SP",
+    "pin": null,
+    "photo": "https://media.rightmove.co.uk/dir/property-photo/c9b9e3623/174276419/c9b9e36234791841e9cc0fd5eb1a3b00_max_656x437.jpeg",
+    "sha256": "4868deb0e922ceb2d1f845d143591fb8fbcd8f4ab7e90313ed945e725a222697"
+   },
+   {
+    "listing": "https://www.rightmove.co.uk/house-prices/details/4afbea48-f037-48d5-825c-c437601b0a3e",
+    "address": "Flat 1, Seafire Court, Mitchell Close, Southampton SO19 7SP",
+    "pin": null,
+    "photo": "https://media.rightmove.co.uk/dir/property-photo/9cf45a24b/170994047/9cf45a24b25ab8c658fd31d87ec66807_max_656x437.jpeg",
+    "sha256": "9808adb09b6a2e84732de72cf77de7e268c2fbcc96adc3faa71d4852090b209e"
+   },
+   {
+    "listing": "https://www.rightmove.co.uk/house-prices/details/b7880527-b706-4fed-b871-d18952dc7bb8",
+    "address": "Flat 3, 1 Seafire Court, Mitchell Close, Southampton SO19 7SP",
+    "pin": null,
+    "photo": "https://media.rightmove.co.uk/dir/property-photo/f0d5db7a5/149608661/f0d5db7a506e25cdfe3cdc8b6c8ba8c0_max_656x437.jpg",
+    "sha256": "d7da09cb82929676289312db8bd27340fbdebf8b343b53da552978be4d324118"
+   },
+   {
+    "listing": "https://www.rightmove.co.uk/house-prices/details/df90ee8c-9170-4de3-8e59-d8ee0ccb8efa",
+    "address": "Flat 13, 1 Seafire Court, Mitchell Close, Southampton SO19 7SP",
+    "pin": null,
+    "photo": "https://media.rightmove.co.uk/dir/property-photo/196813508/156849842/19681350893c1c7c3ae5e141ae722af2_max_656x437.jpeg",
+    "sha256": "f27b1f61175091449da60efb707a5281b42b778ace914116c2e6687635e52a97"
+   },
+   {
+    "listing": "https://www.rightmove.co.uk/house-prices/details/557e16ae-ddb4-4dbe-b50a-a39d2f0ceaf8",
+    "address": "Flat 6, 1 Seafire Court, Mitchell Close, Southampton SO19 7SP",
+    "pin": [
+     613.57,
+     362.14
+    ],
+    "photo": "https://media.rightmove.co.uk/dir/property-photo/db93d4725/142029629/db93d4725681411e4037281fc44dcd3c_max_656x437.jpg",
+    "sha256": "5c3e98e1f0277739b9e066ded83b2bbc6e926041e1645ab3cef79734c139b598"
+   }
+  ],
+  "uprn_count": 26
+ },
+ "way/460205755": {
+  "title": "Northern Anchorage and St Mathews Court",
+  "scope": "direct",
+  "plot": "2227",
+  "face": "Local edge 19",
+  "url": "https://www.rightmove.co.uk/house-prices/details/2c5d529e-ba38-4c9d-900e-77aac03b7db5",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/b6a9fc82a/85500459/b6a9fc82a9f4ff739b208e0d913f7fe5_max_656x437.jpg",
+  "photo_sha256": "cf9878c8729fb22665c327784cce42c94047a5aa7b72cdf932eff338bba770f1",
+  "secondary": "https://www.openstreetmap.org/way/460205755",
+  "anchor": "Flat 5, 14 St Mathews Court, Northern Anchorage, Southampton SO19 7RF",
+  "author": "Listing photographers via Rightmove",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/5bf2357a4/108767237/5bf2357a421c80c60beb39821dd5a28e_max_656x437.jpg",
+   "https://media.rightmove.co.uk/dir/property-photo/d52222cc2/127388936/d52222cc25ec903346172611a77c0bf9_max_656x437.jpg",
+   "https://media.rightmove.co.uk/dir/property-photo/5cc80f1a0/39088854/5cc80f1a0b4f82d05a86caa3e9593902_max_656x437.jpg",
+   "https://media.rightmove.co.uk/dir/property-photo/a05d9167f/174594938/a05d9167fb3a66ba6bae7b32edc4a438_max_656x437.jpeg",
+   "https://media.rightmove.co.uk/dir/property-photo/e71c3fa84/159701093/e71c3fa84c332eb719d9fa9512c99a10_max_656x437.jpeg",
+   "https://media.rightmove.co.uk/dir/property-photo/9739fefc1/89036961/9739fefc1374353ba1d0fd4430f72e97_max_656x437.jpeg",
+   "https://media.rightmove.co.uk/dir/property-photo/8b62be751/109410194/8b62be75196e0def7262c1032f124373_max_656x437.jpg",
+   "https://media.rightmove.co.uk/dir/property-photo/184c11dd0/163543160/184c11dd0d683d4e5a50538507506b49_max_656x437.jpeg",
+   "https://media.rightmove.co.uk/dir/property-photo/d7fc7a90e/163494731/d7fc7a90e3c4621ca9483a09e0d81e96_max_656x437.jpeg",
+   "https://media.rightmove.co.uk/dir/property-photo/19a701b39/73594126/19a701b39adac4be67d347e2878f60ad_max_656x437.jpg",
+   "https://media.rightmove.co.uk/dir/property-photo/47d208f96/38068980/47d208f96b159d24296365c9ef526475_max_656x437.jpg",
+   "https://www.doogal.co.uk/UPRN?postcode=SO19%207RF"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175753/260131",
+  "aerial_sha256": "a97a474a141b2d369ead93f7f3d480fbb2e586ff9f70332a7bc95dd795fb0a91",
+  "observed": "Distinct white apartment gables and projecting dark panel bays beneath the bridge. The west and central terraces have tall arched windows over brown doors. Tiled hoods sit above cream garage doors and mixed brick and render on the upper levels. Parking courts in block paving.",
+  "change": "Set back the left gable behind its low hipped enclosure. The front of the right return has a projecting graphite bay under a small gable and the main ridge runs across that wing. Add the two-line Northern Anchorage street plate, slatted enclosure, green cabinet and low boundary. Keep the prior enclosed apron collision and include the new outer walls.",
+  "unknown": "No complete view of the inner turn or southern gardens. Verify the individual entrance numbers, actual garage doors, side walls and height of the enclosure. The 2024 cloud supports a rounded 3.5 m enclosure roof, with ground at the corner inside the old wall line.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   624.848,
+   431.852,
+   5.119
+  ],
+  "target": [
+   618.8,
+   414.913,
+   8.018
+  ],
+  "fov": 76,
+  "style": "anchorage",
+  "edge": 19,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "2227",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   11.168,
+   4.942,
+   0.665,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 6202,
+   "z_relative_percentiles_5_50_95": [
+    0.17,
+    9.22,
+    11.36
+   ]
+  },
+  "map_record": {
+   "camera": "C2227",
+   "street": "Northern Anchorage",
+   "area_m2": 1056.887,
+   "overlap_m2": 940.79,
+   "fraction": 0.89015,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    723967
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     723967,
+     239.579
+    ],
+    [
+     "SU_Building.shp",
+     723957,
+     701.211
+    ]
+   ]
+  },
+  "details": [
+   {
+    "listing": "https://www.rightmove.co.uk/house-prices/details/2c5d529e-ba38-4c9d-900e-77aac03b7db5",
+    "address": "Flat 5, 14 St Mathews Court, Northern Anchorage, Southampton SO19 7RF",
+    "pin": null,
+    "photo": "https://media.rightmove.co.uk/dir/property-photo/b6a9fc82a/85500459/b6a9fc82a9f4ff739b208e0d913f7fe5_max_656x437.jpg",
+    "sha256": "cf9878c8729fb22665c327784cce42c94047a5aa7b72cdf932eff338bba770f1"
+   },
+   {
+    "listing": "https://www.rightmove.co.uk/house-prices/details/6aed91f7-856f-4cd5-a4ca-58036710594e",
+    "address": "Flat 10, 14 St Mathews Court, Northern Anchorage, Southampton SO19 7RF",
+    "pin": null,
+    "photo": "https://media.rightmove.co.uk/dir/property-photo/5bf2357a4/108767237/5bf2357a421c80c60beb39821dd5a28e_max_656x437.jpg",
+    "sha256": "ea9faf51017983b132639f526972836c203597b50e9baa0b97fff6143d7c755a"
+   },
+   {
+    "listing": "https://www.rightmove.co.uk/house-prices/details/f5738726-d63e-441a-8724-59c08c676960",
+    "address": "Flat 14, 14 St Mathews Court, Northern Anchorage, Southampton SO19 7RF",
+    "pin": null,
+    "photo": "https://media.rightmove.co.uk/dir/property-photo/d52222cc2/127388936/d52222cc25ec903346172611a77c0bf9_max_656x437.jpg",
+    "sha256": "d9c0b20494435a57b00668f732667eb26de1ca8c6657babd0d308fb25f031eb3"
+   },
+   {
+    "listing": "https://www.rightmove.co.uk/house-prices/details/cac6e564-c690-474c-8a17-d4405f0e647e",
+    "address": "Flat 2, 14 St Mathews Court, Northern Anchorage, Southampton SO19 7RF",
+    "pin": null,
+    "photo": "https://media.rightmove.co.uk/dir/property-photo/5cc80f1a0/39088854/5cc80f1a0b4f82d05a86caa3e9593902_max_656x437.jpg",
+    "sha256": "316fc61339c71be985769c58eb2b45d53e3c7f5708225b5adee6684c7e064ca6"
+   },
+   {
+    "listing": "https://www.rightmove.co.uk/house-prices/details/a3b1503d-0fef-4924-a1a4-cfa3d8028585",
+    "address": "Flat 1, 14 St Mathews Court, Northern Anchorage, Southampton SO19 7RF",
+    "pin": null,
+    "photo": "https://media.rightmove.co.uk/dir/property-photo/a05d9167f/174594938/a05d9167fb3a66ba6bae7b32edc4a438_max_656x437.jpeg",
+    "sha256": "afba4caace0e6edccf3d5c00bba5d1c4941f37c5072686bc718d271cf0be9f4e"
+   },
+   {
+    "listing": "https://www.rightmove.co.uk/house-prices/details/e73a4b44-0089-49e2-ae59-3fedcda6039f",
+    "address": "9, Northern Anchorage, Southampton SO19 7RF",
+    "pin": [
+     586.49,
+     405.28
+    ],
+    "photo": "https://media.rightmove.co.uk/dir/property-photo/e71c3fa84/159701093/e71c3fa84c332eb719d9fa9512c99a10_max_656x437.jpeg",
+    "sha256": "43f2bc1a54e32e73d2332b16479296d04b84f2f2895fa01da4dac7ddf902c9fe"
+   },
+   {
+    "listing": "https://www.rightmove.co.uk/house-prices/details/1ab6dfbd-7f97-4a75-b42f-7dd83d7c2a88",
+    "address": "8, Northern Anchorage, Southampton SO19 7RF",
+    "pin": [
+     581.57,
+     404.13
+    ],
+    "photo": "https://media.rightmove.co.uk/dir/property-photo/9739fefc1/89036961/9739fefc1374353ba1d0fd4430f72e97_max_656x437.jpeg",
+    "sha256": "d8460894bf392bbbbeca660b3bc3ceacb25505988ad0b05156d8c4274a975c2f"
+   },
+   {
+    "listing": "https://www.rightmove.co.uk/house-prices/details/11aa2cf4-e05a-463d-a476-41819c9c2df0",
+    "address": "11, Northern Anchorage, Southampton SO19 7RF",
+    "pin": [
+     595.63,
+     405.36
+    ],
+    "photo": "https://media.rightmove.co.uk/dir/property-photo/8b62be751/109410194/8b62be75196e0def7262c1032f124373_max_656x437.jpg",
+    "sha256": "5284439e9ebb8fc2be1cbd97613d14384f32ce14ebbe2deae66616611c9a28fb"
+   },
+   {
+    "listing": "https://www.rightmove.co.uk/house-prices/details/3a5d2842-fc96-49ab-9cb3-0c1e531b39a3",
+    "address": "1, Northern Anchorage, Southampton SO19 7RF",
+    "pin": [
+     553.99,
+     422.81
+    ],
+    "photo": "https://media.rightmove.co.uk/dir/property-photo/184c11dd0/163543160/184c11dd0d683d4e5a50538507506b49_max_656x437.jpeg",
+    "sha256": "853f1b0d50f1ca582c7f155ca8c0ada587fe9ae819390e9b649ce574176c6c31"
+   },
+   {
+    "listing": "https://www.rightmove.co.uk/house-prices/details/ea37cc73-ca01-44b8-b61e-2104f67f1a85",
+    "address": "Flat 13, 14 St Mathews Court, Northern Anchorage, Southampton SO19 7RF",
+    "pin": null,
+    "photo": "https://media.rightmove.co.uk/dir/property-photo/d7fc7a90e/163494731/d7fc7a90e3c4621ca9483a09e0d81e96_max_656x437.jpeg",
+    "sha256": "edc6a2640ac401012f4ef6f2f328ab5cd6d0e7c16105291a8f5360f2a3c40245"
+   },
+   {
+    "listing": "https://www.rightmove.co.uk/house-prices/details/fadc3ad1-c822-4c0a-999e-0ebd5d95c36b",
+    "address": "6, Northern Anchorage, Southampton SO19 7RF",
+    "pin": [
+     566.84,
+     399.56
+    ],
+    "photo": "https://media.rightmove.co.uk/dir/property-photo/19a701b39/73594126/19a701b39adac4be67d347e2878f60ad_max_656x437.jpg",
+    "sha256": "8da306afcb09ad06f4236d7d70e4fd5821c8c80ff906b8a1b9a7b71170664dc3"
+   },
+   {
+    "listing": "https://www.rightmove.co.uk/house-prices/details/785149ad-e14b-42fc-b4ec-6cf778acc22d",
+    "address": "7, Northern Anchorage, Southampton SO19 7RF",
+    "pin": [
+     576.64,
+     405.2
+    ],
+    "photo": "https://media.rightmove.co.uk/dir/property-photo/47d208f96/38068980/47d208f96b159d24296365c9ef526475_max_656x437.jpg",
+    "sha256": "cfaa944567534eb1c7bd9a84177bb1cb6ca900767ab86c2c31ee1f04bca1d32f"
+   }
+  ],
+  "uprn_count": 29,
+  "bridge": "OSM way 9703382. Only 2.19 square metres of plan overlap with outer deck edge, bridge underside over 20 m above local datum and modeled roof under 12 m. East of nearest pier at deck station 618 m. No grid change.",
+  "walls": [
+   [
+    -39.954,
+    -3.833,
+    -36.318,
+    -3.592
+   ],
+   [
+    -39.954,
+    -3.688,
+    -39.731,
+    -2.191
+   ],
+   [
+    -29.396,
+    -5.509,
+    -23.692,
+    -5.264
+   ],
+   [
+    -23.809,
+    -5.29,
+    -23.579,
+    -3.555
+   ]
+  ],
+  "additional_solid_rings": [
+   [
+    [
+     621.53229,
+     416.50574
+    ],
+    [
+     621.55039,
+     412.76478
+    ],
+    [
+     624.66035,
+     412.77983
+    ],
+    [
+     624.64226,
+     416.52078
+    ],
+    [
+     621.53229,
+     416.50574
+    ]
+   ],
+   [
+    [
+     624.60903,
+     416.77363
+    ],
+    [
+     624.6102,
+     416.53263
+    ],
+    [
+     628.24616,
+     416.55022
+    ],
+    [
+     628.24499,
+     416.79121
+    ],
+    [
+     624.60903,
+     416.77363
+    ]
+   ],
+   [
+    [
+     628.0227,
+     416.64514
+    ],
+    [
+     628.02994,
+     415.14815
+    ],
+    [
+     628.25293,
+     415.14923
+    ],
+    [
+     628.24569,
+     416.64621
+    ],
+    [
+     628.0227,
+     416.64514
+    ]
+   ],
+   [
+    [
+     611.97508,
+     418.38853
+    ],
+    [
+     611.97626,
+     418.14354
+    ],
+    [
+     617.68019,
+     418.17113
+    ],
+    [
+     617.67901,
+     418.41612
+    ],
+    [
+     611.97508,
+     418.38853
+    ]
+   ],
+   [
+    [
+     611.86314,
+     418.16899
+    ],
+    [
+     611.87153,
+     416.43401
+    ],
+    [
+     612.10153,
+     416.43512
+    ],
+    [
+     612.09313,
+     418.1701
+    ],
+    [
+     611.86314,
+     418.16899
+    ]
+   ]
+  ]
+ }
+}

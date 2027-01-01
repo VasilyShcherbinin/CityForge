@@ -1,0 +1,22 @@
+{
+  "id": "way/190710068",
+  "level": "SurveyStation06",
+  "prior": "SurveyStation04",
+  "grade": "P",
+  "face": "Public entrance, March 2011",
+  "camera": "Facey",
+  "source": "Geograph 2293425",
+  "observed": "The pale open frame encloses six courses, alternate rows of four and five projecting screens, a dark strip above the smaller asymmetric portal and a sign blade to the left. The brick return and pale stair fall away to the right.",
+  "comparison": "All visible groups align in the fitted entrance view. The Flank and Crossing photographs confirm the order of the principal volumes. The high glass is brighter and the step line is higher than in the photograph.",
+  "limits": "Not an independent test. Street, vegetation, glazing response, exact steps and lettering remain approximate. No grade for the hidden west face, interior, current condition or junction.",
+  "inputs": {
+    "studies/west/station-photos.json": "b68c85ef254462b3640e72ba2071ec79eed5ce7cb14b5d45cdbea010eac7e913",
+    "scripts/unreal/police_station.py": "d17b39981e07767977703c49c11dec731e26f7b51a6264b200d09b7c3151ee29",
+    "scripts/unreal/station_forecourt.py": "e6442bf1c2d0152e94ba4a5aadced50b86194d41a7e885e61fc65fe26be4ea4b",
+    "scripts/unreal/station_ground.py": "e151d0bdee9c97edc5e3dbaf5fc957186b79f289569c6b4d4539a635f8ac1037",
+    "scripts/unreal/station_views.py": "98fb5d2bee4b2c2c55eff8e926613eda7f5ae34be4d08473ac48425d55ec3a69",
+    "scripts/unreal/precinct_level.py": "04b36d92449aa7d4de00cbeda87099a63895733a917ed87083d12c4eebf7c72d",
+    "geometry": "b2ea3092cc25ce107f3f338fba41e0aaa1017eed21c62d31da6e5a2fe0e09a44",
+    "poses": "37766a946caffdaab83d9c8e815faac48cc5e5c7e5e115c1ae1f22140f608bef"
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "way/128360615": {
+    "title": "Terminal 2, Red Jet ticket office",
+    "unit": "973",
+    "scope": "direct",
+    "face": "Town Quay",
+    "secondary": "https://www.openstreetmap.org/way/128360615",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Operator accessibility guide page 12, checked against EA 7 May 2024.",
+    "anchor": "RF12",
+    "reference": "RF12",
+    "url": "https://spectrumbreaks.co.uk/mobile/Red%20Funnel%20Accessibility.pdf#page=12",
+    "image_url": "https://spectrumbreaks.co.uk/mobile/Red%20Funnel%20Accessibility.pdf",
+    "author": "Red Funnel accessibility guide, via Spectrum Breaks",
+    "photo_sha256": "26de364c6d357d554d46dcc94c6de7806d72fa762930e615f8456c59815241cc",
+    "additional": [],
+    "front": 0,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4010_P_13093_20240507_20240507.laz"
+      ],
+      "n": 339,
+      "classes": {
+        "1": 21,
+        "2": 36,
+        "4": 3,
+        "5": 2,
+        "6": 277
+      },
+      "odn_q05_q50_q95_m": [
+        4.33,
+        13.6,
+        15.4
+      ]
+    },
+    "observed": "The operator's entrance photograph shows a glass gable on two round columns, pale truss, dark lettering on a triangular sign, a red directions strip, framed sliding doors, an arrow on the left pane, pale brick bands and louvres to the left. Six class 1 cloud returns on the west wall rise 7.33, 7.86, 8.43, 8.20, 7.60, 7.04 m ODN. Peak at 12.49 m along C0973 edge 0, close to the joint at 12.75 m. Adjacent paving about 4.3 m ODN.",
+    "change": "Replace both inherited flat canopies with one pitched trussed entrance on C0973 aligned at the joint. Retain the original paired shells and pier roof.",
+    "unknown": "Joint registration and projection inferred. Door height follows the lower inherited quay roadway at 0.38 m, using measured relief rather than the full EA offset. Closed glazing, upper offices and vent spacing approximate.",
+    "eye": [
+      -1106.356,
+      -103.694,
+      2.02
+    ],
+    "target": [
+      -1100.632,
+      -110.105,
+      3.15
+    ],
+    "fov": 74
+  },
+  "way/677239936": {
+    "title": "Town Quay, south half of Terminal 2 entrance pair",
+    "unit": "947",
+    "scope": "plan",
+    "face": "Town Quay",
+    "secondary": "https://www.openstreetmap.org/way/677239936",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Operator accessibility guide page 12, checked against EA 7 May 2024.",
+    "anchor": "RF12",
+    "reference": "RF12",
+    "url": "https://spectrumbreaks.co.uk/mobile/Red%20Funnel%20Accessibility.pdf#page=12",
+    "image_url": "https://spectrumbreaks.co.uk/mobile/Red%20Funnel%20Accessibility.pdf",
+    "author": "Red Funnel accessibility guide, via Spectrum Breaks",
+    "photo_sha256": "26de364c6d357d554d46dcc94c6de7806d72fa762930e615f8456c59815241cc",
+    "additional": [],
+    "front": 1,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4010_P_13093_20240507_20240507.laz"
+      ],
+      "n": 344,
+      "classes": {
+        "1": 6,
+        "2": 32,
+        "6": 306
+      },
+      "odn_q05_q50_q95_m": [
+        4.32,
+        13.8,
+        15.45
+      ]
+    },
+    "observed": "The operator's photograph shows the right-hand striped brick return beside the entrance. It does not show the commercial range beyond. Six class 1 cloud returns on the west wall rise 7.33, 7.86, 8.43, 8.20, 7.60, 7.04 m ODN. Peak at 12.49 m along C0973 edge 0, close to the joint at 12.75 m. Adjacent paving about 4.3 m ODN.",
+    "change": "Remove the second guessed flat canopy. Carry alternating brick and cream bands into the south half of the shared doorway on C0973, retaining the south shell.",
+    "unknown": "Joint registration and projection inferred. Door height follows the lower inherited quay roadway at 0.38 m, using measured relief rather than the full EA offset. Closed glazing, upper offices and vent spacing approximate.",
+    "eye": [
+      -1114.038,
+      -107.368,
+      2.02
+    ],
+    "target": [
+      -1102.798,
+      -113.9,
+      5.21
+    ],
+    "fov": 79
+  }
+}

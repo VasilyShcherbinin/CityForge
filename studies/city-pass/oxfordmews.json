@@ -1,0 +1,775 @@
+{
+  "way/345727074": {
+    "title": "Seafarers Court, north return and courtyard stores",
+    "unit": "1785",
+    "scope": "direct",
+    "face": "Unnamed service",
+    "secondary": "https://www.openstreetmap.org/way/345727074",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Property listings compared with EA 7 May 2024, Vantor 2 May 2025 and OS OpenMap Local 2026-10.",
+    "anchor": "SE3-14",
+    "reference": "SE3-14",
+    "url": "https://www.rightmove.co.uk/house-prices/details/9f776826-a9a9-4f0c-b580-f1ac8e68a9ae",
+    "image_url": "https://media.rightmove.co.uk/property-photo/772ac8ba5/114244010/772ac8ba56a1e6e2c4161b334ea55861.jpg",
+    "author": "Rightmove listing, Flat 25, 12 14 Seafarers Court, Queens Terrace, Southampton SO14 3SG",
+    "photo_sha256": "38882ff2ed8486d97446026214c1a35fe26b5d15ea9d1eb14501fa8b34744ce0",
+    "additional": [
+      {
+        "reference": "SE2-12",
+        "url": "https://www.rightmove.co.uk/house-prices/details/91ccf7f7-cf5f-49d2-9ba6-fc5d1d4fe563",
+        "image_url": "https://media.rightmove.co.uk/property-photo/15c94667e/154392839/15c94667efc66a3bc9de14028807111e.jpeg",
+        "author": "Rightmove listing, Flat 4, 12 14 Seafarers Court, Queens Terrace, Southampton SO14 3SG",
+        "photo_sha256": "33d5baf6059da6ef89c41cc289048b196ad959afc28cba94f1ff29ec6f05d8db"
+      },
+      {
+        "reference": "SE2-13",
+        "url": "https://www.rightmove.co.uk/house-prices/details/91ccf7f7-cf5f-49d2-9ba6-fc5d1d4fe563",
+        "image_url": "https://media.rightmove.co.uk/property-photo/6a387a94d/154392839/6a387a94d3ce369b26374d8167a09ef0.jpeg",
+        "author": "Rightmove listing, Flat 4, 12 14 Seafarers Court, Queens Terrace, Southampton SO14 3SG",
+        "photo_sha256": "197ee96e797fe862b4dad7a7679804496b85e005d9613a9560e53b44dd45e743"
+      },
+      {
+        "reference": "SE3-15",
+        "url": "https://www.rightmove.co.uk/house-prices/details/9f776826-a9a9-4f0c-b580-f1ac8e68a9ae",
+        "image_url": "https://media.rightmove.co.uk/property-photo/3127f8dfc/114244010/3127f8dfcb9d2ef79b479f8b001c76ce.jpg",
+        "author": "Rightmove listing, Flat 25, 12 14 Seafarers Court, Queens Terrace, Southampton SO14 3SG",
+        "photo_sha256": "9fc3e721b43386753c973009cfe33c8d809b0e55b68c4db92bee54edbe98f186"
+      },
+      {
+        "reference": "t130052-87877",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-155784.98059378835%2C6603267.673873668&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87877/130052",
+        "author": "Vantor via Esri World Imagery",
+        "photo_sha256": "0e19221ca984e97270627af8e8b99c8a76650360aba48857add71565d6ef760b",
+        "source": {
+          "OBJECTID": 2024103,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130052.95867874027,
+          87877.83205538966
+        ]
+      },
+      {
+        "reference": "SE11a1",
+        "url": "https://www.rightmove.co.uk/house-prices/details/fed4501a-d0b2-4e74-bc94-78b71bc5883e",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/3f8eeddda/168791516/3f8eeddda480b73eba60a7e5a0f7c563_max_656x437.jpeg",
+        "author": "Rightmove listing, Flat 3, 12 14 Seafarers Court, Queens Terrace, Southampton SO14 3SG",
+        "photo_sha256": "ac59fc4a508bc92e54d12bd053e73e6bf543fbf40a7fd8b1ebf08f81967cfd87"
+      },
+      {
+        "reference": "SE11a2",
+        "url": "https://www.rightmove.co.uk/house-prices/details/fed4501a-d0b2-4e74-bc94-78b71bc5883e",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/b12f1dea1/168791516/b12f1dea1094364a340766dd390f4403_max_656x437.jpeg",
+        "author": "Rightmove listing, Flat 3, 12 14 Seafarers Court, Queens Terrace, Southampton SO14 3SG",
+        "photo_sha256": "463da0f157fd98950e4ed721a05b5c22b222599267a81cc6c9f81b65faa91e0f"
+      },
+      {
+        "reference": "SE4a0",
+        "url": "https://www.rightmove.co.uk/house-prices/details/d9261f47-c506-4370-abb5-a26a997ccc2f",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/3127f8dfc/114258461/3127f8dfcb9d2ef79b479f8b001c76ce_max_656x437.jpg",
+        "author": "Rightmove listing, Flat 22, 12 14 Seafarers Court, Queens Terrace, Southampton SO14 3SG",
+        "photo_sha256": "a4c1a230133f624e722ce38f0ea350c877db45cf0078b47f096f5703dfda2904"
+      }
+    ],
+    "front": 1,
+    "height": 19.552,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4210_P_13093_20240507_20240507.laz"
+      ],
+      "n": 631,
+      "classes": {
+        "1": 58,
+        "2": 188,
+        "3": 1,
+        "4": 18,
+        "6": 366
+      },
+      "odn_q05_q50_q95_m": [
+        3.57,
+        11.52,
+        22.95
+      ]
+    },
+    "observed": "SE3-14 shows the slatted bin store left of the smaller bike store door, white plates, brick in a dark frame and pale square courtyard paving. SE2-12 places it across the garden beside the high return. EA resolves a 3.1 m store, courtyard near 0.27 m, a 19.55 m range towards Queen's Terrace and a higher rear roof box. The Flat 3 reverse view SE11a1 shows a red brick wing with horizontal window bands, louvres and dark frames. SE11a2 shows a grey leaf and white Bike Store sign. SE2-12 and SE3-15 show a brick garden wall, benches and planted strips beside the broken lawn.",
+    "change": "Remove the full-height mass in the court. Clip the building to a connected L with a low side return at the narrow junction. Rebuild dark cornices, paired dark openings, store slats, store labels, push bar, small planting pocket and pale paving. The Queen's Terrace frontage itself remains on the separate original site. Continue the red garden wall and greenery toward the bench, introduce a lawn and pale edging, reset the paving above sampled ground and give the wing dark horizontal glazing with louvred infills.",
+    "unknown": "Court, doors, window types and garden treatment have direct views. The upper light count, precise planting, height of the wall and bench placement are inferred. The narrow joint is treated as closed ground. The wider garden exceeds the study site.",
+    "eye": [
+      -639.145,
+      284.213,
+      5.596
+    ],
+    "target": [
+      -626.493,
+      282.412,
+      5.427
+    ],
+    "fov": 72,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C1785",
+        "street": "Unnamed service",
+        "area_m2": 129.541,
+        "overlap_m2": 58.469,
+        "fraction": 0.45135,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          730602
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            730602,
+            58.469
+          ]
+        ]
+      }
+    },
+    "solid_ring": [
+      [
+        -620.9351,
+        275.1029
+      ],
+      [
+        -621.911,
+        270.4971
+      ],
+      [
+        -625.1408,
+        271.0727
+      ],
+      [
+        -625.8881,
+        271.2123
+      ],
+      [
+        -626.2993,
+        268.9627
+      ],
+      [
+        -635.1188,
+        270.6219
+      ],
+      [
+        -639.6116,
+        271.3878
+      ],
+      [
+        -638.1474,
+        278.3128
+      ],
+      [
+        -627.6857,
+        276.3618
+      ],
+      [
+        -625.5241,
+        286.5855
+      ],
+      [
+        -618.9612,
+        285.1979
+      ],
+      [
+        -621.0895,
+        275.1317
+      ],
+      [
+        -620.9351,
+        275.1029
+      ]
+    ],
+    "extension": {
+      "survey": "EA P_13093 7 May 2024. Last returns 0.35 m inside redrawn envelope, above the building datum. Omit the joint.",
+      "returns": {
+        "high": {
+          "points": 507,
+          "classes": {
+            "1": 34,
+            "2": 6,
+            "4": 1,
+            "6": 466
+          },
+          "z_above_datum": [
+            19.35,
+            19.51,
+            19.65
+          ],
+          "median_error": 0.082
+        },
+        "stores": {
+          "points": 276,
+          "classes": {
+            "1": 5,
+            "6": 271
+          },
+          "z_above_datum": [
+            3.11,
+            3.14,
+            3.18
+          ],
+          "median_error": 0.023
+        }
+      },
+      "main_local": [
+        [
+          -3.62,
+          6.366
+        ],
+        [
+          13.884,
+          6.786
+        ],
+        [
+          13.884,
+          13.864
+        ],
+        [
+          9.33,
+          13.684
+        ],
+        [
+          0.358,
+          13.483
+        ],
+        [
+          0.421,
+          11.197
+        ],
+        [
+          -0.339,
+          11.179
+        ],
+        [
+          -3.618,
+          11.074
+        ]
+      ],
+      "added_m2": 95.166,
+      "removed_m2": 41.432
+    }
+  },
+  "way/183433990": {
+    "title": "Oxford Street rear court, eastern angled bay",
+    "unit": "1981",
+    "scope": "plan",
+    "face": "Unnamed service",
+    "secondary": "https://www.openstreetmap.org/way/183433990",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Property listings compared with EA 7 May 2024, Vantor 2 May 2025 and OS OpenMap Local 2026-10.",
+    "anchor": "t130052-87877",
+    "reference": "t130052-87877",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-155818.20339051465%2C6603359.99178242&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+    "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87877/130052",
+    "author": "Vantor via Esri World Imagery",
+    "photo_sha256": "0e19221ca984e97270627af8e8b99c8a76650360aba48857add71565d6ef760b",
+    "source": {
+      "OBJECTID": 2024103,
+      "SRC_DATE": 20250502,
+      "SRC_RES": 0.5,
+      "SRC_ACC": 8.47,
+      "SRC_DESC": "WV02",
+      "MinMapLevel": 12,
+      "MaxMapLevel": 19,
+      "NICE_NAME": "Vivid Advanced",
+      "DrawOrder": 80,
+      "SRC_DATE2": 1746144000000,
+      "NICE_DESC": "Vantor",
+      "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+      "ReleaseName": "Raster Basemaps 2025.R07"
+    },
+    "anchor_tiles": [
+      130052.74135738783,
+      87877.22817327373
+    ],
+    "additional": [],
+    "front": 3,
+    "height": 2.794,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4210_P_13093_20240507_20240507.laz"
+      ],
+      "n": 42,
+      "classes": {
+        "2": 1,
+        "3": 2,
+        "5": 39
+      },
+      "odn_q05_q50_q95_m": [
+        3.85,
+        6.44,
+        6.5
+      ]
+    },
+    "observed": "The aerial and EA resolve a short bay. Of 42 last returns, 39 are classified as high vegetation despite the planar cluster centred on 2.79 m. The bay sits at the east turn, angled to the neighbouring building. Mapped span 3.10 m with depth of only 4.67 m.",
+    "change": "Use the skewed plan with short north-east threshold, individual narrow fascia and ribs on the access face.",
+    "unknown": "OS generalisation omits this unit. No ground photo verifies finish, door or private use.",
+    "eye": [
+      -653.552,
+      340.333,
+      5.564
+    ],
+    "target": [
+      -651.606,
+      336.2,
+      5.025
+    ],
+    "fov": 67,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C1981",
+        "street": "Unnamed service",
+        "area_m2": 14.443,
+        "overlap_m2": 0.0,
+        "fraction": 0.0,
+        "nearest_m": 9.809,
+        "nearest_record": [
+          "SU_Building.shp",
+          730620
+        ],
+        "matches": []
+      }
+    }
+  },
+  "way/183433988": {
+    "title": "Oxford Street rear court, western angled bay",
+    "unit": "1987",
+    "scope": "plan",
+    "face": "Unnamed service",
+    "secondary": "https://www.openstreetmap.org/way/183433988",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Property listings compared with EA 7 May 2024, Vantor 2 May 2025 and OS OpenMap Local 2026-10.",
+    "anchor": "t130052-87877",
+    "reference": "t130052-87877",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-155828.6791483724%2C6603361.146600629&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+    "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87877/130052",
+    "author": "Vantor via Esri World Imagery",
+    "photo_sha256": "0e19221ca984e97270627af8e8b99c8a76650360aba48857add71565d6ef760b",
+    "source": {
+      "OBJECTID": 2024103,
+      "SRC_DATE": 20250502,
+      "SRC_RES": 0.5,
+      "SRC_ACC": 8.47,
+      "SRC_DESC": "WV02",
+      "MinMapLevel": 12,
+      "MaxMapLevel": 19,
+      "NICE_NAME": "Vivid Advanced",
+      "DrawOrder": 80,
+      "SRC_DATE2": 1746144000000,
+      "NICE_DESC": "Vantor",
+      "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+      "ReleaseName": "Raster Basemaps 2025.R07"
+    },
+    "anchor_tiles": [
+      130052.67283197487,
+      87877.22061922411
+    ],
+    "additional": [],
+    "front": 1,
+    "height": 2.771,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4210_P_13093_20240507_20240507.laz"
+      ],
+      "n": 48,
+      "classes": {
+        "2": 1,
+        "4": 1,
+        "6": 46
+      },
+      "odn_q05_q50_q95_m": [
+        6.37,
+        6.4,
+        6.45
+      ]
+    },
+    "observed": "The separate western end faces almost north below the gap. The diagonal east return is distinct on the aerial. EA records a near-flat roof and the plan is 5.2 m deep.",
+    "change": "Fit the bay independently of the oblique neighbour with grey top lip and darker shutter.",
+    "unknown": "The mapped plan and EA are the basis. OS omits the structure and there is no matching elevation.",
+    "eye": [
+      -655.535,
+      341.65,
+      5.378
+    ],
+    "target": [
+      -656.75,
+      337.411,
+      5.027
+    ],
+    "fov": 67,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C1987",
+        "street": "Unnamed service",
+        "area_m2": 16.657,
+        "overlap_m2": 0.0,
+        "fraction": 0.0,
+        "nearest_m": 7.212,
+        "nearest_record": [
+          "SU_Building.shp",
+          730602
+        ],
+        "matches": []
+      }
+    }
+  },
+  "way/183433992": {
+    "title": "Oxford Street rear court, southern end of diagonal row",
+    "unit": "2031",
+    "scope": "direct",
+    "face": "Unnamed service",
+    "secondary": "https://www.openstreetmap.org/way/183433992",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Property listings compared with EA 7 May 2024, Vantor 2 May 2025 and OS OpenMap Local 2026-10.",
+    "anchor": "SE12a0",
+    "additional": [
+      {
+        "reference": "SE12a4",
+        "url": "https://www.rightmove.co.uk/house-prices/details/9d404d7b-c0b8-424c-a8f8-d80b5cd876a7",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/bb068d5e7/130526024/bb068d5e784ddd145db667ae96009bdc_max_656x437.jpg",
+        "author": "Rightmove listing, 63, Oxford Street, Southampton SO14 3DL",
+        "photo_sha256": "c251fa1982ea6e09c82dc6da85467cb04fc4e7540f0c2e44e1e408a459ce12cf"
+      },
+      {
+        "reference": "SE12a1",
+        "url": "https://www.rightmove.co.uk/house-prices/details/9d404d7b-c0b8-424c-a8f8-d80b5cd876a7",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/bc90989c8/130526024/bc90989c8c765133208cf104d0d16eca_max_656x437.jpg",
+        "author": "Rightmove listing, 63, Oxford Street, Southampton SO14 3DL",
+        "photo_sha256": "96d0d96e2065f705c70386d5c9b086b2c36d37a939cf801b0105cb08a1702e04"
+      },
+      {
+        "reference": "SE16a0",
+        "url": "https://www.rightmove.co.uk/house-prices/details/77a7602a-cb79-46cd-bf79-2e5e5a6a14b3",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/f594c657f/111359567/f594c657fe670e57133c5b46ec3f9596_max_656x437.jpg",
+        "author": "Rightmove listing, 65, Oxford Street, Southampton SO14 3DL",
+        "photo_sha256": "30b9ac637146eff152697ce2cd2036efb483a7f69e1477324630a59c7676cb8a"
+      },
+      {
+        "reference": "t130052-87877",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-155817.90641031417%2C6603377.605992035&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87877/130052",
+        "author": "Vantor via Esri World Imagery",
+        "photo_sha256": "0e19221ca984e97270627af8e8b99c8a76650360aba48857add71565d6ef760b",
+        "source": {
+          "OBJECTID": 2024103,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130052.743300034,
+          87877.1129528759
+        ]
+      }
+    ],
+    "front": 0,
+    "height": 2.743,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4210_P_13093_20240507_20240507.laz"
+      ],
+      "n": 37,
+      "classes": {
+        "6": 37
+      },
+      "odn_q05_q50_q95_m": [
+        6.36,
+        6.4,
+        6.43
+      ]
+    },
+    "observed": "Right bay behind No 63. SE12a0 shows the right shutter and framed central lock below cream render and a dark coped roof. A pair of timber gates meets this corner. The garden view SE12a4 confirms a white rear door on this garage and the timber fence to its side.",
+    "change": "Rebuild the surveyed bay with a cream face, dark low brick course and trim, light shutter with 20 ribs, a single dark lock and a projecting lintel. Rebuild the exposed back leaf and timber gates at the threshold of the fenced garden.",
+    "unknown": "Paired alignment and order are based on OSM geometry, listing addresses and intervening paths. Garage ownership is unverified. Plinth depth and exact shutter spacing are estimated.",
+    "eye": [
+      -656.976,
+      340.351,
+      5.449
+    ],
+    "target": [
+      -652.942,
+      344.681,
+      5.137
+    ],
+    "fov": 76,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C2031",
+        "street": "Unnamed service",
+        "area_m2": 15.237,
+        "overlap_m2": 0.0,
+        "fraction": 0.0,
+        "nearest_m": 3.125,
+        "nearest_record": [
+          "SU_Building.shp",
+          730620
+        ],
+        "matches": []
+      }
+    },
+    "reference": "SE12a0",
+    "url": "https://www.rightmove.co.uk/house-prices/details/9d404d7b-c0b8-424c-a8f8-d80b5cd876a7",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/1cefc2710/130526024/1cefc27101fa4c84d730dbd128055883_max_656x437.jpg",
+    "author": "Rightmove listing, 63, Oxford Street, Southampton SO14 3DL",
+    "photo_sha256": "5ec02edef9a1cfd3b0dd9ec84e6f12791bf4afd22865346d80f5fbee0fb91be4"
+  },
+  "way/183433994": {
+    "title": "Oxford Street rear court, adjoining narrow bay",
+    "unit": "2045",
+    "scope": "direct",
+    "face": "Unnamed service",
+    "secondary": "https://www.openstreetmap.org/way/183433994",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Property listings compared with EA 7 May 2024, Vantor 2 May 2025 and OS OpenMap Local 2026-10.",
+    "anchor": "SE12a0",
+    "additional": [
+      {
+        "reference": "SE12a4",
+        "url": "https://www.rightmove.co.uk/house-prices/details/9d404d7b-c0b8-424c-a8f8-d80b5cd876a7",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/bb068d5e7/130526024/bb068d5e784ddd145db667ae96009bdc_max_656x437.jpg",
+        "author": "Rightmove listing, 63, Oxford Street, Southampton SO14 3DL",
+        "photo_sha256": "c251fa1982ea6e09c82dc6da85467cb04fc4e7540f0c2e44e1e408a459ce12cf"
+      },
+      {
+        "reference": "SE12a1",
+        "url": "https://www.rightmove.co.uk/house-prices/details/9d404d7b-c0b8-424c-a8f8-d80b5cd876a7",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/bc90989c8/130526024/bc90989c8c765133208cf104d0d16eca_max_656x437.jpg",
+        "author": "Rightmove listing, 63, Oxford Street, Southampton SO14 3DL",
+        "photo_sha256": "96d0d96e2065f705c70386d5c9b086b2c36d37a939cf801b0105cb08a1702e04"
+      },
+      {
+        "reference": "SE16a0",
+        "url": "https://www.rightmove.co.uk/house-prices/details/77a7602a-cb79-46cd-bf79-2e5e5a6a14b3",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/f594c657f/111359567/f594c657fe670e57133c5b46ec3f9596_max_656x437.jpg",
+        "author": "Rightmove listing, 65, Oxford Street, Southampton SO14 3DL",
+        "photo_sha256": "30b9ac637146eff152697ce2cd2036efb483a7f69e1477324630a59c7676cb8a"
+      },
+      {
+        "reference": "t130052-87877",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-155820.21928987812%2C6603381.624617293&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87877/130052",
+        "author": "Vantor via Esri World Imagery",
+        "photo_sha256": "0e19221ca984e97270627af8e8b99c8a76650360aba48857add71565d6ef760b",
+        "source": {
+          "OBJECTID": 2024103,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130052.72817072026,
+          87877.08666571282
+        ]
+      }
+    ],
+    "front": 0,
+    "height": 2.754,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4210_P_13093_20240507_20240507.laz"
+      ],
+      "n": 41,
+      "classes": {
+        "2": 3,
+        "4": 2,
+        "6": 36
+      },
+      "odn_q05_q50_q95_m": [
+        3.66,
+        6.42,
+        6.49
+      ]
+    },
+    "observed": "Left bay behind No 63a. SE12a0 shows this shutter to the left of the gated right end. The continuous dark roof trim spans the pair above a square central pier with a dark brick foot.",
+    "change": "Rebuild the surveyed bay with a cream face, dark low brick course and trim, light shutter with 20 ribs, a single dark lock and a projecting lintel.",
+    "unknown": "Paired alignment and order are based on OSM geometry, listing addresses and intervening paths. Garage ownership is unverified. Plinth depth and exact shutter spacing are estimated.",
+    "eye": [
+      -659.907,
+      346.043,
+      5.405
+    ],
+    "target": [
+      -653.977,
+      346.409,
+      5.161
+    ],
+    "fov": 69,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C2045",
+        "street": "Unnamed service",
+        "area_m2": 14.757,
+        "overlap_m2": 0.0,
+        "fraction": 0.0,
+        "nearest_m": 3.142,
+        "nearest_record": [
+          "SU_Building.shp",
+          730620
+        ],
+        "matches": []
+      }
+    },
+    "reference": "SE12a0",
+    "url": "https://www.rightmove.co.uk/house-prices/details/9d404d7b-c0b8-424c-a8f8-d80b5cd876a7",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/1cefc2710/130526024/1cefc27101fa4c84d730dbd128055883_max_656x437.jpg",
+    "author": "Rightmove listing, 63, Oxford Street, Southampton SO14 3DL",
+    "photo_sha256": "5ec02edef9a1cfd3b0dd9ec84e6f12791bf4afd22865346d80f5fbee0fb91be4"
+  },
+  "way/183433993": {
+    "title": "Oxford Street rear court, right bay behind No 64",
+    "unit": "2073",
+    "scope": "direct",
+    "face": "Unnamed service",
+    "secondary": "https://www.openstreetmap.org/way/183433993",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Property listings compared with EA 7 May 2024, Vantor 2 May 2025 and OS OpenMap Local 2026-10.",
+    "anchor": "SE16a0",
+    "additional": [
+      {
+        "reference": "SE16a1",
+        "url": "https://www.rightmove.co.uk/house-prices/details/77a7602a-cb79-46cd-bf79-2e5e5a6a14b3",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/f5eded0e2/111359567/f5eded0e27569c455ad8ec2c8eede543_max_656x437.jpg",
+        "author": "Rightmove listing, 65, Oxford Street, Southampton SO14 3DL",
+        "photo_sha256": "628f2abc8b8206b28521bc2d91ebb5fa3b84e606a9fe0d914889ef1a587fbc1f"
+      },
+      {
+        "reference": "SE12a0",
+        "url": "https://www.rightmove.co.uk/house-prices/details/9d404d7b-c0b8-424c-a8f8-d80b5cd876a7",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/1cefc2710/130526024/1cefc27101fa4c84d730dbd128055883_max_656x437.jpg",
+        "author": "Rightmove listing, 63, Oxford Street, Southampton SO14 3DL",
+        "photo_sha256": "5ec02edef9a1cfd3b0dd9ec84e6f12791bf4afd22865346d80f5fbee0fb91be4"
+      },
+      {
+        "reference": "t130052-87877",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-155825.71502146096%2C6603391.499459004&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87877/130052",
+        "author": "Vantor via Esri World Imagery",
+        "photo_sha256": "0e19221ca984e97270627af8e8b99c8a76650360aba48857add71565d6ef760b",
+        "source": {
+          "OBJECTID": 2024103,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130052.69222131389,
+          87877.02207109204
+        ]
+      }
+    ],
+    "front": 0,
+    "height": 2.736,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4210_P_13093_20240507_20240507.laz"
+      ],
+      "n": 42,
+      "classes": {
+        "6": 42
+      },
+      "odn_q05_q50_q95_m": [
+        6.37,
+        6.4,
+        6.44
+      ]
+    },
+    "observed": "Right bay behind No 64. SE16a0 shows both white ribbed doors and dark coping. The right bay faces the yard, separated by an open strip from the blank side of the next pair.",
+    "change": "Rebuild the surveyed bay with a cream face, dark low brick course and trim, light shutter with 20 ribs, a single dark lock and a projecting lintel.",
+    "unknown": "Paired alignment and order are based on OSM geometry, listing addresses and intervening paths. Garage ownership is unverified. Plinth depth and exact shutter spacing are estimated.",
+    "eye": [
+      -662.086,
+      349.296,
+      5.419
+    ],
+    "target": [
+      -657.912,
+      353.313,
+      5.156
+    ],
+    "fov": 67,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C2073",
+        "street": "Unnamed service",
+        "area_m2": 16.64,
+        "overlap_m2": 0.0,
+        "fraction": 0.0,
+        "nearest_m": 3.031,
+        "nearest_record": [
+          "SU_Building.shp",
+          730620
+        ],
+        "matches": []
+      }
+    },
+    "reference": "SE16a0",
+    "url": "https://www.rightmove.co.uk/house-prices/details/77a7602a-cb79-46cd-bf79-2e5e5a6a14b3",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/f594c657f/111359567/f594c657fe670e57133c5b46ec3f9596_max_656x437.jpg",
+    "author": "Rightmove listing, 65, Oxford Street, Southampton SO14 3DL",
+    "photo_sha256": "30b9ac637146eff152697ce2cd2036efb483a7f69e1477324630a59c7676cb8a"
+  }
+}

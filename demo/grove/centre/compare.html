@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Above Bar Street · CityForge</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f5f3ec;color:#1a383b;font:15px/1.55 system-ui}
+main{max-width:1550px;margin:auto;padding:2vh 3vw}
+header,nav,.toolbar,.links{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+header,.toolbar{justify-content:space-between}
+small{font:600 11px/1.4 monospace;color:#11615f;letter-spacing:1.7px}
+h1{font:38px/1.2 Georgia;margin:4px 0 12px;letter-spacing:-1px}
+a{color:#075f60;text-underline-offset:4px}
+button,select,.open{font:inherit;font-weight:550;color:#184d4d;border:1px solid #b3c8c4;background:#ffffff90;padding:8px 13px;border-radius:6px;cursor:pointer;max-width:58vw}
+.open,button[aria-pressed=true]{background:#0c605e;border-color:#0c605e;color:white;text-decoration:none}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0}
+figure{margin:0;position:relative}
+img{width:100%;max-height:59vh;display:block;object-fit:contain;background:#162f36;border-radius:5px}
+figcaption{position:absolute;top:10px;left:10px;color:#fff;background:#0c252be8;font-size:13px;font-weight:600;padding:5px 10px;border-radius:4px}
+p{margin:7px 0;max-width:90ch}
+#grade{font-weight:600;color:#126660}
+.links{gap:19px;margin:10px 0}
+footer{margin-top:16px;padding-top:10px;border-top:1px solid #c3d2cf;color:#526866;font-size:13px}
+@media(max-width:780px){.pair{grid-template-columns:1fr}h1{font-size:30px}header,nav,.toolbar{gap:6px}button,select,.open{padding:7px}main{padding:12px}}
+</style>
+<main>
+<header>
+<div><small>CITYFORGE / SOUTHAMPTON</small><h1>Above Bar Street</h1></div>
+<nav><button id="prev" aria-label="Previous building">←</button><select id="sites" aria-label="Building"></select><button id="next" aria-label="Next building">→</button></nav>
+<a id="viewer" class="open">Explore in 3D ↗</a>
+</header>
+<section class="pair">
+<figure><a id="original"><img id="a" alt="SurveyTower02 before this pass"></a><figcaption>Before · SurveyTower02</figcaption></figure>
+<figure><a id="revised"><img id="b" alt="Updated Three.js rendering"></a><figcaption>After · Centre01</figcaption></figure>
+</section>
+<div class="toolbar"><nav><button id="front">Front</button><button id="side">Oblique</button><button id="row">Parade</button><button id="tudor">Tudor Buildings</button><button id="bank">90–96</button><button id="roof">Roofline</button></nav>
+<div id="grade"></div></div>
+<div id="notes"><p id="reason"></p><p id="limits"></p>
+<div class="links"><a id="ref" target="_blank" rel="noopener">Reference photograph ↗</a><a id="study">Evidence notes</a><a id="record">Building audit</a></div></div>
+<footer>Both frames use the same camera and lighting. Grades apply to the reviewed public elevation in the photographed period. The scenes combine different trading dates. Use ← and → to change buildings. Click a frame for full resolution.
+<br>Map © OpenStreetMap contributors · Elevation © Environment Agency 2022, OGL v3 · CC0 scans from Poly Haven and ambientCG</footer>
+</main>
+<script>
+const data=__REVIEWS__, $=id=>document.getElementById(id);
+let view='front';
+const select=$('sites');
+data.forEach(({label,key},i)=>select.add(new Option((i+1)+' / '+data.length+' · '+label,key)));
+function show(mode){
+  view=mode;
+  const item=data[select.selectedIndex],key=item.key;
+  const group=view==='row'||view==='roof'||view==='tudor'||view==='bank';
+  const name=group?(view==='row'?'Parade':view==='tudor'?'Tudor':view==='bank'?'Bank':'Rooftops'):key+(view==='side'?'-side':'');
+  history.replaceState(null,'','#'+name);
+  $('a').src=$('original').href='before/'+name+'.jpg';
+  $('b').src=$('revised').href='after/'+name+'.jpg';
+  $('viewer').href='index.html#'+name;
+  for(const id of ['front','side','row','tudor','bank','roof'])$(id).setAttribute('aria-pressed',view===id);
+  $('grade').textContent=group?'Above Bar · street context':item.label+' · '+(item.grade==='P'?'Photographically Matched':'Recognisable');
+  $('notes').hidden=group;
+  $('ref').href=item.url;
+  $('study').href='../../../studies/city-centre/three/'+key+'.md';
+  $('record').href='../../quality/ThreeCentre01/index.html#'+item.id;
+  $('reason').textContent=item.reason;
+  $('limits').textContent=item.limits;
+}
+for(const id of ['front','side','row','tudor','bank','roof'])$(id).onclick=()=>show(id);
+select.onchange=()=>show(view==='side'?view:'front');
+function step(n){select.selectedIndex=(select.selectedIndex+n+data.length)%data.length;select.onchange()}
+$('prev').onclick=()=>step(-1);
+$('next').onclick=()=>step(1);
+onkeydown=e=>{if(e.target!==select){if(e.key==='ArrowLeft')step(-1);if(e.key==='ArrowRight')step(1)}};
+const key=location.hash.slice(1);
+select.selectedIndex=Math.max(0,data.findIndex(x=>x.key===key.replace(/-side$/,'')));
+show(key==='Bank'?'bank':key==='Tudor'?'tudor':key==='Rooftops'?'roof':key==='Parade'?'row':key.endsWith('-side')?'side':'front');
+</script>
+</html>

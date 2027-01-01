@@ -1,0 +1,592 @@
+{
+  "way/184121079": {
+    "title": "Westgate Street, short north garage row behind Nos 1 and 2",
+    "unit": "2011",
+    "scope": "direct",
+    "face": "Westgate Street",
+    "secondary": "https://www.openstreetmap.org/way/184121079",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Property listings compared with EA 7 May 2024, Vantor 2 May 2025 and OS OpenMap Local 2026-10.",
+    "anchor": "WE2-20",
+    "reference": "WE2-20",
+    "url": "https://www.rightmove.co.uk/house-prices/details/48305676-8efb-499f-9d0f-bba5262c3dd6",
+    "image_url": "https://media.rightmove.co.uk/property-photo/8ed8373c3/163525268/8ed8373c328747fd4f5f1455f23f1275.jpeg",
+    "author": "Rightmove listing, 2, Westgate Street, Southampton SO14 2AY",
+    "photo_sha256": "c95f08cbadaa3fba1d2c9f1865414e6a7f8b9095dc7f93406fdac467e560dae9",
+    "additional": [
+      {
+        "reference": "WE2-18",
+        "url": "https://www.rightmove.co.uk/house-prices/details/48305676-8efb-499f-9d0f-bba5262c3dd6",
+        "image_url": "https://media.rightmove.co.uk/property-photo/0d98eb90d/163525268/0d98eb90d168cf14a80fea3e47af884c.jpeg",
+        "author": "Rightmove listing, 2, Westgate Street, Southampton SO14 2AY",
+        "photo_sha256": "d299e4a911d59748ae30a9ec1364ef21e8504c055b76d5cbc0e3622a9793333c"
+      },
+      {
+        "reference": "WE1-12",
+        "url": "https://www.rightmove.co.uk/house-prices/details/f77fe3f6-1faf-48d7-b390-f64f056599e7",
+        "image_url": "https://media.rightmove.co.uk/property-photo/3abf88bd0/112401884/3abf88bd05800ef78faafd4c784ae346.jpeg",
+        "author": "Rightmove listing, 1, Westgate Street, Southampton SO14 2AY",
+        "photo_sha256": "1fa7f05bd43f8531cb052ac6f65794933fa82d77d577cac133fc4aa144cc19dd"
+      },
+      {
+        "reference": "BG4_3",
+        "url": "https://www.onthemarket.com/details/13338476/",
+        "image_url": "https://media.onthemarket.com/properties/13338476/1448513172/image-3-1024x1024.jpg",
+        "author": "Franklinallan via OnTheMarket",
+        "photo_sha256": "b7dce0180875d0111c7dce3c40478eb4366288b337ff4203210ee389d0590fde"
+      },
+      {
+        "reference": "BG4_6",
+        "url": "https://www.onthemarket.com/details/13338476/",
+        "image_url": "https://media.onthemarket.com/properties/13338476/1448513172/image-6-1024x1024.jpg",
+        "author": "Franklinallan via OnTheMarket",
+        "photo_sha256": "19eb765510bb95cdfdb1f75c0cb0bf4b4ac0bb4b92600cdccf8ad576ad492107"
+      },
+      {
+        "reference": "t130047-87877",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156557.73059330176%2C6603376.730877075&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87877/130047",
+        "author": "Vantor via Esri World Imagery",
+        "photo_sha256": "1402d8e9dca9487a88d32fa6559db84ffafd82e2c15a6a16c069f92d733375ea",
+        "source": {
+          "OBJECTID": 2024087,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130047.90386422923,
+          87877.11867729363
+        ]
+      }
+    ],
+    "front": 1,
+    "height": 3.491,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4010_P_13093_20240507_20240507.laz"
+      ],
+      "n": 233,
+      "classes": {
+        "2": 6,
+        "3": 2,
+        "4": 18,
+        "6": 207
+      },
+      "odn_q05_q50_q95_m": [
+        7.24,
+        9.47,
+        10.08
+      ]
+    },
+    "observed": "Patios of both 1 and 2 face this low tiled ridge and each has a dark rear access door. No 2 has a stepped, railed approach and soldier course. The view from 4 Bugle shows the same short roof across the court from the longer run. EA gives a distinctly off-centre crest. OS merges the houses and omits the detached rank, retained here on both photographic and height evidence.",
+    "change": "Fit the 12 m short ridge separately. Face four white sectional bays south into the service court with narrow piers and locks. Add two flush timber doors, short stair railing and downpipe to the patio side. The soil and pavement height break at the northern yard is measured in the cloud.",
+    "unknown": "The visible white doors in BG4_6 are the court precedent. Exact bay widths, panel counts, step positions and individual garage allocation remain inferred.",
+    "eye": [
+      -1120.579,
+      331.926,
+      8.597
+    ],
+    "target": [
+      -1118.5,
+      338.606,
+      8.136
+    ],
+    "fov": 97,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C2011",
+        "street": "Unnamed service",
+        "area_m2": 67.191,
+        "overlap_m2": 0.0,
+        "fraction": 0.0,
+        "nearest_m": 1.425,
+        "nearest_record": [
+          "SU_Building.shp",
+          730546
+        ],
+        "matches": []
+      }
+    }
+  },
+  "way/184121074": {
+    "title": "Westgate Street back court, stepped two-storey pair",
+    "unit": "2023",
+    "scope": "plan",
+    "face": "Westgate Street",
+    "secondary": "https://www.openstreetmap.org/way/184121074",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Property listings compared with EA 7 May 2024, Vantor 2 May 2025 and OS OpenMap Local 2026-10.",
+    "anchor": "t130047-87877",
+    "reference": "t130047-87877",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156594.21004330408%2C6603380.260798482&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+    "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87877/130047",
+    "author": "Vantor via Esri World Imagery",
+    "photo_sha256": "1402d8e9dca9487a88d32fa6559db84ffafd82e2c15a6a16c069f92d733375ea",
+    "source": {
+      "OBJECTID": 2024087,
+      "SRC_DATE": 20250502,
+      "SRC_RES": 0.5,
+      "SRC_ACC": 8.47,
+      "SRC_DESC": "WV02",
+      "MinMapLevel": 12,
+      "MaxMapLevel": 19,
+      "NICE_NAME": "Vivid Advanced",
+      "DrawOrder": 80,
+      "SRC_DATE2": 1746144000000,
+      "NICE_DESC": "Vantor",
+      "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+      "ReleaseName": "Raster Basemaps 2025.R07"
+    },
+    "anchor_tiles": [
+      130047.66524002561,
+      87877.09558690482
+    ],
+    "additional": [
+      {
+        "reference": "BG4_3",
+        "url": "https://www.onthemarket.com/details/13338476/",
+        "image_url": "https://media.onthemarket.com/properties/13338476/1448513172/image-3-1024x1024.jpg",
+        "author": "Franklinallan via OnTheMarket",
+        "photo_sha256": "b7dce0180875d0111c7dce3c40478eb4366288b337ff4203210ee389d0590fde"
+      },
+      {
+        "reference": "CW5-0",
+        "url": "https://www.rightmove.co.uk/house-prices/details/0b8ed16e-30ce-4a55-9cfc-36b14cd13b19",
+        "image_url": "https://media.rightmove.co.uk/property-photo/3cac3a2a5/5906724/3cac3a2a5917e3dbf8fab2170f0de972.jpg",
+        "author": "Rightmove listing, 5, Merchants Walk, Southampton SO14 2AS",
+        "photo_sha256": "048cf0790e0d107e7790229ef7d0f7b4f4cb6cb8346701c156bcdd2fb9bd56d6"
+      },
+      {
+        "reference": "WE2-17",
+        "url": "https://www.rightmove.co.uk/house-prices/details/48305676-8efb-499f-9d0f-bba5262c3dd6",
+        "image_url": "https://media.rightmove.co.uk/property-photo/a03c47f95/163525268/a03c47f95b6f7633fa0c1a0725f5ea9d.jpeg",
+        "author": "Rightmove listing, 2, Westgate Street, Southampton SO14 2AY",
+        "photo_sha256": "9efb144d545d963488ed165df97b061f1f20d52dae895cde33005189a61c562e"
+      }
+    ],
+    "front": 3,
+    "height": 7.106,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4010_P_13093_20240507_20240507.laz"
+      ],
+      "n": 284,
+      "classes": {
+        "1": 26,
+        "2": 14,
+        "4": 10,
+        "6": 234
+      },
+      "odn_q05_q50_q95_m": [
+        6.31,
+        12.48,
+        13.26
+      ]
+    },
+    "observed": "The plan steps inward on the east on both faces, with separately measured EA slopes continuing above both halves. Only a small section of this roofline can be picked out behind the three-storey cross range from 4 Bugle. The sales photographs for No 2 face a different part of the same development.",
+    "change": "Construct paired two-storey elevations on the two setbacks, dark rectangular window surrounds, timber projections and separate shaded entrances. The rear openings follow the uneven garden wall line.",
+    "unknown": "Plan and roof verified. Window positions, door sides, brick finish and even the number of entrances on the north side are typological. No numbered street match.",
+    "eye": [
+      -1134.599,
+      356.139,
+      9.173
+    ],
+    "target": [
+      -1140.135,
+      344.474,
+      9.554
+    ],
+    "fov": 80,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C2023",
+        "street": "Westgate Street",
+        "area_m2": 72.662,
+        "overlap_m2": 54.399,
+        "fraction": 0.74867,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          730546
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            730546,
+            54.399
+          ]
+        ]
+      }
+    }
+  },
+  "way/184121075": {
+    "title": "Westgate Street, tall east gable above the short garage row",
+    "unit": "2024",
+    "scope": "direct",
+    "face": "Westgate Street",
+    "secondary": "https://www.openstreetmap.org/way/184121075",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Property listings compared with EA 7 May 2024, Vantor 2 May 2025 and OS OpenMap Local 2026-10.",
+    "anchor": "BG4_3",
+    "reference": "BG4_3",
+    "url": "https://www.onthemarket.com/details/13338476/",
+    "image_url": "https://media.onthemarket.com/properties/13338476/1448513172/image-3-1024x1024.jpg",
+    "author": "Franklinallan via OnTheMarket",
+    "photo_sha256": "b7dce0180875d0111c7dce3c40478eb4366288b337ff4203210ee389d0590fde",
+    "additional": [
+      {
+        "reference": "WE2-18",
+        "url": "https://www.rightmove.co.uk/house-prices/details/48305676-8efb-499f-9d0f-bba5262c3dd6",
+        "image_url": "https://media.rightmove.co.uk/property-photo/0d98eb90d/163525268/0d98eb90d168cf14a80fea3e47af884c.jpeg",
+        "author": "Rightmove listing, 2, Westgate Street, Southampton SO14 2AY",
+        "photo_sha256": "d299e4a911d59748ae30a9ec1364ef21e8504c055b76d5cbc0e3622a9793333c"
+      },
+      {
+        "reference": "WE2-20",
+        "url": "https://www.rightmove.co.uk/house-prices/details/48305676-8efb-499f-9d0f-bba5262c3dd6",
+        "image_url": "https://media.rightmove.co.uk/property-photo/8ed8373c3/163525268/8ed8373c328747fd4f5f1455f23f1275.jpeg",
+        "author": "Rightmove listing, 2, Westgate Street, Southampton SO14 2AY",
+        "photo_sha256": "c95f08cbadaa3fba1d2c9f1865414e6a7f8b9095dc7f93406fdac467e560dae9"
+      },
+      {
+        "reference": "t130047-87877",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156574.49505338172%2C6603380.615401288&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87877/130047",
+        "author": "Vantor via Esri World Imagery",
+        "photo_sha256": "1402d8e9dca9487a88d32fa6559db84ffafd82e2c15a6a16c069f92d733375ea",
+        "source": {
+          "OBJECTID": 2024087,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130047.79420232546,
+          87877.09326733004
+        ]
+      }
+    ],
+    "front": 8,
+    "height": 10.394,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4010_P_13093_20240507_20240507.laz"
+      ],
+      "n": 341,
+      "classes": {
+        "1": 31,
+        "2": 3,
+        "4": 4,
+        "6": 303
+      },
+      "odn_q05_q50_q95_m": [
+        10.72,
+        15.59,
+        16.53
+      ]
+    },
+    "observed": "BG4_3 looks west up the service court. Beyond the short garage roof is a high stock-brick end with a thin dark rake, high horizontal slit above a divided pair on the right and a long plain left cheek. The garden view at 2 Westgate shows the lower opening over the garage abutment. EA maps the strong east-west crest and extended north pitch.",
+    "change": "Model the 10.39 m asymmetric gable over the garage and set the upper slot and divided window to its right. Carry the lower roof down towards the adjoining two-storey house. Put the wider domestic lights on the south side. Gable camera deliberately looks above C2011, which occludes the base as in BG4_3.",
+    "unknown": "Court gate, exact south lights, west entrance location and areas screened by the garage and planted boundary are inferred.",
+    "eye": [
+      -1108.761,
+      344.784,
+      12.964
+    ],
+    "target": [
+      -1125.053,
+      342.814,
+      13.021
+    ],
+    "fov": 66,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C2024",
+        "street": "Westgate Street",
+        "area_m2": 86.342,
+        "overlap_m2": 71.377,
+        "fraction": 0.82668,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          730546
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            730546,
+            71.377
+          ]
+        ]
+      }
+    }
+  },
+  "way/184121096": {
+    "title": "Cuckoo Lane and Westgate back court, northern end gable",
+    "unit": "2028",
+    "scope": "plan",
+    "face": "Cuckoo Lane",
+    "secondary": "https://www.openstreetmap.org/way/184121096",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Property listings compared with EA 7 May 2024, Vantor 2 May 2025 and OS OpenMap Local 2026-10.",
+    "anchor": "t130047-87877",
+    "reference": "t130047-87877",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156611.10609975996%2C6603382.013262636&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+    "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87877/130047",
+    "author": "Vantor via Esri World Imagery",
+    "photo_sha256": "1402d8e9dca9487a88d32fa6559db84ffafd82e2c15a6a16c069f92d733375ea",
+    "source": {
+      "OBJECTID": 2024087,
+      "SRC_DATE": 20250502,
+      "SRC_RES": 0.5,
+      "SRC_ACC": 8.47,
+      "SRC_DESC": "WV02",
+      "MinMapLevel": 12,
+      "MaxMapLevel": 19,
+      "NICE_NAME": "Vivid Advanced",
+      "DrawOrder": 80,
+      "SRC_DATE2": 1746144000000,
+      "NICE_DESC": "Vantor",
+      "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+      "ReleaseName": "Raster Basemaps 2025.R07"
+    },
+    "anchor_tiles": [
+      130047.55471730622,
+      87877.08412345448
+    ],
+    "additional": [
+      {
+        "reference": "CW5-0",
+        "url": "https://www.rightmove.co.uk/house-prices/details/0b8ed16e-30ce-4a55-9cfc-36b14cd13b19",
+        "image_url": "https://media.rightmove.co.uk/property-photo/3cac3a2a5/5906724/3cac3a2a5917e3dbf8fab2170f0de972.jpg",
+        "author": "Rightmove listing, 5, Merchants Walk, Southampton SO14 2AS",
+        "photo_sha256": "048cf0790e0d107e7790229ef7d0f7b4f4cb6cb8346701c156bcdd2fb9bd56d6"
+      },
+      {
+        "reference": "BG4_3",
+        "url": "https://www.onthemarket.com/details/13338476/",
+        "image_url": "https://media.onthemarket.com/properties/13338476/1448513172/image-3-1024x1024.jpg",
+        "author": "Franklinallan via OnTheMarket",
+        "photo_sha256": "b7dce0180875d0111c7dce3c40478eb4366288b337ff4203210ee389d0590fde"
+      },
+      {
+        "reference": "WE2-19",
+        "url": "https://www.rightmove.co.uk/house-prices/details/48305676-8efb-499f-9d0f-bba5262c3dd6",
+        "image_url": "https://media.rightmove.co.uk/property-photo/4c464b105/163525268/4c464b105492a8256d8f5ee6eec37ada.jpeg",
+        "author": "Rightmove listing, 2, Westgate Street, Southampton SO14 2AY",
+        "photo_sha256": "7f02e68dfee8844a07339576f6292f65893257f1b8e5faa002561c0c9c3e5aae"
+      }
+    ],
+    "front": 2,
+    "height": 10.04,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4010_P_13093_20240507_20240507.laz"
+      ],
+      "n": 219,
+      "classes": {
+        "1": 57,
+        "2": 1,
+        "4": 15,
+        "6": 145,
+        "7": 1
+      },
+      "odn_q05_q50_q95_m": [
+        6.42,
+        14.97,
+        15.96
+      ]
+    },
+    "observed": "The Vantor outline and 2024 cloud place a third-storey end at the north of the lane beside a distinctly lower east connector. CW5-0 is the southern end of this line of houses with stacked timber oriels and small lower lights. It does not identify the north elevation.",
+    "change": "Restore the separate low return on the east and orient the pitched block along the lane. Continue the timber projections, stock brick and barred lower lights from the photographed south end, with the raised entrance off the back court.",
+    "unknown": "No direct frontal photograph. Stoop, door and window positions, oriel count and flat lid to the link are inferred. Keep separate from the confirmed southern end.",
+    "eye": [
+      -1155.48,
+      359.426,
+      9.6
+    ],
+    "target": [
+      -1151.723,
+      347.046,
+      10.807
+    ],
+    "fov": 64,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C2028",
+        "street": "Cuckoo Lane",
+        "area_m2": 52.604,
+        "overlap_m2": 44.291,
+        "fraction": 0.84197,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          730546
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            730546,
+            44.291
+          ]
+        ]
+      }
+    }
+  },
+  "way/184121085": {
+    "title": "Westgate Street, east flank at No 2 patio",
+    "unit": "2062",
+    "scope": "direct",
+    "face": "Westgate Street",
+    "secondary": "https://www.openstreetmap.org/way/184121085",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Property listings compared with EA 7 May 2024, Vantor 2 May 2025 and OS OpenMap Local 2026-10.",
+    "anchor": "WE2-17",
+    "reference": "WE2-17",
+    "url": "https://www.rightmove.co.uk/house-prices/details/48305676-8efb-499f-9d0f-bba5262c3dd6",
+    "image_url": "https://media.rightmove.co.uk/property-photo/a03c47f95/163525268/a03c47f95b6f7633fa0c1a0725f5ea9d.jpeg",
+    "author": "Rightmove listing, 2, Westgate Street, Southampton SO14 2AY",
+    "photo_sha256": "9efb144d545d963488ed165df97b061f1f20d52dae895cde33005189a61c562e",
+    "additional": [
+      {
+        "reference": "WE2-18",
+        "url": "https://www.rightmove.co.uk/house-prices/details/48305676-8efb-499f-9d0f-bba5262c3dd6",
+        "image_url": "https://media.rightmove.co.uk/property-photo/0d98eb90d/163525268/0d98eb90d168cf14a80fea3e47af884c.jpeg",
+        "author": "Rightmove listing, 2, Westgate Street, Southampton SO14 2AY",
+        "photo_sha256": "d299e4a911d59748ae30a9ec1364ef21e8504c055b76d5cbc0e3622a9793333c"
+      },
+      {
+        "reference": "WE2-20",
+        "url": "https://www.rightmove.co.uk/house-prices/details/48305676-8efb-499f-9d0f-bba5262c3dd6",
+        "image_url": "https://media.rightmove.co.uk/property-photo/8ed8373c3/163525268/8ed8373c328747fd4f5f1455f23f1275.jpeg",
+        "author": "Rightmove listing, 2, Westgate Street, Southampton SO14 2AY",
+        "photo_sha256": "c95f08cbadaa3fba1d2c9f1865414e6a7f8b9095dc7f93406fdac467e560dae9"
+      },
+      {
+        "reference": "BG4_3",
+        "url": "https://www.onthemarket.com/details/13338476/",
+        "image_url": "https://media.onthemarket.com/properties/13338476/1448513172/image-3-1024x1024.jpg",
+        "author": "Franklinallan via OnTheMarket",
+        "photo_sha256": "b7dce0180875d0111c7dce3c40478eb4366288b337ff4203210ee389d0590fde"
+      },
+      {
+        "reference": "t130047-87877",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156573.68854326438%2C6603392.495870453&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87877/130047",
+        "author": "Vantor via Esri World Imagery",
+        "photo_sha256": "1402d8e9dca9487a88d32fa6559db84ffafd82e2c15a6a16c069f92d733375ea",
+        "source": {
+          "OBJECTID": 2024087,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130047.79947797612,
+          87877.01555323366
+        ]
+      }
+    ],
+    "front": 3,
+    "height": 7.47,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4010_P_13093_20240507_20240507.laz"
+      ],
+      "n": 139,
+      "classes": {
+        "1": 3,
+        "4": 3,
+        "6": 133
+      },
+      "odn_q05_q50_q95_m": [
+        11.94,
+        12.85,
+        13.67
+      ]
+    },
+    "observed": "The paved patio at 2 Westgate is enclosed on its west by a two-storey brick flank. WE2-17 shows one dark upper light, a pale vertical return, a shallow blocked opening under a soldier lintel and rail beside the steps down to the garage. The taller cross gable rises beyond this wall and is a separate plot.",
+    "change": "Continue the pitched north-south roof across this rear portion and keep the patio flank mostly blind. Pick out the lintel, brick infill, pale edge strip and upper frame. Keep the gravel inset, slab paving at 6.86 m ODN and border planting inside No 2 private court. On the west retain a separate timber garden bay.",
+    "unknown": "No full view from west. Exact width of infilled opening, west windows, and planting species inferred. EA court returns near 6.85 m. The north-facing numbered street front is another record.",
+    "eye": [
+      -1118.14,
+      346.196,
+      8.859
+    ],
+    "target": [
+      -1124.695,
+      350.167,
+      9.084
+    ],
+    "fov": 79,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C2062",
+        "street": "Westgate Street",
+        "area_m2": 41.021,
+        "overlap_m2": 41.021,
+        "fraction": 1.0,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          730546
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            730546,
+            41.021
+          ]
+        ]
+      }
+    }
+  }
+}

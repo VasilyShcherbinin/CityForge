@@ -1,0 +1,85 @@
+{
+ "way/30914416": {
+  "title": "Carnival House, West Quay Road and Harbour Parade",
+  "scope": "direct",
+  "url": "https://www.geograph.org.uk/photo/7884954",
+  "secondary": "https://www.opsstructures.co.uk/projects/carnivalhq",
+  "artist": "https://www.christophertippingstudio.co.uk/home/carnivalbuilding",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Carnival_Headquarters%2C_Southampton_-_geograph.org.uk_-_7884954.jpg",
+  "sha256": "d5b9b6d62a79dfc60780250dc14956fcd5b609eadfa40fb83ff7b6c4df87125b",
+  "credit": "Geograph 7884954 via Wikimedia Commons",
+  "additional": [
+   {
+    "image_url": "https://images.squarespace-cdn.com/content/v1/60a7db175b5c3643c45bf4cc/1632582020040-M4TCYCE0U7H1S0A8HXQF/Carnival+HQ+Image+1.jpg",
+    "sha256": "5ae6cb92a7404edbf30278155124ed45f3b2898465fa22b07b6df0ddea37f269",
+    "credit": "OPS Structural Engineering"
+   },
+   {
+    "image_url": "https://images.squarespace-cdn.com/content/v1/60a7db175b5c3643c45bf4cc/1632581971628-QYPM1P7T1OR07P3PSJX7/Carnival+3D+view.jpg",
+    "sha256": "0231036d834c8cda9a50b49b128b316750ae001e80b3951d3f6866634896b3ef",
+    "credit": "OPS Structural Engineering, atrium section"
+   },
+   {
+    "image_url": "https://images.squarespace-cdn.com/content/v1/651698cccdba01348b6fa7ae/1709210664960-5N7OCBEK3U3K1SLY0DTV/1.jpg",
+    "sha256": "ed172321c8174a9c38562cb7056d2fc480dff14799fc66c1e8a8742000cd87b4",
+    "credit": "Christopher Tipping Studio"
+   },
+   {
+    "image_url": "https://images.squarespace-cdn.com/content/v1/651698cccdba01348b6fa7ae/1709210728735-F09QLXGKWTQLDPL2MCZY/3.jpg",
+    "sha256": "1a89e636ecd08f0553ac60acee1f5d267f57f7db24a1cb46c05c1a297791ae08",
+    "credit": "Christopher Tipping Studio"
+   }
+  ],
+  "rights": "Image references only. Photos and engineering drawings not redistributed.",
+  "face": "Harbour Parade entrance and West Quay Road corner",
+  "era": "Completed headquarters. Construction, entrance treatment and later street views. No single photographic date assumed.",
+  "eye": [
+   -1328.814,
+   568.721,
+   5.06
+  ],
+  "target": [
+   -1321.545,
+   636.583,
+   13.42
+  ],
+  "fov": 81,
+  "observed": "Five office levels above a pale raised base. Silver layered solar screens, dark curtain wall piers, a stepped glazed corner and vertical steel columns around the entrance. Pale wave-textured stone cheeks frame the atrium. Three flags and a short stepped approach. OPS section shows a covered atrium above ground-height survey readings.",
+  "change": "Follow the angled plot and six short turns. Open the entrance behind a curved canopy and column row. Articulate five storeys with separate layered fins, irregular engraved shadow bands and a ribbed glazed roof over the atrium.",
+  "unknown": "Interior and basement not shown. Low grid values beneath the atrium conflict with a continuous glass roof in the photographs. Rear doors, grille rhythm and side joints estimated.",
+  "aerial": {
+   "coords": [
+    260091.4059724629,
+    175747.5385500108
+   ],
+   "bng": [
+    441626.38910332095,
+    111503.08503526659
+   ],
+   "key": "way/30914416",
+   "tiles": [
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175747/260090",
+     "file": "175747-260090.jpg",
+     "sha": "db582fcf2d3173a09418403c97af95ec94d194cfc892e0a7b7180287bf374daf"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175747/260091",
+     "file": "175747-260091.jpg",
+     "sha": "42c839132703bb68733b2483425e2032d67d5934d35824d18a4b16ff7444fcef"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175748/260090",
+     "file": "175748-260090.jpg",
+     "sha": "ade46aeb8089053e2aba7961a1b36fabb58e06f030b753ebc7c8c1f4954671ac"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175748/260091",
+     "file": "175748-260091.jpg",
+     "sha": "868ff7b222fd95b9cdf2d3a6674060f6dc3923b49e2a511a8b6530c39b65a0ba"
+    }
+   ],
+   "metadata": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156894.1877408376%2C6603888.7675919635&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false"
+  }
+ }
+}

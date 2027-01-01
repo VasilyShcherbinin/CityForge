@@ -1,0 +1,149 @@
+{
+  "way/184121076": {
+    "title": "The Bugle, 1A Bugle Street",
+    "scope": "direct",
+    "url": "https://www.geograph.org.uk/photo/4736455",
+    "secondary": "https://www.geograph.org.uk/photo/6200602",
+    "author": "Stephen Craven and Rob Farrow",
+    "observed": "Five bays stand behind a deep six-column terrace. Shallow fan mouldings, quoins, ironwork above a retaining wall, paired stacks and a raised central attic are visible. The railings turn at the corner beside the street lamp.",
+    "change": "Replace the full-height brick extrusion with three main volumes, attic, return, column bases, cornices and two levels of ironwork.",
+    "unknown": "Boundary position, rear roof, service doors, iron finials and the existing footway slope are approximate. No historic letting boards added.",
+    "eye": [
+      -1100,
+      203,
+      6.34
+    ],
+    "target": [
+      -1119,
+      228,
+      12.86
+    ],
+    "fov": 57
+  },
+  "way/184121087": {
+    "title": "1 and 3 Bugle Street",
+    "scope": "direct",
+    "url": "https://commons.wikimedia.org/wiki/File:1_and_3_Bugle_St.jpg",
+    "secondary": "https://www.geograph.org.uk/photo/6200602",
+    "author": "Wikimedia Commons and Rob Farrow",
+    "observed": "The white pair beside 1A has two round-headed doors in a shared surround, paired banks of sash windows, a basement and short railings close to the pavement.",
+    "change": "Set the paired entrance between tall windows and add two string courses, parapet and rails.",
+    "unknown": "Basement access, party wall position and chimney stacks remain unverified.",
+    "eye": [
+      -1098,
+      246.5,
+      7.78
+    ],
+    "target": [
+      -1110,
+      248,
+      10.97
+    ],
+    "fov": 74
+  },
+  "way/48775316": {
+    "title": "Southampton Register Office, 6A Bugle Street",
+    "scope": "direct",
+    "url": "https://www.geograph.org.uk/photo/7609876",
+    "secondary": "https://commons.wikimedia.org/wiki/File:Southampton_registry_office_rear_wall.JPG",
+    "author": "N Chadwick and Wikimedia Commons",
+    "observed": "A brick range with three long central lights and small blue plaques fronts a car park under trees. The French Street wall combines rough pale stone, brick repairs and a tall three-light pointed window below the warehouse sign.",
+    "change": "Build two measured ridges and a low link. Replace three identical arches with a pointed hood and leaded lights. Add the two-level brick front and inset doors.",
+    "unknown": "The precise tracery, stone repairs, inner roof junction and parking shelter are unresolved. Existing parked vehicles retained.",
+    "eye": [
+      -1040.5,
+      248.5,
+      8.6
+    ],
+    "target": [
+      -1054,
+      253,
+      10.43
+    ],
+    "fov": 79
+  },
+  "way/184121097": {
+    "title": "Bugle Street, north of the paired entrance",
+    "scope": "context",
+    "url": "https://www.geograph.org.uk/photo/1825548",
+    "secondary": "https://commons.wikimedia.org/wiki/File:1_and_3_Bugle_St.jpg",
+    "author": "Peter Trimming",
+    "observed": "Street view along the row shows painted terraces, kerbs and parked cars. The close view of the paired doors belongs farther south.",
+    "change": "Keep the prior stepped frontage.",
+    "unknown": "No verified matching oblique view resolves the entry.",
+    "eye": [
+      -1098,
+      259,
+      8.31
+    ],
+    "target": [
+      -1109,
+      260,
+      11
+    ],
+    "fov": 69
+  },
+  "way/184121084": {
+    "title": "Bugle Street, neighbouring terrace",
+    "scope": "context",
+    "url": "https://www.geograph.org.uk/photo/1825548",
+    "secondary": "https://commons.wikimedia.org/wiki/File:1_and_3_Bugle_St.jpg",
+    "author": "Peter Trimming",
+    "observed": "The street scene establishes the row and pale render but not its internal boundaries.",
+    "change": "Keep the existing parcel and upper windows.",
+    "unknown": "The photograph of the paired arcade cannot be assigned to this footprint.",
+    "eye": [
+      -1099,
+      267,
+      8.52
+    ],
+    "target": [
+      -1108,
+      267.6,
+      11
+    ],
+    "fov": 77
+  },
+  "way/184121080": {
+    "title": "11 and 13 Bugle Street",
+    "scope": "direct",
+    "url": "https://www.geograph.org.uk/photo/7566464",
+    "secondary": "https://historicengland.org.uk/listing/the-list/list-entry/1092095",
+    "author": "Robin Webster and Historic England",
+    "observed": "Five sash axes above a stucco plinth surround a centred pedimented door and engaged columns. The parapet masks the roof and two dormers. Chain posts line the pavement beside a black lamp.",
+    "change": "Replace the asymmetric frontage with a measured five-axis composition. Add a panelled parapet, central portico and chain links.",
+    "unknown": "The inner door panels, triglyphs, basement steps and precise roof profile remain simplified.",
+    "eye": [
+      -1096.8,
+      286,
+      8.94
+    ],
+    "target": [
+      -1107,
+      288,
+      11
+    ],
+    "fov": 66
+  },
+  "way/184121090": {
+    "title": "Brick arch range north of 11 and 13 Bugle Street",
+    "scope": "direct",
+    "url": "https://www.geograph.org.uk/photo/7566464",
+    "secondary": "https://www.geograph.org.uk/photo/1825548",
+    "author": "Robin Webster and Peter Trimming",
+    "observed": "One wide upper arch with a white frame and three lower divisions stands immediately beyond the listed brick house.",
+    "change": "Separate the higher arch range from its long low service roof. Add a raised brick arc and light trim.",
+    "unknown": "The lower opening may be boarded. The glass and interior partitions are inferred.",
+    "eye": [
+      -1095.7,
+      296.3,
+      8.8
+    ],
+    "target": [
+      -1105.6,
+      297.3,
+      10.41
+    ],
+    "fov": 67
+  }
+}

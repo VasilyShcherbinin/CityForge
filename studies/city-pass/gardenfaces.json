@@ -1,0 +1,468 @@
+{
+ "way/808509745": {
+  "title": "3 College Road rear store",
+  "scope": "direct",
+  "plot": "0468",
+  "face": "Local edge 1",
+  "url": "https://www.rightmove.co.uk/house-prices/details/b5e49a2d-1a9f-4e74-ba76-0519c2bae6e9",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/eb3139046/126668672/eb313904654f898d91f020f1273414f8_max_656x437.jpeg",
+  "photo_sha256": "b1151889b25deb532de673335fc5b028b1c0ce4597b62108e4ae5255f2d7a55a",
+  "secondary": "https://www.openstreetmap.org/way/808509745",
+  "anchor": "3 College Road",
+  "author": "Property listing photographer via Rightmove. Image references for local study only.",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/63259d4f8/126668672/63259d4f860d6aa3ea8f75fc6192fb8f_max_656x437.jpeg",
+   "https://media.rightmove.co.uk/dir/property-photo/26b679e43/126668672/26b679e4343c082bf71410709e5d4d1c_max_656x437.jpeg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175767/260139",
+  "aerial_sha256": "c4d79460a8230e424e5a2b7bfb5f9910c8af682a7f615f7f62a5a66253d51ad9",
+  "observed": "A pale green-boarded workshop stands across the rear terrace with a central boarded door, two hooks, a short window and dark felt beneath the overhanging branches.",
+  "change": "Pale boarded front, matched hooks and short lights under a shallow roof. Add a pair of casting-green planters along the paving.",
+  "unknown": "The archive appears wider than the available rear footprint. Keep only the supported span of the boarded elevation. The freestanding plastic store is omitted.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   978.952,
+   -278.515,
+   20.656
+  ],
+  "target": [
+   974.697,
+   -275.704,
+   19.746
+  ],
+  "fov": 71,
+  "style": "gardenfaces",
+  "edge": 1,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "0468",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   2.49,
+   -0.01,
+   0.021,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 37,
+   "z_relative_percentiles_5_50_95": [
+    2.378,
+    2.44,
+    2.942
+   ]
+  },
+  "map_record": {
+   "camera": "C0468",
+   "street": "Unnamed service",
+   "area_m2": 11.803,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 3.244,
+   "nearest_record": [
+    "SU_Building.shp",
+    724541
+   ],
+   "matches": []
+  },
+  "linked_home": "way/808509742",
+  "additional_photos": [
+   {
+    "url": "https://media.rightmove.co.uk/dir/property-photo/63259d4f8/126668672/63259d4f860d6aa3ea8f75fc6192fb8f_max_656x437.jpeg",
+    "sha256": "cee322cf6e5f4d1e7305c387ddc17e649b08d921f50c6a78fb68e426723eae54"
+   },
+   {
+    "url": "https://media.rightmove.co.uk/dir/property-photo/26b679e43/126668672/26b679e4343c082bf71410709e5d4d1c_max_656x437.jpeg",
+    "sha256": "739791e34832fe757b582f694cb0af3c0a0eccc3f4990045641a4f74bfdfffb6"
+   }
+  ]
+ },
+ "way/808430621": {
+  "title": "38 College Road garden building",
+  "scope": "plan",
+  "plot": "0478",
+  "face": "Local edge 3",
+  "url": "https://www.rightmove.co.uk/house-prices/details/7acaf849-9533-4638-a901-e3fd700f0ea0",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/5835e63ce/9369153/5835e63cec681aa2af229a294ec4e2b2_max_656x437.jpg",
+  "photo_sha256": "4cbc97f2e4b5b0ec063b83b4e9430b2f3ced9f3dc4127f6dcc07cec9971085f0",
+  "secondary": "https://www.openstreetmap.org/way/808430621",
+  "anchor": "38 College Road",
+  "author": "Property listing photographer via Rightmove. Image references for local study only.",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175767/260142",
+  "aerial_sha256": "8e3e2d0615cd160c8766dbe017ec0f62080298ea3316fbc864d5c5e71e56cc0f",
+  "observed": "Pale paired doors sit left of the tree and a darker glazed garden unit is visible farther back. An elongated north-south strip of shallow returns extends just inside the eastern boundary.",
+  "change": "Use a low narrow service roof with vertical boards and high dark door lights.",
+  "unknown": "The separate sheds overlap in the view. The selected return cannot be uniquely assigned to either. Keep their shared cover provisional.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   1141.652,
+   -263.697,
+   22.286
+  ],
+  "target": [
+   1144.389,
+   -268.0,
+   21.376
+  ],
+  "fov": 71,
+  "style": "gardenfaces",
+  "edge": 3,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "0478",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   2.365,
+   -0.018,
+   0.022,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 51,
+   "z_relative_percentiles_5_50_95": [
+    0.039,
+    2.272,
+    2.345
+   ]
+  },
+  "map_record": {
+   "camera": "C0478",
+   "street": "Unnamed footway",
+   "area_m2": 18.409,
+   "overlap_m2": 15.327,
+   "fraction": 0.83258,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    724501
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     724501,
+     15.327
+    ]
+   ]
+  },
+  "linked_home": "way/808430623",
+  "additional_photos": []
+ },
+ "way/808430620": {
+  "title": "Rear of 42 College Road",
+  "scope": "direct",
+  "plot": "0483",
+  "face": "Local edge 3",
+  "url": "https://www.rightmove.co.uk/house-prices/details/14233c7f-7d7a-4067-8899-f57233e92e56",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/2425c032b/89046009/2425c032ba0f50f78680910a3c18ae49_max_656x437.jpeg",
+  "photo_sha256": "a89c8800d46cedb5a298497d9f05ac314a10accfa23d0ec0bb0cb2eb5f199665",
+  "secondary": "https://www.openstreetmap.org/way/808430620",
+  "anchor": "42 College Road",
+  "author": "Property listing photographer via Rightmove. Image references for local study only.",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/fe762db83/89046009/fe762db8357ed969f8d44204378cde2c_max_656x437.jpeg",
+   "https://media.rightmove.co.uk/dir/property-photo/5dfe5201a/89046009/5dfe5201a2f33c3c136bb636511796d3_max_656x437.jpeg",
+   "https://media.rightmove.co.uk/dir/property-photo/1b1b092fc/89046009/1b1b092fcf269a339b85e8a76daee60a_max_656x437.jpeg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175767/260142",
+  "aerial_sha256": "8e3e2d0615cd160c8766dbe017ec0f62080298ea3316fbc864d5c5e71e56cc0f",
+  "observed": "The listing views span the patio to a dark grey studio set below a broad brick gable. It has an off-centre glazed entrance, wide horizontal fascia, white interior lining and small recessed soffit spots.",
+  "change": "Reconstruct the full 5.78 m frontage using the 57 May 2024 points at 2.64-3.04 m above local ground. Use a 3.70 m wall depth and an overhanging rear eave. Dark vertical graphite boarding, a three-panel glazed opening offset to the right and four white soffit lights. The neighbouring 2.3 m shed remains separate.",
+  "unknown": "The earlier outline covers only the right part of the studio. The new camera includes part of the broad brick gable beyond, which belongs to Swift Road. Confirm the deck width, lights and fence. Keep the lawn private.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   1152.981,
+   -260.456,
+   22.087
+  ],
+  "target": [
+   1156.749,
+   -267.429,
+   21.461
+  ],
+  "fov": 61,
+  "style": "gardenfaces",
+  "edge": 3,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "0483",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   2.843,
+   -0.014,
+   0.037,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 7,
+   "z_relative_percentiles_5_50_95": [
+    2.766,
+    2.784,
+    2.81
+   ]
+  },
+  "map_record": {
+   "camera": "C0483",
+   "street": "Unnamed footway",
+   "area_m2": 8.185,
+   "overlap_m2": 8.185,
+   "fraction": 1.0,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    724476
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     724476,
+     8.185
+    ]
+   ]
+  },
+  "linked_home": "way/808430617",
+  "additional_photos": [
+   {
+    "url": "https://media.rightmove.co.uk/dir/property-photo/fe762db83/89046009/fe762db8357ed969f8d44204378cde2c_max_656x437.jpeg",
+    "sha256": "42d895485c67b9fc88d7d05548bcee79a044cd3a0bb4433ffeefdb16eb37059f"
+   },
+   {
+    "url": "https://media.rightmove.co.uk/dir/property-photo/5dfe5201a/89046009/5dfe5201a2f33c3c136bb636511796d3_max_656x437.jpeg",
+    "sha256": "b09b71f88bdbde9fff5940a0a9fa968bf992f187410ff581b84099a917b7c37b"
+   },
+   {
+    "url": "https://media.rightmove.co.uk/dir/property-photo/1b1b092fc/89046009/1b1b092fcf269a339b85e8a76daee60a_max_656x437.jpeg",
+    "sha256": "bde64bc35f7e803edbb14bdc617976d3b6c310546212c649ae33e46f52a8700e"
+   }
+  ],
+  "solid_ring": [
+   [
+    1153.70323,
+    -267.11159
+   ],
+   [
+    1154.54139,
+    -270.71541
+   ],
+   [
+    1160.17113,
+    -269.40605
+   ],
+   [
+    1159.33297,
+    -265.80224
+   ],
+   [
+    1153.70323,
+    -267.11159
+   ]
+  ],
+  "survey_extension": {
+   "points": 57,
+   "minimum_height": 2.64,
+   "maximum_height": 3.04,
+   "local_bounds": [
+    -6,
+    -2,
+    2,
+    4
+   ],
+   "removed": 5,
+   "stamped": 56
+  }
+ },
+ "way/761558244": {
+  "title": "21 Peartree Avenue side garage",
+  "scope": "direct",
+  "plot": "3822",
+  "face": "Local edge 1",
+  "url": "https://www.rightmove.co.uk/house-prices/details/1796cb30-5179-41d5-86ae-24e502d3169b",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/05d2f2dd3/72431915/05d2f2dd3a80102065ac2dfc6502e9c5_max_656x437.jpg",
+  "photo_sha256": "afb825e2cc60ff81538e912fffc0c057450979b58ac61220233f81f4f4527a8f",
+  "secondary": "https://www.openstreetmap.org/way/761558244",
+  "anchor": "21 Peartree Avenue",
+  "author": "Property listing photographer via Rightmove. Image references for local study only.",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/8f4329909/72431915/8f4329909b1b5ba42afaeb0807a58049_max_656x437.jpg",
+   "https://media.rightmove.co.uk/dir/property-photo/409bfc69b/72431915/409bfc69b965e2a2245f5eb439ebf78f_max_656x437.jpg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175736/260143",
+  "aerial_sha256": "6dd6fd45447160cfed7025022796475a7e4e9dfb04031a2424329e1debd1df0b",
+  "observed": "The southwest side path beside the house leads straight to a narrow red double door framed by brick piers, a small ochre alarm and brown gable bargeboards. The detached garden shed has a distinct timber finish.",
+  "change": "Retain the narrow brick gable and lay out the double doors, hasp, alarm and pale soffits against the path beside the house. Set the doors 0.53 m behind the gable to clear the service lane.",
+  "unknown": "Fence beyond the gate, pavement and outbuilding to the rear are simplified. Exact age of roof tiles and rear wall unverified.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   1182.127,
+   1220.361,
+   35.256
+  ],
+  "target": [
+   1178.945,
+   1224.346,
+   34.346
+  ],
+  "fov": 71,
+  "style": "gardenfaces",
+  "edge": 1,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "3822",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   3.173,
+   -0.052,
+   0.61,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 14,
+   "z_relative_percentiles_5_50_95": [
+    2.303,
+    2.751,
+    3.088
+   ]
+  },
+  "map_record": {
+   "camera": "C3822",
+   "street": "Unnamed service",
+   "area_m2": 13.133,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 1.291,
+   "nearest_record": [
+    "SU_Building.shp",
+    725828
+   ],
+   "matches": []
+  },
+  "linked_home": "way/761558224",
+  "additional_photos": [
+   {
+    "url": "https://media.rightmove.co.uk/dir/property-photo/8f4329909/72431915/8f4329909b1b5ba42afaeb0807a58049_max_656x437.jpg",
+    "sha256": "0cc72da63e417c2504880a08179d03b25a37f3ffb8a1072e8132b124633144ce"
+   },
+   {
+    "url": "https://media.rightmove.co.uk/dir/property-photo/409bfc69b/72431915/409bfc69b965e2a2245f5eb439ebf78f_max_656x437.jpg",
+    "sha256": "b89e77a92f74d7d8945efe42aa04275267318319b16229ea6160c081b7989854"
+   }
+  ]
+ },
+ "way/761558290": {
+  "title": "86 Bryanston Road end of garden",
+  "scope": "direct",
+  "plot": "3839",
+  "face": "Local edge 3",
+  "url": "https://www.rightmove.co.uk/house-prices/details/7aec2d1c-435e-4b44-9ef8-23c72a6d764e",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/1ff2f8ad3/71078294/1ff2f8ad3bc6c1f1844a2b6d724323f6_max_656x437.jpg",
+  "photo_sha256": "579891e8314838709f1c8e545906db5727be4eae266f058ba1413e9843a63ec4",
+  "secondary": "https://www.openstreetmap.org/way/761558290",
+  "anchor": "86 Bryanston Road",
+  "author": "Property listing photographer via Rightmove. Image references for local study only.",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/e0b723dc8/71078294/e0b723dc86e1ab22b7f08feb8f554366_max_656x437.jpg",
+   "https://media.rightmove.co.uk/dir/property-photo/7e6ce131f/71078294/7e6ce131f2ea462daab39f544b110062_max_656x437.jpg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175736/260143",
+  "aerial_sha256": "6dd6fd45447160cfed7025022796475a7e4e9dfb04031a2424329e1debd1df0b",
+  "observed": "The green masonry store closes the lower garden on the right. A narrow offset darker door and a short white side light sit below a corrugated eave beside the birch. The service lane separates it from Peartree Avenue.",
+  "change": "Model the green garden wall, offset maroon door and small side light. Use a slight ridge behind a low corrugated edge. Remove the shrub across the narrow entrance. Keep the planter on the right.",
+  "unknown": "The photograph covers the garden end. Ridge behind the eave comes from the May strip and may include a separate adjoining garage. Lane-side opening is unconfirmed and omitted.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   1155.297,
+   1241.131,
+   34.571
+  ],
+  "target": [
+   1157.897,
+   1235.674,
+   34.34
+  ],
+  "fov": 69,
+  "style": "gardenfaces",
+  "edge": 3,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "3839",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   2.812,
+   0.041,
+   0.245,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 51,
+   "z_relative_percentiles_5_50_95": [
+    1.279,
+    2.528,
+    2.781
+   ]
+  },
+  "map_record": {
+   "camera": "C3839",
+   "street": "Unnamed service",
+   "area_m2": 33.782,
+   "overlap_m2": 31.489,
+   "fraction": 0.93214,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    725830
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     725830,
+     31.489
+    ]
+   ]
+  },
+  "linked_home": "way/761558288",
+  "additional_photos": [
+   {
+    "url": "https://media.rightmove.co.uk/dir/property-photo/e0b723dc8/71078294/e0b723dc86e1ab22b7f08feb8f554366_max_656x437.jpg",
+    "sha256": "e082e83e5a59bbe85c173d6762aba2cc8762c26a81f7897ca6c6f9d4cee4b135"
+   },
+   {
+    "url": "https://media.rightmove.co.uk/dir/property-photo/7e6ce131f/71078294/7e6ce131f2ea462daab39f544b110062_max_656x437.jpg",
+    "sha256": "b42e776aae0bc47bc7de17fc09c8fa54652ba35af08f42b9dc79385ab7ec3fc4"
+   }
+  ]
+ }
+}

@@ -1,0 +1,1410 @@
+{
+ "way/810506915": {
+  "title": "Paved garden and store behind 37 Weston Grove Road, Woolston",
+  "scope": "plan",
+  "plot": "0661",
+  "face": "Original local survey edge 0",
+  "url": "https://www.rightmove.co.uk/house-prices/details/eccb289c-217b-4d88-a067-f18e9999f8c7",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/4e70bf412/129717218/4e70bf41250af20cb540254f096ced21_max_656x437.jpg",
+  "photo_sha256": "ecfc8bfd39dbfbc517e7e67010662cc7e5f6c4749ce145942991b4c2664afc55",
+  "secondary": "https://www.openstreetmap.org/way/810506915",
+  "anchor": "37, Weston Grove Road, Southampton SO19 9EE",
+  "author": "Public property archive via Rightmove and Environment Agency",
+  "era": "Historic sale imagery, EA 7 May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/f3dbf325e/129717218/f3dbf325e6260da298d8197cfd634997_max_656x437.jpg",
+   "https://media.rightmove.co.uk/dir/property-photo/531b8a1e7/158316014/531b8a1e779330e434879a5bc77fb3d2_max_656x437.jpeg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175765/260136",
+  "aerial_sha256": "5271b89fcedde49d43fcfc2f752ef181d3d0a90f9296cd23b87a4bebbfb459b2",
+  "observed": "Three small glazed panels beside a right-hand door. Horizontal boarding, slim grey edge cap, paving and raised threshold. Most of the surveyed front is open, with a short roof at the back.",
+  "change": "Separate the low paved terrace from the boarded store. Place latch, straps, boards and window on the garden side.",
+  "unknown": "Exact division between paving and shed uncertain. Retain the private garden mask. Context or partial evidence only. Keep provisional.",
+  "rights": "Photographs and Esri imagery for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   841.363,
+   -207.472,
+   17.666
+  ],
+  "target": [
+   843.234,
+   -202.063,
+   17.27
+  ],
+  "fov": 57,
+  "style": "cedar",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "0661",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   2.462,
+   0,
+   -0.05,
+   0,
+   0
+  ],
+  "map_record": {
+   "camera": "C0661",
+   "street": "Surrey Road",
+   "area_m2": 9.064,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 4.937,
+   "nearest_record": [
+    "SU_Building.shp",
+    724324
+   ],
+   "matches": []
+  },
+  "flight_record": {
+   "tile": "SU4210",
+   "flight": "P_13093",
+   "n": 63,
+   "building": 0,
+   "ground": 27,
+   "height": [
+    -0.04,
+    0.11,
+    2.3
+   ],
+   "medianODN": 16.13,
+   "maxODN": 18.34
+  },
+  "mask_v16": {
+   "count": 37,
+   "solid": 37,
+   "road": 0
+  }
+ },
+ "way/810517509": {
+  "title": "Rear garden near 21 Weston Grove Road, Woolston",
+  "scope": "plan",
+  "plot": "0735",
+  "face": "Original local survey edge 0",
+  "url": "https://www.rightmove.co.uk/house-prices/details/0cca46fc-dc56-4181-9378-76e40ad51a47",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/956972d14/135210920/956972d14ec58efe9f14225a296a3320_max_656x437.jpeg",
+  "photo_sha256": "28efb462b598705d38491fad8f0fd50716946b642b66315e72fea1231bc3fb37",
+  "secondary": "https://www.openstreetmap.org/way/810517509",
+  "anchor": "17, Weston Grove Road, Southampton SO19 9EE",
+  "author": "Public property archive via Rightmove and Environment Agency",
+  "era": "Historic sale imagery, EA 7 May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/218dd4db9/30816066/218dd4db96e6bc9af71ab3e1adbe1e3c_max_656x437.jpg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175765/260135",
+  "aerial_sha256": "b8c780dea967691d17a16f6f3ea4da093013ee9aefda80231b3fd0c78375d720",
+  "observed": "Short wide oblong between back gardens. Most returns fit a very low falling plane. Higher points cluster at one end. Nearby garden uses green panels and timber.",
+  "change": "Model a long low store with boarded leaves and an asymmetric opening. Follow the shallow roof fit.",
+  "unknown": "End returns may be planting. Elevation, split between structures and present use unknown. Context or partial evidence only. Keep provisional.",
+  "rights": "Photographs and Esri imagery for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   798.231,
+   -186.089,
+   14.85
+  ],
+  "target": [
+   799.66,
+   -181.955,
+   14.15
+  ],
+  "fov": 72,
+  "style": "long",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "0735",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   2.008,
+   0.023,
+   -0.059,
+   0,
+   0
+  ],
+  "map_record": {
+   "camera": "C0735",
+   "street": "Surrey Road",
+   "area_m2": 12.406,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 5.366,
+   "nearest_record": [
+    "SU_Building.shp",
+    724314
+   ],
+   "matches": []
+  },
+  "flight_record": {
+   "tile": "SU4210",
+   "flight": "P_13093",
+   "n": 83,
+   "building": 0,
+   "ground": 1,
+   "height": [
+    1.87,
+    2.01,
+    3.656
+   ],
+   "medianODN": 15.01,
+   "maxODN": 16.89
+  },
+  "mask_v16": {
+   "count": 50,
+   "solid": 50,
+   "road": 0
+  }
+ },
+ "way/810517534": {
+  "title": "Small structure near the back of 7 Lake Road, Woolston",
+  "scope": "plan",
+  "plot": "0738",
+  "face": "Original local survey edge 2",
+  "url": "https://www.rightmove.co.uk/house-prices/details/67c1c020-68aa-40b5-b800-88dd9a5aaf93",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/1f6a76956/31940926/1f6a769562cf97d81a7870f99b7fd34a_max_656x437.jpg",
+  "photo_sha256": "9f595f6f95620875ea87b68a9321d079797f86ae6b7cc1ba55cb3c6d274cb47a",
+  "secondary": "https://www.openstreetmap.org/way/810517534",
+  "anchor": "7, Lake Road, Southampton SO19 9EB",
+  "author": "Public property archive via Rightmove and Environment Agency",
+  "era": "Historic sale imagery, EA 7 May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/218dd4db9/30816066/218dd4db96e6bc9af71ab3e1adbe1e3c_max_656x437.jpg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175765/260135",
+  "aerial_sha256": "b8c780dea967691d17a16f6f3ea4da093013ee9aefda80231b3fd0c78375d720",
+  "observed": "Narrow separate footprint beside fenced gardens. The six inset survey samples slope right across its short side. Neighbouring gardens show sheds in timber.",
+  "change": "Use a cross-falling felt roof over a narrow hut with vertical door.",
+  "unknown": "Sparse roof evidence. Door, cladding and use unverified. Context or partial evidence only. Keep provisional.",
+  "rights": "Photographs and Esri imagery for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   806.985,
+   -174.938,
+   15.76
+  ],
+  "target": [
+   804.978,
+   -178.432,
+   15.3
+  ],
+  "fov": 63,
+  "style": "hut",
+  "edge": 2,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "0738",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   2.745,
+   -0.14,
+   -0.006,
+   0,
+   0
+  ],
+  "map_record": {
+   "camera": "C0738",
+   "street": "Surrey Road",
+   "area_m2": 4.321,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 5.718,
+   "nearest_record": [
+    "SU_Building.shp",
+    724316
+   ],
+   "matches": []
+  },
+  "flight_record": {
+   "tile": "SU4210",
+   "flight": "P_13093",
+   "n": 29,
+   "building": 0,
+   "ground": 0,
+   "height": [
+    2.642,
+    2.76,
+    2.944
+   ],
+   "medianODN": 16.62,
+   "maxODN": 16.82
+  },
+  "mask_v16": {
+   "count": 18,
+   "solid": 18,
+   "road": 0
+  }
+ },
+ "way/810506880": {
+  "title": "Rear plot at Surrey Road and Holland Road, Woolston",
+  "scope": "plan",
+  "plot": "0855",
+  "face": "Original local survey edge 0",
+  "url": "https://www.rightmove.co.uk/house-prices/details/b76fa9fb-d53f-4b1a-a633-a1eb2266ceeb",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/0456921fb/92467953/0456921fb910d631236442bdbafefc82_max_656x437.jpeg",
+  "photo_sha256": "47d4ba50217ae1faf6ee78e349abcef037eb920bc2a6ce70916b23ab799d8924",
+  "secondary": "https://www.openstreetmap.org/way/810506880",
+  "anchor": "1, Surrey Road, Southampton SO19 9ED",
+  "author": "Public property archive via Rightmove and Environment Agency",
+  "era": "Historic sale imagery, EA 7 May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/5da07b4c7/56346864/5da07b4c783866e31e1869b2effc34b0_max_656x437.jpg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175764/260136",
+  "aerial_sha256": "e31f87e4b30376bf3c6118f68973f25620d293de9b25a98d881cf96be04472fe",
+  "observed": "Raised garden decking and palm by the old brick boundary. Timber store visible from the adjoining garden. Shallow roof rises toward rear.",
+  "change": "Low longitudinal roof, a pair of folding timber leaves and darker eaves.",
+  "unknown": "Store assignment between plots and materials need a clearer rear view. Context or partial evidence only. Keep provisional.",
+  "rights": "Photographs and Esri imagery for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   861.46,
+   -145.329,
+   17.84
+  ],
+  "target": [
+   865.89,
+   -146.16,
+   17.27
+  ],
+  "fov": 72,
+  "style": "deckhut",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "0855",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   2.256,
+   0.004,
+   0.039,
+   0,
+   0
+  ],
+  "map_record": {
+   "camera": "C0855",
+   "street": "Surrey Road",
+   "area_m2": 8.761,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 0.125,
+   "nearest_record": [
+    "SU_Building.shp",
+    724336
+   ],
+   "matches": []
+  },
+  "flight_record": {
+   "tile": "SU4210",
+   "flight": "P_13093",
+   "n": 37,
+   "building": 0,
+   "ground": 4,
+   "height": [
+    -0.03,
+    2.28,
+    2.34
+   ],
+   "medianODN": 18.32,
+   "maxODN": 18.39
+  },
+  "mask_v16": {
+   "count": 34,
+   "solid": 34,
+   "road": 0
+  }
+ },
+ "way/810506881": {
+  "title": "Yard by the Holland Road junction on Surrey Road, Woolston",
+  "scope": "plan",
+  "plot": "0889",
+  "face": "Original local survey edge 0",
+  "url": "https://www.rightmove.co.uk/house-prices/details/b76fa9fb-d53f-4b1a-a633-a1eb2266ceeb",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/55c7a1b68/92467953/55c7a1b6821682d7b7e06594f788483a_max_656x437.jpeg",
+  "photo_sha256": "604bfd43bc67414b3cd64debae71521fa8192895a652d497c83811f5051bd7f9",
+  "secondary": "https://www.openstreetmap.org/way/810506881",
+  "anchor": "1, Surrey Road, Southampton SO19 9ED",
+  "author": "Public property archive via Rightmove and Environment Agency",
+  "era": "Historic sale imagery, EA 7 May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/502430c3c/54233036/502430c3c7713c51d711eedfa8a8ca01_max_656x437.jpg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175764/260136",
+  "aerial_sha256": "e31f87e4b30376bf3c6118f68973f25620d293de9b25a98d881cf96be04472fe",
+  "observed": "Long single roof between garden walls. Low mono-pitch surface falls into the garden. Nearby photos show boarded fences and masonry.",
+  "change": "Long shed with a broad timber opening and end strips to the roof.",
+  "unknown": "Photographs show the neighbourhood. Yard occupancy and wall colours remain uncertain. Context or partial evidence only. Keep provisional.",
+  "rights": "Photographs and Esri imagery for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   845.095,
+   -132.573,
+   17.57
+  ],
+  "target": [
+   850.358,
+   -135.155,
+   17.09
+  ],
+  "fov": 72,
+  "style": "long",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "0889",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   2.525,
+   0.012,
+   -0.069,
+   0,
+   0
+  ],
+  "map_record": {
+   "camera": "C0889",
+   "street": "Surrey Road",
+   "area_m2": 15.559,
+   "overlap_m2": 1.727,
+   "fraction": 0.11098,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    724332
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     724332,
+     1.727
+    ]
+   ]
+  },
+  "flight_record": {
+   "tile": "SU4210",
+   "flight": "P_13093",
+   "n": 69,
+   "building": 59,
+   "ground": 6,
+   "height": [
+    0.094,
+    2.43,
+    2.536
+   ],
+   "medianODN": 18.15,
+   "maxODN": 18.27
+  },
+  "mask_v16": {
+   "count": 62,
+   "solid": 62,
+   "road": 0
+  }
+ },
+ "way/810506875": {
+  "title": "Garage beside 2 Surrey Road, Woolston",
+  "scope": "plan",
+  "plot": "0911",
+  "face": "Original local survey edge 1",
+  "url": "https://www.rightmove.co.uk/house-prices/details/b76fa9fb-d53f-4b1a-a633-a1eb2266ceeb",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/55c7a1b68/92467953/55c7a1b6821682d7b7e06594f788483a_max_656x437.jpeg",
+  "photo_sha256": "604bfd43bc67414b3cd64debae71521fa8192895a652d497c83811f5051bd7f9",
+  "secondary": "https://www.openstreetmap.org/way/810506875",
+  "anchor": "1, Surrey Road, Southampton SO19 9ED",
+  "author": "Public property archive via Rightmove and Environment Agency",
+  "era": "Historic sale imagery, EA 7 May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/a0a61f78a/56346864/a0a61f78a0be354d9985f96543a8ef3b_max_656x437.jpg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175764/260136",
+  "aerial_sha256": "e31f87e4b30376bf3c6118f68973f25620d293de9b25a98d881cf96be04472fe",
+  "observed": "Set back from the street, broad frontage and strong gabled profile with ridge slightly offset. Boarded gates along neighbouring boundaries.",
+  "change": "Offset gable with dark roof, pale walling and paired green leaves toward the road.",
+  "unknown": "No full door elevation. Colour, opening width and sill provisional. Context or partial evidence only. Keep provisional.",
+  "rights": "Photographs and Esri imagery for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   841.725,
+   -136.391,
+   16.85
+  ],
+  "target": [
+   836.506,
+   -131.914,
+   16.46
+  ],
+  "fov": 61,
+  "style": "wide",
+  "edge": 1,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "0911",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   3.269,
+   -0.262,
+   0.394,
+   0,
+   0
+  ],
+  "map_record": {
+   "camera": "C0911",
+   "street": "Surrey Road",
+   "area_m2": 22.098,
+   "overlap_m2": 20.907,
+   "fraction": 0.94613,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    724325
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     724325,
+     20.907
+    ]
+   ]
+  },
+  "flight_record": {
+   "tile": "SU4210",
+   "flight": "P_13093",
+   "n": 98,
+   "building": 85,
+   "ground": 0,
+   "height": [
+    2.434,
+    2.78,
+    4.892
+   ],
+   "medianODN": 17.75,
+   "maxODN": 20.8
+  },
+  "mask_v16": {
+   "count": 89,
+   "solid": 89,
+   "road": 0
+  }
+ },
+ "way/761744040": {
+  "title": "Rear outbuilding near 1A Gainsford Road, Southampton",
+  "scope": "plan",
+  "plot": "3740",
+  "face": "Original local survey edge 0",
+  "url": "https://www.rightmove.co.uk/house-prices/details/4e7d9c3f-03fe-4051-8df8-b007c72fcd4d",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/de649f481/30196721/de649f481f70822566fa9e2dbb8e752b_max_656x437.jpg",
+  "photo_sha256": "f26d069f6da48b0e65630b7f59f609abf68d4ebfbca2e08748e31704d655f2b7",
+  "secondary": "https://www.openstreetmap.org/way/761744040",
+  "anchor": "1A, Southampton SO19 7AS",
+  "author": "Public property archive via Rightmove and Environment Agency",
+  "era": "Historic sale imagery, EA 7 May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/809b3dbf6/102826913/809b3dbf6a3e8b49cbd5e6f5d5d454a7_max_656x437.jpg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175736/260140",
+  "aerial_sha256": "8cb4b36fbb7105b2062d3a5471484f4b88a38c733d4fdcc327cb9e8da8a7357d",
+  "observed": "Low grey-blue return and close fencing at the rear. Long detached roof with slight crossfall in the survey.",
+  "change": "Set grey cladding and a simple timber leaf beneath the nearly flat felt roof.",
+  "unknown": "Exact relationship to the fence, openings and address uncertain. Context or partial evidence only. Keep provisional.",
+  "rights": "Photographs and Esri imagery for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   1011.231,
+   1189.051,
+   22.47
+  ],
+  "target": [
+   1010.05,
+   1193.67,
+   22.02
+  ],
+  "fov": 72,
+  "style": "grey",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "3740",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   3.002,
+   -0.053,
+   -0.006,
+   0,
+   0
+  ],
+  "map_record": {
+   "camera": "C3740",
+   "street": "Gainsford Road",
+   "area_m2": 21.518,
+   "overlap_m2": 17.22,
+   "fraction": 0.80029,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    723015
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     723015,
+     17.22
+    ]
+   ]
+  },
+  "flight_record": {
+   "tile": "SU4212",
+   "flight": "P_13093",
+   "n": 88,
+   "building": 69,
+   "ground": 6,
+   "height": [
+    0.471,
+    2.988,
+    3.037
+   ],
+   "medianODN": 23.498,
+   "maxODN": 24.497
+  },
+  "mask_v16": {
+   "count": 88,
+   "solid": 88,
+   "road": 0
+  }
+ },
+ "way/761744042": {
+  "title": "Garden strip off the stepped drive at Gainsford Road, Southampton",
+  "scope": "plan",
+  "plot": "3746",
+  "face": "Original local survey edge 0",
+  "url": "https://www.rightmove.co.uk/house-prices/details/4e7d9c3f-03fe-4051-8df8-b007c72fcd4d",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/92eeab238/30196721/92eeab238db7bb1289bdfdaf2e6cc687_max_656x437.jpg",
+  "photo_sha256": "ba3ee7a8147794b717db38823954314c0604be24e36f86dde14d6dae668ca4cc",
+  "secondary": "https://www.openstreetmap.org/way/761744042",
+  "anchor": "1A, Southampton SO19 7AS",
+  "author": "Public property archive via Rightmove and Environment Agency",
+  "era": "Historic sale imagery, EA 7 May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/8350c3b0c/30196721/8350c3b0c09cd83e6020a68a972e07b5_max_656x437.jpg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175736/260139",
+  "aerial_sha256": "06429a1186895d9756b7014d45ca5f1beb34ba1697e876a17dfedb3cc1ab9ebe",
+  "observed": "Brick steps and dense garden edge. High vegetation or structure, a band of low roof returns and open ground occur within this single old polygon.",
+  "change": "Keep the cleared end low and place a short boarded return behind it.",
+  "unknown": "Mixed canopy and low roof, no matching current OS building. Keep plot extent, date and roof length provisional. Context or partial evidence only. Keep provisional.",
+  "rights": "Photographs and Esri imagery for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   992.453,
+   1193.773,
+   20.86
+  ],
+  "target": [
+   996.289,
+   1197.872,
+   20.07
+  ],
+  "fov": 72,
+  "style": "small",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "3746",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   2.009,
+   -0.115,
+   0.03,
+   0,
+   0
+  ],
+  "map_record": {
+   "camera": "C3746",
+   "street": "Gainsford Road",
+   "area_m2": 16.711,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 1.736,
+   "nearest_record": [
+    "SU_Building.shp",
+    723015
+   ],
+   "matches": []
+  },
+  "flight_record": {
+   "tile": "SU4212",
+   "flight": "P_13093",
+   "n": 78,
+   "building": 0,
+   "ground": 14,
+   "height": [
+    -0.155,
+    1.979,
+    4.333
+   ],
+   "medianODN": 20.909,
+   "maxODN": 23.733
+  },
+  "mask_v16": {
+   "count": 67,
+   "solid": 67,
+   "road": 0
+  }
+ },
+ "way/761744039": {
+  "title": "Drive and garage near the stepped entrance on Gainsford Road, Southampton",
+  "scope": "plan",
+  "plot": "3761",
+  "face": "Original local survey edge 3",
+  "url": "https://www.rightmove.co.uk/house-prices/details/4e7d9c3f-03fe-4051-8df8-b007c72fcd4d",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/92eeab238/30196721/92eeab238db7bb1289bdfdaf2e6cc687_max_656x437.jpg",
+  "photo_sha256": "ba3ee7a8147794b717db38823954314c0604be24e36f86dde14d6dae668ca4cc",
+  "secondary": "https://www.openstreetmap.org/way/761744039",
+  "anchor": "1A, Southampton SO19 7AS",
+  "author": "Public property archive via Rightmove and Environment Agency",
+  "era": "Historic sale imagery, EA 7 May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/8350c3b0c/30196721/8350c3b0c09cd83e6020a68a972e07b5_max_656x437.jpg",
+   "https://media.rightmove.co.uk/dir/property-photo/cbb573a22/30196721/cbb573a22099bd4f46da4f2129e832c1_max_656x437.jpg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175736/260139",
+  "aerial_sha256": "06429a1186895d9756b7014d45ca5f1beb34ba1697e876a17dfedb3cc1ab9ebe",
+  "observed": "Brick steps and retaining wall descend toward a partially visible return. Survey gives a short pitched ridge below the main house.",
+  "change": "Shallow gabled garage with a light frame and recessed dark double leaves.",
+  "unknown": "Nearby addresses disagree between sale and map records. Door treatment and ridge ends unresolved. Context or partial evidence only. Keep provisional.",
+  "rights": "Photographs and Esri imagery for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   995.055,
+   1209.134,
+   21.44
+  ],
+  "target": [
+   999.372,
+   1204.726,
+   21.09
+  ],
+  "fov": 72,
+  "style": "ash",
+  "edge": 3,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "3761",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   3.086,
+   -0.396,
+   0.385,
+   0,
+   0
+  ],
+  "map_record": {
+   "camera": "C3761",
+   "street": "Gainsford Road",
+   "area_m2": 21.707,
+   "overlap_m2": 17.835,
+   "fraction": 0.82161,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    723015
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     723015,
+     17.835
+    ]
+   ]
+  },
+  "flight_record": {
+   "tile": "SU4212",
+   "flight": "P_13093",
+   "n": 102,
+   "building": 0,
+   "ground": 3,
+   "height": [
+    1.175,
+    2.739,
+    3.099
+   ],
+   "medianODN": 22.369,
+   "maxODN": 23.696
+  },
+  "mask_v16": {
+   "count": 85,
+   "solid": 85,
+   "road": 0
+  }
+ },
+ "way/761831763": {
+  "title": "Oblique garden store by the Bryanston corner on Gainsford Road, Southampton",
+  "scope": "plan",
+  "plot": "3770",
+  "face": "Original local survey edge 1",
+  "url": "https://www.rightmove.co.uk/house-prices/details/af420fd2-492c-428d-82a1-1e3cc3590433",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/3d786a0ee/85854839/3d786a0ee32b01064972dc004e4f3d4d_max_656x437.jpg",
+  "photo_sha256": "0ce297773b85ccbb3844c3f758b11fe63ab337b42eaf23d2185f4f84a790d6b9",
+  "secondary": "https://www.openstreetmap.org/way/761831763",
+  "anchor": "3, Southampton SO19 7AS",
+  "author": "Public property archive via Rightmove and Environment Agency",
+  "era": "Historic sale imagery, EA 7 May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/9c4b06bb8/30196721/9c4b06bb88de8da53f25e7f3c2ff9a35_max_656x437.jpg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175736/260139",
+  "aerial_sha256": "06429a1186895d9756b7014d45ca5f1beb34ba1697e876a17dfedb3cc1ab9ebe",
+  "observed": "A low structure lies behind greenery, skew to the adjacent red gable. Roof points fit one rearward fall across the plot.",
+  "change": "Low sloping roof and plain weathered timber beneath a grey flashing.",
+  "unknown": "Garden vegetation and the adjacent garage obscure this unit. Finish and entrance unverified. Context or partial evidence only. Keep provisional.",
+  "rights": "Photographs and Esri imagery for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   974.431,
+   1204.454,
+   17.923
+  ],
+  "target": [
+   971.402,
+   1207.914,
+   17.2
+  ],
+  "fov": 72,
+  "style": "lean",
+  "edge": 1,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "3770",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   2.321,
+   0.017,
+   -0.07,
+   0,
+   0
+  ],
+  "map_record": {
+   "camera": "C3770",
+   "street": "Gainsford Road",
+   "area_m2": 13.245,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 1.832,
+   "nearest_record": [
+    "SU_Building.shp",
+    725866
+   ],
+   "matches": []
+  },
+  "flight_record": {
+   "tile": "SU4212",
+   "flight": "P_13093",
+   "n": 58,
+   "building": 0,
+   "ground": 2,
+   "height": [
+    0.288,
+    2.059,
+    2.223
+   ],
+   "medianODN": 17.939,
+   "maxODN": 18.198
+  },
+  "mask_v16": {
+   "count": 53,
+   "solid": 53,
+   "road": 0
+  }
+ },
+ "way/761824970": {
+  "title": "Red garage beside 4 Gainsford Road, Southampton",
+  "scope": "direct",
+  "plot": "3782",
+  "face": "Original local survey edge 1",
+  "url": "https://www.rightmove.co.uk/house-prices/details/af420fd2-492c-428d-82a1-1e3cc3590433",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/3d786a0ee/85854839/3d786a0ee32b01064972dc004e4f3d4d_max_656x437.jpg",
+  "photo_sha256": "0ce297773b85ccbb3844c3f758b11fe63ab337b42eaf23d2185f4f84a790d6b9",
+  "secondary": "https://www.openstreetmap.org/way/761824970",
+  "anchor": "3, Southampton SO19 7AS",
+  "author": "Public property archive via Rightmove and Environment Agency",
+  "era": "Historic sale imagery, EA 7 May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/9c4b06bb8/30196721/9c4b06bb88de8da53f25e7f3c2ff9a35_max_656x437.jpg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175736/260139",
+  "aerial_sha256": "06429a1186895d9756b7014d45ca5f1beb34ba1697e876a17dfedb3cc1ab9ebe",
+  "observed": "Small red triangular gable, paired red doors, dark trim and a weathered ridged covering directly left of the recessed arch and bow window. Earlier photo from 1A shows the same garage in unpainted boards. Its perpendicular axis and fitted ridge distinguish it from the skew shed.",
+  "change": "Build red boarding, twin timber doors, verge, narrow dark posts and grey ribbed roof at the side of the semi.",
+  "unknown": "Paint date, hinge pattern and contents unknown. No vehicle or garden vegetation inferred.",
+  "rights": "Photographs and Esri imagery for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   978.45,
+   1208.5,
+   18.512
+  ],
+  "target": [
+   974.77,
+   1212.3,
+   17.849
+  ],
+  "fov": 59,
+  "style": "red",
+  "edge": 1,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "3782",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   2.745,
+   0.158,
+   0.392,
+   0,
+   0
+  ],
+  "map_record": {
+   "camera": "C3782",
+   "street": "Gainsford Road",
+   "area_m2": 15.105,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 1.216,
+   "nearest_record": [
+    "SU_Building.shp",
+    725870
+   ],
+   "matches": []
+  },
+  "flight_record": {
+   "tile": "SU4212",
+   "flight": "P_13093",
+   "n": 71,
+   "building": 35,
+   "ground": 2,
+   "height": [
+    0.377,
+    2.443,
+    2.762
+   ],
+   "medianODN": 18.763,
+   "maxODN": 19.107
+  },
+  "mask_v16": {
+   "count": 60,
+   "solid": 60,
+   "road": 0
+  }
+ },
+ "way/761824960": {
+  "title": "Garage to the right of 22 Gainsford Road, Southampton",
+  "scope": "direct",
+  "plot": "3933",
+  "face": "Original local survey edge 2",
+  "url": "https://www.rightmove.co.uk/house-prices/details/38a54b90-f1f2-450d-a52e-1dc9c78d1658",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/a5a0824e2/72147650/a5a0824e2e5f3ffb42b793650f9bdd5f_max_656x437.jpg",
+  "photo_sha256": "d0b023979ef7bcf7d1d99e2641c2bb3e7699d5b080ebee21e14db9076c3f2568",
+  "secondary": "https://www.openstreetmap.org/way/761824960",
+  "anchor": "22, Southampton SO19 7AR",
+  "author": "Public property archive via Rightmove and Environment Agency",
+  "era": "Historic sale imagery, EA 7 May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175735/260140",
+  "aerial_sha256": "9e44f3d787a011a4923f392e77e5c2ef1b64d76d76dc0390f159e7bb0d7bced3",
+  "observed": "Charcoal double leaves under a white triangular gable, dark projecting bargeboards and pale jambs. Concrete apron rises to garage beside the side gate and cream house.",
+  "change": "Use the measured ridge, paired dark flush leaves, central joint, black verge and a raised concrete threshold.",
+  "unknown": "Check rear face, exact threshold rise and hinge hardware.",
+  "rights": "Photographs and Esri imagery for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   1026.032,
+   1273.411,
+   18.283
+  ],
+  "target": [
+   1021.26,
+   1277.545,
+   17.89
+  ],
+  "fov": 57,
+  "style": "coal",
+  "edge": 2,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "3933",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   3.78,
+   -0.369,
+   0.208,
+   0,
+   0
+  ],
+  "map_record": {
+   "camera": "C3933",
+   "street": "Gainsford Road",
+   "area_m2": 17.47,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 1.211,
+   "nearest_record": [
+    "SU_Building.shp",
+    723024
+   ],
+   "matches": []
+  },
+  "flight_record": {
+   "tile": "SU4212",
+   "flight": "P_13093",
+   "n": 68,
+   "building": 53,
+   "ground": 5,
+   "height": [
+    -0.317,
+    3.613,
+    3.803
+   ],
+   "medianODN": 19.403,
+   "maxODN": 19.629
+  },
+  "mask_v16": {
+   "count": 70,
+   "solid": 70,
+   "road": 0
+  }
+ },
+ "way/761808674": {
+  "title": "White garage at the end of the drive at 36 Gainsford Road, Southampton",
+  "scope": "direct",
+  "plot": "4068",
+  "face": "Original local survey edge 1",
+  "url": "https://www.rightmove.co.uk/house-prices/details/c4382f55-5abb-4d16-a9ae-6d4ee2d79c00",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/06bd81877/96189294/06bd8187708e610b888de9bd466aed32_max_656x437.jpeg",
+  "photo_sha256": "5e8252a16ac6224811db320b5b3ce8fbab1d3560a73ac39c9c02d6a5c9650b6a",
+  "secondary": "https://www.openstreetmap.org/way/761808674",
+  "anchor": "36, Gainsford Road, Southampton SO19 7AU",
+  "author": "Public property archive via Rightmove and Environment Agency",
+  "era": "Historic sale imagery, EA 7 May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/3006eccf4/96189294/3006eccf4782dc63aed7a7f29575642c_max_656x437.png",
+   "https://media.rightmove.co.uk/dir/property-photo/b5557b235/96189294/b5557b2356fd7affefe9f9800a3ea029_max_656x437.jpeg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175733/260141",
+  "aerial_sha256": "096cba5ca244b211c0488ae68ba0865ff537d1cbc3b30d0d572b18eb090656ac",
+  "observed": "White flat-roof garage occupying the left of the shared drive next to dark gates and the red brick side entrance. A white roof edge and side window are visible from behind.",
+  "change": "White shutter, horizontal slats and eaves, dark seal and small side light over the survey wall.",
+  "unknown": "Sparse legacy raster. Confirm the sill and the side window position in a second survey.",
+  "rights": "Photographs and Esri imagery for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   1062.439,
+   1342.569,
+   15.986
+  ],
+  "target": [
+   1057.645,
+   1345.408,
+   15.51
+  ],
+  "fov": 59,
+  "style": "roller",
+  "edge": 1,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "4068",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   2.73,
+   0.021,
+   0,
+   0,
+   0
+  ],
+  "map_record": {
+   "camera": "C4068",
+   "street": "Gainsford Road",
+   "area_m2": 10.842,
+   "overlap_m2": 10.544,
+   "fraction": 0.97249,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    725738
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     725738,
+     10.544
+    ]
+   ]
+  },
+  "flight_record": {
+   "tile": "SU4412",
+   "flight": "P_13093",
+   "n": 42,
+   "building": 37,
+   "ground": 1,
+   "height": [
+    1.869,
+    2.723,
+    2.752
+   ],
+   "medianODN": 16.783,
+   "maxODN": 16.819
+  },
+  "mask_v16": {
+   "count": 44,
+   "solid": 44,
+   "road": 0
+  }
+ },
+ "way/761808675": {
+  "title": "Store on the far side of the 36 and 38 Gainsford Road drive, Southampton",
+  "scope": "plan",
+  "plot": "4081",
+  "face": "Original local survey edge 1",
+  "url": "https://www.rightmove.co.uk/house-prices/details/c4382f55-5abb-4d16-a9ae-6d4ee2d79c00",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/06bd81877/96189294/06bd8187708e610b888de9bd466aed32_max_656x437.jpeg",
+  "photo_sha256": "5e8252a16ac6224811db320b5b3ce8fbab1d3560a73ac39c9c02d6a5c9650b6a",
+  "secondary": "https://www.openstreetmap.org/way/761808675",
+  "anchor": "36, Gainsford Road, Southampton SO19 7AU",
+  "author": "Public property archive via Rightmove and Environment Agency",
+  "era": "Historic sale imagery, EA 7 May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/b5557b235/96189294/b5557b2356fd7affefe9f9800a3ea029_max_656x437.jpeg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175733/260141",
+  "aerial_sha256": "096cba5ca244b211c0488ae68ba0865ff537d1cbc3b30d0d572b18eb090656ac",
+  "observed": "Dark gates close the right-hand portion of the drive. Smaller unit set beyond, near the pale return of the adjacent house. Distinct crossfall and short rearward pitch.",
+  "change": "Fit the smaller pale store with a low dark opening behind the boundary.",
+  "unknown": "The visible gate may conceal another finish and the actual entrance. Context or partial evidence only. Keep provisional.",
+  "rights": "Photographs and Esri imagery for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   1061.569,
+   1345.607,
+   16.256
+  ],
+  "target": [
+   1059.68,
+   1349.015,
+   15.34
+  ],
+  "fov": 72,
+  "style": "neighbour",
+  "edge": 1,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "4081",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   2.411,
+   -0.073,
+   -0.088,
+   0,
+   0
+  ],
+  "map_record": {
+   "camera": "C4081",
+   "street": "Gainsford Road",
+   "area_m2": 8.01,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 1.791,
+   "nearest_record": [
+    "SU_Building.shp",
+    725738
+   ],
+   "matches": []
+  },
+  "flight_record": {
+   "tile": "SU4412",
+   "flight": "P_13093",
+   "n": 40,
+   "building": 0,
+   "ground": 2,
+   "height": [
+    0.108,
+    2.147,
+    2.358
+   ],
+   "medianODN": 16.277,
+   "maxODN": 16.492
+  },
+  "mask_v16": {
+   "count": 32,
+   "solid": 32,
+   "road": 0
+  }
+ },
+ "way/761824956": {
+  "title": "Store behind the Gainsford Road gardens toward Ashburnham Close, Southampton",
+  "scope": "plan",
+  "plot": "4102",
+  "face": "Original local survey edge 0",
+  "url": "https://www.rightmove.co.uk/house-prices/details/bdc70a2f-88c8-42d2-8b20-0f12b3c5ac9b",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/3b05d0ec7/26333376/3b05d0ec77a5cdca7f9abdccfb4e0ad0_max_656x437.jpg",
+  "photo_sha256": "5ecd39f29c5c4123c37cea8cf07fe6d0c856e8e712f541464b7c10d3171a91fa",
+  "secondary": "https://www.openstreetmap.org/way/761824956",
+  "anchor": "36A, Southampton SO19 7AU",
+  "author": "Public property archive via Rightmove and Environment Agency",
+  "era": "Historic sale imagery, EA 7 May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/686339173/26333376/68633917305f7185bf5869065d027e8a_max_656x437.jpg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175733/260140",
+  "aerial_sha256": "3e86e7cc82dc2f6325c5eec1c4719a1c3c67a744c30bf6948a6a2eb007e1382d",
+  "observed": "Muted red timber stores appear beyond the lawn and rear fence near the close. Nearly horizontal narrow roof.",
+  "change": "Use a flat pale cap and russet timber boarding to the short wall.",
+  "unknown": "Cannot isolate this particular shed behind the garden. Door and colour inferred. Context or partial evidence only. Keep provisional.",
+  "rights": "Photographs and Esri imagery for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   1030.259,
+   1359.982,
+   11.48
+  ],
+  "target": [
+   1033.294,
+   1363.124,
+   10.8
+  ],
+  "fov": 72,
+  "style": "rust",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "4102",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   2.208,
+   -0.012,
+   0.001,
+   0,
+   0
+  ],
+  "map_record": {
+   "camera": "C4102",
+   "street": "Gainsford Road",
+   "area_m2": 8.918,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 18.994,
+   "nearest_record": [
+    "SU_Building.shp",
+    725737
+   ],
+   "matches": []
+  },
+  "flight_record": {
+   "tile": "SU4212",
+   "flight": "P_13093",
+   "n": 41,
+   "building": 0,
+   "ground": 1,
+   "height": [
+    1.103,
+    2.107,
+    2.259
+   ],
+   "medianODN": 11.717,
+   "maxODN": 11.91
+  },
+  "mask_v16": {
+   "count": 36,
+   "solid": 36,
+   "road": 0
+  }
+ },
+ "way/761796746": {
+  "title": "Garden building to rear of 72 Gainsford Road, Southampton",
+  "scope": "plan",
+  "plot": "4181",
+  "face": "Original local survey edge 0",
+  "url": "https://www.rightmove.co.uk/house-prices/details/eb9651a7-a7ca-4d84-a173-e2c2bfb9fa65",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/e90d3a783/126779303/e90d3a78369ddccd85efda7cff7dc297_max_656x437.jpg",
+  "photo_sha256": "730c5e768279e9608d9108b7cad95fc8e1ade48a5048674293ce007e466b20a0",
+  "secondary": "https://www.openstreetmap.org/way/761796746",
+  "anchor": "72, Gainsford Road, Southampton SO19 7AU",
+  "author": "Public property archive via Rightmove and Environment Agency",
+  "era": "Historic sale imagery, EA 7 May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/a4440e508/47178766/a4440e50818ed63f0c9e96544463dd88_max_656x437.jpg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175732/260143",
+  "aerial_sha256": "0389c84782cb3c4c920fa54890e3de0c7f8e618c2d6fba2b93cb3833b7c7aeb9",
+  "observed": "Pale return by a patio, planters and bunting. A narrow oblong with level roof sits behind the house on the aerial.",
+  "change": "Light render and plain boarded garden door under a nearly horizontal roof.",
+  "unknown": "View partly screened by garden. Verify which edge faces patio and door position. Context or partial evidence only. Keep provisional.",
+  "rights": "Photographs and Esri imagery for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   1192.879,
+   1409.117,
+   23.522
+  ],
+  "target": [
+   1188.564,
+   1410.503,
+   22.738
+  ],
+  "fov": 72,
+  "style": "render",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "4181",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   2.484,
+   0,
+   -0.01,
+   0,
+   0
+  ],
+  "map_record": {
+   "camera": "C4181",
+   "street": "Gainsford Road",
+   "area_m2": 13.019,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 3.641,
+   "nearest_record": [
+    "SU_Building.shp",
+    725756
+   ],
+   "matches": []
+  },
+  "flight_record": {
+   "tile": "SU4412",
+   "flight": "P_13093",
+   "n": 62,
+   "building": 0,
+   "ground": 1,
+   "height": [
+    0.529,
+    2.456,
+    2.49
+   ],
+   "medianODN": 23.946,
+   "maxODN": 23.987
+  },
+  "mask_v16": {
+   "count": 53,
+   "solid": 53,
+   "road": 0
+  }
+ },
+ "way/761796752": {
+  "title": "Woodland garden boundary near 78 Gainsford Road, Southampton",
+  "scope": "plan",
+  "plot": "4231",
+  "face": "Original local survey edge 0",
+  "url": "https://www.rightmove.co.uk/house-prices/details/ea669074-f8d6-43da-8b43-4f6fa505952e",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/3a4cada49/86713464/3a4cada490bd39d2ff3005420d5eadde_max_656x437.jpeg",
+  "photo_sha256": "220c9b701b4fb6775b2ea6db993c76631f983a262978a13205da46aa9128dd46",
+  "secondary": "https://www.openstreetmap.org/way/761796752",
+  "anchor": "78, Gainsford Road, Southampton SO19 7AU",
+  "author": "Public property archive via Rightmove and Environment Agency",
+  "era": "Historic sale imagery, EA 7 May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/80ac323ba/86713464/80ac323ba6b1125ecbd6f013cf2450cc_max_656x437.jpeg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175732/260143",
+  "aerial_sha256": "0389c84782cb3c4c920fa54890e3de0c7f8e618c2d6fba2b93cb3833b7c7aeb9",
+  "observed": "Woodland edge and high planting behind back gardens. Broad surface drops away from the surveyed front.",
+  "change": "Use a substantial falling roof with timber double opening and a dark eaves rail.",
+  "unknown": "Vegetation and roof returns may overlap. Verify occupancy, footprint and actual treatment. Context or partial evidence only. Keep provisional.",
+  "rights": "Photographs and Esri imagery for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   1181.841,
+   1425.016,
+   21.075
+  ],
+  "target": [
+   1184.853,
+   1429.752,
+   20.203
+  ],
+  "fov": 72,
+  "style": "wood",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "4231",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   3.097,
+   0.009,
+   -0.175,
+   0,
+   0
+  ],
+  "map_record": {
+   "camera": "C4231",
+   "street": "Gainsford Road",
+   "area_m2": 18.939,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 17.642,
+   "nearest_record": [
+    "SU_Building.shp",
+    725758
+   ],
+   "matches": []
+  },
+  "flight_record": {
+   "tile": "SU4412",
+   "flight": "P_13093",
+   "n": 90,
+   "building": 0,
+   "ground": 1,
+   "height": [
+    2.142,
+    2.67,
+    3.733
+   ],
+   "medianODN": 21.23,
+   "maxODN": 24.689
+  },
+  "mask_v16": {
+   "count": 76,
+   "solid": 76,
+   "road": 0
+  }
+ }
+}

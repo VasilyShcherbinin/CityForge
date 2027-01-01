@@ -1,0 +1,44 @@
+{
+  "way/1315223105": {
+    "title": "Holyrood Church and Merchant Navy memorial garden, High Street",
+    "url": "https://sotonopedia.wikidot.com/page-browse:holy-rood-church",
+    "secondary": "https://www.geograph.org.uk/photo/1953663",
+    "observed": "Sotonopedia photos 1-8 show the surviving west entrance between two memorial niches, clock and twin jack figures, the roofless paved court, anchor, tall open east arch, wrought gate and glazed chancel roof. Lee Clarke's street view confirms the corbel table, paired west louvres and foliage beside the tower.",
+    "change": "Retain the existing special_sites tower. Add the Gothic gate, stone niches and ironwork, west dial divisions and bell figures, north wall memorials, paving, bench, anchor and south rope barrier. The east arch remains open beneath a gable, with a glazed roof over just the chancel.",
+    "unknown": "Wall heights, north coping, ironwork, chancel windows, anchor inclination and planting are approximate. Other years show the anchor at a different angle. Lettering, individual names and the internal Titanic fountain are not reconstructed. Parent trees remain in place.",
+    "eye": [
+      -944,
+      463,
+      8.48
+    ],
+    "target": [
+      -921,
+      464.7,
+      16.4
+    ],
+    "fov": 75,
+    "geometry": "OpenStreetMap contributors, ODbL 1.0. Tower way/1315223105, ruins way/27342200, walls way/1315223106 and way/1315223107, rope way/1315223574, and points within. Projected centre.osm via OSTN15 as documented in studies/ocean-village/osm/README.md. Coordinates rounded in the local tower frame.",
+    "chancel_eye": [
+      -909,
+      465.8,
+      8.55
+    ],
+    "chancel_target": [
+      -895,
+      466.8,
+      12.3
+    ],
+    "chancel_fov": 80,
+    "west_gate_eye": [
+      -930,
+      465,
+      8.6
+    ],
+    "west_gate_target": [
+      -922.5,
+      465.4,
+      9.4
+    ],
+    "west_gate_fov": 77
+  }
+}

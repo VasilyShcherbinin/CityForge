@@ -1,0 +1,291 @@
+{
+  "way/184120208": {
+    "title": "38 Upper Bugle Street above the Undercroft",
+    "unit": "2462",
+    "scope": "direct",
+    "face": "Upper Bugle Street",
+    "secondary": "https://www.openstreetmap.org/way/184120208",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Street views and property images compared with EA 7 May 2024, Vantor 2 May 2025 and OS OpenMap Local 2026-10.",
+    "anchor": "2311101",
+    "reference": "2311101",
+    "url": "https://www.geograph.org.uk/photo/2311101",
+    "image_url": "https://s0.geograph.org.uk/geophotos/02/31/11/2311101_719174a0.jpg",
+    "author": "Junction of Simnel Street and Upper... \u00a9 Basher Eyre :: Geograph Britain and Ireland CC BY-SA 2.0",
+    "photo_sha256": "cca298e5bb636c7f315aadfe82aaff5bb85bed24ca0d16189a700f3f0fa8943a",
+    "additional": [
+      {
+        "reference": "UP01B",
+        "url": "https://www.rightmove.co.uk/house-prices/details/c0e49b1f-183b-43a4-a962-7bbba1f6e8f9",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/ee75fb91f/2545681/ee75fb91f77b6aafa69fbf88545a067f_max_656x437.jpg",
+        "author": "Rightmove 37, Upper Bugle Street, Southampton SO14 2BJ",
+        "photo_sha256": "0bbb6b87c622e8002c5f3a691f968fc540a5b1f55fda0907dc331d5518d4950c"
+      },
+      {
+        "reference": "495005",
+        "url": "https://www.geograph.org.uk/photo/495005",
+        "image_url": "https://s0.geograph.org.uk/photos/49/50/495005_d4d9994d.jpg",
+        "author": "Simnel Street, Southampton \u00a9 Alexander P Kapp :: Geograph Britain and Ireland CC BY-SA 2.0",
+        "photo_sha256": "fa6260cd310b1368c508e6b26c19c79f15c0aa262a629a97667961da4ecb7574"
+      },
+      {
+        "reference": "2311087",
+        "url": "https://www.geograph.org.uk/photo/2311087",
+        "image_url": "https://s0.geograph.org.uk/geophotos/02/31/10/2311087_3e2b8fda.jpg",
+        "author": "Town houses in Upper Bugle Street \u00a9 Basher Eyre :: Geograph Britain and Ireland CC BY-SA 2.0",
+        "photo_sha256": "55b17a41bc81ccaf56a50c0a60c0e4b4a548109476fb6f7047a5cfc9383dce64"
+      },
+      {
+        "reference": "t130048-87875",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156480.90455562755%2C6603650.309263496&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87875/130048",
+        "author": "Vantor via Esri World Imagery",
+        "photo_sha256": "e636d7f4ef2e91b6e1ca77d120b558da770a851ad3b8a4944555cb36cbb7c733",
+        "source": {
+          "OBJECTID": 2024103,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130048.40640886889,
+          87875.32911016526
+        ]
+      }
+    ],
+    "front": 0,
+    "height": 10.94,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4010_P_13093_20240507_20240507.laz"
+      ],
+      "n": 280,
+      "classes": {
+        "1": 40,
+        "5": 44,
+        "6": 196
+      },
+      "odn_q05_q50_q95_m": [
+        12.83,
+        16.77,
+        18.51
+      ]
+    },
+    "observed": "MSH2224 locates both modern homes above the cellar at the Simnel Street corner. The junction view shows stone steps on the right of the pair, white grouped casements, brick chimney on the hip and an iron rail beside the light well. The sale view shows the same frame and adjacent doorway. Last returns rise to 18.8 m ODN at about 4.6 m behind the facade.",
+    "change": "Remove the mistaken garage elevation from the far northern junction. Join the front to 37 with a dark hipped roof and paired casements. Add the chimney, right steps and stone cheeks beside an iron fence. Set the wall on the EA break, 1.9 m in front of the main body.",
+    "unknown": "Shallow rear roof, night use of the entrance, true cellar vault and lower path grade unresolved. Existing drive level held. The number split follows OSM.",
+    "eye": [
+      -1088.599,
+      510.363,
+      9.75
+    ],
+    "target": [
+      -1076.715,
+      515.86,
+      12.1
+    ],
+    "fov": 68,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C2462",
+        "street": "Upper Bugle Street",
+        "area_m2": 54.808,
+        "overlap_m2": 54.808,
+        "fraction": 1.0,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          730505
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            730505,
+            54.808
+          ]
+        ]
+      }
+    },
+    "additional_solid_rings": [
+      [
+        [
+          -1078.7937,
+          512.1949
+        ],
+        [
+          -1076.1841,
+          512.1102
+        ],
+        [
+          -1076.0396,
+          516.5589
+        ],
+        [
+          -1078.6493,
+          516.6436
+        ],
+        [
+          -1078.7937,
+          512.1949
+        ]
+      ]
+    ],
+    "archive": "https://historicengland.org.uk/listing/heritage-gateway/results/record/904ef055-5101-4b4d-a3c1-7382ccfa6c06/MSH2224",
+    "archive_grid": "SU 41888 11355"
+  },
+  "way/184120214": {
+    "title": "37 Upper Bugle Street above the Undercroft",
+    "unit": "2469",
+    "scope": "direct",
+    "face": "Upper Bugle Street",
+    "secondary": "https://www.openstreetmap.org/way/184120214",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Street views and property images compared with EA 7 May 2024, Vantor 2 May 2025 and OS OpenMap Local 2026-10.",
+    "anchor": "UP01B",
+    "reference": "UP01B",
+    "url": "https://www.rightmove.co.uk/house-prices/details/c0e49b1f-183b-43a4-a962-7bbba1f6e8f9",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/ee75fb91f/2545681/ee75fb91f77b6aafa69fbf88545a067f_max_656x437.jpg",
+    "author": "Rightmove 37, Upper Bugle Street, Southampton SO14 2BJ",
+    "photo_sha256": "0bbb6b87c622e8002c5f3a691f968fc540a5b1f55fda0907dc331d5518d4950c",
+    "additional": [
+      {
+        "reference": "2311101",
+        "url": "https://www.geograph.org.uk/photo/2311101",
+        "image_url": "https://s0.geograph.org.uk/geophotos/02/31/11/2311101_719174a0.jpg",
+        "author": "Junction of Simnel Street and Upper... \u00a9 Basher Eyre :: Geograph Britain and Ireland CC BY-SA 2.0",
+        "photo_sha256": "cca298e5bb636c7f315aadfe82aaff5bb85bed24ca0d16189a700f3f0fa8943a"
+      },
+      {
+        "reference": "2311087",
+        "url": "https://www.geograph.org.uk/photo/2311087",
+        "image_url": "https://s0.geograph.org.uk/geophotos/02/31/10/2311087_3e2b8fda.jpg",
+        "author": "Town houses in Upper Bugle Street \u00a9 Basher Eyre :: Geograph Britain and Ireland CC BY-SA 2.0",
+        "photo_sha256": "55b17a41bc81ccaf56a50c0a60c0e4b4a548109476fb6f7047a5cfc9383dce64"
+      },
+      {
+        "reference": "t130048-87875",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156480.3277133172%2C6603657.531072024&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87875/130048",
+        "author": "Vantor via Esri World Imagery",
+        "photo_sha256": "e636d7f4ef2e91b6e1ca77d120b558da770a851ad3b8a4944555cb36cbb7c733",
+        "source": {
+          "OBJECTID": 2024103,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130048.41018218611,
+          87875.28186991606
+        ]
+      }
+    ],
+    "front": 0,
+    "height": 10.57,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4010_P_13093_20240507_20240507.laz"
+      ],
+      "n": 258,
+      "classes": {
+        "1": 66,
+        "2": 7,
+        "4": 11,
+        "5": 26,
+        "6": 148
+      },
+      "odn_q05_q50_q95_m": [
+        9.75,
+        15.63,
+        17.16
+      ]
+    },
+    "observed": "The identifiable 37 sale elevation shows a ragged limestone wall beneath two houses. Two sets of multipane casements, white entablature over the shared brick opening, short side gate and twin hipped slopes. The reverse street view puts the wall between the newer projecting gables and Titanic pub. EA returns step down at the north flank.",
+    "change": "Keep both foundations while removing the garage front. Recess the north edge above the plinth. Match the shared dark roof ridge and pale eaves, left entrance panel, rough-coursed wall, iron gate and paired lights.",
+    "unknown": "No precise survey of the side gate or rear extension openings. Only ten cells on the legacy roof comparison, number ownership inferred from OSM and the sale reference.",
+    "eye": [
+      -1085.31,
+      523.6,
+      9.925
+    ],
+    "target": [
+      -1076.679,
+      516.971,
+      12.22
+    ],
+    "fov": 74,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C2469",
+        "street": "Upper Bugle Street",
+        "area_m2": 53.54,
+        "overlap_m2": 53.54,
+        "fraction": 1.0,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          730505
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            730505,
+            53.54
+          ]
+        ]
+      }
+    },
+    "additional_solid_rings": [
+      [
+        [
+          -1078.6467,
+          516.7214
+        ],
+        [
+          -1076.0371,
+          516.6372
+        ],
+        [
+          -1075.9353,
+          519.7926
+        ],
+        [
+          -1078.545,
+          519.8768
+        ],
+        [
+          -1078.6467,
+          516.7214
+        ]
+      ]
+    ],
+    "archive": "https://historicengland.org.uk/listing/heritage-gateway/results/record/904ef055-5101-4b4d-a3c1-7382ccfa6c06/MSH2224",
+    "archive_grid": "SU 41888 11355"
+  }
+}

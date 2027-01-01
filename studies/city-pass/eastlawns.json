@@ -1,0 +1,1862 @@
+{
+ "way/809469130": {
+  "title": "Open ground near Swift Gardens (0075)",
+  "scope": "plan",
+  "plot": "0075",
+  "face": "Local edge 2",
+  "url": "https://www.openstreetmap.org/way/809469130",
+  "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175770/260139",
+  "photo_sha256": "5a1fd6a997b49b655ece1ae3dae3916f79cf89013aea5b5fa518247490d86fb4",
+  "secondary": "https://www.openstreetmap.org/way/809469130",
+  "anchor": "Plot near Swift Gardens",
+  "author": "Esri World Imagery aerial, OSM, OS OpenMap Local and Environment Agency",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175770/260139"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175770/260139",
+  "aerial_sha256": "5a1fd6a997b49b655ece1ae3dae3916f79cf89013aea5b5fa518247490d86fb4",
+  "observed": "Small pale pad at the end of the rear line beside planting and a darker garden boundary. EA May 2024 includes 28 inset returns, none building-classified and 18 ground. OS coverage 0.0 percent.",
+  "change": "Remove the unsupported solid walls. Model a terrain-following gravel surface in the existing outline.",
+  "unknown": "Surface finish, exact ownership, date of alteration and perimeter treatment uncertain. This change establishes no vehicular or pedestrian right of access.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   1002.312,
+   -425.821,
+   19.27
+  ],
+  "target": [
+   997.989,
+   -428.527,
+   15.442
+  ],
+  "fov": 71,
+  "style": "eastlawns",
+  "edge": 2,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "gravel",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   0.069,
+   0.0,
+   0.0,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 28,
+   "z_relative_percentiles_5_50_95": [
+    -0.03,
+    0.005,
+    1.015
+   ],
+   "class6": 0,
+   "ground": 18,
+   "maximum_relative_m": 1.68
+  },
+  "map_record": {
+   "camera": "C0075",
+   "street": "Unnamed service",
+   "area_m2": 9.541,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 8.792,
+   "nearest_record": [
+    "SU_Building.shp",
+    724663
+   ],
+   "matches": []
+  },
+  "replacement_grid": {
+   "retire": 38,
+   "stamp": 0,
+   "road": 0
+  }
+ },
+ "way/809469113": {
+  "title": "Open ground near Swift Gardens (0125)",
+  "scope": "plan",
+  "plot": "0125",
+  "face": "Local edge 0",
+  "url": "https://www.openstreetmap.org/way/809469113",
+  "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175770/260139",
+  "photo_sha256": "5a1fd6a997b49b655ece1ae3dae3916f79cf89013aea5b5fa518247490d86fb4",
+  "secondary": "https://www.openstreetmap.org/way/809469113",
+  "anchor": "Plot near Swift Gardens",
+  "author": "Esri World Imagery aerial, OSM, OS OpenMap Local and Environment Agency",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175770/260139"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175770/260139",
+  "aerial_sha256": "5a1fd6a997b49b655ece1ae3dae3916f79cf89013aea5b5fa518247490d86fb4",
+  "observed": "Narrow green and shadowed strip along a garden edge. No coherent high deck on the survey. EA May 2024 includes 32 inset returns, none building-classified and 13 ground. OS coverage 0.0 percent.",
+  "change": "Remove the unsupported solid walls. Model a terrain-following planted surface in the existing outline.",
+  "unknown": "Surface finish, exact ownership, date of alteration and perimeter treatment uncertain. This change establishes no vehicular or pedestrian right of access.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   980.264,
+   -410.926,
+   19.9
+  ],
+  "target": [
+   984.71,
+   -408.148,
+   16.072
+  ],
+  "fov": 71,
+  "style": "eastlawns",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "green",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   0.069,
+   0.0,
+   0.0,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 32,
+   "z_relative_percentiles_5_50_95": [
+    -0.184,
+    -0.065,
+    0.247
+   ],
+   "class6": 0,
+   "ground": 13,
+   "maximum_relative_m": 0.44
+  },
+  "map_record": {
+   "camera": "C0125",
+   "street": "Unnamed service",
+   "area_m2": 11.071,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 0.476,
+   "nearest_record": [
+    "SU_Building.shp",
+    724668
+   ],
+   "matches": []
+  },
+  "replacement_grid": {
+   "retire": 45,
+   "stamp": 0,
+   "road": 0
+  }
+ },
+ "way/809942673": {
+  "title": "Open ground near 35A Swift Road (0155)",
+  "scope": "plan",
+  "plot": "0155",
+  "face": "Local edge 3",
+  "url": "https://www.openstreetmap.org/way/809942673",
+  "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175769/260135",
+  "photo_sha256": "a2eba58e0330535b25fd6ef5647cadd597c9c01a1e308e017b0bcc32b79af59c",
+  "secondary": "https://www.openstreetmap.org/way/809942673",
+  "anchor": "Plot near 35A Swift Road",
+  "author": "Esri World Imagery aerial, OSM, OS OpenMap Local and Environment Agency",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175769/260135",
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175770/260135"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175769/260135",
+  "aerial_sha256": "a2eba58e0330535b25fd6ef5647cadd597c9c01a1e308e017b0bcc32b79af59c",
+  "observed": "Light uneven ground along a boundary, with a darker central strip. Nearest roof stands outside the southern end. EA May 2024 includes 55 inset returns, none building-classified and 22 ground. OS coverage 0.0 percent.",
+  "change": "Remove the unsupported solid walls. Model a terrain-following paved surface in the existing outline.",
+  "unknown": "Surface finish, exact ownership, date of alteration and perimeter treatment uncertain. This change establishes no vehicular or pedestrian right of access.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   791.717,
+   -401.377,
+   17.709
+  ],
+  "target": [
+   797.47,
+   -397.79,
+   12.382
+  ],
+  "fov": 71,
+  "style": "eastlawns",
+  "edge": 3,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "stone",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   0.069,
+   0.0,
+   0.0,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 55,
+   "z_relative_percentiles_5_50_95": [
+    -0.29,
+    0.33,
+    0.685
+   ],
+   "class6": 0,
+   "ground": 22,
+   "maximum_relative_m": 0.83
+  },
+  "map_record": {
+   "camera": "C0155",
+   "street": "Unnamed footway",
+   "area_m2": 16.965,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 0.808,
+   "nearest_record": [
+    "SU_Building.shp",
+    724566
+   ],
+   "matches": []
+  },
+  "replacement_grid": {
+   "retire": 68,
+   "stamp": 0,
+   "road": 0
+  }
+ },
+ "way/813252333": {
+  "title": "Open ground near 155 Victoria Road (0384)",
+  "scope": "plan",
+  "plot": "0384",
+  "face": "Local edge 0",
+  "url": "https://www.openstreetmap.org/way/813252333",
+  "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175768/260132",
+  "photo_sha256": "4cdbe47edf95592f582f5a3b0aafd6eff3401a22621f97505723f224d063e0d0",
+  "secondary": "https://www.openstreetmap.org/way/813252333",
+  "anchor": "Plot near 155 Victoria Road",
+  "author": "Esri World Imagery aerial, OSM, OS OpenMap Local and Environment Agency",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175767/260132",
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175768/260132"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175768/260132",
+  "aerial_sha256": "4cdbe47edf95592f582f5a3b0aafd6eff3401a22621f97505723f224d063e0d0",
+  "observed": "Small square beside a pale yard apron, mixed low vegetation and open ground to the west. EA May 2024 includes 10 inset returns, none building-classified and 0 ground. OS coverage 0.0 percent.",
+  "change": "Remove the unsupported solid walls. Model a terrain-following paved surface in the existing outline.",
+  "unknown": "Surface finish, exact ownership, date of alteration and perimeter treatment uncertain. This change establishes no vehicular or pedestrian right of access.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   649.677,
+   -314.273,
+   10.12
+  ],
+  "target": [
+   651.065,
+   -309.365,
+   6.292
+  ],
+  "fov": 71,
+  "style": "eastlawns",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "stone",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   0.069,
+   0.0,
+   0.0,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 10,
+   "z_relative_percentiles_5_50_95": [
+    -0.051,
+    -0.03,
+    1.136
+   ],
+   "class6": 0,
+   "ground": 0,
+   "maximum_relative_m": 1.14
+  },
+  "map_record": {
+   "camera": "C0384",
+   "street": "Unnamed footway",
+   "area_m2": 4.25,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 3.876,
+   "nearest_record": [
+    "SU_Building.shp",
+    724708
+   ],
+   "matches": []
+  },
+  "replacement_grid": {
+   "retire": 17,
+   "stamp": 0,
+   "road": 0
+  }
+ },
+ "way/813252332": {
+  "title": "Open ground near 155 Victoria Road (0401)",
+  "scope": "plan",
+  "plot": "0401",
+  "face": "Local edge 0",
+  "url": "https://www.openstreetmap.org/way/813252332",
+  "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175767/260132",
+  "photo_sha256": "1cd14766d9f0a5cd4e54745726d39e1c0d1ced980620a514c0a70648bda880e2",
+  "secondary": "https://www.openstreetmap.org/way/813252332",
+  "anchor": "Plot near 155 Victoria Road",
+  "author": "Esri World Imagery aerial, OSM, OS OpenMap Local and Environment Agency",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175767/260132",
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175768/260132"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175767/260132",
+  "aerial_sha256": "1cd14766d9f0a5cd4e54745726d39e1c0d1ced980620a514c0a70648bda880e2",
+  "observed": "Rear strip beside a light building edge and a garden. No continuous covering across the inset. EA May 2024 includes 26 inset returns, none building-classified and 22 ground. OS coverage 0.0 percent.",
+  "change": "Remove the unsupported solid walls. Model a terrain-following planted surface in the existing outline.",
+  "unknown": "Surface finish, exact ownership, date of alteration and perimeter treatment uncertain. This change establishes no vehicular or pedestrian right of access.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   652.737,
+   -308.674,
+   10.3
+  ],
+  "target": [
+   654.065,
+   -303.75,
+   6.472
+  ],
+  "fov": 71,
+  "style": "eastlawns",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "green",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   0.069,
+   0.0,
+   0.0,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 26,
+   "z_relative_percentiles_5_50_95": [
+    -0.128,
+    -0.09,
+    1.41
+   ],
+   "class6": 0,
+   "ground": 22,
+   "maximum_relative_m": 1.76
+  },
+  "map_record": {
+   "camera": "C0401",
+   "street": "Unnamed footway",
+   "area_m2": 8.601,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 2.906,
+   "nearest_record": [
+    "SU_Building.shp",
+    724708
+   ],
+   "matches": []
+  },
+  "replacement_grid": {
+   "retire": 35,
+   "stamp": 0,
+   "road": 0
+  }
+ },
+ "way/813436789": {
+  "title": "Open ground near 131 Victoria Road (0502)",
+  "scope": "plan",
+  "plot": "0502",
+  "face": "Local edge 3",
+  "url": "https://www.openstreetmap.org/way/813436789",
+  "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175767/260133",
+  "photo_sha256": "52c6f173735eb0e0a6f5900d3ab3c6ba8deddca35f0ece8329a2c432c92d8654",
+  "secondary": "https://www.openstreetmap.org/way/813436789",
+  "anchor": "Plot near 131 Victoria Road",
+  "author": "Esri World Imagery aerial, OSM, OS OpenMap Local and Environment Agency",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175766/260133",
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175767/260133"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175767/260133",
+  "aerial_sha256": "52c6f173735eb0e0a6f5900d3ab3c6ba8deddca35f0ece8329a2c432c92d8654",
+  "observed": "Green strip almost entirely under a crown, with low returns in the centre. EA May 2024 includes 30 inset returns, none building-classified and 23 ground. OS coverage 0.0 percent.",
+  "change": "Remove the unsupported solid walls. Model a terrain-following planted surface in the existing outline.",
+  "unknown": "Surface finish, exact ownership, date of alteration and perimeter treatment uncertain. This change establishes no vehicular or pedestrian right of access.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   685.873,
+   -256.78,
+   8.33
+  ],
+  "target": [
+   690.87,
+   -257.804,
+   4.502
+  ],
+  "fov": 71,
+  "style": "eastlawns",
+  "edge": 3,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "green",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   0.069,
+   0.0,
+   0.0,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 30,
+   "z_relative_percentiles_5_50_95": [
+    0.124,
+    0.235,
+    0.405
+   ],
+   "class6": 0,
+   "ground": 23,
+   "maximum_relative_m": 0.46
+  },
+  "map_record": {
+   "camera": "C0502",
+   "street": "Unnamed service",
+   "area_m2": 10.01,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 10.31,
+   "nearest_record": [
+    "SU_Building.shp",
+    724592
+   ],
+   "matches": []
+  },
+  "replacement_grid": {
+   "retire": 41,
+   "stamp": 0,
+   "road": 0
+  }
+ },
+ "way/809288599": {
+  "title": "Open ground near 27 Longmore Avenue (0607)",
+  "scope": "plan",
+  "plot": "0607",
+  "face": "Local edge 0",
+  "url": "https://www.openstreetmap.org/way/809288599",
+  "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175766/260140",
+  "photo_sha256": "22f854f0708a2796df11bd1f8a23c3dd0a1c4e6610e956de323cd2fef730d863",
+  "secondary": "https://www.openstreetmap.org/way/809288599",
+  "anchor": "Plot near 27 Longmore Avenue",
+  "author": "Esri World Imagery aerial, OSM, OS OpenMap Local and Environment Agency",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175766/260140"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175766/260140",
+  "aerial_sha256": "22f854f0708a2796df11bd1f8a23c3dd0a1c4e6610e956de323cd2fef730d863",
+  "observed": "Narrow gap with dark planting against a pale boundary. One isolated high sample prevents certainty at the end. EA May 2024 includes 20 inset returns, none building-classified and 15 ground. OS coverage 0.0 percent.",
+  "change": "Remove the unsupported solid walls. Model a terrain-following planted surface in the existing outline.",
+  "unknown": "Surface finish, exact ownership, date of alteration and perimeter treatment uncertain. This change establishes no vehicular or pedestrian right of access.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   1038.058,
+   -219.337,
+   24.382
+  ],
+  "target": [
+   1043.088,
+   -216.55,
+   20.062
+  ],
+  "fov": 71,
+  "style": "eastlawns",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "green",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   0.069,
+   0.0,
+   0.0,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 20,
+   "z_relative_percentiles_5_50_95": [
+    -0.033,
+    -0.006,
+    1.465
+   ],
+   "class6": 0,
+   "ground": 15,
+   "maximum_relative_m": 2.02
+  },
+  "map_record": {
+   "camera": "C0607",
+   "street": "Unnamed service",
+   "area_m2": 10.859,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 3.625,
+   "nearest_record": [
+    "SU_Building.shp",
+    724521
+   ],
+   "matches": []
+  },
+  "replacement_grid": {
+   "retire": 44,
+   "stamp": 0,
+   "road": 0
+  }
+ },
+ "way/810506905": {
+  "title": "Open ground near 1 Surrey Road (0796)",
+  "scope": "plan",
+  "plot": "0796",
+  "face": "Local edge 0",
+  "url": "https://www.openstreetmap.org/way/810506905",
+  "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175765/260136",
+  "photo_sha256": "5271b89fcedde49d43fcfc2f752ef181d3d0a90f9296cd23b87a4bebbfb459b2",
+  "secondary": "https://www.openstreetmap.org/way/810506905",
+  "anchor": "Plot near 1 Surrey Road",
+  "author": "Esri World Imagery aerial, OSM, OS OpenMap Local and Environment Agency",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175764/260136",
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175765/260136"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175765/260136",
+  "aerial_sha256": "5271b89fcedde49d43fcfc2f752ef181d3d0a90f9296cd23b87a4bebbfb459b2",
+  "observed": "Small dark inset within a planted border. Only six samples clear of its edges, including one high return. EA May 2024 includes 6 inset returns, none building-classified and 4 ground. OS coverage 0.0 percent.",
+  "change": "Remove the unsupported solid walls. Model a terrain-following soil surface in the existing outline.",
+  "unknown": "Surface finish, exact ownership, date of alteration and perimeter treatment uncertain. This change establishes no vehicular or pedestrian right of access.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   870.517,
+   -164.693,
+   20.33
+  ],
+  "target": [
+   865.821,
+   -162.703,
+   16.502
+  ],
+  "fov": 71,
+  "style": "eastlawns",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "soil",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   0.069,
+   0.0,
+   0.0,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 6,
+   "z_relative_percentiles_5_50_95": [
+    -0.18,
+    -0.135,
+    1.887
+   ],
+   "class6": 0,
+   "ground": 4,
+   "maximum_relative_m": 1.91
+  },
+  "map_record": {
+   "camera": "C0796",
+   "street": "Holland Road",
+   "area_m2": 4.324,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 4.185,
+   "nearest_record": [
+    "SU_Building.shp",
+    724329
+   ],
+   "matches": []
+  },
+  "replacement_grid": {
+   "retire": 18,
+   "stamp": 0,
+   "road": 0
+  }
+ },
+ "way/808801711": {
+  "title": "Open ground near 5 Bloomsbury Walk (0849)",
+  "scope": "plan",
+  "plot": "0849",
+  "face": "Local edge 1",
+  "url": "https://www.openstreetmap.org/way/808801711",
+  "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175764/260142",
+  "photo_sha256": "bba5e67438717f6da3a93854f972726b21c23113007bffb66dcb21d1cc8031a8",
+  "secondary": "https://www.openstreetmap.org/way/808801711",
+  "anchor": "Plot near 5 Bloomsbury Walk",
+  "author": "Esri World Imagery aerial, OSM, OS OpenMap Local and Environment Agency",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175764/260142"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175764/260142",
+  "aerial_sha256": "bba5e67438717f6da3a93854f972726b21c23113007bffb66dcb21d1cc8031a8",
+  "observed": "Light patch on an open drive with a short low band at one end. Only marginal overlap with a mapped building. EA May 2024 includes 32 inset returns, none building-classified and 19 ground. OS coverage 5.8 percent.",
+  "change": "Remove the unsupported solid walls. Model a terrain-following gravel surface in the existing outline.",
+  "unknown": "Surface finish, exact ownership, date of alteration and perimeter treatment uncertain. This change establishes no vehicular or pedestrian right of access.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   1154.868,
+   -149.058,
+   26.867
+  ],
+  "target": [
+   1150.335,
+   -149.12,
+   22.012
+  ],
+  "fov": 82,
+  "style": "eastlawns",
+  "edge": 1,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "gravel",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   0.069,
+   0.0,
+   0.0,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 32,
+   "z_relative_percentiles_5_50_95": [
+    -0.122,
+    -0.092,
+    1.221
+   ],
+   "class6": 0,
+   "ground": 19,
+   "maximum_relative_m": 1.234
+  },
+  "map_record": {
+   "camera": "C0849",
+   "street": "Unnamed service",
+   "area_m2": 15.556,
+   "overlap_m2": 0.907,
+   "fraction": 0.05829,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    724261
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     724261,
+     0.907
+    ]
+   ]
+  },
+  "replacement_grid": {
+   "retire": 63,
+   "stamp": 0,
+   "road": 0
+  }
+ },
+ "way/809288612": {
+  "title": "Open ground near 13 Longmore Avenue (0851)",
+  "scope": "plan",
+  "plot": "0851",
+  "face": "Local edge 1",
+  "url": "https://www.openstreetmap.org/way/809288612",
+  "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175764/260141",
+  "photo_sha256": "a51466527d08784f0e5caea460df0a14e25231a4c454cb8d2703b089e0dc84a1",
+  "secondary": "https://www.openstreetmap.org/way/809288612",
+  "anchor": "Plot near 13 Longmore Avenue",
+  "author": "Esri World Imagery aerial, OSM, OS OpenMap Local and Environment Agency",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175764/260140",
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175764/260141"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175764/260141",
+  "aerial_sha256": "a51466527d08784f0e5caea460df0a14e25231a4c454cb8d2703b089e0dc84a1",
+  "observed": "Dark open plot with a small light object by one end and bright green lawn on the long side. EA May 2024 includes 41 inset returns, none building-classified and 29 ground. OS coverage 0.0 percent.",
+  "change": "Remove the unsupported solid walls. Model a terrain-following soil surface in the existing outline.",
+  "unknown": "Surface finish, exact ownership, date of alteration and perimeter treatment uncertain. This change establishes no vehicular or pedestrian right of access.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   1073.128,
+   -155.829,
+   26.512
+  ],
+  "target": [
+   1071.464,
+   -148.938,
+   20.882
+  ],
+  "fov": 71,
+  "style": "eastlawns",
+  "edge": 1,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "soil",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   0.069,
+   0.0,
+   0.0,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 41,
+   "z_relative_percentiles_5_50_95": [
+    -0.048,
+    -0.001,
+    0.747
+   ],
+   "class6": 0,
+   "ground": 29,
+   "maximum_relative_m": 0.831
+  },
+  "map_record": {
+   "camera": "C0851",
+   "street": "Unnamed service",
+   "area_m2": 17.439,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 2.728,
+   "nearest_record": [
+    "SU_Building.shp",
+    724264
+   ],
+   "matches": []
+  },
+  "replacement_grid": {
+   "retire": 70,
+   "stamp": 0,
+   "road": 0
+  }
+ },
+ "way/808804136": {
+  "title": "Open ground near Carolyn Close (0917)",
+  "scope": "plan",
+  "plot": "0917",
+  "face": "Local edge 0",
+  "url": "https://www.openstreetmap.org/way/808804136",
+  "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175764/260141",
+  "photo_sha256": "a51466527d08784f0e5caea460df0a14e25231a4c454cb8d2703b089e0dc84a1",
+  "secondary": "https://www.openstreetmap.org/way/808804136",
+  "anchor": "Plot near Carolyn Close",
+  "author": "Esri World Imagery aerial, OSM, OS OpenMap Local and Environment Agency",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175764/260141"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175764/260141",
+  "aerial_sha256": "a51466527d08784f0e5caea460df0a14e25231a4c454cb8d2703b089e0dc84a1",
+  "observed": "Uniform lawn area within gardens, with a dark border to one side. All eleven inset readings classified as ground. EA May 2024 includes 11 inset returns, none building-classified and 11 ground. OS coverage 0.0 percent.",
+  "change": "Remove the unsupported solid walls. Model a terrain-following planted surface in the existing outline.",
+  "unknown": "Surface finish, exact ownership, date of alteration and perimeter treatment uncertain. This change establishes no vehicular or pedestrian right of access.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   1091.124,
+   -133.939,
+   25.29
+  ],
+  "target": [
+   1090.867,
+   -128.845,
+   21.462
+  ],
+  "fov": 71,
+  "style": "eastlawns",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "green",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   0.069,
+   0.0,
+   0.0,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 11,
+   "z_relative_percentiles_5_50_95": [
+    0.117,
+    0.133,
+    0.139
+   ],
+   "class6": 0,
+   "ground": 11,
+   "maximum_relative_m": 0.141
+  },
+  "map_record": {
+   "camera": "C0917",
+   "street": "Unnamed service",
+   "area_m2": 6.151,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 2.758,
+   "nearest_record": [
+    "SU_Building.shp",
+    724271
+   ],
+   "matches": []
+  },
+  "replacement_grid": {
+   "retire": 25,
+   "stamp": 0,
+   "road": 0
+  }
+ },
+ "way/810496707": {
+  "title": "Open ground near Garnock Road (1114)",
+  "scope": "plan",
+  "plot": "1114",
+  "face": "Local edge 0",
+  "url": "https://www.openstreetmap.org/way/810496707",
+  "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175762/260138",
+  "photo_sha256": "85dc878282524c80feed89fdfdd26ce77d78656ae5f9599e7f29d0d87b4bd7d8",
+  "secondary": "https://www.openstreetmap.org/way/810496707",
+  "anchor": "Plot near Garnock Road",
+  "author": "Esri World Imagery aerial, OSM, OS OpenMap Local and Environment Agency",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175762/260137",
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175762/260138"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175762/260138",
+  "aerial_sha256": "85dc878282524c80feed89fdfdd26ce77d78656ae5f9599e7f29d0d87b4bd7d8",
+  "observed": "Small light green rectangle set into the back garden strip. Consistently low returns even at the eastern end. EA May 2024 includes 9 inset returns, none building-classified and 0 ground. OS coverage 0.0 percent.",
+  "change": "Remove the unsupported solid walls. Model a terrain-following planted surface in the existing outline.",
+  "unknown": "Surface finish, exact ownership, date of alteration and perimeter treatment uncertain. This change establishes no vehicular or pedestrian right of access.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   924.387,
+   -37.33,
+   20.86
+  ],
+  "target": [
+   926.885,
+   -37.405,
+   17.032
+  ],
+  "fov": 82,
+  "style": "eastlawns",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "green",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   0.069,
+   0.0,
+   0.0,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 9,
+   "z_relative_percentiles_5_50_95": [
+    0.184,
+    0.2,
+    0.2
+   ],
+   "class6": 0,
+   "ground": 0,
+   "maximum_relative_m": 0.2
+  },
+  "map_record": {
+   "camera": "C1114",
+   "street": "Unnamed service",
+   "area_m2": 5.31,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 2.571,
+   "nearest_record": [
+    "SU_Building.shp",
+    724280
+   ],
+   "matches": []
+  },
+  "replacement_grid": {
+   "retire": 21,
+   "stamp": 0,
+   "road": 0
+  }
+ },
+ "way/810835370": {
+  "title": "Open ground near 45 Obelisk Road (1212)",
+  "scope": "plan",
+  "plot": "1212",
+  "face": "Local edge 3",
+  "url": "https://www.openstreetmap.org/way/810835370",
+  "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175761/260138",
+  "photo_sha256": "7accf5fa42c0d47886a6635d10e9d352c1c1ba1280a2771e0cd7240f554e1feb",
+  "secondary": "https://www.openstreetmap.org/way/810835370",
+  "anchor": "Plot near 45 Obelisk Road",
+  "author": "Esri World Imagery aerial, OSM, OS OpenMap Local and Environment Agency",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175760/260138",
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175761/260138",
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175760/260139",
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175761/260139"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175761/260138",
+  "aerial_sha256": "7accf5fa42c0d47886a6635d10e9d352c1c1ba1280a2771e0cd7240f554e1feb",
+  "observed": "Light paving along a narrow property edge with alternating shadow and low clutter. EA May 2024 includes 41 inset returns, none building-classified and 30 ground. OS coverage 0.0 percent.",
+  "change": "Remove the unsupported solid walls. Model a terrain-following paved surface in the existing outline.",
+  "unknown": "Surface finish, exact ownership, date of alteration and perimeter treatment uncertain. This change establishes no vehicular or pedestrian right of access.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   960.946,
+   32.162,
+   23.273
+  ],
+  "target": [
+   963.762,
+   32.872,
+   18.782
+  ],
+  "fov": 82,
+  "style": "eastlawns",
+  "edge": 3,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "stone",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   0.069,
+   0.0,
+   0.0,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 41,
+   "z_relative_percentiles_5_50_95": [
+    -0.21,
+    -0.16,
+    1.01
+   ],
+   "class6": 0,
+   "ground": 30,
+   "maximum_relative_m": 1.01
+  },
+  "map_record": {
+   "camera": "C1212",
+   "street": "Unnamed service",
+   "area_m2": 15.04,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 0.873,
+   "nearest_record": [
+    "SU_Building.shp",
+    724023
+   ],
+   "matches": []
+  },
+  "replacement_grid": {
+   "retire": 61,
+   "stamp": 0,
+   "road": 0
+  }
+ },
+ "way/810835372": {
+  "title": "Open ground near 41 Obelisk Road (1219)",
+  "scope": "plan",
+  "plot": "1219",
+  "face": "Local edge 3",
+  "url": "https://www.openstreetmap.org/way/810835372",
+  "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175760/260138",
+  "photo_sha256": "f0bb558bcf406f6f6d84e353b0a1f90a1a79dc66f62e1b39df8be7446f2afa75",
+  "secondary": "https://www.openstreetmap.org/way/810835372",
+  "anchor": "Plot near 41 Obelisk Road",
+  "author": "Esri World Imagery aerial, OSM, OS OpenMap Local and Environment Agency",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175760/260138",
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175761/260138"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175760/260138",
+  "aerial_sha256": "f0bb558bcf406f6f6d84e353b0a1f90a1a79dc66f62e1b39df8be7446f2afa75",
+  "observed": "Thin dark continuation under shade beside a white wall. Survey heights remain below a metre. EA May 2024 includes 57 inset returns, none building-classified and 32 ground. OS coverage 0.0 percent.",
+  "change": "Remove the unsupported solid walls. Model a terrain-following soil surface in the existing outline.",
+  "unknown": "Surface finish, exact ownership, date of alteration and perimeter treatment uncertain. This change establishes no vehicular or pedestrian right of access.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   940.479,
+   41.16,
+   24.933
+  ],
+  "target": [
+   948.23,
+   38.378,
+   18.182
+  ],
+  "fov": 71,
+  "style": "eastlawns",
+  "edge": 3,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "soil",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   0.069,
+   0.0,
+   0.0,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 57,
+   "z_relative_percentiles_5_50_95": [
+    -0.092,
+    -0.05,
+    0.366
+   ],
+   "class6": 0,
+   "ground": 32,
+   "maximum_relative_m": 0.76
+  },
+  "map_record": {
+   "camera": "C1219",
+   "street": "Unnamed service",
+   "area_m2": 20.766,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 2.557,
+   "nearest_record": [
+    "SU_Building.shp",
+    724014
+   ],
+   "matches": []
+  },
+  "replacement_grid": {
+   "retire": 83,
+   "stamp": 0,
+   "road": 0
+  }
+ },
+ "way/810251059": {
+  "title": "Former low wing beside 74 Inkerman Road",
+  "scope": "direct",
+  "plot": "1302",
+  "face": "Local edge 0",
+  "url": "https://marcoharris.co.uk/property/inkerman-road-woolston-southampton-so19/",
+  "image_url": "https://marcoharris.co.uk/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-30-at-16.45.43-_7__1796057238566.jpeg",
+  "photo_sha256": "9c43ebda092a2025d7eb6234c28310ae3f51245925ade3ce57df7d453b6b836f",
+  "secondary": "https://www.openstreetmap.org/way/810251059",
+  "anchor": "Plot near Inkerman Road",
+  "author": "Marco Harris, 74 Inkerman Road, Woolston",
+  "era": "Agency filenames for the refurbished property are dated 30 November 2026. Exact exposure date unknown.",
+  "additional_images": [
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175759/260142",
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175759/260143"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175759/260143",
+  "aerial_sha256": "b041776916d17481c07e8a5b0973e420bb273b2883321116af925dfa0b220e62",
+  "observed": "The refurbishment view shows the unobstructed paved drive between the kitchen and garage. The OSM outline was first mapped 31 May 2020, coincident with a low roof in the March and September EA flights. The signal disappears by March 2022. All 23 EA May 2024 hits are ground and the photograph corroborates the change.",
+  "change": "Keep the original removal of the obsolete wing, match the pale concrete to the new drive shown in the two photographs and retain the same 53 retired grid cells.",
+  "unknown": "Original use and removal date within September 2020 to March 2022 unknown. The drive is private. No through route implied.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   1175.596,
+   104.587,
+   25.891
+  ],
+  "target": [
+   1169.674,
+   101.793,
+   22.361
+  ],
+  "fov": 78,
+  "style": "eastlawns",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "drive",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   0.069,
+   0.0,
+   0.0,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 23,
+   "z_relative_percentiles_5_50_95": [
+    -0.146,
+    -0.066,
+    -0.011
+   ],
+   "class6": 0,
+   "ground": 23,
+   "maximum_relative_m": -0.003
+  },
+  "map_record": {
+   "camera": "C1302",
+   "street": "West Road",
+   "area_m2": 13.071,
+   "overlap_m2": 1.295,
+   "fraction": 0.09911,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    724056
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     724056,
+     1.295
+    ]
+   ]
+  },
+  "replacement_grid": {
+   "retire": 53,
+   "stamp": 0,
+   "road": 0
+  },
+  "prior_reference": {
+   "url": "https://www.openstreetmap.org/way/810251059",
+   "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175759/260143",
+   "photo_sha256": "b041776916d17481c07e8a5b0973e420bb273b2883321116af925dfa0b220e62",
+   "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+   "observed": "Pale triangular forecourt by parked vehicles. All 23 readings classified as ground. Slight overlap with the adjoining building footprint. EA May 2024 includes 23 inset returns, none building-classified and 23 ground. OS coverage 9.9 percent."
+  },
+  "support": {
+   "image_url": "https://marcoharris.co.uk/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-30-at-16.45.43-_5__1796057238565.jpeg",
+   "author": "Marco Harris, 74 Inkerman Road, Woolston",
+   "url": "https://marcoharris.co.uk/property/inkerman-road-woolston-southampton-so19/",
+   "photo_sha256": "d9d071e1e255d3b636e318922ef2f9b12b17a6d297dd77abbac7257e7bd2d022"
+  },
+  "osm_history": "https://www.openstreetmap.org/way/810251059/history",
+  "dated_surfaces": {
+   "type": "Environment Agency 1 m DSM. Cell centres within mapped polygon inset 0.173 m. Medians in metres above each v2 ground. Control C1298 is the separate retained garage.",
+   "flights": [
+    {
+     "file": "DSM_D0206060_20180201_20180202.tif",
+     "C1302": [
+      10,
+      2.845
+     ],
+     "C1298": [
+      14,
+      2.715
+     ]
+    },
+    {
+     "file": "DSM_D0216196_20200312_20200313.tif",
+     "C1302": [
+      10,
+      2.877
+     ],
+     "C1298": [
+      14,
+      2.72
+     ]
+    },
+    {
+     "file": "DSM_D0218140_20200920_20200920.tif",
+     "C1302": [
+      10,
+      2.624
+     ],
+     "C1298": [
+      14,
+      2.835
+     ]
+    },
+    {
+     "file": "DSM_D0223965_20220304_20220304.tif",
+     "C1302": [
+      10,
+      -0.161
+     ],
+     "C1298": [
+      14,
+      2.729
+     ]
+    },
+    {
+     "file": "DSM_D0225174_20220319_20220319.tif",
+     "C1302": [
+      10,
+      -0.047
+     ],
+     "C1298": [
+      14,
+      2.771
+     ]
+    }
+   ]
+  }
+ },
+ "way/810851793": {
+  "title": "Open ground near 8 Florence Road (1310)",
+  "scope": "plan",
+  "plot": "1310",
+  "face": "Local edge 2",
+  "url": "https://www.openstreetmap.org/way/810851793",
+  "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175759/260137",
+  "photo_sha256": "14cf418253dbd5d4cfe6989bf21cb243f947d1193d89863f78826d22f46842d2",
+  "secondary": "https://www.openstreetmap.org/way/810851793",
+  "anchor": "Plot near 8 Florence Road",
+  "author": "Esri World Imagery aerial, OSM, OS OpenMap Local and Environment Agency",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175759/260137"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175759/260137",
+  "aerial_sha256": "14cf418253dbd5d4cfe6989bf21cb243f947d1193d89863f78826d22f46842d2",
+  "observed": "A white vehicle spans the marked plot in the reference aerial. No roof-height surface in the May survey. EA May 2024 includes 23 inset returns, none building-classified and 18 ground. OS coverage 0.0 percent.",
+  "change": "Remove the unsupported solid walls. Model a terrain-following gravel surface in the existing outline.",
+  "unknown": "Surface finish, exact ownership, date of alteration and perimeter treatment uncertain. This change establishes no vehicular or pedestrian right of access.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   885.96,
+   103.85,
+   18.41
+  ],
+  "target": [
+   881.254,
+   105.815,
+   14.582
+  ],
+  "fov": 71,
+  "style": "eastlawns",
+  "edge": 2,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "gravel",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   0.069,
+   0.0,
+   0.0,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 23,
+   "z_relative_percentiles_5_50_95": [
+    -0.13,
+    -0.11,
+    0.253
+   ],
+   "class6": 0,
+   "ground": 18,
+   "maximum_relative_m": 0.29
+  },
+  "map_record": {
+   "camera": "C1310",
+   "street": "Unnamed service",
+   "area_m2": 10.03,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 0.864,
+   "nearest_record": [
+    "SU_Building.shp",
+    724003
+   ],
+   "matches": []
+  },
+  "replacement_grid": {
+   "retire": 41,
+   "stamp": 0,
+   "road": 0
+  }
+ },
+ "way/809957109": {
+  "title": "Open ground near 50 Inkerman Road (1450)",
+  "scope": "plan",
+  "plot": "1450",
+  "face": "Local edge 2",
+  "url": "https://www.openstreetmap.org/way/809957109",
+  "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175758/260140",
+  "photo_sha256": "75a9086f6739f3d11362db47066679a45235341551f2ed3b514aa76e53217cba",
+  "secondary": "https://www.openstreetmap.org/way/809957109",
+  "anchor": "Plot near 50 Inkerman Road",
+  "author": "Esri World Imagery aerial, OSM, OS OpenMap Local and Environment Agency",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175758/260139",
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175758/260140"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175758/260140",
+  "aerial_sha256": "75a9086f6739f3d11362db47066679a45235341551f2ed3b514aa76e53217cba",
+  "observed": "Lawn with low shrubs on its edge between houses. Sparse higher returns do not cover the main plot. EA May 2024 includes 63 inset returns, none building-classified and 42 ground. OS coverage 0.0 percent.",
+  "change": "Remove the unsupported solid walls. Model a terrain-following planted surface in the existing outline.",
+  "unknown": "Surface finish, exact ownership, date of alteration and perimeter treatment uncertain. This change establishes no vehicular or pedestrian right of access.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   1018.097,
+   166.46,
+   25.05
+  ],
+  "target": [
+   1018.328,
+   159.57,
+   19.612
+  ],
+  "fov": 71,
+  "style": "eastlawns",
+  "edge": 2,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "green",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   0.069,
+   0.0,
+   0.0,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 63,
+   "z_relative_percentiles_5_50_95": [
+    0.2,
+    0.24,
+    2.477
+   ],
+   "class6": 0,
+   "ground": 42,
+   "maximum_relative_m": 2.71
+  },
+  "map_record": {
+   "camera": "C1450",
+   "street": "Inkerman Road",
+   "area_m2": 22.24,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 3.262,
+   "nearest_record": [
+    "SU_Building.shp",
+    723819
+   ],
+   "matches": []
+  },
+  "replacement_grid": {
+   "retire": 90,
+   "stamp": 0,
+   "road": 0
+  }
+ },
+ "way/814926733": {
+  "title": "Open ground near 32 Portsmouth Road (1738)",
+  "scope": "plan",
+  "plot": "1738",
+  "face": "Local edge 2",
+  "url": "https://www.openstreetmap.org/way/814926733",
+  "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175756/260137",
+  "photo_sha256": "d8a002ae770c8b3731f16624a93a25512b7d0b0e0fe8717990121796dfebe86c",
+  "secondary": "https://www.openstreetmap.org/way/814926733",
+  "anchor": "Plot near 32 Portsmouth Road",
+  "author": "Esri World Imagery aerial, OSM, OS OpenMap Local and Environment Agency",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175756/260137"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175756/260137",
+  "aerial_sha256": "d8a002ae770c8b3731f16624a93a25512b7d0b0e0fe8717990121796dfebe86c",
+  "observed": "Small sandy patch next to active yard storage and a dark planted strip. Maximum inset height under a metre. EA May 2024 includes 29 inset returns, none building-classified and 18 ground. OS coverage 0.0 percent.",
+  "change": "Remove the unsupported solid walls. Model a terrain-following soil surface in the existing outline.",
+  "unknown": "Surface finish, exact ownership, date of alteration and perimeter treatment uncertain. This change establishes no vehicular or pedestrian right of access.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   912.301,
+   257.35,
+   19.168
+  ],
+  "target": [
+   907.093,
+   256.091,
+   15.232
+  ],
+  "fov": 71,
+  "style": "eastlawns",
+  "edge": 2,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "soil",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   0.069,
+   0.0,
+   0.0,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 29,
+   "z_relative_percentiles_5_50_95": [
+    -0.2,
+    -0.08,
+    0.438
+   ],
+   "class6": 0,
+   "ground": 18,
+   "maximum_relative_m": 0.65
+  },
+  "map_record": {
+   "camera": "C1738",
+   "street": "Unnamed service",
+   "area_m2": 12.13,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 3.805,
+   "nearest_record": [
+    "SU_Building.shp",
+    723756
+   ],
+   "matches": []
+  },
+  "replacement_grid": {
+   "retire": 49,
+   "stamp": 0,
+   "road": 0
+  }
+ },
+ "way/760501773": {
+  "title": "Open ground near 1 Radstock Road (2564)",
+  "scope": "plan",
+  "plot": "2564",
+  "face": "Local edge 1",
+  "url": "https://www.openstreetmap.org/way/760501773",
+  "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175750/260139",
+  "photo_sha256": "8260ed76d20a2157fa8b4f8e6604a6d146020892088bef0e84dd3c4f596ed6dd",
+  "secondary": "https://www.openstreetmap.org/way/760501773",
+  "anchor": "Plot near 1 Radstock Road",
+  "author": "Esri World Imagery aerial, OSM, OS OpenMap Local and Environment Agency",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175750/260139"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175750/260139",
+  "aerial_sha256": "8260ed76d20a2157fa8b4f8e6604a6d146020892088bef0e84dd3c4f596ed6dd",
+  "observed": "Light and shade along a green plot at the back of a larger building. EA May 2024 includes 22 inset returns, none building-classified and 9 ground. OS coverage 0.0 percent.",
+  "change": "Remove the unsupported solid walls. Model a terrain-following planted surface in the existing outline.",
+  "unknown": "Surface finish, exact ownership, date of alteration and perimeter treatment uncertain. This change establishes no vehicular or pedestrian right of access.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   989.925,
+   551.356,
+   22.93
+  ],
+  "target": [
+   984.83,
+   551.597,
+   19.102
+  ],
+  "fov": 71,
+  "style": "eastlawns",
+  "edge": 1,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "green",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   0.069,
+   0.0,
+   0.0,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 22,
+   "z_relative_percentiles_5_50_95": [
+    0.03,
+    0.19,
+    0.915
+   ],
+   "class6": 0,
+   "ground": 9,
+   "maximum_relative_m": 0.94
+  },
+  "map_record": {
+   "camera": "C2564",
+   "street": "Unnamed service",
+   "area_m2": 11.211,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 4.955,
+   "nearest_record": [
+    "SU_Building.shp",
+    723522
+   ],
+   "matches": []
+  },
+  "replacement_grid": {
+   "retire": 45,
+   "stamp": 0,
+   "road": 0
+  }
+ },
+ "way/761824973": {
+  "title": "Open ground near 8 Gainsford Road (3867)",
+  "scope": "plan",
+  "plot": "3867",
+  "face": "Local edge 2",
+  "url": "https://www.openstreetmap.org/way/761824973",
+  "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175735/260139",
+  "photo_sha256": "463d045941d1295843c14dac5d76d0123dae3c3b1f2f0d43e80b64647c4c2d7a",
+  "secondary": "https://www.openstreetmap.org/way/761824973",
+  "anchor": "Plot near 8 Gainsford Road",
+  "author": "Esri World Imagery aerial, OSM, OS OpenMap Local and Environment Agency",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175735/260138",
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175735/260139"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175735/260139",
+  "aerial_sha256": "463d045941d1295843c14dac5d76d0123dae3c3b1f2f0d43e80b64647c4c2d7a",
+  "observed": "Irregular light brown patch along the edge of a garden with low planting behind it. EA May 2024 includes 38 inset returns, none building-classified and 6 ground. OS coverage 0.0 percent.",
+  "change": "Remove the unsupported solid walls. Model a terrain-following soil surface in the existing outline.",
+  "unknown": "Surface finish, exact ownership, date of alteration and perimeter treatment uncertain. This change establishes no vehicular or pedestrian right of access.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   966.709,
+   1244.139,
+   20.225
+  ],
+  "target": [
+   961.141,
+   1246.874,
+   15.462
+  ],
+  "fov": 71,
+  "style": "eastlawns",
+  "edge": 2,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "soil",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   0.069,
+   0.0,
+   0.0,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 38,
+   "z_relative_percentiles_5_50_95": [
+    -0.024,
+    0.095,
+    0.208
+   ],
+   "class6": 0,
+   "ground": 6,
+   "maximum_relative_m": 0.457
+  },
+  "map_record": {
+   "camera": "C3867",
+   "street": "Unnamed service",
+   "area_m2": 16.457,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 10.984,
+   "nearest_record": [
+    "SU_Building.shp",
+    725882
+   ],
+   "matches": []
+  },
+  "replacement_grid": {
+   "retire": 67,
+   "stamp": 0,
+   "road": 0
+  }
+ },
+ "way/761824971": {
+  "title": "Open ground near 12 Gainsford Road (3880)",
+  "scope": "plan",
+  "plot": "3880",
+  "face": "Local edge 2",
+  "url": "https://www.openstreetmap.org/way/761824971",
+  "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175735/260139",
+  "photo_sha256": "463d045941d1295843c14dac5d76d0123dae3c3b1f2f0d43e80b64647c4c2d7a",
+  "secondary": "https://www.openstreetmap.org/way/761824971",
+  "anchor": "Plot near 12 Gainsford Road",
+  "author": "Esri World Imagery aerial, OSM, OS OpenMap Local and Environment Agency",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175735/260139"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175735/260139",
+  "aerial_sha256": "463d045941d1295843c14dac5d76d0123dae3c3b1f2f0d43e80b64647c4c2d7a",
+  "observed": "Two light objects within a narrow apron and neighbouring planted margins. Almost every return is ground. EA May 2024 includes 38 inset returns, none building-classified and 35 ground. OS coverage 0.0 percent.",
+  "change": "Remove the unsupported solid walls. Model a terrain-following gravel surface in the existing outline.",
+  "unknown": "Surface finish, exact ownership, date of alteration and perimeter treatment uncertain. This change establishes no vehicular or pedestrian right of access.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   979.607,
+   1249.046,
+   22.894
+  ],
+  "target": [
+   980.686,
+   1251.877,
+   18.152
+  ],
+  "fov": 82,
+  "style": "eastlawns",
+  "edge": 2,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "gravel",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   0.069,
+   0.0,
+   0.0,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 38,
+   "z_relative_percentiles_5_50_95": [
+    0.257,
+    0.281,
+    0.371
+   ],
+   "class6": 0,
+   "ground": 35,
+   "maximum_relative_m": 0.427
+  },
+  "map_record": {
+   "camera": "C3880",
+   "street": "Unnamed service",
+   "area_m2": 16.439,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 3.773,
+   "nearest_record": [
+    "SU_Building.shp",
+    725882
+   ],
+   "matches": []
+  },
+  "replacement_grid": {
+   "retire": 65,
+   "stamp": 0,
+   "road": 0
+  }
+ },
+ "way/761824975": {
+  "title": "Open ground near 12 Gainsford Road (3911)",
+  "scope": "plan",
+  "plot": "3911",
+  "face": "Local edge 1",
+  "url": "https://www.openstreetmap.org/way/761824975",
+  "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175735/260139",
+  "photo_sha256": "463d045941d1295843c14dac5d76d0123dae3c3b1f2f0d43e80b64647c4c2d7a",
+  "secondary": "https://www.openstreetmap.org/way/761824975",
+  "anchor": "Plot near 12 Gainsford Road",
+  "author": "Esri World Imagery aerial, OSM, OS OpenMap Local and Environment Agency",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175735/260139"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175735/260139",
+  "aerial_sha256": "463d045941d1295843c14dac5d76d0123dae3c3b1f2f0d43e80b64647c4c2d7a",
+  "observed": "Small tree-shadowed corner between pale hardstanding and a garden. No high band or ridge. EA May 2024 includes 21 inset returns, none building-classified and 10 ground. OS coverage 0.0 percent.",
+  "change": "Remove the unsupported solid walls. Model a terrain-following planted surface in the existing outline.",
+  "unknown": "Surface finish, exact ownership, date of alteration and perimeter treatment uncertain. This change establishes no vehicular or pedestrian right of access.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   981.03,
+   1265.585,
+   21.19
+  ],
+  "target": [
+   976.243,
+   1267.347,
+   17.362
+  ],
+  "fov": 71,
+  "style": "eastlawns",
+  "edge": 1,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "green",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   0.069,
+   0.0,
+   0.0,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 21,
+   "z_relative_percentiles_5_50_95": [
+    0.032,
+    0.108,
+    0.943
+   ],
+   "class6": 0,
+   "ground": 10,
+   "maximum_relative_m": 1.015
+  },
+  "map_record": {
+   "camera": "C3911",
+   "street": "Unnamed service",
+   "area_m2": 9.711,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 3.386,
+   "nearest_record": [
+    "SU_Building.shp",
+    725882
+   ],
+   "matches": []
+  },
+  "replacement_grid": {
+   "retire": 39,
+   "stamp": 0,
+   "road": 0
+  }
+ }
+}

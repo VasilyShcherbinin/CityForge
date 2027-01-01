@@ -1,0 +1,710 @@
+{
+  "way/183772293": {
+    "title": "Dolphin Yard detached rear range",
+    "unit": "2444",
+    "scope": "plan",
+    "face": "Unnamed service",
+    "secondary": "https://www.openstreetmap.org/way/183772293",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "EA 7 May 2024 and OS OpenMap Local 2026-10 compared to Vantor satellite imagery dated 2 May 2025.",
+    "anchor": "t130050-87875",
+    "reference": "t130050-87875",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156171.92405746417%2C6603618.502630809&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+    "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87875/130050",
+    "author": "Vivid Advanced via Esri World Imagery",
+    "photo_sha256": "3e16d64532537d61c69f6bfd31d1aaf98d657df3a214de97a630787d54232e26",
+    "source": {
+      "OBJECTID": 2024103,
+      "SRC_DATE": 20250502,
+      "SRC_RES": 0.5,
+      "SRC_ACC": 8.47,
+      "SRC_DESC": "WV02",
+      "MinMapLevel": 12,
+      "MaxMapLevel": 19,
+      "NICE_NAME": "Vivid Advanced",
+      "DrawOrder": 80,
+      "SRC_DATE2": 1746144000000,
+      "NICE_DESC": "Vantor",
+      "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+      "ReleaseName": "Raster Basemaps 2025.R07"
+    },
+    "anchor_tiles": [
+      130050.42755297334,
+      87875.53716791763
+    ],
+    "additional": [
+      {
+        "reference": "621111",
+        "url": "https://www.geograph.org.uk/photo/621111",
+        "image_url": "https://s0.geograph.org.uk/photos/62/11/621111_70cb9b01.jpg",
+        "author": "Southampton - Dolphin Yard \u00a9 Colin Smith :: Geograph Britain and Ireland CC BY-SA 2.0",
+        "photo_sha256": "6f1e692793f5c131a081d7b0672a2c625748c1c4749c290d3fa2975b5f377abd"
+      }
+    ],
+    "front": 0,
+    "height": 8.385,
+    "observed": "The aerial shows a separate red-brown ridge on the south of the yard. EA resolves a crest at x 4.7 m and a strip at pavement height on the north side. The west-facing yard photograph documents black framing, pale walls and painted doors in this complex. It cannot firmly locate the rear end.",
+    "change": "Move the yard wall to the observed line and use the measured pitch with eaves and chimney. Interpret the two-storey yard elevation using the timber and painted finishes visible in the same yard.",
+    "unknown": "No photograph isolating this plot. Colour, door placement, extent of timbers and exact chimney position remain provisional.",
+    "eye": [
+      -865.745,
+      508.367,
+      8.647
+    ],
+    "target": [
+      -874.207,
+      498.109,
+      9.724
+    ],
+    "fov": 84,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4210_P_13093_20240507_20240507.laz"
+      ],
+      "n": 589,
+      "classes": {
+        "1": 21,
+        "2": 69,
+        "3": 1,
+        "4": 21,
+        "6": 477
+      },
+      "odn_q05_q50_q95_m": [
+        6.66,
+        13.8,
+        14.706
+      ]
+    },
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C2444",
+        "street": "Unnamed service",
+        "area_m2": 155.93,
+        "overlap_m2": 116.721,
+        "fraction": 0.74855,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          730533
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            730533,
+            116.721
+          ]
+        ]
+      }
+    },
+    "heritage_context": "https://historicengland.org.uk/listing/the-list/list-entry/1178854",
+    "solid_ring": [
+      [
+        -865.28,
+        491.1
+      ],
+      [
+        -873.1,
+        491.23
+      ],
+      [
+        -873.12,
+        492.57
+      ],
+      [
+        -880.09,
+        492.91
+      ],
+      [
+        -880.16,
+        491.08
+      ],
+      [
+        -885.68,
+        491.34
+      ],
+      [
+        -885.444762,
+        498.388747
+      ],
+      [
+        -865.062229,
+        497.708519
+      ],
+      [
+        -865.28,
+        491.1
+      ]
+    ]
+  },
+  "way/183772298": {
+    "title": "Dolphin Hotel north ranges, yard side",
+    "unit": "2463",
+    "scope": "plan",
+    "face": "Unnamed service",
+    "secondary": "https://www.openstreetmap.org/way/183772298",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "EA 7 May 2024 and OS OpenMap Local 2026-10 compared to Vantor satellite imagery dated 2 May 2025.",
+    "anchor": "t130050-87875",
+    "reference": "t130050-87875",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156196.8785480515%2C6603649.046231004&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+    "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87875/130050",
+    "author": "Vivid Advanced via Esri World Imagery",
+    "photo_sha256": "3e16d64532537d61c69f6bfd31d1aaf98d657df3a214de97a630787d54232e26",
+    "source": {
+      "OBJECTID": 2024103,
+      "SRC_DATE": 20250502,
+      "SRC_RES": 0.5,
+      "SRC_ACC": 8.47,
+      "SRC_DESC": "WV02",
+      "MinMapLevel": 12,
+      "MaxMapLevel": 19,
+      "NICE_NAME": "Vivid Advanced",
+      "DrawOrder": 80,
+      "SRC_DATE2": 1746144000000,
+      "NICE_DESC": "Vantor",
+      "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+      "ReleaseName": "Raster Basemaps 2025.R07"
+    },
+    "anchor_tiles": [
+      130050.2643173587,
+      87875.33737207993
+    ],
+    "additional": [
+      {
+        "reference": "621111",
+        "url": "https://www.geograph.org.uk/photo/621111",
+        "image_url": "https://s0.geograph.org.uk/photos/62/11/621111_70cb9b01.jpg",
+        "author": "Southampton - Dolphin Yard \u00a9 Colin Smith :: Geograph Britain and Ireland CC BY-SA 2.0",
+        "photo_sha256": "6f1e692793f5c131a081d7b0672a2c625748c1c4749c290d3fa2975b5f377abd"
+      },
+      {
+        "reference": "ST1",
+        "url": "https://www.stellingproperties.com/major-milestone-for-historic-building-in-southampton-as-modular-redevelopment-nears-completion-duplicate/",
+        "image_url": "https://www.stellingproperties.com/wp-content/uploads/stelling-web/2024/07/Stelling-Properties-31-High-St-2c-1.jpg.webp",
+        "author": "Stelling Properties",
+        "photo_sha256": "9ae9bd617c2deb9df5db5b442f2124d110ee2ff23c74c29441db2797eeb9a717"
+      }
+    ],
+    "front": 0,
+    "height": 12.746,
+    "observed": "The historical yard view shows white walls, sash windows and a red brick upper wall near the main hotel. Only the western end is visible on the right. EA shows a marked rise near x 12.4 m and high east crest parallel to the south wall.",
+    "change": "Separate the tall slate ridge from the lower western return. Sash lights and a painted yard face with shallow stone edging and downpipes. Close the eaves at the party line.",
+    "unknown": "Identity of individual doors and east lights is not proven. The iron stair in the photograph is on the other side of the court.",
+    "eye": [
+      -874.686,
+      502.706,
+      10.322
+    ],
+    "target": [
+      -887.547,
+      511.528,
+      12.484
+    ],
+    "fov": 79,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4210_P_13093_20240507_20240507.laz"
+      ],
+      "n": 703,
+      "classes": {
+        "1": 59,
+        "2": 4,
+        "4": 1,
+        "5": 2,
+        "6": 636,
+        "7": 1
+      },
+      "odn_q05_q50_q95_m": [
+        15.892,
+        17.81,
+        20.128
+      ]
+    },
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C2463",
+        "street": "Unnamed service",
+        "area_m2": 200.132,
+        "overlap_m2": 193.11,
+        "fraction": 0.96491,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          730526
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            730526,
+            193.11
+          ]
+        ]
+      }
+    },
+    "heritage_context": "https://historicengland.org.uk/listing/the-list/list-entry/1178854"
+  },
+  "way/183772292": {
+    "title": "Dolphin Hotel north ranges, former bank side",
+    "unit": "2480",
+    "scope": "plan",
+    "face": "Unnamed service",
+    "secondary": "https://www.openstreetmap.org/way/183772292",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "EA 7 May 2024 and OS OpenMap Local 2026-10 compared to Vantor satellite imagery dated 2 May 2025.",
+    "anchor": "t130050-87875",
+    "reference": "t130050-87875",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156197.89430152232%2C6603659.069198107&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+    "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87875/130050",
+    "author": "Vivid Advanced via Esri World Imagery",
+    "photo_sha256": "3e16d64532537d61c69f6bfd31d1aaf98d657df3a214de97a630787d54232e26",
+    "source": {
+      "OBJECTID": 2024103,
+      "SRC_DATE": 20250502,
+      "SRC_RES": 0.5,
+      "SRC_ACC": 8.47,
+      "SRC_DESC": "WV02",
+      "MinMapLevel": 12,
+      "MaxMapLevel": 19,
+      "NICE_NAME": "Vivid Advanced",
+      "DrawOrder": 80,
+      "SRC_DATE2": 1746144000000,
+      "NICE_DESC": "Vantor",
+      "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+      "ReleaseName": "Raster Basemaps 2025.R07"
+    },
+    "anchor_tiles": [
+      130050.25767297774,
+      87875.27180852175
+    ],
+    "additional": [
+      {
+        "reference": "ST1",
+        "url": "https://www.stellingproperties.com/major-milestone-for-historic-building-in-southampton-as-modular-redevelopment-nears-completion-duplicate/",
+        "image_url": "https://www.stellingproperties.com/wp-content/uploads/stelling-web/2024/07/Stelling-Properties-31-High-St-2c-1.jpg.webp",
+        "author": "Stelling Properties",
+        "photo_sha256": "9ae9bd617c2deb9df5db5b442f2124d110ee2ff23c74c29441db2797eeb9a717"
+      },
+      {
+        "reference": "621111",
+        "url": "https://www.geograph.org.uk/photo/621111",
+        "image_url": "https://s0.geograph.org.uk/photos/62/11/621111_70cb9b01.jpg",
+        "author": "Southampton - Dolphin Yard \u00a9 Colin Smith :: Geograph Britain and Ireland CC BY-SA 2.0",
+        "photo_sha256": "6f1e692793f5c131a081d7b0672a2c625748c1c4749c290d3fa2975b5f377abd"
+      }
+    ],
+    "front": 0,
+    "height": 11.975,
+    "observed": "Works photograph ST1 shows a white hotel wall with square sash openings behind the former bank site. EA reveals an open narrow strip, hipped fall to the north and stepped east return. The blue and slate ridge is visible on Vantor.",
+    "change": "Recover an inset wall line at y 4.72 m with its larger return, opposite the later Bargate House wing. Use pale render, simple cornice and staggered window bays.",
+    "unknown": "The ST1 view is oblique and partly obscured by construction. Return glazing and sash intervals are inferred. The gap is narrow.",
+    "eye": [
+      -905.481,
+      530.801,
+      14.983
+    ],
+    "target": [
+      -897.598,
+      522.282,
+      13.95
+    ],
+    "fov": 80,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4210_P_13093_20240507_20240507.laz"
+      ],
+      "n": 918,
+      "classes": {
+        "1": 80,
+        "2": 123,
+        "3": 9,
+        "4": 52,
+        "6": 654
+      },
+      "odn_q05_q50_q95_m": [
+        6.47,
+        17.46,
+        18.712
+      ]
+    },
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C2480",
+        "street": "Unnamed service",
+        "area_m2": 242.518,
+        "overlap_m2": 188.273,
+        "fraction": 0.77633,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          730526
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            730526,
+            188.273
+          ]
+        ]
+      }
+    },
+    "heritage_context": "https://historicengland.org.uk/listing/the-list/list-entry/1178854",
+    "solid_ring": [
+      [
+        -884.73,
+        523.83
+      ],
+      [
+        -876.58,
+        523.22
+      ],
+      [
+        -874.04,
+        523.03
+      ],
+      [
+        -874.52,
+        516.32
+      ],
+      [
+        -909.58,
+        518.65
+      ],
+      [
+        -909.445713,
+        523.36347
+      ],
+      [
+        -886.332134,
+        521.827399
+      ],
+      [
+        -886.191795,
+        523.939116
+      ],
+      [
+        -884.73,
+        523.83
+      ]
+    ]
+  },
+  "way/183772286": {
+    "title": "The Star Hotel, north side of the coach yard",
+    "unit": "2673",
+    "scope": "direct",
+    "face": "Unnamed service",
+    "secondary": "https://www.openstreetmap.org/way/183772286",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "EA 7 May 2024 and OS OpenMap Local 2026-10 compared to Vantor satellite imagery dated 2 May 2025.",
+    "anchor": "4771789",
+    "reference": "4771789",
+    "url": "https://www.geograph.org.uk/photo/4771789",
+    "image_url": "https://s0.geograph.org.uk/geophotos/04/77/17/4771789_e1b2cb33.jpg",
+    "author": "Rear of the Star Hotel, behind High... \u00a9 Robin Stott :: Geograph Britain and Ireland CC BY-SA 2.0",
+    "photo_sha256": "8e0382bdb42928aacc1fb585dd7f02b3772e9b3ba1e710f3f983ae6dedbbee0f",
+    "additional": [
+      {
+        "reference": "4771532",
+        "url": "https://www.geograph.org.uk/photo/4771532",
+        "image_url": "https://s0.geograph.org.uk/geophotos/04/77/15/4771532_4506aeb8.jpg",
+        "author": "Royal British Legion premises, Eastgate... \u00a9 Robin Stott cc-by-sa/2.0 :: Geograph Britain and Ireland CC BY-SA 2.0",
+        "photo_sha256": "bd85797f14cc1db90efdf7b180bff86d04d8a3f0906f5d79aa8a314653a6a3da"
+      },
+      {
+        "reference": "t130050-87874",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156219.59254032496%2C6603772.932228736&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87874/130050",
+        "author": "Vivid Advanced via Esri World Imagery",
+        "photo_sha256": "f8424d5fdd356d6f38ef7b40de28633d5fac5b3c1c3511cb46c57e4f365a4b10",
+        "source": {
+          "OBJECTID": 2024103,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130050.11573758798,
+          87874.52699260476
+        ]
+      }
+    ],
+    "front": 0,
+    "height": 13.116,
+    "observed": "Geograph 4771789 sees the north range left of the yard, running up to the previously restored arch. A higher dark pitched end drops to a gravel-topped flat return, red upper wall, white sash lights and a dark cornice. The lower wall is pale. EA puts the step 13.7 m along this side.",
+    "change": "Restore the five metre drop between the slate block and flat range and model the long coping, pale sill courses, sash spacing, ground coat and enclosed end. Preserve neighbouring arch and stairs.",
+    "unknown": "The bay count nearest High Street, slope beyond the camera and ground openings behind cars are inferred. The hidden north elevation has no reverse photograph.",
+    "eye": [
+      -918.822,
+      582.063,
+      18.856
+    ],
+    "target": [
+      -900.556,
+      589.76,
+      14.583
+    ],
+    "fov": 66,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4210_P_13093_20240507_20240507.laz"
+      ],
+      "n": 749,
+      "classes": {
+        "1": 68,
+        "6": 681
+      },
+      "odn_q05_q50_q95_m": [
+        15.35,
+        15.41,
+        20.37
+      ]
+    },
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C2673",
+        "street": "Unnamed service",
+        "area_m2": 212.177,
+        "overlap_m2": 211.09,
+        "fraction": 0.99488,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          730526
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            730526,
+            211.09
+          ]
+        ]
+      }
+    }
+  },
+  "way/184266754": {
+    "title": "Rear service wing behind Eastgate Street",
+    "unit": "2742",
+    "scope": "plan",
+    "face": "Unnamed service",
+    "secondary": "https://www.openstreetmap.org/way/184266754",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "EA 7 May 2024 and OS OpenMap Local 2026-10 compared to Vantor satellite imagery dated 2 May 2025.",
+    "anchor": "t130050-87874",
+    "reference": "t130050-87874",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156188.52117042223%2C6603803.406043488&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+    "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87874/130050",
+    "author": "Vivid Advanced via Esri World Imagery",
+    "photo_sha256": "f8424d5fdd356d6f38ef7b40de28633d5fac5b3c1c3511cb46c57e4f365a4b10",
+    "source": {
+      "OBJECTID": 2024103,
+      "SRC_DATE": 20250502,
+      "SRC_RES": 0.5,
+      "SRC_ACC": 8.47,
+      "SRC_DESC": "WV02",
+      "MinMapLevel": 12,
+      "MaxMapLevel": 19,
+      "NICE_NAME": "Vivid Advanced",
+      "DrawOrder": 80,
+      "SRC_DATE2": 1746144000000,
+      "NICE_DESC": "Vantor",
+      "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+      "ReleaseName": "Raster Basemaps 2025.R07"
+    },
+    "anchor_tiles": [
+      130050.3189857427,
+      87874.32765325683
+    ],
+    "additional": [
+      {
+        "reference": "8232281",
+        "url": "https://www.geograph.org.uk/photo/8232281",
+        "image_url": "https://s0.geograph.org.uk/geophotos/08/23/22/8232281_7b80781b.jpg",
+        "author": "Back of the Walls road, Southampton \u00a9 Hugh Venables :: Geograph Britain and Ireland CC BY-SA 2.0",
+        "photo_sha256": "13d4b80ea30d70009cf5b84e2c9e53841c299c87cbee1bbb502b99470affef25"
+      }
+    ],
+    "front": 0,
+    "height": 7.061,
+    "observed": "Low narrow range behind the red ridge. EA shows the joint at the west end is taller and the long roof is a shallow fall toward the south edge, not a continuation of the taller ridge. Geograph gives the street context at the far end only.",
+    "change": "Separate the high end step and long lean-to with recessed service doors, high windows, low fascia and rainwater pipes. Keep the east adjoining gable unaltered.",
+    "unknown": "No direct facade image. Exact openings, finish and identity remain unconfirmed.",
+    "eye": [
+      -892.722,
+      597.096,
+      13.952
+    ],
+    "target": [
+      -887.177,
+      608.471,
+      10.931
+    ],
+    "fov": 79,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4210_P_13093_20240507_20240507.laz"
+      ],
+      "n": 905,
+      "classes": {
+        "1": 5,
+        "6": 900
+      },
+      "odn_q05_q50_q95_m": [
+        12.862,
+        13.29,
+        14.53
+      ]
+    },
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C2742",
+        "street": "Unnamed service",
+        "area_m2": 230.815,
+        "overlap_m2": 230.748,
+        "fraction": 0.99971,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          730526
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            730526,
+            230.748
+          ]
+        ]
+      }
+    }
+  },
+  "way/183760346": {
+    "title": "Castle Lane, rear return to High Street",
+    "unit": "2841",
+    "scope": "plan",
+    "face": "Castle Lane",
+    "secondary": "https://www.openstreetmap.org/way/183760346",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "EA 7 May 2024 and OS OpenMap Local 2026-10 compared to Vantor satellite imagery dated 2 May 2025.",
+    "anchor": "t130049-87873",
+    "reference": "t130049-87873",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156347.60087821432%2C6603862.592872375&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+    "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87873/130049",
+    "author": "Vivid Advanced via Esri World Imagery",
+    "photo_sha256": "9487a8cff25152e1cd8ad197440825b51eb7ce5afcab3a9d579f5e40fe8abbf2",
+    "source": {
+      "OBJECTID": 2024103,
+      "SRC_DATE": 20250502,
+      "SRC_RES": 0.5,
+      "SRC_ACC": 8.47,
+      "SRC_DESC": "WV02",
+      "MinMapLevel": 12,
+      "MaxMapLevel": 19,
+      "NICE_NAME": "Vivid Advanced",
+      "DrawOrder": 80,
+      "SRC_DATE2": 1746144000000,
+      "NICE_DESC": "Vantor",
+      "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+      "ReleaseName": "Raster Basemaps 2025.R07"
+    },
+    "anchor_tiles": [
+      130049.27839251609,
+      87873.94049254287
+    ],
+    "additional": [
+      {
+        "reference": "884618",
+        "url": "https://www.geograph.org.uk/photo/884618",
+        "image_url": "https://s0.geograph.org.uk/photos/88/46/884618_497e99cc.jpg",
+        "author": "Southampton: Old Court House, Castle... \u00a9 Nigel Cox cc-by-sa/2.0 :: Geograph Britain and Ireland CC BY-SA 2.0",
+        "photo_sha256": "9e32ad33a8e61ea02b0b73d593e814bfcc6e2c43384701b7c73a3d3a8c97de83"
+      }
+    ],
+    "front": 0,
+    "height": 9.373,
+    "observed": "Vantor shows the narrow angled connection to a broader western roof. The principal east surface sits 9.37 m above the datum with a raised lip north. The wider end is about 0.75 m lower. Geograph shows the approach along Castle Lane rather than this elevation.",
+    "change": "Step down to the wider western end and use panel courses, roof coping, a brick stair pier, access leaf and individual service lights.",
+    "unknown": "The direct facade remains unknown. End openings and cladding are interpretations of the adjacent fabric.",
+    "eye": [
+      -1016.507,
+      641.253,
+      14.181
+    ],
+    "target": [
+      -1000.306,
+      643.634,
+      14.31
+    ],
+    "fov": 68,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4210_P_13093_20240507_20240507.laz"
+      ],
+      "n": 1014,
+      "classes": {
+        "1": 32,
+        "2": 15,
+        "3": 1,
+        "4": 2,
+        "5": 62,
+        "6": 902
+      },
+      "odn_q05_q50_q95_m": [
+        18.09,
+        18.84,
+        19.55
+      ]
+    },
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C2841",
+        "street": "Castle Lane",
+        "area_m2": 266.61,
+        "overlap_m2": 234.49,
+        "fraction": 0.87952,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          730517
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            730517,
+            234.49
+          ]
+        ]
+      }
+    }
+  }
+}

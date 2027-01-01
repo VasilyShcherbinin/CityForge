@@ -1,0 +1,40 @@
+{
+ "relation/18195529": {
+  "title": "Threefield Lane, Russell Street and Challis Court",
+  "url": "https://www.geograph.org.uk/photo/6733291",
+  "secondary": "https://assets.savills.com/properties/GB0402S23258/3387335d8a12e234329067d783d63333-dukes-keep-brochure-final.pdf#page=3",
+  "image_url": "https://s0.geograph.org.uk/geophotos/06/73/32/6733291_ee467971.jpg",
+  "photo_sha256": "fcb2feeac3c8053214c3b8bf3c4173e2544c0363cc55a5f996ab170344e9d875",
+  "credit": "Threefield Lane, Southampton \u00a9 Hugh Venables :: Geograph Britain and Ireland. Reference only. No imagery redistributed.",
+  "era": "Geograph and letting photographs checked against EA profile and 7 May 2024 last returns.",
+  "scope": "direct",
+  "observed": "The Russell Street junction photograph shows a continuous buff range with stepped elevations. Dark green upper and pale mint lower gallery fronts, white posts, narrow white doors and paired high lights below a bright roof edge. A lower glazed stair turns the corner. Garden wall with aligned piers, an attached Threefield Lane plate and a high hedge. The Savills east aerial shows the main L-shaped group, paved paths inside the garden and a separate range beyond it. The HousingCare image https://housingcare.org/downloads/facilities/photos/88127.jpg shows the same materials on the neighbouring block.",
+  "change": "Retain the two distinct outer shells of relation 18195529, not an outer ring with a courtyard hole. Split the low west returns and three-storey stairs from the four-level plates using the May 2024 height breaks. Attach coloured access decks, posts, stair glazing, brick boundary, wall plate and greenery.",
+  "unknown": "West return details, internal circulation, service doors and rear access pattern estimated. The old display area was negative because the second outer ring was subtracted. The fixed survey uses the actual MultiPolygon. The adjacent community room is C2694 and is left untouched.",
+  "face": "northeast",
+  "eye": [
+   -498.813,
+   618.126,
+   6.45
+  ],
+  "target": [
+   -520.14,
+   601.621,
+   9.155
+  ],
+  "fov": 79,
+  "design": {
+   "number": "C2704",
+   "style": "courts",
+   "a": [
+    -553.87,
+    602.1
+   ],
+   "b": [
+    -529.29,
+    605.01
+   ],
+   "ground": 4.03
+  }
+ }
+}

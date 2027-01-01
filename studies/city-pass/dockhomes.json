@@ -1,0 +1,165 @@
+{
+ "way/815529601": {
+  "title": "Jackmans Close, north apartment group",
+  "scope": "direct",
+  "plot": "1775",
+  "face": "Local edge 0",
+  "url": "https://www.geograph.org.uk/photo/1989786",
+  "image_url": "https://t0.geograph.org.uk/stamped/1989786_d3359e04.jpg",
+  "photo_sha256": "a8d503e17eb72041e2b00ea4d23354fd8f38adf449570aa3a5cd02c8af70cd36",
+  "secondary": "https://www.openstreetmap.org/way/815529601",
+  "anchor": "Jackmans Close, north apartment group, SO19 9TL",
+  "author": "Rob Candlish via Geograph, CC BY-SA 2.0. Supporting views credited at source.",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://www.geograph.org.uk/photo/446056",
+   "https://www.geograph.org.uk/photo/1994583",
+   "https://www.doogal.co.uk/UPRN?postcode=SO19%209TL",
+   "https://www.bricksandlogic.co.uk/place/street/jackmans-close-southampton-so19"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175755/260132",
+  "aerial_sha256": "fce2654fd1de70383676786be713a4224dfe5813ddbf58c908b48fceb9fcf15d",
+  "observed": "The 2010 view south from Itchen Bridge shows staggered hipped orange brick wings in front of Wharf Road and behind the roof of Merlin Lodge. White subdivided lights and a short hip occur on the near lower return. The survey has two raised peaks around 10.5 m above local ground and a lower square wing at the north corner. Eight postcode records coincide here.",
+  "change": "Model three distinct hip centres, the square lower return, pale-framed paired lights, short rainwater drops and a darker central entrance. Align the lower wing with the cardinal street grid.",
+  "unknown": "The historical angle hides the lower storey and most entrances. Assignment of the visible hips depends on their order relative to the older Wharf Road row. South face and door colours are inferred. Confirm from the ground.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   630.018,
+   303.008,
+   22.05
+  ],
+  "target": [
+   631.09,
+   275.549,
+   11.02
+  ],
+  "fov": 65,
+  "style": "dockhomes",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "1775",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   10.727,
+   0.04,
+   0.466,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 1323,
+   "z_relative_percentiles_5_50_95": [
+    2.633,
+    8.81,
+    10.26
+   ]
+  },
+  "map_record": {
+   "camera": "C1775",
+   "street": "Jackmans Close",
+   "area_m2": 300.233,
+   "overlap_m2": 259.446,
+   "fraction": 0.86415,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    723757
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     723757,
+     259.446
+    ]
+   ]
+  },
+  "uprn_count": 8
+ },
+ "way/226439092": {
+  "title": "Foundry Court arc by Vosper Road",
+  "scope": "plan",
+  "plot": "1011",
+  "face": "Local edge 0",
+  "url": "https://www.geograph.org.uk/photo/4755068",
+  "image_url": "https://t0.geograph.org.uk/stamped/4755068_266cc97c.jpg",
+  "photo_sha256": "570ff6a412baac783c57948e2045d0d57ae72787d9bfe1af7e3f6f60882c0165",
+  "secondary": "https://www.openstreetmap.org/way/226439092",
+  "anchor": "Foundry Court arc by Vosper Road, SO19 9ST",
+  "author": "Rob Candlish via Geograph, CC BY-SA 2.0. Supporting views credited at source.",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://www.geograph.org.uk/photo/2432009",
+   "https://www.geograph.org.uk/photo/2432003",
+   "https://www.doogal.co.uk/UPRN?postcode=SO19%209ST"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175763/260132",
+  "aerial_sha256": "dd44ca8a2c0487d0a3685656a8b194d1c38fe7a654407d7568876055ffcefa72",
+  "observed": "Eight address points follow the arc in order from north to south. The 2024 survey records a continuous pitched roof on four slightly rotated sections with a 0.5 m rise to the north. The west margin is lower behind paired covers. The photographs look across at the Victoria Road side of this development and show grey window reveals, dark roof tiles, red facing brick and areas of cream render.",
+  "change": "Build four linked ruled roof bays following the actual bend, two houses per bay, with setback upper lights, entrance hoods, side casements and rain pipes.",
+  "unknown": "The sale and completion views show adjacent homes only. The use of brick throughout, exact bay spacing, balcony provision and paired doors need a direct Foundry Court photograph.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   655.212,
+   -95.267,
+   15.959
+  ],
+  "target": [
+   675.02,
+   -91.81,
+   13.136
+  ],
+  "fov": 84,
+  "style": "dockhomes",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "1011",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   8.329,
+   4.911,
+   0.653,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 2412,
+   "z_relative_percentiles_5_50_95": [
+    3.351,
+    6.77,
+    8.184
+   ]
+  },
+  "map_record": {
+   "camera": "C1011",
+   "street": "Foundry Court",
+   "area_m2": 387.638,
+   "overlap_m2": 349.492,
+   "fraction": 0.90159,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    724385
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     724385,
+     349.492
+    ]
+   ]
+  },
+  "uprn_count": 8
+ }
+}

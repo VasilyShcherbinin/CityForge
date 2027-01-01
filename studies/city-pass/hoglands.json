@@ -1,0 +1,40 @@
+{
+ "way/1331428377": {
+  "title": "Hoglands Park pavilion",
+  "url": "https://www.geograph.org.uk/photo/2295688",
+  "secondary": "https://s0.geograph.org.uk/geophotos/01/72/41/1724140_9f90c4c0.jpg",
+  "image_url": "https://s0.geograph.org.uk/geophotos/02/29/56/2295688_2fc2bd29.jpg",
+  "photo_sha256": "488d7814bb4a9c315411ba9069305a1a4b2dbe503fcff86f1cd4aaaddf82eea1",
+  "credit": "Southampton's splendid parks (52) \u00a9 Basher Eyre cc-by-sa/2.0 :: Geograph Britain and Ireland. Reference only. No imagery redistributed.",
+  "era": "Geograph and letting photographs checked against EA profile and 7 May 2024 last returns.",
+  "scope": "direct",
+  "observed": "A low green hipped roof with a raised, steep central ridge and four triangular vents. Multipane grilled windows, timber brackets, moulded dado, drainage and a long pitch-side step. Sports mural in the later photographs, pink and sage in Stanley Howe 1724140. Also Geograph 259068, 2295685 and 2295691.",
+  "change": "Restore the surveyed green two-slope roof, vent boards, framing and end details. Align stepped porch on the pitch side. Original abstract recreation motifs indicate the mural palette. Refit the wall and roof dimensions using the low group of May 2024 returns.",
+  "unknown": "Mapped survey has 71 hits, median 6.633 m and 54 errors over 3 m. 779 EA last returns inside the mapped footprint include 183 below 5 m, 3 between 5 and 7.30 m, 280 in the estimated roof band 7.30 to 10.30 m (280 hits, median 0.161 m, 236 within 0.27 m) and 313 higher points. All 593 elevated points in and above this band have class 5. The estimated band cannot independently distinguish trees from roof. Retain Approximate pending measured drawings. No copy of mural artwork. Current paint and end access uncertain.",
+  "face": "northwest",
+  "eye": [
+   -644.51,
+   943.76,
+   6.87
+  ],
+  "target": [
+   -632.8,
+   929.3,
+   6.97
+  ],
+  "fov": 62,
+  "design": {
+   "number": "C3357",
+   "style": "pavilion",
+   "a": [
+    -630.64,
+    935.92
+   ],
+   "b": [
+    -639.36,
+    923.68
+   ],
+   "ground": 4.33
+  }
+ }
+}

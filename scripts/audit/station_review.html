@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Southampton Central Police Station | Exterior study</title>
+<style>
+body{margin:0;background:#f6f4ef;color:#1a3136;font:16px/1.55 system-ui}
+main{max-width:1480px;margin:auto;padding:2vw}h1{letter-spacing:-.045em;margin:0}nav{display:flex;flex-wrap:wrap;gap:10px}
+a{color:#12696c}button{border:1px solid #287174;background:white;padding:9px 15px;color:#14535b;cursor:pointer;margin-top:12px;font-weight:600}nav a{border:1px solid #abb;background:white;text-decoration:none;padding:6px 10px;border-radius:6px}
+nav a.active{background:#14535b;color:white}section{display:grid;grid-template-columns:1fr 1fr;gap:3px;margin-top:20px}
+figure{margin:0;background:#11252e;color:white}figcaption{padding:12px 16px;font-weight:600}
+img{display:block;width:100%;aspect-ratio:var(--ratio,1280/1240);object-fit:cover;object-position:top center}p{max-width:98ch}
+@media(max-width:680px){section{grid-template-columns:1fr}}
+</style>
+<main>
+<h1>Southampton Central Police Station</h1>
+<p>Select a camera or open an image at full resolution. The first three views use level cameras with the lower part of the frame cropped to approximate the original perspective.</p>
+<nav></nav>
+<button type="button"></button>
+<section>
+<figure><figcaption id="l"></figcaption><a><img alt="Before"></a></figure>
+<figure><figcaption id="r"></figcaption><a><img alt="After"></a></figure>
+</section>
+<p><span id="credit"></span> The opening above the staggered fins, off-white cladding and contrasting window patterns follow the photographs. The western end, detailed roof equipment, lettering and individual stair dimensions remain approximate.</p>
+<p>Compare with Peter Facey's photographs of <a href="https://commons.wikimedia.org/wiki/File:So%27ton_Central_Police_Station.jpg">the entrance</a>, <a href="https://www.geograph.org.uk/photo/2293418">the long frontage</a> and <a href="https://www.geograph.org.uk/photo/2293434">the return</a>.</p>
+</main>
+<script>
+const data=__DATA__
+const names={Facey:'Public entrance',Flank:'Long side',Crossing:'Junction check',Entrance:'Entrance',Junction:'Junction',Frontage:'Long frontage',Return:'Brick wing',West:'West',Roof:'Roof',Approach:'Steps',Louvres:'Glazing detail'}
+for(const v of [...data.views.slice(8),...data.views.slice(0,8)]){
+  const a=document.createElement('a')
+  a.href='#'+v.name
+  a.textContent=names[v.name]
+  document.querySelector('nav').append(a)
+}
+let reference=true
+const button=document.querySelector('button')
+function show(){
+  const view=data.views.find(v=>v.name===location.hash.slice(1))||data.views.find(v=>v.name==='Facey')
+  const ref=data.photos.find(p=>p.camera===view.name)
+  const photo=ref && reference
+  button.hidden=!ref
+  button.textContent=photo?'Compare previous Unreal model':'Compare photograph'
+  const credit=document.querySelector('#credit')
+  credit.replaceChildren()
+  document.querySelector('section').style.setProperty('--ratio',ref?ref.width+'/'+ref.height:'1280/1240')
+  for(const a of document.querySelectorAll('nav a'))a.classList.toggle('active',a.hash==='#'+view.name)
+  for(const [i,img] of document.querySelectorAll('img').entries()){
+    img.parentElement.href=img.src=i?view.after:photo?'../refs/'+ref.file:view.before
+    const label=i?data.level:photo?'Peter Facey / 4 March 2011 / CC BY-SA 2.0':'SurveyStation04'
+    img.alt=document.getElementById(i?'r':'l').textContent=names[view.name]+'  /  '+label
+  }
+  if(ref){
+    const source=document.createElement('a'), licence=document.createElement('a')
+    source.href=ref.url
+    source.textContent='Original photograph by '+ref.author
+    licence.href='https://creativecommons.org/licenses/by-sa/2.0/'
+    licence.textContent=ref.licence
+    credit.append(source,' on Wikimedia Commons, ',licence,'.')
+  }
+}
+button.onclick=()=>{reference=!reference;show()}
+window.onhashchange=()=>{reference=true;show()}
+show()
+</script>

@@ -1,0 +1,720 @@
+{
+ "way/758320326": {
+  "title": "17 to 22 Mullen Close, Peartree",
+  "scope": "plan",
+  "plot": "2982",
+  "face": "Original local survey edge 3",
+  "url": "https://www.rightmove.co.uk/house-prices/details/e04c2486-a586-4ef6-aea8-2963db6fac8c",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/7ff78e6d5/66889441/7ff78e6d54b21f725e941d6a09edad74_max_656x437.jpg",
+  "photo_sha256": "0e1f55b773de84ff3cd9524716a91401b3333d759c00d726a95b01e5b0d86354",
+  "secondary": "https://www.openstreetmap.org/way/758320326",
+  "anchor": "7, Swanage Close, Southampton SO19 2EW",
+  "author": "Public property archive via Rightmove and Environment Agency",
+  "era": "Historic sale imagery, EA 7 May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/b3bf0363c/110189456/b3bf0363c55a4e85b061360455df24e0_max_656x437.jpg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175747/260140",
+  "aerial_sha256": "4d4b52c2c93c1dab9a789a212e5f486e7d5fec1c4e6e5e4508a113f162ddcfa5",
+  "observed": "Southwest block across the lawn. Low pitched roof and broad rectangular outline with two floors. Nearby Swanage Close uses white framed horizontal windows, pale panels and low brickwork. EA last returns on 7 May 2024 show 43 points in a continuous low strip at median 24.418 m ODN between x = -10.20 and 9.97 m. At least one per metre. Use edge 3, within the frontage width, -1.60 < y < 0.95 and height 2.62 +/- 0.13 m above datum.",
+  "change": "Fit the individual ridge and block length to the May survey. Set a pair of floors, grouped doors, repeated window bays and entrance pads toward the shared grounds. Replace short caps over individual entries with one shared canopy at the observed height. Model a 0.76 m projection from the retained footprint, with pale soffit, dark drip edge and small brackets.",
+  "unknown": "Neighbourhood photo only. Verify brick and panel colours, number of stair cores, entrance side and both main elevations. Context or partial evidence only. Keep provisional. The canopy interpretation, projection, brackets and colours are provisional. Some of the measured strip falls inside the retained footprint.",
+  "rights": "Photographs and Esri imagery for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   1073.745,
+   707.064,
+   24.036
+  ],
+  "target": [
+   1063.111,
+   694.474,
+   25.096
+  ],
+  "fov": 77,
+  "style": "flats",
+  "edge": 3,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "2982",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   6.773,
+   4.436,
+   0.412,
+   0,
+   0
+  ],
+  "map_record": {
+   "camera": "C2982",
+   "street": "Mullen Close",
+   "area_m2": 198.817,
+   "overlap_m2": 172.524,
+   "fraction": 0.86775,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    723365
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     723365,
+     172.524
+    ]
+   ]
+  },
+  "flight_record": {
+   "tile": "SU4410",
+   "flight": "P_13093",
+   "n": 408,
+   "building": 394,
+   "ground": 4,
+   "height": [
+    5.2,
+    5.89,
+    6.59
+   ],
+   "medianODN": 27.71,
+   "maxODN": 28.63
+  },
+  "mask_v16": {
+   "count": 795,
+   "solid": 795,
+   "road": 0
+  },
+  "canopy": {
+   "reach_m": 0.76,
+   "relative_top_m": 2.598,
+   "top_odn": 24.418,
+   "count": 43,
+   "bounds": [
+    -10.197,
+    9.968,
+    -0.684,
+    0.234
+   ]
+  }
+ },
+ "way/758320327": {
+  "title": "11 to 16 Mullen Close, Peartree",
+  "scope": "plan",
+  "plot": "3048",
+  "face": "Original local survey edge 3",
+  "url": "https://www.rightmove.co.uk/house-prices/details/6cf3a5c1-e69e-4e56-8f07-dfce7f47f69a",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/1b4439822/98909585/1b443982295dd02af27a06f6fad3042c_max_656x437.jpg",
+  "photo_sha256": "3a125269626b2a9bea4bdb765ef81f614a0ee580997340b5ee25f6c812c47510",
+  "secondary": "https://www.openstreetmap.org/way/758320327",
+  "anchor": "16, Swanage Close, Southampton SO19 2EW",
+  "author": "Public property archive via Rightmove and Environment Agency",
+  "era": "Historic sale imagery, EA 7 May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/b3bf0363c/110189456/b3bf0363c55a4e85b061360455df24e0_max_656x437.jpg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175746/260141",
+  "aerial_sha256": "15bcdb7b09c6c7c84f01552d4d697e6db49626092aae41ffccc786b265ef05dc",
+  "observed": "Middle range opposite the south block. Low pitched roof and broad rectangular outline with two floors. Nearby Swanage Close uses white framed horizontal windows, pale panels and low brickwork. EA last returns on 7 May 2024 show 44 points in a continuous low strip at median 25.120 m ODN between x = -10.49 and 10.12 m. At least one per metre. Use edge 3, within the frontage width, -1.60 < y < 0.95 and height 2.62 +/- 0.13 m above datum.",
+  "change": "Fit the individual ridge and block length to the May survey. Set a pair of floors, grouped doors, repeated window bays and entrance pads toward the shared grounds. Replace short caps over individual entries with one shared canopy at the observed height. Model a 0.37 m projection from the retained footprint, with pale soffit, dark drip edge and small brackets.",
+  "unknown": "Neighbourhood photo only. Verify brick and panel colours, number of stair cores, entrance side and both main elevations. Context or partial evidence only. Keep provisional. The canopy interpretation, projection, brackets and colours are provisional. Some of the measured strip falls inside the retained footprint.",
+  "rights": "Photographs and Esri imagery for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   1093.878,
+   727.578,
+   24.598
+  ],
+  "target": [
+   1082.169,
+   717.966,
+   25.657
+  ],
+  "fov": 82,
+  "style": "flats",
+  "edge": 3,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "3048",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   6.844,
+   4.827,
+   0.415,
+   0,
+   0
+  ],
+  "map_record": {
+   "camera": "C3048",
+   "street": "Mullen Close",
+   "area_m2": 199.078,
+   "overlap_m2": 197.393,
+   "fraction": 0.99153,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    723368
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     723368,
+     197.393
+    ]
+   ]
+  },
+  "flight_record": {
+   "tile": "SU4410",
+   "flight": "P_13093",
+   "n": 421,
+   "building": 408,
+   "ground": 0,
+   "height": [
+    5.31,
+    5.97,
+    6.67
+   ],
+   "medianODN": 28.42,
+   "maxODN": 29.31
+  },
+  "mask_v16": {
+   "count": 795,
+   "solid": 795,
+   "road": 0
+  },
+  "canopy": {
+   "reach_m": 0.37,
+   "relative_top_m": 2.67,
+   "top_odn": 25.12,
+   "count": 44,
+   "bounds": [
+    -10.493,
+    10.116,
+    -0.27,
+    0.647
+   ]
+  }
+ },
+ "way/758320331": {
+  "title": "1 to 10 Mullen Close, Peartree",
+  "scope": "plan",
+  "plot": "3094",
+  "face": "Original local survey edge 3",
+  "url": "https://www.rightmove.co.uk/house-prices/details/6cf3a5c1-e69e-4e56-8f07-dfce7f47f69a",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/47ac32e84/98909585/47ac32e84b9f47a60764cf615ae067f9_max_656x437.jpg",
+  "photo_sha256": "610f78188845b242c28a697cfb42c8dc302781877c557d3f7ff5cf6edf84cb56",
+  "secondary": "https://www.openstreetmap.org/way/758320331",
+  "anchor": "16, Swanage Close, Southampton SO19 2EW",
+  "author": "Public property archive via Rightmove and Environment Agency",
+  "era": "Historic sale imagery, EA 7 May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/b3bf0363c/110189456/b3bf0363c55a4e85b061360455df24e0_max_656x437.jpg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175746/260141",
+  "aerial_sha256": "15bcdb7b09c6c7c84f01552d4d697e6db49626092aae41ffccc786b265ef05dc",
+  "observed": "Long northeast block beside the approach. Low pitched roof and broad rectangular outline with two floors. Nearby Swanage Close uses white framed horizontal windows, pale panels and low brickwork. EA last returns on 7 May 2024 show 73 points in a continuous low strip at median 25.180 m ODN between x = -17.28 and 17.93 m. At least one per metre. Use edge 3, within the frontage width, -1.60 < y < 0.95 and height 2.62 +/- 0.13 m above datum.",
+  "change": "Fit the individual ridge and block length to the May survey. Set a pair of floors, grouped doors, repeated window bays and entrance pads toward the shared grounds. Replace short caps over individual entries with one shared canopy at the observed height. Model a 1.10 m projection from the retained footprint, with pale soffit, dark drip edge and small brackets.",
+  "unknown": "Neighbourhood photo only. Verify brick and panel colours, number of stair cores, entrance side and both main elevations. Context or partial evidence only. Keep provisional. The canopy interpretation, projection, brackets and colours are provisional. Some of the measured strip falls inside the retained footprint.",
+  "rights": "Photographs and Esri imagery for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   1082.47,
+   745.087,
+   24.833
+  ],
+  "target": [
+   1105.456,
+   738.25,
+   26.111
+  ],
+  "fov": 84,
+  "style": "flats",
+  "edge": 3,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "3094",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   6.742,
+   4.32,
+   0.395,
+   0,
+   0
+  ],
+  "map_record": {
+   "camera": "C3094",
+   "street": "Mullen Close",
+   "area_m2": 321.67,
+   "overlap_m2": 304.269,
+   "fraction": 0.94591,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    723373
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     723373,
+     304.269
+    ]
+   ]
+  },
+  "flight_record": {
+   "tile": "SU4410",
+   "flight": "P_13093",
+   "n": 656,
+   "building": 639,
+   "ground": 6,
+   "height": [
+    5.3,
+    5.96,
+    6.63
+   ],
+   "medianODN": 28.53,
+   "maxODN": 29.38
+  },
+  "mask_v16": {
+   "count": 1285,
+   "solid": 1285,
+   "road": 0
+  },
+  "canopy": {
+   "reach_m": 1.1,
+   "relative_top_m": 2.61,
+   "top_odn": 25.18,
+   "count": 73,
+   "bounds": [
+    -17.277,
+    17.935,
+    -1.079,
+    0.477
+   ]
+  }
+ },
+ "way/759983717": {
+  "title": "Brook Cottage, 23 Mullen Close, Peartree",
+  "scope": "direct",
+  "plot": "3055",
+  "face": "Original local survey edge 1",
+  "url": "https://www.rightmove.co.uk/house-prices/details/9cf25592-79dd-4524-9689-0acdfe2de2ff",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/29f62f3ba/110189456/29f62f3ba88c4eddd62eb74b88545476_max_656x437.jpg",
+  "photo_sha256": "9924a14729d2aa81301ae09e2b34e6e013dabb5544a97c832b7bb019f5883e29",
+  "secondary": "https://www.openstreetmap.org/way/759983717",
+  "anchor": "23 Brook Cottage, Mullen Close, Southampton SO19 2DR",
+  "author": "Public property archive via Rightmove and Environment Agency",
+  "era": "Historic sale imagery, EA 7 May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/7893af6fe/110189456/7893af6fe9b060739d27ccc3261eb46a_max_656x437.jpg",
+   "https://media.rightmove.co.uk/dir/property-photo/5f22f74f4/110189456/5f22f74f480b4e8a111a8ad21855f6d3_max_656x437.jpg",
+   "https://media.rightmove.co.uk/dir/property-photo/b3bf0363c/110189456/b3bf0363c55a4e85b061360455df24e0_max_656x437.jpg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175746/260140",
+  "aerial_sha256": "b700381ea2696183eacd4893d823d8be1c248236cd08318be3bb7180e724bbbb",
+  "observed": "Mottled red and pale brick, dark slate, fine white bargeboards, stack on left. Three upstairs windows with narrow middle light. Timber truss porch, low black rail and pale lintels. Small rear gable, dark garden glazing, paved steps and deck.",
+  "change": "Fit both roof axes, chimney, sash divisions, centre timber gable and low boundary rail. Set a glazed lean-to in the rear notch and retain an open driveway.",
+  "unknown": "Confirm garden projection depth and exact railing line. Brick mix and planting simplified.",
+  "rights": "Photographs and Esri imagery for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   1048.574,
+   711.202,
+   21.783
+  ],
+  "target": [
+   1036.764,
+   713.977,
+   22.353
+  ],
+  "fov": 68,
+  "style": "cottage",
+  "edge": 1,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "3055",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   7.424,
+   3.204,
+   0.773,
+   0,
+   0
+  ],
+  "map_record": {
+   "camera": "C3055",
+   "street": "Mullen Close",
+   "area_m2": 76.513,
+   "overlap_m2": 66.825,
+   "fraction": 0.87338,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    723361
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     723361,
+     66.825
+    ]
+   ]
+  },
+  "flight_record": {
+   "tile": "SU4210",
+   "flight": "P_13093",
+   "n": 149,
+   "building": 149,
+   "ground": 0,
+   "height": [
+    5.46,
+    6.33,
+    7.13
+   ],
+   "medianODN": 25.25,
+   "maxODN": 26.32
+  },
+  "mask_v16": {
+   "count": 307,
+   "solid": 307,
+   "road": 0
+  }
+ },
+ "way/759983719": {
+  "title": "Detached garage by Brook Cottage, Mullen Close, Peartree",
+  "scope": "plan",
+  "plot": "3084",
+  "face": "Original local survey edge 1",
+  "url": "https://www.rightmove.co.uk/house-prices/details/9cf25592-79dd-4524-9689-0acdfe2de2ff",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/b3bf0363c/110189456/b3bf0363c55a4e85b061360455df24e0_max_656x437.jpg",
+  "photo_sha256": "b628aa411b4084dc0485dc7636c7e89056dedb3b68f98108be0380245b7cb030",
+  "secondary": "https://www.openstreetmap.org/way/759983719",
+  "anchor": "23 Brook Cottage, Mullen Close, Southampton SO19 2DR",
+  "author": "Public property archive via Rightmove and Environment Agency",
+  "era": "Historic sale imagery, EA 7 May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175746/260140",
+  "aerial_sha256": "b700381ea2696183eacd4893d823d8be1c248236cd08318be3bb7180e724bbbb",
+  "observed": "The garden photograph includes an adjacent timber range and red fencing. A separate narrow survey roof falls gently away from the road.",
+  "change": "Set a single boarded garage door in the road end and follow the mono-pitch to the rear.",
+  "unknown": "The nearby gabled garden store is a different structure. Garage finish and door colour unverified. Context or partial evidence only. Keep provisional.",
+  "rights": "Photographs and Esri imagery for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   1059.476,
+   727.273,
+   21.434
+  ],
+  "target": [
+   1054.694,
+   730.483,
+   20.735
+  ],
+  "fov": 72,
+  "style": "one",
+  "edge": 1,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "3084",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   2.58,
+   0,
+   -0.06,
+   0,
+   0
+  ],
+  "map_record": {
+   "camera": "C3084",
+   "street": "Mullen Close",
+   "area_m2": 21.461,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 0.485,
+   "nearest_record": [
+    "SU_Building.shp",
+    723364
+   ],
+   "matches": []
+  },
+  "flight_record": {
+   "tile": "SU4410",
+   "flight": "P_13093",
+   "n": 31,
+   "building": 29,
+   "ground": 0,
+   "height": [
+    2.24,
+    2.38,
+    2.51
+   ],
+   "medianODN": 21.84,
+   "maxODN": 22.01
+  },
+  "mask_v16": {
+   "count": 87,
+   "solid": 87,
+   "road": 0
+  }
+ },
+ "way/759983720": {
+  "title": "Small shed under the trees by Mullen Close, Peartree",
+  "scope": "plan",
+  "plot": "3096",
+  "face": "Original local survey edge 0",
+  "url": "https://www.rightmove.co.uk/house-prices/details/9cf25592-79dd-4524-9689-0acdfe2de2ff",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/914d38857/110189456/914d388578ea64a31e2050254424e476_max_656x437.jpg",
+  "photo_sha256": "4ac7625579c7838fcf8114756bc837a1b67effd206144c197673394b461a7ded",
+  "secondary": "https://www.openstreetmap.org/way/759983720",
+  "anchor": "23 Brook Cottage, Mullen Close, Southampton SO19 2DR",
+  "author": "Public property archive via Rightmove and Environment Agency",
+  "era": "Historic sale imagery, EA 7 May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175746/260140",
+  "aerial_sha256": "b700381ea2696183eacd4893d823d8be1c248236cd08318be3bb7180e724bbbb",
+  "observed": "A compact volume under trees beside the garage. Low points cluster near 2.1 metres with a separate upper canopy. Nearby gardens show dark boarded sheds.",
+  "change": "Use the lowest continuous survey plane and dark boarding. Do not raise the roof to tree height.",
+  "unknown": "Tree occlusion, entrance, wall finish and use unresolved. The photographed small garden shed is context only. Context or partial evidence only. Keep provisional.",
+  "rights": "Photographs and Esri imagery for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   1059.392,
+   733.362,
+   21.39
+  ],
+  "target": [
+   1055.147,
+   735.539,
+   20.671
+  ],
+  "fov": 72,
+  "style": "shed",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "3096",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   2.121,
+   -0.038,
+   -0.008,
+   0,
+   0
+  ],
+  "map_record": {
+   "camera": "C3096",
+   "street": "Mullen Close",
+   "area_m2": 14.914,
+   "overlap_m2": 13.184,
+   "fraction": 0.88405,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    723364
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     723364,
+     13.184
+    ]
+   ]
+  },
+  "flight_record": {
+   "tile": "SU4410",
+   "flight": "P_13093",
+   "n": 26,
+   "building": 0,
+   "ground": 0,
+   "height": [
+    2.1,
+    2.46,
+    7.18
+   ],
+   "medianODN": 22.06,
+   "maxODN": 27.65
+  },
+  "mask_v16": {
+   "count": 60,
+   "solid": 60,
+   "road": 0
+  }
+ },
+ "way/759985759": {
+  "title": "Garages at the Mullen Close and Poole Road corner, Peartree",
+  "scope": "plan",
+  "plot": "3152",
+  "face": "Original local survey edge 3",
+  "url": "https://www.rightmove.co.uk/house-prices/details/652faeef-afc4-4816-ae9e-6fad1203148a",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/793b8f6db/42547690/793b8f6db56ff029ba909c4637d3a60b_max_656x437.jpg",
+  "photo_sha256": "7d8f1bfc7ed45c50d2e8ab873a0940f14dd345441eeb4d45f420c7eea7e87da7",
+  "secondary": "https://www.openstreetmap.org/way/759985759",
+  "anchor": "15, Poole Road, Southampton SO19 2HE",
+  "author": "Public property archive via Rightmove and Environment Agency",
+  "era": "Historic sale imagery, EA 7 May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/45b6b93cd/55594286/45b6b93cd35586dcfa17786b848867d6_max_656x437.jpg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175745/260141",
+  "aerial_sha256": "546e80bb3decc6b6a56650386d751ca6d0b9db149009ac801c5f9e7f9ddf704d",
+  "observed": "Long slab with the eastern end of the roof visible next to the parking apron. A central depth band falls toward the rear. Trees mask the south end.",
+  "change": "Place separate metal leaves facing the apron and use the survey slope through the low points. Keep the vehicle approach clear.",
+  "unknown": "Leaf count and exact pitch along the tree-covered end need a closer view. Context or partial evidence only. Keep provisional.",
+  "rights": "Photographs and Esri imagery for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   1099.393,
+   776.378,
+   22.574
+  ],
+  "target": [
+   1090.882,
+   770.293,
+   21.647
+  ],
+  "fov": 96,
+  "style": "garages",
+  "edge": 3,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "3152",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   2.44,
+   0.008,
+   -0.092,
+   0,
+   0
+  ],
+  "map_record": {
+   "camera": "C3152",
+   "street": "Mullen Close",
+   "area_m2": 99.868,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 11.292,
+   "nearest_record": [
+    "SU_Building.shp",
+    723369
+   ],
+   "matches": []
+  },
+  "flight_record": {
+   "tile": "SU4410",
+   "flight": "P_13093",
+   "n": 186,
+   "building": 142,
+   "ground": 3,
+   "height": [
+    2.06,
+    2.26,
+    7.68
+   ],
+   "medianODN": 22.68,
+   "maxODN": 32.3
+  },
+  "mask_v16": {
+   "count": 399,
+   "solid": 399,
+   "road": 0
+  }
+ },
+ "way/759907277": {
+  "title": "Rear of 82 Bridge Road, Mullen Close audit sector, Peartree",
+  "scope": "plan",
+  "plot": "3175",
+  "face": "Original local survey edge 1",
+  "url": "https://www.rightmove.co.uk/house-prices/details/98b36ddb-9f52-42fd-91b5-864282e2c9c8",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/e87d0fdc3/45449007/e87d0fdc3f99426dd8269873b4616b1f_max_656x437.jpg",
+  "photo_sha256": "ba19872310e1e575e98bd6db3e2207854d41d384651994b52ba60079563f8198",
+  "secondary": "https://www.openstreetmap.org/way/759907277",
+  "anchor": "78, Bridge Road, Southampton SO19 7GQ",
+  "author": "Public property archive via Rightmove and Environment Agency",
+  "era": "Historic sale imagery, EA 7 May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/e67236553/45449007/e67236553cfd741ab58c16e068e20fb9_max_656x437.jpg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175745/260140",
+  "aerial_sha256": "fa5731d6a5e1c35414458a6cc00be5dd344fea337603d9a22f4073b79e1bf053",
+  "observed": "Long return attached visually to the houses at the bend. OS overlap exceeds 98 percent. The rear garden two doors away shows long timber fences and mature trees.",
+  "change": "Follow the narrow stepped plan and almost flat survey roof. Add a rear utility door and compact window.",
+  "unknown": "Confirm whether the return serves storage or living space and verify openings. Context or partial evidence only. Keep provisional.",
+  "rights": "Photographs and Esri imagery for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   1054.507,
+   778.181,
+   25.241
+  ],
+  "target": [
+   1049.326,
+   780.959,
+   24.504
+  ],
+  "fov": 72,
+  "style": "rear",
+  "edge": 1,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "3175",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   2.838,
+   0.012,
+   0.002,
+   0,
+   0
+  ],
+  "map_record": {
+   "camera": "C3175",
+   "street": "Mullen Close",
+   "area_m2": 68.016,
+   "overlap_m2": 66.901,
+   "fraction": 0.9836,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    723360
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     723360,
+     66.901
+    ]
+   ]
+  },
+  "flight_record": {
+   "tile": "SU4410",
+   "flight": "P_13093",
+   "n": 131,
+   "building": 130,
+   "ground": 0,
+   "height": [
+    2.77,
+    2.85,
+    2.92
+   ],
+   "medianODN": 25.87,
+   "maxODN": 25.98
+  },
+  "mask_v16": {
+   "count": 271,
+   "solid": 271,
+   "road": 0
+  }
+ }
+}

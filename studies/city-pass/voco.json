@@ -1,0 +1,81 @@
+{
+ "way/30074273": {
+  "title": "voco Southampton, former Holiday Inn",
+  "scope": "direct",
+  "url": "https://www.ihg.com/voco/hotels/gb/en/southampton/soahp/hoteldetail",
+  "image_url": "https://digital.ihg.com/is/image/ihg/holiday-inn-southampton-10401392357-4x3",
+  "sha256": "ac228ecd641658a8baf0ee4c1ceefaf11ae8bf71f85bf9c45d9c626d3de0b12e",
+  "author": "IHG",
+  "secondary": "https://digital.ihg.com/is/image/ihg/holiday-inn-southampton-10401479674-4x3",
+  "additional": [
+   {
+    "image_url": "https://digital.ihg.com/is/image/ihg/holiday-inn-southampton-10401479674-4x3",
+    "sha256": "baa2a4d9b1ac92960e35a3cbdb33e254187cd2205d5798b556964759a06e32aa",
+    "author": "IHG"
+   },
+   {
+    "url": "https://www.geograph.org.uk/photo/7631626",
+    "image_url": "https://s0.geograph.org.uk/geophotos/07/63/16/7631626_206073bf.jpg",
+    "sha256": "6957df451fd822990543f92f88bf3905f54f7c552b5a67103d91492a6772abac",
+    "author": "N Chadwick / Geograph, CC BY-SA 2.0"
+   },
+   {
+    "url": "https://www.geograph.org.uk/photo/1722248",
+    "image_url": "https://s0.geograph.org.uk/geophotos/01/72/22/1722248_59718b36.jpg",
+    "sha256": "3664e94cbb621aacb8fd8bca115b144ce5b064befee6e4519e7e86df94fc348c",
+    "author": "Rod Allday / Geograph, CC BY-SA 2.0"
+   }
+  ],
+  "rights": "External reference only. No photos included.",
+  "era": "IHG after rebranding, date of capture unknown. Pre-conversion Geograph views in 2010 and 2023 confirm massing.",
+  "face": "East entrance from Herbert Walker Avenue",
+  "eye": [
+   -1297.201,
+   381.238,
+   4.499
+  ],
+  "target": [
+   -1328.165,
+   427.835,
+   16.82
+  ],
+  "fov": 70,
+  "observed": "IHG shows an eight by eight grid of deep full-height room panels, narrow vertical screen at the left, two high ribbons flanking an isolated square window and lettering at upper right. White restaurant plinth and glazed lobby below dark projecting sign, fluted amber piers and rows of light strips. Historic south end has narrow stair glass and a high rectangular light. The 4.59 m original extrusion followed the podium alone.",
+  "change": "Separate podium, raised tower and rooftop plant on measured axes. Model vertical end screen, slab edges, divided glazing, curtains, high sign and open forecourt canopy, columns and glazed entrance.",
+  "unknown": "IHG views may be promotional visualisations. West facade, plinth returns, room curtain positions, intercoms and roof equipment are inferred. No guess at exact fit-out.",
+  "aerial": {
+   "coords": [
+    260091.31933012142,
+    175752.24306390507
+   ],
+   "bng": [
+    441624.01777835755,
+    111276.50428941144
+   ],
+   "key": "way/30074273",
+   "tiles": [
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175751/260090",
+     "file": "175751-260090.jpg",
+     "sha": "83e811bc9a93fc3d78516e12ff70bbbc9e375bda21a0ec81b536d34c96d7b4ba"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175751/260091",
+     "file": "175751-260091.jpg",
+     "sha": "4f9f963cb775671f4b3b37989d79294269158a436036428f4165abfa8764debd"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175752/260090",
+     "file": "175752-260090.jpg",
+     "sha": "7891c58fc8c3436e4a89b2fa7b2f9b76c169ac45525b4f3bfdeb7e5b982cf6de"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175752/260091",
+     "file": "175752-260091.jpg",
+     "sha": "ce924d0db39d7734e8914a1320240e5490d7cca356fea855a50d422eb60ebe62"
+    }
+   ],
+   "metadata": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156900.81042394513%2C6603529.168530361&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false"
+  }
+ }
+}

@@ -1,0 +1,763 @@
+{
+  "way/235477880": {
+    "title": "70 Threefield Lane",
+    "unit": "2291",
+    "scope": "plan",
+    "face": "Threefield Lane",
+    "secondary": "https://www.openstreetmap.org/way/235477880",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Street views and property images compared with EA 7 May 2024, Vantor 2 May 2025 and OS OpenMap Local 2026-10.",
+    "anchor": "t130053-87876",
+    "reference": "t130053-87876",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-155633.35907705518%2C6603517.673812884&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+    "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87876/130053",
+    "author": "Vantor via Esri World Imagery",
+    "photo_sha256": "4ec4971abcf908d9bd3d2c7dcd8fa40d9cb61df421bad34d81bf940b2b19e991",
+    "source": {
+      "OBJECTID": 2024103,
+      "SRC_DATE": 20250502,
+      "SRC_RES": 0.5,
+      "SRC_ACC": 8.47,
+      "SRC_DESC": "WV02",
+      "MinMapLevel": 12,
+      "MaxMapLevel": 19,
+      "NICE_NAME": "Vivid Advanced",
+      "DrawOrder": 80,
+      "SRC_DATE2": 1746144000000,
+      "NICE_DESC": "Vantor",
+      "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+      "ReleaseName": "Raster Basemaps 2025.R07"
+    },
+    "anchor_tiles": [
+      130053.950485461,
+      87876.19672271893
+    ],
+    "additional": [
+      {
+        "reference": "T68-7",
+        "url": "https://www.rightmove.co.uk/house-prices/details/88066acb-e169-4540-bab0-2f5843e33a6f",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/67da2d845/117148697/67da2d845d8671582abd559ce98028c7_max_656x437.jpg",
+        "author": "Rightmove, 68, Threefield Lane, Southampton SO14 3BU",
+        "photo_sha256": "2d51f94337094546d2c0444b40120f11b236733690e99fb3a9220211d4f2ca4f"
+      },
+      {
+        "reference": "T68-0",
+        "url": "https://www.rightmove.co.uk/house-prices/details/88066acb-e169-4540-bab0-2f5843e33a6f",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/00472d20b/117148697/00472d20bce3a1970671f48bb8f936df_max_656x437.jpg",
+        "author": "Rightmove, 68, Threefield Lane, Southampton SO14 3BU",
+        "photo_sha256": "f3224c1c3024f39cb860bc256acabf59a8de4c674a723b6d53a3280c987a935b"
+      }
+    ],
+    "front": 2,
+    "height": 5.73,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4210_P_13093_20240507_20240507.laz"
+      ],
+      "n": 92,
+      "classes": {
+        "1": 5,
+        "2": 5,
+        "4": 11,
+        "6": 71
+      },
+      "odn_q05_q50_q95_m": [
+        3.98,
+        8.87,
+        9.46
+      ]
+    },
+    "observed": "EA confirms a small separate 4.7 m wide low structure south of 68. A fragment of the brick return is visible beyond the yard in T68-7. The OS generalised layer omits the footprint.",
+    "change": "Use the measured shallow ridge, brick return and small service opening clear of the adjoining gate and next building.",
+    "unknown": "Roof backed by EA. Door type and use of this separate address need a closer photograph.",
+    "eye": [
+      -524.664,
+      432.65,
+      5.763
+    ],
+    "target": [
+      -532.216,
+      434.455,
+      6.326
+    ],
+    "fov": 68,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C2291",
+        "street": "Threefield Lane",
+        "area_m2": 27.007,
+        "overlap_m2": 0.0,
+        "fraction": 0.0,
+        "nearest_m": 0.228,
+        "nearest_record": [
+          "SU_Building.shp",
+          730417
+        ],
+        "matches": []
+      }
+    }
+  },
+  "way/235477879": {
+    "title": "68 Threefield Lane, corner on College Street",
+    "unit": "2317",
+    "scope": "direct",
+    "face": "Threefield Lane",
+    "secondary": "https://www.openstreetmap.org/way/235477879",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Street views and property images compared with EA 7 May 2024, Vantor 2 May 2025 and OS OpenMap Local 2026-10.",
+    "anchor": "T68-7",
+    "reference": "T68-7",
+    "url": "https://www.rightmove.co.uk/house-prices/details/88066acb-e169-4540-bab0-2f5843e33a6f",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/67da2d845/117148697/67da2d845d8671582abd559ce98028c7_max_656x437.jpg",
+    "author": "Rightmove, 68, Threefield Lane, Southampton SO14 3BU",
+    "photo_sha256": "2d51f94337094546d2c0444b40120f11b236733690e99fb3a9220211d4f2ca4f",
+    "additional": [
+      {
+        "reference": "T68-0",
+        "url": "https://www.rightmove.co.uk/house-prices/details/88066acb-e169-4540-bab0-2f5843e33a6f",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/00472d20b/117148697/00472d20bce3a1970671f48bb8f936df_max_656x437.jpg",
+        "author": "Rightmove, 68, Threefield Lane, Southampton SO14 3BU",
+        "photo_sha256": "f3224c1c3024f39cb860bc256acabf59a8de4c674a723b6d53a3280c987a935b"
+      },
+      {
+        "reference": "T31-8",
+        "url": "https://www.rightmove.co.uk/house-prices/details/0cfb4600-ec26-4c28-b743-13739624b4e6",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/153ab671a/172786199/153ab671af8f653daef97985bb6899c5_max_656x437.jpeg",
+        "author": "Rightmove, 31, College Street, Southampton SO14 3EJ",
+        "photo_sha256": "59f9a69f48953d1bde787d5d5d1f8943c074d1237347ca6fec5123d248d0cafb"
+      },
+      {
+        "reference": "t130053-87876",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-155631.1254610581%2C6603535.462670735&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87876/130053",
+        "author": "Vantor via Esri World Imagery",
+        "photo_sha256": "4ec4971abcf908d9bd3d2c7dcd8fa40d9cb61df421bad34d81bf940b2b19e991",
+        "source": {
+          "OBJECTID": 2024103,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130053.9650962854,
+          87876.08035988896
+        ]
+      }
+    ],
+    "front": 5,
+    "height": 8.19,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4210_P_13093_20240507_20240507.laz"
+      ],
+      "n": 189,
+      "classes": {
+        "1": 8,
+        "2": 4,
+        "3": 3,
+        "4": 12,
+        "6": 162
+      },
+      "odn_q05_q50_q95_m": [
+        3.98,
+        10.53,
+        12.1
+      ]
+    },
+    "observed": "The labelled corner in T68-7 has a hipped slate roof, projecting cream-trimmed bay facing College Street, tall pair above, street sign, white foot and a single side door on Threefield Lane. T68-0 shows the red rear extension beside the yard.",
+    "change": "Use a hip instead of a slab. Carry the dark stepped string over the bay. Reinstate paired casements, white foot, side entrance, black gutter, street name and low yard gate.",
+    "unknown": "Exact rear wall line, yard furniture and paving uncertain.",
+    "eye": [
+      -522.577,
+      458.117,
+      5.988
+    ],
+    "target": [
+      -532.472,
+      448.888,
+      7.714
+    ],
+    "fov": 67,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C2317",
+        "street": "Threefield Lane",
+        "area_m2": 58.001,
+        "overlap_m2": 36.047,
+        "fraction": 0.62149,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          730417
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            730417,
+            36.047
+          ]
+        ]
+      }
+    }
+  },
+  "way/235661603": {
+    "title": "31 College Street",
+    "unit": "2319",
+    "scope": "direct",
+    "face": "College Street",
+    "secondary": "https://www.openstreetmap.org/way/235661603",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Street views and property images compared with EA 7 May 2024, Vantor 2 May 2025 and OS OpenMap Local 2026-10.",
+    "anchor": "T31-8",
+    "reference": "T31-8",
+    "url": "https://www.rightmove.co.uk/house-prices/details/0cfb4600-ec26-4c28-b743-13739624b4e6",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/153ab671a/172786199/153ab671af8f653daef97985bb6899c5_max_656x437.jpeg",
+    "author": "Rightmove, 31, College Street, Southampton SO14 3EJ",
+    "photo_sha256": "59f9a69f48953d1bde787d5d5d1f8943c074d1237347ca6fec5123d248d0cafb",
+    "additional": [
+      {
+        "reference": "T68-7",
+        "url": "https://www.rightmove.co.uk/house-prices/details/88066acb-e169-4540-bab0-2f5843e33a6f",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/67da2d845/117148697/67da2d845d8671582abd559ce98028c7_max_656x437.jpg",
+        "author": "Rightmove, 68, Threefield Lane, Southampton SO14 3BU",
+        "photo_sha256": "2d51f94337094546d2c0444b40120f11b236733690e99fb3a9220211d4f2ca4f"
+      },
+      {
+        "reference": "t130053-87876",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-155638.5769790681%2C6603535.96860035&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87876/130053",
+        "author": "Vantor via Esri World Imagery",
+        "photo_sha256": "4ec4971abcf908d9bd3d2c7dcd8fa40d9cb61df421bad34d81bf940b2b19e991",
+        "source": {
+          "OBJECTID": 2024103,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130053.91635343016,
+          87876.07705043524
+        ]
+      }
+    ],
+    "front": 5,
+    "height": 8.215,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4210_P_13093_20240507_20240507.laz"
+      ],
+      "n": 202,
+      "classes": {
+        "1": 7,
+        "2": 11,
+        "3": 5,
+        "4": 2,
+        "6": 177
+      },
+      "odn_q05_q50_q95_m": [
+        3.91,
+        10.73,
+        12.04
+      ]
+    },
+    "observed": "The No 31 listing shows a shallow splayed bay right of a white door and paired upper casements. Dark stepped brick course, scalloped cream bay valance, projecting pale lintel, aerial and vertical drain on the party line. Green containers appear in T68-7.",
+    "change": "Inset the front wall behind the mapped threshold. Rebuild the splayed bay, pale moulded edge, two casements, small step and front boundary. Tie the ridge to the hipped corner next door.",
+    "unknown": "Door and bay positions are directly visible. Bin position varies. Rear addition finishes uncertain.",
+    "eye": [
+      -537.372,
+      460.817,
+      5.841
+    ],
+    "target": [
+      -537.701,
+      450.603,
+      7.818
+    ],
+    "fov": 65,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C2319",
+        "street": "College Street",
+        "area_m2": 59.035,
+        "overlap_m2": 49.643,
+        "fraction": 0.8409,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          730417
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            730417,
+            49.643
+          ]
+        ]
+      }
+    }
+  },
+  "way/235661604": {
+    "title": "33 College Street",
+    "unit": "2322",
+    "scope": "plan",
+    "face": "College Street",
+    "secondary": "https://www.openstreetmap.org/way/235661604",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Street views and property images compared with EA 7 May 2024, Vantor 2 May 2025 and OS OpenMap Local 2026-10.",
+    "anchor": "t130053-87876",
+    "reference": "t130053-87876",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-155646.97245406118%2C6603537.553423375&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+    "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87876/130053",
+    "author": "Vantor via Esri World Imagery",
+    "photo_sha256": "4ec4971abcf908d9bd3d2c7dcd8fa40d9cb61df421bad34d81bf940b2b19e991",
+    "source": {
+      "OBJECTID": 2024103,
+      "SRC_DATE": 20250502,
+      "SRC_RES": 0.5,
+      "SRC_ACC": 8.47,
+      "SRC_DESC": "WV02",
+      "MinMapLevel": 12,
+      "MaxMapLevel": 19,
+      "NICE_NAME": "Vivid Advanced",
+      "DrawOrder": 80,
+      "SRC_DATE2": 1746144000000,
+      "NICE_DESC": "Vantor",
+      "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+      "ReleaseName": "Raster Basemaps 2025.R07"
+    },
+    "anchor_tiles": [
+      130053.86143583864,
+      87876.06668358124
+    ],
+    "additional": [
+      {
+        "reference": "T68-7",
+        "url": "https://www.rightmove.co.uk/house-prices/details/88066acb-e169-4540-bab0-2f5843e33a6f",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/67da2d845/117148697/67da2d845d8671582abd559ce98028c7_max_656x437.jpg",
+        "author": "Rightmove, 68, Threefield Lane, Southampton SO14 3BU",
+        "photo_sha256": "2d51f94337094546d2c0444b40120f11b236733690e99fb3a9220211d4f2ca4f"
+      },
+      {
+        "reference": "T31-8",
+        "url": "https://www.rightmove.co.uk/house-prices/details/0cfb4600-ec26-4c28-b743-13739624b4e6",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/153ab671a/172786199/153ab671af8f653daef97985bb6899c5_max_656x437.jpeg",
+        "author": "Rightmove, 31, College Street, Southampton SO14 3EJ",
+        "photo_sha256": "59f9a69f48953d1bde787d5d5d1f8943c074d1237347ca6fec5123d248d0cafb"
+      }
+    ],
+    "front": 5,
+    "height": 8.121,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4210_P_13093_20240507_20240507.laz"
+      ],
+      "n": 189,
+      "classes": {
+        "1": 5,
+        "2": 6,
+        "3": 1,
+        "4": 6,
+        "6": 171
+      },
+      "odn_q05_q50_q95_m": [
+        4.16,
+        10.65,
+        11.93
+      ]
+    },
+    "observed": "T68-7 shows only a white horizontal bay hood and paired casements at the right edge past No 31. EA resolves the low forward projection left of centre and the deeper rear half beside No 35.",
+    "change": "Build a broad rectangular white hood at the projected bay, retain the upper pair and carry the shared eave and divider. Restore the smaller pitched rear return.",
+    "unknown": "Only partial direct evidence. Door and sill arrangement inferred from adjoining houses.",
+    "eye": [
+      -541.24,
+      461.501,
+      5.997
+    ],
+    "target": [
+      -542.502,
+      452.096,
+      7.536
+    ],
+    "fov": 64,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C2322",
+        "street": "College Street",
+        "area_m2": 56.597,
+        "overlap_m2": 47.931,
+        "fraction": 0.84687,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          730417
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            730417,
+            47.931
+          ]
+        ]
+      }
+    }
+  },
+  "way/235661605": {
+    "title": "35 College Street",
+    "unit": "2326",
+    "scope": "plan",
+    "face": "College Street",
+    "secondary": "https://www.openstreetmap.org/way/235661605",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Street views and property images compared with EA 7 May 2024, Vantor 2 May 2025 and OS OpenMap Local 2026-10.",
+    "anchor": "t130053-87876",
+    "reference": "t130053-87876",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-155654.07974826705%2C6603538.607980646&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+    "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87876/130053",
+    "author": "Vantor via Esri World Imagery",
+    "photo_sha256": "4ec4971abcf908d9bd3d2c7dcd8fa40d9cb61df421bad34d81bf940b2b19e991",
+    "source": {
+      "OBJECTID": 2024103,
+      "SRC_DATE": 20250502,
+      "SRC_RES": 0.5,
+      "SRC_ACC": 8.47,
+      "SRC_DESC": "WV02",
+      "MinMapLevel": 12,
+      "MaxMapLevel": 19,
+      "NICE_NAME": "Vivid Advanced",
+      "DrawOrder": 80,
+      "SRC_DATE2": 1746144000000,
+      "NICE_DESC": "Vantor",
+      "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+      "ReleaseName": "Raster Basemaps 2025.R07"
+    },
+    "anchor_tiles": [
+      130053.81494466568,
+      87876.05978537173
+    ],
+    "additional": [
+      {
+        "reference": "T68-7",
+        "url": "https://www.rightmove.co.uk/house-prices/details/88066acb-e169-4540-bab0-2f5843e33a6f",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/67da2d845/117148697/67da2d845d8671582abd559ce98028c7_max_656x437.jpg",
+        "author": "Rightmove, 68, Threefield Lane, Southampton SO14 3BU",
+        "photo_sha256": "2d51f94337094546d2c0444b40120f11b236733690e99fb3a9220211d4f2ca4f"
+      },
+      {
+        "reference": "T31-8",
+        "url": "https://www.rightmove.co.uk/house-prices/details/0cfb4600-ec26-4c28-b743-13739624b4e6",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/153ab671a/172786199/153ab671af8f653daef97985bb6899c5_max_656x437.jpeg",
+        "author": "Rightmove, 31, College Street, Southampton SO14 3EJ",
+        "photo_sha256": "59f9a69f48953d1bde787d5d5d1f8943c074d1237347ca6fec5123d248d0cafb"
+      }
+    ],
+    "front": 5,
+    "height": 8.058,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4210_P_13093_20240507_20240507.laz"
+      ],
+      "n": 190,
+      "classes": {
+        "1": 10,
+        "2": 6,
+        "4": 6,
+        "6": 168
+      },
+      "odn_q05_q50_q95_m": [
+        4.65,
+        10.57,
+        11.91
+      ]
+    },
+    "observed": "EA resolves the right-hand lower projection, 4.96 m width and the opposite rear extension to No 33. The paired ridge is clear in the aerial.",
+    "change": "Place the bay right, door left, set the front wall behind the measured projection and retain the shared low return pitch.",
+    "unknown": "The corner and No 31 photographs give context. A direct view of No 35 is missing.",
+    "eye": [
+      -545.255,
+      461.562,
+      5.968
+    ],
+    "target": [
+      -547.429,
+      452.702,
+      7.57
+    ],
+    "fov": 65,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C2326",
+        "street": "College Street",
+        "area_m2": 55.669,
+        "overlap_m2": 47.825,
+        "fraction": 0.85909,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          730417
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            730417,
+            47.825
+          ]
+        ]
+      }
+    }
+  },
+  "way/235661606": {
+    "title": "37 College Street",
+    "unit": "2329",
+    "scope": "plan",
+    "face": "College Street",
+    "secondary": "https://www.openstreetmap.org/way/235661606",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Street views and property images compared with EA 7 May 2024, Vantor 2 May 2025 and OS OpenMap Local 2026-10.",
+    "anchor": "t130053-87876",
+    "reference": "t130053-87876",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-155661.995270228%2C6603539.949927101&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+    "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87876/130053",
+    "author": "Vantor via Esri World Imagery",
+    "photo_sha256": "4ec4971abcf908d9bd3d2c7dcd8fa40d9cb61df421bad34d81bf940b2b19e991",
+    "source": {
+      "OBJECTID": 2024103,
+      "SRC_DATE": 20250502,
+      "SRC_RES": 0.5,
+      "SRC_ACC": 8.47,
+      "SRC_DESC": "WV02",
+      "MinMapLevel": 12,
+      "MaxMapLevel": 19,
+      "NICE_NAME": "Vivid Advanced",
+      "DrawOrder": 80,
+      "SRC_DATE2": 1746144000000,
+      "NICE_DESC": "Vantor",
+      "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+      "ReleaseName": "Raster Basemaps 2025.R07"
+    },
+    "anchor_tiles": [
+      130053.76316660641,
+      87876.05100725408
+    ],
+    "additional": [
+      {
+        "reference": "T68-7",
+        "url": "https://www.rightmove.co.uk/house-prices/details/88066acb-e169-4540-bab0-2f5843e33a6f",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/67da2d845/117148697/67da2d845d8671582abd559ce98028c7_max_656x437.jpg",
+        "author": "Rightmove, 68, Threefield Lane, Southampton SO14 3BU",
+        "photo_sha256": "2d51f94337094546d2c0444b40120f11b236733690e99fb3a9220211d4f2ca4f"
+      },
+      {
+        "reference": "T31-8",
+        "url": "https://www.rightmove.co.uk/house-prices/details/0cfb4600-ec26-4c28-b743-13739624b4e6",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/153ab671a/172786199/153ab671af8f653daef97985bb6899c5_max_656x437.jpeg",
+        "author": "Rightmove, 31, College Street, Southampton SO14 3EJ",
+        "photo_sha256": "59f9a69f48953d1bde787d5d5d1f8943c074d1237347ca6fec5123d248d0cafb"
+      }
+    ],
+    "front": 5,
+    "height": 8.019,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4210_P_13093_20240507_20240507.laz"
+      ],
+      "n": 151,
+      "classes": {
+        "1": 5,
+        "2": 2,
+        "4": 9,
+        "6": 135
+      },
+      "odn_q05_q50_q95_m": [
+        4.47,
+        10.58,
+        11.86
+      ]
+    },
+    "observed": "At 4.26 m this is the narrow span between Nos 35 and 39. EA shows a lower projection in its left half and the same ridge over the frontage despite the flat baseline.",
+    "change": "Give the narrow bay a shorter face with a door to the right. Align the ridge to the local ground and fit the rear projection on the western side.",
+    "unknown": "The individual window trim and door are not visible in the end-of-row references.",
+    "eye": [
+      -551.289,
+      462.498,
+      5.793
+    ],
+    "target": [
+      -551.924,
+      453.108,
+      7.664
+    ],
+    "fov": 62,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C2329",
+        "street": "College Street",
+        "area_m2": 46.637,
+        "overlap_m2": 40.455,
+        "fraction": 0.86746,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          730417
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            730417,
+            40.455
+          ]
+        ]
+      }
+    }
+  },
+  "way/235661607": {
+    "title": "39 College Street",
+    "unit": "2331",
+    "scope": "plan",
+    "face": "College Street",
+    "secondary": "https://www.openstreetmap.org/way/235661607",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Street views and property images compared with EA 7 May 2024, Vantor 2 May 2025 and OS OpenMap Local 2026-10.",
+    "anchor": "t130053-87876",
+    "reference": "t130053-87876",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-155668.664827805%2C6603540.631246898&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+    "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87876/130053",
+    "author": "Vantor via Esri World Imagery",
+    "photo_sha256": "4ec4971abcf908d9bd3d2c7dcd8fa40d9cb61df421bad34d81bf940b2b19e991",
+    "source": {
+      "OBJECTID": 2024103,
+      "SRC_DATE": 20250502,
+      "SRC_RES": 0.5,
+      "SRC_ACC": 8.47,
+      "SRC_DESC": "WV02",
+      "MinMapLevel": 12,
+      "MaxMapLevel": 19,
+      "NICE_NAME": "Vivid Advanced",
+      "DrawOrder": 80,
+      "SRC_DATE2": 1746144000000,
+      "NICE_DESC": "Vantor",
+      "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+      "ReleaseName": "Raster Basemaps 2025.R07"
+    },
+    "anchor_tiles": [
+      130053.71953881418,
+      87876.0465505149
+    ],
+    "additional": [
+      {
+        "reference": "T68-7",
+        "url": "https://www.rightmove.co.uk/house-prices/details/88066acb-e169-4540-bab0-2f5843e33a6f",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/67da2d845/117148697/67da2d845d8671582abd559ce98028c7_max_656x437.jpg",
+        "author": "Rightmove, 68, Threefield Lane, Southampton SO14 3BU",
+        "photo_sha256": "2d51f94337094546d2c0444b40120f11b236733690e99fb3a9220211d4f2ca4f"
+      },
+      {
+        "reference": "T31-8",
+        "url": "https://www.rightmove.co.uk/house-prices/details/0cfb4600-ec26-4c28-b743-13739624b4e6",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/153ab671a/172786199/153ab671af8f653daef97985bb6899c5_max_656x437.jpeg",
+        "author": "Rightmove, 31, College Street, Southampton SO14 3EJ",
+        "photo_sha256": "59f9a69f48953d1bde787d5d5d1f8943c074d1237347ca6fec5123d248d0cafb"
+      }
+    ],
+    "front": 5,
+    "height": 7.983,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4210_P_13093_20240507_20240507.laz"
+      ],
+      "n": 208,
+      "classes": {
+        "1": 3,
+        "2": 7,
+        "3": 1,
+        "4": 3,
+        "6": 194
+      },
+      "odn_q05_q50_q95_m": [
+        5.35,
+        10.57,
+        11.73
+      ]
+    },
+    "observed": "Western end of the mapped run. EA resolves a right-hand low projection, 5.1 m span and the deeper rear on the east. The front roof slopes from about 8 m to a 5.8 m eave.",
+    "change": "Match the measured front setback and bay. Give the western edge a gable return, rear pitch and dark water pipe.",
+    "unknown": "End treatment, door finish and joinery are inferred. The photos cover the opposite end of the row.",
+    "eye": [
+      -559.459,
+      464.395,
+      6.093
+    ],
+    "target": [
+      -556.654,
+      453.545,
+      7.5
+    ],
+    "fov": 65,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C2331",
+        "street": "College Street",
+        "area_m2": 57.795,
+        "overlap_m2": 39.982,
+        "fraction": 0.69179,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          730417
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            730417,
+            39.982
+          ]
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,2173 @@
+{
+  "way/211762749": {
+    "title": "Marine Parade warehouse",
+    "unit": "3120",
+    "scope": "direct",
+    "face": "Marine Parade",
+    "secondary": "https://www.openstreetmap.org/way/211762749",
+    "rights": "Private reference only. No source images redistributed.",
+    "era": "Earlier oblique image compared with Vantor imagery from 2 May 2025 and generalised OS October 2026.",
+    "anchor": "MC1",
+    "url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/a931e6ecb13621fafef8ad98a3484e49-central-trading-estate-marine-parade-southampton-apr-2026.pdf#page=1",
+    "image_url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/a931e6ecb13621fafef8ad98a3484e49-central-trading-estate-marine-parade-southampton-apr-2026.pdf",
+    "photo_sha256": "4c9037415ac034817c7ce677ff4ab89e2617689dd7be786922255b0aaa41e726",
+    "author": "Central Trading Estate, Hellier Langston marketing brochure, Apr 2026. Photograph predates the redevelopment.",
+    "additional": [
+      {
+        "anchor_tiles": [
+          130059.33630220003,
+          87873.01488295071
+        ],
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-154810.00742421547%2C6604004.0945656095&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "source": {
+          "OBJECTID": 2024103,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87873/130059",
+        "photo_sha256": "fe72fb0fc17fb6303f6c8a1cc316c2a36fb5e5f9f5cb1135ea25d3aa1115cfe8",
+        "author": "Vantor via Esri World Imagery"
+      }
+    ],
+    "os_check": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "camera": "C3120",
+      "street": "Marine Parade",
+      "area_m2": 383.054,
+      "overlap_m2": 300.739,
+      "fraction": 0.78511,
+      "nearest_m": 0.0,
+      "nearest_record": [
+        "SU_Building.shp",
+        730411
+      ],
+      "matches": [
+        [
+          "SU_Building.shp",
+          730411,
+          300.739
+        ]
+      ]
+    },
+    "observed": "MC1 is the oblique photograph of Central Trading Estate. Dark hipped tile shed with a low offset wing, brown brick and long upper white strip windows. High end window behind a narrow entrance. Gravel yard with crane and stacked steel beyond.",
+    "unknown": "Opening counts, secondary elevations and private yard use inferred. Aerial view only. Exact street finish uncertain.",
+    "change": "Marine Parade warehouse. Profile on mapped plan with local peak 9.62 m above reference datum.",
+    "eye": [
+      -5.0,
+      720.0,
+      6.228
+    ],
+    "target": [
+      -18.0,
+      738.0,
+      6.88
+    ],
+    "fov": 84,
+    "eave": 6.2,
+    "peak": 9.62,
+    "axis": 1,
+    "ridge": 9.03,
+    "type": "hip",
+    "finish": "brick",
+    "facades": {
+      "6": "wwwwwwwdw",
+      "7": "wwd",
+      "0": "wwww",
+      "2": "www"
+    }
+  },
+  "way/211762716": {
+    "title": "Brick workshop",
+    "unit": "3169",
+    "scope": "direct",
+    "face": "Marine Parade",
+    "secondary": "https://www.openstreetmap.org/way/211762716",
+    "rights": "Private reference only. No source images redistributed.",
+    "era": "Earlier oblique image compared with Vantor imagery from 2 May 2025 and generalised OS October 2026.",
+    "anchor": "MC1",
+    "url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/a931e6ecb13621fafef8ad98a3484e49-central-trading-estate-marine-parade-southampton-apr-2026.pdf#page=1",
+    "image_url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/a931e6ecb13621fafef8ad98a3484e49-central-trading-estate-marine-parade-southampton-apr-2026.pdf",
+    "photo_sha256": "4c9037415ac034817c7ce677ff4ab89e2617689dd7be786922255b0aaa41e726",
+    "author": "Central Trading Estate, Hellier Langston marketing brochure, Apr 2026. Photograph predates the redevelopment.",
+    "additional": [
+      {
+        "anchor_tiles": [
+          130059.39154792363,
+          87872.66967361537
+        ],
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-154801.5617863399%2C6604056.868117069&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "source": {
+          "OBJECTID": 2024103,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87872/130059",
+        "photo_sha256": "9362c9ee730b4486923644c7421bf2d97ed266936216d6a9d410af39fedeb243",
+        "author": "Vantor via Esri World Imagery"
+      }
+    ],
+    "os_check": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "camera": "C3169",
+      "street": "Marine Parade",
+      "area_m2": 221.631,
+      "overlap_m2": 190.001,
+      "fraction": 0.85728,
+      "nearest_m": 0.0,
+      "nearest_record": [
+        "SU_Building.shp",
+        723441
+      ],
+      "matches": [
+        [
+          "SU_Building.shp",
+          723441,
+          190.001
+        ]
+      ]
+    },
+    "observed": "MC1 is the oblique photograph of Central Trading Estate. Brown brick workshop has low grey pitch with lengthwise rooflights, and a small end sign. Low rectangular door. South return partly hidden by tall office.",
+    "unknown": "Opening counts, secondary elevations and private yard use inferred. Aerial view only. Exact street finish uncertain.",
+    "change": "Brick workshop. Profile on mapped plan with local peak 6.31 m above reference datum.",
+    "eye": [
+      -30.0,
+      757.0,
+      6.093
+    ],
+    "target": [
+      -12.0,
+      783.0,
+      6.25
+    ],
+    "fov": 72,
+    "eave": 4.26,
+    "peak": 6.31,
+    "axis": 1,
+    "ridge": 5.81,
+    "type": "light",
+    "finish": "brick",
+    "facades": {
+      "0": "ddg",
+      "1": "wo",
+      "2": "ng"
+    }
+  },
+  "way/1236619570": {
+    "title": "Stores behind workshop",
+    "unit": "3194",
+    "scope": "plan",
+    "face": "Marine Parade",
+    "secondary": "https://www.openstreetmap.org/way/1236619570",
+    "rights": "Private reference only. No source images redistributed.",
+    "era": "Earlier oblique image compared with Vantor imagery from 2 May 2025 and generalised OS October 2026.",
+    "anchor": "Vantor 2025",
+    "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87872/130059",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-154775.3628076778%2C6604079.366748668&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+    "author": "Vantor via Esri World Imagery",
+    "photo_sha256": "9362c9ee730b4486923644c7421bf2d97ed266936216d6a9d410af39fedeb243",
+    "additional": [
+      {
+        "url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/a931e6ecb13621fafef8ad98a3484e49-central-trading-estate-marine-parade-southampton-apr-2026.pdf#page=1",
+        "image_url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/a931e6ecb13621fafef8ad98a3484e49-central-trading-estate-marine-parade-southampton-apr-2026.pdf",
+        "photo_sha256": "4c9037415ac034817c7ce677ff4ab89e2617689dd7be786922255b0aaa41e726",
+        "author": "Central Trading Estate, Hellier Langston marketing brochure, Apr 2026. Photograph predates the redevelopment."
+      }
+    ],
+    "os_check": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "camera": "C3194",
+      "street": "Marine Parade",
+      "area_m2": 233.956,
+      "overlap_m2": 219.706,
+      "fraction": 0.93909,
+      "nearest_m": 0.0,
+      "nearest_record": [
+        "SU_Building.shp",
+        723441
+      ],
+      "matches": [
+        [
+          "SU_Building.shp",
+          723441,
+          219.706
+        ]
+      ]
+    },
+    "observed": "MC1 shows the industrial context only. Bright rectangle on east side of grey workshop. Yard and small flat structures visible in aerial, precise secondary elevation unclear. Roof break judged from 2025 image and EA.",
+    "unknown": "Opening counts, secondary elevations and private yard use inferred. No reliable direct proof of current frontage.",
+    "change": "Stores behind workshop. Profile on mapped plan with local peak 4.43 m above reference datum.",
+    "eye": [
+      21.0,
+      779.0,
+      11.187
+    ],
+    "target": [
+      5.0,
+      793.0,
+      5.3
+    ],
+    "fov": 70,
+    "eave": 3.47,
+    "peak": 4.43,
+    "axis": 1,
+    "ridge": 7.08,
+    "type": "light",
+    "finish": "silver",
+    "facades": {
+      "1": "ggdd",
+      "2": "ww",
+      "3": "dgg"
+    }
+  },
+  "way/211763489": {
+    "title": "Railway return",
+    "unit": "3199",
+    "scope": "direct",
+    "face": "Melbourne Street",
+    "secondary": "https://www.openstreetmap.org/way/211763489",
+    "rights": "Private reference only. No source images redistributed.",
+    "era": "Earlier oblique image compared with Vantor imagery from 2 May 2025 and generalised OS October 2026.",
+    "anchor": "MC1",
+    "url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/a931e6ecb13621fafef8ad98a3484e49-central-trading-estate-marine-parade-southampton-apr-2026.pdf#page=1",
+    "image_url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/a931e6ecb13621fafef8ad98a3484e49-central-trading-estate-marine-parade-southampton-apr-2026.pdf",
+    "photo_sha256": "4c9037415ac034817c7ce677ff4ab89e2617689dd7be786922255b0aaa41e726",
+    "author": "Central Trading Estate, Hellier Langston marketing brochure, Apr 2026. Photograph predates the redevelopment.",
+    "additional": [
+      {
+        "anchor_tiles": [
+          130057.83343463825,
+          87872.48030638426
+        ],
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-155039.7568848727%2C6604085.817453871&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "source": {
+          "OBJECTID": 2024103,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87872/130057",
+        "photo_sha256": "564d69776585944084ed1a9c8fa6e78e5948a93c6c11e46e8fd372f7f2241a63",
+        "author": "Vantor via Esri World Imagery"
+      }
+    ],
+    "os_check": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "camera": "C3199",
+      "street": "Melbourne Street",
+      "area_m2": 139.594,
+      "overlap_m2": 104.59,
+      "fraction": 0.74924,
+      "nearest_m": 0.0,
+      "nearest_record": [
+        "SU_Building.shp",
+        730393
+      ],
+      "matches": [
+        [
+          "SU_Building.shp",
+          730393,
+          104.59
+        ]
+      ]
+    },
+    "observed": "MC1 is the oblique photograph of Central Trading Estate. Narrow white roof at bend on rail boundary, grey-clad flank and small dark link beneath eave. Darker industrial wing and curved access to right.",
+    "unknown": "Opening counts, secondary elevations and private yard use inferred. Aerial view only. Exact street finish uncertain.",
+    "change": "Railway return. Profile on mapped plan with local peak 5.11 m above reference datum. Show the rail bend with its narrow pale roof in context, placing small grey doors towards the yard. Precise openings obscured in MC1.",
+    "eye": [
+      -139.317,
+      800.769,
+      12.824
+    ],
+    "target": [
+      -159.71,
+      799.563,
+      6.18
+    ],
+    "fov": 64,
+    "eave": 3.65,
+    "peak": 5.11,
+    "axis": 1,
+    "ridge": 2.46,
+    "type": "light",
+    "finish": "silver",
+    "facades": {
+      "2": "ogwgo",
+      "1": "gw"
+    }
+  },
+  "way/211763490": {
+    "title": "Return across yard",
+    "unit": "3229",
+    "scope": "direct",
+    "face": "Melbourne Street",
+    "secondary": "https://www.openstreetmap.org/way/211763490",
+    "rights": "Private reference only. No source images redistributed.",
+    "era": "Earlier oblique image compared with Vantor imagery from 2 May 2025 and generalised OS October 2026.",
+    "anchor": "MC1",
+    "url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/a931e6ecb13621fafef8ad98a3484e49-central-trading-estate-marine-parade-southampton-apr-2026.pdf#page=1",
+    "image_url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/a931e6ecb13621fafef8ad98a3484e49-central-trading-estate-marine-parade-southampton-apr-2026.pdf",
+    "photo_sha256": "4c9037415ac034817c7ce677ff4ab89e2617689dd7be786922255b0aaa41e726",
+    "author": "Central Trading Estate, Hellier Langston marketing brochure, Apr 2026. Photograph predates the redevelopment.",
+    "additional": [
+      {
+        "anchor_tiles": [
+          130057.92354031591,
+          87872.31750512285
+        ],
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-155025.98206440822%2C6604110.705543117&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "source": {
+          "OBJECTID": 2024103,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87872/130057",
+        "photo_sha256": "564d69776585944084ed1a9c8fa6e78e5948a93c6c11e46e8fd372f7f2241a63",
+        "author": "Vantor via Esri World Imagery"
+      }
+    ],
+    "os_check": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "camera": "C3229",
+      "street": "Melbourne Street",
+      "area_m2": 161.003,
+      "overlap_m2": 155.424,
+      "fraction": 0.96535,
+      "nearest_m": 0.0,
+      "nearest_record": [
+        "SU_Building.shp",
+        730395
+      ],
+      "matches": [
+        [
+          "SU_Building.shp",
+          730395,
+          155.424
+        ]
+      ]
+    },
+    "observed": "MC1 is the oblique photograph of Central Trading Estate. Low white roof over narrow cross range. Grey infill below eaves, dark roof overhang above small vehicle bay and service door at street end. Encloses south service court with 3199.",
+    "unknown": "Opening counts, secondary elevations and private yard use inferred. Aerial view only. Exact street finish uncertain.",
+    "change": "Return across yard. Profile on mapped plan with local peak 4.81 m above reference datum.",
+    "eye": [
+      -135.0,
+      801.0,
+      5.922
+    ],
+    "target": [
+      -151.0,
+      810.0,
+      5.81
+    ],
+    "fov": 78,
+    "eave": 3.42,
+    "peak": 4.81,
+    "axis": 1,
+    "ridge": 4.52,
+    "type": "light",
+    "finish": "white",
+    "facades": {
+      "0": "gwgg",
+      "1": "d"
+    }
+  },
+  "way/211762695": {
+    "title": "Crane yard store",
+    "unit": "3261",
+    "scope": "direct",
+    "face": "Marine Parade",
+    "secondary": "https://www.openstreetmap.org/way/211762695",
+    "rights": "Private reference only. No source images redistributed.",
+    "era": "Earlier oblique image compared with Vantor imagery from 2 May 2025 and generalised OS October 2026.",
+    "anchor": "MC1",
+    "url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/a931e6ecb13621fafef8ad98a3484e49-central-trading-estate-marine-parade-southampton-apr-2026.pdf#page=1",
+    "image_url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/a931e6ecb13621fafef8ad98a3484e49-central-trading-estate-marine-parade-southampton-apr-2026.pdf",
+    "photo_sha256": "4c9037415ac034817c7ce677ff4ab89e2617689dd7be786922255b0aaa41e726",
+    "author": "Central Trading Estate, Hellier Langston marketing brochure, Apr 2026. Photograph predates the redevelopment.",
+    "additional": [
+      {
+        "anchor_tiles": [
+          130059.64704294229,
+          87872.17069917625
+        ],
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-154762.50322640376%2C6604133.148363702&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "source": {
+          "OBJECTID": 2024103,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87872/130059",
+        "photo_sha256": "9362c9ee730b4486923644c7421bf2d97ed266936216d6a9d410af39fedeb243",
+        "author": "Vantor via Esri World Imagery"
+      }
+    ],
+    "os_check": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "camera": "C3261",
+      "street": "Marine Parade",
+      "area_m2": 232.429,
+      "overlap_m2": 219.85,
+      "fraction": 0.94588,
+      "nearest_m": 0.0,
+      "nearest_record": [
+        "SU_Building.shp",
+        723444
+      ],
+      "matches": [
+        [
+          "SU_Building.shp",
+          723444,
+          219.85
+        ]
+      ]
+    },
+    "observed": "MC1 is the oblique photograph of Central Trading Estate. Cream shed within fenced crane yard south of the tall pale workshop. Dark panel divisions and a low pitch in older view. Recent aerial differs in roof finish, low white roof patch retained.",
+    "unknown": "Opening counts, secondary elevations and private yard use inferred. Aerial view only. Exact street finish uncertain.",
+    "change": "Crane yard store. Profile on mapped plan with local peak 5.19 m above reference datum. Turn the view to the loading side with three blue door panels beside the pale end, as MC1. Exact current openings uncertain.",
+    "eye": [
+      6.103,
+      800.231,
+      9.167
+    ],
+    "target": [
+      10.414,
+      820.564,
+      5.636
+    ],
+    "fov": 62,
+    "eave": 3.48,
+    "peak": 5.19,
+    "axis": 1,
+    "ridge": 5.84,
+    "type": "pitch",
+    "finish": "tan",
+    "facades": {
+      "1": "ww",
+      "2": "owo",
+      "3": "ggg"
+    }
+  },
+  "way/211763501": {
+    "title": "Melbourne south warehouse",
+    "unit": "3269",
+    "scope": "direct",
+    "face": "Melbourne Street",
+    "secondary": "https://www.openstreetmap.org/way/211763501",
+    "rights": "Private reference only. No source images redistributed.",
+    "era": "Earlier oblique image compared with Vantor imagery from 2 May 2025 and generalised OS October 2026.",
+    "anchor": "MC1",
+    "url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/a931e6ecb13621fafef8ad98a3484e49-central-trading-estate-marine-parade-southampton-apr-2026.pdf#page=1",
+    "image_url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/a931e6ecb13621fafef8ad98a3484e49-central-trading-estate-marine-parade-southampton-apr-2026.pdf",
+    "photo_sha256": "4c9037415ac034817c7ce677ff4ab89e2617689dd7be786922255b0aaa41e726",
+    "author": "Central Trading Estate, Hellier Langston marketing brochure, Apr 2026. Photograph predates the redevelopment.",
+    "additional": [
+      {
+        "anchor_tiles": [
+          130057.9692181047,
+          87872.08924460749
+        ],
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-155018.99911554097%2C6604145.600654054&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "source": {
+          "OBJECTID": 2024103,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87872/130057",
+        "photo_sha256": "564d69776585944084ed1a9c8fa6e78e5948a93c6c11e46e8fd372f7f2241a63",
+        "author": "Vantor via Esri World Imagery"
+      }
+    ],
+    "os_check": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "camera": "C3269",
+      "street": "Melbourne Street",
+      "area_m2": 660.854,
+      "overlap_m2": 567.7,
+      "fraction": 0.85904,
+      "nearest_m": 0.0,
+      "nearest_record": [
+        "SU_Building.shp",
+        730395
+      ],
+      "matches": [
+        [
+          "SU_Building.shp",
+          730395,
+          567.7
+        ]
+      ]
+    },
+    "observed": "MC1 is the oblique photograph of Central Trading Estate. Longest of the southern sheds. Continuous grey low pitch with several small roof vents, dark recessed vehicular entrance midway along the long side, clerestory band under south gable. Small car park to street.",
+    "unknown": "Opening counts, secondary elevations and private yard use inferred. Aerial view only. Exact street finish uncertain.",
+    "change": "Melbourne south warehouse. Profile on mapped plan with local peak 7.39 m above reference datum. Set the parking markings flush with terrain.",
+    "eye": [
+      -129.0,
+      808.0,
+      11.028
+    ],
+    "target": [
+      -145.0,
+      828.0,
+      6.88
+    ],
+    "fov": 85,
+    "eave": 5.73,
+    "peak": 7.39,
+    "axis": 1,
+    "ridge": 7.81,
+    "type": "step",
+    "finish": "charcoal",
+    "facades": {
+      "0": "gwooggd",
+      "7": "wwngg",
+      "1": "g"
+    }
+  },
+  "way/211762700": {
+    "title": "North crane shop",
+    "unit": "3290",
+    "scope": "direct",
+    "face": "Marine Parade",
+    "secondary": "https://www.openstreetmap.org/way/211762700",
+    "rights": "Private reference only. No source images redistributed.",
+    "era": "Earlier oblique image compared with Vantor imagery from 2 May 2025 and generalised OS October 2026.",
+    "anchor": "MC1",
+    "url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/a931e6ecb13621fafef8ad98a3484e49-central-trading-estate-marine-parade-southampton-apr-2026.pdf#page=1",
+    "image_url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/a931e6ecb13621fafef8ad98a3484e49-central-trading-estate-marine-parade-southampton-apr-2026.pdf",
+    "photo_sha256": "4c9037415ac034817c7ce677ff4ab89e2617689dd7be786922255b0aaa41e726",
+    "author": "Central Trading Estate, Hellier Langston marketing brochure, Apr 2026. Photograph predates the redevelopment.",
+    "additional": [
+      {
+        "anchor_tiles": [
+          130059.55713503584,
+          87871.8664984421
+        ],
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-154776.24781278125%2C6604179.652763942&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "source": {
+          "OBJECTID": 2024103,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87871/130059",
+        "photo_sha256": "3b3b2ef374972a23453b762cd7a325a7c38726b7e79849e1e9594f879a8d7f19",
+        "author": "Vantor via Esri World Imagery"
+      }
+    ],
+    "os_check": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "camera": "C3290",
+      "street": "Marine Parade",
+      "area_m2": 566.294,
+      "overlap_m2": 554.358,
+      "fraction": 0.97892,
+      "nearest_m": 0.0,
+      "nearest_record": [
+        "SU_Building.shp",
+        723442
+      ],
+      "matches": [
+        [
+          "SU_Building.shp",
+          723442,
+          554.358
+        ]
+      ]
+    },
+    "observed": "MC1 is the oblique photograph of Central Trading Estate. Light roof with six rooflight runs over dark metal wall on cream plinth, bright white vertical corner strips, low buildings in forecourt, gravel hardstanding and equipment at east end.",
+    "unknown": "Opening counts, secondary elevations and private yard use inferred. Aerial view only. Exact street finish uncertain.",
+    "change": "North crane shop. Profile on mapped plan with local peak 8.58 m above reference datum.",
+    "eye": [
+      -23.0,
+      829.0,
+      11.316
+    ],
+    "target": [
+      0.0,
+      857.0,
+      8.14
+    ],
+    "fov": 76,
+    "eave": 6.21,
+    "peak": 8.58,
+    "axis": 1,
+    "ridge": 12.08,
+    "type": "light",
+    "finish": "charcoal",
+    "facades": {
+      "0": "googg",
+      "1": "wwdg",
+      "2": "ggd",
+      "3": "ooowoo"
+    }
+  },
+  "way/211763493": {
+    "title": "Grey workshop",
+    "unit": "3319",
+    "scope": "direct",
+    "face": "Melbourne Street",
+    "secondary": "https://www.openstreetmap.org/way/211763493",
+    "rights": "Private reference only. No source images redistributed.",
+    "era": "Earlier oblique image compared with Vantor imagery from 2 May 2025 and generalised OS October 2026.",
+    "anchor": "MC1",
+    "url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/a931e6ecb13621fafef8ad98a3484e49-central-trading-estate-marine-parade-southampton-apr-2026.pdf#page=1",
+    "image_url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/a931e6ecb13621fafef8ad98a3484e49-central-trading-estate-marine-parade-southampton-apr-2026.pdf",
+    "photo_sha256": "4c9037415ac034817c7ce677ff4ab89e2617689dd7be786922255b0aaa41e726",
+    "author": "Central Trading Estate, Hellier Langston marketing brochure, Apr 2026. Photograph predates the redevelopment.",
+    "additional": [
+      {
+        "anchor_tiles": [
+          130058.01921579504,
+          87871.62504476531
+        ],
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-155011.35576579993%2C6604216.564766987&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "source": {
+          "OBJECTID": 2024103,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87871/130058",
+        "photo_sha256": "9597a3dbf0991337b97223c98914b13b858c4fd871a555f8f12d3419617f4ebd",
+        "author": "Vantor via Esri World Imagery"
+      }
+    ],
+    "os_check": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "camera": "C3319",
+      "street": "Melbourne Street",
+      "area_m2": 384.58,
+      "overlap_m2": 371.277,
+      "fraction": 0.96541,
+      "nearest_m": 0.0,
+      "nearest_record": [
+        "SU_Building.shp",
+        730397
+      ],
+      "matches": [
+        [
+          "SU_Building.shp",
+          730397,
+          371.277
+        ]
+      ]
+    },
+    "observed": "MC1 is the oblique photograph of Central Trading Estate. Dark lengthwise industrial shed. Broad dark-grey pitched roof with isolated vents and deep shadowed open loading bay at south end. Cars stand on tarmac directly outside.",
+    "unknown": "Opening counts, secondary elevations and private yard use inferred. Aerial view only. Exact street finish uncertain.",
+    "change": "Grey workshop. Profile on mapped plan with local peak 7.53 m above reference datum. Show central dark bay at the south end from across the service apron. Light roof reflects recent overhead, by comparison with earlier grey material in MC1.",
+    "eye": [
+      -130,
+      851,
+      12.3
+    ],
+    "target": [
+      -146,
+      876.7,
+      5.806
+    ],
+    "fov": 73,
+    "eave": 4.51,
+    "peak": 7.53,
+    "axis": 0,
+    "ridge": 10.26,
+    "type": "pitch",
+    "finish": "charcoal",
+    "facades": {
+      "0": "ogo",
+      "1": "ogdw",
+      "3": "owow"
+    }
+  },
+  "way/97354015": {
+    "title": "Central Trading Estate",
+    "unit": "3348",
+    "scope": "direct",
+    "face": "Melbourne Street",
+    "secondary": "https://www.openstreetmap.org/way/97354015",
+    "rights": "Private reference only. No source images redistributed.",
+    "era": "Earlier oblique image compared with Vantor imagery from 2 May 2025 and generalised OS October 2026.",
+    "anchor": "MC1",
+    "url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/a931e6ecb13621fafef8ad98a3484e49-central-trading-estate-marine-parade-southampton-apr-2026.pdf#page=1",
+    "image_url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/a931e6ecb13621fafef8ad98a3484e49-central-trading-estate-marine-parade-southampton-apr-2026.pdf",
+    "photo_sha256": "4c9037415ac034817c7ce677ff4ab89e2617689dd7be786922255b0aaa41e726",
+    "author": "Central Trading Estate, Hellier Langston marketing brochure, Apr 2026. Photograph predates the redevelopment.",
+    "additional": [
+      {
+        "anchor_tiles": [
+          130058.7695673601,
+          87871.23386795184
+        ],
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-154896.6464781952%2C6604276.365553299&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "source": {
+          "OBJECTID": 2024103,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87871/130058",
+        "photo_sha256": "9597a3dbf0991337b97223c98914b13b858c4fd871a555f8f12d3419617f4ebd",
+        "author": "Vantor via Esri World Imagery"
+      },
+      {
+        "url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/a931e6ecb13621fafef8ad98a3484e49-central-trading-estate-marine-parade-southampton-apr-2026.pdf#page=4",
+        "image_url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/a931e6ecb13621fafef8ad98a3484e49-central-trading-estate-marine-parade-southampton-apr-2026.pdf",
+        "photo_sha256": "4c9037415ac034817c7ce677ff4ab89e2617689dd7be786922255b0aaa41e726",
+        "author": "Central Trading Estate, Hellier Langston marketing brochure, Apr 2026. Photograph predates the redevelopment."
+      }
+    ],
+    "os_check": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "camera": "C3348",
+      "street": "Melbourne Street",
+      "area_m2": 6724.359,
+      "overlap_m2": 6612.736,
+      "fraction": 0.9834,
+      "nearest_m": 0.0,
+      "nearest_record": [
+        "SU_Building.shp",
+        730405
+      ],
+      "matches": [
+        [
+          "SU_Building.shp",
+          730405,
+          6612.736
+        ]
+      ]
+    },
+    "observed": "MC1 is the oblique photograph of Central Trading Estate. Large four-ridge brick range, rows of small rectangular rooflights and half reroofed in pale sheets. Repeating brick gables over metal shutter bays either side of a banded two-level frontage. Blue and white bays to south, red and blue visible in MC8. Servicing road loops round block.",
+    "unknown": "Opening counts, secondary elevations and private yard use inferred. Aerial view only. Exact street finish uncertain.",
+    "change": "Central Trading Estate. Profile on mapped plan with local peak 7.31 m above reference datum. Set the parking markings flush with terrain.",
+    "eye": [
+      -72.0,
+      862.0,
+      6.178
+    ],
+    "target": [
+      -73.0,
+      880.0,
+      7.46
+    ],
+    "fov": 99,
+    "eave": 6.06,
+    "peak": 7.31,
+    "axis": 0,
+    "ridge": 10.95,
+    "type": "four",
+    "finish": "brick",
+    "facades": {
+      "0": "gabggabggabggabg",
+      "1": "oowoowoo",
+      "2": "gabggabggabggabg",
+      "3": "gwaawg"
+    }
+  },
+  "way/211763491": {
+    "title": "White roof shop",
+    "unit": "3350",
+    "scope": "direct",
+    "face": "Melbourne Street",
+    "secondary": "https://www.openstreetmap.org/way/211763491",
+    "rights": "Private reference only. No source images redistributed.",
+    "era": "Earlier oblique image compared with Vantor imagery from 2 May 2025 and generalised OS October 2026.",
+    "anchor": "MC1",
+    "url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/a931e6ecb13621fafef8ad98a3484e49-central-trading-estate-marine-parade-southampton-apr-2026.pdf#page=1",
+    "image_url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/a931e6ecb13621fafef8ad98a3484e49-central-trading-estate-marine-parade-southampton-apr-2026.pdf",
+    "photo_sha256": "4c9037415ac034817c7ce677ff4ab89e2617689dd7be786922255b0aaa41e726",
+    "author": "Central Trading Estate, Hellier Langston marketing brochure, Apr 2026. Photograph predates the redevelopment.",
+    "additional": [
+      {
+        "anchor_tiles": [
+          130058.050382358,
+          87871.21143818022
+        ],
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-155006.5912068915%2C6604279.794483474&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "source": {
+          "OBJECTID": 2024103,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87871/130058",
+        "photo_sha256": "9597a3dbf0991337b97223c98914b13b858c4fd871a555f8f12d3419617f4ebd",
+        "author": "Vantor via Esri World Imagery"
+      }
+    ],
+    "os_check": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "camera": "C3350",
+      "street": "Melbourne Street",
+      "area_m2": 325.542,
+      "overlap_m2": 316.615,
+      "fraction": 0.97258,
+      "nearest_m": 0.0,
+      "nearest_record": [
+        "SU_Building.shp",
+        730398
+      ],
+      "matches": [
+        [
+          "SU_Building.shp",
+          730398,
+          316.615
+        ]
+      ]
+    },
+    "observed": "MC1 is the oblique photograph of Central Trading Estate. Low red brick workshop with two large pale doors between strips of white-framed windows and four rooflight ribbons on mono-pitched white sheet roof. Isolated behind wide paved apron.",
+    "unknown": "Opening counts, secondary elevations and private yard use inferred. Aerial view only. Exact street finish uncertain.",
+    "change": "White roof shop. Profile on mapped plan with local peak 5.04 m above reference datum. Include separate rooflight groups on each visible plane following MC1.",
+    "eye": [
+      -133.0,
+      895.0,
+      11.645
+    ],
+    "target": [
+      -145.0,
+      913.0,
+      6.01
+    ],
+    "fov": 74,
+    "eave": 3.54,
+    "peak": 5.04,
+    "axis": 1,
+    "ridge": 15.0,
+    "type": "mono",
+    "finish": "brick",
+    "facades": {
+      "1": "wggw",
+      "2": "dg",
+      "3": "wnnw"
+    }
+  },
+  "way/211763494": {
+    "title": "Pale gable works",
+    "unit": "3365",
+    "scope": "direct",
+    "face": "Melbourne Street",
+    "secondary": "https://www.openstreetmap.org/way/211763494",
+    "rights": "Private reference only. No source images redistributed.",
+    "era": "Earlier oblique image compared with Vantor imagery from 2 May 2025 and generalised OS October 2026.",
+    "anchor": "MC1",
+    "url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/a931e6ecb13621fafef8ad98a3484e49-central-trading-estate-marine-parade-southampton-apr-2026.pdf#page=1",
+    "image_url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/a931e6ecb13621fafef8ad98a3484e49-central-trading-estate-marine-parade-southampton-apr-2026.pdf",
+    "photo_sha256": "4c9037415ac034817c7ce677ff4ab89e2617689dd7be786922255b0aaa41e726",
+    "author": "Central Trading Estate, Hellier Langston marketing brochure, Apr 2026. Photograph predates the redevelopment.",
+    "additional": [
+      {
+        "anchor_tiles": [
+          130058.0475061323,
+          87870.91281440893
+        ],
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-155007.03090718167%2C6604325.446310779&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "source": {
+          "OBJECTID": 2024103,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87870/130058",
+        "photo_sha256": "934baed7fd8a7f0185f87927bbab239d66e7823991ec385791572e5b72b3ae25",
+        "author": "Vantor via Esri World Imagery"
+      }
+    ],
+    "os_check": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "camera": "C3365",
+      "street": "Melbourne Street",
+      "area_m2": 206.264,
+      "overlap_m2": 191.973,
+      "fraction": 0.93072,
+      "nearest_m": 0.0,
+      "nearest_record": [
+        "SU_Building.shp",
+        730399
+      ],
+      "matches": [
+        [
+          "SU_Building.shp",
+          730399,
+          191.973
+        ]
+      ]
+    },
+    "observed": "MC1 is the oblique photograph of Central Trading Estate. White sheet gable inset with deep shadow central garage, bright outer cladding panels and much lower narrow service range on right. Timber or steel piles beside yard.",
+    "unknown": "Opening counts, secondary elevations and private yard use inferred. Aerial view only. Exact street finish uncertain.",
+    "change": "Pale gable works. Profile on mapped plan with local peak 6.41 m above reference datum.",
+    "eye": [
+      -127.0,
+      930.0,
+      6.406
+    ],
+    "target": [
+      -143.0,
+      942.0,
+      6.62
+    ],
+    "fov": 76,
+    "eave": 4.84,
+    "peak": 6.41,
+    "axis": 0,
+    "ridge": 6.61,
+    "type": "lean",
+    "finish": "silver",
+    "facades": {
+      "0": "wggww",
+      "1": "dgg"
+    }
+  },
+  "way/211762731": {
+    "title": "Hanson Aggregates",
+    "unit": "3375",
+    "scope": "direct",
+    "face": "Marine Parade",
+    "secondary": "https://www.openstreetmap.org/way/211762731",
+    "rights": "Private reference only. No source images redistributed.",
+    "era": "Earlier oblique image compared with Vantor imagery from 2 May 2025 and generalised OS October 2026.",
+    "anchor": "MC1",
+    "url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/a931e6ecb13621fafef8ad98a3484e49-central-trading-estate-marine-parade-southampton-apr-2026.pdf#page=1",
+    "image_url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/a931e6ecb13621fafef8ad98a3484e49-central-trading-estate-marine-parade-southampton-apr-2026.pdf",
+    "photo_sha256": "4c9037415ac034817c7ce677ff4ab89e2617689dd7be786922255b0aaa41e726",
+    "author": "Central Trading Estate, Hellier Langston marketing brochure, Apr 2026. Photograph predates the redevelopment.",
+    "additional": [
+      {
+        "anchor_tiles": [
+          130059.8321663025,
+          87870.80306177905
+        ],
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-154734.20266736305%2C6604342.224640529&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "source": {
+          "OBJECTID": 2024103,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87870/130059",
+        "photo_sha256": "88da44a0fca75d839be57cda487093f32b02c2c9377585bf380ed7628b9337f5",
+        "author": "Vantor via Esri World Imagery"
+      }
+    ],
+    "os_check": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "camera": "C3375",
+      "street": "Marine Parade",
+      "area_m2": 381.201,
+      "overlap_m2": 375.897,
+      "fraction": 0.98609,
+      "nearest_m": 0.0,
+      "nearest_record": [
+        "SU_Building.shp",
+        723449
+      ],
+      "matches": [
+        [
+          "SU_Building.shp",
+          723449,
+          375.897
+        ]
+      ]
+    },
+    "observed": "MC1 is the oblique photograph of Central Trading Estate. Long narrow two-storey buff office range with regularly paired dark windows and bright parapet edge, recessed centre and dark projecting canopy facing works car park. Parking at eastern frontage and conveyor below.",
+    "unknown": "Opening counts, secondary elevations and private yard use inferred. Aerial view only. Exact street finish uncertain.",
+    "change": "Hanson Aggregates. Profile on mapped plan with local peak 7.40 m above reference datum. Replace grass locally with a terrain-following paved apron confined to the wharf yard behind the carriageway.",
+    "eye": [
+      60.0,
+      934.0,
+      6.603
+    ],
+    "target": [
+      31.0,
+      957.0,
+      7.62
+    ],
+    "fov": 74,
+    "eave": 7.4,
+    "peak": 7.4,
+    "axis": 1,
+    "ridge": 4.5,
+    "type": "flat",
+    "finish": "tan",
+    "facades": {
+      "0": "wwwwdwwww",
+      "1": "ww",
+      "2": "wwwwdwwww",
+      "3": "ww"
+    }
+  },
+  "way/211763497": {
+    "title": "Melbourne service yard",
+    "unit": "3377",
+    "scope": "plan",
+    "face": "Melbourne Street",
+    "secondary": "https://www.openstreetmap.org/way/211763497",
+    "rights": "Private reference only. No source images redistributed.",
+    "era": "Earlier oblique image compared with Vantor imagery from 2 May 2025 and generalised OS October 2026.",
+    "anchor": "Vantor 2025",
+    "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87870/130058",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-155005.46564869306%2C6604348.026815838&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+    "author": "Vantor via Esri World Imagery",
+    "photo_sha256": "934baed7fd8a7f0185f87927bbab239d66e7823991ec385791572e5b72b3ae25",
+    "additional": [
+      {
+        "url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/a931e6ecb13621fafef8ad98a3484e49-central-trading-estate-marine-parade-southampton-apr-2026.pdf#page=1",
+        "image_url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/a931e6ecb13621fafef8ad98a3484e49-central-trading-estate-marine-parade-southampton-apr-2026.pdf",
+        "photo_sha256": "4c9037415ac034817c7ce677ff4ab89e2617689dd7be786922255b0aaa41e726",
+        "author": "Central Trading Estate, Hellier Langston marketing brochure, Apr 2026. Photograph predates the redevelopment."
+      }
+    ],
+    "os_check": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "camera": "C3377",
+      "street": "Melbourne Street",
+      "area_m2": 272.753,
+      "overlap_m2": 18.268,
+      "fraction": 0.06697,
+      "nearest_m": 0.0,
+      "nearest_record": [
+        "SU_Building.shp",
+        730400
+      ],
+      "matches": [
+        [
+          "SU_Building.shp",
+          730400,
+          18.268
+        ]
+      ]
+    },
+    "observed": "MC1 shows the industrial context only. Yard gap with a narrow strip of low shelter or storage on rail side and adjacent service lean-to. 2025 aerial shows open centre. OS generalised buildings cover 6.7 percent. No continuous raised roof in EA survey.",
+    "unknown": "Opening counts, secondary elevations and private yard use inferred. No reliable direct proof of current frontage.",
+    "change": "Melbourne service yard. Profile on mapped plan with local peak 2.73 m above reference datum.",
+    "eye": [
+      -115.0,
+      961.0,
+      17.369
+    ],
+    "target": [
+      -141.0,
+      962.0,
+      5.99
+    ],
+    "fov": 74,
+    "eave": 2.73,
+    "peak": 2.73,
+    "axis": 1,
+    "ridge": 8.0,
+    "type": "yard",
+    "finish": "sand",
+    "facades": {
+      "1": "og"
+    }
+  },
+  "way/211763488": {
+    "title": "Short railway works",
+    "unit": "3398",
+    "scope": "direct",
+    "face": "Melbourne Street",
+    "secondary": "https://www.openstreetmap.org/way/211763488",
+    "rights": "Private reference only. No source images redistributed.",
+    "era": "Earlier oblique image compared with Vantor imagery from 2 May 2025 and generalised OS October 2026.",
+    "anchor": "MC1",
+    "url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/a931e6ecb13621fafef8ad98a3484e49-central-trading-estate-marine-parade-southampton-apr-2026.pdf#page=1",
+    "image_url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/a931e6ecb13621fafef8ad98a3484e49-central-trading-estate-marine-parade-southampton-apr-2026.pdf",
+    "photo_sha256": "4c9037415ac034817c7ce677ff4ab89e2617689dd7be786922255b0aaa41e726",
+    "author": "Central Trading Estate, Hellier Langston marketing brochure, Apr 2026. Photograph predates the redevelopment.",
+    "additional": [
+      {
+        "anchor_tiles": [
+          130058.07549260854,
+          87870.58872152216
+        ],
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-155002.75250102952%2C6604374.991705086&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "source": {
+          "OBJECTID": 2024103,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87870/130058",
+        "photo_sha256": "934baed7fd8a7f0185f87927bbab239d66e7823991ec385791572e5b72b3ae25",
+        "author": "Vantor via Esri World Imagery"
+      }
+    ],
+    "os_check": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "camera": "C3398",
+      "street": "Melbourne Street",
+      "area_m2": 278.568,
+      "overlap_m2": 274.177,
+      "fraction": 0.98424,
+      "nearest_m": 0.0,
+      "nearest_record": [
+        "SU_Building.shp",
+        730400
+      ],
+      "matches": [
+        [
+          "SU_Building.shp",
+          730400,
+          274.177
+        ]
+      ]
+    },
+    "observed": "MC1 shows the small wide gable immediately south of the long rail-side warehouse. The southern wall across the storage yard has blue-grey metal doors at the left nearest the tracks and three separate small pale-framed openings to the right. Parked cars run along the east side. The later overhead shows replacement pale roofing.",
+    "unknown": "Opening counts, secondary elevations and private yard use inferred. Aerial view only. Exact street finish uncertain.",
+    "change": "Fit the MC1 west blue panel, three small widely separated dark lights in pale surrounds, two pale panels and a central light on the south gable. Keep the pale 2025 roof and the east window bands facing the marked parking.",
+    "eye": [
+      -136.618,
+      954.884,
+      9.832
+    ],
+    "target": [
+      -141.62,
+      970.793,
+      5.379
+    ],
+    "fov": 73,
+    "eave": 2.69,
+    "peak": 4.26,
+    "axis": 1,
+    "ridge": 7.34,
+    "type": "light",
+    "finish": "tan",
+    "facades": {
+      "0": "wwgd",
+      "3": "gwww"
+    }
+  },
+  "way/211763496": {
+    "title": "Melbourne north warehouse",
+    "unit": "3432",
+    "scope": "direct",
+    "face": "Melbourne Street",
+    "secondary": "https://www.openstreetmap.org/way/211763496",
+    "rights": "Private reference only. No source images redistributed.",
+    "era": "Earlier oblique image compared with Vantor imagery from 2 May 2025 and generalised OS October 2026.",
+    "anchor": "MC1",
+    "url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/a931e6ecb13621fafef8ad98a3484e49-central-trading-estate-marine-parade-southampton-apr-2026.pdf#page=1",
+    "image_url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/a931e6ecb13621fafef8ad98a3484e49-central-trading-estate-marine-parade-southampton-apr-2026.pdf",
+    "photo_sha256": "4c9037415ac034817c7ce677ff4ab89e2617689dd7be786922255b0aaa41e726",
+    "author": "Central Trading Estate, Hellier Langston marketing brochure, Apr 2026. Photograph predates the redevelopment.",
+    "additional": [
+      {
+        "anchor_tiles": [
+          130058.13012995075,
+          87870.30784687845
+        ],
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-154994.3998688855%2C6604417.930151258&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "source": {
+          "OBJECTID": 2024103,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87870/130058",
+        "photo_sha256": "934baed7fd8a7f0185f87927bbab239d66e7823991ec385791572e5b72b3ae25",
+        "author": "Vantor via Esri World Imagery"
+      }
+    ],
+    "os_check": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "camera": "C3432",
+      "street": "Melbourne Street",
+      "area_m2": 810.916,
+      "overlap_m2": 707.655,
+      "fraction": 0.87266,
+      "nearest_m": 0.0,
+      "nearest_record": [
+        "SU_Building.shp",
+        730400
+      ],
+      "matches": [
+        [
+          "SU_Building.shp",
+          730400,
+          707.655
+        ]
+      ]
+    },
+    "observed": "MC1 is the oblique photograph of Central Trading Estate. Wide low-pitched northern shed with small pale corner windows, long shadowed service openings towards road, trees beside tracks. Vantor shows new light roof in place of the darker old roof in MC1.",
+    "unknown": "Opening counts, secondary elevations and private yard use inferred. Aerial view only. Exact street finish uncertain.",
+    "change": "Melbourne north warehouse. Profile on mapped plan with local peak 6.14 m above reference datum. Set the parking markings flush with terrain.",
+    "eye": [
+      -102.0,
+      1000.0,
+      11.764
+    ],
+    "target": [
+      -127.0,
+      1005.0,
+      6.94
+    ],
+    "fov": 84,
+    "eave": 3.81,
+    "peak": 6.14,
+    "axis": 1,
+    "ridge": 11.2,
+    "type": "light",
+    "finish": "tan",
+    "facades": {
+      "1": "wgddggww",
+      "0": "g",
+      "2": "wwg"
+    }
+  },
+  "way/211762743": {
+    "title": "Aggregate stores",
+    "unit": "3446",
+    "scope": "direct",
+    "face": "Marine Parade",
+    "secondary": "https://www.openstreetmap.org/way/211762743",
+    "rights": "Private reference only. No source images redistributed.",
+    "era": "Earlier oblique image compared with Vantor imagery from 2 May 2025 and generalised OS October 2026.",
+    "anchor": "MC1",
+    "url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/a931e6ecb13621fafef8ad98a3484e49-central-trading-estate-marine-parade-southampton-apr-2026.pdf#page=1",
+    "image_url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/a931e6ecb13621fafef8ad98a3484e49-central-trading-estate-marine-parade-southampton-apr-2026.pdf",
+    "photo_sha256": "4c9037415ac034817c7ce677ff4ab89e2617689dd7be786922255b0aaa41e726",
+    "author": "Central Trading Estate, Hellier Langston marketing brochure, Apr 2026. Photograph predates the redevelopment.",
+    "additional": [
+      {
+        "anchor_tiles": [
+          130059.93633688106,
+          87870.12297753851
+        ],
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-154718.27768844317%2C6604446.191877189&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "source": {
+          "OBJECTID": 2024103,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87870/130059",
+        "photo_sha256": "88da44a0fca75d839be57cda487093f32b02c2c9377585bf380ed7628b9337f5",
+        "author": "Vantor via Esri World Imagery"
+      }
+    ],
+    "os_check": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "camera": "C3446",
+      "street": "Marine Parade",
+      "area_m2": 212.846,
+      "overlap_m2": 198.876,
+      "fraction": 0.93436,
+      "nearest_m": 0.0,
+      "nearest_record": [
+        "SU_Building.shp",
+        723454
+      ],
+      "matches": [
+        [
+          "SU_Building.shp",
+          723454,
+          198.876
+        ]
+      ]
+    },
+    "observed": "MC1 is the oblique photograph of Central Trading Estate. Pale workshop outside the aggregate enclosure, opposed rooflight bands on two pitched spans, attached low southern extension, single broad loading door opening to dusty apron. Old aerial and 2025 differ in adjacent plant.",
+    "unknown": "Opening counts, secondary elevations and private yard use inferred. Aerial view only. Exact street finish uncertain.",
+    "change": "Aggregate stores. Profile on mapped plan with local peak 7.61 m above reference datum. Include separate rooflight groups on each visible plane following MC1.",
+    "eye": [
+      16.0,
+      1004.0,
+      11.491
+    ],
+    "target": [
+      39.0,
+      1021.0,
+      7.44
+    ],
+    "fov": 73,
+    "eave": 6.03,
+    "peak": 7.61,
+    "axis": 0,
+    "ridge": 9.62,
+    "type": "double",
+    "finish": "white",
+    "facades": {
+      "2": "owg",
+      "4": "ww",
+      "5": "gw"
+    }
+  },
+  "way/211762699": {
+    "title": "Storage strip",
+    "unit": "3448",
+    "scope": "plan",
+    "face": "Belvidere Road",
+    "secondary": "https://www.openstreetmap.org/way/211762699",
+    "rights": "Private reference only. No source images redistributed.",
+    "era": "Earlier oblique image compared with Vantor imagery from 2 May 2025 and generalised OS October 2026.",
+    "anchor": "Vantor 2025",
+    "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87870/130060",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-154703.36564693364%2C6604449.610691341&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+    "author": "Vantor via Esri World Imagery",
+    "photo_sha256": "4df9bff640d93bf8acc647108ec3e2f3a579ed54cee1fda22089800e21e046fc",
+    "additional": [
+      {
+        "url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/a931e6ecb13621fafef8ad98a3484e49-central-trading-estate-marine-parade-southampton-apr-2026.pdf#page=1",
+        "image_url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/a931e6ecb13621fafef8ad98a3484e49-central-trading-estate-marine-parade-southampton-apr-2026.pdf",
+        "photo_sha256": "4c9037415ac034817c7ce677ff4ab89e2617689dd7be786922255b0aaa41e726",
+        "author": "Central Trading Estate, Hellier Langston marketing brochure, Apr 2026. Photograph predates the redevelopment."
+      }
+    ],
+    "os_check": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "camera": "C3448",
+      "street": "Belvidere Road",
+      "area_m2": 65.852,
+      "overlap_m2": 0.0,
+      "fraction": 0.0,
+      "nearest_m": 0.311,
+      "nearest_record": [
+        "SU_Building.shp",
+        723454
+      ],
+      "matches": []
+    },
+    "observed": "MC1 shows the industrial context only. EA 7 May 2024 last returns show a sharply bounded 11 m by 3.5 m flat top at about 6.26 m ODN, nearly 2.9 m over the 3.4 m ground. Nearby mobile plant makes identity uncertain. No generalised OS building overlap. Container-like volume is provisional.",
+    "unknown": "Opening counts, secondary elevations and private yard use inferred. No reliable direct proof of current frontage.",
+    "change": "Storage strip. Profile on mapped plan with local peak 2.99 m above reference datum.",
+    "eye": [
+      60.0,
+      1010.0,
+      17.645
+    ],
+    "target": [
+      48.0,
+      1027.0,
+      5.28
+    ],
+    "fov": 63,
+    "eave": 2.99,
+    "peak": 2.99,
+    "axis": 0,
+    "ridge": 2.0,
+    "type": "cabin",
+    "finish": "rust",
+    "facades": {
+      "0": "oo"
+    },
+    "survey": {
+      "uri": "https://environment.data.gov.uk/tiles/collections/survey/lidar_point_cloud/2024/NaN/SU4010",
+      "date": "2024-05-07",
+      "source": "SU4210_P_13093_20240507_20240507.laz",
+      "license": "Contains Environment Agency information \u00a9 Environment Agency and/or database right 2024, Open Government Licence v3.0.",
+      "returns": 384,
+      "classes": {
+        "1": 13,
+        "2": 79,
+        "3": 15,
+        "4": 25,
+        "6": 252
+      },
+      "median_z_odn": 6.25
+    },
+    "overhead": {
+      "anchor_tiles": [
+        130060.03388149945,
+        87870.10061393917
+      ],
+      "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-154703.36564693364%2C6604449.610691341&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+      "source": {
+        "OBJECTID": 2024103,
+        "SRC_DATE": 20250502,
+        "SRC_RES": 0.5,
+        "SRC_ACC": 8.47,
+        "SRC_DESC": "WV02",
+        "MinMapLevel": 12,
+        "MaxMapLevel": 19,
+        "NICE_NAME": "Vivid Advanced",
+        "DrawOrder": 80,
+        "SRC_DATE2": 1746144000000,
+        "NICE_DESC": "Vantor",
+        "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+        "ReleaseName": "Raster Basemaps 2025.R07"
+      },
+      "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87870/130060",
+      "photo_sha256": "4df9bff640d93bf8acc647108ec3e2f3a579ed54cee1fda22089800e21e046fc",
+      "author": "Vantor via Esri World Imagery"
+    }
+  },
+  "way/211762693": {
+    "title": "Wharf stockpile",
+    "unit": "3464",
+    "scope": "plan",
+    "face": "Belvidere Road",
+    "secondary": "https://www.openstreetmap.org/way/211762693",
+    "rights": "Private reference only. No source images redistributed.",
+    "era": "Earlier oblique image compared with Vantor imagery from 2 May 2025 and generalised OS October 2026.",
+    "anchor": "Vantor 2025",
+    "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87869/130060",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-154672.62798511327%2C6604475.903773335&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+    "author": "Vantor via Esri World Imagery",
+    "photo_sha256": "189a6efc611168617bc73a55d11d4c8c5bcf31deac45a18c000fb02c6b10ec76",
+    "additional": [
+      {
+        "url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/a931e6ecb13621fafef8ad98a3484e49-central-trading-estate-marine-parade-southampton-apr-2026.pdf#page=1",
+        "image_url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/a931e6ecb13621fafef8ad98a3484e49-central-trading-estate-marine-parade-southampton-apr-2026.pdf",
+        "photo_sha256": "4c9037415ac034817c7ce677ff4ab89e2617689dd7be786922255b0aaa41e726",
+        "author": "Central Trading Estate, Hellier Langston marketing brochure, Apr 2026. Photograph predates the redevelopment."
+      }
+    ],
+    "os_check": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "camera": "C3464",
+      "street": "Belvidere Road",
+      "area_m2": 688.308,
+      "overlap_m2": 0.0,
+      "fraction": 0.0,
+      "nearest_m": 3.34,
+      "nearest_record": [
+        "SU_Building.shp",
+        723454
+      ],
+      "matches": []
+    },
+    "observed": "MC1 shows the industrial context only. EA 7 May 2024 grid shows a stockpile crest near 12.2 m ODN between 3.3 m access strips, also visible as loose aggregate on 2 May 2025 imagery. OS October 2026 reports no building. Stock levels are transient. Old pitch-roofed volume not supported by newer evidence.",
+    "unknown": "Opening counts, secondary elevations and private yard use inferred. No reliable direct proof of current frontage.",
+    "change": "Wharf stockpile. Profile on mapped plan with local peak 9.31 m above reference datum. Replace grass locally with a terrain-following paved apron confined to the wharf yard behind the carriageway.",
+    "eye": [
+      29.0,
+      1069.0,
+      17.909
+    ],
+    "target": [
+      65.0,
+      1041.0,
+      8.92
+    ],
+    "fov": 79,
+    "eave": 0.1,
+    "peak": 9.31,
+    "axis": 0,
+    "ridge": 18.0,
+    "type": "pile",
+    "finish": "sand",
+    "facades": {
+      "0": "oo"
+    },
+    "survey": {
+      "uri": "https://environment.data.gov.uk/tiles/collections/survey/lidar_point_cloud/2024/NaN/SU4010",
+      "date": "2024-05-07",
+      "source": "SU4210_P_13093_20240507_20240507.laz",
+      "license": "Contains Environment Agency information \u00a9 Environment Agency and/or database right 2024, Open Government Licence v3.0.",
+      "returns": 4280,
+      "classes": {
+        "1": 69,
+        "2": 2652,
+        "3": 236,
+        "4": 1165,
+        "5": 132,
+        "6": 26
+      },
+      "median_z_odn": 7.555,
+      "surface": "2 m grid of nearest-nine return medians, local coordinates and heights above v2 ground in metres. Snapshot of loose bulk material. Perimeter treatment inferred.",
+      "levels": [
+        [
+          0.28,
+          0.44,
+          0.45,
+          2.44,
+          3.09,
+          4.08,
+          4.97,
+          6.52,
+          7.88,
+          8.61,
+          8.74,
+          8.84,
+          8.84,
+          8.26,
+          7.66,
+          6.95,
+          6.68,
+          5.81,
+          5.05,
+          5.04,
+          4.99
+        ],
+        [
+          0.11,
+          0.39,
+          0.44,
+          2.72,
+          3.66,
+          4.73,
+          5.63,
+          6.75,
+          8.18,
+          8.96,
+          9.04,
+          9.04,
+          8.26,
+          8.26,
+          7.66,
+          6.95,
+          6.71,
+          5.69,
+          5.12,
+          5.04,
+          4.99
+        ],
+        [
+          0.11,
+          0.11,
+          0.44,
+          3.0,
+          3.98,
+          4.94,
+          6.44,
+          7.51,
+          8.68,
+          9.05,
+          9.04,
+          8.12,
+          8.27,
+          8.26,
+          7.72,
+          7.08,
+          6.71,
+          5.81,
+          5.22,
+          5.04,
+          4.77
+        ],
+        [
+          0.15,
+          0.15,
+          0.44,
+          3.14,
+          4.1,
+          5.19,
+          6.72,
+          7.88,
+          8.93,
+          8.29,
+          7.8,
+          8.12,
+          8.3,
+          8.25,
+          7.89,
+          7.11,
+          6.68,
+          5.81,
+          5.12,
+          4.99,
+          4.53
+        ],
+        [
+          1.05,
+          1.05,
+          0.44,
+          2.88,
+          4.18,
+          5.56,
+          6.91,
+          7.85,
+          8.82,
+          8.42,
+          7.98,
+          8.13,
+          8.17,
+          8.04,
+          7.95,
+          7.12,
+          6.37,
+          5.87,
+          5.17,
+          4.52,
+          4.52
+        ],
+        [
+          0.32,
+          0.44,
+          0.43,
+          2.91,
+          4.31,
+          5.5,
+          6.7,
+          7.73,
+          8.73,
+          9.24,
+          9.0,
+          8.94,
+          9.01,
+          8.82,
+          8.69,
+          7.44,
+          6.66,
+          5.94,
+          5.2,
+          4.64,
+          4.59
+        ],
+        [
+          0.76,
+          0.76,
+          0.43,
+          2.87,
+          4.02,
+          5.41,
+          6.44,
+          7.44,
+          7.93,
+          8.42,
+          8.82,
+          8.74,
+          8.82,
+          8.76,
+          7.34,
+          6.79,
+          5.87,
+          4.53,
+          3.94,
+          4.06,
+          3.6
+        ],
+        [
+          2.86,
+          2.87,
+          0.46,
+          3.04,
+          4.02,
+          5.15,
+          6.17,
+          6.37,
+          6.92,
+          7.46,
+          7.27,
+          7.56,
+          7.65,
+          7.11,
+          6.53,
+          5.87,
+          4.44,
+          3.55,
+          2.95,
+          2.63,
+          2.72
+        ],
+        [
+          1.06,
+          2.88,
+          0.44,
+          2.81,
+          4.21,
+          4.93,
+          5.82,
+          6.04,
+          6.24,
+          6.23,
+          6.35,
+          6.5,
+          5.87,
+          5.84,
+          5.6,
+          4.54,
+          4.31,
+          3.81,
+          3.45,
+          2.97,
+          2.81
+        ],
+        [
+          -0.1,
+          0.38,
+          0.41,
+          2.67,
+          3.66,
+          4.12,
+          4.85,
+          5.02,
+          4.53,
+          4.93,
+          5.27,
+          5.0,
+          4.78,
+          4.84,
+          4.51,
+          4.44,
+          4.56,
+          4.28,
+          4.26,
+          3.25,
+          2.97
+        ],
+        [
+          0.0,
+          0.39,
+          0.24,
+          2.69,
+          3.09,
+          3.46,
+          3.63,
+          3.56,
+          3.37,
+          3.76,
+          4.06,
+          3.53,
+          3.61,
+          3.96,
+          3.49,
+          3.72,
+          3.57,
+          3.33,
+          3.11,
+          2.97,
+          2.97
+        ],
+        [
+          0.04,
+          0.35,
+          -0.01,
+          0.31,
+          0.31,
+          0.32,
+          0.34,
+          0.3,
+          0.32,
+          0.31,
+          -0.17,
+          0.3,
+          0.29,
+          0.67,
+          1.45,
+          0.95,
+          2.32,
+          2.54,
+          2.75,
+          2.88,
+          2.88
+        ],
+        [
+          -0.08,
+          -0.05,
+          -0.06,
+          -0.07,
+          -0.07,
+          -0.08,
+          -0.09,
+          -0.07,
+          -0.1,
+          -0.13,
+          -0.16,
+          -0.11,
+          -0.08,
+          0.67,
+          2.06,
+          2.84,
+          2.99,
+          3.33,
+          3.27,
+          3.2,
+          3.2
+        ]
+      ]
+    },
+    "overhead": {
+      "anchor_tiles": [
+        130060.23494675872,
+        87869.92862215335
+      ],
+      "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-154672.62798511327%2C6604475.903773335&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+      "source": {
+        "OBJECTID": 2024103,
+        "SRC_DATE": 20250502,
+        "SRC_RES": 0.5,
+        "SRC_ACC": 8.47,
+        "SRC_DESC": "WV02",
+        "MinMapLevel": 12,
+        "MaxMapLevel": 19,
+        "NICE_NAME": "Vivid Advanced",
+        "DrawOrder": 80,
+        "SRC_DATE2": 1746144000000,
+        "NICE_DESC": "Vantor",
+        "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+        "ReleaseName": "Raster Basemaps 2025.R07"
+      },
+      "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87869/130060",
+      "photo_sha256": "189a6efc611168617bc73a55d11d4c8c5bcf31deac45a18c000fb02c6b10ec76",
+      "author": "Vantor via Esri World Imagery"
+    }
+  },
+  "way/211763492": {
+    "title": "Narrow railside unit",
+    "unit": "3465",
+    "scope": "plan",
+    "face": "Melbourne Street",
+    "secondary": "https://www.openstreetmap.org/way/211763492",
+    "rights": "Private reference only. No source images redistributed.",
+    "era": "Earlier oblique image compared with Vantor imagery from 2 May 2025 and generalised OS October 2026.",
+    "anchor": "Vantor 2025",
+    "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87869/130058",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-154991.32435780298%2C6604481.207500998&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+    "author": "Vantor via Esri World Imagery",
+    "photo_sha256": "a9141e5cdbd531e3567af719106e11433bfabef128894e09d1baaccaac60ae07",
+    "additional": [
+      {
+        "url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/a931e6ecb13621fafef8ad98a3484e49-central-trading-estate-marine-parade-southampton-apr-2026.pdf#page=1",
+        "image_url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/a931e6ecb13621fafef8ad98a3484e49-central-trading-estate-marine-parade-southampton-apr-2026.pdf",
+        "photo_sha256": "4c9037415ac034817c7ce677ff4ab89e2617689dd7be786922255b0aaa41e726",
+        "author": "Central Trading Estate, Hellier Langston marketing brochure, Apr 2026. Photograph predates the redevelopment."
+      }
+    ],
+    "os_check": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "camera": "C3465",
+      "street": "Melbourne Street",
+      "area_m2": 55.982,
+      "overlap_m2": 42.159,
+      "fraction": 0.75309,
+      "nearest_m": 0.0,
+      "nearest_record": [
+        "SU_Building.shp",
+        730402
+      ],
+      "matches": [
+        [
+          "SU_Building.shp",
+          730402,
+          42.159
+        ]
+      ]
+    },
+    "observed": "MC1 shows the industrial context only. Very low narrow shed north of the larger unit. Its roof lies beside the southern stadium gate. Precise door and operational use unresolved.",
+    "unknown": "Opening counts, secondary elevations and private yard use inferred. No reliable direct proof of current frontage.",
+    "change": "Narrow railside unit. Profile on mapped plan with local peak 3.57 m above reference datum.",
+    "eye": [
+      -122.0,
+      1032.0,
+      11.676
+    ],
+    "target": [
+      -135.0,
+      1045.0,
+      5.38
+    ],
+    "fov": 65,
+    "eave": 3.57,
+    "peak": 3.57,
+    "axis": 0,
+    "ridge": 6.0,
+    "type": "flat",
+    "finish": "tan",
+    "facades": {
+      "0": "wdw"
+    }
+  },
+  "way/211762724": {
+    "title": "Conveyor base",
+    "unit": "3509",
+    "scope": "plan",
+    "face": "Belvidere Road",
+    "secondary": "https://www.openstreetmap.org/way/211762724",
+    "rights": "Private reference only. No source images redistributed.",
+    "era": "Earlier oblique image compared with Vantor imagery from 2 May 2025 and generalised OS October 2026.",
+    "anchor": "Vantor 2025",
+    "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87869/130060",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-154674.7842770507%2C6604524.511918233&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+    "author": "Vantor via Esri World Imagery",
+    "photo_sha256": "189a6efc611168617bc73a55d11d4c8c5bcf31deac45a18c000fb02c6b10ec76",
+    "additional": [
+      {
+        "url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/a931e6ecb13621fafef8ad98a3484e49-central-trading-estate-marine-parade-southampton-apr-2026.pdf#page=1",
+        "image_url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/a931e6ecb13621fafef8ad98a3484e49-central-trading-estate-marine-parade-southampton-apr-2026.pdf",
+        "photo_sha256": "4c9037415ac034817c7ce677ff4ab89e2617689dd7be786922255b0aaa41e726",
+        "author": "Central Trading Estate, Hellier Langston marketing brochure, Apr 2026. Photograph predates the redevelopment."
+      }
+    ],
+    "os_check": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "camera": "C3509",
+      "street": "Belvidere Road",
+      "area_m2": 107.248,
+      "overlap_m2": 89.065,
+      "fraction": 0.83046,
+      "nearest_m": 0.0,
+      "nearest_record": [
+        "SU_Building.shp",
+        723102
+      ],
+      "matches": [
+        [
+          "SU_Building.shp",
+          723102,
+          89.065
+        ]
+      ]
+    },
+    "observed": "MC1 shows the industrial context only. Small high pitched rectangular housing beside north boundary track. Dark top in satellite imagery and pale aggregate around it. Narrow opening arrangement inferred.",
+    "unknown": "Opening counts, secondary elevations and private yard use inferred. No reliable direct proof of current frontage.",
+    "change": "Conveyor base. Profile on mapped plan with local peak 7.02 m above reference datum. Replace grass locally with a terrain-following paved apron confined to the wharf yard behind the carriageway.",
+    "eye": [
+      45.0,
+      1072.0,
+      6.417
+    ],
+    "target": [
+      65.0,
+      1074.0,
+      6.5
+    ],
+    "fov": 61,
+    "eave": 3.18,
+    "peak": 7.02,
+    "axis": 1,
+    "ridge": 3.31,
+    "type": "pitch",
+    "finish": "charcoal",
+    "facades": {
+      "1": "dg",
+      "2": "g",
+      "3": "dg"
+    }
+  },
+  "way/211762713": {
+    "title": "Plant kiosk",
+    "unit": "3628",
+    "scope": "plan",
+    "face": "Belvidere Road",
+    "secondary": "https://www.openstreetmap.org/way/211762713",
+    "rights": "Private reference only. No source images redistributed.",
+    "era": "Earlier oblique image compared with Vantor imagery from 2 May 2025 and generalised OS October 2026.",
+    "anchor": "Vantor 2025",
+    "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87868/130060",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-154630.17224450439%2C6604638.536407255&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+    "author": "Vantor via Esri World Imagery",
+    "photo_sha256": "35105dfd1b3ff73c87c2429b3d0a196c472de57dc2192ec896b4eacbcd52cb1f",
+    "additional": [
+      {
+        "url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/a931e6ecb13621fafef8ad98a3484e49-central-trading-estate-marine-parade-southampton-apr-2026.pdf#page=1",
+        "image_url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/a931e6ecb13621fafef8ad98a3484e49-central-trading-estate-marine-parade-southampton-apr-2026.pdf",
+        "photo_sha256": "4c9037415ac034817c7ce677ff4ab89e2617689dd7be786922255b0aaa41e726",
+        "author": "Central Trading Estate, Hellier Langston marketing brochure, Apr 2026. Photograph predates the redevelopment."
+      }
+    ],
+    "os_check": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "camera": "C3628",
+      "street": "Belvidere Road",
+      "area_m2": 86.269,
+      "overlap_m2": 58.686,
+      "fraction": 0.68027,
+      "nearest_m": 0.0,
+      "nearest_record": [
+        "SU_Building.shp",
+        723111
+      ],
+      "matches": [
+        [
+          "SU_Building.shp",
+          723111,
+          58.686
+        ]
+      ]
+    },
+    "observed": "MC1 shows the industrial context only. Small square-ended structure near entrance to upper yard beside aggregate processing equipment. Survey shows lower eastern projection. Equipment access doors inferred.",
+    "unknown": "Opening counts, secondary elevations and private yard use inferred. No reliable direct proof of current frontage.",
+    "change": "Plant kiosk. Profile on mapped plan with local peak 5.14 m above reference datum. Replace grass locally with a terrain-following paved apron confined to the wharf yard behind the carriageway.",
+    "eye": [
+      71.0,
+      1138.0,
+      6.2
+    ],
+    "target": [
+      92.0,
+      1146.0,
+      6.33
+    ],
+    "fov": 62,
+    "eave": 5.14,
+    "peak": 5.14,
+    "axis": 0,
+    "ridge": 6.0,
+    "type": "kiosk",
+    "finish": "tan",
+    "facades": {
+      "0": "wdg",
+      "3": "g"
+    }
+  }
+}

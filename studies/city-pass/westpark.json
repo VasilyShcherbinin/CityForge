@@ -1,0 +1,166 @@
+{
+ "way/251431802": {
+  "title": "West Park multi-storey car park",
+  "url": "https://www.geograph.org.uk/photo/1966683",
+  "secondary": "https://media.onthemarket.com/properties/20609362/1653900176/image-0-1024x1024.jpg",
+  "era": "Mike Faherty 2010 street view and recent estate agent photograph along Blechynden Terrace.",
+  "credit": "Southampton, multi-storey car park (c) Mike Faherty :: Geograph Britain and Ireland",
+  "sha256": "ae174061faf264fc2a09093b93548cfc4f19d03169478f8dd9b02faa03886ea4",
+  "image_url": "https://s0.geograph.org.uk/geophotos/01/96/66/1966683_cd1d6ba9.jpg",
+  "scope": "direct",
+  "face": "Northwest",
+  "eye": [
+   -1406.974,
+   1359.883,
+   5.792
+  ],
+  "target": [
+   -1371.954,
+   1363.2,
+   12.308
+  ],
+  "fov": 79,
+  "observed": "Long brown brick open deck with dark lower spandrels and blue mesh panels on the lower three levels. Repeated aprons across the upper bays. West stair with blue screen and roof rail. Stepping footway rail by street lights and shrubs. EA survey spans 2174 samples, median 19.54 m ODN.",
+  "change": "Two split deck heights with open sides, blue panels and exposed stair and service towers. Follow EA heights.",
+  "unknown": "Rear ramps, sign text, parking furniture, interiors and fencing incomplete.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    -1318.7,
+    1405.79
+   ],
+   "b": [
+    -1379.1,
+    1360.01
+   ],
+   "number": "C4109",
+   "style": "parking",
+   "ridge": 27.771,
+   "ground": 6.37
+  }
+ },
+ "way/374496368": {
+  "title": "Empire View - west tower",
+  "url": "https://www.vividhomes.co.uk/media/4603/empire-view-38-77-customer-influence-strategy-template.pdf?1759326479=",
+  "secondary": "https://hitechfacades.co.uk/wp-content/uploads/2025/06/Empire-View-and-Gantry-Court-Southampton-Hitech-facades-1.webp",
+  "era": "VIVID August 2025 and recladding contractor photographs.",
+  "credit": "VIVID Homes - building information sheet page 1",
+  "sha256": "213bf3e45daa8c74ccae394b7986d5b23c99a1986e8a9bb874853697cc59b503",
+  "image_url": "https://www.vividhomes.co.uk/media/4603/empire-view-38-77-customer-influence-strategy-template.pdf?1759326479=#page=1",
+  "scope": "direct",
+  "face": "Southeast",
+  "eye": [
+   -1393.293,
+   1336.834,
+   6.002
+  ],
+  "target": [
+   -1401.585,
+   1370.105,
+   16.374
+  ],
+  "fov": 79,
+  "observed": "Taller of the two blocks. Blue faceted centre stair, recessed doors behind a deep slate canopy, flanking patchwork of light and dark grey panels, short bright balcony screens, low brick garden wall, clipped shrub and black rail. EA survey spans 306 samples, median 33.77 m ODN.",
+  "change": "Step the residential shell back from the low front wall to measured roof returns. Build glazed stair, grey cladding panels, balconies, canopy and shrubs.",
+  "unknown": "VIVID uses the same group photograph for both number ranges. Exact rear balcony and joinery layouts unresolved.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    -1407.0,
+    1362.56
+   ],
+   "b": [
+    -1396.91,
+    1369.51
+   ],
+   "number": "C4126",
+   "style": "empire",
+   "ridge": 35.479,
+   "ground": 4.11
+  },
+  "contractor": "https://hitechfacades.co.uk/projects/empire-view-and-gantry-court-southampton/"
+ },
+ "way/374496254": {
+  "title": "Gantry Court",
+  "url": "https://www.onthemarket.com/details/20609362/",
+  "secondary": "https://www.vividhomes.co.uk/media/3207/gantry-court.pdf?1659356086=#page=1",
+  "era": "Estate agent street photograph after recladding, VIVID prior elevation.",
+  "credit": "wl",
+  "sha256": "1a2501cd4eeebf2e06d98cffafeb8f0a293134bc5231aac79b963468b9cf921a",
+  "image_url": "https://media.onthemarket.com/properties/20609362/1653900176/image-0-1024x1024.jpg",
+  "scope": "direct",
+  "face": "Southwest",
+  "eye": [
+   -1465.211,
+   1362.712,
+   6.422
+  ],
+  "target": [
+   -1432.735,
+   1375.276,
+   14.158
+  ],
+  "fov": 79,
+  "observed": "Low brick plinth and checkerboard pale grey cladding around a glazed central stair. Dark metal canopy on fine columns, stacked glass balconies to both flanks, lower hedge inside capped brick beds and tree by front path. EA survey spans 528 samples, median 28.09 m ODN.",
+  "change": "Set back the main elevation including the glazed stair from the OSM forecourt wall to match the LiDAR. Reinstate glass balconies, cladding and planting.",
+  "unknown": "Turning balconies and rear windows estimated. Trees outside the front bed omitted.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    -1440.43,
+    1376.4
+   ],
+   "b": [
+    -1430.83,
+    1367.07
+   ],
+   "number": "C4133",
+   "style": "gantry",
+   "ridge": 30.011,
+   "ground": 4.07
+  },
+  "contractor": "https://hitechfacades.co.uk/projects/empire-view-and-gantry-court-southampton/"
+ },
+ "way/374496608": {
+  "title": "Empire View - east wing",
+  "url": "https://www.vividhomes.co.uk/media/3995/empire-view-1-37-customer-information-sheet-simultaneous-final.pdf?1711028509=",
+  "secondary": "https://s0.geograph.org.uk/geophotos/03/37/32/3373205_3a8b897e.jpg",
+  "era": "VIVID March 2024. Peter Facey shows the east gable before recladding.",
+  "credit": "VIVID Homes - building information sheet page 1",
+  "sha256": "3d220102fcb7d91745d3c9c56200cd0150c1241b9ae3b387279cca7705d62684",
+  "image_url": "https://www.vividhomes.co.uk/media/3995/empire-view-1-37-customer-information-sheet-simultaneous-final.pdf?1711028509=#page=1",
+  "scope": "direct",
+  "face": "Southeast",
+  "eye": [
+   -1380.338,
+   1360.622,
+   6.492
+  ],
+  "target": [
+   -1382.796,
+   1384.598,
+   16.912
+  ],
+  "fov": 90,
+  "observed": "Lower stepped Empire View wing. Glazed blue stair, brick lower storey and slate entrance canopy, grey and white rainscreen with inset glazing and turquoise-toned Juliets. Blind brick return at eastern end. EA survey spans 306 samples, median 29.61 m ODN.",
+  "change": "Separate the lower wing and reinstate the brick return, faceted stair, canopy, grey rainscreen and balconies.",
+  "unknown": "VIVID uses the same group photograph for both number ranges. Rear and top storey windows estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    -1391.16,
+    1377.71
+   ],
+   "b": [
+    -1371.31,
+    1392.22
+   ],
+   "number": "C4149",
+   "style": "wing",
+   "ridge": 31.431,
+   "ground": 5.55
+  },
+  "contractor": "https://hitechfacades.co.uk/projects/empire-view-and-gantry-court-southampton/",
+  "paired": "https://www.vividhomes.co.uk/media/4603/empire-view-38-77-customer-influence-strategy-template.pdf?1759326479=#page=1"
+ }
+}

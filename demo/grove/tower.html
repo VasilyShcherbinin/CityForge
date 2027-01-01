@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SurveyTower02 · Southampton · CityForge</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#19373b;background:#162f36;font:14px/1.4 system-ui;display:grid;grid-template-rows:auto 1fr auto;height:100dvh}
+header,footer,nav,.brand,.tools,label{display:flex;align-items:center;gap:9px}
+header,footer{justify-content:space-between;padding:13px 2vw;flex-wrap:wrap}
+header{background:#fbfaf5;border-bottom:1px solid #142a3033}
+h1{margin:0;font:26px Georgia,serif;letter-spacing:-.6px}
+small{display:block;font:600 10px monospace;color:#126463;letter-spacing:1.6px;margin-bottom:3px}
+button,select{font:inherit;padding:9px 12px;border:1px solid #b3c9c7;border-radius:6px;background:transparent;color:inherit;cursor:pointer}
+select{max-width:28vw}
+button{font-weight:550}
+button:hover,select:hover{background:#e0eeeb}
+#save{color:white;background:#0b5e64;border-color:#0b5e64}
+main{position:relative;min-height:0;overflow:hidden}
+canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+#loader{position:absolute;z-index:2;inset:0;align-content:center;text-align:center;color:white;background:#142f35}
+#detail{position:absolute;z-index:1;bottom:18px;left:2vw;border:1px solid #ffffff40;padding:14px 16px;background:#0d272ee8;color:white;border-radius:9px;box-shadow:0 2px 15px #0002}
+#detail label{font-weight:600}
+input{accent-color:#86ddc7;margin:0}
+#strength{width:110px}
+#status{font:12px system-ui;color:#c2dbd9;margin-top:5px}
+footer{color:#d8e6e4;font-size:12px}
+a{color:inherit}
+button:disabled{opacity:.5;cursor:default}
+@media(max-width:980px){header,footer{padding:8px 12px}h1{font-size:21px}button,select{padding:7px}nav{max-width:100%}select{min-width:0;flex:1;max-width:52vw}footer span:first-child{display:none}}
+@media(max-width:720px){nav{order:3;width:100%}select{max-width:none}#detail{padding:8px 12px;bottom:8px}footer{font-size:10px}.tools{gap:3px}button{font-size:12px}}
+</style>
+<header>
+<div class="brand">
+<svg width="34" height="42" viewBox="0 0 34 42" fill="none" stroke="#14646b" stroke-width="1.7" aria-hidden="true"><path d="M2 39h30M5 39V27l5-3V9l7-6 7 6v15l5 3v12M10 10h14M10 21h14M14 24v11m6 0V24"/><circle cx="17" cy="15.5" r="3.6"/><path d="M17 13v3l2 1"/></svg>
+<div><small>CITYFORGE / SURVEYTOWER02</small><h1>Southampton</h1></div>
+</div>
+<nav aria-label="Camera positions">
+<button id="prev" aria-label="Previous view">←</button>
+<select aria-label="Camera"></select>
+<button id="next" aria-label="Next view">→</button>
+<button id="reset">Reset</button>
+</nav>
+<div class="tools"><button id="ply" disabled title="Export the active 3D Gaussian field">Save PLY</button><button id="save">Save PNG</button></div>
+</header>
+<main>
+<div id="loader">Loading SurveyTower02 geometry and materials…</div>
+<div id="detail"><label><input type="checkbox" id="splats" checked> Gaussian splats
+<input type="range" id="strength" aria-label="Splat opacity" min="0" max="100" value="72"></label>
+<div id="status" aria-live="polite">Preparing surface detail…</div></div>
+</main>
+<footer>
+<span>Drag to orbit · Scroll to zoom · WASD to fly · Q/E down/up · ← → views</span>
+<span>Map © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> · Elevation © Environment Agency 2022, <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">OGL v3</a> · CC0 scans from Poly Haven and ambientCG</span>
+</footer>
+<script>window.DATA=__SCENE__;</script>
+<script>__APP__</script>
+</html>

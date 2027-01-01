@@ -1,0 +1,17 @@
+# The Art House, 178 Above Bar Street
+
+The [Three.js model](../../../demo/grove/centre/yun.js) shows the west elevation in summer 2023. The study retains the OSM identity [way/168802136](https://www.openstreetmap.org/way/168802136), camera C229 and file key `yun` from the later Yun Noodle Bar record. The earlier B grade described the building and a different tenant. [The venue's own account](https://thearthousesouthampton.org/about-us-2/) dates its move to pop-up events to March 2024.
+
+## Photographs
+
+Inspected on 31 December 2026. The following identifiers are SHA-256 digests of the locally reviewed files. CAMRA and Pubs Galore photographs remain with their respective rights holders. All were used for visual reference only.
+
+- [Graham Coombs, full elevation](https://www.pubsgalore.co.uk/images/large/86501_87000/86771_bd3dce52.jpg?w=2), [Pubs Galore 422257](https://www.pubsgalore.co.uk/pubpictures/86771/), submitted 31 October 2023. The brick upper stage has three dark openings with coloured lower panes and a keystone over the wider centre. The horizontal first-floor band has red curtains behind a sagging striped awning. A square-headed streetlamp stands to the right of the entrance, close to a buff pedestrian approach. `8881d781ca831ea4430e14abd9bd8feb26e9033cf00673967f97f34d27086343`
+- [Charles Patrick, CAMRA](https://camra.org.uk/pubs/art-house-southampton-189344), dated 10 June 2023. The close front shows a raised gold grille, recessed central passage, orange displays, pantry and menu notices, fluted capitals, butterfly panels, multicoloured lines over white script and a pavement chalkboard. `cfb9102c05b858a220d7ad23c732e532cd7a8fe1e2a0529e2c7dde534101d363`
+- [paulof horsham, Pubs Galore 418108](https://www.pubsgalore.co.uk/images/large/86501_87000/86771_0883b741.jpg?w=2), submitted 21 August 2023. The oblique view confirms the two display bays, the folded wooden slats on the pavement, a green table lamp and the central threshold. The slats have been set to the side of the door so the approach stays clear. `bdcf879b8f27f3ab3f8a9a8a9a477fbb873ce99bf896ba36592b19a79e5f69f9`
+- [peter ashworth, Pubs Galore 342217](https://www.pubsgalore.co.uk/images/large/86501_87000/86771_61d7ff91.jpg?w=2), submitted 9 August 2018. Earlier gallery café signage and brown trim identify a different period. Photograph capture dates on Pubs Galore are unknown. `258042dc339bb9c91d23230c402c0f7032595405f26843e9302733ce08e4e501`
+- [Ethan Doyle White, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tudor_Buildings_in_Above_Bar_Street,_Southampton.jpg), 4 May 2019, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The wide street view confirms the step down beside Tudor Buildings, the first-floor awning and coloured window panels. Temporary crowd barriers were omitted. Locally reduced preview `95b8135ec80c449fc2045a2761e8cd288fda400dcb34470534648cfc30e5c5a4`
+
+## Review limits
+
+Compare `yun` and `yun-side` against the first three fitting photographs. The 5.79 m surveyed span and original roof constrain the proportions. The doorway depth, drape, paint, merchandise, lettering and furniture are procedural approximations. The small parking notice is represented by colour bands as the wording cannot be confirmed. Exact kerb and light positions are estimates. The older photographs provide context only. The rear, interior and present-day tenancy remain unverified.

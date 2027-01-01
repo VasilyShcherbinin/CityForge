@@ -1,0 +1,194 @@
+{
+ "way/184290247": {
+  "title": "Canute House, King Street and attached Bernard Street wing",
+  "url": "https://www.geograph.org.uk/photo/3483442",
+  "secondary": "https://assets.savills.com/properties/GB0402S23258/3387335d8a12e234329067d783d63333-dukes-keep-brochure-final.pdf#page=3",
+  "image_url": "https://s0.geograph.org.uk/geophotos/03/48/34/3483442_40233a6f.jpg",
+  "photo_sha256": "7d234b4176e24a2eb5564fd5b7208505ea0f7f10aaab06dd9a69be43b5596c2c",
+  "credit": "Postbox in Bernard Street \u00a9 Basher Eyre cc-by-sa/2.0 :: Geograph Britain and Ireland. Reference only. No imagery redistributed.",
+  "era": "Geograph and letting photographs checked against EA profile and 7 May 2024 last returns.",
+  "scope": "direct",
+  "observed": "The Bernard Street postbox view shows the slab directly behind the brick garden wall. Eight upper levels above the entrance, paired inset end balconies, projecting white parapet fascia over tan brick, broad central three-part lights with a row of opening vents. East face in the Savills aerial shows red balcony panels towards the north edge, a vertical run of paired stair slots, black roof with white plant housing. The shorter right wing has matching pale bands, screen blocks and an inset lower gallery. Site identity cross-checked at https://mapcarta.com/W184290247.",
+  "change": "Separate the high and low ranges at the EA height change, model nine levels and four alongside, two distinct plant housings and stacks, red east returns, end guards, a gridded entrance screen and a low apron.",
+  "unknown": "Exact guard infill and entrance screens are estimates. The wall, pillar box and electricity cabinet beside the historic foreground building in the postbox image are outside this lot.",
+  "face": "south",
+  "eye": [
+   -568,
+   457.2,
+   6.817
+  ],
+  "target": [
+   -568.993,
+   485,
+   15.325
+  ],
+  "fov": 76,
+  "design": {
+   "number": "C2427",
+   "style": "canute",
+   "a": [
+    -577.82,
+    481.98
+   ],
+   "b": [
+    -558.83,
+    484.26
+   ],
+   "ground": 3.98
+  }
+ },
+ "way/184290245": {
+  "title": "1-8 Chandos Street at Threefield Lane",
+  "url": "https://www.geograph.org.uk/photo/3483431",
+  "secondary": "https://assets.savills.com/properties/GB0402S23258/3387335d8a12e234329067d783d63333-dukes-keep-brochure-final.pdf#page=3",
+  "image_url": "https://s0.geograph.org.uk/geophotos/03/48/34/3483431_63de7527.jpg",
+  "photo_sha256": "677dfbd271415a0ca6682eeb4fd119d3a7527f23335072b34e9ceb796ce2280f",
+  "credit": "One way only in Threefield Street \u00a9 Basher Eyre :: Geograph Britain and Ireland. Reference only. No imagery redistributed.",
+  "era": "Geograph and letting photographs checked against EA profile and 7 May 2024 last returns.",
+  "scope": "direct",
+  "observed": "Four-storey buff brick flats seen beyond the corner tree and red villa looking up Threefield Lane. A deep dark hip, paired central lights and a plain brick corner with a dark pipe. Savills oblique across the courtyard shows the west end and north side with a rendered arch, horizontal brick bands and a dark grey tile roof.",
+  "change": "Cut a low hipped roof on the measured ridge with a broad white central arch on the long return. Alternate pale and darker brick, inset white pairs, a recessed door and rainwater pipes. Add planting at the southern corner.",
+  "unknown": "Partially hidden in both views. Front door position, precise window rhythm and render colour inferred. Road furniture and existing trees independent.",
+  "face": "east",
+  "eye": [
+   -511.342,
+   505.221,
+   10.672
+  ],
+  "target": [
+   -528.25,
+   495.52,
+   10.264
+  ],
+  "fov": 81,
+  "design": {
+   "number": "C2446",
+   "style": "chandos",
+   "a": [
+    -524.52,
+    490.49
+   ],
+   "b": [
+    -522.95,
+    499.93
+   ],
+   "ground": 3.77
+  }
+ },
+ "way/184290253": {
+  "title": "28-50 Threefield Lane at Chandos Street",
+  "url": "https://housingcare.org/housing-care/facility-info-88127-threefield-lane-southampton-england",
+  "secondary": "https://assets.savills.com/properties/GB0402S23258/3387335d8a12e234329067d783d63333-dukes-keep-brochure-final.pdf#page=3",
+  "image_url": "https://housingcare.org/downloads/facilities/photos/88127.jpg",
+  "photo_sha256": "fae95c43d8833c773ee788b57b63afed0168c411781745900a07dc8153a68d50",
+  "credit": "Threefield Lane : HousingCare. Reference only. No imagery redistributed.",
+  "era": "Geograph and letting photographs checked against EA profile and 7 May 2024 last returns.",
+  "scope": "direct",
+  "observed": "HousingCare labels this Southampton housing scheme. Chandos Street plate, masonry wall with regularly spaced piers, dense planting and one-way arrow on the near corner identify the short southern block. Buff brick, dark recessed access, pale stair panels and two exposed access decks with green upper and pale mint lower rails. White top doors and paired vents visible from the aerial. See also Geograph 6733291 looking south past the next range.",
+  "change": "Separate the shorter projecting corner stair beneath a dark flat roof from the fourth floor set back above the decks. Vary rail tones and provide white edge beams, posts and paired openings. Model garden wall, signs and shrubs along Threefield Lane.",
+  "unknown": "Some shrubs, entry obscuration and garden depth estimated. Northern continuation beyond the gate is a different mapped building.",
+  "face": "east",
+  "eye": [
+   -507.147,
+   515.038,
+   6.191
+  ],
+  "target": [
+   -526.65,
+   519.602,
+   8.654
+  ],
+  "fov": 88,
+  "design": {
+   "number": "C2474",
+   "style": "threefield",
+   "a": [
+    -528.27,
+    514.29
+   ],
+   "b": [
+    -525.64,
+    533.1
+   ],
+   "ground": 3.74
+  }
+ },
+ "way/184290241": {
+  "title": "King Street curved garage range",
+  "url": "https://assets.savills.com/properties/GB0402S23258/3387335d8a12e234329067d783d63333-dukes-keep-brochure-final.pdf",
+  "secondary": "https://www.openstreetmap.org/way/184290241",
+  "image_url": "https://assets.savills.com/properties/GB0402S23258/3387335d8a12e234329067d783d63333-dukes-keep-brochure-final.pdf#page=3",
+  "photo_sha256": "df63dbbb1956356955a27746359149dcc00d8906921046bb2669c014d82710a2",
+  "credit": "Savills, Dukes Keep Southampton, marketing brochure page 3, image 41. Reference only. No imagery redistributed.",
+  "era": "Geograph and letting photographs checked against EA profile and 7 May 2024 last returns.",
+  "scope": "direct",
+  "observed": "Savills east aerial between the low white-ended ranges and Canute House shows the curving, flat dark roof of the garage range. Bare brown masonry outside the curve, light fascia and low street plate face marked parking, with dense growth at the bend and street lights in the lane. The inside edge faces the round brick service building in the court.",
+  "change": "Keep all eighteen corners around the arc. Low contrasting coping on a dark felt cap, buff walls, blank convex side with plate, inward-opening bays and a short planted end.",
+  "unknown": "It is the public outer curve that can be ground-truthed. Individual shutter spacing and colour on the hidden inner side are estimated from the nearby white garage doors. No new circular utility footprint or parked vehicles.",
+  "face": "east",
+  "eye": [
+   -537.33,
+   542.91,
+   16.186
+  ],
+  "target": [
+   -565.415,
+   532.175,
+   5.43
+  ],
+  "fov": 77,
+  "design": {
+   "number": "C2516",
+   "style": "crescent",
+   "a": [
+    -581.52,
+    539.31
+   ],
+   "b": [
+    -579.28,
+    539.09
+   ],
+   "ground": 3.72
+  },
+  "pdf_stream": 41
+ },
+ "way/184290244": {
+  "title": "King Street garage bank between Eldon and Marsh House",
+  "url": "https://assets.savills.com/properties/GB0402S23258/3387335d8a12e234329067d783d63333-dukes-keep-brochure-final.pdf",
+  "secondary": "https://www.openstreetmap.org/way/184290244",
+  "image_url": "https://assets.savills.com/properties/GB0402S23258/3387335d8a12e234329067d783d63333-dukes-keep-brochure-final.pdf#page=3",
+  "photo_sha256": "df63dbbb1956356955a27746359149dcc00d8906921046bb2669c014d82710a2",
+  "credit": "Savills, Dukes Keep Southampton, marketing brochure page 3, image 41. Reference only. No imagery redistributed.",
+  "era": "Geograph and letting photographs checked against EA profile and 7 May 2024 last returns.",
+  "scope": "direct",
+  "observed": "Savills aerial between the two pale striped blank ends shows a separate straight garage range just beyond the crescent. White doors divided by dark brick piers, continuous bright roof edge and dark bituminous flat roof. A narrow path and short black posts run north beside the end of the garages. Tree cover interrupts the southern doors.",
+  "change": "Replace the utility envelope with four white segmented vehicle doors in a brown brick wall, slim coping, dark cap, planted end and short path bollards clear of the approach.",
+  "unknown": "The visible width and spacing imply four bays, of which three are clear and the southernmost is obscured. Inside arrangements and rear surfaces unknown.",
+  "face": "east",
+  "eye": [
+   -588.44,
+   551.133,
+   6.371
+  ],
+  "target": [
+   -601.17,
+   549.558,
+   4.872
+  ],
+  "fov": 68,
+  "design": {
+   "number": "C2559",
+   "style": "four",
+   "a": [
+    -601.52,
+    555.35
+   ],
+   "b": [
+    -607.17,
+    554.54
+   ],
+   "ground": 3.81
+  },
+  "pdf_stream": 41
+ }
+}

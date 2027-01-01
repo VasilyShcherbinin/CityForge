@@ -1,0 +1,709 @@
+{
+ "way/97354014": {
+  "title": "Central Trading Estate, south terrace",
+  "url": "https://cdn.novaloca.com/docs/12018_302059_ad5dca57-648a-4553-b438-5056a1b3e43c.pdf",
+  "secondary": "https://res.cloudinary.com/drt5ol8ck/image/upload/v1519025162/m8flbzjqheupnjkykbol.pdf#page=1",
+  "image_url": "https://cdn.novaloca.com/docs/12018_302059_ad5dca57-648a-4553-b438-5056a1b3e43c.pdf#page=8",
+  "photo_sha256": "69d779c6fbf300770dfb73ffa83553d6ce660203ef9383fd1e66e62c8667746c",
+  "credit": "Realest and Newmark, 20-25 Chapel Road sales particulars, page 8, photo stream 45. Reference only. No imagery redistributed.",
+  "era": "Chapel Road drone survey and archive oblique checked against EA profile and 7 May 2024 last returns.",
+  "scope": "direct",
+  "observed": "The four shallow portals step at the south east. Pale blue fascia, chamfered plain west corner beside a grass strip, white downpipe, pale grey personnel exit and a second blue door. Repeating short roof lights on the west unit and longer strips to the east. Earlier CBRE aerial confirms the loading aperture at the back of the end bay.",
+  "change": "Follow all four measured ridges and clip faces on the chamfer. Lay out the two types of rooflight, blue gutters, service doors, gable piers and windows, forecourt shutters, verge rail and downpipes. The JLL specification for the opposite row gives 3.71 by 4.85 m shutter size as a guide.",
+  "unknown": "Rear and west elevations directly visible. Office pattern and blue shutters inferred from opposite row, no individual tenant identity claimed.",
+  "face": "south west across the chamfer",
+  "eye": [
+   -153,
+   771,
+   31
+  ],
+  "target": [
+   -87,
+   818,
+   7.3
+  ],
+  "fov": 73,
+  "design": {
+   "number": "C3246",
+   "style": "central",
+   "a": [
+    -27.55,
+    838.69
+   ],
+   "b": [
+    -122.11,
+    847.5
+   ],
+   "ground": 2.75
+  },
+  "pdf_stream": 45,
+  "detail_sources": [
+   "https://cdn.novaloca.com/docs/12018_302059_ad5dca57-648a-4553-b438-5056a1b3e43c.pdf#page=3",
+   "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/8d7c47fc62de34f205206e07fd4dc9a3-letting43092.pdf#page=2",
+   "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/a931e6ecb13621fafef8ad98a3484e49-central-trading-estate-marine-parade-southampton-apr-2026.pdf#page=1"
+  ]
+ },
+ "way/211763486": {
+  "title": "Chapel Road narrow gable",
+  "url": "https://cdn.novaloca.com/docs/12018_302059_ad5dca57-648a-4553-b438-5056a1b3e43c.pdf",
+  "secondary": "https://cdn.novaloca.com/docs/12018_302059_ad5dca57-648a-4553-b438-5056a1b3e43c.pdf#page=6",
+  "image_url": "https://cdn.novaloca.com/docs/12018_302059_ad5dca57-648a-4553-b438-5056a1b3e43c.pdf#page=8",
+  "photo_sha256": "69d779c6fbf300770dfb73ffa83553d6ce660203ef9383fd1e66e62c8667746c",
+  "credit": "Realest and Newmark, 20-25 Chapel Road sales particulars, page 8, photo stream 45. Reference only. No imagery redistributed.",
+  "era": "Chapel Road drone survey and archive oblique checked against EA profile and 7 May 2024 last returns.",
+  "scope": "direct",
+  "observed": "Narrow taller infill west of the corner shed, white paint high on the return. Dark upper windows at yard level, narrow gabled roof rising behind front projection.",
+  "change": "Split into low forepart and a measured steep rear pitch, with painted end wall, first floor lights and a metal shop shutter.",
+  "unknown": "Oblique detail is small. Ground floor obscured, no reliable sign lettering.",
+  "face": "south east",
+  "eye": [
+   -102,
+   730,
+   7.7
+  ],
+  "target": [
+   -111,
+   745,
+   6.45
+  ],
+  "fov": 61,
+  "design": {
+   "number": "C3121",
+   "style": "cottage",
+   "a": [
+    -113.95,
+    742.06
+   ],
+   "b": [
+    -109.29,
+    741.32
+   ],
+   "ground": 2.5
+  },
+  "pdf_stream": 45
+ },
+ "way/211763495": {
+  "title": "Corner of Chapel Road and Granville Street",
+  "url": "https://cdn.novaloca.com/docs/12018_302059_ad5dca57-648a-4553-b438-5056a1b3e43c.pdf",
+  "secondary": "https://cdn.novaloca.com/docs/12018_302059_ad5dca57-648a-4553-b438-5056a1b3e43c.pdf#page=8",
+  "image_url": "https://cdn.novaloca.com/docs/12018_302059_ad5dca57-648a-4553-b438-5056a1b3e43c.pdf#page=6",
+  "photo_sha256": "53639b4622551d101f1c41ac4b43e830ec8508e3a6ed6263ad2073d7e4231695",
+  "credit": "Realest and Newmark, 20-25 Chapel Road sales particulars, page 6, photo stream 33. Reference only. No imagery redistributed.",
+  "era": "Chapel Road drone survey and archive oblique checked against EA profile and 7 May 2024 last returns.",
+  "scope": "direct",
+  "observed": "Low dark red corner shed. Two rows of four tan rooflights in a pitched dark roof. Orange fascia and pale strips appear at Chapel Road end in the wider view.",
+  "change": "Add two staggered sets of rooflights, faded red surrounds, end shutter and lower glazed strip. Corner gutter box and fall pipe.",
+  "unknown": "Corner legibility is much stronger from above. Shopfront lettering and fenestration inferred.",
+  "face": "south east",
+  "eye": [
+   -85,
+   729,
+   18
+  ],
+  "target": [
+   -101,
+   746,
+   5.8
+  ],
+  "fov": 59,
+  "design": {
+   "number": "C3127",
+   "style": "corner",
+   "a": [
+    -107.82,
+    742.51
+   ],
+   "b": [
+    -98.41,
+    741.04
+   ],
+   "ground": 2.57
+  },
+  "pdf_stream": 33
+ },
+ "way/211763484": {
+  "title": "John Cribb and Sons offices, 20-25 Chapel Road",
+  "url": "https://cdn.novaloca.com/docs/12018_302059_ad5dca57-648a-4553-b438-5056a1b3e43c.pdf",
+  "secondary": "https://cdn.novaloca.com/docs/12018_302059_ad5dca57-648a-4553-b438-5056a1b3e43c.pdf#page=7",
+  "image_url": "https://cdn.novaloca.com/docs/12018_302059_ad5dca57-648a-4553-b438-5056a1b3e43c.pdf#page=1",
+  "photo_sha256": "5fc923a0413f271a8cae20f2f5a6d1d43a1600b78f36e47ebcb8ba7969a9b218",
+  "credit": "Realest and Newmark, 20-25 Chapel Road sales particulars, page 1, photo stream 228. Reference only. No imagery redistributed.",
+  "era": "Chapel Road drone survey and archive oblique checked against EA profile and 7 May 2024 last returns.",
+  "scope": "direct",
+  "observed": "Brown brick, white front cornice, two offset rows of five boarded windows with sills and worn pale base. White sign on west gable. Hipped rear wing and overhang. Tall black wire gates across open west yard, street plate, yellow warning placard and dark bollard with red marking.",
+  "change": "Cut roof into the two pitches with west return and low eastern extension. Model boarded paired rows, west wall sign, projecting rooms, wire gate panels and footway bollards.",
+  "unknown": "Boards represent the vacant period. Courtyard depths and gate leaf divisions estimated.",
+  "face": "west across yard",
+  "eye": [
+   -165,
+   735,
+   9.7
+  ],
+  "target": [
+   -144,
+   752,
+   5.71
+  ],
+  "fov": 62,
+  "design": {
+   "number": "C3140",
+   "style": "cribb",
+   "a": [
+    -147.97,
+    747.75
+   ],
+   "b": [
+    -136.75,
+    745.75
+   ],
+   "ground": 2.43
+  },
+  "pdf_stream": 228
+ },
+ "way/97354012": {
+  "title": "Warehouse east of Granville Street",
+  "url": "https://cdn.novaloca.com/docs/12018_302059_ad5dca57-648a-4553-b438-5056a1b3e43c.pdf",
+  "secondary": "https://cdn.novaloca.com/docs/12018_302059_ad5dca57-648a-4553-b438-5056a1b3e43c.pdf#page=8",
+  "image_url": "https://cdn.novaloca.com/docs/12018_302059_ad5dca57-648a-4553-b438-5056a1b3e43c.pdf#page=9",
+  "photo_sha256": "5e6b3d981780f441d4984e2122a9f3b033243d7c9af1420feeb663176d4c77c9",
+  "credit": "Realest and Newmark, 20-25 Chapel Road sales particulars, page 9, photo stream 52. Reference only. No imagery redistributed.",
+  "era": "Chapel Road drone survey and archive oblique checked against EA profile and 7 May 2024 last returns.",
+  "scope": "direct",
+  "observed": "Wide white gable roof with paired long grey rooflights. Dark blue upper trim and broad white fascia. Brick lower wall, several small low windows and yard entry with white shutter. Shrubs and tree on south corner.",
+  "change": "Model five bays with blue framed white fascia, orange facing brick and side lights. Three pairs of slots cut across both slopes. Set low planting along side wall.",
+  "unknown": "Projecting structure beyond the south east is outside this ID. End doors and opposite elevation partially hidden.",
+  "face": "north west",
+  "eye": [
+   -103,
+   790,
+   20
+  ],
+  "target": [
+   -66,
+   759,
+   6.2
+  ],
+  "fov": 70,
+  "design": {
+   "number": "C3143",
+   "style": "strip",
+   "a": [
+    -80.6,
+    739.68
+   ],
+   "b": [
+    -60.32,
+    736.32
+   ],
+   "ground": 2.49
+  },
+  "pdf_stream": 52
+ },
+ "way/211763498": {
+  "title": "Chapel Road broad middle workshop",
+  "url": "https://cdn.novaloca.com/docs/12018_302059_ad5dca57-648a-4553-b438-5056a1b3e43c.pdf",
+  "secondary": "https://cdn.novaloca.com/docs/12018_302059_ad5dca57-648a-4553-b438-5056a1b3e43c.pdf#page=9",
+  "image_url": "https://cdn.novaloca.com/docs/12018_302059_ad5dca57-648a-4553-b438-5056a1b3e43c.pdf#page=6",
+  "photo_sha256": "53639b4622551d101f1c41ac4b43e830ec8508e3a6ed6263ad2073d7e4231695",
+  "credit": "Realest and Newmark, 20-25 Chapel Road sales particulars, page 6, photo stream 33. Reference only. No imagery redistributed.",
+  "era": "Chapel Road drone survey and archive oblique checked against EA profile and 7 May 2024 last returns.",
+  "scope": "direct",
+  "observed": "Wide slightly pitched brown sheeted roof and scattered rusted translucent panels. North elevation has dark blue gutter, blue shutter to left, narrow entry and two raised window groups above a white sign. Brick dividing wall.",
+  "change": "Build on measured parapet strip in front and lower projecting rear bay. Split roof from southern office. Add the small rooflights, rear openings and short return wall.",
+  "unknown": "South-facing signage partly out of view. Lettering on rear board illegible.",
+  "face": "north yard",
+  "eye": [
+   -113.5,
+   793.5,
+   9.7
+  ],
+  "target": [
+   -115,
+   777,
+   5.5
+  ],
+  "fov": 72,
+  "design": {
+   "number": "C3144",
+   "style": "wide",
+   "a": [
+    -127.21,
+    744.33
+   ],
+   "b": [
+    -113.95,
+    742.06
+   ],
+   "ground": 2.5
+  },
+  "pdf_stream": 33
+ },
+ "way/211763500": {
+  "title": "Chapel Road narrow middle workshop",
+  "url": "https://cdn.novaloca.com/docs/12018_302059_ad5dca57-648a-4553-b438-5056a1b3e43c.pdf",
+  "secondary": "https://cdn.novaloca.com/docs/12018_302059_ad5dca57-648a-4553-b438-5056a1b3e43c.pdf#page=9",
+  "image_url": "https://cdn.novaloca.com/docs/12018_302059_ad5dca57-648a-4553-b438-5056a1b3e43c.pdf#page=6",
+  "photo_sha256": "53639b4622551d101f1c41ac4b43e830ec8508e3a6ed6263ad2073d7e4231695",
+  "credit": "Realest and Newmark, 20-25 Chapel Road sales particulars, page 6, photo stream 33. Reference only. No imagery redistributed.",
+  "era": "Chapel Road drone survey and archive oblique checked against EA profile and 7 May 2024 last returns.",
+  "scope": "direct",
+  "observed": "Narrower northern red brick bay, dark open centre below blue roller head and small inset door. Pale ridge flashing and dark grey roof. Tall Chapel Road end is a separate transverse pitch.",
+  "change": "Split high front offices from long low sheeting. Centre rear access with door jambs, imply open bay and rail, side door, security lights and fall pipe.",
+  "unknown": "Private forecourt dimensions estimated. No tenant assigned from street number alone.",
+  "face": "north end",
+  "eye": [
+   -132,
+   795,
+   9
+  ],
+  "target": [
+   -126,
+   780,
+   5.2
+  ],
+  "fov": 60,
+  "design": {
+   "number": "C3146",
+   "style": "narrow",
+   "a": [
+    -136.75,
+    745.75
+   ],
+   "b": [
+    -127.21,
+    744.33
+   ],
+   "ground": 2.45
+  },
+  "pdf_stream": 33
+ },
+ "way/211763499": {
+  "title": "Granville Street garage",
+  "url": "https://cdn.novaloca.com/docs/12018_302059_ad5dca57-648a-4553-b438-5056a1b3e43c.pdf",
+  "secondary": "https://cdn.novaloca.com/docs/12018_302059_ad5dca57-648a-4553-b438-5056a1b3e43c.pdf#page=8",
+  "image_url": "https://cdn.novaloca.com/docs/12018_302059_ad5dca57-648a-4553-b438-5056a1b3e43c.pdf#page=9",
+  "photo_sha256": "5e6b3d981780f441d4984e2122a9f3b033243d7c9af1420feeb663176d4c77c9",
+  "credit": "Realest and Newmark, 20-25 Chapel Road sales particulars, page 9, photo stream 52. Reference only. No imagery redistributed.",
+  "era": "Chapel Road drone survey and archive oblique checked against EA profile and 7 May 2024 last returns.",
+  "scope": "direct",
+  "observed": "Low pale metal gable with red waist panels, central red trimmed opening, white script on red overhead fascia. Smaller store at right of front, pipe at corner by brick enclosure.",
+  "change": "Raise main gable over left hand unit, add low parallel bay and dropped rear projection per EA. Form red shutter reveals, contrasting white board and industrial roof strips.",
+  "unknown": "No reliable business name from oblique signage. Adjoining container left out.",
+  "face": "north west",
+  "eye": [
+   -100.04,
+   794.31,
+   8.13
+  ],
+  "target": [
+   -99,
+   779,
+   4.9
+  ],
+  "fov": 79,
+  "design": {
+   "number": "C3157",
+   "style": "granville",
+   "a": [
+    -91.14,
+    778.28
+   ],
+   "b": [
+    -106.17,
+    781.08
+   ],
+   "ground": 2.62
+  },
+  "pdf_stream": 52
+ },
+ "way/211763485": {
+  "title": "Link between John Cribb and rear yard",
+  "url": "https://cdn.novaloca.com/docs/12018_302059_ad5dca57-648a-4553-b438-5056a1b3e43c.pdf",
+  "secondary": "https://cdn.novaloca.com/docs/12018_302059_ad5dca57-648a-4553-b438-5056a1b3e43c.pdf#page=1",
+  "image_url": "https://cdn.novaloca.com/docs/12018_302059_ad5dca57-648a-4553-b438-5056a1b3e43c.pdf#page=6",
+  "photo_sha256": "53639b4622551d101f1c41ac4b43e830ec8508e3a6ed6263ad2073d7e4231695",
+  "credit": "Realest and Newmark, 20-25 Chapel Road sales particulars, page 6, photo stream 33. Reference only. No imagery redistributed.",
+  "era": "Chapel Road drone survey and archive oblique checked against EA profile and 7 May 2024 last returns.",
+  "scope": "plan",
+  "observed": "A small section of irregular low roof lies between taller neighbours. Strong variation in last returns suggests several steps on a narrow site.",
+  "change": "Keep separate roof tiers and a service shutter on the north side. No projection into adjacent workshop.",
+  "unknown": "Most of this building is concealed. Roof-only identification.",
+  "face": "north east",
+  "eye": [
+   -126,
+   790,
+   16
+  ],
+  "target": [
+   -135,
+   776,
+   5.7
+  ],
+  "fov": 57,
+  "design": {
+   "number": "C3161",
+   "style": "link",
+   "a": [
+    -131.09,
+    779.78
+   ],
+   "b": [
+    -137.18,
+    780.33
+   ],
+   "ground": 2.41
+  },
+  "pdf_stream": 33
+ },
+ "way/211763483": {
+  "title": "John Cribb and Sons rear workshop",
+  "url": "https://cdn.novaloca.com/docs/12018_302059_ad5dca57-648a-4553-b438-5056a1b3e43c.pdf",
+  "secondary": "https://cdn.novaloca.com/docs/12018_302059_ad5dca57-648a-4553-b438-5056a1b3e43c.pdf#page=1",
+  "image_url": "https://cdn.novaloca.com/docs/12018_302059_ad5dca57-648a-4553-b438-5056a1b3e43c.pdf#page=7",
+  "photo_sha256": "f60a4cdc1dedd34650ab9390ec19de1fa23d92a06b00fc020f1a51915138b582",
+  "credit": "Realest and Newmark, 20-25 Chapel Road sales particulars, page 7, photo stream 38. Reference only. No imagery redistributed.",
+  "era": "Chapel Road drone survey and archive oblique checked against EA profile and 7 May 2024 last returns.",
+  "scope": "direct",
+  "observed": "Large white painted panels on red brick flank, blue-grey shutters with slim concrete lintels. Surviving hoist jib and gable apex lights. Pale corrugated roof. White sign over shutter on yard side and low ragged store at foot.",
+  "change": "Use measured gable and mapped lower wing. Restore painted panel, two lines of lettering, hoist, boarded windows, separate yard-side roller doors and gutter ends.",
+  "unknown": "Modelled in the sale brochure condition. Leaf cover, ageing and missing cladding simplified.",
+  "face": "west end from the yard",
+  "eye": [
+   -169,
+   760,
+   7.8
+  ],
+  "target": [
+   -152,
+   774,
+   6.8
+  ],
+  "fov": 68,
+  "design": {
+   "number": "C3165",
+   "style": "workshop",
+   "a": [
+    -160.18,
+    774.36
+   ],
+   "b": [
+    -138.76,
+    770.82
+   ],
+   "ground": 2.41
+  },
+  "pdf_stream": 38
+ },
+ "way/211763487": {
+  "title": "Standford Street garage range",
+  "url": "https://cdn.novaloca.com/docs/12018_302059_ad5dca57-648a-4553-b438-5056a1b3e43c.pdf",
+  "secondary": "https://cdn.novaloca.com/docs/12018_302059_ad5dca57-648a-4553-b438-5056a1b3e43c.pdf#page=6",
+  "image_url": "https://cdn.novaloca.com/docs/12018_302059_ad5dca57-648a-4553-b438-5056a1b3e43c.pdf#page=9",
+  "photo_sha256": "5e6b3d981780f441d4984e2122a9f3b033243d7c9af1420feeb663176d4c77c9",
+  "credit": "Realest and Newmark, 20-25 Chapel Road sales particulars, page 9, photo stream 52. Reference only. No imagery redistributed.",
+  "era": "Chapel Road drone survey and archive oblique checked against EA profile and 7 May 2024 last returns.",
+  "scope": "direct",
+  "observed": "Light folded metal roof immediately behind John Cribb. Broad red brick front with small black-red fascia to left, open service bay edged white and several small black windows. Second opening at far right. Thin black pole on the corner.",
+  "change": "Lay the two shallow roof slopes across the site, add uprights, nested shutter jambs and garage lights under both signboards.",
+  "unknown": "Business names and service boards vary, no exact lettering inferred.",
+  "face": "north east",
+  "eye": [
+   -134,
+   805,
+   9.8
+  ],
+  "target": [
+   -144,
+   795,
+   4.9
+  ],
+  "fov": 84,
+  "design": {
+   "number": "C3187",
+   "style": "garage",
+   "a": [
+    -134.96,
+    794.24
+   ],
+   "b": [
+    -156.07,
+    797.82
+   ],
+   "ground": 2.47
+  },
+  "pdf_stream": 52
+ },
+ "way/211762718": {
+  "title": "South service court, low shed",
+  "url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/a931e6ecb13621fafef8ad98a3484e49-central-trading-estate-marine-parade-southampton-apr-2026.pdf",
+  "secondary": "https://cdn.novaloca.com/docs/12018_302059_ad5dca57-648a-4553-b438-5056a1b3e43c.pdf#page=8",
+  "image_url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/a931e6ecb13621fafef8ad98a3484e49-central-trading-estate-marine-parade-southampton-apr-2026.pdf#page=1",
+  "photo_sha256": "2acf3ac658e384aff232d43c7d8ae6dc76f02cc376741bd481bda6c83b2ead62",
+  "credit": "Hellier Langston, Central Trading Estate marketing details, April 2026, earlier aerial. Reference only. No imagery redistributed.",
+  "era": "Chapel Road drone survey and archive oblique checked against EA profile and 7 May 2024 last returns.",
+  "scope": "direct",
+  "observed": "Weathered brown roof with a low crown and dark south-facing shutters divided by three pale posts. Buff masonry to left. The same three blue bays are visible at the right of the newer drone photograph.",
+  "change": "Fit the long shallow pitch, cream returns, gutter line and three independent blue shutter openings to the south side. Retain blank west end.",
+  "unknown": "Temporary material stacks, mobile crane and parked units excluded.",
+  "face": "south west",
+  "eye": [
+   15,
+   753,
+   7.4
+  ],
+  "target": [
+   31,
+   772,
+   5.55
+  ],
+  "fov": 62,
+  "design": {
+   "number": "C3164",
+   "style": "crane",
+   "a": [
+    21.52,
+    771.96
+   ],
+   "b": [
+    40.32,
+    770.0
+   ],
+   "ground": 2.72
+  },
+  "pdf_stream": 14
+ },
+ "way/211762748": {
+  "title": "High waterfront shed and low return",
+  "url": "https://cdn.novaloca.com/docs/12018_302059_ad5dca57-648a-4553-b438-5056a1b3e43c.pdf",
+  "secondary": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/a931e6ecb13621fafef8ad98a3484e49-central-trading-estate-marine-parade-southampton-apr-2026.pdf#page=1",
+  "image_url": "https://cdn.novaloca.com/docs/12018_302059_ad5dca57-648a-4553-b438-5056a1b3e43c.pdf#page=8",
+  "photo_sha256": "69d779c6fbf300770dfb73ffa83553d6ce660203ef9383fd1e66e62c8667746c",
+  "credit": "Realest and Newmark, 20-25 Chapel Road sales particulars, page 8, photo stream 45. Reference only. No imagery redistributed.",
+  "era": "Chapel Road drone survey and archive oblique checked against EA profile and 7 May 2024 last returns.",
+  "scope": "direct",
+  "observed": "Tall grey pitched portal with white sheet cladding above a brown base. Wide dark entrance in west flank near the small return. Earlier photograph shows a red door and short upper window in the south end.",
+  "change": "Keep high ridge and separately roofed north west annex. Add dark bay under white fascia, red escape door, side cladding ribs and short roof slot.",
+  "unknown": "Small openings and depth of the north return not clear from above.",
+  "face": "south west",
+  "eye": [
+   15,
+   784,
+   11
+  ],
+  "target": [
+   48,
+   799,
+   7.15
+  ],
+  "fov": 60,
+  "design": {
+   "number": "C3207",
+   "style": "white",
+   "a": [
+    43.26,
+    789.77
+   ],
+   "b": [
+    59.12,
+    788.18
+   ],
+   "ground": 2.4
+  },
+  "pdf_stream": 45
+ },
+ "way/211762740": {
+  "title": "East lean-to in the central yard",
+  "url": "https://cdn.novaloca.com/docs/12018_302059_ad5dca57-648a-4553-b438-5056a1b3e43c.pdf",
+  "secondary": "https://res.cloudinary.com/drt5ol8ck/image/upload/v1519025162/m8flbzjqheupnjkykbol.pdf#page=1",
+  "image_url": "https://cdn.novaloca.com/docs/12018_302059_ad5dca57-648a-4553-b438-5056a1b3e43c.pdf#page=8",
+  "photo_sha256": "69d779c6fbf300770dfb73ffa83553d6ce660203ef9383fd1e66e62c8667746c",
+  "credit": "Realest and Newmark, 20-25 Chapel Road sales particulars, page 8, photo stream 45. Reference only. No imagery redistributed.",
+  "era": "Chapel Road drone survey and archive oblique checked against EA profile and 7 May 2024 last returns.",
+  "scope": "direct",
+  "observed": "Pale narrow low industrial roof falling to the east. It projects beyond the higher white pair and shares their south building line. Light end beside a dark small doorway.",
+  "change": "Follow the single surveyed slope. Add a panelled end, small service doorway, gutter and flashings.",
+  "unknown": "End partly occluded. Low extension is absent from older aerial so the current view takes priority.",
+  "face": "south east",
+  "eye": [
+   36,
+   803,
+   10
+  ],
+  "target": [
+   34,
+   820,
+   4.89
+  ],
+  "fov": 55,
+  "design": {
+   "number": "C3252",
+   "style": "lean",
+   "a": [
+    27.53,
+    816.12
+   ],
+   "b": [
+    37.37,
+    814.91
+   ],
+   "ground": 2.31
+  },
+  "pdf_stream": 45
+ },
+ "way/211762745": {
+  "title": "Middle sheeted workshop",
+  "url": "https://cdn.novaloca.com/docs/12018_302059_ad5dca57-648a-4553-b438-5056a1b3e43c.pdf",
+  "secondary": "https://res.cloudinary.com/drt5ol8ck/image/upload/v1519025162/m8flbzjqheupnjkykbol.pdf#page=1",
+  "image_url": "https://cdn.novaloca.com/docs/12018_302059_ad5dca57-648a-4553-b438-5056a1b3e43c.pdf#page=8",
+  "photo_sha256": "69d779c6fbf300770dfb73ffa83553d6ce660203ef9383fd1e66e62c8667746c",
+  "credit": "Realest and Newmark, 20-25 Chapel Road sales particulars, page 8, photo stream 45. Reference only. No imagery redistributed.",
+  "era": "Chapel Road drone survey and archive oblique checked against EA profile and 7 May 2024 last returns.",
+  "scope": "direct",
+  "observed": "White gabled middle unit stands well above the two lower wings. Occasional dark cross bands on the pale roof, mid-blue opening low on the south end.",
+  "change": "Match the unequal eave levels on both slopes. Add strip rooflights, blue roller door, white ribs and corner trims.",
+  "unknown": "Internal roof frame and end openings inferred under partly blocked sight line. Earlier aerial shows this plot as yard.",
+  "face": "south west",
+  "eye": [
+   11,
+   800,
+   10.5
+  ],
+  "target": [
+   23,
+   818,
+   5.6
+  ],
+  "fov": 60,
+  "design": {
+   "number": "C3255",
+   "style": "middle",
+   "a": [
+    16.87,
+    817.44
+   ],
+   "b": [
+    27.53,
+    816.12
+   ],
+   "ground": 2.56
+  },
+  "pdf_stream": 45
+ },
+ "way/211762741": {
+  "title": "Dark workshop beside the aggregate yard",
+  "url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/a931e6ecb13621fafef8ad98a3484e49-central-trading-estate-marine-parade-southampton-apr-2026.pdf",
+  "secondary": "https://cdn.novaloca.com/docs/12018_302059_ad5dca57-648a-4553-b438-5056a1b3e43c.pdf#page=8",
+  "image_url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/a931e6ecb13621fafef8ad98a3484e49-central-trading-estate-marine-parade-southampton-apr-2026.pdf#page=1",
+  "photo_sha256": "2acf3ac658e384aff232d43c7d8ae6dc76f02cc376741bd481bda6c83b2ead62",
+  "credit": "Hellier Langston, Central Trading Estate marketing details, April 2026, earlier aerial. Reference only. No imagery redistributed.",
+  "era": "Chapel Road drone survey and archive oblique checked against EA profile and 7 May 2024 last returns.",
+  "scope": "direct",
+  "observed": "Dark brown ridged roof, grey side panels with a line of rust coloured bases. Slightly projecting brick end visible above central unit in newer drone view.",
+  "change": "Use measured asymmetrical pitch with wall ribs, a muted red end and narrow horizontal windows. Separate roof to the narrow northern strip.",
+  "unknown": "Very limited view under the eaves. Surrounding equipment omitted.",
+  "face": "south east",
+  "eye": [
+   39,
+   835,
+   13
+  ],
+  "target": [
+   26,
+   846,
+   6.6
+  ],
+  "fov": 72,
+  "design": {
+   "number": "C3279",
+   "style": "brown",
+   "a": [
+    18.42,
+    844.26
+   ],
+   "b": [
+    33.42,
+    842.47
+   ],
+   "ground": 2.53
+  },
+  "pdf_stream": 14
+ },
+ "way/211762704": {
+  "title": "Long silver shed beside the river",
+  "url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/a931e6ecb13621fafef8ad98a3484e49-central-trading-estate-marine-parade-southampton-apr-2026.pdf",
+  "secondary": "https://cdn.novaloca.com/docs/12018_302059_ad5dca57-648a-4553-b438-5056a1b3e43c.pdf#page=8",
+  "image_url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/a931e6ecb13621fafef8ad98a3484e49-central-trading-estate-marine-parade-southampton-apr-2026.pdf#page=1",
+  "photo_sha256": "2acf3ac658e384aff232d43c7d8ae6dc76f02cc376741bd481bda6c83b2ead62",
+  "credit": "Hellier Langston, Central Trading Estate marketing details, April 2026, earlier aerial. Reference only. No imagery redistributed.",
+  "era": "Chapel Road drone survey and archive oblique checked against EA profile and 7 May 2024 last returns.",
+  "scope": "direct",
+  "observed": "Long shallow pitched industrial shed beside bulk yard, silver fluted cladding and dark lower panels. Run of narrow rooflights. White painted trim surrounding a large opening just left of centre and high dark windows.",
+  "change": "Lay out the repeated rooflights, silver lap strips, pale entrance, high lights, end door, corner channels and low apron.",
+  "unknown": "Temporary steel stock and changes in paint omitted. Opening widths estimated.",
+  "face": "south west",
+  "eye": [
+   41,
+   825,
+   13
+  ],
+  "target": [
+   61,
+   848,
+   6.5
+  ],
+  "fov": 71,
+  "design": {
+   "number": "C3283",
+   "style": "wharf",
+   "a": [
+    46.93,
+    847.58
+   ],
+   "b": [
+    78.18,
+    843.63
+   ],
+   "ground": 2.67
+  },
+  "pdf_stream": 14
+ },
+ "way/211762715": {
+  "title": "Rear strip of dark workshop",
+  "url": "https://res.cloudinary.com/drt5ol8ck/image/upload/v1519025162/m8flbzjqheupnjkykbol.pdf",
+  "secondary": "https://cdn.novaloca.com/docs/12018_302059_ad5dca57-648a-4553-b438-5056a1b3e43c.pdf#page=8",
+  "image_url": "https://res.cloudinary.com/drt5ol8ck/image/upload/v1519025162/m8flbzjqheupnjkykbol.pdf#page=1",
+  "photo_sha256": "b9557049d1d961c54839b5c6861065e8470386c70325f3fe92e89f871fec0837",
+  "credit": "CBRE and Jones Lang LaSalle, Central Trading Estate letting brochure. Reference only. No imagery redistributed.",
+  "era": "Chapel Road drone survey and archive oblique checked against EA profile and 7 May 2024 last returns.",
+  "scope": "plan",
+  "observed": "Low return behind the gabled dark workshop, almost entirely hidden in both views. Last returns fall towards the adjoining property.",
+  "change": "Keep a narrow lower length of sheet roof with bands and back wall gutter, below the southern ridge.",
+  "unknown": "No reliable direct frontage view or distinct colour confirmation.",
+  "face": "north east",
+  "eye": [
+   38,
+   864,
+   12
+  ],
+  "target": [
+   26,
+   855,
+   6.1
+  ],
+  "fov": 67,
+  "design": {
+   "number": "C3287",
+   "style": "rear",
+   "a": [
+    19.54,
+    853.63
+   ],
+   "b": [
+    31.18,
+    852.24
+   ],
+   "ground": 2.55
+  },
+  "pdf_stream": 84
+ }
+}

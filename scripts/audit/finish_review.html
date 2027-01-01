@@ -42,6 +42,7 @@ const el=id=>document.getElementById(id), cam=el('cam'), split=el('split'), deta
 const names={Itchen:'Itchen panorama',Waterline:'Waterline / Admirals Quay',HarbourFront:'Harbour Hotel / east',Pontoon:'Sheltered berth',Marina:'Ocean Village / high view',Trees:'Pacific Close / trees',Edge:'Ocean Way / lawn',Verge:'Ocean Way / verge',Canopy:'Canute Road / tree canopy',Approach:'Canute Road / approach',Parade:'Canute Road / east',Frontage:'Canute Road / pavement',Corner:'Ocean Way junction',Ocean:'Ocean Way',Promenade:'Admirals promenade',Seating:'Quayside benches',Basin:'Alexandra Quay',Parking:'Ocean Way / parking',Gardens:'Ocean Way / courtyard',ChannelRoad:'Channel Way',Close:'Atlantic Close / road',PacificRoad:'Pacific Close / road',Shore:'Ocean Way / south',Canute:'Canute Road',CanuteAngle:'Canute • oblique',CanuteClose:'Canute • windows',Atlantic:'Atlantic Close',Pacific:'Pacific Close',Admirals:'Admirals Quay',Harbour:'Harbour Hotel',Channel:'Channel Way',OceanWay:'Ocean Way',Aerial:'Ocean Village • aerial',Roofs:'Marina • roofs',Doors:'Atlantic • entrances',HotelCorner:'Hotel corner'};
 if(data.districts)Object.assign(names,{Terminus:"Terminus Terrace",Oxford:"Oxford Street",Queens:"Queen's Terrace",Platform:"Platform Road",High:"High Street",Bugle:"Bugle Street",QuayRoad:"Town Quay",French:"French Street",Tudor:"Tudor House",AboveBar:"Above Bar Street",Civic:"Havelock Road",Portland:"Portland Terrace",East:"East Street",Station:"Blechynden Terrace",WestQuay:"West Quay Road",Esplanade:"Western Esplanade",Millbrook:"Millbrook Road East",Wyndham:"Wyndham Court",Albert:"Albert Road North",Floating:"Floating Bridge Road",Endle:"Endle Street",Bridge:"Central Bridge",StMary:"St Mary Street",NewRoad:"New Road",Northam:"Northam Road",Melbourne:"Melbourne Street",Stadium:"St Mary's Stadium",Victoria:"Victoria Road",Johns:"John's Road",BridgeRoad:"Bridge Road",Peartree:"Peartree Road",Sea:"Sea Road",Church:"Pear Tree Church",Aerial:"Southampton skyline"});
 if(data.autumn)Object.assign(names,{HighStreet:'Canute Road / looking east',West:'Canute Road / looking west',Corner:'1?2 Canute Road / corner',Parade:'Canute Road / west approach',Crossing:'Canute Road / junction'});
+if(data.benchmark) Object.assign(names,data.benchmark);
 for(const v of data.views)cam.add(new Option(names[v.name]||v.name,v.name));
 if(data.districts){
  const district=document.createElement('select');
@@ -55,7 +56,7 @@ if(data.districts){
     if(cam.value!==name&&data.views.some(v=>v.name===name)){cam.value=name;show()}
  });
 }
-cam.value=data.districts?(data.views.some(v=>v.name===location.hash.slice(1))?location.hash.slice(1):'Terminus'):data.autumn?'Approach':data.plants?'HarbourFront':data.street?'Promenade':'CanuteAngle';
+cam.value=data.benchmark?'B01':data.districts?(data.views.some(v=>v.name===location.hash.slice(1))?location.hash.slice(1):'Terminus'):data.autumn?'Approach':data.plants?'HarbourFront':data.street?'Promenade':'CanuteAngle';
 function show(){
  const i=cam.selectedIndex, v=data.views[i], sharp=detail.checked;
  if(data.districts){
@@ -69,11 +70,20 @@ function show(){
  el('right').src=el('after').href=sharp?v.detail:v.after;
  el('new').textContent=sharp?'After + shadows':'After';
  el('note').textContent=sharp?'Experimental capture only. Closer virtual shadow maps triggered a non-Nanite queue overflow on load. The driving map keeps the original setting.':'Both captures use the same camera and driving shadow settings. Open either image at 1600 × 1000 to inspect fine detail.';
+ if(data.benchmark)el('note').textContent="Both captures use the same camera and driving shadow settings. Open either image at 3200 \u00d7 2400 for detail.";
 }
 cam.onchange=detail.onchange=show;
 for(const [id,d] of [['prev',-1],['next',1]])el(id).onclick=()=>{cam.selectedIndex=(cam.selectedIndex+d+cam.length)%cam.length;show()};
 split.oninput=()=>{el('left').style.clipPath='inset(0 '+(100-split.value)+'% 0 0)';el('boundary').style.left=split.value+'%'};
-if(data.districts){
+if(data.benchmark){
+ document.title='Southampton / Above Bar Street';
+ document.querySelector('h1').textContent='Above Bar Street and Guildhall Square';
+ detail.parentElement.hidden=true;
+ el('pass').textContent='Phase 1';
+ el('platform').parentElement.querySelector('h2').textContent='Frame timings at a 72 fps cap';
+ el('stage').style.aspectRatio='4 / 3';
+ el('changes').textContent='Morning sun and thinner autumn foliage reveal the architecture. Compare brick, limestone, paving, shop fittings and the zebra crossing. Interiors, furniture and planting are illustrative. Both views use the same building shells and terrain.';
+}else if(data.districts){
  document.title='Southampton / District comparisons';
  document.querySelector('h1').textContent='Southampton';
  detail.parentElement.hidden=true;
@@ -98,8 +108,35 @@ if(data.districts){
  el('left').alt='Pass 1';el('right').alt='Pass 2';
  el('changes').textContent='The new layout adds '+data.street.Car+' parked cars, '+data.street.Person+' pedestrians, '+data.street.Tree+' trees and '+data.street.Planter+' planted containers. Look for new quay seating, grilles, dropped kerbs, paving and road markings. People and cars are static. Individual placements and markings are inferred.';
 }else el('panels').textContent=data.panels.toLocaleString('en-GB');
-const b=data.bench.Districts||data.bench.Autumn||data.bench.Waterfront||data.bench.Streets||data.bench.Materials;
+if(data.portrait){
+  document.title='CityForge / Above Bar architectural study';
+  el('pass').textContent='Phase 2';
+  el('changes').textContent='Compare the Guildhall entrance and wings, Prudential terracotta, two furnished shops, Park House upper windows, cafe joinery and awnings. Interior layouts are interpretations. Both runs retain the original weather, exposure and camera positions. The first five views have matched performance samples.';
+  el('left').alt='Phase 1';
+  el('right').alt='Phase 2';
+}
+if(data.grove){
+  document.title='CityForge / Above Bar and Guildhall planting';
+  el('pass').textContent='Phase 3';
+  el('changes').textContent='Compare '+data.replaced+' rebuilt trees, the two new rows at Guildhall Square, tree grilles and autumn ground cover. Planting positions are estimates. B01 to B05, B11 and B12 include performance samples.';
+  el('left').alt='Phase 2';
+  el('right').alt='Phase 3';
+}
+if(data.precinct){
+  el('platform').parentElement.querySelector('h2').textContent='Frame timings at a 50 fps cap';
+  document.title='CityForge / Westquay and City Centre landmarks';
+  document.querySelector('h1').textContent='Westquay and City Centre landmarks';
+  el('pass').textContent='Photographic study';
+  el('changes').textContent='Compare entrances, high-level links, signs, paths and steps. The new study keeps the same light and camera positions. Tenants span multiple dates. The underpass is open to traffic. The pedestrian decks are visual reconstructions.';
+  el('left').alt='SurveyGrove04';
+  el('right').alt=data.level;
+  if(data.views.some(v=>v.name===location.hash.slice(1)))cam.value=location.hash.slice(1);
+}
+const b=data.bench.Precinct||data.bench['Phase 3']||data.bench['Phase 2']||data.bench.Benchmark||data.bench.Districts||data.bench.Autumn||data.bench.Waterfront||data.bench.Streets||data.bench.Materials;
 el('platform').textContent=b.hardware.gpu+' · '+Object.values(b.views)[0].viewport_px.join(' × ')+' viewport · '+data.level;
+if(data.grove && Object.entries(b.views).some(([name,v])=>v.median_ms>1.8*data.bench['Phase 2'].views[name].median_ms)){
+  el('platform').textContent+=' | Large frame time variation. Check for competing GPU workloads before comparing passes.';
+}
 for(const name of Object.keys(b.views))for(const [label,bench] of Object.entries(data.bench)){
  const v=bench.views[name], row=el('rows').insertRow();
  for(const s of [names[name]||name,label,v.median_ms.toFixed(3),v.p95_ms.toFixed(3),v.gpu_ms.toFixed(3),v.local_peak_mb.toFixed(1)])row.insertCell().textContent=s;

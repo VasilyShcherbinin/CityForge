@@ -1,0 +1,232 @@
+{
+ "way/808509753": {
+  "title": "Fleming Court, Weston Grove Road",
+  "scope": "direct",
+  "plot": "0542",
+  "face": "Local edge 0",
+  "url": "https://www.rightmove.co.uk/house-prices/details/25a2f27b-42f2-49da-b185-3f7bbef3e4b5",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/50c8bb13a/165966818/50c8bb13a5365700e6fd60277f0c39dd_max_656x437.jpeg",
+  "photo_sha256": "7bec1cf013acbe8bd8de185e740ce160b2f1f09afc474367e946c8feb28c22b6",
+  "secondary": "https://www.openstreetmap.org/way/808509753",
+  "anchor": "Flat 10, Fleming Court, Weston Grove Road, Southampton SO19 9PJ",
+  "author": "Sale photographs via Rightmove",
+  "era": "Archive imagery, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/3881791d3/103042493/3881791d3700020f274fa9d9075329a8_max_656x437.jpg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175766/260137",
+  "aerial_sha256": "57de85f38320221fdd3e75cf4e76e395375c9bdbca6eb28247c1297d83879f26",
+  "observed": "Two red brick wings at right angles, four rows of white frames, narrow horizontal lights, pale link, glazed lobby, two lines of raised lettering, concrete path and grass. The eastern arm returns a single garage height.",
+  "change": "Divide the low annex from the four-floor court. Reinstate the covered connection with horizontal glazing and infill panels. Fit the name to the angled entrance wall.",
+  "unknown": "Check parapet details and rear garage partitions. Trees and garden beds simplified.",
+  "rights": "Photography and World Imagery retained locally for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   911.634,
+   -254.263,
+   18.563
+  ],
+  "target": [
+   910.126,
+   -243.89,
+   21.527
+  ],
+  "fov": 76,
+  "style": "court",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "0542",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   10.226,
+   0,
+   0,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 1801,
+   "z_relative_percentiles_5_50_95": [
+    0.68,
+    10.21,
+    10.25
+   ]
+  }
+ },
+ "way/808509759": {
+  "title": "Eastern Church View flats, Weston Grove Road",
+  "scope": "plan",
+  "plot": "0494",
+  "face": "Local edge 0",
+  "url": "https://www.rightmove.co.uk/house-prices/details/6c42b73b-3237-4a78-96b1-970d0e883f87",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/9f44bdb4d/134707865/9f44bdb4dde409b8f14c3d9d516eb197_max_656x437.jpg",
+  "photo_sha256": "cec07176d8037369cccd0c922c283c00fd5b6fc0288ce4de191b2678bdb740d6",
+  "secondary": "https://www.openstreetmap.org/way/808509759",
+  "anchor": "Flat 3, 45 Grove Court, Weston Grove Road, Southampton SO19 9EN",
+  "author": "Sale photographs via Rightmove",
+  "era": "Archive imagery, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175767/260138",
+  "aerial_sha256": "9f88c663c3e376db99c5e9971ac58bb38a75ff8975e7b3277dcefac1d5e6d5f1",
+  "observed": "The three-level red building at left behind Grove Court has a shallow hip and light lintels. This plot has lower survey returns at the corners with a long high section.",
+  "change": "Model the measured short block with sloping roof ends, pale casements, side drains and an entrance apron.",
+  "unknown": "Only the flank is glimpsed beyond the garden. Confirm the entrance and ground storey treatment. Context only. Hold provisional.",
+  "rights": "Photography and World Imagery retained locally for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   941.027,
+   -281.915,
+   19.57
+  ],
+  "target": [
+   944.291,
+   -268.532,
+   22.312
+  ],
+  "fov": 70,
+  "style": "short",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "0494",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   9.821,
+   0,
+   0,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 1195,
+   "z_relative_percentiles_5_50_95": [
+    7.977,
+    9.03,
+    9.8
+   ]
+  }
+ },
+ "way/808509758": {
+  "title": "Central Church View block, Weston Grove Road",
+  "scope": "plan",
+  "plot": "0510",
+  "face": "Local edge 0",
+  "url": "https://www.rightmove.co.uk/house-prices/details/eb48f858-6687-44a3-9f1f-28de1b1e1a17",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/9a58f140e/118694114/9a58f140eb786bc2e90dacb16d0c79a3_max_656x437.jpg",
+  "photo_sha256": "a091da4a8f3a5c3a66cb17fa59e0af34b770f8063e8fd462e6337cb8443b39df",
+  "secondary": "https://www.openstreetmap.org/way/808509758",
+  "anchor": "Flat 4, 45 Grove Court, Weston Grove Road, Southampton SO19 9EN",
+  "author": "Sale photographs via Rightmove",
+  "era": "Archive imagery, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175766/260138",
+  "aerial_sha256": "253df1093b1baa153846044ca2ed288f5a409962a46c7619b28486cf47489c84",
+  "observed": "Broad flat centre to the high roof with a lower band around all sides. The nearby view shows red brick flank walls with white returns and a planted verge.",
+  "change": "Follow the roof plateau and pitched edge. Use grouped glazing, pale lintels and a central entrance recess.",
+  "unknown": "Exact facade, storey count and front roof detail unverified. Context only. Hold provisional.",
+  "rights": "Photography and World Imagery retained locally for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   912.382,
+   -273.135,
+   19.261
+  ],
+  "target": [
+   925.865,
+   -260.168,
+   22.755
+  ],
+  "fov": 78,
+  "style": "tall",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "0510",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   12.421,
+   0,
+   0,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 2158,
+   "z_relative_percentiles_5_50_95": [
+    3.794,
+    11.96,
+    12.43
+   ]
+  }
+ },
+ "way/808509754": {
+  "title": "Garage range behind Fleming Court",
+  "scope": "plan",
+  "plot": "0592",
+  "face": "Local edge 0",
+  "url": "https://www.rightmove.co.uk/house-prices/details/25a2f27b-42f2-49da-b185-3f7bbef3e4b5",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/50c8bb13a/165966818/50c8bb13a5365700e6fd60277f0c39dd_max_656x437.jpeg",
+  "photo_sha256": "7bec1cf013acbe8bd8de185e740ce160b2f1f09afc474367e946c8feb28c22b6",
+  "secondary": "https://www.openstreetmap.org/way/808509754",
+  "anchor": "Flat 10, Fleming Court, Weston Grove Road, Southampton SO19 9PJ",
+  "author": "Sale photographs via Rightmove",
+  "era": "Archive imagery, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175766/260137",
+  "aerial_sha256": "57de85f38320221fdd3e75cf4e76e395375c9bdbca6eb28247c1297d83879f26",
+  "observed": "A narrow twenty-five metre block behind the flats. North end of the strip covered by trees. Low points over most of the span sit close to 2.36 metres.",
+  "change": "Follow the narrow roof fall, with consecutive pale leaves along the access court.",
+  "unknown": "The main block photo cannot verify the doors. Resolve the high canopy points at the end. Context only. Hold provisional.",
+  "rights": "Photography and World Imagery retained locally for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   909.77,
+   -228.254,
+   19.598
+  ],
+  "target": [
+   919.268,
+   -223.353,
+   18.603
+  ],
+  "fov": 99,
+  "style": "garage",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "0592",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   2.378,
+   0,
+   -0.011,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 664,
+   "z_relative_percentiles_5_50_95": [
+    2.32,
+    2.37,
+    15.015
+   ]
+  }
+ }
+}

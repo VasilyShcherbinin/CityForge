@@ -1,0 +1,2152 @@
+{
+ "way/809575651": {
+  "title": "Garden return behind 58 Swift Road, Woolston",
+  "scope": "plan",
+  "plot": "0029",
+  "face": "Original local survey edge 1",
+  "url": "https://www.rightmove.co.uk/house-prices/details/9221d598-82c1-4a2e-817b-08eb72fc0a95",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/db5a48651/87940968/db5a48651cbecda210fc14a1ef6fde43_max_656x437.jpeg",
+  "photo_sha256": "4191ae00f501abe71aaf6fa2e6a70a14d425505c06896b8c77efbb51b48ed16b",
+  "secondary": "https://www.openstreetmap.org/way/809575651",
+  "anchor": "70d, Swift Road, Southampton SO19 9FN",
+  "author": "Public property archive via Rightmove and Environment Agency",
+  "era": "Historic sale imagery, EA 7 May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175770/260136",
+  "aerial_sha256": "c802914b10e6abb2b02533315f7723aa04a3dfe55f5a70b67feda02f96ac5950",
+  "observed": "Small high-pitched rectangular roof offset west of the house in the aerial. A garden view farther along the street shows close timber boarding and a felt gable.",
+  "change": "Retain the footprint and fit the strongly pitched ridge from the latest returns. Provide one dark boarded opening.",
+  "unknown": "West garden access is narrow and material and door direction are inferred. Context or partial evidence only. Keep provisional.",
+  "rights": "Photographs and Esri imagery for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   830.127,
+   -452.253,
+   14.321
+  ],
+  "target": [
+   829.589,
+   -446.652,
+   13.902
+  ],
+  "fov": 61,
+  "style": "pitched",
+  "edge": 1,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "0029",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   3.133,
+   -0.243,
+   0.607,
+   0,
+   0
+  ],
+  "map_record": {
+   "camera": "C0029",
+   "street": "Swift Road",
+   "area_m2": 10.814,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 0.494,
+   "nearest_record": [
+    "SU_Building.shp",
+    724560
+   ],
+   "matches": []
+  },
+  "flight_record": {
+   "tile": "SU4210",
+   "flight": "P_13093",
+   "n": 44,
+   "building": 0,
+   "ground": 0,
+   "height": [
+    2.55,
+    2.85,
+    3.07
+   ],
+   "medianODN": 15.2,
+   "maxODN": 15.48
+  },
+  "mask_v16": {
+   "count": 42,
+   "solid": 42,
+   "road": 0
+  }
+ },
+ "way/809575652": {
+  "title": "Small yard between the 58 and 60 Swift Road gardens, Woolston",
+  "scope": "plan",
+  "plot": "0039",
+  "face": "Original local survey edge 3",
+  "url": "https://www.rightmove.co.uk/house-prices/details/3c26e38b-36a0-4dc6-8310-a1cce372c9dc",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/6cf4344ed/22907058/6cf4344ed591ae0d7b1d5fefda472db7_max_656x437.jpg",
+  "photo_sha256": "beeb8c3bb2c3af5e80bb21e91874e5f5d5dd638d2fefafcfefe43e14309eb267",
+  "secondary": "https://www.openstreetmap.org/way/809575652",
+  "anchor": "64, Swift Road, Southampton SO19 9FN",
+  "author": "Public property archive via Rightmove and Environment Agency",
+  "era": "Historic sale imagery, EA 7 May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175770/260136",
+  "aerial_sha256": "c802914b10e6abb2b02533315f7723aa04a3dfe55f5a70b67feda02f96ac5950",
+  "observed": "Current aerial and eleven inset points indicate a flat open patch at lawn level. OS layer has no corresponding volume. Close boarded gardens and lawns visible nearby.",
+  "change": "Remove the small roof and lay a strip of top dressing and grass over the old garden plot.",
+  "unknown": "Fence line, planting and exact ownership unclear. Context or partial evidence only. Keep provisional.",
+  "rights": "Photographs and Esri imagery for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   834.758,
+   -439.615,
+   15.03
+  ],
+  "target": [
+   836.483,
+   -442.663,
+   13.08
+  ],
+  "fov": 68,
+  "style": "lawn",
+  "edge": 3,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "0039",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "map_record": {
+   "camera": "C0039",
+   "street": "Swift Road",
+   "area_m2": 4.348,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 1.927,
+   "nearest_record": [
+    "SU_Building.shp",
+    724560
+   ],
+   "matches": []
+  },
+  "flight_record": {
+   "tile": "SU4210",
+   "flight": "P_13093",
+   "n": 11,
+   "building": 0,
+   "ground": 8,
+   "height": [
+    0.02,
+    0.05,
+    0.38
+   ],
+   "medianODN": 13.09,
+   "maxODN": 13.46
+  },
+  "mask_v16": {
+   "count": 16,
+   "solid": 16,
+   "road": 0
+  },
+  "replacement_grid": {
+   "retire": 16,
+   "stamp": 0,
+   "road": 0
+  }
+ },
+ "way/809575635": {
+  "title": "Long garden shed behind 68 Swift Road, Woolston",
+  "scope": "plan",
+  "plot": "0048",
+  "face": "Original local survey edge 3",
+  "url": "https://www.rightmove.co.uk/house-prices/details/9221d598-82c1-4a2e-817b-08eb72fc0a95",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/db5a48651/87940968/db5a48651cbecda210fc14a1ef6fde43_max_656x437.jpeg",
+  "photo_sha256": "4191ae00f501abe71aaf6fa2e6a70a14d425505c06896b8c77efbb51b48ed16b",
+  "secondary": "https://www.openstreetmap.org/way/809575635",
+  "anchor": "70d, Swift Road, Southampton SO19 9FN",
+  "author": "Public property archive via Rightmove and Environment Agency",
+  "era": "Historic sale imagery, EA 7 May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/ebbf003a7/156395942/ebbf003a70a21fdf3f67fa670a38e699_max_656x437.jpeg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175770/260136",
+  "aerial_sha256": "c802914b10e6abb2b02533315f7723aa04a3dfe55f5a70b67feda02f96ac5950",
+  "observed": "Thin roof toward the foot of the garden. Adjacent fenced plots have weathered boarded sheds. Low mono-pitch across the short dimension in 2024.",
+  "change": "Follow the measured crossfall with a projecting grey verge and boarded door.",
+  "unknown": "The photographed gabled shed is a neighbouring design reference. The brick hipped store at 64B is farther west. Context or partial evidence only. Keep provisional.",
+  "rights": "Photographs and Esri imagery for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   871.422,
+   -432.98,
+   16.017
+  ],
+  "target": [
+   871.512,
+   -437.589,
+   15.362
+  ],
+  "fov": 68,
+  "style": "timber",
+  "edge": 3,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "0048",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   2.217,
+   -0.106,
+   -0.005,
+   0,
+   0
+  ],
+  "map_record": {
+   "camera": "C0048",
+   "street": "Swift Road",
+   "area_m2": 12.438,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 7.367,
+   "nearest_record": [
+    "SU_Building.shp",
+    724563
+   ],
+   "matches": []
+  },
+  "flight_record": {
+   "tile": "SU4210",
+   "flight": "P_13093",
+   "n": 51,
+   "building": 0,
+   "ground": 2,
+   "height": [
+    0.87,
+    2.16,
+    2.27
+   ],
+   "medianODN": 16.39,
+   "maxODN": 16.55
+  },
+  "mask_v16": {
+   "count": 50,
+   "solid": 50,
+   "road": 0
+  }
+ },
+ "way/809942684": {
+  "title": "Garden terrace behind 6 Swift Road, Woolston",
+  "scope": "direct",
+  "plot": "0092",
+  "face": "Original local survey edge 3",
+  "url": "https://www.rightmove.co.uk/house-prices/details/3c53a3fc-9550-4d9d-9b59-8d08745676fb",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/666569b3b/165393260/666569b3b1d71d46d00dc97425b80d67_max_656x437.jpeg",
+  "photo_sha256": "daefce12f30099be2bd12e9b223ebc307c330eeb73cf147b88bb82d05ff9be4b",
+  "secondary": "https://www.openstreetmap.org/way/809942684",
+  "anchor": "6, Swift Road, Southampton SO19 9FN",
+  "author": "Public property archive via Rightmove and Environment Agency",
+  "era": "Historic sale imagery, EA 7 May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/d16784d1c/165393260/d16784d1c444b6251aee1355d81e8180_max_656x437.jpeg",
+   "https://media.rightmove.co.uk/dir/property-photo/183dbffb7/165393260/183dbffb7ed9c40a16c67b0d13a6acd4_max_656x437.jpeg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175770/260134",
+  "aerial_sha256": "6e11e07127614b35a2e406dd0775ae7ce9537403329b06e725e2909287da75bf",
+  "observed": "Raised terrace and steps between rear extension and lawn, blue-grey fencing and a second deck farther down the garden. All fifteen inset returns are classified as ground.",
+  "change": "Replace this near-house shed polygon with shallow paving, a step and lawn. The blue glazed garden room visible at the far end lies outside the polygon.",
+  "unknown": "Check exact paving break and garden boundary.",
+  "rights": "Photographs and Esri imagery for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   759.536,
+   -422.4,
+   12.992
+  ],
+  "target": [
+   754.677,
+   -421.185,
+   11.138
+  ],
+  "fov": 68,
+  "style": "paving",
+  "edge": 3,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "0092",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "map_record": {
+   "camera": "C0092",
+   "street": "Swift Road",
+   "area_m2": 6.727,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 9.61,
+   "nearest_record": [
+    "SU_Building.shp",
+    724611
+   ],
+   "matches": []
+  },
+  "flight_record": {
+   "tile": "SU4210",
+   "flight": "P_13093",
+   "n": 15,
+   "building": 0,
+   "ground": 15,
+   "height": [
+    0.12,
+    0.17,
+    0.23
+   ],
+   "medianODN": 11.24,
+   "maxODN": 11.32
+  },
+  "mask_v16": {
+   "count": 26,
+   "solid": 26,
+   "road": 0
+  },
+  "replacement_grid": {
+   "retire": 26,
+   "stamp": 0,
+   "road": 0
+  }
+ },
+ "way/809942681": {
+  "title": "Garden store behind 43 Swift Road, Church Road audit sector, Woolston",
+  "scope": "plan",
+  "plot": "0199",
+  "face": "Original local survey edge 1",
+  "url": "https://www.rightmove.co.uk/house-prices/details/2d140f43-dadf-496e-b2f2-876dac00ea19",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/6583ded70/71062512/6583ded70af267b05536e008c43515ba_max_656x437.jpg",
+  "photo_sha256": "0cb493237ea4cd25725d19ec047cc9404b402386487a3b4f1e9d8f4ddbd98797",
+  "secondary": "https://www.openstreetmap.org/way/809942681",
+  "anchor": "47, Swift Road, Southampton SO19 9FP",
+  "author": "Public property archive via Rightmove and Environment Agency",
+  "era": "Historic sale imagery, EA 7 May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/96e76e86b/66150981/96e76e86b6e55b6045c50a707d43e8c7_max_656x437.jpg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175769/260135",
+  "aerial_sha256": "a2eba58e0330535b25fd6ef5647cadd597c9c01a1e308e017b0bcc32b79af59c",
+  "observed": "The OSM footprint sits behind the Swift terrace. The OS outline overlaps fully and the cloud gives an almost level roof. Timber fences and small garden stores show in the adjacent garden.",
+  "change": "Retain a small square store and a shallow crossfall, with a timber garden door.",
+  "unknown": "Garden boundaries and colour uncertain. Road classification follows the audit. Context or partial evidence only. Keep provisional.",
+  "rights": "Photographs and Esri imagery for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   814.954,
+   -387.611,
+   15.074
+  ],
+  "target": [
+   813.371,
+   -383.646,
+   14.545
+  ],
+  "fov": 68,
+  "style": "timber",
+  "edge": 1,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "0199",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   2.356,
+   -0.023,
+   0.007,
+   0,
+   0
+  ],
+  "map_record": {
+   "camera": "C0199",
+   "street": "Church Road",
+   "area_m2": 9.294,
+   "overlap_m2": 9.294,
+   "fraction": 1.0,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    724575
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     724575,
+     9.294
+    ]
+   ]
+  },
+  "flight_record": {
+   "tile": "SU4210",
+   "flight": "P_13093",
+   "n": 31,
+   "building": 0,
+   "ground": 0,
+   "height": [
+    2.35,
+    2.37,
+    2.39
+   ],
+   "medianODN": 15.62,
+   "maxODN": 15.66
+  },
+  "mask_v16": {
+   "count": 38,
+   "solid": 38,
+   "road": 0
+  }
+ },
+ "way/808901136": {
+  "title": "Garage near 101 Swift Road, Woolston",
+  "scope": "plan",
+  "plot": "0234",
+  "face": "Original local survey edge 1",
+  "url": "https://www.rightmove.co.uk/house-prices/details/a72ac580-f95a-4763-8266-523b7195669b",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/213b9db39/130102937/213b9db39c5ee6c9afcebd59e0000c51_max_656x437.jpg",
+  "photo_sha256": "8941de1d5394141b8b61dc02c0b590786fa148fb895e7bfcdebed74864410f02",
+  "secondary": "https://www.openstreetmap.org/way/808901136",
+  "anchor": "99, Swift Road, Southampton SO19 9FP",
+  "author": "Public property archive via Rightmove and Environment Agency",
+  "era": "Historic sale imagery, EA 7 May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/5a0e70990/122365283/5a0e70990bce7965547795f52a886a5a_max_656x437.jpg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175769/260139",
+  "aerial_sha256": "d5e7cf3769d71dbf53967b11a60d754dce1e214feb99b61b8ca9297049d04f38",
+  "observed": "Broad square footprint on the road edge beside mixed housing and driveways. Low roof follows a slight lateral rise. Mapped garage use.",
+  "change": "Build a broad garage with two panelled leaves and pale jambs inside the surveyed frontage.",
+  "unknown": "Adjacent photo does not establish finish, single versus paired opening or access. Context or partial evidence only. Keep provisional.",
+  "rights": "Photographs and Esri imagery for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   977.755,
+   -376.189,
+   18.619
+  ],
+  "target": [
+   974.535,
+   -370.62,
+   18.176
+  ],
+  "fov": 68,
+  "style": "double",
+  "edge": 1,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "0234",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   2.447,
+   0.031,
+   0.009,
+   0,
+   0
+  ],
+  "map_record": {
+   "camera": "C0234",
+   "street": "Swift Road",
+   "area_m2": 28.235,
+   "overlap_m2": 22.646,
+   "fraction": 0.80205,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    724578
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     724578,
+     22.646
+    ]
+   ]
+  },
+  "flight_record": {
+   "tile": "SU4210",
+   "flight": "P_13093",
+   "n": 144,
+   "building": 137,
+   "ground": 1,
+   "height": [
+    2.4,
+    2.47,
+    2.55
+   ],
+   "medianODN": 19.32,
+   "maxODN": 19.45
+  },
+  "mask_v16": {
+   "count": 113,
+   "solid": 113,
+   "road": 0
+  }
+ },
+ "way/809962356": {
+  "title": "Green garage at 74 Church Road, Woolston",
+  "scope": "direct",
+  "plot": "0340",
+  "face": "Original local survey edge 3",
+  "url": "https://www.rightmove.co.uk/house-prices/details/ef9d8cbf-3828-4aa2-8061-ff81abc38767",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/a246f5778/33963948/a246f57789e899638bfd0d39e68aa4e7_max_656x437.jpg",
+  "photo_sha256": "06b1b3139a55b4994a92a422380d5208c85d287310ebcff13722bd0dc60e0d0a",
+  "secondary": "https://www.openstreetmap.org/way/809962356",
+  "anchor": "74, Church Road, Southampton SO19 9FS",
+  "author": "Public property archive via Rightmove and Environment Agency",
+  "era": "Historic sale imagery, EA 7 May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/dba02de67/33963948/dba02de67280b88f2de4899f7f75249e_max_656x437.jpg",
+   "https://media.rightmove.co.uk/dir/property-photo/4ca17df7b/33963948/4ca17df7bc66e0b57f3a0045a7bbcb04_max_656x437.jpg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175768/260136",
+  "aerial_sha256": "ce3096008d9c9af2f3a13f5d7af482a69e393863f40641d192f2c56ce35ca10b",
+  "observed": "Green garage at the end of the right drive with white trim and a narrow side gate. Warm brick side wall, green garden door and white window visible in the reverse view. Dark rainwater pipe and thin fascia.",
+  "change": "Add the green up-and-over panel, white edging, side door, small window and concrete drive apron below a nearly flat measured roof.",
+  "unknown": "Confirm width of side opening and colour of the rear wall.",
+  "rights": "Photographs and Esri imagery for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   860.263,
+   -316.659,
+   16.811
+  ],
+  "target": [
+   863.386,
+   -322.374,
+   16.167
+  ],
+  "fov": 55,
+  "style": "green",
+  "edge": 3,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "0340",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   2.355,
+   0.018,
+   0.001,
+   0,
+   0
+  ],
+  "map_record": {
+   "camera": "C0340",
+   "street": "Church Road",
+   "area_m2": 17.379,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 2.809,
+   "nearest_record": [
+    "SU_Building.shp",
+    724533
+   ],
+   "matches": []
+  },
+  "flight_record": {
+   "tile": "SU4210",
+   "flight": "P_13093",
+   "n": 74,
+   "building": 0,
+   "ground": 2,
+   "height": [
+    2.33,
+    2.35,
+    2.38
+   ],
+   "medianODN": 17.36,
+   "maxODN": 17.41
+  },
+  "mask_v16": {
+   "count": 70,
+   "solid": 70,
+   "road": 0
+  }
+ },
+ "way/809962407": {
+  "title": "Store in the rear gardens off Weston Grove Road, Woolston",
+  "scope": "plan",
+  "plot": "0364",
+  "face": "Original local survey edge 2",
+  "url": "https://www.rightmove.co.uk/house-prices/details/713875a7-ccb3-432e-ae52-98e2cd0cad9f",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/84e4d4435/123177683/84e4d4435fcb6e10179f79d32b98346d_max_656x437.jpg",
+  "photo_sha256": "9a97655c766c9b3ddf07e45050010fe03f0929433b9e92b631c5ebf17bddcedb",
+  "secondary": "https://www.openstreetmap.org/way/809962407",
+  "anchor": "30, Weston Grove Road, Southampton SO19 9EP",
+  "author": "Public property archive via Rightmove and Environment Agency",
+  "era": "Historic sale imagery, EA 7 May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175768/260137",
+  "aerial_sha256": "8ea0521039f0fe60b364f37a8486bdb9e89a72e571aa8e20ce8be073fa5d9395",
+  "observed": "A short separate oblong at the rear of the 24 to 28 plots, across from the Church Road gardens. Low roof with a gentle rear fall. Neighbouring photos establish small yards.",
+  "change": "Set a narrow door in a low garden store and place the eave over the short return.",
+  "unknown": "Exact garden, door position and wall finishes uncertain. Context or partial evidence only. Keep provisional.",
+  "rights": "Photographs and Esri imagery for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   914.43,
+   -312.779,
+   17.926
+  ],
+  "target": [
+   911.377,
+   -316.644,
+   17.283
+  ],
+  "fov": 68,
+  "style": "timber",
+  "edge": 2,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "0364",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   2.523,
+   -0.003,
+   -0.069,
+   0,
+   0
+  ],
+  "map_record": {
+   "camera": "C0364",
+   "street": "Church Road",
+   "area_m2": 10.473,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 0.231,
+   "nearest_record": [
+    "SU_Building.shp",
+    724529
+   ],
+   "matches": []
+  },
+  "flight_record": {
+   "tile": "SU4210",
+   "flight": "P_13093",
+   "n": 48,
+   "building": 45,
+   "ground": 0,
+   "height": [
+    2.35,
+    2.41,
+    2.48
+   ],
+   "medianODN": 18.44,
+   "maxODN": 18.54
+  },
+  "mask_v16": {
+   "count": 43,
+   "solid": 43,
+   "road": 0
+  }
+ },
+ "way/809699499": {
+  "title": "Garage and garden room at 53 Church Road, Woolston",
+  "scope": "direct",
+  "plot": "0379",
+  "face": "Original local survey edge 0",
+  "url": "https://www.rightmove.co.uk/house-prices/details/7d7fabd3-bfbf-4c45-b508-08f6471b17bb",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/2b6b22fec/60574441/2b6b22fecb53761e7df5f3b91d271759_max_656x437.jpg",
+  "photo_sha256": "8fdfbec4445972268109baca03fcb9cc2dab38fcc151ee25c4d08c74d89e151a",
+  "secondary": "https://www.openstreetmap.org/way/809699499",
+  "anchor": "53, Church Road, Southampton SO19 9FR",
+  "author": "Public property archive via Rightmove and Environment Agency",
+  "era": "Historic sale imagery, EA 7 May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/e403b5832/60574441/e403b583203707ee5d867c35200a28de_max_656x437.jpg",
+   "https://media.rightmove.co.uk/dir/property-photo/9eb394738/60574441/9eb394738a9228b301d42ab229ddbc01_max_656x437.jpg",
+   "https://media.rightmove.co.uk/dir/property-photo/4e3d8c7ef/60574441/4e3d8c7efbe0e447233db67015050539_max_656x437.jpg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175768/260135",
+  "aerial_sha256": "0a94eae35592b90e4b932001e19e623e6c5c1ae2dc759ba6db6e903c8c3dab25",
+  "observed": "Double grey timber doors with dark straps, pointed gable and horizontal boards at left of the gravel drive. Reverse shows a glazed gable, grey decking and fence.",
+  "change": "Use a measured pitched roof, front straps, central latch and broad boarded leaves, rear glazing, deck edge and narrow gravel apron.",
+  "unknown": "Back windows partly obscured by garden seating. Check the interior division and rear deck depth.",
+  "rights": "Photographs and Esri imagery for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   801.23,
+   -321.803,
+   16.692
+  ],
+  "target": [
+   796.684,
+   -316.112,
+   16.181
+  ],
+  "fov": 58,
+  "style": "grey",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "0379",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   2.483,
+   -0.139,
+   0.383,
+   0,
+   0
+  ],
+  "map_record": {
+   "camera": "C0379",
+   "street": "Church Road",
+   "area_m2": 33.47,
+   "overlap_m2": 26.614,
+   "fraction": 0.79518,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    724534
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     724534,
+     26.614
+    ]
+   ]
+  },
+  "flight_record": {
+   "tile": "SU4210",
+   "flight": "P_13093",
+   "n": 161,
+   "building": 0,
+   "ground": 5,
+   "height": [
+    1.93,
+    2.17,
+    2.43
+   ],
+   "medianODN": 17.14,
+   "maxODN": 17.51
+  },
+  "mask_v16": {
+   "count": 133,
+   "solid": 133,
+   "road": 0
+  }
+ },
+ "way/809699507": {
+  "title": "Rear garden between 59 and 61 Church Road, Woolston",
+  "scope": "plan",
+  "plot": "0452",
+  "face": "Original local survey edge 1",
+  "url": "https://www.rightmove.co.uk/house-prices/details/701a7f4c-3492-4c6e-afb4-f6184ed33555",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/508a90441/125570429/508a904414d5b23ff744accfb8f06dca_max_656x437.jpg",
+  "photo_sha256": "bc2c46e1834d7cb8c6e14f06030c8258d1e712e08b3f8755db199f144c77c913",
+  "secondary": "https://www.openstreetmap.org/way/809699507",
+  "anchor": "61, Church Road, Southampton SO19 9FR",
+  "author": "Public property archive via Rightmove and Environment Agency",
+  "era": "Historic sale imagery, EA 7 May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175767/260135",
+  "aerial_sha256": "6fe6c244c48646d15753e83f9c420cfb0850df4d86f894c6a93dbfe92d84c0fb",
+  "observed": "The old shed outline is open in the 2024 survey. Paved and grass garden, red fence and trees in the sale photo. No overlap with the OS building layer.",
+  "change": "Remove the blanket extrusion and return the patch to ground level with a grass strip and path.",
+  "unknown": "Exact allocation between garden plots and path edge unresolved. Context or partial evidence only. Keep provisional.",
+  "rights": "Photographs and Esri imagery for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   818.132,
+   -287.342,
+   17.266
+  ],
+  "target": [
+   815.55,
+   -282.872,
+   15.339
+  ],
+  "fov": 68,
+  "style": "lawn",
+  "edge": 1,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "0452",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "map_record": {
+   "camera": "C0452",
+   "street": "Church Road",
+   "area_m2": 8.247,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 7.419,
+   "nearest_record": [
+    "SU_Building.shp",
+    724535
+   ],
+   "matches": []
+  },
+  "flight_record": {
+   "tile": "SU4210",
+   "flight": "P_13093",
+   "n": 28,
+   "building": 0,
+   "ground": 16,
+   "height": [
+    -0.04,
+    0.0,
+    0.02
+   ],
+   "medianODN": 15.3,
+   "maxODN": 15.33
+  },
+  "mask_v16": {
+   "count": 32,
+   "solid": 32,
+   "road": 0
+  },
+  "replacement_grid": {
+   "retire": 32,
+   "stamp": 0,
+   "road": 0
+  }
+ },
+ "way/810506906": {
+  "title": "Garden canopy at 13 Surrey Road, Church Road audit sector, Woolston",
+  "scope": "plan",
+  "plot": "0722",
+  "face": "Original local survey edge 3",
+  "url": "https://www.rightmove.co.uk/house-prices/details/a7df270c-e080-4208-9cfc-664d008c3783",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/43691557c/174439871/43691557c5f7aee335e5c5e9ceb94ca1_max_656x437.jpeg",
+  "photo_sha256": "f9bf9b2c1de71edbb306f441fa02e54f3503c2dbf1e04214e68076711049dca3",
+  "secondary": "https://www.openstreetmap.org/way/810506906",
+  "anchor": "13, Surrey Road, Southampton SO19 9ED",
+  "author": "Public property archive via Rightmove and Environment Agency",
+  "era": "Historic sale imagery, EA 7 May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/b88cafc9a/64540168/b88cafc9a08c97db3e85d237fec807c4_max_656x437.jpg",
+   "https://media.rightmove.co.uk/dir/property-photo/f84f289e9/149297006/f84f289e9ab75b1e979682288c5ebdcb_max_656x437.jpeg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175765/260136",
+  "aerial_sha256": "5271b89fcedde49d43fcfc2f752ef181d3d0a90f9296cd23b87a4bebbfb459b2",
+  "observed": "White frame with translucent sheet roof, rear brick wall, raised platform and red bench beyond the lawn. Ground and frame returns fill the old polygon. No enclosed room evident.",
+  "change": "Replace solid walls with white supports, translucent roof strips, timber-edged platform and a red slatted bench against the rear wall.",
+  "unknown": "Keep this private terrace masked. Mixed hardscape and roof returns prevent reliable full roof verification. Context or partial evidence only. Keep provisional.",
+  "rights": "Photographs and Esri imagery for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   851.625,
+   -180.114,
+   17.891
+  ],
+  "target": [
+   858.468,
+   -183.364,
+   17.444
+  ],
+  "fov": 54,
+  "style": "canopy",
+  "edge": 3,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "0722",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   2.445,
+   0,
+   0,
+   0,
+   0
+  ],
+  "map_record": {
+   "camera": "C0722",
+   "street": "Church Road",
+   "area_m2": 10.009,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 0.029,
+   "nearest_record": [
+    "SU_Building.shp",
+    724334
+   ],
+   "matches": []
+  },
+  "flight_record": {
+   "tile": "SU4210",
+   "flight": "P_13093",
+   "n": 38,
+   "building": 4,
+   "ground": 0,
+   "height": [
+    0.15,
+    0.27,
+    1.46
+   ],
+   "medianODN": 16.52,
+   "maxODN": 18.63
+  },
+  "mask_v16": {
+   "count": 41,
+   "solid": 41,
+   "road": 0
+  }
+ },
+ "way/94069824": {
+  "title": "Woolston Centre, Church Road, Woolston",
+  "scope": "plan",
+  "plot": "0736",
+  "face": "Original local survey edge 6",
+  "url": "https://www.rightmove.co.uk/house-prices/details/a7df270c-e080-4208-9cfc-664d008c3783",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/43691557c/174439871/43691557c5f7aee335e5c5e9ceb94ca1_max_656x437.jpeg",
+  "photo_sha256": "f9bf9b2c1de71edbb306f441fa02e54f3503c2dbf1e04214e68076711049dca3",
+  "secondary": "https://www.openstreetmap.org/way/94069824",
+  "anchor": "13, Surrey Road, Southampton SO19 9ED",
+  "author": "Public property archive via Rightmove and Environment Agency",
+  "era": "Historic sale imagery, EA 7 May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/ba291b4f0/99721457/ba291b4f0ae2a1bdfcf285023cc75ddc_max_656x437.jpg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175765/260137",
+  "aerial_sha256": "47eac60c00e488b1e8de3ae4348a2b6584c0bd1e2429286c70c7b24e0d78dd61",
+  "observed": "Ofsted identifies the childcare site. The 2024 surface is a flat perimeter roof with a narrow raised mono-pitch light strip. Aerial shows an enclosed garden west of the block and trees at the street edge. Nearby photos show the rear plot walls.",
+  "change": "Set a separate roof light over a low classroom range. Follow the entrance steps in the plan and add a door pair, low casements and garden-side gate.",
+  "unknown": "The adjacent photo is context for the fence only. Finish, glazing and entrance allocation unverified. Avoid operator branding. Context or partial evidence only. Keep provisional.",
+  "rights": "Photographs and Esri imagery for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   910.21,
+   -189.064,
+   18.915
+  ],
+  "target": [
+   894.144,
+   -183.179,
+   18.995
+  ],
+  "fov": 78,
+  "style": "nursery",
+  "edge": 6,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "0736",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   3.247,
+   0,
+   0,
+   0,
+   0
+  ],
+  "map_record": {
+   "camera": "C0736",
+   "street": "Church Road",
+   "area_m2": 205.203,
+   "overlap_m2": 155.67,
+   "fraction": 0.75861,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    724281
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     724281,
+     155.67
+    ]
+   ]
+  },
+  "flight_record": {
+   "tile": "SU4210",
+   "flight": "P_13093",
+   "n": 787,
+   "building": 668,
+   "ground": 41,
+   "height": [
+    1.0,
+    3.25,
+    4.43
+   ],
+   "medianODN": 19.95,
+   "maxODN": 21.85
+  },
+  "mask_v16": {
+   "count": 820,
+   "solid": 820,
+   "road": 0
+  },
+  "occupant_source": "https://reports.ofsted.gov.uk/provider/16/2736142"
+ },
+ "way/810496704": {
+  "title": "Garage off the 73 Church Road side drive, Woolston",
+  "scope": "plan",
+  "plot": "1012",
+  "face": "Original local survey edge 1",
+  "url": "https://www.rightmove.co.uk/house-prices/details/f4505e88-158f-403e-bc52-c5c3bea0a4b1",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/89f464ab2/139470584/89f464ab2f899a1fb6bed80a72413ebb_max_656x437.jpeg",
+  "photo_sha256": "b83e7577524a2d9e4d3abc683817639869251a28361a1cf5c0399e8a382ba5f4",
+  "secondary": "https://www.openstreetmap.org/way/810496704",
+  "anchor": "71b, Church Road, Southampton SO19 9FU",
+  "author": "Public property archive via Rightmove and Environment Agency",
+  "era": "Historic sale imagery, EA 7 May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/4db490da6/131226449/4db490da69ca4480366b607f784726a4_max_656x437.jpeg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175763/260137",
+  "aerial_sha256": "816a00343a9614f77a7b2b59a2dd0236070352950c088c4e94a412bd74e2c8e8",
+  "observed": "Concrete lane and pale side-return walls by the neighbouring garages. The subject outline abuts the house, stepped at the back. Narrow roof slopes laterally.",
+  "change": "Preserve the stepped footprint, place a white framed door facing the drive and follow the shallow grade.",
+  "unknown": "Adjoining lane reference only. Confirm shutter, conversion status and side finish. Context or partial evidence only. Keep provisional.",
+  "rights": "Photographs and Esri imagery for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   923.53,
+   -94.649,
+   16.429
+  ],
+  "target": [
+   918.455,
+   -92.953,
+   15.818
+  ],
+  "fov": 68,
+  "style": "plain",
+  "edge": 1,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "1012",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   2.565,
+   0.085,
+   0.013,
+   0,
+   0
+  ],
+  "map_record": {
+   "camera": "C1012",
+   "street": "Church Road",
+   "area_m2": 19.557,
+   "overlap_m2": 14.894,
+   "fraction": 0.76159,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    724287
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     724287,
+     14.894
+    ]
+   ]
+  },
+  "flight_record": {
+   "tile": "SU4210",
+   "flight": "P_13093",
+   "n": 58,
+   "building": 55,
+   "ground": 2,
+   "height": [
+    2.48,
+    2.54,
+    2.64
+   ],
+   "medianODN": 17.04,
+   "maxODN": 17.19
+  },
+  "mask_v16": {
+   "count": 78,
+   "solid": 78,
+   "road": 0
+  }
+ },
+ "way/810306433": {
+  "title": "Garage on the left drive at 124 Church Road, Woolston",
+  "scope": "direct",
+  "plot": "1043",
+  "face": "Original local survey edge 0",
+  "url": "https://www.rightmove.co.uk/house-prices/details/233669ce-32b7-4b80-a348-b83ddcd13896",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/ec0492554/53654453/ec04925542efe5cfb394c92ef7f4b8a6_max_656x437.jpg",
+  "photo_sha256": "21c0a13ba6f746f00d495a77e75fd3902d5fb4d541a6b97e775c973fec63b42c",
+  "secondary": "https://www.openstreetmap.org/way/810306433",
+  "anchor": "124, Church Road, Southampton SO19 9FX",
+  "author": "Public property archive via Rightmove and Environment Agency",
+  "era": "Historic sale imagery, EA 7 May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/d97c02e43/53654453/d97c02e43317c7732c55a0af7f6059ab_max_656x437.jpg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175763/260138",
+  "aerial_sha256": "75567a3fe18d257c1bb8e4b950d370dcf9352417002a2a6155b8df91bc508101",
+  "observed": "Black door set between broad pale piers and a deep white fascia up the rising drive. A short low white wall and open gravel front garden separate the drives.",
+  "change": "Place a matte dark leaf beneath the white header and step the threshold into the slope.",
+  "unknown": "The camera is offset toward the drive. Confirm rear finish and ownership at the shared boundary.",
+  "rights": "Photographs and Esri imagery for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   946.257,
+   -75.52,
+   18.401
+  ],
+  "target": [
+   952.807,
+   -76.739,
+   18.023
+  ],
+  "fov": 53,
+  "style": "black",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "1043",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   2.707,
+   0.085,
+   0.002,
+   0,
+   0
+  ],
+  "map_record": {
+   "camera": "C1043",
+   "street": "Church Road",
+   "area_m2": 20.102,
+   "overlap_m2": 13.104,
+   "fraction": 0.65187,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    724297
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     724297,
+     13.104
+    ]
+   ]
+  },
+  "flight_record": {
+   "tile": "SU4210",
+   "flight": "P_13093",
+   "n": 62,
+   "building": 53,
+   "ground": 0,
+   "height": [
+    2.63,
+    2.69,
+    2.9
+   ],
+   "medianODN": 19.42,
+   "maxODN": 19.98
+  },
+  "mask_v16": {
+   "count": 81,
+   "solid": 81,
+   "road": 0
+  }
+ },
+ "way/810496694": {
+  "title": "81 Church Road successor to former workshop, Woolston",
+  "scope": "plan",
+  "plot": "1129",
+  "face": "Original local survey edge 1",
+  "url": "https://www.rightmove.co.uk/house-prices/details/f3ad82b8-f298-494c-8839-441374e89692",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/20f7b7b05/142696922/20f7b7b05221d5f81c0f61bffbb85663_max_656x437.jpg",
+  "photo_sha256": "a561c13de0cb858315baf45f5b05474de3469f5c23de51f11f4ec5b5308532ca",
+  "secondary": "https://www.openstreetmap.org/way/810496694",
+  "anchor": "79, Church Road, Southampton SO19 9FU",
+  "author": "Public property archive via Rightmove and Environment Agency",
+  "era": "Historic sale imagery, EA 7 May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/5fe6db981/121748789/5fe6db981e4e3e854d14b6a1b74ca3fc_max_656x437.jpg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175762/260138",
+  "aerial_sha256": "85dc878282524c80feed89fdfdd26ce77d78656ae5f9599e7f29d0d87b4bd7d8",
+  "observed": "The neighbour photo records the old industrial gable. A sale in October 2023 records a detached home. The 2024 inset flight records 428 ground and 302 building points. A new hipped roof and shallow rear return occupy the east of the old parcel. OS overlap with the former unit is only 39.1 percent.",
+  "change": "Retire the large former envelope and add the two-level replacement with a stepped roof, hip returns and garden. Derive the smaller footprint from May 2024 returns independently of the OS check.",
+  "unknown": "Historical photo predates replacement. Door, colours and bay arrangement unresolved. Compare against a new street photograph before reassessment. Former roof raster obsolete. Context or partial evidence only. Keep provisional.",
+  "rights": "Photographs and Esri imagery for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   956.813,
+   -29.67,
+   19.721
+  ],
+  "target": [
+   943.528,
+   -28.352,
+   21.016
+  ],
+  "fov": 72,
+  "style": "replacement",
+  "edge": 1,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "1129",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   7.361,
+   0,
+   0,
+   0,
+   0
+  ],
+  "map_record": {
+   "camera": "C1129",
+   "street": "Church Road",
+   "area_m2": 213.384,
+   "overlap_m2": 83.43,
+   "fraction": 0.39099,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    724295
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     724295,
+     83.43
+    ]
+   ]
+  },
+  "flight_record": {
+   "tile": "SU4210",
+   "flight": "P_13093",
+   "n": 791,
+   "building": 302,
+   "ground": 428,
+   "height": [
+    -0.12,
+    0.05,
+    6.71
+   ],
+   "medianODN": 17.52,
+   "maxODN": 28.27
+  },
+  "mask_v16": {
+   "count": 854,
+   "solid": 854,
+   "road": 0
+  },
+  "industrial_history": "https://acp.planninginspectorate.gov.uk/ViewDocument.aspx?fileid=44682931",
+  "sale_record": "https://www.homipi.co.uk/property/southampton/woolston/so19-9fu/81-church-road/",
+  "replacement_outline_enu": [
+   [
+    943.099,
+    -32.842
+   ],
+   [
+    944.043,
+    -29.397
+   ],
+   [
+    943.533,
+    -29.257
+   ],
+   [
+    945.016,
+    -23.846
+   ],
+   [
+    939.077,
+    -22.219
+   ],
+   [
+    938.405,
+    -24.671
+   ],
+   [
+    936.235,
+    -24.076
+   ],
+   [
+    934.48,
+    -30.48
+   ]
+  ],
+  "replacement_grid": {
+   "retire": 854,
+   "stamp": 293,
+   "road": 0
+  }
+ },
+ "way/810496700": {
+  "title": "Narrow garage between Church and Obelisk Road, Woolston",
+  "scope": "plan",
+  "plot": "1144",
+  "face": "Original local survey edge 1",
+  "url": "https://www.rightmove.co.uk/house-prices/details/f3ad82b8-f298-494c-8839-441374e89692",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/20f7b7b05/142696922/20f7b7b05221d5f81c0f61bffbb85663_max_656x437.jpg",
+  "photo_sha256": "a561c13de0cb858315baf45f5b05474de3469f5c23de51f11f4ec5b5308532ca",
+  "secondary": "https://www.openstreetmap.org/way/810496700",
+  "anchor": "79, Church Road, Southampton SO19 9FU",
+  "author": "Public property archive via Rightmove and Environment Agency",
+  "era": "Historic sale imagery, EA 7 May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175762/260138",
+  "aerial_sha256": "85dc878282524c80feed89fdfdd26ce77d78656ae5f9599e7f29d0d87b4bd7d8",
+  "observed": "Low roof beside the former industrial site. The entire inset survey is classified as building with a median at 2.49 m. The image shows the old industrial elevation farther along the lane.",
+  "change": "Keep a separate short garage with near-horizontal felt roof and narrow dark door.",
+  "unknown": "No 2026 OS overlap. Verify whether this small volume survived the later changes to the main plot. Context or partial evidence only. Keep provisional.",
+  "rights": "Photographs and Esri imagery for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   948.39,
+   -21.046,
+   19.463
+  ],
+  "target": [
+   942.945,
+   -20.139,
+   19.157
+  ],
+  "fov": 68,
+  "style": "plain",
+  "edge": 1,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "1144",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   2.475,
+   0.011,
+   0.005,
+   0,
+   0
+  ],
+  "map_record": {
+   "camera": "C1144",
+   "street": "Church Road",
+   "area_m2": 21.973,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 1.461,
+   "nearest_record": [
+    "SU_Building.shp",
+    724295
+   ],
+   "matches": []
+  },
+  "flight_record": {
+   "tile": "SU4210",
+   "flight": "P_13093",
+   "n": 65,
+   "building": 65,
+   "ground": 0,
+   "height": [
+    2.47,
+    2.49,
+    2.51
+   ],
+   "medianODN": 20.31,
+   "maxODN": 20.34
+  },
+  "mask_v16": {
+   "count": 87,
+   "solid": 87,
+   "road": 0
+  }
+ },
+ "way/760501739": {
+  "title": "Bridge View, 15 Defender Road, Peartree",
+  "scope": "plan",
+  "plot": "2381",
+  "face": "Original local survey edge 0",
+  "url": "https://www.rightmove.co.uk/house-prices/details/9a656d61-2a54-4632-9fbf-970e657b4995",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/0043aecc2/120345221/0043aecc2099b948dceaf52c94e50774_max_656x437.jpg",
+  "photo_sha256": "a1708404f4f356442454dc281ba2df9d4dd38d42197695656a6597ad6d9c334d",
+  "secondary": "https://www.openstreetmap.org/way/760501739",
+  "anchor": "16, Defender Road, Southampton SO19 7GH",
+  "author": "Public property archive via Rightmove and Environment Agency",
+  "era": "Historic sale imagery, EA 7 May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/6ea61ca9e/120345221/6ea61ca9ed9eb8aaf4b1f700bd3c51a8_max_656x437.jpg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175751/260135",
+  "aerial_sha256": "d9095f703dadb58675fee1e9cd6890c00c14d727208c5271c1c7b4ba45d85966",
+  "observed": "Photograph down to the junction and low houses across the green. The aerial shows two angled wings by the rail line. The survey separates a taller hipped centre from the lower south and eastern ranges. A narrow connector lies between them.",
+  "change": "Replace the uniform apartment extrusion with stepped hips, a two-storey western section, low wings and a link. Use individual bay windows and a path up to the front.",
+  "unknown": "Photograph is distant. Facing material, entrance position, exact wing allocation between 15 and neighbouring offices, and window rhythm need a closer view. Context or partial evidence only. Keep provisional.",
+  "rights": "Photographs and Esri imagery for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   822.414,
+   494.833,
+   22.436
+  ],
+  "target": [
+   808.597,
+   478.07,
+   22.782
+  ],
+  "fov": 74,
+  "style": "bridge",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "2381",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   7.334,
+   0,
+   0,
+   0,
+   0
+  ],
+  "map_record": {
+   "camera": "C2381",
+   "street": "Defender Road",
+   "area_m2": 423.888,
+   "overlap_m2": 336.488,
+   "fraction": 0.79381,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    723503
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     723503,
+     336.488
+    ]
+   ]
+  },
+  "flight_record": {
+   "tile": "SU4210",
+   "flight": "P_13093",
+   "n": 1666,
+   "building": 1525,
+   "ground": 32,
+   "height": [
+    2.51,
+    3.71,
+    6.06
+   ],
+   "medianODN": 23.27,
+   "maxODN": 28.4
+  },
+  "mask_v16": {
+   "count": 1697,
+   "solid": 1697,
+   "road": 0
+  },
+  "site_record": "https://www.bricksandlogic.co.uk/place/building/bridge-view-defender-road-southampton-so19",
+  "planning": "https://planindex.co.uk/planning-applications/southampton/21-00538-ful"
+ },
+ "way/760501754": {
+  "title": "Pitched store behind 6 Defender Walk, Peartree",
+  "scope": "plan",
+  "plot": "2402",
+  "face": "Original local survey edge 0",
+  "url": "https://www.rightmove.co.uk/house-prices/details/aeae16b4-5630-4b6e-ab49-98dcd87ace57",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/9681e81c5/50443095/9681e81c57a489d372ca385e5d1e74aa_max_656x437.jpg",
+  "photo_sha256": "8954ccaa7af7312f5177532fe900142b9d5e1581985bd646f12c8e66f45a004e",
+  "secondary": "https://www.openstreetmap.org/way/760501754",
+  "anchor": "18, Defender Road, Southampton SO19 7GH",
+  "author": "Public property archive via Rightmove and Environment Agency",
+  "era": "Historic sale imagery, EA 7 May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175751/260136",
+  "aerial_sha256": "31064402355f5446529a2cb805c329303b701341d012ca7e3fedadaac720fa91",
+  "observed": "Square outbuilding on the western edge of the short garden. A short asymmetric ridge is well defined. Nearby examples have pale walls and dark leaves.",
+  "change": "Rebuild with measured off-centre peak and a boarded garden entrance.",
+  "unknown": "The Defender Road audit sector includes Defender Walk. Door and roof finish unresolved. Context or partial evidence only. Keep provisional.",
+  "rights": "Photographs and Esri imagery for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   823.434,
+   479.338,
+   20.518
+  ],
+  "target": [
+   828.365,
+   480.676,
+   19.617
+  ],
+  "fov": 72,
+  "style": "pitched",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "2402",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   2.938,
+   0.303,
+   0.279,
+   0,
+   0
+  ],
+  "map_record": {
+   "camera": "C2402",
+   "street": "Defender Road",
+   "area_m2": 15.917,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 0.951,
+   "nearest_record": [
+    "SU_Building.shp",
+    723508
+   ],
+   "matches": []
+  },
+  "flight_record": {
+   "tile": "SU4210",
+   "flight": "P_13093",
+   "n": 46,
+   "building": 45,
+   "ground": 0,
+   "height": [
+    2.53,
+    2.69,
+    2.88
+   ],
+   "medianODN": 20.88,
+   "maxODN": 21.19
+  },
+  "mask_v16": {
+   "count": 62,
+   "solid": 62,
+   "road": 0
+  }
+ },
+ "way/760501755": {
+  "title": "Rear structure behind 7 Defender Walk, Peartree",
+  "scope": "plan",
+  "plot": "2417",
+  "face": "Original local survey edge 2",
+  "url": "https://www.rightmove.co.uk/house-prices/details/aeae16b4-5630-4b6e-ab49-98dcd87ace57",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/9681e81c5/50443095/9681e81c57a489d372ca385e5d1e74aa_max_656x437.jpg",
+  "photo_sha256": "8954ccaa7af7312f5177532fe900142b9d5e1581985bd646f12c8e66f45a004e",
+  "secondary": "https://www.openstreetmap.org/way/760501755",
+  "anchor": "18, Defender Road, Southampton SO19 7GH",
+  "author": "Public property archive via Rightmove and Environment Agency",
+  "era": "Historic sale imagery, EA 7 May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175751/260136",
+  "aerial_sha256": "31064402355f5446529a2cb805c329303b701341d012ca7e3fedadaac720fa91",
+  "observed": "Deep oblong with strong crossfall. Returns above the western edge are mixed with vegetation. OS confirms most of the plan.",
+  "change": "Use a crossfall measured from the low returns. Add a recessed pale head and timber opening.",
+  "unknown": "High points at the boundary need a ground view. Use and finish estimated. Context or partial evidence only. Keep provisional.",
+  "rights": "Photographs and Esri imagery for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   831.064,
+   485.085,
+   20.652
+  ],
+  "target": [
+   826.714,
+   484.265,
+   20.303
+  ],
+  "fov": 76,
+  "style": "mono",
+  "edge": 2,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "2417",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   3.146,
+   -0.258,
+   -0.001,
+   0,
+   0
+  ],
+  "map_record": {
+   "camera": "C2417",
+   "street": "Defender Road",
+   "area_m2": 29.624,
+   "overlap_m2": 25.591,
+   "fraction": 0.86386,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    723508
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     723508,
+     25.591
+    ]
+   ]
+  },
+  "flight_record": {
+   "tile": "SU4210",
+   "flight": "P_13093",
+   "n": 83,
+   "building": 0,
+   "ground": 0,
+   "height": [
+    2.7,
+    3.02,
+    8.08
+   ],
+   "medianODN": 21.81,
+   "maxODN": 28.22
+  },
+  "mask_v16": {
+   "count": 122,
+   "solid": 122,
+   "road": 0
+  }
+ },
+ "way/760501792": {
+  "title": "Rear service return at 33 to 35 Bridge Road, Peartree",
+  "scope": "plan",
+  "plot": "2431",
+  "face": "Original local survey edge 2",
+  "url": "https://www.rightmove.co.uk/house-prices/details/a00c0e3c-2f45-4786-99ca-089ffc10283f",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/51a075500/13732324/51a075500484d38c4086b169ab6f882b_max_656x437.jpg",
+  "photo_sha256": "24e13573093235078de83f1e541a31ddf9c8af256cccf48e757e7b69a81e299b",
+  "secondary": "https://www.openstreetmap.org/way/760501792",
+  "anchor": "33a-35, Bridge Road, Southampton SO19 7GP",
+  "author": "Public property archive via Rightmove and Environment Agency",
+  "era": "Historic sale imagery, EA 7 May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175751/260137",
+  "aerial_sha256": "a98b47213c4551acc82f503a20f6f85c0bc7261ae158e7c95c6d67af74293d8f",
+  "observed": "Commercial red brick and cream trim facing the main road. Surveyed small service unit behind the facade has a shallow crossfall.",
+  "change": "Set a low masonry service return with cream trim and a single opening.",
+  "unknown": "Commercial facade photo gives context only. Entrance direction, exact use and wall finish unknown. Context or partial evidence only. Keep provisional.",
+  "rights": "Photographs and Esri imagery for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   886.905,
+   489.464,
+   18.304
+  ],
+  "target": [
+   883.609,
+   490.131,
+   17.062
+  ],
+  "fov": 82,
+  "style": "plain",
+  "edge": 2,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "2431",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   2.453,
+   -0.046,
+   -0.011,
+   0,
+   0
+  ],
+  "map_record": {
+   "camera": "C2431",
+   "street": "Defender Road",
+   "area_m2": 14.24,
+   "overlap_m2": 1.132,
+   "fraction": 0.07952,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    723512
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     723512,
+     1.132
+    ]
+   ]
+  },
+  "flight_record": {
+   "tile": "SU4210",
+   "flight": "P_13093",
+   "n": 40,
+   "building": 0,
+   "ground": 0,
+   "height": [
+    2.27,
+    2.43,
+    2.51
+   ],
+   "medianODN": 18.17,
+   "maxODN": 18.28
+  },
+  "mask_v16": {
+   "count": 58,
+   "solid": 58,
+   "road": 0
+  }
+ },
+ "way/760501793": {
+  "title": "Service range by the rear of 33 to 35 Bridge Road, Peartree",
+  "scope": "plan",
+  "plot": "2436",
+  "face": "Original local survey edge 2",
+  "url": "https://www.rightmove.co.uk/house-prices/details/a00c0e3c-2f45-4786-99ca-089ffc10283f",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/51a075500/13732324/51a075500484d38c4086b169ab6f882b_max_656x437.jpg",
+  "photo_sha256": "24e13573093235078de83f1e541a31ddf9c8af256cccf48e757e7b69a81e299b",
+  "secondary": "https://www.openstreetmap.org/way/760501793",
+  "anchor": "33a-35, Bridge Road, Southampton SO19 7GP",
+  "author": "Public property archive via Rightmove and Environment Agency",
+  "era": "Historic sale imagery, EA 7 May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175751/260137",
+  "aerial_sha256": "a98b47213c4551acc82f503a20f6f85c0bc7261ae158e7c95c6d67af74293d8f",
+  "observed": "Long, almost fully OS-matched shed with notched end. An open yard separates it from the Bridge Road offices. Roof returns rise toward the green.",
+  "change": "Build the long masonry strip and its narrow end, shallow pitch and three separate service panels.",
+  "unknown": "The frontage is photographed. The rear fenestration, door count and likely finish remain provisional. Context or partial evidence only. Keep provisional.",
+  "rights": "Photographs and Esri imagery for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   877.724,
+   483.299,
+   19.312
+  ],
+  "target": [
+   873.015,
+   489.691,
+   17.957
+  ],
+  "fov": 97,
+  "style": "range",
+  "edge": 2,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "2436",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   2.595,
+   -0.04,
+   0.147,
+   0,
+   0
+  ],
+  "map_record": {
+   "camera": "C2436",
+   "street": "Defender Road",
+   "area_m2": 74.464,
+   "overlap_m2": 72.17,
+   "fraction": 0.96918,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    723509
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     723509,
+     72.17
+    ]
+   ]
+  },
+  "flight_record": {
+   "tile": "SU4210",
+   "flight": "P_13093",
+   "n": 276,
+   "building": 249,
+   "ground": 4,
+   "height": [
+    2.58,
+    2.9,
+    3.5
+   ],
+   "medianODN": 19.34,
+   "maxODN": 24.28
+  },
+  "mask_v16": {
+   "count": 298,
+   "solid": 298,
+   "road": 0
+  }
+ },
+ "way/760501756": {
+  "title": "Narrow return behind 8 Defender Road, Peartree",
+  "scope": "plan",
+  "plot": "2440",
+  "face": "Original local survey edge 2",
+  "url": "https://www.rightmove.co.uk/house-prices/details/9a656d61-2a54-4632-9fbf-970e657b4995",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/18210031e/120345221/18210031e237d7d4d8e9ea54c4672a3b_max_656x437.jpg",
+  "photo_sha256": "6483bc6ab177e8a6c24716060bdcc7848d3ac06cbedac91863e2fa7204de74e3",
+  "secondary": "https://www.openstreetmap.org/way/760501756",
+  "anchor": "16, Defender Road, Southampton SO19 7GH",
+  "author": "Public property archive via Rightmove and Environment Agency",
+  "era": "Historic sale imagery, EA 7 May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175751/260136",
+  "aerial_sha256": "31064402355f5446529a2cb805c329303b701341d012ca7e3fedadaac720fa91",
+  "observed": "Very narrow fenced strip with roof rising toward the north. Mixed walls and garden sheds by the street junction.",
+  "change": "Low lean-to, muted cream boards and dark opening facing the garden.",
+  "unknown": "Reference from opposite gardens. Mixed upper returns and fence obscure the precise envelope. Context or partial evidence only. Keep provisional.",
+  "rights": "Photographs and Esri imagery for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   829.498,
+   488.83,
+   20.653
+  ],
+  "target": [
+   829.117,
+   493.231,
+   19.994
+  ],
+  "fov": 77,
+  "style": "mono",
+  "edge": 2,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "2440",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   2.102,
+   -0.008,
+   0.308,
+   0,
+   0
+  ],
+  "map_record": {
+   "camera": "C2440",
+   "street": "Defender Road",
+   "area_m2": 11.077,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 0.955,
+   "nearest_record": [
+    "SU_Building.shp",
+    723505
+   ],
+   "matches": []
+  },
+  "flight_record": {
+   "tile": "SU4210",
+   "flight": "P_13093",
+   "n": 26,
+   "building": 0,
+   "ground": 2,
+   "height": [
+    1.2,
+    2.34,
+    2.5
+   ],
+   "medianODN": 21.07,
+   "maxODN": 21.33
+  },
+  "mask_v16": {
+   "count": 44,
+   "solid": 44,
+   "road": 0
+  }
+ },
+ "way/760258647": {
+  "title": "Strip alongside 14 Defender Road, Peartree",
+  "scope": "plan",
+  "plot": "2466",
+  "face": "Original local survey edge 1",
+  "url": "https://www.rightmove.co.uk/house-prices/details/9a656d61-2a54-4632-9fbf-970e657b4995",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/0043aecc2/120345221/0043aecc2099b948dceaf52c94e50774_max_656x437.jpg",
+  "photo_sha256": "a1708404f4f356442454dc281ba2df9d4dd38d42197695656a6597ad6d9c334d",
+  "secondary": "https://www.openstreetmap.org/way/760258647",
+  "anchor": "16, Defender Road, Southampton SO19 7GH",
+  "author": "Public property archive via Rightmove and Environment Agency",
+  "era": "Historic sale imagery, EA 7 May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/18210031e/120345221/18210031e237d7d4d8e9ea54c4672a3b_max_656x437.jpg",
+   "https://media.rightmove.co.uk/dir/property-photo/9681e81c5/50443095/9681e81c57a489d372ca385e5d1e74aa_max_656x437.jpg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175750/260136",
+  "aerial_sha256": "c8f527cc69b0f7d336ae944d477d9acd69e48973e4f0efd4fc7b8952c04ded65",
+  "observed": "The numbered bin and gate locate the high pale wall along the garden edge. A sloping return drops to the garden. The survey includes tall tree points up to ten metres above grade.",
+  "change": "Follow the lower crossfall and blank rendered street wall, with a garden-side timber leaf and rainwater drain.",
+  "unknown": "The building is partly screened by trees. Only four old grid cells. Do not use canopy heights as a second floor. Context or partial evidence only. Keep provisional.",
+  "rights": "Photographs and Esri imagery for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   820.735,
+   509.831,
+   22.332
+  ],
+  "target": [
+   824.711,
+   515.696,
+   22.016
+  ],
+  "fov": 68,
+  "style": "side",
+  "edge": 1,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "2466",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   2.829,
+   0.002,
+   -0.287,
+   0,
+   0
+  ],
+  "map_record": {
+   "camera": "C2466",
+   "street": "Defender Road",
+   "area_m2": 8.972,
+   "overlap_m2": 1.626,
+   "fraction": 0.18123,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    723515
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     723515,
+     1.626
+    ]
+   ]
+  },
+  "flight_record": {
+   "tile": "SU4210",
+   "flight": "P_13093",
+   "n": 19,
+   "building": 0,
+   "ground": 0,
+   "height": [
+    2.41,
+    2.57,
+    9.04
+   ],
+   "medianODN": 23.02,
+   "maxODN": 30.9
+  },
+  "mask_v16": {
+   "count": 32,
+   "solid": 32,
+   "road": 0
+  }
+ },
+ "way/760258645": {
+  "title": "Store at the end of 20 Defender Road yard, Peartree",
+  "scope": "plan",
+  "plot": "2541",
+  "face": "Original local survey edge 0",
+  "url": "https://www.rightmove.co.uk/house-prices/details/d7f74433-9e7e-41cd-a836-fafa12ed93bc",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/67fec1389/90669393/67fec138947d596905bd70ef5d370cde_max_656x437.jpeg",
+  "photo_sha256": "47fa336bdba59e348bab01da6a00f094f0b51a1ef74afd8efdf89c707f7d6d78",
+  "secondary": "https://www.openstreetmap.org/way/760258645",
+  "anchor": "20, Defender Road, Southampton SO19 7GH",
+  "author": "Public property archive via Rightmove and Environment Agency",
+  "era": "Historic sale imagery, EA 7 May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/21b8e5920/90669393/21b8e592076e1163666d62ba26f203a9_max_656x437.jpeg",
+   "https://media.rightmove.co.uk/dir/property-photo/a20ede000/90669393/a20ede000b4b6b09d30bdb953d5071ff_max_656x437.jpeg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175750/260136",
+  "aerial_sha256": "c8f527cc69b0f7d336ae944d477d9acd69e48973e4f0efd4fc7b8952c04ded65",
+  "observed": "Off-white masonry storage wall crossed by a timber door, corrugated edge cap, blue water butt and a yellow brick planter opposite the glazed rear extension. Survey gives a low crossfall.",
+  "change": "Use the measured roof, rendered front, dark double leaf and stepped planter against the paved yard.",
+  "unknown": "Image shows the wall only. Confirm whether the door opens to a storage room or passage and check the roof extent. Context or partial evidence only. Keep provisional.",
+  "rights": "Photographs and Esri imagery for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   822.23,
+   542.473,
+   22.539
+  ],
+  "target": [
+   826.637,
+   542.402,
+   22.035
+  ],
+  "fov": 63,
+  "style": "court",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "2541",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   2.369,
+   -0.058,
+   -0.003,
+   0,
+   0
+  ],
+  "map_record": {
+   "camera": "C2541",
+   "street": "Defender Road",
+   "area_m2": 20.228,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 2.561,
+   "nearest_record": [
+    "SU_Building.shp",
+    723515
+   ],
+   "matches": []
+  },
+  "flight_record": {
+   "tile": "SU4210",
+   "flight": "P_13093",
+   "n": 71,
+   "building": 70,
+   "ground": 1,
+   "height": [
+    2.3,
+    2.35,
+    2.44
+   ],
+   "medianODN": 23.16,
+   "maxODN": 23.28
+  },
+  "mask_v16": {
+   "count": 79,
+   "solid": 79,
+   "road": 0
+  }
+ },
+ "way/760026687": {
+  "title": "White store beside the garden at 52 Defender Road, Peartree",
+  "scope": "direct",
+  "plot": "2983",
+  "face": "Original local survey edge 2",
+  "url": "https://www.rightmove.co.uk/house-prices/details/abe4d83a-4df7-4500-92d9-aa81abd62138",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/7d9561243/95320116/7d9561243b92a509352279f001348e07_max_656x437.jpeg",
+  "photo_sha256": "7c7f4e12af39a211ac7713ff820ac0ecd2b457f1fb86fe19d0854950fdf4c80f",
+  "secondary": "https://www.openstreetmap.org/way/760026687",
+  "anchor": "52, Defender Road, Southampton SO19 7GW",
+  "author": "Public property archive via Rightmove and Environment Agency",
+  "era": "Historic sale imagery, EA 7 May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/910fa73d0/95320116/910fa73d03315914580ab4d5c088e34f_max_656x437.jpeg",
+   "https://media.rightmove.co.uk/dir/property-photo/c36671a92/95320116/c36671a9289446a2d7e98e4d0be52b87_max_656x437.jpeg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175747/260136",
+  "aerial_sha256": "ef1b5030ff8811d1bdd5a4a27872a4fae0d52f63c1d8e3e79251bb27990db211",
+  "observed": "Thin pale side shed, high at the garden boundary and falling toward the lawn. Single high end light and pipe. Second view shows dark boarded leaf, high side panel, white door and bell lamp on the long wall.",
+  "change": "Build to the actual crossfall, add a pair of garden openings, narrow end light, eaves pipe and dark timber lower trim.",
+  "unknown": "Behind other low garden buildings. No interior model. Exact opening spacing and roof material need checking.",
+  "rights": "Photographs and Esri imagery for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   861.12,
+   687.642,
+   24.756
+  ],
+  "target": [
+   856.862,
+   690.933,
+   24.048
+  ],
+  "fov": 71,
+  "style": "split",
+  "edge": 2,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "2983",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   2.318,
+   0.265,
+   -0.007,
+   0,
+   0
+  ],
+  "map_record": {
+   "camera": "C2983",
+   "street": "Defender Road",
+   "area_m2": 10.964,
+   "overlap_m2": 2.077,
+   "fraction": 0.18944,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    723426
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     723426,
+     2.077
+    ]
+   ]
+  },
+  "flight_record": {
+   "tile": "SU4210",
+   "flight": "P_13093",
+   "n": 34,
+   "building": 0,
+   "ground": 1,
+   "height": [
+    1.19,
+    2.28,
+    2.48
+   ],
+   "medianODN": 25.18,
+   "maxODN": 25.4
+  },
+  "mask_v16": {
+   "count": 43,
+   "solid": 43,
+   "road": 0
+  }
+ }
+}

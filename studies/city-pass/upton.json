@@ -1,0 +1,294 @@
+{
+ "way/1354229754": {
+  "title": "9-16 Upton Close",
+  "scope": "direct",
+  "plot": "0403",
+  "face": "Local edge 3",
+  "url": "https://www.rightmove.co.uk/house-prices/details/6c632193-e2c1-4d64-a220-4f5687625be1",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/f1c9c2ddc/82455516/f1c9c2ddc93c6e6fd4986f1b8dcf6748_max_656x437.jpg",
+  "photo_sha256": "b86183370f096ea06a18ad7df102b5f67c27e2e12064b09cbc0a2da2b2046ee0",
+  "secondary": "https://www.openstreetmap.org/way/1354229754",
+  "anchor": "12, Upton Close, Southampton SO19 9UZ",
+  "author": "Listing photographers via Rightmove",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/57a9d8f12/88900221/57a9d8f1273c74bb707cfdfeeb5cb946_max_656x437.jpeg",
+   "https://media.rightmove.co.uk/dir/property-photo/d76a289f2/156866270/d76a289f2ef97c605f6356f97cbd48d7_max_656x437.jpeg",
+   "https://media.rightmove.co.uk/dir/property-photo/efdc026e2/137694746/efdc026e2c9c42ba5be5fc30c4efcd72_max_656x437.jpg",
+   "https://media.rightmove.co.uk/dir/property-photo/b8146e7d0/90434439/b8146e7d0df17621e29b8bf4cd142ed4_max_656x437.jpeg",
+   "https://www.doogal.co.uk/UPRN?postcode=SO19%209UZ"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175767/260130",
+  "aerial_sha256": "a2762a407183a41833351ba77385d6713d844b89ed9cae22f37f91dbed157f65",
+  "observed": "Two modern brick terraces, each with eight houses, face each other across the parking court. Dark front doors directly under shallow glass balconies, alternate cream cladding, narrow upper lights, repeated perforated bin cupboards, hedges, low vertical railings, poles and large pavers. Light party coping against dark tiles.",
+  "change": "Face each numbered run towards the shared lane using sales pins and postcode points. Match the changes in cladding and frame handedness. Add the glass fronts, paired bin enclosures, gates, lamp posts and individual thresholds. Fit each ridge independently.",
+  "unknown": "Openings in unphotographed homes follow adjacent pairs. Rear garden doors, hedge height, lamp spacing and solar surfaces unresolved. Keep the surveyed wall outline. The centre of the measured ridge does not coincide with that outline.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   579.958,
+   -285.068,
+   10.281
+  ],
+  "target": [
+   571.63,
+   -299.268,
+   10.268
+  ],
+  "fov": 82,
+  "style": "upton",
+  "edge": 3,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "0403",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   8.312,
+   5.812,
+   0.626,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 1404,
+   "z_relative_percentiles_5_50_95": [
+    5.34,
+    6.915,
+    8.248
+   ]
+  },
+  "map_record": {
+   "camera": "C0403",
+   "street": "Upton Close",
+   "area_m2": 368.482,
+   "overlap_m2": 305.633,
+   "fraction": 0.82944,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    724799
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     724799,
+     305.633
+    ]
+   ]
+  },
+  "details": [
+   {
+    "listing": "https://www.rightmove.co.uk/house-prices/details/6c632193-e2c1-4d64-a220-4f5687625be1",
+    "address": "12, Upton Close, Southampton SO19 9UZ",
+    "pin": [
+     569.21,
+     -304.39
+    ],
+    "photo": "https://media.rightmove.co.uk/dir/property-photo/f1c9c2ddc/82455516/f1c9c2ddc93c6e6fd4986f1b8dcf6748_max_656x437.jpg",
+    "sha256": "b86183370f096ea06a18ad7df102b5f67c27e2e12064b09cbc0a2da2b2046ee0"
+   },
+   {
+    "listing": "https://www.rightmove.co.uk/house-prices/details/203cdd02-e07c-411a-887b-afe65eda4971",
+    "address": "13, Upton Close, Southampton SO19 9UZ",
+    "pin": [
+     565.68,
+     -303.31
+    ],
+    "photo": "https://media.rightmove.co.uk/dir/property-photo/57a9d8f12/88900221/57a9d8f1273c74bb707cfdfeeb5cb946_max_656x437.jpeg",
+    "sha256": "54c65f0bc69fcd68259bc237ddaf83a543edf0a8739eb37a6d5105b98f189ad9"
+   },
+   {
+    "listing": "https://www.rightmove.co.uk/house-prices/details/cf1e0740-a77b-43b7-8959-4e725fc54030",
+    "address": "14, Upton Close, Southampton SO19 9UZ",
+    "pin": [
+     561.45,
+     -301.12
+    ],
+    "photo": "https://media.rightmove.co.uk/dir/property-photo/d76a289f2/156866270/d76a289f2ef97c605f6356f97cbd48d7_max_656x437.jpeg",
+    "sha256": "6005ce89c50b7cae1d7da45e53e9461a958e9550cffa29b317d5060180e9a9d6"
+   },
+   {
+    "listing": "https://www.rightmove.co.uk/house-prices/details/b3854f25-9a6b-43a8-bddc-0e226bad3b02",
+    "address": "15, Upton Close, Southampton SO19 9UZ",
+    "pin": [
+     557.91,
+     -298.92
+    ],
+    "photo": "https://media.rightmove.co.uk/dir/property-photo/efdc026e2/137694746/efdc026e2c9c42ba5be5fc30c4efcd72_max_656x437.jpg",
+    "sha256": "4f08b3658f20399a03129c497b79432b6cc58bb6b4f17b08863bdb1b3ad85baf"
+   },
+   {
+    "listing": "https://www.rightmove.co.uk/house-prices/details/f2e0a616-f27b-48a8-858f-d0500f9251b8",
+    "address": "16, Upton Close, Southampton SO19 9UZ",
+    "pin": [
+     554.37,
+     -295.62
+    ],
+    "photo": "https://media.rightmove.co.uk/dir/property-photo/b8146e7d0/90434439/b8146e7d0df17621e29b8bf4cd142ed4_max_656x437.jpeg",
+    "sha256": "891d785d03087baf58969f22cd5f8ff65baea254ae994f4cd13d395da41da19f"
+   }
+  ],
+  "uprn_count": 9
+ },
+ "way/1354229753": {
+  "title": "1-8 Upton Close",
+  "scope": "direct",
+  "plot": "0470",
+  "face": "Local edge 1",
+  "url": "https://www.rightmove.co.uk/house-prices/details/6f344067-9d9a-46ff-a77f-b6d8f1eb905f",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/e7d2a534f/89150202/e7d2a534f4ee876a484e9d6fcfb8b006_max_656x437.jpeg",
+  "photo_sha256": "92b3844bafbee2ef2e9f24bb5dddd9469e4794d9011ea651dc3afe1bccd7191e",
+  "secondary": "https://www.openstreetmap.org/way/1354229753",
+  "anchor": "6, Upton Close, Southampton SO19 9UZ",
+  "author": "Listing photographers via Rightmove",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/7131ad11b/163677551/7131ad11b4372387648051c84e89c71b_max_656x437.jpeg",
+   "https://media.rightmove.co.uk/dir/property-photo/037e9f18a/110941403/037e9f18a7fb67256538abe31b0abc66_max_656x437.jpg",
+   "https://media.rightmove.co.uk/dir/property-photo/5d6363b61/90237862/5d6363b618e5a51e50d41ca8ddbd45a8_max_656x437.jpg",
+   "https://media.rightmove.co.uk/dir/property-photo/6ffecc315/100935956/6ffecc315096fd1c548a7f57eba4849b_max_656x437.jpg",
+   "https://media.rightmove.co.uk/dir/property-photo/234b6120b/113081582/234b6120be8aaa5274989e5c2002a8fc_max_656x437.jpg",
+   "https://media.rightmove.co.uk/dir/property-photo/c7fa98c83/117610865/c7fa98c83916412a6a9f1db32faac6af_max_656x437.jpg",
+   "https://www.doogal.co.uk/UPRN?postcode=SO19%209UZ"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175767/260130",
+  "aerial_sha256": "a2762a407183a41833351ba77385d6713d844b89ed9cae22f37f91dbed157f65",
+  "observed": "Two modern brick terraces, each with eight houses, face each other across the parking court. Dark front doors directly under shallow glass balconies, alternate cream cladding, narrow upper lights, repeated perforated bin cupboards, hedges, low vertical railings, poles and large pavers. Light party coping against dark tiles.",
+  "change": "Face each numbered run towards the shared lane using sales pins and postcode points. Match the changes in cladding and frame handedness. Add the glass fronts, paired bin enclosures, gates, lamp posts and individual thresholds. Fit each ridge independently.",
+  "unknown": "Openings in unphotographed homes follow adjacent pairs. Rear garden doors, hedge height, lamp spacing and solar surfaces unresolved. Keep the surveyed wall outline. The centre of the measured ridge does not coincide with that outline.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   580.773,
+   -296.258,
+   10.268
+  ],
+  "target": [
+   581.665,
+   -279.545,
+   10.341
+  ],
+  "fov": 82,
+  "style": "upton",
+  "edge": 1,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "0470",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   8.297,
+   4.342,
+   0.617,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 1601,
+   "z_relative_percentiles_5_50_95": [
+    0.94,
+    6.77,
+    8.2
+   ]
+  },
+  "map_record": {
+   "camera": "C0470",
+   "street": "Upton Close",
+   "area_m2": 368.614,
+   "overlap_m2": 345.395,
+   "fraction": 0.93701,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    724803
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     724803,
+     345.395
+    ]
+   ]
+  },
+  "details": [
+   {
+    "listing": "https://www.rightmove.co.uk/house-prices/details/6f344067-9d9a-46ff-a77f-b6d8f1eb905f",
+    "address": "6, Upton Close, Southampton SO19 9UZ",
+    "pin": [
+     588.69,
+     -278.65
+    ],
+    "photo": "https://media.rightmove.co.uk/dir/property-photo/e7d2a534f/89150202/e7d2a534f4ee876a484e9d6fcfb8b006_max_656x437.jpeg",
+    "sha256": "92b3844bafbee2ef2e9f24bb5dddd9469e4794d9011ea651dc3afe1bccd7191e"
+   },
+   {
+    "listing": "https://www.rightmove.co.uk/house-prices/details/b42a248f-2843-4913-a5bc-13bb41bc3759",
+    "address": "8, Upton Close, Southampton SO19 9UZ",
+    "pin": [
+     597.17,
+     -283.03
+    ],
+    "photo": "https://media.rightmove.co.uk/dir/property-photo/7131ad11b/163677551/7131ad11b4372387648051c84e89c71b_max_656x437.jpeg",
+    "sha256": "453879e7bcd18ea12a8c91b82ee3932c148f09c57b43b4bb8dcea3d695517fe1"
+   },
+   {
+    "listing": "https://www.rightmove.co.uk/house-prices/details/9ca751a2-6c3c-485c-bcd9-83ade1f82baa",
+    "address": "7, Upton Close, Southampton SO19 9UZ",
+    "pin": [
+     592.93,
+     -280.84
+    ],
+    "photo": "https://media.rightmove.co.uk/dir/property-photo/037e9f18a/110941403/037e9f18a7fb67256538abe31b0abc66_max_656x437.jpg",
+    "sha256": "78df92181bbb614dfa15982c8c595dab97c21cf5b2e92fd7d4bf35b99df643d2"
+   },
+   {
+    "listing": "https://www.rightmove.co.uk/house-prices/details/05a7f9be-2335-49b7-b7ec-a24ceadddc46",
+    "address": "4, Upton Close, Southampton SO19 9UZ",
+    "pin": [
+     581.63,
+     -275.37
+    ],
+    "photo": "https://media.rightmove.co.uk/dir/property-photo/5d6363b61/90237862/5d6363b618e5a51e50d41ca8ddbd45a8_max_656x437.jpg",
+    "sha256": "f0a0e22464e36b3b827f0398f6285a1188e173c427f9d35bb77a32c730d70a9f"
+   },
+   {
+    "listing": "https://www.rightmove.co.uk/house-prices/details/51c4eb76-2890-42ee-be08-fbdcab68432a",
+    "address": "3, Upton Close, Southampton SO19 9UZ",
+    "pin": [
+     577.38,
+     -272.07
+    ],
+    "photo": "https://media.rightmove.co.uk/dir/property-photo/6ffecc315/100935956/6ffecc315096fd1c548a7f57eba4849b_max_656x437.jpg",
+    "sha256": "97788ceb28026bb276500e50f6b710e41e4fe2f5d04985c4a2c19784c9c3d7c7"
+   },
+   {
+    "listing": "https://www.rightmove.co.uk/house-prices/details/e1747627-0955-4766-90bb-357652a99062",
+    "address": "2, Upton Close, Southampton SO19 9UZ",
+    "pin": [
+     573.14,
+     -269.88
+    ],
+    "photo": "https://media.rightmove.co.uk/dir/property-photo/234b6120b/113081582/234b6120be8aaa5274989e5c2002a8fc_max_656x437.jpg",
+    "sha256": "5fb2760ed974fcc1424d899d2802e85c4247cb669cc0db268cb758f231671dda"
+   },
+   {
+    "listing": "https://www.rightmove.co.uk/house-prices/details/e80ca40c-e78b-4dc9-b03e-c6b2969cf698",
+    "address": "5, Upton Close, Southampton SO19 9UZ",
+    "pin": [
+     585.15,
+     -276.45
+    ],
+    "photo": "https://media.rightmove.co.uk/dir/property-photo/c7fa98c83/117610865/c7fa98c83916412a6a9f1db32faac6af_max_656x437.jpg",
+    "sha256": "b544bbb6fea18887e74caf0deb3b9588ef26beddd480be6ea9b03b672aeed230"
+   }
+  ],
+  "uprn_count": 8
+ }
+}

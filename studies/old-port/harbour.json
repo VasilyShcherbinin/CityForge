@@ -1,0 +1,80 @@
+{
+  "way/78306579": {
+    "title": "Harbour House, former Harbour Board Offices",
+    "scope": "direct",
+    "url": "https://www.geograph.org.uk/photo/2408721",
+    "secondary": "https://www.geograph.org.uk/photo/6655558",
+    "additional": [
+      "https://www.geograph.org.uk/photo/5050606",
+      "https://historicengland.org.uk/listing/the-list/list-entry/1091981",
+      "https://sotonopedia.wikidot.com/page-browse:harbour-board",
+      "https://www.geograph.org.uk/photo/445694"
+    ],
+    "author": "Paul Gillett",
+    "date": "14 May 2011",
+    "observed": "Gillett (2011) and David Dixon (6 July 2016) show the three tall grilles on the northern return beside the club and the signal crossing, kerbside rails and street lamps. Malc McDonald (10 October 2020) shows the front without the casino sign, six columns, stone base, banded red brick, four flanking upper openings and ship vane. Historic England 1091981 confirms the 1925 original.",
+    "change": "Place the domed clock tower on the western part of the club footprint at the local LiDAR peak. Model the stepped entry, rustication, oval grilles, windows, balustrade, pediment, scroll brackets, four dials, diagonal drum lights, ribbed metal cupola and globe. Retain the attached later block as a distinct volume.",
+    "unknown": "The club sign changed. Use the unlettered 2020 frontage. Pediment sculpture, grille pattern, clock hands, attached block openings, east roof details and street furniture remain interpretations. The existing streets and pedestrian crossings are unchanged.",
+    "eye": [
+      -1007,
+      92,
+      5.32
+    ],
+    "target": [
+      -968,
+      59,
+      14
+    ],
+    "fov": 54
+  },
+  "way/128360612": {
+    "title": "Building 7, Town Quay",
+    "scope": "direct",
+    "url": "https://www.geograph.org.uk/photo/445694",
+    "secondary": "https://sotonopedia.wikidot.com/page-browse:harbour-board",
+    "additional": [
+      "https://britishlistedbuildings.co.uk/101091981-harbour-board-offices-bargate-ward/photos/228170"
+    ],
+    "author": "Peter Facey",
+    "date": "26 May 2007",
+    "observed": "At left in Facey's court view the narrow east gable has two suspended white oriels above barred parking openings, buff and red brick courses, an attic ribbon and white triangular cladding with a faint roundel. The opposite gable is visible beside Harbour House in the Sotonopedia modern photo circa 2010. The forecourt has block paving, white bays and cycle rails.",
+    "change": "Rebuild the east gable with two faceted projecting window groups, white grilles, horizontal trim, buff brick and blue pipes below an east-west ridge.",
+    "unknown": "Long elevations extrapolate the opening rhythm. The west end and present-day cladding remain unverified in detail. Bay paint and courtyard furnishings are outside this building pass.",
+    "eye": [
+      -911,
+      24,
+      5.19
+    ],
+    "target": [
+      -934,
+      26,
+      11.6
+    ],
+    "fov": 66
+  },
+  "way/128360613": {
+    "title": "Building 3, Town Quay",
+    "scope": "direct",
+    "url": "https://www.geograph.org.uk/photo/445694",
+    "secondary": "https://www.geograph.org.uk/photo/2408721",
+    "additional": [
+      "https://www.geograph.org.uk/photo/5050606"
+    ],
+    "author": "Peter Facey",
+    "date": "26 May 2007",
+    "observed": "Right of Facey's east court, a run of red gables with white truss strips and paired windows changes to broad white projecting bays. The arcade has shallow arched parking openings, blue downpipes, block paving and painted parking lines. Gillett (2011) shows the tall brick end beside the Harbour House annexe.",
+    "change": "Set the long ridge to the DSM, with six transverse court gables. Model paired and bowed windows, low grilles, buff plinth and blue rainwater fittings. Add the circular lights visible on the end.",
+    "unknown": "The nearest gable is cropped. The opposite frontage, end openings and precise colour transitions use the observed building vocabulary. The court surface and parked vehicles are not rebuilt.",
+    "eye": [
+      -911,
+      9,
+      5.15
+    ],
+    "target": [
+      -916,
+      43,
+      11.9
+    ],
+    "fov": 86
+  }
+}

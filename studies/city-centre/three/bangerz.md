@@ -1,0 +1,15 @@
+# Parkhouse, 96 Above Bar Street
+
+West elevation of way/358519431, C159, at the time of the Parkhouse letting photograph. The earlier grade was B. The secondary volume way/146617556 shares this frontage. It receives no additional frontage or independent photographic judgement. The [Three.js model](../../../demo/grove/centre/bangerz.js) keeps the original survey key for navigation.
+
+## Evidence
+
+- [Completely Retail, 96 Above Bar Street](https://completelyretail.co.uk/property/96-above-bar-street-southampton-112314), [front photograph](https://neo.completelyretail.co.uk/media/property/112/112314/CG_96_Above_Bar_Street_Southampton_picture_2021-05-05-14-20-37_p13_800x640.jpg) © The Local Data Company. The filename dates the listing image to 5 May 2021. The exposure date is unconfirmed. A dark granite surround encloses the three shutters, white lettering on a taupe sign and a projecting letting board. A blue and cream bin stands on grey paving. Pale tiled piers, a square tile band, small lamps, an alarm box and the first run of five upper lights appear above. Local property.jpg SHA-256 `ddd3ba9b369ae15cc10c90e8275d9cec76f556b46b59df3a579e87c142a0989e`.
+- [Acuitus 2012 sale brochure, lot 19](https://www.acuitus.co.uk/uploads/27-694/19.pdf#page=1), photograph of the adjacent Burger King at 98 that includes the full Parkhouse elevation on the right. Photographer and exposure date unconfirmed. All rights retained. Inspected the embedded JPEG for opening outlines only because its print colour channels render inverted in isolation. The two rows repeat the narrow, wide, narrow, wide, narrow sequence with alternating high and low transoms. Original PDF SHA-256 `93981166774e0ae11b6fd117c2390e16ca2657a3d42528d26719b90e3b36e9f6`.
+- [Basher Eyre, 22 February 2011, CC BY-SA 2.0](https://commons.wikimedia.org/wiki/File:Motorcycles_between_Ogle_Road_and_Above_Bar_Street_-_geograph.org.uk_-_2281630.jpg), original group evidence, checked for context only. The Ogle Road view does not isolate this shop, so its red brick does not determine the cladding here. Local ogle.jpg SHA-256 `8e069c893b2052e47e28305730b7381fc7f2a8224b6f168230258e6a6292e6ee`.
+
+The [later Bangerz listing](https://www.tripadvisor.co.uk/Restaurant_Review-g186299-d25931811-Reviews-Bangerz_n_Burgerz-Southampton_Hampshire_England.html) and [Smoke and Pepper inspection](https://ratings.food.gov.uk/business/1805485) refer to later tenancies. The reconstruction represents the letting state. The two direct references informed the fit. All references were checked on 31 December 2026. No source photos are embedded in the scene.
+
+## Limits
+
+The [original front](../../../runs/three/Centre01/before/bangerz.jpg) shows two pairs of separate windows in brick. The [replacement](../../../runs/three/Centre01/after/bangerz.jpg) uses the wider tiled grid above a shuttered opening. Transom depths, top coping, tile colours, shutter notices, projecting board angle and bin position are estimates. The red tactile paving visible by the next property falls outside this wall. The rear, roof, later restaurant fit and current signs remain unverified.

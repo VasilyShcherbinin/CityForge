@@ -3,7 +3,7 @@ const $ = id => document.getElementById(id)
 const city = JSON.parse($("data").textContent)
 const rows = city.buildings
 const lookup = new Map(rows.map(r => [r.id, r]))
-const title = r => r.name || r.address || r.street || r.id
+const title = r => r.parade?.label || r.name || r.address || r.street || r.id
 const photoStudy=rows.some(r=>r.tags.includes("photoPending")||r.tags.includes("photoMatched"))
 const labels = {...(photoStudy?{P:"Photographically Matched"}:{}),A:"Photorealistic",B:"Recognisable",C:"Approximate",D:"Suspect",E:"Missing"}
 const colors = {P:"#7542ab",A:"#196244",B:"#02867b",C:"#647fa1",D:"#d55225",E:"#922050"}
@@ -12,9 +12,12 @@ const options = {
   all:"All buildings", start:"Near drive start · 300 m", generic:"Inferred buildings", unknown:"Unresolved use or exterior",
   roof:"Over 25% of hits off by >3 m", conflict:"Conflicting evidence", sparse:"Sparse roof data",
   edge:"Street edge off by >1 m", estimate:"Assumed height or podium", blocked:"Uncertain sightline",
-  reference:"Study reference", changed:"CityDetail additions", comparison:"Unreal comparison views",
-  ...(photoStudy?{photoMatched:"Matched public elevations",photoPending:"Photographic follow-up",photoDetail:"Pass 4 geometry",photoRef:"Local photo comparison"}:{}),
+  reference:"Study reference", changed:"CityDetail additions", comparison:"Comparison views",
+  ...(photoStudy?{photoMatched:"Matched public elevations",photoPending:"Photographic follow-up",photoDetail:"Pass 4 geometry",photoRef:"Photographic evidence"}:{}),
   ...(rows.some(r=>r.tags.includes("centre"))?{centre:"City Centre buildings",centreOpen:"City Centre follow-up",centreRoof:"City Centre roof review",centreAir:"City Centre aerial reference"}:{}),
+  ...(rows.some(r=>r.parade)?{parade:"Above Bar · Unreal review"}:{}),
+  ...(rows.some(r=>r.oldtown)?{oldtown:"Old Town buildings"}:{}),
+  ...(rows.some(r=>r.tags.includes("precinct"))?{precinct:"City Centre landmark review"}:{}),
   village:"Ocean Village buildings", villagePending:"Ocean Village follow-up", villageSite:"Ocean Village historic plots", villageAir:"Ocean Village aerial evidence", villageReview:"Ocean Village roof review",
   cohort:"Quay03 suspects (64)", unresolved:"Survey follow-up",
   reviewed:"Manually graded",pending:"Awaiting manual review"
@@ -71,6 +74,9 @@ const byRisk = (a,b) => "PABCDE".indexOf(grade(b))-"PABCDE".indexOf(grade(a)) ||
   severity(b)-severity(a) || b.area-a.area || a.id.localeCompare(b.id)
 let chosen = "all", results = [], selected = null, visible = 0, savedScroll = 0
 $("version").textContent = city.version
+if(city.cityPassGallery) $("version").after(link("Compare city revisions in Unreal",city.cityPassGallery))
+if(city.oldTownGallery) $("version").after(link("Compare Old Town in Unreal",city.oldTownGallery))
+if(city.gallery) $("version").after(link("Compare Above Bar in Unreal",city.gallery))
 for (const [key,value] of Object.entries(options)) {
   if (["comparison","changed","cohort","unresolved","village","villagePending","villageSite","villageAir","villageReview"].includes(key) && !rows.some(r=>r.tags.includes(key))) continue
   $("filter").add(new Option(value,key))
@@ -92,7 +98,7 @@ function bounds(points) {
 for (const r of rows) {
   r.path = makePath(r.outline)
   r.box = bounds(r.outline.flat())
-  r.search = normal([r.id,r.name,r.address,r.street,r.use,r.model,r.evidence,...r.extras].join(" "))
+  r.search = normal([r.id,r.name,r.parade?.label,r.address,r.street,r.use,r.model,r.evidence,...r.extras].join(" "))
 }
 const canvas=$("plan"), ctx=canvas.getContext("2d")
 const water=city.water.map(rings=>makePath(rings))
@@ -388,9 +394,11 @@ function select(r,focus=true) {
   }
   d.append(element("p",(manual?"Estimate "+r.grade+" · ":"")+r.reason,manual?"sub":"note"))
   const links=element("div",null,"links")
-  if(r.comparison) links.append(link("Compare Unreal renders",r.comparison))
+  if(r.comparison) links.append(link(r.tags.includes("threeCentre")?"Compare Three.js renders":!r.parade&&r.tags.includes("precinct")?"Compare photos and renders":"Compare Unreal renders",r.comparison))
   if(r.revision) links.append(link("Original Drive audit","../drive/index.html#"+r.id))
-  if(city.viewer) links.append(link("3D viewer · v2",city.viewer+"#"+r.id))
+  if(r.parade) links.append(link("3D viewer · Three.js",r.parade.viewer))
+  else if(r.threeCentre) links.append(link("3D viewer · Above Bar",r.threeCentre.viewer))
+  else if(city.viewer) links.append(link("3D viewer · v2",city.viewer+"#"+r.id))
   if(!r.village && !r.revision && !r.quay && !r.survey) links.append(link("Street View","https://www.google.com/maps/@?api=1&map_action=pano&viewpoint="+
     r.lat+","+r.lon+"&heading="+r.heading+"&pitch=4&fov=75"))
   links.append(link("OSM","https://www.openstreetmap.org/"+r.id))
@@ -522,7 +530,9 @@ window.onhashchange=openHash
 window.addEventListener("keydown",e=>{
   if(e.key==="Escape" && selected && !document.querySelector("dialog[open]") && !e.defaultPrevented) back()
 })
+if(city.defaultFilter && !location.hash) $("filter").value=city.defaultFilter
 refresh()
 resize()
+if(city.defaultFilter && !location.hash) fitResults()
 openHash()
 new ResizeObserver(resize).observe($("map"))

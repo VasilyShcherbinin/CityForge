@@ -1,0 +1,272 @@
+{
+ "way/190393833": {
+  "title": "Clifford Street internet cafe corner",
+  "url": "https://www.geograph.org.uk/photo/2532409",
+  "secondary": "https://s0.geograph.org.uk/geophotos/02/53/24/2532414_b016f5e1.jpg",
+  "image_url": "https://s0.geograph.org.uk/geophotos/02/53/24/2532409_9d27822d.jpg",
+  "photo_sha256": "b9d11e9dc699692e5aaaf8a2b9658812317b1f954bd7a3d5f2efa72ee5e90e9d",
+  "credit": "A short walk around the St Mary's Estate... \u00a9 Basher Eyre :: Geograph Britain and Ireland. Reference only. No imagery redistributed.",
+  "era": "Dated street and archive views checked against EA profiles and the 7 May 2024 cloud. Shop signs identify the photographed period.",
+  "scope": "direct",
+  "observed": "Blue shutter and wrap fascia with projecting cup board at the narrow dark brick corner. White sash with segmental head, stone cill and small Clifford Street plaque. Dark rain pipe. Cream lower eastern extension and metal discharge flue in the return view.",
+  "change": "Split the deeper three-level corner from the lower extension. Align the Clifford side to the last-return break, exposing the footway. Add painted fascias, projecting cafe board, grilles and raised sash trim.",
+  "unknown": "Historical trade name partly obscured, omit prefix. Present tenancy, blocked side lights and eastern service door locations uncertain. Return side appears at left in the second photograph.",
+  "face": "north-west",
+  "eye": [
+   -454.75,
+   1252.01,
+   7.48
+  ],
+  "target": [
+   -446.3,
+   1241.75,
+   9.38
+  ],
+  "fov": 77,
+  "design": {
+   "number": "C3858",
+   "style": "cafe",
+   "a": [
+    -447.6,
+    1239.32
+   ],
+   "b": [
+    -424.84,
+    1241.26
+   ],
+   "ground": 5.57
+  },
+  "solid_ring": [
+   [
+    -424.8379999999888,
+    1241.2649999999994
+   ],
+   [
+    -447.59700000000885,
+    1239.3209999999963
+   ],
+   [
+    -447.8241398199582,
+    1241.982583929926
+   ],
+   [
+    -438.18064442,
+    1242.80456904
+   ],
+   [
+    -438.1477767831825,
+    1242.418967277532
+   ],
+   [
+    -425.03532810805115,
+    1243.5366364533766
+   ],
+   [
+    -424.8379999999888,
+    1241.2649999999994
+   ]
+  ]
+ },
+ "way/190393835": {
+  "title": "Cream corner block, Clifford Street north side",
+  "url": "https://www.geograph.org.uk/photo/2532414",
+  "secondary": "https://d2s8km3brsjp0y.cloudfront.net/eyJidWNrZXQiOiJ3aGF0cHViIiwia2V5IjoiSEFTXC9IQVMrMDA3ODMtMTUwMy00Mjg4LTMyMTYuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMDAwLCJoZWlnaHQiOjE1MDAsImZpdCI6ImNvdmVyIn0sInJvdGF0ZSI6bnVsbH19",
+  "image_url": "https://s0.geograph.org.uk/geophotos/02/53/24/2532414_b016f5e1.jpg",
+  "photo_sha256": "6e8ad337d8f58fc690bf13c3ab6232ab2b9245892e1cfc363a490d9672cd6699",
+  "credit": "A short walk around the St Mary's Estate... \u00a9 Basher Eyre cc-by-sa/2.0 :: Geograph Britain and Ireland. Reference only. No imagery redistributed.",
+  "era": "Dated street and archive views checked against EA profiles and the 7 May 2024 cloud. Shop signs identify the photographed period.",
+  "scope": "direct",
+  "observed": "Tall cream wall with chamfered street corner below a projecting cornice. Tall rectangular lights between panelled piers in the Clifford return. Additional view from beside Isobar shows the setback, white frontage and small projecting street board.",
+  "change": "Cut back corner remains open against the mapped footway. Recreate three-part tall openings on the return, bands, cornice, shallow pilasters and angled entry. Keep roof flat under the measured parapet.",
+  "unknown": "Front openings partly hidden behind nearer shop and vans. Occupancy unverified. No assumption of a final use from the planning application.",
+  "face": "south-west",
+  "eye": [
+   -454.27,
+   1248.762,
+   7.48
+  ],
+  "target": [
+   -448.7,
+   1257.42,
+   8.65
+  ],
+  "fov": 91,
+  "design": {
+   "number": "C3894",
+   "style": "bank",
+   "a": [
+    -450.74,
+    1264.66
+   ],
+   "b": [
+    -449.85,
+    1257.51
+   ],
+   "ground": 5.88
+  }
+ },
+ "way/185308994": {
+  "title": "Red brick barber corner at North Front",
+  "url": "https://www.geograph.org.uk/photo/2583477",
+  "secondary": "https://s0.geograph.org.uk/geophotos/02/58/34/2583472_0040cbdd.jpg",
+  "image_url": "https://s0.geograph.org.uk/geophotos/02/58/34/2583477_2f46d03c.jpg",
+  "photo_sha256": "e101b71ed2648b7f2d8a1699def0c329629cb5e115a5fc0610fcbd5bbf323cf0",
+  "credit": "Looking from St Mary Street into North... \u00a9 Basher Eyre :: Geograph Britain and Ireland. Reference only. No imagery redistributed.",
+  "era": "Dated street and archive views checked against EA profiles and the 7 May 2024 cloud. Shop signs identify the photographed period.",
+  "scope": "direct",
+  "observed": "Four-storey brick corner at the south side of North Front, three storeys behind. Double white sashes on the flank, tall narrow Juliet bays in front. Shallow cream lintels, closed silver shop grille, pale blue hairdressing text turning the corner.",
+  "change": "Rebuild the roof step, corner bay and lower housing wing. Clip the northern edge at the surveyed fall to the pavement. Pair the upper sashes with white courses, a single Juliet guard and silver return shutter. Taper the pavement down the return, lower the side shutter and step the service thresholds to the falling lane grade.",
+  "unknown": "Adjoining house at the southern edge remains a separate ID. Shop name and present use uncertain. Inset survey points include the sloping lane.",
+  "face": "north-east",
+  "eye": [
+   -453.12,
+   1292.52,
+   8.124
+  ],
+  "target": [
+   -466.22,
+   1280.85,
+   12.139
+  ],
+  "fov": 76,
+  "design": {
+   "number": "C3939",
+   "style": "north",
+   "a": [
+    -463.56,
+    1279.93
+   ],
+   "b": [
+    -464.05,
+    1285.41
+   ],
+   "ground": 5.57
+  },
+  "solid_ring": [
+   [
+    -463.5590000000084,
+    1279.9260000000068
+   ],
+   [
+    -464.42399999999907,
+    1279.851999999999
+   ],
+   [
+    -464.27700000000186,
+    1278.2179999999935
+   ],
+   [
+    -465.7519999999786,
+    1278.0840000000026
+   ],
+   [
+    -475.21000000002095,
+    1277.2390000000014
+   ],
+   [
+    -475.35600000002887,
+    1278.8610000000044
+   ],
+   [
+    -481.9189999999944,
+    1278.273000000001
+   ],
+   [
+    -482.0987762176364,
+    1280.2661905523034
+   ],
+   [
+    -468.5775558584464,
+    1281.475204777804
+   ],
+   [
+    -468.63339694,
+    1282.0997132
+   ],
+   [
+    -463.7940486758147,
+    1282.5324286495218
+   ],
+   [
+    -463.5590000000084,
+    1279.9260000000068
+   ]
+  ]
+ },
+ "way/995622555": {
+  "title": "100B St Mary Street, former Music City return",
+  "url": "https://iwalkalone.co.uk/st-marys-street-a-very-old-new-town/",
+  "secondary": "https://s0.geograph.org.uk/geophotos/02/58/34/2583472_0040cbdd.jpg",
+  "image_url": "https://iwalkalone.co.uk/wp-content/uploads/2016/02/image-52.jpeg",
+  "photo_sha256": "f2d05cc879c1f41f1e85c2fc44a295e011dc4a177fda783de472d9d28d48f7d1",
+  "credit": "I Walk Alone, St Mary Street, a very old new town. Reference only. No imagery redistributed.",
+  "era": "Dated street and archive views checked against EA profiles and the 7 May 2024 cloud. Shop signs identify the photographed period.",
+  "scope": "direct",
+  "observed": "Pale single-level shopfront. Long near-black fascia with weathered Beauty lettering, white barred display windows, narrow glazed door, bare brick on North Front and a surviving red Music City panel on the return.",
+  "change": "Set the facade at street height above the railway rather than the recessed rear ground. Model fine grilles and timber door, black fascia, thin coping, warm brick return, red side sign and low vent. Open span below 100B over both rails and connect the shop threshold to a local paved deck. The north end meets grade at the turret.",
+  "unknown": "The North Front and back walls are seen only in part. Footway and guard rail dimensions inferred where bridge 185309442 is missing from the terrain mesh. Only the immediate threshold is restored, adjacent carriageway remains at terrain level. Historically photographed signage, current tenant uncertain.",
+  "face": "south-east",
+  "eye": [
+   -451.61,
+   1289.18,
+   9.96
+  ],
+  "target": [
+   -466.55,
+   1294.98,
+   8.927
+  ],
+  "fov": 60,
+  "design": {
+   "number": "C3952",
+   "style": "music",
+   "a": [
+    -466.24,
+    1290.68
+   ],
+   "b": [
+    -467.39,
+    1298.46
+   ],
+   "ground": 3.6
+  }
+ },
+ "way/185317854": {
+  "title": "Former Bridge Gallery at the railway crossing",
+  "url": "https://iwalkalone.co.uk/st-marys-street-a-very-old-new-town/",
+  "secondary": "https://www.closedpubs.co.uk/hampshire/pics/southampton_bridgetavern2.jpg",
+  "image_url": "https://iwalkalone.co.uk/wp-content/uploads/2016/02/image-51.jpeg",
+  "photo_sha256": "3aa984504afe72d7d837dcefcdcbd4e26eb855a648c660bed06a056f84fd4ab6",
+  "credit": "I Walk Alone, St Mary Street, a very old new town. Reference only. No imagery redistributed.",
+  "era": "Dated street and archive views checked against EA profiles and the 7 May 2024 cloud. Shop signs identify the photographed period.",
+  "scope": "direct",
+  "observed": "Cream curved bay beneath conical tiled cap and high finial. Corbelled eaves, three upper sashes, shallow festoons, low barred opening, cream hoods, black plinth, white street plaque and green bins. Archive north view has a large gable with half-round light, a smaller dormer, chimney stacks and long railings. The red-brick side wall has light courses in https://iwalkalone.co.uk/wp-content/uploads/2016/02/image-52.jpeg",
+  "change": "Fit a separate turret, rising front cone, segmented eaves, three curved sash bays, scallops, hooded windows, north gable with fanlight, rear dormer and multiple chimney pots. Add low rails, bins and plaque. Preserve the base and railway alignment. Ground the street bins at the north end of the adjoining bridge footway and seat the bridge rail on a tapering coping.",
+  "unknown": "The former Bridge Gallery lettering is historical and omitted. Internal changes, west roof junction and exact radius of the turret estimated. Source masks include part of the path by the railway. Separate street terrain dips into the railway cutting immediately south of the turret.",
+  "face": "north-east",
+  "eye": [
+   -453.58,
+   1316.22,
+   9.05
+  ],
+  "target": [
+   -469.76,
+   1304.35,
+   12.37
+  ],
+  "fov": 70,
+  "design": {
+   "number": "C3960",
+   "style": "gallery",
+   "a": [
+    -467.39,
+    1298.46
+   ],
+   "b": [
+    -468.52,
+    1306.22
+   ],
+   "ground": 5.65
+  }
+ }
+}

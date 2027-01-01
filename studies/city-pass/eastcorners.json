@@ -1,0 +1,334 @@
+{
+ "way/761569152": {
+  "title": "Corner of Manor Road South and Radstock Road, including No. 35A",
+  "scope": "plan",
+  "plot": "2394",
+  "face": "Local edge 0",
+  "url": "https://www.rightmove.co.uk/house-prices/details/4e276eaf-5e95-4ad8-a67c-5b018ce9173e",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/73f795d45/47339985/73f795d45dfba2f12f9e380d745895be_max_656x437.jpg",
+  "photo_sha256": "e1ce9931aa9d2d20103c31f52acc9746788cd2166a67581a644c4c8ace480ed7",
+  "secondary": "https://www.openstreetmap.org/way/761569152",
+  "anchor": "4, Manor Road South, Southampton SO19 2DS, context only",
+  "author": "Rightmove listing photographer",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://www.doogal.co.uk/UPRN?postcode=SO19%202DQ",
+   "https://www.expedia.co.uk/Southampton-Hotels-Itchen-Bridge-Apartments.h34124262.Hotel-Information"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175751/260141",
+  "aerial_sha256": "e19cddef9587bbc573d3b2bf43e30728eec2dcdfa0e88718d0c05ca8015fcef1",
+  "observed": "Four Manor Road South postcode points coincide inside the north corner. The Expedia listing places Itchen Bridge Apartments at 35A. Survey shows a hip above the corner, a higher return and a much lower pitched south range.",
+  "change": "Retain the north chamfer, divide the low wing from the main roof, fit a projecting street gable and leave the adjoining Radstock Road parcel intact.",
+  "unknown": "Street name differs from source. No direct exterior photo. Neighbouring sale is on the east side, so opening pattern, wall tones and present occupancy are provisional.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   1122.288,
+   490.428,
+   31.039
+  ],
+  "target": [
+   1105.776,
+   478.058,
+   27.798
+  ],
+  "fov": 73,
+  "style": "eastcorners",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "2394",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   8.622,
+   2.468,
+   0.751,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 516,
+   "z_relative_percentiles_5_50_95": [
+    3.173,
+    6.866,
+    8.544
+   ]
+  },
+  "map_record": {
+   "camera": "C2394",
+   "street": "Manor Road South",
+   "area_m2": 147.613,
+   "overlap_m2": 95.98,
+   "fraction": 0.65021,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    723556
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     723556,
+     95.98
+    ]
+   ]
+  },
+  "uprns": [
+   "10034870288",
+   "100062035428",
+   "100062035429",
+   "100062516031"
+  ],
+  "source_address": "35a,35 Radstock Road"
+ },
+ "way/809962383": {
+  "title": "Courtyard building north of 67-71 Swift Road",
+  "scope": "plan",
+  "plot": "0257",
+  "face": "Local edge 0",
+  "url": "https://www.rightmove.co.uk/house-prices/details/627ee791-2117-4bab-a13f-9da44178940e",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/a2438ee15/11902334/a2438ee1565652b536b6d7f3b7c37d4a_max_296x197.jpg",
+  "photo_sha256": "002cdf0da703ea12b1f9734e10fb41b30ede3ef7b67e022dd3a61f34c3b6f054",
+  "secondary": "https://www.openstreetmap.org/way/809962383",
+  "anchor": "69 Swift Road, context only",
+  "author": "Rightmove listing photographer",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://www.doogal.co.uk/UPRN?postcode=SO19%209FP"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175769/260136",
+  "aerial_sha256": "6cd8321d52c16f58e50d0f8c4110892e5f4b3b6149b1afb64ab87258f3fa84d2",
+  "observed": "An inset Swift Road postcode point lies in the main range. Steep long roof across the back and two low returns enclose a small court. The front houses to the south are red brick.",
+  "change": "Open the front court between the garage wings and fit the steep main roof and lower entrance head to the 2024 survey.",
+  "unknown": "The existing No. 69 sale photo shows the street row, not this private building. Address, individual door locations and wall finishes require a direct photograph.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   844.291,
+   -361.405,
+   22.781
+  ],
+  "target": [
+   864.789,
+   -358.973,
+   17.878
+  ],
+  "fov": 63,
+  "style": "eastcorners",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "0257",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   7.145,
+   11.516,
+   1.483,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 781,
+   "z_relative_percentiles_5_50_95": [
+    2.64,
+    3.26,
+    6.75
+   ]
+  },
+  "map_record": {
+   "camera": "C0257",
+   "street": "Unnamed service",
+   "area_m2": 153.584,
+   "overlap_m2": 82.359,
+   "fraction": 0.53625,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    724581
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     724581,
+     82.359
+    ]
+   ]
+  },
+  "uprns": [
+   "200002900823"
+  ]
+ },
+ "way/761475331": {
+  "title": "Sea Road, separate house northeast of The Lodge",
+  "scope": "plan",
+  "plot": "3333",
+  "face": "Local edge 0",
+  "url": "https://www.rightmove.co.uk/house-prices/details/82dd8bfb-d8f7-443d-bd70-605b36e64680",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/27f6c4d99/49940260/27f6c4d99c2f9c6de91e1291603d7e88_max_656x437.jpg",
+  "photo_sha256": "7c7af58615de53db997f786844ec58f45741a49a55bb83bf3da5987bc6cc66ad",
+  "secondary": "https://www.openstreetmap.org/way/761475331",
+  "anchor": "1, The Lodge, Sea Road, Southampton SO19 7RH, context only",
+  "author": "Rightmove listing photographer",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://www.doogal.co.uk/UPRN?postcode=SO19%207RH"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175742/260138",
+  "aerial_sha256": "670b4cf6a13825ae7f522eaa5045b84c2cdcfe3a0791e0e93a10f722d9f37e48",
+  "observed": "The southern and northern wings reach about 6.4 m above the site, joined by a lower section. A distinct Sea Road postcode point falls on this footprint. The sale pin for 1 The Lodge is ten metres outside it.",
+  "change": "Separate the roof directions and heights. Use brick and white frames from the adjacent street and retain the staggered return.",
+  "unknown": "The archive photograph identifies a separate two-flat block to the south. No direct house image. Verify the east wall behind the trees.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   959.367,
+   894.044,
+   31.348
+  ],
+  "target": [
+   949.562,
+   903.564,
+   24.464
+  ],
+  "fov": 73,
+  "style": "eastcorners",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "3333",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   6.397,
+   -0.456,
+   0.559,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 208,
+   "z_relative_percentiles_5_50_95": [
+    3.385,
+    5.475,
+    6.449
+   ]
+  },
+  "map_record": {
+   "camera": "C3333",
+   "street": "Sea Road",
+   "area_m2": 108.554,
+   "overlap_m2": 96.934,
+   "fraction": 0.89296,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    723307
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     723307,
+     96.934
+    ]
+   ]
+  },
+  "uprns": [
+   "100060729926"
+  ]
+ },
+ "way/810271766": {
+  "title": "Coopers Lane, garage court behind the mobility shop",
+  "scope": "plan",
+  "plot": "1696",
+  "face": "Local edge 0",
+  "url": "https://www.rightmove.co.uk/house-prices/details/62393a01-680e-420f-ab46-cfd76a20d3a3",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/9bbbaf1e1/136673975/9bbbaf1e1a348e7bfdfc0d4b1f081b04_max_656x437.jpg",
+  "photo_sha256": "8871f5880f9c9896c636479ba8267492cb9ad2599c148fcf19e3100790f38d8c",
+  "secondary": "https://www.openstreetmap.org/way/810271766",
+  "anchor": "Overcliff, Coopers Lane, Southampton SO19 9AE, context only",
+  "author": "Rightmove listing photographer",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://www.doogal.co.uk/UPRN?postcode=SO19%209AE"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175756/260138",
+  "aerial_sha256": "0a0e5947cd092ccffced7e8420bc9b3c5d8b2d321998916869282b25ab3c3e1a",
+  "observed": "Two falling roof strips face each other behind the shops. The last 5.3 metres at the east end return as ground. Last-return survey supports most of the L plan despite partial OS capture.",
+  "change": "Reconstruct the two internal eaves and shuttered faces and replace the unsupported eastern end with a fenced garden strip.",
+  "unknown": "The property across the lane shows only the setting. Individual shutter counts, actual colours and side fencing remain estimates. Do not assume public access.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   958.688,
+   250.895,
+   24.942
+  ],
+  "target": [
+   945.728,
+   245.318,
+   17.979
+  ],
+  "fov": 72,
+  "style": "eastcorners",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "1696",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   2.796,
+   5.826,
+   0.063,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 629,
+   "z_relative_percentiles_5_50_95": [
+    0.08,
+    2.55,
+    2.73
+   ]
+  },
+  "map_record": {
+   "camera": "C1696",
+   "street": "Cooper's Lane",
+   "area_m2": 169.747,
+   "overlap_m2": 32.199,
+   "fraction": 0.18969,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    724019
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     724019,
+     30.212
+    ],
+    [
+     "SU_Building.shp",
+     723752,
+     1.988
+    ]
+   ]
+  },
+  "uprns": []
+ }
+}

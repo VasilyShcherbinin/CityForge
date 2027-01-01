@@ -1,0 +1,497 @@
+{
+  "way/183690159": {
+    "title": "1 Lower Canal Walk, Monument Court",
+    "unit": "1330",
+    "scope": "direct",
+    "face": "Lower Canal Walk",
+    "secondary": "https://www.openstreetmap.org/way/183690159",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Architectural photographs and marketing images compared with EA 7 May 2024 and Vantor 2 May 2025.",
+    "anchor": "3AN6",
+    "reference": "3AN6",
+    "url": "https://www.rightmove.co.uk/house-prices/details/3a86ffb7-ae4e-4f95-84fa-ca0628836570",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/0026b3515/95760228/0026b35159d135e9efc2f3b69a8266db_max_656x437.jpeg",
+    "author": "Rightmove listing, Flat 1, Monument Court, Lower Canal Walk, Southampton SO14 3AN",
+    "photo_sha256": "d59297a48c748c2ed511f2419451d8e34f1078c8224aaf60ee7b87fc919f7e8a",
+    "additional": [
+      {
+        "reference": "3AN7",
+        "url": "https://www.rightmove.co.uk/house-prices/details/01743474-2d31-4e21-b58a-d5f5fc5eeb13",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/50d6655d3/88622067/50d6655d31e1d1546a51503f261b183c_max_656x437.png",
+        "author": "Rightmove listing, Flat 4, 1 Monument Court, Lower Canal Walk, Southampton SO14 3AN",
+        "photo_sha256": "f874db356fe32bddc80e1d521ef773797224a18af8980f37506f64b871bcd8bb"
+      },
+      {
+        "reference": "3AN8",
+        "url": "https://www.rightmove.co.uk/house-prices/details/dd2044d4-9e79-4c3e-a16e-2af954df582a",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/fdbba63cb/137751539/fdbba63cbb0c0c1da0ef419e911156a7_max_656x437.jpg",
+        "author": "Rightmove listing, Flat 8, 1 Monument Court, Lower Canal Walk, Southampton SO14 3AN",
+        "photo_sha256": "f528d811004d2399800cb478cac86d5fb6ecea0792eab36afe8183bb3f9b238d"
+      },
+      {
+        "reference": "3AN0",
+        "url": "https://www.rightmove.co.uk/house-prices/details/f57261af-4982-4864-bdfc-18782b1ab4cd",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/6e72ee235/137550713/6e72ee235a67b73b736448afb4317300_max_656x437.jpg",
+        "author": "Rightmove listing, Flat 2, 1 Monument Court, Lower Canal Walk, Southampton SO14 3AN",
+        "photo_sha256": "84676296149f5adbcc27c0c91ecb0af84d47085c3cbfbef18e1e8c091e64d2a3"
+      },
+      {
+        "reference": "t130050-87879",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156135.4712875366%2C6603015.46418425&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87879/130050",
+        "author": "Vantor via Esri World Imagery",
+        "photo_sha256": "8fd62be0ca3c40a8769e83e34eb23c08ef947462997f9fb9e05bfcd1a28bcd22",
+        "source": {
+          "OBJECTID": 2024103,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130050.66600265373,
+          87879.48184277069
+        ]
+      }
+    ],
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4210_P_13093_20240507_20240507.laz"
+      ],
+      "n": 1890,
+      "classes": {
+        "1": 190,
+        "2": 35,
+        "3": 3,
+        "4": 20,
+        "5": 3,
+        "6": 1639
+      },
+      "odn_q05_q50_q95_m": [
+        7.764,
+        18.07,
+        18.59
+      ]
+    },
+    "observed": "Five pairs of white sash windows on each of two red brick levels above a rusticated cream garage base. Dark attic glazing sits beneath an overhanging cap. Three black grilles, pale canopy, planting strips, low wall and black heritage lamp by the tower.",
+    "change": "Rebuild the eastern frontage, brick bands, upper clerestory, punched stone lintels, dark gates and entrance marker.",
+    "unknown": "Return by the ruin and exact garage infill are uncertain.",
+    "front": 2,
+    "height": 14.935,
+    "eye": [
+      -818.709,
+      106.626,
+      11.029
+    ],
+    "target": [
+      -841.483,
+      116.175,
+      10.742
+    ],
+    "fov": 79
+  },
+  "way/183690158": {
+    "title": "Southampton Old Bowling Green clubhouse",
+    "unit": "1350",
+    "scope": "direct",
+    "face": "Lower Canal Walk",
+    "secondary": "https://www.openstreetmap.org/way/183690158",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Architectural photographs and marketing images compared with EA 7 May 2024 and Vantor 2 May 2025.",
+    "anchor": "5206279",
+    "reference": "5206279",
+    "url": "https://www.geograph.org.uk/photo/5206279",
+    "image_url": "https://s0.geograph.org.uk/geophotos/05/20/62/5206279_1a12fd12.jpg",
+    "author": "Mike Faherty, Geograph",
+    "photo_sha256": "a46455da16fea6b0db1d6ab3ed395620cdf772939a08ca33f64ba14802f9c1ad",
+    "additional": [
+      {
+        "reference": "3GS5",
+        "url": "https://www.rightmove.co.uk/house-prices/details/840f5763-becc-4971-8896-79d0de0bcee5",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/736c1a30b/56967985/736c1a30b7be5576b8d5d6eb6fcfb922_max_656x437.jpg",
+        "author": "Rightmove listing, Flat 7, 3 Century Court, Lower Canal Walk, Southampton SO14 3GS",
+        "photo_sha256": "9849c547b436361212b2894845d9bf26de893b5a49bf1710644776221b7e3a87"
+      },
+      {
+        "reference": "B1",
+        "url": "https://www.flickr.com/photos/45676495%40N05/6109091277",
+        "image_url": "https://live.staticflickr.com/6183/6109091277_54b4846312_b.jpg",
+        "author": "Flickr account 45676495@N05",
+        "photo_sha256": "82304f19af2520320f1c96b6ef47f58864db457156dcd2f0221f2c1081634240"
+      },
+      {
+        "reference": "t130051-87879",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156075.7788611657%2C6603025.701482909&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87879/130051",
+        "author": "Vantor via Esri World Imagery",
+        "photo_sha256": "910e32466f7da135216a84864df1c998389174d1646029cc80f7bf939196444d",
+        "source": {
+          "OBJECTID": 2024103,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130051.05647064884,
+          87879.4148771986
+        ]
+      }
+    ],
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4210_P_13093_20240507_20240507.laz"
+      ],
+      "n": 1190,
+      "classes": {
+        "1": 6,
+        "2": 4,
+        "4": 5,
+        "6": 1175
+      },
+      "odn_q05_q50_q95_m": [
+        6.7,
+        7.32,
+        10.346
+      ]
+    },
+    "observed": "5206279 shows the high dark brick gable with pale verge above the low buff street wall. Deep red tiles run partway along the bowling green. A shorter pitch follows. Low white glazing facing the grass is visible in 3GS5.",
+    "change": "Split the high, shallow and low flat roof bands and reinstate long boundary wall with sign panel, pipework and green-side glazing.",
+    "unknown": "Date of resurfacing and door positions behind the wall unclear.",
+    "front": 0,
+    "height": 7.039,
+    "eye": [
+      -831.639,
+      102.373,
+      8.176
+    ],
+    "target": [
+      -818.263,
+      119.356,
+      6.324
+    ],
+    "fov": 75
+  },
+  "way/183690157": {
+    "title": "3 Lower Canal Walk, Century Court",
+    "unit": "1389",
+    "scope": "direct",
+    "face": "Lower Canal Walk",
+    "secondary": "https://www.openstreetmap.org/way/183690157",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Architectural photographs and marketing images compared with EA 7 May 2024 and Vantor 2 May 2025.",
+    "anchor": "3GS5",
+    "reference": "3GS5",
+    "url": "https://www.rightmove.co.uk/house-prices/details/840f5763-becc-4971-8896-79d0de0bcee5",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/736c1a30b/56967985/736c1a30b7be5576b8d5d6eb6fcfb922_max_656x437.jpg",
+    "author": "Rightmove listing, Flat 7, 3 Century Court, Lower Canal Walk, Southampton SO14 3GS",
+    "photo_sha256": "9849c547b436361212b2894845d9bf26de893b5a49bf1710644776221b7e3a87",
+    "additional": [
+      {
+        "reference": "3GS3",
+        "url": "https://www.rightmove.co.uk/house-prices/details/b7e70566-95f3-43eb-864e-744edb63ae9a",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/11721a25d/56967979/11721a25d0793bfe3012973cf7e94600_max_656x437.jpg",
+        "author": "Rightmove listing, Flat 9, 3 Century Court, Lower Canal Walk, Southampton SO14 3GS",
+        "photo_sha256": "df0c2956699f812ac13fc54e227e953b86d2f6c21733ff000c1894359d167a5a"
+      },
+      {
+        "reference": "3GS9",
+        "url": "https://www.rightmove.co.uk/house-prices/details/8625befb-5799-4d73-ba2d-93f0eee8305b",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/5aad3261d/170334113/5aad3261df53bd28ad2363b5c4f969d6_max_656x437.jpeg",
+        "author": "Rightmove listing, Flat 6, 3 Century Court, Lower Canal Walk, Southampton SO14 3GS",
+        "photo_sha256": "044784adf5ed1e463a1e5861f38adb0744fad9a3742f2a11d4f4bc580a5ca9f4"
+      },
+      {
+        "reference": "3AN7",
+        "url": "https://www.rightmove.co.uk/house-prices/details/01743474-2d31-4e21-b58a-d5f5fc5eeb13",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/50d6655d3/88622067/50d6655d31e1d1546a51503f261b183c_max_656x437.png",
+        "author": "Rightmove listing, Flat 4, 1 Monument Court, Lower Canal Walk, Southampton SO14 3AN",
+        "photo_sha256": "f874db356fe32bddc80e1d521ef773797224a18af8980f37506f64b871bcd8bb"
+      },
+      {
+        "reference": "t130050-87879",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156124.20702984757%2C6603051.851508786&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87879/130050",
+        "author": "Vantor via Esri World Imagery",
+        "photo_sha256": "8fd62be0ca3c40a8769e83e34eb23c08ef947462997f9fb9e05bfcd1a28bcd22",
+        "source": {
+          "OBJECTID": 2024103,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130050.73968590608,
+          87879.24382119038
+        ]
+      }
+    ],
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4210_P_13093_20240507_20240507.laz"
+      ],
+      "n": 1018,
+      "classes": {
+        "1": 138,
+        "2": 31,
+        "3": 1,
+        "6": 848
+      },
+      "odn_q05_q50_q95_m": [
+        7.778,
+        18.335,
+        19.03
+      ]
+    },
+    "observed": "First buff rounded corner just beyond Monument Court with narrow white lights. Three iron balconies to each side of a cream tower with three pairs of small square windows and a glazed triangle under the ridge. Half-round recessed opening rather than an open tunnel.",
+    "change": "Form the light corner, upper gable triangle and central arch. Add individually supported decks, railings and high band of pale render.",
+    "unknown": "Exact radius, lower paving and entrance infill at rear estimated.",
+    "front": 12,
+    "height": 15.753,
+    "eye": [
+      -812.9,
+      155.891,
+      7.23
+    ],
+    "target": [
+      -836.341,
+      137.865,
+      10.294
+    ],
+    "fov": 61
+  },
+  "way/183690161": {
+    "title": "5 Lower Canal Walk, Century Court",
+    "unit": "1451",
+    "scope": "direct",
+    "face": "Lower Canal Walk",
+    "secondary": "https://www.openstreetmap.org/way/183690161",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Architectural photographs and marketing images compared with EA 7 May 2024 and Vantor 2 May 2025.",
+    "anchor": "3GJ3",
+    "reference": "3GJ3",
+    "url": "https://www.rightmove.co.uk/house-prices/details/b42af6ff-8ec4-4c07-b42f-37815097406d",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/3e329ae8d/38304935/3e329ae8d81a161c8903124d5f3839fb_max_656x437.jpg",
+    "author": "Rightmove listing, Flat 14, 5 Century Court, Lower Canal Walk, Southampton SO14 3GJ",
+    "photo_sha256": "a057e9e82dac5a2194f6a58c002b3d2b35fe0df196ca656bf42230ffd3d22e08",
+    "additional": [
+      {
+        "reference": "3GJ5",
+        "url": "https://www.rightmove.co.uk/house-prices/details/279e70df-9f7a-4930-8b87-ed4ae751a41d",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/7fb1410b7/91098957/7fb1410b7450cb529e65a9063c38d408_max_656x437.jpeg",
+        "author": "Rightmove listing, Flat 11, 5 Century Court, Lower Canal Walk, Southampton SO14 3GJ",
+        "photo_sha256": "c98bb57c5c3ddcdd34902d7ab41885af0675f3cffedd013331d4b3ad8244a72c"
+      },
+      {
+        "reference": "3GJ0",
+        "url": "https://www.rightmove.co.uk/house-prices/details/9512bfa9-aefa-4526-aeac-29e005541157",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/963e7ce32/76121367/963e7ce32fa1c9cfc819483fb9bf5215_max_656x437.jpg",
+        "author": "Rightmove listing, Flat 16, 5 Century Court, Lower Canal Walk, Southampton SO14 3GJ",
+        "photo_sha256": "e4a15d99482d842fd83573c0833e149868cff0dd7781c80821ab788c963ba8b4"
+      },
+      {
+        "reference": "3JQ17",
+        "url": "https://www.rightmove.co.uk/house-prices/details/755b3673-2706-40f4-a54f-e942fc265ae5",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/9e8dd0b40/48421497/9e8dd0b4083b4e509e51f33f88152bfb_max_656x437.jpg",
+        "author": "Rightmove listing, Flat 20, 7 Admirals Wharf, Lower Canal Walk, Southampton SO14 3JQ",
+        "photo_sha256": "3a6260101460ea4ef8d2be6860ab1a69faf5d173de0dea5f7a1b5a08944b290a"
+      },
+      {
+        "reference": "t130050-87879",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156124.0218169168%2C6603085.531037195&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87879/130050",
+        "author": "Vantor via Esri World Imagery",
+        "photo_sha256": "8fd62be0ca3c40a8769e83e34eb23c08ef947462997f9fb9e05bfcd1a28bcd22",
+        "source": {
+          "OBJECTID": 2024103,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130050.74089744542,
+          87879.02351220424
+        ]
+      }
+    ],
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4210_P_13093_20240507_20240507.laz"
+      ],
+      "n": 1010,
+      "classes": {
+        "1": 181,
+        "2": 56,
+        "4": 9,
+        "5": 23,
+        "6": 741
+      },
+      "odn_q05_q50_q95_m": [
+        2.868,
+        18.16,
+        19.02
+      ]
+    },
+    "observed": "Second building on the green. Broader red sections and a lower projecting gable with two paired window levels immediately above the closed half-round panel. Continuous metal balconies, high basement wall, black rails and lamp on the footway.",
+    "change": "Use the wider decks, lower projecting stair head and heavier raised retaining wall under the railings. Model the high gable behind.",
+    "unknown": "Glazing rhythm on court side and top recesses approximate.",
+    "front": 1,
+    "height": 15.756,
+    "eye": [
+      -812.371,
+      164.71,
+      10.041
+    ],
+    "target": [
+      -837.776,
+      159.721,
+      10.412
+    ],
+    "fov": 72
+  },
+  "way/183691509": {
+    "title": "7 Lower Canal Walk, Admirals Wharf",
+    "unit": "1533",
+    "scope": "direct",
+    "face": "Lower Canal Walk",
+    "secondary": "https://www.openstreetmap.org/way/183691509",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Architectural photographs and marketing images compared with EA 7 May 2024 and Vantor 2 May 2025.",
+    "anchor": "3JQ6",
+    "reference": "3JQ6",
+    "url": "https://www.rightmove.co.uk/house-prices/details/6b7a5bfa-9947-4de8-9837-51812d14e694",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/82029f5aa/116712383/82029f5aac93ec58118d1e3e7938f3d9_max_656x437.jpg",
+    "author": "Rightmove listing, Flat 11, 7 Admirals Wharf, Lower Canal Walk, Southampton SO14 3JQ",
+    "photo_sha256": "1ca287a292c257b92e1aa69f7a49f8d8f3659bcc84a176598bd9c9ba04a3bf5c",
+    "additional": [
+      {
+        "reference": "3JQ4",
+        "url": "https://www.rightmove.co.uk/house-prices/details/0a44f289-4d5b-4fb6-b4b8-b56553f5869d",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/e253fbac8/125217548/e253fbac874fd980f726203728a049c3_max_656x437.jpg",
+        "author": "Rightmove listing, Flat 19, 7 Admirals Wharf, Lower Canal Walk, Southampton SO14 3JQ",
+        "photo_sha256": "969a5c2a2badcecf7addd12118d4452bd25d7f6f9c1e84e79f03c9955147ab95"
+      },
+      {
+        "reference": "3JQ5",
+        "url": "https://www.rightmove.co.uk/house-prices/details/879f01ed-cbd0-4d17-b1f6-d116829a486b",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/507103b6f/123220313/507103b6fb1872015c1d77cb8cac018c_max_656x437.jpg",
+        "author": "Rightmove listing, Flat 21, 7 Admirals Wharf, Lower Canal Walk, Southampton SO14 3JQ",
+        "photo_sha256": "544bbbd62aab0e2be7e297ef0404ce526596157b95b460de1a0ba7dcffb9dd4d"
+      },
+      {
+        "reference": "3JQ14",
+        "url": "https://www.rightmove.co.uk/house-prices/details/9b783a8d-80f0-4248-9b12-2b4264ccf4bd",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/f81fd7f03/154880426/f81fd7f03f92cd55533c5cba872b8b54_max_656x437.jpeg",
+        "author": "Rightmove listing, Flat 22, 7 Admirals Wharf, Lower Canal Walk, Southampton SO14 3JQ",
+        "photo_sha256": "59d2b4c625a579e992f20838b8e784bcdf7596543cf9f2bf198afcf07b703c80"
+      },
+      {
+        "reference": "3JQ17",
+        "url": "https://www.rightmove.co.uk/house-prices/details/755b3673-2706-40f4-a54f-e942fc265ae5",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/9e8dd0b40/48421497/9e8dd0b4083b4e509e51f33f88152bfb_max_656x437.jpg",
+        "author": "Rightmove listing, Flat 20, 7 Admirals Wharf, Lower Canal Walk, Southampton SO14 3JQ",
+        "photo_sha256": "3a6260101460ea4ef8d2be6860ab1a69faf5d173de0dea5f7a1b5a08944b290a"
+      },
+      {
+        "reference": "t130050-87878",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156119.9189185663%2C6603128.121624874&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87878/130050",
+        "author": "Vantor via Esri World Imagery",
+        "photo_sha256": "fb775400b75f5b3a6df5b22f6943b6d42b9a0e6ba96a861e142156c8fc8a7cbf",
+        "source": {
+          "OBJECTID": 2024103,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130050.76773586682,
+          87878.74491301851
+        ]
+      }
+    ],
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4210_P_13093_20240507_20240507.laz"
+      ],
+      "n": 1922,
+      "classes": {
+        "1": 194,
+        "2": 94,
+        "3": 14,
+        "4": 11,
+        "5": 44,
+        "6": 1565
+      },
+      "odn_q05_q50_q95_m": [
+        3.55,
+        17.88,
+        19.99
+      ]
+    },
+    "observed": "Vehicle visible through a deep round arch with three curved upper rails and a dark triangular crown. A second taller gable to the north, slit windows, dark stone base, red brick balcony end and door panels beyond. Remains of medieval stone wall across the rear court.",
+    "change": "Cut a continuous open passage through the stepped block. Offset the two gable peaks on EA returns and add glazed end panels, curved iron decks, rear balconies and rainwater pipe.",
+    "unknown": "Pavement level and exact throat of passage approximate. Preserve independent rear precinct geometry.",
+    "front": 7,
+    "height": 16.874,
+    "eye": [
+      -813.838,
+      167.317,
+      10.662
+    ],
+    "target": [
+      -832.723,
+      186.89,
+      10.472
+    ],
+    "fov": 87
+  }
+}

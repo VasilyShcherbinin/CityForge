@@ -1,0 +1,80 @@
+{
+ "way/96995842": {
+  "title": "Dukes Keep and Marsh Lane wing",
+  "url": "https://assets.savills.com/properties/GB0402S23258/3387335d8a12e234329067d783d63333-dukes-keep-brochure-final.pdf",
+  "secondary": "https://s0.geograph.org.uk/photos/02/64/026495_2a0c1ef6.jpg",
+  "image_url": "https://assets.savills.com/properties/GB0402S23258/3387335d8a12e234329067d783d63333-dukes-keep-brochure-final.pdf#page=1",
+  "photo_sha256": "23c23b16c7e8a4e6319e3dcceb993edeab024ef0734d14fc3fe82994b1f4a7c4",
+  "credit": "Savills, Dukes Keep Southampton, marketing brochure page 1, image 226. Reference only. No imagery redistributed.",
+  "era": "Savills April 2020 brochure and GaryReggae on Geograph. Height checks from the EA profile and 7 May 2024 last returns.",
+  "scope": "direct",
+  "observed": "Savills confirms the fourteen-storey principal range and low return. The Marsh Lane photo shows seven three-light curtain bays, a narrow first light, white vertical fins, a solid name panel with grey checks, end-core slit windows, paired hedges and grey directory. The reverse shows the narrow north strip glazing and repeated openings. The directional sign detail is on page 3 and opposed stair cores are on the page 4 floor plan.",
+  "change": "Keep the mapped plan and replace the horizontal world-space height cut with two aligned intersecting envelopes. Fit the observed 52.44 and 12.74 m roof bands, two inset roof wells, high plant boxes, dark grid curtain walls, slender concrete fins, flanking cores and top lettering. Restore the entrance, delivery sign and clipped hedges.",
+  "unknown": "Reflections and blinds vary. Plant housing, cheek doors and approach planting are interpreted. At the west eave mixed street, roof and wall returns remain visible in the fixed discrepancy count.",
+  "face": "east",
+  "eye": [
+   -357.34,
+   573.68,
+   4.62
+  ],
+  "target": [
+   -409.79,
+   562.91,
+   23.47
+  ],
+  "fov": 86,
+  "design": {
+   "number": "C2571",
+   "style": "keep",
+   "a": [
+    -415.23,
+    549.97
+   ],
+   "b": [
+    -409.19,
+    588.06
+   ],
+   "ground": 2.55
+  },
+  "pdf_stream": 226
+ },
+ "way/31119323": {
+  "title": "Threefield House, 19 Threefield Lane (mapped as Wessex House)",
+  "url": "https://arenaoffices.com/wp-content/uploads/2024/10/Arena-Brochure-Threefield-House-2024-LR-1.pdf",
+  "secondary": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/pdf/47c5ecd947f08e27ce0cd92c16204851.pdf#page=4",
+  "image_url": "https://arenaoffices.com/wp-content/uploads/2024/10/Arena-Brochure-Threefield-House-2024-LR-1.pdf#page=2",
+  "photo_sha256": "7b6e868c228208487f776f6ce028a394438ed22a7faecef96328351d48e8d25b",
+  "credit": "Arena Offices, Southampton Threefield House page 2, image 7. Reference only. No imagery redistributed.",
+  "era": "Marketing photos and historical street views checked against EA profiles and 7 May 2024 last returns.",
+  "scope": "direct",
+  "observed": "Arena and the letting photograph show the full-height silver portal, central double doors and blue-grey glazing between brick wings. Two white spandrel bays on either side, white stair band further south, stair glazing at the north return, dark overhanging eaves and dense low planting.",
+  "change": "Fit the long pitched roof to two higher cross ranges and a recessed centre. Build the street portal at the northern cross range, horizontal panel bands, individually subdivided ribbon windows, eaves, entrance steps, handrail and shrubs.",
+  "unknown": "The adjoining south range, rear vehicle approach and roof wells have less photographic coverage. The eastern residential blocks in the reverse view are separate sites.",
+  "face": "west",
+  "eye": [
+   -515.64,
+   601.02,
+   5.81
+  ],
+  "target": [
+   -490.54,
+   600.99,
+   9.72
+  ],
+  "fov": 77,
+  "design": {
+   "number": "C2626",
+   "style": "arena",
+   "a": [
+    -486.66,
+    627.22
+   ],
+   "b": [
+    -501.76,
+    529.85
+   ],
+   "ground": 3.4
+  },
+  "pdf_stream": 7
+ }
+}

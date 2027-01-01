@@ -1,0 +1,511 @@
+{
+  "way/185005950": {
+    "title": "Former Olleco yard, low office range along the road wall",
+    "unit": "2239",
+    "scope": "direct",
+    "face": "Royal Crescent Road",
+    "secondary": "https://www.openstreetmap.org/way/185005950",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Existing site photographs in 2023 Royal Crescent application documents, EA 7 May 2024 and OS OpenMap Local 2026-10. Proposed redevelopment is excluded.",
+    "anchor": "arch44",
+    "reference": "arch44",
+    "url": "https://docs.planning.org.uk/20230708/71/RUR9Q9OZL4900/y6ant70csa4el2b4.pdf#page=44",
+    "image_url": "https://docs.planning.org.uk/20230708/71/RUR9Q9OZL4900/y6ant70csa4el2b4.pdf",
+    "author": "Archaeological Desk-Based Assessment, Royal Crescent Road, Southampton",
+    "photo_sha256": "feb3a6088e10fadf3bbb56f1d50c5ef19b1ef1cc91aa8e7d61ca8aca80dd85b8",
+    "digest_of": "source PDF",
+    "page": 44,
+    "additional": [
+      {
+        "reference": "ecol27",
+        "url": "https://docs.planning.org.uk/20230708/71/RUR9Q9OZL4900/74orh1x9a29p04zg.pdf#page=27",
+        "image_url": "https://docs.planning.org.uk/20230708/71/RUR9Q9OZL4900/74orh1x9a29p04zg.pdf",
+        "author": "BSG Ecology, Infinite Living Southampton, ecological appraisal, April 2023",
+        "photo_sha256": "e6eacc607b8df1623084afe2cb134116dba7a8a380198979deb00ea36e135528",
+        "digest_of": "source PDF",
+        "page": 27
+      },
+      {
+        "reference": "ecol30",
+        "url": "https://docs.planning.org.uk/20230708/71/RUR9Q9OZL4900/74orh1x9a29p04zg.pdf#page=30",
+        "image_url": "https://docs.planning.org.uk/20230708/71/RUR9Q9OZL4900/74orh1x9a29p04zg.pdf",
+        "author": "BSG Ecology, Infinite Living Southampton, ecological appraisal, April 2023",
+        "photo_sha256": "e6eacc607b8df1623084afe2cb134116dba7a8a380198979deb00ea36e135528",
+        "digest_of": "source PDF",
+        "page": 30
+      },
+      {
+        "reference": "arch43",
+        "url": "https://docs.planning.org.uk/20230708/71/RUR9Q9OZL4900/y6ant70csa4el2b4.pdf#page=43",
+        "image_url": "https://docs.planning.org.uk/20230708/71/RUR9Q9OZL4900/y6ant70csa4el2b4.pdf",
+        "author": "Archaeological Desk-Based Assessment, Royal Crescent Road, Southampton",
+        "photo_sha256": "feb3a6088e10fadf3bbb56f1d50c5ef19b1ef1cc91aa8e7d61ca8aca80dd85b8",
+        "digest_of": "source PDF",
+        "page": 43
+      }
+    ],
+    "front": 4,
+    "height": 3.177,
+    "observed": "Figure 11 shows the masonry step behind the barrels. Enlarged, the darker left fascia covers a round-headed grid window followed by two blue plates and a shadowed doorway. Past the roof step a broader dark light with a narrow left opening precedes a gutter, canopy and small transomed light. Figure 12 confirms a marked lower band on the reverse. EA indicates a level roof over the two depths.",
+    "change": "Use the stepped yard wall as the reference for the two different window groups. Add the shallow arch grid, small plates, white rain pipe, shaded door recess, broad panes, white fascia and transom. Keep the road wall plain above its masonry base.",
+    "unknown": "Service equipment masks the lower part of the door and arch. Roof and wall thickness and outermost left opening estimated. The temporary stack of barrels and movable delivery equipment are outside the building reconstruction.",
+    "eye": [
+      -223.364,
+      418.009,
+      5.392
+    ],
+    "target": [
+      -208.551,
+      413.72,
+      5.1
+    ],
+    "fov": 71,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4210_P_13093_20240507_20240507.laz"
+      ],
+      "n": 441,
+      "classes": {
+        "1": 4,
+        "2": 7,
+        "4": 14,
+        "6": 416
+      },
+      "odn_q05_q50_q95_m": [
+        6.56,
+        6.71,
+        6.94
+      ]
+    },
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C2239",
+        "street": "Royal Crescent Road",
+        "area_m2": 94.143,
+        "overlap_m2": 54.618,
+        "fraction": 0.58016,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          723811
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            723811,
+            54.618
+          ]
+        ]
+      }
+    }
+  },
+  "way/185005951": {
+    "title": "Former Olleco yard, warehouse and triple gables",
+    "unit": "2302",
+    "scope": "direct",
+    "face": "Royal Crescent Road",
+    "secondary": "https://www.openstreetmap.org/way/185005951",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Existing site photographs in 2023 Royal Crescent application documents, EA 7 May 2024 and OS OpenMap Local 2026-10. Proposed redevelopment is excluded.",
+    "anchor": "arch44",
+    "reference": "arch44",
+    "url": "https://docs.planning.org.uk/20230708/71/RUR9Q9OZL4900/y6ant70csa4el2b4.pdf#page=44",
+    "image_url": "https://docs.planning.org.uk/20230708/71/RUR9Q9OZL4900/y6ant70csa4el2b4.pdf",
+    "author": "Archaeological Desk-Based Assessment, Royal Crescent Road, Southampton",
+    "photo_sha256": "feb3a6088e10fadf3bbb56f1d50c5ef19b1ef1cc91aa8e7d61ca8aca80dd85b8",
+    "digest_of": "source PDF",
+    "page": 44,
+    "additional": [
+      {
+        "reference": "ecol29",
+        "url": "https://docs.planning.org.uk/20230708/71/RUR9Q9OZL4900/74orh1x9a29p04zg.pdf#page=29",
+        "image_url": "https://docs.planning.org.uk/20230708/71/RUR9Q9OZL4900/74orh1x9a29p04zg.pdf",
+        "author": "BSG Ecology, Infinite Living Southampton, ecological appraisal, April 2023",
+        "photo_sha256": "e6eacc607b8df1623084afe2cb134116dba7a8a380198979deb00ea36e135528",
+        "digest_of": "source PDF",
+        "page": 29
+      },
+      {
+        "reference": "arch43",
+        "url": "https://docs.planning.org.uk/20230708/71/RUR9Q9OZL4900/y6ant70csa4el2b4.pdf#page=43",
+        "image_url": "https://docs.planning.org.uk/20230708/71/RUR9Q9OZL4900/y6ant70csa4el2b4.pdf",
+        "author": "Archaeological Desk-Based Assessment, Royal Crescent Road, Southampton",
+        "photo_sha256": "feb3a6088e10fadf3bbb56f1d50c5ef19b1ef1cc91aa8e7d61ca8aca80dd85b8",
+        "digest_of": "source PDF",
+        "page": 43
+      },
+      {
+        "reference": "ecol28",
+        "url": "https://docs.planning.org.uk/20230708/71/RUR9Q9OZL4900/74orh1x9a29p04zg.pdf#page=28",
+        "image_url": "https://docs.planning.org.uk/20230708/71/RUR9Q9OZL4900/74orh1x9a29p04zg.pdf",
+        "author": "BSG Ecology, Infinite Living Southampton, ecological appraisal, April 2023",
+        "photo_sha256": "e6eacc607b8df1623084afe2cb134116dba7a8a380198979deb00ea36e135528",
+        "digest_of": "source PDF",
+        "page": 28
+      },
+      {
+        "reference": "ecol30",
+        "url": "https://docs.planning.org.uk/20230708/71/RUR9Q9OZL4900/74orh1x9a29p04zg.pdf#page=30",
+        "image_url": "https://docs.planning.org.uk/20230708/71/RUR9Q9OZL4900/74orh1x9a29p04zg.pdf",
+        "author": "BSG Ecology, Infinite Living Southampton, ecological appraisal, April 2023",
+        "photo_sha256": "e6eacc607b8df1623084afe2cb134116dba7a8a380198979deb00ea36e135528",
+        "digest_of": "source PDF",
+        "page": 30
+      },
+      {
+        "reference": "arch42",
+        "url": "https://docs.planning.org.uk/20230708/71/RUR9Q9OZL4900/y6ant70csa4el2b4.pdf#page=42",
+        "image_url": "https://docs.planning.org.uk/20230708/71/RUR9Q9OZL4900/y6ant70csa4el2b4.pdf",
+        "author": "Archaeological Desk-Based Assessment, Royal Crescent Road, Southampton",
+        "photo_sha256": "feb3a6088e10fadf3bbb56f1d50c5ef19b1ef1cc91aa8e7d61ca8aca80dd85b8",
+        "digest_of": "source PDF",
+        "page": 42
+      }
+    ],
+    "front": 1,
+    "height": 8.108,
+    "observed": "Figure 12 and photograph 11 show three brick gables with blank white panels, a painted base and rainwater pipes on Royal Crescent Road. Figure 9 and photograph 2 show the taller western section with three shutters, corrugated fascia and red gable end. EA cross sections resolve ridges along local y at 1.1, 7.8, 14.5 and 8.6 m for the western addition.",
+    "change": "Split the range into three steep slate and glazed slopes with a separate low-pitch western industrial roof, boarding, downpipes, small wall lights, loading doors, bars, skylights and roller door heads.",
+    "unknown": "Tile texture, glazing widths, exact bay spacing and the number of lights are estimated. Older operator signs are omitted. Temporary vehicles are excluded.",
+    "eye": [
+      -185.117,
+      428.484,
+      5.72
+    ],
+    "target": [
+      -197.104,
+      435.592,
+      6.7
+    ],
+    "fov": 81,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4210_P_13093_20240507_20240507.laz"
+      ],
+      "n": 2985,
+      "classes": {
+        "1": 72,
+        "2": 83,
+        "3": 4,
+        "4": 54,
+        "6": 2772
+      },
+      "odn_q05_q50_q95_m": [
+        6.032,
+        9.95,
+        11.45
+      ]
+    },
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C2302",
+        "street": "Royal Crescent Road",
+        "area_m2": 513.698,
+        "overlap_m2": 479.656,
+        "fraction": 0.93373,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          723811
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            723811,
+            479.656
+          ]
+        ]
+      }
+    }
+  },
+  "way/185005934": {
+    "title": "Former Olleco yard, hipped office beside Chantry Road",
+    "unit": "2396",
+    "scope": "direct",
+    "face": "Chantry Road",
+    "secondary": "https://www.openstreetmap.org/way/185005934",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Existing site photographs in 2023 Royal Crescent application documents, EA 7 May 2024 and OS OpenMap Local 2026-10. Proposed redevelopment is excluded.",
+    "anchor": "ecol29",
+    "reference": "ecol29",
+    "url": "https://docs.planning.org.uk/20230708/71/RUR9Q9OZL4900/74orh1x9a29p04zg.pdf#page=29",
+    "image_url": "https://docs.planning.org.uk/20230708/71/RUR9Q9OZL4900/74orh1x9a29p04zg.pdf",
+    "author": "BSG Ecology, Infinite Living Southampton, ecological appraisal, April 2023",
+    "photo_sha256": "e6eacc607b8df1623084afe2cb134116dba7a8a380198979deb00ea36e135528",
+    "digest_of": "source PDF",
+    "page": 29,
+    "additional": [
+      {
+        "reference": "arch41",
+        "url": "https://docs.planning.org.uk/20230708/71/RUR9Q9OZL4900/y6ant70csa4el2b4.pdf#page=41",
+        "image_url": "https://docs.planning.org.uk/20230708/71/RUR9Q9OZL4900/y6ant70csa4el2b4.pdf",
+        "author": "Archaeological Desk-Based Assessment, Royal Crescent Road, Southampton",
+        "photo_sha256": "feb3a6088e10fadf3bbb56f1d50c5ef19b1ef1cc91aa8e7d61ca8aca80dd85b8",
+        "digest_of": "source PDF",
+        "page": 41
+      },
+      {
+        "reference": "arch42",
+        "url": "https://docs.planning.org.uk/20230708/71/RUR9Q9OZL4900/y6ant70csa4el2b4.pdf#page=42",
+        "image_url": "https://docs.planning.org.uk/20230708/71/RUR9Q9OZL4900/y6ant70csa4el2b4.pdf",
+        "author": "Archaeological Desk-Based Assessment, Royal Crescent Road, Southampton",
+        "photo_sha256": "feb3a6088e10fadf3bbb56f1d50c5ef19b1ef1cc91aa8e7d61ca8aca80dd85b8",
+        "digest_of": "source PDF",
+        "page": 42
+      },
+      {
+        "reference": "ecol27",
+        "url": "https://docs.planning.org.uk/20230708/71/RUR9Q9OZL4900/74orh1x9a29p04zg.pdf#page=27",
+        "image_url": "https://docs.planning.org.uk/20230708/71/RUR9Q9OZL4900/74orh1x9a29p04zg.pdf",
+        "author": "BSG Ecology, Infinite Living Southampton, ecological appraisal, April 2023",
+        "photo_sha256": "e6eacc607b8df1623084afe2cb134116dba7a8a380198979deb00ea36e135528",
+        "digest_of": "source PDF",
+        "page": 27
+      }
+    ],
+    "front": 0,
+    "height": 4.105,
+    "observed": "Photograph 7 places a louvred two-light window and the downpipe near the left brick corner. One white board and a smaller blind follow on the return. The shaded entrance is under the second hip before the high light above the right splay. Figure 6 from the bridge places a high horizontal light on the opposite return and shows dark ridged tiles, pale vents, corner drain and white gutters.",
+    "change": "Align to the two visible ridge ends and four eaves in photograph 7. Replace the speculative wraparound glazing with individual recessed lights, horizontal blinds, restrained white board, recessed dark entrance in the elbow and a high screened opening. Keep each EA hip and the original ground outline.",
+    "unknown": "The photo is oblique. Door reveals, vent count and panel widths remain estimates. The original photo has a parked car and a chair hiding the threshold. The older lettering is not reproduced and current use is unknown.",
+    "eye": [
+      -214.845,
+      453.626,
+      5.19
+    ],
+    "target": [
+      -222.287,
+      470.627,
+      5.704
+    ],
+    "fov": 47,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4210_P_13093_20240507_20240507.laz"
+      ],
+      "n": 1377,
+      "classes": {
+        "2": 40,
+        "3": 11,
+        "4": 33,
+        "6": 1293
+      },
+      "odn_q05_q50_q95_m": [
+        4.088,
+        6.73,
+        7.46
+      ]
+    },
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C2396",
+        "street": "Chantry Road",
+        "area_m2": 176.646,
+        "overlap_m2": 136.049,
+        "fraction": 0.77018,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          723634
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            723634,
+            136.049
+          ]
+        ]
+      }
+    },
+    "photo_alignment": {
+      "anchor": "ecol29, photograph 7",
+      "projection": "Fit local eye and field of view by least squares on ten approximate pixel landmarks, rescaled to 412 by 310. Mean absolute coordinate residual 4.83 pixels. Distortion and photographic cropping unknown.",
+      "local_xy_height_m_and_uv": [
+        [
+          20.86,
+          0,
+          2.6,
+          31,
+          150
+        ],
+        [
+          20.91,
+          6.95,
+          2.6,
+          159,
+          149
+        ],
+        [
+          20.91,
+          6.95,
+          0,
+          159,
+          222
+        ],
+        [
+          17.2,
+          7,
+          2.6,
+          234,
+          151
+        ],
+        [
+          17.2,
+          10.6,
+          2.6,
+          310,
+          150
+        ],
+        [
+          17.2,
+          10.6,
+          0,
+          310,
+          216
+        ],
+        [
+          15.5,
+          12.3,
+          2.6,
+          396,
+          149
+        ],
+        [
+          15.5,
+          12.3,
+          0,
+          396,
+          217
+        ],
+        [
+          17.66,
+          3.914,
+          4.17,
+          154,
+          110
+        ],
+        [
+          14.16,
+          9.59,
+          3.87,
+          317,
+          112
+        ]
+      ]
+    }
+  },
+  "way/185005948": {
+    "title": "Former Olleco yard, portable office on the railway side",
+    "unit": "2399",
+    "scope": "direct",
+    "face": "Unnamed service",
+    "secondary": "https://www.openstreetmap.org/way/185005948",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Existing site photographs in 2023 Royal Crescent application documents, EA 7 May 2024 and OS OpenMap Local 2026-10. Proposed redevelopment is excluded.",
+    "anchor": "ecol28",
+    "reference": "ecol28",
+    "url": "https://docs.planning.org.uk/20230708/71/RUR9Q9OZL4900/74orh1x9a29p04zg.pdf#page=28",
+    "image_url": "https://docs.planning.org.uk/20230708/71/RUR9Q9OZL4900/74orh1x9a29p04zg.pdf",
+    "author": "BSG Ecology, Infinite Living Southampton, ecological appraisal, April 2023",
+    "photo_sha256": "e6eacc607b8df1623084afe2cb134116dba7a8a380198979deb00ea36e135528",
+    "digest_of": "source PDF",
+    "page": 28,
+    "additional": [
+      {
+        "reference": "ecol27",
+        "url": "https://docs.planning.org.uk/20230708/71/RUR9Q9OZL4900/74orh1x9a29p04zg.pdf#page=27",
+        "image_url": "https://docs.planning.org.uk/20230708/71/RUR9Q9OZL4900/74orh1x9a29p04zg.pdf",
+        "author": "BSG Ecology, Infinite Living Southampton, ecological appraisal, April 2023",
+        "photo_sha256": "e6eacc607b8df1623084afe2cb134116dba7a8a380198979deb00ea36e135528",
+        "digest_of": "source PDF",
+        "page": 27
+      },
+      {
+        "reference": "arch42",
+        "url": "https://docs.planning.org.uk/20230708/71/RUR9Q9OZL4900/y6ant70csa4el2b4.pdf#page=42",
+        "image_url": "https://docs.planning.org.uk/20230708/71/RUR9Q9OZL4900/y6ant70csa4el2b4.pdf",
+        "author": "Archaeological Desk-Based Assessment, Royal Crescent Road, Southampton",
+        "photo_sha256": "feb3a6088e10fadf3bbb56f1d50c5ef19b1ef1cc91aa8e7d61ca8aca80dd85b8",
+        "digest_of": "source PDF",
+        "page": 42
+      },
+      {
+        "reference": "ecol29",
+        "url": "https://docs.planning.org.uk/20230708/71/RUR9Q9OZL4900/74orh1x9a29p04zg.pdf#page=29",
+        "image_url": "https://docs.planning.org.uk/20230708/71/RUR9Q9OZL4900/74orh1x9a29p04zg.pdf",
+        "author": "BSG Ecology, Infinite Living Southampton, ecological appraisal, April 2023",
+        "photo_sha256": "e6eacc607b8df1623084afe2cb134116dba7a8a380198979deb00ea36e135528",
+        "digest_of": "source PDF",
+        "page": 29
+      }
+    ],
+    "front": 0,
+    "height": 2.949,
+    "observed": "Photograph 6 and ecology paragraph 4.24 identify the pale temporary unit with two tall guarded windows, a flat fascia, exposed dark conduit and a small floodlight. The plan puts Building 1 directly west of the hipped office and the narrow gap is noted in the survey. EA confirms a 2.94 m plane.",
+    "change": "Set pale modular panels, gauged roof edge, conduit, guards and floodlight on the short accessible end. Keep the gap and hipped roof of the adjacent office separate.",
+    "unknown": "The image does not document the entire unit. Guarded lights are placed at the yard end by the entrance return. Railway-facing openings inferred.",
+    "eye": [
+      -233.422,
+      463.35,
+      5.122
+    ],
+    "target": [
+      -231.582,
+      469.828,
+      4.75
+    ],
+    "fov": 57,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4210_P_13093_20240507_20240507.laz"
+      ],
+      "n": 423,
+      "classes": {
+        "3": 1,
+        "6": 422
+      },
+      "odn_q05_q50_q95_m": [
+        6.17,
+        6.18,
+        6.21
+      ]
+    },
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C2399",
+        "street": "Unnamed service",
+        "area_m2": 65.09,
+        "overlap_m2": 65.09,
+        "fraction": 1.0,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          723634
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            723634,
+            65.09
+          ]
+        ]
+      }
+    }
+  }
+}

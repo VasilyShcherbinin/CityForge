@@ -68,7 +68,7 @@ class Ruin(Geometry):
             self.poly([(x, depth, z) for x, z in reversed(face)], MORTAR)
         for ring in [outline.exterior, *outline.interiors]:
             for (x, z), (u, v) in itertools.pairwise(ring.coords):
-                self.poly([(x, 0, z), (x, depth, z), (u, depth, v), (u, 0, v)], SAND)
+                self.reveal(x, z, u, v, depth)
         sh.prepare(outline)
         # Battered faces on both sides of the wall. Stone edges terminate at
         # the reveals, which are cut into the backing mesh as real openings.
@@ -102,14 +102,20 @@ class Ruin(Geometry):
                             )
                             for a, b in corners
                         ]
-                        self.poly(front if side < 0 else front[::-1], shade)
-                        for i in range(4):
-                            a, b = corners[i - 1]
-                            c, d = corners[i]
-                            flank = [(a, base, b), (c, base, d), front[i], front[i - 1]]
-                            self.poly(flank if side < 0 else flank[::-1], shade * 0.87)
+                        self.block(corners, front, side, base, shade)
                     x += w
                 z += h
+
+    def reveal(self, x, z, u, v, depth):
+        self.poly([(x, 0, z), (x, depth, z), (u, depth, v), (u, 0, v)], SAND)
+
+    def block(self, corners, front, side, base, shade):
+        self.poly(front if side < 0 else front[::-1], shade)
+        for i in range(4):
+            a, b = corners[i - 1]
+            c, d = corners[i]
+            flank = [(a, base, b), (c, base, d), front[i], front[i - 1]]
+            self.poly(flank if side < 0 else flank[::-1], shade * 0.87)
 
     def hood(self, x, z, r, h, face=0):
         def point(t, delta):
@@ -123,8 +129,8 @@ class Ruin(Geometry):
             )
 
 
-def palace():
-    m = Ruin(-1025.476, 162.358, 3.63, 9.258 / 32.51)
+def palace(masonry=Ruin):
+    m = masonry(-1025.476, 162.358, 3.63, 9.258 / 32.51)
     # West gable. A divided Norman window sits in the arched head.
     m.wall(
         (0, 7.78),

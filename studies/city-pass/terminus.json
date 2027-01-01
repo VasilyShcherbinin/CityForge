@@ -1,0 +1,914 @@
+{
+  "way/183440544": {
+    "title": "Royal Mail House, south range on Terminus Terrace",
+    "unit": "1644",
+    "scope": "direct",
+    "face": "Terminus Terrace",
+    "secondary": "https://www.openstreetmap.org/way/183440544",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Street views and property images compared with EA 7 May 2024, Vantor 2 May 2025 and OS OpenMap Local 2026-10.",
+    "anchor": "TW0",
+    "reference": "TW0",
+    "url": "https://commons.wikimedia.org/wiki/File:Royal_Mail_House.JPG",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Royal_Mail_House.JPG",
+    "author": "Wikimedia Commons, see original image credit",
+    "photo_sha256": "0f28d3e0915c36b20840a08866413f3d48ea0843b91e275959179e25b5aa03bb",
+    "additional": [
+      {
+        "reference": "RBp1",
+        "url": "https://media.rightmove.co.uk/property-brochure/35035f455/166596413/35035f4552cbf46f089b4445f424efaa.pdf#page=1",
+        "image_url": "https://media.rightmove.co.uk/property-brochure/35035f455/166596413/35035f4552cbf46f089b4445f424efaa.pdf",
+        "author": "Royal Mail House agents brochure, via Rightmove",
+        "photo_sha256": "a69c7376b0254112bcc86bc6d8555e34a6efacd41c8a8c13afae0480998e8d50"
+      },
+      {
+        "reference": "RHp14",
+        "url": "https://img1.wsimg.com/blobby/go/66de2303-ecff-4821-b3ff-9395b4eda29e/downloads/Royal%20Mail%20House%20Heritage%20Statement%20May%202020.pdf?ver=1634124440229#page=14",
+        "image_url": "https://img1.wsimg.com/blobby/go/66de2303-ecff-4821-b3ff-9395b4eda29e/downloads/Royal%20Mail%20House%20Heritage%20Statement%20May%202020.pdf?ver=1634124440229",
+        "author": "Royal Mail House Heritage Statement, May 2020",
+        "photo_sha256": "cd3ecc2510c1348d24b78835c18f041d6642daae1f49ef11016310ec6f9322e5"
+      },
+      {
+        "reference": "RHp15",
+        "url": "https://img1.wsimg.com/blobby/go/66de2303-ecff-4821-b3ff-9395b4eda29e/downloads/Royal%20Mail%20House%20Heritage%20Statement%20May%202020.pdf?ver=1634124440229#page=15",
+        "image_url": "https://img1.wsimg.com/blobby/go/66de2303-ecff-4821-b3ff-9395b4eda29e/downloads/Royal%20Mail%20House%20Heritage%20Statement%20May%202020.pdf?ver=1634124440229",
+        "author": "Royal Mail House Heritage Statement, May 2020",
+        "photo_sha256": "cd3ecc2510c1348d24b78835c18f041d6642daae1f49ef11016310ec6f9322e5"
+      },
+      {
+        "reference": "RHp17",
+        "url": "https://img1.wsimg.com/blobby/go/66de2303-ecff-4821-b3ff-9395b4eda29e/downloads/Royal%20Mail%20House%20Heritage%20Statement%20May%202020.pdf?ver=1634124440229#page=17",
+        "image_url": "https://img1.wsimg.com/blobby/go/66de2303-ecff-4821-b3ff-9395b4eda29e/downloads/Royal%20Mail%20House%20Heritage%20Statement%20May%202020.pdf?ver=1634124440229",
+        "author": "Royal Mail House Heritage Statement, May 2020",
+        "photo_sha256": "cd3ecc2510c1348d24b78835c18f041d6642daae1f49ef11016310ec6f9322e5"
+      },
+      {
+        "reference": "t130054-87878",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-155551.58930914046%2C6603197.406828458&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87878/130054",
+        "author": "Vantor via Esri World Imagery",
+        "photo_sha256": "b4906561428f0efe0198533f70b19bb88759a3ac963b776a478ea0e8c4d5e7e5",
+        "source": {
+          "OBJECTID": 2024103,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130054.48536868284,
+          87878.29169548023
+        ]
+      }
+    ],
+    "front": 8,
+    "height": 13.013,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4210_P_13093_20240507_20240507.laz"
+      ],
+      "n": 1665,
+      "classes": {
+        "1": 236,
+        "2": 19,
+        "3": 5,
+        "4": 5,
+        "5": 127,
+        "6": 1273
+      },
+      "odn_q05_q50_q95_m": [
+        9.24,
+        14.3,
+        15.37
+      ]
+    },
+    "observed": "TW0 shows five upper sash pairs below pale attic surrounds. Lettering between the upper bands, basement railing, downpipe, low left door and central display framed in rusticated cream. Four visible dormers in RBp1. Figures 13 to 15 of the May 2020 heritage statement show a hipped end and two windows on the fully rendered south elevation. Figure 18 confirms double sash openings in the red service projection.",
+    "change": "Restore the five divisions with individual sash bars, stone hoods, brackets and pale horizontal bands. Retain the changing depth to the rear. Set dark rails around a low reveal and keep the central display free of former letting banners.",
+    "unknown": "Shop occupancies have changed. No evidence for present tenant branding. Rear projections are measured but their openings are inferred.",
+    "eye": [
+      -462.373,
+      224.105,
+      6.943
+    ],
+    "target": [
+      -475.7,
+      230.694,
+      8.591
+    ],
+    "fov": 86,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C1644",
+        "street": "Terminus Terrace",
+        "area_m2": 272.113,
+        "overlap_m2": 255.61,
+        "fraction": 0.93935,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          730600
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            730600,
+            255.61
+          ]
+        ]
+      }
+    }
+  },
+  "way/183440556": {
+    "title": "Royal Mail House, central portico",
+    "unit": "1717",
+    "scope": "direct",
+    "face": "Terminus Terrace",
+    "secondary": "https://www.openstreetmap.org/way/183440556",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Street views and property images compared with EA 7 May 2024, Vantor 2 May 2025 and OS OpenMap Local 2026-10.",
+    "anchor": "TW0",
+    "reference": "TW0",
+    "url": "https://commons.wikimedia.org/wiki/File:Royal_Mail_House.JPG",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Royal_Mail_House.JPG",
+    "author": "Wikimedia Commons, see original image credit",
+    "photo_sha256": "0f28d3e0915c36b20840a08866413f3d48ea0843b91e275959179e25b5aa03bb",
+    "additional": [
+      {
+        "reference": "RBp1",
+        "url": "https://media.rightmove.co.uk/property-brochure/35035f455/166596413/35035f4552cbf46f089b4445f424efaa.pdf#page=1",
+        "image_url": "https://media.rightmove.co.uk/property-brochure/35035f455/166596413/35035f4552cbf46f089b4445f424efaa.pdf",
+        "author": "Royal Mail House agents brochure, via Rightmove",
+        "photo_sha256": "a69c7376b0254112bcc86bc6d8555e34a6efacd41c8a8c13afae0480998e8d50"
+      },
+      {
+        "reference": "RHp14",
+        "url": "https://img1.wsimg.com/blobby/go/66de2303-ecff-4821-b3ff-9395b4eda29e/downloads/Royal%20Mail%20House%20Heritage%20Statement%20May%202020.pdf?ver=1634124440229#page=14",
+        "image_url": "https://img1.wsimg.com/blobby/go/66de2303-ecff-4821-b3ff-9395b4eda29e/downloads/Royal%20Mail%20House%20Heritage%20Statement%20May%202020.pdf?ver=1634124440229",
+        "author": "Royal Mail House Heritage Statement, May 2020",
+        "photo_sha256": "cd3ecc2510c1348d24b78835c18f041d6642daae1f49ef11016310ec6f9322e5"
+      },
+      {
+        "reference": "RHp15",
+        "url": "https://img1.wsimg.com/blobby/go/66de2303-ecff-4821-b3ff-9395b4eda29e/downloads/Royal%20Mail%20House%20Heritage%20Statement%20May%202020.pdf?ver=1634124440229#page=15",
+        "image_url": "https://img1.wsimg.com/blobby/go/66de2303-ecff-4821-b3ff-9395b4eda29e/downloads/Royal%20Mail%20House%20Heritage%20Statement%20May%202020.pdf?ver=1634124440229",
+        "author": "Royal Mail House Heritage Statement, May 2020",
+        "photo_sha256": "cd3ecc2510c1348d24b78835c18f041d6642daae1f49ef11016310ec6f9322e5"
+      },
+      {
+        "reference": "RHp17",
+        "url": "https://img1.wsimg.com/blobby/go/66de2303-ecff-4821-b3ff-9395b4eda29e/downloads/Royal%20Mail%20House%20Heritage%20Statement%20May%202020.pdf?ver=1634124440229#page=17",
+        "image_url": "https://img1.wsimg.com/blobby/go/66de2303-ecff-4821-b3ff-9395b4eda29e/downloads/Royal%20Mail%20House%20Heritage%20Statement%20May%202020.pdf?ver=1634124440229",
+        "author": "Royal Mail House Heritage Statement, May 2020",
+        "photo_sha256": "cd3ecc2510c1348d24b78835c18f041d6642daae1f49ef11016310ec6f9322e5"
+      },
+      {
+        "reference": "t130054-87878",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-155541.98227200485%2C6603218.95490712&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87878/130054",
+        "author": "Vantor via Esri World Imagery",
+        "photo_sha256": "b4906561428f0efe0198533f70b19bb88759a3ac963b776a478ea0e8c4d5e7e5",
+        "source": {
+          "OBJECTID": 2024103,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130054.54821150491,
+          87878.15074233786
+        ]
+      }
+    ],
+    "front": 4,
+    "height": 14.127,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4210_P_13093_20240507_20240507.laz"
+      ],
+      "n": 603,
+      "classes": {
+        "1": 37,
+        "5": 4,
+        "6": 562
+      },
+      "odn_q05_q50_q95_m": [
+        14.35,
+        15.4,
+        16.4
+      ]
+    },
+    "observed": "RHp14 identifies the projecting sixth bay as the entrance with the first bay of the north wing on this same plot. RBp1 and TW0 confirm bright corner blocks, one pediment over the tall middle light and a triangular crown with semicircular light. Two pale porch posts flank the entrance below the sign.",
+    "change": "Separate the higher centre ridge from the south wing. Add the projecting lintel and paired portico columns, triangular head, arched inset, repeated quoins, raised HOUSE letters, the seventh bay with matching dormer and low rail returns. Lower the triangular crown towards the 0.38 rise to width ratio in heritage figure 13. Retain the fan light, radial bars and surveyed main ridge.",
+    "unknown": "The private entrance doors are partly shaded. The already-modelled northern corner remains separate. Exact width at the break between the sixth and seventh bays inferred.",
+    "eye": [
+      -449.81,
+      241.651,
+      5.363
+    ],
+    "target": [
+      -470.81,
+      248.654,
+      8.651
+    ],
+    "fov": 75,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C1717",
+        "street": "Terminus Terrace",
+        "area_m2": 103.795,
+        "overlap_m2": 103.795,
+        "fraction": 1.0,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          730600
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            730600,
+            103.795
+          ]
+        ]
+      }
+    }
+  },
+  "way/78342749": {
+    "title": "Genting Casino, former Southampton Terminus",
+    "unit": "1750",
+    "scope": "direct",
+    "face": "Terminus Terrace",
+    "secondary": "https://www.openstreetmap.org/way/78342749",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Street views and property images compared with EA 7 May 2024, Vantor 2 May 2025 and OS OpenMap Local 2026-10.",
+    "anchor": "6732749",
+    "reference": "6732749",
+    "url": "https://www.geograph.org.uk/photo/6732749",
+    "image_url": "https://s0.geograph.org.uk/geophotos/06/73/27/6732749_8f93a26b.jpg",
+    "author": "Genting Casino \u00a9 Hugh Venables :: Geograph Britain and Ireland CC BY-SA 2.0",
+    "photo_sha256": "e5bcc9887bd4caeaedafc601a4a51ceed76bc193f87a00f3d93449eebe6b0d14",
+    "additional": [
+      {
+        "reference": "TW1",
+        "url": "https://commons.wikimedia.org/wiki/File:Southampton_Terminus_Station.JPG",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Southampton_Terminus_Station.JPG",
+        "author": "Wikimedia Commons, see original image credit",
+        "photo_sha256": "ffd19e0223dc7f2cbd01b802d71c162cdb3814a0b71873bd7246e89c3255ff25"
+      },
+      {
+        "reference": "4046494",
+        "url": "https://www.geograph.org.uk/photo/4046494",
+        "image_url": "https://s0.geograph.org.uk/geophotos/04/04/64/4046494_44a1ba86.jpg",
+        "author": "Genting Club, Terminus Terrace \u00a9 Basher Eyre cc-by-sa/2.0 :: Geograph Britain and Ireland CC BY-SA 2.0",
+        "photo_sha256": "839a41a23686dd0be37568910b1d6633eb61e971ee57972438a5bff61f05ccd9"
+      },
+      {
+        "reference": "t130055-87877",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-155459.30320772366%2C6603243.6788297845&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87877/130055",
+        "author": "Vantor via Esri World Imagery",
+        "photo_sha256": "edc76d165d17fff22a3f038ab5d0faf2e329162388df270d32cc09bd48ccbd94",
+        "source": {
+          "OBJECTID": 2024103,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130055.08904273642,
+          87877.98901494461
+        ]
+      }
+    ],
+    "front": 3,
+    "height": 15.478,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4210_P_13093_20240507_20240507.laz"
+      ],
+      "n": 3695,
+      "classes": {
+        "1": 501,
+        "2": 4,
+        "3": 2,
+        "4": 27,
+        "5": 233,
+        "6": 2928
+      },
+      "odn_q05_q50_q95_m": [
+        9.21,
+        11.61,
+        18.25
+      ]
+    },
+    "observed": "6732749 shows the five-arch portico, clock and balustrade beneath five pedimented first floor sashes and five small upper lights. Six dormers over the lower northern range. TW1 shows the rusticated return, side openings, tall stacks and iron boundary. The red postbox is closer to the camera in 4046494.",
+    "change": "Split the previous low roof into a pitched central pavilion behind the recessed arcade, lower end and separate dormer wing. Set the clock over the middle arch. Add stone banding, cornice teeth, decorative pediments, gridded arched lights, gates and chain posts.",
+    "unknown": "Historical photographs vary on operator signage, awnings and tables. Private platform canopy junction and the forecourt parking layout are approximate. No drive-through.",
+    "eye": [
+      -458.72,
+      271.943,
+      6.636
+    ],
+    "target": [
+      -428.285,
+      265.1,
+      10.163
+    ],
+    "fov": 81,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C1750",
+        "street": "Terminus Terrace",
+        "area_m2": 661.095,
+        "overlap_m2": 651.996,
+        "fraction": 0.98624,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          730598
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            730598,
+            651.996
+          ]
+        ]
+      }
+    }
+  },
+  "way/183446605": {
+    "title": "XOXO, 30-32 Oxford Street at John Street",
+    "unit": "1863",
+    "scope": "direct",
+    "face": "John Street",
+    "secondary": "https://www.openstreetmap.org/way/183446605",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Street views and property images compared with EA 7 May 2024, Vantor 2 May 2025 and OS OpenMap Local 2026-10.",
+    "anchor": "XO",
+    "reference": "XO",
+    "url": "https://www.visitsouthampton.co.uk/listing/xoxo/258155101/",
+    "image_url": "https://assets.simpleviewinc.com/simpleview/image/fetch/c_limit,h_1200,q_75,w_1200/https://tsedmsmedia.newmindmedia.com/wsimgs/Exteriors-235_1062993436.jpg",
+    "author": "Visit Southampton",
+    "photo_sha256": "5c0ef3969d2649f1a03c0129f5a54437c0eedcf6eb00d5a281f7bc5b0e986835",
+    "additional": [
+      {
+        "reference": "t130054-87877",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-155600.20632684065%2C6603307.310619825&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87877/130054",
+        "author": "Vantor via Esri World Imagery",
+        "photo_sha256": "0da35782d8b0d0ec47f730af1188b54d0fc273622990c9603ba20db4625626c9",
+        "source": {
+          "OBJECTID": 2024103,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130054.16734861593,
+          87877.57277826281
+        ]
+      }
+    ],
+    "front": 3,
+    "height": 12.81,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4210_P_13093_20240507_20240507.laz"
+      ],
+      "n": 963,
+      "classes": {
+        "1": 186,
+        "2": 14,
+        "3": 9,
+        "4": 39,
+        "6": 715
+      },
+      "odn_q05_q50_q95_m": [
+        3.79,
+        12.89,
+        15.55
+      ]
+    },
+    "observed": "Visit Southampton shows Oxford Street meeting John Street below a chamfered entry and heavy dark hood with curved brackets. Two tall brick arches rise over the restaurant glass. Red surrounds, pale capitals and cornice, number 31, black parasols and street light.",
+    "change": "Recreate the chamfer canopy, paired round-headed storefronts, divided upper casements, contrasting lintels and dark plaque. Separate the long lower John Street return, low rear service roof and taller street range.",
+    "unknown": "The older XOXO at Bedford Place is unrelated. Roof detail, upper window spacing, seating and rear service use are uncertain.",
+    "eye": [
+      -507.275,
+      283.728,
+      4.23
+    ],
+    "target": [
+      -512.398,
+      292.767,
+      6.627
+    ],
+    "fov": 77,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C1863",
+        "street": "John Street",
+        "area_m2": 191.137,
+        "overlap_m2": 167.16,
+        "fraction": 0.87455,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          730611
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            730611,
+            167.16
+          ]
+        ]
+      }
+    }
+  },
+  "way/183445882": {
+    "title": "13-14 Terminus Terrace, former Flying Dutchman",
+    "unit": "2106",
+    "scope": "direct",
+    "face": "Terminus Terrace",
+    "secondary": "https://www.openstreetmap.org/way/183445882",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Street views and property images compared with EA 7 May 2024, Vantor 2 May 2025 and OS OpenMap Local 2026-10.",
+    "anchor": "TP1-0",
+    "reference": "TP1-0",
+    "url": "https://camra.org.uk/pubs/bar-terminus-southampton-188594",
+    "image_url": "https://d2s8km3brsjp0y.cloudfront.net/eyJidWNrZXQiOiJ3aGF0cHViIiwia2V5IjoiSEFTXC9IQVMrMDA0MjItMzQxNC00MDMyLTMwMjQuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMDAwLCJoZWlnaHQiOjE1MDAsImZpdCI6ImNvdmVyIn0sInJvdGF0ZSI6bnVsbH19",
+    "author": "CAMRA photo, credited at source",
+    "photo_sha256": "b68351fecc74c6c002b1d4788f671eaeb4a6e1215b4255ea17dbd4766a8b3c7a",
+    "additional": [
+      {
+        "reference": "TP1-2",
+        "url": "https://camra.org.uk/pubs/bar-terminus-southampton-188594",
+        "image_url": "https://d2s8km3brsjp0y.cloudfront.net/eyJidWNrZXQiOiJ3aGF0cHViIiwia2V5IjoiSEFTXC9IQVMrMDA0MjItMzQxNS0zMzc2LTI1MzIuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMDAwLCJoZWlnaHQiOjE1MDAsImZpdCI6ImNvdmVyIn0sInJvdGF0ZSI6bnVsbH19",
+        "author": "CAMRA photo, credited at source",
+        "photo_sha256": "2d56888a4a41fb89e5f8a9f89d405e181248d55b71d3ec58f02b5af8198d6a18"
+      },
+      {
+        "reference": "TP1-3",
+        "url": "https://camra.org.uk/pubs/bar-terminus-southampton-188594",
+        "image_url": "https://d2s8km3brsjp0y.cloudfront.net/eyJidWNrZXQiOiJ3aGF0cHViIiwia2V5IjoiSEFTXC9IQVMrMDA0MjItMzE3MS0zMjMzLTI0MjQuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMDAwLCJoZWlnaHQiOjE0OTksImZpdCI6ImNvdmVyIn0sInJvdGF0ZSI6bnVsbH19",
+        "author": "CAMRA photo, credited at source",
+        "photo_sha256": "2934de23920bb27eac78e4f5d09e02e3025323909c504c6b7ae03682ec33ccdd"
+      },
+      {
+        "reference": "TP2-15",
+        "url": "https://southamptonpubs.blogspot.com/2015/05/flying-dutchman.html",
+        "image_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiDLgQ2N5hOscFDnOEjReAXS9Tm_txG2wx1OUzToAroB8-Vka0bJ_kkjMqY4NaGafhJm7rsBQNQMQGMLV44eMZRBoIFLol6oOZ1d0vCZAwybKBf__83COaP8oV10LKBNCvVVEdvGwX2e04h/s1600/Flying+Dutchman.jpg",
+        "author": "Pubs and Beer in Southampton",
+        "photo_sha256": "b959713d27c699db97ee4db0f0280a9961f108a31e7d71be8cad5d46d75a645a"
+      },
+      {
+        "reference": "t130054-87876",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-155480.01167145983%2C6603400.665308139&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87876/130054",
+        "author": "Vantor via Esri World Imagery",
+        "photo_sha256": "74f47373fe16a3b31ab0aa76d59870d74f571b0c21266c27f8c26db661933877",
+        "source": {
+          "OBJECTID": 2024103,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130054.95358179425,
+          87876.96211422727
+        ]
+      }
+    ],
+    "front": 6,
+    "height": 10.813,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4210_P_13093_20240507_20240507.laz"
+      ],
+      "n": 1692,
+      "classes": {
+        "1": 229,
+        "2": 29,
+        "4": 5,
+        "6": 1429
+      },
+      "odn_q05_q50_q95_m": [
+        5.68,
+        11.37,
+        13.34
+      ]
+    },
+    "observed": "CAMRA and Pubs and Beer photos show a curved red brick corner, three triangular window hoods above iron balconies, dark blue hanging panel, pale round-headed multi-light ground windows, dark cornice, smaller upper sashes and repeated square chimney stacks.",
+    "change": "Use the photographed Taberna period for the dark fascia and pale shop framing. Return the front glazing around the cut corner with dark plinth, fixed plaque and hanging sign. Retain the lower unit to the south and the stepped roof backing the northern end.",
+    "unknown": "CAMRA now lists Bar Terminus. The sign is from the Taberna 13 photographs. Roof stacks toward the rear and changes to ground doors are uncertain.",
+    "eye": [
+      -411.093,
+      370.099,
+      4.552
+    ],
+    "target": [
+      -433.221,
+      360.537,
+      7.137
+    ],
+    "fov": 79,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C2106",
+        "street": "Terminus Terrace",
+        "area_m2": 259.445,
+        "overlap_m2": 241.052,
+        "fraction": 0.92911,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          730605
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            730605,
+            241.052
+          ]
+        ]
+      }
+    }
+  },
+  "way/31119357": {
+    "title": "Vita Student Richmond House, Terminus Terrace",
+    "unit": "2333",
+    "scope": "direct",
+    "face": "Terminus Terrace",
+    "secondary": "https://www.openstreetmap.org/way/31119357",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Street views and property images compared with EA 7 May 2024, Vantor 2 May 2025 and OS OpenMap Local 2026-10.",
+    "anchor": "VA0",
+    "reference": "VA0",
+    "url": "https://www.abacus-cm.com/projects/vita-southampton/",
+    "image_url": "https://www.abacus-cm.com/wp-content/uploads/sites/2/2025/09/Vita-Southampton.jpg",
+    "author": "Abacus CM",
+    "photo_sha256": "b052c6cfcc54761493afc2c2879e31b6c5e480c52f1b8e6db769218d07e2cf1f",
+    "additional": [
+      {
+        "reference": "VF35",
+        "url": "https://www.fuse-studios.com/projects/vita-southampton/",
+        "image_url": "https://www.fuse-studios.com/wp-content/uploads/2016/12/Full-width-1830x925-VITA-Southampton-exterior-night-shot.jpg",
+        "author": "Fuse Studios",
+        "photo_sha256": "b32fcc0778f8d7ba2139ecda41ecf4cfd66d814515dc362716b183cc9f7a7388"
+      },
+      {
+        "reference": "TFp3",
+        "url": "https://www.vitastudent.com/wp-content/uploads/2023/02/Southampton-Richmond-House-2023-Floorplans.pdf#page=3",
+        "image_url": "https://www.vitastudent.com/wp-content/uploads/2023/02/Southampton-Richmond-House-2023-Floorplans.pdf",
+        "author": "Vita Student",
+        "photo_sha256": "8ba62005e50689c9edaba5e0690b2b747d1e167c48e16a82fbab5e7524c7bef9"
+      },
+      {
+        "reference": "TFp2",
+        "url": "https://www.vitastudent.com/wp-content/uploads/2023/02/Southampton-Richmond-House-2023-Floorplans.pdf#page=2",
+        "image_url": "https://www.vitastudent.com/wp-content/uploads/2023/02/Southampton-Richmond-House-2023-Floorplans.pdf",
+        "author": "Vita Student",
+        "photo_sha256": "8ba62005e50689c9edaba5e0690b2b747d1e167c48e16a82fbab5e7524c7bef9"
+      },
+      {
+        "reference": "t130055-87876",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-155454.5148875656%2C6603539.157469417&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87876/130055",
+        "author": "Vantor via Esri World Imagery",
+        "photo_sha256": "223ffe957d07f86f68bfb13720746fc4ced93adec922bbd1f6b99500087019bf",
+        "source": {
+          "OBJECTID": 2024103,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130055.1203647296,
+          87876.0561909831
+        ]
+      }
+    ],
+    "front": 0,
+    "height": 40.013,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4210_P_13093_20240507_20240507.laz"
+      ],
+      "n": 5943,
+      "classes": {
+        "1": 1256,
+        "2": 443,
+        "3": 21,
+        "4": 50,
+        "5": 14,
+        "6": 4159
+      },
+      "odn_q05_q50_q95_m": [
+        2.32,
+        38.62,
+        42.47
+      ]
+    },
+    "observed": "Abacus shows the rectangular dark tower with projecting pale slab bands, low rear wing, double-height glazed base, corner red plaque and planted edge. Fuse Studios identifies black vertical mullions, red hanging lights and lounge furniture. Operator plan TFp3 shows the narrow stair link to the lower wing.",
+    "change": "Remove the single uniform 40 m extrusion. Form the stepped T plan from 2024 returns. Set the eastern tower near 36.2 m, rear wing at 24.6 m and contrasting raised central plant core at 40 m. Reinstate bands, lower glazing, entrance plaque, dark screens and low planting.",
+    "unknown": "Fa\u00e7ade repetitions are reconstructed from an oblique night picture and plan. Lower service entrance, rooftop machinery, setbacks and window state are approximate.",
+    "eye": [
+      -384.857,
+      393.595,
+      7.725
+    ],
+    "target": [
+      -412.506,
+      444.629,
+      20.151
+    ],
+    "fov": 77,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C2333",
+        "street": "Terminus Terrace",
+        "area_m2": 885.274,
+        "overlap_m2": 757.27,
+        "fraction": 0.85541,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          730427
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            730427,
+            757.27
+          ]
+        ]
+      }
+    },
+    "solid_ring": [
+      [
+        -414.2398,
+        458.7664
+      ],
+      [
+        -401.4105,
+        453.929
+      ],
+      [
+        -410.3666,
+        430.1764
+      ],
+      [
+        -423.1959,
+        435.0138
+      ],
+      [
+        -420.4221,
+        442.3703
+      ],
+      [
+        -424.324,
+        443.8415
+      ],
+      [
+        -424.7907,
+        442.6036
+      ],
+      [
+        -444.6424,
+        450.0889
+      ],
+      [
+        -439.6882,
+        463.2279
+      ],
+      [
+        -419.8365,
+        455.7426
+      ],
+      [
+        -420.3093,
+        454.4887
+      ],
+      [
+        -416.4074,
+        453.0175
+      ],
+      [
+        -414.2398,
+        458.7664
+      ]
+    ],
+    "envelope": {
+      "survey": "EA P_13093 7 May 2024, last returns in T plan with 0.15 m inset, height above source datum. Tier intervals [23,27], [34,39], [39,42] metres.",
+      "area_m2": 693.419,
+      "released_m2": 191.855,
+      "returns": 4725,
+      "class_6": 4136,
+      "tier_counts": [
+        1420,
+        1961,
+        1147
+      ],
+      "median_m": [
+        24.61,
+        36.27,
+        40.04
+      ]
+    }
+  },
+  "way/96995864": {
+    "title": "City Commerce Centre, western double industrial range",
+    "unit": "2458",
+    "scope": "plan",
+    "face": "Terminus Terrace",
+    "secondary": "https://www.openstreetmap.org/way/96995864",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Street views and property images compared with EA 7 May 2024, Vantor 2 May 2025 and OS OpenMap Local 2026-10.",
+    "anchor": "t130056-87875",
+    "reference": "t130056-87875",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-155302.75141384898%2C6603635.151388961&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+    "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87875/130056",
+    "author": "Vantor via Esri World Imagery",
+    "photo_sha256": "a5d92603df6373051360ddca14a7154bd07fadd1810b0bd18061ea73f7704f2c",
+    "source": {
+      "OBJECTID": 2024103,
+      "SRC_DATE": 20250502,
+      "SRC_RES": 0.5,
+      "SRC_ACC": 8.47,
+      "SRC_DESC": "WV02",
+      "MinMapLevel": 12,
+      "MaxMapLevel": 19,
+      "NICE_NAME": "Vivid Advanced",
+      "DrawOrder": 80,
+      "SRC_DATE2": 1746144000000,
+      "NICE_DESC": "Vantor",
+      "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+      "ReleaseName": "Raster Basemaps 2025.R07"
+    },
+    "anchor_tiles": [
+      130056.11310003814,
+      87875.42826285915
+    ],
+    "additional": [
+      {
+        "reference": "TC6p1",
+        "url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/pdf/abd7d8cd5e31c6ef5cd690b3f560501a.pdf#page=1",
+        "image_url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/pdf/abd7d8cd5e31c6ef5cd690b3f560501a.pdf",
+        "author": "Vail Williams",
+        "photo_sha256": "18e1e838045061c47e38aa132bc2d2cc921aa19976b3403d6749dd75fabdac8b"
+      },
+      {
+        "reference": "TC11p1",
+        "url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/pdf/91b78234a589c0aa7f036f8bcf2e4dbd.pdf#page=1",
+        "image_url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/pdf/91b78234a589c0aa7f036f8bcf2e4dbd.pdf",
+        "author": "Vail Williams",
+        "photo_sha256": "1ce48e539fd7bff080a31562ebec94638f290a163588be47bdc876246b29b127"
+      },
+      {
+        "reference": "TC11p5",
+        "url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/pdf/91b78234a589c0aa7f036f8bcf2e4dbd.pdf#page=5",
+        "image_url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/pdf/91b78234a589c0aa7f036f8bcf2e4dbd.pdf",
+        "author": "Vail Williams",
+        "photo_sha256": "1ce48e539fd7bff080a31562ebec94638f290a163588be47bdc876246b29b127"
+      }
+    ],
+    "front": 5,
+    "height": 7.062,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4210_P_13093_20240507_20240507.laz"
+      ],
+      "n": 6738,
+      "classes": {
+        "1": 45,
+        "2": 69,
+        "3": 18,
+        "4": 3,
+        "6": 6603
+      },
+      "odn_q05_q50_q95_m": [
+        6.68,
+        8.16,
+        9.31
+      ]
+    },
+    "observed": "EA shows two parallel eaves and ridges running the length of the works, interrupted on the north corner by a higher flat-roof front. The Vail Williams Unit 6 and 11 brochures document the estate palette of panel cladding, bright roll shutters and large gridded dark glazing.",
+    "change": "Restore both low ridges and inset at the north end. Keep east-facing loading bays on the service yard side. Add ribbed metal along the road, shallow parapets, inset personnel doors, paired strips of rooflights and a two-storey corner office.",
+    "unknown": "The Unit 6 and 11 photographs cover the southern block of this estate, so no direct elevation is claimed. Omit tenant lettering. The air view locates the east yard. Openings there remain provisional.",
+    "eye": [
+      -310.369,
+      473.174,
+      20.425
+    ],
+    "target": [
+      -324.854,
+      509.204,
+      5.726
+    ],
+    "fov": 82,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C2458",
+        "street": "Terminus Terrace",
+        "area_m2": 1068.509,
+        "overlap_m2": 1015.567,
+        "fraction": 0.95045,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          730572
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            730572,
+            1015.567
+          ]
+        ]
+      }
+    },
+    "context_only": "https://planindex.co.uk/planning-applications/southampton/20-00107-ful"
+  }
+}

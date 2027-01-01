@@ -1,0 +1,40 @@
+{
+ "way/153484342": {
+  "title": "Euro Store, 114 East Street",
+  "url": "https://www.flickr.com/photos/190477311@N05/54666493385/",
+  "secondary": "https://www.royalmail.com/find-locations/parcel-shop/euro-supermarket-so14-3hd",
+  "image_url": "https://live.staticflickr.com/65535/54666493385_104fb2f494_b.jpg",
+  "photo_sha256": "d2262a7be130e71fc0b83c5026c2217fadcc30c596d2103e09bbd9a01e759eba",
+  "credit": "Bournemouth Andy, East Street, Southampton, 17 June 2025, Flickr. Reference only. No imagery redistributed.",
+  "era": "Flickr image 54666493385 taken 17 June 2025 at 16:27. EA roof profile checked against 7 May 2024 last returns.",
+  "scope": "direct",
+  "observed": "Direct view beside the blue pawnbroker and Selly's, with matching adjoining shop sequence. Black lettering on a yellow fascia, projecting yellow box, smaller yellow return at the right, grey ribbed shutter, dark jambs and narrow glazed right panel. High pale spandrel, deep white mullions, opaque lower panes, amber alarm and white shop cornice are visible. Royal Mail identifies the supermarket at 114.",
+  "change": "Rebuild the whole stepped flat-roof plan with a taller rear return to the west and a single-storey stockroom. Keep the OldMatch light cornice, projecting two-sided board, brick shell, white upper framing, number and shutter housing. Correct the prior red group treatment and inferred displays to the individual yellow fascia and closed shutter. Keep the street clear as in the photo.",
+  "unknown": "The closed shutter hides the entrance and shop interior. The blade copy, small text, yard doors and partly occluded rear lights are interpreted. The adjacent pawnbroker has a separate open-hours survey.",
+  "face": "north",
+  "eye": [
+   -868.9,
+   700.17,
+   7.84
+  ],
+  "target": [
+   -872.79,
+   690.47,
+   9.293
+  ],
+  "fov": 74,
+  "design": {
+   "number": "C2938",
+   "style": "euro",
+   "a": [
+    -868.59,
+    690.42
+   ],
+   "b": [
+    -877.04,
+    690.44
+   ],
+   "ground": 6.19
+  }
+ }
+}

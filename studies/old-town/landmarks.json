@@ -1,0 +1,71 @@
+{
+  "way/184117645": {
+    "title": "Medieval Merchant's House, 58 French Street",
+    "url": "https://commons.wikimedia.org/wiki/File:Medieval_Merchant%27s_House_Front_View.jpg",
+    "secondary": "https://commons.wikimedia.org/wiki/File:French_Street_-_geograph.org.uk_-_1715917.jpg",
+    "observed": "Jwkuyser (2013) shows a barrel hanging from the central hoist, barred loft, three bays on stone feet, a narrow arched entry to the left and low black shutters. Anne Burgess (2010) shows the bare arm, chimney, patched rubble side, English Heritage board, red-banded black posts and street tree opposite the flats.",
+    "change": "Model the occupied hoist, open undercroft frontage and recessed shutters, stone plinth, patched walls, side stack, information board and two kerb posts.",
+    "unknown": "The barrel is intermittent. Board copy, undercroft depth and rear openings are unverified. The tree belongs to the adjoining site. The 18.91 m depth follows the published 62 feet. The mapped front edge and centre remain fixed despite the measured roof crest being displaced to the south.",
+    "eye": [
+      -1023,
+      339,
+      9.67
+    ],
+    "target": [
+      -1036,
+      337.5,
+      12.65
+    ],
+    "fov": 62,
+    "bollards": [
+      [
+        -1036.267,
+        333.347
+      ],
+      [
+        -1034.776,
+        338.433
+      ]
+    ],
+    "dimensions": "https://www.gresham.ac.uk/sites/default/files/2017-12-06_SimonThurley_HouseShopWardrobe.pdf#page=6"
+  },
+  "way/184120201": {
+    "title": "Tudor House and Garden, St Michael's Square",
+    "url": "https://commons.wikimedia.org/wiki/File:Tudor_House,_Southampton.jpg",
+    "secondary": "https://tudorhouseandgarden.com/wp-content/uploads/sites/2/2022/12/TH.WGH_.details-003-e1671122015320.jpg",
+    "observed": "Peter Trimming (2014) and the museum show four gables with two small middle attic lights, projecting end bays, curved brackets, three broad first-floor leaded openings, five smaller windows between the doors, brick infill and iron rail. The lane return steps back past a white bay and diagonal bracing. Black bollards and a lantern on a raised island mark the square.",
+    "change": "Build the double jetty, braced projecting end bays, diamond leading, brick infill, five front lights, side rail, lane-side post-and-beam range and clay roofs following the survey.",
+    "unknown": "Rear wings and garden roof pitches follow mapped geometry and LiDAR. Interior layout, restoration phases, frame profiles and exact pane counts remain approximate.",
+    "eye": [
+      -1067,
+      462.5,
+      10.87
+    ],
+    "target": [
+      -1086,
+      446,
+      13.55
+    ],
+    "fov": 73
+  },
+  "way/27334243": {
+    "title": "St Michael the Archangel Church, St Michael's Square",
+    "url": "https://www.stmichaels1070.org.uk/photos.htm",
+    "secondary": "https://docs-eu.livesiteadmin.com/08369f7e-c3e6-4d92-a68b-4ece6d01ff8c/f3c15226e932ff85bdb9353703870048.jpg",
+    "observed": "Parish photographs In the snow, Autumn leaves and View from North side show the blue west door and notices, two stepped buttresses, five central and three lateral lights, low metal roofs and a pale banded octagonal spire set well back. A tree to the north and a lantern on a stone island frame the west front.",
+    "change": "Replace the block and roof with aisles, higher nave, crossing tower, masonry spire, west window tracery, layered stone portal, blue boards, benches and plinths.",
+    "unknown": "The 165 ft overall height is a published estimate. The 1 m DSM resolves the crossing position but misses the finial. East and side fenestration, tracery profiles and board copy are interpretations.",
+    "height_source": "https://en.wikipedia.org/wiki/St_Michael%27s_Church,_Southampton",
+    "eye": [
+      -1077,
+      447,
+      10.7
+    ],
+    "target": [
+      -1041,
+      452,
+      24.6
+    ],
+    "fov": 81
+  }
+}

@@ -1,0 +1,1077 @@
+{
+  "way/184121097": {
+    "title": "Mayflower Court, south passage and oval stair",
+    "unit": "1743",
+    "scope": "direct",
+    "face": "Bugle Street",
+    "secondary": "https://www.openstreetmap.org/way/184121097",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Property listings compared with EA 7 May 2024, Vantor 2 May 2025 and OS OpenMap Local 2026-10.",
+    "anchor": "MF4-12",
+    "reference": "MF4-12",
+    "url": "https://www.rightmove.co.uk/house-prices/details/d326f817-9881-4d40-b904-03560ab96ad6",
+    "image_url": "https://media.rightmove.co.uk/property-photo/2b08c2a12/89305417/2b08c2a12c784393bc6cb82f8cfac1df.jpg",
+    "author": "Rightmove listing, 4, Mayflower Court, Bugle Street, Southampton SO14 2AP",
+    "photo_sha256": "c8190792c14cb491f53941c4bd0f6afe9d6d67ac5d0c9eb850ce022c87422bc2",
+    "additional": [
+      {
+        "reference": "MF3-5",
+        "url": "https://www.rightmove.co.uk/house-prices/details/87b51fa4-3c97-49f0-afde-d60f8989cd43",
+        "image_url": "https://media.rightmove.co.uk/property-photo/44edc9b77/163983101/44edc9b77e854255a51fdfbb77647de4.jpeg",
+        "author": "Rightmove listing, 3, Mayflower Court, Bugle Street, Southampton SO14 2AP",
+        "photo_sha256": "77a321ac797308a710f49b348dfed93941cf40cea5752dc71b8282f5ebd5ad49"
+      },
+      {
+        "reference": "MF4-8",
+        "url": "https://www.rightmove.co.uk/house-prices/details/d326f817-9881-4d40-b904-03560ab96ad6",
+        "image_url": "https://media.rightmove.co.uk/property-photo/785a3e90b/89305417/785a3e90b245c274a54b5d2774c8bafd.jpg",
+        "author": "Rightmove listing, 4, Mayflower Court, Bugle Street, Southampton SO14 2AP",
+        "photo_sha256": "7fa1c98a7f8fb2463a612fd935bef1615dd79e25e50c7542d7c1c44618b4aae5"
+      },
+      {
+        "reference": "MF1-7",
+        "url": "https://www.rightmove.co.uk/house-prices/details/c0cd5bbc-8ee4-4592-a993-d0b33869d2a8",
+        "image_url": "https://media.rightmove.co.uk/property-photo/1fd7dce56/154575500/1fd7dce56cd08f0e0a6ab80805ad8e57.jpeg",
+        "author": "Rightmove listing, 1, Mayflower Court, Bugle Street, Southampton SO14 2AP",
+        "photo_sha256": "16d1f92dfd4f376f08b3c4b63a415332d1754a2445d9109789275273214ce887"
+      },
+      {
+        "reference": "BG3",
+        "url": "https://www.rightmove.co.uk/house-prices/details/4f975702-3c5d-405e-8326-5b25aa67b22f",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/06bdafc67/25897098/06bdafc6738b3441f7e3fcc40448c20a_max_656x437.jpg",
+        "author": "Rightmove listing, 3, Bugle Street, Southampton SO14 2AL",
+        "photo_sha256": "402369e97ede2251265cac17308c788e315c05d370a13306780b06d95037cd92"
+      },
+      {
+        "reference": "t130047-87877",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156554.6975455959%2C6603248.447716067&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87877/130047",
+        "author": "Vantor via Esri World Imagery",
+        "photo_sha256": "1402d8e9dca9487a88d32fa6559db84ffafd82e2c15a6a16c069f92d733375ea",
+        "source": {
+          "OBJECTID": 2024087,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130047.92370440207,
+          87877.95782007487
+        ]
+      }
+    ],
+    "front": 5,
+    "height": 10.88,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4010_P_13093_20240507_20240507.laz"
+      ],
+      "n": 202,
+      "classes": {
+        "1": 14,
+        "2": 2,
+        "6": 186
+      },
+      "odn_q05_q50_q95_m": [
+        14.41,
+        16.19,
+        17.4
+      ]
+    },
+    "observed": "MF4-12 and MF3-5 show four projecting bays across a pair of buff-brick ranges. The narrower left half has a small ground window and open passage. Two vertical oval lights in a setback stair link the ranges. MF4-8 shows the same passage emerging beside a glazed oriel above a high brick garden wall.",
+    "change": "Fit two dark brown projecting boxes over the small light and through passage. Model both oval surrounds with separate bricks, sign, drainpipes, brick fins and rear oriel.",
+    "unknown": "Upper infill, basement levels and inscription simplified. The passage is open at both ends in the references.",
+    "eye": [
+      -1099.239,
+      260.264,
+      8.762
+    ],
+    "target": [
+      -1108.948,
+      260.834,
+      10.727
+    ],
+    "fov": 82,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C1743",
+        "street": "Bugle Street",
+        "area_m2": 102.466,
+        "overlap_m2": 82.887,
+        "fraction": 0.80892,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          730555
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            730555,
+            82.887
+          ]
+        ]
+      }
+    },
+    "portal_ring": [
+      [
+        -1108.998394,
+        259.168427
+      ],
+      [
+        -1108.814313,
+        261.074559
+      ],
+      [
+        -1122.311519,
+        262.378027
+      ],
+      [
+        -1122.4956,
+        260.471895
+      ]
+    ]
+  },
+  "way/184121084": {
+    "title": "Mayflower Court, north parking arch",
+    "unit": "1762",
+    "scope": "direct",
+    "face": "Bugle Street",
+    "secondary": "https://www.openstreetmap.org/way/184121084",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Property listings compared with EA 7 May 2024, Vantor 2 May 2025 and OS OpenMap Local 2026-10.",
+    "anchor": "MF3-5",
+    "reference": "MF3-5",
+    "url": "https://www.rightmove.co.uk/house-prices/details/87b51fa4-3c97-49f0-afde-d60f8989cd43",
+    "image_url": "https://media.rightmove.co.uk/property-photo/44edc9b77/163983101/44edc9b77e854255a51fdfbb77647de4.jpeg",
+    "author": "Rightmove listing, 3, Mayflower Court, Bugle Street, Southampton SO14 2AP",
+    "photo_sha256": "77a321ac797308a710f49b348dfed93941cf40cea5752dc71b8282f5ebd5ad49",
+    "additional": [
+      {
+        "reference": "MF4-12",
+        "url": "https://www.rightmove.co.uk/house-prices/details/d326f817-9881-4d40-b904-03560ab96ad6",
+        "image_url": "https://media.rightmove.co.uk/property-photo/2b08c2a12/89305417/2b08c2a12c784393bc6cb82f8cfac1df.jpg",
+        "author": "Rightmove listing, 4, Mayflower Court, Bugle Street, Southampton SO14 2AP",
+        "photo_sha256": "c8190792c14cb491f53941c4bd0f6afe9d6d67ac5d0c9eb850ce022c87422bc2"
+      },
+      {
+        "reference": "MF4-8",
+        "url": "https://www.rightmove.co.uk/house-prices/details/d326f817-9881-4d40-b904-03560ab96ad6",
+        "image_url": "https://media.rightmove.co.uk/property-photo/785a3e90b/89305417/785a3e90b245c274a54b5d2774c8bafd.jpg",
+        "author": "Rightmove listing, 4, Mayflower Court, Bugle Street, Southampton SO14 2AP",
+        "photo_sha256": "7fa1c98a7f8fb2463a612fd935bef1615dd79e25e50c7542d7c1c44618b4aae5"
+      },
+      {
+        "reference": "MF1-7",
+        "url": "https://www.rightmove.co.uk/house-prices/details/c0cd5bbc-8ee4-4592-a993-d0b33869d2a8",
+        "image_url": "https://media.rightmove.co.uk/property-photo/1fd7dce56/154575500/1fd7dce56cd08f0e0a6ab80805ad8e57.jpeg",
+        "author": "Rightmove listing, 1, Mayflower Court, Bugle Street, Southampton SO14 2AP",
+        "photo_sha256": "16d1f92dfd4f376f08b3c4b63a415332d1754a2445d9109789275273214ce887"
+      },
+      {
+        "reference": "t130047-87877",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156553.78194578225%2C6603260.71734008&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87877/130047",
+        "author": "Vantor via Esri World Imagery",
+        "photo_sha256": "1402d8e9dca9487a88d32fa6559db84ffafd82e2c15a6a16c069f92d733375ea",
+        "source": {
+          "OBJECTID": 2024087,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130047.92969364466,
+          87877.87756038734
+        ]
+      }
+    ],
+    "front": 2,
+    "height": 10.62,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4010_P_13093_20240507_20240507.laz"
+      ],
+      "n": 187,
+      "classes": {
+        "6": 187
+      },
+      "odn_q05_q50_q95_m": [
+        15.15,
+        16.28,
+        17.41
+      ]
+    },
+    "observed": "MF3-5 shows the two northern oriels above a narrow arched wicket and gated vehicle portal. The latter is open in MF4-12 but closed in the other view. MF4-8 shows glass balcony rails facing the park.",
+    "change": "Fit a closed metal gate on the vehicle side, narrow wicket, curved brick heads, rain goods, paired timber boxes and rear projecting balcony.",
+    "unknown": "Gate closure follows MF3-5. Internal parking, terrace depth and planting are not reconstructed.",
+    "eye": [
+      -1098.809,
+      264.767,
+      8.969
+    ],
+    "target": [
+      -1108.47,
+      266.01,
+      11.074
+    ],
+    "fov": 82,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C1762",
+        "street": "Bugle Street",
+        "area_m2": 97.265,
+        "overlap_m2": 85.163,
+        "fraction": 0.87558,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          730555
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            730555,
+            85.163
+          ]
+        ]
+      }
+    }
+  },
+  "way/184121099": {
+    "title": "Merchants Walk, eastern end at the covered link",
+    "unit": "1894",
+    "scope": "plan",
+    "face": "Merchants Walk",
+    "secondary": "https://www.openstreetmap.org/way/184121099",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Property listings compared with EA 7 May 2024, Vantor 2 May 2025 and OS OpenMap Local 2026-10.",
+    "anchor": "t130047-87877",
+    "reference": "t130047-87877",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156568.6172136272%2C6603333.681225883&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+    "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87877/130047",
+    "author": "Vantor via Esri World Imagery",
+    "photo_sha256": "1402d8e9dca9487a88d32fa6559db84ffafd82e2c15a6a16c069f92d733375ea",
+    "source": {
+      "OBJECTID": 2024087,
+      "SRC_DATE": 20250502,
+      "SRC_RES": 0.5,
+      "SRC_ACC": 8.47,
+      "SRC_DESC": "WV02",
+      "MinMapLevel": 12,
+      "MaxMapLevel": 19,
+      "NICE_NAME": "Vivid Advanced",
+      "DrawOrder": 80,
+      "SRC_DATE2": 1746144000000,
+      "NICE_DESC": "Vantor",
+      "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+      "ReleaseName": "Raster Basemaps 2025.R07"
+    },
+    "anchor_tiles": [
+      130047.83265122835,
+      87877.40027936634
+    ],
+    "additional": [
+      {
+        "reference": "CW2-0",
+        "url": "https://www.rightmove.co.uk/house-prices/details/45817eff-c62f-4fa3-8b78-ea56df8c309d",
+        "image_url": "https://media.rightmove.co.uk/property-photo/20b762e3c/153015665/20b762e3c964299a7d64d5945ef1c017.jpeg",
+        "author": "Rightmove listing, 2, Merchants Walk, Southampton SO14 2AS",
+        "photo_sha256": "5c74ad9d6a63df7ab546ce0f8e17192c61aef1444f3a9c933460ebd65cf1f0bd"
+      },
+      {
+        "reference": "BG4_3",
+        "url": "https://www.onthemarket.com/details/13338476/",
+        "image_url": "https://media.onthemarket.com/properties/13338476/1448513172/image-3-1024x1024.jpg",
+        "author": "Franklinallan via OnTheMarket",
+        "photo_sha256": "b7dce0180875d0111c7dce3c40478eb4366288b337ff4203210ee389d0590fde"
+      },
+      {
+        "reference": "CW3-0",
+        "url": "https://www.rightmove.co.uk/house-prices/details/0aa54eb2-2e49-4079-b39f-5bb3330102a1",
+        "image_url": "https://media.rightmove.co.uk/property-photo/29c4229f9/121865288/29c4229f98ae6c3663e0e3e6254c3729.jpg",
+        "author": "Rightmove listing, 3, Merchants Walk, Southampton SO14 2AS",
+        "photo_sha256": "d04629b2ff424a81eaa2e63966403bfa0b5316b31310e90d1d710ce47ba3451b"
+      }
+    ],
+    "front": 1,
+    "height": 9.697,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4010_P_13093_20240507_20240507.laz"
+      ],
+      "n": 225,
+      "classes": {
+        "1": 40,
+        "2": 3,
+        "3": 2,
+        "4": 11,
+        "5": 19,
+        "6": 150
+      },
+      "odn_q05_q50_q95_m": [
+        8.05,
+        15.95,
+        16.96
+      ]
+    },
+    "observed": "CW2-0 shows a dark upper oriel on the neighbouring end by a low pale side passage. A tree screens its lower wall. BG4_3 shows the southern row opposite the garages. The plan has a low side arm at the east end.",
+    "change": "Restore the setback end, lower east arm, box window, narrow link behind the passage and modest boundary wall.",
+    "unknown": "The elevation is partly screened. The individual number, door and openings under the foliage are uncertain.",
+    "eye": [
+      -1124.598,
+      323.362,
+      10.231
+    ],
+    "target": [
+      -1124.768,
+      317.286,
+      11.087
+    ],
+    "fov": 96,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C1894",
+        "street": "Unnamed footway",
+        "area_m2": 50.627,
+        "overlap_m2": 48.334,
+        "fraction": 0.9547,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          730548
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            730548,
+            48.334
+          ]
+        ]
+      }
+    }
+  },
+  "way/184121088": {
+    "title": "2 Merchants Walk",
+    "unit": "1901",
+    "scope": "direct",
+    "face": "Merchants Walk",
+    "secondary": "https://www.openstreetmap.org/way/184121088",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Property listings compared with EA 7 May 2024, Vantor 2 May 2025 and OS OpenMap Local 2026-10.",
+    "anchor": "CW2-0",
+    "reference": "CW2-0",
+    "url": "https://www.rightmove.co.uk/house-prices/details/45817eff-c62f-4fa3-8b78-ea56df8c309d",
+    "image_url": "https://media.rightmove.co.uk/property-photo/20b762e3c/153015665/20b762e3c964299a7d64d5945ef1c017.jpeg",
+    "author": "Rightmove listing, 2, Merchants Walk, Southampton SO14 2AS",
+    "photo_sha256": "5c74ad9d6a63df7ab546ce0f8e17192c61aef1444f3a9c933460ebd65cf1f0bd",
+    "additional": [
+      {
+        "reference": "CW3-0",
+        "url": "https://www.rightmove.co.uk/house-prices/details/0aa54eb2-2e49-4079-b39f-5bb3330102a1",
+        "image_url": "https://media.rightmove.co.uk/property-photo/29c4229f9/121865288/29c4229f98ae6c3663e0e3e6254c3729.jpg",
+        "author": "Rightmove listing, 3, Merchants Walk, Southampton SO14 2AS",
+        "photo_sha256": "d04629b2ff424a81eaa2e63966403bfa0b5316b31310e90d1d710ce47ba3451b"
+      },
+      {
+        "reference": "CW2-2",
+        "url": "https://www.rightmove.co.uk/house-prices/details/45817eff-c62f-4fa3-8b78-ea56df8c309d",
+        "image_url": "https://media.rightmove.co.uk/property-photo/cb2d2fecc/153015665/cb2d2feccb0c1cdc1bc2d92f957cdf7d.jpeg",
+        "author": "Rightmove listing, 2, Merchants Walk, Southampton SO14 2AS",
+        "photo_sha256": "0659928a08544d641854e3ee1a145466f3c38c40bb96f0219f8f77b0f9c0cdcd"
+      },
+      {
+        "reference": "BG4_3",
+        "url": "https://www.onthemarket.com/details/13338476/",
+        "image_url": "https://media.onthemarket.com/properties/13338476/1448513172/image-3-1024x1024.jpg",
+        "author": "Franklinallan via OnTheMarket",
+        "photo_sha256": "b7dce0180875d0111c7dce3c40478eb4366288b337ff4203210ee389d0590fde"
+      },
+      {
+        "reference": "t130047-87877",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156582.64661095166%2C6603336.0811440125&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87877/130047",
+        "author": "Vantor via Esri World Imagery",
+        "photo_sha256": "1402d8e9dca9487a88d32fa6559db84ffafd82e2c15a6a16c069f92d733375ea",
+        "source": {
+          "OBJECTID": 2024087,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130047.74088027884,
+          87877.38458070443
+        ]
+      }
+    ],
+    "front": 2,
+    "height": 9.673,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4010_P_13093_20240507_20240507.laz"
+      ],
+      "n": 201,
+      "classes": {
+        "1": 32,
+        "2": 5,
+        "3": 1,
+        "4": 5,
+        "6": 158
+      },
+      "odn_q05_q50_q95_m": [
+        9.18,
+        15.98,
+        16.81
+      ]
+    },
+    "observed": "CW2-0 shows the lower white understorey, a projecting utility room with clerestory and two separate dark oriels to its right. CW3-0 locates the small low light immediately before the step towards the blue doorway.",
+    "change": "Build the staggered north face and utility projection, projecting lights with individual hoods, white base, low brick wall and small planting strip.",
+    "unknown": "Casement divisions, garden boundaries and side doors partly inferred. Adjacent linked room belongs to the end house.",
+    "eye": [
+      -1132.225,
+      324.724,
+      9.883
+    ],
+    "target": [
+      -1132.956,
+      318.534,
+      11.156
+    ],
+    "fov": 101,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C1901",
+        "street": "Unnamed footway",
+        "area_m2": 45.651,
+        "overlap_m2": 45.651,
+        "fraction": 1.0,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          730548
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            730548,
+            45.651
+          ]
+        ]
+      }
+    }
+  },
+  "way/184121094": {
+    "title": "3 Merchants Walk",
+    "unit": "1903",
+    "scope": "direct",
+    "face": "Merchants Walk",
+    "secondary": "https://www.openstreetmap.org/way/184121094",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Property listings compared with EA 7 May 2024, Vantor 2 May 2025 and OS OpenMap Local 2026-10.",
+    "anchor": "CW3-0",
+    "reference": "CW3-0",
+    "url": "https://www.rightmove.co.uk/house-prices/details/0aa54eb2-2e49-4079-b39f-5bb3330102a1",
+    "image_url": "https://media.rightmove.co.uk/property-photo/29c4229f9/121865288/29c4229f98ae6c3663e0e3e6254c3729.jpg",
+    "author": "Rightmove listing, 3, Merchants Walk, Southampton SO14 2AS",
+    "photo_sha256": "d04629b2ff424a81eaa2e63966403bfa0b5316b31310e90d1d710ce47ba3451b",
+    "additional": [
+      {
+        "reference": "CW3-13",
+        "url": "https://www.rightmove.co.uk/house-prices/details/0aa54eb2-2e49-4079-b39f-5bb3330102a1",
+        "image_url": "https://media.rightmove.co.uk/property-photo/89973beb3/121865288/89973beb369a8bca8c47bd37f1c59e0b.jpg",
+        "author": "Rightmove listing, 3, Merchants Walk, Southampton SO14 2AS",
+        "photo_sha256": "54f352171c7ad49a8aa9c77d8c83f4fe0d187aff6b5e73395d38d2bcb36da023"
+      },
+      {
+        "reference": "CW2-0",
+        "url": "https://www.rightmove.co.uk/house-prices/details/45817eff-c62f-4fa3-8b78-ea56df8c309d",
+        "image_url": "https://media.rightmove.co.uk/property-photo/20b762e3c/153015665/20b762e3c964299a7d64d5945ef1c017.jpeg",
+        "author": "Rightmove listing, 2, Merchants Walk, Southampton SO14 2AS",
+        "photo_sha256": "5c74ad9d6a63df7ab546ce0f8e17192c61aef1444f3a9c933460ebd65cf1f0bd"
+      },
+      {
+        "reference": "BG4_3",
+        "url": "https://www.onthemarket.com/details/13338476/",
+        "image_url": "https://media.onthemarket.com/properties/13338476/1448513172/image-3-1024x1024.jpg",
+        "author": "Franklinallan via OnTheMarket",
+        "photo_sha256": "b7dce0180875d0111c7dce3c40478eb4366288b337ff4203210ee389d0590fde"
+      },
+      {
+        "reference": "t130047-87877",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156592.65616141818%2C6603339.369902798&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87877/130047",
+        "author": "Vantor via Esri World Imagery",
+        "photo_sha256": "1402d8e9dca9487a88d32fa6559db84ffafd82e2c15a6a16c069f92d733375ea",
+        "source": {
+          "OBJECTID": 2024087,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130047.67540448335,
+          87877.36306784044
+        ]
+      }
+    ],
+    "front": 3,
+    "height": 9.783,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4010_P_13093_20240507_20240507.laz"
+      ],
+      "n": 170,
+      "classes": {
+        "1": 16,
+        "2": 5,
+        "3": 2,
+        "4": 7,
+        "6": 140
+      },
+      "odn_q05_q50_q95_m": [
+        7.72,
+        16.0,
+        16.81
+      ]
+    },
+    "observed": "CW3-0 shows a blue door in shadow below the forward brick bay, continuous dark box windows, two steps and flowering shrubs behind a brick wall. CW3-13 fixes the rear door below the double-height oriel and shared lower link.",
+    "change": "Place the blue recessed entrance, steps and dark two-floor box at the north jog. Restore the taller paired glazing and low glass doors facing the rear.",
+    "unknown": "Plant species, internal hall and rear paving extents remain approximate.",
+    "eye": [
+      -1139.435,
+      325.653,
+      10.444
+    ],
+    "target": [
+      -1139.383,
+      320.796,
+      10.804
+    ],
+    "fov": 105,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C1903",
+        "street": "Unnamed footway",
+        "area_m2": 42.498,
+        "overlap_m2": 42.267,
+        "fraction": 0.99458,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          730548
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            730548,
+            42.267
+          ]
+        ]
+      }
+    }
+  },
+  "way/184121102": {
+    "title": "Merchants Walk, western return towards Cuckoo Lane",
+    "unit": "1904",
+    "scope": "direct",
+    "face": "Merchants Walk",
+    "secondary": "https://www.openstreetmap.org/way/184121102",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Property listings compared with EA 7 May 2024, Vantor 2 May 2025 and OS OpenMap Local 2026-10.",
+    "anchor": "CW3-0",
+    "reference": "CW3-0",
+    "url": "https://www.rightmove.co.uk/house-prices/details/0aa54eb2-2e49-4079-b39f-5bb3330102a1",
+    "image_url": "https://media.rightmove.co.uk/property-photo/29c4229f9/121865288/29c4229f98ae6c3663e0e3e6254c3729.jpg",
+    "author": "Rightmove listing, 3, Merchants Walk, Southampton SO14 2AS",
+    "photo_sha256": "d04629b2ff424a81eaa2e63966403bfa0b5316b31310e90d1d710ce47ba3451b",
+    "additional": [
+      {
+        "reference": "CW3-13",
+        "url": "https://www.rightmove.co.uk/house-prices/details/0aa54eb2-2e49-4079-b39f-5bb3330102a1",
+        "image_url": "https://media.rightmove.co.uk/property-photo/89973beb3/121865288/89973beb369a8bca8c47bd37f1c59e0b.jpg",
+        "author": "Rightmove listing, 3, Merchants Walk, Southampton SO14 2AS",
+        "photo_sha256": "54f352171c7ad49a8aa9c77d8c83f4fe0d187aff6b5e73395d38d2bcb36da023"
+      },
+      {
+        "reference": "BG4_3",
+        "url": "https://www.onthemarket.com/details/13338476/",
+        "image_url": "https://media.onthemarket.com/properties/13338476/1448513172/image-3-1024x1024.jpg",
+        "author": "Franklinallan via OnTheMarket",
+        "photo_sha256": "b7dce0180875d0111c7dce3c40478eb4366288b337ff4203210ee389d0590fde"
+      },
+      {
+        "reference": "t130047-87877",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156604.61631722684%2C6603340.42536754&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87877/130047",
+        "author": "Vantor via Esri World Imagery",
+        "photo_sha256": "1402d8e9dca9487a88d32fa6559db84ffafd82e2c15a6a16c069f92d733375ea",
+        "source": {
+          "OBJECTID": 2024087,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130047.59716913014,
+          87877.35616369486
+        ]
+      }
+    ],
+    "front": 1,
+    "height": 9.751,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4010_P_13093_20240507_20240507.laz"
+      ],
+      "n": 148,
+      "classes": {
+        "1": 31,
+        "2": 13,
+        "4": 3,
+        "6": 101
+      },
+      "odn_q05_q50_q95_m": [
+        7.07,
+        15.6,
+        16.64
+      ]
+    },
+    "observed": "The adjoining return on the right in CW3-0 has a dark projecting frame over a low lean-to and lamp on the footpath. CW3-13 shows its wider dark box across the lower link on the garden side.",
+    "change": "Restore the west-end house with continuous upper projection, low service room, dark hood, brick planters and traditional lamp by the walk.",
+    "unknown": "The two adjoining views locate this end but do not identify the number or show the whole doorway. Side elevation inferred.",
+    "eye": [
+      -1144.094,
+      326.938,
+      9.463
+    ],
+    "target": [
+      -1147.496,
+      321.35,
+      10.636
+    ],
+    "fov": 95,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C1904",
+        "street": "Cuckoo Lane",
+        "area_m2": 52.343,
+        "overlap_m2": 52.343,
+        "fraction": 1.0,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          730548
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            730548,
+            52.343
+          ]
+        ]
+      }
+    }
+  },
+  "way/184121100": {
+    "title": "Garages between Merchants Walk and Westgate Street",
+    "unit": "1955",
+    "scope": "direct",
+    "face": "Westgate service court",
+    "secondary": "https://www.openstreetmap.org/way/184121100",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Property listings compared with EA 7 May 2024, Vantor 2 May 2025 and OS OpenMap Local 2026-10.",
+    "anchor": "BG4_3",
+    "reference": "BG4_3",
+    "url": "https://www.onthemarket.com/details/13338476/",
+    "image_url": "https://media.onthemarket.com/properties/13338476/1448513172/image-3-1024x1024.jpg",
+    "author": "Franklinallan via OnTheMarket",
+    "photo_sha256": "b7dce0180875d0111c7dce3c40478eb4366288b337ff4203210ee389d0590fde",
+    "additional": [
+      {
+        "reference": "BG4_6",
+        "url": "https://www.onthemarket.com/details/13338476/",
+        "image_url": "https://media.onthemarket.com/properties/13338476/1448513172/image-6-1024x1024.jpg",
+        "author": "Franklinallan via OnTheMarket",
+        "photo_sha256": "19eb765510bb95cdfdb1f75c0cb0bf4b4ac0bb4b92600cdccf8ad576ad492107"
+      },
+      {
+        "reference": "CW3-0",
+        "url": "https://www.rightmove.co.uk/house-prices/details/0aa54eb2-2e49-4079-b39f-5bb3330102a1",
+        "image_url": "https://media.rightmove.co.uk/property-photo/29c4229f9/121865288/29c4229f98ae6c3663e0e3e6254c3729.jpg",
+        "author": "Rightmove listing, 3, Merchants Walk, Southampton SO14 2AS",
+        "photo_sha256": "d04629b2ff424a81eaa2e63966403bfa0b5316b31310e90d1d710ce47ba3451b"
+      },
+      {
+        "reference": "t130047-87877",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156575.7081669557%2C6603356.1661171&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87877/130047",
+        "author": "Vantor via Esri World Imagery",
+        "photo_sha256": "1402d8e9dca9487a88d32fa6559db84ffafd82e2c15a6a16c069f92d733375ea",
+        "source": {
+          "OBJECTID": 2024087,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130047.78626694647,
+          87877.25319822176
+        ]
+      }
+    ],
+    "front": 2,
+    "height": 3.626,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4010_P_13093_20240507_20240507.laz"
+      ],
+      "n": 607,
+      "classes": {
+        "1": 3,
+        "2": 27,
+        "4": 32,
+        "6": 545
+      },
+      "odn_q05_q50_q95_m": [
+        6.66,
+        9.5,
+        10.11
+      ]
+    },
+    "observed": "The elevated rear photograph BG4_3 looks southwest across the two garage ranks towards the Merchants Walk houses. The far row has white individual doors facing north. It steps back and changes ridge level. BG4_6 shows horizontal garage panels and dark tiled eaves within the court.",
+    "change": "Set two low pitches across the long offset garage footprint. Fit white panel doors between brick piers, individual locks and dark rainwater pipes.",
+    "unknown": "OS generalisation omits the long row. EA and the aerial confirm the ridge. Door count and exact pier spacing are estimates.",
+    "eye": [
+      -1136.513,
+      339.418,
+      10.212
+    ],
+    "target": [
+      -1128.96,
+      330.776,
+      8.373
+    ],
+    "fov": 107,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C1955",
+        "street": "Unnamed footway",
+        "area_m2": 156.791,
+        "overlap_m2": 0.0,
+        "fraction": 0.0,
+        "nearest_m": 5.658,
+        "nearest_record": [
+          "SU_Building.shp",
+          730548
+        ],
+        "matches": []
+      }
+    }
+  },
+  "way/184121101": {
+    "title": "5 Merchants Walk, south gable beside Cuckoo Lane",
+    "unit": "1963",
+    "scope": "direct",
+    "face": "Merchants Walk",
+    "secondary": "https://www.openstreetmap.org/way/184121101",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Property listings compared with EA 7 May 2024, Vantor 2 May 2025 and OS OpenMap Local 2026-10.",
+    "anchor": "CW5-0",
+    "reference": "CW5-0",
+    "url": "https://www.rightmove.co.uk/house-prices/details/0b8ed16e-30ce-4a55-9cfc-36b14cd13b19",
+    "image_url": "https://media.rightmove.co.uk/property-photo/3cac3a2a5/5906724/3cac3a2a5917e3dbf8fab2170f0de972.jpg",
+    "author": "Rightmove listing, 5, Merchants Walk, Southampton SO14 2AS",
+    "photo_sha256": "048cf0790e0d107e7790229ef7d0f7b4f4cb6cb8346701c156bcdd2fb9bd56d6",
+    "additional": [
+      {
+        "reference": "CW5-4",
+        "url": "https://www.rightmove.co.uk/house-prices/details/0b8ed16e-30ce-4a55-9cfc-36b14cd13b19",
+        "image_url": "https://media.rightmove.co.uk/property-photo/79fc61dd4/5906724/79fc61dd4b958fcff0b92ead8b2a62ac.jpg",
+        "author": "Rightmove listing, 5, Merchants Walk, Southampton SO14 2AS",
+        "photo_sha256": "0a34bbe1d571267e27b950df5171fc511bede7b4c3b8211cca88228b7dd7d119"
+      },
+      {
+        "reference": "BG4_3",
+        "url": "https://www.onthemarket.com/details/13338476/",
+        "image_url": "https://media.onthemarket.com/properties/13338476/1448513172/image-3-1024x1024.jpg",
+        "author": "Franklinallan via OnTheMarket",
+        "photo_sha256": "b7dce0180875d0111c7dce3c40478eb4366288b337ff4203210ee389d0590fde"
+      },
+      {
+        "reference": "t130047-87877",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156617.74178020033%2C6603358.788159912&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87877/130047",
+        "author": "Vantor via Esri World Imagery",
+        "photo_sha256": "1402d8e9dca9487a88d32fa6559db84ffafd82e2c15a6a16c069f92d733375ea",
+        "source": {
+          "OBJECTID": 2024087,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130047.51131111561,
+          87877.23604656849
+        ]
+      }
+    ],
+    "front": 1,
+    "height": 9.913,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4010_P_13093_20240507_20240507.laz"
+      ],
+      "n": 195,
+      "classes": {
+        "1": 35,
+        "2": 6,
+        "4": 2,
+        "6": 152
+      },
+      "odn_q05_q50_q95_m": [
+        9.37,
+        15.01,
+        15.97
+      ]
+    },
+    "observed": "CW5-0 shows a high uninterrupted brick gable with one two-storey oriel, two barred ground openings and a narrow flank towards the park. CW5-4 confirms views over the water. EA identifies the lower link to the house behind.",
+    "change": "Fit a single dark oriel left of the gable centre above the paired bars. Continue the narrow west lights and model the flat rear link separately.",
+    "unknown": "Right return, rear windows, level of the path and garden privacy walls partly inferred.",
+    "eye": [
+      -1158.586,
+      317.285,
+      8.622
+    ],
+    "target": [
+      -1156.361,
+      325.28,
+      10.754
+    ],
+    "fov": 82,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C1963",
+        "street": "Cuckoo Lane",
+        "area_m2": 57.796,
+        "overlap_m2": 57.524,
+        "fraction": 0.99529,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          730546
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            730546,
+            57.524
+          ]
+        ]
+      }
+    }
+  },
+  "way/184121092": {
+    "title": "Merchants Walk, northern house behind the narrow link",
+    "unit": "1998",
+    "scope": "plan",
+    "face": "Merchants Walk",
+    "secondary": "https://www.openstreetmap.org/way/184121092",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Property listings compared with EA 7 May 2024, Vantor 2 May 2025 and OS OpenMap Local 2026-10.",
+    "anchor": "t130047-87877",
+    "reference": "t130047-87877",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156613.72775559616%2C6603371.904951554&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+    "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87877/130047",
+    "author": "Vantor via Esri World Imagery",
+    "photo_sha256": "1402d8e9dca9487a88d32fa6559db84ffafd82e2c15a6a16c069f92d733375ea",
+    "source": {
+      "OBJECTID": 2024087,
+      "SRC_DATE": 20250502,
+      "SRC_RES": 0.5,
+      "SRC_ACC": 8.47,
+      "SRC_DESC": "WV02",
+      "MinMapLevel": 12,
+      "MaxMapLevel": 19,
+      "NICE_NAME": "Vivid Advanced",
+      "DrawOrder": 80,
+      "SRC_DATE2": 1746144000000,
+      "NICE_DESC": "Vantor",
+      "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+      "ReleaseName": "Raster Basemaps 2025.R07"
+    },
+    "anchor_tiles": [
+      130047.5375681843,
+      87877.150245276
+    ],
+    "additional": [
+      {
+        "reference": "BG4_3",
+        "url": "https://www.onthemarket.com/details/13338476/",
+        "image_url": "https://media.onthemarket.com/properties/13338476/1448513172/image-3-1024x1024.jpg",
+        "author": "Franklinallan via OnTheMarket",
+        "photo_sha256": "b7dce0180875d0111c7dce3c40478eb4366288b337ff4203210ee389d0590fde"
+      },
+      {
+        "reference": "CW5-0",
+        "url": "https://www.rightmove.co.uk/house-prices/details/0b8ed16e-30ce-4a55-9cfc-36b14cd13b19",
+        "image_url": "https://media.rightmove.co.uk/property-photo/3cac3a2a5/5906724/3cac3a2a5917e3dbf8fab2170f0de972.jpg",
+        "author": "Rightmove listing, 5, Merchants Walk, Southampton SO14 2AS",
+        "photo_sha256": "048cf0790e0d107e7790229ef7d0f7b4f4cb6cb8346701c156bcdd2fb9bd56d6"
+      }
+    ],
+    "front": 4,
+    "height": 9.861,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4010_P_13093_20240507_20240507.laz"
+      ],
+      "n": 165,
+      "classes": {
+        "1": 13,
+        "2": 1,
+        "4": 3,
+        "6": 148
+      },
+      "odn_q05_q50_q95_m": [
+        10.57,
+        15.24,
+        16.03
+      ]
+    },
+    "observed": "EA shows a second ridge north of the lower link behind No 5. The court image BG4_3 confirms the repeated buff masonry and dark projections on this side of the block, without isolating this entire facade.",
+    "change": "Restore this near-square north range with its own ridge, side openings and footway entrance. Preserve the narrowing at the southern connection.",
+    "unknown": "Door side, number, precise glazing and oriels inferred. The immediate neighbour is identifiable by its south gable only.",
+    "eye": [
+      -1139.636,
+      336.181,
+      9.492
+    ],
+    "target": [
+      -1150.136,
+      337.021,
+      10.793
+    ],
+    "fov": 74,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C1998",
+        "street": "Cuckoo Lane",
+        "area_m2": 44.428,
+        "overlap_m2": 35.71,
+        "fraction": 0.80377,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          730546
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            730546,
+            35.71
+          ]
+        ]
+      }
+    }
+  }
+}

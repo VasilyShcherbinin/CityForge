@@ -1,0 +1,3075 @@
+{
+ "way/810835338": {
+  "title": "1-7 Obelisk Road",
+  "url": "https://www.geograph.org.uk/photo/3353729",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/e43332e9-d9fc-41be-8175-36c0e5b7ccf9",
+  "era": "Geograph archive",
+  "credit": "Shazz, CC BY-SA 2.0, Geograph 3353729",
+  "sha256": "1b6846bbb066f57f64f6c4596efe9817aa22c0d2ae0fbfcc8417de8ae55eed38",
+  "image_url": "https://t0.geograph.org.uk/stamped/3353729_2088724c.jpg",
+  "scope": "direct",
+  "face": "South",
+  "eye": [
+   757.229,
+   63.496,
+   14.043
+  ],
+  "target": [
+   766.077,
+   81.938,
+   15.719
+  ],
+  "fov": 83,
+  "observed": "Twin steep forward gables with brick arch patterns over paired windows, red central door, matching sloping porch and iron boundary rails. EA survey has 363 inset samples, median 20.52 m ODN.",
+  "change": "Build 16.23 m principal face with paired brick gables with recessed flanks and central red entrance. Set ridge at 22.27 m ODN and model measured rear footprint.",
+  "unknown": "Rear openings, planting and roof detailing are estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    759.77,
+    84.52
+   ],
+   "b": [
+    774.79,
+    78.37
+   ],
+   "number": "1-7",
+   "style": "court",
+   "colour": "red",
+   "door": 0,
+   "boundary": "rail",
+   "split": 16.797,
+   "eave": 18.59,
+   "ridge": 22.272,
+   "rear": 19.833,
+   "ground": 12.64
+  }
+ },
+ "way/772537081": {
+  "title": "4 Obelisk Road",
+  "url": "https://www.geograph.org.uk/photo/1740606",
+  "secondary": "https://planningpublicaccess.southampton.gov.uk/online-applications/applicationDetails.do?activeTab=documents&keyVal=NA4SW4OZGBJ00",
+  "era": "2 March 2010 and 27 August 2014. Roof corroborated with EA SU4210 on 7 May 2024.",
+  "credit": "Peter Trimming, Geograph 1740606, CC BY-SA 2.0. VIVID Design Studio Ltd, SCC 14/01354/FUL, Design and Access Statement p14, existing No.4, and p15, rear wall and neighbouring roof.",
+  "sha256": "8a3ce41f315f27c74b2c0258a0115c03798c81576763153028f6900ed1ad2552",
+  "image_url": "https://s0.geograph.org.uk/geophotos/01/74/06/1740606_0b38235e.jpg",
+  "scope": "direct",
+  "face": "North",
+  "eye": [
+   855.706,
+   40.53,
+   16.533
+  ],
+  "target": [
+   860.11,
+   24.919,
+   17.473
+  ],
+  "fov": 68,
+  "observed": "At Mirabella Close a yellow detached house has a hipped roof with pale gutters, three dark upper frames, a white arched surround and blank flank before a lower side wing with one upper opening. Red wall, white gate and Mirabella Close nameplate. Identified as No.4 on the SCC photograph. EA confirms the intersecting hips, lower side and stepped rear.",
+  "change": "Replace the unrelated dormered development with intersecting tiled hips, ochre render, dark casements and a single arched entry. Drop the short side wing and rear office. Connect the front wall to the nameplate and return it towards Mirabella. Leave the gate open.",
+  "unknown": "The lower openings are partly hidden. The boat and planting are transient. The end of the wall beyond the first return, front door detail and current paint are not confirmed.",
+  "rights": "Reference only. No photographs redistributed. Contains Environment Agency data under Open Government Licence v3.0.",
+  "design": {
+   "a": [
+    865.68,
+    23.62
+   ],
+   "b": [
+    856.62,
+    26.77
+   ],
+   "number": "4",
+   "style": "corner",
+   "colour": "ochre",
+   "door": 0,
+   "boundary": "none",
+   "split": 8.245,
+   "eave": 20.189,
+   "ridge": 22.001,
+   "rear": 17.302,
+   "ground": 14.22
+  },
+  "withdrawn_reference": {
+   "url": "https://www.rightmove.co.uk/house-prices/details/e43332e9-d9fc-41be-8175-36c0e5b7ccf9",
+   "secondary": "https://www.geograph.org.uk/photo/3353729",
+   "era": "Rightmove archive, photo date unavailable",
+   "credit": "Rightmove public archive, 4, Obelisk Road, Southampton SO19 9BN",
+   "sha256": "feba29d7a0e230f703b287478b4a330a7c7e1cad441ec0b6d6554396c0b4aed8",
+   "image_url": "https://media.rightmove.co.uk/dir/property-photo/631d05cce/26244665/631d05ccec783f4c43ffa0b07f223b3c_max_296x197.jpg",
+   "scope": "direct",
+   "observed": "Paired dormers with white triangular faces, dark eaves and low porch roofs over alternating brick bays. Plot subdivision uncertain. EA survey has 42 inset samples, median 21.22 m ODN.",
+   "change": "Build 9.59 m principal face with projecting white roof dormers over two sheltered doors. Set ridge at 22.20 m ODN and model measured rear footprint.",
+   "unknown": "Rear openings, planting and roof detailing are estimated.",
+   "note": "The former image attached to the 4 Obelisk Road sale pin shows multiple adjoining units with dormers. This is incompatible with the identified house at the junction and the 2024 survey. No geometry or credit inferred from this photograph."
+  }
+ },
+ "way/772537082": {
+  "title": "6 Obelisk Road",
+  "url": "https://www.geograph.org.uk/photo/1740606",
+  "secondary": "https://planningpublicaccess.southampton.gov.uk/online-applications/applicationDetails.do?activeTab=documents&keyVal=NA4SW4OZGBJ00",
+  "era": "2 March 2010 and 27 August 2014. Roof corroborated with EA SU4210 on 7 May 2024.",
+  "credit": "Peter Trimming, Geograph 1740606, CC BY-SA 2.0. VIVID Design Studio Ltd, SCC 14/01354/FUL, Design and Access Statement p14, existing No.4, and p15, rear wall and neighbouring roof.",
+  "sha256": "8a3ce41f315f27c74b2c0258a0115c03798c81576763153028f6900ed1ad2552",
+  "image_url": "https://s0.geograph.org.uk/geophotos/01/74/06/1740606_0b38235e.jpg",
+  "scope": "direct",
+  "face": "North",
+  "eye": [
+   870.186,
+   35.523,
+   16.863
+  ],
+  "target": [
+   874.292,
+   20.387,
+   18.557
+  ],
+  "fov": 67,
+  "observed": "The next house east of the yellow corner shows a red flank and a darker buff front with three tall sashes under pale flat heads, projecting white cills, brown tiled hip and a stack set back on the visible slope. The rear shot of No.4 shows the second stack. Earlier council record identifies a detached Victorian villa.",
+  "change": "Set a 22.73 m ridge and broad 6.64 m deep hip. Carry the rear roof down to the service block. Replace the estimated upper openings with narrow white sash windows and pale lintels. Add the buff skin, separate stacks and a gap in the low brick wall. Align the existing openings to A103, move the unequal stacks, lower the side and garden ranges to 17.86 m ODN and add the four flat rooflights and rear folding doors from A101.",
+  "unknown": "Shrubs conceal the door finish and lower joinery. Window proportions come from the drawings, the existing upper windows and roof profile from the street photographs. The extension volume is supported by point returns, the current rear glazing and internal layout are not confirmed.",
+  "rights": "Reference only. No photographs redistributed. Contains Environment Agency data under Open Government Licence v3.0.",
+  "design": {
+   "a": [
+    879.54,
+    18.48
+   ],
+   "b": [
+    869.08,
+    22.39
+   ],
+   "number": "6",
+   "style": "villa",
+   "colour": "buff",
+   "door": 0,
+   "boundary": "hedge",
+   "split": 6.635,
+   "eave": 21.057,
+   "ridge": 22.728,
+   "rear": 17.998,
+   "ground": 15.1
+  },
+  "prior_evidence": {
+   "url": "https://www.rightmove.co.uk/house-prices/details/fe7882d4-3d08-4683-a891-dc058b9bfd2e",
+   "secondary": "https://www.southampton.gov.uk/media/yyncgowi/woolston_conservation_area_appraisal_january_2010_af.pdf#page=18",
+   "era": "Rightmove archive, photo date unavailable",
+   "credit": "Rightmove public archive, 51, Obelisk Road, Southampton SO19 9BL",
+   "sha256": "83a981812cdba841c1fba4f1cab15630c5ec8565174c6fd75949dd858a3dd04e",
+   "image_url": "https://media.rightmove.co.uk/dir/property-photo/a3d8f3f22/133806992/a3d8f3f22eca71dfca34488327618612_max_296x197.jpeg",
+   "scope": "plan",
+   "observed": "Council identifies a detached late Victorian house with retained stacks, windows and low modern brick wall. The window layout is inferred. EA survey has 48 inset samples, median 21.90 m ODN.",
+   "change": "Build 11.17 m principal face with tall sash openings and projecting lintels. Set ridge at 22.85 m ODN and model measured rear footprint.",
+   "unknown": "Plot-specific frontage inferred from a street comparison. Rear openings, planting and roof detailing are estimated. Council appraisal refers to the historic fabric as of 2010."
+  },
+  "plan_source": "https://planningpublicaccess.southampton.gov.uk/online-applications/applicationDetails.do?activeTab=documents&keyVal=OPZP67OZ08G00",
+  "plan_ref": "SCC 17/00798/FUL. FP-0110 drawings A103 (existing), A101 and P101 (approved) 2 March 2018. Three upper sashes and two lower, arched centre door, asymmetrical stacks. Side playroom, full-depth rear, stepped utility return, four rooflights, side opening and rear folding doors.",
+  "survey": "EA SU4210, 7 May 2024. Of 233 last returns beyond the original outline within the side and rear extension, 230 are above 17 m ODN, 198 are class 6, none are class 2, median 17.86 m. Original 48 fixed inset locations retained. The side wall remains over one metre off No 4.",
+  "additional_solid_rings": [
+   [
+    [
+     875.99944977,
+     9.41804291
+    ],
+    [
+     868.97422468,
+     12.04410697
+    ],
+    [
+     870.30686466,
+     15.60917453
+    ],
+    [
+     867.14363998,
+     16.79160364
+    ],
+    [
+     868.33132122,
+     19.96887878
+    ],
+    [
+     866.29587933,
+     20.72973707
+    ],
+    [
+     862.80286399,
+     11.38525101
+    ],
+    [
+     864.88326731,
+     10.6075859
+    ],
+    [
+     864.72045134,
+     10.17202195
+    ],
+    [
+     874.86393967,
+     6.38033558
+    ],
+    [
+     875.99944977,
+     9.41804291
+    ]
+   ]
+  ]
+ },
+ "way/772537083": {
+  "title": "8 Obelisk Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/e43332e9-d9fc-41be-8175-36c0e5b7ccf9",
+  "secondary": "https://www.geograph.org.uk/photo/3353729",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 4, Obelisk Road, Southampton SO19 9BN",
+  "sha256": "feba29d7a0e230f703b287478b4a330a7c7e1cad441ec0b6d6554396c0b4aed8",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/631d05cce/26244665/631d05ccec783f4c43ffa0b07f223b3c_max_296x197.jpg",
+  "scope": "plan",
+  "face": "North",
+  "eye": [
+   887.024,
+   25.649,
+   17.493
+  ],
+  "target": [
+   884.606,
+   15.667,
+   18.749
+  ],
+  "fov": 74,
+  "observed": "Projecting east bay and recessed access leg in survey. Local brick colour and square casements borrowed from the newer frontage at 4. EA survey has 19 inset samples, median 22.55 m ODN.",
+  "change": "Build 3.46 m principal face with a projecting bay beside a recessed entrance. Set ridge at 23.58 m ODN and model measured rear footprint.",
+  "unknown": "Plot-specific frontage inferred from a street comparison. Rear openings, planting and roof detailing are estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    885.57,
+    15.31
+   ],
+   "b": [
+    882.33,
+    16.51
+   ],
+   "number": "8",
+   "style": "wing",
+   "colour": "red",
+   "door": -1,
+   "boundary": "none",
+   "split": 10.508,
+   "eave": 21.286,
+   "ridge": 23.585,
+   "rear": 21.863,
+   "ground": 15.67
+  }
+ },
+ "way/772537084": {
+  "title": "8a Obelisk Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/e43332e9-d9fc-41be-8175-36c0e5b7ccf9",
+  "secondary": "https://www.geograph.org.uk/photo/3353729",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 4, Obelisk Road, Southampton SO19 9BN",
+  "sha256": "feba29d7a0e230f703b287478b4a330a7c7e1cad441ec0b6d6554396c0b4aed8",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/631d05cce/26244665/631d05ccec783f4c43ffa0b07f223b3c_max_296x197.jpg",
+  "scope": "plan",
+  "face": "North",
+  "eye": [
+   893.237,
+   23.348,
+   17.703
+  ],
+  "target": [
+   890.929,
+   13.341,
+   18.909
+  ],
+  "fov": 74,
+  "observed": "Projecting west bay, set back entry and full width rear body on the mapped plot. Nearby red brick and trim are a guide. EA survey has 19 inset samples, median 22.42 m ODN.",
+  "change": "Build 3.59 m principal face with a projecting bay beside a recessed entrance. Set ridge at 23.48 m ODN and model measured rear footprint.",
+  "unknown": "Plot-specific frontage inferred from a street comparison. Rear openings, planting and roof detailing are estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    893.25,
+    12.51
+   ],
+   "b": [
+    889.87,
+    13.72
+   ],
+   "number": "8A",
+   "style": "wing",
+   "colour": "red",
+   "door": 1,
+   "boundary": "none",
+   "split": 10.403,
+   "eave": 21.192,
+   "ridge": 23.483,
+   "rear": 21.733,
+   "ground": 15.83
+  }
+ },
+ "way/772537085": {
+  "title": "8b Obelisk Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/e43332e9-d9fc-41be-8175-36c0e5b7ccf9",
+  "secondary": "https://www.geograph.org.uk/photo/3353729",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 4, Obelisk Road, Southampton SO19 9BN",
+  "sha256": "feba29d7a0e230f703b287478b4a330a7c7e1cad441ec0b6d6554396c0b4aed8",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/631d05cce/26244665/631d05ccec783f4c43ffa0b07f223b3c_max_296x197.jpg",
+  "scope": "plan",
+  "face": "North",
+  "eye": [
+   899.183,
+   21.302,
+   17.893
+  ],
+  "target": [
+   896.894,
+   11.29,
+   19.039
+  ],
+  "fov": 74,
+  "observed": "Wider inset entry return beside a forward bay. Local casements and eave finish uncertain. EA survey has 22 inset samples, median 22.62 m ODN.",
+  "change": "Build 3.61 m principal face with a projecting bay beside a recessed entrance. Set ridge at 23.64 m ODN and model measured rear footprint.",
+  "unknown": "Plot-specific frontage inferred from a street comparison. Rear openings, planting and roof detailing are estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    899.31,
+    10.43
+   ],
+   "b": [
+    895.91,
+    11.64
+   ],
+   "number": "8B",
+   "style": "wing",
+   "colour": "red",
+   "door": 1,
+   "boundary": "none",
+   "split": 10.44,
+   "eave": 21.478,
+   "ridge": 23.64,
+   "rear": 21.938,
+   "ground": 15.96
+  }
+ },
+ "way/810835340": {
+  "title": "9 Obelisk Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/5bf8e99b-ff73-43bd-9055-8baaf9a4b5a6",
+  "secondary": "https://www.geograph.org.uk/photo/3353729",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 9, Obelisk Road, Southampton SO19 9BL",
+  "sha256": "919c6d7ed0efa93472786f793e3c0ef223c1c23b4f2ed65f0212e9077ed700cd",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/0c5b46e9a/149431736/0c5b46e9a06490165503186362bf58f6_max_296x197.jpeg",
+  "scope": "direct",
+  "face": "South",
+  "eye": [
+   792.718,
+   62.466,
+   15.043
+  ],
+  "target": [
+   797.65,
+   71.475,
+   16.109
+  ],
+  "fov": 74,
+  "observed": "Alternating pale corner bricks, white window surrounds, cream belt, dark plinth, arched door and grassy approach on the left half. EA survey has 16 inset samples, median 19.80 m ODN.",
+  "change": "Build 5.15 m principal face with staggered quoins, a hooded opening and contrasting joinery. Set ridge at 20.79 m ODN and model measured rear footprint.",
+  "unknown": "Rear openings, planting and roof detailing are estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    795.26,
+    72.44
+   ],
+   "b": [
+    800.04,
+    70.51
+   ],
+   "number": "9",
+   "style": "corner",
+   "colour": "red",
+   "door": 1,
+   "boundary": "none",
+   "split": 7.82,
+   "eave": 18.948,
+   "ridge": 20.793,
+   "rear": 18.73,
+   "ground": 13.03
+  }
+ },
+ "way/810835341": {
+  "title": "11 Obelisk Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/743edf2f-e731-43bf-b613-b69692e8e8a7",
+  "secondary": "https://www.geograph.org.uk/photo/3353729",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 11, Obelisk Road, Southampton SO19 9BL",
+  "sha256": "53a930bbda363d772d80d9603d03d8937e5763c34b2510d7652fe16c10af043f",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/3bd846bed/160449281/3bd846bedc6cf4ba3c904d3a7d28426c_max_296x197.jpeg",
+  "scope": "direct",
+  "face": "South",
+  "eye": [
+   799.743,
+   59.632,
+   15.273
+  ],
+  "target": [
+   802.445,
+   69.54,
+   16.119
+  ],
+  "fov": 74,
+  "observed": "Salmon-painted end with bright scalloped arch, shallow projecting ground bay, broad gravel forecourt and timber side fence. EA survey has 16 inset samples, median 19.86 m ODN.",
+  "change": "Build 5.19 m principal face with staggered quoins, a hooded opening and contrasting joinery. Set ridge at 20.66 m ODN and model measured rear footprint.",
+  "unknown": "Rear openings, planting and roof detailing are estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    800.04,
+    70.51
+   ],
+   "b": [
+    804.85,
+    68.57
+   ],
+   "number": "11",
+   "style": "corner",
+   "colour": "pink",
+   "door": -1,
+   "boundary": "none",
+   "split": 7.83,
+   "eave": 18.858,
+   "ridge": 20.661,
+   "rear": 18.63,
+   "ground": 13.04
+  }
+ },
+ "way/353239891": {
+  "title": "12 Obelisk Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/78648658-ab66-42de-87a7-f4d9544f4f76",
+  "secondary": "https://www.geograph.org.uk/photo/3353729",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 12a, Obelisk Road, Southampton SO19 9BN",
+  "sha256": "e1b48a6e45a7e85ce05c12fcf331cdba8950a90e52afaed51fb8d193c12e8cf2",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/b861e0275/40741100/b861e0275125bb5b1ce6ca96ef0cc08e_max_296x197.jpg",
+  "scope": "direct",
+  "face": "North",
+  "eye": [
+   929.464,
+   8.494,
+   18.943
+  ],
+  "target": [
+   925.235,
+   -0.865,
+   20.039
+  ],
+  "fov": 74,
+  "observed": "Right half of pair. Projecting cream upper storey, tucked inner entry and rust brown brick plinth with broad casement. EA survey has 20 inset samples, median 23.81 m ODN.",
+  "change": "Build 5.26 m principal face with a projecting pale upper storey over ochre brick. Set ridge at 25.27 m ODN and model measured rear footprint.",
+  "unknown": "Oblique view of a neighbour, partly obscured. Rear openings, planting and roof detailing are estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    927.74,
+    -1.66
+   ],
+   "b": [
+    922.73,
+    -0.07
+   ],
+   "number": "12",
+   "style": "pair",
+   "colour": "buff",
+   "door": -1,
+   "boundary": "none",
+   "split": 11.293,
+   "eave": 22.183,
+   "ridge": 25.266,
+   "rear": 23.123,
+   "ground": 16.96
+  }
+ },
+ "way/353239892": {
+  "title": "12a Obelisk Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/78648658-ab66-42de-87a7-f4d9544f4f76",
+  "secondary": "https://www.geograph.org.uk/photo/3353729",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 12a, Obelisk Road, Southampton SO19 9BN",
+  "sha256": "e1b48a6e45a7e85ce05c12fcf331cdba8950a90e52afaed51fb8d193c12e8cf2",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/b861e0275/40741100/b861e0275125bb5b1ce6ca96ef0cc08e_max_296x197.jpg",
+  "scope": "direct",
+  "face": "North",
+  "eye": [
+   931.996,
+   7.733,
+   18.993
+  ],
+  "target": [
+   930.35,
+   -2.405,
+   20.219
+  ],
+  "fov": 74,
+  "observed": "White shallow jetty over tan brick, central recessed doorway, slim sidelight, rooflight and paved approach on the left. EA survey has 22 inset samples, median 24.98 m ODN.",
+  "change": "Build 5.43 m principal face with a projecting pale upper storey over ochre brick. Set ridge at 25.33 m ODN and model measured rear footprint.",
+  "unknown": "Rear openings, planting and roof detailing are estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    932.96,
+    -3.15
+   ],
+   "b": [
+    927.74,
+    -1.66
+   ],
+   "number": "12A",
+   "style": "pair",
+   "colour": "buff",
+   "door": 1,
+   "boundary": "none",
+   "split": 11.545,
+   "eave": 22.571,
+   "ridge": 25.332,
+   "rear": 24.298,
+   "ground": 17.14
+  }
+ },
+ "way/810835343": {
+  "title": "13 Obelisk Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/f08ad2a5-6833-4c21-b2ad-425e03476cc5",
+  "secondary": "https://www.geograph.org.uk/photo/3353729",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 19, Obelisk Road, Southampton SO19 9BL",
+  "sha256": "a74c77e3443cca1048fcb5631b1b2dcbb2a595961bb458a3a911d13605fa9c53",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/a831327b6/25948628/a831327b656651c6cb807c4121359fb0_max_296x197.jpg",
+  "scope": "plan",
+  "face": "South",
+  "eye": [
+   809.005,
+   55.843,
+   15.663
+  ],
+  "target": [
+   813.95,
+   64.845,
+   16.889
+  ],
+  "fov": 74,
+  "observed": "Surveyed semi-detached cottage pair has narrow rear stems and shallower eaves than 17 and 19. Window surrounds inferred. EA survey has 28 inset samples, median 19.51 m ODN.",
+  "change": "Build 5.14 m principal face with staggered quoins, a hooded opening and contrasting joinery. Set ridge at 21.25 m ODN and model measured rear footprint.",
+  "unknown": "Plot-specific frontage inferred from a street comparison. Rear openings, planting and roof detailing are estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    811.57,
+    65.81
+   ],
+   "b": [
+    816.33,
+    63.88
+   ],
+   "number": "13",
+   "style": "corner",
+   "colour": "red",
+   "door": 1,
+   "boundary": "wall",
+   "split": 7.54,
+   "eave": 19.516,
+   "ridge": 21.255,
+   "rear": 19.05,
+   "ground": 13.81
+  }
+ },
+ "way/353239893": {
+  "title": "14 Obelisk Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/78648658-ab66-42de-87a7-f4d9544f4f76",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/c2fc5926-20ec-472b-a3d5-abb8f8b4f152",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 12a, Obelisk Road, Southampton SO19 9BN",
+  "sha256": "e1b48a6e45a7e85ce05c12fcf331cdba8950a90e52afaed51fb8d193c12e8cf2",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/b861e0275/40741100/b861e0275125bb5b1ce6ca96ef0cc08e_max_296x197.jpg",
+  "scope": "plan",
+  "face": "North",
+  "eye": [
+   949.892,
+   9.753,
+   20.013
+  ],
+  "target": [
+   943.455,
+   -4.14,
+   20.989
+  ],
+  "fov": 74,
+  "observed": "Archive number 14 appears to show a larger three-storey block inconsistent with the small mapped footprint and EA roof. Retain measured two levels here. EA survey has 39 inset samples, median 24.52 m ODN.",
+  "change": "Build 10.81 m principal face with tall sash openings and projecting lintels. Set ridge at 25.56 m ODN and model measured rear footprint.",
+  "unknown": "Plot-specific frontage inferred from a street comparison. Rear openings, planting and roof detailing are estimated. Secondary listing at this number is a conflicting source.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    948.52,
+    -6.02
+   ],
+   "b": [
+    938.39,
+    -2.26
+   ],
+   "number": "14",
+   "style": "villa",
+   "colour": "pale",
+   "door": 0,
+   "boundary": "none",
+   "split": 8.05,
+   "eave": 23.439,
+   "ridge": 25.565,
+   "rear": 23.833,
+   "ground": 17.91
+  }
+ },
+ "way/810835342": {
+  "title": "15 Obelisk Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/f08ad2a5-6833-4c21-b2ad-425e03476cc5",
+  "secondary": "https://www.geograph.org.uk/photo/3353729",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 19, Obelisk Road, Southampton SO19 9BL",
+  "sha256": "a74c77e3443cca1048fcb5631b1b2dcbb2a595961bb458a3a911d13605fa9c53",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/a831327b6/25948628/a831327b656651c6cb807c4121359fb0_max_296x197.jpg",
+  "scope": "plan",
+  "face": "South",
+  "eye": [
+   813.795,
+   53.903,
+   15.803
+  ],
+  "target": [
+   818.73,
+   62.91,
+   17.039
+  ],
+  "fov": 74,
+  "observed": "Rear stem of the second semi and a seven metre roof. Narrow central entrance and box window inferred. EA survey has 17 inset samples, median 20.43 m ODN.",
+  "change": "Build 5.18 m principal face with staggered quoins, a hooded opening and contrasting joinery. Set ridge at 21.30 m ODN and model measured rear footprint.",
+  "unknown": "Plot-specific frontage inferred from a street comparison. Rear openings, planting and roof detailing are estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    816.33,
+    63.88
+   ],
+   "b": [
+    821.13,
+    61.94
+   ],
+   "number": "15",
+   "style": "corner",
+   "colour": "red",
+   "door": -1,
+   "boundary": "wall",
+   "split": 7.41,
+   "eave": 19.59,
+   "ridge": 21.299,
+   "rear": 19.4,
+   "ground": 13.96
+  }
+ },
+ "way/809957144": {
+  "title": "16 Obelisk Road",
+  "url": "https://www.southampton.gov.uk/media/yyncgowi/woolston_conservation_area_appraisal_january_2010_af.pdf#page=66",
+  "secondary": "https://www.openstreetmap.org/way/809957144",
+  "era": "Historic photographs and undated sales. EA last returns SU4210 / SU4410, 7 May 2024.",
+  "credit": "Southampton City Council, HGP Architects, Old Woolston Conservation Area Appraisal, January 2010, PDF page 66 (embedded JPEG SHA256)",
+  "sha256": "4535c650784440e66c1d9039d73627f19f4cb38ad9e33f646046687f34a3c300",
+  "image_url": "https://www.southampton.gov.uk/media/yyncgowi/woolston_conservation_area_appraisal_january_2010_af.pdf#page=66",
+  "scope": "direct",
+  "face": "North",
+  "eye": [
+   959.323,
+   0.31,
+   20.016
+  ],
+  "target": [
+   964.637,
+   -10.154,
+   21.553
+  ],
+  "fov": 62,
+  "observed": "The 2010 council photograph of 16 and 16A shows red brick on both sides of a cut corner. A pale blind arch on the chamfer faces the junction. The west face has a single white door, a pale floor course and a large pale covered sash. The 2024 cloud supports a transverse hip over the first 6.4 m and lower returns to the south.",
+  "change": "Correct the former yellow villa reading and turn the white door onto the side. Build the blocked corner arch, slatted vent, drain, belt course and lower yard closure. Continue the shared hip over 16A.",
+  "unknown": "The photograph predates the survey. Vent proportions, present state of the boarded opening and the far upper glazing are uncertain. The unrelated former comparison at 51 is retained in provenance only.",
+  "rights": "Local comparison only. No images in the export. Contains Environment Agency copyright and/or database right under Open Government Licence v3.0.",
+  "design": {
+   "a": [
+    969.2,
+    -10.5
+   ],
+   "b": [
+    964.45,
+    -9.01
+   ],
+   "number": "16",
+   "style": "villa",
+   "colour": "buff",
+   "door": 1,
+   "boundary": "none",
+   "split": 5.19,
+   "eave": 24.213,
+   "ridge": 25.905,
+   "rear": 22.51,
+   "ground": 18.49
+  },
+  "prior_evidence": {
+   "url": "https://www.rightmove.co.uk/house-prices/details/fe7882d4-3d08-4683-a891-dc058b9bfd2e",
+   "secondary": "https://www.southampton.gov.uk/media/yyncgowi/woolston_conservation_area_appraisal_january_2010_af.pdf#page=66",
+   "image_url": "https://media.rightmove.co.uk/dir/property-photo/a3d8f3f22/133806992/a3d8f3f22eca71dfca34488327618612_max_296x197.jpeg",
+   "sha256": "83a981812cdba841c1fba4f1cab15630c5ec8565174c6fd75949dd858a3dd04e",
+   "credit": "Rightmove public archive, 51, Obelisk Road, Southampton SO19 9BL",
+   "observed": "The council appraisal identifies this yellow brick pair with tall sashes and shallow roof. Projecting side return surveyed. EA survey has 29 inset samples, median 24.54 m ODN.",
+   "unknown": "Plot-specific frontage inferred from a street comparison. Rear openings, planting and roof detailing are estimated. Council appraisal refers to the historic fabric as of 2010."
+  },
+  "additional_sources": [],
+  "additional_images": [],
+  "additional_evidence": []
+ },
+ "way/809957145": {
+  "title": "16a Obelisk Road",
+  "url": "https://www.southampton.gov.uk/media/yyncgowi/woolston_conservation_area_appraisal_january_2010_af.pdf#page=66",
+  "secondary": "https://www.openstreetmap.org/way/809957145",
+  "era": "Historic photographs and undated sales. EA last returns SU4210 / SU4410, 7 May 2024.",
+  "credit": "Southampton City Council, HGP Architects, Old Woolston Conservation Area Appraisal, January 2010, PDF page 66 (embedded JPEG SHA256)",
+  "sha256": "4535c650784440e66c1d9039d73627f19f4cb38ad9e33f646046687f34a3c300",
+  "image_url": "https://www.southampton.gov.uk/media/yyncgowi/woolston_conservation_area_appraisal_january_2010_af.pdf#page=66",
+  "scope": "direct",
+  "face": "North",
+  "eye": [
+   970.256,
+   0.62,
+   20.316
+  ],
+  "target": [
+   971.265,
+   -11.336,
+   21.833
+  ],
+  "fov": 68,
+  "observed": "The joined red stock seen to the left of the cut corner in the 2010 appraisal continues with two upper casements and pale surrounds. 2024 returns place the shared ridge at roughly 25.6 m ODN and a second elevated range south of the frontage.",
+  "change": "Return the roof over the eastern unit. Correct the stock colour, pair the tall pale casements and link the light masonry band with 16.",
+  "unknown": "The street face is foreshortened. The location of the lower entrance, frame subdivisions and rear fenestration are provisional. No 51 serves only as retained provenance.",
+  "rights": "Local comparison only. No images in the export. Contains Environment Agency copyright and/or database right under Open Government Licence v3.0.",
+  "design": {
+   "a": [
+    974.27,
+    -12.09
+   ],
+   "b": [
+    969.2,
+    -10.5
+   ],
+   "number": "16A",
+   "style": "villa",
+   "colour": "buff",
+   "door": -1,
+   "boundary": "none",
+   "split": 9.519,
+   "eave": 24.196,
+   "ridge": 25.842,
+   "rear": 24.543,
+   "ground": 18.77
+  },
+  "prior_evidence": {
+   "url": "https://www.rightmove.co.uk/house-prices/details/fe7882d4-3d08-4683-a891-dc058b9bfd2e",
+   "secondary": "https://www.southampton.gov.uk/media/yyncgowi/woolston_conservation_area_appraisal_january_2010_af.pdf#page=66",
+   "image_url": "https://media.rightmove.co.uk/dir/property-photo/a3d8f3f22/133806992/a3d8f3f22eca71dfca34488327618612_max_296x197.jpeg",
+   "sha256": "83a981812cdba841c1fba4f1cab15630c5ec8565174c6fd75949dd858a3dd04e",
+   "credit": "Rightmove public archive, 51, Obelisk Road, Southampton SO19 9BL",
+   "observed": "The council labels the east half with 16. Two levels, narrow paired entry and pale sash dressings inferred from the street. EA survey has 15 inset samples, median 25.23 m ODN.",
+   "unknown": "Plot-specific frontage inferred from a street comparison. Rear openings, planting and roof detailing are estimated. Council appraisal refers to the historic fabric as of 2010."
+  },
+  "additional_sources": [],
+  "additional_images": [],
+  "additional_evidence": []
+ },
+ "way/810835345": {
+  "title": "17 Obelisk Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/ba271d08-8736-4998-9314-9b7c716c5c50",
+  "secondary": "https://www.geograph.org.uk/photo/3353729",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, First Floor Flat, 19, Obelisk Road, Southampton SO19 9BL",
+  "sha256": "a989bf36fbc9b8286fcab6c8b64825ff47a894b142a0ef0fc1d0baefb1d086be",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/5d8a4f1bd/59354277/5d8a4f1bd71cc2dc13435e873af0e30e_max_296x197.jpg",
+  "scope": "direct",
+  "face": "South",
+  "eye": [
+   827.181,
+   49.659,
+   16.163
+  ],
+  "target": [
+   829.58,
+   59.645,
+   17.369
+  ],
+  "fov": 74,
+  "observed": "Left half of the pair in the first floor flat photo. Short projecting lower window and central white hood, deep grass verge. EA survey has 19 inset samples, median 21.50 m ODN.",
+  "change": "Build 5.18 m principal face with staggered quoins, a hooded opening and contrasting joinery. Set ridge at 22.63 m ODN and model measured rear footprint. Replace the separate arches with the shared tiled hood, square outer reveals and central pier visible at 17 and 19.",
+  "unknown": "Oblique view of a neighbour, partly obscured. Rear openings, planting and roof detailing are estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    827.15,
+    60.54
+   ],
+   "b": [
+    832.01,
+    58.75
+   ],
+   "number": "17",
+   "style": "corner",
+   "colour": "red",
+   "door": 1,
+   "boundary": "wall",
+   "split": 7.41,
+   "eave": 20.605,
+   "ridge": 22.626,
+   "rear": 20.29,
+   "ground": 14.29
+  }
+ },
+ "way/810835346": {
+  "title": "19 Obelisk Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/f08ad2a5-6833-4c21-b2ad-425e03476cc5",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/ba271d08-8736-4998-9314-9b7c716c5c50",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 19, Obelisk Road, Southampton SO19 9BL",
+  "sha256": "a74c77e3443cca1048fcb5631b1b2dcbb2a595961bb458a3a911d13605fa9c53",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/a831327b6/25948628/a831327b656651c6cb807c4121359fb0_max_296x197.jpg",
+  "scope": "direct",
+  "face": "South",
+  "eye": [
+   835.791,
+   49.557,
+   16.398
+  ],
+  "target": [
+   834.44,
+   57.865,
+   17.489
+  ],
+  "fov": 93,
+  "observed": "Pale alternating corner blocks, white lintels, short tiled canopy over box bay and a separate central entry canopy. EA survey has 17 inset samples, median 21.74 m ODN.",
+  "change": "Build 5.17 m principal face with staggered quoins, a hooded opening and contrasting joinery. Set ridge at 24.69 m ODN and model measured rear footprint. Replace the separate arches with the shared tiled hood, square outer reveals and central pier visible at 17 and 19.",
+  "unknown": "Rear openings, planting and roof detailing are estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    832.01,
+    58.75
+   ],
+   "b": [
+    836.87,
+    56.98
+   ],
+   "number": "19",
+   "style": "corner",
+   "colour": "red",
+   "door": -1,
+   "boundary": "wall",
+   "split": 7.59,
+   "eave": 20.725,
+   "ridge": 24.687,
+   "rear": 20.47,
+   "ground": 14.41
+  }
+ },
+ "way/809969854": {
+  "title": "20b Obelisk Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/b485eeb0-d1e7-4a8c-b159-47d7d4a49b53",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/b485eeb0-d1e7-4a8c-b159-47d7d4a49b53",
+  "era": "Historic photographs and undated sales. EA last returns SU4210 / SU4410, 7 May 2024.",
+  "credit": "Rightmove archive, 20b, Obelisk Road, Southampton SO19 9BN",
+  "sha256": "d0865296b69a99c2e0488231dc3b9378ee5c48ebfe415efd7860e0b1c2c66bd2",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/de3aff845/158105432/de3aff845db44f317feebbd41f1c6140_max_656x437.jpeg",
+  "scope": "direct",
+  "face": "North",
+  "eye": [
+   1046.572,
+   -34.026,
+   20.276
+  ],
+  "target": [
+   1042.451,
+   -44.005,
+   20.753
+  ],
+  "fov": 65,
+  "observed": "The last photograph in the 20B listing faces its court. Dark horizontal upper boarding between brick piers carries two pairs of windows around a square centre light. A white beam spans the brown recessed glazed door at left and the broad three-pane window at right. Rear image has a red return and glazed windbreak over the patio.",
+  "change": "Rebuild this specific upper and front window layout, side panels, white horizontal fascia and rain pipe. Set the main slope to the crest at 24.7 m ODN, break to a low rear wing at 8.49 m.",
+  "unknown": "Modern front confirmed, with lower inset depth inferred. Garden alterations and the glass windbreak outside the mapped body are not reproduced.",
+  "rights": "Local comparison only. No images in the export. Contains Environment Agency copyright and/or database right under Open Government Licence v3.0.",
+  "design": {
+   "a": [
+    1046.22,
+    -45.27
+   ],
+   "b": [
+    1038.71,
+    -42.6
+   ],
+   "number": "20B",
+   "style": "strip",
+   "colour": "orange",
+   "door": -1,
+   "boundary": "none",
+   "split": 9.1,
+   "eave": 22.735,
+   "ridge": 24.887,
+   "rear": 20.635,
+   "ground": 17.69
+  },
+  "prior_evidence": {
+   "url": "https://www.rightmove.co.uk/house-prices/details/b485eeb0-d1e7-4a8c-b159-47d7d4a49b53",
+   "secondary": "https://www.geograph.org.uk/photo/3353729",
+   "image_url": "https://media.rightmove.co.uk/dir/property-photo/aebc7ac27/158105432/aebc7ac277ba795855f510496e78d2c8_max_296x197.jpeg",
+   "sha256": "957a001f88326fcf5544bb9389643164fb9fbdf5ed461b106c9c4f0c777f89c4",
+   "credit": "Rightmove public archive, 20b, Obelisk Road, Southampton SO19 9BN",
+   "observed": "Rear photograph shows buff-red masonry, shallow fascias, white casements and broad lawn. Street composition inferred. EA survey has 41 inset samples, median 23.77 m ODN.",
+   "unknown": "Plot-specific frontage inferred from a street comparison. Rear openings, planting and roof detailing are estimated."
+  },
+  "additional_sources": [
+   "https://www.rightmove.co.uk/house-prices/details/b485eeb0-d1e7-4a8c-b159-47d7d4a49b53",
+   "https://www.rightmove.co.uk/house-prices/details/b485eeb0-d1e7-4a8c-b159-47d7d4a49b53"
+  ],
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/aebc7ac27/158105432/aebc7ac277ba795855f510496e78d2c8_max_656x437.jpeg",
+   "https://media.rightmove.co.uk/dir/property-photo/0e68b9800/158105432/0e68b9800078a08fc2f355420b9a7872_max_656x437.jpeg"
+  ],
+  "additional_evidence": [
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/b485eeb0-d1e7-4a8c-b159-47d7d4a49b53",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/aebc7ac27/158105432/aebc7ac277ba795855f510496e78d2c8_max_656x437.jpeg",
+    "sha256": "05decd2fe40ecda0fdec4627f156b5e6af32aa0f3b057739581e993b7445ae3c",
+    "credit": "Rightmove archive, 20b, Obelisk Road, Southampton SO19 9BN"
+   },
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/b485eeb0-d1e7-4a8c-b159-47d7d4a49b53",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/0e68b9800/158105432/0e68b9800078a08fc2f355420b9a7872_max_656x437.jpeg",
+    "sha256": "d10e34c5f7b500a4a26f22e57dc6090381ae170bb2f4306cd5a12e67479d2a99",
+    "credit": "Rightmove archive, 20b, Obelisk Road, Southampton SO19 9BN"
+   }
+  ]
+ },
+ "way/809969855": {
+  "title": "20c Obelisk Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/b485eeb0-d1e7-4a8c-b159-47d7d4a49b53",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/b485eeb0-d1e7-4a8c-b159-47d7d4a49b53",
+  "era": "Historic photographs and undated sales. EA last returns SU4210 / SU4410, 7 May 2024.",
+  "credit": "Rightmove archive, 20b, Obelisk Road, Southampton SO19 9BN",
+  "sha256": "d10e34c5f7b500a4a26f22e57dc6090381ae170bb2f4306cd5a12e67479d2a99",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/0e68b9800/158105432/0e68b9800078a08fc2f355420b9a7872_max_656x437.jpeg",
+  "scope": "direct",
+  "face": "South garden from the plot of No 20B",
+  "eye": [
+   1032.212,
+   -54.369,
+   18.65
+  ],
+  "target": [
+   1030.195,
+   -44.519,
+   21.576
+  ],
+  "fov": 70,
+  "observed": "The darker brick gable at left has a tall black-framed upper sash on the end and a bright double opening on its right cheek facing 20B. White pipe rises at the corner and bends below a pale fascia. May 2024 last returns show the stepped end of 20C 1.78 m beyond the adjacent wing, with 21.2 m ODN along its low eave.",
+  "change": "Turn the ridge over the garden end, fit the measured gable and return and add the dark end sash, white cheek window, pale boards and offset rainwater pipe.",
+  "unknown": "Only the garden faces are directly evidenced. The fence obscures the lower storey and doorway and the street elevation remains inferred.",
+  "rights": "Local comparison only. No images in the export. Contains Environment Agency copyright and/or database right under Open Government Licence v3.0.",
+  "design": {
+   "a": [
+    1036.23,
+    -33.45
+   ],
+   "b": [
+    1031.25,
+    -31.67
+   ],
+   "number": "20C",
+   "style": "strip",
+   "colour": "orange",
+   "door": 1,
+   "boundary": "none",
+   "split": 12.499,
+   "eave": 24.578,
+   "ridge": 26.327,
+   "rear": 24.928,
+   "ground": 18.53
+  },
+  "prior_evidence": {
+   "url": "https://www.rightmove.co.uk/house-prices/details/b485eeb0-d1e7-4a8c-b159-47d7d4a49b53",
+   "secondary": "https://www.geograph.org.uk/photo/3353729",
+   "image_url": "https://media.rightmove.co.uk/dir/property-photo/aebc7ac27/158105432/aebc7ac277ba795855f510496e78d2c8_max_296x197.jpeg",
+   "sha256": "957a001f88326fcf5544bb9389643164fb9fbdf5ed461b106c9c4f0c777f89c4",
+   "credit": "Rightmove public archive, 20b, Obelisk Road, Southampton SO19 9BN",
+   "observed": "Narrower two-storey mass with broad rear return. Opening proportions based on 20B across the shared access. EA survey has 22 inset samples, median 25.62 m ODN.",
+   "unknown": "Plot-specific frontage inferred from a street comparison. Rear openings, planting and roof detailing are estimated."
+  },
+  "additional_sources": [
+   "https://www.rightmove.co.uk/house-prices/details/b485eeb0-d1e7-4a8c-b159-47d7d4a49b53",
+   "https://www.rightmove.co.uk/house-prices/details/b485eeb0-d1e7-4a8c-b159-47d7d4a49b53",
+   "https://www.rightmove.co.uk/house-prices/details/b485eeb0-d1e7-4a8c-b159-47d7d4a49b53"
+  ],
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/357b7aff5/158105432/357b7aff5de18c49198c299fd10a5d5a_max_656x437.jpeg",
+   "https://media.rightmove.co.uk/dir/property-photo/aebc7ac27/158105432/aebc7ac277ba795855f510496e78d2c8_max_656x437.jpeg",
+   "https://media.rightmove.co.uk/dir/property-photo/de3aff845/158105432/de3aff845db44f317feebbd41f1c6140_max_656x437.jpeg"
+  ],
+  "additional_evidence": [
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/b485eeb0-d1e7-4a8c-b159-47d7d4a49b53",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/357b7aff5/158105432/357b7aff5de18c49198c299fd10a5d5a_max_656x437.jpeg",
+    "sha256": "5887f850e78d7d27a2aaf251b2cf97c4738f316a8ed175640def252be5faae27",
+    "credit": "Rightmove archive, 20b, Obelisk Road, Southampton SO19 9BN"
+   },
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/b485eeb0-d1e7-4a8c-b159-47d7d4a49b53",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/aebc7ac27/158105432/aebc7ac277ba795855f510496e78d2c8_max_656x437.jpeg",
+    "sha256": "05decd2fe40ecda0fdec4627f156b5e6af32aa0f3b057739581e993b7445ae3c",
+    "credit": "Rightmove archive, 20b, Obelisk Road, Southampton SO19 9BN"
+   },
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/b485eeb0-d1e7-4a8c-b159-47d7d4a49b53",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/de3aff845/158105432/de3aff845db44f317feebbd41f1c6140_max_656x437.jpeg",
+    "sha256": "d0865296b69a99c2e0488231dc3b9378ee5c48ebfe415efd7860e0b1c2c66bd2",
+    "credit": "Rightmove archive, 20b, Obelisk Road, Southampton SO19 9BN"
+   }
+  ]
+ },
+ "way/810835347": {
+  "title": "21 Obelisk Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/d6a82b50-5f72-4038-953b-e1319a812008",
+  "secondary": "https://www.geograph.org.uk/photo/3353729",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 21, Obelisk Road, Southampton SO19 9BL",
+  "sha256": "eef3047459cb6e573397df621298bac0e499e5d6be035222970019baa3547956",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/734033be5/163886285/734033be5d4f8c9742301cd47d0fa491_max_296x197.jpeg",
+  "scope": "direct",
+  "face": "South",
+  "eye": [
+   843.784,
+   44.053,
+   16.343
+  ],
+  "target": [
+   845.815,
+   54.12,
+   17.659
+  ],
+  "fov": 74,
+  "observed": "White paired upper wall with narrow stair light and a broad enclosed ground porch, long grey roof and planting beside drive. EA survey has 19 inset samples, median 21.62 m ODN.",
+  "change": "Build 5.15 m principal face with a projecting enclosed porch with pitched tiled canopy. Set ridge at 22.71 m ODN and model measured rear footprint.",
+  "unknown": "Rear openings, planting and roof detailing are estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    843.37,
+    54.92
+   ],
+   "b": [
+    848.26,
+    53.32
+   ],
+   "number": "21",
+   "style": "sun",
+   "colour": "white",
+   "door": 1,
+   "boundary": "hedge",
+   "split": 7.21,
+   "eave": 20.829,
+   "ridge": 22.709,
+   "rear": 20.5,
+   "ground": 14.58
+  }
+ },
+ "way/809969852": {
+  "title": "22 Obelisk Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/1baf306d-dea6-43c5-9602-e16c26b2a725",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/623f3fad-a1b1-47a8-9364-a1218609ca5e",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 24, Obelisk Road, Southampton SO19 9BN",
+  "sha256": "63d5c11752abd23073bc06cc1ca417d9eabfeb30ff389eb9768d3f1b5f044ddf",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/6a8071c0c/48360213/6a8071c0cfd68c037864bc548ba71ced_max_296x197.jpg",
+  "scope": "direct",
+  "face": "North",
+  "eye": [
+   1057.283,
+   -29.81,
+   20.463
+  ],
+  "target": [
+   1052.715,
+   -39.11,
+   21.009
+  ],
+  "fov": 74,
+  "observed": "West half visible to the right of 24. Tall polygonal bay, white lintels, paired central stacks, low brick street boundary. EA survey has 19 inset samples, median 25.40 m ODN.",
+  "change": "Build 5.57 m principal face with a stacked bay with canted sides and pale sill courses. Set ridge at 26.50 m ODN and model measured rear footprint.",
+  "unknown": "Oblique view of a neighbour, partly obscured. Rear openings, planting and roof detailing are estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1055.34,
+    -40.04
+   ],
+   "b": [
+    1050.09,
+    -38.18
+   ],
+   "number": "22",
+   "style": "facet",
+   "colour": "red",
+   "door": 1,
+   "boundary": "wall",
+   "split": 10.7,
+   "eave": 24.193,
+   "ridge": 26.505,
+   "rear": 20.92,
+   "ground": 17.93
+  }
+ },
+ "way/810835348": {
+  "title": "23 Obelisk Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/e7b0cc4b-65fb-4a3b-9c62-801b9d7e058f",
+  "secondary": "https://www.geograph.org.uk/photo/3353729",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 23, Obelisk Road, Southampton SO19 9BL",
+  "sha256": "9434724b5ab3f22d27678a4ee41039857026db87ca1fbb9b95ec483dfe09d3dc",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/6561feb73/45449004/6561feb73a054fdb479abc0a582490ce_max_296x197.jpg",
+  "scope": "direct",
+  "face": "South",
+  "eye": [
+   846.435,
+   43.189,
+   16.413
+  ],
+  "target": [
+   850.725,
+   52.52,
+   17.739
+  ],
+  "fov": 74,
+  "observed": "Rendered right half and pale closed veranda below a long grey canopy with a white picket to the left and dark side gate. EA survey has 14 inset samples, median 21.45 m ODN.",
+  "change": "Build 5.18 m principal face with a projecting enclosed porch with pitched tiled canopy. Set ridge at 22.28 m ODN and model measured rear footprint.",
+  "unknown": "Rear openings, planting and roof detailing are estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    848.26,
+    53.32
+   ],
+   "b": [
+    853.19,
+    51.72
+   ],
+   "number": "23",
+   "style": "sun",
+   "colour": "white",
+   "door": -1,
+   "boundary": "picket",
+   "split": 7.91,
+   "eave": 20.554,
+   "ridge": 22.283,
+   "rear": 20.08,
+   "ground": 14.66
+  }
+ },
+ "way/809969853": {
+  "title": "24,24a Obelisk Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/1baf306d-dea6-43c5-9602-e16c26b2a725",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/623f3fad-a1b1-47a8-9364-a1218609ca5e",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 24, Obelisk Road, Southampton SO19 9BN",
+  "sha256": "63d5c11752abd23073bc06cc1ca417d9eabfeb30ff389eb9768d3f1b5f044ddf",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/6a8071c0c/48360213/6a8071c0cfd68c037864bc548ba71ced_max_296x197.jpg",
+  "scope": "direct",
+  "face": "North",
+  "eye": [
+   1062.621,
+   -31.697,
+   20.233
+  ],
+  "target": [
+   1057.975,
+   -40.995,
+   21.219
+  ],
+  "fov": 74,
+  "observed": "Red corner pair with two-storey splayed bay, white sash heads, dark green entrance on left, short brick wall and black rail. EA survey has 19 inset samples, median 25.33 m ODN.",
+  "change": "Build 5.61 m principal face with a stacked bay with canted sides and pale sill courses. Set ridge at 26.35 m ODN and model measured rear footprint.",
+  "unknown": "Rear openings, planting and roof detailing are estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1060.61,
+    -41.95
+   ],
+   "b": [
+    1055.34,
+    -40.04
+   ],
+   "number": "24,24A",
+   "style": "facet",
+   "colour": "red",
+   "door": -1,
+   "boundary": "wall",
+   "split": 11.389,
+   "eave": 24.07,
+   "ridge": 26.351,
+   "rear": 24.643,
+   "ground": 18.14
+  }
+ },
+ "way/810835350": {
+  "title": "25 Obelisk Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/1baf306d-dea6-43c5-9602-e16c26b2a725",
+  "secondary": "https://www.geograph.org.uk/photo/3353729",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 24, Obelisk Road, Southampton SO19 9BN",
+  "sha256": "63d5c11752abd23073bc06cc1ca417d9eabfeb30ff389eb9768d3f1b5f044ddf",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/6a8071c0c/48360213/6a8071c0cfd68c037864bc548ba71ced_max_296x197.jpg",
+  "scope": "plan",
+  "face": "South",
+  "eye": [
+   857.26,
+   38.311,
+   16.463
+  ],
+  "target": [
+   861.885,
+   48.425,
+   18.159
+  ],
+  "fov": 74,
+  "observed": "Wider member of the next pair, with red wall, bay and pale lintels inferred from the opposite side of the street. EA survey has 44 inset samples, median 22.55 m ODN.",
+  "change": "Build 6.38 m principal face with a stacked bay with canted sides and pale sill courses. Set ridge at 23.65 m ODN and model measured rear footprint.",
+  "unknown": "Plot-specific frontage inferred from a street comparison. Rear openings, planting and roof detailing are estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    858.86,
+    49.43
+   ],
+   "b": [
+    864.91,
+    47.42
+   ],
+   "number": "25",
+   "style": "facet",
+   "colour": "red",
+   "door": -1,
+   "boundary": "wall",
+   "split": 15.66,
+   "eave": 21.335,
+   "ridge": 23.651,
+   "rear": 21.868,
+   "ground": 15.08
+  }
+ },
+ "way/810835351": {
+  "title": "27 Obelisk Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/1baf306d-dea6-43c5-9602-e16c26b2a725",
+  "secondary": "https://www.geograph.org.uk/photo/3353729",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 24, Obelisk Road, Southampton SO19 9BN",
+  "sha256": "63d5c11752abd23073bc06cc1ca417d9eabfeb30ff389eb9768d3f1b5f044ddf",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/6a8071c0c/48360213/6a8071c0cfd68c037864bc548ba71ced_max_296x197.jpg",
+  "scope": "plan",
+  "face": "South",
+  "eye": [
+   862.826,
+   37.366,
+   16.723
+  ],
+  "target": [
+   867.165,
+   46.675,
+   18.329
+  ],
+  "fov": 74,
+  "observed": "Narrower entrance body and measured rear flare. Stacked casements and projecting bay assumed from opposite pair. EA survey has 35 inset samples, median 22.71 m ODN.",
+  "change": "Build 4.75 m principal face with a stacked bay with canted sides and pale sill courses. Set ridge at 23.75 m ODN and model measured rear footprint.",
+  "unknown": "Plot-specific frontage inferred from a street comparison. Rear openings, planting and roof detailing are estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    864.91,
+    47.42
+   ],
+   "b": [
+    869.42,
+    45.93
+   ],
+   "number": "27",
+   "style": "facet",
+   "colour": "red",
+   "door": 1,
+   "boundary": "wall",
+   "split": 15.671,
+   "eave": 21.481,
+   "ridge": 23.753,
+   "rear": 22.023,
+   "ground": 15.25
+  }
+ },
+ "way/810835353": {
+  "title": "29,31 Obelisk Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/0838c357-9b5c-4e3a-9485-8fcc26efea6c",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/728d130a-c391-4453-9622-e73868ee6fab",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, Flat 1, 29 31 Obelisk Court, Obelisk Road, Southampton SO19 9BL",
+  "sha256": "25463f1825bfbf15bb24cf4960405c9ac3cc481fe0e0fc13e2320e26abc6b673",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/95a098886/141803444/95a098886feadf8a3ca7dea11b7fec14_max_296x197.jpg",
+  "scope": "direct",
+  "face": "South",
+  "eye": [
+   880.547,
+   27.467,
+   17.273
+  ],
+  "target": [
+   883.815,
+   41.035,
+   18.989
+  ],
+  "fov": 74,
+  "observed": "Detached Obelisk Court. Two square-edged lower bays with hipped canopies, upper sashes, stepped quoins, pale render, lawn and side entrance. EA survey has 97 inset samples, median 23.32 m ODN.",
+  "change": "Build 9.37 m principal face with two separate roofed ground-floor bays and side access. Set ridge at 24.58 m ODN and model measured rear footprint.",
+  "unknown": "Rear openings, planting and roof detailing are estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    879.37,
+    42.52
+   ],
+   "b": [
+    888.26,
+    39.55
+   ],
+   "number": "29,31",
+   "style": "courtvilla",
+   "colour": "white",
+   "door": 0,
+   "boundary": "hedge",
+   "split": 18.757,
+   "eave": 22.136,
+   "ridge": 24.583,
+   "rear": 22.633,
+   "ground": 15.91
+  }
+ },
+ "way/810835379": {
+  "title": "33 Obelisk Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/b8a8aee8-3525-44ac-b827-6d4918cd71bd",
+  "secondary": "https://www.southampton.gov.uk/media/yyncgowi/woolston_conservation_area_appraisal_january_2010_af.pdf#page=18",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 33, Obelisk Road, Southampton SO19 9BL",
+  "sha256": "33558dc407a28ccaebb3913c451f694d9136aff5865a4aec81de2d49627009fb",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/b4c8f9266/56967316/b4c8f9266d60d2318208a3e0256c8292.jpg",
+  "scope": "direct",
+  "face": "South",
+  "eye": [
+   892.87,
+   26.388,
+   17.88
+  ],
+  "target": [
+   899.279,
+   35.61,
+   20.11
+  ],
+  "fov": 69,
+  "observed": "The 33 listing shows two first floor sashes on the left, low French lights, arch at far left, dense ivy over the eaves and lower lintel and a central stack. Only one white upper sash is clear on the adjoining right half. Council confirms original timber windows and yellow brick.",
+  "change": "Tall timber sashes with sill brackets, lower paired French lights, layered climbing ivy with heavier terminal growth, recessed left side entrance at 33 and dropped garden wall.",
+  "unknown": "Right half obscured by hedge. Lower sash at 35 and the exact boundary between the properties are inferred. The photo does not establish the position of the second entrance.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    895.72,
+    36.81
+   ],
+   "b": [
+    903.52,
+    34.1
+   ],
+   "number": "33",
+   "style": "ivy",
+   "colour": "buff",
+   "door": -1,
+   "boundary": "ivy",
+   "split": 10.51,
+   "eave": 22.985,
+   "ridge": 26.009,
+   "rear": 20.535,
+   "ground": 16.67
+  },
+  "conservation": "https://www.southampton.gov.uk/media/yyncgowi/woolston_conservation_area_appraisal_january_2010_af.pdf#page=17"
+ },
+ "way/810835378": {
+  "title": "35 Obelisk Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/b8a8aee8-3525-44ac-b827-6d4918cd71bd",
+  "secondary": "https://www.southampton.gov.uk/media/yyncgowi/woolston_conservation_area_appraisal_january_2010_af.pdf#page=18",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 33, Obelisk Road, Southampton SO19 9BL",
+  "sha256": "33558dc407a28ccaebb3913c451f694d9136aff5865a4aec81de2d49627009fb",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/b4c8f9266/56967316/b4c8f9266d60d2318208a3e0256c8292.jpg",
+  "scope": "direct",
+  "face": "South",
+  "eye": [
+   903.073,
+   24.605,
+   18.02
+  ],
+  "target": [
+   906.056,
+   33.229,
+   20.25
+  ],
+  "fov": 64,
+  "observed": "The 33 listing shows two first floor sashes on the left, low French lights, arch at far left, dense ivy over the eaves and lower lintel and a central stack. Only one white upper sash is clear on the adjoining right half. Council confirms original timber windows and yellow brick.",
+  "change": "Tall timber sashes with sill brackets, lower paired French lights, layered climbing ivy with heavier terminal growth, recessed left side entrance at 33 and dropped garden wall.",
+  "unknown": "Right half obscured by hedge. Lower sash at 35 and the exact boundary between the properties are inferred. The photo does not establish the position of the second entrance.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    903.52,
+    34.1
+   ],
+   "b": [
+    908.66,
+    32.26
+   ],
+   "number": "35",
+   "style": "ivy",
+   "colour": "buff",
+   "door": 1,
+   "boundary": "ivy",
+   "split": 10.97,
+   "eave": 23.125,
+   "ridge": 25.45,
+   "rear": 22.52,
+   "ground": 16.81
+  },
+  "conservation": "https://www.southampton.gov.uk/media/yyncgowi/woolston_conservation_area_appraisal_january_2010_af.pdf#page=17"
+ },
+ "way/810835376": {
+  "title": "37 Obelisk Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/687b352c-74bf-41d7-b799-7f9bc4dcd2ff",
+  "secondary": "https://www.geograph.org.uk/photo/3353729",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 37, Obelisk Road, Southampton SO19 9BL",
+  "sha256": "f293d2a5d1a8aeda19f79e952deb9a39e53f82c513afd49a96dfb199d69f56b3",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/87b7438db/45248648/87b7438db1bb9a6b6d53b0fbf6bc4f83_max_296x197.jpg",
+  "scope": "direct",
+  "face": "South",
+  "eye": [
+   916.039,
+   17.787,
+   18.443
+  ],
+  "target": [
+   918.505,
+   29.115,
+   20.159
+  ],
+  "fov": 74,
+  "observed": "Red detached with rounded tile spandrel, outer arched white doorway, low hipped roof, raised lawn and short red brick wall with light coping. EA survey has 27 inset samples, median 23.74 m ODN.",
+  "change": "Build 6.87 m principal face with a hipped crown, stacked window bay and coloured spandrel. Set ridge at 24.53 m ODN and model measured rear footprint.",
+  "unknown": "Rear openings, planting and roof detailing are estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    915.24,
+    30.19
+   ],
+   "b": [
+    921.77,
+    28.04
+   ],
+   "number": "37",
+   "style": "hip",
+   "colour": "red",
+   "door": -1,
+   "boundary": "wall",
+   "split": 9.945,
+   "eave": 22.708,
+   "ridge": 24.527,
+   "rear": 23.053,
+   "ground": 17.08
+  }
+ },
+ "way/810835375": {
+  "title": "39 Obelisk Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/687b352c-74bf-41d7-b799-7f9bc4dcd2ff",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/b04945b8-28ad-419c-a760-694661f89c08",
+  "era": "Historic photographs and undated sales. EA last returns SU4210 / SU4410, 7 May 2024.",
+  "credit": "Rightmove archive, 37, Obelisk Road, Southampton SO19 9BL",
+  "sha256": "d7a05f62fb8fadd0110b09231d68f392ff7c2e975b12f2ce1628eb90e7dfeaf2",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/87b7438db/45248648/87b7438db1bb9a6b6d53b0fbf6bc4f83_max_656x437.jpg",
+  "scope": "direct",
+  "face": "South",
+  "eye": [
+   922.512,
+   14.437,
+   18.666
+  ],
+  "target": [
+   928.693,
+   26.268,
+   20.443
+  ],
+  "fov": 69,
+  "observed": "From the left, 37 frames a white garage with a high three-part window, smaller light and arch immediately right, then a darker projecting portion with second arch. From 41, the opposite side of 39 resolves a stacked rounded bow with white frames and hanging tiles below the brown hip. Survey returns support the stepped eaves and low back behind the garage.",
+  "change": "Use separate hips over the recessed garage and the bow range, articulate both arches and a tiled curved bay. Lower both back sections to the May survey.",
+  "unknown": "Numbering beyond this aggregate footprint is uncertain. Inner door joinery, exact bow depth and garden elevation remain inferred.",
+  "rights": "Local comparison only. No images in the export. Contains Environment Agency copyright and/or database right under Open Government Licence v3.0.",
+  "design": {
+   "a": [
+    927.34,
+    26.59
+   ],
+   "b": [
+    933.94,
+    24.36
+   ],
+   "number": "39",
+   "style": "garage",
+   "colour": "red",
+   "door": 1,
+   "boundary": "wall",
+   "split": 9.41,
+   "eave": 22.425,
+   "ridge": 24.946,
+   "rear": 21.07,
+   "ground": 17.38
+  },
+  "prior_evidence": {
+   "url": "https://www.rightmove.co.uk/house-prices/details/687b352c-74bf-41d7-b799-7f9bc4dcd2ff",
+   "secondary": "https://www.geograph.org.uk/photo/3353729",
+   "image_url": "https://media.rightmove.co.uk/dir/property-photo/87b7438db/45248648/87b7438db1bb9a6b6d53b0fbf6bc4f83.jpg",
+   "sha256": "166986f463e07ddcd1f79d16cedc0f6eaa755f63f9814c83c17b8b109d894c90",
+   "credit": "Rightmove public archive, 37, Obelisk Road, Southampton SO19 9BL",
+   "observed": "White garage on the projecting left wing below brick upper and a dark arched entry to its right in the neighbouring listing. EA survey has 63 inset samples, median 23.93 m ODN.",
+   "unknown": "Photo clips the right edge of the entrance. Most of the face right of the door and the right upper light are inferred."
+  },
+  "additional_sources": [
+   "https://www.rightmove.co.uk/house-prices/details/b04945b8-28ad-419c-a760-694661f89c08"
+  ],
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/dca83740a/8120332/dca83740a3ffdf12891564d92b0ad09c_max_656x437.jpg"
+  ],
+  "additional_evidence": [
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/b04945b8-28ad-419c-a760-694661f89c08",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/dca83740a/8120332/dca83740a3ffdf12891564d92b0ad09c_max_656x437.jpg",
+    "sha256": "ef0313fe8401e7a313b1b1e490a5a34a1e45d17dcd8348b78de86cc848d8055d",
+    "credit": "Rightmove archive, 41, Obelisk Road, Southampton SO19 9BL"
+   }
+  ]
+ },
+ "way/810835371": {
+  "title": "41 Obelisk Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/b04945b8-28ad-419c-a760-694661f89c08",
+  "secondary": "https://www.geograph.org.uk/photo/3353729",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 41, Obelisk Road, Southampton SO19 9BL",
+  "sha256": "51768d013b0446095b51a44a95415f24b003b0a0014785b557fd13f08b89362e",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/dca83740a/8120332/dca83740a3ffdf12891564d92b0ad09c_max_296x197.jpg",
+  "scope": "direct",
+  "face": "South",
+  "eye": [
+   934.065,
+   12.39,
+   19.153
+  ],
+  "target": [
+   938.7,
+   21.555,
+   20.869
+  ],
+  "fov": 74,
+  "observed": "White rendered detached with two-storey polygonal bay, shallow tiled cap, narrow high stair window and inset left door. EA survey has 27 inset samples, median 25.21 m ODN.",
+  "change": "Build 1.83 m principal face with two levels of glazing following the mapped bay edges. Set ridge at 26.25 m ODN and model measured rear footprint.",
+  "unknown": "Rear openings, planting and roof detailing are estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    937.84,
+    21.87
+   ],
+   "b": [
+    939.56,
+    21.24
+   ],
+   "number": "41",
+   "style": "polygon",
+   "colour": "white",
+   "door": -1,
+   "boundary": "none",
+   "split": 9.78,
+   "eave": 24.105,
+   "ridge": 26.248,
+   "rear": 24.44,
+   "ground": 17.79
+  }
+ },
+ "way/810835369": {
+  "title": "43 Obelisk Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/aefdf9ba-5337-4c7b-b251-d2e12583e86b",
+  "secondary": "https://www.geograph.org.uk/photo/3353729",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 43, Obelisk Road, Southampton SO19 9BL",
+  "sha256": "eeb84e9b13d7fd9771f80fc64ed57166e9f83fff55f46ec94fefb346067ef8c9",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/58b0775c9/127717763/58b0775c926055d5a1cde63fa1e609bc_max_296x197.jpg",
+  "scope": "direct",
+  "face": "South",
+  "eye": [
+   943.504,
+   8.855,
+   19.403
+  ],
+  "target": [
+   947.82,
+   18.175,
+   21.239
+  ],
+  "fov": 74,
+  "observed": "Left half of red pair with white painted sills and lintels continuing across ground heads and tall two-storey faceted bay. EA survey has 27 inset samples, median 25.46 m ODN.",
+  "change": "Build 1.83 m principal face with two levels of glazing following the mapped bay edges. Set ridge at 26.60 m ODN and model measured rear footprint.",
+  "unknown": "Rear openings, planting and roof detailing are estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    946.95,
+    18.46
+   ],
+   "b": [
+    948.69,
+    17.89
+   ],
+   "number": "43",
+   "style": "polygon",
+   "colour": "red",
+   "door": 1,
+   "boundary": "hedge",
+   "split": 9.78,
+   "eave": 24.475,
+   "ridge": 26.601,
+   "rear": 24.74,
+   "ground": 18.16
+  }
+ },
+ "way/810835368": {
+  "title": "45 Obelisk Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/aefdf9ba-5337-4c7b-b251-d2e12583e86b",
+  "secondary": "https://www.geograph.org.uk/photo/3353729",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 43, Obelisk Road, Southampton SO19 9BL",
+  "sha256": "eeb84e9b13d7fd9771f80fc64ed57166e9f83fff55f46ec94fefb346067ef8c9",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/58b0775c9/127717763/58b0775c926055d5a1cde63fa1e609bc_max_296x197.jpg",
+  "scope": "direct",
+  "face": "South",
+  "eye": [
+   952.009,
+   5.865,
+   19.683
+  ],
+  "target": [
+   954.39,
+   15.855,
+   21.369
+  ],
+  "fov": 74,
+  "observed": "Right half repeats the paired brick corner bay and white horizontal band. Side fence and hedge visible. EA survey has 30 inset samples, median 25.30 m ODN.",
+  "change": "Build 1.83 m principal face with two levels of glazing following the mapped bay edges. Set ridge at 26.63 m ODN and model measured rear footprint.",
+  "unknown": "Oblique view of a neighbour, partly obscured. Rear openings, planting and roof detailing are estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    953.53,
+    16.17
+   ],
+   "b": [
+    955.25,
+    15.54
+   ],
+   "number": "45",
+   "style": "polygon",
+   "colour": "red",
+   "door": -1,
+   "boundary": "none",
+   "split": 9.78,
+   "eave": 24.522,
+   "ridge": 26.628,
+   "rear": 24.515,
+   "ground": 18.29
+  }
+ },
+ "way/809969898": {
+  "title": "47 Obelisk Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/fe7882d4-3d08-4683-a891-dc058b9bfd2e",
+  "secondary": "https://www.southampton.gov.uk/media/yyncgowi/woolston_conservation_area_appraisal_january_2010_af.pdf#page=18",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 51, Obelisk Road, Southampton SO19 9BL",
+  "sha256": "83a981812cdba841c1fba4f1cab15630c5ec8565174c6fd75949dd858a3dd04e",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/a3d8f3f22/133806992/a3d8f3f22eca71dfca34488327618612_max_296x197.jpeg",
+  "scope": "plan",
+  "face": "South",
+  "eye": [
+   962.905,
+   1.545,
+   20.003
+  ],
+  "target": [
+   965.525,
+   12.655,
+   21.779
+  ],
+  "fov": 74,
+  "observed": "Council records late Victorian semis with replacement concrete tiles, original chimney stacks and mature trees. Stacked sash spacing inferred. EA survey has 55 inset samples, median 24.21 m ODN.",
+  "change": "Build 6.69 m principal face with retained stacks over vertical paired openings. Set ridge at 26.60 m ODN and model measured rear footprint.",
+  "unknown": "Plot-specific frontage inferred from a street comparison. Rear openings, planting and roof detailing are estimated. Council appraisal refers to the historic fabric as of 2010.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    962.37,
+    13.76
+   ],
+   "b": [
+    968.68,
+    11.55
+   ],
+   "number": "47",
+   "style": "older",
+   "colour": "red",
+   "door": 1,
+   "boundary": "hedge",
+   "split": 10.63,
+   "eave": 23.752,
+   "ridge": 26.598,
+   "rear": 22.145,
+   "ground": 18.7
+  }
+ },
+ "way/809969897": {
+  "title": "49 Obelisk Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/fe7882d4-3d08-4683-a891-dc058b9bfd2e",
+  "secondary": "https://www.southampton.gov.uk/media/yyncgowi/woolston_conservation_area_appraisal_january_2010_af.pdf#page=18",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 51, Obelisk Road, Southampton SO19 9BL",
+  "sha256": "83a981812cdba841c1fba4f1cab15630c5ec8565174c6fd75949dd858a3dd04e",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/a3d8f3f22/133806992/a3d8f3f22eca71dfca34488327618612_max_296x197.jpeg",
+  "scope": "plan",
+  "face": "South",
+  "eye": [
+   966.936,
+   0.15,
+   20.183
+  ],
+  "target": [
+   971.825,
+   10.445,
+   21.969
+  ],
+  "fov": 74,
+  "observed": "Partner to 47, documented surviving chimney and garden, replacement window joinery. Lower rear addition surveyed separately. EA survey has 45 inset samples, median 25.08 m ODN.",
+  "change": "Build 6.67 m principal face with retained stacks over vertical paired openings. Set ridge at 26.58 m ODN and model measured rear footprint.",
+  "unknown": "Plot-specific frontage inferred from a street comparison. Rear openings, planting and roof detailing are estimated. Council appraisal refers to the historic fabric as of 2010.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    968.68,
+    11.55
+   ],
+   "b": [
+    974.97,
+    9.34
+   ],
+   "number": "49",
+   "style": "older",
+   "colour": "red",
+   "door": -1,
+   "boundary": "hedge",
+   "split": 10.14,
+   "eave": 23.96,
+   "ridge": 26.578,
+   "rear": 22.08,
+   "ground": 18.89
+  }
+ },
+ "way/809969893": {
+  "title": "51 Obelisk Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/fe7882d4-3d08-4683-a891-dc058b9bfd2e",
+  "secondary": "https://www.southampton.gov.uk/media/yyncgowi/woolston_conservation_area_appraisal_january_2010_af.pdf#page=67",
+  "era": "Historic photographs and undated sales. EA last returns SU4210 / SU4410, 7 May 2024.",
+  "credit": "Rightmove archive, 51, Obelisk Road, Southampton SO19 9BL",
+  "sha256": "475f8791e8d11863a79ec6cff7db54728fdad83d8b788dc45c18392a9ae55ebb",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/8cd4219d6/133806992/8cd4219d64823a48d4a73aa8be7bc76d_max_656x437.jpeg",
+  "scope": "direct",
+  "face": "South",
+  "eye": [
+   986.477,
+   -5.622,
+   20.843
+  ],
+  "target": [
+   988.81,
+   4.565,
+   22.839
+  ],
+  "fov": 74,
+  "observed": "The gravel drive of 51 leads to a pale framed narrow pair and a deep full-height left window under a pale projecting lintel. A white portico and steps continue onto 53. Both views confirm the paired arched top lights, light string and quoins, modillion brackets and stacks at both ends of a shallow hip.",
+  "change": "Join hip and paired porches across the party wall. Model the full-height partitioned sash surrounds, projecting quoins, pale brackets, stepped approach and distinct paint colour on each half. Fit eaves, ridge and rear breaks to 2024 returns.",
+  "unknown": "Further planting, door glass divisions and rear openings remain estimates. The garage photographed on the drive belongs to another ID.",
+  "rights": "Local comparison only. No images in the export. Contains Environment Agency copyright and/or database right under Open Government Licence v3.0.",
+  "design": {
+   "a": [
+    986.14,
+    5.51
+   ],
+   "b": [
+    991.48,
+    3.62
+   ],
+   "number": "51",
+   "style": "stock",
+   "colour": "buff",
+   "door": 1,
+   "boundary": "wall",
+   "split": 9.8,
+   "eave": 25.425,
+   "ridge": 27.696,
+   "rear": 22.98,
+   "ground": 19.76
+  },
+  "prior_evidence": {
+   "url": "https://www.rightmove.co.uk/house-prices/details/fe7882d4-3d08-4683-a891-dc058b9bfd2e",
+   "secondary": "https://www.southampton.gov.uk/media/yyncgowi/woolston_conservation_area_appraisal_january_2010_af.pdf#page=67",
+   "image_url": "https://media.rightmove.co.uk/dir/property-photo/a3d8f3f22/133806992/a3d8f3f22eca71dfca34488327618612_max_296x197.jpeg",
+   "sha256": "83a981812cdba841c1fba4f1cab15630c5ec8565174c6fd75949dd858a3dd04e",
+   "credit": "Rightmove public archive, 51, Obelisk Road, Southampton SO19 9BL",
+   "observed": "Clear yellow stock front with long white corner dressings, raised belt, two slim upper lights and a tall left ground window by mature shrubs. EA survey has 24 inset samples, median 26.64 m ODN.",
+   "unknown": "Rear openings, planting and roof detailing are estimated."
+  },
+  "additional_sources": [
+   "https://www.southampton.gov.uk/media/yyncgowi/woolston_conservation_area_appraisal_january_2010_af.pdf#page=67",
+   "https://www.rightmove.co.uk/house-prices/details/fe7882d4-3d08-4683-a891-dc058b9bfd2e"
+  ],
+  "additional_images": [
+   "https://www.southampton.gov.uk/media/yyncgowi/woolston_conservation_area_appraisal_january_2010_af.pdf#page=67",
+   "https://media.rightmove.co.uk/dir/property-photo/4f8a7c56a/133806992/4f8a7c56a2aa8ef7f42ec22689b38b76_max_656x437.jpeg"
+  ],
+  "additional_evidence": [
+   {
+    "url": "https://www.southampton.gov.uk/media/yyncgowi/woolston_conservation_area_appraisal_january_2010_af.pdf#page=67",
+    "image_url": "https://www.southampton.gov.uk/media/yyncgowi/woolston_conservation_area_appraisal_january_2010_af.pdf#page=67",
+    "sha256": "434529e157b6fbeeb2f18193f3cf9fe144564a40caf243673ea643e578047689",
+    "credit": "Southampton City Council, HGP Architects, Old Woolston Conservation Area Appraisal, January 2010, PDF page 67 (embedded JPEG SHA256)"
+   },
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/fe7882d4-3d08-4683-a891-dc058b9bfd2e",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/4f8a7c56a/133806992/4f8a7c56a2aa8ef7f42ec22689b38b76_max_656x437.jpeg",
+    "sha256": "67bc976f0524238476ab13c122c377572fd0f2cc29e1762deba9906bbd37d74e",
+    "credit": "Rightmove archive, 51, Obelisk Road, Southampton SO19 9BL"
+   }
+  ]
+ },
+ "way/809969894": {
+  "title": "53 Obelisk Road",
+  "url": "https://www.southampton.gov.uk/media/yyncgowi/woolston_conservation_area_appraisal_january_2010_af.pdf#page=67",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/fe7882d4-3d08-4683-a891-dc058b9bfd2e",
+  "era": "Historic photographs and undated sales. EA last returns SU4210 / SU4410, 7 May 2024.",
+  "credit": "Southampton City Council, HGP Architects, Old Woolston Conservation Area Appraisal, January 2010, PDF page 67 (embedded JPEG SHA256)",
+  "sha256": "434529e157b6fbeeb2f18193f3cf9fe144564a40caf243673ea643e578047689",
+  "image_url": "https://www.southampton.gov.uk/media/yyncgowi/woolston_conservation_area_appraisal_january_2010_af.pdf#page=67",
+  "scope": "direct",
+  "face": "South",
+  "eye": [
+   989.637,
+   -6.732,
+   20.943
+  ],
+  "target": [
+   994.16,
+   2.695,
+   22.839
+  ],
+  "fov": 74,
+  "observed": "The 2010 record resolves the right half of 51-53 behind the shrubs in the sale view. Brown inner frames and door at 53 contrast with the pale neighbour. Both views confirm the paired arched top lights, light string and quoins, modillion brackets and stacks at both ends of a shallow hip.",
+  "change": "Join hip and paired porches across the party wall. Model the full-height partitioned sash surrounds, projecting quoins, pale brackets, stepped approach and distinct paint colour on each half. Fit eaves, ridge and rear breaks to 2024 returns.",
+  "unknown": "Further planting, door glass divisions and rear openings remain estimates. The garage photographed on the drive belongs to another ID.",
+  "rights": "Local comparison only. No images in the export. Contains Environment Agency copyright and/or database right under Open Government Licence v3.0.",
+  "design": {
+   "a": [
+    991.48,
+    3.62
+   ],
+   "b": [
+    996.84,
+    1.77
+   ],
+   "number": "53",
+   "style": "stock",
+   "colour": "buff",
+   "door": -1,
+   "boundary": "hedge",
+   "split": 9.79,
+   "eave": 25.691,
+   "ridge": 27.785,
+   "rear": 24.195,
+   "ground": 19.76
+  },
+  "prior_evidence": {
+   "url": "https://www.rightmove.co.uk/house-prices/details/fe7882d4-3d08-4683-a891-dc058b9bfd2e",
+   "secondary": "https://www.southampton.gov.uk/media/yyncgowi/woolston_conservation_area_appraisal_january_2010_af.pdf#page=67",
+   "image_url": "https://media.rightmove.co.uk/dir/property-photo/a3d8f3f22/133806992/a3d8f3f22eca71dfca34488327618612_max_296x197.jpeg",
+   "sha256": "83a981812cdba841c1fba4f1cab15630c5ec8565174c6fd75949dd858a3dd04e",
+   "credit": "Rightmove public archive, 51, Obelisk Road, Southampton SO19 9BL",
+   "observed": "Right-hand half of yellow stock pair in image of 51, slate hipped crown with paired stacks. Trees conceal part of the lower wall. EA survey has 22 inset samples, median 26.70 m ODN.",
+   "unknown": "Oblique view of a neighbour, partly obscured. Rear openings, planting and roof detailing are estimated."
+  },
+  "additional_sources": [
+   "https://www.rightmove.co.uk/house-prices/details/fe7882d4-3d08-4683-a891-dc058b9bfd2e",
+   "https://www.rightmove.co.uk/house-prices/details/fe7882d4-3d08-4683-a891-dc058b9bfd2e",
+   "https://www.rightmove.co.uk/house-prices/details/fe7882d4-3d08-4683-a891-dc058b9bfd2e"
+  ],
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/8cd4219d6/133806992/8cd4219d64823a48d4a73aa8be7bc76d_max_656x437.jpeg",
+   "https://media.rightmove.co.uk/dir/property-photo/4f8a7c56a/133806992/4f8a7c56a2aa8ef7f42ec22689b38b76_max_656x437.jpeg",
+   "https://media.rightmove.co.uk/dir/property-photo/a3d8f3f22/133806992/a3d8f3f22eca71dfca34488327618612_max_656x437.jpeg"
+  ],
+  "additional_evidence": [
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/fe7882d4-3d08-4683-a891-dc058b9bfd2e",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/8cd4219d6/133806992/8cd4219d64823a48d4a73aa8be7bc76d_max_656x437.jpeg",
+    "sha256": "475f8791e8d11863a79ec6cff7db54728fdad83d8b788dc45c18392a9ae55ebb",
+    "credit": "Rightmove archive, 51, Obelisk Road, Southampton SO19 9BL"
+   },
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/fe7882d4-3d08-4683-a891-dc058b9bfd2e",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/4f8a7c56a/133806992/4f8a7c56a2aa8ef7f42ec22689b38b76_max_656x437.jpeg",
+    "sha256": "67bc976f0524238476ab13c122c377572fd0f2cc29e1762deba9906bbd37d74e",
+    "credit": "Rightmove archive, 51, Obelisk Road, Southampton SO19 9BL"
+   },
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/fe7882d4-3d08-4683-a891-dc058b9bfd2e",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/a3d8f3f22/133806992/a3d8f3f22eca71dfca34488327618612_max_656x437.jpeg",
+    "sha256": "14fed4e4fbcb0a4704e12caa3be3914842f68570a5f31d8d8d3828b50a3a538e",
+    "credit": "Rightmove archive, 51, Obelisk Road, Southampton SO19 9BL"
+   }
+  ]
+ },
+ "way/809969859": {
+  "title": "59 Obelisk Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/5b7b9b6f-464d-4bfb-a790-58a1e6623b1b",
+  "secondary": "https://www.geograph.org.uk/photo/3353729",
+  "era": "Sale 25 June 2010. Local planning reference 10/01206/FUL first floor side extension October 2010. EA P_13093 7 May 2024.",
+  "credit": "Rightmove public archive, 59, Obelisk Road, Southampton SO19 9DD",
+  "sha256": "63822526ab44cb235c7727ec0e4f4f78f538a9e572c6e6b87ba56629f9a6454a",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/96022a03f/27522533/96022a03f02dd14fae23310c30318297.jpg",
+  "scope": "direct",
+  "face": "South",
+  "eye": [
+   1036.482,
+   -27.305,
+   20.772
+  ],
+  "target": [
+   1045.843,
+   -15.436,
+   22.861
+  ],
+  "fov": 59,
+  "observed": "Yellow stock end, gutter cornice, elevated paired casements and low attached red side lobby with plain white garage. EA survey has 39 inset samples, median 27.06 m ODN.",
+  "change": "Continue the cornice and main roof over the party line. Preserve two narrow upper casements at 59 and the white broad bay at 61. Use a second transverse red brick hip above the lobby, recessed by four metres. Keep the outer two metres above the garage single-storey.",
+  "unknown": "The dated photograph predates the application. Its site summary conflicts with its own wording. Measured upper roof in 2024 confirms later height. New openings in the upper return unverified, brick inferred from flank. Lower right hidden by hedge.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1045.27,
+    -15.77
+   ],
+   "b": [
+    1049.69,
+    -17.37
+   ],
+   "number": "59",
+   "style": "stock",
+   "colour": "buff",
+   "door": -1,
+   "boundary": "hedge",
+   "split": 10.86,
+   "eave": 25.64,
+   "ridge": 27.974,
+   "rear": 26.373,
+   "ground": 19.92
+  },
+  "planning": "https://ukpropertylooker.com/uk/so-19/so19-9dd/59-obelisk-road-southampton-so19-9dd"
+ },
+ "way/809969860": {
+  "title": "61,61a Obelisk Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/5b7b9b6f-464d-4bfb-a790-58a1e6623b1b",
+  "secondary": "https://www.geograph.org.uk/photo/3353729",
+  "era": "Sale 25 June 2010. Local planning reference 10/01206/FUL first floor side extension October 2010. EA P_13093 7 May 2024.",
+  "credit": "Rightmove public archive, 59, Obelisk Road, Southampton SO19 9DD",
+  "sha256": "63822526ab44cb235c7727ec0e4f4f78f538a9e572c6e6b87ba56629f9a6454a",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/96022a03f/27522533/96022a03f02dd14fae23310c30318297.jpg",
+  "scope": "direct",
+  "face": "South",
+  "eye": [
+   1048.262,
+   -29.251,
+   20.546
+  ],
+  "target": [
+   1050.341,
+   -17.865,
+   22.976
+  ],
+  "fov": 59,
+  "observed": "Right half of the pair at 59, contrasting white render and broad upper light. Foreground shrubs obscure the ground storey. EA survey has 18 inset samples, median 26.88 m ODN.",
+  "change": "Continue the cornice and main roof over the party line. Preserve two narrow upper casements at 59 and the white broad bay at 61. Use a second transverse red brick hip above the lobby, recessed by four metres. Keep the outer two metres above the garage single-storey.",
+  "unknown": "The dated photograph predates the application. Its site summary conflicts with its own wording. Measured upper roof in 2024 confirms later height. New openings in the upper return unverified, brick inferred from flank. Lower right hidden by hedge.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1049.69,
+    -17.37
+   ],
+   "b": [
+    1054.19,
+    -19.0
+   ],
+   "number": "61,61A",
+   "style": "stock",
+   "colour": "white",
+   "door": 1,
+   "boundary": "none",
+   "split": 10.71,
+   "eave": 25.927,
+   "ridge": 27.753,
+   "rear": 25.405,
+   "ground": 19.74
+  },
+  "planning": "https://ukpropertylooker.com/uk/so-19/so19-9dd/59-obelisk-road-southampton-so19-9dd"
+ },
+ "way/809969862": {
+  "title": "69 Obelisk Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/1a910f66-e562-4715-bc4e-fd7c6fdde601",
+  "secondary": "https://www.geograph.org.uk/photo/3353729",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 71, Obelisk Road, Southampton SO19 9DD",
+  "sha256": "faedca91c054ffff760bdf4468038620347fe097be976efd2d82a4b5462b5fb0",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/168f22da5/12635915/168f22da5b32cd7e65226c26924efa63_max_296x197.jpg",
+  "scope": "plan",
+  "face": "South",
+  "eye": [
+   1054.795,
+   -33.149,
+   20.403
+  ],
+  "target": [
+   1060.25,
+   -21.29,
+   22.439
+  ],
+  "fov": 74,
+  "observed": "Lower detached plot. EA crown approximately five metres, interpreted as one level and loft. Brick finish inferred. EA survey has 44 inset samples, median 23.69 m ODN.",
+  "change": "Build 8.42 m principal face with a low eave and one habitable storey under the pitch. Set ridge at 25.11 m ODN and model measured rear footprint.",
+  "unknown": "Plot-specific frontage inferred from a street comparison. Rear openings, planting and roof detailing are estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1056.28,
+    -19.89
+   ],
+   "b": [
+    1064.22,
+    -22.69
+   ],
+   "number": "69",
+   "style": "low",
+   "colour": "red",
+   "door": -1,
+   "boundary": "hedge",
+   "split": 11.434,
+   "eave": 22.5,
+   "ridge": 25.111,
+   "rear": 23.003,
+   "ground": 19.36
+  }
+ },
+ "way/809969868": {
+  "title": "71 Obelisk Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/1a910f66-e562-4715-bc4e-fd7c6fdde601",
+  "secondary": "https://www.geograph.org.uk/photo/3353729",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 71, Obelisk Road, Southampton SO19 9DD",
+  "sha256": "faedca91c054ffff760bdf4468038620347fe097be976efd2d82a4b5462b5fb0",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/168f22da5/12635915/168f22da5b32cd7e65226c26924efa63_max_296x197.jpg",
+  "scope": "direct",
+  "face": "South",
+  "eye": [
+   1065.792,
+   -33.984,
+   20.183
+  ],
+  "target": [
+   1070.205,
+   -24.71,
+   21.979
+  ],
+  "fov": 74,
+  "observed": "Brown tile cladding between canted white windows, boarded triangular upper face, slim high stair window, round arch and red wall. EA survey has 33 inset samples, median 25.34 m ODN.",
+  "change": "Build 4.20 m principal face with a triangular bay cap and tile panel between windows. Set ridge at 26.48 m ODN and model measured rear footprint.",
+  "unknown": "Rear openings, planting and roof detailing are estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1067.05,
+    -23.64
+   ],
+   "b": [
+    1071.03,
+    -24.99
+   ],
+   "number": "71",
+   "style": "gable",
+   "colour": "red",
+   "door": 1,
+   "boundary": "wall",
+   "split": 9.22,
+   "eave": 23.945,
+   "ridge": 26.483,
+   "rear": 22.085,
+   "ground": 18.9
+  }
+ },
+ "way/809291652": {
+  "title": "72 Obelisk Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/a0219c2d-3371-40a3-88a1-b657737b8537",
+  "secondary": "https://www.geograph.org.uk/photo/3353729",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 72, Obelisk Road, Southampton SO19 9DE",
+  "sha256": "e3a374a971c12503f297fbee63b240157dbd6c60aa6e797008dc0fcb57351196",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/31f6c1834/88508139/31f6c1834e8ebcda8988c4c9ce9256eb.jpeg",
+  "scope": "direct",
+  "face": "North",
+  "eye": [
+   1077.808,
+   -45.34,
+   20.513
+  ],
+  "target": [
+   1076.239,
+   -53.708,
+   22.41
+  ],
+  "fov": 64,
+  "observed": "The archive headed 72 shows the left outer door beside a right-hand bow. Viewed south, this is the eastern member of the only joined pair here, mapped as 74. The foreground post reads 74. Partial second bow at the right. Both have reddish hanging tiles, white top openers and timbered gables.",
+  "change": "Move entrance to the outer shoulder. Five faceted lights on each floor with top openers, nine courses of hanging tiles, a deep striped gable, side light and low cheek walls around arched threshold. Keep the wide three-sided white entry at 78 lighter than the entrance on the adjoining pair.",
+  "unknown": "The advertisement label and physical side do not agree. Refer to this view by footprint, not as proof of street number. Right door, rear and site boundaries inferred.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1079.37,
+    -54.52
+   ],
+   "b": [
+    1073.32,
+    -52.88
+   ],
+   "number": "72",
+   "style": "gable",
+   "colour": "red",
+   "door": 1,
+   "boundary": "hedge",
+   "split": 11.349,
+   "eave": 24.545,
+   "ridge": 27.243,
+   "rear": 25.183,
+   "ground": 18.97
+  }
+ },
+ "way/809969870": {
+  "title": "73 Obelisk Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/1a910f66-e562-4715-bc4e-fd7c6fdde601",
+  "secondary": "https://www.geograph.org.uk/photo/3353729",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 71, Obelisk Road, Southampton SO19 9DD",
+  "sha256": "faedca91c054ffff760bdf4468038620347fe097be976efd2d82a4b5462b5fb0",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/168f22da5/12635915/168f22da5b32cd7e65226c26924efa63_max_296x197.jpg",
+  "scope": "direct",
+  "face": "South",
+  "eye": [
+   1074.188,
+   -37.184,
+   20.213
+  ],
+  "target": [
+   1078.607,
+   -27.913,
+   21.919
+  ],
+  "fov": 74,
+  "observed": "Partial right neighbour in the 71 photograph confirms the projecting brown tile-hung bay and pale verge. Rear setbacks differ. EA survey has 35 inset samples, median 25.25 m ODN.",
+  "change": "Build 4.29 m principal face with a triangular bay cap and tile panel between windows. Set ridge at 26.53 m ODN and model measured rear footprint.",
+  "unknown": "Oblique view of a neighbour, partly obscured. Rear openings, planting and roof detailing are estimated. Verify that the adjacent building shown is this particular plot before grading.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1075.45,
+    -26.84
+   ],
+   "b": [
+    1079.51,
+    -28.22
+   ],
+   "number": "73",
+   "style": "gable",
+   "colour": "red",
+   "door": 1,
+   "boundary": "wall",
+   "split": 7.95,
+   "eave": 24.004,
+   "ridge": 26.529,
+   "rear": 21.497,
+   "ground": 18.84
+  }
+ },
+ "way/809291651": {
+  "title": "74 Obelisk Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/a0219c2d-3371-40a3-88a1-b657737b8537",
+  "secondary": "https://www.geograph.org.uk/photo/3353729",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 72, Obelisk Road, Southampton SO19 9DE",
+  "sha256": "e3a374a971c12503f297fbee63b240157dbd6c60aa6e797008dc0fcb57351196",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/31f6c1834/88508139/31f6c1834e8ebcda8988c4c9ce9256eb.jpeg",
+  "scope": "direct",
+  "face": "North",
+  "eye": [
+   1085.995,
+   -47.343,
+   20.793
+  ],
+  "target": [
+   1082.361,
+   -55.364,
+   22.69
+  ],
+  "fov": 65,
+  "observed": "The archive headed 72 shows the left outer door beside a right-hand bow. Viewed south, this is the eastern member of the only joined pair here, mapped as 74. The foreground post reads 74. Partial second bow at the right. Both have reddish hanging tiles, white top openers and timbered gables.",
+  "change": "Move entrance to the outer shoulder. Five faceted lights on each floor with top openers, nine courses of hanging tiles, a deep striped gable, side light and low cheek walls around arched threshold. Keep the wide three-sided white entry at 78 lighter than the entrance on the adjoining pair. Move the paired trunk and crown from the steps to the outer edge of the same approach.",
+  "unknown": "The advertisement label and physical side do not agree. Refer to this view by footprint, not as proof of street number. Right door, rear and site boundaries inferred.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1085.37,
+    -56.14
+   ],
+   "b": [
+    1079.37,
+    -54.52
+   ],
+   "number": "74",
+   "style": "gable",
+   "colour": "red",
+   "door": -1,
+   "boundary": "hedge",
+   "split": 11.363,
+   "eave": 24.452,
+   "ridge": 27.219,
+   "rear": 25.163,
+   "ground": 19.25
+  }
+ },
+ "way/809969871": {
+  "title": "75 Obelisk Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/b04945b8-28ad-419c-a760-694661f89c08",
+  "secondary": "https://www.geograph.org.uk/photo/3353729",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 41, Obelisk Road, Southampton SO19 9BL",
+  "sha256": "51768d013b0446095b51a44a95415f24b003b0a0014785b557fd13f08b89362e",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/dca83740a/8120332/dca83740a3ffdf12891564d92b0ad09c_max_296x197.jpg",
+  "scope": "plan",
+  "face": "South",
+  "eye": [
+   1088.433,
+   -42.807,
+   20.723
+  ],
+  "target": [
+   1090.905,
+   -32.385,
+   22.149
+  ],
+  "fov": 74,
+  "observed": "Deep narrow plot. High front block and much lower long rear extension, using narrow sash openings from the western villas. EA survey has 65 inset samples, median 25.27 m ODN.",
+  "change": "Build 5.94 m principal face with retained stacks over vertical paired openings. Set ridge at 27.22 m ODN and model measured rear footprint.",
+  "unknown": "Plot-specific frontage inferred from a street comparison. Rear openings, planting and roof detailing are estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1088.11,
+    -31.38
+   ],
+   "b": [
+    1093.7,
+    -33.39
+   ],
+   "number": "75",
+   "style": "older",
+   "colour": "buff",
+   "door": -1,
+   "boundary": "none",
+   "split": 13.9,
+   "eave": 24.697,
+   "ridge": 27.223,
+   "rear": 22.42,
+   "ground": 19.07
+  }
+ },
+ "way/809291650": {
+  "title": "76 Obelisk Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/f6a069d5-9af9-45e8-80d5-d82689beb92e",
+  "secondary": "https://www.geograph.org.uk/photo/3353729",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 76, Obelisk Road, Southampton SO19 9DE",
+  "sha256": "83f5a825d9c7394815e712a09d6e32700761002eb75630a7b41701706478ef9c",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/8cda4b136/8553458/8cda4b13617c5329bbfedbc46ba15107_max_296x197.jpg",
+  "scope": "direct",
+  "face": "North",
+  "eye": [
+   1093.407,
+   -47.944,
+   20.973
+  ],
+  "target": [
+   1089.512,
+   -57.447,
+   22.779
+  ],
+  "fov": 74,
+  "observed": "Warm brick detached home with rounded door recess to left and pale glazed right bay. Tree conceals high gable treatment. EA survey has 47 inset samples, median 26.50 m ODN.",
+  "change": "Build 4.77 m principal face with a triangular bay cap and tile panel between windows. Set ridge at 28.10 m ODN and model measured rear footprint.",
+  "unknown": "Rear openings, planting and roof detailing are estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1090.67,
+    -57.77
+   ],
+   "b": [
+    1086.08,
+    -56.49
+   ],
+   "number": "76",
+   "style": "gable",
+   "colour": "orange",
+   "door": -1,
+   "boundary": "hedge",
+   "split": 10.2,
+   "eave": 25.354,
+   "ridge": 28.103,
+   "rear": 22.69,
+   "ground": 19.7
+  }
+ },
+ "way/809969872": {
+  "title": "77 Obelisk Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/b04945b8-28ad-419c-a760-694661f89c08",
+  "secondary": "https://www.geograph.org.uk/photo/3353729",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 41, Obelisk Road, Southampton SO19 9BL",
+  "sha256": "51768d013b0446095b51a44a95415f24b003b0a0014785b557fd13f08b89362e",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/dca83740a/8120332/dca83740a3ffdf12891564d92b0ad09c_max_296x197.jpg",
+  "scope": "plan",
+  "face": "South",
+  "eye": [
+   1093.939,
+   -44.428,
+   20.923
+  ],
+  "target": [
+   1096.32,
+   -34.34,
+   22.159
+  ],
+  "fov": 74,
+  "observed": "Narrow front block and lower return beside 75. Buff brick and inset entrance inferred. EA survey has 20 inset samples, median 26.13 m ODN.",
+  "change": "Build 5.57 m principal face with retained stacks over vertical paired openings. Set ridge at 27.16 m ODN and model measured rear footprint.",
+  "unknown": "Plot-specific frontage inferred from a street comparison. Rear openings, planting and roof detailing are estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1093.7,
+    -33.39
+   ],
+   "b": [
+    1098.94,
+    -35.29
+   ],
+   "number": "77",
+   "style": "older",
+   "colour": "buff",
+   "door": 1,
+   "boundary": "none",
+   "split": 10.1,
+   "eave": 25.024,
+   "ridge": 27.16,
+   "rear": 23.065,
+   "ground": 19.08
+  }
+ },
+ "way/809291649": {
+  "title": "78 Obelisk Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/a0eb91ce-f6a2-4b89-8f6d-f059fda3e054",
+  "secondary": "https://www.geograph.org.uk/photo/3353729",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 78, Obelisk Road, Southampton SO19 9DE",
+  "sha256": "e494056e972819c065f3910bef09446c7565ebde1583deba6d1818105e8e26d7",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/ee2a90bc8/33347381/ee2a90bc85e245fefde683c0d3d49630.jpg",
+  "scope": "direct",
+  "face": "North",
+  "eye": [
+   1101.758,
+   -52.48,
+   21.623
+  ],
+  "target": [
+   1098.104,
+   -60.698,
+   23.52
+  ],
+  "fov": 64,
+  "observed": "Tall white timbered gable, red tile spandrel, left arched entrance with projecting steps, clipped hedge and short wall. EA survey has 37 inset samples, median 27.00 m ODN.",
+  "change": "Move entrance to the outer shoulder. Five faceted lights on each floor with top openers, nine courses of hanging tiles, a deep striped gable, side light and low cheek walls around arched threshold. Keep the wide three-sided white entry at 78 lighter than the entrance on the adjoining pair.",
+  "unknown": "Rear openings, planting and roof detailing are estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1099.22,
+    -60.96
+   ],
+   "b": [
+    1094.96,
+    -59.82
+   ],
+   "number": "78",
+   "style": "gable",
+   "colour": "red",
+   "door": -1,
+   "boundary": "wall",
+   "split": 10.9,
+   "eave": 25.838,
+   "ridge": 28.418,
+   "rear": 23.05,
+   "ground": 20.08
+  }
+ },
+ "way/809969873": {
+  "title": "Taylor Court, 79-81 Obelisk Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/1ac5578d-bc6d-4c4d-8e94-6e69831eda36",
+  "secondary": "https://www.geograph.org.uk/photo/2469651",
+  "era": "Historic sale photograph and May 2024 EA point cloud",
+  "credit": "Rightmove, archived exterior of Flat 3",
+  "sha256": "d1271462f9835f0837b6459f08715277acc52db55297dfb22ec7a9b4c52516b8",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/aa696bf4e/27440258/aa696bf4e7d732475ee3533ce7702ee7.jpg",
+  "scope": "direct",
+  "face": "South",
+  "eye": [
+   1109.97,
+   -55.324,
+   21.78
+  ],
+  "target": [
+   1112.466,
+   -39.49,
+   22.976
+  ],
+  "fov": 73,
+  "observed": "Flat 3 identifies the white two-storey set-back block with two central round-headed doors, three-light white casements with short top openers, paired entrance lamps, dark dish, two recessed wings and a red tiled canopy over the right door. The smaller windows have exposed brick lintels and sills. The parking apron has a white slatted shelter towards the left.",
+  "change": "Replace four sash stacks with paired casement groups, paired entrances, dish and separate recessed wings. Hip the front range and retain the surveyed footprint and high rear wing.",
+  "unknown": "The position of the white bin shelter within the marked parking bays has not been verified. Leave the bays open. Lower left light hidden and rear openings inferred.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1106.83,
+    -37.47
+   ],
+   "b": [
+    1117.76,
+    -41.52
+   ],
+   "number": "79,81",
+   "style": "taylor",
+   "colour": "white",
+   "door": 0,
+   "boundary": "hedge",
+   "split": 9.26,
+   "eave": 25.925,
+   "ridge": 28.505,
+   "rear": 27.65,
+   "ground": 19.61
+  }
+ },
+ "way/809291646": {
+  "title": "80 Obelisk Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/a0eb91ce-f6a2-4b89-8f6d-f059fda3e054",
+  "secondary": "https://www.geograph.org.uk/photo/3353729",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 78, Obelisk Road, Southampton SO19 9DE",
+  "sha256": "d3e82968ab4c351399fc9672db88991a00d0736462a2a6787e04100411a646eb",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/ee2a90bc8/33347381/ee2a90bc85e245fefde683c0d3d49630_max_296x197.jpg",
+  "scope": "plan",
+  "face": "North",
+  "eye": [
+   1111.207,
+   -54.691,
+   21.743
+  ],
+  "target": [
+   1107.56,
+   -64.292,
+   23.699
+  ],
+  "fov": 74,
+  "observed": "Measured forward wing and recessed right doorway, neighbouring tile-hung bays and white frames assumed. EA survey has 45 inset samples, median 27.86 m ODN.",
+  "change": "Build 5.05 m principal face with a triangular bay cap and tile panel between windows. Set ridge at 29.08 m ODN and model measured rear footprint.",
+  "unknown": "Plot-specific frontage inferred from a street comparison. Rear openings, planting and roof detailing are estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1110.98,
+    -65.15
+   ],
+   "b": [
+    1106.08,
+    -63.92
+   ],
+   "number": "80",
+   "style": "gable",
+   "colour": "red",
+   "door": 1,
+   "boundary": "hedge",
+   "split": 12.968,
+   "eave": 26.477,
+   "ridge": 29.085,
+   "rear": 27.173,
+   "ground": 20.62
+  }
+ },
+ "way/809291645": {
+  "title": "82 Obelisk Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/a0eb91ce-f6a2-4b89-8f6d-f059fda3e054",
+  "secondary": "https://www.geograph.org.uk/photo/3353729",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 78, Obelisk Road, Southampton SO19 9DE",
+  "sha256": "d3e82968ab4c351399fc9672db88991a00d0736462a2a6787e04100411a646eb",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/ee2a90bc8/33347381/ee2a90bc85e245fefde683c0d3d49630_max_296x197.jpg",
+  "scope": "plan",
+  "face": "North",
+  "eye": [
+   1116.729,
+   -58.404,
+   21.963
+  ],
+  "target": [
+   1115.405,
+   -68.589,
+   24.399
+  ],
+  "fov": 74,
+  "observed": "Mirrored stepped front unlike 80. Brick and pale joinery inferred from 78. Right wing projects toward the pavement. EA survey has 38 inset samples, median 28.55 m ODN.",
+  "change": "Build 5.04 m principal face with a triangular bay cap and tile panel between windows. Set ridge at 29.83 m ODN and model measured rear footprint.",
+  "unknown": "Plot-specific frontage inferred from a street comparison. Rear openings, planting and roof detailing are estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1116.88,
+    -68.96
+   ],
+   "b": [
+    1111.99,
+    -67.73
+   ],
+   "number": "82",
+   "style": "gable",
+   "colour": "red",
+   "door": -1,
+   "boundary": "hedge",
+   "split": 12.152,
+   "eave": 27.207,
+   "ridge": 29.827,
+   "rear": 27.863,
+   "ground": 21.32
+  }
+ },
+ "way/809969877": {
+  "title": "83,85 Obelisk Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/957b4d18-e72f-4982-b037-a0edca4c7ab0",
+  "secondary": "https://www.geograph.org.uk/photo/2469651",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, Flat 10, 83 85 Holly House, Obelisk Road, Southampton SO19 9DD",
+  "sha256": "f77e79ad6cca76de3bbc199f54ee50c3372b65b090df717cc67c7424c8e1a72a",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/fa2bda924/35996107/fa2bda924534af4d2a206c680b9df93a_max_296x197.jpg",
+  "scope": "direct",
+  "face": "South",
+  "eye": [
+   1129.943,
+   -67.213,
+   23.263
+  ],
+  "target": [
+   1135.615,
+   -47.535,
+   23.729
+  ],
+  "fov": 83,
+  "observed": "Holly House has brown joinery, paired cream portico and tile canopy to right. Street photo shows yellow barriers and short board fence. EA survey has 156 inset samples, median 27.60 m ODN.",
+  "change": "Build 16.26 m principal face with a double columned portal, brown joinery and tiled canopies. Set ridge at 29.22 m ODN and model measured rear footprint.",
+  "unknown": "Rear openings, planting and roof detailing are estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1127.95,
+    -44.83
+   ],
+   "b": [
+    1143.28,
+    -50.24
+   ],
+   "number": "83,85",
+   "style": "holly",
+   "colour": "red",
+   "door": 0,
+   "boundary": "rail",
+   "split": 9.2,
+   "eave": 26.448,
+   "ridge": 29.218,
+   "rear": 26.7,
+   "ground": 20.65
+  }
+ },
+ "way/809969879": {
+  "title": "87,87a Obelisk Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/838399a4-8ad3-43bd-b443-063bf3e07cdd",
+  "secondary": "https://www.geograph.org.uk/photo/2469651",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 87, Obelisk Road, Southampton SO19 9DD",
+  "sha256": "277acf26d8d427db54b9e4fae7e01d42d5d3b48fd94b6976c695e91895d4fe25",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/aa22f2371/57933088/aa22f237108e6be591cd07f10ab232db_max_296x197.jpg",
+  "scope": "direct",
+  "face": "South",
+  "eye": [
+   1145.664,
+   -65.958,
+   23.003
+  ],
+  "target": [
+   1151.575,
+   -53.0,
+   24.709
+  ],
+  "fov": 74,
+  "observed": "Grey weatherboards over a cream lower wall, shallow roof, two chimney stacks, paired ground lights, small central door, white fence and planted front. EA survey has 55 inset samples, median 26.50 m ODN.",
+  "change": "Build 9.68 m principal face with dark horizontal boarding over a pale base. Set ridge at 28.28 m ODN and model measured rear footprint.",
+  "unknown": "Rear openings, planting and roof detailing are estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1147.02,
+    -51.37
+   ],
+   "b": [
+    1156.13,
+    -54.63
+   ],
+   "number": "87,87A",
+   "style": "boarded",
+   "colour": "white",
+   "door": 0,
+   "boundary": "board",
+   "split": 7.8,
+   "eave": 26.675,
+   "ridge": 28.281,
+   "rear": 24.287,
+   "ground": 21.63
+  }
+ },
+ "way/808801694": {
+  "title": "88 Obelisk Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/d529ed83-5007-4d37-802a-598971c57455",
+  "secondary": "https://www.geograph.org.uk/photo/3353729",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 88, Obelisk Road, Southampton SO19 9DE",
+  "sha256": "c7d652d0561a52c494bc55fadc91ed6eaaf5ac916cd2fd5f875895b222bbe39a",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/044919a33/79220438/044919a33788064e885fa6c63ab937cb_max_296x197.jpg",
+  "scope": "direct",
+  "face": "North",
+  "eye": [
+   1148.664,
+   -69.255,
+   23.043
+  ],
+  "target": [
+   1144.98,
+   -78.842,
+   25.069
+  ],
+  "fov": 74,
+  "observed": "White equilateral gable, dark brown tile band, projecting right porch and small upper oriel. Brick gate posts and narrow central path. EA survey has 45 inset samples, median 28.97 m ODN.",
+  "change": "Build 5.14 m principal face with a triangular bay cap and tile panel between windows. Set ridge at 30.38 m ODN and model measured rear footprint.",
+  "unknown": "Rear openings, planting and roof detailing are estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1148.11,
+    -79.64
+   ],
+   "b": [
+    1143.13,
+    -78.37
+   ],
+   "number": "88",
+   "style": "gable",
+   "colour": "red",
+   "door": 1,
+   "boundary": "wall",
+   "split": 10.7,
+   "eave": 27.912,
+   "ridge": 30.383,
+   "rear": 27.6,
+   "ground": 21.99
+  }
+ },
+ "way/809969880": {
+  "title": "89 Obelisk Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/58ac5ed1-6b28-4429-9210-3a1eaf7fb584",
+  "secondary": "https://www.geograph.org.uk/photo/3353729",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 91, Obelisk Road, Southampton SO19 9DD",
+  "sha256": "cb3a6c70cb845ae5b258fd0bafca9e9a488668d8625dee33247f6339cc2fca10",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/e148c66c6/70691799/e148c66c65301a10b4104356e7a06f8a_max_296x197.jpg",
+  "scope": "plan",
+  "face": "South",
+  "eye": [
+   1159.478,
+   -71.216,
+   23.473
+  ],
+  "target": [
+   1163.14,
+   -57.19,
+   24.939
+  ],
+  "fov": 74,
+  "observed": "Broad shallow roof and lower garden return. Yellow brick and central entrance inferred from adjacent stock villa at 91. EA survey has 63 inset samples, median 28.46 m ODN.",
+  "change": "Build 9.94 m principal face with tall sash openings and projecting lintels. Set ridge at 29.54 m ODN and model measured rear footprint.",
+  "unknown": "Plot-specific frontage inferred from a street comparison. Rear openings, planting and roof detailing are estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1158.45,
+    -55.54
+   ],
+   "b": [
+    1167.83,
+    -58.84
+   ],
+   "number": "89",
+   "style": "villa",
+   "colour": "buff",
+   "door": 0,
+   "boundary": "hedge",
+   "split": 11.1,
+   "eave": 26.905,
+   "ridge": 29.545,
+   "rear": 25.33,
+   "ground": 21.86
+  }
+ },
+ "way/808801693": {
+  "title": "90 Obelisk Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/20bbf8a5-df6f-4230-a4b9-ea794b99fb30",
+  "secondary": "https://www.geograph.org.uk/photo/3353729",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 90, Obelisk Road, Southampton SO19 9DE",
+  "sha256": "c20d839b47a958819ecb5ad6bc4ed66f606a9e94f498b2963ac9ad959b73d7dc",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/2e93548f5/118831211/2e93548f5e4963e87d0016ad5d2457b4_max_296x197.jpg",
+  "scope": "direct",
+  "face": "North",
+  "eye": [
+   1155.629,
+   -70.237,
+   23.283
+  ],
+  "target": [
+   1154.271,
+   -80.417,
+   25.129
+  ],
+  "fov": 74,
+  "observed": "Terra-cotta tile cheeks around a rounded bay, red front door and light projecting lobby on right. Tall brick drive post and fence. EA survey has 47 inset samples, median 28.82 m ODN.",
+  "change": "Build 5.14 m principal face with a hipped crown, stacked window bay and coloured spandrel. Set ridge at 30.40 m ODN and model measured rear footprint.",
+  "unknown": "Rear openings, planting and roof detailing are estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1157.42,
+    -81.22
+   ],
+   "b": [
+    1152.44,
+    -79.95
+   ],
+   "number": "90",
+   "style": "hip",
+   "colour": "red",
+   "door": 1,
+   "boundary": "wall",
+   "split": 10.7,
+   "eave": 27.629,
+   "ridge": 30.404,
+   "rear": 25.225,
+   "ground": 22.05
+  }
+ },
+ "way/809969881": {
+  "title": "91 Obelisk Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/58ac5ed1-6b28-4429-9210-3a1eaf7fb584",
+  "secondary": "https://www.geograph.org.uk/photo/3353729",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 91, Obelisk Road, Southampton SO19 9DD",
+  "sha256": "cb3a6c70cb845ae5b258fd0bafca9e9a488668d8625dee33247f6339cc2fca10",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/e148c66c6/70691799/e148c66c65301a10b4104356e7a06f8a_max_296x197.jpg",
+  "scope": "direct",
+  "face": "South",
+  "eye": [
+   1170.903,
+   -74.948,
+   23.813
+  ],
+  "target": [
+   1174.645,
+   -61.05,
+   25.239
+  ],
+  "fov": 74,
+  "observed": "Three tall lights upstairs over central opening, yellow brick field and continuous white belt. Shallow slate crown and mature tree in lawn. EA survey has 32 inset samples, median 28.84 m ODN.",
+  "change": "Build 9.83 m principal face with tall sash openings and projecting lintels. Set ridge at 29.64 m ODN and model measured rear footprint.",
+  "unknown": "Rear openings, planting and roof detailing are estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1170.02,
+    -59.38
+   ],
+   "b": [
+    1179.27,
+    -62.72
+   ],
+   "number": "91",
+   "style": "villa",
+   "colour": "buff",
+   "door": 0,
+   "boundary": "hedge",
+   "split": 7.4,
+   "eave": 27.77,
+   "ridge": 29.638,
+   "rear": 24.817,
+   "ground": 22.16
+  }
+ },
+ "way/808801689": {
+  "title": "92 Obelisk Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/ca69b104-37cb-43f2-ac8f-802baad0b95f",
+  "secondary": "https://www.geograph.org.uk/photo/3353729",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 92, Obelisk Road, Southampton SO19 9DE",
+  "sha256": "acfb79936885f081416dcec051209d83b7a333878f840994aa96ffa209dbfe75",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/a1f0179d6/174318551/a1f0179d699048d9fd5b587922e1504e_max_296x197.jpeg",
+  "scope": "direct",
+  "face": "North",
+  "eye": [
+   1162.565,
+   -72.322,
+   23.533
+  ],
+  "target": [
+   1160.89,
+   -83.2,
+   25.259
+  ],
+  "fov": 74,
+  "observed": "Detached yellow brick, inset left door and continuous right stair glass split with greenish horizontal panels. Paved side access and timber fence. EA survey has 22 inset samples, median 28.53 m ODN.",
+  "change": "Build 6.25 m principal face with pale brick and tall grouped upper glazing. Set ridge at 29.30 m ODN and model measured rear footprint.",
+  "unknown": "Rear openings, planting and roof detailing are estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1163.91,
+    -84.01
+   ],
+   "b": [
+    1157.87,
+    -82.39
+   ],
+   "number": "92",
+   "style": "new",
+   "colour": "buff",
+   "door": -1,
+   "boundary": "board",
+   "split": 9.4,
+   "eave": 27.231,
+   "ridge": 29.3,
+   "rear": 27.843,
+   "ground": 22.18
+  }
+ },
+ "way/808801688": {
+  "title": "92a Obelisk Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/ca69b104-37cb-43f2-ac8f-802baad0b95f",
+  "secondary": "https://www.geograph.org.uk/photo/3353729",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 92, Obelisk Road, Southampton SO19 9DE",
+  "sha256": "acfb79936885f081416dcec051209d83b7a333878f840994aa96ffa209dbfe75",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/a1f0179d6/174318551/a1f0179d699048d9fd5b587922e1504e_max_296x197.jpeg",
+  "scope": "direct",
+  "face": "North",
+  "eye": [
+   1172.413,
+   -75.801,
+   23.873
+  ],
+  "target": [
+   1168.34,
+   -85.47,
+   25.389
+  ],
+  "fov": 74,
+  "observed": "Left neighbour in the view at 92 has a first-floor glazed door with narrow steel Juliet rail and simple brick gable. Lower opening partly obscured. EA survey has 25 inset samples, median 28.53 m ODN.",
+  "change": "Build 5.71 m principal face with pale brick and tall grouped upper glazing. Set ridge at 29.43 m ODN and model measured rear footprint.",
+  "unknown": "Oblique view of a neighbour, partly obscured. Rear openings, planting and roof detailing are estimated. Verify that the adjacent building shown is this particular plot before grading.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1171.08,
+    -86.27
+   ],
+   "b": [
+    1165.6,
+    -84.67
+   ],
+   "number": "92A",
+   "style": "new",
+   "colour": "buff",
+   "door": 1,
+   "boundary": "none",
+   "split": 9.6,
+   "eave": 27.495,
+   "ridge": 29.435,
+   "rear": 24.99,
+   "ground": 22.31
+  }
+ },
+ "way/808801687": {
+  "title": "94 Obelisk Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/b5b707d9-9183-4a9f-9c0b-848f51c071ad",
+  "secondary": "https://www.geograph.org.uk/photo/3353729",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 94, Obelisk Road, Southampton SO19 9DE",
+  "sha256": "d5dc8b571352667dff42b4ad8b1e55271839d8d97e6f4cea593ae1cd47d7e527",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/ee95d2be2/51040713/ee95d2be27321fac1a95ae542bd1ea3c_max_296x197.jpg",
+  "scope": "direct",
+  "face": "North",
+  "eye": [
+   1180.567,
+   -77.669,
+   24.023
+  ],
+  "target": [
+   1176.375,
+   -87.625,
+   25.499
+  ],
+  "fov": 74,
+  "observed": "Buff brick, slim upper light above dark blue hood, tall stair glazing and clipped rounded hedge by side gate. EA survey has 34 inset samples, median 28.41 m ODN.",
+  "change": "Build 6.04 m principal face with pale brick and tall grouped upper glazing. Set ridge at 29.48 m ODN and model measured rear footprint.",
+  "unknown": "Rear openings, planting and roof detailing are estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1179.27,
+    -88.48
+   ],
+   "b": [
+    1173.48,
+    -86.77
+   ],
+   "number": "94",
+   "style": "new",
+   "colour": "buff",
+   "door": -1,
+   "boundary": "hedge",
+   "split": 9.15,
+   "eave": 27.465,
+   "ridge": 29.481,
+   "rear": 25.077,
+   "ground": 22.42
+  }
+ },
+ "way/808801686": {
+  "title": "96 Obelisk Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/0d39e8fd-60ad-428f-a9d2-2e5525971085",
+  "secondary": "https://www.southampton.gov.uk/media/yyncgowi/woolston_conservation_area_appraisal_january_2010_af.pdf#page=68",
+  "era": "Rightmove archive with a 2010 conservation-area comparison",
+  "credit": "Rightmove public archive, 96, Obelisk Road, Southampton SO19 9DE",
+  "sha256": "27533083655201c75bcef99f07b3744f0cf0048574afec6af81a771ee728645c",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/bde594867/133889165/bde5948673267495545a38b9b5a465f5_max_296x197.jpg",
+  "scope": "direct",
+  "face": "North",
+  "eye": [
+   1193.535,
+   -77.88,
+   24.123
+  ],
+  "target": [
+   1187.785,
+   -91.335,
+   25.599
+  ],
+  "fov": 74,
+  "observed": "Symmetric villa with blue central door under white round arch, three upper sashes, light horizontal heads, hedge and mortared boundary. EA survey has 85 inset samples, median 29.24 m ODN.",
+  "change": "Build 10.09 m principal face with tall sash openings and projecting lintels. Set ridge at 30.31 m ODN and model measured rear footprint.",
+  "unknown": "Rear openings, planting and roof detailing are estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1192.57,
+    -92.93
+   ],
+   "b": [
+    1183.0,
+    -89.74
+   ],
+   "number": "96",
+   "style": "villa",
+   "colour": "buff",
+   "door": 0,
+   "boundary": "wall",
+   "split": 10.1,
+   "eave": 27.565,
+   "ridge": 30.313,
+   "rear": 26.525,
+   "ground": 22.52
+  }
+ }
+}

@@ -1,0 +1,306 @@
+{
+ "way/185299947": {
+  "title": "Austen",
+  "url": "https://www.geograph.org.uk/photo/5892794",
+  "secondary": "https://www.geograph.org.uk/photo/7640560",
+  "image_url": "https://s0.geograph.org.uk/geophotos/05/89/27/5892794_4d9c4f5c.jpg",
+  "photo_sha256": "a1a5b694c103f4b204207ee7353fe91bddb569214a8947a98507b55f57be3c47",
+  "credit": "Warsash Maritime Academy \u00a9 Hugh Venables cc-by-sa/2.0 :: Geograph Britain and Ireland. Reference only. No imagery redistributed.",
+  "era": "2018 and 2022, Warsash Maritime Academy",
+  "scope": "direct",
+  "observed": "Long silver pitched roof above two ribbon floors, metal overhangs and handrails. Projecting brown brick tower with narrow stair lights and later white Solent sign. Round white escape stair beside a small door canopy.",
+  "change": "Add EA-measured lift projection, end stairs, continuous screened ribbon windows and maintenance walks. Model the later red lettering on the west stair.",
+  "unknown": "Sign uses the 2022 wording. Older markings and temporary road barriers omitted. EA stair depth reduced by 1.6 m to keep mapped road clear. East side inferred from gable and survey. See also https://bwsgroup.co.uk/case-study/southampton-city-college/.",
+  "face": "south west",
+  "eye": [
+   -254.22,
+   761.16,
+   6.53
+  ],
+  "target": [
+   -215.56,
+   782.13,
+   10.399
+  ],
+  "fov": 68,
+  "design": {
+   "number": "C3208",
+   "style": "austen",
+   "a": [
+    -219.92,
+    765.87
+   ],
+   "b": [
+    -199.41,
+    764.34
+   ],
+   "ground": 3.12
+  }
+ },
+ "way/587470502": {
+  "title": "The Hub",
+  "url": "https://www.ewa.co.uk/portfolio/city-college-southampton",
+  "secondary": "https://api.ewa.co.uk/wp-content/uploads/2017/10/City-College-Southampton-3.jpg",
+  "image_url": "https://api.ewa.co.uk/wp-content/uploads/2017/10/1400_N45_medium.jpg",
+  "photo_sha256": "43242e684a58443fbc98e30cb5f2e58244ceb390e52527df0688d1ed06bae70a",
+  "credit": "City College Southampton - Ellis Williams Architects. Reference only. No imagery redistributed.",
+  "era": "Ellis Williams completion photography",
+  "scope": "direct",
+  "observed": "Tall gridded glass foyer to the right of suspended honey panels with a dark wraparound viewing window. Deep slatted canopy on round steel poles. Red entrance paving, short dark bollards and lawn.",
+  "change": "Recess the lower lobby and model overhangs, three tiers of framing, vestibule, canopy and bollards. Split north and west wings by EA height.",
+  "unknown": "Upper plant and rear treatment simplified. Unbuilt oval pavilion in early concept left out.",
+  "face": "south west",
+  "eye": [
+   -312.31,
+   836.377,
+   7.924
+  ],
+  "target": [
+   -292.201,
+   860.396,
+   10.434
+  ],
+  "fov": 71,
+  "design": {
+   "number": "C3320",
+   "style": "hub",
+   "a": [
+    -306.3,
+    861.87
+   ],
+   "b": [
+    -276.28,
+    858.54
+   ],
+   "ground": 4.34
+  }
+ },
+ "way/587470501": {
+  "title": "Aspire",
+  "url": "https://www.ewa.co.uk/portfolio/city-college-southampton",
+  "secondary": "https://api.ewa.co.uk/wp-content/uploads/2017/10/1400_N21_medium.jpg",
+  "image_url": "https://api.ewa.co.uk/wp-content/uploads/2017/10/City-College-Southampton-4-1536x1024.jpg",
+  "photo_sha256": "3f02e01512bf39a1d46b16a599074575cfdd714e2dd1a99300ae4392276d5160",
+  "credit": "City College Southampton - Ellis Williams Architects. Reference only. No imagery redistributed.",
+  "era": "Ellis Williams completion photography",
+  "scope": "direct",
+  "observed": "Sun fins along glazed junction beside the atrium, three dark glazed floors in brown brick with timber panels on the near corner. East tower in white with contrasting brick piers and narrow white spandrel panels. Screen around plant above.",
+  "change": "Distinguish east projecting pavilion from the timber brise soleil on the recessed frontage. Rebuild white stair, stone caps and roof enclosures. Add path bollards.",
+  "unknown": "Rear plant screens inferred from EA outline. Separate yellow block to the south has no mapped ID and is excluded.",
+  "face": "south east",
+  "eye": [
+   -218.39,
+   828.036,
+   7.131
+  ],
+  "target": [
+   -246.24,
+   857.64,
+   10.277
+  ],
+  "fov": 72,
+  "design": {
+   "number": "C3308",
+   "style": "aspire",
+   "a": [
+    -275.55,
+    865.76
+   ],
+   "b": [
+    -245.96,
+    857.23
+   ],
+   "ground": 3.86
+  }
+ },
+ "way/587470503": {
+  "title": "St Mary's",
+  "url": "https://www.ewa.co.uk/portfolio/city-college-southampton",
+  "secondary": "https://api.ewa.co.uk/wp-content/uploads/2017/10/1400_N2_medium.jpg",
+  "image_url": "https://api.ewa.co.uk/wp-content/uploads/2017/10/1400_N33_medium.jpg",
+  "photo_sha256": "518439fff192971496e8fcd93068af7b1fa2169a87549a8bb9ae0b9e38a6d2d5",
+  "credit": "City College Southampton - Ellis Williams Architects. Reference only. No imagery redistributed.",
+  "era": "Ellis Williams completion photography",
+  "scope": "direct",
+  "observed": "South court. Four auditorium round heads with tracery under four triangular roof vents, glazed corridor beneath, taller brick wings with sash openings, roof lantern above west range. Timber edge above lawn, brick planter at corner.",
+  "change": "Rebuild the two unequal ridges, upper hall with glazed oculi and stepped low passage, arched lights over the link, piers and dentil cornice, cupola and raised brick planting bed.",
+  "unknown": "Exact sash restoration and rear passages uncertain. Internal stage omitted. The facing low link is within this lot, distinct from the north Mall.",
+  "face": "north into court",
+  "eye": [
+   -355.439,
+   857.946,
+   7.449
+  ],
+  "target": [
+   -356.225,
+   879.134,
+   11.621
+  ],
+  "fov": 74,
+  "design": {
+   "number": "C3323",
+   "style": "mary",
+   "a": [
+    -338.32,
+    856.9
+   ],
+   "b": [
+    -324.17,
+    856.45
+   ],
+   "ground": 5.5
+  }
+ },
+ "way/587470497": {
+  "title": "Watts",
+  "url": "https://www.ewa.co.uk/portfolio/city-college-southampton",
+  "secondary": "https://api.ewa.co.uk/wp-content/uploads/2017/10/1400_N2_medium.jpg",
+  "image_url": "https://api.ewa.co.uk/wp-content/uploads/2017/10/1400_N47_medium.jpg",
+  "photo_sha256": "92c22ffc65bc0343d5616c84f0ade8c773017dede1fa3f01b0d57ffc2318f1a4",
+  "credit": "City College Southampton - Ellis Williams Architects. Reference only. No imagery redistributed.",
+  "era": "Ellis Williams completion photography",
+  "scope": "direct",
+  "observed": "Tall white curved stair blade, dark blue vertical glass slots, long horizontal windows and projecting white bands with slender sun shades. The white workshop is lower. Black and white top bollards by the walk.",
+  "change": "Keep the original irregular footprint. Add faceted cylindrical stair, projecting glass shaft, separate workshop and north low level. Restore shading screens and dark bollards.",
+  "unknown": "North sheds and hidden door positions inferred. Kerb and planter extents uncertain.",
+  "face": "south east along court",
+  "eye": [
+   -285.056,
+   899.618,
+   6.719
+  ],
+  "target": [
+   -299.81,
+   914.344,
+   11.687
+  ],
+  "fov": 90,
+  "design": {
+   "number": "C3354",
+   "style": "watts",
+   "a": [
+    -347.01,
+    914.61
+   ],
+   "b": [
+    -274.21,
+    910.4
+   ],
+   "ground": 3.71
+  }
+ },
+ "way/587470496": {
+  "title": "The Mall",
+  "url": "https://www.ewa.co.uk/portfolio/city-college-southampton",
+  "secondary": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/41468/19/175742/260111",
+  "image_url": "https://api.ewa.co.uk/wp-content/uploads/2017/10/1400_N47_medium.jpg",
+  "photo_sha256": "92c22ffc65bc0343d5616c84f0ade8c773017dede1fa3f01b0d57ffc2318f1a4",
+  "credit": "City College Southampton - Ellis Williams Architects. Reference only. No imagery redistributed.",
+  "era": "EA and college plan. Adjacent view only.",
+  "scope": "plan",
+  "observed": "Low passage north of original workhouse site, broadening east to meet Watts. The pale end of a low range is partly visible beyond the stair court.",
+  "change": "Keep through link flat with a narrow raised end at Watts. Bright roof strip checked in Esri Wayback edition 41468. Add glazed passage bands and paired door lights on north side.",
+  "unknown": "View does not resolve the extent of the passage. South court photo is a different link.",
+  "face": "from north",
+  "eye": [
+   -352.767,
+   921.658,
+   8.323
+  ],
+  "target": [
+   -351.173,
+   914.613,
+   7.746
+  ],
+  "fov": 84,
+  "design": {
+   "number": "C3341",
+   "style": "mall",
+   "a": [
+    -376.63,
+    909.05
+   ],
+   "b": [
+    -333.98,
+    905.45
+   ],
+   "ground": 4.93
+  }
+ },
+ "way/587470498": {
+  "title": "Spitfire",
+  "url": "https://www.ewa.co.uk/portfolio/city-college-southampton",
+  "secondary": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/41468/19/175742/260113",
+  "image_url": "https://api.ewa.co.uk/wp-content/uploads/2017/10/1400_N47_medium.jpg",
+  "photo_sha256": "92c22ffc65bc0343d5616c84f0ade8c773017dede1fa3f01b0d57ffc2318f1a4",
+  "credit": "City College Southampton - Ellis Williams Architects. Reference only. No imagery redistributed.",
+  "era": "EA and college plan. Workshop end on adjacent range only.",
+  "scope": "plan",
+  "observed": "EA shows a single shallow east-west gable at north east, eaves near 10 m and long ridge near 12.5. West end has a dark raised rooflight in World Imagery 41468, aligned with the raised band on the EA survey. Adjacent workshops documented in metal sheeting.",
+  "change": "Keep the full width of this distinct workshop and form the rooflight and sloping cladding, upper strip glazing, framed shutter openings and downpipes at corners.",
+  "unknown": "Shutter count and position speculative. Small northern extension on Watts belongs to the adjoining study.",
+  "face": "north east",
+  "eye": [
+   -210.032,
+   933.59,
+   25.222
+  ],
+  "target": [
+   -241.41,
+   911.947,
+   9.656
+  ],
+  "fov": 81,
+  "design": {
+   "number": "C3335",
+   "style": "spitfire",
+   "a": [
+    -272.68,
+    892.49
+   ],
+   "b": [
+    -221.54,
+    889.33
+   ],
+   "ground": 3.6
+  }
+ },
+ "way/587470499": {
+  "title": "Palmerston",
+  "url": "https://www.geograph.org.uk/photo/5892786",
+  "secondary": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/1049/19/175742/260115",
+  "image_url": "https://s0.geograph.org.uk/geophotos/05/89/27/5892786_08475324.jpg",
+  "photo_sha256": "64f0d5460d53879a44b62d8d083dee22ef080c2380256f55206d558cb9fcfdae",
+  "credit": "City College Southampton \u00a9 Hugh Venables cc-by-sa/2.0 :: Geograph Britain and Ireland. Reference only. No imagery redistributed.",
+  "era": "College grounds in 2018, EA profile and site plan",
+  "scope": "plan",
+  "observed": "Long range parallel with Grove Street, shallow north-south crown and small southern projection. Older Esri Wayback photography shows a pale deck with repeated small vents along the railway. The yellow City building in this image lies far south of this lot.",
+  "change": "Retain the low entrance extension, add pale wall ribs, dark paired metal windows and two long eaves with matching pale roof sheets.",
+  "unknown": "No front view verified. Opening widths and materials inferred from the rest of the campus.",
+  "face": "south east",
+  "eye": [
+   -163.66,
+   831.361,
+   10.862
+  ],
+  "target": [
+   -194.274,
+   869.423,
+   8.619
+  ],
+  "fov": 63,
+  "design": {
+   "number": "C3325",
+   "style": "palmerston",
+   "a": [
+    -209.17,
+    852.94
+   ],
+   "b": [
+    -201.24,
+    852.06
+   ],
+   "ground": 3.21
+  }
+ }
+}

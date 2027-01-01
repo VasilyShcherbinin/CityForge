@@ -1,0 +1,610 @@
+{
+ "way/656622832": {
+  "title": "City West western court range",
+  "record": 4778,
+  "scope": "plan",
+  "face": "Mapped segment 0 in the local survey frame, see eye and target",
+  "eye": [
+   -2196.448,
+   1554.295,
+   17.696
+  ],
+  "target": [
+   -2206.046,
+   1550.783,
+   15.59
+  ],
+  "fov": 92,
+  "url": "https://www.openstreetmap.org/way/656622832",
+  "secondary": "https://environment.data.gov.uk/tiles/collections/survey/lidar_point_cloud/2024/NaN/SU4010",
+  "author": "Plan via OpenStreetMap contributors. Measurements from Environment Agency, OGL v3.0.",
+  "era": "EA P_13093 on 7 May 2024. Where the fixed profile is available retain it for comparison.",
+  "rights": "No photographs distributed. Environment Agency LiDAR under OGL v3.0. Esri World Imagery and property materials reviewed privately only. No textures or images incorporated.",
+  "outline": [
+   [
+    -2206.92,
+    1540.49
+   ],
+   [
+    -2205.92,
+    1552.27
+   ],
+   [
+    -2205.19,
+    1560.83
+   ],
+   [
+    -2212.31,
+    1561.54
+   ],
+   [
+    -2214.04,
+    1540.92
+   ],
+   [
+    -2206.92,
+    1540.49
+   ]
+  ],
+  "edge": 0,
+  "observed": "Gable runs roughly north. Roof rises in two steps from 17.7 to 18.6 m ODN at mid-length with a lower southern half. Access from inner court.",
+  "change": "Model the measured roof and wall steps on this footprint, with separate recessed panels on the yard-facing side.",
+  "unknown": "The site is subject to proposals for conversion. Window counts, roof lights and present use uncertain.",
+  "context": "https://www.southampton.gov.uk/moderngov/documents/s53052/City%20West%20map.pdf",
+  "aerial_context": [
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175728/260073",
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175729/260073"
+  ]
+ },
+ "way/656622834": {
+  "title": "Eastern wing west of Auto Wheels at City West",
+  "record": 4819,
+  "scope": "direct",
+  "face": "Mapped segment 0 in the local survey frame, see eye and target",
+  "eye": [
+   -2174.137,
+   1533.366,
+   14.638
+  ],
+  "target": [
+   -2182.432,
+   1544.805,
+   15.67
+  ],
+  "fov": 80,
+  "url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/pdf/f7671ea5bef1330a9c8beef25ce3620b.pdf",
+  "secondary": "https://environment.data.gov.uk/tiles/collections/survey/lidar_point_cloud/2024/NaN/SU4010",
+  "author": "Vail Williams, 65 Millbrook Road East, cover photograph on page 1. Digest of the entire PDF.",
+  "era": "EA P_13093 on 7 May 2024. Where the fixed profile is available retain it for comparison.",
+  "rights": "No photographs distributed. Environment Agency LiDAR under OGL v3.0. Esri World Imagery and property materials reviewed privately only. No textures or images incorporated.",
+  "outline": [
+   [
+    -2182.85,
+    1539.11
+   ],
+   [
+    -2179.42,
+    1585.8
+   ],
+   [
+    -2189.94,
+    1586.84
+   ],
+   [
+    -2193.25,
+    1550.88
+   ],
+   [
+    -2200.86,
+    1551.66
+   ],
+   [
+    -2201.75,
+    1540.99
+   ],
+   [
+    -2182.85,
+    1539.11
+   ]
+  ],
+  "edge": 0,
+  "observed": "Vail Williams view of Auto Wheels includes the eastern wall immediately to its left. Broad ochre rendered masonry, blank charcoal gable triangle, white capping, pale gutter on the receding wall, and separate downpipes. The transverse front ridge meets the longer north wing. Its crest steps up twice, near the middle and again at the north.",
+  "change": "Model the measured roof and wall steps on this footprint, with the photographed cream return and dark pediment on the Auto Wheels side.",
+  "unknown": "The flank and return are visible from the car park. Door spacing on the opposite side and conversion-era uses still uncertain.",
+  "context": "https://www.southampton.gov.uk/moderngov/documents/s53052/City%20West%20map.pdf",
+  "aerial_context": [
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175728/260073",
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175729/260073"
+  ],
+  "image_url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/pdf/f7671ea5bef1330a9c8beef25ce3620b.pdf#page=1",
+  "photo_sha256": "9a4177a7d279063dc641c254112aa0140b303a377d34c5c04b656faf76293dd2"
+ },
+ "way/656622833": {
+  "title": "City West northern detached range",
+  "record": 4946,
+  "scope": "plan",
+  "face": "Mapped segment 0 in the local survey frame, see eye and target",
+  "eye": [
+   -2195.014,
+   1580.698,
+   15.38
+  ],
+  "target": [
+   -2202.984,
+   1584.357,
+   16.124
+  ],
+  "fov": 80,
+  "url": "https://www.openstreetmap.org/way/656622833",
+  "secondary": "https://environment.data.gov.uk/tiles/collections/survey/lidar_point_cloud/2024/NaN/SU4010",
+  "author": "Plan via OpenStreetMap contributors. Measurements from Environment Agency, OGL v3.0.",
+  "era": "EA P_13093 on 7 May 2024. Where the fixed profile is available retain it for comparison.",
+  "rights": "No photographs distributed. Environment Agency LiDAR under OGL v3.0. Esri World Imagery and property materials reviewed privately only. No textures or images incorporated.",
+  "outline": [
+   [
+    -2203.46,
+    1579.52
+   ],
+   [
+    -2202.41,
+    1590.18
+   ],
+   [
+    -2209.38,
+    1590.65
+   ],
+   [
+    -2210.43,
+    1580.12
+   ],
+   [
+    -2203.46,
+    1579.52
+   ]
+  ],
+  "edge": 0,
+  "observed": "Detached short range perpendicular to the back boundary with a 19.13 m central ridge. The adjacent court separates this block from the west run.",
+  "change": "Model the measured roof and wall steps on this footprint, with separate recessed panels on the yard-facing side.",
+  "unknown": "Side access and eaves treatment inferred from the opposite range.",
+  "context": "https://www.southampton.gov.uk/moderngov/documents/s53052/City%20West%20map.pdf",
+  "aerial_context": [
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175728/260073"
+  ]
+ },
+ "way/698112083": {
+  "title": "Back range behind Millbrook Road East near The Works",
+  "record": 4880,
+  "scope": "plan",
+  "face": "Mapped segment 3 in the local survey frame, see eye and target",
+  "eye": [
+   -2114.908,
+   1558.078,
+   22.096
+  ],
+  "target": [
+   -2113.534,
+   1565.691,
+   15.625
+  ],
+  "fov": 92,
+  "url": "https://www.openstreetmap.org/way/698112083",
+  "secondary": "https://environment.data.gov.uk/tiles/collections/survey/lidar_point_cloud/2024/NaN/SU4010",
+  "author": "Plan via OpenStreetMap contributors. Measurements from Environment Agency, OGL v3.0.",
+  "era": "EA P_13093 on 7 May 2024. Where the fixed profile is available retain it for comparison.",
+  "rights": "No photographs distributed. Environment Agency LiDAR under OGL v3.0. Esri World Imagery and property materials reviewed privately only. No textures or images incorporated.",
+  "outline": [
+   [
+    -2103.26,
+    1563.01
+   ],
+   [
+    -2101.71,
+    1570.02
+   ],
+   [
+    -2122.98,
+    1575.05
+   ],
+   [
+    -2124.47,
+    1568.12
+   ],
+   [
+    -2103.26,
+    1563.01
+   ]
+  ],
+  "edge": 3,
+  "observed": "Narrow elongated shallow pitch with a high return near the east end from canopy. Last returns follow a ridge at about 17.04 m ODN.",
+  "change": "Model the measured roof and wall steps on this footprint, with separate recessed panels on the yard-facing side.",
+  "unknown": "The southern eaves, access bays and roof finish require a yard photograph.",
+  "context": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/pdf/f7671ea5bef1330a9c8beef25ce3620b.pdf",
+  "aerial_context": [
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175728/260075"
+  ]
+ },
+ "way/698112069": {
+  "title": "Eastern garage under the north tree canopy",
+  "record": 4962,
+  "scope": "plan",
+  "face": "Mapped segment 1 in the local survey frame, see eye and target",
+  "eye": [
+   -2126.161,
+   1589.851,
+   15.43
+  ],
+  "target": [
+   -2134.946,
+   1589.695,
+   14.662
+  ],
+  "fov": 74,
+  "url": "https://www.openstreetmap.org/way/698112069",
+  "secondary": "https://environment.data.gov.uk/tiles/collections/survey/lidar_point_cloud/2024/NaN/SU4010",
+  "author": "Plan via OpenStreetMap contributors. Measurements from Environment Agency, OGL v3.0.",
+  "era": "EA P_13093 on 7 May 2024. Where the fixed profile is available retain it for comparison.",
+  "rights": "No photographs distributed. Environment Agency LiDAR under OGL v3.0. Esri World Imagery and property materials reviewed privately only. No textures or images incorporated.",
+  "outline": [
+   [
+    -2141.59,
+    1586.07
+   ],
+   [
+    -2135.85,
+    1584.6
+   ],
+   [
+    -2133.68,
+    1595.06
+   ],
+   [
+    -2139.45,
+    1596.42
+   ],
+   [
+    -2141.59,
+    1586.07
+   ]
+  ],
+  "edge": 1,
+  "observed": "A line of low returns at the entrance reaches 15.5 m ODN but foliage reaches more than 25 m. The adjacent range has a consistent low roof.",
+  "change": "Model the measured roof and wall steps on this footprint, with separate recessed panels on the yard-facing side.",
+  "unknown": "There are no class 6 building returns inside this parcel in the 2024 sample. Canopy heights are not roof observations. Roof and bays both provisional.",
+  "context": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/pdf/f7671ea5bef1330a9c8beef25ce3620b.pdf",
+  "aerial_context": [
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175728/260074"
+  ]
+ },
+ "way/698112068": {
+  "title": "West garage bank behind Croxley House",
+  "record": 4972,
+  "scope": "plan",
+  "face": "Mapped segment 0 in the local survey frame, see eye and target",
+  "eye": [
+   -2143.15,
+   1591.672,
+   18.087
+  ],
+  "target": [
+   -2147.199,
+   1592.769,
+   14.716
+  ],
+  "fov": 92,
+  "url": "https://www.openstreetmap.org/way/698112068",
+  "secondary": "https://environment.data.gov.uk/tiles/collections/survey/lidar_point_cloud/2024/NaN/SU4010",
+  "author": "Plan via OpenStreetMap contributors. Measurements from Environment Agency, OGL v3.0.",
+  "era": "EA P_13093 on 7 May 2024. Where the fixed profile is available retain it for comparison.",
+  "rights": "No photographs distributed. Environment Agency LiDAR under OGL v3.0. Esri World Imagery and property materials reviewed privately only. No textures or images incorporated.",
+  "outline": [
+   [
+    -2148.3,
+    1587.51
+   ],
+   [
+    -2145.91,
+    1598.15
+   ],
+   [
+    -2151.51,
+    1599.45
+   ],
+   [
+    -2154.05,
+    1588.93
+   ],
+   [
+    -2148.3,
+    1587.51
+   ]
+  ],
+  "edge": 0,
+  "observed": "Horizontal line of returns at 15.66 m ODN across the northern three quarters. Vegetation on the southern corner.",
+  "change": "Model the measured roof and wall steps on this footprint, with separate recessed panels on the yard-facing side.",
+  "unknown": "Garage door count, roof overhang and brick finish inferred from the space available.",
+  "context": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/pdf/f7671ea5bef1330a9c8beef25ce3620b.pdf",
+  "aerial_context": [
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175728/260074"
+  ]
+ },
+ "way/190131446": {
+  "title": "Low gable north of Mountbatten Business Centre",
+  "record": 4234,
+  "scope": "plan",
+  "face": "Mapped segment 0 in the local survey frame, see eye and target",
+  "eye": [
+   -2037.316,
+   1444.044,
+   18.613
+  ],
+  "target": [
+   -2026.296,
+   1436.67,
+   13.38
+  ],
+  "fov": 74,
+  "url": "https://www.openstreetmap.org/way/190131446",
+  "secondary": "https://environment.data.gov.uk/tiles/collections/survey/lidar_point_cloud/2024/NaN/SU4010",
+  "author": "Plan via OpenStreetMap contributors. Measurements from Environment Agency, OGL v3.0.",
+  "era": "EA P_13093 on 7 May 2024. Where the fixed profile is available retain it for comparison.",
+  "rights": "No photographs distributed. Environment Agency LiDAR under OGL v3.0. Esri World Imagery and property materials reviewed privately only. No textures or images incorporated.",
+  "outline": [
+   [
+    -2019.51,
+    1436.23
+   ],
+   [
+    -2030.2,
+    1439.06
+   ],
+   [
+    -2032.88,
+    1429.05
+   ],
+   [
+    -2022.19,
+    1426.21
+   ],
+   [
+    -2019.51,
+    1436.23
+   ]
+  ],
+  "edge": 0,
+  "observed": "An almost square shell, with the central north to south ridge about 14.73 m ODN. High tree returns towards the south wall.",
+  "change": "Model the measured roof and wall steps on this footprint, with separate recessed panels on the yard-facing side.",
+  "unknown": "Brochure shows other buildings on this park. Cannot confidently identify tenant or entry location.",
+  "context": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/e6d463265f8cac97d0305176eb4cc4df-211213%20Mountbatten%20Premium%20Brochure%20%20Final%206.pdf",
+  "aerial_context": [
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175731/260077"
+  ]
+ },
+ "way/1196046229": {
+  "title": "Stepped yard building between Elmfield and Millbrook Road East",
+  "record": 4316,
+  "scope": "plan",
+  "face": "Mapped segment 2 in the local survey frame, see eye and target",
+  "eye": [
+   -2053.391,
+   1476.439,
+   14.136
+  ],
+  "target": [
+   -2056.67,
+   1461.464,
+   13.857
+  ],
+  "fov": 74,
+  "url": "https://www.openstreetmap.org/way/1196046229",
+  "secondary": "https://environment.data.gov.uk/tiles/collections/survey/lidar_point_cloud/2024/NaN/SU4010",
+  "author": "Plan via OpenStreetMap contributors. Measurements from Environment Agency, OGL v3.0.",
+  "era": "EA P_13093 on 7 May 2024. Where the fixed profile is available retain it for comparison.",
+  "rights": "No photographs distributed. Environment Agency LiDAR under OGL v3.0. Esri World Imagery and property materials reviewed privately only. No textures or images incorporated.",
+  "outline": [
+   [
+    -2066.82,
+    1454.92
+   ],
+   [
+    -2050.02,
+    1451.29
+   ],
+   [
+    -2047.74,
+    1461.79
+   ],
+   [
+    -2064.54,
+    1465.41
+   ],
+   [
+    -2066.82,
+    1454.92
+   ]
+  ],
+  "edge": 2,
+  "observed": "Long low strip on road side around 14.2 m ODN. Much higher near-parallel slope beyond reaches 15.95 m. Sparse tall points around the east edge.",
+  "change": "Model the measured roof and wall steps on this footprint, with a lower north porch and taller southern shed.",
+  "unknown": "Imagery of the yard appears to predate part of the structure. Duration, present use and shutter count unknown.",
+  "context": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/e6d463265f8cac97d0305176eb4cc4df-211213%20Mountbatten%20Premium%20Brochure%20%20Final%206.pdf",
+  "aerial_context": [
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175730/260076",
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175731/260076"
+  ]
+ },
+ "way/693100220": {
+  "title": "Three rear garage plots along Waverley Road",
+  "record": 4338,
+  "scope": "plan",
+  "face": "Mapped segment 1 in the local survey frame, see eye and target",
+  "eye": [
+   -2185.216,
+   1477.883,
+   12.954
+  ],
+  "target": [
+   -2188.792,
+   1466.812,
+   11.89
+  ],
+  "fov": 74,
+  "url": "https://www.openstreetmap.org/way/693100220",
+  "secondary": "https://environment.data.gov.uk/tiles/collections/survey/lidar_point_cloud/2024/NaN/SU4010",
+  "author": "Plan via OpenStreetMap contributors. Measurements from Environment Agency, OGL v3.0.",
+  "era": "EA P_13093 on 7 May 2024. Where the fixed profile is available retain it for comparison.",
+  "rights": "No photographs distributed. Environment Agency LiDAR under OGL v3.0. Esri World Imagery and property materials reviewed privately only. No textures or images incorporated.",
+  "outline": [
+   [
+    -2183.8,
+    1459.51
+   ],
+   [
+    -2182.51,
+    1465.49
+   ],
+   [
+    -2195.58,
+    1468.24
+   ],
+   [
+    -2196.64,
+    1462.19
+   ],
+   [
+    -2191.93,
+    1461.2
+   ],
+   [
+    -2188.11,
+    1460.4
+   ],
+   [
+    -2183.8,
+    1459.51
+   ]
+  ],
+  "edge": 1,
+  "observed": "Return parallel to the north garden walls. Flat covering at 12.93 m ODN, three varying parcel divisions on the opposite edge.",
+  "change": "Model the measured roof and wall steps on this footprint, with separate recessed panels on the yard-facing side.",
+  "unknown": "The door count is derived from plot lines. Foliage obscures the southern return.",
+  "aerial_context": [
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175730/260073"
+  ]
+ },
+ "way/693100219": {
+  "title": "Four rear garage plots off Hewitts Road",
+  "record": 4414,
+  "scope": "plan",
+  "face": "Mapped segment 6 in the local survey frame, see eye and target",
+  "eye": [
+   -2181.194,
+   1466.97,
+   13.115
+  ],
+  "target": [
+   -2178.572,
+   1477.914,
+   11.92
+  ],
+  "fov": 74,
+  "url": "https://www.openstreetmap.org/way/693100219",
+  "secondary": "https://environment.data.gov.uk/tiles/collections/survey/lidar_point_cloud/2024/NaN/SU4010",
+  "author": "Plan via OpenStreetMap contributors. Measurements from Environment Agency, OGL v3.0.",
+  "era": "EA P_13093 on 7 May 2024. Where the fixed profile is available retain it for comparison.",
+  "rights": "No photographs distributed. Environment Agency LiDAR under OGL v3.0. Esri World Imagery and property materials reviewed privately only. No textures or images incorporated.",
+  "outline": [
+   [
+    -2170.65,
+    1476.24
+   ],
+   [
+    -2169.28,
+    1482.3
+   ],
+   [
+    -2173.23,
+    1483.16
+   ],
+   [
+    -2177.01,
+    1483.99
+   ],
+   [
+    -2180.77,
+    1484.82
+   ],
+   [
+    -2184.8,
+    1485.7
+   ],
+   [
+    -2186.12,
+    1479.51
+   ],
+   [
+    -2170.65,
+    1476.24
+   ]
+  ],
+  "edge": 6,
+  "observed": "Longer range across the service court, four short segments on the back wall. Uniform roof close to 13.05 m ODN.",
+  "change": "Model the measured roof and wall steps on this footprint, with separate recessed panels on the yard-facing side.",
+  "unknown": "Gate furniture, bay widths and door direction need a clear view from the access lane.",
+  "aerial_context": [
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175730/260073",
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175730/260074"
+  ]
+ },
+ "way/692992484": {
+  "title": "Gabled building beside the railway at Saxon Road",
+  "record": 4044,
+  "scope": "plan",
+  "face": "Mapped segment 0 in the local survey frame, see eye and target",
+  "eye": [
+   -2129.397,
+   1323.101,
+   9.492
+  ],
+  "target": [
+   -2130.54,
+   1335.025,
+   10.759
+  ],
+  "fov": 74,
+  "url": "https://www.openstreetmap.org/way/692992484",
+  "secondary": "https://environment.data.gov.uk/tiles/collections/survey/lidar_point_cloud/2024/NaN/SU4010",
+  "author": "Plan via OpenStreetMap contributors. Measurements from Environment Agency, OGL v3.0.",
+  "era": "EA P_13093 on 7 May 2024. Where the fixed profile is available retain it for comparison.",
+  "rights": "No photographs distributed. Environment Agency LiDAR under OGL v3.0. Esri World Imagery and property materials reviewed privately only. No textures or images incorporated.",
+  "outline": [
+   [
+    -2134.81,
+    1334.96
+   ],
+   [
+    -2126.3,
+    1335.09
+   ],
+   [
+    -2126.45,
+    1344.57
+   ],
+   [
+    -2134.95,
+    1344.43
+   ],
+   [
+    -2134.81,
+    1334.96
+   ]
+  ],
+  "edge": 0,
+  "observed": "Paired slopes stand above the railway, with the ridge near 14.23 m ODN in a gap between trees. Higher outermost returns belong to vegetation.",
+  "change": "Model the measured roof and wall steps on this footprint, with a pitched end, side windows and a pointed verge.",
+  "unknown": "The yard is shaded by trees. Brickwork, side windows and entry location are not identifiable.",
+  "aerial_context": [
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175733/260074",
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175733/260075"
+  ]
+ }
+}

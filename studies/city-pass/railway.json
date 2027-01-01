@@ -1,0 +1,168 @@
+{
+ "way/1452334280": {
+  "title": "Southampton Central - south entrance",
+  "url": "https://threeriversrail.com/stations/southampton-central/",
+  "secondary": "https://s0.geograph.org.uk/geophotos/03/89/83/3898303_d34f3a2b.jpg",
+  "era": "Three Rivers Rail and November 2013 street photograph",
+  "credit": "Southampton Central - Three Rivers Rail",
+  "sha256": "ca78aae9a02730b0b067715ee7cb8f5b8820dfd1be3ef04d773e37cb409d4bb3",
+  "image_url": "https://threeriversrail.com/wp-content/uploads/2019/02/SouthamptonCentral.jpg",
+  "scope": "direct",
+  "face": "Southeast",
+  "eye": [
+   -1654.743,
+   1283.816,
+   5.052
+  ],
+  "target": [
+   -1668.986,
+   1293.609,
+   5.617
+  ],
+  "fov": 79,
+  "observed": "Curving white corner, grey base, strip steel casements and inset doors with a three-step approach. Mustard roof edge and bronze name letters over a cream canopy with diagonal stays. Blue railings and upright information totem. EA survey spans 970 samples, median 7.96 m ODN.",
+  "change": "Group stepped hall, long wings, rounded entrance canopy and information board. Fit the high plate above the rear of the hall.",
+  "unknown": "Strip glazing behind the ticket hall estimated. Later bus stands and rail interchange works outside footprint omitted.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    -1713.85,
+    1295.54
+   ],
+   "b": [
+    -1665.46,
+    1291.48
+   ],
+   "number": "C3958",
+   "style": "south",
+   "ridge": 10.984,
+   "ground": 3.09
+  },
+  "approach": "https://s0.geograph.org.uk/geophotos/03/07/74/3077438_e47917af.jpg"
+ },
+ "way/1452334286": {
+  "title": "Southampton Central - platform 1 annex",
+  "url": "https://www.chiark.greenend.org.uk/~owend/I/R/stnpages/southamptoncentral.html",
+  "secondary": "https://www.inputgroup.co.uk/uploads/images/_1200x630_crop_center-center_82_none/Southampton-Central-Station-Input-Group-Platform-Canopy.jpg",
+  "era": "Archival platform photograph, undated",
+  "credit": "Southampton Central",
+  "sha256": "f61f0ca12979d486ebe964df6f057df7f72433466b45e2214f5db6c4d91bc235",
+  "image_url": "https://www.chiark.greenend.org.uk/~owend/I/R/stnpages/southamptoncentral1concessions.jpg",
+  "scope": "plan",
+  "face": "South",
+  "eye": [
+   -1633.934,
+   1325.296,
+   4.502
+  ],
+  "target": [
+   -1627.474,
+   1338.755,
+   5.153
+  ],
+  "fov": 79,
+  "observed": "Platform shops beneath station cover. Photograph shows blue WHSmith return, contrasting yellow food counter further along platform 1, white columns with coloured bases, lighting strip and bay number plate. EA survey spans 79 samples, median 7.24 m ODN.",
+  "change": "Model low gallery below the main station canopy within both original outlines, including paired concessions and hanging direction sign.",
+  "unknown": "Exact shop boundaries, identity of individual tenants at survey date and projection beneath canopy uncertain. Photograph establishes the platform row but not an exact title boundary.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    -1641.22,
+    1339.86
+   ],
+   "b": [
+    -1614.12,
+    1337.2
+   ],
+   "number": "C4051",
+   "style": "shop",
+   "ridge": 7.251,
+   "ground": 3.14
+  }
+ },
+ "way/1452334288": {
+  "title": "Overline House and north entrance",
+  "url": "https://www.novaloca.com/office-space/to-let/southampton/blechynden-terrance/232368",
+  "secondary": "https://s0.geograph.org.uk/geophotos/04/98/36/4983696_42448d22.jpg",
+  "era": "Novaloca undated office listing and June 2016 exterior",
+  "credit": "Overline House Blechynden Terrace, Southampton, SO15 1GW - Novaloca.com",
+  "sha256": "b3af0b2f1ecc6b6455e9d126a25e6d3255f7ffb2848459c6470f9c12d669d98d",
+  "image_url": "https://cdn.novaloca.com/imgs/xl_12018_104030_04405587-4bdc-4dea-8606-233617a47966.jpg",
+  "scope": "direct",
+  "face": "North",
+  "eye": [
+   -1554.55,
+   1388.665,
+   6.582
+  ],
+  "target": [
+   -1584.718,
+   1352.928,
+   11.462
+  ],
+  "fov": 79,
+  "observed": "Four courses of dark ribbon glazing separated by pale vertically ribbed cladding over a dark brick plinth. Tall navy stair core with horizontal slits above office entrance and projecting canopy. Low adjacent station hall. Blue station signs, seats and yellow-footed canopy posts on platform side. EA survey spans 1497 samples, median 19.30 m ODN.",
+  "change": "Restore low platform and ticket hall wings. Preserve upper ribbon windows, step the stair slab up and model canopy and platform equipment.",
+  "unknown": "Internal concourse geometry and bike racks omitted. Shared roof continues over the separately registered platform annex.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    -1613.53,
+    1343.66
+   ],
+   "b": [
+    -1548.17,
+    1336.46
+   ],
+   "number": "C4080",
+   "style": "north",
+   "ridge": 23.073,
+   "ground": 3.56
+  },
+  "platform": "https://www.inputgroup.co.uk/uploads/images/_1200x630_crop_center-center_82_none/Southampton-Central-Station-Input-Group-Platform-Canopy.jpg",
+  "station_hall": "https://s0.geograph.org.uk/geophotos/03/31/11/3311170_d5b939db.jpg",
+  "previous": "https://commons.wikimedia.org/?curid=156726382"
+ },
+ "way/58951144": {
+  "title": "Nelson Gate - northern high rise and wing",
+  "url": "https://modernmooch.com/2026/05/10/nelson-gate-southampton/",
+  "secondary": "https://modernmooch.com/wp-content/uploads/2026/05/p1100439.jpg",
+  "era": "Photographs published in May 2026. Built form only.",
+  "credit": "Nelson Gate \u2013 Southampton \u2013 Modern Mooch",
+  "sha256": "307197e58b74b751e0a1ee32381896307621a93e999fe3c721570af5caebead4",
+  "image_url": "https://modernmooch.com/wp-content/uploads/2026/05/p1100438.jpg",
+  "scope": "direct",
+  "face": "South",
+  "eye": [
+   -1698.093,
+   1350.915,
+   5.322
+  ],
+  "target": [
+   -1674.71,
+   1417.3,
+   29.735
+  ],
+  "fov": 79,
+  "observed": "Dark continuous recesses below ribbed pale fascia bands. Projecting stair core shows one narrow column of black openings with a grille at top. Roof frame on left. Five-storey lower wing with smaller divisions. Blue rails by sheltered walk. EA survey spans 809 samples, median 55.87 m ODN.",
+  "change": "Use the previous survey roof plates for the tall and low wings, express projecting concrete core and separate ribbons and add the recessed sheltered walk.",
+  "unknown": "Ground service openings and rear wing joinery estimated. Architectural renderings of the proposed redevelopment not used.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    -1677.03,
+    1399.36
+   ],
+   "b": [
+    -1641.84,
+    1399.26
+   ],
+   "number": "C4197",
+   "style": "gate",
+   "ridge": 62.816,
+   "ground": 3.57
+  },
+  "walkway": "https://modernmooch.com/wp-content/uploads/2026/05/p1100449.jpg",
+  "previous": "https://ewa.co.uk/portfolio/nelson-gate-southampton-3"
+ }
+}

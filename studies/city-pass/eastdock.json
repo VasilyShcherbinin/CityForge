@@ -1,0 +1,634 @@
+{
+  "way/1043468564": {
+    "title": "Dock Gate 4, Central Road",
+    "unit": "1272",
+    "scope": "direct",
+    "face": "Central Road",
+    "secondary": "https://www.openstreetmap.org/way/1043468564",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Street views compared with EA 7 May 2024, Vantor 20250502 and OS OpenMap Local 2026-10.",
+    "anchor": "5050004",
+    "reference": "5050004",
+    "url": "https://www.geograph.org.uk/photo/5050004",
+    "image_url": "https://s0.geograph.org.uk/geophotos/05/05/00/5050004_4c56fd89.jpg",
+    "author": "Southampton Docks Gate 4 \u00a9 David Dixon cc-by-sa/2.0 :: Geograph Britain and Ireland CC BY-SA 2.0",
+    "photo_sha256": "5e32c0ce552bf5f7fb241d493a84af487d80cccc3f9e795a7d6561996011fcf2",
+    "additional": [
+      {
+        "reference": "t130053-87879",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-155686.56495304935%2C6602964.027911124&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87879/130053",
+        "author": "Vantor via Esri World Imagery",
+        "photo_sha256": "43a4563b1a169fe5db64e9aa9f73983f92340a41d0580b3464889d90bf29bfb4",
+        "source": {
+          "OBJECTID": 2024103,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130053.60244814723,
+          87879.81830452412
+        ]
+      }
+    ],
+    "front": 3,
+    "height": 3.1,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4210_P_13093_20240507_20240507.laz"
+      ],
+      "n": 76,
+      "classes": {
+        "4": 7,
+        "5": 69
+      },
+      "odn_q05_q50_q95_m": [
+        4.38,
+        7.09,
+        7.14
+      ]
+    },
+    "observed": "Geograph 5050004 faces the narrow middle kiosk between two traffic islands, with a smaller second booth across the lane. Pale base and sign frame, blue corners, a wide dark pane, a black welcome board, two yellow marker faces and an avenue of trees behind. EA front last returns around 0.4 m at the base, up to 4.05 m on the sign, 3.06 to 3.09 m across the cabin roof.",
+    "change": "Step the glazed end back on its plinth, rebuild the blue frames, flat top, pale rails and high board with short welcome lettering. Keep low marker faces inside the existing island. No unrelated second booth, traffic barriers or road paint added.",
+    "unknown": "Electronic message and smaller sign detail date to that photograph. Side service windows and rear arrangement inferred.",
+    "eye": [
+      -568.155,
+      98.204,
+      5.81
+    ],
+    "target": [
+      -566.042,
+      88.232,
+      6.075
+    ],
+    "fov": 52,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00c2\u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C1272",
+        "street": "Central Road",
+        "area_m2": 21.874,
+        "overlap_m2": 0.0,
+        "fraction": 0.0,
+        "nearest_m": 31.236,
+        "nearest_record": [
+          "SU_ImportantBuilding.shp",
+          17494
+        ],
+        "matches": []
+      }
+    }
+  },
+  "way/516801773": {
+    "title": "Tapered outbuilding beside Ocean Cruise Terminal, Cunard Road",
+    "unit": "80",
+    "scope": "direct",
+    "face": "Cunard Road",
+    "secondary": "https://www.openstreetmap.org/way/516801773",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Street views compared with EA 7 May 2024, Vantor 20250502 and OS OpenMap Local 2026-10.",
+    "anchor": "DT2",
+    "reference": "DT2",
+    "url": "https://commons.wikimedia.org/wiki/File:Southampton_Docks_-_geograph.org.uk_-_6299254.jpg",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Southampton_Docks_-_geograph.org.uk_-_6299254.jpg",
+    "author": "Wikimedia Commons, see original image credit",
+    "photo_sha256": "6e7554798340bbfd749a2fe3f6ebea21a5e8008590d0f8a390482591c949d949",
+    "additional": [
+      {
+        "reference": "5856109",
+        "url": "https://www.geograph.org.uk/photo/5856109",
+        "image_url": "https://s0.geograph.org.uk/geophotos/05/85/61/5856109_26658e7d.jpg",
+        "author": "Ocean Cruise Terminal, Southampton \u00a9 Chris Allen :: Geograph Britain and Ireland CC BY-SA 2.0",
+        "photo_sha256": "69722ed4be60f6c729b47a2b9e8857ad564cacd814eed04632a92fe5d4374a06"
+      },
+      {
+        "reference": "3057971",
+        "url": "https://www.geograph.org.uk/photo/3057971",
+        "image_url": "https://s0.geograph.org.uk/geophotos/03/05/79/3057971_758847d0.jpg",
+        "author": "Ocean Cruise Terminal, Southampton \u00a9 Terry Robinson :: Geograph Britain and Ireland CC BY-SA 2.0",
+        "photo_sha256": "8e3a42f0a0497428ad9fbfeb50ff132303c2e9121bf6dd4b889a5a4049c00095"
+      },
+      {
+        "reference": "t130052-87885",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-155917.21983728008%2C6602153.793226914&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87885/130052",
+        "author": "Vantor via Esri World Imagery",
+        "photo_sha256": "4008aac39178d24abd0d28e0e0fd3f3c00b3a085d07ad755282ed1c9d273b223",
+        "source": {
+          "OBJECTID": 2024103,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130052.093657909,
+          87885.11831881292
+        ]
+      }
+    ],
+    "front": 0,
+    "height": 6.589,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4210_P_13093_20240507_20240507.laz"
+      ],
+      "n": 2005,
+      "classes": {
+        "1": 115,
+        "2": 5,
+        "3": 2,
+        "4": 7,
+        "5": 86,
+        "6": 1790
+      },
+      "odn_q05_q50_q95_m": [
+        7.83,
+        9.44,
+        12.96
+      ]
+    },
+    "observed": "Geograph 6299254 from the ship shows the light roof narrowing towards the curved road, longitudinal joint lines, shallow eaves and a separate round-topped passage entering on the ship side. The water view in 5856109 shows the long falling grey fascia, low silvery walls and the much taller glazed arch of the terminal behind. Vantor confirms the wedge beside the berth. EA profile inside the wedge away from the passage is 3.800 + 0.1037 times local x metres above the 3.8 m datum. A strip to 9 m above datum appears along the quay side.",
+    "change": "Replace the flat extrusion with a surveyed single slope clipped to all four surveyed edges, joints, flashing, ribbed walls, gutter and downslope eave. Form a short separate barrel-vaulted roof over the higher east strip inside this footprint only. Preserve the adjoining terminal and traffic lane.",
+    "unknown": "Roof returns unreliable near the join. The larger terminal is context in 3057971, not the subject. No extension over adjacent quay. Small wall openings and framing positions behind vehicles inferred.",
+    "eye": [
+      -689.902,
+      -456.836,
+      20.67
+    ],
+    "target": [
+      -706.177,
+      -427.13,
+      7.531
+    ],
+    "fov": 66,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00c2\u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C0080",
+        "street": "Cunard Road",
+        "area_m2": 531.248,
+        "overlap_m2": 505.454,
+        "fraction": 0.95145,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_ImportantBuilding.shp",
+          17458
+        ],
+        "matches": [
+          [
+            "SU_ImportantBuilding.shp",
+            17458,
+            505.454
+          ],
+          [
+            "SU_Building.shp",
+            727074,
+            505.454
+          ]
+        ]
+      }
+    }
+  },
+  "way/792967993": {
+    "title": "White-roofed shelter at the end of the eastern dock apron",
+    "unit": "58",
+    "scope": "plan",
+    "face": "Unnamed service",
+    "secondary": "https://www.openstreetmap.org/way/792967993",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Street views compared with EA 7 May 2024, Vantor 20250502 and OS OpenMap Local 2026-10.",
+    "anchor": "t130057-87885",
+    "reference": "t130057-87885",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-155150.00684236357%2C6602132.3683240805&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+    "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87885/130057",
+    "author": "Vantor via Esri World Imagery",
+    "photo_sha256": "ee1a05b0ad68e13768cd75c0a255e75176333db3ff96dc1b8ebe6ecc21b12465",
+    "source": {
+      "OBJECTID": 2024103,
+      "SRC_DATE": 20250502,
+      "SRC_RES": 0.5,
+      "SRC_ACC": 8.47,
+      "SRC_DESC": "WV02",
+      "MinMapLevel": 12,
+      "MaxMapLevel": 19,
+      "NICE_NAME": "Vivid Advanced",
+      "DrawOrder": 80,
+      "SRC_DATE2": 1746144000000,
+      "NICE_DESC": "Vantor",
+      "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+      "ReleaseName": "Raster Basemaps 2025.R07"
+    },
+    "anchor_tiles": [
+      130057.11225303318,
+      87885.25846622128
+    ],
+    "additional": [
+      {
+        "reference": "1811428",
+        "url": "https://www.geograph.org.uk/photo/1811428",
+        "image_url": "https://s0.geograph.org.uk/geophotos/01/81/14/1811428_32eb623b.jpg",
+        "author": "Southampton Docks, Berth 35 \u00a9 Mike Faherty cc-by-sa/2.0 :: Geograph Britain and Ireland CC BY-SA 2.0",
+        "photo_sha256": "db2718c4e3bf518d32fbd15943fa362348c75509be1e3ccd6d7ddd36122c8dc1"
+      }
+    ],
+    "front": 1,
+    "height": 4.079,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4210_P_13093_20240507_20240507.laz"
+      ],
+      "n": 525,
+      "classes": {
+        "1": 12,
+        "2": 110,
+        "3": 19,
+        "4": 149,
+        "5": 118,
+        "6": 117
+      },
+      "odn_q05_q50_q95_m": [
+        3.52,
+        4.95,
+        6.17
+      ]
+    },
+    "observed": "The Vantor image shows a bright white rectangle beside the waterside platform. OS still maps a similar area. The earlier raster records a ridge across the narrower dimension, with a shallow pitch and crest at about 4.08 m above grade. May 2024 last returns mostly reach ground in the middle, with elevated returns around the perimeter. The general quay image shows the apron context only.",
+    "change": "Use the later white roof and earlier raster profile for a light enclosure with a framed opening and narrow edge posts. Keep the roof on the original surveyed outline.",
+    "unknown": "The interior ground returns could record a different temporary installation or a gap in coverage. No reliable photograph of the front or proof of permanence. Keep provisional.",
+    "eye": [
+      -231.716,
+      -453.382,
+      8.221
+    ],
+    "target": [
+      -223.159,
+      -437.104,
+      5.812
+    ],
+    "fov": 61,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00c2\u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C0058",
+        "street": "Unnamed service",
+        "area_m2": 104.176,
+        "overlap_m2": 95.789,
+        "fraction": 0.91949,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          724774
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            724774,
+            95.789
+          ],
+          [
+            "SU_ImportantBuilding.shp",
+            17549,
+            95.789
+          ]
+        ]
+      }
+    }
+  },
+  "way/792967994": {
+    "title": "Brazil Road office at the curve by Ocean Road",
+    "unit": "372",
+    "scope": "plan",
+    "face": "Ocean Road",
+    "secondary": "https://www.openstreetmap.org/way/792967994",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Street views compared with EA 7 May 2024, Vantor 20250502 and OS OpenMap Local 2026-10.",
+    "anchor": "t130054-87883",
+    "reference": "t130054-87883",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-155505.2452489166%2C6602328.002973731&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+    "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87883/130054",
+    "author": "Vantor via Esri World Imagery",
+    "photo_sha256": "9f64e94a4963839723bd85567a178c7cf8b170e508db91b5b197cb427626639c",
+    "source": {
+      "OBJECTID": 2024103,
+      "SRC_DATE": 20250502,
+      "SRC_RES": 0.5,
+      "SRC_ACC": 8.47,
+      "SRC_DESC": "WV02",
+      "MinMapLevel": 12,
+      "MaxMapLevel": 19,
+      "NICE_NAME": "Vivid Advanced",
+      "DrawOrder": 80,
+      "SRC_DATE2": 1746144000000,
+      "NICE_DESC": "Vantor",
+      "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+      "ReleaseName": "Raster Basemaps 2025.R07"
+    },
+    "anchor_tiles": [
+      130054.78852057966,
+      87883.97875497374
+    ],
+    "additional": [
+      {
+        "reference": "2117551",
+        "url": "https://www.geograph.org.uk/photo/2117551",
+        "image_url": "https://s0.geograph.org.uk/geophotos/02/11/75/2117551_5b806c73.jpg",
+        "author": "Car handling area Eastern Dock \u00a9 ben hollier :: Geograph Britain and Ireland CC BY-SA 2.0",
+        "photo_sha256": "0e1737d7afa2caafb1aee6d070c04c5df5b185cc47c2e03fc4b0f7280f322ea3"
+      }
+    ],
+    "front": 2,
+    "height": 3.39,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4210_P_13093_20240507_20240507.laz"
+      ],
+      "n": 664,
+      "classes": {
+        "2": 23,
+        "3": 3,
+        "4": 8,
+        "6": 630
+      },
+      "odn_q05_q50_q95_m": [
+        5.26,
+        7.44,
+        7.49
+      ]
+    },
+    "observed": "Vantor shows the northern of two low dark roof rectangles, with a narrow yard and vehicles to the east and the bend just beyond its north end. OSM tags this specific site as an office on Brazil Road. May 2024 returns indicate a level single storey. The Geograph view records modular buildings elsewhere on the dock apron.",
+    "change": "Retain this office footprint with dark membrane roof, set-back kerb, jointed metal faces, deep windows and an entrance looking into the yard. Leave the space to the southern office intact.",
+    "unknown": "Fenestration, entrance position and trim colour inferred. No identifiable street image of this unit.",
+    "eye": [
+      -425.513,
+      -312.317,
+      9.866
+    ],
+    "target": [
+      -445.625,
+      -314.243,
+      6.0
+    ],
+    "fov": 62,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00c2\u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C0372",
+        "street": "Ocean Road",
+        "area_m2": 116.077,
+        "overlap_m2": 100.939,
+        "fraction": 0.86959,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          727081
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            727081,
+            100.939
+          ],
+          [
+            "SU_ImportantBuilding.shp",
+            17516,
+            100.939
+          ]
+        ]
+      }
+    }
+  },
+  "way/605829223": {
+    "title": "Short shed beside the curved track north of Brazil Road",
+    "unit": "463",
+    "scope": "plan",
+    "face": "Central Road",
+    "secondary": "https://www.openstreetmap.org/way/605829223",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Street views compared with EA 7 May 2024, Vantor 20250502 and OS OpenMap Local 2026-10.",
+    "anchor": "t130054-87883",
+    "reference": "t130054-87883",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-155514.57511539315%2C6602385.5304445345&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+    "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87883/130054",
+    "author": "Vantor via Esri World Imagery",
+    "photo_sha256": "9f64e94a4963839723bd85567a178c7cf8b170e508db91b5b197cb427626639c",
+    "source": {
+      "OBJECTID": 2024103,
+      "SRC_DATE": 20250502,
+      "SRC_RES": 0.5,
+      "SRC_ACC": 8.47,
+      "SRC_DESC": "WV02",
+      "MinMapLevel": 12,
+      "MaxMapLevel": 19,
+      "NICE_NAME": "Vivid Advanced",
+      "DrawOrder": 80,
+      "SRC_DATE2": 1746144000000,
+      "NICE_DESC": "Vantor",
+      "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+      "ReleaseName": "Raster Basemaps 2025.R07"
+    },
+    "anchor_tiles": [
+      130054.72749082297,
+      87883.60244867236
+    ],
+    "additional": [
+      {
+        "reference": "2117551",
+        "url": "https://www.geograph.org.uk/photo/2117551",
+        "image_url": "https://s0.geograph.org.uk/geophotos/02/11/75/2117551_5b806c73.jpg",
+        "author": "Car handling area Eastern Dock \u00a9 ben hollier :: Geograph Britain and Ireland CC BY-SA 2.0",
+        "photo_sha256": "0e1737d7afa2caafb1aee6d070c04c5df5b185cc47c2e03fc4b0f7280f322ea3"
+      }
+    ],
+    "front": 1,
+    "height": 6.439,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4210_P_13093_20240507_20240507.laz"
+      ],
+      "n": 440,
+      "classes": {
+        "1": 17,
+        "2": 8,
+        "3": 2,
+        "4": 11,
+        "6": 402
+      },
+      "odn_q05_q50_q95_m": [
+        6.02,
+        9.84,
+        10.25
+      ]
+    },
+    "observed": "Vantor shows a bright rectangular roof with a transverse change in tone, a dark track on the west, and shipping containers on either side. EA shows most of the roof near 6.1 m above grade, with a shallow ridge about 6.44 m above datum across the short axis and lower returns at the back. Geograph 2117551 gives cladding and yard context only.",
+    "change": "Model a short higher profiled metal shed, divided roofing, shadowed end door and lower band. Keep adjacent containers, tracks and road outside this treatment.",
+    "unknown": "Wall colour and shutter treatment inferred from shed proportions and local context. The occupant and opening layout remain unknown.",
+    "eye": [
+      -460.156,
+      -296.573,
+      10.767
+    ],
+    "target": [
+      -454.495,
+      -279.05,
+      6.837
+    ],
+    "fov": 62,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00c2\u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C0463",
+        "street": "Central Road",
+        "area_m2": 81.894,
+        "overlap_m2": 71.498,
+        "fraction": 0.87305,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_ImportantBuilding.shp",
+          17513
+        ],
+        "matches": [
+          [
+            "SU_ImportantBuilding.shp",
+            17513,
+            71.498
+          ],
+          [
+            "SU_Building.shp",
+            727084,
+            71.498
+          ]
+        ]
+      }
+    }
+  },
+  "way/1340598888": {
+    "title": "Detached plant enclosure on the Old Road apron",
+    "unit": "1290",
+    "scope": "plan",
+    "face": "Old Road",
+    "secondary": "https://www.openstreetmap.org/way/1340598888",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Street views compared with EA 7 May 2024, Vantor 20250502 and OS OpenMap Local 2026-10.",
+    "anchor": "t130054-87879",
+    "reference": "t130054-87879",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-155492.0236539345%2C6602975.8919315515&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+    "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87879/130054",
+    "author": "Vantor via Esri World Imagery",
+    "photo_sha256": "6ca3937468d02e18d0253ace5ce1574dfb0a748b3e028cb6cfa20ed02e971184",
+    "source": {
+      "OBJECTID": 2024103,
+      "SRC_DATE": 20250502,
+      "SRC_RES": 0.5,
+      "SRC_ACC": 8.47,
+      "SRC_DESC": "WV02",
+      "MinMapLevel": 12,
+      "MaxMapLevel": 19,
+      "NICE_NAME": "Vivid Advanced",
+      "DrawOrder": 80,
+      "SRC_DATE2": 1746144000000,
+      "NICE_DESC": "Vantor",
+      "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+      "ReleaseName": "Raster Basemaps 2025.R07"
+    },
+    "anchor_tiles": [
+      130054.87500742562,
+      87879.7406980244
+    ],
+    "additional": [
+      {
+        "reference": "4133319",
+        "url": "https://www.geograph.org.uk/photo/4133319",
+        "image_url": "https://s0.geograph.org.uk/geophotos/04/13/33/4133319_fcf2a03a.jpg",
+        "author": "Southampton Dock Gate 4 \u00a9 Hugh Venables :: Geograph Britain and Ireland CC BY-SA 2.0",
+        "photo_sha256": "3dc538387f86845a6bdb2e727f422934cb8853fdf4d9b18d5129b3f81e9f863c"
+      }
+    ],
+    "front": 0,
+    "height": 3.55,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4210_P_13093_20240507_20240507.laz"
+      ],
+      "n": 342,
+      "classes": {
+        "1": 3,
+        "2": 29,
+        "3": 5,
+        "4": 25,
+        "6": 280
+      },
+      "odn_q05_q50_q95_m": [
+        3.79,
+        7.3,
+        7.53
+      ]
+    },
+    "observed": "A dark low roof is visible in the paved area near the isolated trees in Vantor. The 2024 cloud shows a flat top at roughly 3.55 m above datum across most of the enclosure, with ground returns at two edges. The newer OS plan does not confirm a permanent building. Geograph 4133319 records the adjacent tree-lined approach only.",
+    "change": "Fit a single-storey dark roof and restrained panelled enclosure to the measured top. Model the two narrow lower strips as the base apron instead of raising them to the same height.",
+    "unknown": "Possible temporary or moved unit. Exact role, edge treatment, panels and door placement unconfirmed. Hold until a clear current photograph is found.",
+    "eye": [
+      -460.57,
+      91.379,
+      10.451
+    ],
+    "target": [
+      -443.662,
+      94.599,
+      5.76
+    ],
+    "fov": 65,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00c2\u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C1290",
+        "street": "Old Road",
+        "area_m2": 90.223,
+        "overlap_m2": 0.0,
+        "fraction": 0.0,
+        "nearest_m": 27.148,
+        "nearest_record": [
+          "SU_ImportantBuilding.shp",
+          17511
+        ],
+        "matches": []
+      }
+    }
+  }
+}

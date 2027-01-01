@@ -1,0 +1,612 @@
+{
+ "way/184122074": {
+  "title": "Chamfered plot south of the motor forecourt",
+  "record": 2448,
+  "axes": [
+   -1407.8578243,
+   497.7953543,
+   0.4967698
+  ],
+  "floor": 3.22,
+  "front": 2,
+  "shutters": [
+   [
+    3.77,
+    4.856,
+    4.173
+   ]
+  ],
+  "lights": [
+   [
+    -1.571,
+    2,
+    1.084
+   ]
+  ],
+  "eye": [
+   -1387.888,
+   473.574,
+   6.127
+  ],
+  "target": [
+   -1397.035,
+   490.455,
+   6.118
+  ],
+  "fov": 83,
+  "face": "south return",
+  "scope": "plan",
+  "url": "https://environment.data.gov.uk/survey",
+  "secondary": "https://www.openstreetmap.org/way/184122074",
+  "credit": "Environment Agency P_13093, SU4010. OGL v3.0. OpenStreetMap contributors, ODbL. External imagery not distributed.",
+  "era": "7 May 2024 EA last returns compared with the original height raster.",
+  "observed": "Tall pitched shed to the east, a ground-level apron with a narrow strip against the western bevel. The original continuous roof projects across the open part.",
+  "change": "Separate 11.52 m east peak and 6.48 m perimeter strip with open hardstanding in between.",
+  "unknown": "Entrance position, colours, cladding and opening sizes inferred. No verified street image for this ID.",
+  "solid_rings": [
+   [
+    [
+     -1426.78,
+     493.98
+    ],
+    [
+     -1423.4,
+     501.95
+    ],
+    [
+     -1423.219701,
+     502.054868
+    ],
+    [
+     -1415.871097,
+     488.499451
+    ],
+    [
+     -1426.78,
+     493.98
+    ]
+   ],
+   [
+    [
+     -1397.17,
+     516.8
+    ],
+    [
+     -1386.1,
+     496.38
+    ],
+    [
+     -1402.469783,
+     487.510228
+    ],
+    [
+     -1413.437061,
+     507.740742
+    ],
+    [
+     -1397.17,
+     516.8
+    ]
+   ]
+  ]
+ },
+ "way/184122072": {
+  "title": "Paired works, northern return",
+  "record": 2497,
+  "axes": [
+   -1416.2117683,
+   524.3040092,
+   2.0815162
+  ],
+  "floor": 3.22,
+  "front": 1,
+  "shutters": [
+   [
+    5.97,
+    4.441,
+    3.651
+   ]
+  ],
+  "lights": [
+   [
+    -6.154,
+    5,
+    1.35
+   ]
+  ],
+  "eye": [
+   -1379.606,
+   544.78,
+   6.912
+  ],
+  "target": [
+   -1404.905,
+   530.605,
+   6.118
+  ],
+  "fov": 74,
+  "face": "east return",
+  "scope": "plan",
+  "url": "https://environment.data.gov.uk/survey",
+  "secondary": "https://www.openstreetmap.org/way/184122072",
+  "credit": "Environment Agency P_13093, SU4010. OGL v3.0. OpenStreetMap contributors, ODbL. External imagery not distributed.",
+  "era": "7 May 2024 EA last returns compared with the original height raster.",
+  "observed": "Single long pitched range at 11.6 m ODN. Short high cross wing at the north-west corner.",
+  "change": "Cut the high return on its own axis with a brick base and differentiated loading and office bays.",
+  "unknown": "Entrance position, colours, cladding and opening sizes inferred. No verified street image for this ID."
+ },
+ "way/184122060": {
+  "title": "Angled twin shop, inner yard",
+  "record": 2622,
+  "axes": [
+   -1542.94,
+   578.165,
+   -0.4250849
+  ],
+  "floor": 3.48,
+  "front": 5,
+  "shutters": [
+   [
+    0.231,
+    3.814,
+    3.147
+   ]
+  ],
+  "lights": [],
+  "eye": [
+   -1532.654,
+   603.361,
+   8.633
+  ],
+  "target": [
+   -1540.04,
+   587.045,
+   6.378
+  ],
+  "fov": 58,
+  "face": "north return",
+  "scope": "plan",
+  "url": "https://environment.data.gov.uk/survey",
+  "secondary": "https://www.openstreetmap.org/way/184122060",
+  "credit": "Environment Agency P_13093, SU4010. OGL v3.0. OpenStreetMap contributors, ODbL. External imagery not distributed.",
+  "era": "7 May 2024 EA last returns compared with the original height raster.",
+  "observed": "Two distinct pitches with crests across the short direction and a lower pencil of returns next to the open north end.",
+  "change": "Separate the ridges and low room. Leave the last eight metres open where the laser reaches yard level.",
+  "unknown": "Entrance position, colours, cladding and opening sizes inferred. No verified street image for this ID.",
+  "solid_rings": [
+   [
+    [
+     -1545.643,
+     589.582
+    ],
+    [
+     -1534.436,
+     584.512
+    ],
+    [
+     -1541.018,
+     569.479
+    ],
+    [
+     -1528.433,
+     563.652
+    ],
+    [
+     -1532.817,
+     553.442
+    ],
+    [
+     -1568.014,
+     569.365
+    ],
+    [
+     -1556.282076,
+     595.66026
+    ],
+    [
+     -1545.232551,
+     590.658301
+    ],
+    [
+     -1545.643,
+     589.582
+    ]
+   ]
+  ]
+ },
+ "way/184122071": {
+  "title": "Short L-plan works beside the estate gate",
+  "record": 2707,
+  "axes": [
+   -1572.6309659,
+   603.7725336,
+   0.5689883
+  ],
+  "floor": 3.59,
+  "front": 4,
+  "shutters": [
+   [
+    -0.183,
+    3.731,
+    3.279
+   ]
+  ],
+  "lights": [],
+  "eye": [
+   -1538.43,
+   628.588,
+   6.791
+  ],
+  "target": [
+   -1557.79,
+   616.17,
+   6.488
+  ],
+  "fov": 58,
+  "face": "east return",
+  "scope": "plan",
+  "url": "https://environment.data.gov.uk/survey",
+  "secondary": "https://www.openstreetmap.org/way/184122071",
+  "credit": "Environment Agency P_13093, SU4010. OGL v3.0. OpenStreetMap contributors, ODbL. External imagery not distributed.",
+  "era": "7 May 2024 EA last returns compared with the original height raster.",
+  "observed": "Longitudinal ridge lies over the narrow range, lower flat roof covers only the projecting room to the west.",
+  "change": "Place ridge 2.60 m north of the frame centre and cap the separate western room.",
+  "unknown": "Entrance position, colours, cladding and opening sizes inferred. No verified street image for this ID."
+ },
+ "way/184122069": {
+  "title": "Small service building by gate",
+  "record": 2720,
+  "axes": [
+   -1539.8327323,
+   607.4619509,
+   0.5845296
+  ],
+  "floor": 3.39,
+  "front": 0,
+  "shutters": [],
+  "lights": [],
+  "eye": [
+   -1550.834,
+   624.089,
+   5.545
+  ],
+  "target": [
+   -1542.005,
+   610.745,
+   4.36
+  ],
+  "fov": 58,
+  "face": "north return",
+  "scope": "plan",
+  "url": "https://environment.data.gov.uk/survey",
+  "secondary": "https://www.openstreetmap.org/way/184122069",
+  "credit": "Environment Agency P_13093, SU4010. OGL v3.0. OpenStreetMap contributors, ODbL. External imagery not distributed.",
+  "era": "7 May 2024 EA last returns compared with the original height raster.",
+  "observed": "Smooth single slope, about 6.1 m at the rear and 6.9 m along the entry side.",
+  "change": "Build a compact mono-pitch block with a separate door and two punched lights.",
+  "unknown": "Entrance position, colours, cladding and opening sizes inferred. No verified street image for this ID."
+ },
+ "way/184122064": {
+  "title": "Twin-bay workshop west of the entry lane",
+  "record": 2765,
+  "axes": [
+   -1596.98,
+   621.13,
+   0.5763215
+  ],
+  "floor": 3.69,
+  "front": 2,
+  "shutters": [
+   [
+    -6.979,
+    4.462,
+    3.348
+   ],
+   [
+    6.582,
+    5.039,
+    3.536
+   ]
+  ],
+  "lights": [
+   [
+    0.141,
+    3,
+    1.324
+   ]
+  ],
+  "eye": [
+   -1557.259,
+   647.005,
+   8.542
+  ],
+  "target": [
+   -1574.085,
+   636.01,
+   6.588
+  ],
+  "fov": 88,
+  "face": "east return",
+  "scope": "plan",
+  "url": "https://environment.data.gov.uk/survey",
+  "secondary": "https://www.openstreetmap.org/way/184122064",
+  "credit": "Environment Agency P_13093, SU4010. OGL v3.0. OpenStreetMap contributors, ODbL. External imagery not distributed.",
+  "era": "7 May 2024 EA last returns compared with the original height raster.",
+  "observed": "The two parallel roofs peak near 10.65 m ODN at 14.2 m spacing. The last few metres at the yard edge are higher.",
+  "change": "Carry two equal peaks across the full length to the wide paired loading end.",
+  "unknown": "Entrance position, colours, cladding and opening sizes inferred. No verified street image for this ID."
+ },
+ "way/184122065": {
+  "title": "Isolated edge store at western fence",
+  "record": 2769,
+  "axes": [
+   -1650.315,
+   623.265,
+   -0.4470434
+  ],
+  "floor": 3.84,
+  "front": 2,
+  "shutters": [],
+  "lights": [],
+  "eye": [
+   -1629.474,
+   613.25,
+   6.187
+  ],
+  "target": [
+   -1643.145,
+   619.83,
+   6.738
+  ],
+  "fov": 58,
+  "face": "east return",
+  "scope": "plan",
+  "url": "https://environment.data.gov.uk/survey",
+  "secondary": "https://www.openstreetmap.org/way/184122065",
+  "credit": "Environment Agency P_13093, SU4010. OGL v3.0. OpenStreetMap contributors, ODbL. External imagery not distributed.",
+  "era": "7 May 2024 EA last returns compared with the original height raster.",
+  "observed": "Small detached rectangular plan. Nearly constant returns at 7.65 m with lower ground returns close to one long side.",
+  "change": "Pull in the outer wall and leave a shallow covered strip on slender supports.",
+  "unknown": "Entrance position, colours, cladding and opening sizes inferred. No verified street image for this ID."
+ },
+ "way/184122076": {
+  "title": "Stepped north-west workshop",
+  "record": 2887,
+  "axes": [
+   -1607.0591082,
+   663.8781276,
+   0.5710417
+  ],
+  "floor": 3.632,
+  "front": 2,
+  "shutters": [
+   [
+    -10.068,
+    4.618,
+    4.219
+   ],
+   [
+    7.824,
+    4.389,
+    4.118
+   ]
+  ],
+  "lights": [
+   [
+    0.112,
+    4,
+    1.927
+   ]
+  ],
+  "eye": [
+   -1600.894,
+   639.603,
+   10.362
+  ],
+  "target": [
+   -1605.235,
+   646.36,
+   7.458
+  ],
+  "fov": 99,
+  "face": "south return",
+  "scope": "plan",
+  "url": "https://environment.data.gov.uk/survey",
+  "secondary": "https://www.openstreetmap.org/way/184122076",
+  "credit": "Environment Agency P_13093, SU4010. OGL v3.0. OpenStreetMap contributors, ODbL. External imagery not distributed.",
+  "era": "7 May 2024 EA last returns compared with the original height raster.",
+  "observed": "Parallel pitched roofs are higher than the earlier service ranges. The eastern staircase-shaped return drops to about 9.95 m.",
+  "change": "Fit the two ridges separately and drop the small flat east return to the measured ledge.",
+  "unknown": "Entrance position, colours, cladding and opening sizes inferred. No verified street image for this ID."
+ },
+ "way/184122068": {
+  "title": "Barrel roof behind the trade court",
+  "record": 2909,
+  "axes": [
+   -1539.825,
+   670.365,
+   0.5796183
+  ],
+  "floor": 3.581,
+  "front": 1,
+  "shutters": [
+   [
+    -11.513,
+    5.357,
+    4.823
+   ],
+   [
+    10.077,
+    4.647,
+    4.917
+   ]
+  ],
+  "lights": [
+   [
+    0.244,
+    5,
+    1.762
+   ]
+  ],
+  "eye": [
+   -1517.852,
+   636.842,
+   7.962
+  ],
+  "target": [
+   -1533.735,
+   661.105,
+   6.479
+  ],
+  "fov": 90,
+  "face": "south return",
+  "scope": "plan",
+  "url": "https://environment.data.gov.uk/survey",
+  "secondary": "https://www.openstreetmap.org/way/184122068",
+  "credit": "Environment Agency P_13093, SU4010. OGL v3.0. OpenStreetMap contributors, ODbL. External imagery not distributed.",
+  "era": "7 May 2024 EA last returns compared with the original height raster.",
+  "observed": "Transverse profile is rounded with a broad crown near 11.86 m, nearly unchanged along its 42 m length.",
+  "change": "Form a segmented parabolic roof, raised ribs and a shallow strip of wall lights between vehicle doors.",
+  "unknown": "Entrance position, colours, cladding and opening sizes inferred. No verified street image for this ID."
+ },
+ "way/184122077": {
+  "title": "Offset twin shed north of the barrel roof",
+  "record": 2992,
+  "axes": [
+   -1560.235,
+   696.115,
+   0.5720594
+  ],
+  "floor": 3.645,
+  "front": 0,
+  "shutters": [
+   [
+    4.623,
+    3.977,
+    3.673
+   ]
+  ],
+  "lights": [
+   [
+    -4.76,
+    4,
+    1.27
+   ]
+  ],
+  "eye": [
+   -1524.541,
+   713.495,
+   11.244
+  ],
+  "target": [
+   -1539.45,
+   703.84,
+   7.471
+  ],
+  "fov": 81,
+  "face": "east return",
+  "scope": "plan",
+  "url": "https://environment.data.gov.uk/survey",
+  "secondary": "https://www.openstreetmap.org/way/184122077",
+  "credit": "Environment Agency P_13093, SU4010. OGL v3.0. OpenStreetMap contributors, ODbL. External imagery not distributed.",
+  "era": "7 May 2024 EA last returns compared with the original height raster.",
+  "observed": "Two similar pitched spans straddle the offset plan and meet at a narrow valley. Returns peak at 11.35 m.",
+  "change": "Cut the low saddle between measured peaks and retain the north and south step backs.",
+  "unknown": "Entrance position, colours, cladding and opening sizes inferred. No verified street image for this ID."
+ },
+ "way/184122059": {
+  "title": "Factory adjoining the former showroom",
+  "record": 3018,
+  "axes": [
+   -1489.345,
+   714.93,
+   0.588897
+  ],
+  "floor": 3.275,
+  "front": 2,
+  "shutters": [
+   [
+    -7.837,
+    4.867,
+    3.779
+   ]
+  ],
+  "lights": [
+   [
+    5.16,
+    7,
+    1.413
+   ]
+  ],
+  "eye": [
+   -1437.608,
+   739.024,
+   8.648
+  ],
+  "target": [
+   -1463.82,
+   721.425,
+   6.173
+  ],
+  "fov": 70,
+  "face": "east return",
+  "scope": "plan",
+  "url": "https://environment.data.gov.uk/survey",
+  "secondary": "https://www.openstreetmap.org/way/184122059",
+  "credit": "Environment Agency P_13093, SU4010. OGL v3.0. OpenStreetMap contributors, ODbL. External imagery not distributed.",
+  "era": "7 May 2024 EA last returns compared with the original height raster.",
+  "observed": "High shallow ridge is flanked by a long low street-side band, a flat western section and a narrower yard return.",
+  "change": "Model the four different roof levels instead of a common slab. Keep the east entrance treatment provisional.",
+  "unknown": "Entrance position, colours, cladding and opening sizes inferred. No verified street image for this ID."
+ },
+ "way/184122075": {
+  "title": "P B Asher Diesel Engine Services",
+  "record": 3125,
+  "axes": [
+   -1510.4662042,
+   748.3267897,
+   0.5922761
+  ],
+  "floor": 3.34,
+  "front": 2,
+  "shutters": [
+   [
+    -16.85,
+    4.343,
+    3.498
+   ]
+  ],
+  "lights": [
+   [
+    -8.481,
+    6,
+    1.537
+   ],
+   [
+    11.776,
+    7,
+    4.024
+   ]
+  ],
+  "eye": [
+   -1498.431,
+   728.041,
+   7.525
+  ],
+  "target": [
+   -1504.345,
+   738.37,
+   7.432
+  ],
+  "fov": 99,
+  "face": "south return",
+  "scope": "plan",
+  "url": "https://pbasher.com/",
+  "secondary": "https://www.openstreetmap.org/way/184122075",
+  "credit": "Environment Agency P_13093, SU4010. OGL v3.0. OpenStreetMap contributors, ODbL. External imagery not distributed.",
+  "era": "7 May 2024 EA last returns compared with the original height raster.",
+  "observed": "The operator archive shows a tall open workshop with high lights but no identifiable street face. North hall ridge is at 11.68 m. South return steps up sharply across the plot.",
+  "change": "Model the long gable plus two wings, one pitched narrowly, the other higher with brick facing.",
+  "unknown": "Entrance position, colours, cladding and opening sizes inferred. No verified street image for this ID."
+ }
+}

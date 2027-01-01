@@ -1,0 +1,2423 @@
+{
+ "way/235886242": {
+  "title": "Garage on Mandela Way C4416",
+  "number": "G4416",
+  "face": "north",
+  "scope": "plan",
+  "edge": 3,
+  "hand": -1,
+  "anchor": "7",
+  "url": "https://www.rightmove.co.uk/house-prices/details/fa6c82a2-d8c3-4aa2-8f25-41a39b8b2460",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/47ba93cd9/116788379/47ba93cd9555828b0695b66118453ce7_max_296x197.jpg",
+  "secondary": "https://www.openstreetmap.org/way/235886242",
+  "credit": "Rightmove archived sale, 7 Mandela Way. Reference only.",
+  "era": "Dates vary. EA survey and OSM. Address sequence inferred from UPRN and archived pins.",
+  "eye": [
+   -1754.731,
+   1491.013,
+   16.125
+  ],
+  "target": [
+   -1752.419,
+   1483.469,
+   15.86
+  ],
+  "fov": 65,
+  "observed": "Only the building plan, roof cells and approach are specific. Reference for local construction only.",
+  "change": "Fit 5.32 m principal edge and roof to parcel, garage range.",
+  "unknown": "Back gardens and hidden openings estimated. No secure frontal identification."
+ },
+ "way/235886212": {
+  "title": "Garage on Mandela Way C4487",
+  "number": "G4487",
+  "face": "west",
+  "scope": "direct",
+  "edge": 0,
+  "hand": -1,
+  "anchor": "11",
+  "url": "https://www.rightmove.co.uk/house-prices/details/04202b7c-7bdd-4705-a1fb-6642681d1f9c",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/e96472107/74998064/e96472107586e11f7d01c097f6020d22.jpg",
+  "secondary": "https://www.openstreetmap.org/way/235886212",
+  "credit": "Rightmove sale galleries, reference only.",
+  "era": "Dates vary. EA survey and OSM. Address sequence inferred from UPRN and archived pins.",
+  "eye": [
+   -1759.67861,
+   1495.71583,
+   16.204
+  ],
+  "target": [
+   -1745.19693,
+   1498.85007,
+   15.964
+  ],
+  "fov": 65,
+  "observed": "The five-door garage block beyond the end gable of No.13 in the view out of the back of 11. First maroon door partly covered by tree, then white, red, dark red and blue-black under a shared dark gutter and shallow brown tiled ridge. Fence hides the handles.",
+  "change": "Set the five individual door colours in their pale channels. Lower the gutter to the observed height and fit the five-bay shared pitch.",
+  "unknown": "The lower leaves, hardstanding joints and return inferred. The adjacent tree and car mark the photographic era.",
+  "sha256": "1900f6ca085c6c8a96b145dd79384d602610e6fdaf34d10aa78bbef56e9b9d3e",
+  "survey": "EA SU4012 P_13093 last returns, measured from the common principal street edge.",
+  "sources": [
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/04202b7c-7bdd-4705-a1fb-6642681d1f9c",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/e96472107/74998064/e96472107586e11f7d01c097f6020d22.jpg",
+    "author": "11, Mandela Way, Southampton SO15 5RZ",
+    "photo_sha256": "1900f6ca085c6c8a96b145dd79384d602610e6fdaf34d10aa78bbef56e9b9d3e"
+   }
+  ]
+ },
+ "way/235886238": {
+  "title": "Garage on Mandela Way C4552",
+  "number": "G4552",
+  "face": "west",
+  "scope": "direct",
+  "edge": 1,
+  "hand": -1,
+  "anchor": "10",
+  "url": "https://www.rightmove.co.uk/house-prices/details/5ee2e8e2-467e-44f0-9403-7f983b9f4739",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/2e744c05b/23235069/2e744c05b5c46b4d86b33e6bdc060282.jpg",
+  "secondary": "https://www.openstreetmap.org/way/235886238",
+  "credit": "Rightmove sale galleries, reference only.",
+  "era": "Dates vary. EA survey and OSM. Address sequence inferred from UPRN and archived pins.",
+  "eye": [
+   -1795.83614,
+   1506.25878,
+   16.702
+  ],
+  "target": [
+   -1787.88705,
+   1509.23108,
+   16.684
+  ],
+  "fov": 54,
+  "observed": "The southern garage is directly against the gable of 10, as proved by the matching back door. White vertical door below a grey lintel and white flashing, two green bins in front. White personnel door on the garden side beside a small light.",
+  "change": "Locate this photographed opening at the right end of the garage pair, add white frame, tile courses, bins, the rear garden door and light.",
+  "unknown": "Mobile bins may have moved. The garage on the left is a different footprint.",
+  "sha256": "b634b9bb7d19b344b50f1bb76feeb532c4277abbb61b3fc62af385b5e0a21930",
+  "survey": "EA SU4012 P_13093 last returns, measured from the common principal street edge.",
+  "sources": [
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/5ee2e8e2-467e-44f0-9403-7f983b9f4739",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/2e744c05b/23235069/2e744c05b5c46b4d86b33e6bdc060282.jpg",
+    "author": "Rightmove sale 10, Mandela Way, Southampton SO15 5RZ",
+    "photo_sha256": "b634b9bb7d19b344b50f1bb76feeb532c4277abbb61b3fc62af385b5e0a21930"
+   },
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/5ee2e8e2-467e-44f0-9403-7f983b9f4739",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/a8f3cec8d/23235069/a8f3cec8d434430d0c2d571d4a7e5a23.jpg",
+    "author": "10, Mandela Way, Southampton SO15 5RZ",
+    "photo_sha256": "0e53eda135784979fdb952afc312f4382d5504c6818fb281283700c9b136bfa4"
+   }
+  ],
+  "additional_solid_rings": [
+   [
+    [
+     -1788.49659,
+     1507.7004
+    ],
+    [
+     -1787.87545,
+     1507.90509
+    ],
+    [
+     -1788.30581,
+     1509.21101
+    ],
+    [
+     -1788.92695,
+     1509.00632
+    ],
+    [
+     -1788.49659,
+     1507.7004
+    ]
+   ]
+  ]
+ },
+ "way/235886251": {
+  "title": "Garage on Mandela Way C4565",
+  "number": "G4565",
+  "face": "west",
+  "scope": "plan",
+  "edge": 0,
+  "hand": -1,
+  "anchor": "10",
+  "url": "https://www.rightmove.co.uk/house-prices/details/5ee2e8e2-467e-44f0-9403-7f983b9f4739",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/2e744c05b/23235069/2e744c05b5c46b4d86b33e6bdc060282.jpg",
+  "secondary": "https://www.openstreetmap.org/way/235886251",
+  "credit": "Rightmove sale galleries, reference only.",
+  "era": "Dates vary. EA survey and OSM. Address sequence inferred from UPRN and archived pins.",
+  "eye": [
+   -1796.922,
+   1509.44965,
+   16.651
+  ],
+  "target": [
+   -1788.72202,
+   1511.77584,
+   16.704
+  ],
+  "fov": 54,
+  "observed": "Northern half of the pair. The door in the photograph is directly beside No.10 and therefore belongs to southern way/235886238. Both survey profiles show the same ridge and slope.",
+  "change": "Correct earlier door attribution. Carry the verified shared roof across both halves and leave the northern opening provisional.",
+  "unknown": "No verified colour or complete view of this leaf. Keep plan-only.",
+  "sha256": "b634b9bb7d19b344b50f1bb76feeb532c4277abbb61b3fc62af385b5e0a21930",
+  "survey": "EA SU4012 P_13093 last returns, measured from the common principal street edge.",
+  "sources": [
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/5ee2e8e2-467e-44f0-9403-7f983b9f4739",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/2e744c05b/23235069/2e744c05b5c46b4d86b33e6bdc060282.jpg",
+    "author": "Rightmove sale 10, Mandela Way, Southampton SO15 5RZ",
+    "photo_sha256": "b634b9bb7d19b344b50f1bb76feeb532c4277abbb61b3fc62af385b5e0a21930"
+   },
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/5ee2e8e2-467e-44f0-9403-7f983b9f4739",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/a8f3cec8d/23235069/a8f3cec8d434430d0c2d571d4a7e5a23.jpg",
+    "author": "10, Mandela Way, Southampton SO15 5RZ",
+    "photo_sha256": "0e53eda135784979fdb952afc312f4382d5504c6818fb281283700c9b136bfa4"
+   }
+  ]
+ },
+ "way/235886221": {
+  "title": "Garage on Mandela Way C4635",
+  "number": "G4635",
+  "face": "west",
+  "scope": "direct",
+  "edge": 2,
+  "hand": -1,
+  "anchor": "7",
+  "url": "https://www.rightmove.co.uk/house-prices/details/fa6c82a2-d8c3-4aa2-8f25-41a39b8b2460",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/47ba93cd9/116788379/47ba93cd9555828b0695b66118453ce7_max_296x197.jpg",
+  "secondary": "https://www.openstreetmap.org/way/235886221",
+  "credit": "Rightmove archived sale, 7 Mandela Way. Reference only.",
+  "era": "Dates vary. EA survey and OSM. Address sequence inferred from UPRN and archived pins.",
+  "eye": [
+   -1799.574,
+   1522.133,
+   16.791
+  ],
+  "target": [
+   -1792.129,
+   1524.747,
+   16.66
+  ],
+  "fov": 65,
+  "observed": "Window conversion adjacent to the white garage on right of 7.",
+  "change": "Fit 3.17 m principal edge and roof to parcel, garage range.",
+  "unknown": "Back gardens and hidden openings estimated. Some screens, porch and planting details unresolved."
+ },
+ "way/235886244": {
+  "title": "Garage on Mandela Way C4646",
+  "number": "G4646",
+  "face": "west",
+  "scope": "direct",
+  "edge": 0,
+  "hand": -1,
+  "anchor": "7",
+  "url": "https://www.rightmove.co.uk/house-prices/details/fa6c82a2-d8c3-4aa2-8f25-41a39b8b2460",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/47ba93cd9/116788379/47ba93cd9555828b0695b66118453ce7_max_296x197.jpg",
+  "secondary": "https://www.openstreetmap.org/way/235886244",
+  "credit": "Rightmove archived sale, 7 Mandela Way. Reference only.",
+  "era": "Dates vary. EA survey and OSM. Address sequence inferred from UPRN and archived pins.",
+  "eye": [
+   -1800.194,
+   1523.441,
+   16.808
+  ],
+  "target": [
+   -1793.5,
+   1527.618,
+   16.67
+  ],
+  "fov": 65,
+  "observed": "First white single garage to right of the glazed porch at 7.",
+  "change": "Fit 3.04 m principal edge and roof to parcel, garage range.",
+  "unknown": "Back gardens and hidden openings estimated. Some screens, porch and planting details unresolved."
+ },
+ "way/235886236": {
+  "title": "Glazed garage conversion on Mandela Way C4716",
+  "number": "G4716",
+  "face": "west",
+  "scope": "direct",
+  "edge": 1,
+  "hand": -1,
+  "anchor": "5",
+  "url": "https://www.rightmove.co.uk/house-prices/details/7e2b73ec-ec4b-4766-9c51-ff8fd0184c3c",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/146f4c694/145899614/146f4c69480af7c69a3591913ee80cba.jpeg",
+  "secondary": "https://www.openstreetmap.org/way/235886236",
+  "credit": "Rightmove sale galleries, reference only.",
+  "era": "Dates vary. EA survey and OSM. Address sequence inferred from UPRN and archived pins.",
+  "eye": [
+   -1809.41516,
+   1535.60587,
+   16.876
+  ],
+  "target": [
+   -1801.43347,
+   1538.62981,
+   16.954
+  ],
+  "fov": 57,
+  "observed": "White two-part diamond-leaded casement with smaller divided right sash in the brick infill, to right of the black garage at No.5. Black pipe on joint. Shared pantile line and grey lintel. A car screens the foot of the wall.",
+  "change": "Replace the right overhead door with infill, divided glazing, brick sill and tile courses, retain parking apron.",
+  "unknown": "Conversion use and date unknown. Yard-side openings unobserved.",
+  "sha256": "23c12e3b7ee9f0dbffd2500c5dd887b658d2966258557658f82bc3453fb82d7e",
+  "survey": "EA SU4012 P_13093 last returns, measured from the common principal street edge.",
+  "sources": [
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/7e2b73ec-ec4b-4766-9c51-ff8fd0184c3c",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/146f4c694/145899614/146f4c69480af7c69a3591913ee80cba.jpeg",
+    "author": "5, Mandela Way, Southampton SO15 5RZ",
+    "photo_sha256": "23c12e3b7ee9f0dbffd2500c5dd887b658d2966258557658f82bc3453fb82d7e"
+   },
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/7e2b73ec-ec4b-4766-9c51-ff8fd0184c3c",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/a874be8c8/145899614/a874be8c8179a6ff999acebb9e77a6f4.jpeg",
+    "author": "Rightmove sale 5, Mandela Way, Southampton SO15 5RZ",
+    "photo_sha256": "5dd2e1f87265c7716942862461f8f80b0821ac58de8773f546bea532a6da7f2e"
+   }
+  ]
+ },
+ "way/235886250": {
+  "title": "Garage on Mandela Way C4732",
+  "number": "G4732",
+  "face": "west",
+  "scope": "direct",
+  "edge": 1,
+  "hand": -1,
+  "anchor": "5",
+  "url": "https://www.rightmove.co.uk/house-prices/details/7e2b73ec-ec4b-4766-9c51-ff8fd0184c3c",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/a874be8c8/145899614/a874be8c8179a6ff999acebb9e77a6f4.jpeg",
+  "secondary": "https://www.openstreetmap.org/way/235886250",
+  "credit": "Rightmove sale galleries, reference only.",
+  "era": "Dates vary. EA survey and OSM. Address sequence inferred from UPRN and archived pins.",
+  "eye": [
+   -1810.88815,
+   1537.02678,
+   16.964
+  ],
+  "target": [
+   -1802.88229,
+   1540.83688,
+   16.964
+  ],
+  "fov": 55,
+  "observed": "First door beside No.5. Nearly black vertically boarded door, white casing, grey lintel band, shared brown tiled pitch and single downpipe on right. Frame 12 of the gallery shows the glazed conversion next to it.",
+  "change": "Unify both halves of the roof against last returns. Keep the near-black leaf and casing, lower trim, subdivision drain and forecourt.",
+  "unknown": "This narrow half has only seven interior raster samples. Review separately using dated class 6 returns. Back of garage unobserved.",
+  "sha256": "5dd2e1f87265c7716942862461f8f80b0821ac58de8773f546bea532a6da7f2e",
+  "survey": "EA SU4012 P_13093 last returns, measured from the common principal street edge.",
+  "sources": [
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/7e2b73ec-ec4b-4766-9c51-ff8fd0184c3c",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/a874be8c8/145899614/a874be8c8179a6ff999acebb9e77a6f4.jpeg",
+    "author": "Rightmove sale 5, Mandela Way, Southampton SO15 5RZ",
+    "photo_sha256": "5dd2e1f87265c7716942862461f8f80b0821ac58de8773f546bea532a6da7f2e"
+   },
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/7e2b73ec-ec4b-4766-9c51-ff8fd0184c3c",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/146f4c694/145899614/146f4c69480af7c69a3591913ee80cba.jpeg",
+    "author": "5, Mandela Way, Southampton SO15 5RZ",
+    "photo_sha256": "23c12e3b7ee9f0dbffd2500c5dd887b658d2966258557658f82bc3453fb82d7e"
+   }
+  ]
+ },
+ "way/235886232": {
+  "title": "Garage on Mandela Way C4796",
+  "number": "G4796",
+  "face": "west",
+  "scope": "plan",
+  "edge": 0,
+  "hand": -1,
+  "anchor": "7",
+  "url": "https://www.rightmove.co.uk/house-prices/details/fa6c82a2-d8c3-4aa2-8f25-41a39b8b2460",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/47ba93cd9/116788379/47ba93cd9555828b0695b66118453ce7_max_296x197.jpg",
+  "secondary": "https://www.openstreetmap.org/way/235886232",
+  "credit": "Rightmove archived sale, 7 Mandela Way. Reference only.",
+  "era": "Dates vary. EA survey and OSM. Address sequence inferred from UPRN and archived pins.",
+  "eye": [
+   -1786.072,
+   1551.852,
+   16.792
+  ],
+  "target": [
+   -1773.64,
+   1555.754,
+   18.43
+  ],
+  "fov": 65,
+  "observed": "Only the building plan, roof cells and approach are specific. Reference for local construction only.",
+  "change": "Fit 10.95 m principal edge and roof to parcel, garage range.",
+  "unknown": "Back gardens and hidden openings estimated. No secure frontal identification."
+ },
+ "way/235886211": {
+  "title": "1 Mandela Way",
+  "number": "1",
+  "face": "west",
+  "scope": "direct",
+  "edge": 3,
+  "hand": 1,
+  "anchor": "7",
+  "url": "https://www.rightmove.co.uk/house-prices/details/fa6c82a2-d8c3-4aa2-8f25-41a39b8b2460",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/143987135/116788379/1439871356d6760da4e3ed335d78abe4.jpg",
+  "secondary": "https://www.openstreetmap.org/way/235886211",
+  "credit": "Rightmove sale galleries, reference only.",
+  "era": "Dates vary. EA survey and OSM. Address sequence inferred from UPRN and archived pins.",
+  "eye": [
+   -1783.94477,
+   1542.19243,
+   17.229
+  ],
+  "target": [
+   -1773.96183,
+   1545.37419,
+   17.922
+  ],
+  "fov": 61,
+  "observed": "First of exactly four roofs opposite the back of 7. Each short soil pipe sits above the left opening. Here a pale square alarm is to its right. A wider lower hood with a metal flashing sits to the right. The garage end return appears at the edge of the No.5 garden view.",
+  "change": "Align the entrance and upper casement on the right, alarm and divider on the left, hood, paired grey soldier courses and ridge vent.",
+  "unknown": "Tree partly covers left upper sash. The lower door and wall are behind the boundary fence of 7.",
+  "sha256": "62166c85a1467ffd77438b0e096681d150428c8c89c5780850bf11ee0e34092d",
+  "survey": "EA SU4012 P_13093 last returns, measured from the common principal street edge.",
+  "sources": [
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/fa6c82a2-d8c3-4aa2-8f25-41a39b8b2460",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/143987135/116788379/1439871356d6760da4e3ed335d78abe4.jpg",
+    "author": "7, Mandela Way, Southampton SO15 5RZ",
+    "photo_sha256": "62166c85a1467ffd77438b0e096681d150428c8c89c5780850bf11ee0e34092d"
+   },
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/7e2b73ec-ec4b-4766-9c51-ff8fd0184c3c",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/c687bd70d/145899614/c687bd70df0a3d990e9a1699be92c053.jpeg",
+    "author": "5, Mandela Way, Southampton SO15 5RZ",
+    "photo_sha256": "2b24cd62ab35298a279595a4fb592716a0f05144acbc66deec8a49d04a5dc356"
+   }
+  ],
+  "uprn": "100060713575",
+  "uprn_link": "https://www.doogal.co.uk/UPRN?postcode=SO15%205RZ",
+  "identity": "Postcode UPRN position within the individual footprint. Number assigned by sequence and the cited photographs.",
+  "additional_solid_rings": [
+   [
+    [
+     -1777.67647,
+     1546.76314
+    ],
+    [
+     -1774.79042,
+     1547.6458
+    ],
+    [
+     -1774.84921,
+     1547.83801
+    ],
+    [
+     -1777.73525,
+     1546.95536
+    ],
+    [
+     -1777.67647,
+     1546.76314
+    ]
+   ],
+   [
+    [
+     -1776.89488,
+     1544.21782
+    ],
+    [
+     -1776.71319,
+     1544.27339
+    ],
+    [
+     -1777.54554,
+     1546.99495
+    ],
+    [
+     -1777.72723,
+     1546.93938
+    ],
+    [
+     -1776.89488,
+     1544.21782
+    ]
+   ]
+  ]
+ },
+ "way/235886231": {
+  "title": "2 Mandela Way",
+  "number": "2",
+  "face": "west",
+  "scope": "direct",
+  "edge": 3,
+  "hand": 1,
+  "anchor": "7",
+  "url": "https://www.rightmove.co.uk/house-prices/details/fa6c82a2-d8c3-4aa2-8f25-41a39b8b2460",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/143987135/116788379/1439871356d6760da4e3ed335d78abe4.jpg",
+  "secondary": "https://www.openstreetmap.org/way/235886231",
+  "credit": "Rightmove sale galleries, reference only.",
+  "era": "Dates vary. EA survey and OSM. Address sequence inferred from UPRN and archived pins.",
+  "eye": [
+   -1782.91824,
+   1537.91959,
+   17.326
+  ],
+  "target": [
+   -1772.44183,
+   1540.40419,
+   17.932
+  ],
+  "fov": 61,
+  "observed": "Second from the left opposite 7, behind its timber gate. Wide upper window has a right transom, narrow opening beside. Ground floor white porch projects almost the width of the tiled hood and has three glazed divisions. Downpipe to left.",
+  "change": "Swap handedness, white projecting screen, wide left lights with grey segmental arch below, tiled hood and high grey belt.",
+  "unknown": "Low panels and furniture estimated below the sightline across the garden.",
+  "sha256": "62166c85a1467ffd77438b0e096681d150428c8c89c5780850bf11ee0e34092d",
+  "survey": "EA SU4012 P_13093 last returns, measured from the common principal street edge.",
+  "sources": [
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/fa6c82a2-d8c3-4aa2-8f25-41a39b8b2460",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/143987135/116788379/1439871356d6760da4e3ed335d78abe4.jpg",
+    "author": "7, Mandela Way, Southampton SO15 5RZ",
+    "photo_sha256": "62166c85a1467ffd77438b0e096681d150428c8c89c5780850bf11ee0e34092d"
+   }
+  ],
+  "uprn": "100060713576",
+  "uprn_link": "https://www.doogal.co.uk/UPRN?postcode=SO15%205RZ",
+  "identity": "Postcode UPRN position within the individual footprint. Number assigned by sequence and the cited photographs.",
+  "additional_solid_rings": [
+   [
+    [
+     -1776.15647,
+     1541.79314
+    ],
+    [
+     -1773.27042,
+     1542.6758
+    ],
+    [
+     -1773.32921,
+     1542.86801
+    ],
+    [
+     -1776.21525,
+     1541.98536
+    ],
+    [
+     -1776.15647,
+     1541.79314
+    ]
+   ],
+   [
+    [
+     -1775.37488,
+     1539.24782
+    ],
+    [
+     -1775.19319,
+     1539.30339
+    ],
+    [
+     -1776.02554,
+     1542.02495
+    ],
+    [
+     -1776.20723,
+     1541.96938
+    ],
+    [
+     -1775.37488,
+     1539.24782
+    ]
+   ],
+   [
+    [
+     -1772.97694,
+     1537.83537
+    ],
+    [
+     -1771.89157,
+     1538.16732
+    ],
+    [
+     -1772.54406,
+     1540.30077
+    ],
+    [
+     -1773.62943,
+     1539.96882
+    ],
+    [
+     -1772.97694,
+     1537.83537
+    ]
+   ]
+  ]
+ },
+ "way/235886240": {
+  "title": "3 Mandela Way",
+  "number": "3",
+  "face": "west",
+  "scope": "direct",
+  "edge": 3,
+  "hand": 1,
+  "anchor": "7",
+  "url": "https://www.rightmove.co.uk/house-prices/details/fa6c82a2-d8c3-4aa2-8f25-41a39b8b2460",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/143987135/116788379/1439871356d6760da4e3ed335d78abe4.jpg",
+  "secondary": "https://www.openstreetmap.org/way/235886240",
+  "credit": "Rightmove sale galleries, reference only.",
+  "era": "Dates vary. EA survey and OSM. Address sequence inferred from UPRN and archived pins.",
+  "eye": [
+   -1781.45592,
+   1532.848,
+   17.314
+  ],
+  "target": [
+   -1770.92184,
+   1535.43924,
+   17.912
+  ],
+  "fov": 61,
+  "observed": "Third from the left opposite 7. Open dark right pane above the spreading foliage. High narrow light between broad one and the pipe shared with No.4, short vent just below ridge. Right canopy partly in the foliage.",
+  "change": "Reset right-handed projecting tiles, grey courses, dark open light and measured crest.",
+  "unknown": "Evergreen screens most of the entrance. Lower door and screen height inferred. Understorey planting not individually resolved.",
+  "sha256": "62166c85a1467ffd77438b0e096681d150428c8c89c5780850bf11ee0e34092d",
+  "survey": "EA SU4012 P_13093 last returns, measured from the common principal street edge.",
+  "sources": [
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/fa6c82a2-d8c3-4aa2-8f25-41a39b8b2460",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/143987135/116788379/1439871356d6760da4e3ed335d78abe4.jpg",
+    "author": "7, Mandela Way, Southampton SO15 5RZ",
+    "photo_sha256": "62166c85a1467ffd77438b0e096681d150428c8c89c5780850bf11ee0e34092d"
+   }
+  ],
+  "uprn": "100060713577",
+  "uprn_link": "https://www.doogal.co.uk/UPRN?postcode=SO15%205RZ",
+  "identity": "Postcode UPRN position within the individual footprint. Number assigned by sequence and the cited photographs.",
+  "additional_solid_rings": [
+   [
+    [
+     -1774.63585,
+     1536.82153
+    ],
+    [
+     -1771.75031,
+     1537.70581
+    ],
+    [
+     -1771.8092,
+     1537.89799
+    ],
+    [
+     -1774.69475,
+     1537.01371
+    ],
+    [
+     -1774.63585,
+     1536.82153
+    ]
+   ],
+   [
+    [
+     -1773.85423,
+     1534.28122
+    ],
+    [
+     -1773.67257,
+     1534.33689
+    ],
+    [
+     -1774.50645,
+     1537.05798
+    ],
+    [
+     -1774.68812,
+     1537.00231
+    ],
+    [
+     -1773.85423,
+     1534.28122
+    ]
+   ]
+  ]
+ },
+ "way/235886247": {
+  "title": "4 Mandela Way",
+  "number": "4",
+  "face": "west",
+  "scope": "direct",
+  "edge": 3,
+  "hand": 1,
+  "anchor": "7",
+  "url": "https://www.rightmove.co.uk/house-prices/details/fa6c82a2-d8c3-4aa2-8f25-41a39b8b2460",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/143987135/116788379/1439871356d6760da4e3ed335d78abe4.jpg",
+  "secondary": "https://www.openstreetmap.org/way/235886247",
+  "credit": "Rightmove sale galleries, reference only.",
+  "era": "Dates vary. EA survey and OSM. Address sequence inferred from UPRN and archived pins.",
+  "eye": [
+   -1780.2993,
+   1529.42104,
+   17.457
+  ],
+  "target": [
+   -1769.40183,
+   1530.47419,
+   17.862
+  ],
+  "fov": 62,
+  "observed": "Fourth and last beyond the pipe and lamp. Pale broad left light with transom on right, grey course and side of a sloping hood. Short vent at right-hand end of ridge beyond the streetlight.",
+  "change": "Reverse formerly paired door and arch. Extend measured slope only from the exposed half of the roof. Retain a separate vent.",
+  "unknown": "Much of the frontage is behind foliage and several EA first intersections are well above the roof. Position is secure. Keep provisional pending a clear front and independent roof proof.",
+  "sha256": "62166c85a1467ffd77438b0e096681d150428c8c89c5780850bf11ee0e34092d",
+  "survey": "EA SU4012 P_13093 last returns, measured from the common principal street edge.",
+  "sources": [
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/fa6c82a2-d8c3-4aa2-8f25-41a39b8b2460",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/143987135/116788379/1439871356d6760da4e3ed335d78abe4.jpg",
+    "author": "7, Mandela Way, Southampton SO15 5RZ",
+    "photo_sha256": "62166c85a1467ffd77438b0e096681d150428c8c89c5780850bf11ee0e34092d"
+   }
+  ],
+  "uprn": "100060713578",
+  "uprn_link": "https://www.doogal.co.uk/UPRN?postcode=SO15%205RZ",
+  "identity": "Postcode UPRN position within the individual footprint. Number assigned by sequence and the cited photographs.",
+  "additional_solid_rings": [
+   [
+    [
+     -1773.11647,
+     1531.86314
+    ],
+    [
+     -1770.23042,
+     1532.7458
+    ],
+    [
+     -1770.28921,
+     1532.93801
+    ],
+    [
+     -1773.17525,
+     1532.05536
+    ],
+    [
+     -1773.11647,
+     1531.86314
+    ]
+   ],
+   [
+    [
+     -1772.33488,
+     1529.31782
+    ],
+    [
+     -1772.15319,
+     1529.37339
+    ],
+    [
+     -1772.98554,
+     1532.09495
+    ],
+    [
+     -1773.16723,
+     1532.03938
+    ],
+    [
+     -1772.33488,
+     1529.31782
+    ]
+   ]
+  ]
+ },
+ "way/235886269": {
+  "title": "5 Mandela Way",
+  "number": "5",
+  "face": "west",
+  "scope": "direct",
+  "edge": 0,
+  "hand": 1,
+  "anchor": "5",
+  "url": "https://www.rightmove.co.uk/house-prices/details/7e2b73ec-ec4b-4766-9c51-ff8fd0184c3c",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/a874be8c8/145899614/a874be8c8179a6ff999acebb9e77a6f4_max_296x197.jpeg",
+  "secondary": "https://www.openstreetmap.org/way/235886269",
+  "credit": "Rightmove archived sale, 5 Mandela Way. Reference only.",
+  "era": "Dates vary. EA survey and OSM. Address sequence inferred from UPRN and archived pins.",
+  "eye": [
+   -1815.763,
+   1536.192,
+   16.968
+  ],
+  "target": [
+   -1807.535,
+   1542.518,
+   17.97
+  ],
+  "fov": 65,
+  "observed": "Single brick end between garages, pale belt and low wall, shrub across porch.",
+  "change": "Fit 5.36 m principal edge and roof to parcel, banded front, recessed path and wall.",
+  "unknown": "Back gardens and hidden openings estimated. Some screens, porch and planting details unresolved."
+ },
+ "way/235886272": {
+  "title": "6 Mandela Way",
+  "number": "6",
+  "face": "west",
+  "scope": "direct",
+  "edge": 2,
+  "hand": -1,
+  "anchor": "7",
+  "url": "https://www.rightmove.co.uk/house-prices/details/fa6c82a2-d8c3-4aa2-8f25-41a39b8b2460",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/47ba93cd9/116788379/47ba93cd9555828b0695b66118453ce7.jpg",
+  "secondary": "https://www.openstreetmap.org/way/235886272",
+  "credit": "Rightmove archived sale, 7 Mandela Way. Reference only.",
+  "era": "Dates vary. EA survey and OSM. Address sequence inferred from UPRN and archived pins.",
+  "eye": [
+   -1811.52,
+   1528.64,
+   16.943
+  ],
+  "target": [
+   -1802.0,
+   1533.295,
+   17.96
+  ],
+  "fov": 62,
+  "observed": "No.7 shows the downpipe, studwork and right-hand light of 6. The existing front in 20/00873/FUL locates its left door under a long canopy. The side garage is recessed and has an approved conversion.",
+  "change": "Widen the eaves hood to the party line, carry the plinth across and replace the estimated right door with a left entry and narrow sidelight. Fit the rear canopy.",
+  "unknown": "Proposed garage window is not proof of construction. Existing garage retained as a separate record. Entrance colour estimated.",
+  "sha256": "dcf857411617a8f3a2d0cce481cda4832b5a50637b6de82e9156d329b9149a2f",
+  "drawing": "https://planningpublicaccess.southampton.gov.uk/online-applications/files/902CF312617D8D5D8AA78B4490A24328/pdf/20_00873_FUL-SITE___OTHER_PLANS-1411420.pdf",
+  "drawing_sha256": "5cd85af7143ab40fe3526915d087d1f9051c944348bb3fe1943e22cf050ee8c0"
+ },
+ "way/235886284": {
+  "title": "7 Mandela Way",
+  "number": "7",
+  "face": "west",
+  "scope": "direct",
+  "edge": 1,
+  "hand": 1,
+  "anchor": "7",
+  "url": "https://www.rightmove.co.uk/house-prices/details/fa6c82a2-d8c3-4aa2-8f25-41a39b8b2460",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/47ba93cd9/116788379/47ba93cd9555828b0695b66118453ce7_max_296x197.jpg",
+  "secondary": "https://www.openstreetmap.org/way/235886284",
+  "credit": "Rightmove archived sale, 7 Mandela Way. Reference only.",
+  "era": "Dates vary. EA survey and OSM. Address sequence inferred from UPRN and archived pins.",
+  "eye": [
+   -1806.768,
+   1522.63,
+   16.849
+  ],
+  "target": [
+   -1798.693,
+   1529.135,
+   17.92
+  ],
+  "fov": 65,
+  "observed": "Right end against two garages, white and brown studwork, pale glazed porch to right, brick wall and parking sign.",
+  "change": "Fit 5.31 m principal edge and roof to parcel, banded front, recessed path and wall.",
+  "unknown": "Back gardens and hidden openings estimated. Some screens, porch and planting details unresolved."
+ },
+ "way/235886280": {
+  "title": "8 Mandela Way",
+  "number": "8",
+  "face": "west",
+  "scope": "direct",
+  "edge": 2,
+  "hand": -1,
+  "anchor": "8",
+  "url": "https://www.rightmove.co.uk/house-prices/details/366217bc-d812-417e-907d-0a9399aa2cf6",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/6f84bfaa6/78323645/6f84bfaa63a3121836a9a4eb40715b50_max_296x197.jpg",
+  "secondary": "https://www.openstreetmap.org/way/235886280",
+  "credit": "Rightmove archived sale, 8 Mandela Way. Reference only.",
+  "era": "Dates vary. EA survey and OSM. Address sequence inferred from UPRN and archived pins.",
+  "eye": [
+   -1804.324,
+   1517.418,
+   16.787
+  ],
+  "target": [
+   -1794.191,
+   1519.663,
+   17.86
+  ],
+  "fov": 65,
+  "observed": "Red door at left under tiles, black post and parking plate, upright dark studs and grey band behind bins.",
+  "change": "Fit 5.24 m principal edge and roof to parcel, banded front, recessed path and wall.",
+  "unknown": "Back gardens and hidden openings estimated. Some screens, porch and planting details unresolved."
+ },
+ "way/235886270": {
+  "title": "9 Mandela Way",
+  "number": "9",
+  "face": "west",
+  "scope": "direct",
+  "edge": 1,
+  "hand": 1,
+  "anchor": "8",
+  "url": "https://www.rightmove.co.uk/house-prices/details/366217bc-d812-417e-907d-0a9399aa2cf6",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/6f84bfaa6/78323645/6f84bfaa63a3121836a9a4eb40715b50_max_296x197.jpg",
+  "secondary": "https://www.openstreetmap.org/way/235886270",
+  "credit": "Rightmove archived sale, 8 Mandela Way. Reference only.",
+  "era": "Dates vary. EA survey and OSM. Address sequence inferred from UPRN and archived pins.",
+  "eye": [
+   -1803.872,
+   1515.978,
+   16.669
+  ],
+  "target": [
+   -1793.045,
+   1514.775,
+   17.794
+  ],
+  "fov": 55,
+  "observed": "Right of post in 8, matching studs and white light under tiled hood.",
+  "change": "Carry a tile course across the ground light, retaining the studded upper floor and grey belt. A green bin sits behind the low wall. The right end remains unverified.",
+  "unknown": "Back gardens and hidden openings estimated. Some screens, porch and planting details unresolved."
+ },
+ "way/235886273": {
+  "title": "10 Mandela Way",
+  "number": "10",
+  "face": "west",
+  "scope": "direct",
+  "edge": 2,
+  "hand": -1,
+  "anchor": "10",
+  "url": "https://www.rightmove.co.uk/house-prices/details/5ee2e8e2-467e-44f0-9403-7f983b9f4739",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/2e744c05b/23235069/2e744c05b5c46b4d86b33e6bdc060282_max_296x197.jpg",
+  "secondary": "https://www.openstreetmap.org/way/235886273",
+  "credit": "Rightmove archived sale, 10 Mandela Way. Reference only.",
+  "era": "Dates vary. EA survey and OSM. Address sequence inferred from UPRN and archived pins.",
+  "eye": [
+   -1799.835,
+   1502.074,
+   16.608
+  ],
+  "target": [
+   -1789.717,
+   1504.386,
+   17.68
+  ],
+  "fov": 65,
+  "observed": "Garage to left of white door, return wall, two horizontal courses and screened right window.",
+  "change": "Fit 5.23 m principal edge and roof to parcel, banded front, recessed path and wall.",
+  "unknown": "Back gardens and hidden openings estimated. Some screens, porch and planting details unresolved."
+ },
+ "way/235886267": {
+  "title": "11 Mandela Way",
+  "number": "11",
+  "face": "west",
+  "scope": "direct",
+  "edge": 1,
+  "hand": 1,
+  "anchor": "11",
+  "url": "https://www.rightmove.co.uk/house-prices/details/04202b7c-7bdd-4705-a1fb-6642681d1f9c",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/0c9eef136/74998064/0c9eef13663f04a2cb66431ceb126912_max_296x197.png",
+  "secondary": "https://www.openstreetmap.org/way/235886267",
+  "credit": "Rightmove archived sale, 11 Mandela Way. Reference only.",
+  "era": "Dates vary. EA survey and OSM. Address sequence inferred from UPRN and archived pins.",
+  "eye": [
+   -1797.89,
+   1496.199,
+   16.555
+  ],
+  "target": [
+   -1788.076,
+   1499.424,
+   17.66
+  ],
+  "fov": 65,
+  "observed": "White door and black post on right, two first floor lights and grey belt over low red boundary.",
+  "change": "Fit 5.22 m principal edge and roof to parcel, banded front, recessed path and wall.",
+  "unknown": "Back gardens and hidden openings estimated. Some screens, porch and planting details unresolved."
+ },
+ "way/235886248": {
+  "title": "12 Mandela Way",
+  "number": "12",
+  "face": "west",
+  "scope": "direct",
+  "edge": 1,
+  "hand": -1,
+  "anchor": "11",
+  "url": "https://www.rightmove.co.uk/house-prices/details/04202b7c-7bdd-4705-a1fb-6642681d1f9c",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/0c9eef136/74998064/0c9eef13663f04a2cb66431ceb126912_max_296x197.png",
+  "secondary": "https://www.openstreetmap.org/way/235886248",
+  "credit": "Rightmove archived sale, 11 Mandela Way. Reference only.",
+  "era": "Dates vary. EA survey and OSM. Address sequence inferred from UPRN and archived pins.",
+  "eye": [
+   -1796.25,
+   1491.222,
+   16.502
+  ],
+  "target": [
+   -1786.442,
+   1494.465,
+   17.6
+  ],
+  "fov": 65,
+  "observed": "Right of timber post in 11, pale opening below continuous grey belt.",
+  "change": "Fit 5.22 m principal edge and roof to parcel, banded front, recessed path and wall.",
+  "unknown": "Back gardens and hidden openings estimated. Some screens, porch and planting details unresolved."
+ },
+ "way/235886233": {
+  "title": "13 Mandela Way",
+  "number": "13",
+  "face": "south",
+  "scope": "direct",
+  "edge": 1,
+  "hand": 1,
+  "anchor": "13",
+  "url": "https://www.rightmove.co.uk/house-prices/details/07c56d3c-b8e7-4b9e-8773-411483e5a9ad",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/3330d4f2c/77839131/3330d4f2ccebbe5d5a4406faacc70574_max_656x437.jpg",
+  "secondary": "https://www.openstreetmap.org/way/235886233",
+  "credit": "Rightmove archived sale, 13 Mandela Way. Reference only.",
+  "era": "Dates vary. EA survey and OSM. Address sequence inferred from UPRN and archived pins.",
+  "eye": [
+   -1763.787,
+   1497.963,
+   16.09
+  ],
+  "target": [
+   -1766.957,
+   1507.794,
+   17.19
+  ],
+  "fov": 65,
+  "observed": "Gallery frame 9, end against side path, slate door with sidelight on right beneath tile canopy and satellite dish on left.",
+  "change": "Fit 5.12 m principal edge and roof to parcel, banded front, recessed path and wall.",
+  "unknown": "Back gardens and hidden openings estimated. Some screens, porch and planting details unresolved."
+ },
+ "way/235886223": {
+  "title": "14 Mandela Way",
+  "number": "14",
+  "face": "south",
+  "scope": "direct",
+  "edge": 1,
+  "hand": 1,
+  "anchor": "13",
+  "url": "https://www.rightmove.co.uk/house-prices/details/07c56d3c-b8e7-4b9e-8773-411483e5a9ad",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/3330d4f2c/77839131/3330d4f2ccebbe5d5a4406faacc70574_max_656x437.jpg",
+  "secondary": "https://www.openstreetmap.org/way/235886223",
+  "credit": "Rightmove archived sale, 13 Mandela Way. Reference only.",
+  "era": "Dates vary. EA survey and OSM. Address sequence inferred from UPRN and archived pins.",
+  "eye": [
+   -1759.509,
+   1499.3700000000001,
+   15.956999999999999
+  ],
+  "target": [
+   -1762.088,
+   1509.374,
+   17.09
+  ],
+  "fov": 57,
+  "observed": "Right of grey porch in frame 9, continued horizontal bands and top double sash. May 2024 last returns along the street edge put the projecting canopy around local x = 1 m, with roof near 2.6 m above datum. The measured row rises behind. The same two belts are visible at 13.",
+  "change": "Move entrance group to the right under the surveyed canopy, return the left ground window with segmental head. Carry both buff bands across the wall. Add service panels, short side wall and drain. Retain dates and scope of the original reference.",
+  "unknown": "Back gardens and hidden openings estimated. Some screens, porch and planting details unresolved.",
+  "row_comparison": "https://www.onthemarket.com/details/19560263/",
+  "row_photo": "https://media.onthemarket.com/properties/19560263/1662909520/image-0-1024x1024.jpg",
+  "row_uncertainty": "The listing shows a two-band middle unit with the entrance on the right, square cupboards, pink utility doors and an ivy-covered tree. Number unresolved. Use as a typology check only."
+ },
+ "way/235886214": {
+  "title": "15 Mandela Way",
+  "number": "15",
+  "face": "south",
+  "scope": "direct",
+  "edge": 1,
+  "hand": 1,
+  "anchor": "16",
+  "url": "https://www.rightmove.co.uk/properties/88888059",
+  "image_url": "https://media.rightmove.co.uk/property-photo/82f02958c/88888059/82f02958c2d1abe738897b68ae0ae6db.jpeg",
+  "secondary": "https://www.openstreetmap.org/way/235886214",
+  "credit": "Purplebricks via Rightmove 88888059, exterior and plot references only.",
+  "era": "Undated sales gallery available in 2026. UPRN sequence cross-checked against the door tile and EA 2024 canopy returns.",
+  "eye": [
+   -1753.056,
+   1500.892,
+   15.970999999999998
+  ],
+  "target": [
+   -1757.085,
+   1510.55,
+   16.51
+  ],
+  "fov": 62,
+  "observed": "Left neighbour has a dark utility cover, post and dish just inside the right edge. The rear shows a long canopy and patio doors to the right of the kitchen light.",
+  "change": "Fit the dark service box and door glazing, black supports and dish. Add rear double doors with a longer tiled hood.",
+  "unknown": "The listing pin falls on the studded garage row. Use the visible 16 tile, the floor plan, the end to the right of 16 and the gable of the next terrace beyond the garden instead. Rear fences and planting incomplete. The doors either side are less certain.",
+  "row_comparison": "https://www.onthemarket.com/details/19560263/",
+  "row_photo": "https://media.onthemarket.com/properties/19560263/1662909520/image-0-1024x1024.jpg",
+  "row_uncertainty": "The listing shows a two-band middle unit with the entrance on the right, square cupboards, pink utility doors and an ivy-covered tree. Number unresolved. Use as a typology check only.",
+  "sha256": "a70337fe6cf848bbc2283b5d5e19a17b5215e9d36aa4c8ec69f5c3c6804bd021",
+  "additional_images": [
+   "https://media.rightmove.co.uk/property-photo/8dc4110fd/88888059/8dc4110fd46813acd8a951e1f190a3df.jpeg",
+   "https://media.rightmove.co.uk/property-photo/845c25402/88888059/845c2540268b14ee44cd5851a4f842a8.jpeg",
+   "https://media.rightmove.co.uk/property-photo/82f02958c/88888059/82f02958c2d1abe738897b68ae0ae6db.jpeg",
+   "https://media.rightmove.co.uk/property-photo/505e0bad6/88888059/505e0bad61ed09ecd23d404fb5f14e78.jpeg",
+   "https://media.rightmove.co.uk/property-floorplan/7445f286d/88888059/7445f286da2bebdf9061e39110ee1e6a.jpeg"
+  ]
+ },
+ "way/235886218": {
+  "title": "16 Mandela Way",
+  "number": "16",
+  "face": "south",
+  "scope": "direct",
+  "edge": 1,
+  "hand": 1,
+  "anchor": "16",
+  "url": "https://www.rightmove.co.uk/properties/88888059",
+  "image_url": "https://media.rightmove.co.uk/property-photo/82f02958c/88888059/82f02958c2d1abe738897b68ae0ae6db.jpeg",
+  "secondary": "https://www.openstreetmap.org/way/235886218",
+  "credit": "Purplebricks via Rightmove 88888059, exterior and plot references only.",
+  "era": "Undated sales gallery available in 2026. UPRN sequence cross-checked against the door tile and EA 2024 canopy returns.",
+  "eye": [
+   -1749.373,
+   1502.09,
+   16.046000000000003
+  ],
+  "target": [
+   -1752.21,
+   1512.135,
+   16.55
+  ],
+  "fov": 62,
+  "observed": "House number 16 on the tile to the left of the door. Pink wall cabinets, white eaves and downpipe, weathered porch, planters and a pink gate. Rear has a dark door with pink trim and a partitioned left window.",
+  "change": "Model the two wall cupboards and letterbox, pale porch posts, pink gate and flower boxes on the boundary. At the rear place the smaller light, door and tiled hood as a group.",
+  "unknown": "The listing pin falls on the studded garage row. Use the visible 16 tile, the floor plan, the end to the right of 16 and the gable of the next terrace beyond the garden instead. Rear fences and planting incomplete. The doors either side are less certain.",
+  "row_comparison": "https://www.onthemarket.com/details/19560263/",
+  "row_photo": "https://media.onthemarket.com/properties/19560263/1662909520/image-0-1024x1024.jpg",
+  "row_uncertainty": "The listing shows a two-band middle unit with the entrance on the right, square cupboards, pink utility doors and an ivy-covered tree. Number unresolved. Use as a typology check only.",
+  "sha256": "a70337fe6cf848bbc2283b5d5e19a17b5215e9d36aa4c8ec69f5c3c6804bd021",
+  "additional_images": [
+   "https://media.rightmove.co.uk/property-photo/8dc4110fd/88888059/8dc4110fd46813acd8a951e1f190a3df.jpeg",
+   "https://media.rightmove.co.uk/property-photo/845c25402/88888059/845c2540268b14ee44cd5851a4f842a8.jpeg",
+   "https://media.rightmove.co.uk/property-photo/82f02958c/88888059/82f02958c2d1abe738897b68ae0ae6db.jpeg",
+   "https://media.rightmove.co.uk/property-photo/505e0bad6/88888059/505e0bad61ed09ecd23d404fb5f14e78.jpeg",
+   "https://media.rightmove.co.uk/property-floorplan/7445f286d/88888059/7445f286da2bebdf9061e39110ee1e6a.jpeg"
+  ]
+ },
+ "way/235886264": {
+  "title": "17 Mandela Way",
+  "number": "17",
+  "face": "north garden",
+  "scope": "direct",
+  "edge": 1,
+  "hand": 1,
+  "anchor": "16",
+  "url": "https://www.rightmove.co.uk/properties/88888059",
+  "image_url": "https://media.rightmove.co.uk/property-photo/8dc4110fd/88888059/8dc4110fd46813acd8a951e1f190a3df.jpeg",
+  "secondary": "https://www.openstreetmap.org/way/235886264",
+  "credit": "Purplebricks via Rightmove 88888059, exterior and plot references only.",
+  "era": "Undated sales gallery available in 2026. UPRN sequence cross-checked against the door tile and EA 2024 canopy returns.",
+  "eye": [
+   -1754.309,
+   1530.434,
+   16.053
+  ],
+  "target": [
+   -1749.987,
+   1521.861,
+   16.62
+  ],
+  "fov": 67,
+  "observed": "Rear left end behind the grey fence in image 16. Paired upper lights, dark brackets under a tiled hood over the kitchen, white glazed doors on its right. A dish and the left front casement appear beside the pink cupboards on the right in the street view.",
+  "change": "Use a garden camera to check the rear pair and door positions. Model the red canopy, thin fascia and brackets, front dish and paired windows.",
+  "unknown": "The listing pin falls on the studded garage row. Use the visible 16 tile, the floor plan, the end to the right of 16 and the gable of the next terrace beyond the garden instead. Rear fences and planting incomplete. The doors either side are less certain.",
+  "row_comparison": "https://www.onthemarket.com/details/19560263/",
+  "row_photo": "https://media.onthemarket.com/properties/19560263/1662909520/image-0-1024x1024.jpg",
+  "row_uncertainty": "The listing shows a two-band middle unit with the entrance on the right, square cupboards, pink utility doors and an ivy-covered tree. Number unresolved. Use as a typology check only.",
+  "sha256": "4ee743c044a7e8a77e82cd53baaae9554a5e175e4214b80c4759176fc6b87b37",
+  "additional_images": [
+   "https://media.rightmove.co.uk/property-photo/8dc4110fd/88888059/8dc4110fd46813acd8a951e1f190a3df.jpeg",
+   "https://media.rightmove.co.uk/property-photo/845c25402/88888059/845c2540268b14ee44cd5851a4f842a8.jpeg",
+   "https://media.rightmove.co.uk/property-photo/82f02958c/88888059/82f02958c2d1abe738897b68ae0ae6db.jpeg",
+   "https://media.rightmove.co.uk/property-photo/505e0bad6/88888059/505e0bad61ed09ecd23d404fb5f14e78.jpeg",
+   "https://media.rightmove.co.uk/property-floorplan/7445f286d/88888059/7445f286da2bebdf9061e39110ee1e6a.jpeg"
+  ]
+ },
+ "way/235886282": {
+  "title": "18 Mandela Way",
+  "number": "18",
+  "face": "north",
+  "scope": "plan",
+  "edge": 0,
+  "hand": -1,
+  "anchor": "13",
+  "url": "https://www.rightmove.co.uk/house-prices/details/07c56d3c-b8e7-4b9e-8773-411483e5a9ad",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/3330d4f2c/77839131/3330d4f2ccebbe5d5a4406faacc70574_max_656x437.jpg",
+  "secondary": "https://www.openstreetmap.org/way/235886282",
+  "credit": "Rightmove archived sale, 13 Mandela Way. Reference only.",
+  "era": "Dates vary. EA survey and OSM. Address sequence inferred from UPRN and archived pins.",
+  "eye": [
+   -1763.922,
+   1495.346,
+   16.144
+  ],
+  "target": [
+   -1760.202,
+   1482.858,
+   18.17
+  ],
+  "fov": 65,
+  "observed": "Only the building plan, roof cells and approach are specific. Reference for local construction only.",
+  "change": "Fit 7.36 m principal edge and roof to parcel, loft and boxed windows.",
+  "unknown": "Back gardens and hidden openings estimated. No secure frontal identification."
+ },
+ "way/235886295": {
+  "title": "19 Mandela Way",
+  "number": "19",
+  "face": "north",
+  "scope": "plan",
+  "edge": 2,
+  "hand": -1,
+  "anchor": "13",
+  "url": "https://www.rightmove.co.uk/house-prices/details/07c56d3c-b8e7-4b9e-8773-411483e5a9ad",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/3330d4f2c/77839131/3330d4f2ccebbe5d5a4406faacc70574_max_656x437.jpg",
+  "secondary": "https://www.openstreetmap.org/way/235886295",
+  "credit": "Rightmove archived sale, 13 Mandela Way. Reference only.",
+  "era": "Dates vary. EA survey and OSM. Address sequence inferred from UPRN and archived pins.",
+  "eye": [
+   -1770.52,
+   1491.303,
+   16.317
+  ],
+  "target": [
+   -1766.807,
+   1478.813,
+   18.19
+  ],
+  "fov": 65,
+  "observed": "Only the building plan, roof cells and approach are specific. Reference for local construction only.",
+  "change": "Fit 7.62 m principal edge and roof to parcel, loft and boxed windows.",
+  "unknown": "Back gardens and hidden openings estimated. No secure frontal identification."
+ },
+ "way/235886290": {
+  "title": "20 Mandela Way",
+  "number": "20",
+  "face": "north",
+  "scope": "plan",
+  "edge": 2,
+  "hand": -1,
+  "anchor": "13",
+  "url": "https://www.rightmove.co.uk/house-prices/details/07c56d3c-b8e7-4b9e-8773-411483e5a9ad",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/3330d4f2c/77839131/3330d4f2ccebbe5d5a4406faacc70574_max_656x437.jpg",
+  "secondary": "https://www.openstreetmap.org/way/235886290",
+  "credit": "Rightmove archived sale, 13 Mandela Way. Reference only.",
+  "era": "Dates vary. EA survey and OSM. Address sequence inferred from UPRN and archived pins.",
+  "eye": [
+   -1777.325,
+   1487.792,
+   16.289
+  ],
+  "target": [
+   -1773.592,
+   1475.308,
+   18.22
+  ],
+  "fov": 65,
+  "observed": "Only the building plan, roof cells and approach are specific. Reference for local construction only.",
+  "change": "Fit 7.40 m principal edge and roof to parcel, loft and boxed windows.",
+  "unknown": "Back gardens and hidden openings estimated. No secure frontal identification."
+ },
+ "way/235886276": {
+  "title": "21 Mandela Way",
+  "number": "21",
+  "face": "north",
+  "scope": "plan",
+  "edge": 2,
+  "hand": -1,
+  "anchor": "27",
+  "url": "https://www.rightmove.co.uk/house-prices/details/f487d0df-fc65-4dcc-beb5-55b82710da74",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/ac73b994a/51403885/ac73b994a26b8d0c332320249fe3e8e8_max_296x197.jpg",
+  "secondary": "https://www.openstreetmap.org/way/235886276",
+  "credit": "Rightmove archived sale, 27 Mandela Way. Reference only.",
+  "era": "Dates vary. EA survey and OSM. Address sequence inferred from UPRN and archived pins.",
+  "eye": [
+   -1784.017,
+   1484.144,
+   16.365
+  ],
+  "target": [
+   -1780.308,
+   1471.653,
+   18.25
+  ],
+  "fov": 65,
+  "observed": "Only the building plan, roof cells and approach are specific. Reference for local construction only.",
+  "change": "Fit 7.55 m principal edge and roof to parcel, loft and boxed windows.",
+  "unknown": "Back gardens and hidden openings estimated. No secure frontal identification."
+ },
+ "way/235886261": {
+  "title": "22 Mandela Way",
+  "number": "22",
+  "face": "north",
+  "scope": "plan",
+  "edge": 2,
+  "hand": -1,
+  "anchor": "27",
+  "url": "https://www.rightmove.co.uk/house-prices/details/f487d0df-fc65-4dcc-beb5-55b82710da74",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/ac73b994a/51403885/ac73b994a26b8d0c332320249fe3e8e8_max_296x197.jpg",
+  "secondary": "https://www.openstreetmap.org/way/235886261",
+  "credit": "Rightmove archived sale, 27 Mandela Way. Reference only.",
+  "era": "Dates vary. EA survey and OSM. Address sequence inferred from UPRN and archived pins.",
+  "eye": [
+   -1789.989,
+   1479.654,
+   16.43
+  ],
+  "target": [
+   -1789.339,
+   1466.641,
+   18.37
+  ],
+  "fov": 65,
+  "observed": "Only the building plan, roof cells and approach are specific. Reference for local construction only.",
+  "change": "Fit 7.61 m principal edge and roof to parcel, loft and boxed windows.",
+  "unknown": "Back gardens and hidden openings estimated. No secure frontal identification."
+ },
+ "way/235886213": {
+  "title": "23 Mandela Way",
+  "number": "23",
+  "face": "north",
+  "scope": "plan",
+  "edge": 2,
+  "hand": -1,
+  "anchor": "27",
+  "url": "https://www.rightmove.co.uk/house-prices/details/f487d0df-fc65-4dcc-beb5-55b82710da74",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/ac73b994a/51403885/ac73b994a26b8d0c332320249fe3e8e8_max_296x197.jpg",
+  "secondary": "https://www.openstreetmap.org/way/235886213",
+  "credit": "Rightmove archived sale, 27 Mandela Way. Reference only.",
+  "era": "Dates vary. EA survey and OSM. Address sequence inferred from UPRN and archived pins.",
+  "eye": [
+   -1794.019,
+   1479.822,
+   16.472
+  ],
+  "target": [
+   -1796.264,
+   1466.986,
+   18.59
+  ],
+  "fov": 65,
+  "observed": "Only the building plan, roof cells and approach are specific. Reference for local construction only.",
+  "change": "Fit 6.15 m principal edge and roof to parcel, loft and boxed windows.",
+  "unknown": "Back gardens and hidden openings estimated. No secure frontal identification."
+ },
+ "way/235886215": {
+  "title": "24 Mandela Way",
+  "number": "24",
+  "face": "north",
+  "scope": "plan",
+  "edge": 2,
+  "hand": -1,
+  "anchor": "27",
+  "url": "https://www.rightmove.co.uk/house-prices/details/f487d0df-fc65-4dcc-beb5-55b82710da74",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/ac73b994a/51403885/ac73b994a26b8d0c332320249fe3e8e8_max_296x197.jpg",
+  "secondary": "https://www.openstreetmap.org/way/235886215",
+  "credit": "Rightmove archived sale, 27 Mandela Way. Reference only.",
+  "era": "Dates vary. EA survey and OSM. Address sequence inferred from UPRN and archived pins.",
+  "eye": [
+   -1796.891,
+   1480.9,
+   16.497
+  ],
+  "target": [
+   -1802.821,
+   1469.297,
+   18.58
+  ],
+  "fov": 65,
+  "observed": "Only the building plan, roof cells and approach are specific. Reference for local construction only.",
+  "change": "Fit 7.65 m principal edge and roof to parcel, loft and boxed windows.",
+  "unknown": "Back gardens and hidden openings estimated. No secure frontal identification."
+ },
+ "way/235886254": {
+  "title": "25 Mandela Way",
+  "number": "25",
+  "face": "north",
+  "scope": "plan",
+  "edge": 2,
+  "hand": -1,
+  "anchor": "27",
+  "url": "https://www.rightmove.co.uk/house-prices/details/f487d0df-fc65-4dcc-beb5-55b82710da74",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/ac73b994a/51403885/ac73b994a26b8d0c332320249fe3e8e8_max_296x197.jpg",
+  "secondary": "https://www.openstreetmap.org/way/235886254",
+  "credit": "Rightmove archived sale, 27 Mandela Way. Reference only.",
+  "era": "Dates vary. EA survey and OSM. Address sequence inferred from UPRN and archived pins.",
+  "eye": [
+   -1802.798,
+   1484.141,
+   16.544
+  ],
+  "target": [
+   -1809.413,
+   1472.915,
+   18.62
+  ],
+  "fov": 65,
+  "observed": "Only the building plan, roof cells and approach are specific. Reference for local construction only.",
+  "change": "Fit 7.35 m principal edge and roof to parcel, loft and boxed windows.",
+  "unknown": "Back gardens and hidden openings estimated. No secure frontal identification."
+ },
+ "way/235886252": {
+  "title": "26 Mandela Way",
+  "number": "26",
+  "face": "north",
+  "scope": "direct",
+  "edge": 2,
+  "hand": -1,
+  "anchor": "27",
+  "url": "https://www.rightmove.co.uk/house-prices/details/f487d0df-fc65-4dcc-beb5-55b82710da74",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/ac73b994a/51403885/ac73b994a26b8d0c332320249fe3e8e8_max_296x197.jpg",
+  "secondary": "https://www.openstreetmap.org/way/235886252",
+  "credit": "Rightmove archived sale, 27 Mandela Way. Reference only.",
+  "era": "Dates vary. EA survey and OSM. Address sequence inferred from UPRN and archived pins.",
+  "eye": [
+   -1807.167,
+   1487.266,
+   16.565
+  ],
+  "target": [
+   -1815.593,
+   1477.327,
+   18.65
+  ],
+  "fov": 65,
+  "observed": "Distant upper front between the dark timber band of the three-house terrace and the reverse-handed end at 27. Ridge steps identified by ENU directions from 40. Upper pair on brick stack and two dormers.",
+  "change": "Follow the steep surveyed roof, arched narrow upper window and adjacent boxed oriel. Use a separate stepped stack, lower hood and paired white dormers.",
+  "unknown": "Most of the lower floor masked by a garden wall. Ground floor inferred. Recheck the address sequence and roof overlaps in the distant view.",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/7f7423860/82549514/7f74238605af25542e50bfe320be860c.jpg"
+  ],
+  "court_photo": "https://www.rightmove.co.uk/house-prices/details/4ecd2e2d-c8a3-4ed6-bb9c-68886be3a860",
+  "court_sha256": "2827d7f327662c0ddf0dee6739aeff357f5875c8250ecb9e10df0ee1302ee37e"
+ },
+ "way/235886292": {
+  "title": "27 Mandela Way",
+  "number": "27",
+  "face": "east",
+  "scope": "direct",
+  "edge": 4,
+  "hand": -1,
+  "anchor": "27",
+  "url": "https://www.rightmove.co.uk/house-prices/details/f487d0df-fc65-4dcc-beb5-55b82710da74",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/ac73b994a/51403885/ac73b994a26b8d0c332320249fe3e8e8_max_296x197.jpg",
+  "secondary": "https://www.openstreetmap.org/way/235886292",
+  "credit": "Rightmove archived sale, 27 Mandela Way. Reference only.",
+  "era": "Dates vary. EA survey and OSM. Address sequence inferred from UPRN and archived pins.",
+  "eye": [
+   -1808.56,
+   1490.863,
+   16.606
+  ],
+  "target": [
+   -1820.366,
+   1485.121,
+   18.66
+  ],
+  "fov": 65,
+  "observed": "Offset white garage with glazed top strip on left, sheltered black door, brick strip, white half circle and two dormers. Tower over garage is on the left, narrow arched window between it and the boxed oriel to the right.",
+  "change": "Follow the steep surveyed roof, arched narrow upper window and adjacent boxed oriel. Use a separate stepped stack, lower hood and paired white dormers.",
+  "unknown": "Back gardens and hidden openings estimated. Some screens, porch and planting details unresolved.",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/7f7423860/82549514/7f74238605af25542e50bfe320be860c.jpg"
+  ],
+  "court_photo": "https://www.rightmove.co.uk/house-prices/details/4ecd2e2d-c8a3-4ed6-bb9c-68886be3a860",
+  "court_sha256": "2827d7f327662c0ddf0dee6739aeff357f5875c8250ecb9e10df0ee1302ee37e"
+ },
+ "way/235886243": {
+  "title": "28 Mandela Way",
+  "number": "28",
+  "face": "Garden elevation towards 40",
+  "scope": "direct",
+  "edge": 1,
+  "hand": 1,
+  "anchor": "40",
+  "url": "https://www.rightmove.co.uk/house-prices/details/4ecd2e2d-c8a3-4ed6-bb9c-68886be3a860",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/d916e773a/82549514/d916e773ae1cf76bbd97c9249075f680_max_656x437.jpg",
+  "secondary": "https://www.openstreetmap.org/way/235886243",
+  "credit": "Sale archive at 40 Mandela Way, Rightmove",
+  "era": "Two garden views from number 40, identified by opposite timbered row and stepped loft range to west.",
+  "eye": [
+   -1808.485,
+   1520.21,
+   16.94
+  ],
+  "target": [
+   -1805.195,
+   1509.35,
+   18.049
+  ],
+  "fov": 56,
+  "observed": "Left end in the wider view. Rear upper light pair partly concealed by a rising fence. Tower beyond. The shorter garden view clips this house.",
+  "change": "Set a continuous timbered upper storey to the court, two uneven pairs of openings per house and individual pipe and vent positions. Approximate the ridge and pitch from May 2024 returns.",
+  "unknown": "Camera faces the garden. The wall at 40 hides most of the lower floor. Lower openings and the entire road frontage inferred. Address numbering by position within the three plots, no plate visible.",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/7f7423860/82549514/7f74238605af25542e50bfe320be860c_max_656x437.jpg"
+  ],
+  "photo_sha256": "14e7a3c26c3100e6176930ddedaf8fe61812166b9e2bfef1c0b81fd5ecc351c2"
+ },
+ "way/235886253": {
+  "title": "29 Mandela Way",
+  "number": "29",
+  "face": "Garden elevation towards 40",
+  "scope": "direct",
+  "edge": 1,
+  "hand": -1,
+  "anchor": "40",
+  "url": "https://www.rightmove.co.uk/house-prices/details/4ecd2e2d-c8a3-4ed6-bb9c-68886be3a860",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/d916e773a/82549514/d916e773ae1cf76bbd97c9249075f680_max_656x437.jpg",
+  "secondary": "https://www.openstreetmap.org/way/235886253",
+  "credit": "Sale archive at 40 Mandela Way, Rightmove",
+  "era": "Two garden views from number 40, identified by opposite timbered row and stepped loft range to west.",
+  "eye": [
+   -1813.475,
+   1518.69,
+   16.94
+  ],
+  "target": [
+   -1810.185,
+   1507.83,
+   18.049
+  ],
+  "fov": 56,
+  "observed": "Centre of three with widely spaced paired lights in full-width cream and dark studs. Vertical service pipe to right, low brown tile roof with light vent and band over the brick apron.",
+  "change": "Set a continuous timbered upper storey to the court, two uneven pairs of openings per house and individual pipe and vent positions. Approximate the ridge and pitch from May 2024 returns.",
+  "unknown": "Camera faces the garden. The wall at 40 hides most of the lower floor. Lower openings and the entire road frontage inferred. Address numbering by position within the three plots, no plate visible.",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/7f7423860/82549514/7f74238605af25542e50bfe320be860c_max_656x437.jpg"
+  ],
+  "photo_sha256": "14e7a3c26c3100e6176930ddedaf8fe61812166b9e2bfef1c0b81fd5ecc351c2"
+ },
+ "way/235886259": {
+  "title": "30 Mandela Way",
+  "number": "30",
+  "face": "Garden elevation towards 40",
+  "scope": "direct",
+  "edge": 1,
+  "hand": 1,
+  "anchor": "40",
+  "url": "https://www.rightmove.co.uk/house-prices/details/4ecd2e2d-c8a3-4ed6-bb9c-68886be3a860",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/d916e773a/82549514/d916e773ae1cf76bbd97c9249075f680_max_656x437.jpg",
+  "secondary": "https://www.openstreetmap.org/way/235886259",
+  "credit": "Sale archive at 40 Mandela Way, Rightmove",
+  "era": "Two garden views from number 40, identified by opposite timbered row and stepped loft range to west.",
+  "eye": [
+   -1818.465,
+   1517.165,
+   16.94
+  ],
+  "target": [
+   -1815.175,
+   1506.305,
+   18.049
+  ],
+  "fov": 56,
+  "observed": "Right end of three in the No 40 view adjoining the stepped lofts. Two paired lights in dark studs, long plain brick above two grey bands at lower heads, dark gutter at eaves, two roof vents.",
+  "change": "Set a continuous timbered upper storey to the court, two uneven pairs of openings per house and individual pipe and vent positions. Approximate the ridge and pitch from May 2024 returns.",
+  "unknown": "Camera faces the garden. The wall at 40 hides most of the lower floor. Lower openings and the entire road frontage inferred. Address numbering by position within the three plots, no plate visible.",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/7f7423860/82549514/7f74238605af25542e50bfe320be860c_max_656x437.jpg"
+  ],
+  "photo_sha256": "14e7a3c26c3100e6176930ddedaf8fe61812166b9e2bfef1c0b81fd5ecc351c2"
+ },
+ "way/235886286": {
+  "title": "31 Mandela Way",
+  "number": "31",
+  "face": "east",
+  "scope": "direct",
+  "edge": 2,
+  "hand": -1,
+  "anchor": "31",
+  "url": "https://www.rightmove.co.uk/house-prices/details/a30f3fad-c280-4860-84e3-9fe1f9a2f91d",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/e07b15753/27362383/e07b15753f082e1b087901a9189c57a4_max_296x197.jpg",
+  "secondary": "https://www.openstreetmap.org/way/235886286",
+  "credit": "Rightmove archived sale, 31 Mandela Way. Reference only.",
+  "era": "Dates vary. EA survey and OSM. Address sequence inferred from UPRN and archived pins.",
+  "eye": [
+   -1813.822,
+   1495.683,
+   16.666
+  ],
+  "target": [
+   -1826.312,
+   1491.973,
+   18.95
+  ],
+  "fov": 65,
+  "observed": "Stepped-up brick right stack over tiled projecting bay, white door, semicircular hood, boxed left window and twin dormers. The small ground window at left and grey entrance beside it replace an assumed garage. Climbing plant on the right stack.",
+  "change": "Follow the steep surveyed roof, arched narrow upper window and adjacent boxed oriel. Use a separate stepped stack, lower hood and paired white dormers.",
+  "unknown": "Back gardens and hidden openings estimated. Some screens, porch and planting details unresolved.",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/7f7423860/82549514/7f74238605af25542e50bfe320be860c.jpg"
+  ],
+  "court_photo": "https://www.rightmove.co.uk/house-prices/details/4ecd2e2d-c8a3-4ed6-bb9c-68886be3a860",
+  "court_sha256": "2827d7f327662c0ddf0dee6739aeff357f5875c8250ecb9e10df0ee1302ee37e"
+ },
+ "way/235886296": {
+  "title": "32 Mandela Way",
+  "number": "32",
+  "face": "east",
+  "scope": "direct",
+  "edge": 3,
+  "hand": -1,
+  "anchor": "31",
+  "url": "https://www.rightmove.co.uk/house-prices/details/a30f3fad-c280-4860-84e3-9fe1f9a2f91d",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/e07b15753/27362383/e07b15753f082e1b087901a9189c57a4_max_296x197.jpg",
+  "secondary": "https://www.openstreetmap.org/way/235886296",
+  "credit": "Rightmove archived sale, 31 Mandela Way. Reference only.",
+  "era": "Dates vary. EA survey and OSM. Address sequence inferred from UPRN and archived pins.",
+  "eye": [
+   -1818.079,
+   1502.24,
+   16.758
+  ],
+  "target": [
+   -1830.567,
+   1498.522,
+   19.08
+  ],
+  "fov": 65,
+  "observed": "Near view cuts the left part of the bay at the right edge of 31. The view behind 40 shows the narrow arched light between the projecting left oriel and taller right stack. Ridge steps identified by ENU directions from 40. Upper pair on brick stack and two dormers.",
+  "change": "Follow the steep surveyed roof, arched narrow upper window and adjacent boxed oriel. Use a separate stepped stack, lower hood and paired white dormers.",
+  "unknown": "Most of the lower floor masked by a garden wall. Ground floor inferred. Recheck the address sequence and roof overlaps in the distant view.",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/7f7423860/82549514/7f74238605af25542e50bfe320be860c.jpg"
+  ],
+  "court_photo": "https://www.rightmove.co.uk/house-prices/details/4ecd2e2d-c8a3-4ed6-bb9c-68886be3a860",
+  "court_sha256": "2827d7f327662c0ddf0dee6739aeff357f5875c8250ecb9e10df0ee1302ee37e"
+ },
+ "way/235886291": {
+  "title": "33 Mandela Way",
+  "number": "33",
+  "face": "east",
+  "scope": "plan",
+  "edge": 3,
+  "hand": -1,
+  "anchor": "31",
+  "url": "https://www.rightmove.co.uk/house-prices/details/a30f3fad-c280-4860-84e3-9fe1f9a2f91d",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/e07b15753/27362383/e07b15753f082e1b087901a9189c57a4_max_296x197.jpg",
+  "secondary": "https://www.openstreetmap.org/way/235886291",
+  "credit": "Rightmove archived sale, 31 Mandela Way. Reference only.",
+  "era": "Dates vary. EA survey and OSM. Address sequence inferred from UPRN and archived pins.",
+  "eye": [
+   -1822.217,
+   1508.755,
+   16.808
+  ],
+  "target": [
+   -1834.702,
+   1505.027,
+   19.14
+  ],
+  "fov": 65,
+  "observed": "Only the building plan, roof cells and approach are specific. Reference for local construction only.",
+  "change": "Fit 7.20 m principal edge and roof to parcel, loft and boxed windows.",
+  "unknown": "Back gardens and hidden openings estimated. No secure frontal identification."
+ },
+ "way/235886294": {
+  "title": "34 Mandela Way",
+  "number": "34",
+  "face": "east",
+  "scope": "plan",
+  "edge": 3,
+  "hand": -1,
+  "anchor": "31",
+  "url": "https://www.rightmove.co.uk/house-prices/details/a30f3fad-c280-4860-84e3-9fe1f9a2f91d",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/e07b15753/27362383/e07b15753f082e1b087901a9189c57a4_max_296x197.jpg",
+  "secondary": "https://www.openstreetmap.org/way/235886294",
+  "credit": "Rightmove archived sale, 31 Mandela Way. Reference only.",
+  "era": "Dates vary. EA survey and OSM. Address sequence inferred from UPRN and archived pins.",
+  "eye": [
+   -1826.897,
+   1515.07,
+   16.864
+  ],
+  "target": [
+   -1839.387,
+   1511.357,
+   19.14
+  ],
+  "fov": 65,
+  "observed": "Only the building plan, roof cells and approach are specific. Reference for local construction only.",
+  "change": "Fit 7.62 m principal edge and roof to parcel, loft and boxed windows.",
+  "unknown": "Back gardens and hidden openings estimated. No secure frontal identification."
+ },
+ "way/235886293": {
+  "title": "35 Mandela Way",
+  "number": "35",
+  "face": "east",
+  "scope": "plan",
+  "edge": 3,
+  "hand": -1,
+  "anchor": "38",
+  "url": "https://www.rightmove.co.uk/house-prices/details/2bb2bf6c-b6bf-4b98-b0c8-929c9597af5a",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/61ace4420/20675357/61ace44208f1a6efb2e902e8024afac3_max_296x197.jpg",
+  "secondary": "https://www.openstreetmap.org/way/235886293",
+  "credit": "Rightmove archived sale, 38 Mandela Way. Reference only.",
+  "era": "Dates vary. EA survey and OSM. Address sequence inferred from UPRN and archived pins.",
+  "eye": [
+   -1831.238,
+   1521.686,
+   16.964
+  ],
+  "target": [
+   -1843.727,
+   1517.972,
+   19.12
+  ],
+  "fov": 65,
+  "observed": "Only the building plan, roof cells and approach are specific. Reference for local construction only.",
+  "change": "Fit 7.54 m principal edge and roof to parcel, loft and boxed windows.",
+  "unknown": "Back gardens and hidden openings estimated. No secure frontal identification."
+ },
+ "way/235886297": {
+  "title": "36 Mandela Way",
+  "number": "36",
+  "face": "east",
+  "scope": "plan",
+  "edge": 3,
+  "hand": -1,
+  "anchor": "38",
+  "url": "https://www.rightmove.co.uk/house-prices/details/2bb2bf6c-b6bf-4b98-b0c8-929c9597af5a",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/61ace4420/20675357/61ace44208f1a6efb2e902e8024afac3_max_296x197.jpg",
+  "secondary": "https://www.openstreetmap.org/way/235886297",
+  "credit": "Rightmove archived sale, 38 Mandela Way. Reference only.",
+  "era": "Dates vary. EA survey and OSM. Address sequence inferred from UPRN and archived pins.",
+  "eye": [
+   -1835.139,
+   1528.411,
+   17.073
+  ],
+  "target": [
+   -1847.622,
+   1524.677,
+   19.11
+  ],
+  "fov": 65,
+  "observed": "Only the building plan, roof cells and approach are specific. Reference for local construction only.",
+  "change": "Fit 7.54 m principal edge and roof to parcel, loft and boxed windows.",
+  "unknown": "Back gardens and hidden openings estimated. No secure frontal identification."
+ },
+ "way/235886298": {
+  "title": "37 Mandela Way",
+  "number": "37",
+  "face": "east",
+  "scope": "plan",
+  "edge": 3,
+  "hand": -1,
+  "anchor": "38",
+  "url": "https://www.rightmove.co.uk/house-prices/details/2bb2bf6c-b6bf-4b98-b0c8-929c9597af5a",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/61ace4420/20675357/61ace44208f1a6efb2e902e8024afac3_max_296x197.jpg",
+  "secondary": "https://www.openstreetmap.org/way/235886298",
+  "credit": "Rightmove archived sale, 38 Mandela Way. Reference only.",
+  "era": "Dates vary. EA survey and OSM. Address sequence inferred from UPRN and archived pins.",
+  "eye": [
+   -1839.634,
+   1534.876,
+   17.112
+  ],
+  "target": [
+   -1852.122,
+   1531.157,
+   19.12
+  ],
+  "fov": 65,
+  "observed": "Only the building plan, roof cells and approach are specific. Reference for local construction only.",
+  "change": "Fit 7.43 m principal edge and roof to parcel, loft and boxed windows.",
+  "unknown": "Back gardens and hidden openings estimated. No secure frontal identification."
+ },
+ "way/235886281": {
+  "title": "38 Mandela Way",
+  "number": "38",
+  "face": "west",
+  "scope": "direct",
+  "edge": 3,
+  "hand": -1,
+  "anchor": "38",
+  "url": "https://www.rightmove.co.uk/house-prices/details/2bb2bf6c-b6bf-4b98-b0c8-929c9597af5a",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/61ace4420/20675357/61ace44208f1a6efb2e902e8024afac3_max_296x197.jpg",
+  "secondary": "https://www.openstreetmap.org/way/235886281",
+  "credit": "Rightmove archived sale, 38 Mandela Way. Reference only.",
+  "era": "Dates vary. EA survey and OSM. Address sequence inferred from UPRN and archived pins.",
+  "eye": [
+   -1874.311,
+   1534.989,
+   16.524
+  ],
+  "target": [
+   -1861.752,
+   1536.84,
+   19.155
+  ],
+  "fov": 62,
+  "observed": "Street-side photo. Pale arched entrance under dark framing, brick field with diamond, second door under a projecting full-height upper light, narrow timber panel at right, low fence and hoops in front. Large red-brown pitch around wide and square rooflights. The 2024 cloud peaks about 9 m above the datum, towards the parking side.",
+  "change": "Retain the street entrance on the parking side. Replace the default rear lights with paired arched doors, diamond brickwork, a projecting window over the recess, timber panels, deep tiled sweep and two inset rooflights on the photographed outer face. Add the low paling in front of the wall.",
+  "unknown": "Back gardens and hidden openings estimated. Some screens, porch and planting details unresolved."
+ },
+ "way/235886222": {
+  "title": "39 Mandela Way",
+  "number": "39",
+  "face": "north",
+  "scope": "direct",
+  "edge": 1,
+  "hand": -1,
+  "anchor": "39",
+  "url": "https://www.rightmove.co.uk/house-prices/details/2505c69b-b191-4a12-bf34-ab73f3fdc573",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/9b96f981c/139470713/9b96f981cc6405252a49696157bc4c14_max_296x197.jpeg",
+  "secondary": "https://www.openstreetmap.org/way/235886222",
+  "credit": "Rightmove archived sale, 39 Mandela Way. Reference only.",
+  "era": "Dates vary. EA survey and OSM. Address sequence inferred from UPRN and archived pins.",
+  "eye": [
+   -1836.617,
+   1541.471,
+   17.079
+  ],
+  "target": [
+   -1829.341,
+   1533.215,
+   18.009
+  ],
+  "fov": 68,
+  "observed": "Converted projecting brick garage with white double lights, triangular dark timbers and diamond side lights below white and dark studwork.",
+  "change": "Place conversion on the left of No.39 when viewed from the garage court. Diamond lights face the end drive.",
+  "unknown": "Back gardens and hidden openings estimated. Some screens, porch and planting details unresolved."
+ },
+ "way/235886217": {
+  "title": "40 Mandela Way",
+  "number": "40",
+  "face": "north",
+  "scope": "direct",
+  "edge": 1,
+  "hand": -1,
+  "anchor": "40",
+  "url": "https://www.rightmove.co.uk/house-prices/details/4ecd2e2d-c8a3-4ed6-bb9c-68886be3a860",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/ba3b5fc29/82549514/ba3b5fc290a2c7f4f3dbbe2bb5a4bad5_max_296x197.jpg",
+  "secondary": "https://www.openstreetmap.org/way/235886217",
+  "credit": "Rightmove archived sale, 40 Mandela Way. Reference only.",
+  "era": "Dates vary. EA survey and OSM. Address sequence inferred from UPRN and archived pins.",
+  "eye": [
+   -1828.582,
+   1545.437,
+   17.113
+  ],
+  "target": [
+   -1825.179,
+   1534.203,
+   18.154
+  ],
+  "fov": 66,
+  "observed": "Blue boarded garage under shallow timber gable, single ground window to right, studded upper across row.",
+  "change": "Separate the blue boarded garage from the projecting conversion at 39 by an open concrete approach.",
+  "unknown": "Back gardens and hidden openings estimated. Some screens, porch and planting details unresolved."
+ },
+ "way/235886229": {
+  "title": "41 Mandela Way",
+  "number": "41",
+  "face": "north",
+  "scope": "plan",
+  "edge": 1,
+  "hand": 1,
+  "anchor": "39",
+  "url": "https://www.rightmove.co.uk/house-prices/details/2505c69b-b191-4a12-bf34-ab73f3fdc573",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/9b96f981c/139470713/9b96f981cc6405252a49696157bc4c14_max_296x197.jpeg",
+  "secondary": "https://www.openstreetmap.org/way/235886229",
+  "credit": "Rightmove archived sale, 39 Mandela Way. Reference only.",
+  "era": "Dates vary. EA survey and OSM. Address sequence inferred from UPRN and archived pins.",
+  "eye": [
+   -1824.94,
+   1546.705,
+   17.075
+  ],
+  "target": [
+   -1818.776,
+   1533.725,
+   18.09
+  ],
+  "fov": 65,
+  "observed": "Leftmost plot. The end view at No.39 shows a distant pale garage door next to the blue door. No independent view.",
+  "change": "Fit 5.25 m principal edge and roof to parcel, projecting garage and vertical timbers.",
+  "unknown": "Back gardens and hidden openings estimated. Some screens, porch and planting details unresolved."
+ },
+ "way/235886237": {
+  "title": "42 Mandela Way",
+  "number": "42",
+  "face": "east",
+  "scope": "direct",
+  "edge": 1,
+  "hand": 1,
+  "anchor": "44",
+  "url": "https://www.rightmove.co.uk/house-prices/details/e17208af-7a8b-438c-aafe-c76a1511cbfd",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/46e4b712b/93569583/46e4b712b0408055064cf655d3957bfc.jpeg",
+  "secondary": "https://www.openstreetmap.org/way/235886237",
+  "credit": "Rightmove sale galleries, reference only.",
+  "era": "Dates vary. EA survey and OSM. Address sequence inferred from UPRN and archived pins.",
+  "eye": [
+   -1821.76001,
+   1562.88846,
+   17.417
+  ],
+  "target": [
+   -1830.07803,
+   1557.47953,
+   18.302
+  ],
+  "fov": 63,
+  "observed": "Second door left of the numbered No.44, end bungalow against the hedge. Right-hand tile projection, white twin-slot leaf, dark knee brace, grey service panel, gutter and pale rooflight. No.45 to right of 44 is confirmed by its own photograph. These two plots are east-facing, in order from south to north.",
+  "change": "Fit the dropped tiled hood on the right returned wall, add knee braces, narrow window, service box, single rooflight and brick divider. Fit principal roof to EA crest and the hood to returns outside the old footprint.",
+  "unknown": "Hedge partly hides the ground-level window. Service cover colour estimated in shade. Rear treatment uncertain.",
+  "sha256": "80e5e1233a5e51f1daaae320d9202024fb8655d45c8b5702e189a6d553b9266b",
+  "survey": "EA SU4012 P_13093 last returns, measured from the common principal street edge.",
+  "sources": [
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/e17208af-7a8b-438c-aafe-c76a1511cbfd",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/46e4b712b/93569583/46e4b712b0408055064cf655d3957bfc.jpeg",
+    "author": "44, Mandela Way, Southampton SO15 5RZ",
+    "photo_sha256": "80e5e1233a5e51f1daaae320d9202024fb8655d45c8b5702e189a6d553b9266b"
+   },
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/8c6436a7-0d26-4707-a611-f4834b16ad8d",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/21e2eea34/67567366/21e2eea34d6573823606c4bfe656cb59.jpg",
+    "author": "Rightmove sale 45, Mandela Way, Southampton SO15 5RZ",
+    "photo_sha256": "667c327c4e3492131e2886e00dd29862483184dbebfe35f2945d03f052afaae8"
+   }
+  ],
+  "uprn": "100060713616",
+  "uprn_link": "https://www.doogal.co.uk/UPRN?postcode=SO15%205RZ",
+  "identity": "Postcode UPRN position within the individual footprint. Number assigned by sequence and the cited photographs.",
+  "additional_solid_rings": [
+   [
+    [
+     -1826.72471,
+     1560.76987
+    ],
+    [
+     -1830.59716,
+     1559.52378
+    ],
+    [
+     -1830.53376,
+     1559.32673
+    ],
+    [
+     -1826.6613,
+     1560.57282
+    ],
+    [
+     -1826.72471,
+     1560.76987
+    ]
+   ]
+  ]
+ },
+ "way/235886227": {
+  "title": "43 Mandela Way",
+  "number": "43",
+  "face": "east",
+  "scope": "direct",
+  "edge": 1,
+  "hand": 1,
+  "anchor": "44",
+  "url": "https://www.rightmove.co.uk/house-prices/details/e17208af-7a8b-438c-aafe-c76a1511cbfd",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/46e4b712b/93569583/46e4b712b0408055064cf655d3957bfc.jpeg",
+  "secondary": "https://www.openstreetmap.org/way/235886227",
+  "credit": "Rightmove sale galleries, reference only.",
+  "era": "Dates vary. EA survey and OSM. Address sequence inferred from UPRN and archived pins.",
+  "eye": [
+   -1822.70601,
+   1566.29835,
+   17.425
+  ],
+  "target": [
+   -1831.37306,
+   1561.52479,
+   18.312
+  ],
+  "fov": 63,
+  "observed": "One door left of the legible 44 in the east-facing row. Dark open rooflight, broad dropped tiled hood with dark brackets, twin thin white door lights, narrow left window, green painted fence and blue bin. This is south of 44. The original reference description reversed the sequence.",
+  "change": "Correct the reversed hand, replace stair-step vent with framed rooflight, lower the tile hood over the right entry, brace it and return a dark green fence along the paving.",
+  "unknown": "No clear view of low planting or the rear. The bin is mobile and is omitted.",
+  "sha256": "80e5e1233a5e51f1daaae320d9202024fb8655d45c8b5702e189a6d553b9266b",
+  "survey": "EA SU4012 P_13093 last returns, measured from the common principal street edge.",
+  "sources": [
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/e17208af-7a8b-438c-aafe-c76a1511cbfd",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/46e4b712b/93569583/46e4b712b0408055064cf655d3957bfc.jpeg",
+    "author": "44, Mandela Way, Southampton SO15 5RZ",
+    "photo_sha256": "80e5e1233a5e51f1daaae320d9202024fb8655d45c8b5702e189a6d553b9266b"
+   },
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/8c6436a7-0d26-4707-a611-f4834b16ad8d",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/21e2eea34/67567366/21e2eea34d6573823606c4bfe656cb59.jpg",
+    "author": "Rightmove sale 45, Mandela Way, Southampton SO15 5RZ",
+    "photo_sha256": "667c327c4e3492131e2886e00dd29862483184dbebfe35f2945d03f052afaae8"
+   }
+  ],
+  "uprn": "100060713617",
+  "uprn_link": "https://www.doogal.co.uk/UPRN?postcode=SO15%205RZ",
+  "identity": "Postcode UPRN position within the individual footprint. Number assigned by sequence and the cited photographs.",
+  "additional_solid_rings": [
+   [
+    [
+     -1828.011,
+     1564.80827
+    ],
+    [
+     -1831.88712,
+     1563.57366
+    ],
+    [
+     -1831.8243,
+     1563.37642
+    ],
+    [
+     -1827.94817,
+     1564.61104
+    ],
+    [
+     -1828.011,
+     1564.80827
+    ]
+   ]
+  ]
+ },
+ "way/235886216": {
+  "title": "44 Mandela Way",
+  "number": "44",
+  "face": "east",
+  "scope": "direct",
+  "edge": 1,
+  "hand": 1,
+  "anchor": "44",
+  "url": "https://www.rightmove.co.uk/house-prices/details/e17208af-7a8b-438c-aafe-c76a1511cbfd",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/46e4b712b/93569583/46e4b712b0408055064cf655d3957bfc_max_296x197.jpeg",
+  "secondary": "https://www.openstreetmap.org/way/235886216",
+  "credit": "Rightmove archived sale, 44 Mandela Way. Reference only.",
+  "era": "Dates vary. EA survey and OSM. Address sequence inferred from UPRN and archived pins.",
+  "eye": [
+   -1823.154,
+   1568.611,
+   17.079
+  ],
+  "target": [
+   -1832.989,
+   1565.454,
+   18.19
+  ],
+  "fov": 65,
+  "observed": "Low continuous roof drops over alternating entrance and window, paved frontal court and low division wall.",
+  "change": "Fit 4.25 m principal edge and roof to parcel, tile hood with rooflight.",
+  "unknown": "Back gardens and hidden openings estimated. Some screens, porch and planting details unresolved."
+ },
+ "way/235886220": {
+  "title": "45 Mandela Way",
+  "number": "45",
+  "face": "east",
+  "scope": "direct",
+  "edge": 1,
+  "hand": 1,
+  "anchor": "45",
+  "url": "https://www.rightmove.co.uk/house-prices/details/8c6436a7-0d26-4707-a611-f4834b16ad8d",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/21e2eea34/67567366/21e2eea34d6573823606c4bfe656cb59_max_296x197.jpg",
+  "secondary": "https://www.openstreetmap.org/way/235886220",
+  "credit": "Rightmove archived sale, 45 Mandela Way. Reference only.",
+  "era": "Dates vary. EA survey and OSM. Address sequence inferred from UPRN and archived pins.",
+  "eye": [
+   -1826.601,
+   1573.045,
+   16.827
+  ],
+  "target": [
+   -1834.159,
+   1569.565,
+   18.058
+  ],
+  "fov": 57,
+  "observed": "Listing front. Narrow white window to left of porch. One white leaf at the right with two upright lights, a projecting step, white cupboard and black letter box. Deep roof over entrance and chimney-free tiled slope with flush skylight. Short planted margin beside paving.",
+  "change": "Narrow the left light and retain the white entry beneath one deep tiled overhang. Add the dark downpipe, black letter box, white utility cupboard, round step and gravel margin. Recess the rooflight into the continuous slope.",
+  "unknown": "Back gardens and hidden openings estimated. Some screens, porch and planting details unresolved."
+ },
+ "way/235886210": {
+  "title": "46 Mandela Way",
+  "number": "46",
+  "face": "east",
+  "scope": "plan",
+  "edge": 1,
+  "hand": -1,
+  "anchor": "45",
+  "url": "https://www.rightmove.co.uk/house-prices/details/8c6436a7-0d26-4707-a611-f4834b16ad8d",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/21e2eea34/67567366/21e2eea34d6573823606c4bfe656cb59_max_296x197.jpg",
+  "secondary": "https://www.openstreetmap.org/way/235886210",
+  "credit": "Rightmove archived sale, 45 Mandela Way. Reference only.",
+  "era": "Dates vary. EA survey and OSM. Address sequence inferred from UPRN and archived pins.",
+  "eye": [
+   -1825.744,
+   1576.721,
+   16.989
+  ],
+  "target": [
+   -1835.579,
+   1573.564,
+   18.06
+  ],
+  "fov": 65,
+  "observed": "Only the building plan, roof cells and approach are specific. Reference for local construction only.",
+  "change": "Fit 4.25 m principal edge and roof to parcel, tile hood with rooflight.",
+  "unknown": "Back gardens and hidden openings estimated. No secure frontal identification."
+ },
+ "way/235886278": {
+  "title": "52 Devon Mews, Mandela Way",
+  "number": "52",
+  "face": "west",
+  "scope": "direct",
+  "edge": 4,
+  "hand": 1,
+  "anchor": "53",
+  "url": "https://www.rightmove.co.uk/house-prices/details/07355e55-992b-4617-987a-58eb63b26a69",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/18fd91ad2/28292109/18fd91ad2a584947d064368221e93ba7.jpg",
+  "secondary": "https://www.rightmove.co.uk/house-prices/so15/mandela-way.html",
+  "credit": "Rightmove, 53, Devon Mews, Mandela Way, Southampton SO15 5RZ",
+  "era": "Archive photo. Sale listing positions resolve to a shared postcode pin south of the court. Follow the paired door sequence and offset instead.",
+  "eye": [
+   -1825.09,
+   1591.207,
+   16.714
+  ],
+  "target": [
+   -1818.037,
+   1595.572,
+   17.691
+  ],
+  "fov": 63,
+  "observed": "Recessed front immediately to the left of 53. Right door, paired dark doors across the step, tiled canopy and diagonally laid brick between dark timbers.",
+  "change": "Set dark casements and brick panels, alternate paired doors with tiled porch brackets, fit the short cross gable against the roof, retain v2 party lines.",
+  "unknown": "Only the south edge of this front is visible. Remaining elevation inferred from the opposite handed neighbour.",
+  "photo_sha256": "954b0000e5dd9fae6a6d81e99e80d3c7a2338cc5f0a61666ecdf7c8f98131d41"
+ },
+ "way/235886289": {
+  "title": "53 Devon Mews, Mandela Way",
+  "number": "53",
+  "face": "west",
+  "scope": "direct",
+  "edge": 2,
+  "hand": -1,
+  "anchor": "53",
+  "url": "https://www.rightmove.co.uk/house-prices/details/07355e55-992b-4617-987a-58eb63b26a69",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/18fd91ad2/28292109/18fd91ad2a584947d064368221e93ba7.jpg",
+  "secondary": "https://www.rightmove.co.uk/house-prices/so15/mandela-way.html",
+  "credit": "Rightmove, 53, Devon Mews, Mandela Way, Southampton SO15 5RZ",
+  "era": "Archive photo. Sale listing positions resolve to a shared postcode pin south of the court. Follow the paired door sequence and offset instead.",
+  "eye": [
+   -1824.332,
+   1586.861,
+   16.915
+  ],
+  "target": [
+   -1817.024,
+   1591.251,
+   17.89
+  ],
+  "fov": 63,
+  "observed": "Plaque 53 above arched red left door. Brown three-light over five planters, half-timbered upper panels with diagonal infill, gabled casement, green and blue bins by the path.",
+  "change": "Set dark casements and brick panels, alternate paired doors with tiled porch brackets, fit the short cross gable against the roof, retain v2 party lines.",
+  "unknown": "Rear entrance, exact ridge profile and internal layout not seen. Adjacent house identified by position, not pin.",
+  "photo_sha256": "954b0000e5dd9fae6a6d81e99e80d3c7a2338cc5f0a61666ecdf7c8f98131d41"
+ },
+ "way/235886256": {
+  "title": "54 Devon Mews, Mandela Way",
+  "number": "54",
+  "face": "west",
+  "scope": "direct",
+  "edge": 1,
+  "hand": 1,
+  "anchor": "53",
+  "url": "https://www.rightmove.co.uk/house-prices/details/07355e55-992b-4617-987a-58eb63b26a69",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/18fd91ad2/28292109/18fd91ad2a584947d064368221e93ba7.jpg",
+  "secondary": "https://www.rightmove.co.uk/house-prices/so15/mandela-way.html",
+  "credit": "Rightmove, 53, Devon Mews, Mandela Way, Southampton SO15 5RZ",
+  "era": "Archive photo. Sale listing positions resolve to a shared postcode pin south of the court. Follow the paired door sequence and offset instead.",
+  "eye": [
+   -1823.375,
+   1586.142,
+   16.886
+  ],
+  "target": [
+   -1815.95,
+   1586.89,
+   17.783
+  ],
+  "fov": 63,
+  "observed": "At right of the numbered door at 53, facing the same court, the return to the end of the row has a right entrance, dark wood brackets, projecting gable over the left window and a narrow planting strip.",
+  "change": "Set dark casements and brick panels, alternate paired doors with tiled porch brackets, fit the short cross gable against the roof, retain v2 party lines.",
+  "unknown": "Rear entrance, exact ridge profile and internal layout not seen. Adjacent house identified by position, not pin.",
+  "photo_sha256": "954b0000e5dd9fae6a6d81e99e80d3c7a2338cc5f0a61666ecdf7c8f98131d41"
+ },
+ "way/235886245": {
+  "title": "55 Mandela Way",
+  "number": "55",
+  "face": "south",
+  "scope": "direct",
+  "edge": 1,
+  "hand": 1,
+  "anchor": "5",
+  "url": "https://www.rightmove.co.uk/house-prices/details/7e2b73ec-ec4b-4766-9c51-ff8fd0184c3c",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/a874be8c8/145899614/a874be8c8179a6ff999acebb9e77a6f4.jpeg",
+  "secondary": "https://www.openstreetmap.org/way/235886245",
+  "credit": "Rightmove archived sale at 5 Mandela Way. Far side of the turning. Reference only.",
+  "era": "Dates vary. EA survey and OSM. Address sequence inferred from UPRN and archived pins.",
+  "eye": [
+   -1809.818,
+   1550.959,
+   17.07
+  ],
+  "target": [
+   -1815.095,
+   1565.505,
+   18.13
+  ],
+  "fov": 54,
+  "observed": "First red end beyond the curve at 5, with a dish near the exposed edge, pair then slit above two grey courses and a white infilled garage gable. The trailer obscures the lower wall.",
+  "change": "Attach the missing pitched garage using the measured ridge axis and the return on the approach. Match upper infill and set the narrow light opposite the double casement. Keep a path beside the garage.",
+  "unknown": "View from the curve at number 5. Roof setback identifies the pair before the three-house row. Ground openings, use of individual garages and street numbers are less secure. The white trailer is transient and omitted.",
+  "sha256": "5dd2e1f87265c7716942862461f8f80b0821ac58de8773f546bea532a6da7f2e",
+  "garage_axis": 2.227,
+  "garage_depth": 6.07,
+  "additional_solid_rings": [
+   [
+    [
+     -1809.983,
+     1560.6329
+    ],
+    [
+     -1811.6135,
+     1566.4559
+    ],
+    [
+     -1814.2751,
+     1565.7107
+    ],
+    [
+     -1812.6446,
+     1559.8876
+    ],
+    [
+     -1809.983,
+     1560.6329
+    ]
+   ]
+  ]
+ },
+ "way/235886279": {
+  "title": "56 Mandela Way",
+  "number": "56",
+  "face": "south",
+  "scope": "direct",
+  "edge": 1,
+  "hand": 1,
+  "anchor": "5",
+  "url": "https://www.rightmove.co.uk/house-prices/details/7e2b73ec-ec4b-4766-9c51-ff8fd0184c3c",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/a874be8c8/145899614/a874be8c8179a6ff999acebb9e77a6f4.jpeg",
+  "secondary": "https://www.openstreetmap.org/way/235886279",
+  "credit": "Rightmove archived sale at 5 Mandela Way. Far side of the turning. Reference only.",
+  "era": "Dates vary. EA survey and OSM. Address sequence inferred from UPRN and archived pins.",
+  "eye": [
+   -1806.835,
+   1551.8,
+   17.045
+  ],
+  "target": [
+   -1810.16,
+   1566.895,
+   18.09
+  ],
+  "fov": 54,
+  "observed": "Second red house before the row steps away. Paired upper casement then a narrow white-framed light, dish by the lower band. The second projecting garage has a dark central stud in a white gable.",
+  "change": "Attach the missing pitched garage using the measured ridge axis and the return on the approach. Match upper infill and set the narrow light opposite the double casement. Keep a path beside the garage.",
+  "unknown": "View from the curve at number 5. Roof setback identifies the pair before the three-house row. Ground openings, use of individual garages and street numbers are less secure. The white trailer is transient and omitted.",
+  "sha256": "5dd2e1f87265c7716942862461f8f80b0821ac58de8773f546bea532a6da7f2e",
+  "garage_axis": 2.226,
+  "garage_depth": 6.077,
+  "additional_solid_rings": [
+   [
+    [
+     -1805.0326,
+     1562.0311
+    ],
+    [
+     -1806.6823,
+     1567.856
+    ],
+    [
+     -1809.3417,
+     1567.1028
+    ],
+    [
+     -1807.692,
+     1561.2779
+    ],
+    [
+     -1805.0326,
+     1562.0311
+    ]
+   ]
+  ]
+ },
+ "way/235886287": {
+  "title": "57 Mandela Way",
+  "number": "57",
+  "face": "south",
+  "scope": "direct",
+  "edge": 2,
+  "hand": 1,
+  "anchor": "5",
+  "url": "https://www.rightmove.co.uk/house-prices/details/7e2b73ec-ec4b-4766-9c51-ff8fd0184c3c",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/a874be8c8/145899614/a874be8c8179a6ff999acebb9e77a6f4.jpeg",
+  "secondary": "https://www.openstreetmap.org/way/235886287",
+  "credit": "Rightmove archived sale at 5 Mandela Way. Far side of the turning. Reference only.",
+  "era": "Dates vary. EA survey and OSM. Address sequence inferred from UPRN and archived pins.",
+  "eye": [
+   -1799.839,
+   1556.158,
+   16.927
+  ],
+  "target": [
+   -1805.685,
+   1570.54,
+   18.03
+  ],
+  "fov": 54,
+  "observed": "First set-back roof with white and dark timbering, high light and third projecting gable visible past number 5. Door largely hidden.",
+  "change": "Attach the missing pitched garage using the measured ridge axis and the return on the approach. Match upper infill and set the narrow light opposite the double casement. Keep a path beside the garage.",
+  "unknown": "View from the curve at number 5. Roof setback identifies the pair before the three-house row. Ground openings, use of individual garages and street numbers are less secure. The white trailer is transient and omitted.",
+  "sha256": "5dd2e1f87265c7716942862461f8f80b0821ac58de8773f546bea532a6da7f2e",
+  "garage_axis": 1.873,
+  "garage_depth": 6.084,
+  "additional_solid_rings": [
+   [
+    [
+     -1800.8967,
+     1565.5719
+    ],
+    [
+     -1802.5467,
+     1571.404
+    ],
+    [
+     -1805.2063,
+     1570.6515
+    ],
+    [
+     -1803.5563,
+     1564.8194
+    ],
+    [
+     -1800.8967,
+     1565.5719
+    ]
+   ]
+  ]
+ },
+ "way/235886239": {
+  "title": "58 Mandela Way",
+  "number": "58",
+  "face": "south",
+  "scope": "plan",
+  "edge": 1,
+  "hand": 1,
+  "anchor": "5",
+  "url": "https://www.rightmove.co.uk/house-prices/details/7e2b73ec-ec4b-4766-9c51-ff8fd0184c3c",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/a874be8c8/145899614/a874be8c8179a6ff999acebb9e77a6f4.jpeg",
+  "secondary": "https://www.openstreetmap.org/way/235886239",
+  "credit": "Rightmove archived sale at 5 Mandela Way. Far side of the turning. Reference only.",
+  "era": "Dates vary. EA survey and OSM. Address sequence inferred from UPRN and archived pins.",
+  "eye": [
+   -1796.795,
+   1557.019,
+   16.843
+  ],
+  "target": [
+   -1800.68,
+   1571.955,
+   17.97
+  ],
+  "fov": 54,
+  "observed": "Part of the upper timbering and roof visible to right of 57, masked by the corner of 5. Garage ridge visible in the EA returns.",
+  "change": "Attach the missing pitched garage using the measured ridge axis and the return on the approach. Match upper infill and set the narrow light opposite the double casement. Keep a path beside the garage.",
+  "unknown": "View from the curve at number 5. Roof setback identifies the pair before the three-house row. Ground openings, use of individual garages and street numbers are less secure. The white trailer is transient and omitted.",
+  "sha256": "5dd2e1f87265c7716942862461f8f80b0821ac58de8773f546bea532a6da7f2e",
+  "garage_axis": 1.816,
+  "garage_depth": 6.102,
+  "additional_solid_rings": [
+   [
+    [
+     -1795.9435,
+     1566.9523
+    ],
+    [
+     -1797.5962,
+     1572.8023
+    ],
+    [
+     -1800.2561,
+     1572.0509
+    ],
+    [
+     -1798.6033,
+     1566.2008
+    ],
+    [
+     -1795.9435,
+     1566.9523
+    ]
+   ]
+  ]
+ },
+ "way/235886230": {
+  "title": "59 Mandela Way",
+  "number": "59",
+  "face": "south",
+  "scope": "plan",
+  "edge": 1,
+  "hand": 1,
+  "anchor": "5",
+  "url": "https://www.rightmove.co.uk/house-prices/details/7e2b73ec-ec4b-4766-9c51-ff8fd0184c3c",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/a874be8c8/145899614/a874be8c8179a6ff999acebb9e77a6f4.jpeg",
+  "secondary": "https://www.openstreetmap.org/way/235886230",
+  "credit": "Rightmove archived sale at 5 Mandela Way. Far side of the turning. Reference only.",
+  "era": "Dates vary. EA survey and OSM. Address sequence inferred from UPRN and archived pins.",
+  "eye": [
+   -1791.903,
+   1558.396,
+   16.776
+  ],
+  "target": [
+   -1795.76,
+   1573.34,
+   17.87
+  ],
+  "fov": 54,
+  "observed": "The end lies behind number 5 from this viewpoint. A separate parallel garage ridge is present in the May 2024 first returns.",
+  "change": "Attach the missing pitched garage using the measured ridge axis and the return on the approach. Match upper infill and set the narrow light opposite the double casement. Keep a path beside the garage.",
+  "unknown": "View from the curve at number 5. Roof setback identifies the pair before the three-house row. Ground openings, use of individual garages and street numbers are less secure. The white trailer is transient and omitted.",
+  "sha256": "5dd2e1f87265c7716942862461f8f80b0821ac58de8773f546bea532a6da7f2e",
+  "garage_axis": 1.991,
+  "garage_depth": 6.03,
+  "additional_solid_rings": [
+   [
+    [
+     -1790.8838,
+     1568.445
+    ],
+    [
+     -1792.5061,
+     1574.2288
+    ],
+    [
+     -1795.1674,
+     1573.4823
+    ],
+    [
+     -1793.5451,
+     1567.6985
+    ],
+    [
+     -1790.8838,
+     1568.445
+    ]
+   ]
+  ]
+ }
+}

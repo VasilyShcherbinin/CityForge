@@ -1,0 +1,182 @@
+{
+  "way/128360618": {
+    "title": "Town Quay, southern office wing",
+    "scope": "direct",
+    "url": "https://commons.wikimedia.org/wiki/File:Town_Quay%2C_Southampton_-_geograph.org.uk_-_396206.jpg",
+    "secondary": "https://commons.wikimedia.org/wiki/File:Town_Quay%2C_Southampton.jpg",
+    "observed": "The pier approach has a cream range over a red and white banded base. Three narrow gables interrupt lower terraces. A marked parking apron, railings and lamps extend beyond.",
+    "change": "Turn the pitched wing onto its own surveyed axis, continue the base courses and form the stepped shoulders and road gables.",
+    "unknown": "The photographed tenant sign is historic. Current branding, terrace details and apron furniture are unverified.",
+    "eye": [
+      -1080,
+      -215,
+      7
+    ],
+    "target": [
+      -1101,
+      -160,
+      7.8
+    ],
+    "fov": 61
+  },
+  "way/677239936": {
+    "title": "Town Quay, ticket office neighbour",
+    "scope": "group",
+    "url": "https://commons.wikimedia.org/wiki/File:Town_Quay%2C_Southampton_-_geograph.org.uk_-_396206.jpg",
+    "secondary": "https://commons.wikimedia.org/wiki/File:Town_Quay%2C_Southampton.jpg",
+    "observed": "The adjacent offices share a low striped road storey and pale trim below pitched roofs.",
+    "change": "Continue the paired range across the parcel seam with a canopy, downpipes and narrow upper lights.",
+    "unknown": "The individual entrance, louvres and exact division between the two units are inferred.",
+    "eye": [
+      -1127,
+      -100,
+      3.2
+    ],
+    "target": [
+      -1099,
+      -117,
+      7
+    ],
+    "fov": 53
+  },
+  "way/128360615": {
+    "title": "Red Jet ticket office",
+    "scope": "group",
+    "url": "https://commons.wikimedia.org/wiki/File:Town_Quay%2C_Southampton.jpg",
+    "secondary": "https://commons.wikimedia.org/wiki/File:Queue_for_Citylink_bus_at_Southampton_Town_Quay_bus_stop.JPG",
+    "observed": "The ferry is visible beside a glazed gabled range. The queue image shows high railings and a green bus shelter along the pier.",
+    "change": "Add the Red Jet identity, canopy and a fitted pair of roof slopes. Leave the bus stop untouched.",
+    "unknown": "The sign size, canopy and precise door location are inferred from use and adjoining views.",
+    "eye": [
+      -1119,
+      -91,
+      2.09
+    ],
+    "target": [
+      -1093,
+      -106,
+      7
+    ],
+    "fov": 55
+  },
+  "way/128360616": {
+    "title": "Town Quay, Red Jet landing",
+    "scope": "direct",
+    "url": "https://www.geograph.org.uk/photo/3013868",
+    "secondary": "https://commons.wikimedia.org/wiki/File:Town_Quay%2C_Southampton.jpg",
+    "observed": "A covered inclined brow reaches a long floating berth in front of a high gabled block on piles. White gables alternate with glazed peaks. Red cabinets and railings line the landing.",
+    "change": "Form a two-height waterfront wing with piles and rails. Add the sloping covered gangway, pontoon, mooring posts, fenders and red equipment boxes.",
+    "unknown": "The berth is fixed at the displayed tide. The roof and rail spacing are approximations. No ferry or working access is implied.",
+    "eye": [
+      -1005,
+      -112,
+      5
+    ],
+    "target": [
+      -1048,
+      -87,
+      7.25
+    ],
+    "fov": 65
+  },
+  "way/128360614": {
+    "title": "Town Quay, central road wing",
+    "scope": "group",
+    "url": "https://commons.wikimedia.org/wiki/File:Town_Quay%2C_Southampton_-_geograph.org.uk_-_396206.jpg",
+    "secondary": "https://www.geograph.org.uk/photo/3013868",
+    "observed": "The pier repeats white upper levels and narrow vertical window strips above the road.",
+    "change": "Step the central ridge down to its northern neighbour. Add projecting rails and striped brick base.",
+    "unknown": "Rear court details and door spacing are inferred from the adjoining buildings.",
+    "eye": [
+      -1095,
+      -63,
+      2.25
+    ],
+    "target": [
+      -1076,
+      -85,
+      8
+    ],
+    "fov": 62
+  },
+  "way/677239939": {
+    "title": "Town Quay, inner link",
+    "scope": "context",
+    "url": "https://www.geograph.org.uk/photo/387819",
+    "secondary": "https://commons.wikimedia.org/wiki/File:Town_Quay%2C_Southampton.jpg",
+    "observed": "The waterside roofline drops between taller groups. The internal link is largely hidden.",
+    "change": "Fit a tall southern ridge and low connecting roofs to the surface returns.",
+    "unknown": "The interior roof junction and any roof plant are unresolved.",
+    "eye": [
+      -1055,
+      -46,
+      25
+    ],
+    "target": [
+      -1063,
+      -76,
+      8
+    ],
+    "fov": 68
+  },
+  "way/78348527": {
+    "title": "Town Quay Offices, long east elevation",
+    "scope": "direct",
+    "url": "https://www.geograph.org.uk/photo/387819",
+    "secondary": "https://commons.wikimedia.org/wiki/File:Town_Quay%2C_Southampton.jpg",
+    "observed": "A continuous pile deck runs beneath a long building with alternating gables, larger pitched volumes and a lower glazed section towards the north.",
+    "change": "Use independent ridges for the high and low sections. Alternate glazed fans, solid gables and broad low-level glazing above the railed deck.",
+    "unknown": "The glazing divisions, fire stairs, mechanical plant, internal courtyard and current tenants are not confirmed.",
+    "eye": [
+      -973,
+      -86,
+      6
+    ],
+    "target": [
+      -1016,
+      -31,
+      7
+    ],
+    "fov": 76
+  },
+  "way/128360622": {
+    "title": "Town Quay, north waterside pavilion",
+    "scope": "direct",
+    "url": "https://commons.wikimedia.org/wiki/File:Town_Quay%2C_Southampton_-_geograph.org.uk_-_387823.jpg",
+    "secondary": "https://www.geograph.org.uk/photo/387819",
+    "observed": "A low pale pavilion at the harbour end has a dark pitched roof with broad window walls over the water. The pontoon sits below the access deck.",
+    "change": "Fit the low waterside roof to the adjoining range and wrap the frontage with glazing, rails and piles.",
+    "unknown": "The projecting bay geometry and exact roof ends remain simplified.",
+    "eye": [
+      -964,
+      -6,
+      6.4
+    ],
+    "target": [
+      -990,
+      19,
+      6.7
+    ],
+    "fov": 58
+  },
+  "way/128360617": {
+    "title": "Building 5, Town Quay",
+    "scope": "context",
+    "url": "https://www.geograph.org.uk/photo/445694",
+    "secondary": "https://commons.wikimedia.org/wiki/File:Town_Quay%2C_Southampton_-_geograph.org.uk_-_387823.jpg",
+    "observed": "The court photograph identifies the flanking ranges and the clock tower beyond the car park.",
+    "change": "Keep the existing body until the reverse side of the court is documented.",
+    "unknown": "No independent elevation identified for Building 5.",
+    "eye": [
+      -868,
+      0,
+      5.16
+    ],
+    "target": [
+      -886,
+      22,
+      11
+    ],
+    "fov": 73
+  }
+}

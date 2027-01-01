@@ -1,0 +1,50 @@
+{
+ "way/1236619569": {
+  "title": "Leamouth Wharf north batching plant",
+  "record": 3853,
+  "scope": "plan",
+  "face": "Mapped segment 0 in the local survey frame, see eye and target",
+  "eye": [
+   177.271,
+   1212.515,
+   13
+  ],
+  "target": [
+   169.9,
+   1239.106,
+   10.6
+  ],
+  "fov": 65,
+  "url": "https://www.openstreetmap.org/way/1236619569",
+  "secondary": "https://environment.data.gov.uk/tiles/collections/survey/lidar_point_cloud/2024/NaN/SU4010",
+  "author": "Plan via OpenStreetMap contributors. Measurements from Environment Agency, OGL v3.0.",
+  "era": "EA P_13093 on 7 May 2024. Where the fixed profile is available retain it for comparison.",
+  "rights": "No photographs distributed. Environment Agency LiDAR under OGL v3.0.",
+  "outline": [
+   [
+    159.7,
+    1246.68
+   ],
+   [
+    157.52,
+    1235.91
+   ],
+   [
+    182.62,
+    1230.86
+   ],
+   [
+    184.79,
+    1241.62
+   ],
+   [
+    159.7,
+    1246.68
+   ]
+  ],
+  "edge": 0,
+  "observed": "May 2024 apron near 2.91 m ODN. Western plant rises to 14.14 m at the pitch break and 20.1 m at the small high cap. Two separate round clusters step down east towards the aggregate.",
+  "change": "Remove inferred residential joinery. Model pitched processing deck, raised head and two bin drums on frames, connecting platforms, ladder, bracing and maintenance rails. Retain industrial exclusion.",
+  "unknown": "Finish, posts, transfer equipment and support spacing schematic. Geograph 3616579 of the southern works does not establish this elevation. Seek an oblique view across the Itchen looking west."
+ }
+}

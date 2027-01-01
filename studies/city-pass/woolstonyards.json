@@ -1,0 +1,1256 @@
+{
+ "way/809699457": {
+  "title": "Service return between Church Road and Glen Road",
+  "scope": "plan",
+  "plot": "0124",
+  "face": "Local edge 0",
+  "url": "https://www.openstreetmap.org/way/809699457",
+  "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175770/260133",
+  "photo_sha256": "54ad94931c4b1c4835889df36763792e9f921273b67c4521d3e196432c45320a",
+  "secondary": "https://www.openstreetmap.org/way/809699457",
+  "anchor": "Service return between Church Road and Glen Road",
+  "author": "Esri World Imagery, Environment Agency and OS OpenMap Local",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175769/260132",
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175770/260132",
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175769/260133",
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175770/260133",
+   "https://www.rightmove.co.uk/house-prices/details/9fbaec74-c83a-4450-b0a3-81e8e0fbc659",
+   "https://www.doogal.co.uk/UPRN?postcode=SO19%209FR"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175770/260133",
+  "aerial_sha256": "54ad94931c4b1c4835889df36763792e9f921273b67c4521d3e196432c45320a",
+  "observed": "The SO19 9FR address point falls on the higher southern leg. Class 6 points support an off-centre pitched roof here and a separate low sheet on the angled northern wing. Class 5 points over the middle run rise above 11 m.",
+  "change": "Separate the taller narrow range and the falling north wing. Fit a pale-covered entry and upper window strip beneath the ridge.",
+  "unknown": "The rear Church Road image ends at the neighbouring boundary. No direct view confirms whether this is residential or a service wing.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   706.328,
+   -403.537,
+   22.769
+  ],
+  "target": [
+   692.422,
+   -409.711,
+   12.773
+  ],
+  "fov": 78,
+  "style": "woolstonyards",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "0124",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   6.814,
+   -0.52,
+   0.739,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 451,
+   "z_relative_percentiles_5_50_95": [
+    2.66,
+    3.15,
+    9.4
+   ]
+  },
+  "map_record": {
+   "camera": "C0124",
+   "street": "Unnamed service",
+   "area_m2": 133.51,
+   "overlap_m2": 122.46,
+   "fraction": 0.91723,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    724594
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     724594,
+     122.46
+    ]
+   ]
+  },
+  "adjacent_context": {
+   "source": "https://www.rightmove.co.uk/house-prices/details/9fbaec74-c83a-4450-b0a3-81e8e0fbc659",
+   "image_url": "https://media.rightmove.co.uk/dir/property-photo/dacc3050b/108570524/dacc3050bc00368002472cd854dd67f6_max_296x197.jpg",
+   "title": "3 Church Road"
+  }
+ },
+ "way/809699454": {
+  "title": "Glen Road, detached hipped property behind the street row",
+  "scope": "plan",
+  "plot": "0140",
+  "face": "Local edge 0",
+  "url": "https://www.openstreetmap.org/way/809699454",
+  "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175770/260133",
+  "photo_sha256": "54ad94931c4b1c4835889df36763792e9f921273b67c4521d3e196432c45320a",
+  "secondary": "https://www.openstreetmap.org/way/809699454",
+  "anchor": "Glen Road, detached hipped property behind the street row",
+  "author": "Esri World Imagery, Environment Agency and OS OpenMap Local",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175769/260132",
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175770/260132",
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175769/260133",
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175770/260133",
+   "https://www.rightmove.co.uk/house-prices/details/adf47844-e962-429d-933d-e99b01ece1d2",
+   "https://www.doogal.co.uk/UPRN?postcode=SO19%209EH"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175770/260133",
+  "aerial_sha256": "54ad94931c4b1c4835889df36763792e9f921273b67c4521d3e196432c45320a",
+  "observed": "A SO19 9EH point lies on this low L plan. The central high band tapers on all sides with a narrower second peak behind. 322 of 324 inset returns are classified as building.",
+  "change": "Use intersecting hip and lower wing, two front light groups and a sheltered entrance on the yard side.",
+  "unknown": "No house number or tenure assigned. The Swift Road archive view is nearby only. Doors and wall finishes are conjectural.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   674.644,
+   -410.015,
+   15.481
+  ],
+  "target": [
+   683.318,
+   -404.35,
+   11.261
+  ],
+  "fov": 81,
+  "style": "woolstonyards",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "0140",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   4.771,
+   -0.336,
+   0.645,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 324,
+   "z_relative_percentiles_5_50_95": [
+    2.652,
+    3.44,
+    4.49
+   ]
+  },
+  "map_record": {
+   "camera": "C0140",
+   "street": "Unnamed service",
+   "area_m2": 89.814,
+   "overlap_m2": 76.69,
+   "fraction": 0.85388,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    724594
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     724594,
+     76.69
+    ]
+   ]
+  },
+  "adjacent_context": {
+   "source": "https://www.rightmove.co.uk/house-prices/details/adf47844-e962-429d-933d-e99b01ece1d2",
+   "image_url": "https://media.rightmove.co.uk/dir/property-photo/26ffb97b4/144096680/26ffb97b4834579439dd631c10fed738_max_296x197.jpg",
+   "title": "25 Swift Road"
+  }
+ },
+ "way/813211177": {
+  "title": "Glen Road, numbered rear plot near 32",
+  "scope": "plan",
+  "plot": "0266",
+  "face": "Local edge 0",
+  "url": "https://www.openstreetmap.org/way/813211177",
+  "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175769/260133",
+  "photo_sha256": "93429fb815d50f89f6143334550069124bed211d37ce9c5bd29e25fb097dd241",
+  "secondary": "https://www.openstreetmap.org/way/813211177",
+  "anchor": "Glen Road, numbered rear plot near 32",
+  "author": "Esri World Imagery, Environment Agency and OS OpenMap Local",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175768/260133",
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175769/260133",
+   "https://www.rightmove.co.uk/house-prices/details/df21fc55-752d-41df-b098-50d4cb1719b1",
+   "https://www.doogal.co.uk/UPRN?postcode=SO19%209EH"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175769/260133",
+  "aerial_sha256": "93429fb815d50f89f6143334550069124bed211d37ce9c5bd29e25fb097dd241",
+  "observed": "UPRN 100060700272 and the map label agree on this narrow rectangle. The 153 building-classified samples fall by less than 0.12 m from the southern edge to the north.",
+  "change": "Fit a light single-storey return under a very shallow fall, with an off-centre doorway towards its west end.",
+  "unknown": "The OSM house tag does not confirm occupancy. Roof support is much stronger than the inferred joinery.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   685.199,
+   -359.88,
+   12.496
+  ],
+  "target": [
+   692.991,
+   -356.552,
+   10.101
+  ],
+  "fov": 72,
+  "style": "woolstonyards",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "0266",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   2.491,
+   -0.022,
+   0.025,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 172,
+   "z_relative_percentiles_5_50_95": [
+    2.386,
+    2.43,
+    2.48
+   ]
+  },
+  "map_record": {
+   "camera": "C0266",
+   "street": "Unnamed service",
+   "area_m2": 36.92,
+   "overlap_m2": 29.1,
+   "fraction": 0.78818,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    724597
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     724597,
+     29.1
+    ]
+   ]
+  },
+  "adjacent_context": {
+   "source": "https://www.rightmove.co.uk/house-prices/details/df21fc55-752d-41df-b098-50d4cb1719b1",
+   "image_url": "https://media.rightmove.co.uk/dir/property-photo/e1fb4cfc4/58381447/e1fb4cfc415fe88fea38b816b258e1e5_max_296x197.jpg",
+   "title": "17 Church Road"
+  }
+ },
+ "way/808901160": {
+  "title": "Weston Grove Road service range",
+  "scope": "plan",
+  "plot": "0406",
+  "face": "Local edge 0",
+  "url": "https://www.openstreetmap.org/way/808901160",
+  "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175767/260137",
+  "photo_sha256": "824128e435d2408caa14065437ca51184c1fea6bb7072c02494435d0960d1227",
+  "secondary": "https://www.openstreetmap.org/way/808901160",
+  "anchor": "Weston Grove Road service range",
+  "author": "Esri World Imagery, Environment Agency and OS OpenMap Local",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175767/260137",
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175768/260137",
+   "https://www.rightmove.co.uk/house-prices/details/713875a7-ccb3-432e-ae52-98e2cd0cad9f"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175767/260137",
+  "aerial_sha256": "824128e435d2408caa14065437ca51184c1fea6bb7072c02494435d0960d1227",
+  "observed": "An extended six-sided building turns in at the western shoulder and narrows beside the adjacent covered yard. East edge is consistently below west.",
+  "change": "Retain the unusual stepped footprint, single fall and high lights along the long edge.",
+  "unknown": "The photograph at 28 shows a garden and the street. It does not show this whole cover.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   916.585,
+   -309.566,
+   21.912
+  ],
+  "target": [
+   906.617,
+   -303.508,
+   17.526
+  ],
+  "fov": 82,
+  "style": "woolstonyards",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "0406",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   2.854,
+   -3.44,
+   0.048,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 426,
+   "z_relative_percentiles_5_50_95": [
+    2.58,
+    2.68,
+    2.82
+   ]
+  },
+  "map_record": {
+   "camera": "C0406",
+   "street": "Unnamed service",
+   "area_m2": 85.447,
+   "overlap_m2": 17.784,
+   "fraction": 0.20812,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    724538
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     724538,
+     17.784
+    ]
+   ]
+  },
+  "adjacent_context": {
+   "source": "https://www.rightmove.co.uk/house-prices/details/713875a7-ccb3-432e-ae52-98e2cd0cad9f",
+   "image_url": "https://media.rightmove.co.uk/dir/property-photo/e0f2fb961/123177683/e0f2fb9610c4e760ac23929dfdfa5cd8_max_296x197.jpg",
+   "title": "28 Weston Grove Road"
+  }
+ },
+ "way/810506883": {
+  "title": "Holland Road return behind Church Road",
+  "scope": "plan",
+  "plot": "0859",
+  "face": "Local edge 0",
+  "url": "https://www.openstreetmap.org/way/810506883",
+  "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175764/260137",
+  "photo_sha256": "d2082553ac8df55d77ebe47c6036420d269c612898e3455f2b5d01695dcd2678",
+  "secondary": "https://www.openstreetmap.org/way/810506883",
+  "anchor": "Holland Road return behind Church Road",
+  "author": "Esri World Imagery, Environment Agency and OS OpenMap Local",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175764/260137",
+   "https://www.rightmove.co.uk/house-prices/details/b4a856dd-dc63-4d86-bb43-3252da36bd36"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175764/260137",
+  "aerial_sha256": "d2082553ac8df55d77ebe47c6036420d269c612898e3455f2b5d01695dcd2678",
+  "observed": "The western section has a narrow ridge. A wider and lower section extends to the eastern steps under a near-level deck. The nearby No. 69 listing shows red walls and a wide vertically divided closure in its yard.",
+  "change": "Divide the ridge and the flat roof at the surveyed break. Model a wide closure on the east side.",
+  "unknown": "The listing may show a closer structure on the same axis. Recheck the correspondence and actual vehicle approach.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   900.141,
+   -149.221,
+   19.85
+  ],
+  "target": [
+   892.55,
+   -146.88,
+   17.976
+  ],
+  "fov": 71,
+  "style": "woolstonyards",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "0859",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   2.962,
+   -3.13,
+   0.335,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 237,
+   "z_relative_percentiles_5_50_95": [
+    2.06,
+    2.26,
+    2.83
+   ]
+  },
+  "map_record": {
+   "camera": "C0859",
+   "street": "Holland Road",
+   "area_m2": 72.952,
+   "overlap_m2": 47.506,
+   "fraction": 0.65119,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    724279
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     724279,
+     47.506
+    ]
+   ]
+  },
+  "adjacent_context": {
+   "source": "https://www.rightmove.co.uk/house-prices/details/b4a856dd-dc63-4d86-bb43-3252da36bd36",
+   "image_url": "https://media.rightmove.co.uk/dir/property-photo/cd21684ab/91775765/cd21684abd8b28fb1303f950a3a6b3e0_max_296x197.jpg",
+   "title": "69 Church Road"
+  }
+ },
+ "way/809288633": {
+  "title": "Return behind 3 Longmore Avenue",
+  "scope": "plan",
+  "plot": "1002",
+  "face": "Local edge 0",
+  "url": "https://www.openstreetmap.org/way/809288633",
+  "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175763/260141",
+  "photo_sha256": "2db5e05260c46c11ce4d728450136394ac6e19eeb53ea4d25bad0c30d67468fe",
+  "secondary": "https://www.openstreetmap.org/way/809288633",
+  "anchor": "Return behind 3 Longmore Avenue",
+  "author": "Esri World Imagery, Environment Agency and OS OpenMap Local",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175763/260141",
+   "https://www.rightmove.co.uk/house-prices/details/c34ce9ca-e7cb-4f58-bce1-a782a80ff2bf"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175763/260141",
+  "aerial_sha256": "2db5e05260c46c11ce4d728450136394ac6e19eeb53ea4d25bad0c30d67468fe",
+  "observed": "Tree shadows cover most of the aerial rectangle. The repeated narrow high band is separate from a much higher group of scattered returns at the east end.",
+  "change": "Build the lower pitched range with a darker door and narrow side light. Leave tree samples out of the ridge fit.",
+  "unknown": "The sale view identifies the red shutter on a different structure. The unverified high samples may conceal a change at the rear.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   1081.202,
+   -100.712,
+   24.356
+  ],
+  "target": [
+   1088.427,
+   -97.672,
+   22.404
+  ],
+  "fov": 67,
+  "style": "woolstonyards",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "1002",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   3.411,
+   1.065,
+   0.524,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 48,
+   "z_relative_percentiles_5_50_95": [
+    0.688,
+    3.128,
+    9.753
+   ]
+  },
+  "map_record": {
+   "camera": "C1002",
+   "street": "Unnamed service",
+   "area_m2": 20.695,
+   "overlap_m2": 19.157,
+   "fraction": 0.92569,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    724184
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     724184,
+     19.157
+    ]
+   ]
+  },
+  "adjacent_context": {
+   "source": "https://www.rightmove.co.uk/house-prices/details/c34ce9ca-e7cb-4f58-bce1-a782a80ff2bf",
+   "image_url": "https://media.rightmove.co.uk/dir/property-photo/eebd54daf/5462463/eebd54dafca74346344b360ab3e05bdc_max_296x197.jpg",
+   "title": "3 Longmore Avenue"
+  }
+ },
+ "way/810851812": {
+  "title": "Garden near 8 Florence Road",
+  "scope": "plan",
+  "plot": "1274",
+  "face": "Local edge 0",
+  "url": "https://www.openstreetmap.org/way/810851812",
+  "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175759/260136",
+  "photo_sha256": "6a6a13f72b927d7e9829d148613761e5affabdc50f895ec3274ac4bf4c38a065",
+  "secondary": "https://www.openstreetmap.org/way/810851812",
+  "anchor": "Garden near 8 Florence Road",
+  "author": "Esri World Imagery, Environment Agency and OS OpenMap Local",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175759/260136",
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175760/260136",
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175759/260137",
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175760/260137",
+   "https://www.rightmove.co.uk/house-prices/details/c2d81fcf-8256-44c8-b499-5f58e460664a"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175759/260136",
+  "aerial_sha256": "6a6a13f72b927d7e9829d148613761e5affabdc50f895ec3274ac4bf4c38a065",
+  "observed": "Two distinct parts occur inside the original small footprint. The first two metres contain a shallow high band and the rest returns to ground. No inset point is building-classified.",
+  "change": "Model only the short covered part. Put a terrain-following bed under the remaining mapped envelope.",
+  "unknown": "The sale image contains a garden room and patio. Neither settles which part of this garden is the survey object. Original drive exclusion retained until the boundary is rechecked.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   865.37,
+   79.55,
+   17.96
+  ],
+  "target": [
+   866.002,
+   84.61,
+   16.086
+  ],
+  "fov": 71,
+  "style": "woolstonyards",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "1274",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   2.589,
+   1.683,
+   0.167,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 32,
+   "z_relative_percentiles_5_50_95": [
+    0.03,
+    1.33,
+    2.58
+   ]
+  },
+  "map_record": {
+   "camera": "C1274",
+   "street": "Unnamed service",
+   "area_m2": 13.439,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 6.347,
+   "nearest_record": [
+    "SU_Building.shp",
+    723998
+   ],
+   "matches": []
+  },
+  "adjacent_context": {
+   "source": "https://www.rightmove.co.uk/house-prices/details/c2d81fcf-8256-44c8-b499-5f58e460664a",
+   "image_url": "https://media.rightmove.co.uk/dir/property-photo/91bbcda2d/47581859/91bbcda2d35f9e91e0ebb8d8946dd2b7_max_296x197.jpg",
+   "title": "8 Florence Road"
+  }
+ },
+ "way/809957110": {
+  "title": "Inkerman Road garage by the rear of Oak Road",
+  "scope": "plan",
+  "plot": "1548",
+  "face": "Local edge 0",
+  "url": "https://www.openstreetmap.org/way/809957110",
+  "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175757/260140",
+  "photo_sha256": "6ea96e3658d6254e237e218eef06a5d53123eeda1124b63fd8045fa6e58c5fcc",
+  "secondary": "https://www.openstreetmap.org/way/809957110",
+  "anchor": "Inkerman Road garage by the rear of Oak Road",
+  "author": "Esri World Imagery, Environment Agency and OS OpenMap Local",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175757/260139",
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175757/260140",
+   "https://www.rightmove.co.uk/house-prices/details/8bed640b-e24e-4c30-ba5c-0d30c17a6ee9"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175757/260140",
+  "aerial_sha256": "6ea96e3658d6254e237e218eef06a5d53123eeda1124b63fd8045fa6e58c5fcc",
+  "observed": "A long roof shows a consistently high central band and distinct straight falls on both sides. The much taller eastern patch sits below the tree shown on the edge of the aerial.",
+  "change": "Extend the narrow high band through the shaded area with a paired door to the short end, high-level side casements and pipe.",
+  "unknown": "The courtyard view of 33 Oak Road is a separate property. Check the true rear length under the canopy.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   1014.33,
+   190.075,
+   22.445
+  ],
+  "target": [
+   1019.182,
+   190.43,
+   20.486
+  ],
+  "fov": 82,
+  "style": "woolstonyards",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "1548",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   3.723,
+   -0.138,
+   0.546,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 180,
+   "z_relative_percentiles_5_50_95": [
+    2.559,
+    3.345,
+    9.326
+   ]
+  },
+  "map_record": {
+   "camera": "C1548",
+   "street": "Inkerman Road",
+   "area_m2": 51.615,
+   "overlap_m2": 42.763,
+   "fraction": 0.82849,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    723822
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     723822,
+     42.763
+    ]
+   ]
+  },
+  "adjacent_context": {
+   "source": "https://www.rightmove.co.uk/house-prices/details/8bed640b-e24e-4c30-ba5c-0d30c17a6ee9",
+   "image_url": "https://media.rightmove.co.uk/dir/property-photo/4b00cd800/69724966/4b00cd800ff05077173b361552ebeaed_max_296x197.jpg",
+   "title": "33 Oak Road"
+  }
+ },
+ "way/815529588": {
+  "title": "Oakbank Road parking edge, behind 27 and 29 Portsmouth Road",
+  "scope": "plan",
+  "plot": "1976",
+  "face": "Local edge 0",
+  "url": "https://www.geograph.org.uk/photo/446089",
+  "image_url": "https://t0.geograph.org.uk/stamped/446089_65d74a7a.jpg",
+  "photo_sha256": "fdf494a6a4543b3e80702509ec1968afb2fda950f3cf55a9e60d5f6c12129feb",
+  "secondary": "https://www.openstreetmap.org/way/815529588",
+  "anchor": "Oakbank Road car park, looking east",
+  "author": "Peter Facey via Geograph, CC BY-SA 2.0",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175754/260134",
+  "aerial_sha256": "a40cf5a74b44ea22696f631488373d52b3067133e2203a5f9f173440cd53c68a",
+  "observed": "The historic car park view along the back of the parade shows a high brick gable, white-painted wall and red continuation at this point, between the tall pale building and lower service bays. The 2024 data has a clear high west pitch and reduced eastern cover.",
+  "change": "Step the surviving red and white elevations to the two different roof levels. Restore the plinth and short pale timber access visible towards the west.",
+  "unknown": "The east slope in the 2007 photograph appears higher. The date and scale of any rebuilding are unresolved, so keep the unit provisional.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   737.342,
+   346.369,
+   14.892
+  ],
+  "target": [
+   746.048,
+   333.433,
+   12.674
+  ],
+  "fov": 71,
+  "style": "woolstonyards",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "1976",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   5.976,
+   1.466,
+   0.454,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 140,
+   "z_relative_percentiles_5_50_95": [
+    0.04,
+    4.7,
+    5.804
+   ]
+  },
+  "map_record": {
+   "camera": "C1976",
+   "street": "Unnamed unclassified",
+   "area_m2": 43.679,
+   "overlap_m2": 34.194,
+   "fraction": 0.78284,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    723762
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     723762,
+     34.194
+    ]
+   ]
+  }
+ },
+ "way/761505713": {
+  "title": "Vineyard Close, western apartment garage run",
+  "scope": "plan",
+  "plot": "2358",
+  "face": "Local edge 0",
+  "url": "https://www.openstreetmap.org/way/761505713",
+  "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175752/260138",
+  "photo_sha256": "fa03a538aacbcff2502edb116019853533ccf0951f0617a5628e1653d2794be8",
+  "secondary": "https://www.openstreetmap.org/way/761505713",
+  "anchor": "Vineyard Close, western apartment garage run",
+  "author": "Esri World Imagery, Environment Agency and OS OpenMap Local",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175751/260138",
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175752/260138",
+   "https://www.rightmove.co.uk/house-prices/details/7810b26a-2d6d-48ff-b03b-10408c6a22dd"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175752/260138",
+  "aerial_sha256": "fa03a538aacbcff2502edb116019853533ccf0951f0617a5628e1653d2794be8",
+  "observed": "A long shallow roof rises gently eastward. The last few metres have high samples at the crown over the southeast edge. The property photo gives nearby apartment masonry only.",
+  "change": "Run seven measured-width bays along the court edge. Stagger the lintel heights under the long fall.",
+  "unknown": "OS does not isolate this garage strip. Individual door count, colours and continued use uncertain.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   942.109,
+   482.289,
+   24.886
+  ],
+  "target": [
+   949.306,
+   463.675,
+   19.046
+  ],
+  "fov": 71,
+  "style": "woolstonyards",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "2358",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   2.824,
+   20.677,
+   0.037,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 372,
+   "z_relative_percentiles_5_50_95": [
+    2.095,
+    2.355,
+    8.585
+   ]
+  },
+  "map_record": {
+   "camera": "C2358",
+   "street": "Vineyard Close",
+   "area_m2": 102.592,
+   "overlap_m2": 0.876,
+   "fraction": 0.00854,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    723777
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     723777,
+     0.876
+    ]
+   ]
+  },
+  "adjacent_context": {
+   "source": "https://www.rightmove.co.uk/house-prices/details/7810b26a-2d6d-48ff-b03b-10408c6a22dd",
+   "image_url": "https://media.rightmove.co.uk/dir/property-photo/cc2d5b056/169696661/cc2d5b056b7742ccb97ebe9482f54481_max_296x197.jpeg",
+   "title": "Laburnum Court, Radstock Road"
+  }
+ },
+ "way/761505715": {
+  "title": "Vineyard Close, eastern garage run",
+  "scope": "plan",
+  "plot": "2375",
+  "face": "Local edge 0",
+  "url": "https://www.openstreetmap.org/way/761505715",
+  "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175751/260140",
+  "photo_sha256": "cbcd38e5f9a2abb73b075d554721829dfc433806b0260ef9ab2c21e88db627c5",
+  "secondary": "https://www.openstreetmap.org/way/761505715",
+  "anchor": "Vineyard Close, eastern garage run",
+  "author": "Esri World Imagery, Environment Agency and OS OpenMap Local",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175751/260139",
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175752/260139",
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175751/260140",
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175752/260140",
+   "https://www.rightmove.co.uk/house-prices/details/6f484bd3-9e1c-4949-8a73-0b85204aab5c"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175751/260140",
+  "aerial_sha256": "cbcd38e5f9a2abb73b075d554721829dfc433806b0260ef9ab2c21e88db627c5",
+  "observed": "A narrow continuous cover slopes towards the apartment side. The service lane is straight along the opposite side. The photograph of the block gives context only.",
+  "change": "Put six recessed shutters on the long return with a low lip to the west edge.",
+  "unknown": "OS overlaps only a fraction. Exact frontage width and vehicle bay allocation unresolved.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   1013.414,
+   467.091,
+   28.77
+  ],
+  "target": [
+   1021.63,
+   468.918,
+   24.006
+  ],
+  "fov": 82,
+  "style": "woolstonyards",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "2375",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   2.393,
+   -0.038,
+   0.087,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 340,
+   "z_relative_percentiles_5_50_95": [
+    1.96,
+    2.14,
+    2.31
+   ]
+  },
+  "map_record": {
+   "camera": "C2375",
+   "street": "Vineyard Close",
+   "area_m2": 96.351,
+   "overlap_m2": 16.543,
+   "fraction": 0.1717,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    723544
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     723544,
+     16.543
+    ]
+   ]
+  },
+  "adjacent_context": {
+   "source": "https://www.rightmove.co.uk/house-prices/details/6f484bd3-9e1c-4949-8a73-0b85204aab5c",
+   "image_url": "https://media.rightmove.co.uk/dir/property-photo/9320551b6/165128975/9320551b6395080e881c0bab404c347e_max_296x197.jpeg",
+   "title": "Robere House, street wing, Radstock Road"
+  }
+ },
+ "way/761505714": {
+  "title": "Vineyard Close, central double garage range",
+  "scope": "plan",
+  "plot": "2383",
+  "face": "Local edge 0",
+  "url": "https://www.openstreetmap.org/way/761505714",
+  "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175751/260139",
+  "photo_sha256": "538ee7d5af598b1d92f0bc65cd5e38384d89b3ab149db7b59f80d838eac835ff",
+  "secondary": "https://www.openstreetmap.org/way/761505714",
+  "anchor": "Vineyard Close, central double garage range",
+  "author": "Esri World Imagery, Environment Agency and OS OpenMap Local",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175751/260139",
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175752/260139",
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175751/260140",
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175752/260140",
+   "https://www.rightmove.co.uk/house-prices/details/6f484bd3-9e1c-4949-8a73-0b85204aab5c"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175751/260139",
+  "aerial_sha256": "538ee7d5af598b1d92f0bc65cd5e38384d89b3ab149db7b59f80d838eac835ff",
+  "observed": "Across the court from the eastern bank, a second broad cover reaches its high band near the centre. Aerial tree shadow obscures the southern end.",
+  "change": "Divide the two parallel access faces into short banks following the survey falls.",
+  "unknown": "The OS layer omits this structure. Confirm the back-to-back arrangement within the footprint and gate widths.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   1020.618,
+   473.604,
+   27.39
+  ],
+  "target": [
+   1013.38,
+   472.104,
+   23.436
+  ],
+  "fov": 82,
+  "style": "woolstonyards",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "2383",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   2.956,
+   4.794,
+   0.069,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 642,
+   "z_relative_percentiles_5_50_95": [
+    2.51,
+    2.76,
+    4.78
+   ]
+  },
+  "map_record": {
+   "camera": "C2383",
+   "street": "Unnamed service",
+   "area_m2": 164.85,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 7.127,
+   "nearest_record": [
+    "SU_Building.shp",
+    723541
+   ],
+   "matches": []
+  },
+  "adjacent_context": {
+   "source": "https://www.rightmove.co.uk/house-prices/details/6f484bd3-9e1c-4949-8a73-0b85204aab5c",
+   "image_url": "https://media.rightmove.co.uk/dir/property-photo/9320551b6/165128975/9320551b6395080e881c0bab404c347e_max_296x197.jpeg",
+   "title": "Robere House, street wing, Radstock Road"
+  }
+ },
+ "way/760258629": {
+  "title": "Bridge Road and Lower Mortimer Road rear yard",
+  "scope": "plan",
+  "plot": "2570",
+  "face": "Local edge 0",
+  "url": "https://www.openstreetmap.org/way/760258629",
+  "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175750/260139",
+  "photo_sha256": "8260ed76d20a2157fa8b4f8e6604a6d146020892088bef0e84dd3c4f596ed6dd",
+  "secondary": "https://www.openstreetmap.org/way/760258629",
+  "anchor": "Bridge Road and Lower Mortimer Road rear yard",
+  "author": "Esri World Imagery, Environment Agency and OS OpenMap Local",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175749/260138",
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175750/260138",
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175749/260139",
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175750/260139",
+   "https://www.rightmove.co.uk/house-prices/details/594b369c-ebcc-4dd7-9821-269a33252eec"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175750/260139",
+  "aerial_sha256": "8260ed76d20a2157fa8b4f8e6604a6d146020892088bef0e84dd3c4f596ed6dd",
+  "observed": "Two planes parallel to the rear row sit at different levels under trees. The narrower southwest leg has consistent low returns and a few much higher outliers.",
+  "change": "Split the roof at the measured transverse step and place the larger aperture under the higher side.",
+  "unknown": "Current use and materials unresolved. A neighbouring sales view is context only.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   960.337,
+   564.589,
+   22.208
+  ],
+  "target": [
+   969.105,
+   559.136,
+   20.096
+  ],
+  "fov": 71,
+  "style": "woolstonyards",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "2570",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   2.657,
+   -5.057,
+   0.041,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 319,
+   "z_relative_percentiles_5_50_95": [
+    1.74,
+    2.48,
+    6.466
+   ]
+  },
+  "map_record": {
+   "camera": "C2570",
+   "street": "Unnamed service",
+   "area_m2": 102.769,
+   "overlap_m2": 74.687,
+   "fraction": 0.72675,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    723522
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     723522,
+     74.687
+    ]
+   ]
+  },
+  "adjacent_context": {
+   "source": "https://www.rightmove.co.uk/house-prices/details/594b369c-ebcc-4dd7-9821-269a33252eec",
+   "image_url": "https://media.rightmove.co.uk/dir/property-photo/eac388fd6/147963404/eac388fd64abb115d37463c29ed1c8bf_max_296x197.jpg",
+   "title": "6 Lower Mortimer Road"
+  }
+ },
+ "way/759907241": {
+  "title": "Seaward Road rear strip by the eastern survey boundary",
+  "scope": "plan",
+  "plot": "3315",
+  "face": "Local edge 0",
+  "url": "https://www.openstreetmap.org/way/759907241",
+  "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175743/260143",
+  "photo_sha256": "de2fb9af98f798c516ad4b237276c4f4871e62d8b0c13d5ca856ed1609345762",
+  "secondary": "https://www.openstreetmap.org/way/759907241",
+  "anchor": "Seaward Road rear strip by the eastern survey boundary",
+  "author": "Esri World Imagery, Environment Agency and OS OpenMap Local",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175743/260143"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175743/260143",
+  "aerial_sha256": "de2fb9af98f798c516ad4b237276c4f4871e62d8b0c13d5ca856ed1609345762",
+  "observed": "The shaded cover rises from a low south band towards the trees. The OS polygon confirms only the western part. Several high samples are consistent with vegetation but do not identify a ridge.",
+  "change": "Build the shallow low return with restrained service door and small lights on the clear edge.",
+  "unknown": "No direct photo. The eastern extent may be enclosed by planting instead. Confirm the rear profile before grading.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   1188.68,
+   862.894,
+   24.78
+  ],
+  "target": [
+   1192.436,
+   870.363,
+   22.906
+  ],
+  "fov": 71,
+  "style": "woolstonyards",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "3315",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   2.416,
+   3.645,
+   0.14,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 83,
+   "z_relative_percentiles_5_50_95": [
+    1.926,
+    2.31,
+    10.945
+   ]
+  },
+  "map_record": {
+   "camera": "C3315",
+   "street": "Unnamed service",
+   "area_m2": 45.677,
+   "overlap_m2": 20.256,
+   "fraction": 0.44345,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    723227
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     723227,
+     20.256
+    ]
+   ]
+  }
+ },
+ "way/761824957": {
+  "title": "Rear garage by 12 Ashburnham Close",
+  "scope": "direct",
+  "plot": "3980",
+  "face": "Local edge 0",
+  "url": "https://www.rightmove.co.uk/house-prices/details/e4b3d588-bfc9-458b-aa7f-1ec94f7e66c3",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/d83308729/135808568/d8330872989729ee41e1963ccb1e283b_max_656x437.jpg",
+  "photo_sha256": "4199581c45f9eb36751230ec48b274adaf38165f20d975023e893cfba2b8bf7a",
+  "secondary": "https://www.openstreetmap.org/way/761824957",
+  "anchor": "12,12A Ashburnham Close",
+  "author": "Property listing photographer via Rightmove. Image references for local study only.",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/0ec5d31ff/135808568/0ec5d31ffd23c12161a0f75b752e02d5_max_656x437.jpg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175734/260139",
+  "aerial_sha256": "703f8835b556e1ced3bf10860821db191474a51af76afaf24181547ccfae3767",
+  "observed": "Two sale views show a brick return with a burgundy sectional shutter, white lintel, dark roof edge and a short retaining wall parallel to the garden. The survey shows five metres of cover with a low approach at the southwest end.",
+  "change": "Set the shutter at the end of the measured high section and expose the lower approach inside the old plan. Keep the brick plinth and dark fascia.",
+  "unknown": "The existing drive exclusion spans the low part and remains precautionary. Confirm the garden edge, lettering on the shutter and slope before changing access.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   955.117,
+   1313.014,
+   10.965
+  ],
+  "target": [
+   962.203,
+   1315.164,
+   9.535
+  ],
+  "fov": 64,
+  "style": "woolstonyards",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "3980",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   3.162,
+   1.191,
+   0.029,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 74,
+   "z_relative_percentiles_5_50_95": [
+    0.53,
+    3.016,
+    3.134
+   ]
+  },
+  "map_record": {
+   "camera": "C3980",
+   "street": "Unnamed service",
+   "area_m2": 28.225,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 9.972,
+   "nearest_record": [
+    "SU_Building.shp",
+    725887
+   ],
+   "matches": []
+  },
+  "linked_home": "way/761824948",
+  "additional_photos": [
+   {
+    "url": "https://media.rightmove.co.uk/dir/property-photo/0ec5d31ff/135808568/0ec5d31ffd23c12161a0f75b752e02d5_max_656x437.jpg",
+    "sha256": "6266c843206078e8a3462808ef3467cbaa4d6e2924718a7432a38cee292425b7"
+   }
+  ]
+ }
+}

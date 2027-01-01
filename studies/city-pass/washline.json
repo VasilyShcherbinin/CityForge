@@ -1,0 +1,186 @@
+{
+ "way/251168228": {
+  "title": "Northam traincare carriage washer",
+  "record": 4573,
+  "scope": "plan",
+  "face": "Mapped segment 0 in the local survey frame, see eye and target",
+  "eye": [
+   -146.207,
+   1465.726,
+   11.64
+  ],
+  "target": [
+   -112.764,
+   1498.97,
+   7.2
+  ],
+  "fov": 65,
+  "url": "https://www.openstreetmap.org/way/251168228",
+  "secondary": "https://kentrail.uk/northam_depot.htm",
+  "author": "Plan via OpenStreetMap contributors. Measurements from Environment Agency, OGL v3.0. Northam Train Care Depot layout via David Glasspool, Kent Rail.",
+  "era": "EA P_13093 on 7 May 2024. Where the fixed profile is available retain it for comparison.",
+  "rights": "No photographs distributed. Environment Agency LiDAR under OGL v3.0.",
+  "outline": [
+   [
+    -112.77,
+    1547.04
+   ],
+   [
+    -116.36,
+    1480.61
+   ],
+   [
+    -112.91,
+    1480.43
+   ],
+   [
+    -109.92,
+    1480.27
+   ],
+   [
+    -108.49,
+    1506.84
+   ],
+   [
+    -105.67,
+    1506.69
+   ],
+   [
+    -104.69,
+    1525.06
+   ],
+   [
+    -107.74,
+    1525.22
+   ],
+   [
+    -106.59,
+    1546.71
+   ],
+   [
+    -109.52,
+    1546.86
+   ],
+   [
+    -112.77,
+    1547.04
+   ]
+  ],
+  "edge": 0,
+  "observed": "The Kent Rail plan labels the through washer on the southern approach, distinct from the much wider lathe shed. Continuous pale shallow-pitched roof with projection on the east. South end coincides with the wash line.",
+  "change": "Follow the measured line over 66.5 metres with open end frames, short service annex and rail gaps at both ends.",
+  "unknown": "Neither colour nor the end steel is confirmed at close range. Kent Rail photographs are for the depot context only. Ground exclusion remains in force over the railway."
+ },
+ "way/185315068": {
+  "title": "Millbank Street garage bank facing the estate",
+  "record": 4944,
+  "scope": "plan",
+  "face": "Mapped segment 2 in the local survey frame, see eye and target",
+  "eye": [
+   272.66,
+   1593.25,
+   6.05
+  ],
+  "target": [
+   288.616,
+   1584.634,
+   4.312
+  ],
+  "fov": 97,
+  "url": "https://www.openstreetmap.org/way/185315068",
+  "secondary": "https://environment.data.gov.uk/tiles/collections/survey/lidar_point_cloud/2024/NaN/SU4010",
+  "author": "Plan via OpenStreetMap contributors. Measurements from Environment Agency, OGL v3.0.",
+  "era": "EA P_13093 on 7 May 2024. Where the fixed profile is available retain it for comparison.",
+  "rights": "No photographs distributed. Environment Agency LiDAR under OGL v3.0.",
+  "outline": [
+   [
+    284.64,
+    1569.25
+   ],
+   [
+    304.1,
+    1596.72
+   ],
+   [
+    299.49,
+    1599.97
+   ],
+   [
+    280.02,
+    1572.51
+   ],
+   [
+    284.64,
+    1569.25
+   ]
+  ],
+  "edge": 2,
+  "observed": "Low pale flat roof aligned with the service court and street, against a narrow green verge with trees behind. About 33.68 m long and 5.65 m deep. The vehicle approach is from the northwest.",
+  "change": "Face the doors into the access yard with individual raised panels and dividers below the measured 5.13 m roof.",
+  "unknown": "Garage count and colours are estimates. Tree crown covers the corner at the road, so retain an unbroken roof."
+ },
+ "way/1236619566": {
+  "title": "Northam workshop opposite the former gas holder",
+  "record": 3966,
+  "scope": "plan",
+  "face": "Mapped segment 0 in the local survey frame, see eye and target",
+  "eye": [
+   39.165,
+   1274.704,
+   11.06
+  ],
+  "target": [
+   56.614,
+   1305.816,
+   6.5
+  ],
+  "fov": 67,
+  "url": "https://www.openstreetmap.org/way/1236619566",
+  "secondary": "https://environment.data.gov.uk/tiles/collections/survey/lidar_point_cloud/2024/NaN/SU4010",
+  "author": "Plan via OpenStreetMap contributors. Measurements from Environment Agency, OGL v3.0.",
+  "era": "EA P_13093 on 7 May 2024. Where the fixed profile is available retain it for comparison.",
+  "rights": "No photographs distributed. Environment Agency LiDAR under OGL v3.0.",
+  "outline": [
+   [
+    58.72,
+    1322.05
+   ],
+   [
+    50.95,
+    1319.79
+   ],
+   [
+    52.0,
+    1316.18
+   ],
+   [
+    47.41,
+    1314.86
+   ],
+   [
+    48.84,
+    1309.95
+   ],
+   [
+    45.49,
+    1308.98
+   ],
+   [
+    50.13,
+    1293.08
+   ],
+   [
+    65.84,
+    1297.64
+   ],
+   [
+    58.72,
+    1322.05
+   ]
+  ],
+  "edge": 0,
+  "observed": "Broad ridge at 8.8 m beside a nearly level west appendage at 8.65 m. The newer aerial shows the stone-coloured western block and two open strips of apron. Early outline includes a lower northern toe.",
+  "change": "Break the roof at its junction with the short flat western range and return the pitch over the south end. Retain the footprint while the north spur is unresolved.",
+  "unknown": "Workshop doorway and upper lights are tentative. May 2024 is low at the north tip of the old footprint. Keep the earlier outline for now, revisit using the site plan."
+ }
+}

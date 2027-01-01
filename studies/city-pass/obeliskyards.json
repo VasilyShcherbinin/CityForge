@@ -1,0 +1,799 @@
+{
+ "way/808801690": {
+  "title": "East rear bay behind the 90s, Obelisk Road",
+  "plot": "988",
+  "scope": "plan",
+  "number": "OB988",
+  "edge": 3,
+  "hand": 1,
+  "anchor": "Obelisk Road, 92 context",
+  "url": "https://www.rightmove.co.uk/house-prices/details/ca69b104-37cb-43f2-ac8f-802baad0b95f",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/a1f0179d6/174318551/a1f0179d699048d9fd5b587922e1504e_max_476x317.jpeg",
+  "sha256": "947f022e2d97b35b28f147fd2eecb0b9daf5c967fd932b2aa2fa31bf32d0deb4",
+  "credit": "Rightmove property archive. Reference only.",
+  "era": "Undated estate photograph. Vantor aerial, 10 May 2025, 46 cm nominal sampling. Use for context against the mapped footprint.",
+  "face": "north-east",
+  "eye": [
+   1169.916,
+   -95.669,
+   28.098
+  ],
+  "target": [
+   1168.171,
+   -100.596,
+   23.881
+  ],
+  "fov": 88,
+  "observed": "Slim grey roof immediately west of a small paved area and rear extension. Tree canopy overlaps the southern end.",
+  "change": "Short 2.27 m wall plate and narrow framed shutter towards house.",
+  "unknown": "Ownership, openings beyond those seen and finishes are estimated. Context photographs cannot confirm hidden elevations.",
+  "aerial": {
+   "coords": [
+    260143.07773560888,
+    175763.8404892145
+   ],
+   "bng": [
+    444127.92546110455,
+    110738.63383062583
+   ],
+   "key": "way/808801690",
+   "tiles": [
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175763/260142",
+     "file": "175763-260142.jpg",
+     "sha": "5732cdfda0cc5c5884fd9d9d151ed756d1da7adf92f8080c8382681252950129"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175763/260143",
+     "file": "175763-260143.jpg",
+     "sha": "d731c0242c517b507116946bc62c3be51ea31d0f91d94b42fce4bf09dea64e64"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175764/260142",
+     "file": "175764-260142.jpg",
+     "sha": "bba5e67438717f6da3a93854f972726b21c23113007bffb66dcb21d1cc8031a8"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175764/260143",
+     "file": "175764-260143.jpg",
+     "sha": "685d3121fd810aed156d56dd99c55a406de2944e5cb8da36a2b0f49374179cc6"
+    }
+   ],
+   "metadata": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-152944.55171970246%2C6602642.695803948&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false"
+  }
+ },
+ "way/808801692": {
+  "title": "West rear bay behind the 90s, Obelisk Road",
+  "plot": "992",
+  "scope": "plan",
+  "number": "OB992",
+  "edge": 0,
+  "hand": 1,
+  "anchor": "Obelisk Road, 92 context",
+  "url": "https://www.rightmove.co.uk/house-prices/details/ca69b104-37cb-43f2-ac8f-802baad0b95f",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/a1f0179d6/174318551/a1f0179d699048d9fd5b587922e1504e_max_476x317.jpeg",
+  "sha256": "947f022e2d97b35b28f147fd2eecb0b9daf5c967fd932b2aa2fa31bf32d0deb4",
+  "credit": "Rightmove property archive. Reference only.",
+  "era": "Undated estate photograph. Vantor aerial, 10 May 2025, 46 cm nominal sampling. Use for context against the mapped footprint.",
+  "face": "north-east",
+  "eye": [
+   1162.078,
+   -93.119,
+   27.969
+  ],
+  "target": [
+   1160.272,
+   -98.215,
+   23.77
+  ],
+  "fov": 88,
+  "observed": "Darker rectangular roof against a pale rear projection with vegetation behind. Seven original interior samples.",
+  "change": "Fit a narrow panel door between capped posts and short gutter to the north.",
+  "unknown": "Ownership, openings beyond those seen and finishes are estimated. Context photographs cannot confirm hidden elevations.",
+  "aerial": {
+   "coords": [
+    260142.9146013721,
+    175763.79204154958
+   ],
+   "bng": [
+    444120.027773573,
+    110740.90019021062
+   ],
+   "key": "way/808801692",
+   "tiles": [
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175763/260142",
+     "file": "175763-260142.jpg",
+     "sha": "5732cdfda0cc5c5884fd9d9d151ed756d1da7adf92f8080c8382681252950129"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175763/260143",
+     "file": "175763-260143.jpg",
+     "sha": "d731c0242c517b507116946bc62c3be51ea31d0f91d94b42fce4bf09dea64e64"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175764/260142",
+     "file": "175764-260142.jpg",
+     "sha": "bba5e67438717f6da3a93854f972726b21c23113007bffb66dcb21d1cc8031a8"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175764/260143",
+     "file": "175764-260143.jpg",
+     "sha": "685d3121fd810aed156d56dd99c55a406de2944e5cb8da36a2b0f49374179cc6"
+    }
+   ],
+   "metadata": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-152957.02121597374%2C6602646.398999481&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false"
+  }
+ },
+ "way/809291643": {
+  "title": "Flats west of 88, Obelisk Road",
+  "plot": "1026",
+  "scope": "plan",
+  "number": "OB1026",
+  "edge": 8,
+  "hand": 1,
+  "anchor": "Obelisk Road, 88 context",
+  "url": "https://www.rightmove.co.uk/house-prices/details/d529ed83-5007-4d37-802a-598971c57455",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/044919a33/79220438/044919a33788064e885fa6c63ab937cb_max_476x317.jpg",
+  "sha256": "969c951cfac8462fcf1a51f7fb0e27970593d1e857b6aa88f7bbba0232dae36e",
+  "credit": "Rightmove property archive. Reference only.",
+  "era": "Undated estate photograph. Vantor aerial, 10 May 2025, 46 cm nominal sampling. Use for context against the mapped footprint.",
+  "face": "north-east",
+  "eye": [
+   1132.799,
+   -61.386,
+   22.419
+  ],
+  "target": [
+   1129.218,
+   -75.576,
+   25.443
+  ],
+  "fov": 88,
+  "observed": "The white flank with dark pipes appears at right of 88. Survey separates the lower five metre wide projecting corner, main tall roof and a lower rear hip. Address likely 84.",
+  "change": "Separate the white projection and its shallow roof from two distinct hips, model flank pipes, varied window groups and a recessed entrance.",
+  "unknown": "Ownership, openings beyond those seen and finishes are estimated. Context photographs cannot confirm hidden elevations.",
+  "aerial": {
+   "coords": [
+    260142.19565253519,
+    175763.52208936037
+   ],
+   "bng": [
+    444085.1989330211,
+    110753.60660038216
+   ],
+   "key": "way/809291643",
+   "tiles": [
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175763/260141",
+     "file": "175763-260141.jpg",
+     "sha": "2db5e05260c46c11ce4d728450136394ac6e19eeb53ea4d25bad0c30d67468fe"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175763/260142",
+     "file": "175763-260142.jpg",
+     "sha": "5732cdfda0cc5c5884fd9d9d151ed756d1da7adf92f8080c8382681252950129"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175764/260141",
+     "file": "175764-260141.jpg",
+     "sha": "a51466527d08784f0e5caea460df0a14e25231a4c454cb8d2703b089e0dc84a1"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175764/260142",
+     "file": "175764-260142.jpg",
+     "sha": "bba5e67438717f6da3a93854f972726b21c23113007bffb66dcb21d1cc8031a8"
+    }
+   ],
+   "metadata": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-153011.97552855744%2C6602667.0333426045&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false"
+  }
+ },
+ "way/809291648": {
+  "title": "Rear bay near 78, Obelisk Road",
+  "plot": "1037",
+  "scope": "plan",
+  "number": "OB1037",
+  "edge": 2,
+  "hand": 1,
+  "anchor": "Obelisk Road, 78 context",
+  "url": "https://www.rightmove.co.uk/house-prices/details/a0eb91ce-f6a2-4b89-8f6d-f059fda3e054",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/ee2a90bc8/33347381/ee2a90bc85e245fefde683c0d3d49630_max_476x317.jpg",
+  "sha256": "610441053a9ec4d2d93669aab92f87eb8c24127ec07cfe34e5b556f92d44f674",
+  "credit": "Rightmove property archive. Reference only.",
+  "era": "Undated estate photograph. Vantor aerial, 10 May 2025, 46 cm nominal sampling. Use for context against the mapped footprint.",
+  "face": "north-east",
+  "eye": [
+   1099.417,
+   -73.827,
+   22.172
+  ],
+  "target": [
+   1097.855,
+   -78.975,
+   22.236
+  ],
+  "fov": 72,
+  "observed": "Grey elongated roof behind the hip with hardstanding and a vehicle to the south.",
+  "change": "Set front towards the drive along the house, with a low pale cornice and inset dark sill.",
+  "unknown": "Ownership, openings beyond those seen and finishes are estimated. Context photographs cannot confirm hidden elevations.",
+  "aerial": {
+   "coords": [
+    260141.61330098394,
+    175763.43134882805
+   ],
+   "bng": [
+    444057.0397184301,
+    110757.73799509897
+   ],
+   "key": "way/809291648",
+   "tiles": [
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175762/260141",
+     "file": "175762-260141.jpg",
+     "sha": "9b560a87436478aeda19b21b456dec047f8b0db0dca68505434be5372523b831"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175762/260142",
+     "file": "175762-260142.jpg",
+     "sha": "a0cb30162fdd033764378fc42203f6568bf5da1bfef9fc7a2aba51e228fe6588"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175763/260141",
+     "file": "175763-260141.jpg",
+     "sha": "2db5e05260c46c11ce4d728450136394ac6e19eeb53ea4d25bad0c30d67468fe"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175763/260142",
+     "file": "175763-260142.jpg",
+     "sha": "5732cdfda0cc5c5884fd9d9d151ed756d1da7adf92f8080c8382681252950129"
+    }
+   ],
+   "metadata": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-153056.4887505523%2C6602673.96927924&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false"
+  }
+ },
+ "way/809969856": {
+  "title": "East half beside 20C, Obelisk Road",
+  "plot": "1111",
+  "scope": "direct",
+  "number": "OB1111",
+  "edge": 3,
+  "hand": 1,
+  "anchor": "Obelisk Road, 20B context",
+  "url": "https://www.rightmove.co.uk/house-prices/details/b485eeb0-d1e7-4a8c-b159-47d7d4a49b53",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/0e68b9800/158105432/0e68b9800078a08fc2f355420b9a7872_max_656x437.jpeg",
+  "sha256": "d10e34c5f7b500a4a26f22e57dc6090381ae170bb2f4306cd5a12e67479d2a99",
+  "credit": "Rightmove archive, 20b, Obelisk Road, Southampton SO19 9BN",
+  "era": "Historic photographs and undated sales. EA last returns SU4210 / SU4410, 7 May 2024.",
+  "face": "South garden from the plot of No 20B",
+  "eye": [
+   1033.156,
+   -54.77,
+   18.68
+  ],
+  "target": [
+   1034.891,
+   -43.733,
+   21.576
+  ],
+  "fov": 70,
+  "observed": "Looking back from 20B, the bright brick upper return at right has a single square white casement beside the darker gable. Paired high lights under a nearly flat white drip line appear above the terrace table. May 2024 last returns show the stepped end of 20C 1.78 m beyond the adjacent wing, with 21.2 m ODN along its low eave.",
+  "change": "Lower the end strip to the measured flat roof, turn the rear ridge through 90 degrees, model the short high casement and two small square openings.",
+  "unknown": "Only the garden faces are directly evidenced. The fence obscures the lower storey and doorway and the street elevation remains inferred.",
+  "aerial": {
+   "coords": [
+    260140.37078193986,
+    175762.52847222937
+   ],
+   "bng": [
+    443996.6698835585,
+    110800.71321083923
+   ],
+   "key": "way/809969856",
+   "tiles": [
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175762/260139",
+     "file": "175762-260139.jpg",
+     "sha": "351329436f591d89a61444faadb82a57a8a214ee88c21c64210e566cb9793a91"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175762/260140",
+     "file": "175762-260140.jpg",
+     "sha": "223b805bc5ed3cda6338e8511bc94c3bdb3ad19aad12a34cd26110b7d5f28c87"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175763/260139",
+     "file": "175763-260139.jpg",
+     "sha": "cd152173acdc1aa0e6be9c341db551f0ee9855c5b6787d62e678ccc7809c2c26"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175763/260140",
+     "file": "175763-260140.jpg",
+     "sha": "2793d27939000452344e0f787179bef1bc5e1b24427c57f0d2d821950283336e"
+    }
+   ],
+   "metadata": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-153151.46321386955%2C6602742.98248335&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false"
+  },
+  "prior_evidence": {
+   "url": "https://www.rightmove.co.uk/house-prices/details/b485eeb0-d1e7-4a8c-b159-47d7d4a49b53",
+   "secondary": null,
+   "image_url": "https://media.rightmove.co.uk/dir/property-photo/aebc7ac27/158105432/aebc7ac277ba795855f510496e78d2c8_max_296x197.jpeg",
+   "sha256": "957a001f88326fcf5544bb9389643164fb9fbdf5ed461b106c9c4f0c777f89c4",
+   "credit": "Rightmove property archive. Reference only.",
+   "observed": "Red brown tiled pair near the edge of the road. Image of 20B only shows the back garden of the adjacent house. Ridge runs roughly along the pair.",
+   "unknown": "Ownership, openings beyond those seen and finishes are estimated. Context photographs cannot confirm hidden elevations."
+  },
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/b485eeb0-d1e7-4a8c-b159-47d7d4a49b53",
+  "additional_sources": [
+   "https://www.rightmove.co.uk/house-prices/details/b485eeb0-d1e7-4a8c-b159-47d7d4a49b53",
+   "https://www.rightmove.co.uk/house-prices/details/b485eeb0-d1e7-4a8c-b159-47d7d4a49b53",
+   "https://www.rightmove.co.uk/house-prices/details/b485eeb0-d1e7-4a8c-b159-47d7d4a49b53"
+  ],
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/357b7aff5/158105432/357b7aff5de18c49198c299fd10a5d5a_max_656x437.jpeg",
+   "https://media.rightmove.co.uk/dir/property-photo/aebc7ac27/158105432/aebc7ac277ba795855f510496e78d2c8_max_656x437.jpeg",
+   "https://media.rightmove.co.uk/dir/property-photo/de3aff845/158105432/de3aff845db44f317feebbd41f1c6140_max_656x437.jpeg"
+  ],
+  "additional_evidence": [
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/b485eeb0-d1e7-4a8c-b159-47d7d4a49b53",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/357b7aff5/158105432/357b7aff5de18c49198c299fd10a5d5a_max_656x437.jpeg",
+    "sha256": "5887f850e78d7d27a2aaf251b2cf97c4738f316a8ed175640def252be5faae27",
+    "credit": "Rightmove archive, 20b, Obelisk Road, Southampton SO19 9BN"
+   },
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/b485eeb0-d1e7-4a8c-b159-47d7d4a49b53",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/aebc7ac27/158105432/aebc7ac277ba795855f510496e78d2c8_max_656x437.jpeg",
+    "sha256": "05decd2fe40ecda0fdec4627f156b5e6af32aa0f3b057739581e993b7445ae3c",
+    "credit": "Rightmove archive, 20b, Obelisk Road, Southampton SO19 9BN"
+   },
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/b485eeb0-d1e7-4a8c-b159-47d7d4a49b53",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/de3aff845/158105432/de3aff845db44f317feebbd41f1c6140_max_656x437.jpeg",
+    "sha256": "d0865296b69a99c2e0488231dc3b9378ee5c48ebfe415efd7860e0b1c2c66bd2",
+    "credit": "Rightmove archive, 20b, Obelisk Road, Southampton SO19 9BN"
+   }
+  ],
+  "rights": "Local comparison only. No images in the export. Contains Environment Agency copyright and/or database right under Open Government Licence v3.0."
+ },
+ "way/809969869": {
+  "title": "Garden bay north of 71, Obelisk Road",
+  "plot": "1157",
+  "scope": "plan",
+  "number": "OB1157",
+  "edge": 0,
+  "hand": 1,
+  "anchor": "Obelisk Road, 71 context",
+  "url": "https://www.rightmove.co.uk/house-prices/details/1a910f66-e562-4715-bc4e-fd7c6fdde601",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/168f22da5/12635915/168f22da5b32cd7e65226c26924efa63_max_476x317.jpg",
+  "sha256": "9c99f33f77989d82a64b5af6f98b34901d25f5d7745cd7cdec72dd0b1490a6cb",
+  "credit": "Rightmove property archive. Reference only.",
+  "era": "Undated estate photograph. Vantor aerial, 10 May 2025, 46 cm nominal sampling. Use for context against the mapped footprint.",
+  "face": "south-west",
+  "eye": [
+   1077.175,
+   -15.849,
+   24.546
+  ],
+  "target": [
+   1078.905,
+   -11.459,
+   20.385
+  ],
+  "fov": 88,
+  "observed": "Dark roof under dense tree cover lies east of the rear wall of the house.",
+  "change": "Frame the shadowed opening under a narrow dark overhang with end pipe.",
+  "unknown": "Ownership, openings beyond those seen and finishes are estimated. Context photographs cannot confirm hidden elevations.",
+  "aerial": {
+   "coords": [
+    260141.25749020345,
+    175761.93671627095
+   ],
+   "bng": [
+    444039.2481163859,
+    110829.57645925687
+   ],
+   "key": "way/809969869",
+   "tiles": [
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175761/260140",
+     "file": "175761-260140.jpg",
+     "sha": "6584416d2a89917783e7d500535dfa1955b48bdef8493e31ca87138193eeb294"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175761/260141",
+     "file": "175761-260141.jpg",
+     "sha": "6badc0cc0ff1bf794af882f0a20209f021b0b0457b14503099be072ebe7d8b1b"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175762/260140",
+     "file": "175762-260140.jpg",
+     "sha": "223b805bc5ed3cda6338e8511bc94c3bdb3ad19aad12a34cd26110b7d5f28c87"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175762/260141",
+     "file": "175762-260141.jpg",
+     "sha": "9b560a87436478aeda19b21b456dec047f8b0db0dca68505434be5372523b831"
+    }
+   ],
+   "metadata": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-153083.68586924262%2C6602788.214550284&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false"
+  }
+ },
+ "way/809969863": {
+  "title": "Short outbuilding behind 69, Obelisk Road",
+  "plot": "1159",
+  "scope": "plan",
+  "number": "OB1159",
+  "edge": 0,
+  "hand": 1,
+  "anchor": "Obelisk Road, 71 context",
+  "url": "https://www.rightmove.co.uk/house-prices/details/1a910f66-e562-4715-bc4e-fd7c6fdde601",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/168f22da5/12635915/168f22da5b32cd7e65226c26924efa63_max_476x317.jpg",
+  "sha256": "9c99f33f77989d82a64b5af6f98b34901d25f5d7745cd7cdec72dd0b1490a6cb",
+  "credit": "Rightmove property archive. Reference only.",
+  "era": "Undated estate photograph. Vantor aerial, 10 May 2025, 46 cm nominal sampling. Use for context against the mapped footprint.",
+  "face": "south-west",
+  "eye": [
+   1067.83,
+   -13.123,
+   25.074
+  ],
+  "target": [
+   1069.461,
+   -9.243,
+   20.862
+  ],
+  "fov": 88,
+  "observed": "Pale square roof beyond the northeast corner. Seven grid hits. No clear approach for vehicles.",
+  "change": "Use a narrow pedestrian door and high light on a shallow outbuilding instead of a broad shutter.",
+  "unknown": "Ownership, openings beyond those seen and finishes are estimated. Context photographs cannot confirm hidden elevations.",
+  "aerial": {
+   "coords": [
+    260141.05692798036,
+    175761.90493283048
+   ],
+   "bng": [
+    444029.55,
+    110831.025
+   ],
+   "key": "way/809969863",
+   "tiles": [
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175761/260140",
+     "file": "175761-260140.jpg",
+     "sha": "6584416d2a89917783e7d500535dfa1955b48bdef8493e31ca87138193eeb294"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175761/260141",
+     "file": "175761-260141.jpg",
+     "sha": "6badc0cc0ff1bf794af882f0a20209f021b0b0457b14503099be072ebe7d8b1b"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175762/260140",
+     "file": "175762-260140.jpg",
+     "sha": "223b805bc5ed3cda6338e8511bc94c3bdb3ad19aad12a34cd26110b7d5f28c87"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175762/260141",
+     "file": "175762-260141.jpg",
+     "sha": "9b560a87436478aeda19b21b456dec047f8b0db0dca68505434be5372523b831"
+    }
+   ],
+   "metadata": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-153099.0162495647%2C6602790.643982021&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false"
+  }
+ },
+ "way/809957141": {
+  "title": "Obelisk Road range behind 2 Oak Road",
+  "plot": "1165",
+  "scope": "direct",
+  "number": "OB1165",
+  "edge": 0,
+  "hand": 1,
+  "anchor": "2 Oak Road on PDF page 65, upper return on left",
+  "url": "https://www.southampton.gov.uk/media/yyncgowi/woolston_conservation_area_appraisal_january_2010_af.pdf#page=65",
+  "image_url": "https://www.southampton.gov.uk/media/yyncgowi/woolston_conservation_area_appraisal_january_2010_af.pdf#page=65",
+  "sha256": "3d889631fb8e8874ed3a99161460d56f4f95e0ca9f16975486100311c7d2ca8e",
+  "credit": "Southampton City Council, HGP Architects, Woolston conservation area appraisal, January 2010, PDF page 65. Hash of embedded JPEG. Study only.",
+  "era": "January 2010 appraisal, dates of photography unresolved. EA P_13093 7 May 2024.",
+  "face": "Northwest from Oak Road",
+  "eye": [
+   1027.809,
+   11.307,
+   23.467
+  ],
+  "target": [
+   1031.482,
+   0.241,
+   23.954
+  ],
+  "fov": 75,
+  "observed": "The numbered Oak Road photo locates this wing behind the red flank of 2. A short red brick end with white-framed square light is followed by a recessed notch showing the pale return of the grey wing. Three small dark lights and horizontal courses below the low hip. The 2024 EA section confirms the roof falls to about 25.5 m ODN at the two ends.",
+  "change": "Retain the mapped break, reframe the sale-facing elevation as unverified and model the north end with horizontal grey boarding, corner drain, short tiled hip, light return and red masonry bay with a single white light. Keep the main ridge at the southeast side.",
+  "unknown": "Door and glazing at the road-facing end, fence and opening sizes below the hedge, and any physical connection to the villa have not been photographed. Ownership unverified.",
+  "aerial": {
+   "coords": [
+    260140.22741539407,
+    175761.80948940496
+   ],
+   "bng": [
+    443989.4539303325,
+    110835.28192283055
+   ],
+   "key": "way/809957141",
+   "tiles": [
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175761/260139",
+     "file": "175761-260139.jpg",
+     "sha": "785878aee3b55dade9c884279acaa45a4a3f76dc753346f584f7d3dbbf1caf70"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175761/260140",
+     "file": "175761-260140.jpg",
+     "sha": "6584416d2a89917783e7d500535dfa1955b48bdef8493e31ca87138193eeb294"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175762/260139",
+     "file": "175762-260139.jpg",
+     "sha": "351329436f591d89a61444faadb82a57a8a214ee88c21c64210e566cb9793a91"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175762/260140",
+     "file": "175762-260140.jpg",
+     "sha": "223b805bc5ed3cda6338e8511bc94c3bdb3ad19aad12a34cd26110b7d5f28c87"
+    }
+   ],
+   "metadata": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-153162.4217265842%2C6602797.939393836&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false"
+  }
+ },
+ "way/809969895": {
+  "title": "Gabled garage beside 51, Obelisk Road",
+  "plot": "1185",
+  "scope": "direct",
+  "number": "OB1185",
+  "edge": 0,
+  "hand": 1,
+  "anchor": "Obelisk Road, 51 context",
+  "url": "https://www.rightmove.co.uk/house-prices/details/fe7882d4-3d08-4683-a891-dc058b9bfd2e",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/a3d8f3f22/133806992/a3d8f3f22eca71dfca34488327618612_max_476x317.jpeg",
+  "sha256": "b96372bb2c009c35ee60cd5f07958633d9eb55161886d657b0aaa1a0dabfe736",
+  "credit": "Rightmove property archive. Reference only.",
+  "era": "Undated estate photograph. Vantor aerial, 10 May 2025, 46 cm nominal sampling. Use for context against the mapped footprint.",
+  "face": "south-west",
+  "eye": [
+   981.379,
+   0.722,
+   20.935
+  ],
+  "target": [
+   982.64,
+   8.685,
+   20.798
+  ],
+  "fov": 72,
+  "observed": "Photos 1 and 21 of 51 show buff piers, pale blue grey paired doors, a dark handle, horizontal gable boards with a hatch and warm tiles. Vertical board fence to right. Survey confirms the longitudinal ridge and distinguishes the flat garage to its west.",
+  "change": "Construct pitched roof, boarded apex, framed hatch, two leaves, centre ironwork and the blue bin inside the right edge.",
+  "unknown": "Ownership, openings beyond those seen and finishes are estimated. Context photographs cannot confirm hidden elevations.",
+  "aerial": {
+   "coords": [
+    260139.29085893644,
+    175761.44222585708
+   ],
+   "bng": [
+    443944.07822867995,
+    110852.58660882438
+   ],
+   "key": "way/809969895",
+   "tiles": [
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175760/260138",
+     "file": "175760-260138.jpg",
+     "sha": "f0bb558bcf406f6f6d84e353b0a1f90a1a79dc66f62e1b39df8be7446f2afa75"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175760/260139",
+     "file": "175760-260139.jpg",
+     "sha": "b979be8b0b7e6c035e00799e3276e4820e4942961052494d3c0175050fcdf7f6"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175761/260138",
+     "file": "175761-260138.jpg",
+     "sha": "7accf5fa42c0d47886a6635d10e9d352c1c1ba1280a2771e0cd7240f554e1feb"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175761/260139",
+     "file": "175761-260139.jpg",
+     "sha": "785878aee3b55dade9c884279acaa45a4a3f76dc753346f584f7d3dbbf1caf70"
+    }
+   ],
+   "metadata": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-153234.00931902707%2C6602826.011928035&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false"
+  }
+ },
+ "way/809969899": {
+  "title": "Western garage next to the pitched garage at 51, Obelisk Road",
+  "plot": "1188",
+  "scope": "plan",
+  "number": "OB1188",
+  "edge": 3,
+  "hand": 1,
+  "anchor": "Obelisk Road, 51 context",
+  "url": "https://www.rightmove.co.uk/house-prices/details/fe7882d4-3d08-4683-a891-dc058b9bfd2e",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/a3d8f3f22/133806992/a3d8f3f22eca71dfca34488327618612_max_476x317.jpeg",
+  "sha256": "b96372bb2c009c35ee60cd5f07958633d9eb55161886d657b0aaa1a0dabfe736",
+  "credit": "Rightmove property archive. Reference only.",
+  "era": "Undated estate photograph. Vantor aerial, 10 May 2025, 46 cm nominal sampling. Use for context against the mapped footprint.",
+  "face": "south-west",
+  "eye": [
+   977.29,
+   6.559,
+   20.647
+  ],
+  "target": [
+   979.465,
+   11.48,
+   20.608
+  ],
+  "fov": 72,
+  "observed": "A low, grey rectangular roof is set back from the garage at 51. The two distinct heights are clear in the survey.",
+  "change": "Separate flat roof and shorter footprint with light fascia and darker door.",
+  "unknown": "Ownership, openings beyond those seen and finishes are estimated. Context photographs cannot confirm hidden elevations.",
+  "aerial": {
+   "coords": [
+    260139.22392308756,
+    175761.39082016435
+   ],
+   "bng": [
+    443940.825,
+    110855.035
+   ],
+   "key": "way/809969899",
+   "tiles": [
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175760/260138",
+     "file": "175760-260138.jpg",
+     "sha": "f0bb558bcf406f6f6d84e353b0a1f90a1a79dc66f62e1b39df8be7446f2afa75"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175760/260139",
+     "file": "175760-260139.jpg",
+     "sha": "b979be8b0b7e6c035e00799e3276e4820e4942961052494d3c0175050fcdf7f6"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175761/260138",
+     "file": "175761-260138.jpg",
+     "sha": "7accf5fa42c0d47886a6635d10e9d352c1c1ba1280a2771e0cd7240f554e1feb"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175761/260139",
+     "file": "175761-260139.jpg",
+     "sha": "785878aee3b55dade9c884279acaa45a4a3f76dc753346f584f7d3dbbf1caf70"
+    }
+   ],
+   "metadata": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-153239.12569640123%2C6602829.941226423&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false"
+  }
+ },
+ "way/809969900": {
+  "title": "Garage west of 47, Obelisk Road",
+  "plot": "1194",
+  "scope": "plan",
+  "number": "OB1194",
+  "edge": 0,
+  "hand": 1,
+  "anchor": "Obelisk Road, 51 context",
+  "url": "https://www.rightmove.co.uk/house-prices/details/fe7882d4-3d08-4683-a891-dc058b9bfd2e",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/a3d8f3f22/133806992/a3d8f3f22eca71dfca34488327618612_max_476x317.jpeg",
+  "sha256": "b96372bb2c009c35ee60cd5f07958633d9eb55161886d657b0aaa1a0dabfe736",
+  "credit": "Rightmove property archive. Reference only.",
+  "era": "Undated estate photograph. Vantor aerial, 10 May 2025, 46 cm nominal sampling. Use for context against the mapped footprint.",
+  "face": "south-west",
+  "eye": [
+   959.428,
+   12.234,
+   19.879
+  ],
+  "target": [
+   961.545,
+   17.18,
+   19.802
+  ],
+  "fov": 72,
+  "observed": "Shadowed roof between two houses and a hard drive. The short face points to the street.",
+  "change": "Add slim light door, plinth, narrow end post and eaves shadow.",
+  "unknown": "Ownership, openings beyond those seen and finishes are estimated. Context photographs cannot confirm hidden elevations.",
+  "aerial": {
+   "coords": [
+    260138.84348949778,
+    175761.29450438515
+   ],
+   "bng": [
+    443922.4147727985,
+    110859.51813955918
+   ],
+   "key": "way/809969900",
+   "tiles": [
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175760/260138",
+     "file": "175760-260138.jpg",
+     "sha": "f0bb558bcf406f6f6d84e353b0a1f90a1a79dc66f62e1b39df8be7446f2afa75"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175760/260139",
+     "file": "175760-260139.jpg",
+     "sha": "b979be8b0b7e6c035e00799e3276e4820e4942961052494d3c0175050fcdf7f6"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175761/260138",
+     "file": "175761-260138.jpg",
+     "sha": "7accf5fa42c0d47886a6635d10e9d352c1c1ba1280a2771e0cd7240f554e1feb"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175761/260139",
+     "file": "175761-260139.jpg",
+     "sha": "785878aee3b55dade9c884279acaa45a4a3f76dc753346f584f7d3dbbf1caf70"
+    }
+   ],
+   "metadata": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-153268.20490946266%2C6602837.303318362&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false"
+  }
+ },
+ "way/810835344": {
+  "title": "Long bay near Mirabella Close on opposite side, Obelisk Road",
+  "plot": "1263",
+  "scope": "plan",
+  "number": "OB1263",
+  "edge": 0,
+  "hand": 1,
+  "anchor": "Obelisk Road, 43 context",
+  "url": "https://www.rightmove.co.uk/house-prices/details/aefdf9ba-5337-4c7b-b251-d2e12583e86b",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/58b0775c9/127717763/58b0775c926055d5a1cde63fa1e609bc_max_476x317.jpg",
+  "sha256": "56550e94c689a0d8ca649b717a1bf0517a488f88aea097f3506f02c82a82bbcb",
+  "credit": "Rightmove property archive. Reference only.",
+  "era": "Undated estate photograph. Vantor aerial, 10 May 2025, 46 cm nominal sampling. Use for context against the mapped footprint.",
+  "face": "south-west",
+  "eye": [
+   809.701,
+   67.073,
+   15.177
+  ],
+  "target": [
+   811.93,
+   71.97,
+   14.929
+  ],
+  "fov": 72,
+  "observed": "Deep and narrow dark roof behind a white vehicle on the drive. Closely spaced adjoining walls.",
+  "change": "Fit long capped roof and a single short end door towards Obelisk Road.",
+  "unknown": "Ownership, openings beyond those seen and finishes are estimated. Context photographs cannot confirm hidden elevations.",
+  "aerial": {
+   "coords": [
+    260135.77568219355,
+    175760.08255218415
+   ],
+   "bng": [
+    443773.78,
+    110916.635
+   ],
+   "key": "way/810835344",
+   "tiles": [
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175759/260135",
+     "file": "175759-260135.jpg",
+     "sha": "80b0aa84082850d28f6c1966556e5747fd9c784aa15af100faaf1830480a97e8"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175759/260136",
+     "file": "175759-260136.jpg",
+     "sha": "6a6a13f72b927d7e9829d148613761e5affabdc50f895ec3274ac4bf4c38a065"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175760/260135",
+     "file": "175760-260135.jpg",
+     "sha": "25b4fe0bef76c7726e7090861c98676454fad296f32f528307914625d0b54fae"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175760/260136",
+     "file": "175760-260136.jpg",
+     "sha": "87a6693f85360b5b8e43d42ca4b60e7617b3b3d51290c1ad902abda7d1f3d917"
+    }
+   ],
+   "metadata": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-153502.69898315187%2C6602929.94134303&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false"
+  }
+ }
+}

@@ -1,0 +1,1151 @@
+{
+ "way/809699469": {
+  "title": "Triple garage court, Glen Road",
+  "scope": "direct",
+  "plot": "0244",
+  "face": "Local edge 0",
+  "url": "https://www.rightmove.co.uk/house-prices/details/31bf8ced-d4e0-497a-aa76-1bcb8a87e29a",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/e95c19c41/84708593/e95c19c417bc9818966c9883c7325b3d_max_656x437.jpg",
+  "photo_sha256": "28edcafa6dbb94b2c4ff1d8474b863f178e47504acfbe144f9a148c7767956f1",
+  "secondary": "https://www.openstreetmap.org/way/809699469",
+  "anchor": "24 Glen Road",
+  "author": "Property listing photographer via Rightmove. Image references for local study only.",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175769/260133",
+  "aerial_sha256": "93429fb815d50f89f6143334550069124bed211d37ce9c5bd29e25fb097dd241",
+  "observed": "Three white up-and-over doors run beneath a ridged grey roof, with narrow brick piers and a tarmac apron. Its 8.2 m span and south approach distinguish it from the adjoining longer flat bank.",
+  "change": "Replace the long blank frontage with three separated ribbed doors and individual handles. Recess the apron wall by 0.37 m inside the original polygon to keep the fittings off the drive raster. The original collision mask remains unchanged.",
+  "unknown": "The OS index omits both rows. Check dates, ivy, fence and the extent used by No. 24.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   685.382,
+   -374.391,
+   11.715
+  ],
+  "target": [
+   687.075,
+   -365.788,
+   10.206
+  ],
+  "fov": 71,
+  "style": "eastbays",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "0244",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   3.817,
+   1.815,
+   0.465,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 129,
+   "z_relative_percentiles_5_50_95": [
+    2.67,
+    3.18,
+    3.712
+   ]
+  },
+  "map_record": {
+   "camera": "C0244",
+   "street": "Unnamed service",
+   "area_m2": 39.404,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 1.404,
+   "nearest_record": [
+    "SU_Building.shp",
+    724596
+   ],
+   "matches": []
+  },
+  "linked_home": "way/809699475",
+  "additional_photos": []
+ },
+ "way/808901137": {
+  "title": "52 Weston Grove Road, rear service wing",
+  "scope": "direct",
+  "plot": "0255",
+  "face": "Local edge 2",
+  "url": "https://www.rightmove.co.uk/house-prices/details/eb1b5519-b9f2-4563-b6c6-765d071f7e27",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/6bffb2215/164924621/6bffb22156d170f5f5450e2856af3084_max_656x437.jpeg",
+  "photo_sha256": "bc845749a209f4f45ae4bc27c6d3287b5eb5c0a9b41c68a742489b96a0405713",
+  "secondary": "https://www.openstreetmap.org/way/808901137",
+  "anchor": "52 Weston Grove Road",
+  "author": "Property listing photographer via Rightmove. Image references for local study only.",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/c0d83bba7/164924621/c0d83bba7886d45fe938403998499c9e_max_656x437.jpeg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175769/260138",
+  "aerial_sha256": "4df6921e00fd31dab5cb18b6f67905e433004136db06314c7a9acfa0b33abbc8",
+  "observed": "The garden ends against a lower red-brick flat opening with bright surround, a white rainpipe and separate bulb. A higher gable rises immediately to the left.",
+  "change": "Split the taller west portion from the lower garage, add a recessed dark bay, lamp and downpipe.",
+  "unknown": "The listing does not show the whole wing. The taller gable may extend from an adjacent structure.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   975.36,
+   -352.611,
+   19.356
+  ],
+  "target": [
+   970.593,
+   -357.853,
+   18.446
+  ],
+  "fov": 71,
+  "style": "eastbays",
+  "edge": 2,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "0255",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   2.867,
+   -0.014,
+   0.059,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 169,
+   "z_relative_percentiles_5_50_95": [
+    1.646,
+    2.75,
+    3.586
+   ]
+  },
+  "map_record": {
+   "camera": "C0255",
+   "street": "Unnamed service",
+   "area_m2": 35.797,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 1.262,
+   "nearest_record": [
+    "SU_Building.shp",
+    724577
+   ],
+   "matches": []
+  },
+  "linked_home": "way/808901134",
+  "additional_photos": [
+   {
+    "url": "https://media.rightmove.co.uk/dir/property-photo/c0d83bba7/164924621/c0d83bba7886d45fe938403998499c9e_max_656x437.jpeg",
+    "sha256": "9ecdfd327a44db7c1d9b6dcfc1f15eddc30cfd57c5d459352167ab2a714bbf95"
+   }
+  ]
+ },
+ "way/809288630": {
+  "title": "3 Longmore Avenue, service building",
+  "scope": "direct",
+  "plot": "0987",
+  "face": "Local edge 0",
+  "url": "https://www.rightmove.co.uk/house-prices/details/c34ce9ca-e7cb-4f58-bce1-a782a80ff2bf",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/793042b4f/5462463/793042b4f2bbb7c0ad718ec131063d47_max_656x437.jpg",
+  "photo_sha256": "1c026d8c48341eb1ea01f75b1672f75be53120ca061502fa151f682320041f47",
+  "secondary": "https://www.openstreetmap.org/way/809288630",
+  "anchor": "3 Longmore Avenue",
+  "author": "Property listing photographer via Rightmove. Image references for local study only.",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/b836bfe19/5462463/b836bfe195eb0f9effbf062106c1e9ba_max_656x437.jpg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175763/260141",
+  "aerial_sha256": "2db5e05260c46c11ce4d728450136394ac6e19eeb53ea4d25bad0c30d67468fe",
+  "observed": "The rear view has a red ribbed leaf and pale head at the end of the side access. Three yellow brick faces sit low against the light cap.",
+  "change": "Reproduce the red door and buff masonry using the measured shallow cover. Recess the apron wall by 0.42 m inside the original polygon to keep the fittings off the drive raster. The original collision mask remains unchanged.",
+  "unknown": "The returns are low relative to v2 ground. Check the access slope, bins and wall along the garden.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   1070.855,
+   -99.626,
+   23.386
+  ],
+  "target": [
+   1075.75,
+   -101.059,
+   22.476
+  ],
+  "fov": 71,
+  "style": "eastbays",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "0987",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   1.984,
+   -0.026,
+   0.031,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 45,
+   "z_relative_percentiles_5_50_95": [
+    1.805,
+    1.839,
+    1.952
+   ]
+  },
+  "map_record": {
+   "camera": "C0987",
+   "street": "Unnamed service",
+   "area_m2": 19.536,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 0.648,
+   "nearest_record": [
+    "SU_Building.shp",
+    724178
+   ],
+   "matches": []
+  },
+  "linked_home": "way/809288629",
+  "additional_photos": [
+   {
+    "url": "https://media.rightmove.co.uk/dir/property-photo/b836bfe19/5462463/b836bfe195eb0f9effbf062106c1e9ba_max_656x437.jpg",
+    "sha256": "8f0772d179134460694f6bdc8844781145af3f1b710a62c322a2c5e96647982e"
+   }
+  ]
+ },
+ "way/808801696": {
+  "title": "88 Obelisk Road, detached garage",
+  "scope": "direct",
+  "plot": "0999",
+  "face": "Local edge 3",
+  "url": "https://www.rightmove.co.uk/house-prices/details/d529ed83-5007-4d37-802a-598971c57455",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/633465070/79220438/633465070c60a12985fee390263c8016_max_656x437.jpg",
+  "photo_sha256": "a1fe1bda1847b644a1bb86560387aff070fb0ad984c448fc257c71c52b76532f",
+  "secondary": "https://www.openstreetmap.org/way/808801696",
+  "anchor": "88 Obelisk Road",
+  "author": "Property listing photographer via Rightmove. Image references for local study only.",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/a1e1b3749/79220438/a1e1b37493e6411bf3e43b8fbe983ede_max_656x437.jpg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175763/260142",
+  "aerial_sha256": "5732cdfda0cc5c5884fd9d9d151ed756d1da7adf92f8080c8382681252950129",
+  "observed": "A white gable above dark timber leaves at the end of the drive joins a long red brick return with a white side light. The survey shows a steep central band with high vegetation behind.",
+  "change": "Add the white triangle, narrow bargeboards, slate roof, side window and rear pedestrian door. Recess the apron wall by 0.42 m inside the original polygon to keep the fittings off the drive raster. The original collision mask remains unchanged.",
+  "unknown": "Leaf colour in shade, exact opening spacing and tree overlap remain uncertain.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   1135.081,
+   -89.345,
+   24.286
+  ],
+  "target": [
+   1135.046,
+   -94.445,
+   23.376
+  ],
+  "fov": 71,
+  "style": "eastbays",
+  "edge": 3,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "0999",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   3.629,
+   -0.049,
+   0.835,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 40,
+   "z_relative_percentiles_5_50_95": [
+    2.543,
+    3.228,
+    5.596
+   ]
+  },
+  "map_record": {
+   "camera": "C0999",
+   "street": "Unnamed service",
+   "area_m2": 18.741,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 2.943,
+   "nearest_record": [
+    "SU_Building.shp",
+    724193
+   ],
+   "matches": []
+  },
+  "linked_home": "way/808801694",
+  "additional_photos": [
+   {
+    "url": "https://media.rightmove.co.uk/dir/property-photo/a1e1b3749/79220438/a1e1b37493e6411bf3e43b8fbe983ede_max_656x437.jpg",
+    "sha256": "3a8f5fb09180da6bc1c8abf075c40b45996c74ae9abc2f6d908963e89b80715c"
+   }
+  ]
+ },
+ "way/810725596": {
+  "title": "Florence Road shared yard, eastern bays",
+  "scope": "direct",
+  "plot": "1432",
+  "face": "Local edge 3",
+  "url": "https://www.rightmove.co.uk/house-prices/details/addfe279-86dd-4c23-8d9a-b568b4ca09ef",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/8ef404329/76185933/8ef404329cb85ca33ad3c1c6ba4c1e71_max_656x437.jpg",
+  "photo_sha256": "898488282c55afeb8a53677a1ee86ff6a4bdcac11a5f61f2ab073077cbf985ca",
+  "secondary": "https://www.openstreetmap.org/way/810725596",
+  "anchor": "Bowman Court, Florence Road",
+  "author": "Property listing photographer via Rightmove. Image references for local study only.",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175758/260138",
+  "aerial_sha256": "05bf2a3df8f0bdd633a3b36debe6e7a1141a15bafa9a62a9e36909fd468f1f74",
+  "observed": "The shorter flat pair at the right of the forecourt faces the lighter doors across the access. Several green bins are lined against the openings.",
+  "change": "Fit two muted doors below a pale trim. Omit the bins where the vehicle surface overlaps. Recess the apron wall by 0.37 m inside the original polygon to keep the fittings off the drive raster. The original collision mask remains unchanged.",
+  "unknown": "Exact number and current placement of bins are changeable. Door colours are seen in shade only.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   916.325,
+   155.108,
+   17.046
+  ],
+  "target": [
+   922.193,
+   154.694,
+   16.136
+  ],
+  "fov": 71,
+  "style": "eastbays",
+  "edge": 3,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "1432",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   2.166,
+   -0.043,
+   0.006,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 88,
+   "z_relative_percentiles_5_50_95": [
+    2.13,
+    2.15,
+    2.16
+   ]
+  },
+  "map_record": {
+   "camera": "C1432",
+   "street": "Unnamed service",
+   "area_m2": 27.977,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 14.063,
+   "nearest_record": [
+    "SU_Building.shp",
+    724016
+   ],
+   "matches": []
+  },
+  "linked_home": "way/810725585",
+  "additional_photos": []
+ },
+ "way/810725607": {
+  "title": "Florence Road shared yard, western bays",
+  "scope": "direct",
+  "plot": "1437",
+  "face": "Local edge 0",
+  "url": "https://www.rightmove.co.uk/house-prices/details/addfe279-86dd-4c23-8d9a-b568b4ca09ef",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/8ef404329/76185933/8ef404329cb85ca33ad3c1c6ba4c1e71_max_656x437.jpg",
+  "photo_sha256": "898488282c55afeb8a53677a1ee86ff6a4bdcac11a5f61f2ab073077cbf985ca",
+  "secondary": "https://www.openstreetmap.org/way/810725607",
+  "anchor": "Bowman Court, Florence Road",
+  "author": "Property listing photographer via Rightmove. Image references for local study only.",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175758/260137",
+  "aerial_sha256": "15628b43cba3ac432cff98038e00051c63e5820220bcdaabac8d5555918124de",
+  "observed": "The longer three-door range is visible on the left of the communal access photograph. Low white doors alternate with red uprights under a thin, level edge.",
+  "change": "Use the measured west bank, three off-white doors and dark cap across the brick reveals. Recess the apron wall by 0.37 m inside the original polygon to keep the fittings off the drive raster. The original collision mask remains unchanged.",
+  "unknown": "The narrow gap behind the garages and their current use are unconfirmed.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   920.468,
+   154.574,
+   17.16
+  ],
+  "target": [
+   914.443,
+   155.037,
+   15.796
+  ],
+  "fov": 82,
+  "style": "eastbays",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "1437",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   2.49,
+   -0.028,
+   0.013,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 141,
+   "z_relative_percentiles_5_50_95": [
+    2.42,
+    2.45,
+    2.48
+   ]
+  },
+  "map_record": {
+   "camera": "C1437",
+   "street": "Unnamed service",
+   "area_m2": 41.424,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 10.743,
+   "nearest_record": [
+    "SU_Building.shp",
+    724006
+   ],
+   "matches": []
+  },
+  "linked_home": "way/810725585",
+  "additional_photos": []
+ },
+ "way/810271764": {
+  "title": "Overcliff, Coopers Lane rear garden room",
+  "scope": "direct",
+  "plot": "1663",
+  "face": "Local edge 0, south garden face",
+  "url": "https://www.rightmove.co.uk/house-prices/details/62393a01-680e-420f-ab46-cfd76a20d3a3",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/b483f4c92/136673975/b483f4c927a3b3624339871e22bc13fb_max_656x437.jpg",
+  "photo_sha256": "dcbfba9faa4e04aa2ac33dcca5c34564ca361431ae2fd32213ff030f3689d27c",
+  "secondary": "https://www.openstreetmap.org/way/810271764",
+  "anchor": "Overcliff, Coopers Lane",
+  "author": "Property listing photographer via Rightmove. Image references for local study only.",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175756/260139",
+  "aerial_sha256": "89e8465b2340879fc0927f9bef048355a82947e3cd49dd380a7c6ceff26d005b",
+  "observed": "The broad white-framed window sits in a low brick wall at the left of the main rear return. A narrow entry stands beside the glass under flat timber boards.",
+  "change": "Turn the three-light opening to the southern lawn, with a narrow opening on the right. The old face looked into the 1.3 m space against Overcliff. The sale photograph shows the house beyond the room and the lawn in front.",
+  "unknown": "The angle hides the eastern end and part of the garden paving. Check the roof connection.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   969.084,
+   228.604,
+   18.829
+  ],
+  "target": [
+   969.318,
+   235.57,
+   17.982
+  ],
+  "fov": 65,
+  "style": "eastbays",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "1663",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   2.268,
+   2.846,
+   0.018,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 38,
+   "z_relative_percentiles_5_50_95": [
+    2.218,
+    2.24,
+    2.26
+   ]
+  },
+  "map_record": {
+   "camera": "C1663",
+   "street": "Cooper's Lane",
+   "area_m2": 14.126,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 0.742,
+   "nearest_record": [
+    "SU_Building.shp",
+    723751
+   ],
+   "matches": []
+  },
+  "linked_home": "way/810271763",
+  "additional_photos": []
+ },
+ "way/760053472": {
+  "title": "Rear of 1 Wharncliffe Road",
+  "scope": "plan",
+  "plot": "2771",
+  "face": "Local edge 0",
+  "url": "https://www.rightmove.co.uk/house-prices/details/9b37a0d7-a58f-4eb2-824a-9ba183ecc615",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/f9788c394/63334845/f9788c394695acebd80e7bbae5e7de28_max_656x437.jpg",
+  "photo_sha256": "b96cf3861c2d798d23e385f4a23bc4c3b1e5eeb16645dc5c1774c4b0f930ead9",
+  "secondary": "https://www.openstreetmap.org/way/760053472",
+  "anchor": "1 Wharncliffe Road",
+  "author": "Property listing photographer via Rightmove. Image references for local study only.",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/3b91aa008/63334845/3b91aa008dfaafd40a4f5851a54942c9_max_656x437.jpg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175748/260134",
+  "aerial_sha256": "40f76b0f19320593d55ae10a16ccb7d20f0646446f67e0f2cbd913ba529b9970",
+  "observed": "A low off-white horizontal-panelled store with a white door, a utility light and high side window adjoins a rendered extension.",
+  "change": "Fit the rectangular cover with panel courses and replicate the small openings.",
+  "unknown": "The larger window may belong to the attached extension, and tree returns contaminate the western edge.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   754.101,
+   620.741,
+   23.036
+  ],
+  "target": [
+   747.46,
+   622.302,
+   22.126
+  ],
+  "fov": 71,
+  "style": "eastbays",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "2771",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   2.32,
+   -0.021,
+   0.031,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 76,
+   "z_relative_percentiles_5_50_95": [
+    2.217,
+    2.29,
+    7.42
+   ]
+  },
+  "map_record": {
+   "camera": "C2771",
+   "street": "Wharncliffe Road",
+   "area_m2": 18.041,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 1.905,
+   "nearest_record": [
+    "SU_Building.shp",
+    723532
+   ],
+   "matches": []
+  },
+  "linked_home": "way/760053458",
+  "additional_photos": [
+   {
+    "url": "https://media.rightmove.co.uk/dir/property-photo/3b91aa008/63334845/3b91aa008dfaafd40a4f5851a54942c9_max_656x437.jpg",
+    "sha256": "30c7e7de048514fcd33676fed4d94d65216d335a825119d98342a851a7654450"
+   }
+  ]
+ },
+ "way/761825006": {
+  "title": "9 Bryanston Road, western garage by the Green",
+  "scope": "direct",
+  "plot": "3563",
+  "face": "Local edge 0",
+  "url": "https://www.rightmove.co.uk/house-prices/details/1ecd44eb-4d6c-4006-a438-7e3388e9d9d9",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/6b9134487/86712390/6b9134487985263e90ad89f7a14be272_max_656x437.jpg",
+  "photo_sha256": "2046c2a955c8c5c5afafa556cae28ccc559b140a49a750b6de55cbbfc7ae051e",
+  "secondary": "https://www.openstreetmap.org/way/761825006",
+  "anchor": "9 Bryanston Road",
+  "author": "Property listing photographer via Rightmove. Image references for local study only.",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/5d01c383c/86712390/5d01c383cbb5680cf69f5302916edd50_max_656x437.jpg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175738/260140",
+  "aerial_sha256": "6f6bb5fa5c0a060bcc229d94043e3f2f16fd02ab6b93452b7536eb2e288b3b46",
+  "observed": "A pale cream garage door faces the footpath with a shallow gable. The paired roofs are visible over the garden wall with a red board shed behind.",
+  "change": "Use the matching low gable, cream door and ribbed grey side panels. Keep the public path clear.",
+  "unknown": "The red shed is outside the surveyed rectangle. Individual allocation of the two bays is uncertain.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   1059.397,
+   1119.212,
+   27.506
+  ],
+  "target": [
+   1057.375,
+   1123.894,
+   26.596
+  ],
+  "fov": 71,
+  "style": "eastbays",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "3563",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   2.986,
+   0.038,
+   0.231,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 19,
+   "z_relative_percentiles_5_50_95": [
+    2.672,
+    2.83,
+    2.946
+   ]
+  },
+  "map_record": {
+   "camera": "C3563",
+   "street": "Unnamed track",
+   "area_m2": 14.893,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 10.177,
+   "nearest_record": [
+    "SU_Building.shp",
+    723032
+   ],
+   "matches": []
+  },
+  "linked_home": "way/761744051",
+  "additional_photos": [
+   {
+    "url": "https://media.rightmove.co.uk/dir/property-photo/5d01c383c/86712390/5d01c383cbb5680cf69f5302916edd50_max_656x437.jpg",
+    "sha256": "fd51955f1936915752582f2ab690bcbd14e3dc1f3bf369107b861958ddf09230"
+   }
+  ]
+ },
+ "way/761825005": {
+  "title": "9 Bryanston Road, eastern garage by the Green",
+  "scope": "direct",
+  "plot": "3564",
+  "face": "Local edge 0",
+  "url": "https://www.rightmove.co.uk/house-prices/details/1ecd44eb-4d6c-4006-a438-7e3388e9d9d9",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/bff6b5c43/86712390/bff6b5c4389ed52de8ee95c13d309da7_max_656x437.jpg",
+  "photo_sha256": "a6e38dcef6b3387793499b473ad1798d804ba9bc55f3e69b543f2285527fa51c",
+  "secondary": "https://www.openstreetmap.org/way/761825005",
+  "anchor": "9 Bryanston Road",
+  "author": "Property listing photographer via Rightmove. Image references for local study only.",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/5d01c383c/86712390/5d01c383cbb5680cf69f5302916edd50_max_656x437.jpg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175738/260141",
+  "aerial_sha256": "1046e7d55e33219d22d3678595c6156f21f9abd019e53835a41d71b661f2a7ba",
+  "observed": "The garage at the right of the grassy footpath photograph has lighter trim than its western neighbour and a distinct red-brick side pier. The two low ridges are clear from the rear.",
+  "change": "Set the paler door into the second short gable with a brick pier on its eastern side.",
+  "unknown": "Some low eastern samples may be the grass edge. The fence alignment and gutter size remain uncertain.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   1062.942,
+   1119.76,
+   27.886
+  ],
+  "target": [
+   1060.935,
+   1124.449,
+   26.976
+  ],
+  "fov": 71,
+  "style": "eastbays",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "3564",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   2.815,
+   0.031,
+   0.233,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 21,
+   "z_relative_percentiles_5_50_95": [
+    1.293,
+    2.65,
+    2.777
+   ]
+  },
+  "map_record": {
+   "camera": "C3564",
+   "street": "Unnamed track",
+   "area_m2": 14.905,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 10.47,
+   "nearest_record": [
+    "SU_Building.shp",
+    723032
+   ],
+   "matches": []
+  },
+  "linked_home": "way/761744051",
+  "additional_photos": [
+   {
+    "url": "https://media.rightmove.co.uk/dir/property-photo/5d01c383c/86712390/5d01c383cbb5680cf69f5302916edd50_max_656x437.jpg",
+    "sha256": "fd51955f1936915752582f2ab690bcbd14e3dc1f3bf369107b861958ddf09230"
+   }
+  ]
+ },
+ "way/761825003": {
+  "title": "Garden building towards Peartree Green, near 23 Bryanston Road",
+  "scope": "plan",
+  "plot": "3600",
+  "face": "Local edge 0",
+  "url": "https://www.rightmove.co.uk/house-prices/details/480bb0ef-f310-4543-b6ae-1c72b08c9063",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/754415d32/65272167/754415d322ad4bbaafe9582adb4e4867_max_656x437.jpg",
+  "photo_sha256": "621996435abb21b7b5a085020c49aba60b061b25acc380af9d0530399303b3f2",
+  "secondary": "https://www.openstreetmap.org/way/761825003",
+  "anchor": "23 Bryanston Road",
+  "author": "Property listing photographer via Rightmove. Image references for local study only.",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/31b2230b7/65272167/31b2230b73f0c121340d62030bdcc8e9_max_656x437.jpg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175738/260138",
+  "aerial_sha256": "f08cf72a11f0445db3448c136f26f9d1dd9147985270ad2c31d78d3f271b2987",
+  "observed": "A pale horizontal concrete return with raised piers and dark weathered roof edge stands against the trees. The end wall has a dark high light.",
+  "change": "Build the panelled flank and high end vent below the shallow fall.",
+  "unknown": "Coverage includes ground or trees and the archive viewpoint may include the next plot. Recheck the true wall length.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   942.284,
+   1135.256,
+   15.636
+  ],
+  "target": [
+   946.141,
+   1138.594,
+   14.726
+  ],
+  "fov": 71,
+  "style": "eastbays",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "3600",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   2.36,
+   -0.023,
+   0.058,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 47,
+   "z_relative_percentiles_5_50_95": [
+    0.133,
+    2.13,
+    2.327
+   ]
+  },
+  "map_record": {
+   "camera": "C3600",
+   "street": "Peartree Green footpath",
+   "area_m2": 18.79,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 7.02,
+   "nearest_record": [
+    "SU_Building.shp",
+    723316
+   ],
+   "matches": []
+  },
+  "linked_home": "way/761824983",
+  "additional_photos": [
+   {
+    "url": "https://media.rightmove.co.uk/dir/property-photo/31b2230b7/65272167/31b2230b73f0c121340d62030bdcc8e9_max_656x437.jpg",
+    "sha256": "b0cfe51284aafaa37e11e46603c59ff523a22d4165969ab8905794c42d24239f"
+   }
+  ]
+ },
+ "way/761831767": {
+  "title": "Rear of 51 Bryanston Road",
+  "scope": "plan",
+  "plot": "3840",
+  "face": "Local edge 0",
+  "url": "https://www.rightmove.co.uk/house-prices/details/eac31d3f-fb88-484f-8575-5f7ec89ea29e",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/52160362b/13565251/52160362bf1c65801bd93eebe9042fc4_max_656x437.jpg",
+  "photo_sha256": "f1e6370a9319ee28e6e38f26630f16a12020397ae9343dc2a27f301f1c622b0a",
+  "secondary": "https://www.openstreetmap.org/way/761831767",
+  "anchor": "51 Bryanston Road",
+  "author": "Property listing photographer via Rightmove. Image references for local study only.",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175736/260138",
+  "aerial_sha256": "fa92847277e96395e235812f51f63a5691a31dddf29da96465ac3194bcc08f97",
+  "observed": "The side of a low pale garage carries short high lights below a corrugated roof edge. A taller brick return rises behind.",
+  "change": "Model the white-panelled strip and short clerestory lights on the garden side.",
+  "unknown": "Only the flank is shown. The second store and precise garage-door finish are unresolved.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   942.462,
+   1229.138,
+   15.486
+  ],
+  "target": [
+   944.419,
+   1232.245,
+   14.576
+  ],
+  "fov": 82,
+  "style": "eastbays",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "3840",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   2.032,
+   -0.019,
+   0.052,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 33,
+   "z_relative_percentiles_5_50_95": [
+    1.778,
+    1.888,
+    2.009
+   ]
+  },
+  "map_record": {
+   "camera": "C3840",
+   "street": "Unnamed service",
+   "area_m2": 13.39,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 5.102,
+   "nearest_record": [
+    "SU_Building.shp",
+    725874
+   ],
+   "matches": []
+  },
+  "linked_home": "way/761831765",
+  "additional_photos": []
+ },
+ "way/761831769": {
+  "title": "48 Bryanston Road garage",
+  "scope": "direct",
+  "plot": "3881",
+  "face": "Local edge 0",
+  "url": "https://www.rightmove.co.uk/house-prices/details/5d3c023f-87b1-4149-acd3-a5e3c553d5cd",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/d1a9cee05/161854289/d1a9cee0562981468db54ae89c227e8e_max_656x437.jpeg",
+  "photo_sha256": "521e840a0099858e4a52754dc285cd8255fa17dcc680882563c6ad02255eae5d",
+  "secondary": "https://www.openstreetmap.org/way/761831769",
+  "anchor": "48 Bryanston Road",
+  "author": "Property listing photographer via Rightmove. Image references for local study only.",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/854c68b47/161854289/854c68b472ddb22cc403ead073627315_max_656x437.jpeg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175735/260138",
+  "aerial_sha256": "42bc4b177ba081043391e7477d6de99ed3e30493ece86cce61686d871dea3197",
+  "observed": "A dark pair of framed leaves is reached by two wheel strips from beside the conservatory. The side elevation in the second view is painted white with a small dark high light.",
+  "change": "Place the double dark door in its pale surround. Run a high window on the garden return. Recess the apron wall by 0.42 m inside the original polygon to keep the fittings off the drive raster. The original collision mask remains unchanged. Extend the lower stiles below the grade at both sides of the sloping driveway. Keep the measured door head and inset unchanged. Retire only the superseded 12 foundation faces below this garage. The full perimeter is founded 1.827 m below the datum. Place both hinge straps above the sloping grade.",
+  "unknown": "Recheck threshold after old footing removal. Exact rear treatment, boundary fences and paving finish remain provisional.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   934.724,
+   1246.719,
+   13.942
+  ],
+  "target": [
+   938.567,
+   1250.239,
+   13.889
+  ],
+  "fov": 53,
+  "style": "eastbays",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "3881",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   1.927,
+   -0.016,
+   0.049,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 37,
+   "z_relative_percentiles_5_50_95": [
+    1.666,
+    1.772,
+    1.88
+   ]
+  },
+  "map_record": {
+   "camera": "C3881",
+   "street": "Unnamed service",
+   "area_m2": 15.025,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 3.966,
+   "nearest_record": [
+    "SU_Building.shp",
+    725879
+   ],
+   "matches": []
+  },
+  "linked_home": "way/761831750",
+  "additional_photos": [
+   {
+    "url": "https://media.rightmove.co.uk/dir/property-photo/854c68b47/161854289/854c68b472ddb22cc403ead073627315_max_656x437.jpeg",
+    "sha256": "0b2d25ac04cd1a91cd1a865f0c787499ef242b16ee49fe47da8a9bc8081427b2"
+   }
+  ]
+ },
+ "way/761558295": {
+  "title": "Garden end behind 81 Bryanston Road",
+  "scope": "plan",
+  "plot": "3888",
+  "face": "Local edge 3",
+  "url": "https://www.rightmove.co.uk/house-prices/details/5958d963-d66b-43d5-9898-5a1006a7eb4c",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/4ec866efe/92276958/4ec866efede9edf8869b5e4647768357_max_656x437.jpeg",
+  "photo_sha256": "6a8fe055f846e917f35dce4c407ab1490c891369861178592eed1149eb518ada",
+  "secondary": "https://www.openstreetmap.org/way/761558295",
+  "anchor": "81 Bryanston Road",
+  "author": "Property listing photographer via Rightmove. Image references for local study only.",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175735/260143",
+  "aerial_sha256": "95471ae2cffc5350a83dee574ca72edf4b094fdb1bde92eee9f092f31625283b",
+  "observed": "The archive shows a warm gabled garden building with a white two-light casement and narrow glazed entrance. The retained survey envelope is deeper than the photographed structure appears.",
+  "change": "Build the ridge and warm finish with offset white lights towards the house.",
+  "unknown": "Garden fences and planting conceal the far end. Verify whether the whole survey polygon belongs to this building.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   1172.263,
+   1262.925,
+   35.646
+  ],
+  "target": [
+   1175.311,
+   1258.613,
+   34.736
+  ],
+  "fov": 71,
+  "style": "eastbays",
+  "edge": 3,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "3888",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   3.923,
+   -0.014,
+   0.617,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 47,
+   "z_relative_percentiles_5_50_95": [
+    2.571,
+    3.136,
+    3.894
+   ]
+  },
+  "map_record": {
+   "camera": "C3888",
+   "street": "Unnamed service",
+   "area_m2": 26.541,
+   "overlap_m2": 23.843,
+   "fraction": 0.89834,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    725839
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     725839,
+     23.843
+    ]
+   ]
+  },
+  "linked_home": "way/761558298",
+  "additional_photos": []
+ },
+ "way/761796749": {
+  "title": "Return beside 66 Gainsford Road",
+  "scope": "plan",
+  "plot": "4147",
+  "face": "Local edge 0",
+  "url": "https://www.rightmove.co.uk/house-prices/details/a31a900f-f421-41d8-a19b-cdcff33eed56",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/f084c3aa7/122294495/f084c3aa72073f59bf3b5dff34e1859f_max_656x437.jpg",
+  "photo_sha256": "7dd070a94c95c51471f39c6a2da1aa526af3bbff5f750fc823332e6e90a1e53a",
+  "secondary": "https://www.openstreetmap.org/way/761796749",
+  "anchor": "66 Gainsford Road",
+  "author": "Property listing photographer via Rightmove. Image references for local study only.",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/d5cdf1295/122294495/d5cdf1295f43a0624c67bc1b0a251d1a_max_656x437.jpg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175732/260143",
+  "aerial_sha256": "0389c84782cb3c4c920fa54890e3de0c7f8e618c2d6fba2b93cb3833b7c7aeb9",
+  "observed": "Two garden edges have pale walls and dark textured roofs with shallow falls. The oblique view is taken above the right-hand wall.",
+  "change": "Model the narrow corrugated cover and pale end on the measured plot. Recess the apron wall by 0.42 m inside the original polygon to keep the fittings off the drive raster. The original collision mask remains unchanged.",
+  "unknown": "The picture does not isolate this unit from adjoining roofs. The end door is provisional.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   1170.485,
+   1386.898,
+   23.376
+  ],
+  "target": [
+   1168.407,
+   1388.287,
+   22.466
+  ],
+  "fov": 82,
+  "style": "eastbays",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "4147",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   2.819,
+   -0.037,
+   0.046,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 38,
+   "z_relative_percentiles_5_50_95": [
+    2.526,
+    2.689,
+    2.805
+   ]
+  },
+  "map_record": {
+   "camera": "C4147",
+   "street": "Unnamed service",
+   "area_m2": 13.57,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 0.678,
+   "nearest_record": [
+    "SU_Building.shp",
+    725747
+   ],
+   "matches": []
+  },
+  "linked_home": "way/761796751",
+  "additional_photos": [
+   {
+    "url": "https://media.rightmove.co.uk/dir/property-photo/d5cdf1295/122294495/d5cdf1295f43a0624c67bc1b0a251d1a_max_656x437.jpg",
+    "sha256": "f5a16108736325209f6bbb065fc281182bfb7c2a23c3534b40cc0bee5748ba2e"
+   }
+  ]
+ }
+}

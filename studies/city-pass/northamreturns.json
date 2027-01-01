@@ -1,0 +1,389 @@
+{
+ "way/145391833": {
+  "title": "3 Northam Road, Six Dials end",
+  "style": "northamreturns",
+  "plot": "4010",
+  "scope": "direct",
+  "edge": 2,
+  "face": "Northam Road",
+  "observed": "Four sale galleries agree on the octagonal corner, small faceted cap and stepping slate mansards. White rendered base and pale bands below red brick storeys. Front has a white door, narrow stair light and three dormers on the shorter return. The May 2024 stepped roof at 11.17 and 8.44 m rises to 13.0 m at the corner.",
+  "change": "Locate the eight-sided tower between the main street and the footway. Replace the simplified five-sided plan, recess the street wings, add stone window heads, drainpipes, small satellite dishes and entrance glazing. Refit the collision outline to this envelope.",
+  "unknown": "Date of photographs and any recent repairs unknown. Small service doors, rear wall, slate module and heads behind the tower are inferred. Retain the garage recess as a solid obstacle.",
+  "anchor": "3 Northam Road, Six Dials end",
+  "secondary": "https://www.openstreetmap.org/way/145391833",
+  "url": "https://www.rightmove.co.uk/house-prices/details/fcd6ea94-ef71-4367-87fe-57d231c875ed",
+  "image_url": "https://media.rightmove.co.uk/property-photo/407f3d237/155738606/407f3d237ce4fa3de70f98abc9d471e0.jpeg",
+  "photo_sha256": "0a2426e485ca6f165a277a21aa238ca3cb228571c6fa3ded36645e0272741c3d",
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175733/260110",
+  "additional_images": [
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175733/260109",
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175734/260109",
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175733/260110",
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175734/260110",
+   "https://www.rightmove.co.uk/house-prices/so14-0gh.html",
+   "https://www.doogal.co.uk/UPRN?postcode=SO14%200GH"
+  ],
+  "author": "Rightmove listing photographers and Esri World Imagery",
+  "era": "Survey P_13093 on 7 May 2024. Archive sale photos where available. Capture dates unknown.",
+  "rights": "Photos and imagery for local study only. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "roof": [
+   11.17,
+   0.42,
+   0.013,
+   0,
+   0
+  ],
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "4010",
+  "lights": 1,
+  "entry": "C",
+  "eye": [
+   -425.46,
+   1311.8,
+   12.916
+  ],
+  "target": [
+   -434.627,
+   1324.558,
+   12.111
+  ],
+  "fov": 81,
+  "flight_record": {
+   "hits": 546,
+   "inset_m": 0.45,
+   "z_relative_percentiles_5_50_95": [
+    0.801,
+    8.477,
+    11.397
+   ]
+  },
+  "additional_photos": [
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/6a9e9b38-be63-485e-b663-d4023a9af518",
+    "image_url": "https://media.rightmove.co.uk/property-photo/2dc0eba4e/61372326/2dc0eba4ec9dd87b2ded1d278a643f8c.jpg",
+    "photo_sha256": "e56fddbbaca2ab8b75a3049f781da6396eeeedca014d1d01f402727c1d1fb00b"
+   },
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/8c6e6f3f-a3a0-4b14-bb98-9e0ae16f1b49",
+    "image_url": "https://media.rightmove.co.uk/property-photo/166bc195a/47737773/166bc195a725b1c33856f6180ed1ecc4.jpg",
+    "photo_sha256": "a2738b0bdfbb691aba455cc62c43e744e70d148dc8834d5708ebeb4ab5040fcc"
+   },
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/f5af4198-1a69-497e-9c16-842601e5e54b",
+    "image_url": "https://media.rightmove.co.uk/property-photo/55c4e3e1e/167427725/55c4e3e1ec261c2506f9b02883e4cd60.jpeg",
+    "photo_sha256": "76bf2cf68ca51f9037307e526c494f27a91b49659e3b4a7f311d6eede4c02a30"
+   }
+  ],
+  "solid_ring": [
+   [
+    -439.82763,
+    1323.38139
+   ],
+   [
+    -441.47574,
+    1323.06776
+   ],
+   [
+    -442.8629,
+    1324.01139
+   ],
+   [
+    -443.17652,
+    1325.6595
+   ],
+   [
+    -442.23289,
+    1327.04665
+   ],
+   [
+    -441.16254,
+    1327.25033
+   ],
+   [
+    -437.60036,
+    1336.21003
+   ],
+   [
+    -426.3502,
+    1331.97953
+   ],
+   [
+    -425.80292,
+    1326.09714
+   ],
+   [
+    -434.03913,
+    1324.52986
+   ],
+   [
+    -434.08661,
+    1324.77938
+   ],
+   [
+    -439.58889,
+    1323.73235
+   ],
+   [
+    -439.82763,
+    1323.38139
+   ]
+  ],
+  "local_tower": [
+   [
+    -8.014842083744277,
+    0.8408560647352594
+   ],
+   [
+    -6.337157916255723,
+    0.8408560647352594
+   ],
+   [
+    -5.15085606473526,
+    2.027157916255723
+   ],
+   [
+    -5.15085606473526,
+    3.704842083744277
+   ],
+   [
+    -6.337157916255723,
+    4.891143935264741
+   ],
+   [
+    -8.014842083744277,
+    4.891143935264741
+   ],
+   [
+    -9.20114393526474,
+    3.7048420837442775
+   ],
+   [
+    -9.201143935264742,
+    2.0271579162557236
+   ]
+  ],
+  "tower_centre": [
+   -7.176,
+   2.866
+  ],
+  "mass": [
+   [
+    -7.41,
+    4.129
+   ],
+   [
+    -6.861,
+    1.141
+   ],
+   [
+    -0.436,
+    1.141
+   ],
+   [
+    -0.436,
+    0.887
+   ],
+   [
+    7.948,
+    0.887
+   ],
+   [
+    8.51,
+    6.768
+   ],
+   [
+    -1.751,
+    13.027
+   ]
+  ]
+ },
+ "way/187709506": {
+  "title": "Probable No. 18 Brintons Road, end of terrace",
+  "style": "northamreturns",
+  "plot": "4178",
+  "scope": "direct",
+  "edge": 5,
+  "face": "Brintons Road",
+  "observed": "Number 22 shows a pale right neighbour, then a red wall with a cream left arch on the end house under mature trees. The other view labelled 18 shows a low bay behind a car. It centres on the same group, so does not independently confirm numbering. Last returns support an end hip with a short ridge by the party wall and two rear levels.",
+  "change": "Keep the cream entrance on the left next to the pale neighbour. Build the bay, main hip, lower rear return, low last roof and brick forecourt wall at the edge of the trees.",
+  "unknown": "The house is partly concealed in both photographs. Bay width, upper joinery, other colours and the precise No. 18 numbering remain to be checked.",
+  "anchor": "Probable No. 18 Brintons Road, end of terrace",
+  "secondary": "https://www.openstreetmap.org/way/187709506",
+  "url": "https://www.rightmove.co.uk/house-prices/details/55c6d01b-7dad-4018-952c-9102276162d5",
+  "image_url": "https://media.rightmove.co.uk/property-photo/925a2f01b/7521079/925a2f01b72d41395e251205a8e28d23.jpg",
+  "photo_sha256": "144ad2751223953bca81e11a1846a51ba0ac435e84f74a73c12468db772e75f8",
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175732/260112",
+  "additional_images": [
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175731/260112",
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175732/260112",
+   "https://www.doogal.co.uk/ShowMap?postcode=SO14+0BY"
+  ],
+  "author": "Rightmove listing photographers and Esri World Imagery",
+  "era": "Survey P_13093 on 7 May 2024. Archive sale photos where available. Capture dates unknown.",
+  "rights": "Photos and imagery for local study only. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "roof": [
+   7.45,
+   4.115,
+   0.393,
+   0,
+   0
+  ],
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "4178",
+  "lights": 1,
+  "entry": "C",
+  "eye": [
+   -337.282,
+   1400.959,
+   8.846
+  ],
+  "target": [
+   -329.225,
+   1406.276,
+   8.564
+  ],
+  "fov": 63,
+  "flight_record": {
+   "hits": 174,
+   "inset_m": 0.45,
+   "z_relative_percentiles_5_50_95": [
+    2.408,
+    6.094,
+    7.212
+   ]
+  },
+  "additional_photos": [
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/f722363e-b1a9-433d-92f3-856693ecbac2",
+    "image_url": "https://media.rightmove.co.uk/property-photo/2a5aa7448/82852532/2a5aa7448645757b088f571dffb4594b.jpg",
+    "photo_sha256": "84368dbf440d7834c4e1433f5bce39a696fbb8829888d1d0d74eb2e05595e841"
+   }
+  ]
+ },
+ "way/185309017": {
+  "title": "Small railway-side structure below Old Northam Road",
+  "style": "northamreturns",
+  "plot": "4003",
+  "scope": "plan",
+  "edge": 1,
+  "face": "Service side",
+  "observed": "The 43 inset returns have almost no spread around 2.90 m. Trees partly cover the aerial rectangle south of the long unit. The main line runs north of the pair.",
+  "change": "Model a small rectangular return with shallow fall, dark roof lip, short rainwater drop and a plain service door.",
+  "unknown": "Aerial context only. Cladding, door position and role are unknown. No claim of operator or public access.",
+  "anchor": "Small railway-side structure below Old Northam Road",
+  "secondary": "https://www.openstreetmap.org/way/185309017",
+  "url": "https://www.openstreetmap.org/way/185309017",
+  "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175733/260115",
+  "photo_sha256": "33ea74c7d37368ae660fb8b61f3837a6716ca3c5ff79f95f3b15b79fd946b0d4",
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175733/260115",
+  "additional_images": [
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175733/260114",
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175734/260114",
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175733/260115",
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175734/260115"
+  ],
+  "author": "Esri World Imagery, Environment Agency, OpenStreetMap",
+  "era": "Survey P_13093 on 7 May 2024. Archive sale photos where available. Capture dates unknown.",
+  "rights": "Photos and imagery for local study only. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "roof": [
+   2.915,
+   2.651,
+   0.015,
+   0,
+   0
+  ],
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "4003",
+  "lights": 1,
+  "entry": "C",
+  "eye": [
+   -186.885,
+   1323.853,
+   7.53
+  ],
+  "target": [
+   -192.361,
+   1324.209,
+   5.751
+  ],
+  "fov": 71,
+  "flight_record": {
+   "hits": 43,
+   "inset_m": 0.45,
+   "z_relative_percentiles_5_50_95": [
+    2.863,
+    2.899,
+    2.915
+   ]
+  }
+ },
+ "way/185309004": {
+  "title": "Long covered structure alongside the South West Main Line",
+  "style": "northamreturns",
+  "plot": "4018",
+  "scope": "plan",
+  "edge": 1,
+  "face": "Service side",
+  "observed": "Last returns fall to the southeast with two distinct raised end strips near five metres. A separate square cover on the aerial lies beyond the mapped east end.",
+  "change": "Fit the long shallow plane with raised ends, dark roof trim and a set of inset divisions on the south side. Keep the roof clear of both track centrelines.",
+  "unknown": "No elevation reference. Openings, exterior finish and use are provisional. The separate cover to the east is excluded.",
+  "anchor": "Long covered structure alongside the South West Main Line",
+  "secondary": "https://www.openstreetmap.org/way/185309004",
+  "url": "https://www.openstreetmap.org/way/185309004",
+  "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175733/260115",
+  "photo_sha256": "33ea74c7d37368ae660fb8b61f3837a6716ca3c5ff79f95f3b15b79fd946b0d4",
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175733/260115",
+  "additional_images": [
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175733/260114",
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175734/260114",
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175733/260115",
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175734/260115"
+  ],
+  "author": "Esri World Imagery, Environment Agency, OpenStreetMap",
+  "era": "Survey P_13093 on 7 May 2024. Archive sale photos where available. Capture dates unknown.",
+  "rights": "Photos and imagery for local study only. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "roof": [
+   4.614,
+   4.73,
+   0.035,
+   0,
+   0
+  ],
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "4018",
+  "lights": 1,
+  "entry": "C",
+  "eye": [
+   -179.86,
+   1327.177,
+   9.87
+  ],
+  "target": [
+   -189.163,
+   1333.047,
+   6.646
+  ],
+  "fov": 82,
+  "flight_record": {
+   "hits": 251,
+   "inset_m": 0.45,
+   "z_relative_percentiles_5_50_95": [
+    4.463,
+    4.539,
+    4.979
+   ]
+  }
+ }
+}

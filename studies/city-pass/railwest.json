@@ -1,0 +1,189 @@
+{
+ "way/1017186048": {
+  "title": "Trackside lock-ups east of Southampton Central",
+  "record": 4049,
+  "scope": "direct",
+  "face": "Mapped segment 2 in the local survey frame, see eye and target",
+  "eye": [
+   -1406.49,
+   1336.47,
+   5.897
+  ],
+  "target": [
+   -1421.574,
+   1340.554,
+   5.282
+  ],
+  "fov": 76,
+  "url": "https://commons.wikimedia.org/wiki/File%3ASouthampton_Central_railway_station_and_surroundings_-_geograph.org.uk_-_25188.jpg",
+  "secondary": "https://environment.data.gov.uk/tiles/collections/survey/lidar_point_cloud/2024/NaN/SU4010",
+  "author": "Jim Champion, Geograph 25188 via Wikimedia Commons. CC BY-SA 2.0, reference only.",
+  "era": "EA P_13093 on 7 May 2024. Where the fixed profile is available retain it for comparison. Photograph from 2005. Original caption compass direction is inconsistent with the track and station orientation.",
+  "rights": "No photographs distributed. Environment Agency LiDAR under OGL v3.0.",
+  "outline": [
+   [
+    -1425.42,
+    1351.05
+   ],
+   [
+    -1429.59,
+    1333.21
+   ],
+   [
+    -1423.74,
+    1331.56
+   ],
+   [
+    -1419.4,
+    1349.58
+   ],
+   [
+    -1425.42,
+    1351.05
+   ]
+  ],
+  "edge": 2,
+  "observed": "Jim Champion foreground, looking along the railway towards the station from West Park multi-storey. Only one short cross-track range between the tracks and Blechynden Terrace here. Pale concrete block, brick end and piers, grey doors, projecting top edge and interrupted shallow roof. The high face and three different roof levels persist in the 2024 returns.",
+  "change": "Replace the anonymous block by a row of stores across the yard. Follow each fall to the back wall, return the corrugated edges over the doors, and add downpipes and jambs.",
+  "unknown": "The old view predates the neighbouring workshop. Hidden doors, west wall and current paint are uncertain. No vehicles or stored equipment copied.",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Southampton_Central_railway_station_and_surroundings_-_geograph.org.uk_-_25188.jpg",
+  "photo_sha256": "8d4d7520a0dd9de49b18b6dacbfb7d97a7e59fb2d61ee2416cced9ce305708cf"
+ },
+ "way/762728069": {
+  "title": "West Park Road railway yard, long falling roof",
+  "record": 4009,
+  "scope": "plan",
+  "face": "Mapped segment 1 in the local survey frame, see eye and target",
+  "eye": [
+   -1396.229,
+   1300.551,
+   6.471
+  ],
+  "target": [
+   -1389.055,
+   1322.95,
+   6.831
+  ],
+  "fov": 76,
+  "url": "https://www.openstreetmap.org/way/762728069",
+  "secondary": "https://environment.data.gov.uk/tiles/collections/survey/lidar_point_cloud/2024/NaN/SU4010",
+  "author": "Plan via OpenStreetMap contributors. Measurements from Environment Agency, OGL v3.0.",
+  "era": "EA P_13093 on 7 May 2024. Where the fixed profile is available retain it for comparison.",
+  "rights": "No photographs distributed. Environment Agency LiDAR under OGL v3.0.",
+  "outline": [
+   [
+    -1399.51,
+    1337.09
+   ],
+   [
+    -1402.11,
+    1325.7
+   ],
+   [
+    -1375.32,
+    1319.61
+   ],
+   [
+    -1372.72,
+    1331.0
+   ],
+   [
+    -1399.51,
+    1337.09
+   ]
+  ],
+  "edge": 1,
+  "observed": "The 27.47 m yard building hugs the tracks. Last returns fall almost linearly from 9.37 to 8.0 m ODN. No ridge. The adjacent lock-up photo predates this range.",
+  "change": "Run a single roof plane across the workshop and add full height access panels, eave trim and alternating daylight strips.",
+  "unknown": "Cladding, entrances, bands and door count await a newer view from the car park.",
+  "context": "https://commons.wikimedia.org/wiki/File%3ASouthampton_Central_railway_station_and_surroundings_-_geograph.org.uk_-_25188.jpg"
+ },
+ "way/737414708": {
+  "title": "Kingsbridge Lane, stepped trackside workshops",
+  "record": 3982,
+  "scope": "plan",
+  "face": "Mapped segment 5 in the local survey frame, see eye and target",
+  "eye": [
+   -1331.1,
+   1279.401,
+   9.383
+  ],
+  "target": [
+   -1321.003,
+   1312.368,
+   8.18
+  ],
+  "fov": 74,
+  "url": "https://www.openstreetmap.org/way/737414708",
+  "secondary": "https://environment.data.gov.uk/tiles/collections/survey/lidar_point_cloud/2024/NaN/SU4010",
+  "author": "Plan via OpenStreetMap contributors. Measurements from Environment Agency, OGL v3.0.",
+  "era": "EA P_13093 on 7 May 2024. Where the fixed profile is available retain it for comparison.",
+  "rights": "No photographs distributed. Environment Agency LiDAR under OGL v3.0.",
+  "outline": [
+   [
+    -1339.94,
+    1327.51
+   ],
+   [
+    -1341.93,
+    1318.33
+   ],
+   [
+    -1334.38,
+    1316.65
+   ],
+   [
+    -1334.08,
+    1317.68
+   ],
+   [
+    -1326.53,
+    1315.92
+   ],
+   [
+    -1327.61,
+    1311.57
+   ],
+   [
+    -1306.16,
+    1307.14
+   ],
+   [
+    -1306.01,
+    1307.86
+   ],
+   [
+    -1302.12,
+    1307.26
+   ],
+   [
+    -1299.67,
+    1318.19
+   ],
+   [
+    -1316.27,
+    1321.93
+   ],
+   [
+    -1316.58,
+    1320.75
+   ],
+   [
+    -1328.97,
+    1323.58
+   ],
+   [
+    -1328.87,
+    1324.96
+   ],
+   [
+    -1339.94,
+    1327.51
+   ]
+  ],
+  "edge": 5,
+  "observed": "Stepped south wall and independent rectangular western return. Gabled ridge at 11.67 m ODN, return at 10.61 m ODN. The northern boundary rises towards the road.",
+  "change": "Separate the small flat-topped west room and add the projecting and recessed bays on the railway side. Run the long roof to its measured crest.",
+  "unknown": "The end room openings, shutters and strip window locations are provisional. A photograph taken in the direction of the station does not identify this more easterly building."
+ }
+}

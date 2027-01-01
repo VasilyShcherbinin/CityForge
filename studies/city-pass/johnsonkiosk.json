@@ -1,0 +1,85 @@
+{
+ "way/289405987": {
+  "title": "Slate-roof hut, Marine Parade yard by Chapel Mills",
+  "url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/a931e6ecb13621fafef8ad98a3484e49-central-trading-estate-marine-parade-southampton-apr-2026.pdf",
+  "secondary": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175746/260119",
+  "image_url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/a931e6ecb13621fafef8ad98a3484e49-central-trading-estate-marine-parade-southampton-apr-2026.pdf#page=1",
+  "photo_sha256": "2acf3ac658e384aff232d43c7d8ae6dc76f02cc376741bd481bda6c83b2ead62",
+  "credit": "Hellier Langston, Central Trading Estate marketing details, April 2026, earlier aerial. Reference only. No imagery redistributed.",
+  "era": "Archive oblique aerial reused in the April 2026 Hellier Langston brochure. Later Esri overhead, EA 1 m profile and 7 May 2024 last returns.",
+  "scope": "direct",
+  "observed": "In the aerial below the white parked cars south of the hipped office range, the freestanding brick hut has a grey hipped roof, much warmer red ribs and ridge and a single dark cowl low on its south pitch. A pale over yellow board stands behind its west end. A dark boundary separates the rear parking row. Later overhead view shows the dark roof retained beside the service lane.",
+  "change": "Keep the angled survey footprint at the edge of the lane. Form the shallow hipped slate roof, red hip fillets and ridge tiles, off-centre vent, dark fascia, signs at the rear edge and grilles. Keep the existing yard barrier.",
+  "unknown": "Only roof and upper walls are clear in the dated aerial. Door positions, lower vents, sign legend and later surface finishes are uncertain. No lettering assumed. The EA roof aligns slightly south of the polygon. Keep its edge within the mapped curb.",
+  "face": "south-west",
+  "eye": [
+   -5.638,
+   722.972,
+   8.632
+  ],
+  "target": [
+   0.95,
+   730.91,
+   5.227
+  ],
+  "fov": 69,
+  "design": {
+   "number": "C3083",
+   "style": "wharf",
+   "a": [
+    -2.08,
+    728.04
+   ],
+   "b": [
+    4.53,
+    730.28
+   ],
+   "ground": 3.01
+  },
+  "pdf_stream": 14,
+  "reference_crop_fraction": [
+   0.547,
+   0.842,
+   0.619,
+   0.926
+  ]
+ },
+ "way/190393819": {
+  "title": "Gabled brick hut at the rear of La Pescaderia, Johnson Street",
+  "url": "https://iwalkalone.co.uk/st-marys-street-a-very-old-new-town/",
+  "secondary": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175737/260109",
+  "image_url": "https://iwalkalone.co.uk/wp-content/uploads/2016/02/image-47.jpeg",
+  "photo_sha256": "1e794ba757543b143551864b9b79b1fabaa647f616a400e1a6c6ab8384bfb129",
+  "credit": "I Walk Alone. Reference only. No imagery redistributed.",
+  "era": "I Walk Alone, St Marys Street article, January 2016 visit and 7 May 2024 last returns. Only the far right building behind La Pescaderia belongs to this parcel.",
+  "scope": "direct",
+  "observed": "At the far right of the fishmonger photo, the freestanding tile gable beyond the blue bin carries a white rectangular notice and two slatted lower vents. Blue grey tile rows turn down behind a low lead edge. Red brick with a dark plinth meets the narrow footway. The black downpipe is just clear of the corner.",
+  "change": "Set a north gable on the audited lot. Model tile courses, ridge cap, dark edge flashing, louvres, wall panel with abstract warning field and black rainwater pipe. Clear the lane and retain the neighbouring bay on its own ID.",
+  "unknown": "Only the gable, edge of the east pitch and western threshold are visible. Layout of the yard face and vent depths uncertain. Mapped north edge extends beyond several high EA returns. Keep the parcel extents, avoid a traffic change.",
+  "face": "north",
+  "eye": [
+   -469.01,
+   1138.61,
+   6.684
+  ],
+  "target": [
+   -474.11,
+   1132.7,
+   6.852
+  ],
+  "fov": 67,
+  "design": {
+   "number": "C3571",
+   "style": "johnson",
+   "a": [
+    -472.11,
+    1132.94
+   ],
+   "b": [
+    -476.08,
+    1132.44
+   ],
+   "ground": 4.77
+  }
+ }
+}

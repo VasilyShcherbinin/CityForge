@@ -1,0 +1,659 @@
+{
+ "way/257972425": {
+  "title": "Ocean Gate, Associated British Ports",
+  "plot": 1074,
+  "scope": "direct",
+  "url": "https://www.abports.co.uk/media/nkegkb4q/abp-annual-review-2021.pdf#page=29",
+  "secondary": "https://www.abparking.co.uk/contact-us",
+  "documents": [
+   {
+    "url": "https://www.abports.co.uk/media/nkegkb4q/abp-annual-review-2021.pdf#page=29",
+    "sha256": "7fb1774f58217e96fdd7805b070095bf3f380ced0bf5b8b53e93b1e8d43a471b"
+   }
+  ],
+  "credit": "ABP Annual Review 2021, page 29, photograph 4. Address cross-checked via ABParking.",
+  "eye": [
+   -571.01,
+   -83.608,
+   5.862
+  ],
+  "target": [
+   -584.723,
+   -68.894,
+   9.558
+  ],
+  "fov": 74,
+  "face": "Parking apron",
+  "era": "EA P_13093 on 7 May 2024 and World Imagery. Office photograph from 2020.",
+  "rights": "Reference only. No third party imagery redistributed.",
+  "observed": "ABP review p.29 photo 4 shows two small signs on silver columns, a white two-line Ocean Gate panel over a glazed door, full-height dark glazing at right, buff brick changing to red above, tall punched lights and two planted pots. Curved kerb with ochre tactile panel and red paving. Aerial and flight show a stepped square and a low west projection.",
+  "change": "Build four pitched planes, narrow breakfronts, the low west porch, four window tiers and the glass entrance with sign and column details. Keep the sign on the east parking side pending further confirmation.",
+  "unknown": "Only lower storeys clearly visible. Check sign orientation, roof breaks, fourth floor, parked vehicles, columns, ground levels, silhouette and entrance depth.",
+  "aerial": {
+   "coords": [
+    260106.85705784892,
+    175762.82056418658
+   ],
+   "key": "way/257972425",
+   "tiles": [
+    {
+     "file": "175761-260105.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175761/260105",
+     "sha": "8efab0fc619da2add3d6de68d2f51c279c4c0a2e650abe20049fbcdd3bf8dd03"
+    },
+    {
+     "file": "175761-260106.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175761/260106",
+     "sha": "268f76261588216af031651cbedae4cbcd4774da3b7830e3b81934a174c2a671"
+    },
+    {
+     "file": "175761-260107.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175761/260107",
+     "sha": "e60a629c81c471fbfc353b93ebc0e7faf81946e086a3a785b64456e02894bce1"
+    },
+    {
+     "file": "175762-260105.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175762/260105",
+     "sha": "e76511e81262cf490f8595b568df54a7cc6efe2cbd138785c7347a76ae4b6850"
+    },
+    {
+     "file": "175762-260106.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175762/260106",
+     "sha": "1863494a184586a569d6ba38d164836b05150c5d73ec4e5b8b20b2de40922174"
+    },
+    {
+     "file": "175762-260107.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175762/260107",
+     "sha": "0830da42d5a9775586d9d944a7107f78f78d0f6a4de842baea24c6eaf519c2b3"
+    },
+    {
+     "file": "175763-260105.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175763/260105",
+     "sha": "99747842812b0b6a0e3890c0b80a982dda512422dd102a8d2681567c930b63de"
+    },
+    {
+     "file": "175763-260106.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175763/260106",
+     "sha": "7a53026a47d5bebeb8a78f7428963b7054d71438d8765dca7a42acea5e9ea1d6"
+    },
+    {
+     "file": "175763-260107.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175763/260107",
+     "sha": "7d24c2c79ae41657919bb93136088ccafa0a0a769ec49aafaf5d3f231796498e"
+    }
+   ]
+  },
+  "origin": [
+   -598.129,
+   -60.267
+  ],
+  "angle": -0.422,
+  "profile": [],
+  "door_edge": 0,
+  "bays": 0
+ },
+ "way/262289413": {
+  "title": "Huelin-Renouf roof lettering, Central Road",
+  "plot": 981,
+  "scope": "plan",
+  "url": "https://www.openstreetmap.org/way/262289413",
+  "secondary": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175763/260107",
+  "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175763/260107",
+  "photo_sha256": "7d24c2c79ae41657919bb93136088ccafa0a0a769ec49aafaf5d3f231796498e",
+  "credit": "World Imagery via Esri and Environment Agency cross sections",
+  "eye": [
+   -554.488,
+   -63.735,
+   44.55
+  ],
+  "target": [
+   -553.181,
+   -104.386,
+   8.6
+  ],
+  "fov": 77,
+  "face": "Roof and yard edge",
+  "era": "EA P_13093 on 7 May 2024 and World Imagery. Office photograph from 2020.",
+  "rights": "Reference only. No third party imagery redistributed.",
+  "observed": "A broad pale roof with dark HUELIN-RENOUF name read from north. A single large inset bank of panels on the longer southern pitch. The aerial name order differs from the audit spelling.",
+  "change": "Restore the off-centre ridge, dark roof lettering and one panel field. Do not assert a current operator.",
+  "unknown": "No verified street facade. Loading bays, finishes, business use, colours and panel divisions approximate.",
+  "aerial": {
+   "coords": [
+    260106.85705784892,
+    175762.82056418658
+   ],
+   "key": "way/262289413",
+   "tiles": [
+    {
+     "file": "175762-260106.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175762/260106",
+     "sha": "1863494a184586a569d6ba38d164836b05150c5d73ec4e5b8b20b2de40922174"
+    },
+    {
+     "file": "175762-260107.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175762/260107",
+     "sha": "0830da42d5a9775586d9d944a7107f78f78d0f6a4de842baea24c6eaf519c2b3"
+    },
+    {
+     "file": "175762-260108.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175762/260108",
+     "sha": "98777981a95747f26dbbbe2a3be91e179e5f6dd08c6e6d2e306e1dd79bb6aa40"
+    },
+    {
+     "file": "175763-260106.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175763/260106",
+     "sha": "7a53026a47d5bebeb8a78f7428963b7054d71438d8765dca7a42acea5e9ea1d6"
+    },
+    {
+     "file": "175763-260107.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175763/260107",
+     "sha": "7d24c2c79ae41657919bb93136088ccafa0a0a769ec49aafaf5d3f231796498e"
+    },
+    {
+     "file": "175763-260108.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175763/260108",
+     "sha": "56f1f7a02bcbbe62bc99352ba0590539c684f4f0512b1a3cf86577c0d5edbd45"
+    },
+    {
+     "file": "175764-260106.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175764/260106",
+     "sha": "8ba1fcf618dcb91f4ed67f1b98fcd10d47a1a0b112c0c84a188bac25f18d81cc"
+    },
+    {
+     "file": "175764-260107.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175764/260107",
+     "sha": "b35b43a06202ac6072d5eb47a492b68db4150d08d5578c46c0e7ddf1a9554a72"
+    },
+    {
+     "file": "175764-260108.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175764/260108",
+     "sha": "3ef561bbe8ba12407c833832b19b74f5bb3c9cd5b3772625f9b4a4328ac7b878"
+    }
+   ]
+  },
+  "origin": [
+   -553.181,
+   -104.386
+  ],
+  "angle": 0.2707,
+  "profile": [
+   1,
+   4.12,
+   12.712,
+   0.105
+  ],
+  "door_edge": 2,
+  "bays": 3
+ },
+ "way/262297532": {
+  "title": "Twin panel fields, Central Road south store",
+  "plot": 836,
+  "scope": "plan",
+  "url": "https://www.openstreetmap.org/way/262297532",
+  "secondary": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175764/260108",
+  "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175764/260108",
+  "photo_sha256": "3ef561bbe8ba12407c833832b19b74f5bb3c9cd5b3772625f9b4a4328ac7b878",
+  "credit": "World Imagery via Esri and Environment Agency cross sections",
+  "eye": [
+   -507.188,
+   -177.812,
+   32.615
+  ],
+  "target": [
+   -537.335,
+   -152.645,
+   9.113
+  ],
+  "fov": 77,
+  "face": "Roof and yard edge",
+  "era": "EA P_13093 on 7 May 2024 and World Imagery. Office photograph from 2020.",
+  "rights": "Reference only. No third party imagery redistributed.",
+  "observed": "Light perimeter around two dark panel banks on a steep gable. Roof crest just below 17 m ODN.",
+  "change": "Separate the steep gable from the warehouse to its north. Add two banks and a ribbed shell.",
+  "unknown": "No verified street facade. Loading bays, finishes, business use, colours and panel divisions approximate.",
+  "aerial": {
+   "coords": [
+    260106.85705784892,
+    175762.82056418658
+   ],
+   "key": "way/262297532",
+   "tiles": [
+    {
+     "file": "175763-260107.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175763/260107",
+     "sha": "7d24c2c79ae41657919bb93136088ccafa0a0a769ec49aafaf5d3f231796498e"
+    },
+    {
+     "file": "175763-260108.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175763/260108",
+     "sha": "56f1f7a02bcbbe62bc99352ba0590539c684f4f0512b1a3cf86577c0d5edbd45"
+    },
+    {
+     "file": "175763-260109.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175763/260109",
+     "sha": "c93809c26957f972f2c48354e1610aa5e935ecce8243ceb157c2a78e0a12c295"
+    },
+    {
+     "file": "175764-260107.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175764/260107",
+     "sha": "b35b43a06202ac6072d5eb47a492b68db4150d08d5578c46c0e7ddf1a9554a72"
+    },
+    {
+     "file": "175764-260108.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175764/260108",
+     "sha": "3ef561bbe8ba12407c833832b19b74f5bb3c9cd5b3772625f9b4a4328ac7b878"
+    },
+    {
+     "file": "175764-260109.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175764/260109",
+     "sha": "7048ba12c16a590151e270566824d05a4ff7324d316639ba87f5e196748c51be"
+    },
+    {
+     "file": "175765-260107.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175765/260107",
+     "sha": "a123cdd3b2f835ecc6e7e17ad4e4129f1b5db10eca058913eb23ca502c6d5ca4"
+    },
+    {
+     "file": "175765-260108.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175765/260108",
+     "sha": "0395648796bf17cb272624aa9f01819d07e90aa491aad99d78e8fca3f7f39edc"
+    },
+    {
+     "file": "175765-260109.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175765/260109",
+     "sha": "50f1d77e1cd2cddab2d5621d2b336fce46e8601e00c70f29db8fd71d15399944"
+    }
+   ]
+  },
+  "origin": [
+   -537.335,
+   -152.645
+  ],
+  "angle": 0.1132,
+  "profile": [
+   0,
+   0.182,
+   16.79,
+   0.405
+  ],
+  "door_edge": 1,
+  "bays": 2
+ },
+ "way/1340389162": {
+  "title": "Small Cunard Road block by Ocean Gate",
+  "plot": 1079,
+  "scope": "plan",
+  "url": "https://www.openstreetmap.org/way/1340389162",
+  "secondary": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175762/260105",
+  "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175762/260105",
+  "photo_sha256": "e76511e81262cf490f8595b568df54a7cc6efe2cbd138785c7347a76ae4b6850",
+  "credit": "World Imagery via Esri and Environment Agency cross sections",
+  "eye": [
+   -667.587,
+   -48.375,
+   8.572
+  ],
+  "target": [
+   -662.24,
+   -59.721,
+   5.721
+  ],
+  "fov": 77,
+  "face": "Roof and yard edge",
+  "era": "EA P_13093 on 7 May 2024 and World Imagery. Office photograph from 2020.",
+  "rights": "Reference only. No third party imagery redistributed.",
+  "observed": "Low detached block on the paved island with a fall from about 7.5 m ODN on the south to just under 7 m on the north end.",
+  "change": "Use shallow fall and a low bank of glazing facing the apron.",
+  "unknown": "No verified street facade. Loading bays, finishes, business use, colours and panel divisions approximate.",
+  "aerial": {
+   "coords": [
+    260106.85705784892,
+    175762.82056418658
+   ],
+   "key": "way/1340389162",
+   "tiles": [
+    {
+     "file": "175761-260104.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175761/260104",
+     "sha": "533a2ce1b7a1a426b94027a0750d29e4ba623b128bb2198f73288e8587a849c5"
+    },
+    {
+     "file": "175761-260105.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175761/260105",
+     "sha": "8efab0fc619da2add3d6de68d2f51c279c4c0a2e650abe20049fbcdd3bf8dd03"
+    },
+    {
+     "file": "175761-260106.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175761/260106",
+     "sha": "268f76261588216af031651cbedae4cbcd4774da3b7830e3b81934a174c2a671"
+    },
+    {
+     "file": "175762-260104.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175762/260104",
+     "sha": "d964bfcbeaa3bc59788dfa4e88bea5b1d0edfe9557167c8609756d7bd3285317"
+    },
+    {
+     "file": "175762-260105.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175762/260105",
+     "sha": "e76511e81262cf490f8595b568df54a7cc6efe2cbd138785c7347a76ae4b6850"
+    },
+    {
+     "file": "175762-260106.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175762/260106",
+     "sha": "1863494a184586a569d6ba38d164836b05150c5d73ec4e5b8b20b2de40922174"
+    },
+    {
+     "file": "175763-260104.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175763/260104",
+     "sha": "512ef121f64b57df55b31501ac90be1cf1209c9a292b68cf1e035ff008cf0d4d"
+    },
+    {
+     "file": "175763-260105.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175763/260105",
+     "sha": "99747842812b0b6a0e3890c0b80a982dda512422dd102a8d2681567c930b63de"
+    },
+    {
+     "file": "175763-260106.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175763/260106",
+     "sha": "7a53026a47d5bebeb8a78f7428963b7054d71438d8765dca7a42acea5e9ea1d6"
+    }
+   ]
+  },
+  "origin": [
+   -662.24,
+   -59.721
+  ],
+  "angle": -0.527,
+  "profile": [
+   1,
+   -4.65,
+   7.536,
+   0.087
+  ],
+  "door_edge": 0,
+  "bays": 1
+ },
+ "way/792967997": {
+  "title": "Small white gable adjoining Central Road",
+  "plot": 1122,
+  "scope": "plan",
+  "url": "https://www.openstreetmap.org/way/792967997",
+  "secondary": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175762/260108",
+  "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175762/260108",
+  "photo_sha256": "98777981a95747f26dbbbe2a3be91e179e5f6dd08c6e6d2e306e1dd79bb6aa40",
+  "credit": "World Imagery via Esri and Environment Agency cross sections",
+  "eye": [
+   -517.66,
+   -57.345,
+   13.5
+  ],
+  "target": [
+   -517.389,
+   -32.475,
+   7.11
+  ],
+  "fov": 77,
+  "face": "Roof and yard edge",
+  "era": "EA P_13093 on 7 May 2024 and World Imagery. Office photograph from 2020.",
+  "rights": "Reference only. No third party imagery redistributed.",
+  "observed": "Pale detached gable just beyond the road turn. Flight places its ridge slightly west of centre and well below neighbouring stores.",
+  "change": "Shallow light sheet monoplanes meeting at 10.77 m ODN, ribs and a single loading bay.",
+  "unknown": "No verified street facade. Loading bays, finishes, business use, colours and panel divisions approximate.",
+  "aerial": {
+   "coords": [
+    260109.1774254649,
+    175761.06785312778
+   ],
+   "key": "way/792967997",
+   "tiles": [
+    {
+     "file": "175761-260107.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175761/260107",
+     "sha": "e60a629c81c471fbfc353b93ebc0e7faf81946e086a3a785b64456e02894bce1"
+    },
+    {
+     "file": "175761-260108.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175761/260108",
+     "sha": "9d17c5a6e3e6731fea803cb085d759d9aa466f48d88bb29a9c5b9d4f2fa3abcd"
+    },
+    {
+     "file": "175761-260109.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175761/260109",
+     "sha": "7aaa96e3ce227997ca116e6b2ff5dfdd48eea618d3441ae49246b5633271f70b"
+    },
+    {
+     "file": "175762-260107.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175762/260107",
+     "sha": "0830da42d5a9775586d9d944a7107f78f78d0f6a4de842baea24c6eaf519c2b3"
+    },
+    {
+     "file": "175762-260108.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175762/260108",
+     "sha": "98777981a95747f26dbbbe2a3be91e179e5f6dd08c6e6d2e306e1dd79bb6aa40"
+    },
+    {
+     "file": "175762-260109.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175762/260109",
+     "sha": "dd08d08005ce13dec4893ce7aa5d6c314a93bb3837c627de7ebab3c2bfdb994e"
+    },
+    {
+     "file": "175763-260107.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175763/260107",
+     "sha": "7d24c2c79ae41657919bb93136088ccafa0a0a769ec49aafaf5d3f231796498e"
+    },
+    {
+     "file": "175763-260108.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175763/260108",
+     "sha": "56f1f7a02bcbbe62bc99352ba0590539c684f4f0512b1a3cf86577c0d5edbd45"
+    },
+    {
+     "file": "175763-260109.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175763/260109",
+     "sha": "c93809c26957f972f2c48354e1610aa5e935ecce8243ceb157c2a78e0a12c295"
+    }
+   ]
+  },
+  "origin": [
+   -517.389,
+   -32.475
+  ],
+  "angle": 0.2477,
+  "profile": [
+   0,
+   -0.362,
+   10.774,
+   0.308
+  ],
+  "door_edge": 2,
+  "bays": 1
+ },
+ "way/262289412": {
+  "title": "Wide gabled hall east of Central Road",
+  "plot": 1156,
+  "scope": "plan",
+  "url": "https://www.openstreetmap.org/way/262289412",
+  "secondary": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175761/260109",
+  "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175761/260109",
+  "photo_sha256": "7aaa96e3ce227997ca116e6b2ff5dfdd48eea618d3441ae49246b5633271f70b",
+  "credit": "World Imagery via Esri and Environment Agency cross sections",
+  "eye": [
+   -512.624,
+   25.25,
+   26.657
+  ],
+  "target": [
+   -469.738,
+   -10.624,
+   9.641
+  ],
+  "fov": 77,
+  "face": "Roof and yard edge",
+  "era": "EA P_13093 on 7 May 2024 and World Imagery. Office photograph from 2020.",
+  "rights": "Reference only. No third party imagery redistributed.",
+  "observed": "Two long uninterrupted muted sheet planes visible above paved apron with a near-central crest around 14.9 m ODN and eaves near 10.7 m.",
+  "change": "Restore the broad sheet ridge, folded walls and servicing bays facing west.",
+  "unknown": "No verified street facade. Loading bays, finishes, business use, colours and panel divisions approximate.",
+  "aerial": {
+   "coords": [
+    260109.1774254649,
+    175761.06785312778
+   ],
+   "key": "way/262289412",
+   "tiles": [
+    {
+     "file": "175760-260108.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175760/260108",
+     "sha": "56df1fcb6d146ba29a5f0be679b765a68ae31c7e77154076497f1086ea516d7d"
+    },
+    {
+     "file": "175760-260109.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175760/260109",
+     "sha": "debe1805bf61820134b794ec883f785b68e17be9280bca39abd525f836feac95"
+    },
+    {
+     "file": "175760-260110.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175760/260110",
+     "sha": "77ae41a004fa1a156f413e48845046104791daf816b10636b6640828b9888dd9"
+    },
+    {
+     "file": "175761-260108.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175761/260108",
+     "sha": "9d17c5a6e3e6731fea803cb085d759d9aa466f48d88bb29a9c5b9d4f2fa3abcd"
+    },
+    {
+     "file": "175761-260109.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175761/260109",
+     "sha": "7aaa96e3ce227997ca116e6b2ff5dfdd48eea618d3441ae49246b5633271f70b"
+    },
+    {
+     "file": "175761-260110.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175761/260110",
+     "sha": "e96eb5b07b5097923fd74e5b18d4bf6dbf315f5c6124ff7fed4852819a3e7eb8"
+    },
+    {
+     "file": "175762-260108.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175762/260108",
+     "sha": "98777981a95747f26dbbbe2a3be91e179e5f6dd08c6e6d2e306e1dd79bb6aa40"
+    },
+    {
+     "file": "175762-260109.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175762/260109",
+     "sha": "dd08d08005ce13dec4893ce7aa5d6c314a93bb3837c627de7ebab3c2bfdb994e"
+    },
+    {
+     "file": "175762-260110.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175762/260110",
+     "sha": "acd5caa26853b2ffce8ffd564736f806749e8986168b962c09dcf96b61960268"
+    }
+   ]
+  },
+  "origin": [
+   -469.738,
+   -10.624
+  ],
+  "angle": 0.013,
+  "profile": [
+   1,
+   -0.331,
+   14.944,
+   0.219
+  ],
+  "door_edge": 2,
+  "bays": 3
+ },
+ "way/709622265": {
+  "title": "Pale sheet store off European Way",
+  "plot": 683,
+  "scope": "plan",
+  "url": "https://www.openstreetmap.org/way/709622265",
+  "secondary": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175765/260109",
+  "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175765/260109",
+  "photo_sha256": "50f1d77e1cd2cddab2d5621d2b336fce46e8601e00c70f29db8fd71d15399944",
+  "credit": "World Imagery via Esri and Environment Agency cross sections",
+  "eye": [
+   -420.321,
+   -192.297,
+   20.541
+  ],
+  "target": [
+   -445.685,
+   -195.785,
+   8.912
+  ],
+  "fov": 77,
+  "face": "Roof and yard edge",
+  "era": "EA P_13093 on 7 May 2024 and World Imagery. Office photograph from 2020.",
+  "rights": "Reference only. No third party imagery redistributed.",
+  "observed": "Blue-grey short range with six narrow roof strips on each side and paved yard to east.",
+  "change": "Add two runs of six contrasting lights to a low industrial pitch. Keep the surveyed rotation.",
+  "unknown": "No verified street facade. Loading bays, finishes, business use, colours and panel divisions approximate.",
+  "aerial": {
+   "coords": [
+    260109.94470638936,
+    175764.98859515367
+   ],
+   "key": "way/709622265",
+   "tiles": [
+    {
+     "file": "175764-260108.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175764/260108",
+     "sha": "3ef561bbe8ba12407c833832b19b74f5bb3c9cd5b3772625f9b4a4328ac7b878"
+    },
+    {
+     "file": "175764-260109.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175764/260109",
+     "sha": "7048ba12c16a590151e270566824d05a4ff7324d316639ba87f5e196748c51be"
+    },
+    {
+     "file": "175764-260110.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175764/260110",
+     "sha": "8c2b1845068fe51a0686a3c03d008b84a9642484247d0a6364d7834a3e7662bb"
+    },
+    {
+     "file": "175765-260108.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175765/260108",
+     "sha": "0395648796bf17cb272624aa9f01819d07e90aa491aad99d78e8fca3f7f39edc"
+    },
+    {
+     "file": "175765-260109.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175765/260109",
+     "sha": "50f1d77e1cd2cddab2d5621d2b336fce46e8601e00c70f29db8fd71d15399944"
+    },
+    {
+     "file": "175765-260110.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175765/260110",
+     "sha": "9ab6069e9a4d4be9b18b067db67fbe62e33998b0f7ef7e6eb19cfcb638e31cdf"
+    },
+    {
+     "file": "175766-260108.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175766/260108",
+     "sha": "bd46f2c096b8143bacafcba5a67c1479ac78675fb2d11edbe705eae6f7146551"
+    },
+    {
+     "file": "175766-260109.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175766/260109",
+     "sha": "66c8b838b4ed6b3b7d8c2dacd13ef6d66650583c877a40ff8563986eb63d1c9e"
+    },
+    {
+     "file": "175766-260110.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175766/260110",
+     "sha": "3407e00b7c6569ddaa87731e56f576ab2c8b4bdf70c255e1ee9559fa4567c965"
+    }
+   ]
+  },
+  "origin": [
+   -445.685,
+   -195.785
+  ],
+  "angle": -0.63,
+  "profile": [
+   0,
+   0.262,
+   13.361,
+   0.143
+  ],
+  "door_edge": 2,
+  "bays": 2
+ }
+}

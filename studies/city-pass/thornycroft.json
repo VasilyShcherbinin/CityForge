@@ -1,0 +1,791 @@
+{
+ "way/810711561": {
+  "title": "1,1a Thornycroft Avenue",
+  "url": "https://www.rightmove.co.uk/house-prices/details/7417ae88-e026-4f02-8143-697c0061fc64",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/a0bd3d1f-54fd-42ef-b99b-faa483109f14",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 1a, Thornycroft Avenue, Southampton SO19 9EA",
+  "sha256": "5052af4ed7415e187bfa4fc929a9a78fc52d59b257e0021adf36d3f4206afc12",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/3ae7fdc07/58671055/3ae7fdc07531c49c9a15f8f71fdd0cbd_max_296x197.jpg",
+  "scope": "direct",
+  "face": "West",
+  "eye": [
+   756.417,
+   -39.838,
+   9.119
+  ],
+  "target": [
+   769.774,
+   -44.165,
+   10.928
+  ],
+  "fov": 79,
+  "observed": "Red brick pair under overhanging shallow gable, two broad windows at each level, shared open carport and side door, low board fence, lawn and brick drive. EA survey spans 49 samples, median 14.06 m ODN.",
+  "change": "Build 13.49 m surveyed span with red walls and side carport with brick pier and sheltered entrance. Set roof peak at 14.67 m ODN.",
+  "unknown": "Side entrance positions, boundary depth and rear details estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    769.45,
+    -41.46
+   ],
+   "b": [
+    770.4,
+    -49.4
+   ],
+   "number": "1,1a",
+   "style": "car",
+   "colour": "red",
+   "door": -1,
+   "boundary": "car",
+   "split": 10.3,
+   "eave": 12.93,
+   "ridge": 14.67,
+   "rear": 10.95,
+   "ground": 7.81,
+   "wall": [
+    0,
+    7.968,
+    3.513
+   ],
+   "garden": [
+    [
+     -8.676,
+     -4.108,
+     -5.971,
+     3.913,
+     "brick",
+     [
+      [
+       7.801,
+       7.751,
+       7.741,
+       7.721,
+       7.681,
+       7.641,
+       7.581,
+       7.531,
+       7.481,
+       7.451,
+       7.451
+      ],
+      [
+       7.801,
+       7.751,
+       7.741,
+       7.681,
+       7.661,
+       7.641,
+       7.641,
+       7.581,
+       7.521,
+       7.481,
+       7.451
+      ],
+      [
+       7.751,
+       7.731,
+       7.731,
+       7.701,
+       7.681,
+       7.661,
+       7.601,
+       7.571,
+       7.531,
+       7.471,
+       7.441
+      ],
+      [
+       7.741,
+       7.721,
+       7.691,
+       7.671,
+       7.651,
+       7.631,
+       7.601,
+       7.571,
+       7.531,
+       7.451,
+       7.411
+      ],
+      [
+       7.741,
+       7.721,
+       7.691,
+       7.671,
+       7.641,
+       7.611,
+       7.561,
+       7.511,
+       7.491,
+       7.451,
+       7.411
+      ],
+      [
+       7.751,
+       7.731,
+       7.701,
+       7.671,
+       7.641,
+       7.611,
+       7.551,
+       7.511,
+       7.491,
+       7.441,
+       7.401
+      ],
+      [
+       7.751,
+       7.711,
+       7.681,
+       7.651,
+       7.611,
+       7.581,
+       7.551,
+       7.511,
+       7.491,
+       7.401,
+       7.401
+      ],
+      [
+       7.751,
+       7.711,
+       7.681,
+       7.651,
+       7.591,
+       7.561,
+       7.531,
+       7.511,
+       7.461,
+       7.401,
+       7.401
+      ]
+     ]
+    ],
+    [
+     -3.853,
+     3.86,
+     0.117,
+     3.439,
+     "grass",
+     [
+      [
+       7.531,
+       7.531,
+       7.511,
+       7.511,
+       7.511,
+       7.461,
+       7.461,
+       7.461,
+       7.401,
+       7.401,
+       7.471
+      ],
+      [
+       7.491,
+       7.491,
+       7.531,
+       7.531,
+       7.531,
+       7.531,
+       7.531,
+       7.531,
+       7.511,
+       7.511,
+       7.511
+      ],
+      [
+       7.451,
+       7.451,
+       7.551,
+       7.551,
+       7.551,
+       7.581,
+       7.581,
+       7.581,
+       7.521,
+       7.521,
+       7.521
+      ],
+      [
+       7.481,
+       7.481,
+       7.481,
+       7.531,
+       7.531,
+       7.531,
+       7.551,
+       7.551,
+       7.551,
+       7.491,
+       7.491
+      ],
+      [
+       7.491,
+       7.501,
+       7.501,
+       7.541,
+       7.541,
+       7.541,
+       7.521,
+       7.521,
+       7.521,
+       7.491,
+       7.491
+      ],
+      [
+       7.571,
+       7.531,
+       7.531,
+       7.531,
+       7.541,
+       7.541,
+       7.541,
+       7.511,
+       7.511,
+       7.511,
+       7.471
+      ],
+      [
+       7.591,
+       7.521,
+       7.521,
+       7.521,
+       7.511,
+       7.511,
+       7.511,
+       7.501,
+       7.501,
+       7.501,
+       7.491
+      ],
+      [
+       7.581,
+       7.561,
+       7.561,
+       7.561,
+       7.531,
+       7.531,
+       7.531,
+       7.451,
+       7.451,
+       7.451,
+       7.461
+      ]
+     ]
+    ]
+   ]
+  }
+ },
+ "way/810711560": {
+  "title": "2 Thornycroft Avenue",
+  "url": "https://www.rightmove.co.uk/house-prices/details/0cb2a3bd-8bd4-4a78-a84e-af7332011675",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/a545ef09-b481-4e77-b41c-44ea9d760dd9",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 2, Thornycroft Avenue, Southampton SO19 9EA",
+  "sha256": "314fea217474fc4d5fbad473b3eea9eb3f6440c850d4f79d51bfca9fb09c9d5d",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/84994a1e2/44284035/84994a1e2c4d93a22b3501b850663767_max_296x197.jpg",
+  "scope": "direct",
+  "face": "West",
+  "eye": [
+   760.658,
+   -53.531,
+   9.109
+  ],
+  "target": [
+   769.97,
+   -53.545,
+   11.018
+  ],
+  "fov": 68,
+  "observed": "White left wall with tall single sash at each level and projecting white sill. Perforated pale screen by lane, mature tree to left and iron gate. EA survey spans 10 samples, median 14.43 m ODN.",
+  "change": "Build 4.06 m surveyed span with white walls and openwork garden screen. Set roof peak at 15.02 m ODN.",
+  "unknown": "Side entrance positions, boundary depth and rear details estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    769.87,
+    -51.52
+   ],
+   "b": [
+    770.07,
+    -55.57
+   ],
+   "number": "2",
+   "style": "pair",
+   "colour": "white",
+   "door": -1,
+   "boundary": "screen",
+   "split": 8.392,
+   "eave": 13.65,
+   "ridge": 15.02,
+   "rear": 11.04,
+   "ground": 7.9,
+   "wall": [
+    0,
+    4.026,
+    2.987
+   ]
+  }
+ },
+ "way/810711559": {
+  "title": "3 Thornycroft Avenue",
+  "url": "https://www.rightmove.co.uk/house-prices/details/a545ef09-b481-4e77-b41c-44ea9d760dd9",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/0cb2a3bd-8bd4-4a78-a84e-af7332011675",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 3, Thornycroft Avenue, Southampton SO19 9EA",
+  "sha256": "542fcf2c51508fa7e7c6296dbef530b2087fc9469b7f2afb9384b7946ff3c412",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/65a4b3639/11717480/65a4b3639d765c8b36163995e61bff6a_max_296x197.jpg",
+  "scope": "direct",
+  "face": "West",
+  "eye": [
+   761.015,
+   -60.827,
+   9.079
+  ],
+  "target": [
+   770.17,
+   -57.62,
+   11.118
+  ],
+  "fov": 68,
+  "observed": "Pale right end with single sash per floor, downpipe at left and dark side gate. Narrow planting beds, dark rail and round shrub at front. EA survey spans 9 samples, median 14.48 m ODN.",
+  "change": "Build 4.12 m surveyed span with white walls and iron rail at foot of narrow front garden. Set roof peak at 15.09 m ODN.",
+  "unknown": "Side entrance positions, boundary depth and rear details estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    770.07,
+    -55.57
+   ],
+   "b": [
+    770.27,
+    -59.67
+   ],
+   "number": "3",
+   "style": "pair",
+   "colour": "white",
+   "door": 1,
+   "boundary": "rail",
+   "split": 8.392,
+   "eave": 13.72,
+   "ridge": 15.09,
+   "rear": 11.14,
+   "ground": 8.0,
+   "wall": [
+    0,
+    4.076,
+    2.987
+   ]
+  }
+ },
+ "way/810711552": {
+  "title": "4 Thornycroft Avenue",
+  "url": "https://www.rightmove.co.uk/house-prices/details/fcfd5260-cc47-4a8e-bff2-4c7867b58047",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/e249c4fd-eae6-448d-b5b3-c5005a404582",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 4, Thornycroft Avenue, Southampton SO19 9EA",
+  "sha256": "f240dff8f24ac7c80eeff3c8b24c3dee699aebde91bde6c1285513a474084df0",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/7fb03ea32/63588678/7fb03ea3283cbc075741f8e99347b34e_max_296x197.jpg",
+  "scope": "direct",
+  "face": "West",
+  "eye": [
+   761.136,
+   -61.139,
+   9.089
+  ],
+  "target": [
+   770.57,
+   -63.395,
+   11.198
+  ],
+  "fov": 68,
+  "observed": "Left half painted warm white with high dark sills, slender upper pane, white masonry boundary and shrub by downpipe. EA survey spans 44 samples, median 13.75 m ODN.",
+  "change": "Build 4.13 m surveyed span with pale walls and painted masonry boundary and tall sash. Set roof peak at 14.96 m ODN.",
+  "unknown": "Side entrance positions, boundary depth and rear details estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    770.46,
+    -61.34
+   ],
+   "b": [
+    770.68,
+    -65.45
+   ],
+   "number": "4",
+   "style": "pair",
+   "colour": "pale",
+   "door": -1,
+   "boundary": "wall",
+   "split": 8.392,
+   "eave": 13.57,
+   "ridge": 14.96,
+   "rear": 11.22,
+   "ground": 8.08,
+   "wall": [
+    0,
+    4.087,
+    2.987
+   ]
+  }
+ },
+ "way/810711551": {
+  "title": "5 Thornycroft Avenue",
+  "url": "https://www.rightmove.co.uk/house-prices/details/e249c4fd-eae6-448d-b5b3-c5005a404582",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/fcfd5260-cc47-4a8e-bff2-4c7867b58047",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 5, Thornycroft Avenue, Southampton SO19 9EA",
+  "sha256": "794c6b8e30a711095ec474f7ab60f17d5f1e8e201448ed361752723c97a273e9",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/3c943cb03/11051144/3c943cb033aad1f2e100dc9668eae52c_max_296x197.jpg",
+  "scope": "direct",
+  "face": "West",
+  "eye": [
+   761.653,
+   -70.736,
+   8.959
+  ],
+  "target": [
+   770.79,
+   -67.48,
+   11.158
+  ],
+  "fov": 68,
+  "observed": "Powder blue right end with black rainwater pipe and lone tall sash above ground light, warm exposed brick wall with buff cap. Temporary sale board omitted. EA survey spans 40 samples, median 13.95 m ODN.",
+  "change": "Build 4.07 m surveyed span with blue walls and low brick edge. Set roof peak at 14.93 m ODN.",
+  "unknown": "Side entrance positions, boundary depth and rear details estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    770.68,
+    -65.45
+   ],
+   "b": [
+    770.9,
+    -69.51
+   ],
+   "number": "5",
+   "style": "pair",
+   "colour": "blue",
+   "door": 1,
+   "boundary": "brick",
+   "split": 8.392,
+   "eave": 13.56,
+   "ridge": 14.93,
+   "rear": 11.18,
+   "ground": 8.04,
+   "wall": [
+    0,
+    4.037,
+    2.987
+   ]
+  }
+ },
+ "way/810711553": {
+  "title": "6 Thornycroft Avenue",
+  "url": "https://www.rightmove.co.uk/house-prices/details/fcfd5260-cc47-4a8e-bff2-4c7867b58047",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/e249c4fd-eae6-448d-b5b3-c5005a404582",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 4, Thornycroft Avenue, Southampton SO19 9EA",
+  "sha256": "f240dff8f24ac7c80eeff3c8b24c3dee699aebde91bde6c1285513a474084df0",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/7fb03ea32/63588678/7fb03ea3283cbc075741f8e99347b34e_max_296x197.jpg",
+  "scope": "plan",
+  "face": "West",
+  "eye": [
+   761.588,
+   -70.538,
+   8.959
+  ],
+  "target": [
+   771.0,
+   -72.885,
+   11.128
+  ],
+  "fov": 68,
+  "observed": "Narrow front beside No 5 and low full-width rear. Sash and wall borrowed from paired neighbour. EA survey spans 12 samples, median 13.90 m ODN.",
+  "change": "Build 4.82 m surveyed span with pale walls and painted masonry boundary and tall sash. Set roof peak at 14.88 m ODN.",
+  "unknown": "Plot-specific frontage inferred from street comparator. Side entrance positions, boundary depth and rear details estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    770.91,
+    -70.83
+   ],
+   "b": [
+    771.09,
+    -74.94
+   ],
+   "number": "6",
+   "style": "pair",
+   "colour": "pale",
+   "door": -1,
+   "boundary": "wall",
+   "split": 8.392,
+   "eave": 13.48,
+   "ridge": 14.88,
+   "rear": 11.15,
+   "ground": 8.01,
+   "wall": [
+    0,
+    4.085,
+    2.987
+   ]
+  }
+ },
+ "way/810711554": {
+  "title": "7 Thornycroft Avenue",
+  "url": "https://www.rightmove.co.uk/house-prices/details/a545ef09-b481-4e77-b41c-44ea9d760dd9",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/0cb2a3bd-8bd4-4a78-a84e-af7332011675",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 3, Thornycroft Avenue, Southampton SO19 9EA",
+  "sha256": "542fcf2c51508fa7e7c6296dbef530b2087fc9469b7f2afb9384b7946ff3c412",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/65a4b3639/11717480/65a4b3639d765c8b36163995e61bff6a_max_296x197.jpg",
+  "scope": "plan",
+  "face": "West",
+  "eye": [
+   762.011,
+   -80.144,
+   8.909
+  ],
+  "target": [
+   771.18,
+   -76.98,
+   11.108
+  ],
+  "fov": 68,
+  "observed": "Short low return near shared boundary and pitched main ridge. Pair details based on earlier facades. EA survey spans 33 samples, median 14.15 m ODN.",
+  "change": "Build 4.09 m surveyed span with white walls and iron rail at foot of narrow front garden. Set roof peak at 14.91 m ODN.",
+  "unknown": "Plot-specific frontage inferred from street comparator. Side entrance positions, boundary depth and rear details estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    771.09,
+    -74.94
+   ],
+   "b": [
+    771.27,
+    -79.02
+   ],
+   "number": "7",
+   "style": "pair",
+   "colour": "white",
+   "door": 1,
+   "boundary": "rail",
+   "split": 8.392,
+   "eave": 13.51,
+   "ridge": 14.91,
+   "rear": 11.13,
+   "ground": 7.99,
+   "wall": [
+    0,
+    4.055,
+    2.987
+   ]
+  }
+ },
+ "way/810711555": {
+  "title": "8 Thornycroft Avenue",
+  "url": "https://www.rightmove.co.uk/house-prices/details/4ea3613d-5246-42be-8410-a3383bea3331",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/e249c4fd-eae6-448d-b5b3-c5005a404582",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 10, Thornycroft Avenue, Southampton SO19 9EA",
+  "sha256": "ab145bd48ae1c69de721a7ac0e0968d3d06493eedcdbd6a9b12ec02e22df3c15",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/241f2dc46/50077674/241f2dc46149894e386da9279c21af5b_max_296x197.jpg",
+  "scope": "plan",
+  "face": "West",
+  "eye": [
+   761.726,
+   -80.401,
+   8.829
+  ],
+  "target": [
+   771.09,
+   -82.93,
+   11.148
+  ],
+  "fov": 68,
+  "observed": "Narrow left end, twin pitched ridge and long low extension with sparse returns toward rear. EA survey spans 44 samples, median 13.73 m ODN.",
+  "change": "Build 4.14 m surveyed span with white walls and painted masonry boundary and tall sash. Set roof peak at 14.85 m ODN.",
+  "unknown": "Plot-specific frontage inferred from street comparator. Side entrance positions, boundary depth and rear details estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    771.04,
+    -80.88
+   ],
+   "b": [
+    771.14,
+    -84.98
+   ],
+   "number": "8",
+   "style": "pair",
+   "colour": "white",
+   "door": -1,
+   "boundary": "wall",
+   "split": 8.392,
+   "eave": 13.48,
+   "ridge": 14.85,
+   "rear": 11.17,
+   "ground": 8.03,
+   "wall": [
+    0,
+    4.072,
+    2.987
+   ]
+  }
+ },
+ "way/810711556": {
+  "title": "9 Thornycroft Avenue",
+  "url": "https://www.rightmove.co.uk/house-prices/details/a545ef09-b481-4e77-b41c-44ea9d760dd9",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/0cb2a3bd-8bd4-4a78-a84e-af7332011675",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 3, Thornycroft Avenue, Southampton SO19 9EA",
+  "sha256": "542fcf2c51508fa7e7c6296dbef530b2087fc9469b7f2afb9384b7946ff3c412",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/65a4b3639/11717480/65a4b3639d765c8b36163995e61bff6a_max_296x197.jpg",
+  "scope": "plan",
+  "face": "West",
+  "eye": [
+   761.96,
+   -90.004,
+   8.829
+  ],
+  "target": [
+   771.19,
+   -87.02,
+   11.138
+  ],
+  "fov": 68,
+  "observed": "Long low return with measured fall to rear, opening proportions inferred from road. EA survey spans 42 samples, median 13.84 m ODN.",
+  "change": "Build 4.09 m surveyed span with cream walls and iron rail at foot of narrow front garden. Set roof peak at 14.85 m ODN.",
+  "unknown": "Plot-specific frontage inferred from street comparator. Side entrance positions, boundary depth and rear details estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    771.14,
+    -84.98
+   ],
+   "b": [
+    771.24,
+    -89.06
+   ],
+   "number": "9",
+   "style": "pair",
+   "colour": "cream",
+   "door": 1,
+   "boundary": "rail",
+   "split": 8.392,
+   "eave": 13.47,
+   "ridge": 14.85,
+   "rear": 11.16,
+   "ground": 8.02,
+   "wall": [
+    0,
+    4.052,
+    2.987
+   ]
+  }
+ },
+ "way/810711557": {
+  "title": "10 Thornycroft Avenue",
+  "url": "https://www.rightmove.co.uk/house-prices/details/4ea3613d-5246-42be-8410-a3383bea3331",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/e249c4fd-eae6-448d-b5b3-c5005a404582",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 10, Thornycroft Avenue, Southampton SO19 9EA",
+  "sha256": "ab145bd48ae1c69de721a7ac0e0968d3d06493eedcdbd6a9b12ec02e22df3c15",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/241f2dc46/50077674/241f2dc46149894e386da9279c21af5b_max_296x197.jpg",
+  "scope": "direct",
+  "face": "West",
+  "eye": [
+   762.306,
+   -88.585,
+   8.909
+  ],
+  "target": [
+   771.2,
+   -92.455,
+   11.138
+  ],
+  "fov": 68,
+  "observed": "White left side with black fascia, window eyebrows and dark plinth. A black cap on low white boundary, side gate and paved approach. EA returns to grade over the back of the plan, so the last section is a pad. EA survey spans 40 samples, median 13.71 m ODN.",
+  "change": "Build 4.11 m surveyed span with white walls and black cills, eyebrows and wall cap. Set roof peak at 14.69 m ODN.",
+  "unknown": "Side entrance positions, boundary depth and rear details estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    771.45,
+    -90.42
+   ],
+   "b": [
+    770.95,
+    -94.49
+   ],
+   "number": "10",
+   "style": "pair",
+   "colour": "white",
+   "door": -1,
+   "boundary": "black",
+   "split": 8.392,
+   "eave": 13.41,
+   "ridge": 14.69,
+   "rear": 11.16,
+   "ground": 8.02,
+   "wall": [
+    0,
+    4.072,
+    2.987
+   ]
+  }
+ },
+ "way/810711558": {
+  "title": "11 Thornycroft Avenue",
+  "url": "https://www.rightmove.co.uk/house-prices/details/4ea3613d-5246-42be-8410-a3383bea3331",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/e249c4fd-eae6-448d-b5b3-c5005a404582",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 10, Thornycroft Avenue, Southampton SO19 9EA",
+  "sha256": "ab145bd48ae1c69de721a7ac0e0968d3d06493eedcdbd6a9b12ec02e22df3c15",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/241f2dc46/50077674/241f2dc46149894e386da9279c21af5b_max_296x197.jpg",
+  "scope": "direct",
+  "face": "West",
+  "eye": [
+   761.132,
+   -98.112,
+   8.899
+  ],
+  "target": [
+   770.7,
+   -96.515,
+   11.148
+  ],
+  "fov": 68,
+  "observed": "Cream right side in No 10 view. Black sash trims, dark downpipe at seam, pots above wall. Upper and lower faces partly cropped. EA returns to grade over the back of the plan, so the last section is a pad. EA survey spans 40 samples, median 14.02 m ODN.",
+  "change": "Build 4.09 m surveyed span with cream walls and black cills, eyebrows and wall cap. Set roof peak at 14.85 m ODN.",
+  "unknown": "Oblique or partial view of adjacent property, unseen parts estimated. Side entrance positions, boundary depth and rear details estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    770.95,
+    -94.49
+   ],
+   "b": [
+    770.45,
+    -98.54
+   ],
+   "number": "11",
+   "style": "pair",
+   "colour": "cream",
+   "door": 1,
+   "boundary": "black",
+   "split": 8.392,
+   "eave": 13.61,
+   "ridge": 14.85,
+   "rear": 11.17,
+   "ground": 8.03,
+   "wall": [
+    0,
+    4.052,
+    2.987
+   ]
+  }
+ }
+}

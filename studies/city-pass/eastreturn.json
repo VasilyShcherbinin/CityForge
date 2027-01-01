@@ -1,0 +1,140 @@
+{
+ "way/1482370310": {
+  "title": "East Street, west corner opposite 77",
+  "url": "https://www.flickr.com/photos/190477311@N05/54638784405/",
+  "secondary": "https://live.staticflickr.com/65535/54634249030_e52e3e1655_b.jpg",
+  "image_url": "https://live.staticflickr.com/65535/54638784405_57b831edda_b.jpg",
+  "photo_sha256": "459e1fb5d5b26e773963c8d5ff22e41d7e0cc849a394ad9bca9640502aee776a",
+  "credit": "Bournemouth Andy, East Street and the demolition of Debenhams, 17 June 2025, Flickr. Reference only. No imagery redistributed.",
+  "era": "Bournemouth Andy, June 2025 demolition sequence. Confirmed against EA last returns from 7 May 2024.",
+  "scope": "direct",
+  "observed": "The right foreground of 54638784405 shows the westmost street bay, yellow-grey stock brick, soldier arches, dark windows with narrow wings and a low side transom, and the site hoarding abutting the corner. In 54634249030 the same block has a blank brick west flank. The cream rear has a black downpipe, projecting dish and a narrow window by a wider pair. Geograph 1308810 shows the older shell before the new frames.",
+  "change": "Replace generic windows with asymmetric framing, mortar heads and sill edges. Step down from the street wing to its single-storey link. Its 27.37 square metres between the original parcels contain 132 EA returns, with 95 inset 0.35 m and a 7.17 m ODN median. Link bottom and upper roofs remain separate from fixed samples.",
+  "unknown": "Only the left end of the south face is visible directly. Second bay and roof edge are inferred. The link has a surveyed roof and the enclosed base is inferred. The changing building site and temporary hoardings west of this block are omitted.",
+  "face": "south-west",
+  "eye": [
+   -620.76,
+   696.81,
+   5.549
+  ],
+  "target": [
+   -616.43,
+   705.4,
+   8.32
+  ],
+  "fov": 89,
+  "design": {
+   "number": "C3019",
+   "style": "corner",
+   "a": [
+    -619.83,
+    705.68
+   ],
+   "b": [
+    -612.25,
+    705.11
+   ],
+   "ground": 3.55
+  },
+  "additional_solid_rings": [
+   [
+    [
+     -619.27,
+     712.99
+    ],
+    [
+     -611.7,
+     712.43
+    ],
+    [
+     -611.43,
+     716.07
+    ],
+    [
+     -618.96,
+     716.56
+    ],
+    [
+     -619.27,
+     712.99
+    ]
+   ]
+  ]
+ },
+ "way/1482370311": {
+  "title": "East Street eastern wing, west of Capital House",
+  "url": "https://www.flickr.com/photos/190477311@N05/54634249030/",
+  "secondary": "https://www.geograph.org.uk/photo/1308810",
+  "image_url": "https://live.staticflickr.com/65535/54634249030_e52e3e1655_b.jpg",
+  "photo_sha256": "11b6c9d40c6928e3bc83269b1712db08785580dfd72e9fae04739a49e45b8ab4",
+  "credit": "Bournemouth Andy, East Street and the demolition of Debenhams, 17 June 2025, Flickr. Reference only. No imagery redistributed.",
+  "era": "Bournemouth Andy, June 2025 demolition sequence. Confirmed against EA last returns from 7 May 2024.",
+  "scope": "direct",
+  "observed": "The rear view across the Debenhams site places the light return against Capital House to its east and the shops south across the street. The third level drops to two at the back. A single broad dark high window, a narrow light on the return, flues and a drain head are visible beyond the lower roof. The historic approach from the west is recorded at Geograph 1308810.",
+  "change": "Resolve the 12.8 m stepped high wing and 10.02 m lower range separately. Add dark fascia, drainpipes, roof terminals and irregular lights to the rear, brick and casement framing toward East Street, and a recessed door treatment.",
+  "unknown": "The 2025 hoarding obscures most of the lower level. South entrance, eastern side and partly screened windows extrapolate from the exposed upper bays and the adjoining street block. No tenancy assumed.",
+  "face": "north",
+  "eye": [
+   -606.25,
+   744.21,
+   5.58
+  ],
+  "target": [
+   -608.57,
+   723.62,
+   8.183
+  ],
+  "fov": 48,
+  "design": {
+   "number": "C3045",
+   "style": "east",
+   "a": [
+    -612.25,
+    705.11
+   ],
+   "b": [
+    -604.03,
+    704.49
+   ],
+   "ground": 3.51
+  }
+ },
+ "way/1482370309": {
+  "title": "St Georges Street lower rear range",
+  "url": "https://www.flickr.com/photos/190477311@N05/54634249030/",
+  "secondary": "https://live.staticflickr.com/65535/54638784405_57b831edda_b.jpg",
+  "image_url": "https://live.staticflickr.com/65535/54634249030_e52e3e1655_b.jpg",
+  "photo_sha256": "11b6c9d40c6928e3bc83269b1712db08785580dfd72e9fae04739a49e45b8ab4",
+  "credit": "Bournemouth Andy, East Street and the demolition of Debenhams, 17 June 2025, Flickr. Reference only. No imagery redistributed.",
+  "era": "Bournemouth Andy, June 2025 demolition sequence. Confirmed against EA last returns from 7 May 2024.",
+  "scope": "direct",
+  "observed": "The foreground return to the left of the old store wall in the demolition photograph has a broad black-framed three-light window, narrower square light, dark coping, a thin drainpipe and a bare rendered wall against the brick boundary. The separate west flank of the taller block rises behind it.",
+  "change": "Fit the 10.08 m ODN roof on the north parcel only. Restore the broad high three-light window with unequal panes, short light, fascia, return wall and rainwater details, keeping the taller stepped parcels independent.",
+  "unknown": "Ground floor and short west return are largely masked by the hoarding. Their door and lower glazing remain estimates. The outer old-store boundary was changing during demolition and is excluded.",
+  "face": "north-west",
+  "eye": [
+   -621.64,
+   739.78,
+   5.891
+  ],
+  "target": [
+   -614.71,
+   723.95,
+   7.82
+  ],
+  "fov": 58,
+  "design": {
+   "number": "C3062",
+   "style": "lower",
+   "a": [
+    -610.92,
+    723.71
+   ],
+   "b": [
+    -618.45,
+    724.22
+   ],
+   "ground": 3.57
+  }
+ }
+}

@@ -1,11 +1,13 @@
 """Contract between the offline viewer and Cycles material selectors."""
 
+import hashlib
 import json
 import shutil
 import subprocess
 from pathlib import Path
 
 import pytest
+from PIL import Image
 
 DEMO = Path("demo/ocean-village")
 
@@ -43,6 +45,13 @@ for(const name of ['District_Masonry','Town_Walls','District_Roads','Glass','Wal
   const originalColor=color.slice(), indices=g.index.array.slice();
   const sky=new T.CubeTexture();
   const mat=mod.exports.finish(mesh,sky);
+  assert.ok(mat.isMeshStandardMaterial);
+  const shader={uniforms:{},...T.ShaderLib.standard};
+  mat.onBeforeCompile(shader);
+  const map=shader.uniforms.cityTiles.value;
+  assert.ok(map.isDataArrayTexture && map.generateMipmaps);
+  assert.equal(map.wrapS,T.RepeatWrapping);
+  assert.equal(map.wrapT,T.RepeatWrapping);
   const attr=g.getAttribute('siteFinish');
   assert.equal(attr.array.BYTES_PER_ELEMENT,1);
   assert.ok(attr.getX(0)>0);
@@ -56,3 +65,33 @@ for(const name of ['District_Masonry','Town_Walls','District_Roads','Glass','Wal
         cwd=DEMO,
         check=True,
     )
+
+
+def test_three_texture_pack(tmp_path):
+    if not shutil.which("node") or not (DEMO.parent / "node_modules/three").exists():
+        pytest.skip("Optional viewer dependencies missing")
+    cmd = ["node", str(DEMO / "export-textures.mjs"), str(tmp_path)]
+    subprocess.run(cmd, check=True)
+    index = tmp_path / "textures.json"
+    first = index.read_bytes()
+    materials = json.loads(first)
+    assert {"brick", "buff", "tile", "ashlar", "stone", "asphalt", "ground"} <= set(
+        materials
+    )
+    assert materials["brick"]["repeat_m"] == [1.8, 1.2]
+    for maps in materials.values():
+        for key in ("modulation", "normal", "roughness"):
+            record = maps[key]
+            path = tmp_path / record["file"]
+            assert hashlib.sha256(path.read_bytes()).hexdigest() == record["sha256"]
+            with Image.open(path) as image:
+                assert image.size == (512, 512)
+                assert image.mode == ("RGB" if key == "normal" else "L")
+                assert (
+                    image.getchannel(0).getextrema()[0]
+                    < image.getchannel(0).getextrema()[1]
+                )
+                if key == "normal":
+                    assert image.getchannel("B").getextrema()[0] >= 127
+    subprocess.run(cmd, check=True)
+    assert first == index.read_bytes()

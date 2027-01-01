@@ -1,0 +1,714 @@
+{
+ "way/185765708": {
+  "title": "Radcliffe Road bend, site 65708",
+  "plot": "65708",
+  "style": "end",
+  "label": "-",
+  "unit": "End",
+  "door": "left",
+  "finish": [
+   "dark",
+   "white",
+   "dark"
+  ],
+  "tiles": "slate",
+  "type": "end",
+  "anchor": "G3616502",
+  "scope": "plan",
+  "observed": "Measured roof and plan. Appearance inferred from south-facing street photograph in Northam. Confirm individual features before promotion.",
+  "url": "https://www.geograph.org.uk/photo/3616502",
+  "secondary": "https://www.openstreetmap.org/way/185765708",
+  "photo_sha256": "88e57023676d848be3495f565feb51f3bed1e8cdfdf2d552213767a04ca28aa7",
+  "image_url": "https://s0.geograph.org.uk/geophotos/03/61/65/3616502_19c78d63.jpg",
+  "era": "22 August 2013",
+  "author": "Peter Facey, Geograph",
+  "face": "Radcliffe Road",
+  "unknown": "Exact render, rear returns, service doors, boundary infill and latest work unresolved. Confirm individual location against numbered doorway and street bend.",
+  "rights": "Reference only. No photograph redistributed.",
+  "eye": [
+   -36.011,
+   1550.165,
+   5.235
+  ],
+  "target": [
+   -45.95,
+   1545.936,
+   7.194
+  ],
+  "fov": 65,
+  "change": "Restore measured 7.73 m facade, street-facing openings and individually aligned roof."
+ },
+ "way/185765712": {
+  "title": "17 Radcliffe Road",
+  "plot": "65712",
+  "style": "brickrow",
+  "label": "-",
+  "unit": "17",
+  "door": "left",
+  "finish": [
+   "red",
+   "white",
+   "dark"
+  ],
+  "tiles": "slate",
+  "type": "brickrow",
+  "anchor": "G3616502",
+  "scope": "plan",
+  "observed": "Measured roof and plan. Appearance inferred from south-facing street photograph in Northam. Confirm individual features before promotion.",
+  "url": "https://www.geograph.org.uk/photo/3616502",
+  "secondary": "https://www.openstreetmap.org/way/185765712",
+  "photo_sha256": "88e57023676d848be3495f565feb51f3bed1e8cdfdf2d552213767a04ca28aa7",
+  "image_url": "https://s0.geograph.org.uk/geophotos/03/61/65/3616502_19c78d63.jpg",
+  "era": "22 August 2013",
+  "author": "Peter Facey, Geograph",
+  "face": "Radcliffe Road",
+  "unknown": "Exact render, rear returns, service doors, boundary infill and latest work unresolved. Confirm individual location against numbered doorway and street bend.",
+  "rights": "Reference only. No photograph redistributed.",
+  "eye": [
+   -37.725,
+   1557.262,
+   5.252
+  ],
+  "target": [
+   -47.62,
+   1552.929,
+   7.134
+  ],
+  "fov": 65,
+  "change": "Restore measured 4.71 m facade, street-facing openings and individually aligned roof."
+ },
+ "way/185765716": {
+  "title": "19 Radcliffe Road",
+  "plot": "65716",
+  "style": "brickrow",
+  "label": "-",
+  "unit": "19",
+  "door": "right",
+  "finish": [
+   "red",
+   "white",
+   "dark"
+  ],
+  "tiles": "slate",
+  "type": "brickrow",
+  "anchor": "G3616502",
+  "scope": "plan",
+  "observed": "Measured roof and plan. Appearance inferred from south-facing street photograph in Northam. Confirm individual features before promotion.",
+  "url": "https://www.geograph.org.uk/photo/3616502",
+  "secondary": "https://www.openstreetmap.org/way/185765716",
+  "photo_sha256": "88e57023676d848be3495f565feb51f3bed1e8cdfdf2d552213767a04ca28aa7",
+  "image_url": "https://s0.geograph.org.uk/geophotos/03/61/65/3616502_19c78d63.jpg",
+  "era": "22 August 2013",
+  "author": "Peter Facey, Geograph",
+  "face": "Radcliffe Road",
+  "unknown": "Exact render, rear returns, service doors, boundary infill and latest work unresolved. Confirm individual location against numbered doorway and street bend.",
+  "rights": "Reference only. No photograph redistributed.",
+  "eye": [
+   -39.115,
+   1561.614,
+   5.303
+  ],
+  "target": [
+   -49.01,
+   1557.281,
+   7.074
+  ],
+  "fov": 65,
+  "change": "Restore measured 4.43 m facade, street-facing openings and individually aligned roof."
+ },
+ "way/185765710": {
+  "title": "21 Radcliffe Road",
+  "plot": "65710",
+  "style": "brickrow",
+  "label": "-",
+  "unit": "21",
+  "door": "left",
+  "finish": [
+   "red",
+   "white",
+   "dark"
+  ],
+  "tiles": "slate",
+  "type": "brickrow",
+  "anchor": "G3616502",
+  "scope": "plan",
+  "observed": "Measured roof and plan. Appearance inferred from south-facing street photograph in Northam. Confirm individual features before promotion.",
+  "url": "https://www.geograph.org.uk/photo/3616502",
+  "secondary": "https://www.openstreetmap.org/way/185765710",
+  "photo_sha256": "88e57023676d848be3495f565feb51f3bed1e8cdfdf2d552213767a04ca28aa7",
+  "image_url": "https://s0.geograph.org.uk/geophotos/03/61/65/3616502_19c78d63.jpg",
+  "era": "22 August 2013",
+  "author": "Peter Facey, Geograph",
+  "face": "Radcliffe Road",
+  "unknown": "Exact render, rear returns, service doors, boundary infill and latest work unresolved. Confirm individual location against numbered doorway and street bend.",
+  "rights": "Reference only. No photograph redistributed.",
+  "eye": [
+   -41.006,
+   1565.849,
+   5.322
+  ],
+  "target": [
+   -50.897,
+   1561.508,
+   7.064
+  ],
+  "fov": 65,
+  "change": "Restore measured 4.77 m facade, street-facing openings and individually aligned roof."
+ },
+ "way/185765714": {
+  "title": "23 Radcliffe Road",
+  "plot": "65714",
+  "style": "brickrow",
+  "label": "-",
+  "unit": "23",
+  "door": "right",
+  "finish": [
+   "red",
+   "white",
+   "dark"
+  ],
+  "tiles": "slate",
+  "type": "brickrow",
+  "anchor": "auc15",
+  "scope": "plan",
+  "observed": "Measured roof and plan. Appearance inferred from south-facing street photograph in Northam. Confirm individual features before promotion.",
+  "url": "https://www.auctioniq.co.uk/listing/389518",
+  "secondary": "https://www.openstreetmap.org/way/185765714",
+  "photo_sha256": "a4e8a1830ba784fc0037ac040dc3d58b299efa924acfcc4685e996b757012aa1",
+  "image_url": "https://images-prd.bidx1.com/external/fc4cebb6-cdf3-4c68-b712-7f6f1c426650_primary.jpg",
+  "era": "Archive auction",
+  "author": "BidX1 via AuctionIQ",
+  "face": "Radcliffe Road",
+  "unknown": "Exact render, rear returns, service doors, boundary infill and latest work unresolved. Confirm individual location against numbered doorway and street bend.",
+  "rights": "Reference only. No photograph redistributed.",
+  "other_url": "https://propertyauctions.io/listings/f9fc0676bf11c95b2acef1151b629abf",
+  "floorplan": "https://images-prd.bidx1.com/external/634962ed-b23d-4207-b122-8a9c02740f7d_primary.jpg",
+  "eye": [
+   -42.418,
+   1570.303,
+   5.346
+  ],
+  "target": [
+   -52.315,
+   1565.975,
+   7.044
+  ],
+  "fov": 65,
+  "change": "Restore measured 4.61 m facade, street-facing openings and individually aligned roof."
+ },
+ "way/185765717": {
+  "title": "25 Radcliffe Road",
+  "plot": "65717",
+  "style": "brickrow",
+  "label": "-",
+  "unit": "25",
+  "door": "right",
+  "finish": [
+   "red",
+   "white",
+   "dark"
+  ],
+  "tiles": "slate",
+  "type": "brickrow",
+  "anchor": "auc15",
+  "scope": "direct",
+  "observed": "Immediately left of 27. Tall white casements, hipped canted projection and right entrance under long hood. Paired entrance gates and low brick wall.",
+  "url": "https://www.auctioniq.co.uk/listing/389518",
+  "secondary": "https://www.openstreetmap.org/way/185765717",
+  "photo_sha256": "a4e8a1830ba784fc0037ac040dc3d58b299efa924acfcc4685e996b757012aa1",
+  "image_url": "https://images-prd.bidx1.com/external/fc4cebb6-cdf3-4c68-b712-7f6f1c426650_primary.jpg",
+  "era": "Archive auction",
+  "author": "BidX1 via AuctionIQ",
+  "face": "Radcliffe Road",
+  "unknown": "Exact render, rear returns, service doors, boundary infill and latest work unresolved. Confirm individual location against numbered doorway and street bend.",
+  "rights": "Reference only. No photograph redistributed.",
+  "other_url": "https://propertyauctions.io/listings/f9fc0676bf11c95b2acef1151b629abf",
+  "floorplan": "https://images-prd.bidx1.com/external/634962ed-b23d-4207-b122-8a9c02740f7d_primary.jpg",
+  "eye": [
+   -43.798,
+   1574.45,
+   5.375
+  ],
+  "target": [
+   -53.695,
+   1570.122,
+   7.034
+  ],
+  "fov": 65,
+  "change": "Restore measured 4.13 m facade, street-facing openings and individually aligned roof."
+ },
+ "way/185765706": {
+  "title": "27 Radcliffe Road",
+  "plot": "65706",
+  "style": "brickrow",
+  "label": "-",
+  "unit": "27",
+  "door": "left",
+  "finish": [
+   "red",
+   "white",
+   "dark"
+  ],
+  "tiles": "slate",
+  "type": "brickrow",
+  "anchor": "auc15",
+  "scope": "direct",
+  "observed": "Intermediate bay next to 29. Paired arches under continuous tiled canopy, pale upper casements, red wall and refuse bins. Front partly masked by tree.",
+  "url": "https://www.auctioniq.co.uk/listing/389518",
+  "secondary": "https://www.openstreetmap.org/way/185765706",
+  "photo_sha256": "a4e8a1830ba784fc0037ac040dc3d58b299efa924acfcc4685e996b757012aa1",
+  "image_url": "https://images-prd.bidx1.com/external/fc4cebb6-cdf3-4c68-b712-7f6f1c426650_primary.jpg",
+  "era": "Archive auction",
+  "author": "BidX1 via AuctionIQ",
+  "face": "Radcliffe Road",
+  "unknown": "Exact render, rear returns, service doors, boundary infill and latest work unresolved. Confirm individual location against numbered doorway and street bend.",
+  "rights": "Reference only. No photograph redistributed.",
+  "other_url": "https://propertyauctions.io/listings/f9fc0676bf11c95b2acef1151b629abf",
+  "floorplan": "https://images-prd.bidx1.com/external/634962ed-b23d-4207-b122-8a9c02740f7d_primary.jpg",
+  "eye": [
+   -45.57,
+   1578.363,
+   5.373
+  ],
+  "target": [
+   -55.463,
+   1574.026,
+   7.044
+  ],
+  "fov": 65,
+  "change": "Restore measured 4.38 m facade, street-facing openings and individually aligned roof."
+ },
+ "way/185765711": {
+  "title": "29 Radcliffe Road",
+  "plot": "65711",
+  "style": "bend",
+  "label": "-",
+  "unit": "29",
+  "door": "right",
+  "finish": [
+   "red",
+   "white",
+   "green"
+  ],
+  "tiles": "slate",
+  "type": "bend",
+  "anchor": "auc15",
+  "scope": "direct",
+  "observed": "Number 29 legible on dark right door. White canted bay, continuous low hipped eaves over arch with post and bracket. Paved garden with red wall and tree in road planter. Auction plan confirms taper towards road.",
+  "url": "https://www.auctioniq.co.uk/listing/389518",
+  "secondary": "https://www.openstreetmap.org/way/185765711",
+  "photo_sha256": "a4e8a1830ba784fc0037ac040dc3d58b299efa924acfcc4685e996b757012aa1",
+  "image_url": "https://images-prd.bidx1.com/external/fc4cebb6-cdf3-4c68-b712-7f6f1c426650_primary.jpg",
+  "era": "Archive auction",
+  "author": "BidX1 via AuctionIQ",
+  "face": "Radcliffe Road",
+  "unknown": "Exact render, rear returns, service doors, boundary infill and latest work unresolved. Confirm individual location against numbered doorway and street bend.",
+  "rights": "Reference only. No photograph redistributed.",
+  "other_url": "https://propertyauctions.io/listings/f9fc0676bf11c95b2acef1151b629abf",
+  "floorplan": "https://images-prd.bidx1.com/external/634962ed-b23d-4207-b122-8a9c02740f7d_primary.jpg",
+  "eye": [
+   -46.176,
+   1582.93,
+   5.372
+  ],
+  "target": [
+   -56.069,
+   1578.593,
+   7.084
+  ],
+  "fov": 65,
+  "change": "Restore measured 4.70 m facade, street-facing openings and individually aligned roof."
+ },
+ "way/185765715": {
+  "title": "31 Radcliffe Road",
+  "plot": "65715",
+  "style": "bay",
+  "label": "-",
+  "unit": "31",
+  "door": "left",
+  "finish": [
+   "red",
+   "white",
+   "dark"
+  ],
+  "tiles": "slate",
+  "type": "bay",
+  "anchor": "auc15",
+  "scope": "direct",
+  "observed": "Immediate right neighbour. White lower storey, arched light entry and projecting bay with tile cap. Distinct double sash in pale surround above. Low red garden wall.",
+  "url": "https://www.auctioniq.co.uk/listing/389518",
+  "secondary": "https://www.openstreetmap.org/way/185765715",
+  "photo_sha256": "a4e8a1830ba784fc0037ac040dc3d58b299efa924acfcc4685e996b757012aa1",
+  "image_url": "https://images-prd.bidx1.com/external/fc4cebb6-cdf3-4c68-b712-7f6f1c426650_primary.jpg",
+  "era": "Archive auction",
+  "author": "BidX1 via AuctionIQ",
+  "face": "Radcliffe Road",
+  "unknown": "Exact render, rear returns, service doors, boundary infill and latest work unresolved. Confirm individual location against numbered doorway and street bend.",
+  "rights": "Reference only. No photograph redistributed.",
+  "other_url": "https://propertyauctions.io/listings/f9fc0676bf11c95b2acef1151b629abf",
+  "floorplan": "https://images-prd.bidx1.com/external/634962ed-b23d-4207-b122-8a9c02740f7d_primary.jpg",
+  "eye": [
+   -46.102,
+   1584.409,
+   5.377
+  ],
+  "target": [
+   -56.821,
+   1583.075,
+   7.204
+  ],
+  "fov": 65,
+  "change": "Restore measured 4.49 m facade, street-facing openings and individually aligned roof."
+ },
+ "way/185765700": {
+  "title": "33 Radcliffe Road",
+  "plot": "65700",
+  "style": "bay",
+  "label": "-",
+  "unit": "33",
+  "door": "right",
+  "finish": [
+   "red",
+   "white",
+   "dark"
+  ],
+  "tiles": "slate",
+  "type": "bay",
+  "anchor": "G3616502",
+  "scope": "plan",
+  "observed": "Measured roof and plan. Appearance inferred from south-facing street photograph in Northam. Confirm individual features before promotion.",
+  "url": "https://www.geograph.org.uk/photo/3616502",
+  "secondary": "https://www.openstreetmap.org/way/185765700",
+  "photo_sha256": "88e57023676d848be3495f565feb51f3bed1e8cdfdf2d552213767a04ca28aa7",
+  "image_url": "https://s0.geograph.org.uk/geophotos/03/61/65/3616502_19c78d63.jpg",
+  "era": "22 August 2013",
+  "author": "Peter Facey, Geograph",
+  "face": "Radcliffe Road",
+  "unknown": "Exact render, rear returns, service doors, boundary infill and latest work unresolved. Confirm individual location against numbered doorway and street bend.",
+  "rights": "Reference only. No photograph redistributed.",
+  "eye": [
+   -46.571,
+   1588.695,
+   5.376
+  ],
+  "target": [
+   -57.333,
+   1587.765,
+   7.324
+  ],
+  "fov": 65,
+  "change": "Restore measured 4.91 m facade, street-facing openings and individually aligned roof."
+ },
+ "way/185765705": {
+  "title": "35 Radcliffe Road",
+  "plot": "65705",
+  "style": "bay",
+  "label": "-",
+  "unit": "35",
+  "door": "left",
+  "finish": [
+   "red",
+   "white",
+   "dark"
+  ],
+  "tiles": "slate",
+  "type": "bay",
+  "anchor": "G3616502",
+  "scope": "plan",
+  "observed": "Measured roof and plan. Appearance inferred from south-facing street photograph in Northam. Confirm individual features before promotion.",
+  "url": "https://www.geograph.org.uk/photo/3616502",
+  "secondary": "https://www.openstreetmap.org/way/185765705",
+  "photo_sha256": "88e57023676d848be3495f565feb51f3bed1e8cdfdf2d552213767a04ca28aa7",
+  "image_url": "https://s0.geograph.org.uk/geophotos/03/61/65/3616502_19c78d63.jpg",
+  "era": "22 August 2013",
+  "author": "Peter Facey, Geograph",
+  "face": "Radcliffe Road",
+  "unknown": "Exact render, rear returns, service doors, boundary infill and latest work unresolved. Confirm individual location against numbered doorway and street bend.",
+  "rights": "Reference only. No photograph redistributed.",
+  "eye": [
+   -46.364,
+   1590.072,
+   5.38
+  ],
+  "target": [
+   -57.063,
+   1592.443,
+   7.344
+  ],
+  "fov": 65,
+  "change": "Restore measured 4.45 m facade, street-facing openings and individually aligned roof."
+ },
+ "way/1508655795": {
+  "title": "Radcliffe Road bend, site 55795",
+  "plot": "55795",
+  "style": "infill",
+  "label": "-",
+  "unit": "South",
+  "door": "right",
+  "finish": [
+   "red",
+   "white",
+   "dark"
+  ],
+  "tiles": "slate",
+  "type": "infill",
+  "anchor": "G3616502",
+  "scope": "plan",
+  "observed": "Measured roof and plan. Appearance inferred from south-facing street photograph in Northam. Confirm individual features before promotion.",
+  "url": "https://www.geograph.org.uk/photo/3616502",
+  "secondary": "https://www.openstreetmap.org/way/1508655795",
+  "photo_sha256": "88e57023676d848be3495f565feb51f3bed1e8cdfdf2d552213767a04ca28aa7",
+  "image_url": "https://s0.geograph.org.uk/geophotos/03/61/65/3616502_19c78d63.jpg",
+  "era": "22 August 2013",
+  "author": "Peter Facey, Geograph",
+  "face": "Radcliffe Road",
+  "unknown": "Exact render, rear returns, service doors, boundary infill and latest work unresolved. Confirm individual location against numbered doorway and street bend.",
+  "rights": "Reference only. No photograph redistributed.",
+  "eye": [
+   -43.368,
+   1553.485,
+   5.231
+  ],
+  "target": [
+   -34.695,
+   1559.924,
+   7.024
+  ],
+  "fov": 65,
+  "change": "Restore measured 6.51 m facade, street-facing openings and individually aligned roof."
+ },
+ "way/185765681": {
+  "title": "Radcliffe Road bend, site 65681",
+  "plot": "65681",
+  "style": "infill",
+  "label": "-",
+  "unit": "South2",
+  "door": "left",
+  "finish": [
+   "red",
+   "white",
+   "dark"
+  ],
+  "tiles": "slate",
+  "type": "infill",
+  "anchor": "G3616502",
+  "scope": "plan",
+  "observed": "Measured roof and plan. Appearance inferred from south-facing street photograph in Northam. Confirm individual features before promotion.",
+  "url": "https://www.geograph.org.uk/photo/3616502",
+  "secondary": "https://www.openstreetmap.org/way/185765681",
+  "photo_sha256": "88e57023676d848be3495f565feb51f3bed1e8cdfdf2d552213767a04ca28aa7",
+  "image_url": "https://s0.geograph.org.uk/geophotos/03/61/65/3616502_19c78d63.jpg",
+  "era": "22 August 2013",
+  "author": "Peter Facey, Geograph",
+  "face": "Radcliffe Road",
+  "unknown": "Exact render, rear returns, service doors, boundary infill and latest work unresolved. Confirm individual location against numbered doorway and street bend.",
+  "rights": "Reference only. No photograph redistributed.",
+  "eye": [
+   -46.466,
+   1559.86,
+   5.214
+  ],
+  "target": [
+   -37.197,
+   1565.407,
+   7.034
+  ],
+  "fov": 65,
+  "change": "Restore measured 5.50 m facade, street-facing openings and individually aligned roof."
+ },
+ "way/1508655796": {
+  "title": "Radcliffe Road bend, site 55796",
+  "plot": "55796",
+  "style": "infill",
+  "label": "-",
+  "unit": "South3",
+  "door": "right",
+  "finish": [
+   "red",
+   "white",
+   "dark"
+  ],
+  "tiles": "slate",
+  "type": "infill",
+  "anchor": "G3616502",
+  "scope": "plan",
+  "observed": "Measured roof and plan. Appearance inferred from south-facing street photograph in Northam. Confirm individual features before promotion.",
+  "url": "https://www.geograph.org.uk/photo/3616502",
+  "secondary": "https://www.openstreetmap.org/way/1508655796",
+  "photo_sha256": "88e57023676d848be3495f565feb51f3bed1e8cdfdf2d552213767a04ca28aa7",
+  "image_url": "https://s0.geograph.org.uk/geophotos/03/61/65/3616502_19c78d63.jpg",
+  "era": "22 August 2013",
+  "author": "Peter Facey, Geograph",
+  "face": "Radcliffe Road",
+  "unknown": "Exact render, rear returns, service doors, boundary infill and latest work unresolved. Confirm individual location against numbered doorway and street bend.",
+  "rights": "Reference only. No photograph redistributed.",
+  "eye": [
+   -48.492,
+   1565.913,
+   5.259
+  ],
+  "target": [
+   -38.707,
+   1570.49,
+   7.074
+  ],
+  "fov": 65,
+  "change": "Restore measured 5.01 m facade, street-facing openings and individually aligned roof."
+ },
+ "way/1508655797": {
+  "title": "Radcliffe Road bend, site 55797",
+  "plot": "55797",
+  "style": "infill",
+  "label": "-",
+  "unit": "North",
+  "door": "left",
+  "finish": [
+   "red",
+   "white",
+   "dark"
+  ],
+  "tiles": "slate",
+  "type": "infill",
+  "anchor": "G3616502",
+  "scope": "plan",
+  "observed": "Measured roof and plan. Appearance inferred from south-facing street photograph in Northam. Confirm individual features before promotion.",
+  "url": "https://www.geograph.org.uk/photo/3616502",
+  "secondary": "https://www.openstreetmap.org/way/1508655797",
+  "photo_sha256": "88e57023676d848be3495f565feb51f3bed1e8cdfdf2d552213767a04ca28aa7",
+  "image_url": "https://s0.geograph.org.uk/geophotos/03/61/65/3616502_19c78d63.jpg",
+  "era": "22 August 2013",
+  "author": "Peter Facey, Geograph",
+  "face": "Radcliffe Road",
+  "unknown": "Exact render, rear returns, service doors, boundary infill and latest work unresolved. Confirm individual location against numbered doorway and street bend.",
+  "rights": "Reference only. No photograph redistributed.",
+  "eye": [
+   -50.797,
+   1573.438,
+   5.293
+  ],
+  "target": [
+   -40.313,
+   1576.042,
+   7.124
+  ],
+  "fov": 65,
+  "change": "Restore measured 6.46 m facade, street-facing openings and individually aligned roof."
+ },
+ "way/185765685": {
+  "title": "6 Radcliffe Road",
+  "plot": "65685",
+  "style": "bay",
+  "label": "-",
+  "unit": "6",
+  "door": "left",
+  "finish": [
+   "red",
+   "white",
+   "dark"
+  ],
+  "tiles": "slate",
+  "type": "bay",
+  "anchor": "G3616502",
+  "scope": "direct",
+  "observed": "End of eastern group before gap. Brick frontage, dark canopy over canted white ground bay, single sash above. Street trees, bins and paving.",
+  "url": "https://www.geograph.org.uk/photo/3616502",
+  "secondary": "https://www.openstreetmap.org/way/185765685",
+  "photo_sha256": "88e57023676d848be3495f565feb51f3bed1e8cdfdf2d552213767a04ca28aa7",
+  "image_url": "https://s0.geograph.org.uk/geophotos/03/61/65/3616502_19c78d63.jpg",
+  "era": "22 August 2013",
+  "author": "Peter Facey, Geograph",
+  "face": "Radcliffe Road",
+  "unknown": "Exact render, rear returns, service doors, boundary infill and latest work unresolved. Confirm individual location against numbered doorway and street bend.",
+  "rights": "Reference only. No photograph redistributed.",
+  "eye": [
+   -52.743,
+   1590.215,
+   5.376
+  ],
+  "target": [
+   -42.341,
+   1586.767,
+   7.124
+  ],
+  "fov": 65,
+  "change": "Restore measured 5.81 m facade, street-facing openings and individually aligned roof."
+ },
+ "way/185765696": {
+  "title": "8 Radcliffe Road",
+  "plot": "65696",
+  "style": "bay",
+  "label": "-",
+  "unit": "8",
+  "door": "left",
+  "finish": [
+   "red",
+   "white",
+   "dark"
+  ],
+  "tiles": "slate",
+  "type": "bay",
+  "anchor": "G3616502",
+  "scope": "direct",
+  "observed": "Second house from gap, white arch beside shallow grey hip over broad bay, red brick and dark sash.",
+  "url": "https://www.geograph.org.uk/photo/3616502",
+  "secondary": "https://www.openstreetmap.org/way/185765696",
+  "photo_sha256": "88e57023676d848be3495f565feb51f3bed1e8cdfdf2d552213767a04ca28aa7",
+  "image_url": "https://s0.geograph.org.uk/geophotos/03/61/65/3616502_19c78d63.jpg",
+  "era": "22 August 2013",
+  "author": "Peter Facey, Geograph",
+  "face": "Radcliffe Road",
+  "unknown": "Exact render, rear returns, service doors, boundary infill and latest work unresolved. Confirm individual location against numbered doorway and street bend.",
+  "rights": "Reference only. No photograph redistributed.",
+  "eye": [
+   -52.516,
+   1592.074,
+   5.377
+  ],
+  "target": [
+   -41.715,
+   1591.903,
+   7.114
+  ],
+  "fov": 65,
+  "change": "Restore measured 4.54 m facade, street-facing openings and individually aligned roof."
+ },
+ "way/185765692": {
+  "title": "10 Radcliffe Road, Northam",
+  "plot": "65692",
+  "style": "bay",
+  "label": "-",
+  "unit": "10",
+  "door": "right",
+  "finish": [
+   "cream",
+   "white",
+   "dark"
+  ],
+  "tiles": "slate",
+  "type": "bay",
+  "anchor": "G3616502",
+  "scope": "plan",
+  "observed": "Measured roof and plan. Appearance inferred from south-facing street photograph in Northam. Confirm individual features before promotion.",
+  "url": "https://www.geograph.org.uk/photo/3616502",
+  "secondary": "https://www.openstreetmap.org/way/185765692",
+  "photo_sha256": "88e57023676d848be3495f565feb51f3bed1e8cdfdf2d552213767a04ca28aa7",
+  "image_url": "https://s0.geograph.org.uk/geophotos/03/61/65/3616502_19c78d63.jpg",
+  "era": "22 August 2013",
+  "author": "Peter Facey, Geograph",
+  "face": "Radcliffe Road",
+  "unknown": "Exact render, rear returns, service doors, boundary infill and latest work unresolved. Confirm individual location against numbered doorway and street bend.",
+  "rights": "Reference only. No photograph redistributed.",
+  "eye": [
+   -51.289,
+   1600.516,
+   5.42
+  ],
+  "target": [
+   -40.993,
+   1596.764,
+   7.104
+  ],
+  "fov": 65,
+  "change": "Restore measured 5.29 m facade, street-facing openings and individually aligned roof."
+ }
+}

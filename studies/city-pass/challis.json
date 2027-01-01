@@ -1,0 +1,80 @@
+{
+ "way/235646967": {
+  "title": "Challis Court community room, King Street",
+  "scope": "plan",
+  "plot": "2694",
+  "face": "Local edge 0",
+  "url": "https://www.rightmove.co.uk/house-prices/details/d1986310-fffc-4ddb-a157-003d202d0a44",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/aa2c01801/171832742/aa2c01801d21e79a54f98d25eac47a8f_max_656x437.jpeg",
+  "photo_sha256": "98e8f5011a038c041aa44f52eff706fb5cfa5624df2c816d80a32b67d352b959",
+  "secondary": "https://www.openstreetmap.org/way/235646967",
+  "anchor": "OF4 All Saints House context only, western end of Challis Court mapped on King Street.",
+  "author": "Rightmove listing photographer",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://www.southampton.gov.uk/media/hl0ozwbp/5-3-scc-info-pack-medium-rise-balconies_tcm63-392504.pdf"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175748/260107",
+  "aerial_sha256": "1a4350c86a54ab970e5a07e85e1f2fd8431af0fbbb59b65d05f364674eeebda4",
+  "observed": "The room has a broad flat roof. A much taller wall follows the centre of the rear of this footprint. A distinct intermediate height appears at the south end of that return.",
+  "change": "Fit the low annexe and separate the two higher returns within this parcel. Leave the adjacent flats intact. Use light horizontal bands, white frames and a recessed entry treatment from the estate context.",
+  "unknown": "No confirmed straight-on King Street view of the room. The window rhythm, entry position, finishes and exact use of the tall projection need checking. Photograph shows a nearby block only.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   -590.07,
+   606.325,
+   6.54
+  ],
+  "target": [
+   -579.375,
+   601.358,
+   6.763
+  ],
+  "fov": 79,
+  "style": "challis",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "2694",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   2.813,
+   0,
+   0,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 179,
+   "z_relative_percentiles_5_50_95": [
+    2.77,
+    2.82,
+    11.002
+   ]
+  },
+  "map_record": {
+   "camera": "C2694",
+   "street": "King Street",
+   "area_m2": 56.249,
+   "overlap_m2": 46.468,
+   "fraction": 0.82611,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    730421
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     730421,
+     46.468
+    ]
+   ]
+  }
+ }
+}

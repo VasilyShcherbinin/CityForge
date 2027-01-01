@@ -1,0 +1,780 @@
+{
+ "way/759907276": {
+  "title": "Tranby Road, small pitched cover towards the south gardens",
+  "scope": "plan",
+  "plot": "3181",
+  "face": "Local edge 0",
+  "url": "https://www.rightmove.co.uk/house-prices/details/bfca4020-2d64-4021-9216-602ec56af59d",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/caf0a4bf0/51912944/caf0a4bf002ebccd5ecf3856bc3092fe_max_656x437.jpg",
+  "photo_sha256": "0fc6d29e5354490537e9b667c2e1f263c9b692947602caf1de1923b57a9e20e7",
+  "secondary": "https://www.openstreetmap.org/way/759907276",
+  "anchor": "23, Poole Road, Southampton SO19 2HE, context only",
+  "author": "Rightmove listing photographer",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175745/260141",
+  "aerial_sha256": "546e80bb3decc6b6a56650386d751ca6d0b9db149009ac801c5f9e7f9ddf704d",
+  "observed": "Compact shed in the shaded line of gardens. Clear crossfall away from a ridge slightly to the right. The adjoining area contains horizontal timber cladding, dark shed roofing and panel fences.",
+  "change": "Fit a small asymmetric gable with boarded double door and a separate two-light window.",
+  "unknown": "Exact fa\u00e7ade and boundary ownership not known. Aerial is partially obscured by crowns. Listing used for setting only.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   1062.012,
+   782.706,
+   26.812
+  ],
+  "target": [
+   1069.882,
+   786.455,
+   23.222
+  ],
+  "fov": 61,
+  "style": "pooleplots",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "3181",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   2.872,
+   0.194,
+   0.385,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 24,
+   "z_relative_percentiles_5_50_95": [
+    2.299,
+    2.581,
+    2.858
+   ],
+   "class_counts": {
+    "1": 1,
+    "6": 23
+   }
+  },
+  "map_record": {
+   "camera": "C3181",
+   "street": "Unnamed track",
+   "area_m2": 17.149,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 4.411,
+   "nearest_record": [
+    "SU_Building.shp",
+    723369
+   ],
+   "matches": []
+  }
+ },
+ "way/759907275": {
+  "title": "Tranby Road, broad rectangular garden building west of Poole Road",
+  "scope": "plan",
+  "plot": "3191",
+  "face": "Local edge 0",
+  "url": "https://www.rightmove.co.uk/house-prices/details/bfca4020-2d64-4021-9216-602ec56af59d",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/31b448109/51912944/31b448109784fa8fa68a88439fea8589_max_656x437.jpg",
+  "photo_sha256": "cbec4a1a4a9e3873f1d6853d0e581ead72de08d07835f6e7634148b155ab20d4",
+  "secondary": "https://www.openstreetmap.org/way/759907275",
+  "anchor": "23, Poole Road, Southampton SO19 2HE, context only",
+  "author": "Rightmove listing photographer",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/caf0a4bf0/51912944/caf0a4bf002ebccd5ecf3856bc3092fe_max_656x437.jpg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175745/260141",
+  "aerial_sha256": "546e80bb3decc6b6a56650386d751ca6d0b9db149009ac801c5f9e7f9ddf704d",
+  "observed": "Dark broad plane, west wall slightly skew and east eave marginally higher. OS confirms most of its envelope.",
+  "change": "Retain the splayed edge, fit the shallow fall, and separate east lights and doors facing the long garden.",
+  "unknown": "Crown cover obscures openings. No confirmed access or exact finish. Listing used for setting only.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   1082.421,
+   792.994,
+   27.725
+  ],
+  "target": [
+   1078.652,
+   792.106,
+   23.704
+  ],
+  "fov": 67,
+  "style": "pooleplots",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "3191",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   2.847,
+   5.073,
+   0.035,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 53,
+   "z_relative_percentiles_5_50_95": [
+    2.663,
+    2.72,
+    2.831
+   ],
+   "class_counts": {
+    "6": 53
+   }
+  },
+  "map_record": {
+   "camera": "C3191",
+   "street": "Unnamed track",
+   "area_m2": 33.041,
+   "overlap_m2": 29.29,
+   "fraction": 0.88646,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    723369
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     723369,
+     29.29
+    ]
+   ]
+  }
+ },
+ "way/759907274": {
+  "title": "Tranby Road, paired garden roofs towards Poole Road",
+  "scope": "plan",
+  "plot": "3204",
+  "face": "Local edge 0",
+  "url": "https://www.rightmove.co.uk/house-prices/details/bfca4020-2d64-4021-9216-602ec56af59d",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/caf0a4bf0/51912944/caf0a4bf002ebccd5ecf3856bc3092fe_max_656x437.jpg",
+  "photo_sha256": "0fc6d29e5354490537e9b667c2e1f263c9b692947602caf1de1923b57a9e20e7",
+  "secondary": "https://www.openstreetmap.org/way/759907274",
+  "anchor": "23, Poole Road, Southampton SO19 2HE, context only",
+  "author": "Rightmove listing photographer",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/31b448109/51912944/31b448109784fa8fa68a88439fea8589_max_656x437.jpg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175745/260141",
+  "aerial_sha256": "546e80bb3decc6b6a56650386d751ca6d0b9db149009ac801c5f9e7f9ddf704d",
+  "observed": "A narrow central trough divides two unequal falling roofs. North element rises higher than the other. Garden context shows warm boarding and dark roof edges.",
+  "change": "Retain both surveyed roof falls, split at the narrow depression and install one panel gate across the gap.",
+  "unknown": "Exact join and opening positions are uncertain. OS omits these two small roofs. Listing used for setting only.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   1081.296,
+   804.315,
+   27.999
+  ],
+  "target": [
+   1077.341,
+   799.846,
+   24.125
+  ],
+  "fov": 71,
+  "style": "pooleplots",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "3204",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   3.144,
+   -0.043,
+   0.25,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 40,
+   "z_relative_percentiles_5_50_95": [
+    0.346,
+    2.542,
+    2.985
+   ],
+   "class_counts": {
+    "1": 1,
+    "4": 3,
+    "6": 36
+   }
+  },
+  "map_record": {
+   "camera": "C3204",
+   "street": "Unnamed track",
+   "area_m2": 26.528,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 0.745,
+   "nearest_record": [
+    "SU_Building.shp",
+    723369
+   ],
+   "matches": []
+  }
+ },
+ "way/759907258": {
+  "title": "Poole Road, open return north of No. 30",
+  "scope": "plan",
+  "plot": "3197",
+  "face": "Local edge 0",
+  "url": "https://www.rightmove.co.uk/house-prices/details/ce1584ff-7bc2-479d-b924-11e7cf7100fd",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/4fad05b64/42670199/4fad05b64287caddf5391894a18508a1_max_656x437.jpg",
+  "photo_sha256": "5c338fab9250f83941b12ab37be623ad6519fa508ba62b69db1b037c6bf62312",
+  "secondary": "https://www.openstreetmap.org/way/759907258",
+  "anchor": "32, Poole Road, Southampton SO19 2HD, context only",
+  "author": "Rightmove listing photographer",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175745/260142",
+  "aerial_sha256": "384897e39d4bfc27ad486391a090f4c3b178cc24b538e9ec9ac55f847af17583",
+  "observed": "No coherent roof. Aerial shows paved return. All 34 inset returns are ground or vegetation, with a small high patch at one corner. OS building fraction zero.",
+  "change": "Replace the original L-shaped roof with an L-shaped apron on the terrain. Retain a short private side panel beside the neighbouring parking.",
+  "unknown": "Street photo is looking farther north. Exact side boundary and material unresolved. Do not infer parking rights or through access. Listing used for setting only.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   1124.545,
+   793.778,
+   28.613
+  ],
+  "target": [
+   1134.968,
+   795.55,
+   23.244
+  ],
+  "fov": 57,
+  "style": "pooleplots",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "3197",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 34,
+   "z_relative_percentiles_5_50_95": [
+    -0.132,
+    -0.049,
+    1.198
+   ],
+   "class_counts": {
+    "2": 30,
+    "4": 4
+   }
+  },
+  "map_record": {
+   "camera": "C3197",
+   "street": "Poole Road",
+   "area_m2": 24.838,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 2.901,
+   "nearest_record": [
+    "SU_Building.shp",
+    723320
+   ],
+   "matches": []
+  }
+ },
+ "way/759907253": {
+  "title": "Poole Road, small detached building south of No. 32",
+  "scope": "plan",
+  "plot": "3214",
+  "face": "Local edge 0",
+  "url": "https://www.rightmove.co.uk/house-prices/details/ce1584ff-7bc2-479d-b924-11e7cf7100fd",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/4fad05b64/42670199/4fad05b64287caddf5391894a18508a1_max_656x437.jpg",
+  "photo_sha256": "5c338fab9250f83941b12ab37be623ad6519fa508ba62b69db1b037c6bf62312",
+  "secondary": "https://www.openstreetmap.org/way/759907253",
+  "anchor": "32, Poole Road, Southampton SO19 2HD, context only",
+  "author": "Rightmove listing photographer",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175744/260142",
+  "aerial_sha256": "8833908e6efbbd34f4f0a92b90e62eef58c6607c69d7b2a6de5a809902179006",
+  "observed": "Low brick and green-trimmed garage frontage visible to the right of No. 32. Newer last returns are consistently hipped near 4.7 m over the centre of this footprint.",
+  "change": "Fit the two hipped ends to the current roof survey. Retain a brick street face, green shutter and fascia from the older street context.",
+  "unknown": "The older image shows flat trim only. It may predate a rebuild, and a second view is needed to establish the frontage relationship. Listing used for setting only.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   1122.601,
+   805.423,
+   24.915
+  ],
+  "target": [
+   1132.017,
+   807.161,
+   23.922
+  ],
+  "fov": 58,
+  "style": "pooleplots",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "3214",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   4.742,
+   0,
+   0.726,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 32,
+   "z_relative_percentiles_5_50_95": [
+    3.665,
+    4.163,
+    4.662
+   ],
+   "class_counts": {
+    "6": 32
+   }
+  },
+  "map_record": {
+   "camera": "C3214",
+   "street": "Poole Road",
+   "area_m2": 22.409,
+   "overlap_m2": 22.409,
+   "fraction": 1.0,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    723378
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     723378,
+     22.409
+    ]
+   ]
+  }
+ },
+ "way/759907279": {
+  "title": "Poole Road, single recessed garage beside No. 27",
+  "scope": "plan",
+  "plot": "3236",
+  "face": "Local edge 0",
+  "url": "https://www.rightmove.co.uk/house-prices/details/bfca4020-2d64-4021-9216-602ec56af59d",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/202ab2180/51912944/202ab21807977875b2b4dc16ee63b4c9_max_656x437.jpg",
+  "photo_sha256": "0123ec00b720c7a0682470858d8c35fe36d56ecd5b3c6101f65d56b928d2aba5",
+  "secondary": "https://www.openstreetmap.org/way/759907279",
+  "anchor": "23, Poole Road, Southampton SO19 2HE, context only",
+  "author": "Rightmove listing photographer",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/caf0a4bf0/51912944/caf0a4bf002ebccd5ecf3856bc3092fe_max_656x437.jpg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175744/260141",
+  "aerial_sha256": "ef4e61c9dfeb5edc15db569a6eff9de517a090b1f209f3bb96163262c0699182",
+  "observed": "Narrow flat cover aligned with the street, ground at the rear for about 1.7 m before the roof starts. A nearby drive has an off-white segmented shutter.",
+  "change": "Keep the open rear strip and fit the narrow street-facing door under a low cap.",
+  "unknown": "Door pattern and colour informed by another garage in this street. No direct view of its rear or threshold. Listing used for setting only.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   1107.095,
+   820.628,
+   25.369
+  ],
+  "target": [
+   1101.639,
+   817.515,
+   24.584
+  ],
+  "fov": 55,
+  "style": "pooleplots",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "3236",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   2.24,
+   0,
+   0,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 28,
+   "z_relative_percentiles_5_50_95": [
+    0.038,
+    2.219,
+    2.262
+   ],
+   "class_counts": {
+    "2": 2,
+    "4": 2,
+    "6": 24
+   }
+  },
+  "map_record": {
+   "camera": "C3236",
+   "street": "Poole Road",
+   "area_m2": 21.292,
+   "overlap_m2": 21.292,
+   "fraction": 1.0,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    723372
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     723372,
+     21.292
+    ]
+   ]
+  }
+ },
+ "way/759907278": {
+  "title": "Poole Road, double cover facing the bend",
+  "scope": "plan",
+  "plot": "3244",
+  "face": "Local edge 0",
+  "url": "https://www.rightmove.co.uk/house-prices/details/bfca4020-2d64-4021-9216-602ec56af59d",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/202ab2180/51912944/202ab21807977875b2b4dc16ee63b4c9_max_656x437.jpg",
+  "photo_sha256": "0123ec00b720c7a0682470858d8c35fe36d56ecd5b3c6101f65d56b928d2aba5",
+  "secondary": "https://www.openstreetmap.org/way/759907278",
+  "anchor": "23, Poole Road, Southampton SO19 2HE, context only",
+  "author": "Rightmove listing photographer",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175744/260141",
+  "aerial_sha256": "ef4e61c9dfeb5edc15db569a6eff9de517a090b1f209f3bb96163262c0699182",
+  "observed": "Broad, level rectangular deck beside the narrower single door. EA class 6 across all 49 inset samples.",
+  "change": "Fit a paired low door treatment below a continuous fascia. Preserve the gap to the narrower garage.",
+  "unknown": "OS overlaps under one percent. Confirm continued presence and door division before promotion. Listing used for setting only.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   1104.791,
+   822.094,
+   27.737
+  ],
+  "target": [
+   1099.537,
+   821.356,
+   24.806
+  ],
+  "fov": 54,
+  "style": "pooleplots",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "3244",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   2.323,
+   0,
+   0,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 49,
+   "z_relative_percentiles_5_50_95": [
+    2.293,
+    2.32,
+    2.349
+   ],
+   "class_counts": {
+    "6": 49
+   }
+  },
+  "map_record": {
+   "camera": "C3244",
+   "street": "Poole Road",
+   "area_m2": 30.665,
+   "overlap_m2": 0.132,
+   "fraction": 0.0043,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    723372
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     723372,
+     0.132
+    ]
+   ]
+  }
+ },
+ "way/759907280": {
+  "title": "Poole Road, short return behind 29 Tranby Road",
+  "scope": "plan",
+  "plot": "3268",
+  "face": "Local edge 0",
+  "url": "https://www.rightmove.co.uk/house-prices/details/ce1584ff-7bc2-479d-b924-11e7cf7100fd",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/4fad05b64/42670199/4fad05b64287caddf5391894a18508a1_max_656x437.jpg",
+  "photo_sha256": "5c338fab9250f83941b12ab37be623ad6519fa508ba62b69db1b037c6bf62312",
+  "secondary": "https://www.openstreetmap.org/way/759907280",
+  "anchor": "32, Poole Road, Southampton SO19 2HD, context only",
+  "author": "Rightmove listing photographer",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175744/260141",
+  "aerial_sha256": "ef4e61c9dfeb5edc15db569a6eff9de517a090b1f209f3bb96163262c0699182",
+  "observed": "Short level cover with a clear transition from the larger roof at the corner. No corresponding OS overlap.",
+  "change": "Keep its distinct lower plane and place a small door and three-light window facing the private side.",
+  "unknown": "Only seven legacy roof cells. True use and alignment of side openings uncertain. Listing used for setting only.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   1104.377,
+   836.206,
+   28.535
+  ],
+  "target": [
+   1098.813,
+   833.765,
+   25.767
+  ],
+  "fov": 54,
+  "style": "pooleplots",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "3268",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   2.904,
+   0,
+   0,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 16,
+   "z_relative_percentiles_5_50_95": [
+    2.873,
+    2.884,
+    2.904
+   ],
+   "class_counts": {
+    "6": 16
+   }
+  },
+  "map_record": {
+   "camera": "C3268",
+   "street": "Poole Road",
+   "area_m2": 12.955,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 1.187,
+   "nearest_record": [
+    "SU_Building.shp",
+    723371
+   ],
+   "matches": []
+  }
+ },
+ "way/759907246": {
+  "title": "Tranby Road, rear block towards the hall beside No. 15",
+  "scope": "plan",
+  "plot": "3285",
+  "face": "Local edge 0",
+  "url": "https://www.rightmove.co.uk/house-prices/details/ce1584ff-7bc2-479d-b924-11e7cf7100fd",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/d87e63203/42670199/d87e632039677be9db65f7f0573035ef_max_656x437.jpg",
+  "photo_sha256": "98231433e202afbfe747a7ea91a4fafcf9a8e16f468d630fd519b930e07d9c6b",
+  "secondary": "https://www.openstreetmap.org/way/759907246",
+  "anchor": "32, Poole Road, Southampton SO19 2HD, context only",
+  "author": "Rightmove listing photographer",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175743/260142",
+  "aerial_sha256": "e52f2519d003caa48bc5e6f38d066d917f8461edaaa82164fb87ad9f54f113a6",
+  "observed": "A near-square light roof with a slight fall to the southeast. Clear OS and class 6 support for the plan.",
+  "change": "Retain the raised rear edge, service door and wide shutter facing the Tranby Road side.",
+  "unknown": "Exact finish and all openings provisional. Photograph shows gardens in the wider area. Listing used for setting only.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   1146.98,
+   860.97,
+   28.25
+  ],
+  "target": [
+   1148.814,
+   855.258,
+   24.459
+  ],
+  "fov": 59,
+  "style": "pooleplots",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "3285",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   3.551,
+   5.62,
+   0.055,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 46,
+   "z_relative_percentiles_5_50_95": [
+    3.294,
+    3.407,
+    3.513
+   ],
+   "class_counts": {
+    "6": 46
+   }
+  },
+  "map_record": {
+   "camera": "C3285",
+   "street": "Unnamed service",
+   "area_m2": 29.639,
+   "overlap_m2": 27.357,
+   "fraction": 0.92299,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    723321
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     723321,
+     27.357
+    ]
+   ]
+  }
+ },
+ "way/759907247": {
+  "title": "Tranby Road, narrow return between No. 16 and the hall",
+  "scope": "plan",
+  "plot": "3304",
+  "face": "Local edge 0",
+  "url": "https://www.rightmove.co.uk/house-prices/details/ce1584ff-7bc2-479d-b924-11e7cf7100fd",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/d87e63203/42670199/d87e632039677be9db65f7f0573035ef_max_656x437.jpg",
+  "photo_sha256": "98231433e202afbfe747a7ea91a4fafcf9a8e16f468d630fd519b930e07d9c6b",
+  "secondary": "https://www.openstreetmap.org/way/759907247",
+  "anchor": "32, Poole Road, Southampton SO19 2HD, context only",
+  "author": "Rightmove listing photographer",
+  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175743/260142",
+  "aerial_sha256": "e52f2519d003caa48bc5e6f38d066d917f8461edaaa82164fb87ad9f54f113a6",
+  "observed": "Narrow rectangular roof. Strong class 6 and OS coverage at the space beside the larger hall.",
+  "change": "Separate the lower range with a low parapet edge and double high lights on the west face.",
+  "unknown": "No photograph of the entrance. Exact ownership, finish and openings uncertain. Listing used for setting only.",
+  "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   1146.65,
+   859.255,
+   27.89
+  ],
+  "target": [
+   1154.485,
+   863.542,
+   24.463
+  ],
+  "fov": 65,
+  "style": "pooleplots",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "3304",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   2.812,
+   0,
+   0,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 26,
+   "z_relative_percentiles_5_50_95": [
+    2.773,
+    2.794,
+    2.822
+   ],
+   "class_counts": {
+    "6": 26
+   }
+  },
+  "map_record": {
+   "camera": "C3304",
+   "street": "Tranby Road",
+   "area_m2": 17.702,
+   "overlap_m2": 15.261,
+   "fraction": 0.8621,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    723322
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     723322,
+     15.261
+    ]
+   ]
+  }
+ }
+}

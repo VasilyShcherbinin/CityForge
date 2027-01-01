@@ -1,0 +1,1977 @@
+{
+ "way/760026638": {
+  "title": "1 Peartree Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/69f75140-12e0-41f1-82bb-d4fbf11d76d4",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/7d12e923-ecda-432c-8f00-e4ca9d2e34ee",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 2, Peartree Road, Southampton SO19 7GU",
+  "sha256": "f20014571462027265814d0b30f02c029627086936a849ab29142957f2be2872",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/8bf3c2bd0/9550161/8bf3c2bd065479e98161098f92d3d9a3_max_296x197.jpg",
+  "scope": "direct",
+  "face": "Northwest",
+  "eye": [
+   920.575,
+   778.864,
+   25.122
+  ],
+  "target": [
+   926.531,
+   770.843,
+   26.424
+  ],
+  "fov": 70,
+  "observed": "Left edge of No 2 photograph shows shared cream semi, inner sheltered door and upper windows. School imagery attached to another No 1 listing is incompatible with this plot and excluded. EA survey spans 11 samples, median 28.53 m ODN.",
+  "change": "Build 4.36 m surveyed span with pale walls and divided casements and low extension. Set roof peak at 30.14 m ODN.",
+  "unknown": "Oblique or partial view of adjacent property, unseen parts estimated. Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    928.23,
+    771.94
+   ],
+   "b": [
+    924.7,
+    769.66
+   ],
+   "number": "R1",
+   "style": "semi",
+   "colour": "pale",
+   "door": 1,
+   "split": 5.48,
+   "boundary": "plain",
+   "eave": 28.35,
+   "ridge": 30.14,
+   "rear": 28.49,
+   "ground": 23.28
+  }
+ },
+ "way/760026637": {
+  "title": "2 Peartree Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/69f75140-12e0-41f1-82bb-d4fbf11d76d4",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/7d12e923-ecda-432c-8f00-e4ca9d2e34ee",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 2, Peartree Road, Southampton SO19 7GU",
+  "sha256": "f20014571462027265814d0b30f02c029627086936a849ab29142957f2be2872",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/8bf3c2bd0/9550161/8bf3c2bd065479e98161098f92d3d9a3_max_296x197.jpg",
+  "scope": "direct",
+  "face": "Northwest",
+  "eye": [
+   916.227,
+   776.885,
+   25.172
+  ],
+  "target": [
+   922.444,
+   768.186,
+   26.464
+  ],
+  "fov": 55,
+  "observed": "White end house, paired recessed entry to left and dark eaves, broad tripartite casement between trellises. Side gate in alley. EA survey spans 23 samples, median 28.39 m ODN.",
+  "change": "Build 4.70 m surveyed span with pale walls and divided casements and low extension. Set roof peak at 30.16 m ODN.",
+  "unknown": "Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    924.7,
+    769.66
+   ],
+   "b": [
+    920.79,
+    767.09
+   ],
+   "number": "R2",
+   "style": "semi",
+   "colour": "pale",
+   "door": -1,
+   "split": 5.48,
+   "boundary": "wall",
+   "eave": 28.4,
+   "ridge": 30.16,
+   "rear": 28.56,
+   "ground": 23.34,
+   "wall": [
+    0.847,
+    2.419,
+    2.584
+   ]
+  }
+ },
+ "way/760026639": {
+  "title": "3 Peartree Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/7d12e923-ecda-432c-8f00-e4ca9d2e34ee",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/f87f41cd-1cf4-4266-89b2-75de819bb65a",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 3, Peartree Road, Southampton SO19 7GU",
+  "sha256": "f750e4158c66190889db5aa1b4598f9ebe6e5f4f0140ba0e9ce64a48f07aae72",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/1a85cf528/65688983/1a85cf528f425fd3823021a9c553ef43_max_296x197.jpg",
+  "scope": "direct",
+  "face": "Northwest",
+  "eye": [
+   913.799,
+   770.148,
+   24.922
+  ],
+  "target": [
+   918.186,
+   761.109,
+   26.604
+  ],
+  "fov": 70,
+  "observed": "Exposed red brick and tall white stone jambs framing arched timber entrance. White canted bay, small outlined upper light and flat left parapet. EA survey spans 24 samples, median 29.98 m ODN.",
+  "change": "Build 5.91 m surveyed span with red walls and faceted single bay and rounded entrance. Set roof peak at 30.77 m ODN.",
+  "unknown": "Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    920.62,
+    762.69
+   ],
+   "b": [
+    915.71,
+    759.5
+   ],
+   "number": "R3",
+   "style": "bow",
+   "colour": "red",
+   "door": -1,
+   "split": 9.36,
+   "boundary": "plain",
+   "eave": 29.39,
+   "ridge": 30.77,
+   "rear": 28.27,
+   "ground": 23.46
+  }
+ },
+ "way/760026640": {
+  "title": "4 Peartree Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/f87f41cd-1cf4-4266-89b2-75de819bb65a",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/5610bc19-b573-41fb-a276-d9e6175f3d4b",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 4, Peartree Road, Southampton SO19 7GU",
+  "sha256": "77526bc0b9ca13d772fad7d24bd40881cf5bb1d86935b9a280ff50deba3a855f",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/98252c919/72343903/98252c91904207efd9421341bf7a5d54_max_296x197.jpg",
+  "scope": "direct",
+  "face": "Northwest",
+  "eye": [
+   907.663,
+   766.22,
+   24.812
+  ],
+  "target": [
+   913.515,
+   758.122,
+   26.664
+  ],
+  "fov": 70,
+  "observed": "Off-white facade with canted white tiled bay to left and grey-black door under pale rounded surround. Two narrow upper windows. EA survey spans 15 samples, median 31.07 m ODN.",
+  "change": "Build 5.54 m surveyed span with white walls and faceted single bay and rounded entrance. Set roof peak at 31.93 m ODN.",
+  "unknown": "Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    915.71,
+    759.5
+   ],
+   "b": [
+    911.17,
+    756.65
+   ],
+   "number": "R4",
+   "style": "bow",
+   "colour": "white",
+   "door": 1,
+   "split": 9.34,
+   "boundary": "plain",
+   "eave": 29.67,
+   "ridge": 31.93,
+   "rear": 28.85,
+   "ground": 23.52
+  }
+ },
+ "way/760026641": {
+  "title": "5 Peartree Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/5610bc19-b573-41fb-a276-d9e6175f3d4b",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/f87f41cd-1cf4-4266-89b2-75de819bb65a",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 5, Peartree Road, Southampton SO19 7GU",
+  "sha256": "b255c595f71ef2ea0d2308b62c8b9ad2ac9e558a8b3538fd06e2bcf4d088cd6d",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/dfff47fc5/164548481/dfff47fc5131727ef19361e27dd7f399_max_476x317.jpeg",
+  "scope": "direct",
+  "face": "Northwest",
+  "eye": [
+   902.895,
+   763.207,
+   24.782
+  ],
+  "target": [
+   908.787,
+   755.138,
+   26.694
+  ],
+  "fov": 70,
+  "observed": "Cream end terrace. Single sash over right bay, mint door in pale arch next to No 4. Corner quoins and timber alley gate. EA survey spans 24 samples, median 30.55 m ODN.",
+  "change": "Build 6.15 m surveyed span with cream walls and faceted single bay and rounded entrance. Set roof peak at 31.46 m ODN.",
+  "unknown": "Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    911.17,
+    756.65
+   ],
+   "b": [
+    906.19,
+    753.49
+   ],
+   "number": "R5",
+   "style": "bow",
+   "colour": "cream",
+   "door": -1,
+   "split": 9.35,
+   "boundary": "plain",
+   "eave": 29.57,
+   "ridge": 31.46,
+   "rear": 29.5,
+   "ground": 23.55
+  }
+ },
+ "way/760026643": {
+  "title": "6 Peartree Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/69c7bca4-9839-452c-a912-b001b50cbac5",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/0e47cb3b-3c21-434c-9241-c35fbbb24221",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 6, Peartree Road, Southampton SO19 7GU",
+  "sha256": "c95d552d0e165172aa01f580036d71119a060df651c8788e3ff39e6f52977507",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/4da57c028/83433038/4da57c0281b6d2f05e4d4ad578504b8f_max_296x197.jpg",
+  "scope": "direct",
+  "face": "Northwest",
+  "eye": [
+   896.692,
+   759.055,
+   24.642
+  ],
+  "target": [
+   902.657,
+   751.039,
+   26.574
+  ],
+  "fov": 70,
+  "observed": "White end terrace with thin string course, small projecting ground bay and small grouped lights upstairs. Narrow exposed alley to left, door on return. EA survey spans 13 samples, median 30.37 m ODN.",
+  "change": "Build 5.19 m surveyed span with light walls and projecting casement and high band. Set roof peak at 31.15 m ODN.",
+  "unknown": "Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    904.79,
+    752.42
+   ],
+   "b": [
+    900.48,
+    749.63
+   ],
+   "number": "R6",
+   "style": "oriel",
+   "colour": "light",
+   "door": -1,
+   "split": 8.69,
+   "boundary": "plain",
+   "eave": 29.29,
+   "ridge": 31.15,
+   "rear": 28.86,
+   "ground": 23.43
+  }
+ },
+ "way/760026642": {
+  "title": "7 Peartree Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/69c7bca4-9839-452c-a912-b001b50cbac5",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/0e47cb3b-3c21-434c-9241-c35fbbb24221",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 6, Peartree Road, Southampton SO19 7GU",
+  "sha256": "c95d552d0e165172aa01f580036d71119a060df651c8788e3ff39e6f52977507",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/4da57c028/83433038/4da57c0281b6d2f05e4d4ad578504b8f_max_296x197.jpg",
+  "scope": "direct",
+  "face": "Northwest",
+  "eye": [
+   892.363,
+   756.25,
+   24.542
+  ],
+  "target": [
+   898.332,
+   748.238,
+   26.484
+  ],
+  "fov": 70,
+  "observed": "To right of No 6. Red brick with white arch on left, single white-trimmed sash above decorative lintel, dense front hedge. EA survey spans 15 samples, median 30.55 m ODN.",
+  "change": "Build 5.18 m surveyed span with red walls and arched porch and dentil course. Set roof peak at 31.47 m ODN.",
+  "unknown": "Oblique or partial view of adjacent property, unseen parts estimated. Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    900.48,
+    749.63
+   ],
+   "b": [
+    896.16,
+    746.83
+   ],
+   "number": "R7",
+   "style": "arch",
+   "colour": "red",
+   "door": -1,
+   "split": 8.72,
+   "boundary": "hedge",
+   "eave": 29.33,
+   "ridge": 31.47,
+   "rear": 29.08,
+   "ground": 23.34,
+   "wall": [
+    0.932,
+    2.662,
+    2.671
+   ]
+  }
+ },
+ "way/760026644": {
+  "title": "8 Peartree Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/0e47cb3b-3c21-434c-9241-c35fbbb24221",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/827d23a0-d460-4449-b0e6-15c2607a033a",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 9, Peartree Road, Southampton SO19 7GU",
+  "sha256": "8d8a55e4e9a982349e77b3b22dcec6d01469581841699729dfbfdb046a47ab80",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/3e1a0c1ad/88740273/3e1a0c1ad6b3e563a1218b4b58e52302_max_476x317.jpeg",
+  "scope": "direct",
+  "face": "Northwest",
+  "eye": [
+   888.02,
+   753.401,
+   24.572
+  ],
+  "target": [
+   893.998,
+   745.395,
+   26.414
+  ],
+  "fov": 70,
+  "observed": "Immediately left of No 9. Pale grey-green paint, dark dentils, taller left sash and narrow upper light. Door screened by large rounded shrub. EA survey spans 14 samples, median 30.70 m ODN.",
+  "change": "Build 5.20 m surveyed span with sage walls and arched porch and dentil course. Set roof peak at 31.44 m ODN.",
+  "unknown": "Oblique or partial view of adjacent property, unseen parts estimated. Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    896.16,
+    746.8
+   ],
+   "b": [
+    891.82,
+    743.98
+   ],
+   "number": "R8",
+   "style": "arch",
+   "colour": "sage",
+   "door": 1,
+   "split": 8.71,
+   "boundary": "wall",
+   "eave": 29.3,
+   "ridge": 31.44,
+   "rear": 26.56,
+   "ground": 23.27,
+   "wall": [
+    -0.937,
+    2.676,
+    2.671
+   ]
+  }
+ },
+ "way/760026645": {
+  "title": "9 Peartree Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/0e47cb3b-3c21-434c-9241-c35fbbb24221",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/827d23a0-d460-4449-b0e6-15c2607a033a",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 9, Peartree Road, Southampton SO19 7GU",
+  "sha256": "8d8a55e4e9a982349e77b3b22dcec6d01469581841699729dfbfdb046a47ab80",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/3e1a0c1ad/88740273/3e1a0c1ad6b3e563a1218b4b58e52302_max_476x317.jpeg",
+  "scope": "direct",
+  "face": "Northwest",
+  "eye": [
+   883.703,
+   750.594,
+   24.452
+  ],
+  "target": [
+   889.684,
+   742.591,
+   26.274
+  ],
+  "fov": 70,
+  "observed": "Red house with dark blue arch on right, dark panelled door, black upper lintels and runner course. Brick garden wall and slender gate. EA survey spans 13 samples, median 30.64 m ODN.",
+  "change": "Build 5.14 m surveyed span with red walls and arched porch and dentil course. Set roof peak at 31.49 m ODN.",
+  "unknown": "Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    891.82,
+    743.98
+   ],
+   "b": [
+    887.53,
+    741.19
+   ],
+   "number": "R9",
+   "style": "arch",
+   "colour": "red",
+   "door": 1,
+   "split": 8.73,
+   "boundary": "wall",
+   "eave": 29.25,
+   "ridge": 31.49,
+   "rear": 28.84,
+   "ground": 23.13,
+   "wall": [
+    -0.926,
+    2.646,
+    2.671
+   ]
+  }
+ },
+ "way/760026646": {
+  "title": "10 Peartree Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/0e47cb3b-3c21-434c-9241-c35fbbb24221",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/827d23a0-d460-4449-b0e6-15c2607a033a",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, Peartree Road, Nos 9 and 14",
+  "sha256": "0ba843d055e71e449a587547c815ca99e037e415f252f65a7372edacd5617bf4",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/3e1a0c1ad/88740273/3e1a0c1ad6b3e563a1218b4b58e52302_max_656x437.jpeg",
+  "scope": "direct",
+  "face": "Northwest",
+  "eye": [
+   879.718,
+   748.037,
+   24.432
+  ],
+  "target": [
+   885.618,
+   739.974,
+   26.184
+  ],
+  "fov": 70,
+  "observed": "Immediately right of No 9, yellow brick dressings and a wide upper sash with a projecting pale cornice beyond the pole, over a tall pink-flowering shrub. Reverse look from 14 shows the right-hand arch at the offset between terrace groups.",
+  "change": "Align arch and gate opening with the slim light, deepen the projecting sash head and carry the light brick string and dentil band along this frontage.",
+  "unknown": "The car and garden obscure the lower sill and gate. Exact opening widths are estimates.",
+  "rights": "Photographs for local comparison only. Contains Environment Agency copyright and/or database right under Open Government Licence v3.0.",
+  "design": {
+   "a": [
+    887.53,
+    741.19
+   ],
+   "b": [
+    883.6,
+    738.69
+   ],
+   "number": "R10",
+   "style": "arch",
+   "colour": "red",
+   "door": 1,
+   "split": 8.64,
+   "boundary": "wall",
+   "eave": 29.2,
+   "ridge": 31.28,
+   "rear": 28.65,
+   "ground": 23.04,
+   "wall": [
+    -0.843,
+    2.408,
+    2.671
+   ]
+  },
+  "prior_evidence": {
+   "url": "https://www.rightmove.co.uk/house-prices/details/827d23a0-d460-4449-b0e6-15c2607a033a",
+   "image_url": "https://media.rightmove.co.uk/dir/property-photo/ee2951e0d/127942310/ee2951e0d0f9ce16e32677ba9ecc8170_max_476x317.jpg",
+   "sha256": "de5b2296be9ea5c078d08b5883583bf145e3ecce0e0343fb21628237dd84a18b",
+   "credit": "Rightmove public archive, 14, Peartree Road, Southampton SO19 7GU",
+   "observed": "Red-brick section beyond No 9, narrow plot with long return. Entry mirrored from pairing and dark eaves based on terrace views. EA survey spans 16 samples, median 30.07 m ODN.",
+   "unknown": "Plot-specific frontage inferred from street comparator. Rear openings, planting and small trim estimated."
+  },
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/ee2951e0d/127942310/ee2951e0d0f9ce16e32677ba9ecc8170_max_656x437.jpg"
+  ],
+  "additional_sources": [
+   "https://www.rightmove.co.uk/house-prices/details/827d23a0-d460-4449-b0e6-15c2607a033a"
+  ]
+ },
+ "way/760026647": {
+  "title": "11 Peartree Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/827d23a0-d460-4449-b0e6-15c2607a033a",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/0e47cb3b-3c21-434c-9241-c35fbbb24221",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, Peartree Road, Nos 9 and 14",
+  "sha256": "5f28c332a34e20977fedbb6456e5fbaecfdea8ecc50aed92f45cb9d8eebc9d4b",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/ee2951e0d/127942310/ee2951e0d0f9ce16e32677ba9ecc8170_max_656x437.jpg",
+  "scope": "direct",
+  "face": "Northwest",
+  "eye": [
+   871.58,
+   745.03,
+   24.16
+  ],
+  "target": [
+   881.758,
+   737.434,
+   26.56
+  ],
+  "fov": 66,
+  "observed": "Third from No 14. The broad upper sash and lintel sit directly left of the shared downpipe, ending at the projecting yellow brick break on the far left of the street group.",
+  "change": "Align arch and gate opening with the slim light, deepen the projecting sash head and carry the light brick string and dentil band along this frontage. Form the splayed lintel faces, a high sash rail and the corbelled party stack. Place the shrub against the wall at right and move the camera towards No 14.",
+  "unknown": "The entrance of 11 is hidden by the yellow brick break. Its position is inferred from the right sash. Exact pot count and vent position are estimates from the oblique view.",
+  "rights": "Photographs for local comparison only. Contains Environment Agency copyright and/or database right under Open Government Licence v3.0.",
+  "design": {
+   "a": [
+    883.6,
+    738.69
+   ],
+   "b": [
+    879.62,
+    736.2
+   ],
+   "number": "R11",
+   "style": "arch",
+   "colour": "red",
+   "door": -1,
+   "split": 8.71,
+   "boundary": "wall",
+   "eave": 29.1,
+   "ridge": 31.22,
+   "rear": 28.68,
+   "ground": 22.93,
+   "wall": [
+    0.85,
+    2.427,
+    2.671
+   ]
+  },
+  "prior_evidence": {
+   "url": "https://www.rightmove.co.uk/house-prices/details/827d23a0-d460-4449-b0e6-15c2607a033a",
+   "image_url": "https://media.rightmove.co.uk/dir/property-photo/ee2951e0d/127942310/ee2951e0d0f9ce16e32677ba9ecc8170_max_476x317.jpg",
+   "sha256": "de5b2296be9ea5c078d08b5883583bf145e3ecce0e0343fb21628237dd84a18b",
+   "credit": "Rightmove public archive, 14, Peartree Road, Southampton SO19 7GU",
+   "observed": "Red-brick middle plot and shorter return approaching the lane. Repeated narrow archway based on terrace group. EA survey spans 12 samples, median 30.17 m ODN.",
+   "unknown": "Plot-specific frontage inferred from street comparator. Rear openings, planting and small trim estimated."
+  },
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/3e1a0c1ad/88740273/3e1a0c1ad6b3e563a1218b4b58e52302_max_656x437.jpeg"
+  ],
+  "additional_sources": [
+   "https://www.rightmove.co.uk/house-prices/details/0e47cb3b-3c21-434c-9241-c35fbbb24221"
+  ],
+  "survey": "EA May 2024 last returns at the right roof junction span 31.51 to 32.24 m ODN. The flues outside this parcel remain unassigned."
+ },
+ "way/760026648": {
+  "title": "12 Peartree Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/827d23a0-d460-4449-b0e6-15c2607a033a",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/0e47cb3b-3c21-434c-9241-c35fbbb24221",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, Peartree Road, Nos 9 and 14",
+  "sha256": "5f28c332a34e20977fedbb6456e5fbaecfdea8ecc50aed92f45cb9d8eebc9d4b",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/ee2951e0d/127942310/ee2951e0d0f9ce16e32677ba9ecc8170_max_656x437.jpg",
+  "scope": "direct",
+  "face": "Northwest",
+  "eye": [
+   871.644,
+   742.896,
+   24.122
+  ],
+  "target": [
+   877.645,
+   734.908,
+   26.004
+  ],
+  "fov": 70,
+  "observed": "Second plot left of No 14. Projecting pale lintel to right just behind the street lamp, white arch left below a very slim opening, buff floor band and dark party pipe.",
+  "change": "Align arch and gate opening with the slim light, deepen the projecting sash head and carry the light brick string and dentil band along this frontage.",
+  "unknown": "The car and garden obscure the lower sill and gate. Exact opening widths are estimates.",
+  "rights": "Photographs for local comparison only. Contains Environment Agency copyright and/or database right under Open Government Licence v3.0.",
+  "design": {
+   "a": [
+    879.62,
+    736.2
+   ],
+   "b": [
+    875.69,
+    733.63
+   ],
+   "number": "R12",
+   "style": "arch",
+   "colour": "red",
+   "door": -1,
+   "split": 8.55,
+   "boundary": "wall",
+   "eave": 29.1,
+   "ridge": 31.25,
+   "rear": 28.69,
+   "ground": 22.86,
+   "wall": [
+    0.85,
+    2.428,
+    2.671
+   ]
+  },
+  "prior_evidence": {
+   "url": "https://www.rightmove.co.uk/house-prices/details/827d23a0-d460-4449-b0e6-15c2607a033a",
+   "image_url": "https://media.rightmove.co.uk/dir/property-photo/ee2951e0d/127942310/ee2951e0d0f9ce16e32677ba9ecc8170_max_476x317.jpg",
+   "sha256": "de5b2296be9ea5c078d08b5883583bf145e3ecce0e0343fb21628237dd84a18b",
+   "credit": "Rightmove public archive, 14, Peartree Road, Southampton SO19 7GU",
+   "observed": "Second door from end pair to left of No 14. Red brick, white arch left and projecting sash lintel at right, dark gutter under pale eaves blocks. EA survey spans 13 samples, median 30.09 m ODN.",
+   "unknown": "Oblique or partial view of adjacent property, unseen parts estimated. Rear openings, planting and small trim estimated."
+  },
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/3e1a0c1ad/88740273/3e1a0c1ad6b3e563a1218b4b58e52302_max_656x437.jpeg"
+  ],
+  "additional_sources": [
+   "https://www.rightmove.co.uk/house-prices/details/0e47cb3b-3c21-434c-9241-c35fbbb24221"
+  ]
+ },
+ "way/760026649": {
+  "title": "13 Peartree Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/827d23a0-d460-4449-b0e6-15c2607a033a",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/0e47cb3b-3c21-434c-9241-c35fbbb24221",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, Peartree Road, Nos 9 and 14",
+  "sha256": "5f28c332a34e20977fedbb6456e5fbaecfdea8ecc50aed92f45cb9d8eebc9d4b",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/ee2951e0d/127942310/ee2951e0d0f9ce16e32677ba9ecc8170_max_656x437.jpg",
+  "scope": "direct",
+  "face": "North approach",
+  "eye": [
+   871.691,
+   742.784,
+   24.11
+  ],
+  "target": [
+   873.797,
+   732.279,
+   25.96
+  ],
+  "fov": 65,
+  "observed": "First plot left of No 14. The white arch and narrow upper light lie to the LEFT between the two vertical rainwater pipes. A broad sash with a pale lintel stands to their right above the shrubs. This corrects the earlier reversed reading.",
+  "change": "Align arch and gate opening with the slim light, deepen the projecting sash head and carry the light brick string and dentil band along this frontage.",
+  "unknown": "The car and garden obscure the lower sill and gate. Exact opening widths are estimates.",
+  "rights": "Photographs for local comparison only. Contains Environment Agency copyright and/or database right under Open Government Licence v3.0.",
+  "design": {
+   "a": [
+    875.69,
+    733.63
+   ],
+   "b": [
+    871.59,
+    730.95
+   ],
+   "number": "R13",
+   "style": "arch",
+   "colour": "red",
+   "door": -1,
+   "split": 8.51,
+   "boundary": "wall",
+   "eave": 29.07,
+   "ridge": 31.16,
+   "rear": 28.56,
+   "ground": 22.79,
+   "wall": [
+    0.887,
+    2.532,
+    2.671
+   ]
+  },
+  "prior_evidence": {
+   "url": "https://www.rightmove.co.uk/house-prices/details/827d23a0-d460-4449-b0e6-15c2607a033a",
+   "image_url": "https://media.rightmove.co.uk/dir/property-photo/ee2951e0d/127942310/ee2951e0d0f9ce16e32677ba9ecc8170_max_476x317.jpg",
+   "sha256": "de5b2296be9ea5c078d08b5883583bf145e3ecce0e0343fb21628237dd84a18b",
+   "credit": "Rightmove public archive, 14, Peartree Road, Southampton SO19 7GU",
+   "observed": "Immediate left of No 14. Dark roof above red brick, bright arch to right, stone lintel and low front wall. EA survey spans 11 samples, median 30.23 m ODN.",
+   "unknown": "Oblique or partial view of adjacent property, unseen parts estimated. Rear openings, planting and small trim estimated."
+  },
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/3e1a0c1ad/88740273/3e1a0c1ad6b3e563a1218b4b58e52302_max_656x437.jpeg"
+  ],
+  "additional_sources": [
+   "https://www.rightmove.co.uk/house-prices/details/0e47cb3b-3c21-434c-9241-c35fbbb24221"
+  ]
+ },
+ "way/760026652": {
+  "title": "14 Peartree Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/827d23a0-d460-4449-b0e6-15c2607a033a",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/0e47cb3b-3c21-434c-9241-c35fbbb24221",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 14, Peartree Road, Southampton SO19 7GU",
+  "sha256": "de5b2296be9ea5c078d08b5883583bf145e3ecce0e0343fb21628237dd84a18b",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/ee2951e0d/127942310/ee2951e0d0f9ce16e32677ba9ecc8170_max_476x317.jpg",
+  "scope": "direct",
+  "face": "Northwest",
+  "eye": [
+   861.176,
+   736.053,
+   24.012
+  ],
+  "target": [
+   869.25,
+   729.42,
+   25.884
+  ],
+  "fov": 70,
+  "observed": "Red-brick end with creeping foliage, white dentils, narrow upper side window and brick wall. Pedestrian gate, no-entry roundel and blue panel at corner. EA survey spans 12 samples, median 30.20 m ODN.",
+  "change": "Build 5.59 m surveyed span with red walls and arched porch and dentil course. Set roof peak at 31.10 m ODN.",
+  "unknown": "Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    871.59,
+    730.95
+   ],
+   "b": [
+    866.91,
+    727.89
+   ],
+   "number": "R14",
+   "style": "arch",
+   "colour": "red",
+   "door": -1,
+   "split": 8.51,
+   "boundary": "wall",
+   "eave": 28.97,
+   "ridge": 31.1,
+   "rear": 28.3,
+   "ground": 22.74,
+   "wall": [
+    0.458,
+    2.885,
+    2.671
+   ]
+  }
+ },
+ "way/760026675": {
+  "title": "15 Peartree Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/f96b8361-4ccf-4d7d-a735-6cc2fd5b4783",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/a675423f-cb6e-4282-866b-979156108309",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 15, Peartree Road, Southampton SO19 7GU",
+  "sha256": "093db06c536008fba7708b8ea0fb5dbf79bff41bbe19026fff2549774ed959db",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/ec4ecae46/39632661/ec4ecae4663f01a8f4e772a60243f08a_max_296x197.jpg",
+  "scope": "direct",
+  "face": "North",
+  "eye": [
+   865.709,
+   722.14,
+   24.322
+  ],
+  "target": [
+   866.969,
+   712.228,
+   25.734
+  ],
+  "fov": 70,
+  "observed": "Pale peach-cream end with white door and small flat hood, right hand wide three-light window and lawn. Shared stack at ridge. EA survey spans 22 samples, median 29.29 m ODN.",
+  "change": "Build 6.59 m surveyed span with cream walls and grouped casements and flat porch slab. Set roof peak at 30.43 m ODN.",
+  "unknown": "Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    870.26,
+    712.43
+   ],
+   "b": [
+    863.74,
+    712.03
+   ],
+   "number": "R15",
+   "style": "house",
+   "colour": "cream",
+   "door": -1,
+   "split": 9.19,
+   "boundary": "lawn",
+   "eave": 27.72,
+   "ridge": 30.43,
+   "rear": 25.65,
+   "ground": 22.59
+  }
+ },
+ "way/760026663": {
+  "title": "16 Peartree Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/a675423f-cb6e-4282-866b-979156108309",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/2d70c8ab-9ea4-4b22-84d4-0e6b1448bf47",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 17, Peartree Road, Southampton SO19 7GU",
+  "sha256": "9a7c510af229ce30cb379ad57c58a64c915e2e922499e7b7e94ba34b55a23c3e",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/157ea0f63/54819791/157ea0f63d7cb86c73fd93fc5f583ade_max_296x197.jpg",
+  "scope": "direct",
+  "face": "North",
+  "eye": [
+   857.51,
+   723.572,
+   24.339
+  ],
+  "target": [
+   860.564,
+   711.997,
+   25.677
+  ],
+  "fov": 63,
+  "observed": "Between 15 and stone-faced 17, white walls, dark blue left door, divided casements and pale canopy. Shrub on boundary. EA survey spans 21 samples, median 29.07 m ODN.",
+  "change": "Build 6.52 m surveyed span with white walls and grouped casements and flat porch slab. Set roof peak at 30.40 m ODN.",
+  "unknown": "Oblique or partial view of adjacent property, unseen parts estimated. Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    863.74,
+    712.03
+   ],
+   "b": [
+    857.24,
+    711.68
+   ],
+   "number": "R16",
+   "style": "house",
+   "colour": "white",
+   "door": -1,
+   "split": 9.16,
+   "boundary": "lawn",
+   "eave": 27.66,
+   "ridge": 30.4,
+   "rear": 25.62,
+   "ground": 22.49
+  }
+ },
+ "way/760026662": {
+  "title": "17 Peartree Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/a675423f-cb6e-4282-866b-979156108309",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/2d70c8ab-9ea4-4b22-84d4-0e6b1448bf47",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 17, Peartree Road, Southampton SO19 7GU",
+  "sha256": "9a7c510af229ce30cb379ad57c58a64c915e2e922499e7b7e94ba34b55a23c3e",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/157ea0f63/54819791/157ea0f63d7cb86c73fd93fc5f583ade_max_296x197.jpg",
+  "scope": "direct",
+  "face": "North",
+  "eye": [
+   852.9,
+   721.454,
+   23.922
+  ],
+  "target": [
+   854.026,
+   711.526,
+   25.604
+  ],
+  "fov": 70,
+  "observed": "Distinctive pale rectangular stone cladding, grey-blue canopy on right, white casements, broad paved drive and shrubs by entrance. EA survey spans 21 samples, median 29.42 m ODN.",
+  "change": "Build 6.54 m surveyed span with stone walls and grouped casements and flat porch slab. Set roof peak at 30.38 m ODN.",
+  "unknown": "Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    857.24,
+    711.68
+   ],
+   "b": [
+    850.76,
+    711.37
+   ],
+   "number": "R17",
+   "style": "house",
+   "colour": "stone",
+   "door": 1,
+   "split": 9.19,
+   "boundary": "plain",
+   "eave": 27.64,
+   "ridge": 30.38,
+   "rear": 25.59,
+   "ground": 22.46
+  }
+ },
+ "way/760026664": {
+  "title": "18 Peartree Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/2d70c8ab-9ea4-4b22-84d4-0e6b1448bf47",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/a675423f-cb6e-4282-866b-979156108309",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 18, Peartree Road, Southampton SO19 7GU",
+  "sha256": "28bc7e2241f1abe59528cb872fe12a3f7c708e3be1d4a4d0a58ac66e9bd2bec7",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/f5ac60469/120882920/f5ac60469ceb957018bc2256a70e3cc0_max_296x197.jpg",
+  "scope": "direct",
+  "face": "North",
+  "eye": [
+   846.354,
+   721.123,
+   23.682
+  ],
+  "target": [
+   847.525,
+   711.201,
+   25.554
+  ],
+  "fov": 70,
+  "observed": "White right end, dark blue right door with small glazed inserts and projecting hood. Hardstanding by stone-faced neighbour. EA survey spans 22 samples, median 29.29 m ODN.",
+  "change": "Build 6.54 m surveyed span with white walls and grouped casements and flat porch slab. Set roof peak at 30.33 m ODN.",
+  "unknown": "Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    850.76,
+    711.37
+   ],
+   "b": [
+    844.26,
+    711.03
+   ],
+   "number": "R18",
+   "style": "house",
+   "colour": "white",
+   "door": 1,
+   "split": 9.19,
+   "boundary": "plain",
+   "eave": 27.6,
+   "ridge": 30.33,
+   "rear": 25.62,
+   "ground": 22.41
+  }
+ },
+ "way/760026688": {
+  "title": "19,20 Peartree Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/2d70c8ab-9ea4-4b22-84d4-0e6b1448bf47",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/2d70c8ab-9ea4-4b22-84d4-0e6b1448bf47",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 18, Peartree Road, Southampton SO19 7GU",
+  "sha256": "ee022c4b45c9a33a3cfd7c4fe889787ed5cda57fdf504696992cb20ccb2f5d85",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/f5ac60469/120882920/f5ac60469ceb957018bc2256a70e3cc0_max_656x437.jpg",
+  "scope": "direct",
+  "face": "Northwest approach",
+  "eye": [
+   834.622,
+   717.251,
+   23.27
+  ],
+  "target": [
+   840.934,
+   707.37,
+   25.44
+  ],
+  "fov": 61,
+  "observed": "At the right of No 18, white bargeboards frame a red-brick gable with buff headers and alternating pale vertical bricks beneath the white upper casement. The same pale band crosses the exposed side wall beside No 18's garden.",
+  "change": "Return the coloured brick band to the flank, accentuate the buff segmental head and model pale interlocking sill bricks and white rainwater goods.",
+  "unknown": "The original combined survey ID includes the stepped right portion. Its separate entrance and the unseen rear wall are inferred.",
+  "rights": "Photographs for local comparison only. Contains Environment Agency copyright and/or database right under Open Government Licence v3.0.",
+  "design": {
+   "a": [
+    844.08,
+    707.29
+   ],
+   "b": [
+    839.57,
+    707.06
+   ],
+   "number": "R19,20",
+   "style": "stepped",
+   "colour": "red",
+   "door": -1,
+   "split": 9.42,
+   "boundary": "plain",
+   "eave": 27.58,
+   "ridge": 30.08,
+   "rear": 26.6,
+   "ground": 22.27
+  },
+  "prior_evidence": {
+   "url": "https://www.rightmove.co.uk/house-prices/details/2d70c8ab-9ea4-4b22-84d4-0e6b1448bf47",
+   "image_url": "https://media.rightmove.co.uk/dir/property-photo/f5ac60469/120882920/f5ac60469ceb957018bc2256a70e3cc0_max_296x197.jpg",
+   "sha256": "28bc7e2241f1abe59528cb872fe12a3f7c708e3be1d4a4d0a58ac66e9bd2bec7",
+   "credit": "Rightmove public archive, 18, Peartree Road, Southampton SO19 7GU",
+   "observed": "Red gabled frontage across drive at right of No 18. White trim, brown vertical door below gable, inset cream panels beside upper window. Combined footprint. EA survey spans 26 samples, median 29.09 m ODN.",
+   "unknown": "Oblique or partial view of adjacent property, unseen parts estimated. Rear openings, planting and small trim estimated."
+  },
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/d0617835a/120882920/d0617835a583185c7ed572df3313e9de_max_656x437.jpg"
+  ],
+  "additional_sources": [
+   "https://www.rightmove.co.uk/house-prices/details/2d70c8ab-9ea4-4b22-84d4-0e6b1448bf47"
+  ]
+ },
+ "way/761483329": {
+  "title": "2 Peartree Avenue",
+  "url": "https://www.rightmove.co.uk/house-prices/details/536f6a6f-ccbf-4644-8dfe-7ea1ad7cbd48",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/536f6a6f-ccbf-4644-8dfe-7ea1ad7cbd48",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public sale archive, Peartree Avenue, views from No 2",
+  "sha256": "215a77678dc5b3801568090a5bbb809c4bb97372f83fe05924309c03debdb8e6",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/6d9edd359/67350748/6d9edd35984966acc695aa69fafcdb21_max_656x437.jpg",
+  "scope": "direct",
+  "face": "Northwest",
+  "eye": [
+   1144.217,
+   1096.201,
+   32.152
+  ],
+  "target": [
+   1154.384,
+   1090.96,
+   33.264
+  ],
+  "fov": 70,
+  "observed": "The drive frames a low white garage door on the left, a shallow tiled porch with a squat two-light upper, and black strips over the right-hand box bay. The pool view has a wide left garden light, a red pier at the right, two upper casements and clay hip tiles.",
+  "change": "Lower the garage shoulder, darken the bargeboards, split the projecting casements and add rear glazing by the swimming pool.",
+  "unknown": "The pool is outside the survey footprint. Garage depth and upper frame subdivisions are estimates.",
+  "rights": "Photographs for local comparison only. Contains Environment Agency copyright and/or database right under Open Government Licence v3.0.",
+  "design": {
+   "a": [
+    1155.54,
+    1092.92
+   ],
+   "b": [
+    1152.29,
+    1087.41
+   ],
+   "number": "A2",
+   "style": "tudor",
+   "colour": "white",
+   "door": -1,
+   "split": 9.14,
+   "boundary": "plain",
+   "eave": 35.91,
+   "ridge": 38.05,
+   "rear": 33.33,
+   "ground": 30.12
+  },
+  "prior_evidence": {
+   "url": "https://www.rightmove.co.uk/house-prices/details/536f6a6f-ccbf-4644-8dfe-7ea1ad7cbd48",
+   "image_url": "https://media.rightmove.co.uk/dir/property-photo/6d9edd359/67350748/6d9edd35984966acc695aa69fafcdb21_max_296x197.jpg",
+   "sha256": "9f724cb11a497ca2adaf1683027387c6498b6ad4cb14d8d734557a37ae094d03",
+   "credit": "Rightmove public archive, 2, Peartree Avenue, Southampton SO19 7JP",
+   "observed": "Detached black and white mock timber front. White glazed porch beside large box projection over red brick, dark vertical strips across gable. Garage to left. EA survey spans 38 samples, median 36.83 m ODN.",
+   "unknown": "Rear openings, planting and small trim estimated."
+  },
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/89241ceb6/67350748/89241ceb6339189f20c7a6749156c4eb_max_656x437.jpg"
+  ],
+  "additional_sources": [
+   "https://www.rightmove.co.uk/house-prices/details/536f6a6f-ccbf-4644-8dfe-7ea1ad7cbd48"
+  ]
+ },
+ "way/761483330": {
+  "title": "4 Peartree Avenue",
+  "url": "https://www.rightmove.co.uk/house-prices/details/536f6a6f-ccbf-4644-8dfe-7ea1ad7cbd48",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/536f6a6f-ccbf-4644-8dfe-7ea1ad7cbd48",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public sale archive, Peartree Avenue, views from No 2",
+  "sha256": "215a77678dc5b3801568090a5bbb809c4bb97372f83fe05924309c03debdb8e6",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/6d9edd359/67350748/6d9edd35984966acc695aa69fafcdb21_max_656x437.jpg",
+  "scope": "direct",
+  "face": "Northwest",
+  "eye": [
+   1147.854,
+   1103.956,
+   32.202
+  ],
+  "target": [
+   1157.843,
+   1098.382,
+   33.284
+  ],
+  "fov": 70,
+  "observed": "Immediately left of No 2, the projecting gable shows a broad black tie and extended posts below a white casement with separate top vents. Low flower bed by drive. Behind the pool this first neighbour has red hips and a white upper floor over a large gridded garden light.",
+  "change": "Rebuild the black and white gable, posts and shorter upper vents. Set a red-brick garden extension with a large gridded light below the pale hipped wing. Cut a second hip above the paired light and step the triple light back. Add the return gutter, separate the low brick shoulder and turn the eaves along the corner.",
+  "unknown": "The door lies outside the street view and follows No 2. The far dining-room opening is obscured by the umbrella.",
+  "rights": "Photographs for local comparison only. Contains Environment Agency copyright and/or database right under Open Government Licence v3.0.",
+  "design": {
+   "a": [
+    1159.62,
+    1101.18
+   ],
+   "b": [
+    1156.05,
+    1095.56
+   ],
+   "number": "A4",
+   "style": "tudor",
+   "colour": "white",
+   "door": -1,
+   "split": 9.48,
+   "boundary": "plain",
+   "eave": 36.02,
+   "ridge": 38.27,
+   "rear": 32.81,
+   "ground": 30.14
+  },
+  "prior_evidence": {
+   "url": "https://www.rightmove.co.uk/house-prices/details/536f6a6f-ccbf-4644-8dfe-7ea1ad7cbd48",
+   "image_url": "https://media.rightmove.co.uk/dir/property-photo/6d9edd359/67350748/6d9edd35984966acc695aa69fafcdb21_max_296x197.jpg",
+   "sha256": "9f724cb11a497ca2adaf1683027387c6498b6ad4cb14d8d734557a37ae094d03",
+   "credit": "Rightmove public archive, 2, Peartree Avenue, Southampton SO19 7JP",
+   "observed": "Left of No 2 drive. Partial upper gable with black applied timber and leaded window over red brick. EA survey spans 24 samples, median 37.42 m ODN.",
+   "unknown": "Oblique or partial view of adjacent property, unseen parts estimated. Rear openings, planting and small trim estimated."
+  },
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/89241ceb6/67350748/89241ceb6339189f20c7a6749156c4eb_max_656x437.jpg"
+  ],
+  "additional_sources": [
+   "https://www.rightmove.co.uk/house-prices/details/536f6a6f-ccbf-4644-8dfe-7ea1ad7cbd48"
+  ],
+  "survey": "May 2024 EA last returns. The garden return stays high to 9.48 m. The neighbouring roof drops from about 35.7 to 32.8 m ODN before the 9 m station."
+ },
+ "way/761483331": {
+  "title": "6 Peartree Avenue",
+  "url": "https://www.rightmove.co.uk/house-prices/details/536f6a6f-ccbf-4644-8dfe-7ea1ad7cbd48",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/536f6a6f-ccbf-4644-8dfe-7ea1ad7cbd48",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public sale archive, Peartree Avenue, views from No 2",
+  "sha256": "835d41dcd0a6d42b0f89c91ac5f6546516c4c1e96a8d22c31be63208d960b871",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/89241ceb6/67350748/89241ceb6339189f20c7a6749156c4eb_max_656x437.jpg",
+  "scope": "direct",
+  "face": "Southeast garden",
+  "eye": [
+   1179.934,
+   1092.848,
+   31.3
+  ],
+  "target": [
+   1170.039,
+   1101.074,
+   33.181
+  ],
+  "fov": 56,
+  "observed": "Second pale detached garden elevation beyond the pool at 2, past No 4 and the parasol. Short frontward hip over a paired white casement, a broader divided light to its left and a low garden structure over the wall.",
+  "change": "Separate the low extension and model the paired and divided garden windows. Use the contiguous timbered frontage at 4 as comparator. Cut a second hip above the paired light and step the triple light back. Add the return gutter, separate the low brick shoulder and turn the eaves along the corner.",
+  "unknown": "Garden only. The wall conceals lower joinery and no frontal image confirms the exact street treatment. Upper vent and drain positions are approximate. No basis for individual boundaries is visible past the parasol.",
+  "rights": "Photographs for local comparison only. Contains Environment Agency copyright and/or database right under Open Government Licence v3.0.",
+  "design": {
+   "a": [
+    1164.09,
+    1108.78
+   ],
+   "b": [
+    1160.53,
+    1103.16
+   ],
+   "number": "A6",
+   "style": "tudor",
+   "colour": "white",
+   "door": -1,
+   "split": 9.48,
+   "boundary": "plain",
+   "eave": 36.06,
+   "ridge": 38.3,
+   "rear": 32.71,
+   "ground": 30.19
+  },
+  "prior_evidence": {
+   "url": "https://www.rightmove.co.uk/house-prices/details/536f6a6f-ccbf-4644-8dfe-7ea1ad7cbd48",
+   "image_url": "https://media.rightmove.co.uk/dir/property-photo/6d9edd359/67350748/6d9edd35984966acc695aa69fafcdb21_max_296x197.jpg",
+   "sha256": "9f724cb11a497ca2adaf1683027387c6498b6ad4cb14d8d734557a37ae094d03",
+   "credit": "Rightmove public archive, 2, Peartree Avenue, Southampton SO19 7JP",
+   "observed": "Same narrow detached footprint as No 4 and nearly coincident roof levels. Elevation detail borrowed from pair. EA survey spans 25 samples, median 37.47 m ODN.",
+   "unknown": "Plot-specific frontage inferred from street comparator. Rear openings, planting and small trim estimated."
+  },
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/6d9edd359/67350748/6d9edd35984966acc695aa69fafcdb21_max_656x437.jpg"
+  ],
+  "additional_sources": [
+   "https://www.rightmove.co.uk/house-prices/details/536f6a6f-ccbf-4644-8dfe-7ea1ad7cbd48"
+  ],
+  "survey": "May 2024 EA last returns. High returns continue to the 9.35 m station (35.58 to 35.88 m ODN). Across the step the low extension measures 32.66 m ODN at 8.98 m."
+ },
+ "way/761483332": {
+  "title": "8 Peartree Avenue",
+  "url": "https://www.rightmove.co.uk/house-prices/details/422f0bb7-cc2c-4768-ae21-5e34e047e533",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/536f6a6f-ccbf-4644-8dfe-7ea1ad7cbd48",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public sale archive, Peartree Avenue, views from Nos 10 and 2",
+  "sha256": "c39b6d6d740432e08f7a9f30df1b1809801a439a27af236ea3985adead10cbb5",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/8d435bdf4/63930780/8d435bdf4f6d1862cabfe32a9f88263d_max_656x437.jpg",
+  "scope": "direct",
+  "face": "Southeast garden from No 10",
+  "eye": [
+   1190.99,
+   1107.695,
+   30.83
+  ],
+  "target": [
+   1174.73,
+   1109.609,
+   33.71
+  ],
+  "fov": 53,
+  "observed": "The near neighbour to the left of 10 in its rear garden view has a white projecting upper return, a single high flank light, two-part upper casement, shallow brown hips and a low red-brick extension with a pale lintel. The footprint has an extra side wing beside the standard garden step.",
+  "change": "Step the side wing down over the rear, turn the windows towards the garden and place the small upper flank light on the return. Use a pale body and exposed brick across the extension. Cut a second hip above the paired light and step the triple light back. Add the return gutter, separate the low brick shoulder and turn the eaves along the corner. Open 19 collision cells immediately behind the shortened return and side wing. Set the small flank window into the remaining high wall and follow the visible single top vent.",
+  "unknown": "Frontage is inferred. The fence obscures lower glazing and the far roof junction. The side wing apparently postdates the garden photograph. The survey indicates a shorter projection than its depiction. The open strip may be path or low planting.",
+  "rights": "Photographs for local comparison only. Contains Environment Agency copyright and/or database right under Open Government Licence v3.0.",
+  "design": {
+   "a": [
+    1168.68,
+    1116.66
+   ],
+   "b": [
+    1165.11,
+    1110.98
+   ],
+   "number": "A8",
+   "style": "apex",
+   "colour": "white",
+   "door": -1,
+   "split": 9.49,
+   "boundary": "plain",
+   "eave": 35.77,
+   "ridge": 37.9,
+   "rear": 33.12,
+   "ground": 30.14
+  },
+  "prior_evidence": {
+   "url": "https://www.rightmove.co.uk/house-prices/details/422f0bb7-cc2c-4768-ae21-5e34e047e533",
+   "image_url": "https://media.rightmove.co.uk/dir/property-photo/c9947ca58/63930780/c9947ca581a85dcb7bd9dffcda715532_max_296x197.jpg",
+   "sha256": "3b1f1d305ee2bfecd0e37b8003b295867cba71946328e70afd28e23bec489f38",
+   "credit": "Rightmove public archive, 10, Peartree Avenue, Southampton SO19 7JP",
+   "observed": "Wide detached plot with left return and matching rear step to No 6. Surface and bay based on street comparator. EA survey spans 43 samples, median 36.93 m ODN.",
+   "unknown": "Plot-specific frontage inferred from street comparator. Rear openings, planting and small trim estimated."
+  },
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/89241ceb6/67350748/89241ceb6339189f20c7a6749156c4eb_max_656x437.jpg"
+  ],
+  "additional_sources": [
+   "https://www.rightmove.co.uk/house-prices/details/536f6a6f-ccbf-4644-8dfe-7ea1ad7cbd48"
+  ],
+  "solid_ring": [
+   [
+    1174.952,
+    1108.82
+   ],
+   [
+    1176.083,
+    1108.107
+   ],
+   [
+    1174.279,
+    1105.244
+   ],
+   [
+    1165.11,
+    1110.983
+   ],
+   [
+    1168.684,
+    1116.663
+   ],
+   [
+    1169.468,
+    1116.169
+   ],
+   [
+    1171.043,
+    1118.673
+   ],
+   [
+    1177.696602,
+    1114.506357
+   ],
+   [
+    1176.12142,
+    1112.000185
+   ],
+   [
+    1175.950396,
+    1112.107678
+   ],
+   [
+    1174.187413,
+    1109.302707
+   ],
+   [
+    1174.952969,
+    1108.821539
+   ],
+   [
+    1174.952,
+    1108.82
+   ]
+  ],
+  "survey": "May 2024 EA last returns. Shorter return than Nos 4 and 6. Roof edge at 8.55 m (35.36 m ODN), 8.72 m (32.85 m ODN) on lower wing. Recessed rear strip 11 of 11 last returns 30.355 to 30.384 m ODN (class 4). Keep the fixed 42 inset locations. No roof sites fall in this strip."
+ },
+ "way/761483333": {
+  "title": "10 Peartree Avenue",
+  "url": "https://www.rightmove.co.uk/house-prices/details/422f0bb7-cc2c-4768-ae21-5e34e047e533",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/a67b9bdb-146b-409e-a717-749f26950816",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 10, Peartree Avenue, Southampton SO19 7JP",
+  "sha256": "3b1f1d305ee2bfecd0e37b8003b295867cba71946328e70afd28e23bec489f38",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/c9947ca58/63930780/c9947ca581a85dcb7bd9dffcda715532_max_296x197.jpg",
+  "scope": "direct",
+  "face": "Northwest",
+  "eye": [
+   1163.361,
+   1132.905,
+   32.552
+  ],
+  "target": [
+   1173.337,
+   1127.309,
+   33.504
+  ],
+  "fov": 70,
+  "observed": "Right of gabled semi. White bay beneath white gable, red brick, dark porch panels and tile lean-to. Picket edge and green shrubs. EA survey spans 20 samples, median 37.91 m ODN.",
+  "change": "Build 6.25 m surveyed span with red walls and double bay with cross gable. Set roof peak at 38.80 m ODN.",
+  "unknown": "Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1175.01,
+    1129.93
+   ],
+   "b": [
+    1172.84,
+    1126.53
+   ],
+   "number": "A10",
+   "style": "apex",
+   "colour": "red",
+   "door": 1,
+   "split": 9.81,
+   "boundary": "hedge",
+   "eave": 36.38,
+   "ridge": 38.8,
+   "rear": 34.74,
+   "ground": 30.36,
+   "wall": [
+    0,
+    3.578,
+    3.721
+   ]
+  }
+ },
+ "way/761483334": {
+  "title": "12 Peartree Avenue",
+  "url": "https://www.rightmove.co.uk/house-prices/details/422f0bb7-cc2c-4768-ae21-5e34e047e533",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/a67b9bdb-146b-409e-a717-749f26950816",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 10, Peartree Avenue, Southampton SO19 7JP",
+  "sha256": "3b1f1d305ee2bfecd0e37b8003b295867cba71946328e70afd28e23bec489f38",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/c9947ca58/63930780/c9947ca581a85dcb7bd9dffcda715532_max_296x197.jpg",
+  "scope": "direct",
+  "face": "Northwest",
+  "eye": [
+   1166.776,
+   1138.233,
+   32.652
+  ],
+  "target": [
+   1176.726,
+   1132.589,
+   33.634
+  ],
+  "fov": 70,
+  "observed": "Left neighbour to No 10. Matching white full-height bay and gable against dark red brick. Projected tiled porch and garden hedge. EA survey spans 20 samples, median 37.63 m ODN.",
+  "change": "Build 6.33 m surveyed span with red walls and double bay with cross gable. Set roof peak at 38.92 m ODN.",
+  "unknown": "Oblique or partial view of adjacent property, unseen parts estimated. Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1177.21,
+    1133.34
+   ],
+   "b": [
+    1175.01,
+    1129.93
+   ],
+   "number": "A12",
+   "style": "apex",
+   "colour": "red",
+   "door": -1,
+   "split": 9.81,
+   "boundary": "hedge",
+   "eave": 36.51,
+   "ridge": 38.92,
+   "rear": 34.97,
+   "ground": 30.49,
+   "wall": [
+    0,
+    3.6,
+    3.721
+   ]
+  }
+ },
+ "way/761483336": {
+  "title": "14 Peartree Avenue",
+  "url": "https://www.rightmove.co.uk/house-prices/details/422f0bb7-cc2c-4768-ae21-5e34e047e533",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/a67b9bdb-146b-409e-a717-749f26950816",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 10, Peartree Avenue, Southampton SO19 7JP",
+  "sha256": "3b1f1d305ee2bfecd0e37b8003b295867cba71946328e70afd28e23bec489f38",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/c9947ca58/63930780/c9947ca581a85dcb7bd9dffcda715532_max_296x197.jpg",
+  "scope": "plan",
+  "face": "Northwest",
+  "eye": [
+   1171.202,
+   1147.316,
+   32.852
+  ],
+  "target": [
+   1181.167,
+   1141.7,
+   33.834
+  ],
+  "fov": 70,
+  "observed": "Second pair beyond No 12. Projecting footprint and offset right entry mirrored from No 10. EA survey spans 18 samples, median 38.44 m ODN.",
+  "change": "Build 6.26 m surveyed span with red walls and double bay with cross gable. Set roof peak at 39.14 m ODN.",
+  "unknown": "Plot-specific frontage inferred from street comparator. Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1182.84,
+    1144.31
+   ],
+   "b": [
+    1180.66,
+    1140.91
+   ],
+   "number": "A14",
+   "style": "apex",
+   "colour": "red",
+   "door": 1,
+   "split": 9.76,
+   "boundary": "lawn",
+   "eave": 36.75,
+   "ridge": 39.14,
+   "rear": 35.26,
+   "ground": 30.69
+  }
+ },
+ "way/761483335": {
+  "title": "16 Peartree Avenue",
+  "url": "https://www.rightmove.co.uk/house-prices/details/422f0bb7-cc2c-4768-ae21-5e34e047e533",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/a67b9bdb-146b-409e-a717-749f26950816",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 10, Peartree Avenue, Southampton SO19 7JP",
+  "sha256": "3b1f1d305ee2bfecd0e37b8003b295867cba71946328e70afd28e23bec489f38",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/c9947ca58/63930780/c9947ca581a85dcb7bd9dffcda715532_max_296x197.jpg",
+  "scope": "plan",
+  "face": "Northwest",
+  "eye": [
+   1174.582,
+   1152.585,
+   32.962
+  ],
+  "target": [
+   1184.543,
+   1146.961,
+   34.034
+  ],
+  "fov": 70,
+  "observed": "Left-hand half at north-east end, measured step to doorway. Upper lights inferred from paired houses. EA survey spans 21 samples, median 38.14 m ODN.",
+  "change": "Build 6.30 m surveyed span with red walls and double bay with cross gable. Set roof peak at 39.12 m ODN.",
+  "unknown": "Plot-specific frontage inferred from street comparator. Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1185.03,
+    1147.72
+   ],
+   "b": [
+    1182.84,
+    1144.31
+   ],
+   "number": "A16",
+   "style": "apex",
+   "colour": "red",
+   "door": -1,
+   "split": 9.76,
+   "boundary": "lawn",
+   "eave": 36.78,
+   "ridge": 39.12,
+   "rear": 35.46,
+   "ground": 30.89
+  }
+ },
+ "way/761483356": {
+  "title": "5 Peartree Avenue",
+  "url": "https://www.rightmove.co.uk/house-prices/details/890c159a-7824-4c7e-9598-ae48a1131e32",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/57586a3a-4f88-44c9-a8d4-90c2ea15bf8a",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 5, Peartree Avenue, Southampton SO19 7JN",
+  "sha256": "42b86a508c1705dfa99fba34590f105c72bf195fb6ab0f37a50c26f45ca0b0a4",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/ef829de1d/73674591/ef829de1db6e51d34c628b952b0260d0_max_296x197.jpg",
+  "scope": "direct",
+  "face": "Southeast",
+  "eye": [
+   1164.858,
+   1150.034,
+   32.822
+  ],
+  "target": [
+   1155.732,
+   1161.472,
+   34.544
+  ],
+  "fov": 70,
+  "observed": "Corner villa facing through tall diagonal-board fence with brick piers, canted double bay below white barge, red gable, paired narrow arch heads above central doors. EA survey spans 51 samples, median 39.35 m ODN.",
+  "change": "Build 6.61 m surveyed span with red walls and canted double projection and deep paired roof. Set roof peak at 40.33 m ODN.",
+  "unknown": "Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1153.54,
+    1159.03
+   ],
+   "b": [
+    1157.92,
+    1163.91
+   ],
+   "number": "A5",
+   "style": "villa",
+   "colour": "red",
+   "door": 1,
+   "split": 16.82,
+   "boundary": "fence",
+   "eave": 37.71,
+   "ridge": 40.33,
+   "rear": 36.85,
+   "ground": 31.4,
+   "wall": [
+    -1.187,
+    4.426,
+    3.721
+   ]
+  }
+ },
+ "way/761483357": {
+  "title": "7 Peartree Avenue",
+  "url": "https://www.rightmove.co.uk/house-prices/details/890c159a-7824-4c7e-9598-ae48a1131e32",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/57586a3a-4f88-44c9-a8d4-90c2ea15bf8a",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 5, Peartree Avenue, Southampton SO19 7JN",
+  "sha256": "42b86a508c1705dfa99fba34590f105c72bf195fb6ab0f37a50c26f45ca0b0a4",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/ef829de1d/73674591/ef829de1db6e51d34c628b952b0260d0_max_296x197.jpg",
+  "scope": "direct",
+  "face": "Southeast",
+  "eye": [
+   1171.269,
+   1157.154,
+   33.062
+  ],
+  "target": [
+   1160.128,
+   1166.351,
+   34.684
+  ],
+  "fov": 70,
+  "observed": "Right-hand partner to No 5. Broad red brick, cream gabled bay above dark-framed windows. Fenced forecourt obscures much of lower storey. EA survey spans 51 samples, median 39.09 m ODN.",
+  "change": "Build 6.66 m surveyed span with red walls and canted double projection and deep paired roof. Set roof peak at 39.89 m ODN.",
+  "unknown": "Oblique or partial view of adjacent property, unseen parts estimated. Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1157.92,
+    1163.91
+   ],
+   "b": [
+    1162.36,
+    1168.82
+   ],
+   "number": "A7",
+   "style": "villa",
+   "colour": "red",
+   "door": -1,
+   "split": 16.82,
+   "boundary": "fence",
+   "eave": 37.69,
+   "ridge": 39.89,
+   "rear": 36.76,
+   "ground": 31.54,
+   "wall": [
+    1.198,
+    4.468,
+    3.721
+   ]
+  }
+ },
+ "way/761558218": {
+  "title": "9 Peartree Avenue",
+  "url": "https://www.rightmove.co.uk/house-prices/details/57586a3a-4f88-44c9-a8d4-90c2ea15bf8a",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/99cc1f41-b248-492d-a23c-07cb20f9a209",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 11, Peartree Avenue, Southampton SO19 7JN",
+  "sha256": "d4fdb87a143c79efc8a5c9cd79f61fb3ee822da74bb4f0f9a3cb0c9f6480251c",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/42a39218a/33852956/42a39218a607e231a9c21ee60c18c122_max_296x197.jpg",
+  "scope": "plan",
+  "face": "Southeast",
+  "eye": [
+   1172.711,
+   1167.782,
+   33.142
+  ],
+  "target": [
+   1163.725,
+   1174.858,
+   34.894
+  ],
+  "fov": 70,
+  "observed": "Detached wide house between older pair and No 11, low rear range. Paired lights and door assumed from No 11. EA survey spans 45 samples, median 38.34 m ODN.",
+  "change": "Build 8.44 m surveyed span with white walls and tiled apron to projecting bay. Set roof peak at 39.31 m ODN.",
+  "unknown": "Plot-specific frontage inferred from street comparator. Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1160.95,
+    1171.72
+   ],
+   "b": [
+    1166.52,
+    1178.02
+   ],
+   "number": "A9",
+   "style": "hip",
+   "colour": "white",
+   "door": -1,
+   "split": 9.19,
+   "boundary": "plain",
+   "eave": 37.64,
+   "ridge": 39.31,
+   "rear": 34.79,
+   "ground": 31.75
+  }
+ },
+ "way/761558219": {
+  "title": "11 Peartree Avenue",
+  "url": "https://www.rightmove.co.uk/house-prices/details/57586a3a-4f88-44c9-a8d4-90c2ea15bf8a",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/99cc1f41-b248-492d-a23c-07cb20f9a209",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 11, Peartree Avenue, Southampton SO19 7JN",
+  "sha256": "d4fdb87a143c79efc8a5c9cd79f61fb3ee822da74bb4f0f9a3cb0c9f6480251c",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/42a39218a/33852956/42a39218a607e231a9c21ee60c18c122_max_296x197.jpg",
+  "scope": "direct",
+  "face": "Southeast",
+  "eye": [
+   1175.343,
+   1171.972,
+   33.684
+  ],
+  "target": [
+   1168.796,
+   1182.082,
+   35.661
+  ],
+  "fov": 61,
+  "observed": "Cream top over red brick base. White door with sidelights under brick arch, wide grouped casements, large leafy tree over paved drive. EA survey spans 54 samples, median 38.05 m ODN.",
+  "change": "Build 7.63 m surveyed span with white walls and tiled apron to projecting bay. Set roof peak at 39.79 m ODN.",
+  "unknown": "Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1166.01,
+    1179.09
+   ],
+   "b": [
+    1170.89,
+    1184.89
+   ],
+   "number": "A11",
+   "style": "hip",
+   "colour": "white",
+   "door": -1,
+   "split": 9.23,
+   "boundary": "plain",
+   "eave": 37.99,
+   "ridge": 39.79,
+   "rear": 35.2,
+   "ground": 32.17
+  }
+ },
+ "way/761558220": {
+  "title": "13 Peartree Avenue",
+  "url": "https://www.rightmove.co.uk/house-prices/details/57586a3a-4f88-44c9-a8d4-90c2ea15bf8a",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/99cc1f41-b248-492d-a23c-07cb20f9a209",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public sale archive, Peartree Avenue, views from Nos 11 and 15",
+  "sha256": "2e0100977b7cd74cfca3486cbd911613846eeac2648bdf880a411a35403d96c4",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/344b89571/33852956/344b89571065f46a7e99c46888f5206f_max_656x437.jpg",
+  "scope": "direct",
+  "face": "Northwest garden",
+  "eye": [
+   1153.262,
+   1202.157,
+   34.0
+  ],
+  "target": [
+   1165.111,
+   1195.657,
+   35.52
+  ],
+  "fov": 59,
+  "observed": "Next red detached elevation to the left in No 11's garden, opposite the edge of 15 on the street. Hipped eaves above exposed brick, a white canted garden bay and a paired upper casement above the flat brick wing. The right flank faces No 15 beyond the front bay.",
+  "change": "Expose brick behind the dark hip, replace the street gable by hipped eaves, and add the projecting upper garden light beside the paired casement over a shallow flat extension.",
+  "unknown": "The boundary fence hides lower joinery. Entry, front inter-storey panel and window divisions remain provisional.",
+  "rights": "Photographs for local comparison only. Contains Environment Agency copyright and/or database right under Open Government Licence v3.0.",
+  "design": {
+   "a": [
+    1172.36,
+    1188.56
+   ],
+   "b": [
+    1175.2,
+    1192.07
+   ],
+   "number": "A13",
+   "style": "apex",
+   "colour": "red",
+   "door": -1,
+   "split": 9.03,
+   "boundary": "plain",
+   "eave": 38.17,
+   "ridge": 39.99,
+   "rear": 35.41,
+   "ground": 32.35
+  },
+  "prior_evidence": {
+   "url": "https://www.rightmove.co.uk/house-prices/details/99cc1f41-b248-492d-a23c-07cb20f9a209",
+   "image_url": "https://media.rightmove.co.uk/dir/property-photo/8ae1661cf/34980959/8ae1661cf92237cb782d7abd14d01939_max_296x197.jpg",
+   "sha256": "eeb750eae0bae00d1448898f384ad2da88b07abe306ab0c9b4979eed1bdbfc1c",
+   "credit": "Rightmove public archive, 15, Peartree Avenue, Southampton SO19 7JN",
+   "observed": "Broad plot with left return. Low rear range behind two high storeys. Neighbouring No 15 informs upper window and porch. EA survey spans 44 samples, median 38.63 m ODN.",
+   "unknown": "Plot-specific frontage inferred from street comparator. Rear openings, planting and small trim estimated."
+  },
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/8ae1661cf/34980959/8ae1661cf92237cb782d7abd14d01939_max_656x437.jpg"
+  ],
+  "additional_sources": [
+   "https://www.rightmove.co.uk/house-prices/details/99cc1f41-b248-492d-a23c-07cb20f9a209"
+  ]
+ },
+ "way/761558221": {
+  "title": "15 Peartree Avenue",
+  "url": "https://www.rightmove.co.uk/house-prices/details/99cc1f41-b248-492d-a23c-07cb20f9a209",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/7a4a1f7c-6e30-4f72-b369-910faab5adca",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 15, Peartree Avenue, Southampton SO19 7JN",
+  "sha256": "eeb750eae0bae00d1448898f384ad2da88b07abe306ab0c9b4979eed1bdbfc1c",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/8ae1661cf/34980959/8ae1661cf92237cb782d7abd14d01939_max_296x197.jpg",
+  "scope": "direct",
+  "face": "Southeast",
+  "eye": [
+   1186.381,
+   1189.454,
+   33.802
+  ],
+  "target": [
+   1177.113,
+   1196.159,
+   35.624
+  ],
+  "fov": 70,
+  "observed": "Red freestanding house, blind brick gable and tall white right bay with tile hanging. Rounded brick arch and white door. Gravel to right, drive beside entry. EA survey spans 40 samples, median 39.19 m ODN.",
+  "change": "Build 7.40 m surveyed span with red walls and double bay with cross gable. Set roof peak at 40.16 m ODN.",
+  "unknown": "Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1174.81,
+    1193.33
+   ],
+   "b": [
+    1179.45,
+    1199.03
+   ],
+   "number": "A15",
+   "style": "apex",
+   "colour": "red",
+   "door": -1,
+   "split": 9.26,
+   "boundary": "plain",
+   "eave": 38.3,
+   "ridge": 40.16,
+   "rear": 35.59,
+   "ground": 32.48
+  }
+ },
+ "way/761558222": {
+  "title": "17 Peartree Avenue",
+  "url": "https://www.rightmove.co.uk/house-prices/details/7a4a1f7c-6e30-4f72-b369-910faab5adca",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/99cc1f41-b248-492d-a23c-07cb20f9a209",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 19, Peartree Avenue, Southampton SO19 7JN",
+  "sha256": "aeee2772531b0a99245832f684b96bd4a53068e7cfb891957fe5beb47ec3aa27",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/30079dbe3/96550474/30079dbe354fd4cdfafac630f3da95db_max_296x197.jpg",
+  "scope": "direct",
+  "face": "Southeast",
+  "eye": [
+   1189.13,
+   1194.2,
+   34.312
+  ],
+  "target": [
+   1181.721,
+   1204.255,
+   35.876
+  ],
+  "fov": 61,
+  "observed": "Left half visible beside 19 and in background of No 15. Red brick, dark canted bay under red hip with tile panel. Front hedge under estate sign. EA survey spans 41 samples, median 39.34 m ODN.",
+  "change": "Build 7.87 m surveyed span with red walls and tiled apron to projecting bay. Set roof peak at 40.47 m ODN.",
+  "unknown": "Oblique or partial view of adjacent property, unseen parts estimated. Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1180.96,
+    1203.49
+   ],
+   "b": [
+    1183.88,
+    1207.28
+   ],
+   "number": "A17",
+   "style": "hip",
+   "colour": "red",
+   "door": -1,
+   "split": 9.42,
+   "boundary": "wall",
+   "eave": 38.52,
+   "ridge": 40.47,
+   "rear": 35.85,
+   "ground": 32.64,
+   "wall": [
+    0,
+    4.244,
+    3.721
+   ]
+  }
+ },
+ "way/761558223": {
+  "title": "19 Peartree Avenue",
+  "url": "https://www.rightmove.co.uk/house-prices/details/7a4a1f7c-6e30-4f72-b369-910faab5adca",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/99cc1f41-b248-492d-a23c-07cb20f9a209",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 19, Peartree Avenue, Southampton SO19 7JN",
+  "sha256": "aeee2772531b0a99245832f684b96bd4a53068e7cfb891957fe5beb47ec3aa27",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/30079dbe3/96550474/30079dbe354fd4cdfafac630f3da95db_max_296x197.jpg",
+  "scope": "direct",
+  "face": "Southeast",
+  "eye": [
+   1197.13,
+   1204.49,
+   34.416
+  ],
+  "target": [
+   1186.317,
+   1209.954,
+   35.864
+  ],
+  "fov": 66,
+  "observed": "Right half of hipped red pair, white entry in brick arch. Two high white bays with tiled cheeks, light stone front wall and open driveway. EA survey spans 36 samples, median 39.51 m ODN.",
+  "change": "Build 7.77 m surveyed span with red walls and tiled apron to projecting bay. Set roof peak at 40.61 m ODN.",
+  "unknown": "Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1183.88,
+    1207.28
+   ],
+   "b": [
+    1186.75,
+    1211.0
+   ],
+   "number": "A19",
+   "style": "hip",
+   "colour": "red",
+   "door": 1,
+   "split": 9.41,
+   "boundary": "wall",
+   "eave": 38.59,
+   "ridge": 40.61,
+   "rear": 35.93,
+   "ground": 32.72,
+   "wall": [
+    0,
+    4.168,
+    3.721
+   ]
+  }
+ },
+ "way/761558224": {
+  "title": "21 Peartree Avenue",
+  "url": "https://www.rightmove.co.uk/house-prices/details/1796cb30-5179-41d5-86ae-24e502d3169b",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/ad36b94b-c9fc-45f2-817f-594fe1bc9c51",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 21, Peartree Avenue, Southampton SO19 7JN",
+  "sha256": "9cd902e471d711cb4f523137ad55e59a75e2e70aa46b614a47ed9faee112a65e",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/5715c2b8c/72431915/5715c2b8cfbb7b4101b04ae32b6c62d9_max_296x197.jpg",
+  "scope": "direct",
+  "face": "Southeast",
+  "eye": [
+   1198.82,
+   1207.801,
+   34.382
+  ],
+  "target": [
+   1191.805,
+   1218.945,
+   35.95
+  ],
+  "fov": 61,
+  "observed": "Cream house with red brick plinth and tiled projecting bay, tall glazed left entrance and dark lintel. Grass to right of drive. EA survey spans 40 samples, median 39.77 m ODN.",
+  "change": "Build 7.42 m surveyed span with cream walls and tiled apron to projecting bay. Set roof peak at 41.12 m ODN.",
+  "unknown": "Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1190.1,
+    1216.62
+   ],
+   "b": [
+    1194.2,
+    1222.77
+   ],
+   "number": "A21",
+   "style": "hip",
+   "colour": "cream",
+   "door": -1,
+   "split": 9.09,
+   "boundary": "lawn",
+   "eave": 38.82,
+   "ridge": 41.12,
+   "rear": 35.82,
+   "ground": 32.91
+  }
+ },
+ "way/761558225": {
+  "title": "23 Peartree Avenue",
+  "url": "https://www.rightmove.co.uk/house-prices/details/ad36b94b-c9fc-45f2-817f-594fe1bc9c51",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/1796cb30-5179-41d5-86ae-24e502d3169b",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Rightmove public archive, 23, Peartree Avenue, Southampton SO19 7JN",
+  "sha256": "bc46f8c417a44ae6514dfdb1ac35d38a6e535ff74d1b2857bbb74c3780905944",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/68bd425e1/82875609/68bd425e1e2d9db9959bc25705f6e34b_max_296x197.jpg",
+  "scope": "direct",
+  "face": "Southeast",
+  "eye": [
+   1199.31,
+   1213.548,
+   34.672
+  ],
+  "target": [
+   1193.616,
+   1221.657,
+   35.697
+  ],
+  "fov": 70,
+  "observed": "White end house with blue door and side lights, brick plinth, orange tiled strip between bay windows. Gravel forecourt and timber side gate. EA survey spans 28 samples, median 39.77 m ODN.",
+  "change": "Build 6.84 m surveyed span with white walls and tiled apron to projecting bay. Set roof peak at 40.66 m ODN.",
+  "unknown": "Rear openings, planting and small trim estimated.",
+  "rights": "Reference only. Image rights remain with the original contributor.",
+  "design": {
+   "a": [
+    1194.2,
+    1222.77
+   ],
+   "b": [
+    1197.98,
+    1228.47
+   ],
+   "number": "A23",
+   "style": "hip",
+   "colour": "white",
+   "door": 1,
+   "split": 9.04,
+   "boundary": "plain",
+   "eave": 38.65,
+   "ridge": 40.66,
+   "rear": 35.01,
+   "ground": 32.94
+  }
+ }
+}

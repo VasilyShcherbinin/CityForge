@@ -1,0 +1,588 @@
+{
+ "way/211762723": {
+  "title": "Ryde Terrace gantry works",
+  "url": "https://assets.savills.com/properties/GB0402S276490/460149624228544485b1857396faca37-travis-perkins-brochure.pdf",
+  "secondary": "https://s0.geograph.org.uk/geophotos/01/76/50/1765030_644396e4.jpg",
+  "image_url": "https://assets.savills.com/properties/GB0402S276490/460149624228544485b1857396faca37-travis-perkins-brochure.pdf#page=1",
+  "photo_sha256": "58bd9613f1be294ebdf27d185957b60fe9859894b8f53e63c8dba505fe3eaf82",
+  "credit": "Savills, Southampton Travis Perkins particulars, page 1, image stream 13. Reference only. No imagery redistributed.",
+  "era": "Savills aerials and historic street views checked against EA profile and 7 May 2024 last returns.",
+  "scope": "direct",
+  "observed": "Blue portal crane on the west side of a high brick and blue sheet hall with six pale rooflights, leading office in yellow brick. Steel stock and blue outbuilding beyond the crane.",
+  "change": "Split off the lower offices, offset gable, blue upper panels and steel end frame. Three pairs of light panels. Paired rails and short projecting beam at the works entrance.",
+  "unknown": "Lettering unreadable and loose steel stock omitted. Crane simplified to the wall end.",
+  "face": "south and western return",
+  "eye": [
+   1.1,
+   403.5,
+   10.8
+  ],
+  "target": [
+   16,
+   419,
+   6.8
+  ],
+  "fov": 74,
+  "design": {
+   "number": "C2267",
+   "style": "steel",
+   "a": [
+    7.87,
+    415.35
+   ],
+   "b": [
+    27.12,
+    416.03
+   ],
+   "ground": 2.89
+  },
+  "pdf_stream": 13
+ },
+ "way/211762754": {
+  "title": "Furniture House, Crosshouse Road",
+  "url": "https://www.geograph.org.uk/photo/8232242",
+  "secondary": "https://s0.geograph.org.uk/geophotos/01/76/50/1765030_644396e4.jpg",
+  "image_url": "https://s0.geograph.org.uk/geophotos/08/23/22/8232242_c5962653.jpg",
+  "photo_sha256": "a81f3e9ff9d1e4ae3cfa32ef1b13f819aeff1d134a694e83d1ae89a0acbb6a6e",
+  "credit": "Industrial units by the Itchen \u00a9 Hugh Venables cc-by-sa/2.0 :: Geograph Britain and Ireland. Reference only. No imagery redistributed.",
+  "era": "Savills aerials and historic street views checked against EA profile and 7 May 2024 last returns.",
+  "scope": "direct",
+  "observed": "Broad white roller fascia west of two white framed office bands. Pale roof with angled strips in three directions and a dark office cap. Marked parking outside.",
+  "change": "Separate cross ridges, flat office and low covered link. Divided glazing, loading door with blue surround, small staff entrance, parking stripes and white return lettering. Replace east extension with a paved apron following the 2024 returns.",
+  "unknown": "Only office name legible. Retain the surveyed yard apron at the east end as open hardstanding. See also https://www.wastebook.co.uk/directory/office-furniture-and-interiors-limited/ and Savills particulars page 3.",
+  "face": "south",
+  "eye": [
+   40.77,
+   401.64,
+   8.91
+  ],
+  "target": [
+   41,
+   418,
+   5.9
+  ],
+  "fov": 97,
+  "design": {
+   "number": "C2275",
+   "style": "engineering",
+   "a": [
+    27.12,
+    416.03
+   ],
+   "b": [
+    56.08,
+    416.88
+   ],
+   "ground": 2.69
+  },
+  "solid_ring": [
+   [
+    27.117,
+    416.028
+   ],
+   [
+    25.885,
+    439.216
+   ],
+   [
+    25.973,
+    443.777
+   ],
+   [
+    40.13,
+    445.496
+   ],
+   [
+    40.423,
+    441.573
+   ],
+   [
+    49.541,
+    441.937
+   ],
+   [
+    49.957,
+    423.035
+   ],
+   [
+    50.67068,
+    423.04099
+   ],
+   [
+    50.85602,
+    416.7264
+   ],
+   [
+    27.117,
+    416.028
+   ]
+  ]
+ },
+ "way/211762717": {
+  "title": "Endle Street motor workshops",
+  "url": "https://www.geograph.org.uk/photo/6950654",
+  "secondary": "https://s0.geograph.org.uk/geophotos/08/23/22/8232242_c5962653.jpg",
+  "image_url": "https://s0.geograph.org.uk/geophotos/06/95/06/6950654_361b3092.jpg",
+  "photo_sha256": "81a46e8dd647f9d2c1dd0186400ced96b84ea7926141560ad46d8f3b9462ab68",
+  "credit": "Small businesses, Southampton \u00a9 Robin Webster cc-by-sa/2.0 :: Geograph Britain and Ireland. Reference only. No imagery redistributed.",
+  "era": "Savills aerials and historic street views checked against EA profile and 7 May 2024 last returns.",
+  "scope": "direct",
+  "observed": "Long red brick flank with two adjacent shutters, third door to the right, staff door, white slit windows. White roof broken by rectangular lights. Later aerial shows a green panel and narrow red signs on the gable, BCL and long green fascia at the return.",
+  "change": "Long low pitch, staggered translucencies, shutters and fanlights, green end panel, three narrow red blade signs, blue test board and scrub.",
+  "unknown": "BCL confirmed by green sign and https://bclmotcentre.co.uk/contact/. Smaller advertisements uncertain.",
+  "face": "southwest",
+  "eye": [
+   58.61,
+   416.8,
+   7.937
+  ],
+  "target": [
+   80.61,
+   438.4,
+   5.31
+  ],
+  "fov": 73,
+  "design": {
+   "number": "C2308",
+   "style": "automotive",
+   "a": [
+    69.23,
+    428.69
+   ],
+   "b": [
+    101.08,
+    438.01
+   ],
+   "ground": 2.73
+  }
+ },
+ "way/211762694": {
+  "title": "Ryde Terrace fabrication sheds and south canopy",
+  "url": "https://assets.savills.com/properties/GB0402S276490/460149624228544485b1857396faca37-travis-perkins-brochure.pdf",
+  "secondary": "https://assets.savills.com/properties/GB0402S276490/460149624228544485b1857396faca37-travis-perkins-brochure.pdf#page=3",
+  "image_url": "https://assets.savills.com/properties/GB0402S276490/460149624228544485b1857396faca37-travis-perkins-brochure.pdf#page=1",
+  "photo_sha256": "58bd9613f1be294ebdf27d185957b60fe9859894b8f53e63c8dba505fe3eaf82",
+  "credit": "Savills, Southampton Travis Perkins particulars, page 1, image stream 13. Reference only. No imagery redistributed.",
+  "era": "Savills aerials and historic street views checked against EA profile and 7 May 2024 last returns.",
+  "scope": "direct",
+  "observed": "Multiple shorter mossed spans behind a white low front and blue loading door. The south bay has an open side held by brick piers and a translucent roof with a second strip of panels. White office at Ryde Terrace.",
+  "change": "Set three ridge levels, rows of lights, separate frontage, open canopy, office ribbons and white returns at Endle Street.",
+  "unknown": "Interior depth, panel materials and mid yard framing estimated.",
+  "face": "southwest",
+  "eye": [
+   -17.2,
+   442.7,
+   13.6
+  ],
+  "target": [
+   9.7,
+   461.2,
+   6.3
+  ],
+  "fov": 74,
+  "design": {
+   "number": "C2365",
+   "style": "spans",
+   "a": [
+    45.81,
+    462.69
+   ],
+   "b": [
+    38.16,
+    489.02
+   ],
+   "ground": 2.81
+  },
+  "pdf_stream": 13
+ },
+ "way/211762702": {
+  "title": "Albert Road North timber store",
+  "url": "https://assets.savills.com/properties/GB0402S276490/460149624228544485b1857396faca37-travis-perkins-brochure.pdf",
+  "secondary": "https://s0.geograph.org.uk/photos/44/59/445999_167fd60a.jpg",
+  "image_url": "https://assets.savills.com/properties/GB0402S276490/460149624228544485b1857396faca37-travis-perkins-brochure.pdf#page=3",
+  "photo_sha256": "905a0d8f31f8a9cefa263b2350a98a168d0cc7564f0af7541be84e2fdd181995",
+  "credit": "Savills, Southampton Travis Perkins particulars, page 3, image stream 30. Reference only. No imagery redistributed.",
+  "era": "Savills aerials and historic street views checked against EA profile and 7 May 2024 last returns.",
+  "scope": "direct",
+  "observed": "Pastel green upper wall facing Ryde Terrace. Long shallow lean-to descending east from an open timber yard, dark opening at south corner. Timber stacks beyond.",
+  "change": "Replace pitched house with single slope shed, open side under deep green valance, store stacks, supports, striped wall and cap flashing.",
+  "unknown": "Green lightened since older street view. Loading dimensions inferred. No timber trucks or stock signage.",
+  "face": "southwest",
+  "eye": [
+   -37.2,
+   438.4,
+   9.7
+  ],
+  "target": [
+   -23.5,
+   460.6,
+   6.9
+  ],
+  "fov": 60,
+  "design": {
+   "number": "C2371",
+   "style": "timber",
+   "a": [
+    -28.24,
+    454.21
+   ],
+   "b": [
+    -17.12,
+    452.86
+   ],
+   "ground": 2.83
+  },
+  "pdf_stream": 30
+ },
+ "way/211762733": {
+  "title": "Endle Street glazed-gable workshop",
+  "url": "https://assets.savills.com/properties/GB0402S276490/460149624228544485b1857396faca37-travis-perkins-brochure.pdf",
+  "secondary": "https://s0.geograph.org.uk/geophotos/06/95/06/6950654_361b3092.jpg",
+  "image_url": "https://assets.savills.com/properties/GB0402S276490/460149624228544485b1857396faca37-travis-perkins-brochure.pdf#page=1",
+  "photo_sha256": "58bd9613f1be294ebdf27d185957b60fe9859894b8f53e63c8dba505fe3eaf82",
+  "credit": "Savills, Southampton Travis Perkins particulars, page 1, image stream 13. Reference only. No imagery redistributed.",
+  "era": "Savills aerials and historic street views checked against EA profile and 7 May 2024 last returns.",
+  "scope": "direct",
+  "observed": "Tall glazed west gable with white metal bars in two rows, slightly stepped brick entrance and three square lights. Five roof strips, tall brick side and adjoining gate. Former hire station colours removed in later aerial.",
+  "change": "Reconstruct the multi-pane pitched transom with white perimeter and mullions. Brick outwork, dark side opening and small lights. White steel roof.",
+  "unknown": "Rear opening count and window opacity uncertain. Old signage omitted.",
+  "face": "west",
+  "eye": [
+   44.3,
+   459,
+   6.6
+  ],
+  "target": [
+   58.9,
+   469.6,
+   6.3
+  ],
+  "fov": 61,
+  "design": {
+   "number": "C2384",
+   "style": "fanlight",
+   "a": [
+    56.65,
+    475.86
+   ],
+   "b": [
+    60.32,
+    463.67
+   ],
+   "ground": 2.46
+  },
+  "pdf_stream": 13
+ },
+ "way/211762696": {
+  "title": "Endle Street test bay",
+  "url": "https://assets.savills.com/properties/GB0402S276490/460149624228544485b1857396faca37-travis-perkins-brochure.pdf",
+  "secondary": "https://s0.geograph.org.uk/geophotos/01/76/50/1765015_cc1b63e1.jpg",
+  "image_url": "https://assets.savills.com/properties/GB0402S276490/460149624228544485b1857396faca37-travis-perkins-brochure.pdf#page=1",
+  "photo_sha256": "58bd9613f1be294ebdf27d185957b60fe9859894b8f53e63c8dba505fe3eaf82",
+  "credit": "Savills, Southampton Travis Perkins particulars, page 1, image stream 13. Reference only. No imagery redistributed.",
+  "era": "Savills aerials and historic street views checked against EA profile and 7 May 2024 last returns.",
+  "scope": "direct",
+  "observed": "Lower neighbour to the glazed gable. White triangle, buff block, two blue and green shutters with red signs above, small green access door. Dark weathered sheets and roof strips.",
+  "change": "Two shutter heights under red test-bay panel. Recessed loading darkness and side door, partly weathered roof and rooflights.",
+  "unknown": "Only MOT legible, consistent with https://www.mottext.co.uk/directory/garage/southampton/express-mot. No customer vehicles or modular accommodation behind.",
+  "face": "west",
+  "eye": [
+   41.3,
+   485.8,
+   5.92
+  ],
+  "target": [
+   52.48,
+   482.91,
+   5.9
+  ],
+  "fov": 77,
+  "design": {
+   "number": "C2423",
+   "style": "mot",
+   "a": [
+    50.65,
+    489.39
+   ],
+   "b": [
+    54.53,
+    476.32
+   ],
+   "ground": 2.47
+  },
+  "pdf_stream": 13
+ },
+ "way/211762739": {
+  "title": "Endle Street low workshop between lane and curve",
+  "url": "https://assets.savills.com/properties/GB0402S276490/460149624228544485b1857396faca37-travis-perkins-brochure.pdf",
+  "secondary": "https://s0.geograph.org.uk/geophotos/01/76/50/1765015_cc1b63e1.jpg",
+  "image_url": "https://assets.savills.com/properties/GB0402S276490/460149624228544485b1857396faca37-travis-perkins-brochure.pdf#page=3",
+  "photo_sha256": "a90d00b8ccc39c97169cb05ba55c345abd7efa2a16e9d40aee36bf2501c97542",
+  "credit": "Savills, Southampton Travis Perkins particulars, page 3, image stream 32. Reference only. No imagery redistributed.",
+  "era": "Savills aerials and historic street views checked against EA profile and 7 May 2024 last returns.",
+  "scope": "direct",
+  "observed": "Rust coloured road wall, narrow band windows, double dark signage and single access at north end. Main dark ridge with short rooflights. Lower flat strip towards street, second short ridge towards the timber yard.",
+  "change": "Follow wedge outline, stepped annexes, weathered double pitch, alternating short lights. Narrow high glazing, street door, signs and drain fittings.",
+  "unknown": "Trade lettering and shutter positions at lane end uncertain.",
+  "face": "east",
+  "eye": [
+   48.6,
+   499,
+   8.1
+  ],
+  "target": [
+   32,
+   503,
+   5.6
+  ],
+  "fov": 93,
+  "design": {
+   "number": "C2449",
+   "style": "wedge",
+   "a": [
+    37.29,
+    491.84
+   ],
+   "b": [
+    28.73,
+    519.93
+   ],
+   "ground": 2.7
+  },
+  "pdf_stream": 32
+ },
+ "way/211762738": {
+  "title": "Albert Road North main builders depot",
+  "url": "https://assets.savills.com/properties/GB0402S276490/460149624228544485b1857396faca37-travis-perkins-brochure.pdf",
+  "secondary": "https://s0.geograph.org.uk/photos/44/59/445999_167fd60a.jpg",
+  "image_url": "https://assets.savills.com/properties/GB0402S276490/460149624228544485b1857396faca37-travis-perkins-brochure.pdf#page=1",
+  "photo_sha256": "58bd9613f1be294ebdf27d185957b60fe9859894b8f53e63c8dba505fe3eaf82",
+  "credit": "Savills, Southampton Travis Perkins particulars, page 1, image stream 13. Reference only. No imagery redistributed.",
+  "era": "Savills aerials and historic street views checked against EA profile and 7 May 2024 last returns.",
+  "scope": "direct",
+  "observed": "Tall green main shed has an offset pitch and western low valley. Projecting white edged fascia shades the open western loading bay. Lower store against southern end. Stacked product along the drive.",
+  "change": "Form offset moss-streaked ridge and separate low valley section. Green ribbed steel gable, western covered loading frontage with columns and long white edge. Timber and bag stacks.",
+  "unknown": "Loading depth and stock positions estimated. No permanent text on the high gable.",
+  "face": "southwest",
+  "eye": [
+   -49,
+   465,
+   13.1
+  ],
+  "target": [
+   -24,
+   491,
+   7.9
+  ],
+  "fov": 62,
+  "design": {
+   "number": "C2455",
+   "style": "depot",
+   "a": [
+    -36.15,
+    488.96
+   ],
+   "b": [
+    -11.63,
+    485.56
+   ],
+   "ground": 2.71
+  },
+  "pdf_stream": 13
+ },
+ "way/211762752": {
+  "title": "Endle Street and Ryde Terrace corner offices",
+  "url": "https://assets.savills.com/properties/GB0402S276490/460149624228544485b1857396faca37-travis-perkins-brochure.pdf",
+  "secondary": "https://assets.savills.com/properties/GB0402S276490/460149624228544485b1857396faca37-travis-perkins-brochure.pdf#page=1",
+  "image_url": "https://assets.savills.com/properties/GB0402S276490/460149624228544485b1857396faca37-travis-perkins-brochure.pdf#page=3",
+  "photo_sha256": "a90d00b8ccc39c97169cb05ba55c345abd7efa2a16e9d40aee36bf2501c97542",
+  "credit": "Savills, Southampton Travis Perkins particulars, page 3, image stream 32. Reference only. No imagery redistributed.",
+  "era": "Savills aerials and historic street views checked against EA profile and 7 May 2024 last returns.",
+  "scope": "direct",
+  "observed": "Brick wrap with narrow white glazing around three facets. North-west side changes to an older black and white steep tiled building with chimney, white windows and ventilated side.",
+  "change": "Distinct chamfered flat office, paired strips on corner and narrow name panel. Steep pitched range with ridge chimney, mock timber upper walls and band windows.",
+  "unknown": "Junction between the two buildings and rear yard are oblique estimates. No lettering legible.",
+  "face": "north",
+  "eye": [
+   24.1,
+   549.7,
+   8.8
+  ],
+  "target": [
+   18.9,
+   530.8,
+   6.2
+  ],
+  "fov": 71,
+  "design": {
+   "number": "C2488",
+   "style": "curve",
+   "a": [
+    28.73,
+    519.93
+   ],
+   "b": [
+    25.21,
+    531.99
+   ],
+   "ground": 2.54
+  },
+  "pdf_stream": 32
+ },
+ "way/211762746": {
+  "title": "Albert Road North trade entrance",
+  "url": "https://assets.savills.com/properties/GB0402S276490/460149624228544485b1857396faca37-travis-perkins-brochure.pdf",
+  "secondary": "https://assets.savills.com/properties/GB0402S276490/460149624228544485b1857396faca37-travis-perkins-brochure.pdf#page=1",
+  "image_url": "https://assets.savills.com/properties/GB0402S276490/460149624228544485b1857396faca37-travis-perkins-brochure.pdf#page=3",
+  "photo_sha256": "a90d00b8ccc39c97169cb05ba55c345abd7efa2a16e9d40aee36bf2501c97542",
+  "credit": "Savills, Southampton Travis Perkins particulars, page 3, image stream 32. Reference only. No imagery redistributed.",
+  "era": "Savills aerials and historic street views checked against EA profile and 7 May 2024 last returns.",
+  "scope": "direct",
+  "observed": "White gable on the right of a long, dark roof. Green window headers face the yard. White and yellow fascia below the gable, doors and a short covered strip to the right. Low flat roof behind.",
+  "change": "Add small white gable over return roof, lower flat section, glazed trade windows, green trim, steel service entrance and painted doors.",
+  "unknown": "Yard stock and tenant text unresolved. Eaves junction simplified.",
+  "face": "north",
+  "eye": [
+   -15.6,
+   555.8,
+   7.7
+  ],
+  "target": [
+   -11.6,
+   534.5,
+   5.3
+  ],
+  "fov": 73,
+  "design": {
+   "number": "C2512",
+   "style": "counter",
+   "a": [
+    0.73,
+    534.66
+   ],
+   "b": [
+    -23.0,
+    537.76
+   ],
+   "ground": 2.71
+  },
+  "pdf_stream": 32
+ },
+ "way/211762729": {
+  "title": "Endle Street small brick plant house",
+  "url": "https://assets.savills.com/properties/GB0402S276490/460149624228544485b1857396faca37-travis-perkins-brochure.pdf",
+  "secondary": "https://assets.savills.com/properties/GB0402S276490/460149624228544485b1857396faca37-travis-perkins-brochure.pdf#page=3",
+  "image_url": "https://assets.savills.com/properties/GB0402S276490/460149624228544485b1857396faca37-travis-perkins-brochure.pdf#page=1",
+  "photo_sha256": "58bd9613f1be294ebdf27d185957b60fe9859894b8f53e63c8dba505fe3eaf82",
+  "credit": "Savills, Southampton Travis Perkins particulars, page 1, image stream 13. Reference only. No imagery redistributed.",
+  "era": "Savills aerials and historic street views checked against EA profile and 7 May 2024 last returns.",
+  "scope": "direct",
+  "observed": "Brown brick block behind blue hoarding. Four square vents on street side, roof grilles on a raised longitudinal plinth, square side vent and cream framed opening.",
+  "change": "Flat cap with paired raised plant and short vents, metal trim, staff door, high grilles and fragments of overgrown verge.",
+  "unknown": "Equipment type and temporary site boundary uncertain.",
+  "face": "southwest",
+  "eye": [
+   29.6,
+   521.3,
+   7.9
+  ],
+  "target": [
+   40.1,
+   533,
+   4.9
+  ],
+  "fov": 46,
+  "design": {
+   "number": "C2526",
+   "style": "service",
+   "a": [
+    36.03,
+    537.74
+   ],
+   "b": [
+    39.05,
+    528.86
+   ],
+   "ground": 2.58
+  },
+  "pdf_stream": 13
+ },
+ "way/211762703": {
+  "title": "Service square east of Endle",
+  "url": "https://assets.savills.com/properties/GB0402S276490/460149624228544485b1857396faca37-travis-perkins-brochure.pdf",
+  "secondary": "https://assets.savills.com/properties/GB0402S276490/460149624228544485b1857396faca37-travis-perkins-brochure.pdf#page=3",
+  "image_url": "https://assets.savills.com/properties/GB0402S276490/460149624228544485b1857396faca37-travis-perkins-brochure.pdf#page=1",
+  "photo_sha256": "58bd9613f1be294ebdf27d185957b60fe9859894b8f53e63c8dba505fe3eaf82",
+  "credit": "Savills, Southampton Travis Perkins particulars, page 1, image stream 13. Reference only. No imagery redistributed.",
+  "era": "Savills aerials and historic street views checked against EA profile and 7 May 2024 last returns.",
+  "scope": "direct",
+  "observed": "Low dark brick square with seven striking white roof panels, three small south lights, green door and white service cabinet. Green marginal vegetation and fencing.",
+  "change": "Flat parapet slab, seven upstands in two banks, green entrance, white utility panel, vertical glass slots and scrub.",
+  "unknown": "Site perimeter recently changed. Surrounding construction fencing and adjacent buildings not inferred.",
+  "face": "southwest",
+  "eye": [
+   70.7,
+   523.6,
+   10.7
+  ],
+  "target": [
+   76.4,
+   543,
+   5.8
+  ],
+  "fov": 60,
+  "design": {
+   "number": "C2549",
+   "style": "panel",
+   "a": [
+    72.32,
+    537.62
+   ],
+   "b": [
+    85.39,
+    542.07
+   ],
+   "ground": 3.19
+  },
+  "pdf_stream": 13
+ },
+ "way/211762750": {
+  "title": "Elm Terrace twin-gabled shed",
+  "url": "https://assets.savills.com/properties/GB0402S276490/460149624228544485b1857396faca37-travis-perkins-brochure.pdf",
+  "secondary": "https://assets.savills.com/properties/GB0402S276490/460149624228544485b1857396faca37-travis-perkins-brochure.pdf#page=3",
+  "image_url": "https://assets.savills.com/properties/GB0402S276490/460149624228544485b1857396faca37-travis-perkins-brochure.pdf#page=3",
+  "photo_sha256": "905a0d8f31f8a9cefa263b2350a98a168d0cc7564f0af7541be84e2fdd181995",
+  "credit": "Savills, Southampton Travis Perkins particulars, page 3, image stream 30. Reference only. No imagery redistributed.",
+  "era": "Savills aerials and historic street views checked against EA profile and 7 May 2024 last returns.",
+  "scope": "direct",
+  "observed": "Two bright white steep corrugated roofs with dark segmented rooflights, brick base below pale siding, clipped shoulders and a blue hoarding at the west end.",
+  "change": "Fit both slopes separately through the plan steps. Sheet-clad gables, ribbed siding, brick apron, silver gutter and north roller shutter.",
+  "unknown": "Northern shutter obscured at one corner and site fence changes over time.",
+  "face": "northwest",
+  "eye": [
+   7.7,
+   593.7,
+   12.2
+  ],
+  "target": [
+   36.8,
+   578.5,
+   6.9
+  ],
+  "fov": 72,
+  "design": {
+   "number": "C2603",
+   "style": "twins",
+   "a": [
+    54.75,
+    586.29
+   ],
+   "b": [
+    19.47,
+    574.31
+   ],
+   "ground": 2.74
+  },
+  "pdf_stream": 30
+ }
+}

@@ -1,0 +1,464 @@
+{
+  "way/184117635": {
+    "title": "8 Bugle Street and rear yard",
+    "unit": "1759",
+    "scope": "direct",
+    "face": "Bugle Street",
+    "secondary": "https://www.openstreetmap.org/way/184117635",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Street views and property images compared with EA 7 May 2024, Vantor 2 May 2025 and OS OpenMap Local 2026-10.",
+    "anchor": "QW0",
+    "reference": "QW0",
+    "url": "https://commons.wikimedia.org/wiki/File:8_Bugle_St.jpg",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/8_Bugle_St.jpg",
+    "author": "Wikimedia Commons, see original image credit",
+    "photo_sha256": "a462617a04f462a55d8efc91edada7a6d4e6cb56d2d2d8a12bc20905e21d8fd8",
+    "additional": [
+      {
+        "reference": "7609876",
+        "url": "https://www.geograph.org.uk/photo/7609876",
+        "image_url": "https://s0.geograph.org.uk/geophotos/07/60/98/7609876_83fec035.jpg",
+        "author": "Southampton Registration Office \u00a9 N Chadwick cc-by-sa/2.0 :: Geograph Britain and Ireland CC BY-SA 2.0",
+        "photo_sha256": "3a5b5785a85a5d251b2dea1b786852673f4a3cdf2efbaa661ad2914ef53113a2"
+      },
+      {
+        "reference": "t130048-87877",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156503.72232612094%2C6603258.233692712&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87877/130048",
+        "author": "Vantor via Esri World Imagery",
+        "photo_sha256": "1d76ecc53e2e1c41d72a79e3cbd6119041acffb1ab88fe6c88a53417f23e0998",
+        "source": {
+          "OBJECTID": 2024103,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130048.25715025036,
+          87877.89380675001
+        ]
+      }
+    ],
+    "front": 12,
+    "height": 9.86,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4010_P_13093_20240507_20240507.laz"
+      ],
+      "n": 1167,
+      "classes": {
+        "1": 184,
+        "2": 284,
+        "3": 25,
+        "4": 92,
+        "5": 57,
+        "6": 525
+      },
+      "odn_q05_q50_q95_m": [
+        7.14,
+        10.0,
+        17.54
+      ]
+    },
+    "observed": "The Historic England record 1092061 at SU 41871 11103 falls inside the high block. Three rendered floors with two sash columns, coping and a side entrance agree with the named photo. The Register Office view shows small side lights and a plinth. EA last returns show pavement behind the railing, a low link on the north and a long open court before the separate low roof.",
+    "change": "Recess the main wall 2.63 m to the survey break. Restore the paired sash grids, pale sill and coping, front rail on a low retaining wall, side door and narrow side lights. Model the low link and separate outbuilding, leaving the open interval clear.",
+    "unknown": "Shed use, rear door positions, flues and boundary ownership unconfirmed. OS overlap of 135 square metres corroborates a much smaller principal block than OSM way 184117635.",
+    "eye": [
+      -1105.953,
+      266.646,
+      8.93
+    ],
+    "target": [
+      -1094.745,
+      265.196,
+      11.51
+    ],
+    "fov": 71,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C1759",
+        "street": "Bugle Street",
+        "area_m2": 318.126,
+        "overlap_m2": 134.881,
+        "fraction": 0.42399,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          730658
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            730658,
+            134.881
+          ]
+        ]
+      }
+    },
+    "solid_rings": [
+      [
+        [
+          -1083.51,
+          257.72
+        ],
+        [
+          -1095.3523,
+          260.0917
+        ],
+        [
+          -1094.1941,
+          270.1658
+        ],
+        [
+          -1086.3458,
+          269.2635
+        ],
+        [
+          -1086.6838,
+          266.3229
+        ],
+        [
+          -1082.2512,
+          265.8133
+        ],
+        [
+          -1083.51,
+          257.72
+        ]
+      ],
+      [
+        [
+          -1090.24,
+          273.08
+        ],
+        [
+          -1090.15,
+          273.84
+        ],
+        [
+          -1081.16,
+          272.14
+        ],
+        [
+          -1081.1041,
+          272.1295
+        ],
+        [
+          -1081.2521,
+          270.8421
+        ],
+        [
+          -1086.1002,
+          271.3994
+        ],
+        [
+          -1086.3458,
+          269.2635
+        ],
+        [
+          -1091.0647,
+          269.806
+        ],
+        [
+          -1090.6771,
+          273.1773
+        ],
+        [
+          -1090.24,
+          273.08
+        ]
+      ],
+      [
+        [
+          -1064.79,
+          269.69
+        ],
+        [
+          -1064.59,
+          270.39
+        ],
+        [
+          -1059.76,
+          269.18
+        ],
+        [
+          -1061.39,
+          263.01
+        ],
+        [
+          -1069.8153,
+          265.3371
+        ],
+        [
+          -1067.6797,
+          270.4056
+        ],
+        [
+          -1064.79,
+          269.69
+        ]
+      ]
+    ],
+    "listing": "https://historicengland.org.uk/listing/the-list/list-entry/1092061"
+  },
+  "way/183691890": {
+    "title": "French Street flats by the former school",
+    "unit": "1913",
+    "scope": "plan",
+    "face": "French Street",
+    "secondary": "https://www.openstreetmap.org/way/183691890",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Street views and property images compared with EA 7 May 2024, Vantor 2 May 2025 and OS OpenMap Local 2026-10.",
+    "anchor": "t130048-87877",
+    "reference": "t130048-87877",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156392.7337573073%2C6603342.035141146&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+    "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87877/130048",
+    "author": "Vantor via Esri World Imagery",
+    "photo_sha256": "1d76ecc53e2e1c41d72a79e3cbd6119041acffb1ab88fe6c88a53417f23e0998",
+    "source": {
+      "OBJECTID": 2024103,
+      "SRC_DATE": 20250502,
+      "SRC_RES": 0.5,
+      "SRC_ACC": 8.47,
+      "SRC_DESC": "WV02",
+      "MinMapLevel": 12,
+      "MaxMapLevel": 19,
+      "NICE_NAME": "Vivid Advanced",
+      "DrawOrder": 80,
+      "SRC_DATE2": 1746144000000,
+      "NICE_DESC": "Vantor",
+      "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+      "ReleaseName": "Raster Basemaps 2025.R07"
+    },
+    "anchor_tiles": [
+      130048.98316335751,
+      87877.34563363082
+    ],
+    "additional": [
+      {
+        "reference": "1615624",
+        "url": "https://www.geograph.org.uk/photo/1615624",
+        "image_url": "https://s0.geograph.org.uk/geophotos/01/61/56/1615624_087ac6e0.jpg",
+        "author": "Southampton, St. John's School \u00a9 Mike Faherty cc-by-sa/2.0 :: Geograph Britain and Ireland CC BY-SA 2.0",
+        "photo_sha256": "c185b6feb541f2f5651a5509a15a9a4c9c03e114dd450294855f744b86ed2370"
+      },
+      {
+        "reference": "5206230",
+        "url": "https://www.geograph.org.uk/photo/5206230",
+        "image_url": "https://s0.geograph.org.uk/geophotos/05/20/62/5206230_d251c28d.jpg",
+        "author": "Southampton, primary & nursery school \u00a9 Mike Faherty cc-by-sa/2.0 :: Geograph Britain and Ireland CC BY-SA 2.0",
+        "photo_sha256": "f3ad48519e4f2cd51bed83be4784870cf692d21d9d805f4b6060b2025ef2f66f"
+      },
+      {
+        "reference": "4053017",
+        "url": "https://www.geograph.org.uk/photo/4053017",
+        "image_url": "https://s0.geograph.org.uk/geophotos/04/05/30/4053017_032c9780.jpg",
+        "author": "More than the eye can see \u00a9 Alan Murray-Rust :: Geograph Britain and Ireland CC BY-SA 2.0",
+        "photo_sha256": "e650ce8367f8de1b6efbc357cada6b903659f5653835b4cd48429cb6625ed9a8"
+      },
+      {
+        "reference": "4041757",
+        "url": "https://www.geograph.org.uk/photo/4041757",
+        "image_url": "https://s0.geograph.org.uk/geophotos/04/04/17/4041757_3f1d7b67.jpg",
+        "author": "Not quite Graham Horn, still less Graham... \u00a9 Basher Eyre :: Geograph Britain and Ireland CC BY-SA 2.0",
+        "photo_sha256": "15244945ee3ad00daafe5e4c610ada20172b2b05e213af219489cabacb8b9809"
+      }
+    ],
+    "front": 4,
+    "height": 14.73,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4010_P_13093_20240507_20240507.laz"
+      ],
+      "n": 2731,
+      "classes": {
+        "1": 305,
+        "2": 83,
+        "3": 11,
+        "4": 59,
+        "5": 77,
+        "6": 2196
+      },
+      "odn_q05_q50_q95_m": [
+        8.59,
+        18.32,
+        22.47
+      ]
+    },
+    "observed": "Two reverse street views pick out the southern corner from its neighbour. Pale slabs over a cylindrical prop with dark caps and translucent fronts, and white two-storey walls over a red base. Inward-sloping steel gate tops pick out the school side. The survey has paired ridges running the length of the front range and a taller ridge behind.",
+    "change": "Retain west_french opposite and its separate cross wing, gallery screens and supports. Restore the two front ridges and the weather trims and side returns to the galleries. Retain the school building and its own boundary.",
+    "unknown": "No confirmed view of the entire frontage. North end symmetry and internal courtyard remain conjectural.",
+    "eye": [
+      -1043.217,
+      304.281,
+      9.32
+    ],
+    "target": [
+      -1029.094,
+      316.46,
+      11.97
+    ],
+    "fov": 84,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C1913",
+        "street": "French Street",
+        "area_m2": 623.364,
+        "overlap_m2": 572.182,
+        "fraction": 0.91789,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          730514
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            730514,
+            572.182
+          ]
+        ]
+      }
+    }
+  },
+  "way/184122073": {
+    "title": "Richmond Hyundai, West Quay Road",
+    "unit": "2504",
+    "scope": "direct",
+    "face": "West Quay Road",
+    "secondary": "https://www.openstreetmap.org/way/184122073",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Street views and property images compared with EA 7 May 2024, Vantor 2 May 2025 and OS OpenMap Local 2026-10.",
+    "anchor": "HY3",
+    "reference": "HY3",
+    "url": "https://www.richmondmotorgroup.com/hyundai/locations/1100/richmond-hyundai-southampton/",
+    "image_url": "https://bluesky.sirv.com/Websites/Richmond%20Motor%20Group/images/find-us/dealership/best/1100.jpg",
+    "author": "Richmond Motor Group",
+    "photo_sha256": "e916ce6ab222c45f3436cea65137b15875eebdf37d84d53abc7695d3ba102e6b",
+    "additional": [
+      {
+        "reference": "HY0",
+        "url": "https://www.richmondmotorgroup.com/hyundai/locations/1100/richmond-hyundai-southampton/",
+        "image_url": "https://bluesky-cogcms-prodb.cdn.imgeng.in/media/5yvbmlul/richmond-hyundai-southampton.jpg",
+        "author": "Richmond Motor Group",
+        "photo_sha256": "9ee434c5d6788f8494134c39ae370daf5042da5b3b32a246c06cab9621b35bbd"
+      },
+      {
+        "reference": "HY4",
+        "url": "https://www.richmondmotorgroup.com/hyundai/locations/1100/richmond-hyundai-southampton/",
+        "image_url": "https://bluesky-cogcms-prodb.cdn.imgeng.in/media/d0mpcjl2/hyundai-southampton-exterior-image-975-x-573.png",
+        "author": "Richmond Motor Group",
+        "photo_sha256": "f6c9bde24e421e346aedd9b12461e150725e4e742b544838037b50c4b83b5169"
+      },
+      {
+        "reference": "HY5",
+        "url": "https://www.richmondmotorgroup.com/hyundai/locations/1100/richmond-hyundai-southampton/",
+        "image_url": "https://bluesky-cogcms-prodb.cdn.imgeng.in/media/ilfh0acx/hyundai-southampton-interior-image-975-x-573.png",
+        "author": "Richmond Motor Group",
+        "photo_sha256": "9bb18fee2af1c86eba105dfb674c2c8b31b4408972fc5cbd8e421727b4cf238c"
+      },
+      {
+        "reference": "t130045-87875",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156963.18640676554%2C6603676.492538346&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87875/130045",
+        "author": "Vantor via Esri World Imagery",
+        "photo_sha256": "405108bc243fd80d52ac10fdecf3fc7437b1688a684f4eaf0bd92045d4177525",
+        "source": {
+          "OBJECTID": 2024087,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130045.2516430312,
+          87875.15783666445
+        ]
+      }
+    ],
+    "front": 3,
+    "height": 6.57,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4010_P_13093_20240507_20240507.laz"
+      ],
+      "n": 4856,
+      "classes": {
+        "1": 30,
+        "2": 139,
+        "3": 2,
+        "4": 3,
+        "6": 4682
+      },
+      "odn_q05_q50_q95_m": [
+        7.29,
+        9.07,
+        9.75
+      ]
+    },
+    "observed": "Richmond exterior images show a double-height glass corner with the door under a box canopy, diamond-faced bronze-brown fascia and offset white lettering in two sizes, then the narrower side with a grey projecting pier. White structure inside. Rectangular solar arrays over the main roof in the aerial, with the shorter return to the west.",
+    "change": "Separate the low service annex at the survey break. Wrap the corner in a mullioned wall and fractured bronze fascia, provide a glazed entry under projecting signage, discreet interior transom shadows, gridded rooftop modules and forecourt protection.",
+    "unknown": "Facade extent across the north side, roof module count, position of loose display stock and back workshop doors inferred. Lettering only, no copied branding art.",
+    "eye": [
+      -1333.502,
+      520.221,
+      5.46
+    ],
+    "target": [
+      -1360.523,
+      525.724,
+      6.13
+    ],
+    "fov": 62,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C2504",
+        "street": "West Quay Road",
+        "area_m2": 1379.002,
+        "overlap_m2": 1347.5,
+        "fraction": 0.97716,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          730536
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            730536,
+            1347.5
+          ]
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,428 @@
+{
+ "way/188330958": {
+  "title": "Derby Road at Wolverton Road",
+  "record": 4304,
+  "scope": "plan",
+  "face": "Mapped segment 0 in the local survey frame, see eye and target",
+  "eye": [
+   -273.536,
+   1461.372,
+   6.39
+  ],
+  "target": [
+   -254.177,
+   1452.5,
+   8.36
+  ],
+  "fov": 56,
+  "url": "https://www.openstreetmap.org/way/188330958",
+  "secondary": "https://environment.data.gov.uk/tiles/collections/survey/lidar_point_cloud/2024/NaN/SU4010",
+  "author": "Plan via OpenStreetMap contributors. Measurements from Environment Agency, OGL v3.0.",
+  "era": "EA P_13093 on 7 May 2024. Where the fixed profile is available retain it for comparison.",
+  "rights": "No photographs distributed. Environment Agency LiDAR under OGL v3.0.",
+  "outline": [
+   [
+    -257.21,
+    1457.48
+   ],
+   [
+    -257.16,
+    1449.94
+   ],
+   [
+    -242.8,
+    1452.21
+   ],
+   [
+    -239.38,
+    1452.75
+   ],
+   [
+    -239.79,
+    1456.69
+   ],
+   [
+    -248.36,
+    1455.22
+   ],
+   [
+    -248.27,
+    1457.38
+   ],
+   [
+    -249.25,
+    1457.39
+   ],
+   [
+    -257.21,
+    1457.48
+   ]
+  ],
+  "edge": 0,
+  "observed": "The north corner at the junction has a strong perpendicular ridge and a low return. Only pale render, a projecting box and a green bin appear beyond the right edge of No 28.",
+  "change": "Separate the low back range from the main hip and turn the ground projection towards Derby Road. Two courses above the bay and long south wall.",
+  "unknown": "A partial edge of the bedroom elevation does not establish colour or the full width. No exact house number assigned.",
+  "context": {
+   "url": "https://www.rightmove.co.uk/house-prices/details/fec94ff4-077f-444c-af73-18aed9bcc55d",
+   "image_url": "https://media.rightmove.co.uk/dir/property-photo/4fdede2f0/28449265/4fdede2f07a29e239b89342e53be03f5_max_656x437.jpg",
+   "photo_sha256": "19bd9b7610c6641d7b5b70195ab138637b11bb8a84996eb02de3aebdb441081e",
+   "credit": "Property marketing photograph via Rightmove. Neighbour comparison only."
+  }
+ },
+ "way/187711567": {
+  "title": "Northbrook Road, east corner of Nichols Road",
+  "record": 4540,
+  "scope": "plan",
+  "face": "Mapped segment 0 in the local survey frame, see eye and target",
+  "eye": [
+   -363.899,
+   1500.899,
+   7.04
+  ],
+  "target": [
+   -346.753,
+   1505.61,
+   8.793
+  ],
+  "fov": 63,
+  "url": "https://www.openstreetmap.org/way/187711567",
+  "secondary": "https://environment.data.gov.uk/tiles/collections/survey/lidar_point_cloud/2024/NaN/SU4010",
+  "author": "Plan via OpenStreetMap contributors. Measurements from Environment Agency, OGL v3.0.",
+  "era": "EA P_13093 on 7 May 2024. Where the fixed profile is available retain it for comparison.",
+  "rights": "No photographs distributed. Environment Agency LiDAR under OGL v3.0.",
+  "outline": [
+   [
+    -350.12,
+    1503.09
+   ],
+   [
+    -344.9,
+    1499.41
+   ],
+   [
+    -339.89,
+    1506.29
+   ],
+   [
+    -339.5,
+    1506.73
+   ],
+   [
+    -341.06,
+    1507.83
+   ],
+   [
+    -336.04,
+    1514.91
+   ],
+   [
+    -339.29,
+    1517.25
+   ],
+   [
+    -350.12,
+    1503.09
+   ]
+  ],
+  "edge": 0,
+  "observed": "Chamfered pitch above the south end, eaves low at the narrow wing extending northeast. The central roof and lower rear are separately resolved. No 45 shows pale render and paired arches further along the street.",
+  "change": "Hip to the southwest, split the lower wing at 9.09 m and carry three high lights on the long street return.",
+  "unknown": "Soft colours and door placement at the corner unconfirmed. Number 37 possible only.",
+  "context": {
+   "url": "https://www.rightmove.co.uk/house-prices/details/53b084d5-563c-4456-9f42-1a95917cddfc",
+   "image_url": "https://media.rightmove.co.uk/dir/property-photo/8e9821c05/23280692/8e9821c05f55be6f76672a8c33220325_max_656x437.jpg",
+   "photo_sha256": "06f8a027510825b464973962cf255e7d8e650398706ea29cfa374802918ae569",
+   "credit": "Property marketing photograph via Rightmove. Neighbour comparison only."
+  }
+ },
+ "way/187711566": {
+  "title": "Northbrook Road, west corner of Nichols Road",
+  "record": 4604,
+  "scope": "plan",
+  "face": "Mapped segment 0 in the local survey frame, see eye and target",
+  "eye": [
+   -359.197,
+   1498.845,
+   7.29
+  ],
+  "target": [
+   -359.256,
+   1516.243,
+   9.427
+  ],
+  "fov": 67,
+  "url": "https://www.openstreetmap.org/way/187711566",
+  "secondary": "https://environment.data.gov.uk/tiles/collections/survey/lidar_point_cloud/2024/NaN/SU4010",
+  "author": "Plan via OpenStreetMap contributors. Measurements from Environment Agency, OGL v3.0.",
+  "era": "EA P_13093 on 7 May 2024. Where the fixed profile is available retain it for comparison.",
+  "rights": "No photographs distributed. Environment Agency LiDAR under OGL v3.0.",
+  "outline": [
+   [
+    -366.09,
+    1514.67
+   ],
+   [
+    -360.85,
+    1510.55
+   ],
+   [
+    -349.48,
+    1526.1
+   ],
+   [
+    -353.14,
+    1528.76
+   ],
+   [
+    -355.63,
+    1525.37
+   ],
+   [
+    -357.36,
+    1526.62
+   ],
+   [
+    -361.2,
+    1521.42
+   ],
+   [
+    -366.09,
+    1514.67
+   ]
+  ],
+  "edge": 0,
+  "observed": "Opposite the shorter corner. Highest returns across the front, a stepped low back with one short inset. No 45 further west has a dark strip over its canted bay.",
+  "change": "Model the opposing hip and extended rear pitch with a side entrance, lower gable and short end return.",
+  "unknown": "Likely No 39. No direct elevation yet for the two sides of the junction.",
+  "context": {
+   "url": "https://www.rightmove.co.uk/house-prices/details/53b084d5-563c-4456-9f42-1a95917cddfc",
+   "image_url": "https://media.rightmove.co.uk/dir/property-photo/8e9821c05/23280692/8e9821c05f55be6f76672a8c33220325_max_656x437.jpg",
+   "photo_sha256": "06f8a027510825b464973962cf255e7d8e650398706ea29cfa374802918ae569",
+   "credit": "Property marketing photograph via Rightmove. Neighbour comparison only."
+  }
+ },
+ "way/187714958": {
+  "title": "North end of Nichols Road beyond No 17",
+  "record": 4899,
+  "scope": "plan",
+  "face": "Mapped segment 2 in the local survey frame, see eye and target",
+  "eye": [
+   -300.235,
+   1571.0,
+   6.88
+  ],
+  "target": [
+   -317.011,
+   1573.74,
+   8.32
+  ],
+  "fov": 53,
+  "url": "https://www.openstreetmap.org/way/187714958",
+  "secondary": "https://environment.data.gov.uk/tiles/collections/survey/lidar_point_cloud/2024/NaN/SU4010",
+  "author": "Plan via OpenStreetMap contributors. Measurements from Environment Agency, OGL v3.0.",
+  "era": "EA P_13093 on 7 May 2024. Where the fixed profile is available retain it for comparison.",
+  "rights": "No photographs distributed. Environment Agency LiDAR under OGL v3.0.",
+  "outline": [
+   [
+    -324.37,
+    1572.53
+   ],
+   [
+    -319.22,
+    1568.59
+   ],
+   [
+    -317.66,
+    1567.26
+   ],
+   [
+    -312.49,
+    1573.8
+   ],
+   [
+    -314.09,
+    1575.7
+   ],
+   [
+    -322.06,
+    1575.52
+   ],
+   [
+    -324.37,
+    1572.53
+   ]
+  ],
+  "edge": 2,
+  "observed": "Narrow triangular back follows the area boundary. Eastern wall faces the turning, falling roof across the short end. Typical dark sash and contrasting round-headed entrance surround photographed at 11.",
+  "change": "Clip both pitched halves to the actual boundary. Add a setback at the paired corner and short front lintels.",
+  "unknown": "Street number uncertain. The cut through the back at the survey limit precludes checking the complete volume.",
+  "context": {
+   "url": "https://www.rightmove.co.uk/house-prices/details/55e1c761-6a2a-4785-b9b2-d5d39192d138",
+   "image_url": "https://media.rightmove.co.uk/dir/property-photo/749932b65/16125037/749932b65b9c078d51cee0aeaf5b99ad_max_656x437.jpg",
+   "photo_sha256": "db3e546d4fb37c6a2ebd4f3d951a412f7c5484df40bd9aadfdd98c1f05386a8d",
+   "credit": "Property marketing photograph via Rightmove. Neighbour comparison only."
+  }
+ },
+ "way/187160754": {
+  "title": "Brintons Road southwest site 1",
+  "record": 4313,
+  "scope": "plan",
+  "face": "Mapped segment 2 in the local survey frame, see eye and target",
+  "eye": [
+   -427.895,
+   1467.282,
+   7.981
+  ],
+  "target": [
+   -441.327,
+   1458.25,
+   10.826
+  ],
+  "fov": 57,
+  "url": "https://www.openstreetmap.org/way/187160754",
+  "secondary": "https://environment.data.gov.uk/tiles/collections/survey/lidar_point_cloud/2024/NaN/SU4010",
+  "author": "Plan via OpenStreetMap contributors. Measurements from Environment Agency, OGL v3.0.",
+  "era": "EA P_13093 on 7 May 2024. Where the fixed profile is available retain it for comparison.",
+  "rights": "No photographs distributed. Environment Agency LiDAR under OGL v3.0.",
+  "outline": [
+   [
+    -447.13,
+    1455.51
+   ],
+   [
+    -442.95,
+    1452.27
+   ],
+   [
+    -437.96,
+    1458.68
+   ],
+   [
+    -442.15,
+    1461.92
+   ],
+   [
+    -447.13,
+    1455.51
+   ]
+  ],
+  "edge": 2,
+  "observed": "The eastern end beside the footpath. Long ridge normal to street with a small shoulder towards the corner. The wider development has brickwork, projecting light bays, and green infill at 61.",
+  "change": "Three tiers and two narrow gabled endpoints relieved by a pale top oriel and a short eaves strip.",
+  "unknown": "The listing at No 61 is a contextual reference. No proof identifies the individual gable or this doorway.",
+  "context": {
+   "url": "https://www.rightmove.co.uk/house-prices/details/b263e83a-000e-4901-9d7a-a070c7c55c72",
+   "image_url": "https://media.rightmove.co.uk/dir/property-photo/9b15f4752/56967556/9b15f47525daf77e1e74916e98c429ab_max_656x437.jpg",
+   "photo_sha256": "e487dd60581c46debc9e79e5c8b4a9fc5cc026bfe8f1ec78aa5918512c549d5d",
+   "credit": "Property marketing photograph via Rightmove. Neighbour comparison only."
+  }
+ },
+ "way/187160748": {
+  "title": "Brintons Road, eastern half at the bend",
+  "record": 4385,
+  "scope": "plan",
+  "face": "Mapped segment 2 in the local survey frame, see eye and target",
+  "eye": [
+   -461.371,
+   1494.449,
+   8.452
+  ],
+  "target": [
+   -469.243,
+   1479.159,
+   11.282
+  ],
+  "fov": 54,
+  "url": "https://www.openstreetmap.org/way/187160748",
+  "secondary": "https://environment.data.gov.uk/tiles/collections/survey/lidar_point_cloud/2024/NaN/SU4010",
+  "author": "Plan via OpenStreetMap contributors. Measurements from Environment Agency, OGL v3.0.",
+  "era": "EA P_13093 on 7 May 2024. Where the fixed profile is available retain it for comparison.",
+  "rights": "No photographs distributed. Environment Agency LiDAR under OGL v3.0.",
+  "outline": [
+   [
+    -473.08,
+    1471.05
+   ],
+   [
+    -466.33,
+    1470.83
+   ],
+   [
+    -466.05,
+    1479.29
+   ],
+   [
+    -472.8,
+    1479.52
+   ],
+   [
+    -473.08,
+    1471.05
+   ]
+  ],
+  "edge": 2,
+  "observed": "High paired gable perpendicular to the street. Measured shared peak is just east of the boundary. Plots extend to the same rear line. The No 61 photograph shows projecting white upper glazing above a pale panel.",
+  "change": "Fit the rising east pitch across the joint. Brick gable, contrasting recessed door and green vertical band.",
+  "unknown": "Exact flat numbers and the ends of the gable remain unconfirmed. The roundel on St Matthews Close has not been assumed here.",
+  "context": {
+   "url": "https://www.rightmove.co.uk/house-prices/details/b263e83a-000e-4901-9d7a-a070c7c55c72",
+   "image_url": "https://media.rightmove.co.uk/dir/property-photo/9b15f4752/56967556/9b15f47525daf77e1e74916e98c429ab_max_656x437.jpg",
+   "photo_sha256": "e487dd60581c46debc9e79e5c8b4a9fc5cc026bfe8f1ec78aa5918512c549d5d",
+   "credit": "Property marketing photograph via Rightmove. Neighbour comparison only."
+  }
+ },
+ "way/187160751": {
+  "title": "Brintons Road, western half at the bend",
+  "record": 4387,
+  "scope": "plan",
+  "face": "Mapped segment 3 in the local survey frame, see eye and target",
+  "eye": [
+   -472.279,
+   1495.812,
+   8.858
+  ],
+  "target": [
+   -475.993,
+   1479.382,
+   11.282
+  ],
+  "fov": 54,
+  "url": "https://www.openstreetmap.org/way/187160751",
+  "secondary": "https://environment.data.gov.uk/tiles/collections/survey/lidar_point_cloud/2024/NaN/SU4010",
+  "author": "Plan via OpenStreetMap contributors. Measurements from Environment Agency, OGL v3.0.",
+  "era": "EA P_13093 on 7 May 2024. Where the fixed profile is available retain it for comparison.",
+  "rights": "No photographs distributed. Environment Agency LiDAR under OGL v3.0.",
+  "outline": [
+   [
+    -479.06,
+    1479.72
+   ],
+   [
+    -479.34,
+    1471.26
+   ],
+   [
+    -473.08,
+    1471.05
+   ],
+   [
+    -472.8,
+    1479.52
+   ],
+   [
+    -479.06,
+    1479.72
+   ]
+  ],
+  "edge": 3,
+  "observed": "High paired gable perpendicular to the street. Measured shared peak is just east of the boundary. Plots extend to the same rear line. The No 61 photograph shows projecting white upper glazing above a pale panel.",
+  "change": "Fit the falling west pitch across the joint. Brick gable, contrasting recessed door and green vertical band.",
+  "unknown": "Exact flat numbers and the ends of the gable remain unconfirmed. The roundel on St Matthews Close has not been assumed here.",
+  "context": {
+   "url": "https://www.rightmove.co.uk/house-prices/details/b263e83a-000e-4901-9d7a-a070c7c55c72",
+   "image_url": "https://media.rightmove.co.uk/dir/property-photo/9b15f4752/56967556/9b15f47525daf77e1e74916e98c429ab_max_656x437.jpg",
+   "photo_sha256": "e487dd60581c46debc9e79e5c8b4a9fc5cc026bfe8f1ec78aa5918512c549d5d",
+   "credit": "Property marketing photograph via Rightmove. Neighbour comparison only."
+  }
+ }
+}

@@ -1,0 +1,265 @@
+{
+ "way/809969858": {
+  "camera": "C1087",
+  "site": "Church Mews",
+  "bng_m": [
+   443981.15,
+   110786.03
+  ],
+  "observed": "The small patch beside the larger garage range is partly under tree cover. No separate roof edge or door is clear. The map identifies a garage, but its presence and height need a ground view.",
+  "credit": "Esri World Imagery, Vivid Advanced by Vantor",
+  "date": "2025-05-10",
+  "resolution_m": 0.46,
+  "accuracy_m": 8.47,
+  "metadata": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-153176.22484250247%2C6602719.894201158&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+  "tiles": [
+   {
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175762/260139",
+    "sha256": "351329436f591d89a61444faadb82a57a8a214ee88c21c64210e566cb9793a91"
+   },
+   {
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175762/260140",
+    "sha256": "223b805bc5ed3cda6338e8511bc94c3bdb3ad19aad12a34cd26110b7d5f28c87"
+   },
+   {
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175763/260139",
+    "sha256": "cd152173acdc1aa0e6be9c341db551f0ee9855c5b6787d62e678ccc7809c2c26"
+   },
+   {
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175763/260140",
+    "sha256": "2793d27939000452344e0f787179bef1bc5e1b24427c57f0d2d821950283336e"
+   }
+  ]
+ },
+ "way/185010586": {
+  "camera": "C2819",
+  "site": "Paget Street",
+  "bng_m": [
+   442868.53,
+   111480.17
+  ],
+  "observed": "Parking lines and a vehicle cross the 2012 outline. All 158 inset survey samples are at ground level. Check the land boundary and a later street view before retiring a building or changing the driving grid. The council's former college annex report does not locate this footprint precisely.",
+  "credit": "Esri World Imagery, Vivid Advanced by Vantor",
+  "date": "2025-05-02",
+  "resolution_m": 0.5,
+  "accuracy_m": 8.47,
+  "metadata": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-154928.1836361893%2C6603836.3359878715&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+  "tiles": [
+   {
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175747/260116",
+    "sha256": "c6584f8f8d42ba62dea1a81589877cc17ebdcf21d22c070a877f18e73c9815ed"
+   },
+   {
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175747/260117",
+    "sha256": "6179dcb08ba0c9ed081785d1e40bce5eb5ed33adb345be4db2f047e1dc4b1b7d"
+   },
+   {
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175748/260116",
+    "sha256": "92840dc1bb02d929c3243a728191b9e5de6e6637ddf2e2766c386345a17393e9"
+   },
+   {
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175748/260117",
+    "sha256": "0d5aadeec69e846585831639b6f868b58c231e3003fb4dfecdc96d4d7a81a778"
+   }
+  ],
+  "prior": "https://www.southampton.gov.uk/moderngov/Data/Cabinet/20090316/Agenda/ShowDocumentaspPKID9883.pdf#page=1"
+ },
+ "way/1482370313": {
+  "camera": "C2885",
+  "site": "Canal Walk",
+  "bng_m": [
+   442161.4,
+   111502.5
+  ],
+  "observed": "A light perimeter and darker rectangular centre are visible. The aerial predates the February 2026 mapped way. Check completion against 19/00348/FUL and 26/00205/DIS before modelling the proposed five storeys.",
+  "credit": "Esri World Imagery, Vivid Advanced by Vantor",
+  "date": "2025-05-02",
+  "resolution_m": 0.5,
+  "accuracy_m": 8.47,
+  "metadata": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156047.27039014135%2C6603880.9980288185&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+  "tiles": [
+   {
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175747/260101",
+    "sha256": "dcc9b84f6872fb6fb4aea0d3f8a00d087d3d4aaa2d1ec84702baf788ec17aa25"
+   },
+   {
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175747/260102",
+    "sha256": "033837a37353dda732e80e01fd37e1f00d09350f3a40587a49ed1c7cffadd3d4"
+   },
+   {
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175748/260101",
+    "sha256": "0e4d511e76c6718f8f2b5737ae547e1774d3ce7d25ba8bc7cea0754658dad12b"
+   },
+   {
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175748/260102",
+    "sha256": "0da0605ab3080b3e393e64dea454808a208ffb0c1c40f973b795ff121487ef55"
+   }
+  ],
+  "prior": "https://planningpublicaccess.southampton.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=PNL9OCOZJ5C00"
+ },
+ "way/759907254": {
+  "camera": "C3182",
+  "site": "Mortimer Road",
+  "bng_m": [
+   444113.49,
+   111626.55
+  ],
+  "observed": "Small pale rectangular patch by the end of a row. A solid roof cannot be distinguished from a yard and 25 survey returns are near ground. UPRN 10001307289 is an address lead only.",
+  "credit": "Esri World Imagery, Vivid Advanced by Vantor",
+  "date": "2025-05-10",
+  "resolution_m": 0.46,
+  "accuracy_m": 8.47,
+  "metadata": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-152955.48072168554%2C6604052.09704048&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+  "tiles": [
+   {
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175744/260142",
+    "sha256": "8833908e6efbbd34f4f0a92b90e62eef58c6607c69d7b2a6de5a809902179006"
+   },
+   {
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175744/260143",
+    "sha256": "8baa66045ef570448dd0e3b775dd3daa7892c19db20d4335159bc419c0e91c2f"
+   },
+   {
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175745/260142",
+    "sha256": "384897e39d4bfc27ad486391a090f4c3b178cc24b538e9ec9ac55f847af17583"
+   },
+   {
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175745/260143",
+    "sha256": "675dd2b9a8c0f4a37f7fa24208d970bec203894d4e60d9cafbb999cd978abf4e"
+   }
+  ]
+ },
+ "way/185305613": {
+  "camera": "C3411",
+  "site": "St Mary's Place",
+  "bng_m": [
+   442490.33,
+   111828.09
+  ],
+  "observed": "The narrow strip runs across a shadow and a light wedge between premises. Neither a separate side wall nor the height can be resolved.",
+  "credit": "Esri World Imagery, Vivid Advanced by Vantor",
+  "date": "2025-05-02",
+  "resolution_m": 0.5,
+  "accuracy_m": 8.47,
+  "metadata": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-155522.36143906624%2C6604393.5352618685&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+  "tiles": [
+   {
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175740/260108",
+    "sha256": "ba5c8eb04b6d763aefdcc36298ddba922b7ca4677df67cb1ffcde0f3eb208fd3"
+   },
+   {
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175740/260109",
+    "sha256": "b956043cab5d3d8fd338143ee7c99265040f056cfb91d28453f9ec57d7a9d3e6"
+   },
+   {
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175741/260108",
+    "sha256": "c7a86de200c5ea67a72478b56d227acbdaf4091ef787e05ace7bd5853210ba31"
+   },
+   {
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175741/260109",
+    "sha256": "e21b8f0d2cc5991ed4d83e91ea3a6baae5429b38af5551418f6772d809203ceb"
+   }
+  ]
+ },
+ "way/185305673": {
+  "camera": "C3419",
+  "site": "Cumberland Street",
+  "bng_m": [
+   442496.84,
+   111836.88
+  ],
+  "observed": "The adjoining service area is partly in shadow. A dark expanse continues into the adjacent car park. 123 of 149 cells round to ground. Check the rear of the shops and the location of UPRN 100062691266.",
+  "credit": "Esri World Imagery, Vivid Advanced by Vantor",
+  "date": "2025-05-02",
+  "resolution_m": 0.5,
+  "accuracy_m": 8.47,
+  "metadata": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-155511.95184384193%2C6604407.391343758&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+  "tiles": [
+   {
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175740/260108",
+    "sha256": "ba5c8eb04b6d763aefdcc36298ddba922b7ca4677df67cb1ffcde0f3eb208fd3"
+   },
+   {
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175740/260109",
+    "sha256": "b956043cab5d3d8fd338143ee7c99265040f056cfb91d28453f9ec57d7a9d3e6"
+   },
+   {
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175741/260108",
+    "sha256": "c7a86de200c5ea67a72478b56d227acbdaf4091ef787e05ace7bd5853210ba31"
+   },
+   {
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175741/260109",
+    "sha256": "e21b8f0d2cc5991ed4d83e91ea3a6baae5429b38af5551418f6772d809203ceb"
+   }
+  ]
+ },
+ "way/211762699": {
+  "camera": "C3448",
+  "site": "Marine Parade",
+  "bng_m": [
+   443007.36,
+   111867.74
+  ],
+  "observed": "Pale surface alongside the larger industrial shed and a long dark edge. The roof of a separate building is unclear. A 2024 fire on the same street does not identify this site. Check UPRN 10090584764.",
+  "credit": "Esri World Imagery, Vivid Advanced by Vantor",
+  "date": "2025-05-02",
+  "resolution_m": 0.5,
+  "accuracy_m": 8.47,
+  "metadata": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-154703.3500637183%2C6604449.678300844&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+  "tiles": [
+   {
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175739/260119",
+    "sha256": "33581c0bb486703e83c24e82ed6b40fde786afd34192a5636030c06e5662101b"
+   },
+   {
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175739/260120",
+    "sha256": "fcba34809fe31b25d50379782f0771e77294c830c1e8cf21c38273c0575452ef"
+   },
+   {
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175740/260119",
+    "sha256": "5bcc85e8b2b2d1705a7e0f95b57b23c949640bb52df918cc8569ad9f9166bc66"
+   },
+   {
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175740/260120",
+    "sha256": "4e91a71eac14bf395bcdc38f730d0901fa86a36dd8d69fa11123800041fb21e9"
+   }
+  ],
+  "prior": "https://www.hantsfire.gov.uk/incident/fire-marine-parade-in-southampton/"
+ },
+ "way/189141373": {
+  "camera": "C3683",
+  "site": "Broad Green",
+  "bng_m": [
+   442332.84,
+   112012.28
+  ],
+  "observed": "A continuous roof extends to the corner. The north edge is near or inside the drawn end plot. UPRN 100060684215 links the Winton Street audit label to Broad Green. The neighbouring sale images show a green, three-storey end with a glazed projecting porch and a flat roof. Check the mapping at the north end before accepting the full footprint.",
+  "credit": "Esri World Imagery, Vivid Advanced by Vantor",
+  "date": "2025-05-02",
+  "resolution_m": 0.5,
+  "accuracy_m": 8.47,
+  "metadata": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-155769.31134600978%2C6604687.960214326&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+  "tiles": [
+   {
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175736/260105",
+    "sha256": "f0a918db161eff41ec0388546f608e38ff52099359bc88123a538b03d31fef34"
+   },
+   {
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175736/260106",
+    "sha256": "8d7592b11d2b84c5d460813042dbf04303aede4020e2848dd22d7ab9874170e8"
+   },
+   {
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175737/260105",
+    "sha256": "f49d89f46c419ba1ac72bd9a2bdf91fc786c874364a899a36818ec41f43cb4ba"
+   },
+   {
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175737/260106",
+    "sha256": "6b13cfa6f2ed2cd40c024a79e87b8503f98618419ece99492c2dd92d46b267fd"
+   }
+  ],
+  "secondary": [
+   "https://www.streetlist.co.uk/so/so14/so14-1/broad-green",
+   "https://www.rightmove.co.uk/house-prices/details/36d40ed8-c04d-448a-b996-1457b970a768"
+  ]
+ }
+}

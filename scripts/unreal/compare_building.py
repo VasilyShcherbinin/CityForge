@@ -26,9 +26,15 @@ def arg(key, default):
 level = arg("Level", "Drive")
 study = arg("Study", "empress")
 dest = cf.DATA.parents[2] / "runs" / study
-if study == "centre" and "-CFAngles" in cmd:
+if study in ("centre", "portrait") and "-CFAngles" in cmd:
     dest = dest / "angles"
+if study == "station":
+    dest = dest / "fit"
 out = dest / level
+if study in ("oldtown", "oldport", "oldwest", "oldcore", "oldmatch", "citypass"):
+    study = "centre"
+if study in ("portrait", "grove", "precinct", "tower", "station", "parade"):
+    study = "benchmark"  # Share exposure, capture timing and scene inventory.
 if study == "finish" and "-CFShadowDetail" in cmd:
     out = out / "detail"
 out.mkdir(exist_ok=True, parents=True)
@@ -39,11 +45,31 @@ if selection != "All":
     specs = [s for s in specs if s["name"] in names]
     if len(specs) != len(names):
         raise ValueError(selection)
+# Surface changed sites early while retaining the entire comparison run.
+priority = arg("FirstCameras", "None")
+if priority != "None":
+    labels = priority.split("_")
+    order = {label: i for i, label in enumerate(labels)}
+    if len(labels) != len(order) or not order.keys() <= {s["name"] for s in specs}:
+        raise ValueError(priority)
+    specs.sort(key=lambda s: order.get(s["name"], len(order)))
 if not street.level.load_level(f"/Game/CityForge/{level}/L_{level}"):
     raise RuntimeError(level)
 editor = ue.get_editor_subsystem(ue.UnrealEditorSubsystem)
 world = editor.get_editor_world()
-if study in ("finish", "realm", "tide", "photo", "fronts", "autumn", "areas", "centre"):
+if world.get_name() != "L_" + level:
+    raise RuntimeError(f"Unexpected world {world.get_name()} for {level}")
+if study in (
+    "finish",
+    "realm",
+    "tide",
+    "photo",
+    "fronts",
+    "autumn",
+    "areas",
+    "centre",
+    "benchmark",
+):
     inventory = {}
     for actor in street.actors.get_all_level_actors():
         if not isinstance(actor, ue.StaticMeshActor):
@@ -56,13 +82,29 @@ if study in ("finish", "realm", "tide", "photo", "fronts", "autumn", "areas", "c
             c.get_material(0).get_path_name(),
             c.static_mesh.get_num_triangles(0),
         ]
-    if study in ("tide", "photo", "fronts", "autumn", "areas", "centre"):
+    if level.startswith(
+        ("SurveyPortrait", "SurveyGrove", "SurveyPrecinct", "SurveyParade")
+    ):
+        volumes = [
+            a
+            for a in street.actors.get_all_level_actors()
+            if isinstance(a, ue.PostProcessVolume) and a.get_editor_property("unbound")
+        ]
+        settings = volumes[0].get_editor_property("settings")
+        if not all(
+            settings.get_editor_property(
+                k + "lumen_front_layer_translucency_reflections"
+            )
+            for k in ("override_", "")
+        ):
+            raise ValueError("Shop reflections lost")
+    if study in ("tide", "photo", "fronts", "autumn", "areas", "centre", "benchmark"):
         import sys
 
         sys.path.insert(0, str(Path(__file__).resolve().parent))
         import tide_sky
 
-        if study in ("areas", "centre") or (
+        if study in ("areas", "centre", "benchmark") or (
             study == "autumn" and level.startswith("SurveyAutumn")
         ):
             import autumn_sky as tide_sky
@@ -70,7 +112,16 @@ if study in ("finish", "realm", "tide", "photo", "fronts", "autumn", "areas", "c
         (out / "sky.json").write_text(
             json.dumps(tide_sky.state(street.actors), indent=2)
         )
-    if study in ("realm", "tide", "photo", "fronts", "autumn", "areas", "centre"):
+    if study in (
+        "realm",
+        "tide",
+        "photo",
+        "fronts",
+        "autumn",
+        "areas",
+        "centre",
+        "benchmark",
+    ):
         inst = {}
         trees = {}
         for a in street.actors.get_all_level_actors():
@@ -80,6 +131,7 @@ if study in ("finish", "realm", "tide", "photo", "fronts", "autumn", "areas", "c
                     "autumn",
                     "areas",
                     "centre",
+                    "benchmark",
                 ) and a.get_actor_label().startswith("SM_CF_Tree"):
                     transforms = []
                     for index in range(h.get_instance_count()):
@@ -183,7 +235,9 @@ def tick(dt):
             since = time.monotonic()
             return
         if elapsed < (
-            (0.14 if label[1:].isdigit() else 0.55)
+            2.2
+            if study == "benchmark"
+            else (0.14 if label[1:].isdigit() else 0.55)
             if study in ("photo", "fronts", "autumn", "areas", "centre")
             else 1.3
             if study in ("village", "finish", "realm", "tide")
@@ -192,14 +246,16 @@ def tick(dt):
             else 3
         ):
             return
-        scale = 2 if w < 1000 else 1
+        scale = 2 if w < 1000 or study == "benchmark" else 1
         ue.log("Building capture " + label)
         task = ue.AutomationLibrary.take_high_res_screenshot(
             w * scale,
             h * scale,
             (out / (label + ".png")).as_posix(),
             camera,
-            delay=0.055
+            delay=0.35
+            if study == "benchmark"
+            else 0.055
             if study in ("photo", "fronts", "autumn", "areas", "centre")
             else 1.0,
         )

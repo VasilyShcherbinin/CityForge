@@ -1,0 +1,495 @@
+{
+  "way/368686024": {
+    "title": "104 Captains Place, south face and stepped entry",
+    "unit": "1822",
+    "scope": "direct",
+    "face": "Unnamed service",
+    "secondary": "https://www.openstreetmap.org/way/368686024",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Street views compared with EA 7 May 2024, Vantor 20250502 and OS OpenMap Local 2026-10.",
+    "anchor": "104",
+    "reference": "104",
+    "url": "https://www.rightmove.co.uk/house-prices/details/c7ab0de7-5e5d-44ed-a247-e9f4f78fd908",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/821bc4f04/65898588/821bc4f04de860e12d0356754a6b461c_max_656x437.jpg",
+    "author": "Rightmove, 104 Captains Place",
+    "photo_sha256": "38f0e349881018f02f6c2196d963a0499a92aa4befed64ba86b312672f62c2a0",
+    "additional": [
+      {
+        "reference": "103",
+        "url": "https://www.rightmove.co.uk/house-prices/details/432c3fc8-c2f4-464e-9f56-fddd2c539410",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/265c3fbdb/146991044/265c3fbdb45eefd53e4c4d7f46624581_max_656x437.jpg",
+        "author": "Rightmove, 103 Captains Place",
+        "photo_sha256": "f90db3243fb517f7685bfd9c64aa4e01d5e860cd847592ffca5feccf3010af66"
+      },
+      {
+        "reference": "t130055-87877",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-155414.9569475894%2C6603288.077219915&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87877/130055",
+        "author": "Vantor via Esri World Imagery",
+        "photo_sha256": "edc76d165d17fff22a3f038ab5d0faf2e329162388df270d32cc09bd48ccbd94",
+        "source": {
+          "OBJECTID": 2024103,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130055.37912635904,
+          87877.69859032237
+        ]
+      }
+    ],
+    "front": 0,
+    "height": 6.26,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4210_P_13093_20240507_20240507.laz"
+      ],
+      "n": 265,
+      "classes": {
+        "1": 2,
+        "2": 3,
+        "6": 260
+      },
+      "odn_q05_q50_q95_m": [
+        6.54,
+        8.1,
+        9.58
+      ]
+    },
+    "observed": "Both 104 and 103 show a plain red brick return, tall party edge, narrow white bargeboard, diagonal roof and a tiny tile shelter over the two dark doors beside diagonal-set paving. A square white casement, rain pipe and hedge sit below the low eave. The survey falls towards the service lane on this side of the 103 ridge. The two houses share the gable line. 103 has an existing independently modelled window on the other side.",
+    "change": "Turn the upper edge onto the party line and fit the measured 0.56 slope, with stepped brick end cap, offset canopy, white painted braces, dark timber door, one low grouped window, pipe, small shrub and black bollard at the photographed court corner.",
+    "unknown": "Photo identifiers trace archived sales at the pair. The obscured door and exact party split remain uncertain. Leave verified 103 unchanged. Its earlier apex sits lower by roughly 0.5 m and is screened at the join.",
+    "eye": [
+      -408.522,
+      283.824,
+      5.568
+    ],
+    "target": [
+      -397.235,
+      289.998,
+      6.22
+    ],
+    "fov": 65,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00c2\u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C1822",
+        "street": "Unnamed service",
+        "area_m2": 56.063,
+        "overlap_m2": 34.035,
+        "fraction": 0.6071,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          730608
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            730608,
+            34.035
+          ]
+        ]
+      }
+    }
+  },
+  "way/184307279": {
+    "title": "Old Corn Exchange, The Old Cattle Market",
+    "unit": "2223",
+    "scope": "direct",
+    "face": "The Old Cattle Market",
+    "secondary": "https://www.openstreetmap.org/way/184307279",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Street views compared with EA 7 May 2024, Vantor 20250502 and OS OpenMap Local 2026-10.",
+    "anchor": "CEmp31f0",
+    "reference": "CEmp31f0",
+    "url": "https://docs.planning.org.uk/20230708/71/RUR9Q9OZL4900/ygodgk3ffh1hs6kr.pdf#page=31",
+    "image_url": "https://docs.planning.org.uk/20230708/71/RUR9Q9OZL4900/ygodgk3ffh1hs6kr.pdf#page=31",
+    "author": "Royal Crescent Road heritage study, Southampton, figure 4.13",
+    "photo_sha256": "de1a0de75525218058389ebd6cf3fc9f1779c2f8f776b1d16ede6ab8b3ad5f85",
+    "pdf_sha256": "d154d36de63c80583b819d5b207c42bfe3764708a5d7ebe95d0a17dddbfa3313",
+    "source_page": 31,
+    "source_xref": 83,
+    "additional": [
+      {
+        "reference": "CEf1",
+        "url": "https://artrospektive.com/25-pockets-of-southampton/pocket-number-21-red-house-press/",
+        "image_url": "https://artrospektive.com/wp-content/uploads/2019/03/20190216_154945.jpg",
+        "author": "Artrospektive, Pocket Number 21",
+        "photo_sha256": "a37c96f29d981973f4c948584921fbaa807c09482902e17e90e9f62f086881d0"
+      },
+      {
+        "reference": "CAp6f0",
+        "url": "https://docs.planning.org.uk/20251111/71/T56YILOZ08G00/9ny0y7iaq2x8n23s.pdf#page=6",
+        "image_url": "https://docs.planning.org.uk/20251111/71/T56YILOZ08G00/9ny0y7iaq2x8n23s.pdf#page=6",
+        "author": "Central Bridge planning design statement, PTC Constructors Limited, 2025",
+        "photo_sha256": "2bcc8fed9afaef1999cb8aef272f51d0c920c7bb24cc8e62ef28a5f4963fdf62",
+        "pdf_sha256": "2f5d6535c0d2fa0881c6bac3fc91cb178276afc2e15a40aecd7f0f892124cb00",
+        "source_page": 6,
+        "source_xref": 62
+      },
+      {
+        "reference": "CAp7f0",
+        "url": "https://docs.planning.org.uk/20251111/71/T56YILOZ08G00/9ny0y7iaq2x8n23s.pdf#page=7",
+        "image_url": "https://docs.planning.org.uk/20251111/71/T56YILOZ08G00/9ny0y7iaq2x8n23s.pdf#page=7",
+        "author": "Central Bridge planning design statement, PTC Constructors Limited, 2025",
+        "photo_sha256": "0362d40d951c57bcbb49632f227e5ff4ea207e7adea47885eef0671402d20823",
+        "pdf_sha256": "2f5d6535c0d2fa0881c6bac3fc91cb178276afc2e15a40aecd7f0f892124cb00",
+        "source_page": 7,
+        "source_xref": 64
+      },
+      {
+        "reference": "t130056-87876",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-155285.57481687595%2C6603469.136139503&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87876/130056",
+        "author": "Vantor via Esri World Imagery",
+        "photo_sha256": "a24889478a3a07e352c62b7c458913965f0aaadcf55a4d6c0f5c7c28cad5573e",
+        "source": {
+          "OBJECTID": 2024103,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130056.22545786627,
+          87876.51422376829
+        ]
+      }
+    ],
+    "front": 0,
+    "height": 6.811,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4210_P_13093_20240507_20240507.laz"
+      ],
+      "n": 913,
+      "classes": {
+        "1": 2,
+        "2": 11,
+        "3": 1,
+        "4": 4,
+        "6": 895
+      },
+      "odn_q05_q50_q95_m": [
+        6.69,
+        8.02,
+        9.11
+      ]
+    },
+    "observed": "Heritage assessment figure 4.13 and the Red Hot Press workshop visit show the bridge-facing whitewashed lower wall, a red plank door, four openings with bars to one pair and three lights to each of the other two, paired red gables with pale swept coping, separate print-shop and butcher signs, and a dark central slate pitch. The later annotated photograph locates the hall directly east of the concrete store. The hall and two cross gables resolve as three ridges in EA. This is distinct from the shed which the 2025 proposal would remove.",
+    "change": "Build two transverse gables over the measured long hall at y 3.14 and 14.11 m. Fit the longitudinal roof against the projecting wings. Render the asymmetric four-window grouping, brace straps, signs, pipes, scuffed pale finish and raised end stones. Keep the opposite yard elevation brick with arched openings and grain motifs indicated by the heritage description.",
+    "unknown": "Bridge-facing wall is secured by two views. Motif design, southern door panels, present tenant lettering and weathering are schematic. The map tile is insufficient to identify the wall colour independently.",
+    "eye": [
+      -307.889,
+      426.689,
+      10.055
+    ],
+    "target": [
+      -313.498,
+      409.485,
+      6.059
+    ],
+    "fov": 64,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00c2\u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C2223",
+        "street": "The Old Cattle Market",
+        "area_m2": 167.067,
+        "overlap_m2": 145.308,
+        "fraction": 0.86976,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          730579
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            730579,
+            145.308
+          ]
+        ]
+      }
+    }
+  },
+  "way/184307281": {
+    "title": "Old Cattle Market, existing flat-roof brick wing",
+    "unit": "2247",
+    "scope": "plan",
+    "face": "The Old Cattle Market",
+    "secondary": "https://www.openstreetmap.org/way/184307281",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Street views compared with EA 7 May 2024, Vantor 20250502 and OS OpenMap Local 2026-10.",
+    "anchor": "t130055-87876",
+    "reference": "t130055-87876",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-155324.80753312213%2C6603490.76232574&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+    "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87876/130055",
+    "author": "Vantor via Esri World Imagery",
+    "photo_sha256": "223ffe957d07f86f68bfb13720746fc4ced93adec922bbd1f6b99500087019bf",
+    "source": {
+      "OBJECTID": 2024103,
+      "SRC_DATE": 20250502,
+      "SRC_RES": 0.5,
+      "SRC_ACC": 8.47,
+      "SRC_DESC": "WV02",
+      "MinMapLevel": 12,
+      "MaxMapLevel": 19,
+      "NICE_NAME": "Vivid Advanced",
+      "DrawOrder": 80,
+      "SRC_DATE2": 1746144000000,
+      "NICE_DESC": "Vantor",
+      "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+      "ReleaseName": "Raster Basemaps 2025.R07"
+    },
+    "anchor_tiles": [
+      130055.96882363332,
+      87876.37275969831
+    ],
+    "additional": [
+      {
+        "reference": "CAp6f0",
+        "url": "https://docs.planning.org.uk/20251111/71/T56YILOZ08G00/9ny0y7iaq2x8n23s.pdf#page=6",
+        "image_url": "https://docs.planning.org.uk/20251111/71/T56YILOZ08G00/9ny0y7iaq2x8n23s.pdf#page=6",
+        "author": "Central Bridge planning design statement, PTC Constructors Limited, 2025",
+        "photo_sha256": "2bcc8fed9afaef1999cb8aef272f51d0c920c7bb24cc8e62ef28a5f4963fdf62",
+        "pdf_sha256": "2f5d6535c0d2fa0881c6bac3fc91cb178276afc2e15a40aecd7f0f892124cb00",
+        "source_page": 6,
+        "source_xref": 62
+      },
+      {
+        "reference": "CEsp20f0",
+        "url": "https://docs.planning.org.uk/20251231/71/T82Z1JOZ0KD00/00q9co9vxqpfabgq.pdf#page=20",
+        "image_url": "https://docs.planning.org.uk/20251231/71/T82Z1JOZ0KD00/00q9co9vxqpfabgq.pdf#page=20",
+        "author": "ABR Ecology. Old Cattle Market site survey, October 2025.",
+        "photo_sha256": "1a7504cd7e2db09ea37bba4ed53ee9684fc97b6c529750f2834eece710ce2c12",
+        "pdf_sha256": "5559b97735a527d6eb5bcdcc3174f4bebd1199483546b5ea0de38973a254fa38",
+        "source_page": 20,
+        "source_xref": 130
+      },
+      {
+        "reference": "CEsp20f1",
+        "url": "https://docs.planning.org.uk/20251231/71/T82Z1JOZ0KD00/00q9co9vxqpfabgq.pdf#page=20",
+        "image_url": "https://docs.planning.org.uk/20251231/71/T82Z1JOZ0KD00/00q9co9vxqpfabgq.pdf#page=20",
+        "author": "ABR Ecology. Old Cattle Market site survey, October 2025.",
+        "photo_sha256": "d5a1413b26058ce64d73c5f120960193408e4a4ce2dff3d84e7cc4ac7a5b20c9",
+        "pdf_sha256": "5559b97735a527d6eb5bcdcc3174f4bebd1199483546b5ea0de38973a254fa38",
+        "source_page": 20,
+        "source_xref": 131
+      }
+    ],
+    "front": 2,
+    "height": 4.331,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4210_P_13093_20240507_20240507.laz"
+      ],
+      "n": 501,
+      "classes": {
+        "1": 3,
+        "4": 1,
+        "6": 497
+      },
+      "odn_q05_q50_q95_m": [
+        6.59,
+        6.61,
+        6.71
+      ]
+    },
+    "observed": "The oblique design-statement photograph marks an existing narrow brick wing with a pale grey flat cap. The edge of the neighbouring store photograph shows warm brickwork rising to narrow high lights along the boundary. The surveyed plane is level at about 4.31 m above datum. This is not the detached white or grey store to the east.",
+    "change": "Replace inferred tall ground windows with a plain brick surface, shallow pale coping, high dark band of lights and contrasting plinth. No proposed changes to the site and no adjacent equipment added.",
+    "unknown": "Exterior only. No current straight-on view of this specific wall. Positions of individual upper lights and trim divisions inferred. Keep provisional.",
+    "eye": [
+      -322.875,
+      429.989,
+      11.083
+    ],
+    "target": [
+      -338.434,
+      420.474,
+      5.176
+    ],
+    "fov": 65,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00c2\u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C2247",
+        "street": "The Old Cattle Market",
+        "area_m2": 92.874,
+        "overlap_m2": 77.429,
+        "fraction": 0.8337,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          730573
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            730573,
+            77.429
+          ]
+        ]
+      }
+    }
+  },
+  "way/184307288": {
+    "title": "Old Cattle Market, detached panelled store",
+    "unit": "2248",
+    "scope": "direct",
+    "face": "The Old Cattle Market",
+    "secondary": "https://www.openstreetmap.org/way/184307288",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Street views compared with EA 7 May 2024, Vantor 20250502 and OS OpenMap Local 2026-10.",
+    "anchor": "CEsp20f0",
+    "reference": "CEsp20f0",
+    "url": "https://docs.planning.org.uk/20251231/71/T82Z1JOZ0KD00/00q9co9vxqpfabgq.pdf#page=20",
+    "image_url": "https://docs.planning.org.uk/20251231/71/T82Z1JOZ0KD00/00q9co9vxqpfabgq.pdf#page=20",
+    "author": "ABR Ecology. Old Cattle Market site survey, October 2025.",
+    "photo_sha256": "1a7504cd7e2db09ea37bba4ed53ee9684fc97b6c529750f2834eece710ce2c12",
+    "pdf_sha256": "5559b97735a527d6eb5bcdcc3174f4bebd1199483546b5ea0de38973a254fa38",
+    "source_page": 20,
+    "source_xref": 130,
+    "additional": [
+      {
+        "reference": "CEsp20f4",
+        "url": "https://docs.planning.org.uk/20251231/71/T82Z1JOZ0KD00/00q9co9vxqpfabgq.pdf#page=20",
+        "image_url": "https://docs.planning.org.uk/20251231/71/T82Z1JOZ0KD00/00q9co9vxqpfabgq.pdf#page=20",
+        "author": "ABR Ecology. Old Cattle Market site survey, October 2025.",
+        "photo_sha256": "f4d2f30fe0b6a5c98686a7ec42266bca19905eb5c0dd1514290d68d57be20ef3",
+        "pdf_sha256": "5559b97735a527d6eb5bcdcc3174f4bebd1199483546b5ea0de38973a254fa38",
+        "source_page": 20,
+        "source_xref": 134
+      },
+      {
+        "reference": "CAp7f0",
+        "url": "https://docs.planning.org.uk/20251111/71/T56YILOZ08G00/9ny0y7iaq2x8n23s.pdf#page=7",
+        "image_url": "https://docs.planning.org.uk/20251111/71/T56YILOZ08G00/9ny0y7iaq2x8n23s.pdf#page=7",
+        "author": "Central Bridge planning design statement, PTC Constructors Limited, 2025",
+        "photo_sha256": "0362d40d951c57bcbb49632f227e5ff4ea207e7adea47885eef0671402d20823",
+        "pdf_sha256": "2f5d6535c0d2fa0881c6bac3fc91cb178276afc2e15a40aecd7f0f892124cb00",
+        "source_page": 7,
+        "source_xref": 64
+      },
+      {
+        "reference": "CAp6f0",
+        "url": "https://docs.planning.org.uk/20251111/71/T56YILOZ08G00/9ny0y7iaq2x8n23s.pdf#page=6",
+        "image_url": "https://docs.planning.org.uk/20251111/71/T56YILOZ08G00/9ny0y7iaq2x8n23s.pdf#page=6",
+        "author": "Central Bridge planning design statement, PTC Constructors Limited, 2025",
+        "photo_sha256": "2bcc8fed9afaef1999cb8aef272f51d0c920c7bb24cc8e62ef28a5f4963fdf62",
+        "pdf_sha256": "2f5d6535c0d2fa0881c6bac3fc91cb178276afc2e15a40aecd7f0f892124cb00",
+        "source_page": 6,
+        "source_xref": 62
+      },
+      {
+        "reference": "t130056-87876",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-155301.55315129226%2C6603491.460266259&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87876/130056",
+        "author": "Vantor via Esri World Imagery",
+        "photo_sha256": "a24889478a3a07e352c62b7c458913965f0aaadcf55a4d6c0f5c7c28cad5573e",
+        "source": {
+          "OBJECTID": 2024103,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130056.12093827168,
+          87876.36819423747
+        ]
+      }
+    ],
+    "front": 3,
+    "height": 3.249,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4210_P_13093_20240507_20240507.laz"
+      ],
+      "n": 173,
+      "classes": {
+        "6": 173
+      },
+      "odn_q05_q50_q95_m": [
+        5.49,
+        5.56,
+        5.63
+      ]
+    },
+    "observed": "Two exterior views in the October 2025 inspection show pale concrete stacked panels with vertical ribs, dark rainwater goods, two larger dark north lights and a narrow third opening before the broad dark double door, plus one end window and green and pale wheeled bins. The street photograph in the design statement confirms the short, very low roofline. EA regression rises 0.041 m per metre towards the rear.",
+    "change": "Retain the observed single-storey concrete store and shallow sheet roof with north windows, posts, end light, dark board doors, gutters and paired bins. Align the end with the taller brick gable behind it.",
+    "unknown": "Photographs predate a demolition proposal. Work has not been verified as completed. Bin and door colours do not represent confirmed present use. No proposed replacement is represented.",
+    "eye": [
+      -318.507,
+      427.535,
+      4.598
+    ],
+    "target": [
+      -323.96,
+      420.795,
+      4.087
+    ],
+    "fov": 84,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00c2\u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C2248",
+        "street": "The Old Cattle Market",
+        "area_m2": 39.185,
+        "overlap_m2": 30.573,
+        "fraction": 0.78024,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          730578
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            730578,
+            30.573
+          ]
+        ]
+      }
+    }
+  }
+}

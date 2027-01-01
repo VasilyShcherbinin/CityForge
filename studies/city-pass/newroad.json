@@ -1,0 +1,79 @@
+{
+ "way/142797407": {
+  "title": "Park View Mansions, New Road",
+  "url": "https://www.geograph.org.uk/photo/3463282",
+  "secondary": "https://s0.geograph.org.uk/photos/02/64/026483_a56f65a4.jpg",
+  "image_url": "https://s0.geograph.org.uk/geophotos/03/46/32/3463282_ace908d8.jpg",
+  "photo_sha256": "61bbe630383c0529790035bca1849b83e045d7d96838ece1583126488eca58c1",
+  "credit": "New Road \u00a9 Alex McGregor cc-by-sa/2.0 :: Geograph Britain and Ireland. Reference only. No imagery redistributed.",
+  "era": "Geograph and letting photographs checked against EA profile and 7 May 2024 last returns.",
+  "scope": "direct",
+  "observed": "Red end slab rising behind The Carronades. Six distinct groups of white asymmetric windows in each repeated broad-face ribbon, flush grey floor strings and red end walls. Steep ground drop to the railway. The south end stands on posts above the car park. A short cylindrical plant room projects above the parapet. Also Geograph 3463284.",
+  "change": "Rebuild red slab with repeated alternating deep side panes, white mullions, spandrel panels and floor courses. Set back southern ground storey between columns, brick entrance canopy and roof plant drum at the EA high point. Paint the car park bays.",
+  "unknown": "Entrance side inferred. Narrow end wall openings partly hidden. The original solid extent still includes the recess behind the columns.",
+  "face": "east",
+  "eye": [
+   -664.1,
+   1238.2,
+   17.6
+  ],
+  "target": [
+   -699.1,
+   1276.5,
+   22.1
+  ],
+  "fov": 77,
+  "design": {
+   "number": "C3931",
+   "style": "tower",
+   "a": [
+    -707.09,
+    1289.56
+   ],
+   "b": [
+    -704.58,
+    1262.91
+   ],
+   "ground": 7.36
+  }
+ },
+ "way/142797408": {
+  "title": "The Carronades, 1-7 New Road",
+  "url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets/ad7215ada38a12a8b4959397fab86438-letting7107.pdf",
+  "secondary": "https://s0.geograph.org.uk/geophotos/03/46/32/3463282_ace908d8.jpg",
+  "image_url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets/ad7215ada38a12a8b4959397fab86438-letting7107.pdf#page=1",
+  "photo_sha256": "863f39ce7941177f46dae349029adee5b0ec8a7512a0c6139a5a9662d232fb03",
+  "credit": "2 The Carronades, New Road, letting particulars. page 1, stream 23. Reference only. No imagery redistributed.",
+  "era": "Geograph and letting photographs checked against EA profile and 7 May 2024 last returns.",
+  "scope": "direct",
+  "observed": "Three brick storeys on the New Road side. Seven terraces alternating brown wall sections and warmer red gables. Dressed sash openings, dark brick strings, pilastered white doorcases, projecting pediments and short black and gold bollards. Parking and another level towards the lower railway cutting.",
+  "change": "Rebuild seven three-bay units, three cross gables per side over a hipped ridge, offset sash lights, stepped fan surrounds and a dark low rail. Match the height break from New Road down to the railway.",
+  "unknown": "Door colours at the ends and rear openings inferred. Existing road and rail corridor retained.",
+  "face": "north",
+  "eye": [
+   -649.4,
+   1316.31,
+   14.1
+  ],
+  "target": [
+   -648.3,
+   1292.7,
+   14.1
+  ],
+  "fov": 108,
+  "design": {
+   "number": "C3946",
+   "style": "row",
+   "a": [
+    -621.68,
+    1295.83
+   ],
+   "b": [
+    -676.0,
+    1289.57
+   ],
+   "ground": 6.94
+  },
+  "pdf_stream": 23
+ }
+}

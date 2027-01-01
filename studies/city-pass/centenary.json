@@ -1,0 +1,1509 @@
+{
+  "way/1354229757": {
+    "title": "Hyatt House",
+    "image_url": "https://www.crestnicholson.com/uploads/images/media/developments/layout-images/29333-development-layout.jpg",
+    "photo_sha256": "f01cde0b9a7136f23bde0f2f095b0e3327a943c74deb6727dacbd1313d5e2a18",
+    "url": "https://www.crestnicholson.com/developments/hampshire/centenary-quay",
+    "author": "Project photographer per linked page",
+    "reference": "VQ0_13",
+    "secondary": "https://www.openstreetmap.org/way/1354229757",
+    "anchor": "VQ0_13",
+    "rights": "Study only. No photo redistributed.",
+    "face": "John Thornycroft Road",
+    "era": "Developer or property listing photograph. Exposure date unknown.",
+    "scope": "plan",
+    "unit": "327",
+    "locator": "Hyatt_House",
+    "height": 12.4,
+    "levels": 4,
+    "additional": [
+      {
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/0c15b247e/169551731/0c15b247e69cb8a2804916a8e6b83b7a_max_656x437.jpeg",
+        "photo_sha256": "395a474a17086c68e2873f2c1aa01ddf5516ba05a5aa825217e9feb5c18ac118",
+        "url": "https://www.rightmove.co.uk/house-prices/details/d74234cb-d7a2-4335-9cf1-7609b6397c3c",
+        "author": "Rightmove listing photographer",
+        "listing_address": "41, Pembrook House, John Thornycroft Road, Southampton SO19 9XN",
+        "reference": "JT6"
+      }
+    ],
+    "os": {
+      "version": "2026-10",
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "archive": {
+        "md5": "a2c25c9e1b78c47ab3e2967408e07fa0",
+        "size": 139432723,
+        "url": "https://api.os.uk/downloads/v1/products/OpenMapLocal/downloads?area=SU&format=ESRI%C2%AE+Shapefile&redirect",
+        "format": "ESRI\u00ae Shapefile",
+        "area": "SU",
+        "fileName": "opmplc_essh_su.zip"
+      },
+      "layers": {
+        "SU_Building.shp": "9b3310a4e8e25f86832c15f750cca68ce87f84a8e5bd141c3a48597c9938105b",
+        "SU_ImportantBuilding.shp": "fcbc24652e1142c89f11c6b3fae7eab6b435b4619aaa78889bb1d68f600cfdc0"
+      },
+      "crs": "EPSG:27700 translated by (-442960,-110840) m",
+      "camera": "C0327",
+      "street": "John Thornycroft Road",
+      "area_m2": 841.947,
+      "overlap_m2": 813.239,
+      "fraction": 0.9659,
+      "nearest_m": 0.0,
+      "nearest_record": [
+        "SU_Building.shp",
+        724791
+      ],
+      "matches": [
+        [
+          "SU_Building.shp",
+          724791,
+          813.239
+        ]
+      ],
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0."
+    },
+    "survey_caveat": {
+      "v2_height_m": 12.4,
+      "v2_source": "Mapped storeys",
+      "v2_old_lidar": {
+        "cells": 651,
+        "hits": 651,
+        "median": 12.4,
+        "large": 651
+      },
+      "explanation": "EA cells predate the completed envelope. OS generalised polygons support presence only. Compare developer evidence and keep EA discrepancy visible."
+    },
+    "observed": "Southernmost by termination of river walk near treatment works. Vantor shows a roof and scaffolding or screens along south.",
+    "change": "Hyatt House. Rebuild facade, deck stacks and roof profile on the v2 local datum with principal roof at 12.40 m.",
+    "unknown": "Approximate bay spacing and deck depth. Reverse faces, infill, private and public realm details partly inferred. Require separate photo verification.",
+    "eye": [
+      477.0,
+      -364.0,
+      17.146
+    ],
+    "target": [
+      480.0,
+      -326.0,
+      12.81
+    ],
+    "fov": 72,
+    "planning_ref": "Southampton Planning and Rights of Way Panel, 11 October 2022, 22/00588/REM p.4",
+    "planning_url": "https://www.southampton.gov.uk/moderngov/documents/s57887/2200588REM%20CQ%20Phase%206%20Panel.docx.pdf#page=4",
+    "likely_block": "F",
+    "findings": "River walk terminates at F. Landscaping between F and H2, parking between H2 and I2. All three four storeys with external balconies, I2 also with lower ground. Block names inferred from positions. Actual ODN unverified.",
+    "aerial": {
+      "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-154024.06410516426%2C6602292.329646025&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+      "tiles": [
+        130064.47741859795,
+        87884.21210606303
+      ],
+      "source": {
+        "OBJECTID": 2024103,
+        "SRC_DATE": 20250502,
+        "SRC_RES": 0.5,
+        "SRC_ACC": 8.47,
+        "SRC_DESC": "WV02",
+        "MinMapLevel": 12,
+        "MaxMapLevel": 19,
+        "NICE_NAME": "Vivid Advanced",
+        "DrawOrder": 80,
+        "SRC_DATE2": 1746144000000,
+        "NICE_DESC": "Vantor",
+        "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+        "ReleaseName": "Raster Basemaps 2025.R07"
+      },
+      "image": [
+        "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87884/130064",
+        "bf25ef7418b4f23692b716a5e26f2bcb43d59425be06a0349b2182208f983786"
+      ]
+    }
+  },
+  "way/1187552918": {
+    "title": "Adonia and Arcadia",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/ca3fc5cdb/133653137/ca3fc5cdb1d8cad6e3ca9e11e3240e6a_max_656x437.jpg",
+    "photo_sha256": "b3f99b08f9cfffd426d5234e1d748f00d984ff799fb3344dbfaacddc8f4a569e",
+    "url": "https://www.rightmove.co.uk/house-prices/details/b08ba0dc-b84e-4d4e-b2a0-df0987537ce0",
+    "author": "Rightmove listing photographer",
+    "listing_address": "19, Arcadia, John Thornycroft Road, Southampton SO19 9XF",
+    "reference": "JT14",
+    "secondary": "https://www.openstreetmap.org/way/1187552918",
+    "anchor": "JT14",
+    "rights": "Study only. No photo redistributed.",
+    "face": "John Thornycroft Road",
+    "era": "Developer or property listing photograph. Exposure date unknown.",
+    "scope": "direct",
+    "unit": "477",
+    "locator": "Adonia_and_Arcadia",
+    "height": 15.56,
+    "levels": 5,
+    "additional": [
+      {
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/fb80556a4/169285691/fb80556a4285098b5bcdafb0d6a28b74_max_656x437.jpeg",
+        "photo_sha256": "0338edfb5d4342b495e44606d073b629880ba67de6386aeef4ab3b6e6ee1bb11",
+        "url": "https://www.rightmove.co.uk/house-prices/details/c198dc44-e095-4ba9-a390-fea4bde68116",
+        "author": "Rightmove listing photographer",
+        "listing_address": "28, Arcadia, John Thornycroft Road, Southampton SO19 9XF",
+        "reference": "JT15"
+      },
+      {
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/3421879db/165375203/3421879dbaac2f681c7ed93a1b07fc28_max_656x437.jpeg",
+        "photo_sha256": "64d9ed0487fa51673f0c6d7d826b2ee7c0aa142a1d7d8996e1cdd57208825fa7",
+        "url": "https://www.rightmove.co.uk/house-prices/details/94623102-7482-4028-a94d-9b3decf3b6c1",
+        "author": "Rightmove listing photographer",
+        "listing_address": "41, Adonia, John Thornycroft Road, Southampton SO19 9XE",
+        "reference": "JT3"
+      }
+    ],
+    "observed": "Photographed frontage in JT14. Through-drive for Upton Close (OSM way 1187552917) under two inset balconies beside red brick stair projection. Flatter southern and northern ends, dark inset top tier and overhanging roof over higher middle, short planted edge.",
+    "change": "Adonia and Arcadia. Rebuild facade, deck stacks and roof profile on the v2 local datum with principal roof at 15.56 m.",
+    "unknown": "Approximate bay spacing and deck depth. Reverse faces, infill, private and public realm details partly inferred.",
+    "eye": [
+      569.0,
+      -288.0,
+      10.674
+    ],
+    "target": [
+      542.0,
+      -271.0,
+      14.23
+    ],
+    "fov": 80
+  },
+  "way/1359091476": {
+    "title": "Hamwick House",
+    "image_url": "https://www.crestnicholson.com/uploads/images/media/developments/layout-images/29333-development-layout.jpg",
+    "photo_sha256": "f01cde0b9a7136f23bde0f2f095b0e3327a943c74deb6727dacbd1313d5e2a18",
+    "url": "https://www.crestnicholson.com/developments/hampshire/centenary-quay",
+    "author": "Project photographer per linked page",
+    "reference": "VQ0_13",
+    "secondary": "https://www.openstreetmap.org/way/1359091476",
+    "anchor": "VQ0_13",
+    "rights": "Study only. No photo redistributed.",
+    "face": "John Thornycroft Road",
+    "era": "Developer or property listing photograph. Exposure date unknown.",
+    "scope": "plan",
+    "unit": "487",
+    "locator": "Hamwick_House",
+    "height": 12.4,
+    "levels": 4,
+    "additional": [
+      {
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/0c15b247e/169551731/0c15b247e69cb8a2804916a8e6b83b7a_max_656x437.jpeg",
+        "photo_sha256": "395a474a17086c68e2873f2c1aa01ddf5516ba05a5aa825217e9feb5c18ac118",
+        "url": "https://www.rightmove.co.uk/house-prices/details/d74234cb-d7a2-4335-9cf1-7609b6397c3c",
+        "author": "Rightmove listing photographer",
+        "listing_address": "41, Pembrook House, John Thornycroft Road, Southampton SO19 9XN",
+        "reference": "JT6"
+      }
+    ],
+    "os": {
+      "version": "2026-10",
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "archive": {
+        "md5": "a2c25c9e1b78c47ab3e2967408e07fa0",
+        "size": 139432723,
+        "url": "https://api.os.uk/downloads/v1/products/OpenMapLocal/downloads?area=SU&format=ESRI%C2%AE+Shapefile&redirect",
+        "format": "ESRI\u00ae Shapefile",
+        "area": "SU",
+        "fileName": "opmplc_essh_su.zip"
+      },
+      "layers": {
+        "SU_Building.shp": "9b3310a4e8e25f86832c15f750cca68ce87f84a8e5bd141c3a48597c9938105b",
+        "SU_ImportantBuilding.shp": "fcbc24652e1142c89f11c6b3fae7eab6b435b4619aaa78889bb1d68f600cfdc0"
+      },
+      "crs": "EPSG:27700 translated by (-442960,-110840) m",
+      "camera": "C0487",
+      "street": "John Thornycroft Road",
+      "area_m2": 793.662,
+      "overlap_m2": 548.854,
+      "fraction": 0.69155,
+      "nearest_m": 0.0,
+      "nearest_record": [
+        "SU_Building.shp",
+        724792
+      ],
+      "matches": [
+        [
+          "SU_Building.shp",
+          724792,
+          548.854
+        ]
+      ],
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0."
+    },
+    "survey_caveat": {
+      "v2_height_m": 12.4,
+      "v2_source": "Mapped storeys",
+      "v2_old_lidar": {
+        "cells": 609,
+        "hits": 609,
+        "median": 12.4,
+        "large": 609
+      },
+      "explanation": "EA cells predate the completed envelope. OS generalised polygons support presence only. Compare developer evidence and keep EA discrepancy visible."
+    },
+    "postcode_check": [
+      "https://api.postcodes.io/postcodes/SO199XP"
+    ],
+    "development_cgi": {
+      "url": "https://www.crestnicholson.com/uploads/pdf/media/brochures/31372-development-brochure.pdf#page=12",
+      "sha256": "ab03a2094cde9fc4ce57bf570b4f6398a60113f1df41046deff6a434263ad06b",
+      "author": "Crest Nicholson"
+    },
+    "observed": "Middle block between parking court and landscaped vista. Vantor appears to show early slab work only.",
+    "change": "Hamwick House. Rebuild facade, deck stacks and roof profile on the v2 local datum with principal roof at 12.40 m.",
+    "unknown": "Approximate bay spacing and deck depth. Reverse faces, infill, private and public realm details partly inferred. Require separate photo verification.",
+    "eye": [
+      507.0,
+      -236.0,
+      10.669
+    ],
+    "target": [
+      492.0,
+      -265.0,
+      12.64
+    ],
+    "fov": 79,
+    "planning_ref": "Southampton Planning and Rights of Way Panel, 11 October 2022, 22/00588/REM p.4",
+    "planning_url": "https://www.southampton.gov.uk/moderngov/documents/s57887/2200588REM%20CQ%20Phase%206%20Panel.docx.pdf#page=4",
+    "likely_block": "H2",
+    "findings": "River walk terminates at F. Landscaping between F and H2, parking between H2 and I2. All three four storeys with external balconies, I2 also with lower ground. Block names inferred from positions. Actual ODN unverified.",
+    "aerial": {
+      "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-154022.50196616724%2C6602390.383399792&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+      "tiles": [
+        130064.48763706819,
+        87883.570703879
+      ],
+      "source": {
+        "OBJECTID": 2024103,
+        "SRC_DATE": 20250502,
+        "SRC_RES": 0.5,
+        "SRC_ACC": 8.47,
+        "SRC_DESC": "WV02",
+        "MinMapLevel": 12,
+        "MaxMapLevel": 19,
+        "NICE_NAME": "Vivid Advanced",
+        "DrawOrder": 80,
+        "SRC_DATE2": 1746144000000,
+        "NICE_DESC": "Vantor",
+        "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+        "ReleaseName": "Raster Basemaps 2025.R07"
+      },
+      "image": [
+        "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87883/130064",
+        "c59ee1b03cf691c2227e2b6628a0d5b50466ac2792fddf8e69ed6f1afd5f7e90"
+      ]
+    }
+  },
+  "way/1359088680": {
+    "title": "Pembrook House",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/0c15b247e/169551731/0c15b247e69cb8a2804916a8e6b83b7a_max_656x437.jpeg",
+    "photo_sha256": "395a474a17086c68e2873f2c1aa01ddf5516ba05a5aa825217e9feb5c18ac118",
+    "url": "https://www.rightmove.co.uk/house-prices/details/d74234cb-d7a2-4335-9cf1-7609b6397c3c",
+    "author": "Rightmove listing photographer",
+    "listing_address": "41, Pembrook House, John Thornycroft Road, Southampton SO19 9XN",
+    "reference": "JT6",
+    "secondary": "https://www.openstreetmap.org/way/1359088680",
+    "anchor": "JT6",
+    "rights": "Study only. No photo redistributed.",
+    "face": "Unnamed footway",
+    "era": "Developer or property listing photograph. Exposure date unknown.",
+    "scope": "direct",
+    "unit": "609",
+    "locator": "Pembrook_House",
+    "height": 12.4,
+    "levels": 4,
+    "additional": [
+      {
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/7c55af910/170272016/7c55af9108acf78f3bfa6469b5360de3_max_656x437.jpeg",
+        "photo_sha256": "19492ec1d8a9452f23e810a0dbcb00cfd4423fc1607a54500200487803be2578",
+        "url": "https://www.rightmove.co.uk/house-prices/details/692eb3d8-9877-486c-8a90-e76d5b17ef5d",
+        "author": "Rightmove listing photographer",
+        "listing_address": "15, Pembrook House, John Thornycroft Road, Southampton SO19 9XN",
+        "reference": "JT7"
+      },
+      {
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/63ae41626/91513335/63ae4162666c5e071b9d69d4dec142d5_max_656x437.jpeg",
+        "photo_sha256": "27627bea1893a5acc8577301a2855106c7e8d49e42700745812dad9d78c27481",
+        "url": "https://www.rightmove.co.uk/house-prices/details/a518291a-7b79-4b85-97a5-812bed633723",
+        "author": "Rightmove listing photographer",
+        "listing_address": "32, Pembrook House, John Thornycroft Road, Southampton SO19 9XN",
+        "reference": "JT8"
+      },
+      {
+        "image_url": "https://www.crestnicholson.com/uploads/images/media/developments/layout-images/29333-development-layout.jpg",
+        "photo_sha256": "f01cde0b9a7136f23bde0f2f095b0e3327a943c74deb6727dacbd1313d5e2a18",
+        "url": "https://www.crestnicholson.com/developments/hampshire/centenary-quay",
+        "author": "Project photographer per linked page",
+        "reference": "VQ0_13"
+      }
+    ],
+    "os": {
+      "version": "2026-10",
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "archive": {
+        "md5": "a2c25c9e1b78c47ab3e2967408e07fa0",
+        "size": 139432723,
+        "url": "https://api.os.uk/downloads/v1/products/OpenMapLocal/downloads?area=SU&format=ESRI%C2%AE+Shapefile&redirect",
+        "format": "ESRI\u00ae Shapefile",
+        "area": "SU",
+        "fileName": "opmplc_essh_su.zip"
+      },
+      "layers": {
+        "SU_Building.shp": "9b3310a4e8e25f86832c15f750cca68ce87f84a8e5bd141c3a48597c9938105b",
+        "SU_ImportantBuilding.shp": "fcbc24652e1142c89f11c6b3fae7eab6b435b4619aaa78889bb1d68f600cfdc0"
+      },
+      "crs": "EPSG:27700 translated by (-442960,-110840) m",
+      "camera": "C0609",
+      "street": "Unnamed footway",
+      "area_m2": 978.702,
+      "overlap_m2": 964.889,
+      "fraction": 0.98589,
+      "nearest_m": 0.0,
+      "nearest_record": [
+        "SU_Building.shp",
+        724793
+      ],
+      "matches": [
+        [
+          "SU_Building.shp",
+          724793,
+          964.889
+        ]
+      ],
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0."
+    },
+    "survey_caveat": {
+      "v2_height_m": 12.4,
+      "v2_source": "Mapped storeys",
+      "v2_old_lidar": {
+        "cells": 753,
+        "hits": 753,
+        "median": 12.4,
+        "large": 753
+      },
+      "explanation": "EA cells predate the completed envelope. OS generalised polygons support presence only. Compare developer evidence and keep EA discrepancy visible."
+    },
+    "observed": "Northern block abutting play courts. Vantor shows a green-grey flat roof and broad shadow on west, with southern scaffolding or screens. JT6 and JT7 support four above-grade floors by playground.",
+    "change": "Pembrook House. Rebuild facade, deck stacks and roof profile on the v2 local datum with principal roof at 12.40 m.",
+    "unknown": "Approximate bay spacing and deck depth. Reverse faces, infill, private and public realm details partly inferred.",
+    "eye": [
+      520.0,
+      -192.0,
+      9.94
+    ],
+    "target": [
+      507.0,
+      -211.0,
+      13.24
+    ],
+    "fov": 88,
+    "planning_ref": "Southampton Planning and Rights of Way Panel, 11 October 2022, 22/00588/REM p.4",
+    "planning_url": "https://www.southampton.gov.uk/moderngov/documents/s57887/2200588REM%20CQ%20Phase%206%20Panel.docx.pdf#page=4",
+    "likely_block": "I2",
+    "findings": "River walk terminates at F. Landscaping between F and H2, parking between H2 and I2. All three four storeys with external balconies, I2 also with lower ground. Block names inferred from positions. Actual ODN unverified.",
+    "aerial": {
+      "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-153995.8939810209%2C6602469.403475277&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+      "tiles": [
+        130064.66168874013,
+        87883.05380730898
+      ],
+      "source": {
+        "OBJECTID": 2024103,
+        "SRC_DATE": 20250502,
+        "SRC_RES": 0.5,
+        "SRC_ACC": 8.47,
+        "SRC_DESC": "WV02",
+        "MinMapLevel": 12,
+        "MaxMapLevel": 19,
+        "NICE_NAME": "Vivid Advanced",
+        "DrawOrder": 80,
+        "SRC_DATE2": 1746144000000,
+        "NICE_DESC": "Vantor",
+        "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+        "ReleaseName": "Raster Basemaps 2025.R07"
+      },
+      "image": [
+        "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87883/130064",
+        "c59ee1b03cf691c2227e2b6628a0d5b50466ac2792fddf8e69ed6f1afd5f7e90"
+      ]
+    }
+  },
+  "way/226438330": {
+    "title": "Otago House",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/452deb780/134383844/452deb78073beae589fff56f44e284af_max_656x437.jpeg",
+    "photo_sha256": "ebffc6667be0efc9952b45895ce668a7e3a3d4b2fd3a02d70e495a5707a41a87",
+    "url": "https://www.rightmove.co.uk/house-prices/details/50a4a492-579a-4d24-82cb-8b53c46efc0c",
+    "author": "Rightmove listing photographer",
+    "listing_address": "67, Otago House, John Thornycroft Road, Southampton SO19 9SP",
+    "reference": "JC3",
+    "secondary": "https://www.openstreetmap.org/way/226438330",
+    "anchor": "JC3",
+    "rights": "Study only. No photo redistributed.",
+    "face": "John Thorneycroft Road",
+    "era": "Developer or property listing photograph. Exposure date unknown.",
+    "scope": "direct",
+    "unit": "655",
+    "locator": "Otago_House",
+    "height": 11.78,
+    "levels": 4,
+    "additional": [
+      {
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/c46d0e623/103832210/c46d0e623f36a8e71f71e447a63c5cef_max_656x437.jpg",
+        "photo_sha256": "26355393b1016d96aac0478ed01876b9d6ca31e52419c2fca00eef86c7674507",
+        "url": "https://www.rightmove.co.uk/house-prices/details/d13d43c7-2289-47f3-b1d3-2947d2a6e07f",
+        "author": "Rightmove listing photographer",
+        "listing_address": "66, Grafton House, John Thornycroft Road, Southampton SO19 9SP",
+        "reference": "JC15"
+      }
+    ],
+    "observed": "Photographed frontage in JC3. South end of the Thornycroft row, brick portal around stacked decks at end, narrow light service strip between windows. Bollard line on pavement and low hedge on return.",
+    "change": "Otago House. Rebuild facade, deck stacks and roof profile on the v2 local datum with principal roof at 11.78 m.",
+    "unknown": "Approximate bay spacing and deck depth. Reverse faces, infill, private and public realm details partly inferred.",
+    "eye": [
+      546,
+      -214,
+      11.5
+    ],
+    "target": [
+      566.3,
+      -204,
+      14
+    ],
+    "fov": 75,
+    "revision": "Otago street face and southeast return from JC3 and JC15. Shifted camera onto John Thornycroft Road side to check the end frame, shorter fly balconies, bollards and hedge."
+  },
+  "way/226438326": {
+    "title": "Grafton House",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/da32147b8/88165956/da32147b8b0ce87f516f14f89a9956f0_max_656x437.jpeg",
+    "photo_sha256": "f58be21794b127889636ee5c612cf7920a711556b015365a182e3a6a74fac80e",
+    "url": "https://www.rightmove.co.uk/house-prices/details/b3ba1d41-e39c-4581-a31f-1aa4ba3848f5",
+    "author": "Rightmove listing photographer",
+    "listing_address": "49, Grafton House, John Thornycroft Road, Southampton SO19 9SP",
+    "reference": "JC13",
+    "secondary": "https://www.openstreetmap.org/way/226438326",
+    "anchor": "JC13",
+    "rights": "Study only. No photo redistributed.",
+    "face": "John Thornycroft Road",
+    "era": "Developer or property listing photograph. Exposure date unknown.",
+    "scope": "direct",
+    "unit": "729",
+    "locator": "Grafton_House",
+    "height": 15.29,
+    "levels": 5,
+    "additional": [
+      {
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/a9201dc7b/163412021/a9201dc7b32944294490f0028cf54b25_max_656x437.jpeg",
+        "photo_sha256": "c4ef51456d243300563658911ab61034e7731c76f93898593c6755d9dc951665",
+        "url": "https://www.rightmove.co.uk/house-prices/details/57494f6e-9a2f-41eb-957f-47863138d6e1",
+        "author": "Rightmove listing photographer",
+        "listing_address": "63, Grafton House, John Thornycroft Road, Southampton SO19 9SP",
+        "reference": "JC5"
+      },
+      {
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/b1fb40f96/166825955/b1fb40f9677689a69764fe7037a25dad_max_656x437.jpeg",
+        "photo_sha256": "3f5207e38000508f8fe20a4be1f4793b3352d60777f4889aa7ab5d80cfee09b3",
+        "url": "https://www.rightmove.co.uk/house-prices/details/421ae5e5-f3a1-46b4-9ed4-7a3bdd47b677",
+        "author": "Rightmove listing photographer",
+        "listing_address": "35, Ardent House, John Thornycroft Road, Southampton SO19 9SP",
+        "reference": "JC2"
+      }
+    ],
+    "observed": "Photographed frontage in JC13. Joiners Mews (OSM way 219718797) through both Grafton and adjoining tip of Ardent. Vehicular opening below two balconies. Stairs in projecting red piers either side, gap in top tier between oversailing eaves, pavement shrubs and tree row.",
+    "change": "Grafton House. Rebuild facade, deck stacks and roof profile on the v2 local datum with principal roof at 15.29 m.",
+    "unknown": "Approximate bay spacing and deck depth. Reverse faces, infill, private and public realm details partly inferred.",
+    "eye": [
+      565,
+      -162,
+      12.4
+    ],
+    "target": [
+      585,
+      -172,
+      15.3
+    ],
+    "fov": 83,
+    "revision": "Joiners Mews western portal and Grafton stair pier to its right. JC13 from the road side, JC15 looking south toward Otago."
+  },
+  "way/809973636": {
+    "title": "Fairbourne Court and Anson Place",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/d59931e23/137911151/d59931e23b650de504fc18f7cc741954_max_656x437.jpeg",
+    "photo_sha256": "dcf09237e1f45576b9616f2bab6d7026f7c12714f1dd8b18a3224018cd9bc653",
+    "url": "https://www.rightmove.co.uk/house-prices/details/d8907192-90d6-4c0a-8239-929146ba682a",
+    "author": "Rightmove listing photographer",
+    "listing_address": "42, Anson Place, John Thornycroft Road, Southampton SO19 9UH",
+    "reference": "JQ51",
+    "secondary": "https://www.openstreetmap.org/way/809973636",
+    "anchor": "JQ51",
+    "rights": "Study only. No photo redistributed.",
+    "face": "Unnamed footway",
+    "era": "Developer or property listing photograph. Exposure date unknown.",
+    "scope": "direct",
+    "unit": "803",
+    "locator": "Fairbourne_Court_and_Anson_Place",
+    "height": 25.63,
+    "levels": 8,
+    "additional": [
+      {
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/539c33d69/90708654/539c33d691dd529f1086049f9883d788_max_656x437.jpeg",
+        "photo_sha256": "5ed24195765479e0bde44cb0fd54ba2d9c65f5ceab2679513ddec8e3fbed4092",
+        "url": "https://www.rightmove.co.uk/house-prices/details/e5b00bbc-b188-4174-b2b6-163be29bee0e",
+        "author": "Rightmove listing photographer",
+        "listing_address": "6, Anson Place, John Thornycroft Road, Southampton SO19 9UH",
+        "reference": "JQ58"
+      },
+      {
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/6c5906dcf/159933929/6c5906dcfd9a8ac95efeb1a22d4d8cca_max_656x437.jpeg",
+        "photo_sha256": "d725d11c07c881801959b4ea851f6056ea4d5bf22fd7235683dd9da32db4837b",
+        "url": "https://www.rightmove.co.uk/house-prices/details/72bf6790-d2d2-40b5-9324-1624279f5575",
+        "author": "Rightmove listing photographer",
+        "listing_address": "36, Fairbourne Court, Denyer Walk, Southampton SO19 9UJ",
+        "reference": "JQ70"
+      },
+      {
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/c31967cd6/71989389/c31967cd6563d637214b9004c05e23aa_max_656x437.jpg",
+        "photo_sha256": "7ae70b8537cb71ec16fd4a1ad7eb96cd0d4b3841c896d891010c2580384a3ff0",
+        "url": "https://www.rightmove.co.uk/house-prices/details/7944f381-3627-48db-a24f-78bc24ff2b4b",
+        "author": "Rightmove listing photographer",
+        "listing_address": "44, Fairbourne Court, Denyer Walk, Southampton SO19 9UJ",
+        "reference": "JQ83"
+      }
+    ],
+    "postcode_check": [
+      "https://api.postcodes.io/postcodes/SO199UH",
+      "https://api.postcodes.io/postcodes/SO199UJ"
+    ],
+    "observed": "Photographed frontage in JQ51. Twin green stair blades, white bands and contrasting dark balcony stacks on long brick bar below deep metallic cap. Planted podium wall at end and play court in front.",
+    "change": "Fairbourne Court and Anson Place. Rebuild facade, deck stacks and roof profile on the v2 local datum with principal roof at 25.63 m.",
+    "unknown": "Approximate bay spacing and deck depth. Reverse faces, infill, private and public realm details partly inferred.",
+    "eye": [
+      507.0,
+      -207.0,
+      14.744
+    ],
+    "target": [
+      517.0,
+      -172.0,
+      19.61
+    ],
+    "fov": 89
+  },
+  "way/226438322": {
+    "title": "Ardent House",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/05d964f6a/72800451/05d964f6a650948456c1bff2f12ebcec_max_656x437.jpg",
+    "photo_sha256": "bbcecd967b7010f02986eb8fc56979470bdb25039e869d7f8bba0ab1759b58f6",
+    "url": "https://www.rightmove.co.uk/house-prices/details/ce678c73-90e1-4545-ac03-86e2ddb272e4",
+    "author": "Rightmove listing photographer",
+    "listing_address": "29, Ardent House, John Thornycroft Road, Southampton SO19 9SP",
+    "reference": "JC16",
+    "secondary": "https://www.openstreetmap.org/way/226438322",
+    "anchor": "JC16",
+    "rights": "Study only. No photo redistributed.",
+    "face": "John Thornycroft Road",
+    "era": "Developer or property listing photograph. Exposure date unknown.",
+    "scope": "direct",
+    "unit": "819",
+    "locator": "Ardent_House",
+    "height": 15.1,
+    "levels": 5,
+    "additional": [
+      {
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/b1fb40f96/166825955/b1fb40f9677689a69764fe7037a25dad_max_656x437.jpeg",
+        "photo_sha256": "3f5207e38000508f8fe20a4be1f4793b3352d60777f4889aa7ab5d80cfee09b3",
+        "url": "https://www.rightmove.co.uk/house-prices/details/421ae5e5-f3a1-46b4-9ed4-7a3bdd47b677",
+        "author": "Rightmove listing photographer",
+        "listing_address": "35, Ardent House, John Thornycroft Road, Southampton SO19 9SP",
+        "reference": "JC2"
+      },
+      {
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/9f22d1845/150503450/9f22d1845081d8fe450f98572c40b7a1_max_656x437.jpg",
+        "photo_sha256": "b9e72738f6d7cd94269ac2441889b9993f9bf0dacb60423cd487ca7dfa2c3cad",
+        "url": "https://www.rightmove.co.uk/house-prices/details/5d3d8134-43a5-4e77-ab58-5d0dfcfeb21e",
+        "author": "Rightmove listing photographer",
+        "listing_address": "32, Ardent House, John Thornycroft Road, Southampton SO19 9SP",
+        "reference": "JC1"
+      }
+    ],
+    "observed": "Photographed frontage in JC16. Joiners Mews touches the south edge. Brick stair tower puncturing lower roof, grey roof overhang, pale service strips and steel decks. Hedges at foot and nearby road crossing.",
+    "change": "Ardent House. Rebuild facade, deck stacks and roof profile on the v2 local datum with principal roof at 15.10 m.",
+    "unknown": "Approximate bay spacing and deck depth. Reverse faces, infill, private and public realm details partly inferred.",
+    "eye": [
+      572,
+      -148,
+      12.24
+    ],
+    "target": [
+      596,
+      -154.5,
+      15.8
+    ],
+    "fov": 82,
+    "revision": "JC16 on John Thornycroft Road. New view towards projecting red stair, narrow buff bay and return of portal."
+  },
+  "way/226438319": {
+    "title": "Amazon House",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/505ed9e60/136576523/505ed9e600e9e8bcac8fe2f9946af2b0_max_656x437.jpeg",
+    "photo_sha256": "c49a6500998820e50ead7103e81818e06f7b8d959c5b2bbc95e904e0a49e3e3c",
+    "url": "https://www.rightmove.co.uk/house-prices/details/66118695-3f9f-4e97-a4e7-670af506ae73",
+    "author": "Rightmove listing photographer",
+    "listing_address": "13, Amazon House, John Thornycroft Road, Southampton SO19 9SP",
+    "reference": "JC4",
+    "secondary": "https://www.openstreetmap.org/way/226438319",
+    "anchor": "JC4",
+    "rights": "Study only. No photo redistributed.",
+    "face": "John Thornycroft Road",
+    "era": "Developer or property listing photograph. Exposure date unknown.",
+    "scope": "direct",
+    "unit": "885",
+    "locator": "Amazon_House",
+    "height": 11.8,
+    "levels": 4,
+    "additional": [
+      {
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/c46d0e623/103832210/c46d0e623f36a8e71f71e447a63c5cef_max_656x437.jpg",
+        "photo_sha256": "26355393b1016d96aac0478ed01876b9d6ca31e52419c2fca00eef86c7674507",
+        "url": "https://www.rightmove.co.uk/house-prices/details/d13d43c7-2289-47f3-b1d3-2947d2a6e07f",
+        "author": "Rightmove listing photographer",
+        "listing_address": "66, Grafton House, John Thornycroft Road, Southampton SO19 9SP",
+        "reference": "JC15"
+      }
+    ],
+    "observed": "Photographed frontage in JC4. Lower northern terminal block of red row, small punched end windows and wider paired lights, light vertical infill, balcony recess enclosed by brick frame. Traffic island at corner.",
+    "change": "Amazon House. Rebuild facade, deck stacks and roof profile on the v2 local datum with principal roof at 11.80 m.",
+    "unknown": "Approximate bay spacing and deck depth. Reverse faces, infill, private and public realm details partly inferred.",
+    "eye": [
+      603.8,
+      -112,
+      12.1
+    ],
+    "target": [
+      610,
+      -131,
+      15
+    ],
+    "fov": 69,
+    "revision": "JC4 taken from the north near the crossing. Red corner with paired light and buff panel on the street face and stacked decks at the return."
+  },
+  "way/391466493": {
+    "title": "Hawke House",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/6edc557e1/165346397/6edc557e1666b606a869e7283d5c3630_max_656x437.jpeg",
+    "photo_sha256": "36949697d25290afdc6fe53cbb2281d92a504e8b04a31f5c9ccb2df24a076020",
+    "url": "https://www.rightmove.co.uk/house-prices/details/bd465b26-798e-4333-9ba1-f172e70d6230",
+    "author": "Rightmove listing photographer",
+    "listing_address": "29, Anson Place, John Thornycroft Road, Southampton SO19 9UH",
+    "reference": "JQ60",
+    "secondary": "https://www.openstreetmap.org/way/391466493",
+    "anchor": "JQ60",
+    "rights": "Study only. No photo redistributed.",
+    "face": "John Thornycroft Road",
+    "era": "Developer or property listing photograph. Exposure date unknown.",
+    "scope": "direct",
+    "unit": "951",
+    "locator": "Hawke_House",
+    "height": 25.55,
+    "levels": 8,
+    "additional": [
+      {
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/133824cd7/170093921/133824cd759258b1aba8ecfb1aa3a44e_max_656x437.jpeg",
+        "photo_sha256": "838bbef74841d392cd9bcb80d099664fa3056b8e19fba4813855d86254583004",
+        "url": "https://www.rightmove.co.uk/house-prices/details/b20e0d54-9708-47e0-977a-3fe9af2b4dc0",
+        "author": "Rightmove listing photographer",
+        "listing_address": "43, Mitchell House, John Thornycroft Road, Southampton SO19 9UB",
+        "reference": "JX1"
+      },
+      {
+        "image_url": "https://www.lawtechgroup.co.uk/media/plwl5yiu/cq.jpg",
+        "photo_sha256": "587f2cff2248d6fba58c8051ef74079fc30bef7b613297c637989dbaf7aa773d",
+        "url": "https://www.lawtechgroup.co.uk/portfolio/centenary-quay-phase-three-principal-contractor-lawtech-group-ltd/",
+        "author": "Lawtech Group",
+        "reference": "JH0"
+      }
+    ],
+    "postcode_check": [
+      "https://api.postcodes.io/postcodes/SO199UF"
+    ],
+    "ownership_check": "https://find-and-update.company-information.service.gov.uk/company/12509674/filing-history/MzI4MDQzODU4N2FkaXF6a2N4/document#page=13",
+    "observed": "Photographed frontage in JQ60. Visible beyond balcony in JQ60 from Anson Place, facing plaza in JX1. Curving apart from straight Parker wing at plaza. White and dark glazed upper bands beneath a dark cap. Lower portion by street. Aerial view in JH0 confirms the curved roofline during cladding works. Limited detail on occupied facade.",
+    "change": "Hawke House. Rebuild facade, deck stacks and roof profile on the v2 local datum with principal roof at 25.55 m.",
+    "unknown": "Approximate bay spacing and deck depth. Reverse faces, infill, private and public realm details partly inferred.",
+    "eye": [
+      562.0,
+      -87.0,
+      17.248
+    ],
+    "target": [
+      575.0,
+      -113.0,
+      21.41
+    ],
+    "fov": 85
+  },
+  "way/386093895": {
+    "title": "Sandown House",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/085003e1e/136639148/085003e1ec994f8f0350a38fb585bc26_max_656x437.jpg",
+    "photo_sha256": "7ac105f89cfacbad8cedb9603f984096f69982c0db6d8620ce8617e8ad6059e3",
+    "url": "https://www.rightmove.co.uk/house-prices/details/94be107b-774f-41d2-8f59-91b766e8efe1",
+    "author": "Rightmove listing photographer",
+    "listing_address": "4, Sandown House, John Thornycroft Road, Southampton SO19 9TW",
+    "reference": "JP1",
+    "secondary": "https://www.openstreetmap.org/way/386093895",
+    "anchor": "JP1",
+    "rights": "Study only. No photo redistributed.",
+    "face": "Foundry Court",
+    "era": "Developer or property listing photograph. Exposure date unknown.",
+    "scope": "direct",
+    "unit": "974",
+    "locator": "Sandown_House",
+    "height": 12.12,
+    "levels": 4,
+    "additional": [
+      {
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/69572b274/124323029/69572b2743b0db29c138d73cb4f5862e_max_656x437.jpeg",
+        "photo_sha256": "35ad40f53469e97a43874af9a929dbf8efc1bcb6e1247afe0017595f367a8fb8",
+        "url": "https://www.rightmove.co.uk/house-prices/details/c24a2ddd-e084-4ce3-9ce6-a5f4c42037d8",
+        "author": "Rightmove listing photographer",
+        "listing_address": "3, Sandown House, John Thornycroft Road, Southampton SO19 9TW",
+        "reference": "JP0"
+      },
+      {
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/7d66c3efd/157557392/7d66c3efd9db98dd9a107ad0d5275681_max_656x437.jpeg",
+        "photo_sha256": "6fef1f92cccbc026e55919d6edf5d08d889476d9bc9863e81ef4bf7c94cca9ab",
+        "url": "https://www.rightmove.co.uk/house-prices/details/e546eae7-754f-45df-9d33-047ebb6514ff",
+        "author": "Rightmove listing photographer",
+        "listing_address": "5, Sandown House, John Thornycroft Road, Southampton SO19 9TW",
+        "reference": "JP5"
+      }
+    ],
+    "observed": "Photographed frontage in JP1. South corner of four-storey red frame with paired projecting balcony stacks, grey stair strip and sheltered entry screens. End brick wall with staggered small lights facing terrace houses.",
+    "change": "Sandown House. Rebuild facade, deck stacks and roof profile on the v2 local datum with principal roof at 12.12 m.",
+    "unknown": "Approximate bay spacing and deck depth. Reverse faces, infill, private and public realm details partly inferred.",
+    "eye": [
+      613.0,
+      -96.0,
+      12.474
+    ],
+    "target": [
+      628.0,
+      -104.0,
+      14.67
+    ],
+    "fov": 67
+  },
+  "way/391465629": {
+    "title": "Parker House",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/07530f58a/128036192/07530f58a56c75b6f81309dd71ec964a_max_656x437.jpg",
+    "photo_sha256": "a2abfcab6ad646dbfc40cbc388125a2801c06d2f80957ed1dbbfed6ba2ee0c3c",
+    "url": "https://www.rightmove.co.uk/house-prices/details/490bf3ab-3b54-469c-a1e7-0d3e4be64396",
+    "author": "Rightmove listing photographer",
+    "listing_address": "33, Fairbourne Court, Denyer Walk, Southampton SO19 9UJ",
+    "reference": "JQ79",
+    "secondary": "https://www.openstreetmap.org/way/391465629",
+    "anchor": "JQ79",
+    "rights": "Study only. No photo redistributed.",
+    "face": "Unnamed footway",
+    "era": "Developer or property listing photograph. Exposure date unknown.",
+    "scope": "direct",
+    "unit": "977",
+    "locator": "Parker_House",
+    "height": 26.31,
+    "levels": 8,
+    "additional": [
+      {
+        "image_url": "https://www.threesixtygroup.co.uk/wp-content/uploads/2017/05/cq-03-1120x822.jpg",
+        "photo_sha256": "815fc617b43e47851dffa3775a1de3734612df6910521453efa2d91f84265fab",
+        "url": "https://www.threesixtygroup.co.uk/portfolio/centenary-quay-southampton/",
+        "author": "Project photographer per linked page",
+        "reference": "VQ7_0"
+      },
+      {
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/6edc557e1/165346397/6edc557e1666b606a869e7283d5c3630_max_656x437.jpeg",
+        "photo_sha256": "36949697d25290afdc6fe53cbb2281d92a504e8b04a31f5c9ccb2df24a076020",
+        "url": "https://www.rightmove.co.uk/house-prices/details/bd465b26-798e-4333-9ba1-f172e70d6230",
+        "author": "Rightmove listing photographer",
+        "listing_address": "29, Anson Place, John Thornycroft Road, Southampton SO19 9UH",
+        "reference": "JQ60"
+      },
+      {
+        "image_url": "https://www.lawtechgroup.co.uk/media/y22diizt/dji_fly_20241003_152212_0010_1727965682877_photo.jpg",
+        "photo_sha256": "6e6f3c2a8a686fa8f34988d5bca5607438533742cb3c5e38a3a663869f178d66",
+        "url": "https://www.lawtechgroup.co.uk/portfolio/centenary-quay-phase-three-principal-contractor-lawtech-group-ltd/",
+        "author": "Lawtech Group",
+        "reference": "JH2"
+      }
+    ],
+    "postcode_check": [
+      "https://api.postcodes.io/postcodes/SO199UG"
+    ],
+    "ownership_check": "https://find-and-update.company-information.service.gov.uk/company/12509674/filing-history/MzI4MDQzODU4N2FkaXF6a2N4/document#page=13",
+    "observed": "Photographed frontage in JQ79. Facing the plaza beside Vantage Tower, as seen in JQ79 from the Fairbourne register. White apartment blade with deep grey lid, dark recessed openings and red vertical accent. Lower glazed and terracotta podium with Centenary Quay lettering, slender yellow posts and white planters facing public paving. Green roof seen in JH2. Plan label Keppel conflicts with postcode SO19 9UG.",
+    "change": "Parker House. Rebuild facade, deck stacks and roof profile on the v2 local datum with principal roof at 26.31 m.",
+    "unknown": "Approximate bay spacing and deck depth. Reverse faces, infill, private and public realm details partly inferred.",
+    "eye": [
+      533.0,
+      -63.0,
+      14.215
+    ],
+    "target": [
+      526.0,
+      -104.0,
+      20.52
+    ],
+    "fov": 85
+  },
+  "way/386093894": {
+    "title": "Hurworth House",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/f7e9d55a1/158729945/f7e9d55a15a96502f8902a6fd1443edf_max_656x437.jpeg",
+    "photo_sha256": "d4cfd08f9033b1d1b8459a9ed67ed37fe4a9f65ccbbde659b3af795eb1676711",
+    "url": "https://www.rightmove.co.uk/house-prices/details/980ee3d3-73c0-4447-843d-cc16cff5f5c7",
+    "author": "Rightmove listing photographer",
+    "listing_address": "4, Hurworth House, John Thornycroft Road, Southampton SO19 9TS",
+    "reference": "JL21",
+    "secondary": "https://www.openstreetmap.org/way/386093894",
+    "anchor": "JL21",
+    "rights": "Study only. No photo redistributed.",
+    "face": "Foundry Court",
+    "era": "Developer or property listing photograph. Exposure date unknown.",
+    "scope": "direct",
+    "unit": "998",
+    "locator": "Hurworth_House",
+    "height": 12.05,
+    "levels": 4,
+    "additional": [
+      {
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/7d7521652/45449064/7d75216526b4c133b5a27ac7f0a30244_max_656x437.jpg",
+        "photo_sha256": "f1287f97830cd5a45b784636479b0babbe5b4faf64a2496469a683b6e198c93a",
+        "url": "https://www.rightmove.co.uk/house-prices/details/4089137b-9011-45e7-849c-d6e104b6c80a",
+        "author": "Rightmove listing photographer",
+        "listing_address": "7, Hurworth House, John Thornycroft Road, Southampton SO19 9TS",
+        "reference": "JL22"
+      },
+      {
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/e7c0d3fd4/67313209/e7c0d3fd4a5c94d971aaf22cca885353_max_656x437.jpg",
+        "photo_sha256": "2a639875bb1a344a928a6b0567746b8473fed05fd5198fbfa5ebcf6b2226337b",
+        "url": "https://www.rightmove.co.uk/house-prices/details/d53c34f8-1a1f-452d-9759-6f9ee56ee952",
+        "author": "Rightmove listing photographer",
+        "listing_address": "8, Hurworth House, John Thornycroft Road, Southampton SO19 9TS",
+        "reference": "JL24"
+      }
+    ],
+    "observed": "Photographed frontage in JL21. Second half of Sandown frame with narrow grey core and horizontal slot lights, service screens beneath steel decks and hedge edge near internal turn.",
+    "change": "Hurworth House. Rebuild facade, deck stacks and roof profile on the v2 local datum with principal roof at 12.05 m.",
+    "unknown": "Approximate bay spacing and deck depth. Reverse faces, infill, private and public realm details partly inferred.",
+    "eye": [
+      621,
+      -85.9,
+      11.95
+    ],
+    "target": [
+      633,
+      -94,
+      14.75
+    ],
+    "fov": 89,
+    "revision": "Brick picture frame around the grey stair and paired steel decks in JL21. Shift clear of the tree opposite."
+  },
+  "way/386089647": {
+    "title": "Acasta House",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/f17e723fb/154545314/f17e723fb6456c300880e8ddef2a9d41_max_656x437.jpeg",
+    "photo_sha256": "5862470532a69353a72c95a7b1a472f6088a2acfce62999a447413676d4392e9",
+    "url": "https://www.rightmove.co.uk/house-prices/details/5012c034-f492-4fca-9eec-d5f3d5ab616d",
+    "author": "Rightmove listing photographer",
+    "listing_address": "6, Acasta House, John Thornycroft Road, Southampton SO19 9TQ",
+    "reference": "JL1",
+    "secondary": "https://www.openstreetmap.org/way/386089647",
+    "anchor": "JL1",
+    "rights": "Study only. No photo redistributed.",
+    "face": "Foundry Court",
+    "era": "Developer or property listing photograph. Exposure date unknown.",
+    "scope": "direct",
+    "unit": "1025",
+    "locator": "Acasta_House",
+    "height": 12.02,
+    "levels": 4,
+    "additional": [
+      {
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/071775e3c/162791873/071775e3c2c283f6d33416ac638fcc36_max_656x437.jpeg",
+        "photo_sha256": "596015e99cbbd1b457c9ae975b60ae5a4750745c485771e3efe34ff67a5ef50e",
+        "url": "https://www.rightmove.co.uk/house-prices/details/d7dfa294-6dc5-4275-ae99-4cd49dfc6bef",
+        "author": "Rightmove listing photographer",
+        "listing_address": "3, Acasta House, John Thornycroft Road, Southampton SO19 9TQ",
+        "reference": "JL0"
+      },
+      {
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/129dff5bb/58505230/129dff5bb6e46e88aa6596629fdb5b1d_max_656x437.jpg",
+        "photo_sha256": "71a4b609e39bcd09eaa690911cbb4aba4eb20395c1c6a35cb4c7a101d3c3f417",
+        "url": "https://www.rightmove.co.uk/house-prices/details/6e9dcb67-812f-466f-b719-caf6aa24f713",
+        "author": "Rightmove listing photographer",
+        "listing_address": "7, Acasta House, John Thornycroft Road, Southampton SO19 9TQ",
+        "reference": "JL5"
+      }
+    ],
+    "observed": "Photographed frontage in JL1. Re-entrant cream corner linking brick frames, little horizontal openings between cantilevered grey steel balconies, low hedge and slot path through screens.",
+    "change": "Acasta House. Rebuild facade, deck stacks and roof profile on the v2 local datum with principal roof at 12.02 m.",
+    "unknown": "Approximate bay spacing and deck depth. Reverse faces, infill, private and public realm details partly inferred.",
+    "eye": [
+      620.0,
+      -84.0,
+      12.37
+    ],
+    "target": [
+      641.0,
+      -85.0,
+      14.76
+    ],
+    "fov": 70
+  },
+  "way/1351664650": {
+    "title": "Vantage Tower",
+    "image_url": "https://images.squarespace-cdn.com/content/v1/64f84d43b063602462722513/e80bf9d7-47e4-4fa9-8f24-ea68b5b59a18/Vantage-Tower_0345.5.jpg",
+    "photo_sha256": "ab3deb71b47dcfe6d3d667fdd87bf08d8c271763c1ee12f2809f6ca779c2ed32",
+    "url": "https://www.compassrock.com/properties/vantage-tower",
+    "author": "Project photographer per linked page",
+    "reference": "VQcomp_0",
+    "secondary": "https://www.openstreetmap.org/way/1351664650",
+    "anchor": "VQcomp_0",
+    "rights": "Study only. No photo redistributed.",
+    "face": "Unnamed footway",
+    "era": "Developer or property listing photograph. Exposure date unknown.",
+    "scope": "direct",
+    "unit": "1031",
+    "locator": "Vantage_Tower",
+    "height": 79.23,
+    "levels": 27,
+    "additional": [
+      {
+        "image_url": "https://netmagmedia.s3.amazonaws.com/uploads/2022/12/Completed-Tower-2.jpg",
+        "photo_sha256": "cc4cf8c7adeeb7851cd357bb357ae6febd02069d4f4a23d7670892c29f86e719",
+        "url": "https://www.hbdonline.co.uk/news/housebuilder-completes-on-southamptons-tallest-building-at-centenary-quay/",
+        "author": "Project photographer per linked page",
+        "reference": "VQ6_2"
+      },
+      {
+        "image_url": "https://netmagmedia.s3.amazonaws.com/uploads/2022/12/Completed-Tower-1.jpg",
+        "photo_sha256": "fd9382dc3c1636bf08223502df8eb3152f0c734cdc373793dfa92f98019a6634",
+        "url": "https://www.hbdonline.co.uk/news/housebuilder-completes-on-southamptons-tallest-building-at-centenary-quay/",
+        "author": "Project photographer per linked page",
+        "reference": "VQ6_6"
+      },
+      {
+        "image_url": "https://netmagmedia.s3.amazonaws.com/uploads/2022/12/Completed-Tower-3.jpg",
+        "photo_sha256": "6a60a6a97a432eec297b1f3573d933496ef1b4e519679fe1c31961c94e55e22c",
+        "url": "https://www.hbdonline.co.uk/news/housebuilder-completes-on-southamptons-tallest-building-at-centenary-quay/",
+        "author": "Project photographer per linked page",
+        "reference": "VQ6_0"
+      }
+    ],
+    "os": {
+      "version": "2026-10",
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "archive": {
+        "md5": "a2c25c9e1b78c47ab3e2967408e07fa0",
+        "size": 139432723,
+        "url": "https://api.os.uk/downloads/v1/products/OpenMapLocal/downloads?area=SU&format=ESRI%C2%AE+Shapefile&redirect",
+        "format": "ESRI\u00ae Shapefile",
+        "area": "SU",
+        "fileName": "opmplc_essh_su.zip"
+      },
+      "layers": {
+        "SU_Building.shp": "9b3310a4e8e25f86832c15f750cca68ce87f84a8e5bd141c3a48597c9938105b",
+        "SU_ImportantBuilding.shp": "fcbc24652e1142c89f11c6b3fae7eab6b435b4619aaa78889bb1d68f600cfdc0"
+      },
+      "crs": "EPSG:27700 translated by (-442960,-110840) m",
+      "camera": "C1031",
+      "street": "Unnamed footway",
+      "area_m2": 722.897,
+      "overlap_m2": 587.398,
+      "fraction": 0.81256,
+      "nearest_m": 0.0,
+      "nearest_record": [
+        "SU_Building.shp",
+        724371
+      ],
+      "matches": [
+        [
+          "SU_Building.shp",
+          724371,
+          587.398
+        ]
+      ],
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0."
+    },
+    "survey_caveat": {
+      "v2_height_m": 85,
+      "v2_source": "Block study",
+      "v2_old_lidar": {
+        "cells": 576,
+        "hits": 576,
+        "median": 64.0,
+        "large": 576
+      },
+      "explanation": "EA cells predate the completed envelope. OS generalised polygons support presence only. Compare developer evidence and keep EA discrepancy visible."
+    },
+    "crosscheck": [
+      "studies/ocean-village/blocks.md",
+      "studies/ocean-village/photos/block-check.json",
+      "https://www.southampton.gov.uk/moderngov/documents/s29983/16.148%20-%20CQ4b%20-%20Panel%20Report%20-%2012.07.16%20ed.pdf#page=5"
+    ],
+    "observed": "Photographed frontage in VQcomp_0. Faceted two-tone waterfront tower, bronze tall element on river side and shorter pale shoulder with long dark vertical slots, stacked balcony seams at opposing corners. Exposed walkway below. May 2024 EA last returns support both roof plateaux. V2 raster predates the completed tower.",
+    "change": "Correct Vantage Tower bronze and pale roof heights to class 6 medians and shift the seam. Preserve original mapped outer plan and base.",
+    "unknown": "Floor counts from architectural study. Raised parapets, roof plant above 84 m ODN and recessed returns simplified.",
+    "eye": [
+      467.0,
+      31.0,
+      30.35
+    ],
+    "target": [
+      473.0,
+      -84.0,
+      45.71
+    ],
+    "fov": 81,
+    "survey": {
+      "uri": "https://environment.data.gov.uk/tiles/collections/survey/lidar_point_cloud/2024/NaN/SU4010",
+      "date": "2024-05-07",
+      "source": "SU4210_P_13093_20240507_20240507.laz",
+      "license": "Contains Environment Agency information \u00a9 Environment Agency and/or database right 2024, Open Government Licence v3.0.",
+      "returns": 7129,
+      "classes": {
+        "1": 1033,
+        "2": 760,
+        "3": 66,
+        "4": 251,
+        "5": 2678,
+        "6": 2341
+      },
+      "upper_class6_count": 2111,
+      "lower_class6_count": 230,
+      "roof_z_odn": [
+        83.94,
+        72.5
+      ],
+      "v2_ground_z_odn": 4.71,
+      "fit": "Medians per class 6 roof partition above and below 80m ODN. Stepped edge at x + 0.535*(y+80) = 480.19 local ENU. Fitted over last returns within 0.20 m of either plateau. Four of 2,341 class 6 points are assigned to the other height by the linear split."
+    },
+    "shoulder": 67.79
+  },
+  "way/386089645": {
+    "title": "Crossbow House",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/b8f513bd8/157890866/b8f513bd8cb174f5615c81d30acdb2e3_max_656x437.jpeg",
+    "photo_sha256": "1f7d7816d652442ff6ee37cf460b1b59abae48b63de272d61aa7b7e39df49663",
+    "url": "https://www.rightmove.co.uk/house-prices/details/8c18cceb-36d7-4739-8e0f-d100158c3884",
+    "author": "Rightmove listing photographer",
+    "listing_address": "5, Crossbow House, John Thornycroft Road, Southampton SO19 9SZ",
+    "reference": "JC75",
+    "secondary": "https://www.openstreetmap.org/way/386089645",
+    "anchor": "JC75",
+    "rights": "Study only. No photo redistributed.",
+    "face": "John Thornycroft Road",
+    "era": "Developer or property listing photograph. Exposure date unknown.",
+    "scope": "direct",
+    "unit": "1050",
+    "locator": "Crossbow_House",
+    "height": 12.08,
+    "levels": 4,
+    "additional": [
+      {
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/d6f58e792/132554054/d6f58e79293321dd365c6593ce161369_max_656x437.jpg",
+        "photo_sha256": "4f2413f478344b87d5f74364d0a8dfbc7a621b2e2bff7ad156c7d094c0257e52",
+        "url": "https://www.rightmove.co.uk/house-prices/details/cd0a9ea3-62ce-4bdb-adb6-982d7cb66b6e",
+        "author": "Rightmove listing photographer",
+        "listing_address": "8, Crossbow House, John Thornycroft Road, Southampton SO19 9SZ",
+        "reference": "JC77"
+      },
+      {
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/f17e723fb/154545314/f17e723fb6456c300880e8ddef2a9d41_max_656x437.jpeg",
+        "photo_sha256": "5862470532a69353a72c95a7b1a472f6088a2acfce62999a447413676d4392e9",
+        "url": "https://www.rightmove.co.uk/house-prices/details/5012c034-f492-4fca-9eec-d5f3d5ab616d",
+        "author": "Rightmove listing photographer",
+        "listing_address": "6, Acasta House, John Thornycroft Road, Southampton SO19 9TQ",
+        "reference": "JL1"
+      }
+    ],
+    "observed": "Photographed frontage in JC75. North end of angled pair, red picture frame returning at cream link, steel balcony stacks split by a grey service core with small lights. Hedge behind metal fence.",
+    "change": "Crossbow House. Rebuild facade, deck stacks and roof profile on the v2 local datum with principal roof at 12.08 m.",
+    "unknown": "Approximate bay spacing and deck depth. Reverse faces, infill, private and public realm details partly inferred.",
+    "eye": [
+      621,
+      -76.4,
+      11.71
+    ],
+    "target": [
+      637,
+      -76.45,
+      14.74
+    ],
+    "fov": 75,
+    "revision": "Brick surround of grey stair and balconies. JC75. Camera clears balcony in foreground."
+  },
+  "way/386094119": {
+    "title": "Mitchell House",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/c8e62fcaf/139123751/c8e62fcaf552fa4696a3ee51a863d74f_max_656x437.jpeg",
+    "photo_sha256": "db94d6e3be721f6574867bb23edeb70a31ba08c531c4397e90b007ff45c221be",
+    "url": "https://www.rightmove.co.uk/house-prices/details/9a568218-1f5d-4428-91b8-9da7913e930d",
+    "author": "Rightmove listing photographer",
+    "listing_address": "6, Mitchell House, John Thornycroft Road, Southampton SO19 9UB",
+    "reference": "JX0",
+    "secondary": "https://www.openstreetmap.org/way/386094119",
+    "anchor": "JX0",
+    "rights": "Study only. No photo redistributed.",
+    "face": "John Thornycroft Road",
+    "era": "Developer or property listing photograph. Exposure date unknown.",
+    "scope": "direct",
+    "unit": "1053",
+    "locator": "Mitchell_House",
+    "height": 19.45,
+    "levels": 6,
+    "additional": [
+      {
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/133824cd7/170093921/133824cd759258b1aba8ecfb1aa3a44e_max_656x437.jpeg",
+        "photo_sha256": "838bbef74841d392cd9bcb80d099664fa3056b8e19fba4813855d86254583004",
+        "url": "https://www.rightmove.co.uk/house-prices/details/b20e0d54-9708-47e0-977a-3fe9af2b4dc0",
+        "author": "Rightmove listing photographer",
+        "listing_address": "43, Mitchell House, John Thornycroft Road, Southampton SO19 9UB",
+        "reference": "JX1"
+      },
+      {
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/58ae1516e/58119418/58ae1516e2158252613f177289d7231a_max_656x437.jpg",
+        "photo_sha256": "65bc2d4f91381cebd22329b687e4ce744c32ad07e33b49a7c4c1357b3cf4d6f6",
+        "url": "https://www.rightmove.co.uk/house-prices/details/1cadf898-a6ea-4a31-abd8-35bfa153dd31",
+        "author": "Rightmove listing photographer",
+        "listing_address": "8, Acasta House, John Thornycroft Road, Southampton SO19 9TQ",
+        "reference": "JL4"
+      }
+    ],
+    "observed": "Photographed frontage in JX0. Faceted red six-level street corner with inset green stair and grouped stacks of dark small balconies facing paved square. Glazed retail ground floor and pale planters.",
+    "change": "Mitchell House. Rebuild facade, deck stacks and roof profile on the v2 local datum with principal roof at 19.45 m.",
+    "unknown": "Approximate bay spacing and deck depth. Reverse faces, infill, private and public realm details partly inferred.",
+    "eye": [
+      574.0,
+      -77.0,
+      16.029
+    ],
+    "target": [
+      600.0,
+      -72.0,
+      19.27
+    ],
+    "fov": 79
+  },
+  "way/391465009": {
+    "title": "Austen Heights and Keppel Rise",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/8434231dc/174177872/8434231dc93bc38687d8aee021aa9778_max_656x437.jpeg",
+    "photo_sha256": "eaf856c73f10d9725366740474524e11dea666c3a2dd84da94dd47e57c738985",
+    "url": "https://www.rightmove.co.uk/house-prices/details/bb3307f2-32d5-42d6-a427-7da4f0af4707",
+    "author": "Rightmove listing photographer",
+    "listing_address": "16, Keppel Rise, Centenary Plaza, Southampton SO19 9UD",
+    "reference": "JQ0",
+    "secondary": "https://www.openstreetmap.org/way/391465009",
+    "anchor": "JQ0",
+    "rights": "Study only. No photo redistributed.",
+    "face": "Unnamed service",
+    "era": "Developer or property listing photograph. Exposure date unknown.",
+    "scope": "direct",
+    "unit": "1090",
+    "locator": "Austen_Heights_and_Keppel_Rise",
+    "height": 38.04,
+    "levels": 12,
+    "additional": [
+      {
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/ff2790fc2/126824684/ff2790fc22b9c1efee2bc43294e34d06_max_656x437.jpg",
+        "photo_sha256": "9f6433c619b35b30c2f9bda6ca32e0fdd0ba10de6c0593786172694de45e89b5",
+        "url": "https://www.rightmove.co.uk/house-prices/details/35472380-eb8e-4b2e-8136-75f2c75b52af",
+        "author": "Rightmove listing photographer",
+        "listing_address": "32, Keppel Rise, Centenary Plaza, Southampton SO19 9UD",
+        "reference": "JQ6"
+      },
+      {
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/3531d7956/88983375/3531d7956e22e8e64d1f789cb82778f7_max_656x437.jpeg",
+        "photo_sha256": "856073294834670e514cdd9636e29dc96845f5c7f43c93ee2070da1bc400987a",
+        "url": "https://www.rightmove.co.uk/house-prices/details/e44b8736-1258-45bb-9fe2-b8690a8aeb2f",
+        "author": "Rightmove listing photographer",
+        "listing_address": "26, Keppel Rise, Centenary Plaza, Southampton SO19 9UD",
+        "reference": "JQ19"
+      },
+      {
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/5be6edd39/143172182/5be6edd3984f467b625829476b5567a2_max_656x437.jpeg",
+        "photo_sha256": "2f94716628766ce0f8dae15290a0a6e1933ae4581fdaa58ee22807e094caf6f7",
+        "url": "https://www.rightmove.co.uk/house-prices/details/e7fc3911-254a-4eda-a1fe-9d6578290d6f",
+        "author": "Rightmove listing photographer",
+        "listing_address": "30, Ardent House, John Thornycroft Road, Southampton SO19 9SP",
+        "reference": "JC0"
+      },
+      {
+        "image_url": "https://www.lawtechgroup.co.uk/media/up0livne/img_0771.jpeg",
+        "photo_sha256": "b5070805a627be9f1d49af7607e1f741d176708b28e123d42ec55d6ea7e7a249",
+        "url": "https://www.lawtechgroup.co.uk/portfolio/centenary-quay-phase-three-principal-contractor-lawtech-group-ltd/",
+        "author": "Lawtech Group",
+        "reference": "JH1"
+      }
+    ],
+    "postcode_check": [
+      "https://api.postcodes.io/postcodes/SO199UD",
+      "https://api.postcodes.io/postcodes/SO199UE"
+    ],
+    "observed": "Photographed frontage in JQ0. Long stepped white and yellow building with dark balcony end stacks, taller portion to west. Commercial glazing on plaza with seating and low brick parking podium on reverse.",
+    "change": "Austen Heights and Keppel Rise. Rebuild facade, deck stacks and roof profile on the v2 local datum with principal roof at 38.04 m.",
+    "unknown": "Approximate bay spacing and deck depth. Reverse faces, infill, private and public realm details partly inferred.",
+    "eye": [
+      574.0,
+      -103.0,
+      22.132
+    ],
+    "target": [
+      564.0,
+      -61.0,
+      29.21
+    ],
+    "fov": 99
+  },
+  "way/367513253": {
+    "title": "Ledbury House",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/744b37ee3/164606411/744b37ee3ef359cbbf7d4f37d90ab4b0_max_656x437.jpeg",
+    "photo_sha256": "7ef29ebf46c30ac737895275fab9fd830cd3e37d1bf4f7871510d0539a2ce92c",
+    "url": "https://www.rightmove.co.uk/house-prices/details/b22f4e17-76c6-4efb-894d-64d3afa3ac3c",
+    "author": "Rightmove listing photographer",
+    "listing_address": "11, Ledbury House, John Thornycroft Road, Southampton SO19 9SY",
+    "reference": "JC67",
+    "secondary": "https://www.openstreetmap.org/way/367513253",
+    "anchor": "JC67",
+    "rights": "Study only. No photo redistributed.",
+    "face": "John Thornycroft Road",
+    "era": "Developer or property listing photograph. Exposure date unknown.",
+    "scope": "direct",
+    "unit": "1106",
+    "locator": "Ledbury_House",
+    "height": 10.87,
+    "levels": 4,
+    "additional": [
+      {
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/f8fbfff56/132844574/f8fbfff5609babef1897941a249417ba_max_656x437.jpg",
+        "photo_sha256": "9edfa8aa5906c92718a37e06d951d48bcccbedcac30ffe996eb48a9b1ad7ee86",
+        "url": "https://www.rightmove.co.uk/house-prices/details/4061a6b4-7e19-4481-95f0-a13fea35484c",
+        "author": "Rightmove listing photographer",
+        "listing_address": "31, Ledbury House, John Thornycroft Road, Southampton SO19 9SY",
+        "reference": "JC61"
+      },
+      {
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/dba63780e/173097668/dba63780ec4249927393fe7dc86b134c_max_656x437.jpeg",
+        "photo_sha256": "e01e4879650b7f8487b552ccc83c2219a0f14afbfade37d0e264ee2acb9010c1",
+        "url": "https://www.rightmove.co.uk/house-prices/details/fa7f3de8-14b5-4103-bb5b-4668e26ef1b3",
+        "author": "Rightmove listing photographer",
+        "listing_address": "29, Ledbury House, John Thornycroft Road, Southampton SO19 9SY",
+        "reference": "JC55"
+      },
+      {
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/fb3fad5db/133628078/fb3fad5db3e0b4124a30fd95d1f976d3_max_656x437.jpg",
+        "photo_sha256": "c75cd716bd6ba5a222bd8d68c18f2244575bc4e40d29a6f134fe2f7fb972fed4",
+        "url": "https://www.rightmove.co.uk/house-prices/details/01069ce3-4cf9-4686-95ee-63daf5b5d9ef",
+        "author": "Rightmove listing photographer",
+        "listing_address": "22, Ledbury House, John Thornycroft Road, Southampton SO19 9SY",
+        "reference": "JC71"
+      }
+    ],
+    "observed": "Photographed frontage in JC67. Central through-drive under white balcony bay. Four-storey brick frames either side inset with grey service risers and metal guardrails. Crossing island and hedge near ground flats.",
+    "change": "Ledbury House. Rebuild facade, deck stacks and roof profile on the v2 local datum with principal roof at 10.87 m.",
+    "unknown": "Approximate bay spacing and deck depth. Reverse faces, infill, private and public realm details partly inferred.",
+    "eye": [
+      618,
+      -48,
+      12.8
+    ],
+    "target": [
+      631,
+      -46,
+      14.65
+    ],
+    "fov": 96,
+    "revision": "JC67. Three centrally stacked balconies on a cream field immediately above the drive. Brick picture frames and hedge either side."
+  },
+  "way/809973630": {
+    "title": "Azera Apartments",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/1ad6e9537/156805541/1ad6e95371ad5a4ae7a64656333699cc_max_656x437.jpeg",
+    "photo_sha256": "218cae21f1e2aa00feef4e051d8725a8ae7b3da2e8fbb78ba2f24e2fc21f6286",
+    "url": "https://www.rightmove.co.uk/house-prices/details/f1f46302-0682-48d3-b661-16fb81202184",
+    "author": "Rightmove listing photographer",
+    "listing_address": "105, Azera, Capstan Road, Southampton SO19 9US",
+    "reference": "JQ24",
+    "secondary": "https://www.openstreetmap.org/way/809973630",
+    "anchor": "JQ24",
+    "rights": "Study only. No photo redistributed.",
+    "face": "Unnamed service",
+    "era": "Developer or property listing photograph. Exposure date unknown.",
+    "scope": "direct",
+    "unit": "1134",
+    "locator": "Azera_Apartments",
+    "height": 32.87,
+    "levels": 10,
+    "additional": [
+      {
+        "image_url": "https://images.squarespace-cdn.com/content/v1/64f84d43b063602462722513/e80bf9d7-47e4-4fa9-8f24-ea68b5b59a18/Vantage-Tower_0345.5.jpg",
+        "photo_sha256": "ab3deb71b47dcfe6d3d667fdd87bf08d8c271763c1ee12f2809f6ca779c2ed32",
+        "url": "https://www.compassrock.com/properties/vantage-tower",
+        "author": "Project photographer per linked page",
+        "reference": "VQcomp_0"
+      }
+    ],
+    "observed": "Photographed frontage in JQ24. Broad red brick riverfront residence with dark steel balcony towers and narrow ochre highlights at upper levels, tall glazing onto waterside path. Exposure of other side uncertain.",
+    "change": "Azera Apartments. Rebuild facade, deck stacks and roof profile on the v2 local datum with principal roof at 32.87 m.",
+    "unknown": "Approximate bay spacing and deck depth. Reverse faces, infill, private and public realm details partly inferred.",
+    "eye": [
+      497.0,
+      -75.0,
+      14.076
+    ],
+    "target": [
+      507.0,
+      -32.0,
+      20.15
+    ],
+    "fov": 90
+  },
+  "way/367512025": {
+    "title": "Duchess House",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/5f0a09ec2/78691764/5f0a09ec2430ad0bf442cb5ecfb85b03_max_656x437.jpg",
+    "photo_sha256": "fc23b0adf8d640e0138913902c94856991e672856ad3bb1e4d93a30a63ccbf65",
+    "url": "https://www.rightmove.co.uk/house-prices/details/674422c4-b839-437f-a23a-ae8e558e55de",
+    "author": "Rightmove listing photographer",
+    "listing_address": "12, Duchess House, John Thornycroft Road, Southampton SO19 9SX",
+    "reference": "JC53",
+    "secondary": "https://www.openstreetmap.org/way/367512025",
+    "anchor": "JC53",
+    "rights": "Study only. No photo redistributed.",
+    "face": "John Thornycroft Road",
+    "era": "Developer or property listing photograph. Exposure date unknown.",
+    "scope": "direct",
+    "unit": "1166",
+    "locator": "Duchess_House",
+    "height": 13.79,
+    "levels": 5,
+    "additional": [
+      {
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/5f0a09ec2/78691764/5f0a09ec2430ad0bf442cb5ecfb85b03_max_656x437.jpg",
+        "photo_sha256": "fc23b0adf8d640e0138913902c94856991e672856ad3bb1e4d93a30a63ccbf65",
+        "url": "https://www.rightmove.co.uk/house-prices/details/36a9b90c-895c-40ca-b595-c9f7c3f7114f",
+        "author": "Rightmove listing photographer",
+        "listing_address": "13, Duchess House, John Thornycroft Road, Southampton SO19 9SX",
+        "reference": "JC54"
+      },
+      {
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/bcf1868c9/168467465/bcf1868c9db53587fc0c7402f657e1ed_max_656x437.jpeg",
+        "photo_sha256": "123810ca6a6fb04218fd86a86d2e44d1b2cf6e317e3f5e797a434c40d72d7831",
+        "url": "https://www.rightmove.co.uk/house-prices/details/8d315755-2309-4cf7-bef6-dca129901e63",
+        "author": "Rightmove listing photographer",
+        "listing_address": "12, Juno House, John Thornycroft Road, Southampton SO19 9SW",
+        "reference": "JC49"
+      }
+    ],
+    "observed": "Photographed court elevation in JC53, light grey field with dark upper storey and metal rails flanking a broad plain pier. Shrubs and terraced planters. Approximate street corner in JC49.",
+    "change": "Duchess House. Rebuild facade, deck stacks and roof profile on the v2 local datum with principal roof at 13.79 m.",
+    "unknown": "Approximate bay spacing and deck depth. Reverse faces, infill, private and public realm details partly inferred.",
+    "eye": [
+      606,
+      8,
+      12.04
+    ],
+    "target": [
+      628,
+      -1,
+      16.25
+    ],
+    "fov": 78,
+    "revision": "JC53 shows court side. Red end and dark grey cap visible on street face at right of JC49 opposite crossing, based on contiguous Juno and Duchess geometry. End assignment inferred from nearby Ledbury and library."
+  },
+  "way/367512477": {
+    "title": "Juno House",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/bcf1868c9/168467465/bcf1868c9db53587fc0c7402f657e1ed_max_656x437.jpeg",
+    "photo_sha256": "123810ca6a6fb04218fd86a86d2e44d1b2cf6e317e3f5e797a434c40d72d7831",
+    "url": "https://www.rightmove.co.uk/house-prices/details/8d315755-2309-4cf7-bef6-dca129901e63",
+    "author": "Rightmove listing photographer",
+    "listing_address": "12, Juno House, John Thornycroft Road, Southampton SO19 9SW",
+    "reference": "JC49",
+    "secondary": "https://www.openstreetmap.org/way/367512477",
+    "anchor": "JC49",
+    "rights": "Study only. No photo redistributed.",
+    "face": "John Thornycroft Road",
+    "era": "Developer or property listing photograph. Exposure date unknown.",
+    "scope": "direct",
+    "unit": "1186",
+    "locator": "Juno_House",
+    "height": 15.55,
+    "levels": 5,
+    "additional": [
+      {
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/340bd460f/159019361/340bd460f5b9bb608fdd5a50c27d29ce_max_656x437.jpeg",
+        "photo_sha256": "368357650ae8bc29a96c2d5140cfefeb15b3c2a15df2e4828edcbc54f9fdeda4",
+        "url": "https://www.rightmove.co.uk/house-prices/details/310893e0-c4d6-4df4-818c-825db67118d1",
+        "author": "Rightmove listing photographer",
+        "listing_address": "14, Juno House, John Thornycroft Road, Southampton SO19 9SW",
+        "reference": "JC50"
+      },
+      {
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/bcf1868c9/168467465/bcf1868c9db53587fc0c7402f657e1ed_max_656x437.jpeg",
+        "photo_sha256": "123810ca6a6fb04218fd86a86d2e44d1b2cf6e317e3f5e797a434c40d72d7831",
+        "url": "https://www.rightmove.co.uk/house-prices/details/8d315755-2309-4cf7-bef6-dca129901e63",
+        "author": "Rightmove listing photographer",
+        "listing_address": "12, Juno House, John Thornycroft Road, Southampton SO19 9SW",
+        "reference": "JT1"
+      }
+    ],
+    "observed": "Photographed frontage in JC49. Five-storey red brick end with recessed balcony slot and alternating darker service strips on the long side, small windows on neutral cladding. Crossing bollards to front.",
+    "change": "Juno House. Rebuild facade, deck stacks and roof profile on the v2 local datum with principal roof at 15.55 m.",
+    "unknown": "Approximate bay spacing and deck depth. Reverse faces, infill, private and public realm details partly inferred.",
+    "eye": [
+      636,
+      30,
+      13.9
+    ],
+    "target": [
+      656,
+      20,
+      17.4
+    ],
+    "fov": 85,
+    "revision": "JC49 and JC50 seen from John Thornycroft Road, pale projecting stair cores break dark top. Western end at road junction in JC49 likely belongs to adjoining Duchess. Exact boundary between blocks uncertain."
+  },
+  "way/815055531": {
+    "title": "Spenser and Ventura",
+    "image_url": "https://marcoharris.co.uk/wp-content/uploads/2026/03/38f8a212-Ex-4_1773161589114-3.jpg",
+    "photo_sha256": "b38e91cb5e136f7d60b7c397a80ed008a7ea48ed5153d84b3420b36bdac6f47a",
+    "url": "https://marcoharris.co.uk/property/spenser-keel-road-so19-2/",
+    "author": "Marco Harris listing",
+    "reference": "QL00_1",
+    "secondary": "https://www.openstreetmap.org/way/815055531",
+    "anchor": "QL00_1",
+    "rights": "Study only. No photo redistributed.",
+    "face": "John Thornycroft Road",
+    "era": "Developer or property listing photograph. Exposure date unknown.",
+    "scope": "direct",
+    "unit": "1206",
+    "locator": "Spenser_and_Ventura",
+    "height": 21.87,
+    "levels": 7,
+    "additional": [
+      {
+        "image_url": "https://www.threesixtygroup.co.uk/wp-content/uploads/2017/05/cq-03-1120x822.jpg",
+        "photo_sha256": "815fc617b43e47851dffa3775a1de3734612df6910521453efa2d91f84265fab",
+        "url": "https://www.threesixtygroup.co.uk/portfolio/centenary-quay-southampton/",
+        "author": "Project photographer per linked page",
+        "reference": "VQ7_0"
+      }
+    ],
+    "postcode_check": [
+      "https://api.postcodes.io/postcodes/SO199UT",
+      "https://api.postcodes.io/postcodes/SO199UU"
+    ],
+    "observed": "Photographed frontage in QL00_1. Joined angular red brick blocks at Keel Road with deep framed balconies and tall glazing, narrow inactive brick strips, low hedge by curved footway. Two heights around lower inner court.",
+    "change": "Spenser and Ventura. Rebuild facade, deck stacks and roof profile on the v2 local datum with principal roof at 21.87 m.",
+    "unknown": "Approximate bay spacing and deck depth. Reverse faces, infill, private and public realm details partly inferred.",
+    "eye": [
+      614.0,
+      -3.0,
+      14.069
+    ],
+    "target": [
+      595.0,
+      24.0,
+      15.72
+    ],
+    "fov": 80
+  }
+}

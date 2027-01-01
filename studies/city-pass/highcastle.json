@@ -1,0 +1,980 @@
+{
+  "way/183497610": {
+    "title": "59 High Street, former public post office",
+    "unit": "2055",
+    "scope": "direct",
+    "face": "High Street",
+    "secondary": "https://www.openstreetmap.org/way/183497610",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Architectural photographs and marketing images compared with EA 7 May 2024 and Vantor 2 May 2025.",
+    "anchor": "3077490",
+    "reference": "3077490",
+    "url": "https://www.geograph.org.uk/photo/3077490",
+    "image_url": "https://s0.geograph.org.uk/geophotos/03/07/74/3077490_f7386cf1.jpg",
+    "author": "Mike Faherty, Geograph",
+    "photo_sha256": "e6703e8184d4d4068f917e73119946c695d8026effa6649d29eabfe787e77735",
+    "additional": [
+      {
+        "reference": "PO1",
+        "url": "https://britishpostofficearchitects.weebly.com/1894---high-street.html",
+        "image_url": "https://britishpostofficearchitects.weebly.com/uploads/8/1/7/6/8176569/165525_orig.jpg",
+        "author": "British Post Office Buildings and Their Architects",
+        "photo_sha256": "d4075cefd136c1a5d592436edfeeb4e937822259c7545d2c2d714ee16aa587ce"
+      },
+      {
+        "reference": "t130049-87877",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156257.58841175158%2C6603388.9794895165&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87877/130049",
+        "author": "Vantor via Esri World Imagery",
+        "photo_sha256": "1c01e7c4629ff7ebbc1538bdd2ce04a205c120734f27cc050583b77e67b2898a",
+        "source": {
+          "OBJECTID": 2024103,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130049.86719396798,
+          87877.03855504977
+        ]
+      }
+    ],
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4210_P_13093_20240507_20240507.laz"
+      ],
+      "n": 989,
+      "classes": {
+        "1": 133,
+        "2": 7,
+        "4": 20,
+        "5": 206,
+        "6": 623
+      },
+      "odn_q05_q50_q95_m": [
+        11.354,
+        21.73,
+        24.478
+      ]
+    },
+    "observed": "Right of the 1894 building. Light rusticated lower frontage with three arched openings between outer doors. Five windows at each upper level, three triangular hoods on first and two segmental dormer heads. Paired end stacks and pale strings. Address and later use per Historic England MSH2021.",
+    "change": "Reconstruct buff stone base and banded red brick beneath slate with differentiated lintels and metal pipes. Step down roof behind high party walls.",
+    "unknown": "Ground opening infill, chimneys and exact rear fabric estimated.",
+    "front": 0,
+    "height": 18.333,
+    "eye": [
+      -951.119,
+      340.253,
+      14.832
+    ],
+    "target": [
+      -934.931,
+      349.645,
+      15.02
+    ],
+    "fov": 102
+  },
+  "way/183691878": {
+    "title": "118 High Street, Kimber House",
+    "unit": "2068",
+    "scope": "direct",
+    "face": "High Street",
+    "secondary": "https://www.openstreetmap.org/way/183691878",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Architectural photographs and marketing images compared with EA 7 May 2024 and Vantor 2 May 2025.",
+    "anchor": "2EB17",
+    "reference": "2EB17",
+    "url": "https://www.rightmove.co.uk/house-prices/details/e4a10dfc-ef97-41a7-9fe8-93a0cad503c0",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/ff09cc3bc/92697276/ff09cc3bc8f03f3f35740f46442a1ca3_max_656x437.jpeg",
+    "author": "Rightmove listing, Flat 29, 118 Kimber House, High Street, Southampton SO14 2EB",
+    "photo_sha256": "4c52d3cb42d66c3bf0ae98eeb286897c7365c0599a2d99f9b1f3b8d95f795d0f",
+    "additional": [
+      {
+        "reference": "2EB12",
+        "url": "https://www.rightmove.co.uk/house-prices/details/ca845987-ef08-42e5-b47e-bdfe125a4975",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/94c85ef27/76704869/94c85ef2771c818be76d22b2f3c63fea_max_656x437.jpg",
+        "author": "Rightmove listing, Flat 12, 118 Kimber House, High Street, Southampton SO14 2EB",
+        "photo_sha256": "cff606fd52d1465e0141ed8dec4d5b178bd0b793c6ea2dc81bf9560b9ac3ce95"
+      },
+      {
+        "reference": "2EB0",
+        "url": "https://www.rightmove.co.uk/house-prices/details/c69b1067-90f3-4044-8a3e-023545c5a561",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/223f206b9/19251494/223f206b9d79c9be8e0e88c221f08cf3_max_656x437.jpg",
+        "author": "Rightmove listing, Flat 33, 118 Kimber House, High Street, Southampton SO14 2EB",
+        "photo_sha256": "3249a6b2c8a7930d8c206b04d12caddd229e5716c883597bb33d762f8db5f6eb"
+      },
+      {
+        "reference": "2EB9",
+        "url": "https://www.rightmove.co.uk/house-prices/details/883eb163-6ee1-443b-9901-667fd29e5c7c",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/a2e470b6e/57650746/a2e470b6ebb5f3f32ac7d905d77e7823_max_656x437.jpg",
+        "author": "Rightmove listing, Flat 8, 118 Kimber House, High Street, Southampton SO14 2EB",
+        "photo_sha256": "d29c0cc9df0d5de7e2ebf2fd5f6cf21d468e7cbab5cfee7d0663d52826803e2a"
+      },
+      {
+        "reference": "t130049-87877",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156305.5833672719%2C6603391.708791564&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87877/130049",
+        "author": "Vantor via Esri World Imagery",
+        "photo_sha256": "1c01e7c4629ff7ebbc1538bdd2ce04a205c120734f27cc050583b77e67b2898a",
+        "source": {
+          "OBJECTID": 2024103,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130049.55324301647,
+          87877.0207017782
+        ]
+      }
+    ],
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4010_P_13093_20240507_20240507.laz",
+        "SU4210_P_13093_20240507_20240507.laz"
+      ],
+      "n": 2904,
+      "classes": {
+        "1": 391,
+        "2": 32,
+        "3": 7,
+        "4": 13,
+        "5": 156,
+        "6": 2302,
+        "7": 3
+      },
+      "odn_q05_q50_q95_m": [
+        14.929,
+        24.33,
+        25.01
+      ]
+    },
+    "observed": "Flat 29 looks along full shop wall towards the glazed north end with projecting glass balconies. Flat 12 shows taller south corner, timber panels, posts and entrance canopy. Brick middle, three tiers of projecting decks and set back attic, roadside speed limit.",
+    "change": "Use an outboard glazed oriel with corner returns as in 2EB0 and the triangulated shop canopy, mullions and three balcony levels of 2EB9. Retain the taller red centre and southern light range.",
+    "unknown": "North return and rear access partly obscured. Upper infill and individual shop uses uncertain.",
+    "front": 7,
+    "height": 18.814,
+    "eye": [
+      -932.997,
+      372.24,
+      11.721
+    ],
+    "target": [
+      -952.773,
+      360.221,
+      15.142
+    ],
+    "fov": 96
+  },
+  "way/183691881": {
+    "title": "61 Castle Way, Polymond House",
+    "unit": "2093",
+    "scope": "direct",
+    "face": "Castle Way",
+    "secondary": "https://www.openstreetmap.org/way/183691881",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Architectural photographs and marketing images compared with EA 7 May 2024 and Vantor 2 May 2025.",
+    "anchor": "AR1",
+    "reference": "AR1",
+    "url": "https://www.arproperty.co.uk/residential/residential-to-let/polymond-house/",
+    "image_url": "https://www.arproperty.co.uk/wp-content/uploads/slider/cache/cd253329a285149c479c1db86326b50c/polymond-house-1.jpg",
+    "author": "Ankers and Rawlings",
+    "photo_sha256": "ef9947d43e4160454c6585814465f296d95dee385161b7a1232f0053528d12b7",
+    "additional": [
+      {
+        "reference": "AR3",
+        "url": "https://www.arproperty.co.uk/residential/residential-to-let/polymond-house/",
+        "image_url": "https://www.arproperty.co.uk/wp-content/uploads/slider/cache/91cf7cb85018ca4aec7b907083ec3360/polymond-house-5.jpg",
+        "author": "Ankers and Rawlings",
+        "photo_sha256": "d46e2ca01b997091a6ef2794408f6cd0d436909700f5fb6de387e9259ba30b7d"
+      },
+      {
+        "reference": "AR26",
+        "url": "https://www.onthemarket.com/details/20400235/",
+        "image_url": "https://media.onthemarket.com/properties/20400235/1646662571/image-0-1024x1024.jpg",
+        "author": "OnTheMarket listing",
+        "photo_sha256": "04ef6112d4ba50c621ea94f12481f7b9f331aba1df1d0da26b1981077a1bc0fb"
+      },
+      {
+        "reference": "AR213",
+        "url": "https://www.onthemarket.com/details/20400235/",
+        "image_url": "https://media.onthemarket.com/properties/20400235/1646662571/image-7-1024x1024.jpg",
+        "author": "OnTheMarket listing",
+        "photo_sha256": "2b91a167e9711e118b8f20ba85473b8e831a1c54b1f33ddc98a4f0b2e4e85073"
+      },
+      {
+        "reference": "t130049-87876",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156379.2385695795%2C6603401.6326241065&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87876/130049",
+        "author": "Vantor via Esri World Imagery",
+        "photo_sha256": "682120bd58eba49476f3e478647873498ca009e916705a808535e0030fe57e2e",
+        "source": {
+          "OBJECTID": 2024103,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130049.07143986452,
+          87876.95578669212
+        ]
+      }
+    ],
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4010_P_13093_20240507_20240507.laz"
+      ],
+      "n": 4545,
+      "classes": {
+        "1": 340,
+        "2": 50,
+        "3": 12,
+        "4": 28,
+        "5": 58,
+        "6": 4055,
+        "7": 2
+      },
+      "odn_q05_q50_q95_m": [
+        17.57,
+        21.18,
+        24.76
+      ]
+    },
+    "observed": "Left white twin gables with narrow Juliets, gated access and square glass block light. Buff central bays with four dormers. Over-sailing cream gable has horizontal timber apex and paired Juliets. Recessed red block at right with shallow steps and railing. AR213 shows context opposite.",
+    "change": "Use an open oversailing roof with pale verge and wood-lined inset on the right gable. Separate metal Juliet bars as in AR3 and AR26. Preserve the four central dormers and paired northern gables.",
+    "unknown": "Rear openings and extent of private access hidden. Retain closed gate, simplify passage and planting.",
+    "front": 6,
+    "height": 17.04,
+    "eye": [
+      -1032.68,
+      369.74,
+      16.242
+    ],
+    "target": [
+      -1019.036,
+      364.813,
+      14.603
+    ],
+    "fov": 108
+  },
+  "way/183497609": {
+    "title": "57-58 High Street, 1894 former Head Post Office",
+    "unit": "2114",
+    "scope": "direct",
+    "face": "High Street",
+    "secondary": "https://www.openstreetmap.org/way/183497609",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Architectural photographs and marketing images compared with EA 7 May 2024 and Vantor 2 May 2025.",
+    "anchor": "2EB16",
+    "reference": "2EB16",
+    "url": "https://www.rightmove.co.uk/house-prices/details/a7e29a8f-003b-489f-b42b-7680499557cd",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/7d277e762/166306217/7d277e76255e75791b73abd9f3b55eb7_max_656x437.jpeg",
+    "author": "Rightmove listing, Flat 2, 118 Kimber House, High Street, Southampton SO14 2EB",
+    "photo_sha256": "a46e1e60db345ea5cf9979af7bab7a61257bbb37845a40238c2b9d138ac49b1c",
+    "additional": [
+      {
+        "reference": "PO1",
+        "url": "https://britishpostofficearchitects.weebly.com/1894---high-street.html",
+        "image_url": "https://britishpostofficearchitects.weebly.com/uploads/8/1/7/6/8176569/165525_orig.jpg",
+        "author": "British Post Office Buildings and Their Architects",
+        "photo_sha256": "d4075cefd136c1a5d592436edfeeb4e937822259c7545d2c2d714ee16aa587ce"
+      },
+      {
+        "reference": "3077490",
+        "url": "https://www.geograph.org.uk/photo/3077490",
+        "image_url": "https://s0.geograph.org.uk/geophotos/03/07/74/3077490_f7386cf1.jpg",
+        "author": "Mike Faherty, Geograph",
+        "photo_sha256": "e6703e8184d4d4068f917e73119946c695d8026effa6649d29eabfe787e77735"
+      },
+      {
+        "reference": "t130049-87876",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156242.26497164977%2C6603412.880622308&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87876/130049",
+        "author": "Vantor via Esri World Imagery",
+        "photo_sha256": "682120bd58eba49476f3e478647873498ca009e916705a808535e0030fe57e2e",
+        "source": {
+          "OBJECTID": 2024103,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130049.96742968124,
+          87876.88220979847
+        ]
+      }
+    ],
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4210_P_13093_20240507_20240507.laz"
+      ],
+      "n": 2328,
+      "classes": {
+        "1": 264,
+        "5": 11,
+        "6": 2053
+      },
+      "odn_q05_q50_q95_m": [
+        11.31,
+        12.91,
+        24.08
+      ]
+    },
+    "observed": "Terracotta facade north of lighter 59. Five arches at grade with projecting pediment to the left. Two rows of tall paired lights, piers, strongly modelled cornices and three gables. Center wider and taller. See Historic England https://historicengland.org.uk/listing/the-list/list-entry/1092012 and HER MSH2021.",
+    "change": "Recover tall street ridge and much lower twin roof behind it, arch rings, buff accents, entrance, attic and projecting masonry.",
+    "unknown": "Carvings, exact brick bond, rear extensions and internal arch soffits approximate.",
+    "front": 0,
+    "height": 18.365,
+    "eye": [
+      -949.056,
+      351.589,
+      13.671
+    ],
+    "target": [
+      -931.803,
+      366.947,
+      15.892
+    ],
+    "fov": 85
+  },
+  "way/184117650": {
+    "title": "36a and 36b Castle Way, Castle Mews",
+    "unit": "2190",
+    "scope": "direct",
+    "face": "Castle Way",
+    "secondary": "https://www.openstreetmap.org/way/184117650",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Architectural photographs and marketing images compared with EA 7 May 2024 and Vantor 2 May 2025.",
+    "anchor": "2AW1-1",
+    "reference": "2AW1-1",
+    "url": "https://www.rightmove.co.uk/house-prices/details/3fb3158b-6e15-4ab9-85a6-e4c4bdb31aac",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/c81dbe3ad/37930125/c81dbe3ad035b56b4bf32dd338e40b3d_max_656x437.jpg",
+    "author": "Rightmove listing, First Floor Flat, 36a, Castle Way, Southampton SO14 2AW",
+    "photo_sha256": "0dd2032f9ec0557b3d4303eaecc0b3c700823516d6d5d74122e0cdc1f278d020",
+    "additional": [
+      {
+        "reference": "2AW0-1",
+        "url": "https://www.rightmove.co.uk/house-prices/details/94b4dfc9-e5ed-4e0d-8360-26a2612f0dc0",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/3d808017d/139532729/3d808017d1c9759df9cbc69f95803ba2_max_656x437.jpg",
+        "author": "Rightmove listing, 34, Castle Way, Southampton SO14 2AW",
+        "photo_sha256": "60a46a1a453f383e0270a4918af368968572a5ba96ba6483f5028a7af985ac87"
+      },
+      {
+        "reference": "t130048-87876",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156419.9947892273%2C6603456.369689081&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87876/130048",
+        "author": "Vantor via Esri World Imagery",
+        "photo_sha256": "f3084cf513504e55f90e1c0055da2c0b852b0e116797f2711f3dfdb613261a71",
+        "source": {
+          "OBJECTID": 2024103,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130048.8048398896,
+          87876.59773336246
+        ]
+      }
+    ],
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4010_P_13093_20240507_20240507.laz"
+      ],
+      "n": 326,
+      "classes": {
+        "1": 35,
+        "2": 7,
+        "3": 1,
+        "4": 2,
+        "6": 281
+      },
+      "odn_q05_q50_q95_m": [
+        13.56,
+        19.88,
+        21.39
+      ]
+    },
+    "observed": "The 36a listing shows broad closed black grille below a green hood marked Castle Mews. Gold brackets, independent narrow side door, three upper lights and a fourth over the door on each row. Cream lintels and a downpipe at left.",
+    "change": "Keep grille closed and add the corniced canopy, cast lettering and individual lights below measured ridge.",
+    "unknown": "Private space past grille masked. Entrance paint differs between the two views.",
+    "front": 6,
+    "height": 12.547,
+    "eye": [
+      -1017.838,
+      389.426,
+      10.798
+    ],
+    "target": [
+      -1026.587,
+      391.541,
+      13.404
+    ],
+    "fov": 85
+  },
+  "way/184117638": {
+    "title": "34 Castle Way",
+    "unit": "2204",
+    "scope": "direct",
+    "face": "Castle Way",
+    "secondary": "https://www.openstreetmap.org/way/184117638",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Architectural photographs and marketing images compared with EA 7 May 2024 and Vantor 2 May 2025.",
+    "anchor": "2AW0-1",
+    "reference": "2AW0-1",
+    "url": "https://www.rightmove.co.uk/house-prices/details/94b4dfc9-e5ed-4e0d-8360-26a2612f0dc0",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/3d808017d/139532729/3d808017d1c9759df9cbc69f95803ba2_max_656x437.jpg",
+    "author": "Rightmove listing, 34, Castle Way, Southampton SO14 2AW",
+    "photo_sha256": "60a46a1a453f383e0270a4918af368968572a5ba96ba6483f5028a7af985ac87",
+    "additional": [
+      {
+        "reference": "2AW1-1",
+        "url": "https://www.rightmove.co.uk/house-prices/details/3fb3158b-6e15-4ab9-85a6-e4c4bdb31aac",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/c81dbe3ad/37930125/c81dbe3ad035b56b4bf32dd338e40b3d_max_656x437.jpg",
+        "author": "Rightmove listing, First Floor Flat, 36a, Castle Way, Southampton SO14 2AW",
+        "photo_sha256": "0dd2032f9ec0557b3d4303eaecc0b3c700823516d6d5d74122e0cdc1f278d020"
+      },
+      {
+        "reference": "t130048-87876",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156418.0658474397%2C6603466.588611883&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87876/130048",
+        "author": "Vantor via Esri World Imagery",
+        "photo_sha256": "f3084cf513504e55f90e1c0055da2c0b852b0e116797f2711f3dfdb613261a71",
+        "source": {
+          "OBJECTID": 2024103,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130048.81745773878,
+          87876.53088799294
+        ]
+      }
+    ],
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4010_P_13093_20240507_20240507.laz"
+      ],
+      "n": 156,
+      "classes": {
+        "1": 24,
+        "4": 4,
+        "6": 128
+      },
+      "odn_q05_q50_q95_m": [
+        18.128,
+        18.88,
+        19.632
+      ]
+    },
+    "observed": "Dark red entrance with shallow step right of a white ground sash. Two stacked projecting white bays with dark apron on banded red brick. Triangular parapet and three ball finials. Iron rails.",
+    "change": "Restore splayed returns, stepped lintels, red entrance and ball finials above the stepped coping.",
+    "unknown": "Rear fenestration and concealed roof pitch inferred.",
+    "front": 2,
+    "height": 9.81,
+    "eye": [
+      -1017.102,
+      395.799,
+      10.814
+    ],
+    "target": [
+      -1025.236,
+      397.53,
+      13.413
+    ],
+    "fov": 86
+  },
+  "way/184117646": {
+    "title": "32 Castle Way",
+    "unit": "2216",
+    "scope": "direct",
+    "face": "Castle Way",
+    "secondary": "https://www.openstreetmap.org/way/184117646",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Architectural photographs and marketing images compared with EA 7 May 2024 and Vantor 2 May 2025.",
+    "anchor": "2AW0-1",
+    "reference": "2AW0-1",
+    "url": "https://www.rightmove.co.uk/house-prices/details/94b4dfc9-e5ed-4e0d-8360-26a2612f0dc0",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/3d808017d/139532729/3d808017d1c9759df9cbc69f95803ba2_max_656x437.jpg",
+    "author": "Rightmove listing, 34, Castle Way, Southampton SO14 2AW",
+    "photo_sha256": "60a46a1a453f383e0270a4918af368968572a5ba96ba6483f5028a7af985ac87",
+    "additional": [
+      {
+        "reference": "2AW1-1",
+        "url": "https://www.rightmove.co.uk/house-prices/details/3fb3158b-6e15-4ab9-85a6-e4c4bdb31aac",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/c81dbe3ad/37930125/c81dbe3ad035b56b4bf32dd338e40b3d_max_656x437.jpg",
+        "author": "Rightmove listing, First Floor Flat, 36a, Castle Way, Southampton SO14 2AW",
+        "photo_sha256": "0dd2032f9ec0557b3d4303eaecc0b3c700823516d6d5d74122e0cdc1f278d020"
+      },
+      {
+        "reference": "t130048-87876",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156416.405969981%2C6603473.959446362&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87876/130048",
+        "author": "Vantor via Esri World Imagery",
+        "photo_sha256": "f3084cf513504e55f90e1c0055da2c0b852b0e116797f2711f3dfdb613261a71",
+        "source": {
+          "OBJECTID": 2024103,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130048.82831554876,
+          87876.48267291546
+        ]
+      }
+    ],
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4010_P_13093_20240507_20240507.laz"
+      ],
+      "n": 160,
+      "classes": {
+        "1": 16,
+        "2": 1,
+        "4": 2,
+        "6": 141
+      },
+      "odn_q05_q50_q95_m": [
+        18.062,
+        18.73,
+        19.211
+      ]
+    },
+    "observed": "Adjoining narrow cream property directly right of 34. Plain pilasters, dark horizontal drip, two stacked upper sash openings under pale hoods, narrow dark door and low black rails.",
+    "change": "Reinstate cream render, projecting heads and sills, ground rail, step and side entrance.",
+    "unknown": "Rear details and finish not verified. Modern bins omitted.",
+    "front": 2,
+    "height": 9.535,
+    "eye": [
+      -1016.108,
+      400.703,
+      10.892
+    ],
+    "target": [
+      -1024.317,
+      402.096,
+      13.537
+    ],
+    "fov": 84
+  },
+  "way/183691506": {
+    "title": "Detached low block in the St John's school precinct",
+    "unit": "1729",
+    "scope": "plan",
+    "face": "High Street",
+    "secondary": "https://www.openstreetmap.org/way/183691506",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Architectural photographs and marketing images compared with EA 7 May 2024 and Vantor 2 May 2025.",
+    "anchor": "t130049-87878",
+    "reference": "t130049-87878",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156351.56786153733%2C6603230.618414863&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+    "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87878/130049",
+    "author": "Vantor via Esri World Imagery",
+    "photo_sha256": "933f7471c4d8f420dfd53cc0aa6a4c1ded3e15a00411b3a5c43d37003eb57f03",
+    "source": {
+      "OBJECTID": 2024103,
+      "SRC_DATE": 20250502,
+      "SRC_RES": 0.5,
+      "SRC_ACC": 8.47,
+      "SRC_DESC": "WV02",
+      "MinMapLevel": 12,
+      "MaxMapLevel": 19,
+      "NICE_NAME": "Vivid Advanced",
+      "DrawOrder": 80,
+      "SRC_DATE2": 1746144000000,
+      "NICE_DESC": "Vantor",
+      "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+      "ReleaseName": "Raster Basemaps 2025.R07"
+    },
+    "anchor_tiles": [
+      130049.25244316006,
+      87878.07444745823
+    ],
+    "additional": [
+      {
+        "reference": "1615624",
+        "url": "https://www.geograph.org.uk/photo/1615624",
+        "image_url": "https://s0.geograph.org.uk/geophotos/01/61/56/1615624_087ac6e0.jpg",
+        "author": "Mike Faherty, Geograph",
+        "photo_sha256": "c185b6feb541f2f5651a5509a15a9a4c9c03e114dd450294855f744b86ed2370"
+      },
+      {
+        "reference": "4053017",
+        "url": "https://www.geograph.org.uk/photo/4053017",
+        "image_url": "https://s0.geograph.org.uk/geophotos/04/05/30/4053017_032c9780.jpg",
+        "author": "Alan Murray-Rust, Geograph",
+        "photo_sha256": "e650ce8367f8de1b6efbc357cada6b903659f5653835b4cd48429cb6625ed9a8"
+      },
+      {
+        "reference": "7280096",
+        "url": "https://www.geograph.org.uk/photo/7280096",
+        "image_url": "https://s0.geograph.org.uk/geophotos/07/28/00/7280096_ed08a645.jpg",
+        "author": "Ruth Sharville, Geograph",
+        "photo_sha256": "c480ae90dbea987e7e3775c427b28b223e25ffacbe27fad18667458c96273c13"
+      }
+    ],
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4010_P_13093_20240507_20240507.laz"
+      ],
+      "n": 910,
+      "classes": {
+        "1": 20,
+        "2": 78,
+        "3": 4,
+        "4": 19,
+        "6": 789
+      },
+      "odn_q05_q50_q95_m": [
+        6.08,
+        9.76,
+        9.94
+      ]
+    },
+    "observed": "Dark rectangular flat roof immediately south of the north tarmac yard, north of the smaller hard court. EA returns show 3.7 m deck and raised rim with a clear strip of ground inside v2 south edge. 1615624 shows main school only. 7280096 shows landmark context along High Street.",
+    "change": "Fit the low roof inside the parcel with a paved strip at the measured ground edge. Add a low canopy on the northern side at the 2.8 m return cluster.",
+    "unknown": "No confirmed street image of this parcel. Use, external finish and doors provisional. Keep C.",
+    "front": 2,
+    "height": 3.748,
+    "eye": [
+      -968.927,
+      239.529,
+      11.719
+    ],
+    "target": [
+      -985.915,
+      250.088,
+      7.871
+    ],
+    "fov": 65
+  },
+  "way/183692912": {
+    "title": "Small chamfered Castle Way block opposite St Michael's",
+    "unit": "2377",
+    "scope": "plan",
+    "face": "Castle Way",
+    "secondary": "https://www.openstreetmap.org/way/183692912",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Architectural photographs and marketing images compared with EA 7 May 2024 and Vantor 2 May 2025.",
+    "anchor": "t130049-87875",
+    "reference": "t130049-87875",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156356.53183056472%2C6603580.733983723&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+    "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87875/130049",
+    "author": "Vantor via Esri World Imagery",
+    "photo_sha256": "0364c0ca20b9071fb746c6710cdc5e17d22eda8c942839514f381a147f5a0a7e",
+    "source": {
+      "OBJECTID": 2024103,
+      "SRC_DATE": 20250502,
+      "SRC_RES": 0.5,
+      "SRC_ACC": 8.47,
+      "SRC_DESC": "WV02",
+      "MinMapLevel": 12,
+      "MaxMapLevel": 19,
+      "NICE_NAME": "Vivid Advanced",
+      "DrawOrder": 80,
+      "SRC_DATE2": 1746144000000,
+      "NICE_DESC": "Vantor",
+      "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+      "ReleaseName": "Raster Basemaps 2025.R07"
+    },
+    "anchor_tiles": [
+      130049.21997218927,
+      87875.78422518825
+    ],
+    "additional": [
+      {
+        "reference": "6742193",
+        "url": "https://www.geograph.org.uk/photo/6742193",
+        "image_url": "https://s0.geograph.org.uk/geophotos/06/74/21/6742193_28c2bead.jpg",
+        "author": "Hugh Venables, Geograph",
+        "photo_sha256": "00551155ba14ed5d772c9e8bb254972ec3637a23631303722ff2506fd56f0d57"
+      },
+      {
+        "reference": "7565178",
+        "url": "https://www.geograph.org.uk/photo/7565178",
+        "image_url": "https://s0.geograph.org.uk/geophotos/07/56/51/7565178_95481673.jpg",
+        "author": "Robin Webster, Geograph",
+        "photo_sha256": "9c64f806098e7d6fc7a74e7cbc790cd74a10cfc48182a0caea37853aab8dbaa1"
+      }
+    ],
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4010_P_13093_20240507_20240507.laz"
+      ],
+      "n": 349,
+      "classes": {
+        "1": 20,
+        "2": 7,
+        "4": 2,
+        "6": 320
+      },
+      "odn_q05_q50_q95_m": [
+        14.124,
+        14.19,
+        14.628
+      ]
+    },
+    "observed": "Vantor shows a small dark island with two clipped corners in a service yard behind High Street. EA returns support a central 5.03 m slab under a 5.64 m rim. Two vertical returns near 2.4 and 5.0 m along the front. References show the same street elsewhere.",
+    "change": "Model the footprint with raised parapet, vent at the south-east and paired panels under the street-side piers.",
+    "unknown": "Function, material and opening types unverified. No direct frontage photograph. Hold C.",
+    "front": 0,
+    "height": 5.646,
+    "eye": [
+      -1008.933,
+      478.273,
+      12.49
+    ],
+    "target": [
+      -994.006,
+      470.652,
+      11.484
+    ],
+    "fov": 67
+  },
+  "way/183692913": {
+    "title": "South corner of West Street and Castle Way",
+    "unit": "2454",
+    "scope": "plan",
+    "face": "Castle Way",
+    "secondary": "https://www.openstreetmap.org/way/183692913",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Architectural photographs and marketing images compared with EA 7 May 2024 and Vantor 2 May 2025.",
+    "anchor": "t130049-87875",
+    "reference": "t130049-87875",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156349.18022445482%2C6603634.659985589&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+    "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87875/130049",
+    "author": "Vantor via Esri World Imagery",
+    "photo_sha256": "0364c0ca20b9071fb746c6710cdc5e17d22eda8c942839514f381a147f5a0a7e",
+    "source": {
+      "OBJECTID": 2024103,
+      "SRC_DATE": 20250502,
+      "SRC_RES": 0.5,
+      "SRC_ACC": 8.47,
+      "SRC_DESC": "WV02",
+      "MinMapLevel": 12,
+      "MaxMapLevel": 19,
+      "NICE_NAME": "Vivid Advanced",
+      "DrawOrder": 80,
+      "SRC_DATE2": 1746144000000,
+      "NICE_DESC": "Vantor",
+      "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+      "ReleaseName": "Raster Basemaps 2025.R07"
+    },
+    "anchor_tiles": [
+      130049.26806148757,
+      87875.43147729189
+    ],
+    "additional": [
+      {
+        "reference": "6742193",
+        "url": "https://www.geograph.org.uk/photo/6742193",
+        "image_url": "https://s0.geograph.org.uk/geophotos/06/74/21/6742193_28c2bead.jpg",
+        "author": "Hugh Venables, Geograph",
+        "photo_sha256": "00551155ba14ed5d772c9e8bb254972ec3637a23631303722ff2506fd56f0d57"
+      },
+      {
+        "reference": "7565178",
+        "url": "https://www.geograph.org.uk/photo/7565178",
+        "image_url": "https://s0.geograph.org.uk/geophotos/07/56/51/7565178_95481673.jpg",
+        "author": "Robin Webster, Geograph",
+        "photo_sha256": "9c64f806098e7d6fc7a74e7cbc790cd74a10cfc48182a0caea37853aab8dbaa1"
+      }
+    ],
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4010_P_13093_20240507_20240507.laz"
+      ],
+      "n": 1143,
+      "classes": {
+        "1": 93,
+        "2": 12,
+        "3": 2,
+        "4": 3,
+        "5": 1,
+        "6": 1031,
+        "7": 1
+      },
+      "odn_q05_q50_q95_m": [
+        21.402,
+        22.18,
+        22.5
+      ]
+    },
+    "observed": "Chamfered north-west angle and offset back edge opposite the south side of Simnel Street. EA 13.3 m flat deck with raised central fixtures and front ledge returns around 10.7 m. OSM apartments use. George's restaurant point conflicts with its actual location in 6742193 on St Michael's Street.",
+    "change": "Build matched corner, inset upper storey, distinct low plant and domestic openings with sills at measured vertical intervals.",
+    "unknown": "Residential fenestration and colour are estimates. No direct photograph of its street face. Keep C.",
+    "front": 2,
+    "height": 13.357,
+    "eye": [
+      -1010.547,
+      520.595,
+      15.432
+    ],
+    "target": [
+      -991.353,
+      506.267,
+      15.117
+    ],
+    "fov": 76
+  },
+  "way/183760347": {
+    "title": "Unite House, 41 Castle Way",
+    "unit": "2538",
+    "scope": "plan",
+    "face": "Castle Way",
+    "secondary": "https://www.openstreetmap.org/way/183760347",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Architectural photographs and marketing images compared with EA 7 May 2024 and Vantor 2 May 2025.",
+    "anchor": "t130049-87875",
+    "reference": "t130049-87875",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-156349.0155681383%2C6603692.935538941&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+    "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87875/130049",
+    "author": "Vantor via Esri World Imagery",
+    "photo_sha256": "0364c0ca20b9071fb746c6710cdc5e17d22eda8c942839514f381a147f5a0a7e",
+    "source": {
+      "OBJECTID": 2024103,
+      "SRC_DATE": 20250502,
+      "SRC_RES": 0.5,
+      "SRC_ACC": 8.47,
+      "SRC_DESC": "WV02",
+      "MinMapLevel": 12,
+      "MaxMapLevel": 19,
+      "NICE_NAME": "Vivid Advanced",
+      "DrawOrder": 80,
+      "SRC_DATE2": 1746144000000,
+      "NICE_DESC": "Vantor",
+      "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+      "ReleaseName": "Raster Basemaps 2025.R07"
+    },
+    "anchor_tiles": [
+      130049.26913855926,
+      87875.050277534
+    ],
+    "additional": [
+      {
+        "reference": "6438030",
+        "url": "https://www.geograph.org.uk/photo/6438030",
+        "image_url": "https://s0.geograph.org.uk/geophotos/06/43/80/6438030_932921bb.jpg",
+        "author": "Hugh Venables, Geograph",
+        "photo_sha256": "73d51d9ff37c6e22eb042f0f83da958ed9e56629f762b618a4d6ec3b2ee8476e"
+      },
+      {
+        "reference": "885988",
+        "url": "https://www.geograph.org.uk/photo/885988",
+        "image_url": "https://s0.geograph.org.uk/photos/88/59/885988_2ef3693a.jpg",
+        "author": "Nigel Cox, Geograph",
+        "photo_sha256": "f85ff7b2b8fd9b63b3eaaa72acc3567d898bd05a63bdd0c56661ae57925f894a"
+      }
+    ],
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4010_P_13093_20240507_20240507.laz"
+      ],
+      "n": 918,
+      "classes": {
+        "1": 118,
+        "2": 19,
+        "4": 7,
+        "5": 19,
+        "6": 755
+      },
+      "odn_q05_q50_q95_m": [
+        17.53,
+        21.16,
+        21.56
+      ]
+    },
+    "observed": "North of West Street, chamfer towards the junction. OSM way v5 identifies Unite House UPRN 100062501471. Name and number also at https://www.yell.com/biz/unite-the-union-southampton-1995506/. EA horizontal bands 8.6 and 11.5 m below a recessed 12.4 m deck. 6438030 shows the former bank lot and red brick back wall towards this corner.",
+    "change": "Use the two ledge levels, inset roof, wrap the chamfer with broad windows and model a protected entrance. Omit signage without photographs.",
+    "unknown": "Front age, wall colour and glazing divisions are inferred. Bank overlap is contextual only. Hold C.",
+    "front": 0,
+    "height": 12.388,
+    "eye": [
+      -1010.751,
+      521.659,
+      14.566
+    ],
+    "target": [
+      -993.319,
+      539.705,
+      14.773
+    ],
+    "fov": 71
+  }
+}

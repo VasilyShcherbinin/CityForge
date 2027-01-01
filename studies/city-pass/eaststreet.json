@@ -1,0 +1,204 @@
+{
+  "way/184267148": {
+    "title": "78 and 79-80 East Street",
+    "unit": "2947",
+    "scope": "direct",
+    "face": "East Street",
+    "secondary": "https://www.openstreetmap.org/way/184267148",
+    "rights": "Reference only. No images redistributed.",
+    "era": "Mix of retail letting and sale frontages. Verify brand dates separately.",
+    "anchor": "E79",
+    "reference": "E79",
+    "url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/pdf/02f27704b9a8764cf0124af0cd855038.pdf",
+    "image_url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/pdf/02f27704b9a8764cf0124af0cd855038.pdf",
+    "author": "Curchod and Co brochure pp1-2",
+    "photo_sha256": "00761274dc35e422f5ee25251d969ec8b3cb64b8edb265c49e25f3320dff2819",
+    "additional": [
+      {
+        "reference": "ER0",
+        "url": "https://www.rightmove.co.uk/properties/782846619378417",
+        "image_url": "https://media.rightmove.co.uk/property-photo/8dfc022fd/782846619378417/8dfc022fd9a137f8393b277ea7fcfb87.jpeg",
+        "photo_sha256": "908da1199a432d33455006d81f86dd300db10fcd9df66c89b0da6ce99e9c84cf",
+        "author": "77 East Street letting details"
+      }
+    ],
+    "height": 10.11,
+    "front": 6,
+    "observed": "White stucco with arched upper triplet behind an ornate parapet, closed grille and pink fascia. Sale brochure p1 also shows the paired dark timber lights over a separate black shop immediately east. EA splits this ring into a shallow east pitch with lower back and taller cinema roof to the west. Refurbishment after the 2024 sale is unverified. The return of the black fascia at the right edge in ER0 supports No 78 at this end.",
+    "change": "Rebuild 78 and 79-80 East Street following EA and OSM with roof crest 10.11 m over v2 datum. Follow photo and tenancy reference on shopfront rather than relying on OSM occupant names.",
+    "unknown": "Rear deliveries, services, exact tenant dates and internal partitions uncertain.",
+    "eye": [
+      -622.0,
+      704.0,
+      6.046
+    ],
+    "target": [
+      -623.0,
+      695.0,
+      8.12
+    ],
+    "fov": 101,
+    "identity": "https://www.curchodandco.com/79-80-east-street-southampton-sold-to-e-street-holding-ltd/"
+  },
+  "way/184267143": {
+    "title": "77 East Street",
+    "unit": "2949",
+    "scope": "direct",
+    "face": "East Street",
+    "secondary": "https://www.openstreetmap.org/way/184267143",
+    "rights": "Reference only. No images redistributed.",
+    "era": "Mix of retail letting and sale frontages. Verify brand dates separately.",
+    "anchor": "ER0",
+    "reference": "ER0",
+    "url": "https://www.rightmove.co.uk/properties/782846619378417",
+    "image_url": "https://media.rightmove.co.uk/property-photo/8dfc022fd/782846619378417/8dfc022fd9a137f8393b277ea7fcfb87.jpeg",
+    "photo_sha256": "908da1199a432d33455006d81f86dd300db10fcd9df66c89b0da6ce99e9c84cf",
+    "author": "77 East Street letting details",
+    "additional": [
+      {
+        "reference": "CAM0",
+        "url": "https://camra.org.uk/pubs/anchor-southampton-188507",
+        "image_url": "https://d2s8km3brsjp0y.cloudfront.net/eyJidWNrZXQiOiJ3aGF0cHViIiwia2V5IjoiSEFTXC9IQVMrMDAzNzMtOTM2LTM3MTQtMjc4NS5qcGciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIwMDAsImhlaWdodCI6MTQ5OSwiZml0IjoiY292ZXIifSwicm90YXRlIjpudWxsfX0=",
+        "photo_sha256": "0526dc65002b50eb0fd1e1494d79f0913d7057322a015e539f8872cefe9321da",
+        "author": "CAMRA photographer as credited"
+      }
+    ],
+    "height": 6.87,
+    "front": 5,
+    "observed": "Bamboo Tattoo gold lettering above a dark shutter with sage green door frame to the right of an exposed brick pier and timber door. Broad multi-light strip above. Stone bollards just inside kerb. Mapped House of Whitworth is No 78, beside the black shopfront at right. Current tenant after letting unknown.",
+    "change": "Rebuild 77 East Street following EA and OSM with roof crest 6.87 m over v2 datum. Follow photo and tenancy reference on shopfront rather than relying on OSM occupant names.",
+    "unknown": "Rear deliveries, services, exact tenant dates and internal partitions uncertain.",
+    "eye": [
+      -615.0,
+      704.0,
+      5.992
+    ],
+    "target": [
+      -613.0,
+      694.0,
+      7.23
+    ],
+    "fov": 81,
+    "identity": "https://booksy.com/en-gb/149005_house-of-whitworth_barber_794909_southampton"
+  },
+  "way/184267132": {
+    "title": "76 East Street former Anchor",
+    "unit": "2967",
+    "scope": "direct",
+    "face": "East Street",
+    "secondary": "https://www.openstreetmap.org/way/184267132",
+    "rights": "Reference only. No images redistributed.",
+    "era": "Mix of retail letting and sale frontages. Verify brand dates separately.",
+    "anchor": "ER0",
+    "reference": "ER0",
+    "url": "https://www.rightmove.co.uk/properties/782846619378417",
+    "image_url": "https://media.rightmove.co.uk/property-photo/8dfc022fd/782846619378417/8dfc022fd9a137f8393b277ea7fcfb87.jpeg",
+    "photo_sha256": "908da1199a432d33455006d81f86dd300db10fcd9df66c89b0da6ce99e9c84cf",
+    "author": "77 East Street letting details",
+    "additional": [
+      {
+        "reference": "E76",
+        "url": "https://newtonscott.com/wp-content/uploads/2019/05/76EastStreetAMEND.pdf",
+        "image_url": "https://newtonscott.com/wp-content/uploads/2019/05/76EastStreetAMEND.pdf",
+        "author": "Newton Scott brochure p1",
+        "photo_sha256": "1b0ed0a3df66915610d9b1b94fe09d3b69345b809ced07da5c606eb56e1be015"
+      },
+      {
+        "reference": "CAM0",
+        "url": "https://camra.org.uk/pubs/anchor-southampton-188507",
+        "image_url": "https://d2s8km3brsjp0y.cloudfront.net/eyJidWNrZXQiOiJ3aGF0cHViIiwia2V5IjoiSEFTXC9IQVMrMDAzNzMtOTM2LTM3MTQtMjc4NS5qcGciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIwMDAsImhlaWdodCI6MTQ5OSwiZml0IjoiY292ZXIifSwicm90YXRlIjpudWxsfX0=",
+        "photo_sha256": "0526dc65002b50eb0fd1e1494d79f0913d7057322a015e539f8872cefe9321da",
+        "author": "CAMRA photographer as credited"
+      }
+    ],
+    "height": 10.89,
+    "front": 4,
+    "observed": "Narrow gable with black posts, diagonal braces, dark boarding strip, pale projecting leaded bay and four lights above. Three curved picture lamps over a now blank fascia. Current shuttered condition in ER0 takes precedence over CAM0. Historical sign and projecting board omitted.",
+    "change": "Rebuild 76 East Street former Anchor following EA and OSM with roof crest 10.89 m over v2 datum. Follow photo and tenancy reference on shopfront rather than relying on OSM occupant names.",
+    "unknown": "Rear deliveries, services, exact tenant dates and internal partitions uncertain.",
+    "eye": [
+      -612.0,
+      704.0,
+      5.966
+    ],
+    "target": [
+      -607.0,
+      694.0,
+      8.71
+    ],
+    "fov": 87
+  },
+  "way/184267130": {
+    "title": "75 East Street",
+    "unit": "2970",
+    "scope": "direct",
+    "face": "East Street",
+    "secondary": "https://www.openstreetmap.org/way/184267130",
+    "rights": "Reference only. No images redistributed.",
+    "era": "Mix of retail letting and sale frontages. Verify brand dates separately.",
+    "anchor": "ER0",
+    "reference": "ER0",
+    "url": "https://www.rightmove.co.uk/properties/782846619378417",
+    "image_url": "https://media.rightmove.co.uk/property-photo/8dfc022fd/782846619378417/8dfc022fd9a137f8393b277ea7fcfb87.jpeg",
+    "photo_sha256": "908da1199a432d33455006d81f86dd300db10fcd9df66c89b0da6ce99e9c84cf",
+    "author": "77 East Street letting details",
+    "additional": [
+      {
+        "reference": "CAM0",
+        "url": "https://camra.org.uk/pubs/anchor-southampton-188507",
+        "image_url": "https://d2s8km3brsjp0y.cloudfront.net/eyJidWNrZXQiOiJ3aGF0cHViIiwia2V5IjoiSEFTXC9IQVMrMDAzNzMtOTM2LTM3MTQtMjc4NS5qcGciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIwMDAsImhlaWdodCI6MTQ5OSwiZml0IjoiY292ZXIifSwicm90YXRlIjpudWxsfX0=",
+        "photo_sha256": "0526dc65002b50eb0fd1e1494d79f0913d7057322a015e539f8872cefe9321da",
+        "author": "CAMRA photographer as credited"
+      }
+    ],
+    "height": 10.945,
+    "front": 3,
+    "observed": "Red brick terminal block tight against the black gable. Pale two-by-two lights with narrow heads. ER0 shows a green on yellow ABS Local fascia replacing the former Premier sign. Bollard on approach alongside the open redevelopment area.",
+    "change": "Rebuild 75 East Street following EA and OSM with roof crest 10.95 m over v2 datum. Follow photo and tenancy reference on shopfront rather than relying on OSM occupant names.",
+    "unknown": "Rear deliveries, services, exact tenant dates and internal partitions uncertain.",
+    "eye": [
+      -608.0,
+      704.0,
+      5.931
+    ],
+    "target": [
+      -603.0,
+      694.0,
+      8.414
+    ],
+    "fov": 95,
+    "identity": "https://ratings.food.gov.uk/business/434430/abs-local"
+  },
+  "way/184267142": {
+    "title": "81-84 East Street",
+    "unit": "2972",
+    "scope": "direct",
+    "face": "East Street",
+    "secondary": "https://www.openstreetmap.org/way/184267142",
+    "rights": "Reference only. No images redistributed.",
+    "era": "Mix of retail letting and sale frontages. Verify brand dates separately.",
+    "anchor": "E79",
+    "reference": "E79",
+    "url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/pdf/02f27704b9a8764cf0124af0cd855038.pdf",
+    "image_url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/pdf/02f27704b9a8764cf0124af0cd855038.pdf",
+    "author": "Curchod and Co brochure pp1-2",
+    "photo_sha256": "00761274dc35e422f5ee25251d969ec8b3cb64b8edb265c49e25f3320dff2819",
+    "additional": [],
+    "height": 6.154,
+    "front": 4,
+    "observed": "Curchod page 2 shows the two-storey adjoining red brick frontage with white casements and exposed conduit, red Shen Yang sign with cream letters and yellow doors, then a red shop beyond. Central roof recess and low rear from EA. Western shop boundaries and current occupiers unresolved.",
+    "change": "Rebuild 81-84 East Street following EA and OSM with roof crest 6.15 m over v2 datum. Follow photo and tenancy reference on shopfront rather than relying on OSM occupant names.",
+    "unknown": "Rear deliveries, services, exact tenant dates and internal partitions uncertain.",
+    "eye": [
+      -639.0,
+      707.0,
+      6.251
+    ],
+    "target": [
+      -639.0,
+      695.0,
+      7.43
+    ],
+    "fov": 84
+  }
+}

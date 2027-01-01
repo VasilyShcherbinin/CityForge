@@ -1,0 +1,125 @@
+{
+ "way/30063400": {
+  "title": "Leonardo Royal Southampton Grand Harbour",
+  "scope": "direct",
+  "url": "https://static.leonardo-hotels.com/image/3315d43c980579f0094a63a1fd7715df_Access%20Statement%20Leonardo%20Royal%20Southampton%202024%20%281%29.pdf#page=1",
+  "secondary": "https://static.leonardo-hotels.com/image/4f350b9f4f90be3805af0801397270ae_leonardo_royal_southampton_conferences_and_events_brochure.pdf#page=6",
+  "documents": [
+   {
+    "url": "https://static.leonardo-hotels.com/image/3315d43c980579f0094a63a1fd7715df_Access%20Statement%20Leonardo%20Royal%20Southampton%202024%20%281%29.pdf#page=1",
+    "sha256": "4605cabb7781511ad66a754d4d24900b334d5a5c038b708da61da62ca1c10872"
+   },
+   {
+    "url": "https://static.leonardo-hotels.com/image/4f350b9f4f90be3805af0801397270ae_leonardo_royal_southampton_conferences_and_events_brochure.pdf#page=6",
+    "sha256": "55a9feb59e7c9b4a1e0805edf0110aaf59224dd6e4a3cc907073403b983e8d8b"
+   }
+  ],
+  "credit": "Leonardo Royal Southampton access statement cover and event brochure p. 6",
+  "rights": "Reference only. Hotel photographs are not redistributed.",
+  "era": "Access statement 2024 and event brochure. EA flight P_13093 and World Imagery.",
+  "face": "Lawn and triangular atrium facing the harbour",
+  "eye": [
+   -1215.563,
+   401.162,
+   5.287
+  ],
+  "target": [
+   -1217.826,
+   431.421,
+   12.827
+  ],
+  "fov": 85,
+  "observed": "A raking triangular curtain wall with a smaller pointed opening between stepped guest wings. Dark horizontal bands on pale warm facing. Glazed circular conservatory at left. Rail, lawn, bushes and red hotel sign in daylight. Later flight resolves four successive offsets of roughly three metres in height and a lower ballroom block.",
+  "change": "Separate the service roof, ballroom and stepped ranges. Reinstate the large triangular glass front, its grid of transoms and raking bars, double doors and corner conservatory. Model the two-colour monument sign on the lawn. Keep the main plan and guest wing axes in ENU. Cut back the opaque podium around the two-storey glass returns and ribbed conservatory. Restore the window bay round each balcony corner. Retain the trees and inspect from the right side of the lawn.",
+  "unknown": "Sparse laser returns on the sloping glass. Sill aligned to the boundary and apex estimated from corner heights. Rear glazing, mechanical plant, balcony details, landscaping, lighting and sign location uncertain.",
+  "aerial": {
+   "coords": [
+    260094.35635712,
+    175751.7760146994
+   ],
+   "key": "way/30063400",
+   "tiles": [
+    {
+     "file": "175750-260092.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175750/260092",
+     "sha": "77559eb181bbe77b2c703f96a1034f062cda507c95aaf65ef8f43fcb62b69cde"
+    },
+    {
+     "file": "175750-260093.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175750/260093",
+     "sha": "0fd1bb324f3a2b34427d666b661f7e929354c720bd9def82ef24ea6cece87f21"
+    },
+    {
+     "file": "175750-260094.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175750/260094",
+     "sha": "28a905d916791b6e295b807467e63a9b3469b6330bf3b6bfbd3d92e686924e7c"
+    },
+    {
+     "file": "175750-260095.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175750/260095",
+     "sha": "145aaec9f7bded3d33af41a126ce51b5c61ed59bf466d201e43208676a78a584"
+    },
+    {
+     "file": "175751-260092.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175751/260092",
+     "sha": "48381c6e096c8f6ea8f796cfea5ef7b2ac79757c4e9359e0327ee82416f5e420"
+    },
+    {
+     "file": "175751-260093.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175751/260093",
+     "sha": "66014604087fcfcae458e3853d7acf921567523dedb83f53a76a334c53458797"
+    },
+    {
+     "file": "175751-260094.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175751/260094",
+     "sha": "336b26c988cfe9c8a6f1054dafa9bceda69e3cfd19b016ea4c8c1f1291a00df4"
+    },
+    {
+     "file": "175751-260095.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175751/260095",
+     "sha": "f325091ce97669a7e90abfe31e41cf67a40fa401d4368fcfa6a5518e82d2b276"
+    },
+    {
+     "file": "175752-260092.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175752/260092",
+     "sha": "7d22a38f9e8e68c71bf72cf062f76f59996e37ce2515212a34a66891418822fc"
+    },
+    {
+     "file": "175752-260093.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175752/260093",
+     "sha": "911a21cc2caf1bb77f6871b3bee2fc71047bacc1d8ecf4c26d6a32937d75a464"
+    },
+    {
+     "file": "175752-260094.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175752/260094",
+     "sha": "9d38080d5cbc1d56bfb3634e546672b551bfec470f67069a0caca673a078c901"
+    },
+    {
+     "file": "175752-260095.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175752/260095",
+     "sha": "b47826848ceae2f38c1f5fd3265147582b5b465dc5be78eb5c7ecf233a7974c7"
+    },
+    {
+     "file": "175753-260092.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175753/260092",
+     "sha": "1564fd863b263e6b20965e1ed9eddd5415e2ea9ae93078114e7606420a84b678"
+    },
+    {
+     "file": "175753-260093.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175753/260093",
+     "sha": "edfc0f5374f6e4b60d42770470dd809ca5091ddf0b3aca35a402e273940e4dda"
+    },
+    {
+     "file": "175753-260094.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175753/260094",
+     "sha": "219754ced5df052cd5bc40da63018aeb1fc7dfa640da13709cfad0cfa705d6ac"
+    },
+    {
+     "file": "175753-260095.jpg",
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175753/260095",
+     "sha": "3aacc7c57d057295214e1c966c4a6fd5c3a455f651ce94d29da8e8f72450dc17"
+    }
+   ]
+  }
+ }
+}

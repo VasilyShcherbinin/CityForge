@@ -1,0 +1,1034 @@
+{
+  "way/690061558": {
+    "title": "Low service depot",
+    "unit": "3900",
+    "scope": "plan",
+    "face": "Belvidere Road",
+    "secondary": "https://www.openstreetmap.org/way/690061558",
+    "rights": "Private reference only. No source images redistributed.",
+    "era": "Earlier oblique image compared with Vantor imagery from 10 May 2025 and generalised OS October 2026.",
+    "anchor": "Vantor 2025",
+    "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87867/130060",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-154644.03189673243%2C6604822.3492099&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+    "author": "Vantor via Esri World Imagery",
+    "photo_sha256": "56ab802e5e6c7b068effbcdb9f3480c6f49fc9804418d8266180d4e6ed46dd17",
+    "additional": [
+      {
+        "url": "https://docs.planning.org.uk/20260209/71/T9Z8WGOZ08G00/t8qocigk156q8mzk.pdf",
+        "image_url": "https://docs.planning.org.uk/20260209/71/T9Z8WGOZ08G00/t8qocigk156q8mzk.pdf",
+        "photo_sha256": "c0985ba16145808396de39a28ef205713a8e66f08136e75c9e11052446fad184",
+        "author": "Greenpiling survey photographs at Leamouth Wharf"
+      }
+    ],
+    "os_check": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "camera": "C3900",
+      "street": "Belvidere Road",
+      "area_m2": 429.693,
+      "overlap_m2": 402.974,
+      "fraction": 0.93782,
+      "nearest_m": 0.0,
+      "nearest_record": [
+        "SU_Building.shp",
+        723115
+      ],
+      "matches": [
+        [
+          "SU_Building.shp",
+          723115,
+          402.974
+        ]
+      ]
+    },
+    "observed": "MH4 for industrial context only. Long narrow single deck with dark perimeter strip and flat roof near van yard. MH4 shows only part of vehicle depot beyond pile. Blue service details inferred, tenant sign not established.",
+    "unknown": "Opening counts, secondary elevations and private yard use inferred. No reliable direct proof of current frontage.",
+    "change": "Low service depot. Profile on mapped plan with local peak 4.87 m above reference datum.",
+    "eye": [
+      82.0,
+      1239.0,
+      6.594
+    ],
+    "target": [
+      84.0,
+      1265.0,
+      5.57
+    ],
+    "fov": 81,
+    "eave": 4.48,
+    "peak": 4.87,
+    "axis": 1,
+    "ridge": 1.31,
+    "type": "shallow",
+    "finish": "white",
+    "facades": {
+      "1": "ggwwdgwwdo",
+      "2": "dw",
+      "3": "wowoowowow"
+    },
+    "postcode_check": "https://api.postcodes.io/postcodes/SO145RG"
+  },
+  "way/1236619568": {
+    "title": "Leamouth yard office",
+    "unit": "3924",
+    "scope": "direct",
+    "face": "Belvidere Road",
+    "secondary": "https://www.openstreetmap.org/way/1236619568",
+    "rights": "Private reference only. No source images redistributed.",
+    "era": "Earlier oblique image compared with Vantor imagery from 10 May 2025 and generalised OS October 2026.",
+    "anchor": "MH5",
+    "url": "https://docs.planning.org.uk/20260209/71/T9Z8WGOZ08G00/t8qocigk156q8mzk.pdf",
+    "image_url": "https://docs.planning.org.uk/20260209/71/T9Z8WGOZ08G00/t8qocigk156q8mzk.pdf",
+    "photo_sha256": "c0985ba16145808396de39a28ef205713a8e66f08136e75c9e11052446fad184",
+    "author": "Greenpiling survey photographs at Leamouth Wharf",
+    "additional": [
+      {
+        "anchor_tiles": [
+          130061.03456472742,
+          87867.57891004303
+        ],
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-154550.38714253105%2C6604835.113795414&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "source": {
+          "OBJECTID": 2024105,
+          "SRC_DATE": 20250510,
+          "SRC_RES": 0.46,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "GE01",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746835200000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87867/130061",
+        "photo_sha256": "e8d11da70eaac0c51b99c897c4e958e8672f2d3b939c8fbbddf21b549abf48b8",
+        "author": "Vantor via Esri World Imagery"
+      }
+    ],
+    "os_check": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "camera": "C3924",
+      "street": "Belvidere Road",
+      "area_m2": 65.666,
+      "overlap_m2": 36.502,
+      "fraction": 0.55588,
+      "nearest_m": 0.0,
+      "nearest_record": [
+        "SU_Building.shp",
+        723119
+      ],
+      "matches": [
+        [
+          "SU_Building.shp",
+          723119,
+          36.502
+        ]
+      ]
+    },
+    "observed": "Visible in MH5. White ribbed two-level modular block beside north wall, dark raised fascia, green end and white upper window. Low white cabin to right, yellow posts, gate barrier and red refuse bins in MH5. SO14 5RF centroid coincides. Compare MH2 reverse.",
+    "unknown": "Opening counts, secondary elevations and private yard use inferred. Aerial view only. Exact street finish uncertain.",
+    "change": "Leamouth yard office. Profile on mapped plan with local peak 6.05 m above reference datum.",
+    "eye": [
+      152.0,
+      1251.0,
+      6.313
+    ],
+    "target": [
+      143.0,
+      1271.0,
+      6.13
+    ],
+    "fov": 55,
+    "eave": 6.05,
+    "peak": 6.05,
+    "axis": 0,
+    "ridge": 5.0,
+    "type": "gatehouse",
+    "finish": "white",
+    "facades": {
+      "1": "dwww",
+      "2": "ww"
+    },
+    "postcode_check": "https://api.postcodes.io/postcodes/SO145RF"
+  },
+  "way/1236619565": {
+    "title": "Works unit",
+    "unit": "3950",
+    "scope": "plan",
+    "face": "Belvidere Road",
+    "secondary": "https://www.openstreetmap.org/way/1236619565",
+    "rights": "Private reference only. No source images redistributed.",
+    "era": "Earlier oblique image compared with Vantor imagery from 10 May 2025 and generalised OS October 2026.",
+    "anchor": "Vantor 2025",
+    "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87867/130060",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-154617.4505731815%2C6604863.922787506&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+    "author": "Vantor via Esri World Imagery",
+    "photo_sha256": "56ab802e5e6c7b068effbcdb9f3480c6f49fc9804418d8266180d4e6ed46dd17",
+    "additional": [
+      {
+        "url": "https://www.commercialnewsmedia.com/archives/12290",
+        "image_url": "https://www.commercialnewsmedia.com/wp-content/uploads/2013/01/Dibles-Wharf-redline-aerial.jpg",
+        "photo_sha256": "a62fc0cb7f0fc51ff415d6de3774cc5e002c5d309a2be0e8a30f16406875e2f5",
+        "author": "Commercial News Media, 2013. Dibles Wharf aerial."
+      }
+    ],
+    "os_check": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "camera": "C3950",
+      "street": "Belvidere Road",
+      "area_m2": 114.198,
+      "overlap_m2": 102.46,
+      "fraction": 0.89721,
+      "nearest_m": 0.0,
+      "nearest_record": [
+        "SU_Building.shp",
+        723120
+      ],
+      "matches": [
+        [
+          "SU_Building.shp",
+          723120,
+          102.46
+        ]
+      ]
+    },
+    "observed": "BN0 for industrial context only. Plain rectangular garage behind open yard. Pitched roof measured above lower west side. No independent view of principal shutter.",
+    "unknown": "Opening counts, secondary elevations and private yard use inferred. No reliable direct proof of current frontage.",
+    "change": "Works unit. Profile on mapped plan with local peak 5.94 m above reference datum.",
+    "eye": [
+      110.0,
+      1270.0,
+      6.238
+    ],
+    "target": [
+      103.0,
+      1290.0,
+      6.13
+    ],
+    "fov": 66,
+    "eave": 4.22,
+    "peak": 5.94,
+    "axis": 1,
+    "ridge": 5.0,
+    "type": "pitch",
+    "finish": "tan",
+    "facades": {
+      "2": "dwg",
+      "1": "ww"
+    }
+  },
+  "way/1236619564": {
+    "title": "Flat workshop",
+    "unit": "3965",
+    "scope": "plan",
+    "face": "Belvidere Road",
+    "secondary": "https://www.openstreetmap.org/way/1236619564",
+    "rights": "Private reference only. No source images redistributed.",
+    "era": "Earlier oblique image compared with Vantor imagery from 10 May 2025 and generalised OS October 2026.",
+    "anchor": "Vantor 2025",
+    "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87867/130060",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-154581.11388428666%2C6604890.06933728&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+    "author": "Vantor via Esri World Imagery",
+    "photo_sha256": "56ab802e5e6c7b068effbcdb9f3480c6f49fc9804418d8266180d4e6ed46dd17",
+    "additional": [
+      {
+        "url": "https://www.commercialnewsmedia.com/archives/12290",
+        "image_url": "https://www.commercialnewsmedia.com/wp-content/uploads/2013/01/Dibles-Wharf-redline-aerial.jpg",
+        "photo_sha256": "a62fc0cb7f0fc51ff415d6de3774cc5e002c5d309a2be0e8a30f16406875e2f5",
+        "author": "Commercial News Media, 2013. Dibles Wharf aerial."
+      }
+    ],
+    "os_check": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "camera": "C3965",
+      "street": "Belvidere Road",
+      "area_m2": 188.33,
+      "overlap_m2": 153.937,
+      "fraction": 0.81738,
+      "nearest_m": 0.0,
+      "nearest_record": [
+        "SU_Building.shp",
+        723121
+      ],
+      "matches": [
+        [
+          "SU_Building.shp",
+          723121,
+          153.937
+        ]
+      ]
+    },
+    "observed": "BN0 for industrial context only. Narrow white rectangle framing eastern end of industrial court, adjacent blue object on recent aerial. Faintly seen beyond larger shed in older view. Precise door rhythm conjectural.",
+    "unknown": "Opening counts, secondary elevations and private yard use inferred. No reliable direct proof of current frontage.",
+    "change": "Flat workshop. Profile on mapped plan with local peak 3.02 m above reference datum.",
+    "eye": [
+      139.0,
+      1301.0,
+      6.089
+    ],
+    "target": [
+      124.0,
+      1306.0,
+      4.57
+    ],
+    "fov": 68,
+    "eave": 3.02,
+    "peak": 3.02,
+    "axis": 0,
+    "ridge": 4.0,
+    "type": "flat",
+    "finish": "silver",
+    "facades": {
+      "2": "gwdgww",
+      "1": "wo"
+    }
+  },
+  "way/289406004": {
+    "title": "Dibles Wharf south",
+    "unit": "4008",
+    "scope": "direct",
+    "face": "Belvidere Road",
+    "secondary": "https://www.openstreetmap.org/way/289406004",
+    "rights": "Private reference only. No source images redistributed.",
+    "era": "Earlier oblique image compared with Vantor imagery from 10 May 2025 and generalised OS October 2026.",
+    "anchor": "BN0",
+    "url": "https://www.commercialnewsmedia.com/archives/12290",
+    "image_url": "https://www.commercialnewsmedia.com/wp-content/uploads/2013/01/Dibles-Wharf-redline-aerial.jpg",
+    "photo_sha256": "a62fc0cb7f0fc51ff415d6de3774cc5e002c5d309a2be0e8a30f16406875e2f5",
+    "author": "Commercial News Media, 2013. Dibles Wharf aerial.",
+    "additional": [
+      {
+        "anchor_tiles": [
+          130061.26666041173,
+          87866.99050206749
+        ],
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-154514.90573375914%2C6604925.066109551&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "source": {
+          "OBJECTID": 2024105,
+          "SRC_DATE": 20250510,
+          "SRC_RES": 0.46,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "GE01",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746835200000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87866/130061",
+        "photo_sha256": "da9147b413785ffa62e0169700bfaaa9fa4f8b0a01383726ca3701a40b37aa0b",
+        "author": "Vantor via Esri World Imagery"
+      }
+    ],
+    "os_check": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "camera": "C4008",
+      "street": "Belvidere Road",
+      "area_m2": 1240.579,
+      "overlap_m2": 1037.206,
+      "fraction": 0.83607,
+      "nearest_m": 0.0,
+      "nearest_record": [
+        "SU_Building.shp",
+        723124
+      ],
+      "matches": [
+        [
+          "SU_Building.shp",
+          723124,
+          1037.206
+        ]
+      ]
+    },
+    "observed": "Visible in BN0. Blue grey warehouse on southern half of wharf. Single deep folded roof, two exposed corner returns beside lower front apron, broad shadowed central openings. Light yard, inlet and former bulk handling machinery in foreground.",
+    "unknown": "Opening counts, secondary elevations and private yard use inferred. Aerial view only. Exact street finish uncertain.",
+    "change": "Dibles Wharf south. Profile on mapped plan with local peak 14.93 m above reference datum.",
+    "eye": [
+      212.0,
+      1313.0,
+      5.902
+    ],
+    "target": [
+      175.0,
+      1326.0,
+      10.03
+    ],
+    "fov": 81,
+    "eave": 12.6,
+    "peak": 14.93,
+    "axis": 1,
+    "ridge": 15.0,
+    "type": "southeast",
+    "finish": "blue",
+    "facades": {
+      "0": "ogo",
+      "3": "googo",
+      "6": "ogoo",
+      "7": "oooowooooo"
+    }
+  },
+  "way/690061538": {
+    "title": "Corner warehouse",
+    "unit": "4101",
+    "scope": "direct",
+    "face": "Belvidere Road",
+    "secondary": "https://www.openstreetmap.org/way/690061538",
+    "rights": "Private reference only. No source images redistributed.",
+    "era": "Earlier oblique image compared with Vantor imagery from 10 May 2025 and generalised OS October 2026.",
+    "anchor": "BN0",
+    "url": "https://www.commercialnewsmedia.com/archives/12290",
+    "image_url": "https://www.commercialnewsmedia.com/wp-content/uploads/2013/01/Dibles-Wharf-redline-aerial.jpg",
+    "photo_sha256": "a62fc0cb7f0fc51ff415d6de3774cc5e002c5d309a2be0e8a30f16406875e2f5",
+    "author": "Commercial News Media, 2013. Dibles Wharf aerial.",
+    "additional": [
+      {
+        "anchor_tiles": [
+          130060.9607878072,
+          87866.62775452716
+        ],
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-154561.665719607%2C6604980.5207975535&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "source": {
+          "OBJECTID": 2024105,
+          "SRC_DATE": 20250510,
+          "SRC_RES": 0.46,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "GE01",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746835200000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87866/130060",
+        "photo_sha256": "17a39c99a6d7cb3456ce19b9b31de2c996060c2f7b1bd9898a7208caf9fe4ba0",
+        "author": "Vantor via Esri World Imagery"
+      }
+    ],
+    "os_check": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "camera": "C4101",
+      "street": "Belvidere Road",
+      "area_m2": 922.645,
+      "overlap_m2": 915.366,
+      "fraction": 0.99211,
+      "nearest_m": 0.0,
+      "nearest_record": [
+        "SU_Building.shp",
+        725799
+      ],
+      "matches": [
+        [
+          "SU_Building.shp",
+          725799,
+          915.366
+        ]
+      ]
+    },
+    "observed": "Visible in BN0. Broad industrial building opposite gap between two principal quay sheds. Weathered low roof with a single ridge and shorter return. White wall with narrow strip of darker glazing, cars along right edge.",
+    "unknown": "Opening counts, secondary elevations and private yard use inferred. Aerial view only. Exact street finish uncertain.",
+    "change": "Corner warehouse. Profile on mapped plan with local peak 9.02 m above reference datum.",
+    "eye": [
+      166.0,
+      1364.0,
+      5.998
+    ],
+    "target": [
+      145.0,
+      1360.0,
+      6.75
+    ],
+    "fov": 88,
+    "eave": 6.64,
+    "peak": 9.02,
+    "axis": 0,
+    "ridge": 14.7,
+    "type": "corner",
+    "finish": "white",
+    "facades": {
+      "3": "wwwww",
+      "4": "ggww",
+      "5": "w",
+      "6": "gd",
+      "7": "ood",
+      "1": "gwoww"
+    }
+  },
+  "way/289405952": {
+    "title": "Dibles Wharf north",
+    "unit": "4152",
+    "scope": "direct",
+    "face": "Belvidere Road",
+    "secondary": "https://www.openstreetmap.org/way/289405952",
+    "rights": "Private reference only. No source images redistributed.",
+    "era": "Earlier oblique image compared with Vantor imagery from 10 May 2025 and generalised OS October 2026.",
+    "anchor": "BN0",
+    "url": "https://www.commercialnewsmedia.com/archives/12290",
+    "image_url": "https://www.commercialnewsmedia.com/wp-content/uploads/2013/01/Dibles-Wharf-redline-aerial.jpg",
+    "photo_sha256": "a62fc0cb7f0fc51ff415d6de3774cc5e002c5d309a2be0e8a30f16406875e2f5",
+    "author": "Commercial News Media, 2013. Dibles Wharf aerial.",
+    "additional": [
+      {
+        "anchor_tiles": [
+          130061.67423094044,
+          87866.29508463395
+        ],
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-154452.59877369666%2C6605031.377393627&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "source": {
+          "OBJECTID": 2024105,
+          "SRC_DATE": 20250510,
+          "SRC_RES": 0.46,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "GE01",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746835200000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87866/130061",
+        "photo_sha256": "da9147b413785ffa62e0169700bfaaa9fa4f8b0a01383726ca3701a40b37aa0b",
+        "author": "Vantor via Esri World Imagery"
+      }
+    ],
+    "os_check": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "camera": "C4152",
+      "street": "Belvidere Road",
+      "area_m2": 1940.577,
+      "overlap_m2": 1926.538,
+      "fraction": 0.99277,
+      "nearest_m": 0.0,
+      "nearest_record": [
+        "SU_Building.shp",
+        725800
+      ],
+      "matches": [
+        [
+          "SU_Building.shp",
+          725800,
+          1926.538
+        ]
+      ]
+    },
+    "observed": "Visible in BN0. Long blue-green metallic shed north of the wharf entrance with pale weathered roof, grouped high translucent lights and regular pale downpipes. Blank narrow end beside gate and street block.",
+    "unknown": "Opening counts, secondary elevations and private yard use inferred. Aerial view only. Exact street finish uncertain.",
+    "change": "Dibles Wharf north. Profile on mapped plan with local peak 11.94 m above reference datum.",
+    "eye": [
+      258.0,
+      1373.0,
+      6.574
+    ],
+    "target": [
+      214.0,
+      1384.0,
+      8.26
+    ],
+    "fov": 81,
+    "eave": 8.64,
+    "peak": 11.94,
+    "axis": 1,
+    "ridge": 13.6,
+    "type": "large",
+    "finish": "blue",
+    "facades": {
+      "1": "dooooogood",
+      "0": "woo",
+      "2": "ooo",
+      "3": "oooodoowoo"
+    }
+  },
+  "way/289405982": {
+    "title": "Waterside crossrange",
+    "unit": "4247",
+    "scope": "direct",
+    "face": "Belvidere Road",
+    "secondary": "https://www.openstreetmap.org/way/289405982",
+    "rights": "Private reference only. No source images redistributed.",
+    "era": "Earlier oblique image compared with Vantor imagery from 10 May 2025 and generalised OS October 2026.",
+    "anchor": "BN0",
+    "url": "https://www.commercialnewsmedia.com/archives/12290",
+    "image_url": "https://www.commercialnewsmedia.com/wp-content/uploads/2013/01/Dibles-Wharf-redline-aerial.jpg",
+    "photo_sha256": "a62fc0cb7f0fc51ff415d6de3774cc5e002c5d309a2be0e8a30f16406875e2f5",
+    "author": "Commercial News Media, 2013. Dibles Wharf aerial.",
+    "additional": [
+      {
+        "anchor_tiles": [
+          130062.07068962237,
+          87865.86478781771
+        ],
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-154391.99052672676%2C6605097.158613455&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "source": {
+          "OBJECTID": 2024105,
+          "SRC_DATE": 20250510,
+          "SRC_RES": 0.46,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "GE01",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746835200000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87865/130062",
+        "photo_sha256": "9445c9e63e5bf8111750f3140ede6ae0b816c462660aab0bc27d06d3545cd8e3",
+        "author": "Vantor via Esri World Imagery"
+      }
+    ],
+    "os_check": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "camera": "C4247",
+      "street": "Belvidere Road",
+      "area_m2": 1246.826,
+      "overlap_m2": 1238.76,
+      "fraction": 0.99353,
+      "nearest_m": 0.0,
+      "nearest_record": [
+        "SU_Building.shp",
+        725805
+      ],
+      "matches": [
+        [
+          "SU_Building.shp",
+          725805,
+          1238.76
+        ]
+      ]
+    },
+    "observed": "Visible in BN0. Older broad grey gable sits at right angles to larger shed. Broad shutter beneath weathered roof with longitudinal light strips. Small pier, yellow bollards and inset dock by end.",
+    "unknown": "Opening counts, secondary elevations and private yard use inferred. Aerial view only. Exact street finish uncertain.",
+    "change": "Waterside crossrange. Profile on mapped plan with local peak 10.59 m above reference datum.",
+    "eye": [
+      280.0,
+      1401.0,
+      5.484
+    ],
+    "target": [
+      256.0,
+      1424.0,
+      8.62
+    ],
+    "fov": 75,
+    "eave": 7.88,
+    "peak": 10.59,
+    "axis": 1,
+    "ridge": 12.61,
+    "type": "light",
+    "finish": "charcoal",
+    "facades": {
+      "1": "ogoo",
+      "0": "wgooodgwo",
+      "4": "gww"
+    }
+  },
+  "way/1236619561": {
+    "title": "Brick crossroads workshop",
+    "unit": "4280",
+    "scope": "direct",
+    "face": "Belvidere Road",
+    "secondary": "https://www.openstreetmap.org/way/1236619561",
+    "rights": "Private reference only. No source images redistributed.",
+    "era": "Earlier oblique image compared with Vantor imagery from 10 May 2025 and generalised OS October 2026.",
+    "anchor": "BN0",
+    "url": "https://www.commercialnewsmedia.com/archives/12290",
+    "image_url": "https://www.commercialnewsmedia.com/wp-content/uploads/2013/01/Dibles-Wharf-redline-aerial.jpg",
+    "photo_sha256": "a62fc0cb7f0fc51ff415d6de3774cc5e002c5d309a2be0e8a30f16406875e2f5",
+    "author": "Commercial News Media, 2013. Dibles Wharf aerial.",
+    "additional": [
+      {
+        "anchor_tiles": [
+          130061.53287238376,
+          87865.76050994499
+        ],
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-154474.2088296868%2C6605113.099994869&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "source": {
+          "OBJECTID": 2024105,
+          "SRC_DATE": 20250510,
+          "SRC_RES": 0.46,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "GE01",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746835200000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87865/130061",
+        "photo_sha256": "c7d61541ceb198923683ad66558feadd45b82449132328eb30f3933f1b64cf38",
+        "author": "Vantor via Esri World Imagery"
+      }
+    ],
+    "os_check": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "camera": "C4280",
+      "street": "Belvidere Road",
+      "area_m2": 511.725,
+      "overlap_m2": 459.49,
+      "fraction": 0.89792,
+      "nearest_m": 0.0,
+      "nearest_record": [
+        "SU_Building.shp",
+        725808
+      ],
+      "matches": [
+        [
+          "SU_Building.shp",
+          725808,
+          459.49
+        ]
+      ]
+    },
+    "observed": "Visible in BN0. Red brick workshop opposite the wharf. Two low window groups with dark garage at right beneath worn brown pitched roof and high end sign. Parking line parallel to street edge.",
+    "unknown": "Opening counts, secondary elevations and private yard use inferred. Aerial view only. Exact street finish uncertain.",
+    "change": "Brick crossroads workshop. Profile on mapped plan with local peak 5.89 m above reference datum.",
+    "eye": [
+      212.0,
+      1447.0,
+      5.847
+    ],
+    "target": [
+      197.0,
+      1444.0,
+      5.68
+    ],
+    "fov": 79,
+    "eave": 3.91,
+    "peak": 5.89,
+    "axis": 1,
+    "ridge": 9.89,
+    "type": "light",
+    "finish": "brick",
+    "facades": {
+      "0": "wogdgww",
+      "1": "wgd",
+      "2": "goo"
+    }
+  },
+  "way/289405960": {
+    "title": "Smaller wharf unit",
+    "unit": "4335",
+    "scope": "plan",
+    "face": "Belvidere Road",
+    "secondary": "https://www.openstreetmap.org/way/289405960",
+    "rights": "Private reference only. No source images redistributed.",
+    "era": "Earlier oblique image compared with Vantor imagery from 10 May 2025 and generalised OS October 2026.",
+    "anchor": "Vantor 2025",
+    "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87865/130062",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-154383.6387889072%2C6605138.772133738&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+    "author": "Vantor via Esri World Imagery",
+    "photo_sha256": "9445c9e63e5bf8111750f3140ede6ae0b816c462660aab0bc27d06d3545cd8e3",
+    "additional": [
+      {
+        "url": "https://www.commercialnewsmedia.com/archives/12290",
+        "image_url": "https://www.commercialnewsmedia.com/wp-content/uploads/2013/01/Dibles-Wharf-redline-aerial.jpg",
+        "photo_sha256": "a62fc0cb7f0fc51ff415d6de3774cc5e002c5d309a2be0e8a30f16406875e2f5",
+        "author": "Commercial News Media, 2013. Dibles Wharf aerial."
+      }
+    ],
+    "os_check": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "camera": "C4335",
+      "street": "Belvidere Road",
+      "area_m2": 565.241,
+      "overlap_m2": 556.469,
+      "fraction": 0.98448,
+      "nearest_m": 0.0,
+      "nearest_record": [
+        "SU_Building.shp",
+        725805
+      ],
+      "matches": [
+        [
+          "SU_Building.shp",
+          725805,
+          556.469
+        ]
+      ]
+    },
+    "observed": "BN0 for industrial context only. Behind crossrange gable on waterfront. Survey shows paired pitches over square plot. Roof divided into distinct colours on recent overhead view. Street openings unclear.",
+    "unknown": "Opening counts, secondary elevations and private yard use inferred. No reliable direct proof of current frontage.",
+    "change": "Smaller wharf unit. Profile on mapped plan with local peak 7.91 m above reference datum.",
+    "eye": [
+      276.0,
+      1450.0,
+      6.638
+    ],
+    "target": [
+      256.0,
+      1460.0,
+      6.79
+    ],
+    "fov": 68,
+    "eave": 5.85,
+    "peak": 7.91,
+    "axis": 0,
+    "ridge": 6.22,
+    "type": "twin",
+    "finish": "silver",
+    "facades": {
+      "1": "gwwg",
+      "2": "ggwd",
+      "3": "woo"
+    }
+  },
+  "way/1236619562": {
+    "title": "Pitstop Food and News",
+    "unit": "4386",
+    "scope": "direct",
+    "face": "Belvidere Terrace",
+    "secondary": "https://www.openstreetmap.org/way/1236619562",
+    "rights": "Private reference only. No source images redistributed.",
+    "era": "Earlier oblique image compared with Vantor imagery from 10 May 2025 and generalised OS October 2026.",
+    "anchor": "BQ0",
+    "url": "https://www.rightmove.co.uk/house-prices/details/9283a5c9-f55d-458b-9dd1-3965d659fcff",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/082fa2ddc/111554297/082fa2ddc7f91f4e6a35210c0b4c859f_max_656x437.jpeg",
+    "photo_sha256": "ef6fc152e8d220cdb079a200f5343a9e634a44868fed0f4bb1809712fb30294d",
+    "author": "Listing photograph, 3 Belvidere Road.",
+    "additional": [
+      {
+        "anchor_tiles": [
+          130061.60812727432,
+          87865.46735717496
+        ],
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-154462.70430929036%2C6605157.915448017&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "source": {
+          "OBJECTID": 2024105,
+          "SRC_DATE": 20250510,
+          "SRC_RES": 0.46,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "GE01",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746835200000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87865/130061",
+        "photo_sha256": "c7d61541ceb198923683ad66558feadd45b82449132328eb30f3933f1b64cf38",
+        "author": "Vantor via Esri World Imagery"
+      }
+    ],
+    "os_check": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "camera": "C4386",
+      "street": "Belvidere Terrace",
+      "area_m2": 641.165,
+      "overlap_m2": 504.973,
+      "fraction": 0.78759,
+      "nearest_m": 0.0,
+      "nearest_record": [
+        "SU_Building.shp",
+        725812
+      ],
+      "matches": [
+        [
+          "SU_Building.shp",
+          725812,
+          504.973
+        ]
+      ]
+    },
+    "observed": "Visible in BQ0. No.3 Belvidere Road. Postcode SO14 5RB centroid aligns with south-east wing. Cream over red tiled shop, deep sign, two red awnings, split lights above, satellite dishes, dark hip with red ridges. Side bins, corrugated neighbour and palisade fence. Rear shed belongs to same mapped polygon.",
+    "unknown": "Opening counts, secondary elevations and private yard use inferred. Aerial view only. Exact street finish uncertain.",
+    "change": "Pitstop Food and News. Profile on mapped plan with local peak 7.95 m above reference datum.",
+    "eye": [
+      223.0,
+      1462.0,
+      5.886
+    ],
+    "target": [
+      207.0,
+      1468.0,
+      6.24
+    ],
+    "fov": 55,
+    "eave": 5.91,
+    "peak": 7.95,
+    "axis": 0,
+    "ridge": 4.0,
+    "type": "shop",
+    "finish": "tan",
+    "facades": {
+      "0": "oo"
+    },
+    "postcode_check": "https://api.postcodes.io/postcodes/SO145RB"
+  },
+  "way/690061557": {
+    "title": "Long shed",
+    "unit": "4586",
+    "scope": "plan",
+    "face": "Belvidere Terrace",
+    "secondary": "https://www.openstreetmap.org/way/690061557",
+    "rights": "Private reference only. No source images redistributed.",
+    "era": "Earlier oblique image compared with Vantor imagery from 10 May 2025 and generalised OS October 2026.",
+    "anchor": "Vantor 2025",
+    "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87865/130061",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-154463.76430326427%2C6605223.135107591&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+    "author": "Vantor via Esri World Imagery",
+    "photo_sha256": "c7d61541ceb198923683ad66558feadd45b82449132328eb30f3933f1b64cf38",
+    "additional": [
+      {
+        "url": "https://www.commercialnewsmedia.com/archives/12290",
+        "image_url": "https://www.commercialnewsmedia.com/wp-content/uploads/2013/01/Dibles-Wharf-redline-aerial.jpg",
+        "photo_sha256": "a62fc0cb7f0fc51ff415d6de3774cc5e002c5d309a2be0e8a30f16406875e2f5",
+        "author": "Commercial News Media, 2013. Dibles Wharf aerial."
+      }
+    ],
+    "os_check": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "camera": "C4586",
+      "street": "Belvidere Terrace",
+      "area_m2": 698.871,
+      "overlap_m2": 605.233,
+      "fraction": 0.86601,
+      "nearest_m": 0.0,
+      "nearest_record": [
+        "SU_Building.shp",
+        725821
+      ],
+      "matches": [
+        [
+          "SU_Building.shp",
+          725821,
+          605.233
+        ]
+      ]
+    },
+    "observed": "BN0 for industrial context only. Long north-side building with pale main roof and lower front strip. Small paved yard at corner, red and dark vehicles beyond. Door count inferred.",
+    "unknown": "Opening counts, secondary elevations and private yard use inferred. No reliable direct proof of current frontage.",
+    "change": "Long shed. Profile on mapped plan with local peak 6.16 m above reference datum.",
+    "eye": [
+      201.0,
+      1489.0,
+      5.803
+    ],
+    "target": [
+      200.0,
+      1507.0,
+      6.14
+    ],
+    "fov": 82,
+    "eave": 3.26,
+    "peak": 6.16,
+    "axis": 1,
+    "ridge": 14.01,
+    "type": "lower",
+    "finish": "silver",
+    "facades": {
+      "2": "gwwgwwgg",
+      "3": "dg",
+      "4": "oooo"
+    }
+  },
+  "way/690061547": {
+    "title": "Curved roof shop",
+    "unit": "4598",
+    "scope": "plan",
+    "face": "Belvidere Terrace",
+    "secondary": "https://www.openstreetmap.org/way/690061547",
+    "rights": "Private reference only. No source images redistributed.",
+    "era": "Earlier oblique image compared with Vantor imagery from 10 May 2025 and generalised OS October 2026.",
+    "anchor": "Vantor 2025",
+    "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87865/130061",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-154516.1756442868%2C6605226.47307451&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+    "author": "Vantor via Esri World Imagery",
+    "photo_sha256": "c7d61541ceb198923683ad66558feadd45b82449132328eb30f3933f1b64cf38",
+    "additional": [
+      {
+        "url": "https://www.commercialnewsmedia.com/archives/12290",
+        "image_url": "https://www.commercialnewsmedia.com/wp-content/uploads/2013/01/Dibles-Wharf-redline-aerial.jpg",
+        "photo_sha256": "a62fc0cb7f0fc51ff415d6de3774cc5e002c5d309a2be0e8a30f16406875e2f5",
+        "author": "Commercial News Media, 2013. Dibles Wharf aerial."
+      }
+    ],
+    "os_check": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "camera": "C4598",
+      "street": "Belvidere Terrace",
+      "area_m2": 509.158,
+      "overlap_m2": 441.51,
+      "fraction": 0.86714,
+      "nearest_m": 0.0,
+      "nearest_record": [
+        "SU_Building.shp",
+        725821
+      ],
+      "matches": [
+        [
+          "SU_Building.shp",
+          725821,
+          441.51
+        ]
+      ]
+    },
+    "observed": "BN0 for industrial context only. Dark curved roof beside pale neighbour. Eaves lower than centre ridge by more than three metres. Metal arched frame suggested by survey cross sections but door count unknown.",
+    "unknown": "Opening counts, secondary elevations and private yard use inferred. No reliable direct proof of current frontage.",
+    "change": "Curved roof shop. Profile on mapped plan with local peak 6.21 m above reference datum.",
+    "eye": [
+      157.0,
+      1497.0,
+      5.628
+    ],
+    "target": [
+      162.0,
+      1510.0,
+      5.87
+    ],
+    "fov": 91,
+    "eave": 2.67,
+    "peak": 6.21,
+    "axis": 0,
+    "ridge": 13.25,
+    "type": "round",
+    "finish": "charcoal",
+    "facades": {
+      "1": "gwwgdwoo",
+      "2": "dg"
+    }
+  }
+}

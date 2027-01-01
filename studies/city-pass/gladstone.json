@@ -1,0 +1,155 @@
+{
+ "way/190393799": {
+  "title": "Gladstone House, Golden Grove at Clifford Street",
+  "url": "https://orchard-homes.co.uk/development/golden-grove/17",
+  "secondary": "https://www.geograph.org.uk/photo/2532436",
+  "image_url": "https://orchard-homes.co.uk/slir/w750/developments/gladstone1.jpg",
+  "photo_sha256": "9b14f9a25548af439925c9ed3bf2105b6e21c26f41e9452cab2f0cfbec845796",
+  "credit": "Golden Grove, Southampton | Orchard Land & Property Developers. Reference only. No imagery redistributed.",
+  "era": "Orchard Golden Grove finished envelope, checked against Geograph build-stage photo and 7 May 2024 EA returns. The earlier Gladstone Club photo in the same gallery is excluded.",
+  "scope": "direct",
+  "observed": "Orchard shows a pale buff five-level corner with wrap-around balconies on four upper floors. A vertical fin interrupts the curve. Paired narrow casements, four-light wide bays and projecting brick ends lead back to four-storey recessed balcony wings. The Clifford Street outbuilding has a sloping dark roof. Corner kerb wall, lamp, grass margin and adjacent posts. Separate Geograph shows the construction site before enclosure.",
+  "change": "Rebuild with a radiused north-east corner, linked segmented metal balconies and a tall blade. Recess the west and south runs behind their end walls. Fit the 19.5 m and 16.6 m roofs and low single-pitch west range. Leave the rear court open and pave below the returns. Retain the access road and keep the corner brick plinth clear of it.",
+  "unknown": "Construction-era views. Site fencing and construction machinery omitted. Rear fenestration, soffit details and curvature between surveyed points are interpreted. Original fixed inset includes 238 roof locations and 27 court locations. Court paving is distinguished from roof evidence.",
+  "face": "north-east",
+  "eye": [
+   -388.22,
+   1261.54,
+   7.492
+  ],
+  "target": [
+   -404.6,
+   1239.7,
+   11.771
+  ],
+  "fov": 65,
+  "design": {
+   "number": "C3836",
+   "style": "glad",
+   "a": [
+    -399.5,
+    1243.49
+   ],
+   "b": [
+    -411.69,
+    1242.67
+   ],
+   "ground": 5.27
+  },
+  "solid_ring": [
+   [
+    -397.9,
+    1219.67
+   ],
+   [
+    -407.7940635711905,
+    1219.0040534134775
+   ],
+   [
+    -407.913803905639,
+    1220.784095702412
+   ],
+   [
+    -406.165605453132,
+    1221.7636375191062
+   ],
+   [
+    -405.89465094011484,
+    1222.5034913234997
+   ],
+   [
+    -406.3201700079838,
+    1228.829195515357
+   ],
+   [
+    -408.5194163806465,
+    1229.042069638561
+   ],
+   [
+    -408.65566302225125,
+    1231.067492274124
+   ],
+   [
+    -411.1936842310508,
+    1230.8967640221788
+   ],
+   [
+    -411.32,
+    1232.77
+   ],
+   [
+    -414.22,
+    1232.58
+   ],
+   [
+    -414.07,
+    1230.39
+   ],
+   [
+    -419.35,
+    1230.03
+   ],
+   [
+    -420.35,
+    1245.05
+   ],
+   [
+    -415.19,
+    1245.4
+   ],
+   [
+    -414.99,
+    1242.46
+   ],
+   [
+    -411.69,
+    1242.67
+   ],
+   [
+    -401.6930438191959,
+    1243.3424777742625
+   ],
+   [
+    -401.6930438191959,
+    1243.3424777742623
+   ],
+   [
+    -401.2623675961117,
+    1243.3291192107367
+   ],
+   [
+    -400.84257282235086,
+    1243.2319965652173
+   ],
+   [
+    -400.4497919756455,
+    1243.0548422065044
+   ],
+   [
+    -400.09911940366044,
+    1242.804464077254
+   ],
+   [
+    -399.8040312566776,
+    1242.4904840685592
+   ],
+   [
+    -399.57586760669824,
+    1242.1249682560729
+   ],
+   [
+    -399.4233966548354,
+    1241.7219632074846
+   ],
+   [
+    -399.3528367901415,
+    1241.2991077132315
+   ],
+   [
+    -397.9,
+    1219.67
+   ]
+  ],
+  "survey": "EA 2024 SU4212 last returns 0.25 m inside the west courtyard within the mapped outline: 146 samples, median 5.12 m ODN, 144 below 6 m ODN."
+ }
+}

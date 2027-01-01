@@ -1,0 +1,117 @@
+{
+  "way/183691393": {
+    "title": "The Greenwich",
+    "url": "https://commons.wikimedia.org/wiki/File:Road_junction_at_the_bottom_of_High_Street%2C_Southampton_-_geograph.org.uk_-_7549741.jpg",
+    "secondary": "https://commons.wikimedia.org/wiki/File:Looking_southwards_down_the_High_Street_-_geograph.org.uk_-_2292317.jpg",
+    "era": "Geograph 7549741",
+    "face": "West, High Street",
+    "scope": "direct",
+    "eye": [
+      -975,
+      136,
+      6.31
+    ],
+    "target": [
+      -955,
+      154,
+      10.66
+    ],
+    "fov": 80,
+    "observed": "Pale ground plinth, projecting cream and red pavilions, ochre end, dark balconies with light railings.",
+    "change": "Wrap projecting ranges separately with low parapets, differentiated entrances and railings.",
+    "unknown": "Balcony depths and sequence inferred, rear retained.",
+    "rights": "Reference only. See linked original."
+  },
+  "way/146620412": {
+    "title": "Oceana Boulevard",
+    "url": "https://commons.wikimedia.org/wiki/File:Flats_on_Briton_Street_-_geograph.org.uk_-_6438043.jpg",
+    "secondary": "https://www.chiswellandco.com/properties/lower-canal-walk/",
+    "era": "Geograph 6438043",
+    "face": "North, Briton Street",
+    "scope": "direct",
+    "eye": [
+      -781,
+      291,
+      7.2
+    ],
+    "target": [
+      -776,
+      261,
+      18.65
+    ],
+    "fov": 81,
+    "observed": "Tall white shaft next to a dark-glazed slot and red brick ranges with balcony stacks. Sweeping round east corner.",
+    "change": "Split the huge common roof into surveyed steps at each change of wing. Add pale projecting ends, balcony stacks and the muted white stairwell.",
+    "unknown": "Dwelling subdivision, corner radius and internal court facades approximated.",
+    "rights": "Reference only. See linked original."
+  },
+  "way/183691507": {
+    "title": "Lower Canal Walk, west range",
+    "url": "https://s3-eu-west-1.amazonaws.com/assets-pro-utili/homecloud/pdfs/34.pdf",
+    "secondary": "https://pearsons.com/properties/lower-canal-walk-southampton/PSHCC_616061",
+    "era": "Homecloud particulars",
+    "face": "West towards the walls",
+    "scope": "group",
+    "eye": [
+      -865.17,
+      218.9,
+      21.48
+    ],
+    "target": [
+      -842.32,
+      235.21,
+      10.97
+    ],
+    "fov": 91,
+    "observed": "Low brick flats with inset pale panels, grouped windows and balconies looking across the older masonry.",
+    "change": "Lower the south wing, raise the north and model side balconies and narrow bays.",
+    "unknown": "Apartment grouping uncertain. Tree cover screens much of this elevation.",
+    "rights": "Reference only. See linked original."
+  },
+  "way/146620423": {
+    "title": "Coopers Court, 4 Briton Street",
+    "url": "https://commons.wikimedia.org/wiki/File:Looking_from_the_High_Street_into_Briton_Street_-_geograph.org.uk_-_2292258.jpg",
+    "secondary": "https://commons.wikimedia.org/wiki/File:Traffic_lights_in_the_High_Street_-_geograph.org.uk_-_2292313.jpg",
+    "era": "Geograph 2292258",
+    "face": "Briton Street, south side of flats",
+    "scope": "group",
+    "eye": [
+      -891,
+      272,
+      7.33
+    ],
+    "target": [
+      -873,
+      289.4,
+      14.46
+    ],
+    "fov": 78,
+    "observed": "Red and pale apartment ranges with vertical balcony bays on north side of street.",
+    "change": "Separate lower east wing and sheltered rear. Add inset window and balcony groups.",
+    "unknown": "Foreshortening prevents full bay count and entrance identification.",
+    "rights": "Reference only. See linked original."
+  },
+  "way/183497606": {
+    "title": "61-64 High Street, Southampton Vaults",
+    "url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/pdf/a20501f198aa4eda614d1a0ab884fdee.pdf",
+    "secondary": "https://southamptonvaults.co.uk/",
+    "era": "Letting particulars, vacant ground floor",
+    "face": "West elevation",
+    "scope": "direct",
+    "eye": [
+      -950.67,
+      317.15,
+      8.31
+    ],
+    "target": [
+      -936.82,
+      332.22,
+      13.79
+    ],
+    "fov": 74,
+    "observed": "Four projecting black glazed bays with three rows of opening lights, deep brown brick piers, arched concrete beam and high strip glazing. A lane separates the southern wall.",
+    "change": "Replace incorrect red ornamental front with four bands of dark projecting windows, brick piers, concrete soffits, curved black fascias and 61 to 64 entry panel.",
+    "unknown": "Vacant unit period. Display graphics, entrance setback, signage and side vents are simplified.",
+    "rights": "Reference only. See linked original."
+  }
+}

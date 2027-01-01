@@ -1,0 +1,192 @@
+{
+ "way/154314198": {
+  "title": "Columbus and Raleigh ranges, The Compass",
+  "url": "https://www.rightmove.co.uk/house-prices/details/9a8f5e01-5083-4697-90f9-152e975fe149",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/c4cd15ce-eaf3-47ae-92e0-bb3cb9eaa63c",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/138e54292/88974258/138e542921af23ee3935cffadcf3410a_max_476x317.jpeg",
+  "photo_sha256": "8a59a05149f8fd8bbdc660eedbee255030841e42317901ceb32e9ece250599c6",
+  "credit": "Flat 1, Columbus House, The Compass, Southampton SO14 5BQ via Rightmove gallery. Reference only. No imagery redistributed.",
+  "era": "Rightmove archival property views. Heights checked against EA last returns, 7 May 2024.",
+  "scope": "direct",
+  "observed": "Columbus House at Chapel Road has paired inward-sloping penthouse roofs, vertical teal panels and Juliet guards over a dark plinth with a central raised entrance, twin stairways and four suspended glass balconies at each end. The adjoining west elevation has stacked balconies and a vivid blue curved stair wall visible at Raleigh House.",
+  "change": "Break the L plan into the two penthouse halves, stepped upper decks, low southern return, blue-glazed stair and balcony stacks. Retain the parking level, cover the entrance, add no-entry pole and a low shrub border.",
+  "unknown": "Internal court, sky gardens and exact glazing depth unverified. Further corner reference https://www.rightmove.co.uk/properties/174599174.",
+  "face": "looking south from Chapel Road",
+  "eye": [
+   -232.19,
+   781.48,
+   7.538
+  ],
+  "target": [
+   -235.051,
+   748.62,
+   12.756
+  ],
+  "fov": 76,
+  "design": {
+   "number": "C3061",
+   "style": "columbus",
+   "a": [
+    -218.59,
+    745.58
+   ],
+   "b": [
+    -251.77,
+    751.76
+   ],
+   "ground": 3.4
+  }
+ },
+ "way/154314195": {
+  "title": "The Compass, western flats and townhouses",
+  "url": "https://www.rightmove.co.uk/house-prices/details/e8eefaf5-e494-4153-a654-2ac850856dcf",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/a38d0cae-e643-4eeb-b5f9-e1a530bd5a08",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/e81b77e55/17122110/e81b77e55c160ddd757e4c7e6098b5c8_max_476x317.jpg",
+  "photo_sha256": "4b391274e265c582c4bf86694a3d1edd14af5c5fd0dfc0c51556b49332dc1ef3",
+  "credit": "22, The Compass, Southampton SO14 5BS via Rightmove gallery. Reference only. No imagery redistributed.",
+  "era": "Rightmove archival property views. Heights checked against EA last returns, 7 May 2024.",
+  "scope": "direct",
+  "observed": "Looking across the landscaped court from 22, a pale townhouse row with dark plinth and pale blue boards leads to the white stepped return, dark balcony stacks and tall cylindrical blue stair housing. The red three-storey curved rear at 21 is confirmed in the second view.",
+  "change": "Keep both bends and every offset. Model the courtyard houses, glass lift slot and undercroft, brick outer return, planters and repeated railings. Retain stepped head heights in place of the former Survey plates.",
+  "unknown": "Street bend, service doors and exact positioning of the balustrades are less well evidenced. Record combines the north flats and the townhouse row. See house front at https://www.rightmove.co.uk/house-prices/details/cd184ae8-b3ca-43f8-981b-1b09d19f2ede.",
+  "face": "across garden from the south east",
+  "eye": [
+   -258.166,
+   700.154,
+   9.038
+  ],
+  "target": [
+   -279.488,
+   722.148,
+   10.743
+  ],
+  "fov": 83,
+  "design": {
+   "number": "C3066",
+   "style": "raleigh",
+   "a": [
+    -291.63,
+    740.12
+   ],
+   "b": [
+    -295.36,
+    720.56
+   ],
+   "ground": 4.07
+  }
+ },
+ "way/154315345": {
+  "title": "South terrace, The Compass",
+  "url": "https://www.rightmove.co.uk/house-prices/details/8328139d-9fcc-42a4-98a4-bd0369d1cab4",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/789f4156-54c2-489a-9841-a8b7dc77d78b",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/10f2e29c0/115204649/10f2e29c01efec51d2bbf9cff7ed7fc3_max_476x317.jpg",
+  "photo_sha256": "a1b8c0b6d0d535cd2810f68aa6a75b61cf0e242d8573c113f4df74f24b40874c",
+  "credit": "Flat 10, Hawke House, The Compass, Southampton SO14 5BN via Rightmove gallery. Reference only. No imagery redistributed.",
+  "era": "Rightmove archival property views. Heights checked against EA last returns, 7 May 2024.",
+  "scope": "direct",
+  "observed": "Right of Hawke entrance, across the passage. Red brick rounded end to a short straight run with white panels, light blue siding and deep charcoal base. Additional north view down the side lane confirms the juxtaposition, timber bollards and broad ground doors.",
+  "change": "Build the distinct curved brick return with deep cornice, pitched shallow sheet, inset doorways and blue-boarded bays to the garden. Restore shrubs beside the pedestrian edge.",
+  "unknown": "Only the end bays and a foreshortened view of the front are visible. Bay count, rear garden doors and bins inferred from nearby houses.",
+  "face": "toward the eastern corner from the courtyard",
+  "eye": [
+   -237.701,
+   677.386,
+   6.019
+  ],
+  "target": [
+   -253.218,
+   670.952,
+   8.452
+  ],
+  "fov": 86,
+  "design": {
+   "number": "C2907",
+   "style": "garden",
+   "a": [
+    -248.3,
+    669.68
+   ],
+   "b": [
+    -278.16,
+    677.41
+   ],
+   "ground": 4.24
+  }
+ },
+ "way/154314199": {
+  "title": "Hawke House and eastern terrace, The Compass",
+  "url": "https://www.rightmove.co.uk/house-prices/details/30a52a8d-d3ab-4ff3-82c5-8b20d1c836ac",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/84cfe56d-b871-44ca-aa13-ab6e914365a6",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/25029e0e0/85702394/25029e0e00d4bd0de80aae4a28c49232_max_476x317.jpg",
+  "photo_sha256": "9ce6ecd38ba87c05db706fba4864f4c1841bdbe60b90374ec424d465f808752a",
+  "credit": "Flat 7, Hawke House, The Compass, Southampton SO14 5BN via Rightmove gallery. Reference only. No imagery redistributed.",
+  "era": "Rightmove archival property views. Heights checked against EA last returns, 7 May 2024.",
+  "scope": "direct",
+  "observed": "Hawke House rises one level above the long eastern terrace. Three-storey white and light blue units have narrow vertical windows, dark clad ground walls and inset parking spaces behind a line of timber posts. At Hawke House the projecting white stair, small canopy and charcoal base face the green.",
+  "change": "Lay out the open parking recesses under the projecting upper floors, individual door reveals, boarded strips, glass guards and low planted margins. Retain the higher stair block and stepped white wings. Low paved ends retain the mapped outline at the 2024 roof setback.",
+  "unknown": "Western elevation confirmed. Rear openings interpreted. Bollard spacing adjusted to the mapped drive. Further stair reference https://www.rightmove.co.uk/house-prices/details/8328139d-9fcc-42a4-98a4-bd0369d1cab4.",
+  "face": "south along the lawn",
+  "eye": [
+   -227.88,
+   706.142,
+   6.358
+  ],
+  "target": [
+   -215.118,
+   676.513,
+   8.641
+  ],
+  "fov": 72,
+  "design": {
+   "number": "C2940",
+   "style": "hawke",
+   "a": [
+    -206.53,
+    673.02
+   ],
+   "b": [
+    -198.84,
+    717.52
+   ],
+   "ground": 4.27
+  }
+ },
+ "way/154314192": {
+  "title": "North end of eastern terrace, The Compass",
+  "url": "https://www.rightmove.co.uk/house-prices/details/811699dc-5d6b-4653-8947-2875b232bc32",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/c4cd15ce-eaf3-47ae-92e0-bb3cb9eaa63c",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/058f8b5f2/107655215/058f8b5f23803ea117e46ed3d3249c94_max_476x317.jpg",
+  "photo_sha256": "63fb666b36e1417942fa64bfae66a92bf08bcf30cf10dbebd001ea57dec63f19",
+  "credit": "Flat 30, Raleigh House, The Compass, Southampton SO14 5BP via Rightmove gallery. Reference only. No imagery redistributed.",
+  "era": "Rightmove archival property views. Heights checked against EA last returns, 7 May 2024.",
+  "scope": "direct",
+  "observed": "Across the east loop from the Raleigh balconies. Short four-storey white end, central grey horizontal boarding, tall narrow lights, glazed Juliet guards, flat cropped roof and taller white stair. Mouth of the parking recess below.",
+  "change": "Model the raised stair head, four-storey frontage, projecting metal edge strips, front voids and the shared low entrance treatment. Step to the attached townhouses.",
+  "unknown": "Rail side and material behind the entry unverified. Secondary image shows the same corner from a lower balcony.",
+  "face": "across east lane",
+  "eye": [
+   -225.031,
+   731.224,
+   10.461
+  ],
+  "target": [
+   -212.813,
+   731.41,
+   9.987
+  ],
+  "fov": 101,
+  "design": {
+   "number": "C3081",
+   "style": "east",
+   "a": [
+    -210.4,
+    741.7
+   ],
+   "b": [
+    -214.17,
+    720.28
+   ],
+   "ground": 3.83
+  }
+ }
+}

@@ -1,0 +1,1529 @@
+{
+ "way/758320358": {
+  "title": "Swanage Close, plot 14 (inferred)",
+  "number": 14,
+  "hand": 1,
+  "edge": 1,
+  "uprn": "100060735306",
+  "scope": "plan",
+  "url": "https://www.rightmove.co.uk/house-prices/details/6cf3a5c1-e69e-4e56-8f07-dfce7f47f69a",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/47ac32e84/98909585/47ac32e84b9f47a60764cf615ae067f9_max_296x197.jpg",
+  "anchor": 16,
+  "secondary": "https://www.openstreetmap.org/way/758320358",
+  "credit": "Rightmove archive for 16 Swanage Close. Reference only.",
+  "era": "Sale date varies. OSM footprints and mapped property identifiers, May 2025 aerial context. EA SU4410, 7 May 2024 last returns for roof fit.",
+  "eye": [
+   1120.125,
+   652.901,
+   26.599
+  ],
+  "target": [
+   1112.17,
+   644.81,
+   27.34
+  ],
+  "fov": 66,
+  "observed": "Position and rear wing measured in plan. Elevation inherited from this run, no individual view.",
+  "change": "Face the paved court along the 5.81 m edge. Model separate rear projection, right entrance, eaves and parking apron. Fit the measured ridge and rear wall depth and attach the garden lights to the wall rather than to the old roof overhang.",
+  "unknown": "House number inferred from sequence of UPRNs, plan and end house positions with 8 outside the five runs. Rear details and current finishes unknown.",
+  "face": "northeast",
+  "uprn_source": "https://www.doogal.co.uk/UPRN?postcode=SO19%202EW",
+  "roof_fit": {
+   "ridge": 31.317,
+   "slope": 0.412,
+   "axis": 4.431,
+   "cut": 7.921,
+   "return_odn": 26.818,
+   "count": 92,
+   "median_abs_m": 0.008,
+   "method": "EA 2024 SU4410 last returns, ground +4.7 m and above, inset 0.30 m from party sides at depth 0.20 to 7.65 m. Robust soft-L1 symmetric slope, scale 0.065 m. Single-storey return median fitted separately."
+  }
+ },
+ "way/758320359": {
+  "title": "Swanage Close, plot 13 (inferred)",
+  "number": 13,
+  "hand": -1,
+  "edge": 5,
+  "uprn": "100060735305",
+  "scope": "plan",
+  "url": "https://www.rightmove.co.uk/house-prices/details/6cf3a5c1-e69e-4e56-8f07-dfce7f47f69a",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/47ac32e84/98909585/47ac32e84b9f47a60764cf615ae067f9_max_296x197.jpg",
+  "anchor": 16,
+  "secondary": "https://www.openstreetmap.org/way/758320359",
+  "credit": "Rightmove archive for 16 Swanage Close. Reference only.",
+  "era": "Sale date varies. OSM footprints and mapped property identifiers, May 2025 aerial context. EA SU4410, 7 May 2024 last returns for roof fit.",
+  "eye": [
+   1122.512,
+   651.035,
+   26.681
+  ],
+  "target": [
+   1116.725,
+   641.25,
+   27.47
+  ],
+  "fov": 66,
+  "observed": "Position and rear wing measured in plan. Elevation inherited from this run, no individual view.",
+  "change": "Face the paved court along the 5.75 m edge. Model separate rear projection, left entrance, eaves and parking apron. Fit the measured ridge and rear wall depth and attach the garden lights to the wall rather than to the old roof overhang.",
+  "unknown": "House number inferred from sequence of UPRNs, plan and end house positions with 8 outside the five runs. Rear details and current finishes unknown.",
+  "face": "northeast",
+  "uprn_source": "https://www.doogal.co.uk/UPRN?postcode=SO19%202EW",
+  "roof_fit": {
+   "ridge": 31.334,
+   "slope": 0.414,
+   "axis": 4.515,
+   "cut": 7.879,
+   "return_odn": 26.852,
+   "count": 90,
+   "median_abs_m": 0.012,
+   "method": "EA 2024 SU4410 last returns, ground +4.7 m and above, inset 0.30 m from party sides at depth 0.20 to 7.65 m. Robust soft-L1 symmetric slope, scale 0.065 m. Single-storey return median fitted separately."
+  }
+ },
+ "way/758320360": {
+  "title": "Swanage Close, plot 12 (inferred)",
+  "number": 12,
+  "hand": 1,
+  "edge": 1,
+  "uprn": "100060735304",
+  "scope": "direct",
+  "url": "https://www.rightmove.co.uk/house-prices/details/b8aa20bf-0be5-45c1-991c-8db1390996a3",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/c187f62e2/59132634/c187f62e2be9147f2dbc529a8a683e42_max_656x437.jpg",
+  "anchor": 65,
+  "secondary": "https://www.openstreetmap.org/way/758320360",
+  "credit": "Rightmove public archive, 65 Lower Mortimer Road. Reference only.",
+  "era": "Archive sale view, OSM, OS UPRN point within polygon, EA 7 May 2024 SU4410 last returns.",
+  "eye": [
+   1110.842,
+   622.418,
+   26.271
+  ],
+  "target": [
+   1117.327,
+   632.699,
+   27.74
+  ],
+  "fov": 65,
+  "observed": "Reprojecting the stepped ridge, eaves and brick garden return from the 65 Lower Mortimer Road footprint against the sale photograph favours the step at 10 over the two alternate setbacks. Weighted residuals are 3.5, 8.3 and 18.8 pixels respectively in the 656 px view. The second frontage from the right-hand step has a tall pale panel to the right and a dark pipe along the party line with 11. The supplementary view back across the deck places it right of the nearer step at 13.",
+  "change": "Restore the paired garden eaves with 11, lower the wing and fit horizontal white boards and an upper sash set into pale infill on the right of the garden view.",
+  "unknown": "Number inferred from the UPRN sequence anchored to 1, 7, 9, 16 and 29. Only upper garden glazing, boards, infill and roof are visible beyond fencing. Far opening, court details and lower openings uncertain.",
+  "face": "southwest garden",
+  "uprn_source": "https://www.doogal.co.uk/UPRN?postcode=SO19%202EW",
+  "sha256": "71241edd9ef8a2a481143fb93dd71a8b0690fa0ace1c9a8bd38ba8188d818f3a",
+  "rights": "Photography remains with its original contributor, guide to modelling only.",
+  "details": [
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/b8aa20bf-0be5-45c1-991c-8db1390996a3",
+    "image": "https://media.rightmove.co.uk/dir/property-photo/79b2bac75/59132634/79b2bac756d4dbc0506d19016780a461_max_656x437.jpg",
+    "sha256": "9f95c5d249c92ae05fd63fb182c4d5263f3938b113eb0ce223a17d011c5191db"
+   }
+  ],
+  "roof_fit": {
+   "ridge": 31.414,
+   "slope": 0.41,
+   "axis": 4.282,
+   "cut": 7.92,
+   "return_odn": 27.13,
+   "count": 87,
+   "median_abs_m": 0.011,
+   "method": "EA 2024 SU4410 last returns, ground +4.7 m and above, inset 0.30 m from party sides at depth 0.20 to 7.65 m. Robust soft-L1 symmetric slope, scale 0.065 m. Single-storey return median fitted separately."
+  }
+ },
+ "way/758320361": {
+  "title": "Swanage Close, plot 11 (inferred)",
+  "number": 11,
+  "hand": -1,
+  "edge": 5,
+  "uprn": "100060735303",
+  "scope": "direct",
+  "url": "https://www.rightmove.co.uk/house-prices/details/b8aa20bf-0be5-45c1-991c-8db1390996a3",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/c187f62e2/59132634/c187f62e2be9147f2dbc529a8a683e42_max_656x437.jpg",
+  "anchor": 65,
+  "secondary": "https://www.openstreetmap.org/way/758320361",
+  "credit": "Rightmove public archive, 65 Lower Mortimer Road. Reference only.",
+  "era": "Archive sale view, OSM, OS UPRN point within polygon, EA 7 May 2024 SU4410 last returns.",
+  "eye": [
+   1112.909,
+   620.321,
+   26.314
+  ],
+  "target": [
+   1121.918,
+   629.17,
+   27.97
+  ],
+  "fov": 63,
+  "observed": "Reprojecting the stepped ridge, eaves and brick garden return from the 65 Lower Mortimer Road footprint against the sale photograph favours the step at 10 over the two alternate setbacks. Weighted residuals are 3.5, 8.3 and 18.8 pixels respectively in the 656 px view. This is the first lower house left of the exposed brick gable of 10 above the green parasol. A two-light upper window and pale lower infill sit close to the dark downpipe between this and 12, on white boards.",
+  "change": "Fit the setback ridge and garden eaves and restore the flat wing. Carry the upper boards around to the garden, align the tall framed light to the party drain and model a dark shared pipe.",
+  "unknown": "Number inferred from the UPRN sequence anchored to 1, 7, 9, 16 and 29. Only the upper garden elevation is observed. Fence and sunshade screen the low return and right opening. Front finish, openings and lower glazing remain inferred.",
+  "face": "southwest garden",
+  "uprn_source": "https://www.doogal.co.uk/UPRN?postcode=SO19%202EW",
+  "sha256": "71241edd9ef8a2a481143fb93dd71a8b0690fa0ace1c9a8bd38ba8188d818f3a",
+  "rights": "Photography remains with its original contributor, guide to modelling only.",
+  "details": [
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/b8aa20bf-0be5-45c1-991c-8db1390996a3",
+    "image": "https://media.rightmove.co.uk/dir/property-photo/79b2bac75/59132634/79b2bac756d4dbc0506d19016780a461_max_656x437.jpg",
+    "sha256": "9f95c5d249c92ae05fd63fb182c4d5263f3938b113eb0ce223a17d011c5191db"
+   }
+  ],
+  "roof_fit": {
+   "ridge": 31.417,
+   "slope": 0.414,
+   "axis": 4.429,
+   "cut": 7.91,
+   "return_odn": 27.12,
+   "count": 89,
+   "median_abs_m": 0.018,
+   "method": "EA 2024 SU4410 last returns, ground +4.7 m and above, inset 0.30 m from party sides at depth 0.20 to 7.65 m. Robust soft-L1 symmetric slope, scale 0.065 m. Single-storey return median fitted separately."
+  }
+ },
+ "way/758320362": {
+  "title": "Swanage Close, plot 10 (inferred)",
+  "number": 10,
+  "hand": 1,
+  "edge": 1,
+  "uprn": "100060735302",
+  "scope": "direct",
+  "url": "https://www.rightmove.co.uk/house-prices/details/14589f3a-e21a-4d8e-bc8b-189c9306b511",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/11256b33b/22462701/11256b33be443ba89fdc83c32c28fe8d_max_296x197.jpg",
+  "anchor": 9,
+  "secondary": "https://www.openstreetmap.org/way/758320362",
+  "credit": "Rightmove archive for 9 Swanage Close. Reference only.",
+  "era": "Sale date varies. OSM footprints and mapped property identifiers, May 2025 aerial context. EA SU4410, 7 May 2024 last returns for roof fit.",
+  "eye": [
+   1138.182,
+   638.537,
+   26.945
+  ],
+  "target": [
+   1130.29,
+   630.385,
+   27.93
+  ],
+  "fov": 66,
+  "observed": "Second tall white window panel over full-height gridded glazing to right of end property. Door outside frame.",
+  "change": "Face the paved court along the 5.85 m edge. Model separate rear projection, right entrance, eaves and parking apron. Fit the measured ridge and rear wall depth and attach the garden lights to the wall rather than to the old roof overhang.",
+  "unknown": "House number inferred from sequence of UPRNs, plan and end house positions with 8 outside the five runs. Rear details and current finishes unknown.",
+  "face": "northeast",
+  "uprn_source": "https://www.doogal.co.uk/UPRN?postcode=SO19%202EW",
+  "roof_fit": {
+   "ridge": 31.997,
+   "slope": 0.411,
+   "axis": 4.569,
+   "cut": 7.906,
+   "return_odn": 27.488,
+   "count": 89,
+   "median_abs_m": 0.012,
+   "method": "EA 2024 SU4410 last returns, ground +4.7 m and above, inset 0.30 m from party sides at depth 0.20 to 7.65 m. Robust soft-L1 symmetric slope, scale 0.065 m. Single-storey return median fitted separately."
+  }
+ },
+ "way/758320363": {
+  "title": "9 Swanage Close",
+  "number": 9,
+  "hand": -1,
+  "edge": 5,
+  "uprn": "100060735301",
+  "scope": "direct",
+  "url": "https://www.rightmove.co.uk/house-prices/details/14589f3a-e21a-4d8e-bc8b-189c9306b511",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/11256b33b/22462701/11256b33be443ba89fdc83c32c28fe8d_max_296x197.jpg",
+  "anchor": 9,
+  "secondary": "https://www.openstreetmap.org/way/758320363",
+  "credit": "Rightmove archive for 9 Swanage Close. Reference only.",
+  "era": "Sale date varies. OSM footprints and mapped property identifiers, May 2025 aerial context. EA SU4410, 7 May 2024 last returns for roof fit.",
+  "eye": [
+   1140.63,
+   636.651,
+   26.971
+  ],
+  "target": [
+   1134.905,
+   626.83,
+   28.0
+  ],
+  "fov": 66,
+  "observed": "End beyond caravan, white horizontal siding above brown masonry, entrance on left, drop panel to right. Lower glazing partly hidden. White lower infill, two upper panes over a white spandrel.",
+  "change": "Face the paved court along the 5.80 m edge. Model separate rear projection, left entrance, eaves and parking apron. Fit the measured ridge and rear wall depth and attach the garden lights to the wall rather than to the old roof overhang. Separate the masonry floor line and the white infill on each level, add porch side sash.",
+  "unknown": "Approximate sale location within 1.0 m of the mapped property point. Rear details and later changes unknown.",
+  "face": "northeast",
+  "uprn_source": "https://www.doogal.co.uk/UPRN?postcode=SO19%202EW",
+  "roof_fit": {
+   "ridge": 32.001,
+   "slope": 0.412,
+   "axis": 4.686,
+   "cut": 7.91,
+   "return_odn": 27.521,
+   "count": 88,
+   "median_abs_m": 0.014,
+   "method": "EA 2024 SU4410 last returns, ground +4.7 m and above, inset 0.30 m from party sides at depth 0.20 to 7.65 m. Robust soft-L1 symmetric slope, scale 0.065 m. Single-storey return median fitted separately."
+  },
+  "details": [
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/14589f3a-e21a-4d8e-bc8b-189c9306b511",
+    "image": "https://media.rightmove.co.uk/dir/property-photo/11256b33b/22462701/11256b33be443ba89fdc83c32c28fe8d_max_656x437.jpg",
+    "sha256": "48fec668d6fae15eb3f2434d46aee4fb20d5f81352e1059d33277ea518e8e1c3"
+   }
+  ]
+ },
+ "way/758320364": {
+  "title": "16 Swanage Close",
+  "number": 16,
+  "hand": 1,
+  "edge": 1,
+  "uprn": "100060735308",
+  "scope": "direct",
+  "url": "https://www.rightmove.co.uk/house-prices/details/6cf3a5c1-e69e-4e56-8f07-dfce7f47f69a",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/47ac32e84/98909585/47ac32e84b9f47a60764cf615ae067f9_max_296x197.jpg",
+  "anchor": 16,
+  "secondary": "https://www.openstreetmap.org/way/758320364",
+  "credit": "Rightmove archive for 16 Swanage Close. Reference only.",
+  "era": "Sale date varies. OSM footprints and mapped property identifiers, May 2025 aerial context. EA SU4410, 7 May 2024 last returns for roof fit.",
+  "eye": [
+   1111.983,
+   661.338,
+   26.183
+  ],
+  "target": [
+   1104.035,
+   653.24,
+   27.15
+  ],
+  "fov": 66,
+  "observed": "Dark mottled brick below white boards. Orangey red door in broad white frame at right, low white infill below long left casement. The rear has a white-framed conservatory, glazed central doors, upper fanlights and cream spandrel below the side panes. The street-side tall upper light has a centre transom while the lower opening has an opaque white base.",
+  "change": "Face the paved court along the 5.59 m edge. Model separate rear projection, right entrance, eaves and parking apron. Fit the measured ridge and rear wall depth and attach the garden lights to the wall rather than to the old roof overhang. Model the short conservatory independently of the service return. Add a white slatted screen beside the orange door. Restore the lower panel and upper transom.",
+  "unknown": "Approximate sale location within 1.6 m of the mapped property point. Exact rear opening widths, later details and current planting unknown.",
+  "face": "northeast",
+  "uprn_source": "https://www.doogal.co.uk/UPRN?postcode=SO19%202EW",
+  "roof_fit": {
+   "ridge": 30.812,
+   "slope": 0.411,
+   "axis": 4.06,
+   "cut": 7.844,
+   "return_odn": 26.509,
+   "count": 87,
+   "median_abs_m": 0.01,
+   "method": "EA 2024 SU4410 last returns, ground +4.7 m and above, inset 0.30 m from party sides at depth 0.20 to 7.65 m. Robust soft-L1 symmetric slope, scale 0.065 m. Single-storey return median fitted separately."
+  },
+  "details": [
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/6cf3a5c1-e69e-4e56-8f07-dfce7f47f69a",
+    "image": "https://media.rightmove.co.uk/dir/property-photo/e195c8558/98909585/e195c85589f7c0dc0fc26577f4c828d3_max_656x437.jpg",
+    "sha256": "def41009e79c27347e6ed6496b0e8fa04d742c6fac6f32f71782f696887e4a8d"
+   },
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/6cf3a5c1-e69e-4e56-8f07-dfce7f47f69a",
+    "image": "https://media.rightmove.co.uk/dir/property-photo/1b4439822/98909585/1b443982295dd02af27a06f6fad3042c_max_656x437.jpg",
+    "sha256": "3a125269626b2a9bea4bdb765ef81f614a0ee580997340b5ee25f6c812c47510"
+   },
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/6cf3a5c1-e69e-4e56-8f07-dfce7f47f69a",
+    "image": "https://media.rightmove.co.uk/dir/property-photo/47ac32e84/98909585/47ac32e84b9f47a60764cf615ae067f9_max_656x437.jpg",
+    "sha256": "610f78188845b242c28a697cfb42c8dc302781877c557d3f7ff5cf6edf84cb56"
+   }
+  ]
+ },
+ "way/758320365": {
+  "title": "Swanage Close, plot 15 (inferred)",
+  "number": 15,
+  "hand": -1,
+  "edge": 5,
+  "uprn": "100060735307",
+  "scope": "direct",
+  "url": "https://www.rightmove.co.uk/house-prices/details/6cf3a5c1-e69e-4e56-8f07-dfce7f47f69a",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/47ac32e84/98909585/47ac32e84b9f47a60764cf615ae067f9_max_656x437.jpg",
+  "anchor": 16,
+  "secondary": "https://www.openstreetmap.org/way/758320365",
+  "credit": "Rightmove public archive, 16 Swanage Close. Reference only.",
+  "era": "Archive sale view, OSM, OS UPRN point within polygon, EA 7 May 2024 SU4410 last returns.",
+  "eye": [
+   1112.33,
+   660.539,
+   26.286
+  ],
+  "target": [
+   1108.197,
+   650.077,
+   27.07
+  ],
+  "fov": 66,
+  "observed": "Directly left of the orange door plot 16, on the same stepped row of three. Grey brown brick base, white upper weatherboards and white rain pipe at the party seam. Full-height divided upper glazing. Below the paired ground sash is a ribbed muted green panel, with a planted box beneath.",
+  "change": "Correct the pitch and low yard roof. Fit a deep white frame, full-width upper transom, paired lower light and ribbed green base. Add the party pipe and small paved planting strip.",
+  "unknown": "Number inferred from the UPRN sequence anchored to 1, 7, 9, 16 and 29. Doorway outside this photograph. Entrance design and garden elevation are estimated. Temporary sales board on the neighbouring plot omitted.",
+  "face": "northeast court",
+  "uprn_source": "https://www.doogal.co.uk/UPRN?postcode=SO19%202EW",
+  "sha256": "610f78188845b242c28a697cfb42c8dc302781877c557d3f7ff5cf6edf84cb56",
+  "rights": "Photography remains with its original contributor, guide to modelling only.",
+  "details": [],
+  "roof_fit": {
+   "ridge": 30.813,
+   "slope": 0.408,
+   "axis": 4.236,
+   "cut": 7.85,
+   "return_odn": 26.56,
+   "count": 93,
+   "median_abs_m": 0.027,
+   "method": "EA 2024 SU4410 last returns, ground +4.7 m and above, inset 0.30 m from party sides at depth 0.20 to 7.65 m. Robust soft-L1 symmetric slope, scale 0.065 m. Single-storey return median fitted separately."
+  }
+ },
+ "way/758320366": {
+  "title": "Swanage Close, plot 17 (inferred)",
+  "number": 17,
+  "hand": -1,
+  "edge": 4,
+  "uprn": "100060735309",
+  "scope": "direct",
+  "url": "https://www.rightmove.co.uk/house-prices/details/6cf3a5c1-e69e-4e56-8f07-dfce7f47f69a",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/47ac32e84/98909585/47ac32e84b9f47a60764cf615ae067f9_max_296x197.jpg",
+  "anchor": 16,
+  "secondary": "https://www.openstreetmap.org/way/758320366",
+  "credit": "Rightmove archive for 16 Swanage Close. Reference only.",
+  "era": "Sale date varies. OSM footprints and mapped property identifiers, May 2025 aerial context. EA SU4410, 7 May 2024 last returns for roof fit.",
+  "eye": [
+   1105.303,
+   666.556,
+   25.807
+  ],
+  "target": [
+   1099.51,
+   656.775,
+   27.07
+  ],
+  "fov": 66,
+  "observed": "Right neighbour below white boards, dark green door and glazed sidelight. Cropped edge by estate sign.",
+  "change": "Face the paved court along the 5.89 m edge. Model separate rear projection, left entrance, eaves and parking apron. Fit the measured ridge and rear wall depth and attach the garden lights to the wall rather than to the old roof overhang.",
+  "unknown": "House number inferred from sequence of UPRNs, plan and end house positions with 8 outside the five runs. Rear details and current finishes unknown.",
+  "face": "northeast",
+  "uprn_source": "https://www.doogal.co.uk/UPRN?postcode=SO19%202EW",
+  "roof_fit": {
+   "ridge": 30.797,
+   "slope": 0.41,
+   "axis": 3.973,
+   "cut": 7.87,
+   "return_odn": 26.514,
+   "count": 99,
+   "median_abs_m": 0.015,
+   "method": "EA 2024 SU4410 last returns, ground +4.7 m and above, inset 0.30 m from party sides at depth 0.20 to 7.65 m. Robust soft-L1 symmetric slope, scale 0.065 m. Single-storey return median fitted separately."
+  }
+ },
+ "way/758320367": {
+  "title": "7 Swanage Close",
+  "number": 7,
+  "hand": 1,
+  "edge": 1,
+  "uprn": "100060735300",
+  "scope": "direct",
+  "url": "https://www.rightmove.co.uk/house-prices/details/e04c2486-a586-4ef6-aea8-2963db6fac8c",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/7ff78e6d5/66889441/7ff78e6d54b21f725e941d6a09edad74_max_296x197.jpg",
+  "anchor": 7,
+  "secondary": "https://www.openstreetmap.org/way/758320367",
+  "credit": "Rightmove archive for 7 Swanage Close. Reference only.",
+  "era": "Sale date varies. OSM footprints and mapped property identifiers, May 2025 aerial context. EA SU4410, 7 May 2024 last returns for roof fit.",
+  "eye": [
+   1138.151,
+   653.393,
+   27.03
+  ],
+  "target": [
+   1147.845,
+   647.455,
+   28.28
+  ],
+  "fov": 66,
+  "observed": "Buff end beside tall hedge with projecting red phone-box porch, twin white casements and gravel parking strip. Buff brick garden wall with small high opening and white multi-pane patio doors under the upper pair.",
+  "change": "Face the paved court along the 5.85 m edge. Model separate rear projection, right entrance, eaves and parking apron. Fit the measured ridge and rear wall depth and attach the garden lights to the wall rather than to the old roof overhang. Add the small high light and divided garden doors. Keep the low wing on the mapped extent.",
+  "unknown": "Approximate sale location within 1.8 m of the mapped property point. Exact rear opening widths, later details and current planting unknown.",
+  "face": "northwest",
+  "uprn_source": "https://www.doogal.co.uk/UPRN?postcode=SO19%202EW",
+  "roof_fit": {
+   "ridge": 32.235,
+   "slope": 0.412,
+   "axis": 4.053,
+   "cut": 7.911,
+   "return_odn": 27.74,
+   "count": 89,
+   "median_abs_m": 0.009,
+   "method": "EA 2024 SU4410 last returns, ground +4.7 m and above, inset 0.30 m from party sides at depth 0.20 to 7.65 m. Robust soft-L1 symmetric slope, scale 0.065 m. Single-storey return inferred at 27.74 m from limited returns in the east half of the narrow roof, low confidence."
+  },
+  "details": [
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/e04c2486-a586-4ef6-aea8-2963db6fac8c",
+    "image": "https://media.rightmove.co.uk/dir/property-photo/1eae92f9e/66889441/1eae92f9e226fb32e17c7ce94b2ca7bb_max_656x437.jpg",
+    "sha256": "2fc308e1f670c3ca0b2ead5da2f02c1d7c59f1cdda4d8d0f922b6775e7de4749"
+   }
+  ]
+ },
+ "way/758320368": {
+  "title": "Swanage Close, plot 6 (inferred)",
+  "number": 6,
+  "hand": -1,
+  "edge": 4,
+  "uprn": "100060735299",
+  "scope": "direct",
+  "url": "https://www.rightmove.co.uk/house-prices/details/e04c2486-a586-4ef6-aea8-2963db6fac8c",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/1eae92f9e/66889441/1eae92f9e226fb32e17c7ce94b2ca7bb_max_656x437.jpg",
+  "anchor": 7,
+  "secondary": "https://www.openstreetmap.org/way/758320368",
+  "credit": "Rightmove public archive, 7 Swanage Close. Reference only.",
+  "era": "Archive sale view, OSM, OS UPRN point within polygon, EA 7 May 2024 SU4410 last returns.",
+  "eye": [
+   1163.466,
+   637.453,
+   27.376
+  ],
+  "target": [
+   1157.466,
+   646.923,
+   28.53
+  ],
+  "fov": 67,
+  "observed": "Immediate right of the rear of 7, the second from the end has buff brick, a shared white pipe and a paired upper frame under a deep white fascia. A much smaller high window sits to the right above a low wing, beside a mast. The pale garden divider runs out from the party seam.",
+  "change": "Face the garden and align the window pair and small high light to the rear brick plane. Restore the low flat wing, trim and downpipe, mast base and edge boards.",
+  "unknown": "Number inferred from the UPRN sequence anchored to 1, 7, 9, 16 and 29. Rear ground floor screened by fencing, patio furniture and shed. Door and court-side glazing inferred, fence extent and antenna detail unresolved.",
+  "face": "southeast garden",
+  "uprn_source": "https://www.doogal.co.uk/UPRN?postcode=SO19%202EW",
+  "sha256": "2fc308e1f670c3ca0b2ead5da2f02c1d7c59f1cdda4d8d0f922b6775e7de4749",
+  "rights": "Photography remains with its original contributor, guide to modelling only.",
+  "details": [
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/e04c2486-a586-4ef6-aea8-2963db6fac8c",
+    "image": "https://media.rightmove.co.uk/dir/property-photo/7ff78e6d5/66889441/7ff78e6d54b21f725e941d6a09edad74_max_656x437.jpg",
+    "sha256": "0e1f55b773de84ff3cd9524716a91401b3333d759c00d726a95b01e5b0d86354"
+   }
+  ],
+  "roof_fit": {
+   "ridge": 32.237,
+   "slope": 0.41,
+   "axis": 4.126,
+   "cut": 7.94,
+   "return_odn": 27.73,
+   "count": 92,
+   "median_abs_m": 0.011,
+   "method": "EA 2024 SU4410 last returns, ground +4.7 m and above, inset 0.30 m from party sides at depth 0.20 to 7.65 m. Robust soft-L1 symmetric slope, scale 0.065 m. Single-storey return median fitted separately."
+  }
+ },
+ "way/758320369": {
+  "title": "Swanage Close, plot 5 (inferred)",
+  "number": 5,
+  "hand": 1,
+  "edge": 1,
+  "uprn": "100060735298",
+  "scope": "plan",
+  "url": "https://www.rightmove.co.uk/house-prices/details/e04c2486-a586-4ef6-aea8-2963db6fac8c",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/7ff78e6d5/66889441/7ff78e6d54b21f725e941d6a09edad74_max_296x197.jpg",
+  "anchor": 7,
+  "secondary": "https://www.openstreetmap.org/way/758320369",
+  "credit": "Rightmove archive for 7 Swanage Close. Reference only.",
+  "era": "Sale date varies. OSM footprints and mapped property identifiers, May 2025 aerial context. EA SU4410, 7 May 2024 last returns for roof fit.",
+  "eye": [
+   1144.154,
+   663.544,
+   27.083
+  ],
+  "target": [
+   1153.835,
+   657.585,
+   28.35
+  ],
+  "fov": 66,
+  "observed": "Position and rear wing measured in plan. Elevation inherited from this run, no individual view.",
+  "change": "Face the paved court along the 5.83 m edge. Model separate rear projection, right entrance, eaves and parking apron. Fit the measured ridge and rear wall depth and attach the garden lights to the wall rather than to the old roof overhang.",
+  "unknown": "House number inferred from sequence of UPRNs, plan and end house positions with 8 outside the five runs. Rear details and current finishes unknown.",
+  "face": "northwest",
+  "uprn_source": "https://www.doogal.co.uk/UPRN?postcode=SO19%202EW",
+  "roof_fit": {
+   "ridge": 32.242,
+   "slope": 0.411,
+   "axis": 4.215,
+   "cut": 7.907,
+   "return_odn": 27.725,
+   "count": 95,
+   "median_abs_m": 0.008,
+   "method": "EA 2024 SU4410 last returns, ground +4.7 m and above, inset 0.30 m from party sides at depth 0.20 to 7.65 m. Robust soft-L1 symmetric slope, scale 0.065 m. Single-storey return median fitted separately."
+  }
+ },
+ "way/758320370": {
+  "title": "Swanage Close, plot 4 (inferred)",
+  "number": 4,
+  "hand": -1,
+  "edge": 5,
+  "uprn": "100060735297",
+  "scope": "plan",
+  "url": "https://www.rightmove.co.uk/house-prices/details/705a38c4-189d-4975-85d3-6a944e69de45",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/df398f46f/86885905/df398f46f5c530e722314aa8e24223db_max_296x197.jpg",
+  "anchor": 1,
+  "secondary": "https://www.openstreetmap.org/way/758320370",
+  "credit": "Rightmove archive for 1 Swanage Close. Reference only.",
+  "era": "Sale date varies. OSM footprints and mapped property identifiers, May 2025 aerial context. EA SU4410, 7 May 2024 last returns for roof fit.",
+  "eye": [
+   1149.324,
+   670.055,
+   27.17
+  ],
+  "target": [
+   1157.435,
+   662.12,
+   28.36
+  ],
+  "fov": 66,
+  "observed": "Position and rear wing measured in plan. Elevation inherited from this run, no individual view.",
+  "change": "Face the paved court along the 5.75 m edge. Model separate rear projection, left entrance, eaves and parking apron. Fit the measured ridge and rear wall depth and attach the garden lights to the wall rather than to the old roof overhang.",
+  "unknown": "House number inferred from sequence of UPRNs, plan and end house positions with 8 outside the five runs. Rear details and current finishes unknown.",
+  "face": "northwest",
+  "uprn_source": "https://www.doogal.co.uk/UPRN?postcode=SO19%202EW",
+  "roof_fit": {
+   "ridge": 32.255,
+   "slope": 0.413,
+   "axis": 4.248,
+   "cut": 7.897,
+   "return_odn": 27.763,
+   "count": 95,
+   "median_abs_m": 0.011,
+   "method": "EA 2024 SU4410 last returns, ground +4.7 m and above, inset 0.30 m from party sides at depth 0.20 to 7.65 m. Robust soft-L1 symmetric slope, scale 0.065 m. Single-storey return median fitted separately."
+  }
+ },
+ "way/758320371": {
+  "title": "Swanage Close, plot 3 (inferred)",
+  "number": 3,
+  "hand": 1,
+  "edge": 1,
+  "uprn": "100060735296",
+  "scope": "plan",
+  "url": "https://www.rightmove.co.uk/house-prices/details/705a38c4-189d-4975-85d3-6a944e69de45",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/df398f46f/86885905/df398f46f5c530e722314aa8e24223db_max_296x197.jpg",
+  "anchor": 1,
+  "secondary": "https://www.openstreetmap.org/way/758320371",
+  "credit": "Rightmove archive for 1 Swanage Close. Reference only.",
+  "era": "Sale date varies. OSM footprints and mapped property identifiers, May 2025 aerial context. EA SU4410, 7 May 2024 last returns for roof fit.",
+  "eye": [
+   1150.491,
+   673.301,
+   27.141
+  ],
+  "target": [
+   1160.17,
+   667.34,
+   28.37
+  ],
+  "fov": 66,
+  "observed": "Position and rear wing measured in plan. Elevation inherited from this run, only an edge in a neighbouring view. The extreme right edge suggests a white upper panel and buff surrounds. The individual door and most of the frame remain outside the evidence.",
+  "change": "Face the paved court along the 5.85 m edge. Model separate rear projection, right entrance, eaves and parking apron. Fit the measured ridge and rear wall depth and attach the garden lights to the wall rather than to the old roof overhang. Align the upper white panel and lower frame with the fragment. Stay plan only.",
+  "unknown": "House number inferred from sequence of UPRNs, plan and end house positions with 8 outside the five runs. Rear details and current finishes unknown.",
+  "face": "northwest",
+  "uprn_source": "https://www.doogal.co.uk/UPRN?postcode=SO19%202EW",
+  "roof_fit": {
+   "ridge": 32.245,
+   "slope": 0.412,
+   "axis": 3.888,
+   "cut": 7.906,
+   "return_odn": 27.74,
+   "count": 95,
+   "median_abs_m": 0.008,
+   "method": "EA 2024 SU4410 last returns, ground +4.7 m and above, inset 0.30 m from party sides at depth 0.20 to 7.65 m. Robust soft-L1 symmetric slope, scale 0.065 m. Single-storey return inferred at 27.74 m from limited returns in the east half of the narrow roof, low confidence."
+  },
+  "details": [
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/705a38c4-189d-4975-85d3-6a944e69de45",
+    "image": "https://media.rightmove.co.uk/dir/property-photo/df398f46f/86885905/df398f46f5c530e722314aa8e24223db_max_656x437.jpg",
+    "sha256": "1a2725faf51524c49ad4c5b75ebccef574deb783eefade148d245913ba7e262a"
+   }
+  ]
+ },
+ "way/758320372": {
+  "title": "Swanage Close, plot 2 (inferred)",
+  "number": 2,
+  "hand": -1,
+  "edge": 5,
+  "uprn": "100060735295",
+  "scope": "direct",
+  "url": "https://www.rightmove.co.uk/house-prices/details/705a38c4-189d-4975-85d3-6a944e69de45",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/df398f46f/86885905/df398f46f5c530e722314aa8e24223db_max_296x197.jpg",
+  "anchor": 1,
+  "secondary": "https://www.openstreetmap.org/way/758320372",
+  "credit": "Rightmove archive for 1 Swanage Close. Reference only.",
+  "era": "Sale date varies. OSM footprints and mapped property identifiers, May 2025 aerial context. EA SU4410, 7 May 2024 last returns for roof fit.",
+  "eye": [
+   1155.661,
+   679.822,
+   27.101
+  ],
+  "target": [
+   1163.785,
+   671.9,
+   28.37
+  ],
+  "fov": 66,
+  "observed": "Adjoining half by low brick wall, tall pale window panel to right and shallow white porch on left. White infill below paired upper window and a red panel below a smaller porch light.",
+  "change": "Face the paved court along the 5.79 m edge. Model separate rear projection, left entrance, eaves and parking apron. Fit the measured ridge and rear wall depth and attach the garden lights to the wall rather than to the old roof overhang. Place a white frame and low red infill at the shared approach.",
+  "unknown": "House number inferred from sequence of UPRNs, plan and end house positions with 8 outside the five runs. Rear details and current finishes unknown.",
+  "face": "northwest",
+  "uprn_source": "https://www.doogal.co.uk/UPRN?postcode=SO19%202EW",
+  "roof_fit": {
+   "ridge": 32.246,
+   "slope": 0.41,
+   "axis": 3.934,
+   "cut": 7.896,
+   "return_odn": 27.753,
+   "count": 94,
+   "median_abs_m": 0.01,
+   "method": "EA 2024 SU4410 last returns, ground +4.7 m and above, inset 0.30 m from party sides at depth 0.20 to 7.65 m. Robust soft-L1 symmetric slope, scale 0.065 m. Single-storey return median fitted separately."
+  },
+  "details": [
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/705a38c4-189d-4975-85d3-6a944e69de45",
+    "image": "https://media.rightmove.co.uk/dir/property-photo/df398f46f/86885905/df398f46f5c530e722314aa8e24223db_max_656x437.jpg",
+    "sha256": "1a2725faf51524c49ad4c5b75ebccef574deb783eefade148d245913ba7e262a"
+   }
+  ]
+ },
+ "way/758320373": {
+  "title": "1 Swanage Close",
+  "number": 1,
+  "hand": 1,
+  "edge": 1,
+  "uprn": "100060735294",
+  "scope": "direct",
+  "url": "https://www.rightmove.co.uk/house-prices/details/705a38c4-189d-4975-85d3-6a944e69de45",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/df398f46f/86885905/df398f46f5c530e722314aa8e24223db_max_296x197.jpg",
+  "anchor": 1,
+  "secondary": "https://www.openstreetmap.org/way/758320373",
+  "credit": "Rightmove archive for 1 Swanage Close. Reference only.",
+  "era": "Sale date varies. OSM footprints and mapped property identifiers, May 2025 aerial context. EA SU4410, 7 May 2024 last returns for roof fit.",
+  "eye": [
+   1157.792,
+   682.49,
+   27.072
+  ],
+  "target": [
+   1167.425,
+   676.455,
+   28.37
+  ],
+  "fov": 66,
+  "observed": "Golden brick end wall against side gate, broad left two-storey white windows with white spandrel. Paired white entry on right. Red block forecourt. The kitchen image confirms a sloping ceiling, rooflight and white side frame on the long service wing. A shallow metal rail crosses the upper paired light and a white sidelight accompanies the door.",
+  "change": "Face the paved court along the 5.87 m edge. Model separate rear projection, right entrance, eaves and parking apron. Fit the measured ridge and rear wall depth and attach the garden lights to the wall rather than to the old roof overhang. A sloping roof and inset rooflight follow the measured wing. Replace the lower spandrel with buff brick, a Juliet rail and two-tone entry returns.",
+  "unknown": "Approximate sale location within 1.6 m of the mapped property point. Exact rear opening widths, later details and current planting unknown.",
+  "face": "northwest",
+  "uprn_source": "https://www.doogal.co.uk/UPRN?postcode=SO19%202EW",
+  "roof_fit": {
+   "ridge": 32.249,
+   "slope": 0.411,
+   "axis": 3.951,
+   "cut": 7.971,
+   "return_odn": 28.924,
+   "count": 90,
+   "median_abs_m": 0.011,
+   "method": "EA 2024 SU4410 last returns, ground +4.7 m and above, inset 0.30 m from party sides at depth 0.20 to 7.65 m. Robust soft-L1 symmetric slope, scale 0.065 m. Single-storey return leans down from 28.92 m to 27.9 m based on the sampled cross-section."
+  },
+  "details": [
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/705a38c4-189d-4975-85d3-6a944e69de45",
+    "image": "https://media.rightmove.co.uk/dir/property-photo/a9d8e415b/86885905/a9d8e415bad07a3dc086b511947dac00_max_476x317.jpg",
+    "sha256": "5af6b11c286cb3ee891adbcecc8e48fee38f1504178b8c4bfb478589b71a185e"
+   },
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/705a38c4-189d-4975-85d3-6a944e69de45",
+    "image": "https://media.rightmove.co.uk/dir/property-photo/df398f46f/86885905/df398f46f5c530e722314aa8e24223db_max_656x437.jpg",
+    "sha256": "1a2725faf51524c49ad4c5b75ebccef574deb783eefade148d245913ba7e262a"
+   }
+  ]
+ },
+ "way/758320375": {
+  "title": "Swanage Close, plot 31 (inferred)",
+  "number": 31,
+  "hand": -1,
+  "edge": 4,
+  "uprn": "100060735323",
+  "scope": "direct",
+  "url": "https://www.rightmove.co.uk/house-prices/details/79df58eb-bf87-41ae-8aae-66b0e51f304b",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/9d9f9862c/48836745/9d9f9862c367a93cc2ae8e90f39dd41c_max_656x437.jpg",
+  "anchor": 29,
+  "secondary": "https://www.openstreetmap.org/way/758320375",
+  "credit": "Rightmove public archive, 29 Swanage Close. Reference only.",
+  "era": "Archive sale view, OSM, OS UPRN point within polygon, EA 7 May 2024 SU4410 last returns.",
+  "eye": [
+   1129.564,
+   674.378,
+   26.702
+  ],
+  "target": [
+   1134.088,
+   683.079,
+   28.07
+  ],
+  "fov": 76,
+  "observed": "From the back of 29 the long brick wing is left and the blank high gable closes the garden across the path, in front of camera and left of the green fence corner. The measured end of 31 spans local depths 0 to 7.9 m across this view. Two fine service lines, light buff brick, rake trim and a stepped green timber boundary. A closer view confirms the two thin cable runs over green timber boards.",
+  "change": "Correct the measured roof profile and low wing and retain the blind gable. Add cable runs, edge trim and dark green timber boards at the wall line. Preserve the path between properties. Keep the visible wall-side course of timber on this side of the access strip.",
+  "unknown": "Number inferred from the UPRN sequence anchored to 1, 7, 9, 16 and 29. Only the side elevation is seen. Green timber returns, gate position, both main elevations and upper wall attachments uncertain. Avoid extending boundary pieces across the unmeasured access lane.",
+  "face": "southwest gable from the garden of 29",
+  "uprn_source": "https://www.doogal.co.uk/UPRN?postcode=SO19%202EW",
+  "sha256": "5dc65966d59ef81fdf873c257453448d6679b3d83f29a272becd215717fbccda",
+  "rights": "Photography remains with its original contributor, guide to modelling only.",
+  "details": [
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/79df58eb-bf87-41ae-8aae-66b0e51f304b",
+    "image": "https://media.rightmove.co.uk/dir/property-photo/a4d4c405c/48836745/a4d4c405cfcdeec1e0e76bb14c22cf13_max_656x437.jpg",
+    "sha256": "607e916ea6bf138043fffe467462113bae70342eb180ebe6d0c58e4fdd30b3d0"
+   },
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/79df58eb-bf87-41ae-8aae-66b0e51f304b",
+    "image": "https://media.rightmove.co.uk/dir/property-photo/257f24055/48836745/257f240551d4b484d4aca25171d1e921_max_476x317.jpg",
+    "sha256": "70f26436d9236918c5fcad1b7712115d4db325cb2470f534e139f432d216955d"
+   }
+  ],
+  "roof_fit": {
+   "ridge": 31.947,
+   "slope": 0.413,
+   "axis": 3.879,
+   "cut": 7.9,
+   "return_odn": 27.43,
+   "count": 92,
+   "median_abs_m": 0.008,
+   "method": "EA 2024 SU4410 last returns, ground +4.7 m and above, inset 0.30 m from party sides at depth 0.20 to 7.65 m. Robust soft-L1 symmetric slope, scale 0.065 m. Single-storey return median fitted separately."
+  }
+ },
+ "way/758320376": {
+  "title": "Swanage Close, plot 32 (inferred)",
+  "number": 32,
+  "hand": 1,
+  "edge": 1,
+  "uprn": "100060735324",
+  "scope": "plan",
+  "url": "https://www.rightmove.co.uk/house-prices/details/79df58eb-bf87-41ae-8aae-66b0e51f304b",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/a4d4c405c/48836745/a4d4c405cfcdeec1e0e76bb14c22cf13_max_296x197.jpg",
+  "anchor": 29,
+  "secondary": "https://www.openstreetmap.org/way/758320376",
+  "credit": "Rightmove archive for 29 Swanage Close. Reference only.",
+  "era": "Sale date varies. OSM footprints and mapped property identifiers, May 2025 aerial context. EA SU4410, 7 May 2024 last returns for roof fit.",
+  "eye": [
+   1150.646,
+   679.484,
+   27.117
+  ],
+  "target": [
+   1142.595,
+   687.48,
+   28.01
+  ],
+  "fov": 66,
+  "observed": "Position and rear wing measured in plan. Elevation inherited from this run, no individual view.",
+  "change": "Face the paved court along the 5.76 m edge. Model separate rear projection, right entrance, eaves and parking apron. Fit the measured ridge and rear wall depth and attach the garden lights to the wall rather than to the old roof overhang.",
+  "unknown": "House number inferred from sequence of UPRNs, plan and end house positions with 8 outside the five runs. Rear details and current finishes unknown.",
+  "face": "southeast",
+  "uprn_source": "https://www.doogal.co.uk/UPRN?postcode=SO19%202EW",
+  "roof_fit": {
+   "ridge": 31.95,
+   "slope": 0.414,
+   "axis": 3.849,
+   "cut": 7.899,
+   "return_odn": 27.443,
+   "count": 88,
+   "median_abs_m": 0.009,
+   "method": "EA 2024 SU4410 last returns, ground +4.7 m and above, inset 0.30 m from party sides at depth 0.20 to 7.65 m. Robust soft-L1 symmetric slope, scale 0.065 m. Single-storey return median fitted separately."
+  }
+ },
+ "way/758320377": {
+  "title": "33 Swanage Close",
+  "number": 33,
+  "hand": -1,
+  "edge": 4,
+  "uprn": "100060735325",
+  "scope": "plan",
+  "url": "https://www.rightmove.co.uk/house-prices/details/a96e3406-04f2-45b2-8e7a-79e2968dd5e7",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/371ff264c/154798328/371ff264c32e6c86d99f4534d8422b1f_max_296x197.jpeg",
+  "anchor": 35,
+  "secondary": "https://www.openstreetmap.org/way/758320377",
+  "credit": "Rightmove archive for 35 Swanage Close. Reference only.",
+  "era": "Sale date varies. OSM footprints and mapped property identifiers, May 2025 aerial context. EA SU4410, 7 May 2024 last returns for roof fit.",
+  "eye": [
+   1155.948,
+   686.204,
+   27.051
+  ],
+  "target": [
+   1146.19,
+   692.035,
+   28.02
+  ],
+  "fov": 66,
+  "observed": "Position and rear wing measured in plan. Elevation inherited from this run, no individual view.",
+  "change": "Face the paved court along the 5.85 m edge. Model separate rear projection, left entrance, eaves and parking apron. Fit the measured ridge and rear wall depth and attach the garden lights to the wall rather than to the old roof overhang.",
+  "unknown": "Approximate sale location within 1.8 m of the mapped property point. Rear details and later changes unknown.",
+  "face": "southeast",
+  "uprn_source": "https://www.doogal.co.uk/UPRN?postcode=SO19%202EW",
+  "roof_fit": {
+   "ridge": 31.947,
+   "slope": 0.415,
+   "axis": 3.809,
+   "cut": 7.913,
+   "return_odn": 27.434,
+   "count": 87,
+   "median_abs_m": 0.01,
+   "method": "EA 2024 SU4410 last returns, ground +4.7 m and above, inset 0.30 m from party sides at depth 0.20 to 7.65 m. Robust soft-L1 symmetric slope, scale 0.065 m. Single-storey return median fitted separately."
+  }
+ },
+ "way/758320378": {
+  "title": "Swanage Close, plot 34 (inferred)",
+  "number": 34,
+  "hand": 1,
+  "edge": 1,
+  "uprn": "100060735326",
+  "scope": "direct",
+  "url": "https://www.rightmove.co.uk/house-prices/details/a96e3406-04f2-45b2-8e7a-79e2968dd5e7",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/371ff264c/154798328/371ff264c32e6c86d99f4534d8422b1f_max_296x197.jpeg",
+  "anchor": 35,
+  "secondary": "https://www.openstreetmap.org/way/758320378",
+  "credit": "Rightmove archive for 35 Swanage Close. Reference only.",
+  "era": "Sale date varies. OSM footprints and mapped property identifiers, May 2025 aerial context. EA SU4410, 7 May 2024 last returns for roof fit.",
+  "eye": [
+   1157.812,
+   688.55,
+   26.985
+  ],
+  "target": [
+   1149.805,
+   696.59,
+   28.01
+  ],
+  "fov": 66,
+  "observed": "White boards between brick piers ending beside the red upper storey. Dark green right-hand entrance and paved drive.",
+  "change": "Face the paved court along the 5.78 m edge. Model separate rear projection, right entrance, eaves and parking apron. Fit the measured ridge and rear wall depth and attach the garden lights to the wall rather than to the old roof overhang.",
+  "unknown": "House number inferred from sequence of UPRNs, plan and end house positions with 8 outside the five runs. Rear details and current finishes unknown.",
+  "face": "southeast",
+  "uprn_source": "https://www.doogal.co.uk/UPRN?postcode=SO19%202EW",
+  "roof_fit": {
+   "ridge": 31.942,
+   "slope": 0.411,
+   "axis": 3.785,
+   "cut": 7.907,
+   "return_odn": 27.424,
+   "count": 87,
+   "median_abs_m": 0.007,
+   "method": "EA 2024 SU4410 last returns, ground +4.7 m and above, inset 0.30 m from party sides at depth 0.20 to 7.65 m. Robust soft-L1 symmetric slope, scale 0.065 m. Single-storey return median fitted separately."
+  }
+ },
+ "way/758320379": {
+  "title": "35 Swanage Close",
+  "number": 35,
+  "hand": -1,
+  "edge": 1,
+  "uprn": "100060735327",
+  "scope": "direct",
+  "url": "https://www.rightmove.co.uk/house-prices/details/a96e3406-04f2-45b2-8e7a-79e2968dd5e7",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/371ff264c/154798328/371ff264c32e6c86d99f4534d8422b1f_max_296x197.jpeg",
+  "anchor": 35,
+  "secondary": "https://www.openstreetmap.org/way/758320379",
+  "credit": "Rightmove archive for 35 Swanage Close. Reference only.",
+  "era": "Sale date varies. OSM footprints and mapped property identifiers, May 2025 aerial context. EA SU4410, 7 May 2024 last returns for roof fit.",
+  "eye": [
+   1165.08,
+   694.107,
+   26.815
+  ],
+  "target": [
+   1155.305,
+   699.91,
+   27.89
+  ],
+  "fov": 66,
+  "observed": "Red upper boarding and cream base, tiled lean-to front, left entrance, dropped kerb and grass verge against the public path. White-framed double doors above a low brick-faced step in the cream rear room. The red upper storey sets back from the lower front roof, with two white casements.",
+  "change": "Face the paved court along the 6.28 m edge. Model separate rear projection, left entrance, eaves and parking apron. Extend the single storey room beside the entrance. Fit the measured ridge and rear wall depth and attach the garden lights to the wall rather than to the old roof overhang. Anchor the rear doors to the low return, step back the upper wall and model the projecting tiled front canopy over the smaller room and parking strip.",
+  "unknown": "Approximate sale location within 1.7 m of the mapped property point. Exact rear opening widths, later details and current planting unknown.",
+  "face": "southeast",
+  "uprn_source": "https://www.doogal.co.uk/UPRN?postcode=SO19%202EW",
+  "roof_fit": {
+   "ridge": 31.928,
+   "slope": 0.41,
+   "axis": 6.012,
+   "cut": 10.082,
+   "return_odn": 27.91,
+   "count": 95,
+   "median_abs_m": 0.015,
+   "method": "EA 2024 SU4410 last returns, ground +4.7 m and above, inset 0.30 m from party sides at depth 2.0 to 9.85 m. Robust soft-L1 symmetric slope, scale 0.065 m. Single-storey return at 27.91 m from the separate terrace behind the main ridge."
+  },
+  "details": [
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/a96e3406-04f2-45b2-8e7a-79e2968dd5e7",
+    "image": "https://media.rightmove.co.uk/dir/property-photo/d6abc0a11/154798328/d6abc0a11351354bbd0058c553f5ee52_max_476x317.jpeg",
+    "sha256": "ac0cb3604ef9ca30f9ce3b62444f1b4467943894bb20b91f04925d90b061f483"
+   },
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/a96e3406-04f2-45b2-8e7a-79e2968dd5e7",
+    "image": "https://media.rightmove.co.uk/dir/property-photo/371ff264c/154798328/371ff264c32e6c86d99f4534d8422b1f_max_476x317.jpeg",
+    "sha256": "e5f39cc0ebfdc7a4b24c37e487def4086bd65c696ff6467b1de70ca51d57df31"
+   }
+  ]
+ },
+ "way/758320380": {
+  "title": "Swanage Close, plot 27 (inferred)",
+  "number": 27,
+  "hand": -1,
+  "edge": 4,
+  "uprn": "100060735319",
+  "scope": "plan",
+  "url": "https://www.rightmove.co.uk/house-prices/details/79df58eb-bf87-41ae-8aae-66b0e51f304b",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/a4d4c405c/48836745/a4d4c405cfcdeec1e0e76bb14c22cf13_max_296x197.jpg",
+  "anchor": 29,
+  "secondary": "https://www.openstreetmap.org/way/758320380",
+  "credit": "Rightmove archive for 29 Swanage Close. Reference only.",
+  "era": "Sale date varies. OSM footprints and mapped property identifiers, May 2025 aerial context. EA SU4410, 7 May 2024 last returns for roof fit.",
+  "eye": [
+   1108.279,
+   665.479,
+   25.941
+  ],
+  "target": [
+   1114.18,
+   675.195,
+   27.53
+  ],
+  "fov": 66,
+  "observed": "Position and rear wing measured in plan. Elevation inherited from this run, no individual view.",
+  "change": "Face the paved court along the 5.84 m edge. Model separate rear projection, left entrance, eaves and parking apron. Fit the measured ridge and rear wall depth and attach the garden lights to the wall rather than to the old roof overhang.",
+  "unknown": "House number inferred from sequence of UPRNs, plan and end house positions with 8 outside the five runs. Rear details and current finishes unknown.",
+  "face": "southwest",
+  "uprn_source": "https://www.doogal.co.uk/UPRN?postcode=SO19%202EW",
+  "roof_fit": {
+   "ridge": 31.644,
+   "slope": 0.415,
+   "axis": 3.606,
+   "cut": 7.906,
+   "return_odn": 27.154,
+   "count": 97,
+   "median_abs_m": 0.007,
+   "method": "EA 2024 SU4410 last returns, ground +4.7 m and above, inset 0.30 m from party sides at depth 0.20 to 7.65 m. Robust soft-L1 symmetric slope, scale 0.065 m. Single-storey return median fitted separately."
+  }
+ },
+ "way/758320381": {
+  "title": "Swanage Close, plot 28 (inferred)",
+  "number": 28,
+  "hand": 1,
+  "edge": 1,
+  "uprn": "100060735320",
+  "scope": "direct",
+  "url": "https://www.rightmove.co.uk/house-prices/details/79df58eb-bf87-41ae-8aae-66b0e51f304b",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/a4d4c405c/48836745/a4d4c405cfcdeec1e0e76bb14c22cf13_max_296x197.jpg",
+  "anchor": 29,
+  "secondary": "https://www.openstreetmap.org/way/758320381",
+  "credit": "Rightmove archive for 29 Swanage Close. Reference only.",
+  "era": "Sale date varies. OSM footprints and mapped property identifiers, May 2025 aerial context. EA SU4410, 7 May 2024 last returns for roof fit.",
+  "eye": [
+   1110.688,
+   663.555,
+   26.07
+  ],
+  "target": [
+   1118.715,
+   671.575,
+   27.72
+  ],
+  "fov": 66,
+  "observed": "Blue-grey siding, vertical upper drop panel, tan lower portion and white door to right against clipped hedge.",
+  "change": "Face the paved court along the 5.76 m edge. Model separate rear projection, right entrance, eaves and parking apron. Fit the measured ridge and rear wall depth and attach the garden lights to the wall rather than to the old roof overhang.",
+  "unknown": "House number inferred from sequence of UPRNs, plan and end house positions with 8 outside the five runs. Rear details and current finishes unknown.",
+  "face": "southwest",
+  "uprn_source": "https://www.doogal.co.uk/UPRN?postcode=SO19%202EW",
+  "roof_fit": {
+   "ridge": 31.638,
+   "slope": 0.413,
+   "axis": 3.589,
+   "cut": 7.898,
+   "return_odn": 27.132,
+   "count": 93,
+   "median_abs_m": 0.009,
+   "method": "EA 2024 SU4410 last returns, ground +4.7 m and above, inset 0.30 m from party sides at depth 0.20 to 7.65 m. Robust soft-L1 symmetric slope, scale 0.065 m. Single-storey return median fitted separately."
+  }
+ },
+ "way/758320382": {
+  "title": "29 Swanage Close",
+  "number": 29,
+  "hand": -1,
+  "edge": 4,
+  "uprn": "100060735321",
+  "scope": "direct",
+  "url": "https://www.rightmove.co.uk/house-prices/details/79df58eb-bf87-41ae-8aae-66b0e51f304b",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/a4d4c405c/48836745/a4d4c405cfcdeec1e0e76bb14c22cf13_max_296x197.jpg",
+  "anchor": 29,
+  "secondary": "https://www.openstreetmap.org/way/758320382",
+  "credit": "Rightmove archive for 29 Swanage Close. Reference only.",
+  "era": "Sale date varies. OSM footprints and mapped property identifiers, May 2025 aerial context. EA SU4410, 7 May 2024 last returns for roof fit.",
+  "eye": [
+   1117.335,
+   658.228,
+   26.415
+  ],
+  "target": [
+   1123.275,
+   667.92,
+   27.68
+  ],
+  "fov": 66,
+  "observed": "White clapboard over buff ground floor, two short upper windows above white left-hand porch and square right-hand casement. The white court entrance has a pair of tall closed panels and a higher glazed opening. A tan brick return projects beside the rear garden towards the green gate. The low white edge adjoining the lawn of 30 ends after the short gravel strip. A green timber boundary runs along the gable of 31.",
+  "change": "Face the paved court along the 5.93 m edge. Model separate rear projection, left entrance, eaves and parking apron. Fit the measured ridge and rear wall depth and attach the garden lights to the wall rather than to the old roof overhang. Restore white entry panels, brick wing and light-coloured fascia. Replace a long brick divider with the photographed short edge on 30.",
+  "unknown": "Approximate sale location within 1.3 m of the mapped property point. Exact rear opening widths, later details and current planting unknown.",
+  "face": "southwest",
+  "uprn_source": "https://www.doogal.co.uk/UPRN?postcode=SO19%202EW",
+  "roof_fit": {
+   "ridge": 31.643,
+   "slope": 0.416,
+   "axis": 3.587,
+   "cut": 7.892,
+   "return_odn": 27.132,
+   "count": 96,
+   "median_abs_m": 0.006,
+   "method": "EA 2024 SU4410 last returns, ground +4.7 m and above, inset 0.30 m from party sides at depth 0.20 to 7.65 m. Robust soft-L1 symmetric slope, scale 0.065 m. Single-storey return median fitted separately."
+  },
+  "details": [
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/79df58eb-bf87-41ae-8aae-66b0e51f304b",
+    "image": "https://media.rightmove.co.uk/dir/property-photo/a4d4c405c/48836745/a4d4c405cfcdeec1e0e76bb14c22cf13_max_656x437.jpg",
+    "sha256": "607e916ea6bf138043fffe467462113bae70342eb180ebe6d0c58e4fdd30b3d0"
+   },
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/79df58eb-bf87-41ae-8aae-66b0e51f304b",
+    "image": "https://media.rightmove.co.uk/dir/property-photo/9d9f9862c/48836745/9d9f9862c367a93cc2ae8e90f39dd41c_max_656x437.jpg",
+    "sha256": "5dc65966d59ef81fdf873c257453448d6679b3d83f29a272becd215717fbccda"
+   },
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/79df58eb-bf87-41ae-8aae-66b0e51f304b",
+    "image": "https://media.rightmove.co.uk/dir/property-photo/257f24055/48836745/257f240551d4b484d4aca25171d1e921_max_476x317.jpg",
+    "sha256": "70f26436d9236918c5fcad1b7712115d4db325cb2470f534e139f432d216955d"
+   }
+  ]
+ },
+ "way/758320383": {
+  "title": "Swanage Close, plot 30 (inferred)",
+  "number": 30,
+  "hand": 1,
+  "edge": 1,
+  "uprn": "100060735322",
+  "scope": "direct",
+  "url": "https://www.rightmove.co.uk/house-prices/details/79df58eb-bf87-41ae-8aae-66b0e51f304b",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/a4d4c405c/48836745/a4d4c405cfcdeec1e0e76bb14c22cf13_max_656x437.jpg",
+  "anchor": 29,
+  "secondary": "https://www.openstreetmap.org/way/758320383",
+  "credit": "Rightmove public archive, 29 Swanage Close. Reference only.",
+  "era": "Archive sale view, OSM, OS UPRN point within polygon, EA 7 May 2024 SU4410 last returns.",
+  "eye": [
+   1120.834,
+   655.459,
+   26.633
+  ],
+  "target": [
+   1127.282,
+   664.71,
+   27.8
+  ],
+  "fov": 66,
+  "observed": "Last plot of four. The single UPRN immediately right of the white front of 29 identifies the end house. Cool grey horizontal upper courses and buff brick below, stacked white-framed openings with narrow right top vents and solid white lower panels on both floors. White pipe, small boundary pickets and lawn beside a low shrub.",
+  "change": "Fit a forward-shifted ridge and low return. Correct both pane divisions and white lower panels. Add rainwater pipe, short pickets and a grass patch planted along the wall.",
+  "unknown": "Number inferred from the UPRN sequence anchored to 1, 7, 9, 16 and 29. Right entrance off frame, return and garden windows inferred. Low foliage distribution approximate.",
+  "face": "southwest court",
+  "uprn_source": "https://www.doogal.co.uk/UPRN?postcode=SO19%202EW",
+  "sha256": "607e916ea6bf138043fffe467462113bae70342eb180ebe6d0c58e4fdd30b3d0",
+  "rights": "Photography remains with its original contributor, guide to modelling only.",
+  "details": [
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/79df58eb-bf87-41ae-8aae-66b0e51f304b",
+    "image": "https://media.rightmove.co.uk/dir/property-photo/9d9f9862c/48836745/9d9f9862c367a93cc2ae8e90f39dd41c_max_656x437.jpg",
+    "sha256": "5dc65966d59ef81fdf873c257453448d6679b3d83f29a272becd215717fbccda"
+   }
+  ],
+  "roof_fit": {
+   "ridge": 31.673,
+   "slope": 0.399,
+   "axis": 3.43,
+   "cut": 7.93,
+   "return_odn": 27.12,
+   "count": 93,
+   "median_abs_m": 0.022,
+   "method": "EA 2024 SU4410 last returns, ground +4.7 m and above, inset 0.30 m from party sides at depth 0.20 to 7.65 m. Robust soft-L1 symmetric slope, scale 0.065 m. Single-storey return median fitted separately."
+  }
+ },
+ "way/758320386": {
+  "title": "Swanage Close, plot 25 (inferred)",
+  "number": 25,
+  "hand": -1,
+  "edge": 5,
+  "uprn": "100060735317",
+  "scope": "plan",
+  "url": "https://www.rightmove.co.uk/house-prices/details/f0f28d47-e86c-436e-892a-c3b6e17f83a8",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/b4344d47f/147234494/b4344d47fbc68281932a5c8ccfdbc632_max_296x197.jpeg",
+  "anchor": 23,
+  "secondary": "https://www.openstreetmap.org/way/758320386",
+  "credit": "Rightmove archive for 23 Swanage Close. Reference only.",
+  "era": "Sale date varies. OSM footprints and mapped property identifiers, May 2025 aerial context. EA SU4410, 7 May 2024 last returns for roof fit.",
+  "eye": [
+   1110.734,
+   689.085,
+   25.628
+  ],
+  "target": [
+   1100.975,
+   694.915,
+   25.77
+  ],
+  "fov": 66,
+  "observed": "Position and rear wing measured in plan. Elevation inherited from this run, only an edge in a neighbouring view. A narrow blue entrance reveal and the higher projecting brick pier are at the extreme right of the photograph through the car. Insufficient context for the elevation.",
+  "change": "Face the paved court along the 5.90 m edge. Model separate rear projection, left entrance, eaves and parking apron. Fit the measured ridge and rear wall depth and attach the garden lights to the wall rather than to the old roof overhang. Introduce blue to the door return and retain plan status.",
+  "unknown": "House number inferred from sequence of UPRNs, plan and end house positions with 8 outside the five runs. Rear details and current finishes unknown.",
+  "face": "southeast",
+  "uprn_source": "https://www.doogal.co.uk/UPRN?postcode=SO19%202EW",
+  "roof_fit": {
+   "ridge": 29.88,
+   "slope": 0.412,
+   "axis": 4.346,
+   "cut": 7.889,
+   "return_odn": 25.366,
+   "count": 91,
+   "median_abs_m": 0.01,
+   "method": "EA 2024 SU4410 last returns, ground +4.7 m and above, inset 0.30 m from party sides at depth 0.20 to 7.65 m. Robust soft-L1 symmetric slope, scale 0.065 m. Single-storey return median fitted separately."
+  },
+  "details": [
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/f0f28d47-e86c-436e-892a-c3b6e17f83a8",
+    "image": "https://media.rightmove.co.uk/dir/property-photo/b4344d47f/147234494/b4344d47fbc68281932a5c8ccfdbc632_max_656x437.jpeg",
+    "sha256": "c95ef32640b00024d0226a73895c2c74026406e2af75d2075e46a632645b2b13"
+   }
+  ]
+ },
+ "way/758320387": {
+  "title": "Swanage Close, plot 26 (inferred)",
+  "number": 26,
+  "hand": 1,
+  "edge": 1,
+  "uprn": "100060735318",
+  "scope": "plan",
+  "url": "https://www.rightmove.co.uk/house-prices/details/f0f28d47-e86c-436e-892a-c3b6e17f83a8",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/b4344d47f/147234494/b4344d47fbc68281932a5c8ccfdbc632_max_296x197.jpeg",
+  "anchor": 23,
+  "secondary": "https://www.openstreetmap.org/way/758320387",
+  "credit": "Rightmove archive for 23 Swanage Close. Reference only.",
+  "era": "Sale date varies. OSM footprints and mapped property identifiers, May 2025 aerial context. EA SU4410, 7 May 2024 last returns for roof fit.",
+  "eye": [
+   1112.679,
+   691.568,
+   25.702
+  ],
+  "target": [
+   1104.57,
+   699.505,
+   25.78
+  ],
+  "fov": 66,
+  "observed": "Position and rear wing measured in plan. Elevation inherited from this run, no individual view.",
+  "change": "Face the paved court along the 5.76 m edge. Model separate rear projection, right entrance, eaves and parking apron. Fit the measured ridge and rear wall depth and attach the garden lights to the wall rather than to the old roof overhang.",
+  "unknown": "House number inferred from sequence of UPRNs, plan and end house positions with 8 outside the five runs. Rear details and current finishes unknown.",
+  "face": "southeast",
+  "uprn_source": "https://www.doogal.co.uk/UPRN?postcode=SO19%202EW",
+  "roof_fit": {
+   "ridge": 29.879,
+   "slope": 0.412,
+   "axis": 4.269,
+   "cut": 7.894,
+   "return_odn": 25.631,
+   "count": 84,
+   "median_abs_m": 0.009,
+   "method": "EA 2024 SU4410 last returns, ground +4.7 m and above, inset 0.30 m from party sides at depth 0.20 to 7.65 m. Robust soft-L1 symmetric slope, scale 0.065 m. Single-storey return median fitted separately."
+  }
+ },
+ "way/758320388": {
+  "title": "Swanage Close, plot 24 (inferred)",
+  "number": 24,
+  "hand": 1,
+  "edge": 1,
+  "uprn": "100060735316",
+  "scope": "direct",
+  "url": "https://www.rightmove.co.uk/house-prices/details/f0f28d47-e86c-436e-892a-c3b6e17f83a8",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/b4344d47f/147234494/b4344d47fbc68281932a5c8ccfdbc632_max_296x197.jpeg",
+  "anchor": 23,
+  "secondary": "https://www.openstreetmap.org/way/758320388",
+  "credit": "Rightmove archive for 23 Swanage Close. Reference only.",
+  "era": "Sale date varies. OSM footprints and mapped property identifiers, May 2025 aerial context. EA SU4410, 7 May 2024 last returns for roof fit.",
+  "eye": [
+   1104.424,
+   683.341,
+   25.583
+  ],
+  "target": [
+   1096.23,
+   691.19,
+   25.63
+  ],
+  "fov": 66,
+  "observed": "Pale brick return with vertical glazing and white infill set among brown tiles, white door at right. Green slatted return to the right of the white doorway, timber trellis on tan wall.",
+  "change": "Face the paved court along the 5.78 m edge. Model separate rear projection, right entrance, eaves and parking apron. Fit the measured ridge and rear wall depth and attach the garden lights to the wall rather than to the old roof overhang. Add relief to the porch edge and a pale planted screen frame.",
+  "unknown": "House number inferred from sequence of UPRNs, plan and end house positions with 8 outside the five runs. Rear details and current finishes unknown.",
+  "face": "southeast",
+  "uprn_source": "https://www.doogal.co.uk/UPRN?postcode=SO19%202EW",
+  "roof_fit": {
+   "ridge": 29.594,
+   "slope": 0.412,
+   "axis": 4.474,
+   "cut": 7.878,
+   "return_odn": 25.331,
+   "count": 88,
+   "median_abs_m": 0.017,
+   "method": "EA 2024 SU4410 last returns, ground +4.7 m and above, inset 0.30 m from party sides at depth 0.20 to 7.65 m. Robust soft-L1 symmetric slope, scale 0.065 m. Single-storey return median fitted separately."
+  },
+  "details": [
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/f0f28d47-e86c-436e-892a-c3b6e17f83a8",
+    "image": "https://media.rightmove.co.uk/dir/property-photo/b4344d47f/147234494/b4344d47fbc68281932a5c8ccfdbc632_max_656x437.jpeg",
+    "sha256": "c95ef32640b00024d0226a73895c2c74026406e2af75d2075e46a632645b2b13"
+   }
+  ]
+ },
+ "way/758320389": {
+  "title": "23 Swanage Close",
+  "number": 23,
+  "hand": -1,
+  "edge": 5,
+  "uprn": "100060735315",
+  "scope": "direct",
+  "url": "https://www.rightmove.co.uk/house-prices/details/f0f28d47-e86c-436e-892a-c3b6e17f83a8",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/b4344d47f/147234494/b4344d47fbc68281932a5c8ccfdbc632_max_296x197.jpeg",
+  "anchor": 23,
+  "secondary": "https://www.openstreetmap.org/way/758320389",
+  "credit": "Rightmove archive for 23 Swanage Close. Reference only.",
+  "era": "Sale date varies. OSM footprints and mapped property identifiers, May 2025 aerial context. EA SU4410, 7 May 2024 last returns for roof fit.",
+  "eye": [
+   1099.949,
+   676.597,
+   25.498
+  ],
+  "target": [
+   1092.66,
+   686.575,
+   25.57
+  ],
+  "fov": 66,
+  "observed": "Slate-blue ground floor with black door, low square window, dark hanging tiles upstairs, tall buff pier and pale block paving. Three small diamond panes in a near-black door and a white cupboard alongside. The apron is shared with the next door.",
+  "change": "Face the paved court along the 5.89 m edge. Model separate rear projection, left entrance, eaves and parking apron. Fit the measured ridge and rear wall depth and attach the garden lights to the wall rather than to the old roof overhang. Set the diamond lights and remove the previous divider.",
+  "unknown": "Approximate sale location within 1.7 m of the mapped property point. Rear details and later changes unknown.",
+  "face": "southeast",
+  "uprn_source": "https://www.doogal.co.uk/UPRN?postcode=SO19%202EW",
+  "roof_fit": {
+   "ridge": 29.651,
+   "slope": 0.414,
+   "axis": 4.442,
+   "cut": 7.907,
+   "return_odn": 25.398,
+   "count": 88,
+   "median_abs_m": 0.016,
+   "method": "EA 2024 SU4410 last returns, ground +4.7 m and above, inset 0.30 m from party sides at depth 0.20 to 7.65 m. Robust soft-L1 symmetric slope, scale 0.065 m. Single-storey return median fitted separately."
+  },
+  "details": [
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/f0f28d47-e86c-436e-892a-c3b6e17f83a8",
+    "image": "https://media.rightmove.co.uk/dir/property-photo/b4344d47f/147234494/b4344d47fbc68281932a5c8ccfdbc632_max_656x437.jpeg",
+    "sha256": "c95ef32640b00024d0226a73895c2c74026406e2af75d2075e46a632645b2b13"
+   }
+  ]
+ },
+ "way/758320390": {
+  "title": "Swanage Close, plot 22 (inferred)",
+  "number": 22,
+  "hand": 1,
+  "edge": 1,
+  "uprn": "100060735314",
+  "scope": "direct",
+  "url": "https://www.rightmove.co.uk/house-prices/details/f0f28d47-e86c-436e-892a-c3b6e17f83a8",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/b4344d47f/147234494/b4344d47fbc68281932a5c8ccfdbc632_max_296x197.jpeg",
+  "anchor": 23,
+  "secondary": "https://www.openstreetmap.org/way/758320390",
+  "credit": "Rightmove archive for 23 Swanage Close. Reference only.",
+  "era": "Sale date varies. OSM footprints and mapped property identifiers, May 2025 aerial context. EA SU4410, 7 May 2024 last returns for roof fit.",
+  "eye": [
+   1097.917,
+   673.492,
+   25.486
+  ],
+  "target": [
+   1089.8,
+   681.42,
+   25.61
+  ],
+  "fov": 66,
+  "observed": "Left adjoining upper tile with pale casement and white panel below, light brick base and glazed door next to common pier. Double white entry unit with a solid cupboard next to the main door.",
+  "change": "Face the paved court along the 5.77 m edge. Model separate rear projection, right entrance, eaves and parking apron. Fit the measured ridge and rear wall depth and attach the garden lights to the wall rather than to the old roof overhang. Add the pale cupboard.",
+  "unknown": "House number inferred from sequence of UPRNs, plan and end house positions with 8 outside the five runs. Rear details and current finishes unknown.",
+  "face": "southeast",
+  "uprn_source": "https://www.doogal.co.uk/UPRN?postcode=SO19%202EW",
+  "roof_fit": {
+   "ridge": 29.283,
+   "slope": 0.413,
+   "axis": 4.105,
+   "cut": 7.899,
+   "return_odn": 25.031,
+   "count": 87,
+   "median_abs_m": 0.012,
+   "method": "EA 2024 SU4410 last returns, ground +4.7 m and above, inset 0.30 m from party sides at depth 0.20 to 7.65 m. Robust soft-L1 symmetric slope, scale 0.065 m. Single-storey return median fitted separately."
+  },
+  "details": [
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/f0f28d47-e86c-436e-892a-c3b6e17f83a8",
+    "image": "https://media.rightmove.co.uk/dir/property-photo/b4344d47f/147234494/b4344d47fbc68281932a5c8ccfdbc632_max_656x437.jpeg",
+    "sha256": "c95ef32640b00024d0226a73895c2c74026406e2af75d2075e46a632645b2b13"
+   }
+  ]
+ },
+ "way/758320391": {
+  "title": "Swanage Close, plot 21 (inferred)",
+  "number": 21,
+  "hand": -1,
+  "edge": 5,
+  "uprn": "100060735313",
+  "scope": "plan",
+  "url": "https://www.rightmove.co.uk/house-prices/details/f0f28d47-e86c-436e-892a-c3b6e17f83a8",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/b4344d47f/147234494/b4344d47fbc68281932a5c8ccfdbc632_max_296x197.jpeg",
+  "anchor": 23,
+  "secondary": "https://www.openstreetmap.org/way/758320391",
+  "credit": "Rightmove archive for 23 Swanage Close. Reference only.",
+  "era": "Sale date varies. OSM footprints and mapped property identifiers, May 2025 aerial context. EA SU4410, 7 May 2024 last returns for roof fit.",
+  "eye": [
+   1093.147,
+   667.386,
+   25.536
+  ],
+  "target": [
+   1086.345,
+   676.982,
+   25.55
+  ],
+  "fov": 66,
+  "observed": "Position and rear wing measured in plan. Elevation inherited from this run, no individual view.",
+  "change": "Face the paved court along the 5.84 m edge. Model separate rear projection, left entrance, eaves and parking apron. Fit the measured ridge and rear wall depth and attach the garden lights to the wall rather than to the old roof overhang.",
+  "unknown": "House number inferred from sequence of UPRNs, plan and end house positions with 8 outside the five runs. Rear details and current finishes unknown.",
+  "face": "southeast",
+  "uprn_source": "https://www.doogal.co.uk/UPRN?postcode=SO19%202EW",
+  "roof_fit": {
+   "ridge": 29.275,
+   "slope": 0.409,
+   "axis": 4.193,
+   "cut": 7.908,
+   "return_odn": 24.935,
+   "count": 84,
+   "median_abs_m": 0.013,
+   "method": "EA 2024 SU4410 last returns, ground +4.7 m and above, inset 0.30 m from party sides at depth 0.20 to 7.65 m. Robust soft-L1 symmetric slope, scale 0.065 m. Single-storey return median fitted separately."
+  }
+ },
+ "way/758320392": {
+  "title": "Swanage Close, plot 20 (inferred)",
+  "number": 20,
+  "hand": 1,
+  "edge": 1,
+  "uprn": "100060735312",
+  "scope": "plan",
+  "url": "https://www.rightmove.co.uk/house-prices/details/f0f28d47-e86c-436e-892a-c3b6e17f83a8",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/b4344d47f/147234494/b4344d47fbc68281932a5c8ccfdbc632_max_296x197.jpeg",
+  "anchor": 23,
+  "secondary": "https://www.openstreetmap.org/way/758320392",
+  "credit": "Rightmove archive for 23 Swanage Close. Reference only.",
+  "era": "Sale date varies. OSM footprints and mapped property identifiers, May 2025 aerial context. EA SU4410, 7 May 2024 last returns for roof fit.",
+  "eye": [
+   1089.393,
+   665.433,
+   25.297
+  ],
+  "target": [
+   1081.25,
+   673.335,
+   25.3
+  ],
+  "fov": 66,
+  "observed": "Position and rear wing measured in plan. Elevation inherited from this run, no individual view.",
+  "change": "Face the paved court along the 5.79 m edge. Model separate rear projection, right entrance, eaves and parking apron. Fit the measured ridge and rear wall depth and attach the garden lights to the wall rather than to the old roof overhang.",
+  "unknown": "House number inferred from sequence of UPRNs, plan and end house positions with 8 outside the five runs. Rear details and current finishes unknown.",
+  "face": "southeast",
+  "uprn_source": "https://www.doogal.co.uk/UPRN?postcode=SO19%202EW",
+  "roof_fit": {
+   "ridge": 28.972,
+   "slope": 0.413,
+   "axis": 3.994,
+   "cut": 7.884,
+   "return_odn": 24.696,
+   "count": 90,
+   "median_abs_m": 0.012,
+   "method": "EA 2024 SU4410 last returns, ground +4.7 m and above, inset 0.30 m from party sides at depth 0.20 to 7.65 m. Robust soft-L1 symmetric slope, scale 0.065 m. Single-storey return median fitted separately."
+  }
+ },
+ "way/758320393": {
+  "title": "Swanage Close, plot 19 (inferred)",
+  "number": 19,
+  "hand": -1,
+  "edge": 4,
+  "uprn": "100060735311",
+  "scope": "plan",
+  "url": "https://www.rightmove.co.uk/house-prices/details/6cf3a5c1-e69e-4e56-8f07-dfce7f47f69a",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/47ac32e84/98909585/47ac32e84b9f47a60764cf615ae067f9_max_296x197.jpg",
+  "anchor": 16,
+  "secondary": "https://www.openstreetmap.org/way/758320393",
+  "credit": "Rightmove archive for 16 Swanage Close. Reference only.",
+  "era": "Sale date varies. OSM footprints and mapped property identifiers, May 2025 aerial context. EA SU4410, 7 May 2024 last returns for roof fit.",
+  "eye": [
+   1087.46,
+   662.945,
+   25.22
+  ],
+  "target": [
+   1077.68,
+   668.74,
+   25.27
+  ],
+  "fov": 66,
+  "observed": "Position and rear wing measured in plan. Elevation inherited from this run, no individual view.",
+  "change": "Face the paved court along the 5.84 m edge. Model separate rear projection, left entrance, eaves and parking apron. Fit the measured ridge and rear wall depth and attach the garden lights to the wall rather than to the old roof overhang.",
+  "unknown": "House number inferred from sequence of UPRNs, plan and end house positions with 8 outside the five runs. Rear details and current finishes unknown.",
+  "face": "southeast",
+  "uprn_source": "https://www.doogal.co.uk/UPRN?postcode=SO19%202EW",
+  "roof_fit": {
+   "ridge": 28.965,
+   "slope": 0.411,
+   "axis": 4.114,
+   "cut": 7.902,
+   "return_odn": 24.697,
+   "count": 94,
+   "median_abs_m": 0.012,
+   "method": "EA 2024 SU4410 last returns, ground +4.7 m and above, inset 0.30 m from party sides at depth 0.20 to 7.65 m. Robust soft-L1 symmetric slope, scale 0.065 m. Single-storey return median fitted separately."
+  }
+ },
+ "way/758320394": {
+  "title": "Swanage Close, plot 18 (inferred)",
+  "number": 18,
+  "hand": 1,
+  "edge": 1,
+  "uprn": "100060735310",
+  "scope": "plan",
+  "url": "https://www.rightmove.co.uk/house-prices/details/6cf3a5c1-e69e-4e56-8f07-dfce7f47f69a",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/47ac32e84/98909585/47ac32e84b9f47a60764cf615ae067f9_max_296x197.jpg",
+  "anchor": 16,
+  "secondary": "https://www.openstreetmap.org/way/758320394",
+  "credit": "Rightmove archive for 16 Swanage Close. Reference only.",
+  "era": "Sale date varies. OSM footprints and mapped property identifiers, May 2025 aerial context. EA SU4410, 7 May 2024 last returns for roof fit.",
+  "eye": [
+   1082.11,
+   656.148,
+   25.173
+  ],
+  "target": [
+   1074.07,
+   664.155,
+   25.34
+  ],
+  "fov": 66,
+  "observed": "Position and rear wing measured in plan. Elevation inherited from this run, no individual view.",
+  "change": "Face the paved court along the 5.83 m edge. Model separate rear projection, right entrance, eaves and parking apron. Fit the measured ridge and rear wall depth and attach the garden lights to the wall rather than to the old roof overhang.",
+  "unknown": "House number inferred from sequence of UPRNs, plan and end house positions with 8 outside the five runs. Rear details and current finishes unknown.",
+  "face": "southeast",
+  "uprn_source": "https://www.doogal.co.uk/UPRN?postcode=SO19%202EW",
+  "roof_fit": {
+   "ridge": 28.977,
+   "slope": 0.413,
+   "axis": 4.192,
+   "cut": 7.922,
+   "return_odn": 24.967,
+   "count": 89,
+   "median_abs_m": 0.009,
+   "method": "EA 2024 SU4410 last returns, ground +4.7 m and above, inset 0.30 m from party sides at depth 0.20 to 7.65 m. Robust soft-L1 symmetric slope, scale 0.065 m. Single-storey return median fitted separately."
+  }
+ }
+}

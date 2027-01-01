@@ -1,0 +1,1022 @@
+{
+  "way/289405997": {
+    "unit": "4220",
+    "title": "Ocean Quay, covered dry dock and blue western hall",
+    "scope": "direct",
+    "face": "James Wharf",
+    "secondary": "https://www.openstreetmap.org/way/289405997",
+    "era": "Environment Agency P_13093 of 7 May 2024, Vantor 10 May 2025 and OS OpenMap Local October 2026. Older dock and present operator photographs retained as evidence of composition, not of current openings.",
+    "rights": "Reference only. No image redistribution.",
+    "anchor": "opl0_11",
+    "reference": "opl0_11",
+    "url": "https://www.ocean-quay.com/",
+    "image_url": "https://www.ocean-quay.com/wp-content/uploads/2023/03/Screenshot-2023-03-23-at-07.46.34.png",
+    "author": "Ocean Quay Group",
+    "photo_sha256": "5a05a4400fd349895b2b212d27cd93704efb888876523e03b29cd0ba1c46bf50",
+    "additional": [
+      {
+        "reference": "oq1",
+        "url": "https://www.ocean-quay.com/covered-dry-dock/",
+        "image_url": "https://www.ocean-quay.com/wp-content/uploads/2023/03/IMG_9920-scaled.jpg",
+        "author": "Ocean Quay Group",
+        "photo_sha256": "b77d8ff0ffe4f95fc4e787400f5aa80ac7323b6996c09bc59aa7fdd7f39aa333"
+      },
+      {
+        "reference": "opl1_9",
+        "url": "https://www.ocean-quay.com/covered-dry-dock/",
+        "image_url": "https://www.ocean-quay.com/wp-content/uploads/2015/05/OQ_I04_Dry_Dock_Dimensions_2x1.png",
+        "author": "Ocean Quay Group",
+        "photo_sha256": "168857e1fef5bd0f5b5e60d25b492494089692fb55a0555565c887ac88e25c8e"
+      },
+      {
+        "reference": "oq0",
+        "url": "https://www.ocean-quay.com/",
+        "image_url": "https://www.ocean-quay.com/wp-content/uploads/2023/03/IMG_3106-scaled.jpg",
+        "author": "Ocean Quay Group",
+        "photo_sha256": "2d9fa79d2a5897abd45ffd1a6b03c87dbca9ff34f842f90458593178be609146"
+      },
+      {
+        "reference": "t130062-87865",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-154279.55543013866%2C6605079.78859407&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87865/130062",
+        "author": "Vivid Advanced via Esri World Imagery",
+        "photo_sha256": "9445c9e63e5bf8111750f3140ede6ae0b816c462660aab0bc27d06d3545cd8e3",
+        "source": {
+          "OBJECTID": 2024105,
+          "SRC_DATE": 20250510,
+          "SRC_RES": 0.46,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "GE01",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746835200000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130062.80616494833,
+          87865.97841088558
+        ]
+      }
+    ],
+    "front": 0,
+    "observed": "The operator water view places a tall dry dock portal between lower flank buildings, with the wet berth to its left. The interior and section confirm full length trusses and roof lights. EA and Vantor show a much wider shed than the old land polygon, a grey high gable with paired roof light rows and a lower blue hall. The high ridge extends from x 21.89 to 67.25 m in the local dock frame. The adjoining lower west strip has two levels of roof. The operator yard photo shows a grey hard surface against the loading bays. The exterior aerial and interior both show a wet dock, with no grass across its threshold.",
+    "change": "Rebuild the surveyed envelope, narrow roof lights, blue and pale sheet cladding, exposed frames, working lights and a recessed dark loading face. Keep both side aisles and the edge of the dock separate from the land reinstatement. Extend the gate leaves to grade. Drape the dock apron and shared service walk in dull grey over the v2 terrain to cover an erroneous grass strip and mismatched yard surfaces. Clip along the land side of the access road and clear of the retained waterline.",
+    "unknown": "Older aerial predates alterations. End closure and individual panel widths are inferred. The dock is depicted closed. No vessel interior is modelled. Full-height returns require a new opposing water view. The hard surface in front of the gate represents the closed v2 terrain only. The EA returns below water inside the alignment do not support a permanent filled apron. Restoring the navigable channel would need separate land, water and drive edits.",
+    "eye": [
+      364.071,
+      1351.844,
+      23.723
+    ],
+    "target": [
+      330.013,
+      1407.008,
+      9.93
+    ],
+    "fov": 63,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset of original mapped plot",
+      "source_file": [
+        "SU4212_P_13093_20240507_20240507.laz"
+      ],
+      "n": 3295,
+      "classes": {
+        "1": 169,
+        "2": 38,
+        "3": 5,
+        "4": 34,
+        "6": 3049
+      },
+      "odn_q05_q50_q95_m": [
+        11.757,
+        12.523,
+        17.305
+      ]
+    },
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C4220",
+        "street": "Unnamed service",
+        "area_m2": 659.99,
+        "overlap_m2": 640.35,
+        "fraction": 0.97024,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          725801
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            725801,
+            640.35
+          ]
+        ]
+      }
+    },
+    "height": 14.156,
+    "extension": {
+      "physical_ring": [
+        [
+          339.969728,
+          1383.15611
+        ],
+        [
+          331.491653,
+          1375.05107
+        ],
+        [
+          289.134543,
+          1419.35767
+        ],
+        [
+          297.612618,
+          1427.46271
+        ],
+        [
+          294.230739,
+          1431.000241
+        ],
+        [
+          308.072937,
+          1444.233383
+        ],
+        [
+          353.811927,
+          1396.389252
+        ],
+        [
+          339.992859,
+          1383.178223
+        ],
+        [
+          339.969728,
+          1383.15611
+        ]
+      ],
+      "survey": "Environment Agency P_13093 7 May 2024. All last returns inside the revised physical outline, inset 0.342 m. Rebuilt broad roof surfaces before flashings in ODN.",
+      "points": 9464,
+      "classes": {
+        "1": 310,
+        "2": 20,
+        "3": 3,
+        "4": 6,
+        "6": 9125
+      },
+      "median_error": 0.029,
+      "over_3m": 271,
+      "finished_mesh_check": {
+        "reference": "Environment Agency P_13093, 7 May 2024, final roof triangles including flashings. Same revised physical ring and 0.342 m inset as the broad surface fit above.",
+        "hits": 9464,
+        "median_abs_m": 0.0307,
+        "over_3m": 253,
+        "original_raster": "505 cell centres within the original mapped and inset footprint. 183 differ by over 3 m, including 181 on the higher roof beyond local x 21.9 m. For x 23-34 m in this subset, median ODN is 12.27 m in the earlier raster, 16.99 m in EA 2024 and 17.02 m on the mesh.",
+        "nearest_2024": "Across the 183 flagged centres the closest last return is within 0.481 m. Comparing the new mesh at each of these return coordinates gives 183 hits, median absolute error 0.0225 m and 2 above 3 m.",
+        "all_2024_in_flagged_cells": "All 971 last returns within those 183 original 1 m squares, including lower returns at the roof break. 971 hits, median absolute error 0.0206 m and 38 above 3 m."
+      }
+    },
+    "solid_ring": [
+      [
+        325.94248,
+        1425.54139
+      ],
+      [
+        328.42066,
+        1422.94915
+      ],
+      [
+        328.39,
+        1422.92
+      ],
+      [
+        331.24,
+        1419.94
+      ],
+      [
+        349.5,
+        1400.85
+      ],
+      [
+        349.52486,
+        1400.87363
+      ],
+      [
+        353.81193,
+        1396.38925
+      ],
+      [
+        339.99286,
+        1383.17822
+      ],
+      [
+        339.96973,
+        1383.15611
+      ],
+      [
+        331.49165,
+        1375.05107
+      ],
+      [
+        289.13454,
+        1419.35767
+      ],
+      [
+        297.61262,
+        1427.46271
+      ],
+      [
+        294.23074,
+        1431.00024
+      ],
+      [
+        294.25387,
+        1431.02235
+      ],
+      [
+        308.04867,
+        1444.21018
+      ],
+      [
+        308.07294,
+        1444.23338
+      ],
+      [
+        308.94371,
+        1443.32253
+      ],
+      [
+        308.92,
+        1443.3
+      ],
+      [
+        325.92,
+        1425.52
+      ],
+      [
+        325.94248,
+        1425.54139
+      ]
+    ],
+    "collision_note": "Each physical site is one portion of OS record 725801. The ground ring retains that ID share of existing solid cells within the new boundary, so no shared cells are cleared in later applications."
+  },
+  "way/289405979": {
+    "unit": "4249",
+    "title": "Ocean Quay, north-west side shed",
+    "scope": "plan",
+    "face": "James Wharf",
+    "secondary": "https://www.openstreetmap.org/way/289405979",
+    "era": "Environment Agency P_13093 of 7 May 2024, Vantor 10 May 2025 and OS OpenMap Local October 2026. Older dock and present operator photographs retained as evidence of composition, not of current openings.",
+    "rights": "Reference only. No image redistribution.",
+    "anchor": "t130062-87865",
+    "reference": "t130062-87865",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-154266.3764070302%2C6605098.060853504&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+    "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87865/130062",
+    "author": "Vivid Advanced via Esri World Imagery",
+    "photo_sha256": "9445c9e63e5bf8111750f3140ede6ae0b816c462660aab0bc27d06d3545cd8e3",
+    "source": {
+      "OBJECTID": 2024105,
+      "SRC_DATE": 20250510,
+      "SRC_RES": 0.46,
+      "SRC_ACC": 8.47,
+      "SRC_DESC": "GE01",
+      "MinMapLevel": 12,
+      "MaxMapLevel": 19,
+      "NICE_NAME": "Vivid Advanced",
+      "DrawOrder": 80,
+      "SRC_DATE2": 1746835200000,
+      "NICE_DESC": "Vantor",
+      "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+      "ReleaseName": "Raster Basemaps 2025.R07"
+    },
+    "anchor_tiles": [
+      130062.89237331752,
+      87865.85888596524
+    ],
+    "additional": [
+      {
+        "reference": "oq0",
+        "url": "https://www.ocean-quay.com/",
+        "image_url": "https://www.ocean-quay.com/wp-content/uploads/2023/03/IMG_3106-scaled.jpg",
+        "author": "Ocean Quay Group",
+        "photo_sha256": "2d9fa79d2a5897abd45ffd1a6b03c87dbca9ff34f842f90458593178be609146"
+      },
+      {
+        "reference": "opl0_11",
+        "url": "https://www.ocean-quay.com/",
+        "image_url": "https://www.ocean-quay.com/wp-content/uploads/2023/03/Screenshot-2023-03-23-at-07.46.34.png",
+        "author": "Ocean Quay Group",
+        "photo_sha256": "5a05a4400fd349895b2b212d27cd93704efb888876523e03b29cd0ba1c46bf50"
+      }
+    ],
+    "front": 0,
+    "observed": "The blue roof at the inland end drops to a lower pitched side aisle reaching the courtyard. EA shows its own fall toward the parking line. The yard picture shows brick piers and dark metal framed windows in the estate but does not isolate this side.",
+    "change": "Close the inland return of the blue hall, use the measured mono pitch and pale reveals at the courtyard with flush service doors. Seat the inland service doorway at the edge of the shared concrete yard. Leave the access lane at its original grade and width.",
+    "unknown": "Window rhythm and opening widths inferred from the estate. The older water view cannot confirm the modern yard face. Surface finish follows the shared yard reference, with its exact boundary inferred.",
+    "eye": [
+      344.438,
+      1439.144,
+      7.166
+    ],
+    "target": [
+      324.302,
+      1440.3,
+      7.37
+    ],
+    "fov": 73,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset of original mapped plot",
+      "source_file": [
+        "SU4212_P_13093_20240507_20240507.laz"
+      ],
+      "n": 969,
+      "classes": {
+        "1": 6,
+        "2": 6,
+        "6": 957
+      },
+      "odn_q05_q50_q95_m": [
+        9.83,
+        10.328,
+        10.82
+      ]
+    },
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C4249",
+        "street": "Unnamed service",
+        "area_m2": 216.685,
+        "overlap_m2": 216.646,
+        "fraction": 0.99982,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          725801
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            725801,
+            216.646
+          ]
+        ]
+      }
+    },
+    "height": 8.007,
+    "extension": {
+      "physical_ring": [
+        [
+          325.98916,
+          1425.492564
+        ],
+        [
+          332.648595,
+          1431.858984
+        ],
+        [
+          314.732372,
+          1450.599803
+        ],
+        [
+          308.072937,
+          1444.233383
+        ],
+        [
+          325.98916,
+          1425.492564
+        ]
+      ],
+      "survey": "Environment Agency P_13093 7 May 2024. All last returns inside the revised physical outline, inset 0.342 m. Rebuilt broad roof surfaces before flashings in ODN.",
+      "points": 1114,
+      "classes": {
+        "1": 7,
+        "2": 23,
+        "6": 1084
+      },
+      "median_error": 0.064,
+      "over_3m": 25
+    },
+    "solid_ring": [
+      [
+        308.92,
+        1443.3
+      ],
+      [
+        308.94371,
+        1443.32253
+      ],
+      [
+        308.07294,
+        1444.23338
+      ],
+      [
+        314.73237,
+        1450.5998
+      ],
+      [
+        332.6486,
+        1431.85898
+      ],
+      [
+        325.98916,
+        1425.49256
+      ],
+      [
+        325.94248,
+        1425.54139
+      ],
+      [
+        325.92,
+        1425.52
+      ],
+      [
+        308.92,
+        1443.3
+      ]
+    ],
+    "collision_note": "Each physical site is one portion of OS record 725801. The ground ring retains that ID share of existing solid cells within the new boundary, so no shared cells are cleared in later applications."
+  },
+  "way/289406006": {
+    "unit": "4194",
+    "title": "Ocean Quay, marina side aisle to the covered dock",
+    "scope": "plan",
+    "face": "James Wharf",
+    "secondary": "https://www.openstreetmap.org/way/289406006",
+    "era": "Environment Agency P_13093 of 7 May 2024, Vantor 10 May 2025 and OS OpenMap Local October 2026. Older dock and present operator photographs retained as evidence of composition, not of current openings.",
+    "rights": "Reference only. No image redistribution.",
+    "anchor": "t130063-87866",
+    "reference": "t130063-87866",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-154230.24370275458%2C6605064.221652214&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+    "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87866/130063",
+    "author": "Vivid Advanced via Esri World Imagery",
+    "photo_sha256": "b1e451edc0724e64b9b6ba342a33092d6f07ccfc1100bba8e102f1feb83f4ac9",
+    "source": {
+      "OBJECTID": 2024105,
+      "SRC_DATE": 20250510,
+      "SRC_RES": 0.46,
+      "SRC_ACC": 8.47,
+      "SRC_DESC": "GE01",
+      "MinMapLevel": 12,
+      "MaxMapLevel": 19,
+      "NICE_NAME": "Vivid Advanced",
+      "DrawOrder": 80,
+      "SRC_DATE2": 1746835200000,
+      "NICE_DESC": "Vantor",
+      "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+      "ReleaseName": "Raster Basemaps 2025.R07"
+    },
+    "anchor_tiles": [
+      130063.12872934212,
+      87866.08023942474
+    ],
+    "additional": [
+      {
+        "reference": "opl0_11",
+        "url": "https://www.ocean-quay.com/",
+        "image_url": "https://www.ocean-quay.com/wp-content/uploads/2023/03/Screenshot-2023-03-23-at-07.46.34.png",
+        "author": "Ocean Quay Group",
+        "photo_sha256": "5a05a4400fd349895b2b212d27cd93704efb888876523e03b29cd0ba1c46bf50"
+      },
+      {
+        "reference": "oq1",
+        "url": "https://www.ocean-quay.com/covered-dry-dock/",
+        "image_url": "https://www.ocean-quay.com/wp-content/uploads/2023/03/IMG_9920-scaled.jpg",
+        "author": "Ocean Quay Group",
+        "photo_sha256": "b77d8ff0ffe4f95fc4e787400f5aa80ac7323b6996c09bc59aa7fdd7f39aa333"
+      }
+    ],
+    "front": 0,
+    "observed": "Vantor distinguishes the dark side roof with two pale roof light groups. The older operator view has a loading wing on the right of the covered dock. EA resolves a continuous descending roof beyond the old mapped polygon to x 71.8 m at the waterfront.",
+    "change": "Continue the measured descending sheet slope with individual roof light sets, dark beam head and shorter marina-facing return windows. Remove the detached service wall skirt in the new apron. Extend the loading door and end wall to the existing falling waterfront grade.",
+    "unknown": "Bay spacing, paint and precise end openings unknown. Old photos show a previous building arrangement. Surface finish follows the shared yard reference, with its exact boundary inferred.",
+    "eye": [
+      386.506,
+      1390.462,
+      19.736
+    ],
+    "target": [
+      349.358,
+      1407.822,
+      8.397
+    ],
+    "fov": 58,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset of original mapped plot",
+      "source_file": [
+        "SU4212_P_13093_20240507_20240507.laz"
+      ],
+      "n": 1985,
+      "classes": {
+        "1": 34,
+        "2": 144,
+        "4": 6,
+        "6": 1801
+      },
+      "odn_q05_q50_q95_m": [
+        3.418,
+        10.791,
+        11.533
+      ]
+    },
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C4194",
+        "street": "Unnamed service",
+        "area_m2": 393.172,
+        "overlap_m2": 347.418,
+        "fraction": 0.88363,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          725801
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            725801,
+            347.418
+          ]
+        ]
+      }
+    },
+    "height": 8.864,
+    "extension": {
+      "physical_ring": [
+        [
+          356.951948,
+          1393.104711
+        ],
+        [
+          363.611382,
+          1399.471131
+        ],
+        [
+          332.648595,
+          1431.858984
+        ],
+        [
+          325.98916,
+          1425.492564
+        ],
+        [
+          356.951948,
+          1393.104711
+        ]
+      ],
+      "survey": "Environment Agency P_13093 7 May 2024. All last returns inside the revised physical outline, inset 0.342 m. Rebuilt broad roof surfaces before flashings in ODN.",
+      "points": 2088,
+      "classes": {
+        "1": 32,
+        "6": 2056
+      },
+      "median_error": 0.045,
+      "over_3m": 32
+    },
+    "solid_ring": [
+      [
+        358.83,
+        1409.72
+      ],
+      [
+        356.20198,
+        1407.22155
+      ],
+      [
+        363.61138,
+        1399.47113
+      ],
+      [
+        356.95195,
+        1393.10471
+      ],
+      [
+        349.52486,
+        1400.87363
+      ],
+      [
+        349.5,
+        1400.85
+      ],
+      [
+        331.24,
+        1419.94
+      ],
+      [
+        328.39,
+        1422.92
+      ],
+      [
+        328.42066,
+        1422.94915
+      ],
+      [
+        325.98916,
+        1425.49256
+      ],
+      [
+        332.6486,
+        1431.85898
+      ],
+      [
+        335.09779,
+        1429.29707
+      ],
+      [
+        344.01528,
+        1419.96915
+      ],
+      [
+        346.63367,
+        1422.47233
+      ],
+      [
+        351.07,
+        1417.83
+      ],
+      [
+        354.23,
+        1414.53
+      ],
+      [
+        358.83,
+        1409.72
+      ]
+    ],
+    "collision_note": "Each physical site is one portion of OS record 725801. The ground ring retains that ID share of existing solid cells within the new boundary, so no shared cells are cleared in later applications."
+  },
+  "way/289405951": {
+    "unit": "4210",
+    "title": "Ocean Quay, north service wing, courtyard end",
+    "scope": "plan",
+    "face": "James Wharf",
+    "secondary": "https://www.openstreetmap.org/way/289405951",
+    "era": "Environment Agency P_13093 of 7 May 2024, Vantor 10 May 2025 and OS OpenMap Local October 2026. Older dock and present operator photographs retained as evidence of composition, not of current openings.",
+    "rights": "Reference only. No image redistribution.",
+    "anchor": "t130063-87866",
+    "reference": "t130063-87866",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-154219.95597163314%2C6605074.548838498&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+    "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87866/130063",
+    "author": "Vivid Advanced via Esri World Imagery",
+    "photo_sha256": "b1e451edc0724e64b9b6ba342a33092d6f07ccfc1100bba8e102f1feb83f4ac9",
+    "source": {
+      "OBJECTID": 2024105,
+      "SRC_DATE": 20250510,
+      "SRC_RES": 0.46,
+      "SRC_ACC": 8.47,
+      "SRC_DESC": "GE01",
+      "MinMapLevel": 12,
+      "MaxMapLevel": 19,
+      "NICE_NAME": "Vivid Advanced",
+      "DrawOrder": 80,
+      "SRC_DATE2": 1746835200000,
+      "NICE_DESC": "Vantor",
+      "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+      "ReleaseName": "Raster Basemaps 2025.R07"
+    },
+    "anchor_tiles": [
+      130063.19602480972,
+      87866.01268586781
+    ],
+    "additional": [
+      {
+        "reference": "oq0",
+        "url": "https://www.ocean-quay.com/",
+        "image_url": "https://www.ocean-quay.com/wp-content/uploads/2023/03/IMG_3106-scaled.jpg",
+        "author": "Ocean Quay Group",
+        "photo_sha256": "2d9fa79d2a5897abd45ffd1a6b03c87dbca9ff34f842f90458593178be609146"
+      },
+      {
+        "reference": "opl0_11",
+        "url": "https://www.ocean-quay.com/",
+        "image_url": "https://www.ocean-quay.com/wp-content/uploads/2023/03/Screenshot-2023-03-23-at-07.46.34.png",
+        "author": "Ocean Quay Group",
+        "photo_sha256": "5a05a4400fd349895b2b212d27cd93704efb888876523e03b29cd0ba1c46bf50"
+      }
+    ],
+    "front": 0,
+    "observed": "EA reveals the inset north service wing joining the longer eastward roof. The aerial places a pale group of roof lights at its yard end and a recess to the west. The small 3 m tall outbuilding in v2 underestimates this roof.",
+    "change": "Rebuild the shared slope and terminate it on the actual measured step. Add yard glazing with dark mullions, light wall panels, coping and side access. Remove the obsolete rectangular foundation crossing the recessed yard and seat the bay and jambs below drive grade.",
+    "unknown": "This section is identifiable from above only. No ground photo of this exact door. Surface finish follows the shared yard reference, with its exact boundary inferred.",
+    "eye": [
+      339.504,
+      1437.913,
+      6.873
+    ],
+    "target": [
+      348.3,
+      1423.126,
+      6.338
+    ],
+    "fov": 57,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset of original mapped plot",
+      "source_file": [
+        "SU4212_P_13093_20240507_20240507.laz"
+      ],
+      "n": 227,
+      "classes": {
+        "1": 23,
+        "2": 12,
+        "3": 3,
+        "4": 28,
+        "6": 161
+      },
+      "odn_q05_q50_q95_m": [
+        3.432,
+        9.36,
+        9.713
+      ]
+    },
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C4210",
+        "street": "Unnamed service",
+        "area_m2": 48.081,
+        "overlap_m2": 34.856,
+        "fraction": 0.72495,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          725801
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            725801,
+            34.856
+          ]
+        ]
+      }
+    },
+    "height": 7.658,
+    "extension": {
+      "physical_ring": [
+        [
+          351.557821,
+          1412.079458
+        ],
+        [
+          358.325681,
+          1418.549532
+        ],
+        [
+          350.783135,
+          1426.439223
+        ],
+        [
+          344.015276,
+          1419.96915
+        ],
+        [
+          351.557821,
+          1412.079458
+        ]
+      ],
+      "survey": "Environment Agency P_13093 7 May 2024. All last returns inside the revised physical outline, inset 0.342 m. Rebuilt broad roof surfaces before flashings in ODN.",
+      "points": 530,
+      "classes": {
+        "1": 14,
+        "2": 2,
+        "4": 6,
+        "6": 508
+      },
+      "median_error": 0.045,
+      "over_3m": 16
+    },
+    "solid_ring": [
+      [
+        350.61283,
+        1426.27641
+      ],
+      [
+        350.78314,
+        1426.43922
+      ],
+      [
+        358.24097,
+        1418.63815
+      ],
+      [
+        355.75517,
+        1416.09212
+      ],
+      [
+        354.17798,
+        1414.58433
+      ],
+      [
+        351.07,
+        1417.83
+      ],
+      [
+        346.63367,
+        1422.47233
+      ],
+      [
+        350.61283,
+        1426.27641
+      ]
+    ],
+    "collision_note": "Each physical site is one portion of OS record 725801. The ground ring retains that ID share of existing solid cells within the new boundary, so no shared cells are cleared in later applications."
+  },
+  "way/289405988": {
+    "unit": "4175",
+    "title": "Ocean Quay, north service wing, river end",
+    "scope": "plan",
+    "face": "James Wharf",
+    "secondary": "https://www.openstreetmap.org/way/289405988",
+    "era": "Environment Agency P_13093 of 7 May 2024, Vantor 10 May 2025 and OS OpenMap Local October 2026. Older dock and present operator photographs retained as evidence of composition, not of current openings.",
+    "rights": "Reference only. No image redistribution.",
+    "anchor": "t130063-87866",
+    "reference": "t130063-87866",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-154200.90747818528%2C6605055.400371567&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+    "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87866/130063",
+    "author": "Vivid Advanced via Esri World Imagery",
+    "photo_sha256": "b1e451edc0724e64b9b6ba342a33092d6f07ccfc1100bba8e102f1feb83f4ac9",
+    "source": {
+      "OBJECTID": 2024105,
+      "SRC_DATE": 20250510,
+      "SRC_RES": 0.46,
+      "SRC_ACC": 8.47,
+      "SRC_DESC": "GE01",
+      "MinMapLevel": 12,
+      "MaxMapLevel": 19,
+      "NICE_NAME": "Vivid Advanced",
+      "DrawOrder": 80,
+      "SRC_DATE2": 1746835200000,
+      "NICE_DESC": "Vantor",
+      "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+      "ReleaseName": "Raster Basemaps 2025.R07"
+    },
+    "anchor_tiles": [
+      130063.32062733467,
+      87866.13794235252
+    ],
+    "additional": [
+      {
+        "reference": "opl0_11",
+        "url": "https://www.ocean-quay.com/",
+        "image_url": "https://www.ocean-quay.com/wp-content/uploads/2023/03/Screenshot-2023-03-23-at-07.46.34.png",
+        "author": "Ocean Quay Group",
+        "photo_sha256": "5a05a4400fd349895b2b212d27cd93704efb888876523e03b29cd0ba1c46bf50"
+      },
+      {
+        "reference": "oq1",
+        "url": "https://www.ocean-quay.com/covered-dry-dock/",
+        "image_url": "https://www.ocean-quay.com/wp-content/uploads/2023/03/IMG_9920-scaled.jpg",
+        "author": "Ocean Quay Group",
+        "photo_sha256": "b77d8ff0ffe4f95fc4e787400f5aa80ac7323b6996c09bc59aa7fdd7f39aa333"
+      }
+    ],
+    "front": 0,
+    "observed": "A darker sheet slope with a roof light group follows the inner marina path. EA places the wall closer to the dock than v2, ending near x 67 m and leaving the waterfront step open beyond.",
+    "change": "Complete the paired north strip, short return, grouped windows, gutter and staff entrance. Retain the access strip to the pontoons. Retire the old C4175 vertical skirt crossing the waterfront hardstanding and extend shutter jambs below local grade. The area outside the new measured wall stays clear.",
+    "unknown": "Roof supported. Ground details and fit of the south and east junctions are inferred. Surface finish follows the shared yard reference, with its exact boundary inferred.",
+    "eye": [
+      381.63,
+      1410.191,
+      10.517
+    ],
+    "target": [
+      360.075,
+      1413.556,
+      7.422
+    ],
+    "fov": 67,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset of original mapped plot",
+      "source_file": [
+        "SU4212_P_13093_20240507_20240507.laz"
+      ],
+      "n": 507,
+      "classes": {
+        "1": 12,
+        "2": 14,
+        "4": 18,
+        "6": 463
+      },
+      "odn_q05_q50_q95_m": [
+        3.205,
+        9.369,
+        9.724
+      ]
+    },
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C4175",
+        "street": "Unnamed service",
+        "area_m2": 106.768,
+        "overlap_m2": 80.092,
+        "fraction": 0.75015,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          725801
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            725801,
+            80.092
+          ]
+        ]
+      }
+    },
+    "height": 7.728,
+    "extension": {
+      "physical_ring": [
+        [
+          360.316572,
+          1402.917585
+        ],
+        [
+          367.084431,
+          1409.387659
+        ],
+        [
+          358.325681,
+          1418.549532
+        ],
+        [
+          351.557821,
+          1412.079458
+        ],
+        [
+          360.316572,
+          1402.917585
+        ]
+      ],
+      "survey": "Environment Agency P_13093 7 May 2024. All last returns inside the revised physical outline, inset 0.342 m. Rebuilt broad roof surfaces before flashings in ODN.",
+      "points": 635,
+      "classes": {
+        "6": 635
+      },
+      "median_error": 0.043,
+      "over_3m": 0
+    },
+    "solid_ring": [
+      [
+        354.17798,
+        1414.58433
+      ],
+      [
+        355.75517,
+        1416.09212
+      ],
+      [
+        358.24097,
+        1418.63815
+      ],
+      [
+        358.32568,
+        1418.54953
+      ],
+      [
+        367.08443,
+        1409.38766
+      ],
+      [
+        362.93363,
+        1405.41949
+      ],
+      [
+        360.31657,
+        1402.91759
+      ],
+      [
+        356.20198,
+        1407.22155
+      ],
+      [
+        358.83,
+        1409.72
+      ],
+      [
+        354.23,
+        1414.53
+      ],
+      [
+        354.17798,
+        1414.58433
+      ]
+    ],
+    "collision_note": "Each physical site is one portion of OS record 725801. The ground ring retains that ID share of existing solid cells within the new boundary, so no shared cells are cleared in later applications."
+  }
+}

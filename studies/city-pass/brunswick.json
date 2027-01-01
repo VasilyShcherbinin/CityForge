@@ -1,0 +1,448 @@
+{
+  "way/183492581": {
+    "title": "Brunswick Square east, low rear workshop",
+    "unit": "2127",
+    "scope": "plan",
+    "face": "Brunswick Square",
+    "secondary": "https://www.openstreetmap.org/way/183492581",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Geograph views compared with EA 7 May 2024, Vantor 2 May 2025 and OS OpenMap Local 2026-10.",
+    "anchor": "t130052-87876",
+    "reference": "t130052-87876",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-155907.26338014283%2C6603422.3786350265&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+    "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87876/130052",
+    "author": "Vantor via Esri World Imagery",
+    "photo_sha256": "dcf098ccebb79d0d1784d0fbebae6f57be4855a04beca055b7cb14aa5ddc84f5",
+    "source": {
+      "OBJECTID": 2024103,
+      "SRC_DATE": 20250502,
+      "SRC_RES": 0.5,
+      "SRC_ACC": 8.47,
+      "SRC_DESC": "WV02",
+      "MinMapLevel": 12,
+      "MaxMapLevel": 19,
+      "NICE_NAME": "Vivid Advanced",
+      "DrawOrder": 80,
+      "SRC_DATE2": 1746144000000,
+      "NICE_DESC": "Vantor",
+      "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+      "ReleaseName": "Raster Basemaps 2025.R07"
+    },
+    "anchor_tiles": [
+      130052.15878640341,
+      87876.82008014135
+    ],
+    "additional": [
+      {
+        "reference": "3483470",
+        "url": "https://www.geograph.org.uk/photo/3483470",
+        "image_url": "https://s0.geograph.org.uk/geophotos/03/48/34/3483470_d556bd56.jpg",
+        "author": "Geograph CC BY-SA 2.0 Looking from Bernard Street into... &copy; Basher Eyre cc-by-sa/2.0 :: Geograph Britain and Ireland",
+        "photo_sha256": "92991559711b31c35795321a8988603f98fb7f5388896776e56b44163881a249"
+      },
+      {
+        "reference": "4041871",
+        "url": "https://www.geograph.org.uk/photo/4041871",
+        "image_url": "https://s0.geograph.org.uk/geophotos/04/04/18/4041871_076c20ce.jpg",
+        "author": "Geograph CC BY-SA 2.0 Not quite Graham Horn, still less Graham... &copy; Basher Eyre :: Geograph Britain and Ireland",
+        "photo_sha256": "277756efe281609f1f5e6592ca2a5d28f5ac9cbb9f75ca0f3b7fe39660995b76"
+      }
+    ],
+    "front": 4,
+    "height": 7.073,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4210_P_13093_20240507_20240507.laz"
+      ],
+      "n": 1236,
+      "classes": {
+        "1": 75,
+        "6": 1161
+      },
+      "odn_q05_q50_q95_m": [
+        7.51,
+        9.47,
+        11.26
+      ]
+    },
+    "observed": "The wide parcel south of the narrower north return has a shallow high strip along Brunswick Square and a broad fall to a low eave behind, shown by EA. The yard in 3483470 is opposite, and the left edge does not resolve this frontage.",
+    "change": "Split the first five metres from the lower side strip and single main slope. Model a commercial face with sill band and service entrance aligned to the long street edge.",
+    "unknown": "No direct photograph of the frontage. Finish, loading access and glazing are hypotheses.",
+    "eye": [
+      -728.92,
+      381.223,
+      7.485
+    ],
+    "target": [
+      -715.806,
+      374.748,
+      7.561
+    ],
+    "fov": 79,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C2127",
+        "street": "Brunswick Square",
+        "area_m2": 334.405,
+        "overlap_m2": 334.405,
+        "fraction": 1.0,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          730622
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            730622,
+            334.405
+          ]
+        ]
+      }
+    }
+  },
+  "way/183492578": {
+    "title": "Brunswick Square east, narrow north return",
+    "unit": "2177",
+    "scope": "plan",
+    "face": "Brunswick Square",
+    "secondary": "https://www.openstreetmap.org/way/183492578",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Geograph views compared with EA 7 May 2024, Vantor 2 May 2025 and OS OpenMap Local 2026-10.",
+    "anchor": "t130052-87876",
+    "reference": "t130052-87876",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-155904.12611920267%2C6603442.423706595&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+    "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87876/130052",
+    "author": "Vantor via Esri World Imagery",
+    "photo_sha256": "dcf098ccebb79d0d1784d0fbebae6f57be4855a04beca055b7cb14aa5ddc84f5",
+    "source": {
+      "OBJECTID": 2024103,
+      "SRC_DATE": 20250502,
+      "SRC_RES": 0.5,
+      "SRC_ACC": 8.47,
+      "SRC_DESC": "WV02",
+      "MinMapLevel": 12,
+      "MaxMapLevel": 19,
+      "NICE_NAME": "Vivid Advanced",
+      "DrawOrder": 80,
+      "SRC_DATE2": 1746144000000,
+      "NICE_DESC": "Vantor",
+      "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+      "ReleaseName": "Raster Basemaps 2025.R07"
+    },
+    "anchor_tiles": [
+      130052.17930826964,
+      87876.68895866777
+    ],
+    "additional": [
+      {
+        "reference": "4041871",
+        "url": "https://www.geograph.org.uk/photo/4041871",
+        "image_url": "https://s0.geograph.org.uk/geophotos/04/04/18/4041871_076c20ce.jpg",
+        "author": "Geograph CC BY-SA 2.0 Not quite Graham Horn, still less Graham... &copy; Basher Eyre :: Geograph Britain and Ireland",
+        "photo_sha256": "277756efe281609f1f5e6592ca2a5d28f5ac9cbb9f75ca0f3b7fe39660995b76"
+      },
+      {
+        "reference": "3483470",
+        "url": "https://www.geograph.org.uk/photo/3483470",
+        "image_url": "https://s0.geograph.org.uk/geophotos/03/48/34/3483470_d556bd56.jpg",
+        "author": "Geograph CC BY-SA 2.0 Looking from Bernard Street into... &copy; Basher Eyre cc-by-sa/2.0 :: Geograph Britain and Ireland",
+        "photo_sha256": "92991559711b31c35795321a8988603f98fb7f5388896776e56b44163881a249"
+      }
+    ],
+    "front": 3,
+    "height": 7.071,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4210_P_13093_20240507_20240507.laz"
+      ],
+      "n": 639,
+      "classes": {
+        "1": 19,
+        "2": 24,
+        "4": 7,
+        "6": 589
+      },
+      "odn_q05_q50_q95_m": [
+        7.18,
+        11.37,
+        11.68
+      ]
+    },
+    "observed": "Between the Arrow yard and broader southern neighbour. EA shows a narrow 8.6 m frontage rising 0.23 m to a deep flat span. A pale return beyond the corner shop appears in 4041871, with its lower wall mostly screened.",
+    "change": "Separate the lowered front from the deeper roof. Pale return, upper ribbon and two lower bays facing the square. Retain the break beside the corner shop.",
+    "unknown": "Only the roof and position are firm. No clear view of the lower facade or precise entrance alignment.",
+    "eye": [
+      -726.111,
+      386.154,
+      6.487
+    ],
+    "target": [
+      -714.563,
+      387.367,
+      7.549
+    ],
+    "fov": 62,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C2177",
+        "street": "Brunswick Square",
+        "area_m2": 171.981,
+        "overlap_m2": 161.105,
+        "fraction": 0.93676,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          730622
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            730622,
+            161.105
+          ]
+        ]
+      }
+    }
+  },
+  "way/183497613": {
+    "title": "Brunswick Square west, red brick range at Bernard Street",
+    "unit": "2225",
+    "scope": "direct",
+    "face": "Brunswick Square",
+    "secondary": "https://www.openstreetmap.org/way/183497613",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Geograph views compared with EA 7 May 2024, Vantor 2 May 2025 and OS OpenMap Local 2026-10.",
+    "anchor": "3483470",
+    "reference": "3483470",
+    "url": "https://www.geograph.org.uk/photo/3483470",
+    "image_url": "https://s0.geograph.org.uk/geophotos/03/48/34/3483470_d556bd56.jpg",
+    "author": "Geograph CC BY-SA 2.0 Looking from Bernard Street into... &copy; Basher Eyre cc-by-sa/2.0 :: Geograph Britain and Ireland",
+    "photo_sha256": "92991559711b31c35795321a8988603f98fb7f5388896776e56b44163881a249",
+    "additional": [
+      {
+        "reference": "4041868",
+        "url": "https://www.geograph.org.uk/photo/4041868",
+        "image_url": "https://s0.geograph.org.uk/geophotos/04/04/18/4041868_1ec32641.jpg",
+        "author": "Geograph CC BY-SA 2.0 Not quite Graham Horn, still less Graham... &copy; Basher Eyre cc-by-sa/2.0 :: Geograph Britain and Ireland",
+        "photo_sha256": "32b86a191364790f8c0a0744ccb3853a6ce487e07ba1c4b2c3a40b071bc215d0"
+      },
+      {
+        "reference": "4041871",
+        "url": "https://www.geograph.org.uk/photo/4041871",
+        "image_url": "https://s0.geograph.org.uk/geophotos/04/04/18/4041871_076c20ce.jpg",
+        "author": "Geograph CC BY-SA 2.0 Not quite Graham Horn, still less Graham... &copy; Basher Eyre :: Geograph Britain and Ireland",
+        "photo_sha256": "277756efe281609f1f5e6592ca2a5d28f5ac9cbb9f75ca0f3b7fe39660995b76"
+      },
+      {
+        "reference": "t130051-87876",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-155951.26234484062%2C6603475.989216872&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87876/130051",
+        "author": "Vantor via Esri World Imagery",
+        "photo_sha256": "cda2307be7f930d473e5b6cab467d65dfd24543b8bd5693a43f198244f6015c4",
+        "source": {
+          "OBJECTID": 2024103,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130051.87097455564,
+          87876.46939551213
+        ]
+      }
+    ],
+    "front": 6,
+    "height": 12.563,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4210_P_13093_20240507_20240507.laz"
+      ],
+      "n": 509,
+      "classes": {
+        "1": 64,
+        "2": 1,
+        "4": 9,
+        "6": 435
+      },
+      "odn_q05_q50_q95_m": [
+        14.83,
+        17.17,
+        17.2
+      ]
+    },
+    "observed": "3483470 looks south along the red brick range. Tall sashes, downpipes, a low gridded basement window, larger multi-pane ground light, pale key stones and an arched light above. 4041868 shows the corner end with three sash columns, round central head and two white dormers. 4041871 shows the satellite receivers on that corner.",
+    "change": "Fold the front and end mansard to the flat roof, preserving the short rear stair return. Reinstate divided sashes, stone keys and sills, cornice bands, basement grilles, projecting rainwater heads, small dishes and green street plate.",
+    "unknown": "North end openings identified. Repeats on the intervening long face extrapolated from the visible bays. Access through the rear and private court treatment unknown.",
+    "eye": [
+      -717.143,
+      423.073,
+      9.463
+    ],
+    "target": [
+      -731.985,
+      409.961,
+      10.73
+    ],
+    "fov": 90,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C2225",
+        "street": "Brunswick Square",
+        "area_m2": 140.984,
+        "overlap_m2": 133.855,
+        "fraction": 0.94943,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          730456
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            730456,
+            133.855
+          ]
+        ]
+      }
+    }
+  },
+  "way/183492571": {
+    "title": "Arrow, 61-63 Bernard Street at Brunswick Square",
+    "unit": "2231",
+    "scope": "direct",
+    "face": "Brunswick Square",
+    "secondary": "https://www.openstreetmap.org/way/183492571",
+    "rights": "Reference only. No photographs redistributed.",
+    "era": "Geograph views compared with EA 7 May 2024, Vantor 2 May 2025 and OS OpenMap Local 2026-10.",
+    "anchor": "4041871",
+    "reference": "4041871",
+    "url": "https://www.geograph.org.uk/photo/4041871",
+    "image_url": "https://s0.geograph.org.uk/geophotos/04/04/18/4041871_076c20ce.jpg",
+    "author": "Geograph CC BY-SA 2.0 Not quite Graham Horn, still less Graham... &copy; Basher Eyre :: Geograph Britain and Ireland",
+    "photo_sha256": "277756efe281609f1f5e6592ca2a5d28f5ac9cbb9f75ca0f3b7fe39660995b76",
+    "additional": [
+      {
+        "reference": "4041868",
+        "url": "https://www.geograph.org.uk/photo/4041868",
+        "image_url": "https://s0.geograph.org.uk/geophotos/04/04/18/4041868_1ec32641.jpg",
+        "author": "Geograph CC BY-SA 2.0 Not quite Graham Horn, still less Graham... &copy; Basher Eyre cc-by-sa/2.0 :: Geograph Britain and Ireland",
+        "photo_sha256": "32b86a191364790f8c0a0744ccb3853a6ce487e07ba1c4b2c3a40b071bc215d0"
+      },
+      {
+        "reference": "3483470",
+        "url": "https://www.geograph.org.uk/photo/3483470",
+        "image_url": "https://s0.geograph.org.uk/geophotos/03/48/34/3483470_d556bd56.jpg",
+        "author": "Geograph CC BY-SA 2.0 Looking from Bernard Street into... &copy; Basher Eyre cc-by-sa/2.0 :: Geograph Britain and Ireland",
+        "photo_sha256": "92991559711b31c35795321a8988603f98fb7f5388896776e56b44163881a249"
+      },
+      {
+        "reference": "t130052-87876",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-155920.9709898387%2C6603480.205885298&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+        "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/87876/130052",
+        "author": "Vantor via Esri World Imagery",
+        "photo_sha256": "dcf098ccebb79d0d1784d0fbebae6f57be4855a04beca055b7cb14aa5ddc84f5",
+        "source": {
+          "OBJECTID": 2024103,
+          "SRC_DATE": 20250502,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1746144000000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Southampton_25Q2",
+          "ReleaseName": "Raster Basemaps 2025.R07"
+        },
+        "anchor_tiles": [
+          130052.06912037371,
+          87876.44181288287
+        ]
+      }
+    ],
+    "front": 1,
+    "height": 10.525,
+    "cloud": {
+      "survey": "Environment Agency P_13093 7 May 2024, last returns within 0.4 m inset",
+      "source_file": [
+        "SU4210_P_13093_20240507_20240507.laz"
+      ],
+      "n": 423,
+      "classes": {
+        "1": 48,
+        "2": 20,
+        "3": 1,
+        "5": 16,
+        "6": 338
+      },
+      "odn_q05_q50_q95_m": [
+        7.55,
+        14.12,
+        15.0
+      ]
+    },
+    "observed": "4041871 and 4041868 show the same brick corner in its HobbyStores period. Two rows of three sashes above a broad shutter, white-painted shop base turning onto Brunswick Square with three dark blue window panels and a secondary shutter. Roof stacks and recessed rear range above a low link.",
+    "change": "Preserve the measured low link and raised end. Add stone wedges, divided sashes, dark gutters, ridge stacks, ribbed shutters, contrasting lower piers and small street plate. Use current Arrow name on a plain panel.",
+    "unknown": "Current retailer verified separately. Sign design and present door arrangement are uncertain, and the shop extends beyond the study onto a separate plot.",
+    "eye": [
+      -726.61,
+      431.818,
+      6.871
+    ],
+    "target": [
+      -716.112,
+      415.772,
+      9.464
+    ],
+    "fov": 76,
+    "os_plan": {
+      "product": "https://api.os.uk/downloads/v1/products/OpenMapLocal",
+      "version": "2026-10",
+      "license": "Contains OS data \u00a9 Crown copyright and database right 2026. Open Government Licence v3.0.",
+      "metrics": {
+        "camera": "C2231",
+        "street": "Brunswick Square",
+        "area_m2": 120.126,
+        "overlap_m2": 110.066,
+        "fraction": 0.91626,
+        "nearest_m": 0.0,
+        "nearest_record": [
+          "SU_Building.shp",
+          730622
+        ],
+        "matches": [
+          [
+            "SU_Building.shp",
+            730622,
+            110.066
+          ]
+        ]
+      }
+    },
+    "retailer": "https://www.premier-stores.co.uk/our-stores/arrow"
+  }
+}

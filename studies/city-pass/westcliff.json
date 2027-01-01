@@ -1,0 +1,578 @@
+{
+ "way/398218009": {
+  "title": "1-9 Westcliff Mews",
+  "plot": "1634",
+  "scope": "plan",
+  "number": "1-9",
+  "edge": 0,
+  "hand": -1,
+  "anchor": "Westcliff Mews off Oak Road",
+  "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-153124.29868572505%2C6603165.062852543&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+  "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175757/260140",
+  "sha256": "6ea96e3658d6254e237e218eef06a5d53123eeda1124b63fd8045fa6e58c5fcc",
+  "credit": "Esri World Imagery, Vantor. Aerial reference only.",
+  "secondary": "https://southampton.homeconnections.org.uk/sites/default/files/southampton/Results%20page%20October%202024%20part%201.pdf#page=3",
+  "era": "10 May 2025 aerial and 2024 council letting 724140 for location only.",
+  "face": "west",
+  "eye": [
+   1027.867,
+   226.963,
+   24.355
+  ],
+  "target": [
+   1045.635,
+   226.86,
+   27.387
+  ],
+  "fov": 82,
+  "observed": "Three floors inferred from heights, L plan with cross ridge at north end. Open lawn to the west and trees to east.",
+  "change": "Rebuild the 20.98 m survey edge, fit the roof, orient openings to the court and add eaves, canopy and rear glazing.",
+  "unknown": "No verified street photograph. Brick colour, entrance positions, house division in the western range and all fenestration provisional.",
+  "aerial": {
+   "coords": [
+    260140.7261663491,
+    175757.0065363475
+   ],
+   "bng": [
+    444011.5820331322,
+    111066.79852725947
+   ],
+   "key": "way/398218009",
+   "tiles": [
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175756/260140",
+     "file": "175756-260140.jpg",
+     "sha": "e24b8e05d75c6c68bdfa4364d68d4c82555f7bb9d0f9aa092d5936973610d288"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175756/260141",
+     "file": "175756-260141.jpg",
+     "sha": "84cfaa8555c8be5a898a04dc388773f463d1c4f672d30e3de174f9b02dc904e8"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175757/260140",
+     "file": "175757-260140.jpg",
+     "sha": "6ea96e3658d6254e237e218eef06a5d53123eeda1124b63fd8045fa6e58c5fcc"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175757/260141",
+     "file": "175757-260141.jpg",
+     "sha": "dedcf20e8ef9c20b104b4838ee98fe42ca93ae846a4dc29b684478fa4faf0e6f"
+    }
+   ],
+   "metadata": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-153124.29868572505%2C6603165.062852543&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false"
+  }
+ },
+ "way/398216526": {
+  "title": "16 Westcliff Mews",
+  "plot": "1658",
+  "scope": "plan",
+  "number": "16",
+  "edge": 3,
+  "hand": 1,
+  "anchor": "Westcliff Mews off Oak Road",
+  "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-153184.672629513%2C6603180.978478872&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+  "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175756/260139",
+  "sha256": "89e8465b2340879fc0927f9bef048355a82947e3cd49dd380a7c6ceff26d005b",
+  "credit": "Esri World Imagery, Vantor. Aerial reference only.",
+  "secondary": "https://southampton.homeconnections.org.uk/sites/default/files/southampton/Results%20page%20October%202024%20part%201.pdf#page=3",
+  "era": "10 May 2025 aerial and 2024 council letting 724140 for location only.",
+  "face": "north",
+  "eye": [
+   1014.206,
+   251.214,
+   24.205
+  ],
+  "target": [
+   1013.19,
+   240.98,
+   26.165
+  ],
+  "fov": 65,
+  "observed": "Lower western hip above offset pair. Pale rear garden terrace and circular object on the aerial.",
+  "change": "Rebuild the 5.48 m survey edge, fit the roof, orient openings to the court and add eaves, canopy and rear glazing.",
+  "unknown": "No verified street photograph. Brick colour, entrance positions, house division in the western range and all fenestration provisional.",
+  "aerial": {
+   "coords": [
+    260139.9363142952,
+    175756.7983175472
+   ],
+   "bng": [
+    443973.3570274199,
+    111076.50280079286
+   ],
+   "key": "way/398216526",
+   "tiles": [
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175756/260139",
+     "file": "175756-260139.jpg",
+     "sha": "89e8465b2340879fc0927f9bef048355a82947e3cd49dd380a7c6ceff26d005b"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175756/260140",
+     "file": "175756-260140.jpg",
+     "sha": "e24b8e05d75c6c68bdfa4364d68d4c82555f7bb9d0f9aa092d5936973610d288"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175757/260139",
+     "file": "175757-260139.jpg",
+     "sha": "0c906b8d707db362f9e77d6f1cb7564dbb6ddd744de942f3cf040a23fdaabbb6"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175757/260140",
+     "file": "175757-260140.jpg",
+     "sha": "6ea96e3658d6254e237e218eef06a5d53123eeda1124b63fd8045fa6e58c5fcc"
+    }
+   ],
+   "metadata": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-153184.672629513%2C6603180.978478872&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false"
+  }
+ },
+ "way/398216595": {
+  "title": "15 Westcliff Mews",
+  "plot": "1660",
+  "scope": "plan",
+  "number": "15",
+  "edge": 4,
+  "hand": -1,
+  "anchor": "Westcliff Mews off Oak Road",
+  "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-153176.87920594576%2C6603181.2689004615&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+  "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175756/260140",
+  "sha256": "e24b8e05d75c6c68bdfa4364d68d4c82555f7bb9d0f9aa092d5936973610d288",
+  "credit": "Esri World Imagery, Vantor. Aerial reference only.",
+  "secondary": "https://southampton.homeconnections.org.uk/sites/default/files/southampton/Results%20page%20October%202024%20part%201.pdf#page=3",
+  "era": "10 May 2025 aerial and 2024 council letting 724140 for location only.",
+  "face": "north",
+  "eye": [
+   1018.912,
+   251.404,
+   24.178
+  ],
+  "target": [
+   1018.055,
+   241.155,
+   26.161
+  ],
+  "fov": 65,
+  "observed": "Narrower second house with full ridge running into western hip. Light rear garden.",
+  "change": "Rebuild the 4.25 m survey edge, fit the roof, orient openings to the court and add eaves, canopy and rear glazing.",
+  "unknown": "No verified street photograph. Brick colour, entrance positions, house division in the western range and all fenestration provisional.",
+  "aerial": {
+   "coords": [
+    260140.0382730414,
+    175756.79451805894
+   ],
+   "bng": [
+    443978.2788399895,
+    111076.72751261167
+   ],
+   "key": "way/398216595",
+   "tiles": [
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175756/260139",
+     "file": "175756-260139.jpg",
+     "sha": "89e8465b2340879fc0927f9bef048355a82947e3cd49dd380a7c6ceff26d005b"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175756/260140",
+     "file": "175756-260140.jpg",
+     "sha": "e24b8e05d75c6c68bdfa4364d68d4c82555f7bb9d0f9aa092d5936973610d288"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175757/260139",
+     "file": "175757-260139.jpg",
+     "sha": "0c906b8d707db362f9e77d6f1cb7564dbb6ddd744de942f3cf040a23fdaabbb6"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175757/260140",
+     "file": "175757-260140.jpg",
+     "sha": "6ea96e3658d6254e237e218eef06a5d53123eeda1124b63fd8045fa6e58c5fcc"
+    }
+   ],
+   "metadata": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-153176.87920594576%2C6603181.2689004615&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false"
+  }
+ },
+ "way/398216743": {
+  "title": "14 Westcliff Mews",
+  "plot": "1674",
+  "scope": "plan",
+  "number": "14",
+  "edge": 3,
+  "hand": 1,
+  "anchor": "Westcliff Mews off Oak Road",
+  "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-153169.22795132158%2C6603185.717052048&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+  "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175756/260140",
+  "sha256": "e24b8e05d75c6c68bdfa4364d68d4c82555f7bb9d0f9aa092d5936973610d288",
+  "credit": "Esri World Imagery, Vantor. Aerial reference only.",
+  "secondary": "https://southampton.homeconnections.org.uk/sites/default/files/southampton/Results%20page%20October%202024%20part%201.pdf#page=3",
+  "era": "10 May 2025 aerial and 2024 council letting 724140 for location only.",
+  "face": "north",
+  "eye": [
+   1023.645,
+   254.684,
+   24.093
+  ],
+  "target": [
+   1022.79,
+   244.435,
+   26.116
+  ],
+  "fov": 65,
+  "observed": "Step forward towards the parking area. Short party return and broad dark pitch.",
+  "change": "Rebuild the 5.57 m survey edge, fit the roof, orient openings to the court and add eaves, canopy and rear glazing.",
+  "unknown": "No verified street photograph. Brick colour, entrance positions, house division in the western range and all fenestration provisional.",
+  "aerial": {
+   "coords": [
+    260140.138371839,
+    175756.73632438388
+   ],
+   "bng": [
+    443983.08869537775,
+    111079.57105206074
+   ],
+   "key": "way/398216743",
+   "tiles": [
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175756/260139",
+     "file": "175756-260139.jpg",
+     "sha": "89e8465b2340879fc0927f9bef048355a82947e3cd49dd380a7c6ceff26d005b"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175756/260140",
+     "file": "175756-260140.jpg",
+     "sha": "e24b8e05d75c6c68bdfa4364d68d4c82555f7bb9d0f9aa092d5936973610d288"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175757/260139",
+     "file": "175757-260139.jpg",
+     "sha": "0c906b8d707db362f9e77d6f1cb7564dbb6ddd744de942f3cf040a23fdaabbb6"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175757/260140",
+     "file": "175757-260140.jpg",
+     "sha": "6ea96e3658d6254e237e218eef06a5d53123eeda1124b63fd8045fa6e58c5fcc"
+    }
+   ],
+   "metadata": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-153169.22795132158%2C6603185.717052048&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false"
+  }
+ },
+ "way/398216746": {
+  "title": "13 Westcliff Mews",
+  "plot": "1676",
+  "scope": "plan",
+  "number": "13",
+  "edge": 4,
+  "hand": -1,
+  "anchor": "Westcliff Mews off Oak Road",
+  "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-153161.62024110951%2C6603186.215315752&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+  "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175756/260140",
+  "sha256": "e24b8e05d75c6c68bdfa4364d68d4c82555f7bb9d0f9aa092d5936973610d288",
+  "credit": "Esri World Imagery, Vantor. Aerial reference only.",
+  "secondary": "https://southampton.homeconnections.org.uk/sites/default/files/southampton/Results%20page%20October%202024%20part%201.pdf#page=3",
+  "era": "10 May 2025 aerial and 2024 council letting 724140 for location only.",
+  "face": "north",
+  "eye": [
+   1028.122,
+   254.974,
+   24.075
+  ],
+  "target": [
+   1027.555,
+   244.705,
+   26.129
+  ],
+  "fov": 65,
+  "observed": "Narrow unit at second step. Pale projection beyond the rear and dark roof.",
+  "change": "Rebuild the 3.98 m survey edge, fit the roof, orient openings to the court and add eaves, canopy and rear glazing.",
+  "unknown": "No verified street photograph. Brick colour, entrance positions, house division in the western range and all fenestration provisional.",
+  "aerial": {
+   "coords": [
+    260140.23790095968,
+    175756.72980576698
+   ],
+   "bng": [
+    443987.89207654377,
+    111079.92572949892
+   ],
+   "key": "way/398216746",
+   "tiles": [
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175756/260139",
+     "file": "175756-260139.jpg",
+     "sha": "89e8465b2340879fc0927f9bef048355a82947e3cd49dd380a7c6ceff26d005b"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175756/260140",
+     "file": "175756-260140.jpg",
+     "sha": "e24b8e05d75c6c68bdfa4364d68d4c82555f7bb9d0f9aa092d5936973610d288"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175757/260139",
+     "file": "175757-260139.jpg",
+     "sha": "0c906b8d707db362f9e77d6f1cb7564dbb6ddd744de942f3cf040a23fdaabbb6"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175757/260140",
+     "file": "175757-260140.jpg",
+     "sha": "6ea96e3658d6254e237e218eef06a5d53123eeda1124b63fd8045fa6e58c5fcc"
+    }
+   ],
+   "metadata": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-153161.62024110951%2C6603186.215315752&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false"
+  }
+ },
+ "way/398216875": {
+  "title": "12 Westcliff Mews",
+  "plot": "1690",
+  "scope": "plan",
+  "number": "12",
+  "edge": 4,
+  "hand": 1,
+  "anchor": "Westcliff Mews off Oak Road",
+  "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-153155.42971282624%2C6603189.893268229&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+  "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175756/260140",
+  "sha256": "e24b8e05d75c6c68bdfa4364d68d4c82555f7bb9d0f9aa092d5936973610d288",
+  "credit": "Esri World Imagery, Vantor. Aerial reference only.",
+  "secondary": "https://southampton.homeconnections.org.uk/sites/default/files/southampton/Results%20page%20October%202024%20part%201.pdf#page=3",
+  "era": "10 May 2025 aerial and 2024 council letting 724140 for location only.",
+  "face": "north",
+  "eye": [
+   1032.203,
+   257.352,
+   23.992
+  ],
+  "target": [
+   1031.46,
+   247.095,
+   26.119
+  ],
+  "fov": 65,
+  "observed": "Western end of the northernmost section with a straight ridge over a narrow front.",
+  "change": "Rebuild the 4.13 m survey edge, fit the roof, orient openings to the court and add eaves, canopy and rear glazing.",
+  "unknown": "No verified street photograph. Brick colour, entrance positions, house division in the western range and all fenestration provisional.",
+  "aerial": {
+   "coords": [
+    260140.3188895646,
+    175756.6816883485
+   ],
+   "bng": [
+    443991.78323941317,
+    111082.27618677853
+   ],
+   "key": "way/398216875",
+   "tiles": [
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175756/260139",
+     "file": "175756-260139.jpg",
+     "sha": "89e8465b2340879fc0927f9bef048355a82947e3cd49dd380a7c6ceff26d005b"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175756/260140",
+     "file": "175756-260140.jpg",
+     "sha": "e24b8e05d75c6c68bdfa4364d68d4c82555f7bb9d0f9aa092d5936973610d288"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175757/260139",
+     "file": "175757-260139.jpg",
+     "sha": "0c906b8d707db362f9e77d6f1cb7564dbb6ddd744de942f3cf040a23fdaabbb6"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175757/260140",
+     "file": "175757-260140.jpg",
+     "sha": "6ea96e3658d6254e237e218eef06a5d53123eeda1124b63fd8045fa6e58c5fcc"
+    }
+   ],
+   "metadata": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-153155.42971282624%2C6603189.893268229&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false"
+  }
+ },
+ "way/398216876": {
+  "title": "11 Westcliff Mews",
+  "plot": "1691",
+  "scope": "plan",
+  "number": "11",
+  "edge": 3,
+  "hand": -1,
+  "anchor": "Westcliff Mews off Oak Road",
+  "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-153148.1090413073%2C6603190.306260484&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+  "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175756/260140",
+  "sha256": "e24b8e05d75c6c68bdfa4364d68d4c82555f7bb9d0f9aa092d5936973610d288",
+  "credit": "Esri World Imagery, Vantor. Aerial reference only.",
+  "secondary": "https://southampton.homeconnections.org.uk/sites/default/files/southampton/Results%20page%20October%202024%20part%201.pdf#page=3",
+  "era": "10 May 2025 aerial and 2024 council letting 724140 for location only.",
+  "face": "north",
+  "eye": [
+   1033.904,
+   257.45,
+   23.984
+  ],
+  "target": [
+   1036.1,
+   247.36,
+   26.089
+  ],
+  "fov": 65,
+  "observed": "Middle unit with five metre frontage and small raised feature in roof returns.",
+  "change": "Rebuild the 5.17 m survey edge, fit the roof, orient openings to the court and add eaves, canopy and rear glazing.",
+  "unknown": "No verified street photograph. Brick colour, entrance positions, house division in the western range and all fenestration provisional.",
+  "aerial": {
+   "coords": [
+    260140.4146634543,
+    175756.67628530937
+   ],
+   "bng": [
+    443996.4057404022,
+    111082.57560901294
+   ],
+   "key": "way/398216876",
+   "tiles": [
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175756/260139",
+     "file": "175756-260139.jpg",
+     "sha": "89e8465b2340879fc0927f9bef048355a82947e3cd49dd380a7c6ceff26d005b"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175756/260140",
+     "file": "175756-260140.jpg",
+     "sha": "e24b8e05d75c6c68bdfa4364d68d4c82555f7bb9d0f9aa092d5936973610d288"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175757/260139",
+     "file": "175757-260139.jpg",
+     "sha": "0c906b8d707db362f9e77d6f1cb7564dbb6ddd744de942f3cf040a23fdaabbb6"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175757/260140",
+     "file": "175757-260140.jpg",
+     "sha": "6ea96e3658d6254e237e218eef06a5d53123eeda1124b63fd8045fa6e58c5fcc"
+    }
+   ],
+   "metadata": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-153148.1090413073%2C6603190.306260484&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false"
+  }
+ },
+ "way/398216877": {
+  "title": "10 Westcliff Mews",
+  "plot": "1692",
+  "scope": "plan",
+  "number": "10",
+  "edge": 3,
+  "hand": 1,
+  "anchor": "Westcliff Mews off Oak Road",
+  "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-153140.0850057731%2C6603190.710695967&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+  "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175756/260140",
+  "sha256": "e24b8e05d75c6c68bdfa4364d68d4c82555f7bb9d0f9aa092d5936973610d288",
+  "credit": "Esri World Imagery, Vantor. Aerial reference only.",
+  "secondary": "https://southampton.homeconnections.org.uk/sites/default/files/southampton/Results%20page%20October%202024%20part%201.pdf#page=3",
+  "era": "10 May 2025 aerial and 2024 council letting 724140 for location only.",
+  "face": "north",
+  "eye": [
+   1041.86,
+   257.927,
+   23.951
+  ],
+  "target": [
+   1041.18,
+   247.665,
+   26.046
+  ],
+  "fov": 65,
+  "observed": "East end, roof drops to full hip facing the apartment block. Light rear projection to the garden.",
+  "change": "Rebuild the 5.01 m survey edge, fit the roof, orient openings to the court and add eaves, canopy and rear glazing.",
+  "unknown": "No verified street photograph. Brick colour, entrance positions, house division in the western range and all fenestration provisional.",
+  "aerial": {
+   "coords": [
+    260140.51963921954,
+    175756.67099421562
+   ],
+   "bng": [
+    444001.47262389987,
+    111082.87341260252
+   ],
+   "key": "way/398216877",
+   "tiles": [
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175756/260140",
+     "file": "175756-260140.jpg",
+     "sha": "e24b8e05d75c6c68bdfa4364d68d4c82555f7bb9d0f9aa092d5936973610d288"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175756/260141",
+     "file": "175756-260141.jpg",
+     "sha": "84cfaa8555c8be5a898a04dc388773f463d1c4f672d30e3de174f9b02dc904e8"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175757/260140",
+     "file": "175757-260140.jpg",
+     "sha": "6ea96e3658d6254e237e218eef06a5d53123eeda1124b63fd8045fa6e58c5fcc"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175757/260141",
+     "file": "175757-260141.jpg",
+     "sha": "dedcf20e8ef9c20b104b4838ee98fe42ca93ae846a4dc29b684478fa4faf0e6f"
+    }
+   ],
+   "metadata": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-153140.0850057731%2C6603190.710695967&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false"
+  }
+ },
+ "way/398218129": {
+  "title": "Westcliff Mews, western range",
+  "plot": "1714",
+  "scope": "plan",
+  "number": "Westcliff",
+  "edge": 2,
+  "hand": -1,
+  "anchor": "Westcliff Mews off Oak Road",
+  "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-153202.844894442%2C6603197.567904034&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false",
+  "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175756/260139",
+  "sha256": "89e8465b2340879fc0927f9bef048355a82947e3cd49dd380a7c6ceff26d005b",
+  "credit": "Esri World Imagery, Vantor. Aerial reference only.",
+  "secondary": "https://southampton.homeconnections.org.uk/sites/default/files/southampton/Results%20page%20October%202024%20part%201.pdf#page=3",
+  "era": "10 May 2025 aerial and 2024 council letting 724140 for location only.",
+  "face": "east",
+  "eye": [
+   1018.914,
+   251.551,
+   24.176
+  ],
+  "target": [
+   1006.335,
+   247.223,
+   26.131
+  ],
+  "fov": 82,
+  "observed": "Western range turns ninety degrees, narrow projection on its east side, hips at both ends. Dense tree cover to west.",
+  "change": "Rebuild the 8.43 m survey edge, fit the roof, orient openings to the court and add eaves, canopy and rear glazing.",
+  "unknown": "No verified street photograph. Brick colour, entrance positions, house division in the western range and all fenestration provisional.",
+  "aerial": {
+   "coords": [
+    260139.69857264907,
+    175756.5812836628
+   ],
+   "bng": [
+    443961.788704175,
+    111086.85769944784
+   ],
+   "key": "way/398218129",
+   "tiles": [
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175756/260139",
+     "file": "175756-260139.jpg",
+     "sha": "89e8465b2340879fc0927f9bef048355a82947e3cd49dd380a7c6ceff26d005b"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175756/260140",
+     "file": "175756-260140.jpg",
+     "sha": "e24b8e05d75c6c68bdfa4364d68d4c82555f7bb9d0f9aa092d5936973610d288"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175757/260139",
+     "file": "175757-260139.jpg",
+     "sha": "0c906b8d707db362f9e77d6f1cb7564dbb6ddd744de942f3cf040a23fdaabbb6"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175757/260140",
+     "file": "175757-260140.jpg",
+     "sha": "6ea96e3658d6254e237e218eef06a5d53123eeda1124b63fd8045fa6e58c5fcc"
+    }
+   ],
+   "metadata": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-153202.844894442%2C6603197.567904034&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false"
+  }
+ }
+}

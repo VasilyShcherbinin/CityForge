@@ -1,0 +1,198 @@
+{
+ "way/1043481072": {
+  "title": "Capital House, southern return off Evans Street",
+  "url": "https://www.aww-uk.com/projects/view/capital-house",
+  "secondary": "https://cdn.aww-uk.com/uploads/images/_1200x600_crop_center-center_none/58792/Capture_2024-09-03-083045_mzdo.jpg",
+  "image_url": "https://cdn.aww-uk.com/uploads/images/Projects/_contentImage/IMG_4315.jpg",
+  "photo_sha256": "3ceee01de49b1e1ab27f88d202dca96b24897e23250f8c2f67d34d5bd859e2cf",
+  "credit": "AWW Architects, Capital House redevelopment case study. Reference only. No imagery redistributed.",
+  "era": "Geograph and letting photographs checked against EA profile and 7 May 2024 last returns.",
+  "scope": "direct",
+  "observed": "The short adjoining wing has pale stock brick, flush charcoal joinery, narrow vertical windows, projecting dark metal penthouses and a deeper glazed stair bay. Young trees and a single light column on the outer path.",
+  "change": "Reposition the short wing on its 7 May 2024 roof profile. Two box dormers on a clipped roof. Glazed stair slot, grey plinth and upper windows, light column and new saplings. Open the rear service strip.",
+  "unknown": "Courtyard and dormer backs inferred. Corner approach reproduced without extending the building across the access gaps. Legacy footprint samples include the rear path.",
+  "face": "south",
+  "eye": [
+   -552.5,
+   689,
+   6.1
+  ],
+  "target": [
+   -569,
+   710,
+   10.2
+  ],
+  "fov": 76,
+  "design": {
+   "number": "C3040",
+   "style": "south",
+   "a": [
+    -582.99,
+    707.24
+   ],
+   "b": [
+    -559.32,
+    712.52
+   ],
+   "ground": 3.31
+  },
+  "solid_ring": [
+   [
+    -581.852266,
+    705.014314
+   ],
+   [
+    -556.954197,
+    710.568256
+   ],
+   [
+    -558.330164,
+    716.736652
+   ],
+   [
+    -583.228233,
+    711.18271
+   ],
+   [
+    -581.852266,
+    705.014314
+   ]
+  ]
+ },
+ "way/1043481071": {
+  "title": "Capital House, Evans Street gabled student houses",
+  "url": "https://www.aww-uk.com/projects/view/capital-house",
+  "secondary": "https://cdn.aww-uk.com/uploads/images/Projects/_contentImage/IMG_4315.jpg",
+  "image_url": "https://cdn.aww-uk.com/uploads/images/_1200x600_crop_center-center_none/58792/Capture_2024-09-03-083045_mzdo.jpg",
+  "photo_sha256": "c4d68ae3d58ea124f01e93d39d72367b1aa04373d079cf87455c718e131e4b8b",
+  "credit": "AWW Architects, Capital House redevelopment case study. Reference only. No imagery redistributed.",
+  "era": "Geograph and letting photographs checked against EA profile and 7 May 2024 last returns.",
+  "scope": "direct",
+  "observed": "Nine repeated yellow stock brick gables. Three thin tall openings on the upper levels, a black lower course interrupted by tall glazed panels and broad charcoal entrances, railings on the footway. AWW street view and aerial ridges agree on the rhythm.",
+  "change": "Recover nine transverse pitched roofs at measured 5.97m centres from 2024 EA returns. Shift the body onto those ridges, retaining the original audit footprint. Model two-pane tall lights, smaller slit windows, slate roof strips, recessed ground band and balustrade.",
+  "unknown": "Rear glazing and panel pattern inferred. East Street crossing and its signals outside the lot unchanged. Roof survey includes older mapped courtyard edge.",
+  "face": "east",
+  "eye": [
+   -521.4,
+   700.1,
+   8.4
+  ],
+  "target": [
+   -542.8,
+   731.7,
+   10.45
+  ],
+  "fov": 66,
+  "design": {
+   "number": "C3107",
+   "style": "terrace",
+   "a": [
+    -540.7,
+    717.26
+   ],
+   "b": [
+    -554.27,
+    769.42
+   ],
+   "ground": 3.41
+  },
+  "solid_ring": [
+   [
+    -538.134908,
+    715.383534
+   ],
+   [
+    -551.652967,
+    767.343886
+   ],
+   [
+    -563.876086,
+    764.163907
+   ],
+   [
+    -550.358027,
+    712.203555
+   ],
+   [
+    -538.134908,
+    715.383534
+   ]
+  ]
+ },
+ "way/48197564": {
+  "title": "Capital House, Houndwell Place",
+  "url": "https://www.geograph.org.uk/photo/6740395",
+  "secondary": "https://cdn.aww-uk.com/uploads/images/_1200x600_crop_center-center_none/58792/Capture_2024-09-03-083045_mzdo.jpg",
+  "image_url": "https://s0.geograph.org.uk/geophotos/06/74/03/6740395_7af5a535.jpg",
+  "photo_sha256": "009be98acd00c7fa5d7b33bffcb0b8a7c5c802d22f7de3232bb78842fbfdd6c2",
+  "credit": "Houndwell Place, Southampton \u00a9 Hugh Venables :: Geograph Britain and Ireland. Reference only. No imagery redistributed.",
+  "era": "Geograph and letting photographs checked against EA profile and 7 May 2024 last returns.",
+  "scope": "direct",
+  "observed": "Silver-white precast cladding panels divide dark narrow glazing strips. Both the Geograph street view and AWW redevelopment photograph show a contrasting red-brown roof plant enclosure, raised metal screens and a bank of off-white antennae.",
+  "change": "Keep the authored 13-storey ribbon block. Set out the plant walls from the measured high cluster and add dark vents, cap, roof screens, antennae and fine joints on the long faces. Retain the existing streetscape and check the old and new triangles together.",
+  "unknown": "Exact antenna hardware and access doors approximate. Existing end-face glazing and balcony detail remain stylised.",
+  "face": "west",
+  "eye": [
+   -627,
+   774,
+   13
+  ],
+  "target": [
+   -581,
+   749,
+   24.6
+  ],
+  "fov": 78,
+  "design": {
+   "number": "C3119",
+   "style": "capital",
+   "a": [
+    -583.66,
+    773.86
+   ],
+   "b": [
+    -587.72,
+    719.24
+   ],
+   "ground": 3.34
+  }
+ },
+ "way/185281227": {
+  "title": "Hamwic Student Residence, Cook Street",
+  "url": "https://www.casita.com/student-accommodation/171550-hamwic-hall-southampton-uk",
+  "secondary": "https://s0.geograph.org.uk/geophotos/02/31/12/2311298_e779ac4c.jpg",
+  "image_url": "https://images.casita.com/uploads/buildings/171550/building/thumb/hamwic-hall-southampton-123888144720250216033241PM-500x500.jpeg",
+  "photo_sha256": "a6a2be055575a2c59d223eb50a3b8de21f77e0822028a43aa4f3631d3a9e9ec5",
+  "credit": "Casita accommodation directory, Hamwic Hall. Reference only. No imagery redistributed.",
+  "era": "Geograph and letting photographs checked against EA profile and 7 May 2024 last returns.",
+  "scope": "direct",
+  "observed": "Red brick base and attic storey frame buff middle levels. Projecting vertical bays with narrow red edges, repeated triangular gablets, a splayed corner with dark horizontal infill, white horizontal framed windows, brick garden wall, hedge and railings. Additional west view https://images.casita.com/uploads/buildings/171550/building/thumb/hamwic-hall-southampton-84260544220250216033240PM-500x500.jpeg",
+  "change": "Build two stepped wings on the recorded plan. Set the higher roof and six storeys at the corner, dropping a floor along the side where the measured ridge drops. Add projecting gable bays and diagonal front opening, hedge and low brick garden boundary.",
+  "unknown": "Window count on the courtyard, service ends and roof joins inferred. Mature trees and crossing islands remain scene layers.",
+  "face": "south-west",
+  "eye": [
+   -507.5,
+   703.0,
+   6.2
+  ],
+  "target": [
+   -499,
+   739,
+   12.2
+  ],
+  "fov": 88,
+  "design": {
+   "number": "C3132",
+   "style": "hamwic",
+   "a": [
+    -520.0,
+    779.25
+   ],
+   "b": [
+    -506.58,
+    736.02
+   ],
+   "ground": 3.39
+  }
+ }
+}

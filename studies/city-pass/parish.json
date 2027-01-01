@@ -1,0 +1,85 @@
+{
+ "way/185281223": {
+  "title": "St Mary's Church, Chapel Road",
+  "face": "south and east",
+  "scope": "direct",
+  "url": "https://commons.wikimedia.org/wiki/File:St_Mary%27s_Southampton.jpg",
+  "secondary": "https://commons.wikimedia.org/wiki/File:St_Mary%27s_Church_west_front.jpg",
+  "door": "https://commons.wikimedia.org/wiki/File:St_Mary%27s_Southampton_tower_door.jpg",
+  "credit": "Wikimedia Commons, source and attribution on file pages. See also studies/st-marys/README.md. Reference only.",
+  "era": "Post-war nave with retained south-west tower and spire. Archive churchyard treatment.",
+  "eye": [
+   -296.512,
+   754.332,
+   18.546
+  ],
+  "target": [
+   -340.401,
+   811.58,
+   26.789
+  ],
+  "fov": 78,
+  "observed": "Pale stone and dark tall slate roof. Bell stage with paired louvres, spire and lucarnes. The south transept has a round window over three narrow openings. At the west door there is a dark curved lamp and notice cases. Low stone step at tower.",
+  "change": "Keep the authored v2 church and dress the two entries with shallow nosings, a swan neck and lantern, dark notice frames and pale inserts.",
+  "unknown": "Heights are constrained by the authored study. Lamp bend, signs, step count and materials estimated. Churchyard wall, exact tree cover and parking not replicated.",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/St_Mary's_Southampton.jpg",
+  "photo_sha256": "40f6ac9d330b3e5a501c5873f0a1c9c8df89054693daf0bac3a5edd829d77ea4",
+  "other_views": [
+   {
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/St_Mary's_Church_west_front.jpg",
+    "photo_sha256": "0e3f1db2c2bcd9d9f6aa8c5a386ff89121bade76fa29cd0b2d0baf54652f2178"
+   },
+   {
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/53/St_Mary's_Southampton_tower_door.jpg",
+    "photo_sha256": "bd3edee36ade1323201dd81c67b309225c7cfc13747e30a881ec4142ba92fea2"
+   },
+   {
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Church_of_St_Mary_-_geograph.org.uk_-_7640552.jpg",
+    "photo_sha256": "b1782c69f07a8499a2fe2f16e720a3180488626468a8f75f871b344f8ec40d10"
+   }
+  ]
+ },
+ "way/66084295": {
+  "title": "Pear Tree Church, Jesus Chapel",
+  "face": "north-west facing the porch and bellcote",
+  "scope": "direct",
+  "url": "https://www.peartreeandstmarkschurches.org/the-church",
+  "secondary": "https://www.nationalchurchestrust.org/church/pear-tree-church-southampton",
+  "credit": "Parish gallery, church and churchyard. Reference only. No photographs redistributed.",
+  "era": "Parish exterior and aerial gallery after the historic extensions. Capture dates unclear.",
+  "eye": [
+   1097.76,
+   972.21,
+   34.135
+  ],
+  "target": [
+   1125.11,
+   964.665,
+   33.281
+  ],
+  "fov": 71,
+  "observed": "Two uneven gabled ranges, a projecting entrance with small roundel and stubby bellcote behind it. Stone piers, orange notice insert, many upright slabs and crosses at varied heights beside path. The aerial also shows the eastern memorial garden.",
+  "change": "Preserve v2 stonework, lancets and roof mesh. Add west porch piers, entrance paving, notice case, south finials and a selection of anonymous memorials clear of the mapped approach. Move the illustrative tree north beyond the paired west lights to keep the window clear as in the parish photograph. Increase the grass margin around the first memorials south of the approach.",
+  "unknown": "Memorial positions and designs illustrative only. No inscriptions. Iron boundary rail, garden plots and actual tree layout incomplete. Original simplified tracery and stone colour retained.",
+  "image_url": "https://static.wixstatic.com/media/4bb08b_9b8d7e06c0224b0abe621fcc6d7496a7~mv2.jpg",
+  "photo_sha256": "9d67bc3fa89cae6bef7682e6cb2a52424a309b847df58fe92fb4a55332e8de83",
+  "other_views": [
+   {
+    "image_url": "https://static.wixstatic.com/media/4bb08b_2867620d0c66474c8ae348e51290dbfb~mv2.jpeg",
+    "photo_sha256": "6d72a417c9516bca0a190b4e9cdfc998e4422bd083d77110439e5bacfa35313b"
+   },
+   {
+    "image_url": "https://static.wixstatic.com/media/4bb08b_71499f4441194813a43abdfdac697c6f~mv2.jpg",
+    "photo_sha256": "1a4bb544749d15f3e58a7c528b2780bf50e9f7a738ab7b285e46a09ff51b651b"
+   },
+   {
+    "image_url": "https://static.wixstatic.com/media/4bb08b_b853b65c7e7544998aefa01c283ddca0~mv2.jpg",
+    "photo_sha256": "036e57e906ae273e9325d77daa48de09feb56e29f41a3d723403e9702007a362"
+   },
+   {
+    "image_url": "https://static.wixstatic.com/media/4bb08b_b96636e140204edf9a787ab52ddba81c~mv2.jpg",
+    "photo_sha256": "69c833720a12676158cd18098bc2a68de5c962d5a010662c87c46c7ef1aca1d4"
+   }
+  ]
+ }
+}

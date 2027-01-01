@@ -1,0 +1,714 @@
+{
+ "way/760258617": {
+  "title": "Rear garden of 67 Bridge Road near Shamrock Road, Peartree",
+  "scope": "direct",
+  "plot": "2774",
+  "face": "Original local survey edge 2",
+  "url": "https://www.rightmove.co.uk/house-prices/details/7422fd4b-88bd-4354-ad92-7cdee273fc3c",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/414dd5cc8/114984395/414dd5cc8172d16a77f92115f59b950d_max_656x437.jpg",
+  "photo_sha256": "85f2a3e3bc2338f0959ea4630b59f56262315076ca597b718cc80da9cb3340f8",
+  "secondary": "https://www.openstreetmap.org/way/760258617",
+  "anchor": "67, Bridge Road, Southampton SO19 7GR",
+  "author": "Public property archive via Rightmove and Environment Agency",
+  "era": "Historic sale imagery, EA 7 May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/8a0676a4d/114984395/8a0676a4dfa0349e480f6cb2733619f4_max_656x437.jpg",
+   "https://media.rightmove.co.uk/dir/property-photo/08c2e6169/52938602/08c2e616961264eb04b4b4aa99e63060_max_656x437.jpg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175748/260137",
+  "aerial_sha256": "9f62dbdd38180e8964b28cc38ad4020dd5936f1bc72a965350bed3efb5aaca1e",
+  "observed": "Raised back garden ending on a concrete slab. Slatted fence on the left, solid timber end screen and a gap to the lane. No OS overlap and 33 ground returns among 50 inset points in May 2024.",
+  "change": "Retire the old extrusion and model a concrete pad on the slope. Add staggered timber boards at the far edge and a narrow brick step.",
+  "unknown": "Drive threshold and upper levels of the fence simplified.",
+  "rights": "Photographs and Esri imagery for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   919.23,
+   622.936,
+   22.472
+  ],
+  "target": [
+   911.575,
+   624.732,
+   21.397
+  ],
+  "fov": 58,
+  "style": "hardstanding",
+  "edge": 2,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "2774",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "map_record": {
+   "camera": "C2774",
+   "street": "Shamrock Road",
+   "area_m2": 17.058,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 6.523,
+   "nearest_record": [
+    "SU_Building.shp",
+    723417
+   ],
+   "matches": []
+  },
+  "flight_record": {
+   "tile": "SU4210",
+   "flight": "P_13093",
+   "n": 50,
+   "building": 0,
+   "ground": 33,
+   "height": [
+    0.01,
+    0.1,
+    0.82
+   ],
+   "medianODN": 20.66,
+   "maxODN": 21.47
+  },
+  "mask_v16": {
+   "count": 66,
+   "solid": 66,
+   "road": 0
+  },
+  "replacement_grid": {
+   "retire": 66,
+   "line": [
+    [
+     909.24,
+     623.685
+    ],
+    [
+     909.549,
+     625.933
+    ]
+   ],
+   "buffer": 0.254,
+   "stamp": 5,
+   "road": 0
+  }
+ },
+ "way/760026694": {
+  "title": "1 Shamrock Road on former workshop site, Peartree",
+  "scope": "plan",
+  "plot": "2808",
+  "face": "Original local survey edge 5",
+  "url": "https://www.rightmove.co.uk/house-prices/details/7422fd4b-88bd-4354-ad92-7cdee273fc3c",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/414dd5cc8/114984395/414dd5cc8172d16a77f92115f59b950d_max_656x437.jpg",
+  "photo_sha256": "85f2a3e3bc2338f0959ea4630b59f56262315076ca597b718cc80da9cb3340f8",
+  "secondary": "https://www.openstreetmap.org/way/760026694",
+  "anchor": "67, Bridge Road, Southampton SO19 7GR",
+  "author": "Public property archive via Rightmove and Environment Agency",
+  "era": "Historic sale imagery, EA 7 May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/8a0676a4d/114984395/8a0676a4dfa0349e480f6cb2733619f4_max_656x437.jpg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175748/260138",
+  "aerial_sha256": "962baf55c7700843b963644f184f12c2796e7a59bf27f281a36113618be80649",
+  "observed": "Adjoining photograph records rear lane and fence. The 71 Bridge Road statement identifies the former workshop and consent for a new three-bedroom house. May 2024 cloud has no building returns here. October 2024 EPC for 1 Shamrock Road gives 86 square metres. Later aerial and OS show a separate oblong roof.",
+  "change": "Place a detached replacement along the road, following the long axis and proportions in the aerial. Suppress the former L-shaped volume. Keep the approach and side gaps clear.",
+  "unknown": "Post-redevelopment height, arrangement of rooms, tiles and frontage details unconfirmed. Old workshop lidar no longer representative. Context or partial evidence only. Keep provisional.",
+  "rights": "Photographs and Esri imagery for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   915.497,
+   655.676,
+   22.224
+  ],
+  "target": [
+   917.715,
+   640.288,
+   22.51
+  ],
+  "fov": 65,
+  "style": "successor",
+  "edge": 5,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "2808",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   5.846,
+   5.63,
+   0.896,
+   0,
+   0
+  ],
+  "map_record": {
+   "camera": "C2808",
+   "street": "Shamrock Road",
+   "area_m2": 105.738,
+   "overlap_m2": 62.689,
+   "fraction": 0.59287,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    723417
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     723417,
+     62.689
+    ]
+   ]
+  },
+  "flight_record": {
+   "tile": "SU4210",
+   "flight": "P_13093",
+   "n": 417,
+   "building": 0,
+   "ground": 49,
+   "height": [
+    -0.42,
+    -0.02,
+    0.39
+   ],
+   "medianODN": 20.14,
+   "maxODN": 22.31
+  },
+  "mask_v16": {
+   "count": 423,
+   "solid": 423,
+   "road": 0
+  },
+  "replacement_grid": {
+   "retire": 423,
+   "stamp": 318,
+   "road": 0
+  },
+  "replacement_outline_enu": [
+   [
+    923.343,
+    641.049
+   ],
+   [
+    911.972,
+    639.62
+   ],
+   [
+    912.838,
+    632.73
+   ],
+   [
+    924.209,
+    634.159
+   ]
+  ],
+  "planning": "https://docs.planning.org.uk/20220804/71/RFH463OZGG600/z7w4dr1eoxe30dbr.pdf#page=3",
+  "EPC": "https://homecheckup.co.uk/property/1-shamrock-road-so19-7gr",
+  "dating": "https://www.bricksandlogic.co.uk/property/1-shamrock-road-southampton-so19-7ha"
+ },
+ "way/760026690": {
+  "title": "Shamrock Road garages beside the Tankerville Road flats, Peartree",
+  "scope": "plan",
+  "plot": "2813",
+  "face": "Original local survey edge 3",
+  "url": "https://www.rightmove.co.uk/house-prices/details/c92d2985-54d2-47ad-833a-3acc5753542c",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/9942efa42/72180600/9942efa428483a8c8ff1def9888cded7_max_656x437.jpg",
+  "photo_sha256": "3e641318cd07fe17663ab83315c5e128e8c2e3bce2f4d3b61e06223575896315",
+  "secondary": "https://www.openstreetmap.org/way/760026690",
+  "anchor": "68, Tankerville Road, Southampton SO19 7GN",
+  "author": "Public property archive via Rightmove and Environment Agency",
+  "era": "Historic sale imagery, EA 7 May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/414dd5cc8/114984395/414dd5cc8172d16a77f92115f59b950d_max_656x437.jpg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175748/260137",
+  "aerial_sha256": "9f62dbdd38180e8964b28cc38ad4020dd5936f1bc72a965350bed3efb5aaca1e",
+  "observed": "The 71 Bridge Road planning statement confirms a terrace of flat roof garages serving the flats. Aerial shows long white seams and an eastern approach. Flat roof strongly supported by May survey.",
+  "change": "Build a narrow row of individual garage leaves, dark piers and a continuous shallow roof falling across the short dimension.",
+  "unknown": "Exact door count, later alterations and paint are not resolved by the distant view. Context or partial evidence only. Keep provisional.",
+  "rights": "Photographs and Esri imagery for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   910.413,
+   636.213,
+   22.479
+  ],
+  "target": [
+   899.065,
+   638.11,
+   21.828
+  ],
+  "fov": 90,
+  "style": "garages",
+  "edge": 3,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "2813",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   2.089,
+   0.007,
+   -0.014,
+   0,
+   0
+  ],
+  "map_record": {
+   "camera": "C2813",
+   "street": "Shamrock Road",
+   "area_m2": 106.074,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 5.39,
+   "nearest_record": [
+    "SU_Building.shp",
+    723530
+   ],
+   "matches": []
+  },
+  "flight_record": {
+   "tile": "SU4210",
+   "flight": "P_13093",
+   "n": 405,
+   "building": 394,
+   "ground": 7,
+   "height": [
+    1.99,
+    2.05,
+    2.11
+   ],
+   "medianODN": 22.66,
+   "maxODN": 22.76
+  },
+  "mask_v16": {
+   "count": 424,
+   "solid": 424,
+   "road": 0
+  },
+  "planning": "https://docs.planning.org.uk/20220804/71/RFH463OZGG600/z7w4dr1eoxe30dbr.pdf#page=3"
+ },
+ "way/760026671": {
+  "title": "Strip behind 6 Ailsa Lane by Shamrock Road, Peartree",
+  "scope": "plan",
+  "plot": "2872",
+  "face": "Original local survey edge 3",
+  "url": "https://www.rightmove.co.uk/house-prices/details/7604fab0-189c-4107-8543-7b8a54eca27f",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/d806fa0bc/152395601/d806fa0bca90d8bd59f26034472edb0c_max_656x437.jpeg",
+  "photo_sha256": "13e289a3d4757d2a2f92a922d2c523e2667f33cd895b399aa469aa5928208e45",
+  "secondary": "https://www.openstreetmap.org/way/760026671",
+  "anchor": "1, Ailsa Lane, Southampton SO19 7GT",
+  "author": "Public property archive via Rightmove and Environment Agency",
+  "era": "Historic sale imagery, EA 7 May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175748/260137",
+  "aerial_sha256": "9f62dbdd38180e8964b28cc38ad4020dd5936f1bc72a965350bed3efb5aaca1e",
+  "observed": "The shallow rectangular roof is against the far garden edge. Crossfall to the back. Neighbouring houses have timber garden boundaries.",
+  "change": "Low boarded run and garden door with a narrow verge under the measured slope.",
+  "unknown": "Only the near end of the row is visible in the reference. Colour and use unconfirmed. Context or partial evidence only. Keep provisional.",
+  "rights": "Photographs and Esri imagery for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   910.092,
+   665.326,
+   24.474
+  ],
+  "target": [
+   910.409,
+   659.888,
+   23.856
+  ],
+  "fov": 72,
+  "style": "short",
+  "edge": 3,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "2872",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   2.386,
+   -0.003,
+   -0.203,
+   0,
+   0
+  ],
+  "map_record": {
+   "camera": "C2872",
+   "street": "Shamrock Road",
+   "area_m2": 10.94,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 6.124,
+   "nearest_record": [
+    "SU_Building.shp",
+    723422
+   ],
+   "matches": []
+  },
+  "flight_record": {
+   "tile": "SU4210",
+   "flight": "P_13093",
+   "n": 28,
+   "building": 0,
+   "ground": 1,
+   "height": [
+    2.03,
+    2.16,
+    2.24
+   ],
+   "medianODN": 24.86,
+   "maxODN": 24.99
+  },
+  "mask_v16": {
+   "count": 44,
+   "solid": 44,
+   "road": 0
+  }
+ },
+ "way/760026683": {
+  "title": "Garden store at 46 Defender Road near Shamrock Road, Peartree",
+  "scope": "plan",
+  "plot": "2893",
+  "face": "Original local survey edge 2",
+  "url": "https://www.rightmove.co.uk/house-prices/details/abe4d83a-4df7-4500-92d9-aa81abd62138",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/910fa73d0/95320116/910fa73d03315914580ab4d5c088e34f_max_656x437.jpeg",
+  "photo_sha256": "78a21e4b8470747793d1c79f9b48e17c2340704c1aeeff5878fc7005dcaad589",
+  "secondary": "https://www.openstreetmap.org/way/760026683",
+  "anchor": "52, Defender Road, Southampton SO19 7GW",
+  "author": "Public property archive via Rightmove and Environment Agency",
+  "era": "Historic sale imagery, EA 7 May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/bc2fd4245/136303565/bc2fd4245ee48bc471cdf7008574e998_max_656x437.jpeg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175747/260136",
+  "aerial_sha256": "ef1b5030ff8811d1bdd5a4a27872a4fae0d52f63c1d8e3e79251bb27990db211",
+  "observed": "The narrow roof at the end of the terrace has a crossfall similar in magnitude to the No.52 store. That garden view shows the local white masonry wall and dark boards.",
+  "change": "Fit the roof to this smaller outline and set a timber leaf on its garden side.",
+  "unknown": "The image shows another building on the same terrace. Current openings and condition unknown. Context or partial evidence only. Keep provisional.",
+  "rights": "Photographs and Esri imagery for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   863.6,
+   666.781,
+   24.716
+  ],
+  "target": [
+   859.836,
+   665.062,
+   24.126
+  ],
+  "fov": 72,
+  "style": "defender",
+  "edge": 2,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "2893",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   2.243,
+   -0.256,
+   0.006,
+   0,
+   0
+  ],
+  "map_record": {
+   "camera": "C2893",
+   "street": "Shamrock Road",
+   "area_m2": 10.901,
+   "overlap_m2": 0.548,
+   "fraction": 0.05026,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    723426
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     723426,
+     0.548
+    ]
+   ]
+  },
+  "flight_record": {
+   "tile": "SU4210",
+   "flight": "P_13093",
+   "n": 25,
+   "building": 0,
+   "ground": 0,
+   "height": [
+    2.14,
+    2.29,
+    2.42
+   ],
+   "medianODN": 25.15,
+   "maxODN": 25.3
+  },
+  "mask_v16": {
+   "count": 44,
+   "solid": 44,
+   "road": 0
+  }
+ },
+ "way/760026670": {
+  "title": "Gabled outbuilding behind 4 and 5 Ailsa Lane, Peartree",
+  "scope": "plan",
+  "plot": "2899",
+  "face": "Original local survey edge 3",
+  "url": "https://www.rightmove.co.uk/house-prices/details/7604fab0-189c-4107-8543-7b8a54eca27f",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/d806fa0bc/152395601/d806fa0bca90d8bd59f26034472edb0c_max_656x437.jpeg",
+  "photo_sha256": "13e289a3d4757d2a2f92a922d2c523e2667f33cd895b399aa469aa5928208e45",
+  "secondary": "https://www.openstreetmap.org/way/760026670",
+  "anchor": "1, Ailsa Lane, Southampton SO19 7GT",
+  "author": "Public property archive via Rightmove and Environment Agency",
+  "era": "Historic sale imagery, EA 7 May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/d424fc284/91990821/d424fc284b05a7047ad2d4704f016d13_max_656x437.png"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175747/260137",
+  "aerial_sha256": "3bf76aef3cef747b5aff4685213f93608ba25feb4e26e0cf453a450431a1258c",
+  "observed": "Square building aligned between the two houses, with a short measured ridge. Adjacent garden has white render and timber fencing.",
+  "change": "Reconstruct the compact pitched form and paired doors on the garden side.",
+  "unknown": "The photograph of the numbered middle terrace is interior only. Garden-side finish inferred. Context or partial evidence only. Keep provisional.",
+  "rights": "Photographs and Esri imagery for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   896.831,
+   660.06,
+   25.494
+  ],
+  "target": [
+   899.896,
+   664.994,
+   24.632
+  ],
+  "fov": 72,
+  "style": "pair",
+  "edge": 3,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "2899",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   2.508,
+   0.135,
+   0.303,
+   0,
+   0
+  ],
+  "map_record": {
+   "camera": "C2899",
+   "street": "Shamrock Road",
+   "area_m2": 18.902,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 1.844,
+   "nearest_record": [
+    "SU_Building.shp",
+    723427
+   ],
+   "matches": []
+  },
+  "flight_record": {
+   "tile": "SU4210",
+   "flight": "P_13093",
+   "n": 66,
+   "building": 61,
+   "ground": 3,
+   "height": [
+    2.05,
+    2.25,
+    2.45
+   ],
+   "medianODN": 25.44,
+   "maxODN": 25.76
+  },
+  "mask_v16": {
+   "count": 71,
+   "solid": 71,
+   "road": 0
+  }
+ },
+ "way/760026672": {
+  "title": "Store behind 2 Ailsa Lane by Shamrock Road, Peartree",
+  "scope": "plan",
+  "plot": "2934",
+  "face": "Original local survey edge 2",
+  "url": "https://www.rightmove.co.uk/house-prices/details/7604fab0-189c-4107-8543-7b8a54eca27f",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/d806fa0bc/152395601/d806fa0bca90d8bd59f26034472edb0c_max_656x437.jpeg",
+  "photo_sha256": "13e289a3d4757d2a2f92a922d2c523e2667f33cd895b399aa469aa5928208e45",
+  "secondary": "https://www.openstreetmap.org/way/760026672",
+  "anchor": "1, Ailsa Lane, Southampton SO19 7GT",
+  "author": "Public property archive via Rightmove and Environment Agency",
+  "era": "Historic sale imagery, EA 7 May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175747/260137",
+  "aerial_sha256": "3bf76aef3cef747b5aff4685213f93608ba25feb4e26e0cf453a450431a1258c",
+  "observed": "Long narrow strip near the west end of the terrace. Height survey shows a quarter-metre fall per metre across the end wall.",
+  "change": "Build to this particular crossfall, with a garden-side opening and weathered verge.",
+  "unknown": "Check alignment of the rendered return and door relative to the boundary. Context or partial evidence only. Keep provisional.",
+  "rights": "Photographs and Esri imagery for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   881.771,
+   674.482,
+   24.948
+  ],
+  "target": [
+   876.936,
+   676.582,
+   24.266
+  ],
+  "fov": 72,
+  "style": "side",
+  "edge": 2,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "2934",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   2.192,
+   -0.249,
+   0.005,
+   0,
+   0
+  ],
+  "map_record": {
+   "camera": "C2934",
+   "street": "Shamrock Road",
+   "area_m2": 10.889,
+   "overlap_m2": 1.395,
+   "fraction": 0.12814,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    723429
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     723429,
+     1.395
+    ]
+   ]
+  },
+  "flight_record": {
+   "tile": "SU4210",
+   "flight": "P_13093",
+   "n": 23,
+   "building": 0,
+   "ground": 0,
+   "height": [
+    2.06,
+    2.21,
+    2.33
+   ],
+   "medianODN": 25.35,
+   "maxODN": 25.52
+  },
+  "mask_v16": {
+   "count": 42,
+   "solid": 42,
+   "road": 0
+  }
+ },
+ "way/760026685": {
+  "title": "Shared garden strip at 48 and 50 Defender Road, Peartree",
+  "scope": "plan",
+  "plot": "2939",
+  "face": "Original local survey edge 7",
+  "url": "https://www.rightmove.co.uk/house-prices/details/abe4d83a-4df7-4500-92d9-aa81abd62138",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/910fa73d0/95320116/910fa73d03315914580ab4d5c088e34f_max_656x437.jpeg",
+  "photo_sha256": "78a21e4b8470747793d1c79f9b48e17c2340704c1aeeff5878fc7005dcaad589",
+  "secondary": "https://www.openstreetmap.org/way/760026685",
+  "anchor": "52, Defender Road, Southampton SO19 7GW",
+  "author": "Public property archive via Rightmove and Environment Agency",
+  "era": "Historic sale imagery, EA 7 May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/7d9561243/95320116/7d9561243b92a509352279f001348e07_max_656x437.jpeg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175747/260136",
+  "aerial_sha256": "ef1b5030ff8811d1bdd5a4a27872a4fae0d52f63c1d8e3e79251bb27990db211",
+  "observed": "The neighbouring garden shows pale masonry, a timber door and short roof slopes. Two distinct roof levels with a low edge between are visible in this irregular survey shape.",
+  "change": "Split the old mass into a long low pair and a taller offset end. Leave the narrow separating strip as hardstanding.",
+  "unknown": "Ambiguous garden ownership. The centre strip may be partly screened by boundary walls. Retain the private garden collision mask. Context or partial evidence only. Keep provisional.",
+  "rights": "Photographs and Esri imagery for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   859.607,
+   684.917,
+   24.871
+  ],
+  "target": [
+   858.705,
+   679.799,
+   24.275
+  ],
+  "fov": 86,
+  "style": "stagger",
+  "edge": 7,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "2939",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   2.386,
+   2.073,
+   0.197,
+   0,
+   0
+  ],
+  "map_record": {
+   "camera": "C2939",
+   "street": "Shamrock Road",
+   "area_m2": 34.522,
+   "overlap_m2": 2.796,
+   "fraction": 0.081,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    723426
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     723426,
+     2.796
+    ]
+   ]
+  },
+  "flight_record": {
+   "tile": "SU4210",
+   "flight": "P_13093",
+   "n": 100,
+   "building": 26,
+   "ground": 9,
+   "height": [
+    0.14,
+    2.19,
+    2.76
+   ],
+   "medianODN": 25.23,
+   "maxODN": 25.97
+  },
+  "mask_v16": {
+   "count": 143,
+   "solid": 143,
+   "road": 0
+  }
+ }
+}

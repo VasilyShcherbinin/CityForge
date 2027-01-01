@@ -1,0 +1,74 @@
+{
+ "way/59097312": {
+  "title": "Novotel Southampton, 1 West Quay Road",
+  "scope": "direct",
+  "url": "https://all.accor.com/hotel/1073/index.en.shtml",
+  "secondary": "https://www.geograph.org.uk/photo/4736327",
+  "image_url": "https://m.ahstatic.com/is/image/accorhotels/aja_p_6034-58:4by3?$1024_768$",
+  "sha256": "490b67e0469af1599857e73038d4d75546e9d94c0a2576c5cbe15b46e8ac7c6b",
+  "credit": "Accor",
+  "additional": [
+   {
+    "image_url": "https://m.ahstatic.com/is/image/accorhotels/3414-04:4by3?$1024_768$",
+    "sha256": "7069f5204712c984730f7c1dd7c56a1d10109ebe6a634c797d66c269bbb07b5d",
+    "credit": "Accor"
+   },
+   {
+    "image_url": "https://s0.geograph.org.uk/geophotos/04/73/63/4736327_a680b4cd.jpg",
+    "sha256": "209daa7d8553f965bdb863446371b7be213fba9da7df1452e7c6e82ceb459d45",
+    "credit": "Stephen Craven / Geograph 4736327"
+   }
+  ],
+  "rights": "Reference only, no images redistributed.",
+  "face": "South-east across car park",
+  "era": "2015 street photograph and Accor images of unknown date. Check against 2 May 2025 aerial.",
+  "eye": [
+   -1676.173,
+   1102.154,
+   5.517
+  ],
+  "target": [
+   -1746.189,
+   1123.386,
+   14.223
+  ],
+  "fov": 73,
+  "observed": "Seven window pairs across each upper floor with arched top sashes, continuous terracotta bands and cream masonry. A long recessed brown ridge rises above the five guest floors. Deep arched lights facing the parking court, separate low gabled canopy and blue sign. Vertical lettering on the north end. Survey shows 9.4 m, 22.53 m and 28.67 m ODN roof zones.",
+  "change": "Separate plinth from the bedroom slab, set the raised roof to the narrow measured ridge and step both ends. Add masonry courses, alternating lintels, roof lettering, side sign, glazed arches and canopy piers.",
+  "unknown": "The west elevation, low rear structures, exact glazing pattern and plant grilles inferred. Parking and trees outside the parcel are unchanged.",
+  "aerial": {
+   "coords": [
+    260082.82949332194,
+    175737.96932231123
+   ],
+   "bng": [
+    441208.6435917504,
+    111960.56692806452
+   ],
+   "key": "way/59097312",
+   "tiles": [
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175737/260082",
+     "file": "175737-260082.jpg",
+     "sha": "e3d0f6fc339050ffc3c061461172e37b8919c852356f6c1ce14a1cc1bd319633"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175737/260083",
+     "file": "175737-260083.jpg",
+     "sha": "9a374c5e75280d99d678cd374588cce3bc27be65a972e01575d5b48fcd081b55"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175738/260082",
+     "file": "175738-260082.jpg",
+     "sha": "2e496cc96d72f66deda0e75827a99a3822dea04c0d61f92fdc80a6a3c76d6fb5"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175738/260083",
+     "file": "175738-260083.jpg",
+     "sha": "30dda7307682257c837b833ddab4491cfd3d66906ddcb906ed02812a416e1393"
+    }
+   ],
+   "metadata": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?f=json&geometry=-157549.74831952254%2C6604620.210920304&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false"
+  }
+ }
+}

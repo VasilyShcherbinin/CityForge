@@ -1,0 +1,546 @@
+{
+ "way/761483321": {
+  "title": "Southeast half of the pair by Wyndcroft, Sholing Road, Peartree",
+  "scope": "direct",
+  "plot": "3461",
+  "face": "Local edge 5",
+  "url": "https://www.rightmove.co.uk/house-prices/details/9690d19d-82f1-4c35-ba9e-c36fc65b2988",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/15fbe09bd/30727215/15fbe09bdbb4f37ebae0c535cb63f929_max_656x437.jpg",
+  "photo_sha256": "a84e813d457e4166c91f1839b7bb05f209e1ad0a8a81b9f1516a7f43a1cee227",
+  "secondary": "https://www.openstreetmap.org/way/761483321",
+  "anchor": "Navan, Sholing Road, Southampton SO19 2EE",
+  "author": "Sale photographs via Rightmove",
+  "era": "Archive imagery, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/d8a7d67fb/24323660/d8a7d67fbeb56870df98e06156f6581d_max_656x437.jpg",
+   "https://media.rightmove.co.uk/dir/property-photo/db3fd02a6/65530909/db3fd02a62862a5780812f38e57ac794_max_656x437.jpg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175740/260143",
+  "aerial_sha256": "b48416ecde9da67fd29d856806b91038aee7729b773105a5da7ede6737b84954",
+  "observed": "Grey roughcast, large stacked white windows wrapping a red tile hung bay, white verge in front of a hipped roof. A glazed door and side panel raised on brick steps. Board gate along the drive. Red Wyndcroft gable to the left.",
+  "change": "Match the right-hand front and steps to the Navan archive and check the driveway against the Kenilworth archive looking back at it.",
+  "unknown": "Confirm whether historic grey roughcast survives, current gate and height of the rear return.",
+  "rights": "Photography and World Imagery retained locally for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   1183.246,
+   1027.341,
+   30.518
+  ],
+  "target": [
+   1187.322,
+   1039.353,
+   32.161
+  ],
+  "fov": 68,
+  "style": "navan",
+  "edge": 5,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "3461",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   8.559,
+   5.033,
+   0.689,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 110,
+   "z_relative_percentiles_5_50_95": [
+    2.88,
+    6.86,
+    8.435
+   ]
+  },
+  "uprn": "100060731271",
+  "location_check": "https://www.doogal.co.uk/UPRN?postcode=SO19%202EE",
+  "map_record": {
+   "camera": "C3461",
+   "street": "Sholing Road",
+   "area_m2": 58.3,
+   "overlap_m2": 46.596,
+   "fraction": 0.79924,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    723253
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     723253,
+     46.596
+    ]
+   ]
+  }
+ },
+ "way/761483320": {
+  "title": "Northwest half of the pair by Wyndcroft, Sholing Road, Peartree",
+  "scope": "direct",
+  "plot": "3466",
+  "face": "Local edge 4",
+  "url": "https://www.rightmove.co.uk/house-prices/details/9690d19d-82f1-4c35-ba9e-c36fc65b2988",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/15fbe09bd/30727215/15fbe09bdbb4f37ebae0c535cb63f929_max_656x437.jpg",
+  "photo_sha256": "a84e813d457e4166c91f1839b7bb05f209e1ad0a8a81b9f1516a7f43a1cee227",
+  "secondary": "https://www.openstreetmap.org/way/761483320",
+  "anchor": "Navan, Sholing Road, Southampton SO19 2EE",
+  "author": "Sale photographs via Rightmove",
+  "era": "Archive imagery, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/d8a7d67fb/24323660/d8a7d67fbeb56870df98e06156f6581d_max_656x437.jpg",
+   "https://media.rightmove.co.uk/dir/property-photo/db3fd02a6/65530909/db3fd02a62862a5780812f38e57ac794_max_656x437.jpg"
+  ],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175739/260143",
+  "aerial_sha256": "165dfce3445781096658c143a16e18d31cc9aa21999be67b2c55f3dfd9f44f1b",
+  "observed": "White wall, red hung tile below a three-part upper bay and dark entry arch on the far left. This is the half between the grey return and the detached red gable.",
+  "change": "Use a shared hipped roof with the adjoining grey half. Project the pale bay and model the arch and adjacent timber boundary panel.",
+  "unknown": "Check the obscured ground light and length of the contemporary rear yard.",
+  "rights": "Photography and World Imagery retained locally for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   1177.663,
+   1033.306,
+   31.091
+  ],
+  "target": [
+   1182.913,
+   1043.118,
+   32.421
+  ],
+  "fov": 68,
+  "style": "partner",
+  "edge": 4,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "3466",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   8.255,
+   4.521,
+   0.623,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 135,
+   "z_relative_percentiles_5_50_95": [
+    0.124,
+    6.272,
+    7.983
+   ]
+  },
+  "uprn": "100060731265",
+  "location_check": "https://www.doogal.co.uk/UPRN?postcode=SO19%202EE",
+  "map_record": {
+   "camera": "C3466",
+   "street": "Sholing Road",
+   "area_m2": 69.88,
+   "overlap_m2": 54.431,
+   "fraction": 0.77892,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    723253
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     723253,
+     54.431
+    ]
+   ]
+  }
+ },
+ "way/761483324": {
+  "title": "Wyndcroft, Sholing Road, Peartree",
+  "scope": "plan",
+  "plot": "3477",
+  "face": "Local edge 0",
+  "url": "https://www.rightmove.co.uk/house-prices/details/9690d19d-82f1-4c35-ba9e-c36fc65b2988",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/15fbe09bd/30727215/15fbe09bdbb4f37ebae0c535cb63f929_max_656x437.jpg",
+  "photo_sha256": "a84e813d457e4166c91f1839b7bb05f209e1ad0a8a81b9f1516a7f43a1cee227",
+  "secondary": "https://www.openstreetmap.org/way/761483324",
+  "anchor": "Navan, Sholing Road, Southampton SO19 2EE",
+  "author": "Sale photographs via Rightmove",
+  "era": "Archive imagery, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175739/260143",
+  "aerial_sha256": "165dfce3445781096658c143a16e18d31cc9aa21999be67b2c55f3dfd9f44f1b",
+  "observed": "The identifiable detached building to the left of the pale half has a red brick flank, white-framed central gable and narrow arched side light under hipped tile. Multiple property points share this stepped footprint.",
+  "change": "Set the central bow and high gable under the surveyed hip. Retain the rear stepped return and narrower right strip.",
+  "unknown": "The photograph is partial. Confirm ground floor openings and the entrance layout. Context only. Hold provisional.",
+  "rights": "Photography and World Imagery retained locally for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   1172.329,
+   1040.277,
+   31.529
+  ],
+  "target": [
+   1174.281,
+   1052.648,
+   32.851
+  ],
+  "fov": 68,
+  "style": "wynd",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "3477",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   8.815,
+   5.237,
+   0.656,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 183,
+   "z_relative_percentiles_5_50_95": [
+    5.726,
+    6.817,
+    8.2
+   ]
+  },
+  "uprn": "100062516030",
+  "location_check": "https://www.doogal.co.uk/UPRN?postcode=SO19%202EE",
+  "map_record": {
+   "camera": "C3477",
+   "street": "Sholing Road",
+   "area_m2": 97.033,
+   "overlap_m2": 72.705,
+   "fraction": 0.74928,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    723132
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     723132,
+     72.705
+    ]
+   ]
+  }
+ },
+ "way/761483326": {
+  "title": "Southeast half nearest the Peartree Avenue turn, Sholing Road, Peartree",
+  "scope": "plan",
+  "plot": "3493",
+  "face": "Local edge 0",
+  "url": "https://www.rightmove.co.uk/house-prices/details/192c6369-3e29-4abd-81e8-90dffca5cf4e",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/db3fd02a6/65530909/db3fd02a62862a5780812f38e57ac794_max_656x437.jpg",
+  "photo_sha256": "93d0a25ba79d640a64a85deb864af983254e8737636ef3e70a5a23c7bbb2ac24",
+  "secondary": "https://www.openstreetmap.org/way/761483326",
+  "anchor": "Hilldown, Sholing Road, Southampton SO19 2EE",
+  "author": "Sale photographs via Rightmove",
+  "era": "Archive imagery, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175739/260143",
+  "aerial_sha256": "165dfce3445781096658c143a16e18d31cc9aa21999be67b2c55f3dfd9f44f1b",
+  "observed": "A long shallow rear extension under two levels. The two documented pairs down the slope have gabled bays, pale or grey roughcast and brick lower walls.",
+  "change": "Model the longer rear return and staggered entry below a shared tiled hip.",
+  "unknown": "The pictured house is by the other corner. Verify this frontage finish and glazing. Context only. Hold provisional.",
+  "rights": "Photography and World Imagery retained locally for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   1159.506,
+   1052.141,
+   31.833
+  ],
+  "target": [
+   1169.281,
+   1059.142,
+   33.171
+  ],
+  "fov": 68,
+  "style": "north",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "3493",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   8.352,
+   4.232,
+   0.628,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 171,
+   "z_relative_percentiles_5_50_95": [
+    2.771,
+    6.158,
+    7.964
+   ]
+  },
+  "uprn": "100060731267",
+  "location_check": "https://www.doogal.co.uk/UPRN?postcode=SO19%202EE",
+  "map_record": {
+   "camera": "C3493",
+   "street": "Sholing Road",
+   "area_m2": 86.393,
+   "overlap_m2": 75.812,
+   "fraction": 0.87752,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    723133
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     723133,
+     75.812
+    ]
+   ]
+  }
+ },
+ "way/761483325": {
+  "title": "Northwest half nearest the Peartree Avenue turn, Sholing Road, Peartree",
+  "scope": "plan",
+  "plot": "3497",
+  "face": "Local edge 5",
+  "url": "https://www.rightmove.co.uk/house-prices/details/5c0c1ae9-096c-4b81-bf4c-e417563d8e59",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/d8a7d67fb/24323660/d8a7d67fbeb56870df98e06156f6581d_max_656x437.jpg",
+  "photo_sha256": "0db589536bcd5edc7fa1161f37825879dba7bd572bc90b178837c6d18d4c489b",
+  "secondary": "https://www.openstreetmap.org/way/761483325",
+  "anchor": "Kenilworth, Sholing Road, Southampton SO19 2EE",
+  "author": "Sale photographs via Rightmove",
+  "era": "Archive imagery, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175739/260143",
+  "aerial_sha256": "165dfce3445781096658c143a16e18d31cc9aa21999be67b2c55f3dfd9f44f1b",
+  "observed": "A short offset rear extension and a measured ridge across both halves. The nearby pairs have pale walls, white casements and shallow front gables.",
+  "change": "Follow the stepped rear and use a white paired bay, low wall and side approach.",
+  "unknown": "No complete view of this particular pair. Confirm every front detail. Context only. Hold provisional.",
+  "rights": "Photography and World Imagery retained locally for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   1154.67,
+   1057.325,
+   31.923
+  ],
+  "target": [
+   1164.725,
+   1063.17,
+   33.421
+  ],
+  "fov": 68,
+  "style": "north",
+  "edge": 5,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "3497",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   8.142,
+   4.256,
+   0.648,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 119,
+   "z_relative_percentiles_5_50_95": [
+    2.723,
+    6.366,
+    7.901
+   ]
+  },
+  "uprn": "100060731266",
+  "location_check": "https://www.doogal.co.uk/UPRN?postcode=SO19%202EE",
+  "map_record": {
+   "camera": "C3497",
+   "street": "Sholing Road",
+   "area_m2": 65.533,
+   "overlap_m2": 65.091,
+   "fraction": 0.99326,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    723133
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     723133,
+     65.091
+    ]
+   ]
+  }
+ },
+ "way/761483328": {
+  "title": "Single-storey house at the Sholing Road bend, Peartree",
+  "scope": "plan",
+  "plot": "3512",
+  "face": "Local edge 0",
+  "url": "https://www.rightmove.co.uk/house-prices/details/5c0c1ae9-096c-4b81-bf4c-e417563d8e59",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/d8a7d67fb/24323660/d8a7d67fbeb56870df98e06156f6581d_max_656x437.jpg",
+  "photo_sha256": "0db589536bcd5edc7fa1161f37825879dba7bd572bc90b178837c6d18d4c489b",
+  "secondary": "https://www.openstreetmap.org/way/761483328",
+  "anchor": "Kenilworth, Sholing Road, Southampton SO19 2EE",
+  "author": "Sale photographs via Rightmove",
+  "era": "Archive imagery, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175739/260143",
+  "aerial_sha256": "165dfce3445781096658c143a16e18d31cc9aa21999be67b2c55f3dfd9f44f1b",
+  "observed": "The return at the bend has a steep separate hip with an inset lateral wall. Aerial and May survey show the high ridge and a low eave on every side.",
+  "change": "Form a short ridge and deep return pitches with a small front canopy and divided windows.",
+  "unknown": "The neighbouring reference does not establish finish or entry side. Context only. Hold provisional.",
+  "rights": "Photography and World Imagery retained locally for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   1152.246,
+   1065.161,
+   32.332
+  ],
+  "target": [
+   1156.18,
+   1075.222,
+   34.041
+  ],
+  "fov": 68,
+  "style": "bend",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "3512",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   6.742,
+   3.976,
+   0.771,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 150,
+   "z_relative_percentiles_5_50_95": [
+    3.52,
+    4.874,
+    6.546
+   ]
+  },
+  "uprn": "100060731272",
+  "location_check": "https://www.doogal.co.uk/UPRN?postcode=SO19%202EE",
+  "map_record": {
+   "camera": "C3512",
+   "street": "Sholing Road",
+   "area_m2": 80.075,
+   "overlap_m2": 60.306,
+   "fraction": 0.75312,
+   "nearest_m": 0.0,
+   "nearest_record": [
+    "SU_Building.shp",
+    723136
+   ],
+   "matches": [
+    [
+     "SU_Building.shp",
+     723136,
+     60.306
+    ]
+   ]
+  }
+ },
+ "way/761483327": {
+  "title": "Rear shed at the bend by Sholing Road, Peartree",
+  "scope": "plan",
+  "plot": "3513",
+  "face": "Local edge 0",
+  "url": "https://www.rightmove.co.uk/house-prices/details/9690d19d-82f1-4c35-ba9e-c36fc65b2988",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/2a74c21c1/30727215/2a74c21c16505aade21fae26aee46605_max_656x437.jpg",
+  "photo_sha256": "5f6a200f52de8139f3a49079a7f853d30549aa82366192d8f6cdaac5dcc86758",
+  "secondary": "https://www.openstreetmap.org/way/761483327",
+  "anchor": "Navan, Sholing Road, Southampton SO19 2EE",
+  "author": "Sale photographs via Rightmove",
+  "era": "Archive imagery, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "additional_images": [],
+  "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175739/260143",
+  "aerial_sha256": "165dfce3445781096658c143a16e18d31cc9aa21999be67b2c55f3dfd9f44f1b",
+  "observed": "Two low roof levels and a short open strip. A nearby garden shows dark timber sheds and a tall close-boarded boundary.",
+  "change": "Divide the low store from the taller portion on the right. Keep the rear paving visible.",
+  "unknown": "Mixed heights and unclear front edge. Check whether fence and shed remain. Context only. Hold provisional.",
+  "rights": "Photography and World Imagery retained locally for reference only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
+  "eye": [
+   1164.189,
+   1071.805,
+   31.607
+  ],
+  "target": [
+   1169.719,
+   1076.233,
+   30.834
+  ],
+  "fov": 68,
+  "style": "back",
+  "edge": 0,
+  "finish": [
+   "red",
+   "brown"
+  ],
+  "label": "3513",
+  "lights": 1,
+  "entry": "C",
+  "roof": [
+   2.115,
+   0,
+   0,
+   0,
+   0
+  ],
+  "flight_record": {
+   "flight": "P_13093",
+   "inset_m": 0.45,
+   "hits": 65,
+   "z_relative_percentiles_5_50_95": [
+    -0.095,
+    2.089,
+    2.424
+   ]
+  },
+  "map_record": {
+   "camera": "C3513",
+   "street": "Sholing Road",
+   "area_m2": 34.392,
+   "overlap_m2": 0.0,
+   "fraction": 0.0,
+   "nearest_m": 0.295,
+   "nearest_record": [
+    "SU_Building.shp",
+    723133
+   ],
+   "matches": []
+  }
+ }
+}
