@@ -230,34 +230,122 @@ class UpperCourt(Row):
         self.verge(15.807, z, 5.2, True)
         self.angles.pop()
 
+    def ridge(self, a, b, y):
+        # Keep the V2 court and its roof at 16.4 ODN. Pitch the street
+        # range over it to the long ridge measured at 18.6 m.
+        for side in (-1, 1):
+            v = y + 3.285 * side
+            self.poly(
+                [(a, y, 18.653), (b, y, 18.653), (b, v, 16.369), (a, v, 16.369)][
+                    ::side
+                ],
+                (121, 68, 51),
+                "tile",
+            )
+        for x, side in ((a, -1), (b, 1)):
+            self.poly(
+                [(x, y - 3.285, 16.364), (x, y + 3.285, 16.364), (x, y, 18.653)][
+                    ::side
+                ],
+                CLAY,
+                "brick",
+            )
+        self.box((a + b) / 2, y, 18.611, b - a, 0.159, 0.098, TEAK, "tile")
+
+    def projecting(self, x, z, width, d, full=False):
+        top = 16.418 if full else z + 5.127
+        self.box(
+            x,
+            -d * 0.5 + 0.046,
+            z - 0.761,
+            width,
+            d + 0.092,
+            top - z + 0.772,
+            CLAY,
+            "brick",
+        )
+        self.roof(x, width, top, 1.398 if full else 1.291, d + 0.026, 2.19)
+        for dz in (0.823, 3.429, 6.09):
+            if dz > 6 and not full:
+                continue
+            self.twin(x, z + dz, d + 0.031)
+        for dz in (2.805, 5.476):
+            if dz > 5 and not full:
+                continue
+            self.box(
+                x,
+                -d * 0.5,
+                z + dz,
+                width + 0.032,
+                d + 0.073,
+                0.086,
+                (104, 55, 41),
+                "brick",
+            )
+        for edge in (-1, 1):
+            self.pole(
+                x + edge * (width / 2 + 0.051),
+                -d + 0.028,
+                0.044,
+                z - 0.178,
+                top,
+                BROWN,
+                8,
+            )
+
     def north(self):
-        # The former relief ends at the step between edges 17 and 18.
-        for i, z in ((15, 8.442), (16, 8.162)):
+        # The step in the long east face is also the change of ridge.
+        self.ridge(-16.691, 0.13, 6.184)
+        self.ridge(-0.018, 25.936, 4.701)
+        z = 7.746
+        for i in (15, 16):
             w = self.face(i)
-            self.box(w / 2, -0.024, z - 1.49, w, 0.169, 9.618, CLAY, "brick")
+            self.box(w * 0.5, -0.034, 6.28, w, 0.175, 10.167, CLAY, "brick")
             self.courses(w, z)
-            for x in (w * 0.261, w * 0.724):
-                self.twin(x, z + 6.178, 0.149)
-                self.twin(x, z + 3.517, 0.149)
-                if i == 16:
-                    self.twin(x, z + 0.791, 0.149)
+            for x in (w * 0.257, w * 0.737):
+                self.twin(x, z + 6.15)
             if i == 15:
-                self.canopy(w * 0.479, 6.431, z)
-                for j in range(2):
-                    self.panel(7.91, 0.197, 3.119 + z + 0.35 * j, 1.042, 0.26, PALE)
+                self.twin(w * 0.273, z + 3.419)
+                self.twin(w * 0.702, z + 3.419)
+                self.canopy(w * 0.485, 6.88, z)
             else:
-                self.verge(w * 0.495, z, w * 0.94, True)
+                # Enclose the old pair of offset V2 balconies including
+                # the exposed glass at 1.03 m from the wall.
+                self.projecting(5.337, z, 4.108, 1.129)
+                for x in (1.697, 8.947):
+                    self.twin(x, z + 0.845)
+                    self.twin(x, z + 3.518)
+                self.verge(1.659, z, 3.07, True)
+                self.verge(8.921, z, 3.02, True)
             self.angles.pop()
         w = self.face(17)
-        self.panel(w * 0.456, 0.131, 11.476, 1.267, 0.248, WHITE)
-        logo(self, "UPPER BUGLE ST", w * 0.456, 0.146, 11.579, 1.225, 0.137, INK, None)
+        self.panel(w * 0.565, 0.119, 10.581, 1.201, 0.264, WHITE)
+        self.panel(w * 0.594, 0.12, 10.201, 1.01, 0.211, WHITE)
         self.angles.pop()
+
         w = self.face(18)
-        for j in range(5):
-            x = (j + 0.5) * w / 5
-            self.verge(x - 0.98, 7.683, 2.009)
-        self.panel(1.311, 0.191, 10.593, 1.987, 0.28, PALE)
-        self.panel(1.216, 0.204, 10.179, 1.734, 0.253, PALE)
+        self.box(w / 2, -0.015, 6.597, w, 0.177, 9.873, CLAY, "brick")
+        self.courses(w, z)
+        self.projecting(1.765, z, 3.562, 0.621, True)
+        self.verge(1.804, z, 3.513, True)
+        self.panel(0.557, 0.675, 10.41, 1.045, 0.227, WHITE)
+        self.panel(0.504, 0.681, 10.106, 0.935, 0.181, WHITE)
+        for x in (5.406, 8.926, 12.654, 16.416, 20.062, 23.845, 27.888):
+            if x not in (8.926, 16.416):
+                self.twin(x, z + 6.141)
+            else:
+                for u in (-0.745, 0.745):
+                    self.casement(x + u, z + 6.398, 0.713, 1.14)
+            if x in (8.926, 16.416):
+                self.projecting(x, z, 3.571, 0.733)
+                self.verge(x, z, 3.472)
+            else:
+                self.twin(x, z + 3.429)
+                if x in (5.406, 12.654, 20.062):
+                    self.canopy(x, 3.059, z)
+                else:
+                    self.twin(x, z + 0.897)
+                    self.verge(x, z, 3.325, True)
         self.angles.pop()
 
 
@@ -299,9 +387,6 @@ def build(m, key):
         retain(m, key)
         site.square()
     else:
-        import match_castle
-
-        match_castle.build(m, key)
         site.north()
     for role, parts in site.parts.items():
         m.parts[role].extend(parts)

@@ -33,12 +33,12 @@ ROOF = (92, 103, 109)
 
 class Quay(Row):
     def loading(self, x, w, h):
-        self.panel(x, 0.048, -0.783, w, h + 0.783, INK)
-        self.panel(x, 0.067, -0.641, w - 0.221, h + 0.491, (66, 70, 70))
+        self.panel(x, 0.048, -2.492, w, h + 2.492, INK)
+        self.panel(x, 0.067, -2.483, w - 0.221, h + 2.333, (66, 70, 70))
         for z in np.arange(0.109, h - 0.133, 0.293):
             self.panel(x, 0.091, z, w - 0.311, 0.028, (46, 51, 51))
         for u in (x - w * 0.492, x + w * 0.492):
-            self.box(u, -0.152, -0.771, 0.181, 0.305, h + 0.895, INK)
+            self.box(u, -0.152, -2.476, 0.181, 0.305, h + 2.60, INK)
         self.box(x, -0.137, h - 0.033, w + 0.114, 0.341, 0.32, SLATE)
 
     def shed(self):
@@ -113,15 +113,15 @@ class Quay(Row):
         # Marina side. Closed apron doors on this dry dock, clear
         # of the quay edge and original water polygons.
         self.angles.append((math.pi * 0.5, 67.252, 0))
-        self.panel(9.451, 0.049, -1.086, 17.719, 11.589, (32, 44, 51))
+        self.panel(9.451, 0.049, -1.696, 17.719, 12.199, (32, 44, 51))
         for j in range(5):
             x = 2.663 + 3.408 * j
-            self.panel(x, 0.067, -1.141, 3.323, 11.616, (49 + 2 * (j % 2), 65, 72))
+            self.panel(x, 0.067, -1.751, 3.323, 12.226, (49 + 2 * (j % 2), 65, 72))
             for z in (1.331, 3.492, 5.661, 7.83):
                 self.panel(x, 0.093, z, 3.219, 0.054, TEAL)
-            self.box(x + 1.677, -0.116, -0.996, 0.123, 0.181, 11.514, INK)
+            self.box(x + 1.677, -0.116, -1.606, 0.123, 0.181, 12.124, INK)
         for x in (0.593, 18.425):
-            self.box(x, -0.194, -1.204, 0.682, 0.448, 14.265, BLUE)
+            self.box(x, -0.194, -1.814, 0.682, 0.448, 14.875, BLUE)
             self.box(x, -0.431, 2.08, 0.222, 0.171, 0.557, (224, 168, 59))
         self.box(9.484, -0.173, 10.429, 18.425, 0.476, 0.415, INK)
         for x in (3.13, 9.49, 16.117):
@@ -141,7 +141,7 @@ class Quay(Row):
         prism(
             self,
             sh.box(left, start, right, end),
-            -1.797,
+            -2.711,
             h,
             (157, 158, 153),
             axis=1,
@@ -153,8 +153,8 @@ class Quay(Row):
             # Close the projecting end past the ridge split.
             self.poly(
                 [
-                    (67.252, start, -1.797),
-                    (right, start, -1.797),
+                    (67.252, start, -2.711),
+                    (right, start, -2.711),
                     (right, start, h),
                     (67.252, start, h),
                 ],
@@ -221,7 +221,7 @@ class Quay(Row):
             self.angles.append((math.pi * 0.5, right, start))
             self.loading(4.631, 4.889, 3.852)
             for x in (1.031, 8.059):
-                self.box(x, -0.117, -0.987, 0.104, 0.109, 6.673, INK)
+                self.box(x, -0.117, -2.411, 0.104, 0.109, 8.097, INK)
                 self.box(x, -0.207, 4.364, 0.265, 0.216, 0.173, WHITE)
             self.light(4.511, 4.342, 5.591, 1.443, 0.094, TEAL, 6)
             self.angles.pop()
@@ -233,12 +233,76 @@ class Quay(Row):
             self.angles.pop()
 
 
+def hardstanding(model, site):
+    # Dock-local metres. The first two sheets end short of the v2 waterline.
+    # The remaining convex cuts follow the inside edge of the access road.
+    # Divide again along the terrain grid diagonals so the finish neither
+    # bridges nor sinks into the drive surface at changes of slope.
+    from city_marine import paved
+
+    angle, e, n = site.angles[1]
+    c, s = math.cos(angle), math.sin(angle)
+
+    def finish(path, tint):
+        ring = sh.Polygon(np.array(path) @ np.array([[c, s], [-s, c]]) + [e, n])
+        paved(model, ring, tint, 0.042)
+
+    def edge(y):
+        return 75.316 - 0.0445 * y
+
+    # The wet dock is shown closed. The apron over the legacy v2 land
+    # is a temporary representation, not evidence of a filled wet dock.
+    finish(
+        [(67.23, -6.877), (edge(-6.877), -6.877), (edge(19.10), 19.10), (67.23, 19.10)],
+        (119, 120, 116),
+    )
+    finish(
+        [
+            (71.779, 19.10),
+            (edge(19.10), 19.10),
+            (edge(28.317), 28.317),
+            (71.779, 28.317),
+        ],
+        (141, 139, 133),
+    )
+    finish(
+        [
+            (67.011, 28.317),
+            (edge(28.317), 28.317),
+            (edge(42.142), 42.142),
+            (67.011, 42.142),
+        ],
+        (142, 140, 133),
+    )
+    finish(
+        [(1.05, 28.317), (25.388, 28.317), (25.388, 35.536), (1.05, 33.318)],
+        (141, 139, 133),
+    )
+    finish(
+        [(25.388, 28.317), (42.212, 28.317), (42.212, 39.817), (25.388, 35.536)],
+        (140, 138, 132),
+    )
+    finish(
+        [(42.212, 28.317), (43.42, 28.317), (43.42, 39.959), (42.212, 39.817)],
+        (140, 138, 132),
+    )
+    finish(
+        [(43.42, 37.676), (62.027, 37.676), (62.027, 42.142), (43.42, 39.959)],
+        (142, 140, 133),
+    )
+    finish(
+        [(62.027, 37.676), (67.011, 37.676), (67.011, 42.142), (62.027, 42.142)],
+        (142, 140, 133),
+    )
+
+
 def build(m, key):
     master = "way/289405997"
     site = Quay(rows()[master], REGISTER[master])
     unit = REGISTER[key]["unit"]
     if unit == "4220":
         site.shed()
+        hardstanding(m, site)
     elif unit == "4249":
         site.aisle(1.062, 26.989, 19.118, 28.331, first=True)
     elif unit == "4194":

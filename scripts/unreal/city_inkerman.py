@@ -282,39 +282,112 @@ class Plot(House):
             self.angles.pop()
 
     def flats(self):
-        # Pairs of white sash windows below the main truss, porch on the right.
+        """49. Three views pin the street wall, courtyard and rear entrance."""
+        # The returns show pitched ends separated by a broad, nearly level crown.
+        self.eave = 5.866
+        self.high = 8.214
+        self.pitch = 0.773
+        self.peak = 3.033
+        for a, b, ridge in (
+            (-1, 3.033, 3.033),
+            (3.033, 8.926, None),
+            (8.926, 14, 8.926),
+        ):
+            prism(
+                self,
+                self.shape.intersection(sh.box(-9, a, 9, b)),
+                -1.437,
+                self.high,
+                self.wall,
+                "brick",
+                1,
+                ridge,
+                self.pitch,
+                self.tile,
+            )
         z = self.base
-        self.gable(-0.646, 4.233, self.eave, 1.762, 0.221, WHITE)
-        for i in [-1, 1]:
-            x = -0.646 + i * 0.812
-            for h in (0.755, 3.526):
-                self.light(x, 0.047, z + h, 1.107, 1.444, 1)
-                self.box(x, -0.17, z + h + 0.589, 1.112, 0.034, 0.048, WHITE, "paint")
-        for h in (0.76, 3.532):
-            self.light(-2.742, 0.041, z + h, 0.46, 1.402, 1)
-        self.light(2.288, 0.063, z + 3.519, 0.986, 1.489, 1)
-        self.entry(2.288, 0, 1.156, z, False)
-        self.gable(2.288, 1.754, z + 2.119, 0.827, 0.894, HEATH)
-        for i in (-1, 1):
-            self.box(
-                2.288 + 0.691 * i,
-                -0.376,
-                z + 1.946,
-                0.124,
-                0.826,
-                0.153,
-                WHITE,
+
+        def paired(x, front):
+            self.gable(x, 3.668, 5.859, 1.952, 0.181, IVORY, WHITE)
+            self.box(x, -0.214, 5.906, 0.109, 0.074, 1.627, WHITE, "paint")
+            for i in (-1, 1):
+                self.poly(
+                    [
+                        (x + i * xx, -0.239, h)
+                        for xx, h in (
+                            (0.015, 5.881),
+                            (0.162, 5.881),
+                            (0.989, 6.712),
+                            (0.921, 6.787),
+                        )
+                    ],
+                    WHITE,
+                    "paint",
+                )
+                for h in (0.753, 3.449):
+                    mid = x + i * 0.837
+                    self.light(mid, 0.052, z + h, 1.057, 1.367, 1)
+                    self.box(
+                        mid, -0.168, z + h + 0.649, 1.059, 0.043, 0.053, FRAME, "paint"
+                    )
+                    self.box(
+                        mid,
+                        -0.066,
+                        z + h + 1.374,
+                        1.214,
+                        0.162,
+                        0.164,
+                        (166, 89, 62),
+                        "brick",
+                    )
+            for h in (0.756, 3.45):
+                self.light(-2.673 if front else 2.821, 0.039, z + h, 0.452, 1.325, 1)
+
+        self.box(0, -0.065, 5.735, 6.581, 0.236, 0.108, FRAME, "paint")
+        paired(-0.635, True)
+        self.light(2.322, 0.061, z + 3.454, 0.974, 1.364, 1)
+        self.door = (173, 194, 193)
+        self.entry(2.269, 0, 1.161, z, False)
+        self.gable(2.269, 1.788, z + 2.243, 0.872, 0.836, self.wall)
+        self.box(2.269, -0.543, z + 2.109, 1.317, 0.087, 0.083, FRAME, "paint")
+        for side in (-1, 1):
+            x = 2.269 + side * 0.632
+            self.box(x, -0.376, z + 1.994, 0.096, 0.826, 0.144, WHITE, "paint")
+            self.poly(
+                [
+                    (x - 0.052, -y, z + h)
+                    for y, h in (
+                        (0.134, 1.443),
+                        (0.134, 1.626),
+                        (0.572, 2.012),
+                        (0.695, 2.012),
+                    )
+                ],
+                FRAME,
                 "paint",
             )
+        self.box(2.971, -0.073, z + 1.268, 0.205, 0.087, 0.141, CHARCOAL, "paint")
+        # The rear door occupies the recessed right-hand return.
+        self.angles.append((math.pi, 0, 12.535))
+        paired(0.825, False)
+        self.angles.pop()
+        self.angles.append((math.pi, 0, 10.25))
+        self.box(-2.186, -0.069, z - 0.115, 1.032, 0.178, 2.221, FRAME, "paint")
+        self.box(
+            -2.186, -0.159, z - 0.084, 0.895, 0.054, 2.081, COLOURS["blue"], "paint"
+        )
+        self.gable(-2.186, 1.695, z + 2.197, 0.741, 0.684, self.wall)
+        self.angles.pop()
+        # Four bins on the private frontage. Keep the side drive and the
+        # approach to the threshold clear of the former oversized bin row.
         for i in range(4):
-            y = -1.375 - i * 0.726
-            a = self.surface(3.544, y)
-            self.box(
-                3.544, y, a + 0.087, 0.597, 0.627, 0.881, COLOURS["green"], "paint"
-            )
-            self.box(3.544, y, a + 0.926, 0.643, 0.676, 0.086, DARK, "paint")
-            for u in (-0.183, 0.183):
-                self.box(3.541 + u, y, a - 0.052, 0.094, 0.119, 0.19, DARK, "paint")
+            x = 2.159
+            y = -2.352 - i * 0.648
+            a = self.surface(x, y)
+            self.box(x, y, a + 0.081, 0.496, 0.547, 0.827, COLOURS["green"], "paint")
+            self.box(x, y, a + 0.881, 0.539, 0.593, 0.074, (51, 82, 68), "paint")
+            for u in (-0.161, 0.161):
+                self.box(x + u, y, a - 0.054, 0.092, 0.128, 0.194, DARK, "paint")
 
     def knightwood(self):
         z = self.base
@@ -596,13 +669,13 @@ class Plot(House):
         if self.plot in ("2", "56"):
             self.mixed()
             return
+        if self.plot == "49":
+            return self.flats()
         self.envelope()
         if self.old:
             self.victorian()
         elif self.plot in ("51", "53"):
             self.square()
-        elif self.plot == "49":
-            self.flats()
         elif self.plot == "52":
             self.knightwood()
         elif self.plot in ("45", "47"):

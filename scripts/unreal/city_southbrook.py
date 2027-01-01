@@ -483,10 +483,40 @@ def house(m, p, s):
     win(m, 0, g + 4.767, 0.918, 1.343, 2, 2, PLASTER, 0.137)
     m.angles.pop()
     trim(m, 0.031, 0.316, g + 4.516, 4.994, 0.136, IVORY, 0.266)
+    # The four-window frontage is on the southern hip. The gallery in
+    # the foreground and the neighbouring office towers fix the bearing.
+    w = frame(m, q[1], q[2])
+    trim(m, 0, 0.19, 15.235, w + 0.164, 0.321, IVORY, 0.292)
+    trim(m, 0, 0.203, 18.994, w + 0.409, 0.168, WOOD, 0.339)
+    for x in (-3.964, -1.394, 1.311, 3.913):
+        trim(m, x, 0.153, 15.883, 1.492, 2.638, IVORY, 0.257)
+        win(m, x, 16.021, 1.147, 2.314, 1, 2, PLASTER, 0.235)
+        trim(m, x, 0.269, 16.691, 1.151, 0.05, PLASTER, 0.077)
+        trim(m, x, 0.277, 15.863, 1.619, 0.14, PLASTER, 0.371)
+        trim(m, x, 0.214, 18.517, 0.947, 0.122, PLASTER, 0.273)
+    for x in (-3.289, 0.858):
+        trim(m, x, 0.137, 12.114, 1.849, 2.58, IVORY, 0.203)
+        win(m, x, 12.316, 1.523, 2.231, 1, 2, PLASTER, 0.209)
+        trim(m, x, 0.259, 13.099, 1.534, 0.057, PLASTER, 0.08)
+    for x in (-w / 2 + 0.23, w / 2 - 0.227):
+        trim(m, x, 0.156, 11.119, 0.406, 7.896, PLASTER, 0.293)
+        for j in range(9):
+            trim(m, x, 0.17, 11.329 + 0.846 * j, 0.684, 0.316, IVORY, 0.291)
+    for x in (-w / 2 + 0.017, -0.344):
+        rod(m, (x, -0.331, 11.416), (x, -0.331, 18.947), 0.068, WOOD, 7)
+    for x in (-4.06, 4.217):
+        trim(m, x, -1.939, 19.183, 0.807, 2.721, RUST, 0.853, "brick")
+        trim(m, x, -1.896, 21.788, 0.963, 0.224, STONE, 1.004)
+        for sign in (-1, 1):
+            trim(
+                m, x + 0.218 * sign, -2.181, 21.916, 0.243, 0.463, RUST, 0.207, "brick"
+            )
+    m.angles.pop()
     frame(m, q[0], q[1])
-    trim(m, 0, 0.172, g - 0.329, 17.327, 7.463, PLASTER, 0.254)
-    for u in (-4.241, 4.101):
-        win(m, u, g + 4.574, 0.964, 1.461, 2, 2, ALLOY, 0.27)
+    trim(m, 2.591, 0.179, g - 0.366, 12.214, 7.973, PLASTER, 0.246)
+    win(m, -2.689, g + 4.71, 1.003, 1.603, 1, 2, IVORY, 0.281)
+    win(m, -5.826, g + 4.22, 1.115, 1.625, 1, 2, IVORY, 0.197)
+    trim(m, 2.626, 0.267, 18.952, 12.392, 0.144, WOOD, 0.376)
     m.angles.pop()
     for x in (-6.627, 1.372):
         trim(m, x, -8.675, 19.167, 0.646, 2.675, RUST, 0.843, "brick")

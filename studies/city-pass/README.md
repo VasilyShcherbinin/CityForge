@@ -1146,6 +1146,65 @@ The benchmark editor was uncapped. Parent and revision were timed together.
 | HighStreet | 6.50 | 7.42 | 8.33 | 12.26 | 4926 |
 | Aerial | 12.44 | 13.15 | 13.64 | 24.38 | 4952 |
 
+### SurveyCityPass25
+
+The two new rear-access studies bring the total to 4,236. Both stay
+Approximate. Of 169 revisits, 123 required new camera pairs and 46
+used the existing poses. All 171 priority buildings were checked in
+Unreal. The complete comparison has 4,241 image pairs. The previous
+gallery retains the old positions in review24.html.
+
+| Group | Reviewed | First studies | New B from first studies | C to B on revisit | B retained | C held |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Swift, Glen, College and Ocean Quay | 58 | 0 | 0 | 36 | 0 | 22 |
+| Church Road, Victoria Road, Gainsford and east streets | 53 | 0 | 0 | 40 | 7 | 6 |
+| Poole Road, rear access and apartment courts | 34 | 2 | 0 | 21 | 4 | 9 |
+| Obelisk, Porters Lane, Millbrook and western houses | 26 | 0 | 0 | 8 | 2 | 16 |
+| Total | 171 | 2 | 0 | 105 | 13 | 53 |
+
+The audit records 126 Photographically Matched, 2,766 Recognisable,
+2,086 Approximate and zero Suspect. This makes 2,892 at B or better.
+The outstanding total includes 2,078 active C grades and the
+[eight plots with unresolved histories](unresolved-plots.md).
+
+* **Poole Road.** C3134 and C3139 lost both the ground bay and the
+  upper window in the first build. The canted bay case was missing
+  from the revised house builder. Rejected that build, restored
+  211 triangles per house and compared all 4,236 meshes. No other
+  property changed. Both panes and bays are visible after reopening.
+  The export now checks the depth and height of the street glass.
+* **Obelisk Road.** The [Taylor Court sale photograph](https://www.rightmove.co.uk/house-prices/details/1ac5578d-bc6d-4c4d-8e94-6e69831eda36)
+  confirms two central arches and a recessed wing. At 72 and 74, the
+  visible entrance is on the eastern footprint. The western door
+  remains an inference. At 59 the mass behind the garage still needs
+  inspection. At [14 Millbrook Road East](https://media.rightmove.co.uk/property-photo/57e5b503c/760560237660096/57e5b503c6f81f0fbba9d7b82a006601.jpeg)
+  the four tall south windows and the white flank are now visible.
+* **Porters Lane and the docks.** Retain the broken profiles, openings
+  and rough flint treatment of Water Gate Tower and Canute's Palace.
+  Each has only three conventional roof hits. Both remain C. The
+  Horizon frame now has twelve posts and six braces. Its original
+  survey predates the roof. The normal test fails and the grade
+  remains C. Ocean Quay has a clear threshold but an uncertain closure.
+* **Next checks.** Recheck the assignments along 41 to 45 Bridge Road.
+  Three earlier B grades there are provisional pending a new match to
+  the shops at 43, 43a and 43b. Revisit the hidden sash at C3090 and
+  the side window at C3210. C2552 still projects too far towards the
+  pavement compared with the [southward street photograph](https://www.geograph.org.uk/photo/2247256).
+
+Relative to Pass 24, 280 half-metre cells open and 184 close. No road
+or parking codes or terrain heights change. The scope, gallery, 167 tests
+and 16 installed driving checks passed.
+
+Offscreen panning times in milliseconds and peak local memory in MB
+follow. The interactive editor was closed during profiling. The benchmark
+editor was uncapped.
+
+| View | Parent GPU | New GPU | Median frame | 95th percentile | Peak local MB |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Hexham | 5.80 | 6.82 | 8.33 | 8.34 | 4936 |
+| HighStreet | 6.43 | 7.38 | 8.33 | 8.34 | 4969 |
+| Aerial | 12.31 | 13.02 | 13.47 | 14.28 | 4995 |
+
 ## Rebuild
 
 Run from the repository root with the parent study and earlier raw export
@@ -1161,15 +1220,16 @@ $py = '.venv/Scripts/python.exe'
 $scope = '.agents/skills/cityforge-improve-area/scripts/scope.py'
 & $py $scope --level SurveyOldMatch06 --list
 & $py $scope --level SurveyOldMatch06 --bounds -10000 -10000 10000 10000 --out runs/citypass/baseline.json
-$level = 'SurveyCityPass24'
+$level = 'SurveyCityPass25'
 & scripts/unreal/run_oldwest.ps1 -Level $level -Baseline
 & scripts/unreal/run_oldwest.ps1 -Level $level
 # Inspect paired PNGs, check roof exceptions and record per-ID decisions.
 & $py scripts/audit/oldport_review.py $level
+& $py scripts/audit/city_progress.py SurveyCityPass24 $level
 & $py $scope --level $level --verify runs/citypass/baseline.json
 & $py -m pytest tests/ocean -q
 & scripts/unreal/run_oldwest.ps1 -Level $level -Profile
-# Deploy to the local driving project after reviewing the 4,239 pairs.
+# Deploy to the local driving project after reviewing the 4,241 pairs.
 $project = "$HOME/Documents/Unreal Projects/SouthamptonMap/SouthamptonMap.uproject"
 & scripts/unreal/install_finish.ps1 -Level $level -Project $project -CheckDrive -UpdateShortcut -LargeGeometryPool
 & scripts/unreal/photo_shortcut.ps1 -Level $level
@@ -1177,5 +1237,8 @@ $project = "$HOME/Documents/Unreal Projects/SouthamptonMap/SouthamptonMap.uproje
 
 Review runs/citypass/index.html and the level-specific register.csv,
 city-pass.csv and verified.json under runs/citypass. The full quality
-register is under runs/quality. A source commit is not a deployment.
+register is under runs/quality. Run city_progress.py with the previous and
+current levels to produce open.csv and changed.csv next to all-buildings.csv.
+Both lists keep the original camera numbers. Missing studies have a blank
+reopened image. Grade changes include downgrades. A source commit is not a deployment.
 Profile and verify the installed map before switching shortcuts.

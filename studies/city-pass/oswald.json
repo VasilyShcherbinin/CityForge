@@ -250,9 +250,9 @@
    12.102
   ],
   "fov": 74,
-  "observed": "Upper metal balcony beside white panel and lower projecting glass balustrade. Gable over timber garage and dark recessed entry. EA survey spans 18 samples, median 16.66 m ODN.",
-  "change": "Build 5.28 m surveyed span with orange walls and timber garage, offset balconies and stepped light panel. Set roof peak at 17.64 m ODN.",
-  "unknown": "Oblique or partial view of adjacent property, unseen parts estimated. Rear openings, planting and small trim estimated.",
+  "observed": "Above the left timber garage the upper projecting deck is on the left, next to a pale vertical panel and a narrow opening. Lower door is at right with a glass balcony overhead. Black stack between the attached pair.",
+  "change": "Reposition the upper deck and pale vertical panel. Replace the overly long steel rail below with shorter glass on the right. Lighten the timber garage. Preserve the mapped outline and roof.",
+  "unknown": "Return depth, rear openings, glazing tint, hedges and door furniture are estimated from oblique views.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
    "a": [
@@ -273,7 +273,13 @@
    "ridge": 17.64,
    "rear": 16.43,
    "ground": 7.77
-  }
+  },
+  "details": [
+   {
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/450114d22/167966726/450114d22b3bdaae077c8147b93ca490_max_656x437.jpeg",
+    "sha256": "3eb052f151ed0a77465a42975bfda99e32c55352d075e6492c1e022e3ff6ac32"
+   }
+  ]
  },
  "way/809973642": {
   "title": "13 Oswald Road",
@@ -286,19 +292,19 @@
   "scope": "direct",
   "face": "Northwest",
   "eye": [
-   589.882,
-   -226.492,
-   9.557
+   587.755,
+   -227.241,
+   9.697
   ],
   "target": [
    583.11,
    -235.735,
    12.122
   ],
-  "fov": 74,
-  "observed": "Plain upper with slim left and wide right pane, steel front upper rail. Lower balcony and timber garage. EA survey spans 18 samples, median 16.88 m ODN.",
-  "change": "Build 5.25 m surveyed span with red walls and timber garage, offset balconies and stepped light panel. Set roof peak at 17.70 m ODN.",
-  "unknown": "Oblique or partial view of adjacent property, unseen parts estimated. Rear openings, planting and small trim estimated.",
+  "fov": 82,
+  "observed": "Right of No. 11 across the paired entries, the top floor has a narrow left light and a Juliet rail at right. First floor is brick across the centre with a broad opening and a projecting balcony at left above the door. Garage is on the right.",
+  "change": "Reverse the lower openings and glass balcony, remove the pale panel and retain the upper guard at right. Lighten the timber garage. Preserve the mapped outline and roof.",
+  "unknown": "Return depth, rear openings, glazing tint, hedges and door furniture are estimated from oblique views.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
    "a": [
@@ -319,7 +325,13 @@
    "ridge": 17.7,
    "rear": 16.51,
    "ground": 7.79
-  }
+  },
+  "details": [
+   {
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/450114d22/167966726/450114d22b3bdaae077c8147b93ca490_max_656x437.jpeg",
+    "sha256": "3eb052f151ed0a77465a42975bfda99e32c55352d075e6492c1e022e3ff6ac32"
+   }
+  ]
  },
  "way/809973643": {
   "title": "15 Oswald Road",
@@ -577,8 +589,8 @@
   "secondary": "https://www.rightmove.co.uk/house-prices/details/f0c66668-8fa9-4c3c-9165-dec65a0ae58a",
   "era": "Rightmove archive, photo date unavailable",
   "credit": "Rightmove public archive, 12, Oswald Road, Southampton SO19 9SQ",
-  "sha256": "361857e0cc7b2cc06aeffbda8105ee5f9903519a2006dd1037846d9468e98590",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/fa87be3ce/167966726/fa87be3ce6e89b6b09ec1c256a2c7d3a_max_476x317.jpeg",
+  "sha256": "eaebc79b6e9db563a8a0172fd36db5f5acf7a5a3d2582471b946b3ed4a1d82d8",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/fa87be3ce/167966726/fa87be3ce6e89b6b09ec1c256a2c7d3a_max_656x437.jpeg",
   "scope": "direct",
   "face": "Southeast",
   "eye": [
@@ -592,9 +604,9 @@
    12.202
   ],
   "fov": 74,
-  "observed": "Upper glass rail beside narrow tall light. White panel below, black lower balcony and yellow-green hedge. EA survey spans 30 samples, median 17.02 m ODN.",
-  "change": "Build 4.38 m surveyed span with orange walls and glazed balconies and stepped inset panel under red gable. Set roof peak at 17.64 m ODN.",
-  "unknown": "Oblique or partial view of adjacent property, unseen parts estimated. Rear openings, planting and small trim estimated.",
+  "observed": "Two street views count in from Nos. 12 and 8. The intermediate house has a shallow upper guard on the left, tall slim right light and a broad pale panel below. The deep first-floor slab extends left of its glass corner across the doorway. A bright hedge screens the lower right window.",
+  "change": "Broaden the pale panel and the balcony slab. Separate the solid fascia and offset glass corner, keeping the upper and lower guards on opposite sides. Place the entry by the paired store on the left and the yellow-green hedge to the right. Preserve the mapped outline and roof.",
+  "unknown": "Return depth, rear openings, glazing tint, hedges and door furniture are estimated from oblique views.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
    "a": [
@@ -608,7 +620,7 @@
    "number": "10",
    "style": "terrace",
    "colour": "orange",
-   "door": 1,
+   "door": -1,
    "boundary": "hedge",
    "split": 9.523154443865987,
    "eave": 16.49,
@@ -616,11 +628,17 @@
    "rear": 16.49,
    "ground": 7.87,
    "wall": [
-    -0.974,
+    0.974,
     1.494,
     2.793
    ]
-  }
+  },
+  "details": [
+   {
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/f37cb6562/173477681/f37cb6562fa25db2191d9bf073fc9faf_max_656x437.jpeg",
+    "sha256": "65a281b468ce371c0da7cc21b7c7de12ea00af86a663c6a79459b20986cca2e6"
+   }
+  ]
  },
  "way/376776804": {
   "title": "12 Oswald Road",

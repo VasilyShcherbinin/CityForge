@@ -372,11 +372,145 @@ class Plot(Church):
                 self.box(x, y, h, 1.234, 0.141, 0.126, CHARCOAL, "paint")
         self.box(-5.086, 30.177, -1.3, 0.957, 0.784, 12.146, HEATH, "brick")
 
+    def lower_end(self):
+        # 36 and 45 have very different panel layouts despite near-identical
+        # widths. Numbered sale coordinates resolve which bay belongs to 36.
+        from city_lakereturns import Plot as Garden
+
+        z = self.base
+        w = self.width
+        dark = self.plot == "L36"
+        boards = (73, 61, 57) if dark else (218, 218, 209)
+        seam = (50, 43, 39) if dark else (165, 164, 153)
+        self.box(
+            0,
+            -0.051,
+            z + 2.314,
+            w - 0.022,
+            0.193,
+            self.eave - z - 2.321,
+            boards,
+            "paint",
+        )
+        for h in np.arange(z + 2.352, self.eave - 0.147, 0.156):
+            self.box(0, -0.154, h, w - 0.053, 0.025, 0.019, seam, "paint")
+        self.box(0, -0.167, self.eave - 0.248, w + 0.017, 0.181, 0.234, FRAME, "paint")
+        self.box(
+            -w / 2 + 0.126,
+            -0.057,
+            z - 0.284,
+            0.227,
+            0.281,
+            self.eave - z + 0.291,
+            self.wall,
+            "brick",
+        )
+        if dark:
+            # The panel under the small right light is a warmer tile re-patch.
+            self.box(
+                1.223, -0.157, z + 2.347, 1.704, 0.086, 1.267, (99, 70, 64), "tile"
+            )
+            for j in range(7):
+                self.box(
+                    1.223,
+                    -0.209,
+                    z + 2.413 + 0.164 * j,
+                    1.708,
+                    0.032,
+                    0.019,
+                    (72, 50, 43),
+                    "paint",
+                )
+            self.light(-1.617, 0.185, z + 3.614, 1.274, 0.941)
+            self.light(1.224, 0.221, z + 3.712, 1.386, 0.912)
+            self.entry(-1.693, 0, 1.076, z, False)
+            self.light(1.316, 0.078, z + 0.869, 1.422, 1.255, 1)
+            self.box(1.316, -0.079, z + 0.034, 1.438, 0.119, 0.711, FRAME, "paint")
+            for h in (0.158, 0.338, 0.518, 0.698):
+                self.box(
+                    1.316, -0.147, z + h, 1.417, 0.024, 0.025, (160, 157, 149), "paint"
+                )
+            self.pole(
+                w / 2 - 0.054, -0.176, 0.049, z - 0.394, self.eave - 0.098, WHITE, 8
+            )
+            # Two clipped shrubs flank the entrance without blocking its path.
+            for x, r, h in ((-2.476, 0.321, 1.396), (-0.637, 0.395, 0.917)):
+                self.box(x, -0.826, z - 0.356, 0.703, 0.644, 0.594, HEATH, "brick")
+                Garden.bush(self, x, -0.827, r, h)
+        else:
+            self.light(-1.578, 0.188, z + 3.491, 1.376, 1.217)
+            self.box(-1.578, -0.186, z + 2.406, 1.435, 0.093, 0.968, WHITE, "paint")
+            self.light(1.273, 0.193, z + 3.647, 0.946, 0.539, 1)
+            self.light(-1.574, 0.068, z + 0.998, 1.336, 1.219)
+            self.entry(1.298, 0, 1.071, z, False)
+            # The dark red panels bracket the cream recess. There is no
+            # full-height glazing in the lower left opening.
+            for x in (0.304, 2.306):
+                self.box(
+                    x, -0.156, z - 0.098, 0.815, 0.272, 2.409, (119, 47, 64), "paint"
+                )
+                for dx in np.arange(-0.343, 0.374, 0.097):
+                    self.box(
+                        x + dx,
+                        -0.303,
+                        z + 0.074,
+                        0.015,
+                        0.024,
+                        2.111,
+                        (87, 37, 48),
+                        "paint",
+                    )
+            self.box(
+                -2.423,
+                -0.122,
+                z - 0.288,
+                0.072,
+                0.149,
+                self.eave - z + 0.147,
+                CHARCOAL,
+                "paint",
+            )
+
+    def red_bay(self):
+        # 102 Mortimer Road. Broad paired openings in render over three
+        # separate narrow casements in red brick on the ground floor.
+        from city_lakereturns import Plot as Garden
+
+        z = self.base
+        self.box(0, -0.041, z - 0.703, self.width - 0.034, 0.123, 3.586, CLAY, "brick")
+        self.box(0.814, -0.304, z - 0.821, 3.009, 0.717, 3.336, CLAY, "brick")
+        self.pent(0, self.width, z + 2.461, 0.973)
+        self.entry(-1.563, -0.063, 1.061, z, False)
+        for x in (-0.202, 0.799, 1.787):
+            self.light(x, 0.692, z + 0.683, 0.671, 1.616, 1)
+        for x in (0.223, 1.113):
+            self.light(x, 0.089, z + 3.242, 0.629, 1.439, 1)
+            self.box(x, -0.227, z + 3.112, 0.786, 0.226, 0.112, HEATH, "brick")
+        for j in range(12):
+            length = 0.24 + (j % 2) * 0.14
+            self.box(
+                -self.width / 2 + length / 2,
+                -0.051,
+                z + 2.884 + j * 0.191,
+                length,
+                0.166,
+                0.181,
+                CLAY,
+                "brick",
+            )
+        self.chimney(0.011)
+        for i, x in enumerate(np.linspace(-0.186, 2.006, 6)):
+            Garden.bush(self, x, -1.437, 0.39, 1.221 + 0.051 * math.sin(i))
+
     def generate(self):
         if self.style == "exchange":
             self.exchange()
             return
         self.envelope()
+        if self.plot in ("L36", "L45"):
+            return self.lower_end()
+        if self.plot == "102":
+            return self.red_bay()
         if self.style == "bay":
             self.terrace()
         elif self.style == "semi":

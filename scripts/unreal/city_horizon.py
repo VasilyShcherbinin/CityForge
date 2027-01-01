@@ -213,24 +213,38 @@ class Hall(Site):
         self.angles.pop()
 
     def frame(self):
-        nodes = np.linspace(2.014, 106.972, 13)
-        for j, x in enumerate(nodes):
-            y = 100.183
-            top = roof(x, y) - 1.096
-            self.pole(x, y, 0.226, 2.664, top, DARK)
+        import horizon_frame as truss
+
+        y = truss.DEPTH
+
+        def support(x):
+            return x, y, roof(x, y) - 1.096
+
+        for x in truss.COLUMNS:
+            self.pole(x, y, 0.226, 2.664, support(x)[2], DARK)
             self.pole(x, y, 0.293, 2.749, 4.023, EDGE)
-            if j in (0, 2, 4, 8, 10, 12):
-                beam(
-                    self,
-                    (x + (5.57 if j < 6 else -5.57), y, 3.24),
-                    (x, y, top),
-                    0.168,
-                    DARK,
-                    10,
-                )
-            if j:
-                u = nodes[j - 1]
-                beam(self, (u, y, roof(u, y) - 1.096), (x, y, top), 0.22, DARK, 10)
+        for a, u, b in truss.BRACES:
+            self.pole(u, y, 0.384, 2.664, 4.019, EDGE)
+            for x in (a, b):
+                beam(self, (u, y, 3.742), support(x), 0.168, DARK, 10)
+        for a, b in pairwise(sorted((*truss.COLUMNS, truss.CENTER))):
+            beam(self, support(a), support(b), 0.22, DARK, 10)
+        # Recessed rectangular lights between central timber members.
+        for x in (truss.CENTER - 3.462, truss.CENTER + 3.462):
+            for v in np.arange(79.261, 92.227, 1.437):
+
+                def panel(w, d, h, c, mat):
+                    self.poly(
+                        [
+                            (x + a, v + b, roof(x + a, v + b) - h)
+                            for a, b in ((-w, -d), (-w, d), (w, d), (w, -d))
+                        ],
+                        c,
+                        mat,
+                    )
+
+                panel(0.692, 0.711, 0.533, DARK, "paint")
+                panel(0.595, 0.649, 0.556, (157, 177, 183), "lamp")
 
     def sides(self):
         for x, angle in [(1.141, -math.pi / 2), (107.889, math.pi / 2)]:

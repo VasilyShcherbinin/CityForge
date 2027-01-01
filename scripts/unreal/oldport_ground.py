@@ -70,6 +70,11 @@ PORTMERE = "way/690061550"
 # Counts pin the surveyed parent and selected cells, excluding all traffic.
 PARENT_OVERLAP = {"way/53541759": 31, "way/184117635": 1}
 YARD_CHANGES = {
+    "way/189141397": ("wintoncourt", 0, 82),
+    "way/241096361": ("carpathia", 87, 0),
+    "way/809551865": ("swift", 66, 0),
+    "way/809622045": ("swift", 0, 15),
+    "way/814926737": ("portsmouth", 0, 12),
     "way/145391833": ("northamreturns", 61, 20),
     "way/1482370310": ("eastreturn", 0, 109),
     "way/183772292": ("innyards", 203, 0),
@@ -151,13 +156,10 @@ def horizon_lanes(ring):
     import shapely as sh
     from shapely.affinity import affine_transform
 
-    x = np.linspace(2.014, 106.972, 13)
-    posts = [sh.Point(u, 100.183).buffer(0.46) for u in x]
-    posts.extend(
-        sh.Point(u + (5.57 if i < 6 else -5.57), 100.183).buffer(0.52)
-        for i, u in enumerate(x)
-        if i in (0, 2, 4, 8, 10, 12)
-    )
+    import horizon_frame as truss
+
+    posts = [sh.Point(u, truss.DEPTH).buffer(0.46) for u in truss.COLUMNS]
+    posts.extend(sh.Point(u, truss.DEPTH).buffer(0.52) for _,u,_ in truss.BRACES)
     clear = sh.box(-1, 74.35, 115, 107).difference(sh.union_all(posts))
     angle = np.arctan2(-17.25, 33.51)
     u, v = np.cos(angle), np.sin(angle)
@@ -377,7 +379,7 @@ def footprint_changes(grid, geometry):
         )
         retire(rings[ADMIRALS].intersection(portal), 218)
     if HORIZON in rings:
-        retire(horizon_lanes(rings[HORIZON]), 14345)
+        retire(horizon_lanes(rings[HORIZON]), 14352)
     if SCHOOL in rings:
         main = sh.Polygon(
             [

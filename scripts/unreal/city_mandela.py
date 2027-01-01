@@ -73,8 +73,29 @@ class Court(Terrace):
         b(0, -0.03, z + 2.488, w, 0.109, 0.254, BELT, "brick")
         if studs:
             self.studs(0, 0, z + 3.024, w, self.eave - z - 3.024)
-        elif n in (5, 10, 13, 14):
+        elif n in (5, 10, 13, 14, 15, 16, 17):
             b(0, -0.034, z + 3.129, w, 0.102, 0.271, BELT, "brick")
+        if 14 <= n <= 17:
+            # On this row the grey second course runs under the first
+            # floor. The opening heads rise slightly within the lower belt.
+            door -= 0.436
+            b(door + 0.947, -0.071, z + 0.329, 0.615, 0.181, 0.762, (110, 89, 75))
+            b(door + 0.947, -0.071, z + 1.523, 0.631, 0.181, 0.749, (104, 86, 73))
+            b(door + 0.947, -0.171, z + 1.536, 0.041, 0.069, 0.735, DARK)
+            b(door - 0.796, -0.996, z - 0.261, 0.072, 0.087, 2.483, FRAME)
+            b(light, -0.207, z + 0.677, 1.414, 0.295, 0.088, (104, 67, 58), "brick")
+            for j in range(12):
+                t = (j - 5.5) * 0.123
+                b(
+                    light + t,
+                    -0.101,
+                    z + 2.192 - 0.132 * t * t,
+                    0.118,
+                    0.206,
+                    0.108,
+                    BELT,
+                    "brick",
+                )
         self.light(light, 0.169, z + 3.394, 1.451, 1.119)
         self.light(door, 0.171, z + 3.392, 0.726, 1.12, 1)
         self.light(light, 0.078, z + 0.774, 1.287, 1.296)
@@ -134,6 +155,21 @@ class Court(Terrace):
                             )
             return
         self.shed(door + (0.258 if n == 13 else 0), 2.046, z + 2.143)
+        if n == 9:
+            for i in range(5):
+                b(
+                    light,
+                    -0.661 + i * 0.156,
+                    z + 2.158 + 0.072 * i,
+                    1.839,
+                    0.193,
+                    0.097,
+                    TILES,
+                    "tile",
+                )
+            b(light, -0.813, z + 2.075, 1.894, 0.077, 0.118, DARK)
+            b(0.081, -2.812, z - 0.257, 0.592, 0.608, 1.036, (57, 83, 51))
+            b(0.081, -2.812, z + 0.743, 0.666, 0.639, 0.121, (49, 66, 37))
         if n in (7, 9):
             for side in (-1, 1):
                 b(door + side * 0.938, -0.48, z, 0.109, 1.087, 2.153, WHITE)
@@ -143,8 +179,27 @@ class Court(Terrace):
         self.paved(door, 1.225, 3.58)
         end = -3.37
         z0 = self.surface(-t, end)
-        b(-0.767 * t, end, z0 - 0.296, w - 1.538, 0.212, 1.224, BRICK, "brick")
-        b(-0.767 * t, end, z0 + 0.917, w - 1.502, 0.254, 0.065, (112, 68, 51), "brick")
+        setback = 0.326 if 14 <= n <= 17 else 0
+        b(
+            (-0.767 - setback) * t,
+            end,
+            z0 - 0.296,
+            w - 1.538 - 2 * setback,
+            0.212,
+            1.224,
+            BRICK,
+            "brick",
+        )
+        b(
+            (-0.767 - setback) * t,
+            end,
+            z0 + 0.917,
+            w - 1.502 - 2 * setback,
+            0.254,
+            0.065,
+            (112, 68, 51),
+            "brick",
+        )
         b(
             -t * (w / 2 - 0.133),
             end / 2,
@@ -162,6 +217,147 @@ class Court(Terrace):
             b(x - 0.124, -3.915, z0 + 2.89, 0.137, 0.027, 0.141, (38, 77, 124))
             for i in range(3):
                 b(x, -3.915, z0 + 2.779 + i * 0.038, 0.311, 0.023, 0.012, DARK)
+
+    def outer(self):
+        """Address 38. The approach from the grass has its own doors and fenestration."""
+        b = self.box
+        z = self.base
+        self.angles.append((np.pi, 0, self.q[:, 1].max()))
+        self.studs(-2.849, -0.122, z + 2.853, 2.331, 2.469)
+        self.studs(3.298, -0.123, z + 2.861, 1.443, 2.774)
+        for x in (-2.771, 1.142):
+            b(x, -0.129, z - 0.122, 1.358, 0.287, 2.232, FRAME)
+            b(x, -0.314, z + 0.017, 1.238, 0.157, 2.081, WHITE)
+            b(x, -0.437, z + 1.163, 0.817, 0.099, 0.863, (54, 70, 72), "glass")
+            for side in (-1, 1):
+                b(x + side * 0.471, -0.501, z + 0.145, 0.157, 0.062, 1.831, IVORY)
+            for j in range(14):
+                a = j * np.pi / 14
+                c = (j + 1) * np.pi / 14
+                self.poly(
+                    [
+                        (x + r * np.cos(t), -0.514, z + 1.979 + 0.648 * r * np.sin(t))
+                        for r, t in ((0.662, a), (0.771, a), (0.771, c), (0.662, c))
+                    ],
+                    IVORY,
+                    "paint",
+                )
+            b(x, -0.454, z + 2.026, 0.752, 0.059, 0.041, IVORY)
+        b(1.414, -0.326, z + 2.53, 2.266, 0.731, 2.612, WHITE)
+        b(1.414, -0.412, z + 2.399, 2.353, 0.935, 0.134, DARK)
+        self.light(1.412, 0.723, z + 2.683, 2.032, 2.304, 2)
+        for size, y, color in [(0.649, -0.158, BELT), (0.414, -0.178, BRICK)]:
+            self.poly(
+                [
+                    (-0.756 + i * size, y, z + 3.851 + j * size * 0.746)
+                    for i, j in [(1, 0), (0, 1), (-1, 0), (0, -1)]
+                ],
+                color,
+                "brick",
+            )
+        for x in (-1.641, 2.611):
+            b(x, -0.175, z + 0.172, 0.091, 0.12, 4.988, DARK)
+
+        # Continue the main roof out to the line of the upper projection.
+        def sweep(y):
+            return self.high - self.pitch * (self.q[:, 1].max() - y - self.peak)
+
+        for a, t in zip(
+            np.linspace(-1.179, 2.438, 17)[:-1], np.linspace(-1.179, 2.438, 17)[1:]
+        ):
+            self.poly(
+                [
+                    (x, y, sweep(y) + 0.035)
+                    for x, y in ((-4.077, a), (4.07, a), (4.07, t), (-4.077, t))
+                ],
+                (113, 71, 55),
+                "tile",
+            )
+            b(-0.005, a, sweep(a) - 0.005, 8.149, 0.062, 0.086, (90, 56, 41), "tile")
+        b(0, -1.162, sweep(-1.179) - 0.145, 8.163, 0.113, 0.186, DARK)
+        for x, width, y, depth in [
+            (-0.748, 1.692, 0.101, 0.516),
+            (1.431, 0.767, 1.276, 0.72),
+        ]:
+            for w, h, col, role in (
+                (width + 0.116, 0.154, IVORY, "paint"),
+                (width, 0.197, (55, 73, 81), "glass"),
+            ):
+                self.poly(
+                    [
+                        (
+                            x + u,
+                            -0.064 + v,
+                            self.high
+                            - self.pitch * (self.q[:, 1].max() + 0.064 - v - self.peak)
+                            + h,
+                        )
+                        for u, v in [
+                            (-w / 2, y),
+                            (w / 2, y),
+                            (w / 2, y + depth),
+                            (-w / 2, y + depth),
+                        ]
+                    ],
+                    col,
+                    role,
+                )
+        for x in np.linspace(-1.536, 0.006, 9):
+            b(x, -0.937, z - 0.306, 0.139, 0.119, 1.397, (116, 72, 56))
+        for h in (0.184, 0.837):
+            b(-0.752, -0.834, z + h, 1.614, 0.116, 0.11, (98, 67, 51))
+        self.angles.pop()
+
+    def bungalow(self):
+        b = self.box
+        z = self.base
+        self.entry(0.634, 0, 1.066, z, False)
+        self.light(-1.294, 0.064, z + 0.756, 0.781, 1.324, 1)
+        b(-0.422, -0.099, z - 0.226, 0.099, 0.133, 3.432, DARK)
+        b(1.641, -0.123, z + 0.239, 0.596, 0.226, 0.797, IVORY)
+        b(1.527, -0.15, z + 1.263, 0.296, 0.283, 0.411, DARK)
+        b(1.527, -0.299, z + 1.613, 0.34, 0.083, 0.065, (41, 41, 43))
+        for i in range(9):
+            d = 1.529 - i * 0.183
+            b(0.781, -d, z + 2.261 + i * 0.139, 2.698, 0.221, 0.171, SLATE, "tile")
+        b(0.781, -1.642, z + 2.174, 2.73, 0.109, 0.131, DARK)
+        self.lathe(
+            0.638,
+            -0.047,
+            [(0.677, -0.199), (0.677, z + 0.039), (0.02, z + 0.051)],
+            (102, 98, 91),
+            16,
+        )
+        for w, h, c, role in [
+            (0.867, 0.136, WHITE, "paint"),
+            (0.756, 0.166, (57, 73, 84), "glass"),
+        ]:
+            self.poly(
+                [
+                    (0.678 + x, y, self.eave + y * self.pitch + h)
+                    for x, y in [
+                        (-w / 2, 0.931),
+                        (w / 2, 0.931),
+                        (w / 2, 1.766),
+                        (-w / 2, 1.766),
+                    ]
+                ],
+                c,
+                role,
+            )
+        self.paved(0.741, 2.471, 4.11)
+        for i in range(8):
+            y = -0.287 - i * 0.467
+            b(
+                -1.367,
+                y,
+                self.surface(-1.367, y) - 0.184,
+                1.593,
+                0.479,
+                0.244,
+                (101, 87, 76),
+            )
+        b(self.width / 2 - 0.12, -2.341, z - 0.415, 0.184, 4.542, 1.169, BRICK, "brick")
 
     def loft(self, n):
         z = self.base
@@ -193,22 +389,7 @@ class Court(Terrace):
             self.light(xx, 0.023, z + 5.558, span - 0.121, 0.863, 2 if xx == g else 1)
             b(xx, 0.748, z + 6.636, span + 0.106, 1.622, 0.099, SLATE, "tile")
         if n == 38:
-            self.angles.append((np.pi, 0, self.q[:, 1].max()))
-            self.studs(-2.476, -0.129, z + 2.743, 2.521, 2.403)
-            self.entry(-2.363, -0.074, 1.228, z, False)
-            self.entry(1.595, -0.082, 1.301, z, False)
-            b(1.574, -0.253, z + 2.277, 1.981, 0.554, 2.65, WHITE)
-            self.light(1.575, 0.563, z + 2.533, 1.789, 2.199)
-            for size, y, color in [(0.645, -0.166, BELT), (0.424, -0.185, BRICK)]:
-                self.poly(
-                    [
-                        (-0.308 + i * size, y, z + 3.82 + j * size * 0.751)
-                        for i, j in [(1, 0), (0, 1), (-1, 0), (0, -1)]
-                    ],
-                    color,
-                    "brick",
-                )
-            self.angles.pop()
+            self.outer()
 
     def draw(self, n):
         b = self.box
@@ -232,9 +413,15 @@ class Court(Terrace):
                 self.paved(x, w / count - 0.03, 3.53)
         elif 42 <= n <= 46:
             self.single = True
-            self.eave = 2.842
+            self.eave = 3.28 if n == 45 else 2.842
+            if n == 45:
+                self.peak = 4.021
+                self.high = 6.976
             self.pitch = (self.high - self.eave) / self.peak
             self.envelope()
+            if n == 45:
+                self.bungalow()
+                return
             x = self.side * 1.073
             self.entry(x, 0, 1.079, z, False)
             self.light(-x, 0.074, z + 0.861, 1.241, 1.197)
@@ -275,7 +462,26 @@ class Court(Terrace):
             self.high = max(8.153, self.high)
             self.eave = 5.376
             self.pitch = (self.high - self.eave) / self.peak
-            self.envelope()
+            if n == 38:
+                # Omit the standard rear window pair in favour of the
+                # photographed opposite entrance and its high oriel.
+                self.high = 8.918
+                self.peak = 2.483
+                self.pitch = 0.897
+                prism(
+                    self,
+                    self.shape,
+                    -1.59,
+                    self.high,
+                    self.wall,
+                    self.role,
+                    1,
+                    self.peak,
+                    self.pitch,
+                    self.tile,
+                )
+            else:
+                self.envelope()
             self.loft(n)
         else:
             self.envelope()

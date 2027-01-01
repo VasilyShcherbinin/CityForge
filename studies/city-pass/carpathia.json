@@ -338,27 +338,28 @@
   "face": "West",
   "scope": "direct",
   "eye": [
-   -272.19,
-   581.96,
-   5.05
+   -273.82,
+   581.298,
+   5.212
   ],
   "target": [
-   -263.88,
-   579.01,
-   7.56
+   -264.331,
+   577.517,
+   7.465
   ],
   "fov": 77,
   "observed": "The paired brick ends at the foot of Rudd Way share one dark central rainwater pipe, inward-facing ribbed garages with two balcony casements, white door on the extreme left, opposing recess at right. EA inset at 27 Carpathia Drive has 11 samples with median 9.23 m ODN.",
-  "change": "Follow 27 Carpathia Drive outline, fit roof to 13.20 m ODN high zone and fit the ribbed white garage, inset white door and guarded casement.",
-  "unknown": "Position identified by parcel, adjoining openings and archive address. Rear elevation and small service fittings inferred. The northern end includes mixed terrain and wall returns. Street openings span the original shared plot line to centre the pair on the surveyed wall. Driver exclusion unchanged.",
+  "change": "Keep the shared centre line and neighbouring door. Set the gable wall at the north return traced from EA on 7 May 2024, fit the ridge to 13.972 m ODN and reopen the paved margin in the driving mask. Deepen the brick reveals around the left entrance and the garage under the balcony. Remove the extra left-hand pipe and add the alarm and two-panel upper guard.",
+  "unknown": "The north wall bisects the original inset. Three reference heights lie between roof and pavement near the wall. Six fixed cells lie on the wall side, only five at roof height. Preserve all eleven observations and retain Approximate pending stronger survey support. Rear openings, alarm colour and door recess dimensions are estimates.",
   "rights": "Reference only. See listing for image rights.",
   "design": {
    "style": "garage",
    "edge": 0,
-   "ridge": 13.2,
+   "ridge": 13.972,
    "group": "clench",
    "datum": 3.38,
-   "side": -1
+   "side": -1,
+   "cutoff": -0.099
   },
   "additional": [
    "https://www.onthemarket.com/details/20164277/",
@@ -368,7 +369,32 @@
    "https://media.rightmove.co.uk/dir/property-photo/b4212757f/128952584/b4212757f7bec480c21b38f3a4272853_max_296x197.jpeg",
    "https://media.rightmove.co.uk/dir/property-photo/f4472bbeb/160721039/f4472bbeb5702c0dcc4b09c82a5b98b7_max_296x197.jpeg"
   ],
-  "additional_image_sha256": "9d529531fb53dfcb6e157123b53acaf9e6a0f8692a4abd19c10d93955aa1aaf1"
+  "additional_image_sha256": "9d529531fb53dfcb6e157123b53acaf9e6a0f8692a4abd19c10d93955aa1aaf1",
+  "image_url": "https://media.rightmove.co.uk/property-photo/b4212757f/128952584/b4212757f7bec480c21b38f3a4272853.jpeg",
+  "photo_sha256": "c8cc8e5bfd7d6fe1794eac10c6c4cab72f0e7a8e0bcbac61c86e51bc18bccd06",
+  "solid_ring": [
+   [
+    -255.273,
+    574.111
+   ],
+   [
+    -264.528,
+    576.76
+   ],
+   [
+    -263.85157478,
+    579.10483661
+   ],
+   [
+    -254.60811273,
+    576.43450313
+   ],
+   [
+    -255.273,
+    574.111
+   ]
+  ],
+  "survey": "EA May 2024, SU4210. In local metres rightwards from the mid-point of the mapped front edge, 62 last returns 4 to 11 m ODN within x -0.46 to 0 and y 0.40 to 9.10 give median wall x -0.099 m. Linear regression of 159 returns above 11 m over x 0.2 to 2.25 and y 0.45 to 9.29 against distance from transverse ridge y 4.82 gives peak 13.972 m, eave 11.216 m. The original fixed inset includes ground, gable and roof returns. The independent inset has 129 returns including only 47 building class. Fixed 11/11 median 0.188 m, 3 over 3 m, including 5 cells on pavement. Diagnostic May 2024 last returns binned in the same inset, 41/41 cells median 0.096 m, 4 over 3 m. Mixed open margin, wall and roof, not alternate support."
  },
  "way/241094452": {
   "title": "Carpathia Drive",

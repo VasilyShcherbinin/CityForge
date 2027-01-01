@@ -285,7 +285,7 @@ def test_terminal_arch_and_yards_preserves_traffic_surfaces(modules):
     correct(elevation)
     assert result[count:] == elevation.tobytes()
     assert np.array_equal(before[before > 1], after[before > 1])
-    assert (before > after).sum() == 14345 + 218 + 196 + 182 + 61 + sum(MARKET.values())
+    assert (before > after).sum() == 14352 + 218 + 196 + 182 + 61 + sum(MARKET.values())
     assert (before < after).sum() == 77
     with pytest.raises(ValueError, match="parent grid"):
         city_ground(result, jobs)
@@ -493,7 +493,16 @@ def test_tree_pits_do_not_touch_roads_or_elevations(modules):
     child = pits(parent, keys)
     count = int(np.prod(drive.SHAPE))
     a, b = [np.frombuffer(buf, "u1", count=count) for buf in (parent, child)]
-    assert (a > b).sum() == (a < b).sum() == 12
+    # Original four trees exchange twelve cells each way. Portsmouth
+    # Road exchanges four for three and Obelisk exchanges two for two.
+    assert (a > b).sum() == 18
+    assert (a < b).sum() == 17
+    previous = pits(parent, keys - {"way/814926737", "way/809291651"})
+    old = np.frombuffer(previous, "u1", count=count)
+    assert (old > a).sum() == (a > old).sum() == 12
+    assert (old > b).sum() == 6 and (old < b).sum() == 5
+    obelisk = np.frombuffer(pits(parent, {"way/809291651"}), "u1", count=count)
+    assert (a > obelisk).sum() == (obelisk > a).sum() == 2
     assert parent[count:] == child[count:]
     assert np.array_equal(a[a > drive.SOLID], b[a > drive.SOLID])
     with pytest.raises(ValueError, match="pit conflict"):
@@ -524,3 +533,66 @@ def test_east_lawns_retire_only_listed_solids(modules):
     assert changed.max() < np.prod(drive.SHAPE)
     assert np.all(before[changed] == drive.SOLID)
     assert np.all(after[changed] == 0)
+
+
+def test_horizon_crossing_clears_both_halves_of_the_frame(modules):
+    import numpy as np
+    import shapely as sh
+    import horizon_frame as frame
+    from oldport_ground import horizon_lanes
+
+    axis = np.array([33.51, -17.25])
+    axis /= np.linalg.norm(axis)
+    normal = np.array([-axis[1], axis[0]])
+    origin = np.array([-2061.56, 690.83]) + normal * frame.DEPTH
+    clear = horizon_lanes(sh.box(-2200, 500, -1760, 850))
+
+    assert len(frame.COLUMNS) == 12
+    assert len(frame.BRACES) == 6
+    assert sorted(x for a, _, b in frame.BRACES for x in (a, b)) == list(frame.COLUMNS)
+    assert all(min(a,b) < foot < max(a,b) for a,foot,b in frame.BRACES)
+    for u in (*frame.COLUMNS, *(foot for _, foot, _ in frame.BRACES)):
+        assert not clear.covers(sh.Point(origin + u * axis))
+    crossing = sh.LineString([origin + (frame.CENTER + dx) * axis for dx in (-5,5)])
+    assert clear.contains(crossing)
+
+
+def test_obelisk_entrances_flank_the_shared_bows(modules):
+    import numpy as np
+
+    register = json.loads((STUDY / "obelisk.json").read_bytes())
+    east, west = [register["way/" + n]["design"] for n in ("809291651","809291652")]
+    assert east["b"] == west["a"]
+    assert east["door"] == -1 and west["door"] == 1
+    for home in (east,west):
+        a,b = np.array([home["a"], home["b"]])
+        assert (b-a)[0] < 0
+        assert np.linalg.norm(b-a) > 6.0
+
+
+def test_poole_requires_both_floors_of_street_glass(modules):
+    import numpy as np
+    from citypass_precision import check_canted_glass
+
+    # Rotate the frontage. Local depth is negative towards the street.
+    origin = np.array([1155.0, 750.0])
+    axes = np.array([[0, 1], [-1, 0]])
+    ground = 23.5
+
+    def pane(depth, z):
+        corners = np.array([[0, 0], [1, 0], [1, 1], [0, 1]])
+        xyz = np.column_stack(
+            (np.full(4, origin[0] + depth), origin[1] - corners[:, 0], ground + z + corners[:, 1])
+        )
+        return xyz[[[0, 1, 2], [0, 2, 3]]].tolist()
+
+    def check(parts):
+        check_canted_glass(parts, "way/759013496", origin, axes, ground)
+
+    door_and_rear = pane(-0.12, 1) + pane(6, 3.2)
+    bay = pane(-0.4, 0.8) + pane(-0.77, 0.8) + pane(-0.4, 0.8)
+    upper = pane(-0.12, 3.8)
+    check(door_and_rear + bay + upper)
+    for missing in ([], door_and_rear, door_and_rear + bay, door_and_rear + upper, bay[2:] + upper):
+        with pytest.raises(ValueError, match="Missing bay or upper glazing"):
+            check(missing)

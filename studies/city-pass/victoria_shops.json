@@ -2484,33 +2484,33 @@
   "entry": "C"
  },
  "way/814926725": {
-  "title": "1 Victoria Road",
+  "title": "Former Lloyds Bank, 1 Victoria Road",
   "scope": "direct",
-  "url": "https://www.geograph.org.uk/photo/5263022",
+  "url": "https://www.geograph.org.uk/photo/22333",
   "secondary": "https://www.openstreetmap.org/way/814926725",
-  "author": "N Chadwick via Geograph, CC BY-SA 2.0.",
-  "era": "2016-09-03",
+  "author": "Michael Grant, CC BY-SA 2.0 via Geograph",
+  "era": "October 2002 primary, August 2010 May 2011 and September 2016 secondary. May 2024 EA returns.",
   "face": "Victoria Road",
   "eye": [
-   797.675,
-   286.055,
-   13.495
+   810.242,
+   301.992,
+   14.341
   ],
   "target": [
-   809.07,
-   277.87,
-   16.557
+   811.715,
+   282.474,
+   16.297
   ],
-  "fov": 75,
-  "observed": "Sand-coloured end building with heavy cornice, recessed tall lights and small dark hipped roof outline. Bus obscures part of lower frontage.",
-  "change": "Rebuild the stone end frontage on a 13.93 m front edge at the surveyed tangent. Set the main roof at 8.30 m above plot datum.",
-  "unknown": "Exact rear openings, current tenant, sign lettering, paving and planting unresolved. Occupancy mixed across dates.",
+  "fov": 68,
+  "observed": "Splayed entrance with stone piers and bowed hood, red brick with buff stone dressings, five upper lights flanking central raised bay along Victoria Road, paired and two separated lights divided by a central pier on the Portsmouth return, stepped parapet with pierced railing. Shorter ground light above the former ATMs.",
+  "change": "Replace buff shop mass with two aligned brick frontages, a quoined entrance, upper lights, stone belt courses, dentils and a balustrade. Lower the main deck to the May 2024 returns and differentiate two raised enclosures.",
+  "unknown": "The old bank has closed. Present lettering and cash machine infills, fine carving, exact return lower windows, current door and rooftop equipment are unresolved. No trading signs assumed. A small existing overlap of the mapped wall with a P23 road cell at 826.18,285.03 is pending assessment. Base and lower end quoin trimmed to keep new details clear.",
   "rights": "Reference only. No image redistributed.",
-  "anchor": "G5263022",
-  "photo_sha256": "85efb226adb7ffb51388017a0e13a44279967e62e959f2d27025b86f4450877a",
-  "image_url": "https://t0.geograph.org.uk/stamped/5263022_88c1104f.jpg",
+  "anchor": "G22333",
+  "photo_sha256": "bbc031e5d9a34863e52d1b19eb8eb6007797184d48a0b01f2242ce536958891a",
+  "image_url": "https://t0.geograph.org.uk/stamped/022333_93fffe63.jpg",
   "finish": [
-   "buffbrick",
+   "red",
    "green"
   ],
   "style": "stone",
@@ -2518,14 +2518,22 @@
   "label": "-",
   "edge": 7,
   "roof": [
-   8.3,
-   0.0,
-   0.0,
-   0.0,
-   0.0
+   7.747,
+   0,
+   0,
+   0,
+   0
   ],
-  "lights": 4,
-  "entry": "C"
+  "lights": 5,
+  "entry": "C",
+  "additional_images": [
+   "https://www.geograph.org.uk/photo/5263022",
+   "https://t0.geograph.org.uk/stamped/5263022_88c1104f.jpg",
+   "https://www.geograph.org.uk/photo/2580118",
+   "https://www.geograph.org.uk/photo/1989839",
+   "https://t0.geograph.org.uk/stamped/1989839_f8ffb917.jpg",
+   "https://www.stormhavenescapes.co.uk/faq"
+  ]
  },
  "way/814982183": {
   "title": "2 Victoria Road - Smile Dental Care",

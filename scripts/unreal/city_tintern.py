@@ -69,6 +69,74 @@ class Plot(Terrace):
                 "brick",
             )
 
+    def recessed_light(self, b):
+        # The house immediately right of No 9 has a top opener over the
+        # right pane only. The header continues to the next entrance.
+        x = -1.063
+        opening(self, x, 0.088, b + 0.613, 1.266, 1.381, 2, 1, FRAME)
+        if self.number == "86255":
+            self.box(x + 0.315, -0.223, b + 1.613, 0.662, 0.062, 0.075, FRAME, "paint")
+            for u in (0.068, 0.563):
+                self.box(x + u, -0.218, b + 1.675, 0.033, 0.047, 0.283, IVORY, "paint")
+            self.box(x + 0.315, -0.232, b + 1.945, 0.548, 0.046, 0.041, IVORY, "paint")
+            # Leafless stems behind the shared fence at the left of the drive.
+            for j in range(13):
+                t = j * 2.4
+                y = -2.051 - 0.32 * sin(t)
+                self.poly(
+                    [
+                        (-1.842, y, b + 0.084),
+                        (-1.798, y, b + 0.084),
+                        (-1.693 + cos(t) * 0.398, y, b + 1.39 + 0.29 * sin(2 * t)),
+                    ],
+                    BROWN,
+                    "paint",
+                )
+        for h in (2.081, self.eave - b - 0.294):
+            self.box(
+                -1.121, -0.047, b + h, 1.959, 0.179, 0.205, (132, 132, 129), "brick"
+            )
+            for j in range(18):
+                self.box(
+                    -2.046 + j * 0.108,
+                    -0.138,
+                    b + h,
+                    0.008,
+                    0.012,
+                    0.205,
+                    (182, 176, 164),
+                    "stone",
+                )
+        self.box(
+            -1.083, -0.139, self.eave - 0.069, 2.062, 0.235, 0.1, CHARCOAL, "paint"
+        )
+        self.box(
+            -1.965,
+            -0.137,
+            b - 0.165,
+            0.087,
+            0.118,
+            self.eave + 0.082,
+            CHARCOAL,
+            "paint",
+        )
+        if self.number == "86226":
+            self.box(-2.012, -2.614, b - 0.393, 0.184, 4.629, 0.917, self.wall, "brick")
+            self.box(-2.012, -2.614, b + 0.517, 0.202, 4.684, 0.083, IRON, "stone")
+            for j in range(25):
+                self.box(
+                    -2.012,
+                    -0.463 - j * 0.179,
+                    b + 0.576,
+                    0.073,
+                    0.135,
+                    0.538,
+                    WOOD,
+                    "paint",
+                )
+            for h in (0.636, 1.014):
+                self.box(-1.956, -2.604, b + h, 0.062, 4.447, 0.082, BROWN, "paint")
+
     def attic(self):
         b = self.base
         # A central roof light in the pitched tile field, aligned to slope in 3D.
@@ -82,6 +150,16 @@ class Plot(Terrace):
                 y = 1.666 + j * depth * 0.5
                 ring.append((x + i * w * 0.5, y, self.eave + y * self.pitch + h))
             self.poly(ring, c, r)
+        self.box(
+            x,
+            1.318,
+            self.eave + 1.318 * self.pitch + 0.116,
+            0.944,
+            0.046,
+            0.056,
+            FRAME,
+            "paint",
+        )
         # Lower tiled hood occupies the same side of the plot as the entry.
         self.box(0.986, -0.311, -0.451, 2.143, 0.684, 3.27, self.wall, "brick")
         self.angles.append((0, 0, -0.636))
@@ -94,12 +172,47 @@ class Plot(Terrace):
         self.box(0.485, -0.272, b + 0.634, 0.388, 0.035, 0.065, IRON, "paint")
         self.box(1.67, -0.124, b + 0.428, 0.453, 0.209, 0.631, FRAME, "paint")
         self.box(0.968, -0.109, b + 2.103, 2.072, 0.241, 0.167, SOLDIER, "brick")
-        self.hood(0.947, 2.365, b + 2.327, 0.694)
+        self.hood(0.947, 2.292, b + 2.327, 0.694)
+        for j in range(15):
+            self.box(
+                0.034 + j * 0.129,
+                -0.234,
+                b + 2.107,
+                0.009,
+                0.025,
+                0.151,
+                (180, 165, 142),
+                "stone",
+            )
+        for v in np.linspace(0, 1, 6):
+            self.box(
+                0.947,
+                -0.704 + 0.697 * v,
+                b + 2.332 + 0.517 * v,
+                2.284,
+                0.04,
+                0.036,
+                (91, 73, 69),
+                "tile",
+            )
         self.box(-0.117, -0.164, b - 0.149, 0.061, 0.113, 2.556, CHARCOAL, "paint")
         self.angles.pop()
-        self.band_light(-1.063, b + 0.648, 1.169, 1.355)
+        self.recessed_light(b)
         self.paving(sh.box(-1.765, -4.175, 1.907, -0.092))
         self.box(1.973, -2.451, b - 0.291, 0.093, 3.634, 1.175, WOOD, "paint")
+        for h in (0.093, 0.79):
+            self.box(1.902, -2.451, b + h, 0.06, 3.654, 0.078, BROWN, "paint")
+        for j in range(20):
+            self.box(
+                1.917,
+                -0.738 - j * 0.177,
+                b - 0.084,
+                0.027,
+                0.014,
+                0.949,
+                BROWN,
+                "paint",
+            )
         self.box(1.964, -4.238, b - 0.221, 0.119, 0.124, 1.192, BROWN, "paint")
         self.poly(
             [

@@ -103,28 +103,28 @@
  },
  "way/759013477": {
   "title": "6 Poole Road",
-  "url": "https://www.rightmove.co.uk/house-prices/details/072ebca7-2650-47d7-b739-eeecbe435e0d",
-  "secondary": "https://www.rightmove.co.uk/house-prices/details/ce1584ff-7bc2-479d-b924-11e7cf7100fd",
-  "era": "Rightmove archive, photo date unavailable",
-  "credit": "Rightmove public archive, 10, Poole Road, Southampton SO19 2HD",
-  "sha256": "be0d7ae5cc180e7b90af86e2cb67a5c2556bfd6cf641d554055fde2ec8b0f37b",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/6cf2d59b7/60723886/6cf2d59b74473a6010b7ade9ce6f9873_max_296x197.jpg",
-  "scope": "plan",
+  "url": "https://www.rightmove.co.uk/house-prices/details/3dfe3267-7064-43d9-a027-59be0f4e4d51",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/072ebca7-2650-47d7-b739-eeecbe435e0d",
+  "era": "Rightmove archive. Geometry checked against 7 May 2024 EA last returns, SU4410.",
+  "credit": "Rightmove public archive, 4 Poole Road, Southampton",
+  "sha256": "88baccf34ea912d42bc9e54002aa321107b63cec508fe18f7789182312d413b9",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/a0d037c6d/4081580/a0d037c6d41d2175583b48537fee5df6_max_656x437.jpg",
+  "scope": "direct",
   "face": "West",
   "eye": [
-   1165.374,
-   706.577,
-   26.487
+   1165.257,
+   702.433,
+   26.828
   ],
   "target": [
-   1174.525,
-   709.595,
-   28.714
+   1174.647,
+   709.332,
+   28.828
   ],
-  "fov": 74,
-  "observed": "Plan begins a new row with a separate chimney line and narrow return. Bay borrowed from 10. EA survey spans 10 samples, median 32.18 m ODN.",
-  "change": "Build 4.65 m surveyed span with red walls and canted ground bay. Set roof peak at 33.31 m ODN.",
-  "unknown": "Plot-specific frontage inferred from street comparator. Rear openings, planting and small trim estimated.",
+  "fov": 70,
+  "observed": "Last white house across the gap immediately left of 4. Broad white framed tripartite upper window and shallow square bay with narrow return panes visible above a dark clipped hedge. End stack and iron gate in the access gap. From 10 this is beyond the frontage at 8.",
+  "change": "Replace borrowed red bay with white end, joined windows, square projection and dark hedge.",
+  "unknown": "Left entry and lower openings screened. Unseen returns and garden dimensions estimated.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
    "a": [
@@ -136,46 +136,53 @@
     707.52
    ],
    "number": "6",
-   "style": "canted",
-   "colour": "red",
+   "style": "square",
+   "colour": "white",
    "door": -1,
    "boundary": "hedge",
    "split": 7.88,
-   "eave": 31.45,
-   "ridge": 33.31,
-   "rear": 31.1,
+   "eave": 31.109,
+   "ridge": 33.452,
+   "rear": 28.126,
    "ground": 25.57,
    "wall": [
     0.828,
     2.366,
     2.595
    ]
-  }
+  },
+  "details": [
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/072ebca7-2650-47d7-b739-eeecbe435e0d",
+    "image": "https://media.rightmove.co.uk/dir/property-photo/6cf2d59b7/60723886/6cf2d59b74473a6010b7ade9ce6f9873_max_656x437.jpg",
+    "sha256": "b413a01a2c298fc708a2460c93b442ce12afcfae32efd97b76b6032063961d20"
+   }
+  ]
  },
  "way/759013476": {
   "title": "8 Poole Road",
   "url": "https://www.rightmove.co.uk/house-prices/details/072ebca7-2650-47d7-b739-eeecbe435e0d",
-  "secondary": "https://www.rightmove.co.uk/house-prices/details/ca645036-c172-42df-bf99-018830f6bfde",
-  "era": "Rightmove archive, photo date unavailable",
-  "credit": "Rightmove public archive, 10, Poole Road, Southampton SO19 2HD",
-  "sha256": "f0e58181e77dc9915092c76f17914e791765e045820e641d520f1df6505c6943",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/6cf2d59b7/60723886/6cf2d59b74473a6010b7ade9ce6f9873_max_476x317.jpg",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/3dfe3267-7064-43d9-a027-59be0f4e4d51",
+  "era": "Rightmove archive. Geometry checked against 7 May 2024 EA last returns, SU4410.",
+  "credit": "Rightmove public archive, 10 Poole Road, Southampton",
+  "sha256": "1ceda6cedb2a6b937aa060e7356bd883a1f8de4acc3a0e8ca67b41da4ff7133a",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/d9d4b0c48/60723886/d9d4b0c484eb738da4d9107777fbf560_max_656x437.jpg",
   "scope": "direct",
-  "face": "West",
+  "face": "East",
   "eye": [
-   1167.971,
-   707.393,
-   26.616
+   1194.926,
+   728.649,
+   28.16
   ],
   "target": [
-   1172.51,
-   713.855,
-   28.614
+   1182.48,
+   717.884,
+   28.728
   ],
-  "fov": 93,
-  "observed": "White half immediately right of leafy front at 10 with paired upper lights, long lower white canopy and right hedge. EA survey spans 9 samples, median 32.71 m ODN.",
-  "change": "Build 4.96 m surveyed span with white walls and paired upper casements. Set roof peak at 33.26 m ODN.",
-  "unknown": "Oblique or partial view of adjacent property, unseen parts estimated. Rear openings, planting and small trim estimated.",
+  "fov": 70,
+  "observed": "White right half of the gabled pair to the left of 10 in the rear photo, confirmed by the return at the shared back passage. White-framed upper window with high transom and a separate light in the recess. Partly visible white frontage and brown boundary between the shrub at 10 and the end hedge at 6.",
+  "change": "Separate the hedge at 6 from the low frontage at 8. Model white joinery behind the low brown edge, white rear with a small vent beside the window, separate rear gable and low flat addition.",
+  "unknown": "Both front openings partly hidden by shrub, inferred by comparison with 6. Back lower windows obscured by fence. Unseen returns and garden dimensions estimated.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
    "a": [
@@ -190,43 +197,55 @@
    "style": "paired",
    "colour": "white",
    "door": 1,
-   "boundary": "hedge",
+   "boundary": "picket",
    "split": 7.88,
-   "eave": 31.39,
-   "ridge": 33.26,
-   "rear": 30.98,
+   "eave": 31.129,
+   "ridge": 33.455,
+   "rear": 28.079,
    "ground": 25.47,
    "wall": [
     -0.878,
     2.507,
     2.595
    ]
-  }
+  },
+  "details": [
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/072ebca7-2650-47d7-b739-eeecbe435e0d",
+    "image": "https://media.rightmove.co.uk/dir/property-photo/6cf2d59b7/60723886/6cf2d59b74473a6010b7ade9ce6f9873_max_656x437.jpg",
+    "sha256": "b413a01a2c298fc708a2460c93b442ce12afcfae32efd97b76b6032063961d20"
+   },
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/3dfe3267-7064-43d9-a027-59be0f4e4d51",
+    "image": "https://media.rightmove.co.uk/dir/property-photo/a0d037c6d/4081580/a0d037c6d41d2175583b48537fee5df6_max_656x437.jpg",
+    "sha256": "88baccf34ea912d42bc9e54002aa321107b63cec508fe18f7789182312d413b9"
+   }
+  ]
  },
  "way/759013475": {
   "title": "10 Poole Road",
   "url": "https://www.rightmove.co.uk/house-prices/details/072ebca7-2650-47d7-b739-eeecbe435e0d",
-  "secondary": "https://www.rightmove.co.uk/house-prices/details/ca645036-c172-42df-bf99-018830f6bfde",
-  "era": "Rightmove archive, photo date unavailable",
-  "credit": "Rightmove public archive, 10, Poole Road, Southampton SO19 2HD",
-  "sha256": "86a6e2eac20862d6a43548305587b22b33739cdf63a967a01d0227760f7583e8",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/0cd7ea4f5/60723886/0cd7ea4f5212249d54fe44a70c7b98a0_max_476x317.jpg",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/072ebca7-2650-47d7-b739-eeecbe435e0d",
+  "era": "Rightmove archive. Geometry checked against 7 May 2024 EA last returns, SU4410.",
+  "credit": "Rightmove public archive, 10 Poole Road, Southampton",
+  "sha256": "b413a01a2c298fc708a2460c93b442ce12afcfae32efd97b76b6032063961d20",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/6cf2d59b7/60723886/6cf2d59b74473a6010b7ade9ce6f9873_max_656x437.jpg",
   "scope": "direct",
   "face": "West",
   "eye": [
-   1161.348,
-   715.065,
-   26.227
+   1160.088,
+   715.745,
+   26.354
   ],
   "target": [
-   1170.49,
-   718.11,
-   28.554
+   1170.52,
+   718.046,
+   28.668
   ],
-  "fov": 74,
-  "observed": "White recessed door beside pale low angled window, red brick apron, large red-tipped shrubs and white divider. EA survey spans 10 samples, median 32.30 m ODN.",
-  "change": "Build 4.60 m surveyed span with orange walls and canted ground bay. Set roof peak at 33.30 m ODN.",
-  "unknown": "Rear openings, planting and small trim estimated.",
+  "fov": 70,
+  "observed": "Left white door set back within arched brick opening with red sill, central downpipe, single high divided casement and canted bay on red plinth behind a dense two-tone shrub. Red rear half of pointed return beside 12.",
+  "change": "Fit pale divider and red brick steps, canopy on shallow bay, glazed door, red-leaved shrub with green flank, and distinct rear pitch and low addition.",
+  "unknown": "Shrub varies between images. Bay centre partly screened. Unseen returns and garden dimensions estimated.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
    "a": [
@@ -243,41 +262,58 @@
    "door": -1,
    "boundary": "hedge",
    "split": 7.88,
-   "eave": 31.35,
-   "ridge": 33.3,
-   "rear": 30.94,
+   "eave": 31.127,
+   "ridge": 33.414,
+   "rear": 28.066,
    "ground": 25.41,
    "wall": [
     0.828,
     2.364,
     2.595
    ]
-  }
+  },
+  "details": [
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/072ebca7-2650-47d7-b739-eeecbe435e0d",
+    "image": "https://media.rightmove.co.uk/dir/property-photo/0cd7ea4f5/60723886/0cd7ea4f5212249d54fe44a70c7b98a0_max_656x437.jpg",
+    "sha256": "f25256f7a008ee273a2eb4f5a060cb9dfbeed409acf662fdce2303dca1e8255b"
+   },
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/ca645036-c172-42df-bf99-018830f6bfde",
+    "image": "https://media.rightmove.co.uk/dir/property-photo/19c10fb46/48153451/19c10fb464c44e3e4b0fc147a3ea3b5c_max_656x437.jpg",
+    "sha256": "a1c1727d2c197da75dcb7661aed283222e3531d8725f4d2ee89ca582282822d7"
+   },
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/072ebca7-2650-47d7-b739-eeecbe435e0d",
+    "image": "https://media.rightmove.co.uk/dir/property-photo/d9d4b0c48/60723886/d9d4b0c484eb738da4d9107777fbf560_max_656x437.jpg",
+    "sha256": "1ceda6cedb2a6b937aa060e7356bd883a1f8de4acc3a0e8ca67b41da4ff7133a"
+   }
+  ]
  },
  "way/759013474": {
   "title": "12 Poole Road",
   "url": "https://www.rightmove.co.uk/house-prices/details/ca645036-c172-42df-bf99-018830f6bfde",
   "secondary": "https://www.rightmove.co.uk/house-prices/details/072ebca7-2650-47d7-b739-eeecbe435e0d",
-  "era": "Rightmove archive, photo date unavailable",
-  "credit": "Rightmove public archive, 12, Poole Road, Southampton SO19 2HD",
-  "sha256": "b1f8f99c68a58623d5c097237a784e0156e93233c509d2a9ca9549fb3efeb8ec",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/19c10fb46/48153451/19c10fb464c44e3e4b0fc147a3ea3b5c_max_476x317.jpg",
+  "era": "Rightmove archive. Geometry checked against 7 May 2024 EA last returns, SU4410.",
+  "credit": "Rightmove public archive, 12 Poole Road, Southampton",
+  "sha256": "a1c1727d2c197da75dcb7661aed283222e3531d8725f4d2ee89ca582282822d7",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/19c10fb46/48153451/19c10fb464c44e3e4b0fc147a3ea3b5c_max_656x437.jpg",
   "scope": "direct",
   "face": "West",
   "eye": [
-   1159.346,
-   719.317,
-   26.097
+   1159.404,
+   717.669,
+   26.314
   ],
   "target": [
-   1168.48,
-   722.385,
-   28.464
+   1168.498,
+   722.346,
+   28.578
   ],
-  "fov": 74,
-  "observed": "Cream face with black right door, broad two-light upper casement, slender dark rooflet, steps and twin conical evergreens behind pale wall. EA survey spans 9 samples, median 32.52 m ODN.",
-  "change": "Build 4.88 m surveyed span with pale walls and long lean-to and rectangular box light. Set roof peak at 33.41 m ODN.",
-  "unknown": "Rear openings, planting and small trim estimated.",
+  "fov": 70,
+  "observed": "Pale cream front with dark glazed right entry and dark slim post supporting a full width hood. Broad upper picture window plus narrow right light. White low wall with pair of tall conifers. Cream back half of shared gable beside 10.",
+  "change": "Replace square hedge blocks with two tapered evergreens inside a low rendered wall. Form asymmetric upper lights, steps, downpipe and hanging planter.",
+  "unknown": "The Carter Edwards board is a temporary sale sign, not permanent parking furniture. Lower window screened. Unseen returns and garden dimensions estimated.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
    "a": [
@@ -294,41 +330,58 @@
    "door": 1,
    "boundary": "hedge",
    "split": 7.88,
-   "eave": 31.39,
-   "ridge": 33.41,
-   "rear": 31.06,
+   "eave": 31.112,
+   "ridge": 33.427,
+   "rear": 28.042,
    "ground": 25.32,
    "wall": [
     -0.883,
     2.521,
     2.595
    ]
-  }
+  },
+  "details": [
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/072ebca7-2650-47d7-b739-eeecbe435e0d",
+    "image": "https://media.rightmove.co.uk/dir/property-photo/6cf2d59b7/60723886/6cf2d59b74473a6010b7ade9ce6f9873_max_656x437.jpg",
+    "sha256": "b413a01a2c298fc708a2460c93b442ce12afcfae32efd97b76b6032063961d20"
+   },
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/072ebca7-2650-47d7-b739-eeecbe435e0d",
+    "image": "https://media.rightmove.co.uk/dir/property-photo/0cd7ea4f5/60723886/0cd7ea4f5212249d54fe44a70c7b98a0_max_656x437.jpg",
+    "sha256": "f25256f7a008ee273a2eb4f5a060cb9dfbeed409acf662fdce2303dca1e8255b"
+   },
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/072ebca7-2650-47d7-b739-eeecbe435e0d",
+    "image": "https://media.rightmove.co.uk/dir/property-photo/d9d4b0c48/60723886/d9d4b0c484eb738da4d9107777fbf560_max_656x437.jpg",
+    "sha256": "1ceda6cedb2a6b937aa060e7356bd883a1f8de4acc3a0e8ca67b41da4ff7133a"
+   }
+  ]
  },
  "way/759013480": {
   "title": "14 Poole Road",
   "url": "https://www.rightmove.co.uk/house-prices/details/ca645036-c172-42df-bf99-018830f6bfde",
   "secondary": "https://www.rightmove.co.uk/house-prices/details/072ebca7-2650-47d7-b739-eeecbe435e0d",
-  "era": "Rightmove archive, photo date unavailable",
-  "credit": "Rightmove public archive, 12, Poole Road, Southampton SO19 2HD",
-  "sha256": "b1f8f99c68a58623d5c097237a784e0156e93233c509d2a9ca9549fb3efeb8ec",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/19c10fb46/48153451/19c10fb464c44e3e4b0fc147a3ea3b5c_max_476x317.jpg",
+  "era": "Rightmove archive. Geometry checked against 7 May 2024 EA last returns, SU4410.",
+  "credit": "Rightmove public archive, 12 Poole Road, Southampton",
+  "sha256": "a1c1727d2c197da75dcb7661aed283222e3531d8725f4d2ee89ca582282822d7",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/19c10fb46/48153451/19c10fb464c44e3e4b0fc147a3ea3b5c_max_656x437.jpg",
   "scope": "direct",
   "face": "West",
   "eye": [
-   1157.336,
-   723.593,
-   25.907
+   1157.698,
+   719.695,
+   26.273
   ],
   "target": [
-   1166.475,
-   726.645,
-   28.314
+   1166.545,
+   726.497,
+   28.428
   ],
-  "fov": 74,
-  "observed": "Pale next half in oblique image, white-framed upper group, dark eave, evergreen screen obscuring lower windows. EA survey spans 9 samples, median 32.38 m ODN.",
-  "change": "Build 4.56 m surveyed span with white walls and long lean-to and rectangular box light. Set roof peak at 33.32 m ODN.",
-  "unknown": "Oblique or partial view of adjacent property, unseen parts estimated. Rear openings, planting and small trim estimated.",
+  "fov": 70,
+  "observed": "Immediately left of 12 between cream and red frontages. Pale white upper, tripartite divided dark sash with top lights. Short edge of lower glazing behind adjacent conifers. Open grass verge at left, pale rear gable.",
+  "change": "Give 14 dark surrounds, white render, a low sill line and a raised grass apron instead of a second hedge.",
+  "unknown": "Lower panes, doorstep and entry colour obscured. Unseen returns and garden dimensions estimated.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
    "a": [
@@ -343,43 +396,50 @@
    "style": "lean",
    "colour": "white",
    "door": -1,
-   "boundary": "hedge",
+   "boundary": "wall",
    "split": 7.88,
-   "eave": 31.28,
-   "ridge": 33.32,
-   "rear": 30.96,
+   "eave": 31.102,
+   "ridge": 33.441,
+   "rear": 28.105,
    "ground": 25.17,
    "wall": [
     0.822,
     2.347,
     2.595
    ]
-  }
+  },
+  "details": [
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/072ebca7-2650-47d7-b739-eeecbe435e0d",
+    "image": "https://media.rightmove.co.uk/dir/property-photo/d9d4b0c48/60723886/d9d4b0c484eb738da4d9107777fbf560_max_656x437.jpg",
+    "sha256": "1ceda6cedb2a6b937aa060e7356bd883a1f8de4acc3a0e8ca67b41da4ff7133a"
+   }
+  ]
  },
  "way/759013479": {
   "title": "16 Poole Road",
   "url": "https://www.rightmove.co.uk/house-prices/details/ca645036-c172-42df-bf99-018830f6bfde",
-  "secondary": "https://www.rightmove.co.uk/house-prices/details/ce1584ff-7bc2-479d-b924-11e7cf7100fd",
-  "era": "Rightmove archive, photo date unavailable",
-  "credit": "Rightmove public archive, 12, Poole Road, Southampton SO19 2HD",
-  "sha256": "b1f8f99c68a58623d5c097237a784e0156e93233c509d2a9ca9549fb3efeb8ec",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/19c10fb46/48153451/19c10fb464c44e3e4b0fc147a3ea3b5c_max_476x317.jpg",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/072ebca7-2650-47d7-b739-eeecbe435e0d",
+  "era": "Rightmove archive. Geometry checked against 7 May 2024 EA last returns, SU4410.",
+  "credit": "Rightmove public archive, 12 Poole Road, Southampton",
+  "sha256": "a1c1727d2c197da75dcb7661aed283222e3531d8725f4d2ee89ca582282822d7",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/19c10fb46/48153451/19c10fb464c44e3e4b0fc147a3ea3b5c_max_656x437.jpg",
   "scope": "direct",
   "face": "West",
   "eye": [
-   1155.339,
-   727.807,
-   25.817
+   1156.969,
+   719.781,
+   26.271
   ],
   "target": [
-   1164.465,
-   730.9,
-   27.954
+   1164.718,
+   730.368,
+   28.068
   ],
-  "fov": 74,
-  "observed": "Red end appears at left with one upper divided light, white-framed ground projection and dark straight hood. EA survey spans 9 samples, median 32.63 m ODN.",
-  "change": "Build 4.92 m surveyed span with red walls and long lean-to and rectangular box light. Set roof peak at 33.09 m ODN.",
-  "unknown": "Oblique or partial view of adjacent property, unseen parts estimated. Rear openings, planting and small trim estimated.",
+  "fov": 70,
+  "observed": "Red end on the far left of the sale view at 12. Narrow upper white sash with high transom, dark short canopy and broad lower white lights over brick sill. Clipped vegetation at the end. Rear red gable and tall window right of 14 in the garden photo of 10.",
+  "change": "Expose the red end from along the road, with narrow upper light, white glazed lower projection and partial end hedge.",
+  "unknown": "Entrance and lower return cropped. Unseen returns and garden dimensions estimated.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
    "a": [
@@ -396,36 +456,43 @@
    "door": 1,
    "boundary": "plain",
    "split": 7.88,
-   "eave": 30.98,
-   "ridge": 33.09,
-   "rear": 30.68,
+   "eave": 31.092,
+   "ridge": 33.387,
+   "rear": 28.135,
    "ground": 24.81
-  }
+  },
+  "details": [
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/072ebca7-2650-47d7-b739-eeecbe435e0d",
+    "image": "https://media.rightmove.co.uk/dir/property-photo/d9d4b0c48/60723886/d9d4b0c484eb738da4d9107777fbf560_max_656x437.jpg",
+    "sha256": "1ceda6cedb2a6b937aa060e7356bd883a1f8de4acc3a0e8ca67b41da4ff7133a"
+   }
+  ]
  },
  "way/759013497": {
   "title": "18 Poole Road",
   "url": "https://www.rightmove.co.uk/house-prices/details/ccca295a-aaa5-481d-850f-db4e3704f5b7",
-  "secondary": "https://www.rightmove.co.uk/house-prices/details/ce1584ff-7bc2-479d-b924-11e7cf7100fd",
-  "era": "Rightmove archive, photo date unavailable",
-  "credit": "Rightmove public archive, 20, Poole Road, Southampton SO19 2HD",
-  "sha256": "e706d3b6d425a8d90b1aa00a2a2f6fb71de0ad431327e89b332381fa1c0905cf",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/a611b852a/145652633/a611b852a8b63b23c23f59dbdd541c74_max_296x197.jpg",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/4468b990-0109-4aa8-b752-530ed02c44ca",
+  "era": "Rightmove archive. Geometry checked against 7 May 2024 EA last returns, SU4410.",
+  "credit": "Rightmove public archive, 20 Poole Road, Southampton",
+  "sha256": "247e17ea2014791f3d1c9387e1667c55a1c26cbb9252a4b61ce121eb9927f7e4",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/a611b852a/145652633/a611b852a8b63b23c23f59dbdd541c74_max_656x437.jpg",
   "scope": "plan",
   "face": "West",
   "eye": [
-   1152.799,
-   733.499,
-   25.617
+   1151.208,
+   733.953,
+   25.77
   ],
   "target": [
-   1161.92,
-   736.605,
-   27.464
+   1162.053,
+   736.325,
+   27.578
   ],
-  "fov": 74,
-  "observed": "Start of second terrace, broader return visible in footprint. Front details based on adjacent paired homes. EA survey spans 19 samples, median 30.74 m ODN.",
-  "change": "Build 5.48 m surveyed span with red walls and canted ground bay. Set roof peak at 31.60 m ODN.",
-  "unknown": "Plot-specific frontage inferred from street comparator. Rear openings, planting and small trim estimated.",
+  "fov": 70,
+  "observed": "Set back red end beyond the bay at 20. High narrow dark upper opening with a shallow curved brick head. Hedge and chimney against the gap. Limited view behind leaves.",
+  "change": "Align the upper light towards the left and split the surveyed two-storey rear from the flat addition.",
+  "unknown": "Ground front and bay position not independently visible. Keep provisional. Unseen returns and garden dimensions estimated.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
    "a": [
@@ -439,44 +506,51 @@
    "number": "18",
    "style": "canted",
    "colour": "red",
-   "door": -1,
+   "door": 1,
    "boundary": "wall",
    "split": 7.82,
-   "eave": 29.89,
-   "ridge": 31.6,
-   "rear": 29.64,
+   "eave": 29.378,
+   "ridge": 31.754,
+   "rear": 27.135,
    "ground": 24.32,
    "wall": [
     0.993,
     2.835,
     2.595
    ]
-  }
+  },
+  "details": [
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/4468b990-0109-4aa8-b752-530ed02c44ca",
+    "image": "https://media.rightmove.co.uk/dir/property-photo/91150b7a2/50193680/91150b7a25fd95e7880d66a30d066ccb_max_656x437.jpg",
+    "sha256": "3fcc04a819b4e39f377140f8e9a404c3e19bbc67d38d4ea62b3f12ed790e2702"
+   }
+  ]
  },
  "way/759013494": {
   "title": "20 Poole Road",
   "url": "https://www.rightmove.co.uk/house-prices/details/ccca295a-aaa5-481d-850f-db4e3704f5b7",
   "secondary": "https://www.rightmove.co.uk/house-prices/details/4468b990-0109-4aa8-b752-530ed02c44ca",
-  "era": "Rightmove archive, photo date unavailable",
-  "credit": "Rightmove public archive, 20, Poole Road, Southampton SO19 2HD",
-  "sha256": "e706d3b6d425a8d90b1aa00a2a2f6fb71de0ad431327e89b332381fa1c0905cf",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/a611b852a/145652633/a611b852a8b63b23c23f59dbdd541c74_max_296x197.jpg",
+  "era": "Rightmove archive. Geometry checked against 7 May 2024 EA last returns, SU4410.",
+  "credit": "Rightmove public archive, 20 Poole Road, Southampton",
+  "sha256": "247e17ea2014791f3d1c9387e1667c55a1c26cbb9252a4b61ce121eb9927f7e4",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/a611b852a/145652633/a611b852a8b63b23c23f59dbdd541c74_max_656x437.jpg",
   "scope": "direct",
   "face": "West",
   "eye": [
-   1150.572,
-   738.137,
-   25.457
+   1148.776,
+   739.178,
+   25.604
   ],
   "target": [
-   1159.68,
-   741.28,
-   27.064
+   1159.734,
+   741.167,
+   27.178
   ],
-  "fov": 74,
-  "observed": "Tall narrow upper light over white tiled canted bay, straight white glazed door at left, pebbles and tall hedge. EA survey spans 11 samples, median 30.38 m ODN.",
-  "change": "Build 4.93 m surveyed span with orange walls and canted ground bay. Set roof peak at 31.41 m ODN.",
-  "unknown": "Rear openings, planting and small trim estimated.",
+  "fov": 70,
+  "observed": "A single narrow high sash above a white three-facet bay under dark tiles. White two-light door with high fanlight, letter box to its right. White plinth and tall shrub behind lattice. Seen from the other side in 22.",
+  "change": "Raise and narrow upper sash, fit tiled three-facet bay, letter box, trellis, white plinth and taller hedge.",
+  "unknown": "Bin positions temporary and excluded. Unseen returns and garden dimensions estimated.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
    "a": [
@@ -493,16 +567,23 @@
    "door": -1,
    "boundary": "hedge",
    "split": 7.82,
-   "eave": 29.65,
-   "ridge": 31.41,
-   "rear": 29.33,
+   "eave": 29.024,
+   "ridge": 31.461,
+   "rear": 26.262,
    "ground": 23.92,
    "wall": [
     0.884,
     2.525,
     2.595
    ]
-  }
+  },
+  "details": [
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/4468b990-0109-4aa8-b752-530ed02c44ca",
+    "image": "https://media.rightmove.co.uk/dir/property-photo/91150b7a2/50193680/91150b7a25fd95e7880d66a30d066ccb_max_656x437.jpg",
+    "sha256": "3fcc04a819b4e39f377140f8e9a404c3e19bbc67d38d4ea62b3f12ed790e2702"
+   }
+  ]
  },
  "way/759013493": {
   "title": "22 Poole Road",
@@ -858,28 +939,28 @@
  },
  "way/759907282": {
   "title": "17,17A Poole Road",
-  "url": "https://www.rightmove.co.uk/house-prices/details/652faeef-afc4-4816-ae9e-6fad1203148a",
-  "secondary": "https://www.rightmove.co.uk/house-prices/details/ce1584ff-7bc2-479d-b924-11e7cf7100fd",
-  "era": "Rightmove archive, photo date unavailable",
-  "credit": "Rightmove public archive, 15, Poole Road, Southampton SO19 2HE",
-  "sha256": "e69472f2a08ab18a31239318e99602cfc96a1a27aafcc2d42291369613cc9ca0",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/4e8ca7448/42547690/4e8ca744865a1c61187f6de769f296cc_max_296x197.jpg",
-  "scope": "plan",
-  "face": "Southeast",
+  "url": "https://www.rightmove.co.uk/house-prices/details/1a1f28aa-1b7d-46ce-b829-ea8e09f0ca52",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/bfca4020-2d64-4021-9216-602ec56af59d",
+  "era": "Rightmove archive. Geometry checked against 7 May 2024 EA last returns, SU4410.",
+  "credit": "Rightmove public archive, 21 Poole Road, Southampton",
+  "sha256": "baff44410014d605be06281f43c3b0d70cb641eec9796f4d167f080183f579e9",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/86e6d17c8/55594286/86e6d17c837625696d61145bcdbda118_max_656x437.jpg",
+  "scope": "direct",
+  "face": "Northwest",
   "eye": [
-   1127.373,
-   784.383,
-   24.087
+   1094.956,
+   773.791,
+   22.432
   ],
   "target": [
-   1116.99,
-   780.635,
-   24.894
+   1108.634,
+   776.764,
+   25.008
   ],
-  "fov": 74,
-  "observed": "Broad double address and long pitch opposite 28. Two entries inferred from mapped flats. EA survey spans 25 samples, median 28.81 m ODN.",
-  "change": "Build 7.26 m surveyed span with red walls and paired entries with a hood. Set roof peak at 29.86 m ODN.",
-  "unknown": "Plot-specific frontage inferred from street comparator. Rear openings, planting and small trim estimated.",
+  "fov": 61,
+  "observed": "Southern half of the only shared red hipped block right of 21 from the rear. Large rectangular upper window, two smaller upper lights to right, black downpipe, projecting white cap below. White infill panel over lower front from 23.",
+  "change": "Use common hipped roof, grouped upper frames, white front panel, brown flues and capped rear openings. Reframe on garden side.",
+  "unknown": "Eastern front entries and lower rear lights partly inferred behind sheds. Far right rear edge cropped. Unseen returns and garden dimensions estimated.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
    "a": [
@@ -896,36 +977,43 @@
    "door": 1,
    "boundary": "plain",
    "split": 9.3,
-   "eave": 27.66,
-   "ridge": 29.86,
-   "rear": 28.52,
-   "ground": 21.75
-  }
+   "eave": 27.116,
+   "ridge": 29.916,
+   "rear": 27.116,
+   "ground": 21.948
+  },
+  "details": [
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/bfca4020-2d64-4021-9216-602ec56af59d",
+    "image": "https://media.rightmove.co.uk/dir/property-photo/202ab2180/51912944/202ab21807977875b2b4dc16ee63b4c9_max_656x437.jpg",
+    "sha256": "0123ec00b720c7a0682470858d8c35fe36d56ecd5b3c6101f65d56b928d2aba5"
+   }
+  ]
  },
  "way/759907281": {
   "title": "19,19A Poole Road",
-  "url": "https://www.rightmove.co.uk/house-prices/details/652faeef-afc4-4816-ae9e-6fad1203148a",
-  "secondary": "https://www.rightmove.co.uk/house-prices/details/ce1584ff-7bc2-479d-b924-11e7cf7100fd",
-  "era": "Rightmove archive, photo date unavailable",
-  "credit": "Rightmove public archive, 15, Poole Road, Southampton SO19 2HE",
-  "sha256": "e69472f2a08ab18a31239318e99602cfc96a1a27aafcc2d42291369613cc9ca0",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/4e8ca7448/42547690/4e8ca744865a1c61187f6de769f296cc_max_296x197.jpg",
-  "scope": "plan",
-  "face": "Southeast",
+  "url": "https://www.rightmove.co.uk/house-prices/details/1a1f28aa-1b7d-46ce-b829-ea8e09f0ca52",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/bfca4020-2d64-4021-9216-602ec56af59d",
+  "era": "Rightmove archive. Geometry checked against 7 May 2024 EA last returns, SU4410.",
+  "credit": "Rightmove public archive, 21 Poole Road, Southampton",
+  "sha256": "baff44410014d605be06281f43c3b0d70cb641eec9796f4d167f080183f579e9",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/86e6d17c8/55594286/86e6d17c837625696d61145bcdbda118_max_656x437.jpg",
+  "scope": "direct",
+  "face": "Northwest",
   "eye": [
-   1124.233,
-   790.832,
-   24.157
+   1096.578,
+   774.286,
+   22.464
   ],
   "target": [
-   1113.875,
-   787.15,
-   25.144
+   1105.554,
+   783.214,
+   25.258
   ],
-  "fov": 74,
-  "observed": "Paired double address opposite 30. Slightly lower eaves across survey, openings inferred. EA survey spans 25 samples, median 28.70 m ODN.",
-  "change": "Build 7.22 m surveyed span with red walls and paired entries with a hood. Set roof peak at 30.11 m ODN.",
-  "unknown": "Plot-specific frontage inferred from street comparator. Rear openings, planting and small trim estimated.",
+  "fov": 61,
+  "observed": "Northern half of red hipped block to right of 21. Small rear roof light, two paired white upper lights at left near a pipe and wide one to right. Two white lintels below. Dark dishes, white front infill below roof from 23.",
+  "change": "Replace isolated pitch with shared hip, rear skylight, twin frames, larger light, pipe and wall dishes. Include high white panel at front.",
+  "unknown": "Lower rear glazing partly hidden by garden sheds. Front entrances uncertain. Unseen returns and garden dimensions estimated.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
    "a": [
@@ -942,11 +1030,23 @@
    "door": -1,
    "boundary": "plain",
    "split": 9.3,
-   "eave": 27.91,
-   "ridge": 30.11,
-   "rear": 28.62,
-   "ground": 22.0
-  }
+   "eave": 27.116,
+   "ridge": 29.916,
+   "rear": 27.116,
+   "ground": 21.948
+  },
+  "details": [
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/1a1f28aa-1b7d-46ce-b829-ea8e09f0ca52",
+    "image": "https://media.rightmove.co.uk/dir/property-photo/c34c76d6e/55594286/c34c76d6ec9cc3b780a6637b5d873874_max_656x437.jpg",
+    "sha256": "12816fdf8f98ce1716c9f356f628d8a427696db024c0625f173abbfce737c984"
+   },
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/bfca4020-2d64-4021-9216-602ec56af59d",
+    "image": "https://media.rightmove.co.uk/dir/property-photo/202ab2180/51912944/202ab21807977875b2b4dc16ee63b4c9_max_656x437.jpg",
+    "sha256": "0123ec00b720c7a0682470858d8c35fe36d56ecd5b3c6101f65d56b928d2aba5"
+   }
+  ]
  },
  "way/759907283": {
   "title": "21 Poole Road",
@@ -969,9 +1069,9 @@
    25.434
   ],
   "fov": 74,
-  "observed": "Red left half with stacked polygonal windows, white gable trim, narrow top side light, red metal rail and low brick piers. EA survey spans 15 samples, median 29.36 m ODN.",
-  "change": "Build 5.18 m surveyed span with orange walls and stacked bay and white verge. Set roof peak at 30.20 m ODN.",
-  "unknown": "Rear openings, planting and small trim estimated.",
+  "observed": "Red left half with stacked polygonal windows, white gable trim, narrow top side light, red metal rail and low brick piers. EA survey spans 15 samples, median 29.36 m ODN. The garden view at 21 shows a white projecting right wing with a high sash above a tripartite white frame. Brick red base and recessed narrower pair on the right.",
+  "change": "Build 5.18 m surveyed span with orange walls and stacked bay and white verge. Set roof peak at 30.20 m ODN. Preserve the approved street view and front details, add the hipped rear return and garden lights from the 21 and 23 photographs. The EA cloud places their shared ridge near 30.12 m ODN.",
+  "unknown": "Different dates in the two listings. Number 21 has red brick in the adjoining listing and white in its own. Use the own-address view for each half. Planting and trim estimated.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
    "a": [
@@ -997,7 +1097,19 @@
     2.631,
     2.595
    ]
-  }
+  },
+  "details": [
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/1a1f28aa-1b7d-46ce-b829-ea8e09f0ca52",
+    "image": "https://media.rightmove.co.uk/dir/property-photo/c34c76d6e/55594286/c34c76d6ec9cc3b780a6637b5d873874_max_656x437.jpg",
+    "sha256": "12816fdf8f98ce1716c9f356f628d8a427696db024c0625f173abbfce737c984"
+   },
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/bfca4020-2d64-4021-9216-602ec56af59d",
+    "image": "https://media.rightmove.co.uk/dir/property-photo/ac5375168/51912944/ac5375168812aa6d2317761c6745eb0c_max_656x437.jpg",
+    "sha256": "3fb0c2e564d5251f2467ccf5887cd3b35361b393ac21c255c765ae4eed5d2c2b"
+   }
+  ]
  },
  "way/759907284": {
   "title": "23 Poole Road",
@@ -1020,9 +1132,9 @@
    25.584
   ],
   "fov": 74,
-  "observed": "Pale painted right half, canted bay to gable, tall slim windows, dark sills and trimmed hedge above brick. Garage beyond. EA survey spans 13 samples, median 29.30 m ODN.",
-  "change": "Build 5.20 m surveyed span with white walls and stacked bay and white verge. Set roof peak at 30.35 m ODN.",
-  "unknown": "Rear openings, planting and small trim estimated.",
+  "observed": "Pale painted right half, canted bay to gable, tall slim windows, dark sills and trimmed hedge above brick. Garage beyond. EA survey spans 13 samples, median 29.30 m ODN. The garden view at 23 shows the left cream half of the hip, one high white sash, dark sill and a wider casement beneath. Dish on the front gable.",
+  "change": "Build 5.20 m surveyed span with white walls and stacked bay and white verge. Set roof peak at 30.35 m ODN. Preserve the approved street view and front details, add the hipped rear return and garden lights from the 21 and 23 photographs. The EA cloud places their shared ridge near 30.12 m ODN.",
+  "unknown": "Different dates in the two listings. Number 21 has red brick in the adjoining listing and white in its own. Use the own-address view for each half. Planting and trim estimated.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
    "a": [
@@ -1048,32 +1160,44 @@
     2.659,
     2.595
    ]
-  }
+  },
+  "details": [
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/1a1f28aa-1b7d-46ce-b829-ea8e09f0ca52",
+    "image": "https://media.rightmove.co.uk/dir/property-photo/c34c76d6e/55594286/c34c76d6ec9cc3b780a6637b5d873874_max_656x437.jpg",
+    "sha256": "12816fdf8f98ce1716c9f356f628d8a427696db024c0625f173abbfce737c984"
+   },
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/bfca4020-2d64-4021-9216-602ec56af59d",
+    "image": "https://media.rightmove.co.uk/dir/property-photo/ac5375168/51912944/ac5375168812aa6d2317761c6745eb0c_max_656x437.jpg",
+    "sha256": "3fb0c2e564d5251f2467ccf5887cd3b35361b393ac21c255c765ae4eed5d2c2b"
+   }
+  ]
  },
  "way/759907273": {
   "title": "25 Poole Road",
-  "url": "https://www.rightmove.co.uk/house-prices/details/bfca4020-2d64-4021-9216-602ec56af59d",
-  "secondary": "https://www.rightmove.co.uk/house-prices/details/ce1584ff-7bc2-479d-b924-11e7cf7100fd",
-  "era": "Rightmove archive, photo date unavailable",
-  "credit": "Rightmove public archive, 23, Poole Road, Southampton SO19 2HE",
-  "sha256": "b42328addf4ee478ab0adfbb5a20b3f89801a3498ba755725059dd66a13becc3",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/202ab2180/51912944/202ab21807977875b2b4dc16ee63b4c9_max_296x197.jpg",
-  "scope": "plan",
-  "face": "Southeast",
+  "url": "https://www.rightmove.co.uk/house-prices/details/1a1f28aa-1b7d-46ce-b829-ea8e09f0ca52",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/1a1f28aa-1b7d-46ce-b829-ea8e09f0ca52",
+  "era": "Rightmove archive. Geometry checked against 7 May 2024 EA last returns, SU4410.",
+  "credit": "Rightmove public archive, 21 Poole Road, Southampton",
+  "sha256": "12816fdf8f98ce1716c9f356f628d8a427696db024c0625f173abbfce737c984",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/c34c76d6e/55594286/c34c76d6ec9cc3b780a6637b5d873874_max_656x437.jpg",
+  "scope": "direct",
+  "face": "Northwest",
   "eye": [
-   1116.672,
-   812.132,
-   24.817
+   1091.987,
+   790.31,
+   23.387
   ],
   "target": [
-   1107.605,
-   808.87,
-   25.824
+   1099.889,
+   804.132,
+   25.938
   ],
-  "fov": 74,
-  "observed": "Pair set back beyond gabled neighbours. Low red shoulders and broad upper casements visible in background only. EA survey spans 37 samples, median 28.99 m ODN.",
-  "change": "Build 7.64 m surveyed span with red walls and grouped rectangular casements. Set roof peak at 30.26 m ODN.",
-  "unknown": "Plot-specific frontage inferred from street comparator. Rear openings, planting and small trim estimated.",
+  "fov": 61,
+  "observed": "Beyond the white garage at 23, a red gable is seen in the back garden photo of 21. Horizontal flank window, two upright white rear windows and a broad lower white band over the addition. EA returns put the garage below the flank.",
+  "change": "Replace hip with through pitch, lower the garage and back extension, model the flank light, upright frames and white soffit.",
+  "unknown": "Street elevation and glazing below the white band largely hidden. Unseen returns and garden dimensions estimated.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
    "a": [
@@ -1089,37 +1213,49 @@
    "colour": "red",
    "door": 1,
    "boundary": "plain",
-   "split": 9.3,
-   "eave": 28.21,
-   "ridge": 30.26,
-   "rear": 26.09,
+   "split": 9.895,
+   "eave": 27.983,
+   "ridge": 30.105,
+   "rear": 25.646,
    "ground": 22.68
-  }
+  },
+  "details": [
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/bfca4020-2d64-4021-9216-602ec56af59d",
+    "image": "https://media.rightmove.co.uk/dir/property-photo/202ab2180/51912944/202ab21807977875b2b4dc16ee63b4c9_max_656x437.jpg",
+    "sha256": "0123ec00b720c7a0682470858d8c35fe36d56ecd5b3c6101f65d56b928d2aba5"
+   },
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/1a1f28aa-1b7d-46ce-b829-ea8e09f0ca52",
+    "image": "https://media.rightmove.co.uk/dir/property-photo/86e6d17c8/55594286/86e6d17c837625696d61145bcdbda118_max_656x437.jpg",
+    "sha256": "baff44410014d605be06281f43c3b0d70cb641eec9796f4d167f080183f579e9"
+   }
+  ]
  },
  "way/759907272": {
   "title": "27 Poole Road",
-  "url": "https://www.rightmove.co.uk/house-prices/details/bfca4020-2d64-4021-9216-602ec56af59d",
-  "secondary": "https://www.rightmove.co.uk/house-prices/details/ce1584ff-7bc2-479d-b924-11e7cf7100fd",
-  "era": "Rightmove archive, photo date unavailable",
-  "credit": "Rightmove public archive, 23, Poole Road, Southampton SO19 2HE",
-  "sha256": "b42328addf4ee478ab0adfbb5a20b3f89801a3498ba755725059dd66a13becc3",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/202ab2180/51912944/202ab21807977875b2b4dc16ee63b4c9_max_296x197.jpg",
+  "url": "https://www.rightmove.co.uk/house-prices/details/1a1f28aa-1b7d-46ce-b829-ea8e09f0ca52",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/1a1f28aa-1b7d-46ce-b829-ea8e09f0ca52",
+  "era": "Rightmove archive. Geometry checked against 7 May 2024 EA last returns, SU4410.",
+  "credit": "Rightmove public archive, 21 Poole Road, Southampton",
+  "sha256": "12816fdf8f98ce1716c9f356f628d8a427696db024c0625f173abbfce737c984",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/c34c76d6e/55594286/c34c76d6ec9cc3b780a6637b5d873874_max_656x437.jpg",
   "scope": "plan",
-  "face": "Southeast",
+  "face": "Northwest",
   "eye": [
-   1114.194,
-   817.115,
-   25.007
+   1086.658,
+   800.812,
+   24.354
   ],
   "target": [
-   1105.12,
-   813.875,
-   26.124
+   1096.531,
+   809.333,
+   26.238
   ],
-  "fov": 74,
-  "observed": "Common outline and ridge behind garage. Red paired windows inferred from nearest oblique. EA survey spans 22 samples, median 29.31 m ODN.",
-  "change": "Build 5.61 m surveyed span with red walls and grouped rectangular casements. Set roof peak at 30.56 m ODN.",
-  "unknown": "Plot-specific frontage inferred from street comparator. Rear openings, planting and small trim estimated.",
+  "fov": 61,
+  "observed": "Further red brick return on the left at 21. Long continuous ridge across 25 and 27 and white window partly visible behind tree. EA profile confirms the common eave.",
+  "change": "Restore the shared pitch, low back extension and straight rear eaves.",
+  "unknown": "Photograph shows a fragment. Most openings inferred. Keep provisional. Unseen returns and garden dimensions estimated.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
    "a": [
@@ -1135,12 +1271,19 @@
    "colour": "red",
    "door": -1,
    "boundary": "plain",
-   "split": 9.3,
-   "eave": 28.51,
-   "ridge": 30.56,
-   "rear": 27.42,
+   "split": 9.895,
+   "eave": 27.983,
+   "ridge": 30.105,
+   "rear": 25.612,
    "ground": 22.98
-  }
+  },
+  "details": [
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/1a1f28aa-1b7d-46ce-b829-ea8e09f0ca52",
+    "image": "https://media.rightmove.co.uk/dir/property-photo/86e6d17c8/55594286/86e6d17c837625696d61145bcdbda118_max_656x437.jpg",
+    "sha256": "baff44410014d605be06281f43c3b0d70cb641eec9796f4d167f080183f579e9"
+   }
+  ]
  },
  "way/759907255": {
   "title": "28 Poole Road",

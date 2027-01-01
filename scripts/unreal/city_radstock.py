@@ -8,7 +8,9 @@ from pathlib import Path
 import numpy as np
 import shapely as sh
 from city_bridge import garden, projecting
+from city_bryanston import survey
 from city_florence import baystack
+from city_manor import shrub
 from city_obelisk import OAK, PAINT, gable, hipped, sash, stack
 from city_swift import (
     BRICK,
@@ -27,8 +29,9 @@ from city_swift import (
 from old_high import arch
 from port_canal import trim
 from precinct_gallery import sign
-from precinct_north import frame, panel
+from precinct_north import frame, panel, rod
 from west_bugle import zone
+from west_gate import prism
 from west_high import win
 
 STUDY = json.loads(Path("studies/city-pass/radstock.json").read_bytes())
@@ -53,6 +56,11 @@ def blockers():
             _width, cent, axes = locality(s)
             for u in np.linspace(2.889, 10.001, 24):
                 result.append([*(cent + axes @ np.array([u, -2.595])), 0.212])
+        if "divider" in s:
+            x, a, b = s["divider"]
+            _w, cen, ax = locality(s)
+            for d in np.arange(a, b + 0.11, 0.217):
+                result.append([*(cen + ax @ [x, -d]), 0.164])
         if "wall" not in s:
             continue
         _w, cen, ax = locality(s)
@@ -243,11 +251,357 @@ def buriton(m, w, z, h):
             )
 
 
+TERRACOTTA = (147, 73, 54)
+ALMOND = (221, 192, 153)
+STONE = (173, 163, 141)
+EMPRESS = (74, 51, 44)
+SAGE = (113, 116, 101)
+
+
+def cap(m, x, z, width, front, back, rise, c):
+    """Clipped hip with a short ridge at the wall."""
+    a, b = (x - width / 2, -front, z), (x + width / 2, -front, z)
+    c1, d = (x + width / 2, back, z), (x - width / 2, back, z)
+    u, v = (x - width * 0.106, back, z + rise), (x + width * 0.106, back, z + rise)
+    for points in ([a, b, v, u], [b, c1, v], [a, u, d]):
+        m.poly(points, c, "tile")
+    for p, q in ((a, u), (b, v)):
+        rod(m, p, q, 0.054, c)
+    trim(m, x, front + 0.033, z - 0.125, width + 0.086, 0.139, WHITE, 0.218)
+    for side in (-1, 1):
+        trim(
+            m,
+            x + side * width * 0.494,
+            front,
+            z - 0.122,
+            0.131,
+            0.132,
+            WHITE,
+            back + front,
+        )
+    m.poly(
+        [
+            (x - width / 2, -front, z),
+            (x - width / 2, back, z),
+            (x + width / 2, back, z),
+            (x + width / 2, -front, z),
+        ],
+        CREAM,
+        "paint",
+    )
+
+
+def aerial(m, x, d, z):
+    rod(m, (x, -0.034, z - 0.246), (x, -d, z), 0.031, DARK)
+    for a, b in pairwise(np.linspace(0, 2 * np.pi, 16)):
+        m.poly(
+            [
+                (x, -d, z),
+                (x + 0.209 * np.cos(a), -d - 0.042, z + 0.199 * np.sin(a)),
+                (x + 0.209 * np.cos(b), -d - 0.042, z + 0.199 * np.sin(b)),
+            ],
+            GREY,
+            "paint",
+        )
+
+
+def sash_bay(m, s, w, h, q):
+    n = s["number"]
+    z = s["ground"]
+    pair = n in ("13", "15")
+    x = 0.819 if not pair else -0.053 if n == "15" else 0.051
+    c = ALMOND if n == "13" else WHITE if n == "15" else PAINT["red"]
+    lining = (77, 79, 77) if n == "15" else WHITE
+    # Brick or rendered infill on three facets, with separate narrow sash reveals.
+    half = 1.544 if pair else 1.473
+    bw = 0.831 if pair else 0.817
+    outer = 0.758 if pair else 0.655
+    corners = [(x - half, 0.026), (x - bw, -outer), (x + bw, -outer), (x + half, 0.026)]
+    prism(
+        m,
+        sh.Polygon(corners),
+        z - 0.537,
+        z + h,
+        c,
+        "paint" if pair else "brick",
+        roof=None,
+    )
+    for i, (a, b) in enumerate(pairwise(corners)):
+        width = frame(m, a, b)
+        span = 1.021 if i == 1 else 0.452
+        for j in (0, 1):
+            base = z + (0.855 if pair else 0.709) + j * (h * 0.471)
+            win(m, 0, base, span, 1.733, 1, 2, WHITE, 0.142)
+            trim(m, 0, 0.194, base + 1.765, span + 0.183, 0.121, lining, 0.173)
+            trim(m, 0, 0.221, base - 0.126, span + 0.189, 0.102, lining, 0.206)
+            if not pair:
+                trim(m, 0, 0.078, base + 1.794, width, 0.143, WHITE, 0.111)
+        m.angles.pop()
+    if pair:
+        cap(m, x, z + h + 0.128, 3.596, 1.016, 1.291, 1.146, TERRACOTTA)
+        for a, b in pairwise(q):
+            if b[0] - a[0] > 0.737 and abs(a[1] - 4) < 0.25:
+                frame(m, a, b)
+                if n == "13":
+                    trim(
+                        m, -0.488, 0.219, z - 0.34, 0.235, 2.685, BRICK, 0.249, "brick"
+                    )
+                entrance(m, 0, z, 0.789, WHITE, False)
+                rooflet(m, 0, z + 2.326, 1.151, 0.673, 0.368, EMPRESS)
+                win(m, 0, z + h - 2.014, 0.541, 1.469, 1, 2, WHITE, 0.153)
+                m.angles.pop()
+        if n == "15":
+            aerial(m, 1.832, 0.189, z + 3.596)
+            trim(m, -0.398, 0.878, z + 2.815, 0.326, 0.506, WHITE, 0.056)
+            trim(m, -0.399, 0.914, z + 3.139, 0.133, 0.151, (54, 92, 139), 0.034)
+            sign(m, "P", -0.398, 0.938, z + 3.213, 0.112, 0.104, WHITE)
+            for h1 in [2.904, 2.972]:
+                trim(m, -0.397, 0.929, z + h1, 0.265, 0.032, INK, 0.023)
+        return
+    gable(m, x, 0.832, z + h + 0.032, 3.668, 1.344, WHITE)
+    for dx in (-1.796, 1.796):
+        rod(m, (x + dx, -0.89, z + h + 0.064), (x, -0.89, z + h + 1.393), 0.053, SLATE)
+    entrance(m, -1.687, z, 0.947, WHITE)
+    trim(m, -1.693, 0.279, z + 2.392, 1.776, 0.163, WHITE, 0.297)
+    win(m, -1.698, z + h - 2.047, 0.734, 1.574, 1, 2, WHITE, 0.17)
+    stack(m, 2.176, 3.714, z + h + 1.069)
+    for dx, r in [(-0.495, 0.46), (0.143, 0.554), (0.94, 0.51), (1.67, 0.381)]:
+        shrub(m, dx, 2.127, z - 0.055, r, 1.962 - r * 0.31)
+    frame(m, (w / 2, 0), (w / 2, 4.114))
+    aerial(m, -0.723, 0.206, z + 4.77)
+    m.angles.pop()
+
+
+def detached23(m, w, z, h):
+    trim(m, 0, 0.099, z - 0.392, w, 0.991, BRICK, 0.162, "brick")
+    for x, n, span in [(-1.633, 3, 1.837), (1.512, 2, 0.997)]:
+        win(m, x, z + h - 1.313, span, 1.103, n * 2, 3, WHITE, 0.193)
+        trim(m, x, 0.244, z + h - 1.534, span + 0.241, 0.168, EMPRESS, 0.215)
+    x = -1.622
+    # Square bay with canted outer lights and a stepped fascia.
+    corners = [
+        (x - 1.063, 0.031),
+        (x - 0.821, -0.327),
+        (x + 0.809, -0.327),
+        (x + 1.053, 0.031),
+    ]
+    prism(m, sh.Polygon(corners), z + 0.681, z + 2.469, WHITE, "paint", roof=None)
+    for i, (a, b) in enumerate(pairwise(corners)):
+        span = frame(m, a, b)
+        win(m, 0, z + 0.813, span - 0.09, 1.523, 6 if i == 1 else 1, 4, WHITE, 0.086)
+        trim(m, 0, 0.145, z + 2.39, span + 0.115, 0.178, STONE, 0.141)
+        m.angles.pop()
+    x = 1.552
+    entrance(m, x, z, 0.887, WHITE, False)
+    for d in (-1, 1):
+        win(m, x + d * 0.675, z + 0.508, 0.263, 1.566, 1, 4, WHITE, 0.153)
+        u = x + d * 1.169
+        trim(m, u, 1.464, z - 0.25, 0.111, 2.683, WHITE, 0.119)
+        rod(m, (u, -1.413, z + 1.902), (u - d * 0.45, -1.413, z + 2.394), 0.039, WHITE)
+        trim(m, u, 1.467, z - 0.133, 0.147, 0.427, (99, 73, 53), 0.344)
+        shrub(m, u, 1.277, z + 0.24, 0.302, 0.537)
+    cap(m, x, z + 2.544, 2.712, 1.547, 0.036, 0.938, (125, 93, 76))
+    aerial(m, 0.339, 0.327, z + 3.076)
+    for j in range(4):
+        shrub(m, -2.897 + j * 0.533, 1.894, z - 0.21, 0.379, 0.926 + j * 0.155)
+
+
+def drive(m, s, bounds):
+    # Follow the driving surface with a thin red paver apron within each lot.
+    _, mid, ax = locality(s)
+    heights = survey()[1]
+
+    def point(x, y):
+        east, north = mid + ax @ [x, y]
+        u, v = (east + 2240) / 8, (1600 - north) / 8
+        i, j = int(u), int(v)
+        u -= i
+        v -= j
+        z = (
+            heights[j, i] * (1 - max(u, v))
+            + heights[j + 1, i + 1] * min(u, v)
+            + heights[j, i + 1] * max(0, u - v)
+            + heights[j + 1, i] * max(0, v - u)
+        )
+        return x, y, z + 0.068
+
+    a, b, left, right = bounds
+    for x0, x1 in pairwise(np.linspace(left, right, 7)):
+        for y0, y1 in pairwise(np.linspace(a, b, 11)):
+            p = point(x0, y0)
+            q = point(x1, y0)
+            r = point(x1, y1)
+            t = point(x0, y1)
+            for tri in ((p, q, r), (p, r, t)):
+                m.poly(tri, (164, 104, 81), "brick")
+
+
+def court29(m, s, p):
+    n = s["number"]
+    z = s["ground"]
+    wall = 0.869
+    lo, hi = {"29A": (-2.876, 0.891), "29B": (-0.895, 2.889), "29C": (-0.889, 2.889)}[n]
+    # Survey shows one continuous front on A-B. The stepped protrusions stop
+    # at the first-floor soffit. C has a lower two-storey eastern return.
+    body = p.intersection(sh.box(-8, 0.862, 2.886, 12.118))
+    zone(
+        m,
+        body,
+        (-8, 0.859, 3.021, 11.914),
+        z - 0.863,
+        s["eave"],
+        s["ridge"],
+        PAINT[s["colour"]],
+        "brick",
+        1,
+    )
+    if n == "29C":
+        area = p.intersection(sh.box(2.886, 1.8, 6.1, 10.491))
+        zone(
+            m,
+            area,
+            (2.885, 1.894, 5.561, 10.43),
+            z - 0.784,
+            28.887,
+            31.181,
+            PAINT["red"],
+            "brick",
+            1,
+        )
+        win(m, 4.124, 27.699, 1.37, 1.036, 2, 1, EMPRESS, -1.69)
+        trim(m, 4.141, -1.764, z - 0.366, 2.258, 2.68, EMPRESS, 0.21)
+        trim(m, 4.159, -1.677, 26.123, 2.624, 0.176, SILL, 0.339)
+        drive(m, s, (-3.491, 1.775, 3.024, 5.29))
+    else:
+        drive(m, s, (-5.326, 0.838, lo + 0.028, hi - 0.029))
+    m.angles.append((0, 0, wall))
+    side = -1 if n == "29B" else 1
+    step = hi - lo
+    center = (lo + hi) * 0.5
+    x = center + 0.742 * side
+    colour = WHITE if n == "29B" else EMPRESS
+    entrance(m, x, z + 0.092, 0.906, INK if n == "29B" else (112, 48, 37), False)
+    win(m, center - 0.887 * side, z + 0.832, 1.014, 1.192, 2, 1, colour, 0.227)
+    win(
+        m,
+        center - 0.264 * side,
+        27.847,
+        1.788,
+        1.093,
+        2 if n == "29B" else 3,
+        1,
+        colour,
+        0.221,
+    )
+    trim(m, center - 0.289 * side, 0.231, 28.669, 1.722, 0.061, colour, 0.121)
+    trim(m, center, 0.217, 29.029, step, 0.14, SLATE, 0.242)
+    if n == "29C":
+        rooflet(m, x, 26.392, 1.676, 1.214, 0.518, SLATE)
+        trim(m, lo + 0.431, 0.132, 28.61, 0.205, 0.332, (159, 36, 36), 0.121)
+        shrub(m, lo + 0.557, 1.615, z - 0.237, 0.588, 1.783)
+        trim(m, x - 0.645, 0.239, z + 1.39, 0.262, 0.149, (56, 91, 112), 0.112)
+        sign(m, "29C", x - 0.645, 0.257, z + 1.464, 0.229, 0.107, WHITE)
+    else:
+        hood = 1.642
+        rooflet(
+            m,
+            hi - hood * 0.5 if side == 1 else lo + hood * 0.5,
+            26.348,
+            hood,
+            1.307,
+            0.559,
+            (118, 105, 98),
+        )
+        trim(m, x - 0.438 * side, 1.116, z - 0.235, 0.092, 2.982, EMPRESS, 0.1)
+        rod(
+            m,
+            (x - 0.438 * side, -1.05, 25.887),
+            (x - 0.438 * side, -0.481, 26.318),
+            0.048,
+            EMPRESS,
+        )
+        for i in (-1, 1):
+            trim(
+                m,
+                center - 0.854 * side + i * 0.267,
+                0.187,
+                z + 0.192,
+                0.407,
+                0.5,
+                WHITE,
+                0.122,
+            )
+    if n == "29A":
+        aerial(m, lo + 0.411, 0.246, 27.476)
+    px = center - side * (step * 0.5 - 0.215)
+    rod(m, (px, -0.192, z - 0.43), (px, -0.192, 29.062), 0.051, EMPRESS)
+    m.angles.pop()
+
+
+def divider(m, s):
+    x, a, b = s["divider"]
+    z = s["ground"]
+    if s["number"] == "15":
+        trim(m, x, b, z - 0.361, 0.212, 1.468, BRICK, b - a, "brick")
+        trim(m, x, b + 0.007, z + 1.1, 0.244, 0.076, STONE, b - a + 0.036)
+        trim(m, x, b + 0.031, z - 0.375, 0.318, 1.536, BRICK, 0.344, "brick")
+    else:
+        for dist in np.arange(a, b, 0.165):
+            trim(m, x, dist + 0.163, z - 0.275, 0.076, 1.364, OAK, 0.149)
+        for d in (a, b):
+            trim(m, x, d + 0.098, z - 0.28, 0.115, 1.467, STONE, 0.131)
+        for level in (0.146, 0.936):
+            trim(
+                m,
+                x + 0.043,
+                b + 0.082,
+                z + level,
+                0.097,
+                0.074,
+                (129, 86, 56),
+                b - a + 0.166,
+            )
+
+
+def villa_roof(m, s, p, bounds, z, eave, ridge, c, role):
+    # The hip runs front to back at these houses. Rotate the local roof
+    # section into that frame while retaining the individual OSM footprints.
+    x, y, r, t = bounds
+    # Clip to the recorded rear step before generating the front planes.
+    body = p.intersection(sh.box(x, y, r, t))
+    from shapely.affinity import rotate
+
+    if s["number"] == "13":
+        c = ALMOND
+        r = 7.574
+        stack(m, 1.868, 3.235, ridge)
+    elif s["number"] == "15":
+        x = -7.181
+    m.angles.append((-np.pi / 2, 0, 0))
+    hipped(
+        m,
+        rotate(body, 90, origin=(0, 0)),
+        (-t, x, -y, r),
+        z - 0.917,
+        eave,
+        ridge,
+        c,
+        role,
+    )
+    m.angles.pop()
+
+
 def homes(m, s, w, h, q):
     z = s["ground"]
     d = s["door"]
     style = s["style"]
     n = s["number"]
+    if n in ("11", "13", "15"):
+        sash_bay(m, s, w, h, q)
+        return
+    if n == "23":
+        detached23(m, w, z, h)
+        return
     if style in ("pilaster", "butter"):
         senior(m, s, z, w, h, q)
         return
@@ -261,31 +615,6 @@ def homes(m, s, w, h, q):
         for j in (0.779, h - 1.705):
             win(m, -1.561, z + j, 1.101, 1.241)
             win(m, 1.151, z + j, 1.711, 1.269, 3)
-        return
-    if style == "stepped":
-        c = WHITE if n == "29B" else OAK
-        entrance(m, 0, z, 0.941, INK if n == "29B" else OAK, False)
-        rooflet(m, 0, z + 2.404, w, 0.572, 0.288, SLATE)
-        trim(m, -0.774, 0.497, z - 0.183, 0.074, 2.607, OAK, 0.089)
-        win(m, 0, z + h - 1.87, 1.474, 1.271, 3, 1, c)
-        for a, b in pairwise(q):
-            if b[0] - a[0] < 1.49 or a[1] < 0.51:
-                continue
-            span = frame(m, a, b)
-            for j in (0.798, h - 1.88):
-                win(m, 0, z + j, span - 0.495, 1.259, 2, 1, c)
-            m.angles.pop()
-        return
-    if style == "hip":
-        trim(m, 0, 0.108, z - 0.234, w, 1.048, BRICK, 0.166, "brick")
-        sash(m, -1.429, z + h - 1.694, 1.943, 0.153, 1.255, 3)
-        trim(m, -1.407, 0.384, z + 0.754, 2.162, 1.766, WHITE, 0.445)
-        win(m, -1.413, z + 0.794, 1.916, 1.554, 4, 3, WHITE, 0.518)
-        win(m, 1.572, z + h - 1.513, 1.137, 1.029, 2, 3)
-        entrance(m, 1.546, z, 0.903, WHITE, False)
-        for u in (0.446, 2.685):
-            trim(m, u, 1.025, z - 0.241, 0.101, 2.627, WHITE, 0.11)
-        rooflet(m, 1.544, z + 2.404, 2.599, 1.241, 0.711, BRICK)
         return
     if style == "bay":
         u = d * (w * 0.5 - 0.783)
@@ -340,7 +669,13 @@ def build(m, key):
     if split >= t - 0.02:
         split = t + 0.025
     bounds = (x - 0.027, y - 0.006, r + 0.017, split)
-    if n in ("23", "22,22a", "24,24a", "C2414", "31", "25-27"):
+    if style == "stepped":
+        court29(m, s, p)
+        if "divider" in s:
+            divider(m, s)
+    elif n in ("13", "15", "23"):
+        villa_roof(m, s, p, bounds, z, eave, ridge, c, role)
+    elif n in ("22,22a", "24,24a", "C2414", "31", "25-27"):
         hipped(m, p, bounds, z - 0.917, eave, ridge, c, role)
     else:
         zone(m, p, bounds, z - 0.917, eave, ridge, c, role, 1)
@@ -356,13 +691,16 @@ def build(m, key):
             role,
             1,
         )
-    homes(m, s, w, h, q)
+    if style != "stepped":
+        homes(m, s, w, h, q)
     if style not in ("block", "pilaster", "stepped"):
         trim(m, 0, 0.207, z + h - 0.116, w + 0.014, 0.131, SLATE, 0.224)
         trim(m, -w * 0.469, 0.146, z - 0.287, 0.078, h + 0.224, SLATE, 0.121)
-    if n in ("1", "5", "9", "13", "17", "14", "16", "18", "22,22a", "23"):
+    if n in ("1", "5", "9", "17", "14", "16", "18", "22,22a", "23"):
         u = w * 0.357 if s["door"] >= 0 else -w * 0.357
         stack(m, u, split * 0.482, ridge)
+    if n == "15":
+        divider(m, s)
     garden(m, s)
     if style == "buriton":
         garden(m, dict(s, wall=[6.445, 7.112, 2.595]))

@@ -105,6 +105,15 @@ def baystack(m, x, z, w, h, c, n):
 def villa(m, s, w, h):
     n = s["number"]
     z = s["ground"]
+    if n == "32":
+        entrance(m, 0.477, z, 0.884, WHITE)
+        for j in (0.722, h - 2.172):
+            sash(m, -1.319, z + j, 1.035, 0.169, 1.639, 1)
+            trim(m, -1.319, 0.221, z + j + 1.741, 1.396, 0.164, WHITE, 0.23)
+        sash(m, 0.517, z + h - 2.096, 0.908, 0.163, 1.566, 1)
+        for x in (-0.201, 1.192):
+            trim(m, x, 0.235, z - 0.137, 0.201, 2.355, PAINT["buff"], 0.206, "brick")
+        return
     u = 1.416 if n == "43" else -1.452 if n == "41a" else 0
     span = w - 3.32 if n in ("43", "41a") else w
     if n in ("43", "41a"):
@@ -218,6 +227,91 @@ def homes(m, s, w, h, q):
     z = s["ground"]
     x = -d * w * 0.166
     u = d * (w * 0.5 - 0.881)
+    if n in ("12", "14", "18", "20"):
+        # Repeated arched openings are paired at the party lines. The
+        # photograph of 18 also shows the different colour of the left bay.
+        u = d * (w * 0.5 - 0.703)
+        x = -d * (w * 0.5 - 1.617)
+        tone = {"12": INK, "14": CREAM, "18": BLUE, "20": WHITE}[n]
+        entrance(m, u, z, 0.91, tone)
+        sash(m, u, z + h - 2.078, 0.552, 0.153, 1.608, 1)
+        sash(m, x, z + h - 2.067, 1.151, 0.156, 1.563, 1)
+        apron = CREAM if n == "14" else WHITE
+        projecting(m, x, z, 2.477, 2.544, 0.717, WHITE, apron=apron)
+        trim(
+            m,
+            x,
+            0.661,
+            z - 0.183,
+            1.468,
+            0.247,
+            INK if n in ("12", "18") else apron,
+            0.097,
+        )
+        if n in ("18", "20"):
+            for j in range(4):
+                trim(
+                    m,
+                    u + 0.17 * d,
+                    0.198,
+                    z + 0.374 + j * 0.299,
+                    0.462,
+                    0.069,
+                    WHITE,
+                    0.044,
+                )
+        return
+    if n == "6a":
+        # Door and its small pitched hood are on the left setback.
+        m.angles.append((0.0, -2.906, 2.821))
+        entrance(m, 0, z, 0.857, WHITE, False)
+        rooflet(m, 0, z + 2.244, 1.306, 0.71, 0.523, SLATE)
+        m.angles.pop()
+        projecting(m, 0.009, z, 3.256, 2.721, 0.726, WHITE, apron=BRICK)
+        win(m, 0, z + h - 1.944, 2.593, 1.468, 4, 2, WHITE, 0.164)
+        gable(m, 0, 0.104, z + h - 0.105, 4.469, 1.267, WHITE)
+        for i in (-1.413, -0.725, 0, 0.725, 1.413):
+            trim(m, i, 0.181, z + h - 0.092, 0.096, 1.234 - abs(i) * 0.563, DARK, 0.076)
+        return
+    if n == "11":
+        trim(m, 0, 0.364, z - 0.153, 2.618, 2.632, WHITE, 0.415)
+        win(m, 0, z + 0.674, 2.383, 1.536, 4, 2, WHITE, 0.522)
+        trim(m, 0, 0.534, z + 2.366, 2.77, 0.144, WHITE, 0.625)
+        sash(m, 0, z + h - 1.933, 1.077, 0.178, 1.437, 1)
+        trim(m, 0, 0.243, z + h - 1.995, 1.277, 0.071, BRICK, 0.287, "brick")
+        return
+    if n == "13":
+        for j in (0.854, h - 2.021):
+            sash(m, -0.011, z + j, 1.04, 0.149, 1.493, 1)
+            m.poly(
+                [
+                    (-0.566, -0.323, z + j + 1.54),
+                    (0.544, -0.323, z + j + 1.54),
+                    (0.719, -0.323, z + j + 1.765),
+                    (-0.741, -0.323, z + j + 1.765),
+                ],
+                WHITE,
+                "paint",
+            )
+        return
+    if n == "15":
+        entrance(m, w * 0.5 - 0.643, z, 0.818, WHITE)
+        projecting(m, -0.527, z, 2.444, 2.649, 0.586, WHITE, apron=BRICK)
+        sash(m, -0.527, z + h - 2.028, 1.05, 0.163, 1.467, 2)
+        return
+    if n == "35":
+        entrance(m, u, z, 0.919, WHITE, False)
+        for j in (0.807, h - 2.088):
+            sash(m, x, z + j, 1.056, 0.149, 1.576, 1)
+        sash(m, u, z + h - 2.104, 0.629, 0.153, 1.544, 1)
+        return
+    if n == "29":
+        entrance(m, u, z, 0.888, WHITE, False)
+        trim(m, x, 0.318, z - 0.164, 2.363, 2.576, CREAM, 0.385)
+        win(m, x, z + 0.893, 2.01, 1.247, 3, 2, WHITE, 0.426)
+        rooflet(m, 0, z + 2.466, w, 0.79, 0.411, SLATE)
+        sash(m, x, z + h - 2.118, 1.061, 0.178, 1.593, 1)
+        return
     if style in ("listed", "villa", "wide"):
         villa(m, s, w, h)
         return
@@ -237,9 +331,25 @@ def homes(m, s, w, h, q):
             trim(m, 0, 0.186, z + h - 0.178, span + 0.022, 0.199, WHITE, 0.233)
             m.angles.pop()
         return
+    if n == "1":
+        win(m, 0, z + 0.872, 2.094, 1.412, 3, 4, WHITE, 0.211)
+        trim(m, 0, 0.246, z + 2.337, 2.302, 0.118, WHITE, 0.362)
+        win(m, 0, z + h - 1.712, 1.862, 1.104, 3, 1, WHITE, 0.133)
+        for a, b in pairwise(q):
+            if b[1] - a[1] > -4:
+                continue
+            span = frame(m, a, b)
+            entrance(m, span * 0.5 - 1.122, z, 0.923, WHITE, False)
+            trim(m, span * 0.5 - 1.122, 0.216, z + 2.106, 1.218, 0.104, WHITE, 0.104)
+            m.angles.pop()
+        return
     if style == "side":
         if n == "3":
-            trim(m, 0, 0.212, z - 0.077, 2.577, 0.874, WHITE, 0.243)
+            trim(m, 0, 0.212, z - 0.177, 2.577, 0.941, WHITE, 0.243)
+            win(m, 0, z + 0.781, 2.313, 1.504, 3, 2, WHITE, 0.287)
+            win(m, 0, z + h - 1.783, 2.485, 1.154, 3, 1, WHITE, 0.111)
+            trim(m, 0, 0.391, z + 0.691, 2.665, 0.166, WHITE, 0.436)
+            return
         win(
             m,
             0,
@@ -266,10 +376,6 @@ def homes(m, s, w, h, q):
                 entrance(m, span * 0.5 - 1.069, z, 0.935, WHITE, False)
                 m.angles.pop()
         return
-    if style == "flush":
-        for j in (0.891, h - 2.09):
-            sash(m, 0, z + j, 1.22, 0.14, 1.578)
-        return
     if style == "portal":
         entrance(m, u, z, 0.876, WHITE, n == "8")
         trim(m, u, 0.311, z + 2.694, 1.762, 0.182, CREAM, 0.391)
@@ -287,6 +393,12 @@ def homes(m, s, w, h, q):
         "31": (164, 49, 34),
         "41": INK,
     }.get(n, WHITE)
+    if n == "4":
+        entrance(m, w * 0.5 - 0.739, z, 0.9, WHITE)
+        projecting(m, -0.729, z, 2.419, 2.583, 0.721, WHITE, apron=CREAM)
+        sash(m, -0.729, z + h - 1.998, 1.161, 0.157, 1.497, 1)
+        sash(m, w * 0.5 - 0.717, z + h - 2.004, 0.574, 0.16, 1.509, 1)
+        return
     if n == "37":
         u = 0.038
         x = -1.548
@@ -417,7 +529,44 @@ def build(m, key):
             1,
         )
         bounds = (x - 0.027, y - 0.006, cut, split)
-    if n in ("30", "32", "41a", "43", "45", "36"):
+
+    if n in ("18", "20"):
+        # One hip over the pair. A long clipping box lets the ridge run
+        # through the party wall, ending only on the actual outer flank.
+        if n == "18":
+            bounds = (-15.81, -0.013, 2.603, split)
+            zone(
+                m,
+                p,
+                (2.603, 6.73, 4.14, split),
+                z - 0.85,
+                s["rear"],
+                s["rear"],
+                c,
+                role,
+                1,
+            )
+        else:
+            bounds = (-2.582, -0.013, 15.81, split)
+        hipped(m, p, bounds, z - 0.917, eave, ridge, c, role)
+    elif n == "6a":
+        zone(m, p, (-2.36, -0.014, 2.37, split), z - 0.86, eave, ridge, c, role, 0)
+        zone(
+            m,
+            p,
+            (x - 0.041, -0.013, -2.36, split),
+            z - 0.86,
+            eave - 0.32,
+            eave + 0.04,
+            c,
+            role,
+            1,
+        )
+    elif n == "32":
+        # The measured crown continues towards 30. The hipped end is
+        # on the gravel drive side only. No detached gap in the returns.
+        hipped(m, p, (-4.17, -0.019, 11.81, split), z - 0.917, eave, ridge, c, role)
+    elif n in ("30", "41a", "43", "45", "36"):
         hipped(m, p, bounds, z - 0.917, eave, ridge, c, role)
     else:
         zone(m, p, bounds, z - 0.917, eave, ridge, c, role, 1)
@@ -465,7 +614,29 @@ def build(m, key):
         "43",
     ):
         u = w * 0.342 if s["door"] >= 0 else -w * 0.342
-        stack(m, u if n != "34" else -3.12, split * 0.482, ridge)
+        if n in ("18", "20"):
+            # Flanking stacks start in the hip, below ridge height.
+            sx = 2.103 if n == "18" else -2.044
+            trim(
+                m,
+                sx,
+                -split * 0.482,
+                ridge - 2.246,
+                0.552,
+                1.881,
+                BRICK,
+                0.649,
+                "brick",
+            )
+            stack(m, sx, split * 0.482, ridge - 0.742 if n == "18" else ridge - 1.384)
+        elif n == "15":
+            stack(m, -w * 0.47, split * 0.512, ridge)
+        elif n == "12":
+            stack(m, -w * 0.459, split * 0.512, ridge)
+        elif n == "32":
+            stack(m, -w * 0.389, split * 0.498, ridge)
+        else:
+            stack(m, u if n != "34" else -3.12, split * 0.482, ridge)
         if n in ("30", "43"):
             stack(m, -1.837 if n == "43" else -u, split * 0.47, ridge)
     if n == "30":

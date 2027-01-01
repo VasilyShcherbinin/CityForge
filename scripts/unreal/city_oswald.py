@@ -150,9 +150,60 @@ def balcony(m, x, z, w, kind):
             trim(m, u, dep, z, 0.026, 1.015, METAL, 0.032)
 
 
+def offset(m, x, z, w, hand):
+    # Solid fascia turns once at the centre, with a glazed outer corner.
+    dep = 1.051
+    trim(m, x, dep * 0.51, z - 0.282, w, 0.264, (135, 143, 145), dep + 0.067)
+    v = x + hand * w * 0.21
+    trim(m, v, dep, z + 0.066, w * 0.566, 0.871, (129, 154, 164), 0.027, "glass")
+    trim(m, v, dep, z + 0.942, w * 0.581, 0.042, METAL, 0.048)
+    for side in [-1, 1]:
+        u = v + side * w * 0.28
+        trim(m, u, dep, z - 0.032, 0.036, 1.014, METAL, 0.036)
+    u = x + hand * w * 0.488
+    trim(
+        m, u, dep * 0.52, z + 0.067, 0.026, 0.876, (144, 167, 176), dep - 0.057, "glass"
+    )
+    trim(m, u, dep * 0.52, z + 0.946, 0.046, 0.048, METAL, dep + 0.031)
+    # The other side has a set-back rail before the glazed section.
+    trim(
+        m, x - hand * w * 0.283, dep - 0.244, z + 0.958, w * 0.422, 0.037, METAL, 0.045
+    )
+    for u in [-0.483, -0.073]:
+        trim(m, x + u * hand * w, dep - 0.244, z - 0.029, 0.039, 1.017, METAL, 0.04)
+    trim(m, x - 0.073 * hand * w, dep - 0.126, z + 0.955, 0.04, 0.052, METAL, 0.256)
+
+
+def oswald_bay(m, n, w, z):
+    # Nos. 11 and 13 share a recessed entrance pair opposite no. 14.
+    glass = (94, 117, 126)
+    for j, level in enumerate([z + 3.091, z + 5.976]):
+        hand = {10: (1, -1), 11: (1, -1), 13: (-1, 1)}[n][j]
+        broad = hand * w * 0.18
+        narrow = -hand * w * 0.203
+        panel = (n == 10 and not j) or (n == 11 and j)
+        if panel:
+            trim(m, 0, 0.118, level - 0.033, 1.684, 2.138, (211, 205, 189), 0.139)
+        win(m, broad, level, 1.063, 2.063, 1, 2, METAL, 0.221, glass)
+        win(m, narrow, level, 0.526, 2.063, 1, 2, METAL, 0.223, glass)
+        if j:
+            if n == 11:
+                balcony(m, broad, level, 1.863, "steel")
+            else:
+                balcony(m, broad, level, 1.487, "juliet")
+        elif n == 10:
+            offset(m, 0.146, level, 2.683, hand)
+        else:
+            balcony(m, broad, level, 1.649, "glass")
+    trim(m, -w * 0.487, 0.131, z - 0.186, 0.074, 8.72, METAL, 0.076)
+
+
 def upper(m, s, w, h):
     z = s["ground"]
     n = int(s["number"])
+    if n in (10, 11, 13):
+        oswald_bay(m, n, w, z)
+        return
     # Handedness alternates independently between the two floors.
     rightwide = n in (2, 7, 8, 9, 11, 12, 13, 16, 18)
     for j, level in enumerate((3.091, 5.976)):
@@ -235,7 +286,16 @@ def build(m, key):
             m.poly(skin if sign1 < 0 else skin[::-1], METAL, "paint")
     if s["style"] == "garage":
         g = -u * 0.915
-        trim(m, g, 0.192, z - 0.478, 2.748, 3.022, OAK, 0.372)
+        trim(
+            m,
+            g,
+            0.192,
+            z - 0.478,
+            2.748,
+            3.022,
+            (145, 92, 65) if s["number"] in ("11", "13") else OAK,
+            0.372,
+        )
         for j in range(14):
             trim(
                 m,

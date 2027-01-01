@@ -111,6 +111,8 @@ class Plot(Church):
             self.high = max(8.495, min(9.454, self.high))
             self.eave = self.high - self.peak * self.pitch
 
+        if n in (121, 123):
+            self.tile = (122, 72, 53)
         if n in (69, 75):
             self.peak, self.pitch, self.high = (
                 (4.855, 0.526, 18.102 - self.z)
@@ -833,10 +835,12 @@ class Plot(Church):
         self.arch(door, 0, IVORY)
         if not left:
             self.box(door, -0.222, z + 2.475, 0.173, 0.121, 0.231, STEEL, "paint")
-        self.light(x, 0.074, z + 0.765, 1.639, 1.558)
+        self.light(
+            x if left else -0.492, 0.074, z + 0.765, 1.639 if left else 1.559, 1.558
+        )
         if not left:
-            self.box(x, -0.056, z - 0.463, 1.922, 0.175, 1.079, IVORY, "paint")
-            self.box(x, -0.124, z + 0.511, 2.015, 0.167, 0.104, ASH, "stone")
+            self.box(-0.492, -0.056, z - 0.463, 1.812, 0.175, 1.079, IVORY, "paint")
+            self.box(-0.492, -0.124, z + 0.511, 1.849, 0.167, 0.104, ASH, "stone")
         self.shop_oriel(
             x, h, 16.748 - self.z if left else 16.533 - self.z, 9.706 - self.z
         )
@@ -921,6 +925,134 @@ class Plot(Church):
                 "paint",
             )
 
+    def tiled_pair(self):
+        # Nos. 121 and 123 share the smaller gable at the party line.
+        # Build each half against its own surveyed edge and shared ODN.
+        right = self.n == 123
+        s = 1 if right else -1
+        corner = -s * self.span * 0.5
+        x = corner + s * 1.412
+        eave = 9.766 - self.z
+        door = corner + s * 1.756
+        self.entry(door, 0, 1.021, self.base, False)
+        half = corner + s * 0.547
+        self.box(
+            half,
+            -1.364,
+            self.base - 0.395,
+            0.302,
+            0.326,
+            eave - self.base + 0.427,
+            HEATH,
+            "brick",
+        )
+        self.box(
+            corner + s * 2.632,
+            -0.615,
+            self.base - 0.423,
+            0.193,
+            1.223,
+            eave - self.base + 0.436,
+            HEATH,
+            "brick",
+        )
+        # Eaves course, tiled shed and paired barge boards.
+        cap = (126, 74, 48)
+        self.poly(
+            [
+                (corner, -1.48, eave),
+                (corner + s * 2.81, -1.48, eave),
+                (corner + s * 2.81, 0.03, eave + 0.895),
+                (corner, 0.03, eave + 0.895),
+            ][::s],
+            cap,
+            "tile",
+        )
+        for row in range(1, 8):
+            self.box(
+                x,
+                -1.48 + 0.185 * row,
+                eave + 0.111 * row,
+                2.771,
+                0.078,
+                0.041,
+                (86, 49, 39),
+                "tile",
+            )
+        self.box(x, -1.474, eave - 0.096, 2.801, 0.143, 0.126, DARK, "paint")
+        self.poly(
+            [
+                (corner, -1.669, eave + 0.069),
+                (corner + s * 1.139, -1.669, eave + 0.069),
+                (corner, -1.669, eave + 0.659),
+            ][::s],
+            HEATH,
+            "brick",
+        )
+        self.poly(
+            [
+                (corner, -1.71, eave + 0.703),
+                (corner + s * 1.178, -1.71, eave + 0.069),
+                (corner + s * 1.178, -1.71, eave - 0.072),
+                (corner, -1.71, eave + 0.563),
+            ][::s],
+            WHITE,
+            "paint",
+        )
+        self.poly(
+            [
+                (corner, -1.694, eave + 0.732),
+                (corner + s * 1.204, -1.694, eave + 0.113),
+                (corner + s * 1.204, -0.115, eave + 0.113),
+                (corner, -0.115, eave + 0.732),
+            ][::s],
+            cap,
+            "tile",
+        )
+        self.light(corner + s * 3.486, 0.106, self.base + 0.885, 1.279, 1.026, 2)
+        top = 12.766 - self.z
+        centre = corner + s * 2.641
+        self.box(centre, -0.102, top - 1.516, 2.026, 0.244, 1.523, self.wall, "brick")
+        self.gable(centre, 2.293, top, 0.811, 0.497, self.wall, WHITE)
+        self.light(centre, 0.266, top - 1.368, 1.811, 1.203, 3)
+        self.box(
+            0,
+            -0.031,
+            10.854 - self.z,
+            self.span - 0.067,
+            0.111,
+            0.091,
+            (171, 136, 94),
+            "brick",
+        )
+        if right:
+            self.box(
+                0.385, -0.195, self.base + 0.372, 0.361, 0.285, 0.572, IVORY, "paint"
+            )
+            self.box(
+                -1.872,
+                -1.928,
+                self.base - 0.123,
+                0.529,
+                0.531,
+                0.956,
+                (40, 84, 50),
+                "paint",
+            )
+            self.box(
+                -1.872,
+                -1.928,
+                self.base + 0.784,
+                0.567,
+                0.596,
+                0.104,
+                (35, 65, 75),
+                "paint",
+            )
+            self.pole(
+                2.328, -0.081, 0.043, self.base - 0.265, self.eave + 0.063, DARK, 8
+            )
+
     def estate_return(self):
         z, n, w = self.base, self.n, self.span
         if n == 219:
@@ -943,26 +1075,6 @@ class Plot(Church):
             self.angles.append((-math.pi * 0.5, -2.366, 2.199))
             self.entry(0, 0, 1.06, z, False)
             self.angles.pop()
-            return
-        if n == 123:
-            self.light(0.707, 0.115, z + 0.847, 1.174, 1.011, 2)
-            self.entry(-0.545, 0, 1.103, z, False)
-            self.pent(-1.098, 2.775, z + 2.24, 1.477)
-            self.gable(-1.931, 1.103, z + 2.29, 0.429, 1.639, HEATH, WHITE)
-            self.box(-1.846, -1.217, z - 0.422, 0.295, 0.339, 2.726, HEATH, "brick")
-            self.box(0.156, -0.712, z - 0.505, 0.243, 1.562, 2.934, HEATH, "brick")
-            self.box(0.721, -0.122, z + 4.182, 1.992, 0.285, 1.458, self.wall, "brick")
-            self.gable(0.721, 2.167, z + 5.491, 0.777, 0.285, self.wall, WHITE)
-            self.light(0.721, 0.287, z + 3.865, 1.651, 1.301, 3)
-            # The photo shows a meter box at the right corner and a bin
-            # beneath the common front shelter.
-            self.box(0.313, -0.224, z + 0.364, 0.396, 0.297, 0.591, IVORY, "paint")
-            self.box(
-                -1.759, -1.734, z - 0.15, 0.569, 0.557, 0.975, (40, 84, 50), "paint"
-            )
-            self.box(
-                -1.759, -1.734, z + 0.785, 0.632, 0.614, 0.105, (31, 48, 37), "paint"
-            )
             return
         if n == 99:
             self.entry(-1.787, 0, 1.047, z, False)
@@ -1201,7 +1313,9 @@ class Plot(Church):
         self.face_axis()
         if self.style in ("mansard", "flatrow", "pitched"):
             self.quayside()
-        elif self.n in (219, 205, 201, 197, 185, 171, 165, 163, 141, 123, 99):
+        elif self.n in (121, 123):
+            self.tiled_pair()
+        elif self.n in (219, 205, 201, 197, 185, 171, 165, 163, 141, 99):
             self.estate_return()
         elif self.n in (69, 75):
             self.shop_neighbour()

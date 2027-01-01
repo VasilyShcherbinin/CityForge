@@ -48,6 +48,7 @@ class Plot(House):
     def __init__(self, r, s):
         self.number = r["address"].split()[0].split(",")[0]
         self.n = n = int(self.number.rstrip("A"))
+        self.frontage_no = s.get("frontage_number")
         self.terrace = n in (37, 39, 41, 43, 45)
         self.flat = n in (25, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 38, 40, 42, 44)
         self.single = n in (
@@ -96,10 +97,6 @@ class Plot(House):
         )
         self.eave = self.high - self.peak * self.pitch
         self.base = max(-0.31, min(0.81, self.surface(0, -0.591) + 0.148))
-        # The four bungalows have raised window cills above the sloping drives.
-        # No. 9 has a much higher measured roof than its archived sale photo.
-        if n in (9, 11, 13, 15):
-            self.base = {9: 0.81, 11: 0.647, 13: 0.354, 15: 0.83}[n]
         if n == 58:
             self.base = 1.02
         if self.single:
@@ -319,36 +316,6 @@ class Plot(House):
             avail = self.width * 0.393
             y = 0.0
         z = self.base
-        if n in (9, 13, 15):
-            # These drive-facing elevations have windows and side access.
-            # Trim to the direction and length of the *front* edge only.
-            if n == 9:
-                for x0, depth, width in [
-                    (-0.56, -0.74, 1.76),
-                    (1.89, 0.108, 1.805),
-                    (3.62, 0.107, 0.682),
-                ]:
-                    self.light(x0, depth, z + 0.826, width, 1.42, 1 if width < 1 else 2)
-                self.box(2.42, -0.179, z + 2.411, 3.828, 0.45, 0.151, IVORY)
-            elif n == 13:
-                self.bay(-0.034, 2.768, self.eave - 0.064)
-                self.light(2.19, 0.091, z + 0.827, 1.21, 1.37)
-                for i in range(15):
-                    self.box(
-                        3.305,
-                        -0.07,
-                        z - 0.232 + i * 0.222,
-                        0.253 + 0.137 * (i % 2),
-                        0.175,
-                        0.21,
-                        CLAY,
-                        "brick",
-                    )
-            else:
-                self.bay(x, w, self.eave)
-                self.light(dx, 0.084 - y, z + 0.791, 1.283, 1.241)
-                self.chimney(-2.17)
-            return
         if self.single:
             if avail > 3.13:
                 dx -= self.side * 0.797
@@ -502,7 +469,248 @@ class Plot(House):
         if x > 0:
             self.chimney(self.width * 0.5 - 0.497)
 
+    def lower_pair(self):
+        """C3767-C3829. Detached 1A, clay-panelled 1/3 and the red 5/7 pair."""
+        no = self.frontage_no
+        self.number = no
+        self.single = False
+        self.base = {"1A": -0.159, "1": 0.391, "3": 0.032, "5": 0.151, "7": -0.212}[no]
+        _, bay, span = self.edges[0]
+        back, door, w = self.edges[1]
+        z = self.base
+        # 7 has a deep single-storey extension. Its party wall shares the roof
+        # of 5, not the low eave of the bungalow on the far side of the drive.
+        self.envelope()
+        if no in ("1A", "1", "3"):
+            for offset, x, width in self.edges:
+                self.box(
+                    x,
+                    offset - 0.039,
+                    -1.189,
+                    width - 0.031,
+                    0.108,
+                    4.128 + z,
+                    CLAY,
+                    "brick",
+                )
+        self.bay(bay, min(span - 0.218, 3.36), self.eave, plinth=CLAY)
+        if no in ("1", "3"):
+            # Horizontal tile hanging between the two tiers of the bay.
+            for i in range(7):
+                self.box(
+                    bay, -0.622, z + 2.178 + i * 0.155, 2.201, 0.027, 0.025, CHARCOAL
+                )
+        self.entry(door, back, 1.19, z, False)
+        self.light(door, 0.142 - back, z + 3.369, 1.283, 1.328, 1 if no == "3" else 2)
+        if no in ("5", "7"):
+            self.box(
+                door, back - 0.398, 2.568 + z, w + 0.061, 1.124, 0.221, IVORY, "paint"
+            )
+            self.box(
+                door, back - 0.399, 2.789 + z, w + 0.079, 1.169, 0.062, SLATE, "tile"
+            )
+            sx = door + (0.804 if no == "5" else -0.801)
+            self.box(sx, back - 0.092, z + 1.151, 0.377, 0.158, 0.806, FRAME, "paint")
+            self.box(
+                sx, back - 0.171, z + 1.206, 0.297, 0.033, 0.695, (73, 84, 89), "glass"
+            )
+        else:
+            # Brick arch and jambs around the raised entrance.
+            rad = 0.707
+            for i in range(17):
+                self.poly(
+                    [
+                        (
+                            door + math.cos(t) * a,
+                            back - 0.224,
+                            z + 1.691 + math.sin(t) * a,
+                        )
+                        for t, a in (
+                            (i * math.pi / 17, rad),
+                            (i * math.pi / 17, rad + 0.156),
+                            ((i + 1) * math.pi / 17, rad + 0.156),
+                            ((i + 1) * math.pi / 17, rad),
+                        )
+                    ],
+                    CLAY,
+                    "brick",
+                )
+            for side in (-1, 1):
+                self.box(
+                    door + side * 0.786,
+                    back - 0.129,
+                    z - 0.485,
+                    0.156,
+                    0.213,
+                    2.176,
+                    CLAY,
+                    "brick",
+                )
+            if no == "1A":
+                # Narrow additional glazing bars on the detached house.
+                for dz in (0.76, 3.281):
+                    for side in (-1, 1):
+                        self.box(
+                            bay + side * 0.527,
+                            -0.723,
+                            z + dz,
+                            0.034,
+                            0.041,
+                            1.263,
+                            FRAME,
+                            "paint",
+                        )
+                    self.box(
+                        bay, -0.725, z + dz + 0.537, 2.196, 0.042, 0.043, FRAME, "paint"
+                    )
+        if no in ("1", "5"):
+            self.chimney(self.shape.bounds[0] + 0.347)
+
+    def raised_bungalow(self):
+        """Two pairs above the sloping drives. Entrances are on the flanks."""
+        from city_obelisk import hipped
+
+        no = self.frontage_no
+        self.number = no
+        self.base = {"9": 1.026, "11": 0.918, "13": 0.781, "15": 0.771}[no]
+        x, _, r, t = self.shape.bounds
+        # Each intersection stops at the party wall. 11 and 15 have lower returns.
+        left = no in ("11", "15")
+        stop = {"9": t, "11": 10.96, "13": t, "15": 12.016}[no]
+        self.eave = {"9": 3.208, "11": 3.128, "13": 3.124, "15": 3.276}[no]
+        self.high = {"9": 5.815, "11": 5.862, "13": 6.454, "15": 6.479}[no]
+        self.peak = stop / 2
+        main = self.shape.intersection(sh.box(-12, -1, 12, stop))
+        bounds = (
+            x - 0.13 if left else x - 5.451,
+            -0.051,
+            r + 5.526 if left else r + 0.13,
+            stop + 0.027,
+        )
+        hipped(self, main, bounds, -1.643, self.eave, self.high, self.wall, self.role)
+        if t > stop + 0.1:
+            prism(
+                self,
+                self.shape.intersection(sh.box(-12, stop, 12, 22)),
+                -1.556,
+                3.215,
+                self.wall,
+                self.role,
+                roof=SLATE,
+            )
+        for y, centre, span in self.edges:
+            self.box(
+                centre,
+                y - 0.083,
+                self.eave - 0.161,
+                span + 0.119,
+                0.331,
+                0.164,
+                FRAME,
+                "paint",
+            )
+            self.box(
+                centre,
+                y - 0.227,
+                self.eave - 0.014,
+                span + 0.169,
+                0.117,
+                0.091,
+                CHARCOAL,
+            )
+        if no == "9":
+            for xx, width in ((-1.365, 2.281), (1.401, 1.633)):
+                self.light(xx, 0.126, 1.458, width, 1.395)
+        if no == "11":
+            self.light(-0.676, 0.089, 1.439, 1.326, 1.359)
+            self.light(1.661, 0.093, 1.433, 2.168, 1.373)
+            self.box(0.932, 2.971, 3.697, 2.39, 3.243, 2.092, HEATH, "tile")
+            self.box(0.932, 2.957, 5.774, 2.575, 3.364, 0.153, IVORY, "paint")
+            self.light(0.932, -1.263, 4.062, 2.136, 1.493, 3)
+        if no in ("13", "15"):
+            _, cx, _ = self.edges[0]
+            self.bay(cx, 2.969, self.eave - 0.023, plinth=self.wall)
+            depth, outer, _ = self.edges[1]
+            self.light(
+                outer, (0.015 if no == "15" else 0.104) - depth, 1.473, 1.333, 1.353
+            )
+            if no == "15":
+                # Dark narrow trellis fixed below the outer window.
+                for f in (-1, 1):
+                    self.box(
+                        outer + f * 0.249,
+                        depth - 0.157,
+                        -0.627,
+                        0.042,
+                        0.047,
+                        1.933,
+                        CHARCOAL,
+                    )
+                for dz in (0.062, 0.67, 1.244):
+                    self.box(outer, depth - 0.165, dz, 0.728, 0.045, 0.045, CHARCOAL)
+        if no in ("9", "13"):
+            # 9 has a painted slate return. 13 shows exposed red brick.
+            colour = CLAY if no == "13" else (78, 85, 91)
+            material = "brick" if no == "13" else "paint"
+            y = self.edges[-1][0]
+            for i in range(17):
+                l = 0.291 + (i % 2) * 0.154
+                if no == "9" and i < 14:
+                    # Flush lower paint at the side drive. Avoid projecting
+                    # masonry into the narrow access below vehicle height.
+                    self.poly(
+                        [
+                            (r + 0.002, 0.105, -0.71 + i * 0.225),
+                            (r + 0.002, 0.432, -0.71 + i * 0.225),
+                            (r + 0.002, 0.432, -0.488 + i * 0.225),
+                            (r + 0.002, 0.105, -0.488 + i * 0.225),
+                        ],
+                        colour,
+                        "paint",
+                    )
+                    self.poly(
+                        [
+                            (r - 0.312, 0.079, -0.716 + i * 0.225),
+                            (r, 0.082, -0.716 + i * 0.225),
+                            (r, 0.082, -0.497 + i * 0.225),
+                            (r - 0.312, 0.079, -0.497 + i * 0.225),
+                        ],
+                        colour,
+                        "paint",
+                    )
+                    continue
+                self.box(
+                    r - l * 0.5,
+                    y - 0.066,
+                    -0.715 + i * 0.225,
+                    l + 0.023,
+                    0.184,
+                    0.221,
+                    colour,
+                    material,
+                )
+                self.box(
+                    r + 0.036,
+                    y + 0.298,
+                    -0.72 + i * 0.225,
+                    0.072,
+                    0.563,
+                    0.223,
+                    colour,
+                    material,
+                )
+            self.chimney(x + 0.43)
+        # Opening to the garden on the longest rear face.
+        a, b = max(pairwise(self.q), key=lambda ab: ab[0][0] - ab[1][0])
+        self.angles.append((math.atan2(*(b - a)[::-1]), *((a + b) * 0.5)))
+        self.light(0, 0.065, 1.157, min(np.linalg.norm(b - a) - 0.367, 2.237), 1.301, 3)
+        self.angles.pop()
+
     def generate(self):
+        if self.frontage_no in ("1A", "1", "3", "5", "7"):
+            return self.lower_pair()
+        if self.frontage_no in ("9", "11", "13", "15"):
+            return self.raised_bungalow()
         if self.terrace:
             self.townhouse()
         else:

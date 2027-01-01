@@ -37,183 +37,338 @@
  },
  "way/813178677": {
   "title": "3 Glen Road",
-  "url": "https://www.rightmove.co.uk/house-prices/details/68287633-1fd8-413a-a6e9-64a35d680471",
+  "url": "https://www.rightmove.co.uk/house-prices/details/ad00c8f2-bc45-4943-96b4-16bc7cd9ea09",
   "secondary": "https://www.openstreetmap.org/way/813178677",
-  "anchor": "21",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/8e23e74f4/168327785/8e23e74f4df492b90101f95d9d75877f_max_296x197.jpeg",
-  "photo_sha256": "acd50501f685baf0a166b153f2878531e1e812de26ae6899ef3cf008beae1789",
-  "author": "Listing photographer via Rightmove. See original record.",
+  "anchor": "gh5_9",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/812dbeff2/84814193/812dbeff2f1d40035668c84ede3342b2_max_656x437.jpg",
+  "photo_sha256": "6b0e197c3727958641d3c46bfad144e2fe5653b6d3e86b61b24dbc753a7d1e0e",
+  "author": "Rightmove public archive, 5, Glen Road, Southampton SO19 9EJ",
   "rights": "Photograph for reference only. No copy included.",
   "face": "Glen Road",
-  "era": "Sales listing, exposure date unknown",
-  "scope": "plan",
+  "era": "Rightmove sale archive, photograph date unknown. Environment Agency P_13093, 7 May 2024.",
+  "scope": "direct",
   "unit": "3",
   "door": "left",
   "type": "ribbon",
   "finish": [
-   "brown",
+   "red",
    "pale",
    "white"
   ],
   "tiles": "grey",
-  "observed": "Street context only. The reference for no.21 shows the following. Pale inset between stacked casements, deep white roof edge, red brick side blade and white glazed entry porch to the left of the drive.",
-  "change": "3 Glen Road. Rebuild the ribbon on the recorded 4.27 m span, 8.73 m deep with roof maximum 7.15 m above the site datum. Locate the left entrance and model relief at the window heads and sills.",
-  "unknown": "No independent finish match. The photographed precedent supplies colour and opening rhythm. Rear openings, surface ageing and entry details remain inferred.",
+  "observed": "First complete neighbour on the left of No 5, taller ground glazing with lower panels to the floor, cream spandrel and a glazed left porch with a white fanlight.",
+  "change": "Deepen the lower opening and divide the bottom panels. Keep the porch light and the first floor strip together.",
+  "unknown": "The photograph date and unshown rear openings are uncertain. Garden planting and site levels are approximate.",
   "eye": [
-   636.41,
-   -445.078,
-   6.672
+   636.05,
+   -448.187,
+   7.143
   ],
   "target": [
-   625.579,
-   -446.481,
-   8.414
+   625.857,
+   -446.62,
+   7.672
   ],
-  "fov": 67
+  "fov": 59,
+  "additional": [
+   {
+    "reference": "gh5_0",
+    "url": "https://www.rightmove.co.uk/house-prices/details/ad00c8f2-bc45-4943-96b4-16bc7cd9ea09",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/25e43da49/84814193/25e43da495cccadcae9cef9ed2ce8a43_max_656x437.jpg",
+    "author": "Rightmove public archive, 5, Glen Road, Southampton SO19 9EJ",
+    "photo_sha256": "8a156a7ac69a366481887206feabe54ac5b4b30c2a37a88bd5f65f6961d6b0a5"
+   }
+  ],
+  "revised": true,
+  "cloud": {
+   "survey": "Environment Agency P_13093 7 May 2024, last returns within the OSM outline inset by 315 mm.",
+   "source_file": [
+    "SU4210_P_13093_20240507_20240507.laz"
+   ],
+   "n": 141,
+   "classes": {
+    "1": 2,
+    "2": 1,
+    "4": 1,
+    "6": 137
+   },
+   "odn_q05_q50_q95_m": [
+    10.56,
+    11.32,
+    12.06
+   ]
+  }
  },
  "way/813178678": {
   "title": "5 Glen Road",
-  "url": "https://www.rightmove.co.uk/house-prices/details/68287633-1fd8-413a-a6e9-64a35d680471",
+  "url": "https://www.rightmove.co.uk/house-prices/details/ad00c8f2-bc45-4943-96b4-16bc7cd9ea09",
   "secondary": "https://www.openstreetmap.org/way/813178678",
-  "anchor": "21",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/8e23e74f4/168327785/8e23e74f4df492b90101f95d9d75877f_max_296x197.jpeg",
-  "photo_sha256": "acd50501f685baf0a166b153f2878531e1e812de26ae6899ef3cf008beae1789",
-  "author": "Listing photographer via Rightmove. See original record.",
+  "anchor": "gh5_0",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/25e43da49/84814193/25e43da495cccadcae9cef9ed2ce8a43_max_656x437.jpg",
+  "photo_sha256": "8a156a7ac69a366481887206feabe54ac5b4b30c2a37a88bd5f65f6961d6b0a5",
+  "author": "Rightmove public archive, 5, Glen Road, Southampton SO19 9EJ",
   "rights": "Photograph for reference only. No copy included.",
   "face": "Glen Road",
-  "era": "Sales listing, exposure date unknown",
-  "scope": "plan",
+  "era": "Rightmove sale archive, photograph date unknown. Environment Agency P_13093, 7 May 2024.",
+  "scope": "direct",
   "unit": "5",
   "door": "left",
   "type": "ribbon",
   "finish": [
-   "brown",
-   "white",
-   "white"
-  ],
-  "tiles": "grey",
-  "observed": "Street context only. The reference for no.21 shows the following. Pale inset between stacked casements, deep white roof edge, red brick side blade and white glazed entry porch to the left of the drive.",
-  "change": "5 Glen Road. Rebuild the ribbon on the recorded 4.27 m span, 8.75 m deep with roof maximum 7.14 m above the site datum. Locate the left entrance and model relief at the window heads and sills.",
-  "unknown": "No independent finish match. The photographed precedent supplies colour and opening rhythm. Rear openings, surface ageing and entry details remain inferred.",
-  "eye": [
-   636.535,
-   -440.431,
-   6.712
-  ],
-  "target": [
-   625.868,
-   -441.843,
-   8.421
-  ],
-  "fov": 67
- },
- "way/813178680": {
-  "title": "7 Glen Road",
-  "url": "https://www.rightmove.co.uk/house-prices/details/68287633-1fd8-413a-a6e9-64a35d680471",
-  "secondary": "https://www.openstreetmap.org/way/813178680",
-  "anchor": "21",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/8e23e74f4/168327785/8e23e74f4df492b90101f95d9d75877f_max_296x197.jpeg",
-  "photo_sha256": "acd50501f685baf0a166b153f2878531e1e812de26ae6899ef3cf008beae1789",
-  "author": "Listing photographer via Rightmove. See original record.",
-  "rights": "Photograph for reference only. No copy included.",
-  "face": "Glen Road",
-  "era": "Sales listing, exposure date unknown",
-  "scope": "plan",
-  "unit": "7",
-  "door": "left",
-  "type": "ribbon",
-  "finish": [
-   "brown",
+   "red",
    "pale",
    "white"
   ],
   "tiles": "grey",
-  "observed": "Street context only. The reference for no.21 shows the following. Pale inset between stacked casements, deep white roof edge, red brick side blade and white glazed entry porch to the left of the drive.",
-  "change": "7 Glen Road. Rebuild the ribbon on the recorded 4.34 m span, 10.41 m deep with roof maximum 7.11 m above the site datum. Locate the left entrance and model relief at the window heads and sills.",
-  "unknown": "No independent finish match. The photographed precedent supplies colour and opening rhythm. Rear openings, surface ageing and entry details remain inferred.",
+  "observed": "House number on bin and door. Narrow white porch with side light and two steps, buff spandrel, tripartite casements and brick below the sill. The wider view locates 3 and 7.",
+  "change": "Project a glazed porch with flat cap, white falling eaves and narrower strip of render between broad window groups.",
+  "unknown": "The photograph date and unshown rear openings are uncertain. Garden planting and site levels are approximate.",
   "eye": [
-   636.672,
-   -435.308,
-   6.752
+   635.378,
+   -445.438,
+   7.164
   ],
   "target": [
-   625.882,
-   -437.102,
-   8.425
+   626.145,
+   -441.984,
+   7.674
   ],
-  "fov": 67
+  "fov": 59,
+  "additional": [
+   {
+    "reference": "gh5_9",
+    "url": "https://www.rightmove.co.uk/house-prices/details/ad00c8f2-bc45-4943-96b4-16bc7cd9ea09",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/812dbeff2/84814193/812dbeff2f1d40035668c84ede3342b2_max_656x437.jpg",
+    "author": "Rightmove public archive, 5, Glen Road, Southampton SO19 9EJ",
+    "photo_sha256": "6b0e197c3727958641d3c46bfad144e2fe5653b6d3e86b61b24dbc753a7d1e0e"
+   },
+   {
+    "reference": "gh7_8",
+    "url": "https://www.rightmove.co.uk/house-prices/details/3546191c-e225-494c-945f-97b5115fe162",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/3953818e0/31866079/3953818e0a6ee3e2cb01f0432a68fed1_max_656x437.jpg",
+    "author": "Rightmove public archive, 7, Glen Road, Southampton SO19 9EJ",
+    "photo_sha256": "9103c806d711281701936ee6043ed0fb880fe1fb337d864257106fd834e3244c"
+   }
+  ],
+  "revised": true,
+  "cloud": {
+   "survey": "Environment Agency P_13093 7 May 2024, last returns within the OSM outline inset by 315 mm.",
+   "source_file": [
+    "SU4210_P_13093_20240507_20240507.laz"
+   ],
+   "n": 138,
+   "classes": {
+    "1": 1,
+    "6": 137
+   },
+   "odn_q05_q50_q95_m": [
+    10.586,
+    11.355,
+    12.054
+   ]
+  }
+ },
+ "way/813178680": {
+  "title": "7 Glen Road",
+  "url": "https://www.rightmove.co.uk/house-prices/details/3546191c-e225-494c-945f-97b5115fe162",
+  "secondary": "https://www.openstreetmap.org/way/813178680",
+  "anchor": "gh7_8",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/3953818e0/31866079/3953818e0a6ee3e2cb01f0432a68fed1_max_656x437.jpg",
+  "photo_sha256": "9103c806d711281701936ee6043ed0fb880fe1fb337d864257106fd834e3244c",
+  "author": "Rightmove public archive, 7, Glen Road, Southampton SO19 9EJ",
+  "rights": "Photograph for reference only. No copy included.",
+  "face": "Glen Road",
+  "era": "Rightmove sale archive, photograph date unknown. Environment Agency P_13093, 7 May 2024.",
+  "scope": "direct",
+  "unit": "7",
+  "door": "left",
+  "type": "ribbon",
+  "finish": [
+   "red",
+   "pale",
+   "white"
+  ],
+  "tiles": "grey",
+  "observed": "Between the numbered neighbours with projecting steps and a lower white entrance on the left. The upper opening has narrow side lights. No 5 shows a dark doorway here, while the numbered archive shows it white.",
+  "change": "Rebuild the left porch and broader lower frame. Keep the tiled roof and the staggered brick return.",
+  "unknown": "The photograph date and unshown rear openings are uncertain. Garden planting and site levels are approximate.",
+  "eye": [
+   633.285,
+   -444.832,
+   7.183
+  ],
+  "target": [
+   626.174,
+   -437.214,
+   7.681
+  ],
+  "fov": 59,
+  "additional": [
+   {
+    "reference": "gh5_9",
+    "url": "https://www.rightmove.co.uk/house-prices/details/ad00c8f2-bc45-4943-96b4-16bc7cd9ea09",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/812dbeff2/84814193/812dbeff2f1d40035668c84ede3342b2_max_656x437.jpg",
+    "author": "Rightmove public archive, 5, Glen Road, Southampton SO19 9EJ",
+    "photo_sha256": "6b0e197c3727958641d3c46bfad144e2fe5653b6d3e86b61b24dbc753a7d1e0e"
+   },
+   {
+    "reference": "gh9_10",
+    "url": "https://www.rightmove.co.uk/house-prices/details/106bdf9c-7880-457b-a614-44c27632231d",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/1df61a1ea/67135622/1df61a1eafa39b3ba682a34b6c2cd608_max_656x437.jpg",
+    "author": "Rightmove public archive, 9, Glen Road, Southampton SO19 9EJ",
+    "photo_sha256": "7125b4f1c5dea78f32fc112881e325dccb6b7e018252910ceb90cd4c39687ef4"
+   }
+  ],
+  "revised": true,
+  "cloud": {
+   "survey": "Environment Agency P_13093 7 May 2024, last returns within the OSM outline inset by 315 mm.",
+   "source_file": [
+    "SU4210_P_13093_20240507_20240507.laz"
+   ],
+   "n": 174,
+   "classes": {
+    "1": 20,
+    "4": 1,
+    "5": 10,
+    "6": 143
+   },
+   "odn_q05_q50_q95_m": [
+    8.129,
+    11.135,
+    12.07
+   ]
+  }
  },
  "way/813178681": {
   "title": "9 Glen Road",
-  "url": "https://www.rightmove.co.uk/house-prices/details/68287633-1fd8-413a-a6e9-64a35d680471",
+  "url": "https://www.rightmove.co.uk/house-prices/details/106bdf9c-7880-457b-a614-44c27632231d",
   "secondary": "https://www.openstreetmap.org/way/813178681",
-  "anchor": "21",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/8e23e74f4/168327785/8e23e74f4df492b90101f95d9d75877f_max_296x197.jpeg",
-  "photo_sha256": "acd50501f685baf0a166b153f2878531e1e812de26ae6899ef3cf008beae1789",
-  "author": "Listing photographer via Rightmove. See original record.",
+  "anchor": "gh9_10",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/1df61a1ea/67135622/1df61a1eafa39b3ba682a34b6c2cd608_max_656x437.jpg",
+  "photo_sha256": "7125b4f1c5dea78f32fc112881e325dccb6b7e018252910ceb90cd4c39687ef4",
+  "author": "Rightmove public archive, 9, Glen Road, Southampton SO19 9EJ",
   "rights": "Photograph for reference only. No copy included.",
   "face": "Glen Road",
-  "era": "Sales listing, exposure date unknown",
-  "scope": "plan",
+  "era": "Rightmove sale archive, photograph date unknown. Environment Agency P_13093, 7 May 2024.",
+  "scope": "direct",
   "unit": "9",
   "door": "left",
   "type": "ribbon",
   "finish": [
    "brown",
-   "white",
+   "pale",
    "white"
   ],
   "tiles": "grey",
-  "observed": "Street context only. The reference for no.21 shows the following. Pale inset between stacked casements, deep white roof edge, red brick side blade and white glazed entry porch to the left of the drive.",
-  "change": "9 Glen Road. Rebuild the ribbon on the recorded 4.27 m span, 8.74 m deep with roof maximum 6.93 m above the site datum. Locate the left entrance and model relief at the window heads and sills.",
-  "unknown": "No independent finish match. The photographed precedent supplies colour and opening rhythm. Rear openings, surface ageing and entry details remain inferred.",
+  "observed": "The archive shows a cream centre between three-light windows and a white glazed porch beside a clipped shrub. The angle from No 5 shows a dark door on the preceding step.",
+  "change": "Use the numbered archive finish, low pale cap and narrower front threshold. Contemporary door colour is uncertain.",
+  "unknown": "The photograph date and unshown rear openings are uncertain. Garden planting and site levels are approximate.",
   "eye": [
-   636.79,
-   -430.922,
-   6.772
+   635.506,
+   -435.94,
+   7.235
   ],
   "target": [
-   625.998,
-   -432.341,
-   8.355
+   626.275,
+   -432.482,
+   7.841
   ],
-  "fov": 67
+  "fov": 59,
+  "additional": [
+   {
+    "reference": "gh5_9",
+    "url": "https://www.rightmove.co.uk/house-prices/details/ad00c8f2-bc45-4943-96b4-16bc7cd9ea09",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/812dbeff2/84814193/812dbeff2f1d40035668c84ede3342b2_max_656x437.jpg",
+    "author": "Rightmove public archive, 5, Glen Road, Southampton SO19 9EJ",
+    "photo_sha256": "6b0e197c3727958641d3c46bfad144e2fe5653b6d3e86b61b24dbc753a7d1e0e"
+   },
+   {
+    "reference": "gh7_8",
+    "url": "https://www.rightmove.co.uk/house-prices/details/3546191c-e225-494c-945f-97b5115fe162",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/3953818e0/31866079/3953818e0a6ee3e2cb01f0432a68fed1_max_656x437.jpg",
+    "author": "Rightmove public archive, 7, Glen Road, Southampton SO19 9EJ",
+    "photo_sha256": "9103c806d711281701936ee6043ed0fb880fe1fb337d864257106fd834e3244c"
+   }
+  ],
+  "revised": true,
+  "cloud": {
+   "survey": "Environment Agency P_13093 7 May 2024, last returns within the OSM outline inset by 315 mm.",
+   "source_file": [
+    "SU4210_P_13093_20240507_20240507.laz"
+   ],
+   "n": 140,
+   "classes": {
+    "2": 2,
+    "6": 138
+   },
+   "odn_q05_q50_q95_m": [
+    10.574,
+    11.345,
+    12.07
+   ]
+  }
  },
  "way/813178682": {
   "title": "11 Glen Road",
-  "url": "https://www.rightmove.co.uk/house-prices/details/68287633-1fd8-413a-a6e9-64a35d680471",
+  "url": "https://www.rightmove.co.uk/house-prices/details/106bdf9c-7880-457b-a614-44c27632231d",
   "secondary": "https://www.openstreetmap.org/way/813178682",
-  "anchor": "21",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/8e23e74f4/168327785/8e23e74f4df492b90101f95d9d75877f_max_296x197.jpeg",
-  "photo_sha256": "acd50501f685baf0a166b153f2878531e1e812de26ae6899ef3cf008beae1789",
-  "author": "Listing photographer via Rightmove. See original record.",
+  "anchor": "gh9_10",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/1df61a1ea/67135622/1df61a1eafa39b3ba682a34b6c2cd608_max_656x437.jpg",
+  "photo_sha256": "7125b4f1c5dea78f32fc112881e325dccb6b7e018252910ceb90cd4c39687ef4",
+  "author": "Rightmove public archive, 9, Glen Road, Southampton SO19 9EJ",
   "rights": "Photograph for reference only. No copy included.",
   "face": "Glen Road",
-  "era": "Sales listing, exposure date unknown",
+  "era": "Rightmove sale archive, photograph date unknown. Environment Agency P_13093, 7 May 2024.",
   "scope": "plan",
   "unit": "11",
   "door": "left",
   "type": "ribbon",
   "finish": [
    "brown",
-   "white",
+   "pale",
    "white"
   ],
   "tiles": "grey",
-  "observed": "Street context only. The reference for no.21 shows the following. Pale inset between stacked casements, deep white roof edge, red brick side blade and white glazed entry porch to the left of the drive.",
-  "change": "11 Glen Road. Rebuild the ribbon on the recorded 4.28 m span, 8.73 m deep with roof maximum 7.07 m above the site datum. Locate the left entrance and model relief at the window heads and sills.",
-  "unknown": "No independent finish match. The photographed precedent supplies colour and opening rhythm. Rear openings, surface ageing and entry details remain inferred.",
+  "observed": "The immediately following step at right has a white fanlight door under a shallow cap and a strip of buff roughcast. Its right edge is cropped.",
+  "change": "Shape the projecting door canopy and pale panel. Retain the patch of brick under the cill.",
+  "unknown": "Incomplete framing. Keep provisional. The photograph date and unshown rear openings are uncertain. Garden planting and site levels are approximate.",
   "eye": [
-   636.913,
-   -426.357,
-   6.792
+   635.95,
+   -431.39,
+   7.265
   ],
   "target": [
-   626.445,
-   -427.784,
-   8.4
+   626.722,
+   -427.925,
+   7.656
   ],
-  "fov": 67
+  "fov": 59,
+  "additional": [
+   {
+    "reference": "gh5_9",
+    "url": "https://www.rightmove.co.uk/house-prices/details/ad00c8f2-bc45-4943-96b4-16bc7cd9ea09",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/812dbeff2/84814193/812dbeff2f1d40035668c84ede3342b2_max_656x437.jpg",
+    "author": "Rightmove public archive, 5, Glen Road, Southampton SO19 9EJ",
+    "photo_sha256": "6b0e197c3727958641d3c46bfad144e2fe5653b6d3e86b61b24dbc753a7d1e0e"
+   }
+  ],
+  "revised": true,
+  "cloud": {
+   "survey": "Environment Agency P_13093 7 May 2024, last returns within the OSM outline inset by 315 mm.",
+   "source_file": [
+    "SU4210_P_13093_20240507_20240507.laz"
+   ],
+   "n": 133,
+   "classes": {
+    "1": 1,
+    "6": 132
+   },
+   "odn_q05_q50_q95_m": [
+    10.592,
+    11.37,
+    12.1
+   ]
+  }
  },
  "way/813178683": {
   "title": "15 Glen Road",
@@ -289,39 +444,71 @@
  },
  "way/813178684": {
   "title": "17 Glen Road",
-  "url": "https://www.rightmove.co.uk/house-prices/details/68287633-1fd8-413a-a6e9-64a35d680471",
+  "url": "https://www.rightmove.co.uk/house-prices/details/10348f2a-7e20-4a98-b4e6-b6f23c473cdd",
   "secondary": "https://www.openstreetmap.org/way/813178684",
-  "anchor": "21",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/8e23e74f4/168327785/8e23e74f4df492b90101f95d9d75877f_max_296x197.jpeg",
-  "photo_sha256": "acd50501f685baf0a166b153f2878531e1e812de26ae6899ef3cf008beae1789",
-  "author": "Listing photographer via Rightmove. See original record.",
+  "anchor": "gx17_13",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/1d31f72f7/92300448/1d31f72f79fa4ead0117e88d48f712f2_max_656x437.jpeg",
+  "photo_sha256": "8ab703b398ea142c3cc97934861a4f019c3075b407c53375764924ef4e8daba3",
+  "author": "Rightmove public archive, 17, Glen Road, Southampton SO19 9EJ",
   "rights": "Photograph for reference only. No copy included.",
   "face": "Glen Road",
-  "era": "Sales listing, exposure date unknown",
-  "scope": "plan",
+  "era": "Rightmove sale archive, photograph date unknown. Environment Agency P_13093, 7 May 2024.",
+  "scope": "direct",
   "unit": "17",
   "door": "left",
   "type": "ribbon",
   "finish": [
-   "brown",
-   "cream",
+   "red",
+   "pale",
    "white"
   ],
   "tiles": "grey",
-  "observed": "Street context only. The reference for no.21 shows the following. Pale inset between stacked casements, deep white roof edge, red brick side blade and white glazed entry porch to the left of the drive.",
-  "change": "17 Glen Road. Rebuild the ribbon on the recorded 4.26 m span, 8.74 m deep with roof maximum 7.20 m above the site datum. Locate the left entrance and model relief at the window heads and sills.",
-  "unknown": "No independent finish match. The photographed precedent supplies colour and opening rhythm. Rear openings, surface ageing and entry details remain inferred.",
+  "observed": "The archive locates this end by the access drive. A wide brick porch projects below a single high three-light group and a short cream panel. The entrance lies between two glazed side lights beneath a stepped pale cap.",
+  "change": "Replace the full-height ribbon with a broad brick porch, white central door, side glazing and separate upper panel. Leave the path open.",
+  "unknown": "The photograph date and unshown rear openings are uncertain. Garden planting and site levels are approximate.",
   "eye": [
-   637.316,
-   -411.494,
-   7.002
+   634.804,
+   -419.227,
+   7.347
   ],
   "target": [
-   626.682,
-   -412.905,
-   8.548
+   626.958,
+   -413.048,
+   7.823
   ],
-  "fov": 67
+  "fov": 59,
+  "additional": [
+   {
+    "reference": "gx17_12",
+    "url": "https://www.rightmove.co.uk/house-prices/details/10348f2a-7e20-4a98-b4e6-b6f23c473cdd",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/fcb352958/92300448/fcb352958dac611a6f0ba480e4a7174d_max_656x437.jpeg",
+    "author": "Rightmove public archive, 17, Glen Road, Southampton SO19 9EJ",
+    "photo_sha256": "6a7928e724ae5fa804edb0b8af86a7fd4eea16959b146ee0303b537409e52e6b"
+   },
+   {
+    "reference": "gh21_12",
+    "url": "https://www.rightmove.co.uk/house-prices/details/68287633-1fd8-413a-a6e9-64a35d680471",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/8e23e74f4/168327785/8e23e74f4df492b90101f95d9d75877f_max_656x437.jpeg",
+    "author": "Rightmove public archive, 21, Glen Road, Southampton SO19 9EJ",
+    "photo_sha256": "15858da5973d657d4506d8e3c7f0d747495e4f8806d267737961ac72b37e9189"
+   }
+  ],
+  "revised": true,
+  "cloud": {
+   "survey": "Environment Agency P_13093 7 May 2024, last returns within the OSM outline inset by 315 mm.",
+   "source_file": [
+    "SU4210_P_13093_20240507_20240507.laz"
+   ],
+   "n": 136,
+   "classes": {
+    "6": 136
+   },
+   "odn_q05_q50_q95_m": [
+    10.7,
+    11.455,
+    12.195
+   ]
+  }
  },
  "way/813178685": {
   "title": "19 Glen Road",
@@ -361,39 +548,66 @@
  },
  "way/813211160": {
   "title": "4 Glen Road",
-  "url": "https://www.rightmove.co.uk/house-prices/details/3cb6c690-afdc-4976-971c-18c88c7ad56b",
+  "url": "https://www.rightmove.co.uk/house-prices/details/79f09db3-4dbc-46e7-852e-d25c121b98f2",
   "secondary": "https://www.openstreetmap.org/way/813211160",
-  "anchor": "2",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/33add5cc4/150532847/33add5cc48c413565fdadf2127039576_max_296x197.jpeg",
-  "photo_sha256": "cddd67137cc819869bcd95ca84f5aa2cadb821b334f89d30fdfcfde4a6200e1a",
-  "author": "Listing photographer via Rightmove. See original record.",
+  "anchor": "gh4_10",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/104bd7af6/60574583/104bd7af63271d8e542de5aaa2862033_max_656x437.jpg",
+  "photo_sha256": "ca8f92a7b971171d816a5070d5a7e3655dfcd6943e11e8c00afeddaf6359426a",
+  "author": "Rightmove public archive, 4, Glen Road, Southampton SO19 9EH",
   "rights": "Photograph for reference only. No copy included.",
   "face": "Glen Road",
-  "era": "Sales listing, exposure date unknown",
-  "scope": "plan",
+  "era": "Rightmove sale archive, photograph date unknown. Environment Agency P_13093, 7 May 2024.",
+  "scope": "direct",
   "unit": "4",
-  "door": "left",
+  "door": "right",
   "type": "sash",
   "finish": [
-   "brown",
+   "red",
    "pale",
    "white"
   ],
   "tiles": "grey",
-  "observed": "Street context only. The reference for no.2 shows the following. Cream detached house above a low retaining wall with a broad upper light, smaller light over the white entry porch, and low grey eaves.",
-  "change": "4 Glen Road. Rebuild the sash on the recorded 3.86 m span, 13.25 m deep with roof maximum 7.23 m above the site datum. Locate the left entrance and model relief at the window heads and sills.",
-  "unknown": "No independent finish match. The photographed precedent supplies colour and opening rhythm. Rear openings, surface ageing and entry details remain inferred.",
+  "observed": "Right end of pair nearest No 2. Red brick with three ground lights below a soldier arch and two upper lights. Entrance faces the side steps. Single shared stack near the pale half.",
+  "change": "Remove the false front door. Turn the entrance onto the right flank and shape the return, brick head, stack and short hip.",
+  "unknown": "The photograph date and unshown rear openings are uncertain. Garden planting and site levels are approximate.",
   "eye": [
-   637.538,
-   -403.313,
-   7.022
+   634.444,
+   -400.934,
+   7.608
   ],
   "target": [
-   645.463,
-   -401.417,
-   9.922
+   645.181,
+   -401.287,
+   9.195
   ],
-  "fov": 67
+  "fov": 59,
+  "additional": [
+   {
+    "reference": "gh6_11",
+    "url": "https://www.rightmove.co.uk/house-prices/details/d817c902-c131-4308-ad99-2effd5e32da3",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/3cb125f14/93341574/3cb125f1445c7a537a0bffaa0a5597f9_max_656x437.jpeg",
+    "author": "Rightmove public archive, 6, Glen Road, Southampton SO19 9EH",
+    "photo_sha256": "cc9548828d2a4037c6da0664fc391f0f84bb3fe596f9de74a508d3f71afac15e"
+   }
+  ],
+  "revised": true,
+  "cloud": {
+   "survey": "Environment Agency P_13093 7 May 2024, last returns within the OSM outline inset by 315 mm.",
+   "source_file": [
+    "SU4210_P_13093_20240507_20240507.laz"
+   ],
+   "n": 183,
+   "classes": {
+    "1": 5,
+    "2": 1,
+    "6": 177
+   },
+   "odn_q05_q50_q95_m": [
+    12.102,
+    12.76,
+    13.963
+   ]
+  }
  },
  "way/813178686": {
   "title": "21 Glen Road",
@@ -433,39 +647,64 @@
  },
  "way/813211159": {
   "title": "6 Glen Road",
-  "url": "https://www.rightmove.co.uk/house-prices/details/3cb6c690-afdc-4976-971c-18c88c7ad56b",
+  "url": "https://www.rightmove.co.uk/house-prices/details/d817c902-c131-4308-ad99-2effd5e32da3",
   "secondary": "https://www.openstreetmap.org/way/813211159",
-  "anchor": "2",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/33add5cc4/150532847/33add5cc48c413565fdadf2127039576_max_296x197.jpeg",
-  "photo_sha256": "cddd67137cc819869bcd95ca84f5aa2cadb821b334f89d30fdfcfde4a6200e1a",
-  "author": "Listing photographer via Rightmove. See original record.",
+  "anchor": "gh6_11",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/3cb125f14/93341574/3cb125f1445c7a537a0bffaa0a5597f9_max_656x437.jpeg",
+  "photo_sha256": "cc9548828d2a4037c6da0664fc391f0f84bb3fe596f9de74a508d3f71afac15e",
+  "author": "Rightmove public archive, 6, Glen Road, Southampton SO19 9EH",
   "rights": "Photograph for reference only. No copy included.",
   "face": "Glen Road",
-  "era": "Sales listing, exposure date unknown",
-  "scope": "plan",
+  "era": "Rightmove sale archive, photograph date unknown. Environment Agency P_13093, 7 May 2024.",
+  "scope": "direct",
   "unit": "6",
   "door": "left",
   "type": "sash",
   "finish": [
-   "brown",
+   "cream",
    "pale",
    "white"
   ],
   "tiles": "grey",
-  "observed": "Street context only. The reference for no.2 shows the following. Cream detached house above a low retaining wall with a broad upper light, smaller light over the white entry porch, and low grey eaves.",
-  "change": "6 Glen Road. Rebuild the sash on the recorded 3.84 m span, 13.24 m deep with roof maximum 6.38 m above the site datum. Locate the left entrance and model relief at the window heads and sills.",
-  "unknown": "No independent finish match. The photographed precedent supplies colour and opening rhythm. Rear openings, surface ageing and entry details remain inferred.",
+  "observed": "Left half beside the bare brick of 4. Cream face with a single sash above another, charcoal horizontal sills and a path leading down the left side.",
+  "change": "Set the sash group above its dark sill, give 4 and 6 their shared hip and keep the access on the side.",
+  "unknown": "The photograph date and unshown rear openings are uncertain. Garden planting and site levels are approximate.",
   "eye": [
-   638.883,
-   -396.813,
-   7.032
+   638.569,
+   -389.859,
+   7.688
   ],
   "target": [
-   647.075,
-   -397.92,
-   9.618
+   646.791,
+   -397.794,
+   9.279
   ],
-  "fov": 67
+  "fov": 59,
+  "additional": [
+   {
+    "reference": "gh4_10",
+    "url": "https://www.rightmove.co.uk/house-prices/details/79f09db3-4dbc-46e7-852e-d25c121b98f2",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/104bd7af6/60574583/104bd7af63271d8e542de5aaa2862033_max_656x437.jpg",
+    "author": "Rightmove public archive, 4, Glen Road, Southampton SO19 9EH",
+    "photo_sha256": "ca8f92a7b971171d816a5070d5a7e3655dfcd6943e11e8c00afeddaf6359426a"
+   }
+  ],
+  "revised": true,
+  "cloud": {
+   "survey": "Environment Agency P_13093 7 May 2024, last returns within the OSM outline inset by 315 mm.",
+   "source_file": [
+    "SU4210_P_13093_20240507_20240507.laz"
+   ],
+   "n": 165,
+   "classes": {
+    "6": 165
+   },
+   "odn_q05_q50_q95_m": [
+    11.932,
+    12.51,
+    13.426
+   ]
+  }
  },
  "way/813178687": {
   "title": "23 Glen Road",
@@ -505,39 +744,59 @@
  },
  "way/813211157": {
   "title": "8 Glen Road",
-  "url": "https://www.rightmove.co.uk/house-prices/details/3cb6c690-afdc-4976-971c-18c88c7ad56b",
+  "url": "https://www.rightmove.co.uk/house-prices/details/d817c902-c131-4308-ad99-2effd5e32da3",
   "secondary": "https://www.openstreetmap.org/way/813211157",
-  "anchor": "2",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/33add5cc4/150532847/33add5cc48c413565fdadf2127039576_max_296x197.jpeg",
-  "photo_sha256": "cddd67137cc819869bcd95ca84f5aa2cadb821b334f89d30fdfcfde4a6200e1a",
-  "author": "Listing photographer via Rightmove. See original record.",
+  "anchor": "gh6_11",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/3cb125f14/93341574/3cb125f1445c7a537a0bffaa0a5597f9_max_656x437.jpeg",
+  "photo_sha256": "cc9548828d2a4037c6da0664fc391f0f84bb3fe596f9de74a508d3f71afac15e",
+  "author": "Rightmove public archive, 6, Glen Road, Southampton SO19 9EH",
   "rights": "Photograph for reference only. No copy included.",
   "face": "Glen Road",
-  "era": "Sales listing, exposure date unknown",
-  "scope": "plan",
+  "era": "Rightmove sale archive, photograph date unknown. Environment Agency P_13093, 7 May 2024.",
+  "scope": "direct",
   "unit": "8",
-  "door": "left",
+  "door": "right",
   "type": "sash",
   "finish": [
-   "brown",
-   "pale",
+   "white",
+   "white",
    "white"
   ],
   "tiles": "grey",
-  "observed": "Street context only. The reference for no.2 shows the following. Cream detached house above a low retaining wall with a broad upper light, smaller light over the white entry porch, and low grey eaves.",
-  "change": "8 Glen Road. Rebuild the sash on the recorded 4.66 m span, 14.10 m deep with roof maximum 6.85 m above the site datum. Locate the left entrance and model relief at the window heads and sills.",
-  "unknown": "No independent finish match. The photographed precedent supplies colour and opening rhythm. Rear openings, surface ageing and entry details remain inferred.",
+  "observed": "Just left of the gap at No 6 the pale end has narrow single sashes and dark projecting sills. Its side wall runs back beside the path.",
+  "change": "Replace the front door and brick panel with a rendered sash stack and inferred side entrance.",
+  "unknown": "The photograph date and unshown rear openings are uncertain. Garden planting and site levels are approximate.",
   "eye": [
-   641.339,
-   -389.447,
-   7.202
+   637.631,
+   -390.931,
+   7.748
   ],
   "target": [
-   648.611,
-   -392.924,
-   9.891
+   648.52,
+   -392.393,
+   9.103
   ],
-  "fov": 67
+  "fov": 59,
+  "additional": [],
+  "revised": true,
+  "cloud": {
+   "survey": "Environment Agency P_13093 7 May 2024, last returns within the OSM outline inset by 315 mm.",
+   "source_file": [
+    "SU4210_P_13093_20240507_20240507.laz"
+   ],
+   "n": 221,
+   "classes": {
+    "2": 10,
+    "3": 2,
+    "4": 11,
+    "6": 198
+   },
+   "odn_q05_q50_q95_m": [
+    7.04,
+    11.86,
+    13.1
+   ]
+  }
  },
  "way/813178688": {
   "title": "25 Glen Road",
@@ -613,39 +872,65 @@
  },
  "way/813178689": {
   "title": "25a Glen Road",
-  "url": "https://www.rightmove.co.uk/house-prices/details/68287633-1fd8-413a-a6e9-64a35d680471",
+  "url": "https://www.rightmove.co.uk/house-prices/details/ba5d5b7c-226e-4e35-8b39-5375c237b093",
   "secondary": "https://www.openstreetmap.org/way/813178689",
-  "anchor": "21",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/8e23e74f4/168327785/8e23e74f4df492b90101f95d9d75877f_max_296x197.jpeg",
-  "photo_sha256": "acd50501f685baf0a166b153f2878531e1e812de26ae6899ef3cf008beae1789",
-  "author": "Listing photographer via Rightmove. See original record.",
+  "anchor": "gh25a_15",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/a201d8b84/69727840/a201d8b84e8329dbbee0090ea97d7c8c_max_656x437.jpg",
+  "photo_sha256": "204698e98cb3d6dab812fec8c011285ad5a9633c198239276b02dedf81e2cfba",
+  "author": "Rightmove public archive, 25a, Glen Road, Southampton SO19 9EJ",
   "rights": "Photograph for reference only. No copy included.",
   "face": "Glen Road",
-  "era": "Sales listing, exposure date unknown",
-  "scope": "group",
+  "era": "Rightmove sale archive, photograph date unknown. Environment Agency P_13093, 7 May 2024.",
+  "scope": "direct",
   "unit": "25a",
   "door": "left",
   "type": "ribbon",
   "finish": [
-   "brown",
+   "red",
    "white",
    "white"
   ],
   "tiles": "grey",
-  "observed": "Street context only. The reference for no.21 shows the following. Pale inset between stacked casements, deep white roof edge, red brick side blade and white glazed entry porch to the left of the drive.",
-  "change": "25a Glen Road. Rebuild the ribbon on the recorded 4.92 m span, 10.45 m deep with roof maximum 6.94 m above the site datum. Locate the left entrance and model relief at the window heads and sills.",
-  "unknown": "No independent finish match. The photographed precedent supplies colour and opening rhythm. Rear openings, surface ageing and entry details remain inferred.",
+  "observed": "Detached red infill by the offset terrace of 27. Small white upper light left, larger right. Broad left porch with dark tiled hood and small side light. Low dividing walls along the open drive.",
+  "change": "Replace the presumed terrace panel with two upper openings, one lower light and projecting brick porch under a lean-to cap.",
+  "unknown": "The photograph date and unshown rear openings are uncertain. Garden planting and site levels are approximate.",
   "eye": [
-   640.218,
-   -391.892,
-   7.082
+   638.757,
+   -391.832,
+   7.549
   ],
   "target": [
-   630.534,
-   -388.807,
-   8.57
+   630.81,
+   -388.951,
+   8.01
   ],
-  "fov": 67
+  "fov": 64,
+  "additional": [
+   {
+    "reference": "gh27_6",
+    "url": "https://www.rightmove.co.uk/house-prices/details/cbc6b8db-a164-4d55-9f10-75b09373c540",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/e4533ccbf/52676637/e4533ccbf10b65317e83b577b78b55ec_max_656x437.jpg",
+    "author": "Rightmove public archive, 27, Glen Road, Southampton SO19 9EJ",
+    "photo_sha256": "8db78440c021bb5385287882c4a1bf3ffa3a20ff61805b56bad81d492f79484e"
+   }
+  ],
+  "revised": true,
+  "cloud": {
+   "survey": "Environment Agency P_13093 7 May 2024, last returns within the OSM outline inset by 315 mm.",
+   "source_file": [
+    "SU4210_P_13093_20240507_20240507.laz"
+   ],
+   "n": 195,
+   "classes": {
+    "1": 16,
+    "6": 179
+   },
+   "odn_q05_q50_q95_m": [
+    8.328,
+    11.35,
+    12.233
+   ]
+  }
  },
  "way/809699470": {
   "title": "12 Glen Road",
@@ -1045,39 +1330,67 @@
  },
  "way/813178692": {
   "title": "39 Glen Road",
-  "url": "https://www.rightmove.co.uk/house-prices/details/f86eec95-e91d-4a4e-ba8e-36add91dfbb5",
+  "url": "https://www.rightmove.co.uk/house-prices/details/a503101e-7172-4bca-b528-1148d42b3c35",
   "secondary": "https://www.openstreetmap.org/way/813178692",
-  "anchor": "35",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/332eceb7f/93384543/332eceb7f31173e2638b05f6d670fb66_max_296x197.jpeg",
-  "photo_sha256": "8c210ff746bac9d25707cad7cf06e1b779836bfe0be519117ced82fd047861de",
-  "author": "Listing photographer via Rightmove. See original record.",
+  "anchor": "gx39_11",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/369379f84/126911477/369379f8441ba291caba68c2c770ae24_max_656x437.jpg",
+  "photo_sha256": "d50d9e2391e908f999be80774a07d547349bda12946e449017b57a7005052369",
+  "author": "Rightmove public archive, 39, Glen Road, Southampton SO19 9EJ",
   "rights": "Photograph for reference only. No copy included.",
   "face": "Glen Road",
-  "era": "Sales listing, exposure date unknown",
-  "scope": "plan",
+  "era": "Rightmove sale archive, photograph date unknown. Environment Agency P_13093, 7 May 2024.",
+  "scope": "direct",
   "unit": "39",
   "door": "left",
   "type": "ribbon",
   "finish": [
-   "brown",
+   "red",
    "white",
    "white"
   ],
   "tiles": "grey",
-  "observed": "Street context only. The reference for no.35 shows the following. Buff panel, red-brown brick strip, dark blue entry with glass return and low red picket fence on the short path.",
-  "change": "39 Glen Road. Rebuild the ribbon on the recorded 5.86 m span, 11.60 m deep with roof maximum 6.95 m above the site datum. Locate the left entrance and model relief at the window heads and sills.",
-  "unknown": "No independent finish match. The photographed precedent supplies colour and opening rhythm. Rear openings, surface ageing and entry details remain inferred.",
+  "observed": "The end beside the service court shows an enclosed glazed porch at the left, pale spandrel and three white upper lights over a long strip of red brick. Timber palings run along the boundary.",
+  "change": "Shape the projecting white porch on the left, widen the upper lights and preserve the service side. The unmeasured picket fence is omitted.",
+  "unknown": "The photograph date and unshown rear openings are uncertain. Garden planting and site levels are approximate.",
   "eye": [
-   653.365,
-   -363.278,
-   7.362
+   656.973,
+   -362.137,
+   7.933
   ],
   "target": [
-   646.729,
-   -359.997,
-   8.983
+   646.66,
+   -360.822,
+   8.153
   ],
-  "fov": 67
+  "fov": 59,
+  "additional": [
+   {
+    "reference": "gx39_10",
+    "url": "https://www.rightmove.co.uk/house-prices/details/a503101e-7172-4bca-b528-1148d42b3c35",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/f0db8cdf3/126911477/f0db8cdf3f3141e025e45ec567e7a736_max_656x437.jpg",
+    "author": "Rightmove public archive, 39, Glen Road, Southampton SO19 9EJ",
+    "photo_sha256": "672072d1616ceaf086f1e8d7e9d2ea34594b2c3f54cba17c25fadcfea4c2d72c"
+   }
+  ],
+  "revised": true,
+  "cloud": {
+   "survey": "Environment Agency P_13093 7 May 2024, last returns within the OSM outline inset by 315 mm.",
+   "source_file": [
+    "SU4210_P_13093_20240507_20240507.laz"
+   ],
+   "n": 206,
+   "classes": {
+    "1": 3,
+    "2": 2,
+    "4": 1,
+    "6": 200
+   },
+   "odn_q05_q50_q95_m": [
+    8.55,
+    11.415,
+    12.598
+   ]
+  }
  },
  "way/809699474": {
   "title": "26 Glen Road",
@@ -1189,147 +1502,240 @@
  },
  "way/813211175": {
   "title": "34 Glen Road",
-  "url": "https://www.rightmove.co.uk/house-prices/details/4d042e32-979d-41e5-9610-def79dbdacf9",
+  "url": "https://www.rightmove.co.uk/house-prices/details/eec690dd-842c-465b-9784-0ba02c1f0690",
   "secondary": "https://www.openstreetmap.org/way/813211175",
-  "anchor": "42",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/872c36fe9/115817150/872c36fe92f9534a117b2cbbe59aec5a_max_296x197.jpg",
-  "photo_sha256": "aeb263799d819b40844ce8fbe1a187f349a649a1f4508c69e80de81d45e7d6c2",
-  "author": "Listing photographer via Rightmove. See original record.",
+  "anchor": "gh34_4",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/397789593/46149878/397789593bc36b2b8909ec565112fb64_max_656x437.jpg",
+  "photo_sha256": "818c9452be4220ed49976014013dae734e67172e2f37ffb954508af6844e2365",
+  "author": "Rightmove public archive, 34, Glen Road, Southampton SO19 9EH",
   "rights": "Photograph for reference only. No copy included.",
   "face": "Glen Road",
-  "era": "Sales listing, exposure date unknown",
-  "scope": "group",
+  "era": "Rightmove sale archive, photograph date unknown. Environment Agency P_13093, 7 May 2024.",
+  "scope": "direct",
   "unit": "34",
-  "door": "left",
+  "door": "right",
   "type": "sash",
   "finish": [
-   "brown",
-   "pale",
+   "white",
+   "white",
    "white"
   ],
   "tiles": "grey",
-  "observed": "Street context only. The reference for no.42 shows the following. Pale rendered end wall, white sash frames on two floors, fence and low planted verge up to the corner.",
-  "change": "34 Glen Road. Rebuild the sash on the recorded 6.94 m span, 14.47 m deep with roof maximum 6.97 m above the site datum. Locate the left entrance and model relief at the window heads and sills.",
-  "unknown": "No independent finish match. The photographed precedent supplies colour and opening rhythm. Rear openings, surface ageing and entry details remain inferred.",
+  "observed": "Broad rendered end beside the vehicle passage. Large divided light over a similar one, second shorter upper light above a glazed right door with a deep brick step.",
+  "change": "Rehand the glazed entry, provide the raised step, two wide upper groups and a small window towards the drive.",
+  "unknown": "The photograph date and unshown rear openings are uncertain. Garden planting and site levels are approximate.",
   "eye": [
-   669.135,
-   -335.846,
-   7.662
+   664.571,
+   -338.658,
+   8.099
   ],
   "target": [
-   675.162,
-   -340.948,
-   10.272
+   674.891,
+   -340.796,
+   9.488
   ],
-  "fov": 67
+  "fov": 59,
+  "additional": [],
+  "revised": true,
+  "cloud": {
+   "survey": "Environment Agency P_13093 7 May 2024, last returns within the OSM outline inset by 315 mm.",
+   "source_file": [
+    "SU4210_P_13093_20240507_20240507.laz"
+   ],
+   "n": 455,
+   "classes": {
+    "1": 15,
+    "6": 440
+   },
+   "odn_q05_q50_q95_m": [
+    9.77,
+    12.69,
+    13.86
+   ]
+  }
  },
  "way/813211176": {
   "title": "36 Glen Road",
-  "url": "https://www.rightmove.co.uk/house-prices/details/4d042e32-979d-41e5-9610-def79dbdacf9",
+  "url": "https://www.rightmove.co.uk/house-prices/details/eec690dd-842c-465b-9784-0ba02c1f0690",
   "secondary": "https://www.openstreetmap.org/way/813211176",
-  "anchor": "42",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/872c36fe9/115817150/872c36fe92f9534a117b2cbbe59aec5a_max_296x197.jpg",
-  "photo_sha256": "aeb263799d819b40844ce8fbe1a187f349a649a1f4508c69e80de81d45e7d6c2",
-  "author": "Listing photographer via Rightmove. See original record.",
+  "anchor": "gh34_4",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/397789593/46149878/397789593bc36b2b8909ec565112fb64_max_656x437.jpg",
+  "photo_sha256": "818c9452be4220ed49976014013dae734e67172e2f37ffb954508af6844e2365",
+  "author": "Rightmove public archive, 34, Glen Road, Southampton SO19 9EH",
   "rights": "Photograph for reference only. No copy included.",
   "face": "Glen Road",
-  "era": "Sales listing, exposure date unknown",
+  "era": "Rightmove sale archive, photograph date unknown. Environment Agency P_13093, 7 May 2024.",
   "scope": "plan",
   "unit": "36",
   "door": "left",
   "type": "sash",
   "finish": [
    "white",
-   "pale",
+   "white",
    "white"
   ],
   "tiles": "grey",
-  "observed": "Street context only. The reference for no.42 shows the following. Pale rendered end wall, white sash frames on two floors, fence and low planted verge up to the corner.",
-  "change": "36 Glen Road. Rebuild the sash on the recorded 3.98 m span, 14.41 m deep with roof maximum 6.66 m above the site datum. Locate the left entrance and model relief at the window heads and sills.",
-  "unknown": "No independent finish match. The photographed precedent supplies colour and opening rhythm. Rear openings, surface ageing and entry details remain inferred.",
+  "observed": "Immediately left of the double casement frontage is a narrow upper sash beneath a separate short eave, with one narrow light below. Beyond cropped.",
+  "change": "Use a single sash stack with dark central meeting rail, separate side access inferred.",
+  "unknown": "Incomplete framing. Keep provisional. The photograph date and unshown rear openings are uncertain. Garden planting and site levels are approximate.",
   "eye": [
-   673.499,
-   -329.84,
-   7.872
+   670.961,
+   -328.535,
+   8.268
   ],
   "target": [
-   677.765,
-   -336.149,
-   10.102
+   677.491,
+   -336.003,
+   9.485
   ],
-  "fov": 67
+  "fov": 59,
+  "additional": [],
+  "revised": true,
+  "cloud": {
+   "survey": "Environment Agency P_13093 7 May 2024, last returns within the OSM outline inset by 315 mm.",
+   "source_file": [
+    "SU4210_P_13093_20240507_20240507.laz"
+   ],
+   "n": 296,
+   "classes": {
+    "1": 8,
+    "2": 1,
+    "4": 3,
+    "6": 284
+   },
+   "odn_q05_q50_q95_m": [
+    9.72,
+    12.46,
+    13.462
+   ]
+  }
  },
  "way/813211179": {
   "title": "38 Glen Road",
-  "url": "https://www.rightmove.co.uk/house-prices/details/4d042e32-979d-41e5-9610-def79dbdacf9",
+  "url": "https://www.rightmove.co.uk/house-prices/details/59403541-3d72-4812-8c97-04f565f88ed8",
   "secondary": "https://www.openstreetmap.org/way/813211179",
-  "anchor": "42",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/872c36fe9/115817150/872c36fe92f9534a117b2cbbe59aec5a_max_296x197.jpg",
-  "photo_sha256": "aeb263799d819b40844ce8fbe1a187f349a649a1f4508c69e80de81d45e7d6c2",
-  "author": "Listing photographer via Rightmove. See original record.",
+  "anchor": "gh40_9",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/bf6795db0/69637253/bf6795db068301e8964239dca57f7451_max_656x437.jpg",
+  "photo_sha256": "22fdc53866b331bf7e2b304c2854bbcd7c4cd07e081f62b5ae7a46d7a6a14afa",
+  "author": "Rightmove public archive, 40, Glen Road, Southampton SO19 9EH",
   "rights": "Photograph for reference only. No copy included.",
   "face": "Glen Road",
-  "era": "Sales listing, exposure date unknown",
+  "era": "Rightmove sale archive, photograph date unknown. Environment Agency P_13093, 7 May 2024.",
   "scope": "plan",
   "unit": "38",
   "door": "left",
   "type": "sash",
   "finish": [
    "cream",
-   "pale",
+   "white",
    "white"
   ],
   "tiles": "grey",
-  "observed": "Street context only. The reference for no.42 shows the following. Pale rendered end wall, white sash frames on two floors, fence and low planted verge up to the corner.",
-  "change": "38 Glen Road. Rebuild the sash on the recorded 6.01 m span, 7.61 m deep with roof maximum 6.87 m above the site datum. Locate the left entrance and model relief at the window heads and sills.",
-  "unknown": "No independent finish match. The photographed precedent supplies colour and opening rhythm. Rear openings, surface ageing and entry details remain inferred.",
+  "observed": "Immediately right of the green gate a white doorway with a glazed transom rises over four brick treads beneath a slim sash. The rest of that wall is cropped.",
+  "change": "Align the left side opening and upper sash, preserve a provisional light to the right.",
+  "unknown": "Incomplete framing. Keep provisional. The photograph date and unshown rear openings are uncertain. Garden planting and site levels are approximate.",
   "eye": [
-   678.029,
-   -325.188,
-   7.912
+   675.831,
+   -323.163,
+   8.403
   ],
   "target": [
-   683.35,
-   -330.006,
-   10.188
+   683.139,
+   -329.778,
+   9.633
   ],
-  "fov": 67
+  "fov": 59,
+  "additional": [
+   {
+    "reference": "gh42_10",
+    "url": "https://www.rightmove.co.uk/house-prices/details/4d042e32-979d-41e5-9610-def79dbdacf9",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/872c36fe9/115817150/872c36fe92f9534a117b2cbbe59aec5a_max_656x437.jpg",
+    "author": "Rightmove public archive, 42, Glen Road, Southampton SO19 9EH",
+    "photo_sha256": "443a0c35ffdf59f153bdda27cafa15a2e20e1bb06427d6f084fcc45a8151ac18"
+   }
+  ],
+  "revised": true,
+  "cloud": {
+   "survey": "Environment Agency P_13093 7 May 2024, last returns within the OSM outline inset by 315 mm.",
+   "source_file": [
+    "SU4210_P_13093_20240507_20240507.laz"
+   ],
+   "n": 261,
+   "classes": {
+    "1": 12,
+    "2": 3,
+    "6": 246
+   },
+   "odn_q05_q50_q95_m": [
+    12.33,
+    13.06,
+    14.01
+   ]
+  }
  },
  "way/813211180": {
   "title": "40 Glen Road",
-  "url": "https://www.rightmove.co.uk/house-prices/details/4d042e32-979d-41e5-9610-def79dbdacf9",
+  "url": "https://www.rightmove.co.uk/house-prices/details/59403541-3d72-4812-8c97-04f565f88ed8",
   "secondary": "https://www.openstreetmap.org/way/813211180",
-  "anchor": "42",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/872c36fe9/115817150/872c36fe92f9534a117b2cbbe59aec5a_max_296x197.jpg",
-  "photo_sha256": "aeb263799d819b40844ce8fbe1a187f349a649a1f4508c69e80de81d45e7d6c2",
-  "author": "Listing photographer via Rightmove. See original record.",
+  "anchor": "gh40_9",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/bf6795db0/69637253/bf6795db068301e8964239dca57f7451_max_656x437.jpg",
+  "photo_sha256": "22fdc53866b331bf7e2b304c2854bbcd7c4cd07e081f62b5ae7a46d7a6a14afa",
+  "author": "Rightmove public archive, 40, Glen Road, Southampton SO19 9EH",
   "rights": "Photograph for reference only. No copy included.",
   "face": "Glen Road",
-  "era": "Sales listing, exposure date unknown",
+  "era": "Rightmove sale archive, photograph date unknown. Environment Agency P_13093, 7 May 2024.",
   "scope": "direct",
   "unit": "40",
   "door": "right",
   "type": "sash",
   "finish": [
+   "cream",
    "white",
-   "pale",
-   "white"
+   "green"
   ],
   "tiles": "grey",
-  "observed": "Adjoining face in the sales photograph of no.42. Cream return beside the projecting wall corner and a pair of slim white upper sashes on the falling side of the bend.",
-  "change": "40 Glen Road. Rebuild the sash on the recorded 4.29 m span, 13.48 m deep with roof maximum 6.61 m above the site datum. Locate the right entrance and model relief at the window heads and sills.",
-  "unknown": "Rear openings, surface ageing and entry details remain inferred.",
+  "observed": "Olive shutters both storeys, wider projecting ground casement, pale roughcast, little green side gate and one stack along the eaves towards 42. A small tree masks the adjoining property.",
+  "change": "Replace the duplicate front entry with a side access. Shape the shallow projecting window and louvred shutters, darker at ground level.",
+  "unknown": "The photograph date and unshown rear openings are uncertain. Garden planting and site levels are approximate.",
   "eye": [
-   681.607,
-   -321.513,
-   8.082
+   678.21,
+   -320.339,
+   8.439
   ],
   "target": [
-   687.3,
-   -326.456,
-   10.362
+   687.105,
+   -326.213,
+   9.744
   ],
-  "fov": 67
+  "fov": 59,
+  "additional": [
+   {
+    "reference": "gh42_10",
+    "url": "https://www.rightmove.co.uk/house-prices/details/4d042e32-979d-41e5-9610-def79dbdacf9",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/872c36fe9/115817150/872c36fe92f9534a117b2cbbe59aec5a_max_656x437.jpg",
+    "author": "Rightmove public archive, 42, Glen Road, Southampton SO19 9EH",
+    "photo_sha256": "443a0c35ffdf59f153bdda27cafa15a2e20e1bb06427d6f084fcc45a8151ac18"
+   }
+  ],
+  "revised": true,
+  "cloud": {
+   "survey": "Environment Agency P_13093 7 May 2024, last returns within the OSM outline inset by 315 mm.",
+   "source_file": [
+    "SU4210_P_13093_20240507_20240507.laz"
+   ],
+   "n": 308,
+   "classes": {
+    "1": 14,
+    "2": 1,
+    "4": 2,
+    "6": 291
+   },
+   "odn_q05_q50_q95_m": [
+    9.97,
+    12.7,
+    14.036
+   ]
+  }
  },
  "way/813211181": {
   "title": "42 Glen Road",
@@ -1369,111 +1775,180 @@
  },
  "way/813211182": {
   "title": "44 Glen Road",
-  "url": "https://www.rightmove.co.uk/house-prices/details/4d042e32-979d-41e5-9610-def79dbdacf9",
+  "url": "https://www.rightmove.co.uk/house-prices/details/bd6ace6e-fa12-4159-9f94-a62504f92d35",
   "secondary": "https://www.openstreetmap.org/way/813211182",
-  "anchor": "42",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/872c36fe9/115817150/872c36fe92f9534a117b2cbbe59aec5a_max_296x197.jpg",
-  "photo_sha256": "aeb263799d819b40844ce8fbe1a187f349a649a1f4508c69e80de81d45e7d6c2",
-  "author": "Listing photographer via Rightmove. See original record.",
+  "anchor": "gh44_13",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/2a4597d74/52320149/2a4597d7498dff00ffcc1fabff36b9fc_max_656x437.jpg",
+  "photo_sha256": "25fec0d5c7a740bf2d7bf379be5498ace532fb9c805dbcebc4aefad6db0b18bb",
+  "author": "Rightmove public archive, 44, Glen Road, Southampton SO19 9EH",
   "rights": "Photograph for reference only. No copy included.",
   "face": "Glen Road",
-  "era": "Sales listing, exposure date unknown",
-  "scope": "plan",
+  "era": "Rightmove sale archive, photograph date unknown. Environment Agency P_13093, 7 May 2024.",
+  "scope": "direct",
   "unit": "44",
   "door": "right",
   "type": "sash",
   "finish": [
    "white",
-   "pale",
+   "white",
    "white"
   ],
   "tiles": "grey",
-  "observed": "Street context only. The reference for no.42 shows the following. Pale rendered end wall, white sash frames on two floors, fence and low planted verge up to the corner.",
-  "change": "44 Glen Road. Rebuild the sash on the recorded 4.26 m span, 16.18 m deep with roof maximum 6.48 m above the site datum. Locate the right entrance and model relief at the window heads and sills.",
-  "unknown": "No independent finish match. The photographed precedent supplies colour and opening rhythm. Rear openings, surface ageing and entry details remain inferred.",
+  "observed": "Pale right half beside a brick sash house. Two aligned three-light groups and a dark eave. The side opening, narrow kitchen windows and steps face the gap behind the low brick boundary.",
+  "change": "Turn the entry and glazing to the right side, separate the visible kitchen window group and rebuild the hip.",
+  "unknown": "The photograph date and unshown rear openings are uncertain. Garden planting and site levels are approximate.",
   "eye": [
-   690.535,
-   -313.791,
-   8.372
+   685.968,
+   -312.669,
+   8.691
   ],
   "target": [
-   695.551,
-   -319.112,
-   10.41
+   695.374,
+   -318.856,
+   10.012
   ],
-  "fov": 67
+  "fov": 59,
+  "additional": [],
+  "revised": true,
+  "cloud": {
+   "survey": "Environment Agency P_13093 7 May 2024, last returns within the OSM outline inset by 315 mm.",
+   "source_file": [
+    "SU4210_P_13093_20240507_20240507.laz"
+   ],
+   "n": 308,
+   "classes": {
+    "1": 7,
+    "2": 6,
+    "4": 2,
+    "6": 293
+   },
+   "odn_q05_q50_q95_m": [
+    10.11,
+    13.315,
+    14.403
+   ]
+  }
  },
  "way/813211183": {
   "title": "46 Glen Road",
-  "url": "https://www.rightmove.co.uk/house-prices/details/4d042e32-979d-41e5-9610-def79dbdacf9",
+  "url": "https://www.rightmove.co.uk/house-prices/details/bd6ace6e-fa12-4159-9f94-a62504f92d35",
   "secondary": "https://www.openstreetmap.org/way/813211183",
-  "anchor": "42",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/872c36fe9/115817150/872c36fe92f9534a117b2cbbe59aec5a_max_296x197.jpg",
-  "photo_sha256": "aeb263799d819b40844ce8fbe1a187f349a649a1f4508c69e80de81d45e7d6c2",
-  "author": "Listing photographer via Rightmove. See original record.",
+  "anchor": "gh44_13",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/2a4597d74/52320149/2a4597d7498dff00ffcc1fabff36b9fc_max_656x437.jpg",
+  "photo_sha256": "25fec0d5c7a740bf2d7bf379be5498ace532fb9c805dbcebc4aefad6db0b18bb",
+  "author": "Rightmove public archive, 44, Glen Road, Southampton SO19 9EH",
   "rights": "Photograph for reference only. No copy included.",
   "face": "Glen Road",
-  "era": "Sales listing, exposure date unknown",
-  "scope": "plan",
+  "era": "Rightmove sale archive, photograph date unknown. Environment Agency P_13093, 7 May 2024.",
+  "scope": "direct",
   "unit": "46",
   "door": "left",
   "type": "sash",
   "finish": [
-   "cream",
-   "pale",
+   "red",
+   "white",
    "white"
   ],
   "tiles": "grey",
-  "observed": "Street context only. The reference for no.42 shows the following. Pale rendered end wall, white sash frames on two floors, fence and low planted verge up to the corner.",
-  "change": "46 Glen Road. Rebuild the sash on the recorded 4.24 m span, 14.35 m deep with roof maximum 6.39 m above the site datum. Locate the left entrance and model relief at the window heads and sills.",
-  "unknown": "No independent finish match. The photographed precedent supplies colour and opening rhythm. Rear openings, surface ageing and entry details remain inferred. Only seven cells meet the 1.5 m survey inset.",
+  "observed": "Adjoining red half of the No 44 pair with narrow sashes stacked in one line and a darker brick stringcourse across its middle.",
+  "change": "Correct the finish, sill and window shape and remove the now disproved front entry. Short return roof fit remains provisional.",
+  "unknown": "The photograph date and unshown rear openings are uncertain. Garden planting and site levels are approximate.",
   "eye": [
-   693.475,
-   -311.315,
-   8.402
+   696.283,
+   -305.848,
+   9.146
   ],
   "target": [
-   699.053,
-   -316.715,
-   10.391
+   698.871,
+   -316.463,
+   9.99
   ],
-  "fov": 67
+  "fov": 59,
+  "additional": [],
+  "revised": true,
+  "cloud": {
+   "survey": "Environment Agency P_13093 7 May 2024, last returns within the OSM outline inset by 315 mm.",
+   "source_file": [
+    "SU4210_P_13093_20240507_20240507.laz"
+   ],
+   "n": 298,
+   "classes": {
+    "1": 23,
+    "2": 11,
+    "3": 2,
+    "4": 23,
+    "6": 239
+   },
+   "odn_q05_q50_q95_m": [
+    7.747,
+    13.085,
+    14.182
+   ]
+  }
  },
  "way/813211186": {
   "title": "48 Glen Road",
-  "url": "https://www.rightmove.co.uk/house-prices/details/4d042e32-979d-41e5-9610-def79dbdacf9",
+  "url": "https://www.rightmove.co.uk/house-prices/details/bd6ace6e-fa12-4159-9f94-a62504f92d35",
   "secondary": "https://www.openstreetmap.org/way/813211186",
-  "anchor": "42",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/872c36fe9/115817150/872c36fe92f9534a117b2cbbe59aec5a_max_296x197.jpg",
-  "photo_sha256": "aeb263799d819b40844ce8fbe1a187f349a649a1f4508c69e80de81d45e7d6c2",
-  "author": "Listing photographer via Rightmove. See original record.",
+  "anchor": "gh44_13",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/2a4597d74/52320149/2a4597d7498dff00ffcc1fabff36b9fc_max_656x437.jpg",
+  "photo_sha256": "25fec0d5c7a740bf2d7bf379be5498ace532fb9c805dbcebc4aefad6db0b18bb",
+  "author": "Rightmove public archive, 44, Glen Road, Southampton SO19 9EH",
   "rights": "Photograph for reference only. No copy included.",
   "face": "Glen Road",
-  "era": "Sales listing, exposure date unknown",
+  "era": "Rightmove sale archive, photograph date unknown. Environment Agency P_13093, 7 May 2024.",
   "scope": "plan",
   "unit": "48",
   "door": "right",
   "type": "sash",
   "finish": [
-   "white",
-   "pale",
+   "red",
+   "brown",
    "white"
   ],
   "tiles": "grey",
-  "observed": "Street context only. The reference for no.42 shows the following. Pale rendered end wall, white sash frames on two floors, fence and low planted verge up to the corner.",
-  "change": "48 Glen Road. Rebuild the sash on the recorded 6.59 m span, 8.88 m deep with roof maximum 6.74 m above the site datum. Locate the right entrance and model relief at the window heads and sills.",
-  "unknown": "No independent finish match. The photographed precedent supplies colour and opening rhythm. Rear openings, surface ageing and entry details remain inferred.",
+  "observed": "Beyond the side gap at 46 is a wider gabled upper projection, dark hung boards and white paired windows. Brick ground floor is partly obscured by the garden.",
+  "change": "Fit the projecting dark hung upper beneath the short gable and retain the opening below as provisional.",
+  "unknown": "Incomplete framing. Keep provisional. The photograph date and unshown rear openings are uncertain. Garden planting and site levels are approximate.",
   "eye": [
-   701.015,
-   -305.641,
-   8.902
+   701.768,
+   -303.885,
+   9.432
   ],
   "target": [
-   706.052,
-   -313.184,
-   10.862
+   705.875,
+   -312.928,
+   10.609
   ],
-  "fov": 67
+  "fov": 64,
+  "additional": [
+   {
+    "reference": "gh52f2_8",
+    "url": "https://www.rightmove.co.uk/house-prices/details/44b7600d-8ac9-453f-bb2e-b3840b802a93",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/9336eb401/174018191/9336eb40150d81eb1638a3fa6347122a_max_656x437.jpeg",
+    "author": "Rightmove public archive, Flat 2, 52, Glen Road, Southampton SO19 9EH",
+    "photo_sha256": "5b7f550e96c726f6f173f7ce33445e7812f9e0c638f2186b5164f3be48320b16"
+   }
+  ],
+  "revised": true,
+  "cloud": {
+   "survey": "Environment Agency P_13093 7 May 2024, last returns within the OSM outline inset by 315 mm.",
+   "source_file": [
+    "SU4210_P_13093_20240507_20240507.laz"
+   ],
+   "n": 343,
+   "classes": {
+    "1": 25,
+    "2": 6,
+    "4": 15,
+    "6": 297
+   },
+   "odn_q05_q50_q95_m": [
+    9.184,
+    14.06,
+    14.7
+   ]
+  }
  },
  "way/813178710": {
   "title": "41 Glen Road",
@@ -1513,39 +1988,75 @@
  },
  "way/813436802": {
   "title": "52 Glen Road",
-  "url": "https://www.rightmove.co.uk/house-prices/details/4d042e32-979d-41e5-9610-def79dbdacf9",
+  "url": "https://www.rightmove.co.uk/house-prices/details/44b7600d-8ac9-453f-bb2e-b3840b802a93",
   "secondary": "https://www.openstreetmap.org/way/813436802",
-  "anchor": "42",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/872c36fe9/115817150/872c36fe92f9534a117b2cbbe59aec5a_max_296x197.jpg",
-  "photo_sha256": "aeb263799d819b40844ce8fbe1a187f349a649a1f4508c69e80de81d45e7d6c2",
-  "author": "Listing photographer via Rightmove. See original record.",
+  "anchor": "gh52f2_8",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/9336eb401/174018191/9336eb40150d81eb1638a3fa6347122a_max_656x437.jpeg",
+  "photo_sha256": "5b7f550e96c726f6f173f7ce33445e7812f9e0c638f2186b5164f3be48320b16",
+  "author": "Rightmove public archive, Flat 2, 52, Glen Road, Southampton SO19 9EH",
   "rights": "Photograph for reference only. No copy included.",
   "face": "Glen Road",
-  "era": "Sales listing, exposure date unknown",
-  "scope": "group",
+  "era": "Rightmove sale archive, photograph date unknown. Environment Agency P_13093, 7 May 2024.",
+  "scope": "direct",
   "unit": "52",
   "door": "right",
   "type": "sash",
   "finish": [
-   "brown",
-   "pale",
+   "cream",
+   "white",
    "white"
   ],
   "tiles": "grey",
-  "observed": "Street context only. The reference for no.42 shows the following. Pale rendered end wall, white sash frames on two floors, fence and low planted verge up to the corner.",
-  "change": "52 Glen Road. Rebuild the sash on the recorded 10.60 m span, 14.93 m deep with roof maximum 6.77 m above the site datum. Place matched casements on the twin angled front bays and recess the central entrance.",
-  "unknown": "No independent finish match. The photographed precedent supplies colour and opening rhythm. Rear openings, surface ageing and entry details remain inferred.",
+  "observed": "Two flat-sale angles and the view across the side drive show a pale rendered villa. Paired tall polygonal bays have deep pale fascias, slim sashes and a shared recessed white doorway below one upper opening.",
+  "change": "Follow every measured bay face with tall single sash units and top rail, replace brown brick with cream and add the entry fanlight.",
+  "unknown": "The photograph date and unshown rear openings are uncertain. Garden planting and site levels are approximate.",
   "eye": [
-   706.103,
-   -299.404,
-   9.276
+   704.635,
+   -298.028,
+   9.483
   ],
   "target": [
-   712.914,
-   -306.276,
-   11.491
+   712.766,
+   -306.0,
+   11.26
   ],
-  "fov": 76
+  "fov": 66,
+  "additional": [
+   {
+    "reference": "gh52f3_6",
+    "url": "https://www.rightmove.co.uk/house-prices/details/72197fda-46c4-49dc-9f73-78df4472108a",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/1091e11d0/27997630/1091e11d01d2849bdf8db57fd82f9f01_max_656x437.jpg",
+    "author": "Rightmove public archive, Flat 3, 52, Glen Road, Southampton SO19 9EH",
+    "photo_sha256": "af1eca501cb5935d1f3f4b8bb2b90f32ff340adea6f5fbb5bcff963fd663965c"
+   },
+   {
+    "reference": "gh60a_6",
+    "url": "https://www.rightmove.co.uk/house-prices/details/4ac40bcc-aaf2-4e4d-b6a6-e015d5ffb40b",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/7757a82ab/88299156/7757a82aba6b2af77968f6313f132774_max_656x437.jpeg",
+    "author": "Rightmove public archive, 60a, Glen Road, Southampton SO19 9EH",
+    "photo_sha256": "0c45094b3295c94b426a3037373501bfd3ed1aeee671556ba205fbc7d0db32f0"
+   }
+  ],
+  "revised": true,
+  "cloud": {
+   "survey": "Environment Agency P_13093 7 May 2024, last returns within the OSM outline inset by 315 mm.",
+   "source_file": [
+    "SU4210_P_13093_20240507_20240507.laz"
+   ],
+   "n": 841,
+   "classes": {
+    "1": 57,
+    "2": 9,
+    "3": 4,
+    "4": 23,
+    "6": 748
+   },
+   "odn_q05_q50_q95_m": [
+    11.21,
+    14.32,
+    15.43
+   ]
+  }
  },
  "way/813178707": {
   "title": "43 Glen Road",
@@ -1621,39 +2132,68 @@
  },
  "way/813436801": {
   "title": "60a Glen Road",
-  "url": "https://www.rightmove.co.uk/house-prices/details/31bf8ced-d4e0-497a-aa76-1bcb8a87e29a",
+  "url": "https://www.rightmove.co.uk/house-prices/details/4ac40bcc-aaf2-4e4d-b6a6-e015d5ffb40b",
   "secondary": "https://www.openstreetmap.org/way/813436801",
-  "anchor": "24",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/7825f5942/84708593/7825f5942208539ff4b6342429102a0f_max_296x197.jpg",
-  "photo_sha256": "aab08dab240d6e46481f1f723250d83b5084960f1ff54f15e04f0d7db1b89833",
-  "author": "Listing photographer via Rightmove. See original record.",
+  "anchor": "gh60a_6",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/7757a82ab/88299156/7757a82aba6b2af77968f6313f132774_max_656x437.jpeg",
+  "photo_sha256": "0c45094b3295c94b426a3037373501bfd3ed1aeee671556ba205fbc7d0db32f0",
+  "author": "Rightmove public archive, 60a, Glen Road, Southampton SO19 9EH",
   "rights": "Photograph for reference only. No copy included.",
   "face": "Glen Road",
-  "era": "Sales listing, exposure date unknown",
-  "scope": "group",
+  "era": "Rightmove sale archive, photograph date unknown. Environment Agency P_13093, 7 May 2024.",
+  "scope": "direct",
   "unit": "60a",
-  "door": "left",
+  "door": "right",
   "type": "brick row",
   "finish": [
    "brown",
-   "cream",
+   "white",
    "white"
   ],
   "tiles": "grey",
-  "observed": "Street context only. The reference for no.24 shows the following. Grey entrance with shallow dark hood, square casement to the left and a narrow top window above an elevated threshold in the brick range.",
-  "change": "60a Glen Road. Rebuild the brick row on the recorded 5.16 m span, 10.98 m deep with roof maximum 7.90 m above the site datum. Locate the left entrance and model relief at the window heads and sills.",
-  "unknown": "No independent finish match. The photographed precedent supplies colour and opening rhythm. Rear openings, surface ageing and entry details remain inferred.",
+  "observed": "The little detached house next to the twin bays of No 52 has a broad plain gable side. Two leaded window groups align at the left of a white two-light front door. The garden return has a broad glazed slider.",
+  "change": "Move the entry to the right and add the two white tripartite frames. Keep the drive and side passage clear.",
+  "unknown": "The photograph date and unshown rear openings are uncertain. Garden planting and site levels are approximate.",
   "eye": [
-   717.136,
-   -294.564,
-   9.802
+   718.209,
+   -291.394,
+   10.396
   ],
   "target": [
-   721.971,
-   -301.065,
-   12.714
+   721.795,
+   -300.809,
+   11.636
   ],
-  "fov": 67
+  "fov": 59,
+  "additional": [
+   {
+    "reference": "gh60a_13",
+    "url": "https://www.rightmove.co.uk/house-prices/details/4ac40bcc-aaf2-4e4d-b6a6-e015d5ffb40b",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/40391f95d/88299156/40391f95d9a0441be209f58db56b0c0b_max_656x437.jpeg",
+    "author": "Rightmove public archive, 60a, Glen Road, Southampton SO19 9EH",
+    "photo_sha256": "88c5905a466f2346ca8adeace6e2e4d441dacab4bcbe3e320c79789103c53a24"
+   }
+  ],
+  "revised": true,
+  "cloud": {
+   "survey": "Environment Agency P_13093 7 May 2024, last returns within the OSM outline inset by 315 mm.",
+   "source_file": [
+    "SU4210_P_13093_20240507_20240507.laz"
+   ],
+   "n": 313,
+   "classes": {
+    "1": 18,
+    "2": 2,
+    "4": 45,
+    "5": 9,
+    "6": 239
+   },
+   "odn_q05_q50_q95_m": [
+    9.63,
+    15.4,
+    16.744
+   ]
+  }
  },
  "way/813178709": {
   "title": "47 Glen Road",
@@ -1693,39 +2233,57 @@
  },
  "way/813178711": {
   "title": "49 Glen Road",
-  "url": "https://www.rightmove.co.uk/house-prices/details/e4e6ab6e-fa35-40a4-bf74-aa0d43134e4b",
+  "url": "https://www.rightmove.co.uk/house-prices/details/aee8e41b-b361-468a-9e7b-e897d4a65893",
   "secondary": "https://www.openstreetmap.org/way/813178711",
-  "anchor": "45",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/e02fd9cae/86126493/e02fd9caef98bab0b1dc1466282ee18e_max_296x197.jpg",
-  "photo_sha256": "720c9920d1f1aea949748c3176030162c6b8f58302b1b033078afd47c502791f",
-  "author": "Listing photographer via Rightmove. See original record.",
+  "anchor": "gh47_15",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/773cf42e9/70951009/773cf42e96847b721782617e86c9a588_max_656x437.jpg",
+  "photo_sha256": "4160697ae55719fe9eb9428ab6bd3594785904f39421796ecc4e52fdbd38a27a",
+  "author": "Rightmove public archive, 47, Glen Road, Southampton SO19 9EJ",
   "rights": "Photograph for reference only. No copy included.",
   "face": "Glen Road",
-  "era": "Sales listing, exposure date unknown",
-  "scope": "plan",
+  "era": "Rightmove sale archive, photograph date unknown. Environment Agency P_13093, 7 May 2024.",
+  "scope": "direct",
   "unit": "49",
   "door": "right",
   "type": "ribbon",
   "finish": [
    "brown",
    "white",
-   "white"
+   "dark"
   ],
   "tiles": "grey",
-  "observed": "Street context only. The reference for no.45 shows the following. White panel on the raised step of the row, broad divided lower casement, smaller upper and a raised white door.",
-  "change": "49 Glen Road. Rebuild the ribbon on the recorded 4.36 m span, 8.75 m deep with roof maximum 6.51 m above the site datum. Locate the right entrance and model relief at the window heads and sills.",
-  "unknown": "No independent finish match. The photographed precedent supplies colour and opening rhythm. Rear openings, surface ageing and entry details remain inferred.",
+  "observed": "The next step right of 47 has white boards below the window, a large white surround and a darker inset entrance obscured by a vehicle.",
+  "change": "Continue the white board returns to the base and add a deeper porch beside the upper light.",
+  "unknown": "The photograph date and unshown rear openings are uncertain. Garden planting and site levels are approximate.",
   "eye": [
-   693.14,
-   -311.597,
-   8.402
+   696.212,
+   -309.235,
+   9.056
   ],
   "target": [
-   687.999,
-   -303.091,
-   9.585
+   688.271,
+   -303.242,
+   8.973
   ],
-  "fov": 67
+  "fov": 59,
+  "additional": [],
+  "revised": true,
+  "cloud": {
+   "survey": "Environment Agency P_13093 7 May 2024, last returns within the OSM outline inset by 315 mm.",
+   "source_file": [
+    "SU4210_P_13093_20240507_20240507.laz"
+   ],
+   "n": 205,
+   "classes": {
+    "4": 1,
+    "6": 204
+   },
+   "odn_q05_q50_q95_m": [
+    11.73,
+    12.3,
+    12.828
+   ]
+  }
  },
  "way/813436803": {
   "title": "60 Glen Road",
@@ -1801,39 +2359,58 @@
  },
  "way/813436804": {
   "title": "62 Glen Road",
-  "url": "https://www.rightmove.co.uk/house-prices/details/31bf8ced-d4e0-497a-aa76-1bcb8a87e29a",
+  "url": "https://www.rightmove.co.uk/house-prices/details/9948ac9d-fc43-4cb0-86ad-45e2109b8cfd",
   "secondary": "https://www.openstreetmap.org/way/813436804",
-  "anchor": "24",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/7825f5942/84708593/7825f5942208539ff4b6342429102a0f_max_296x197.jpg",
-  "photo_sha256": "aab08dab240d6e46481f1f723250d83b5084960f1ff54f15e04f0d7db1b89833",
-  "author": "Listing photographer via Rightmove. See original record.",
+  "anchor": "gh64_16",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/00c98e499/77268164/00c98e49910a2bc3639834a4e15ea5b7_max_656x437.jpg",
+  "photo_sha256": "4525eb40012857914ba0f8de976316a73bc82fbe468105ffce0c889088684ce2",
+  "author": "Rightmove public archive, 64, Glen Road, Southampton SO19 9EH",
   "rights": "Photograph for reference only. No copy included.",
   "face": "Glen Road",
-  "era": "Sales listing, exposure date unknown",
+  "era": "Rightmove sale archive, photograph date unknown. Environment Agency P_13093, 7 May 2024.",
   "scope": "plan",
   "unit": "62",
   "door": "left",
   "type": "brick row",
   "finish": [
-   "brown",
-   "cream",
+   "red",
+   "white",
    "white"
   ],
   "tiles": "grey",
-  "observed": "Street context only. The reference for no.24 shows the following. Grey entrance with shallow dark hood, square casement to the left and a narrow top window above an elevated threshold in the brick range.",
-  "change": "62 Glen Road. Rebuild the brick row on the recorded 5.78 m span, 8.30 m deep with roof maximum 7.60 m above the site datum. Locate the left entrance and model relief at the window heads and sills.",
-  "unknown": "No independent finish match. The photographed precedent supplies colour and opening rhythm. Rear openings, surface ageing and entry details remain inferred.",
+  "observed": "Immediately right of 64 a red brick front has a narrow upper sash over a tall pale entablature. A lower canted window with a dark cap is visible beside the door.",
+  "change": "Use a white transom and narrow sash over a left entry and shape the projecting bay. The right extent is cropped.",
+  "unknown": "Incomplete framing. Keep provisional. The photograph date and unshown rear openings are uncertain. Garden planting and site levels are approximate.",
   "eye": [
-   726.902,
-   -287.078,
-   10.542
+   725.899,
+   -285.827,
+   10.925
   ],
   "target": [
-   732.805,
-   -293.288,
-   13.399
+   732.62,
+   -293.038,
+   12.4
   ],
-  "fov": 67
+  "fov": 59,
+  "additional": [],
+  "revised": true,
+  "cloud": {
+   "survey": "Environment Agency P_13093 7 May 2024, last returns within the OSM outline inset by 315 mm.",
+   "source_file": [
+    "SU4210_P_13093_20240507_20240507.laz"
+   ],
+   "n": 253,
+   "classes": {
+    "1": 2,
+    "4": 1,
+    "6": 250
+   },
+   "odn_q05_q50_q95_m": [
+    15.32,
+    16.3,
+    17.368
+   ]
+  }
  },
  "way/813178713": {
   "title": "53 Glen Road",
@@ -1873,75 +2450,114 @@
  },
  "way/813436805": {
   "title": "64 Glen Road",
-  "url": "https://www.rightmove.co.uk/house-prices/details/31bf8ced-d4e0-497a-aa76-1bcb8a87e29a",
+  "url": "https://www.rightmove.co.uk/house-prices/details/9948ac9d-fc43-4cb0-86ad-45e2109b8cfd",
   "secondary": "https://www.openstreetmap.org/way/813436805",
-  "anchor": "24",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/7825f5942/84708593/7825f5942208539ff4b6342429102a0f_max_296x197.jpg",
-  "photo_sha256": "aab08dab240d6e46481f1f723250d83b5084960f1ff54f15e04f0d7db1b89833",
-  "author": "Listing photographer via Rightmove. See original record.",
+  "anchor": "gh64_16",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/00c98e499/77268164/00c98e49910a2bc3639834a4e15ea5b7_max_656x437.jpg",
+  "photo_sha256": "4525eb40012857914ba0f8de976316a73bc82fbe468105ffce0c889088684ce2",
+  "author": "Rightmove public archive, 64, Glen Road, Southampton SO19 9EH",
   "rights": "Photograph for reference only. No copy included.",
   "face": "Glen Road",
-  "era": "Sales listing, exposure date unknown",
-  "scope": "plan",
+  "era": "Rightmove sale archive, photograph date unknown. Environment Agency P_13093, 7 May 2024.",
+  "scope": "direct",
   "unit": "64",
   "door": "right",
   "type": "brick row",
   "finish": [
-   "brown",
    "cream",
+   "white",
    "white"
   ],
   "tiles": "grey",
-  "observed": "Street context only. The reference for no.24 shows the following. Grey entrance with shallow dark hood, square casement to the left and a narrow top window above an elevated threshold in the brick range.",
-  "change": "64 Glen Road. Rebuild the brick row on the recorded 3.95 m span, 8.31 m deep with roof maximum 7.26 m above the site datum. Locate the right entrance and model relief at the window heads and sills.",
-  "unknown": "No independent finish match. The photographed precedent supplies colour and opening rhythm. Rear openings, surface ageing and entry details remain inferred.",
+  "observed": "The cream centre between brick walls has two broad three-light groups and a little upper vent. Steps sit in a gap in low white walls. The entry at right belongs to the adjoining brick bay.",
+  "change": "Use cream roughcast and white lights, remove the duplicate front door. Do not invent another door on this party wall.",
+  "unknown": "The photograph date and unshown rear openings are uncertain. Garden planting and site levels are approximate.",
   "eye": [
-   730.523,
-   -283.877,
-   11.042
+   732.125,
+   -281.224,
+   11.553
   ],
   "target": [
-   736.717,
-   -290.395,
-   13.406
+   736.532,
+   -290.145,
+   12.637
   ],
-  "fov": 67
+  "fov": 59,
+  "additional": [],
+  "revised": true,
+  "cloud": {
+   "survey": "Environment Agency P_13093 7 May 2024, last returns within the OSM outline inset by 315 mm.",
+   "source_file": [
+    "SU4210_P_13093_20240507_20240507.laz"
+   ],
+   "n": 169,
+   "classes": {
+    "4": 1,
+    "6": 168
+   },
+   "odn_q05_q50_q95_m": [
+    15.47,
+    16.35,
+    17.264
+   ]
+  }
  },
  "way/813436806": {
   "title": "66 Glen Road",
-  "url": "https://www.rightmove.co.uk/house-prices/details/31bf8ced-d4e0-497a-aa76-1bcb8a87e29a",
+  "url": "https://www.rightmove.co.uk/house-prices/details/9948ac9d-fc43-4cb0-86ad-45e2109b8cfd",
   "secondary": "https://www.openstreetmap.org/way/813436806",
-  "anchor": "24",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/7825f5942/84708593/7825f5942208539ff4b6342429102a0f_max_296x197.jpg",
-  "photo_sha256": "aab08dab240d6e46481f1f723250d83b5084960f1ff54f15e04f0d7db1b89833",
-  "author": "Listing photographer via Rightmove. See original record.",
+  "anchor": "gh64_16",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/00c98e499/77268164/00c98e49910a2bc3639834a4e15ea5b7_max_656x437.jpg",
+  "photo_sha256": "4525eb40012857914ba0f8de976316a73bc82fbe468105ffce0c889088684ce2",
+  "author": "Rightmove public archive, 64, Glen Road, Southampton SO19 9EH",
   "rights": "Photograph for reference only. No copy included.",
   "face": "Glen Road",
-  "era": "Sales listing, exposure date unknown",
-  "scope": "plan",
+  "era": "Rightmove sale archive, photograph date unknown. Environment Agency P_13093, 7 May 2024.",
+  "scope": "direct",
   "unit": "66",
   "door": "left",
   "type": "brick row",
   "finish": [
-   "brown",
-   "cream",
+   "red",
+   "white",
    "white"
   ],
   "tiles": "grey",
-  "observed": "Street context only. The reference for no.24 shows the following. Grey entrance with shallow dark hood, square casement to the left and a narrow top window above an elevated threshold in the brick range.",
-  "change": "66 Glen Road. Rebuild the brick row on the recorded 4.04 m span, 12.52 m deep with roof maximum 6.05 m above the site datum. Locate the left entrance and model relief at the window heads and sills.",
-  "unknown": "No independent finish match. The photographed precedent supplies colour and opening rhythm. Rear openings, surface ageing and entry details remain inferred.",
+  "observed": "End immediately left of 64. Two broad stacked frames in red brick with pair of panes in each. Side path at the far left and bins along the low front wall.",
+  "change": "Replace the duplicated street door with side access and pair the lights. Use a smaller lower projection than the adjoining pale face.",
+  "unknown": "The photograph date and unshown rear openings are uncertain. Garden planting and site levels are approximate.",
   "eye": [
-   733.359,
-   -281.37,
-   11.102
+   736.087,
+   -278.444,
+   11.56
   ],
   "target": [
-   739.921,
-   -288.035,
-   13.117
+   739.743,
+   -287.78,
+   12.657
   ],
-  "fov": 67
+  "fov": 59,
+  "additional": [],
+  "revised": true,
+  "cloud": {
+   "survey": "Environment Agency P_13093 7 May 2024, last returns within the OSM outline inset by 315 mm.",
+   "source_file": [
+    "SU4210_P_13093_20240507_20240507.laz"
+   ],
+   "n": 266,
+   "classes": {
+    "1": 19,
+    "2": 6,
+    "3": 4,
+    "4": 12,
+    "6": 225
+   },
+   "odn_q05_q50_q95_m": [
+    10.792,
+    15.45,
+    16.492
+   ]
+  }
  },
  "way/813178714": {
   "title": "55 Glen Road",
@@ -1981,147 +2597,291 @@
  },
  "way/813436788": {
   "title": "73 Glen Road",
-  "url": "https://www.rightmove.co.uk/house-prices/details/4ae4ce0a-1e92-4544-8dd9-9673183ab8ca",
+  "url": "https://www.rightmove.co.uk/house-prices/details/60f93c8e-e66f-423c-9dce-5f5a6c73325f",
   "secondary": "https://www.openstreetmap.org/way/813436788",
-  "anchor": "81",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/c15f43b1d/151664303/c15f43b1db6fbef3c652e48d5156d413_max_296x197.jpeg",
-  "photo_sha256": "37a4cd1fa40e63e761df9aa63ff0cb3774a7ae46353a1c73767e9b19a67fb09f",
-  "author": "Listing photographer via Rightmove. See original record.",
+  "anchor": "gh73_13",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/dfa6cee0c/47538750/dfa6cee0c55e8516ff70820207fc1a13_max_656x437.jpg",
+  "photo_sha256": "a03d42663eebaf0050d1c895736ad91e9b3f03557b7658f91a2e61315e970d3d",
+  "author": "Rightmove public archive, 73, Glen Road, Southampton SO19 9EJ",
   "rights": "Photograph for reference only. No copy included.",
   "face": "Glen Road",
-  "era": "Sales listing, exposure date unknown",
-  "scope": "plan",
+  "era": "Rightmove sale archive, photograph date unknown. Environment Agency P_13093, 7 May 2024.",
+  "scope": "direct",
   "unit": "73",
-  "door": "right",
+  "door": "left",
   "type": "sash",
   "finish": [
    "white",
-   "pale",
+   "white",
    "white"
   ],
   "tiles": "grey",
-  "observed": "Street context only. The reference for no.81 shows the following. Cream painted two-storey cottage under a long hipped roof, vertically aligned sash groups, simple white entry and low walled garden.",
-  "change": "73 Glen Road. Rebuild the sash on the recorded 4.58 m span, 8.40 m deep with roof maximum 8.44 m above the site datum. Locate the right entrance and model relief at the window heads and sills.",
-  "unknown": "No independent finish match. The photographed precedent supplies colour and opening rhythm. Rear openings, surface ageing and entry details remain inferred.",
+  "observed": "White end above a basement sash beside a brick half. A narrow dogleg stair reaches a recessed left doorway, one square upper opening, dark tiles and white eaves. A low garden and palm mask the lower window.",
+  "change": "Reverse the entry, add its stair and low light, raise the main floor and shape the hipped end.",
+  "unknown": "The photograph date and unshown rear openings are uncertain. Garden planting and site levels are approximate.",
   "eye": [
-   718.835,
-   -296.564,
-   9.946
+   717.883,
+   -299.389,
+   10.477
   ],
   "target": [
-   712.468,
-   -291.332,
-   11.167
+   712.689,
+   -291.551,
+   10.933
   ],
-  "fov": 76
+  "fov": 66,
+  "additional": [],
+  "revised": true,
+  "cloud": {
+   "survey": "Environment Agency P_13093 7 May 2024, last returns within the OSM outline inset by 315 mm.",
+   "source_file": [
+    "SU4210_P_13093_20240507_20240507.laz"
+   ],
+   "n": 201,
+   "classes": {
+    "1": 9,
+    "2": 5,
+    "4": 1,
+    "6": 186
+   },
+   "odn_q05_q50_q95_m": [
+    14.16,
+    14.9,
+    15.87
+   ]
+  }
  },
  "way/813436799": {
   "title": "68 Glen Road",
-  "url": "https://www.rightmove.co.uk/house-prices/details/5363f87b-9ee5-4d29-936a-ee40edc0a982",
+  "url": "https://www.rightmove.co.uk/house-prices/details/d13d3390-ebec-42c3-9e86-9b7a2a12c69e",
   "secondary": "https://www.openstreetmap.org/way/813436799",
-  "anchor": "72",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/eff12f5d7/118525655/eff12f5d78aadf2791fe48e63aa989f3_max_296x197.jpg",
-  "photo_sha256": "a7b3d6f6c45aa0720b9e0ee5e590c0be66039bf1cdd88bacf216f032fbce1915",
-  "author": "Listing photographer via Rightmove. See original record.",
+  "anchor": "gh68_1",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/65fb354a7/67158392/65fb354a718839ef86e7cc19c2b98d1f_max_656x437.jpg",
+  "photo_sha256": "8bbb35f7b615558232ab860adc9ffaaf7727ff150d18f29ea0145759f1fd5319",
+  "author": "Rightmove public archive, 68, Glen Road, Southampton SO19 9EH",
   "rights": "Photograph for reference only. No copy included.",
   "face": "Glen Road",
-  "era": "Sales listing, exposure date unknown",
-  "scope": "plan",
+  "era": "Rightmove sale archive, photograph date unknown. Environment Agency P_13093, 7 May 2024.",
+  "scope": "direct",
   "unit": "68",
   "door": "left",
   "type": "sash",
   "finish": [
-   "brown",
-   "pale",
-   "white"
+   "coral",
+   "white",
+   "plum"
   ],
   "tiles": "grey",
-  "observed": "Street context only. The reference for no.72 shows the following. Cream upper wall, light frames, raised garden and dark door, stepped up above a massive white retaining wall beside the drive.",
-  "change": "68 Glen Road. Rebuild the sash on the recorded 6.57 m span, 14.84 m deep with roof maximum 7.58 m above the site datum. Locate the left entrance and model relief at the window heads and sills.",
-  "unknown": "No independent finish match. The photographed precedent supplies colour and opening rhythm. Rear openings, surface ageing and entry details remain inferred.",
+  "observed": "Right half of a raised pair by the side drive. Dark maroon door under a little brick head and leaded windows with narrow top lights. The hip returns to the right and slopes down over the rear addition.",
+  "change": "Shape the shared short ridge with side hip and long falling rear, align central entrances and retain the separate brick tint.",
+  "unknown": "The photograph date and unshown rear openings are uncertain. Garden planting and site levels are approximate.",
   "eye": [
-   739.592,
-   -274.952,
-   11.192
+   736.742,
+   -277.813,
+   12.928
   ],
   "target": [
-   747.392,
-   -282.224,
-   15.398
+   747.406,
+   -281.661,
+   14.247
   ],
-  "fov": 67
+  "fov": 64,
+  "additional": [
+   {
+    "reference": "gh68_0",
+    "url": "https://www.rightmove.co.uk/house-prices/details/d13d3390-ebec-42c3-9e86-9b7a2a12c69e",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/0d87e3bc0/67158392/0d87e3bc0b2c5cd5cbd7f65264fa7d49_max_656x437.jpg",
+    "author": "Rightmove public archive, 68, Glen Road, Southampton SO19 9EH",
+    "photo_sha256": "49970cc78507e8d6370fe7148fa57c4b63ce48279a47a5d50f9fe9d334934c08"
+   },
+   {
+    "reference": "gh70_9",
+    "url": "https://www.rightmove.co.uk/house-prices/details/4a56aaae-7478-4b0b-98a9-c464d4b7583a",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/018e9836c/53412981/018e9836c295e1957c84d336557de83d_max_656x437.jpg",
+    "author": "Rightmove public archive, 70, Glen Road, Southampton SO19 9EH",
+    "photo_sha256": "aee9a53eea8ce75da7dd08a2fa0bcf09f90d901345fb6a1f216adb65d79b1238"
+   },
+   {
+    "reference": "gh68_23",
+    "url": "https://www.rightmove.co.uk/house-prices/details/d13d3390-ebec-42c3-9e86-9b7a2a12c69e",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/0bece2ce4/67158392/0bece2ce4aca59eb1f53baf61a80efec_max_656x437.jpg",
+    "author": "Rightmove public archive, 68, Glen Road, Southampton SO19 9EH",
+    "photo_sha256": "67755680f9dcb4f7f7dc7498ae63ab8a11d64063ef1179e9d16f591d64a0fade"
+   }
+  ],
+  "revised": true,
+  "cloud": {
+   "survey": "Environment Agency P_13093 7 May 2024, last returns within the OSM outline inset by 315 mm.",
+   "source_file": [
+    "SU4210_P_13093_20240507_20240507.laz"
+   ],
+   "n": 511,
+   "classes": {
+    "1": 11,
+    "2": 23,
+    "3": 7,
+    "4": 89,
+    "5": 3,
+    "6": 378
+   },
+   "odn_q05_q50_q95_m": [
+    11.86,
+    17.52,
+    19.17
+   ]
+  }
  },
  "way/813436787": {
   "title": "75 Glen Road",
-  "url": "https://www.rightmove.co.uk/house-prices/details/4ae4ce0a-1e92-4544-8dd9-9673183ab8ca",
+  "url": "https://www.rightmove.co.uk/house-prices/details/3b5f29d6-bded-438a-9372-1b7219ece8bf",
   "secondary": "https://www.openstreetmap.org/way/813436787",
-  "anchor": "81",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/c15f43b1d/151664303/c15f43b1db6fbef3c652e48d5156d413_max_296x197.jpeg",
-  "photo_sha256": "37a4cd1fa40e63e761df9aa63ff0cb3774a7ae46353a1c73767e9b19a67fb09f",
-  "author": "Listing photographer via Rightmove. See original record.",
+  "anchor": "gx75_9",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/0a3a60537/36792983/0a3a60537295714d84fd93a6668e8002_max_656x437.jpg",
+  "photo_sha256": "b9ba0a07c8dc3315a2310a6f08ac42c439b87ae3dafc364c52b22e1aa6dabd81",
+  "author": "Rightmove public archive, 75, Glen Road, Southampton SO19 9EJ",
   "rights": "Photograph for reference only. No copy included.",
   "face": "Glen Road",
-  "era": "Sales listing, exposure date unknown",
-  "scope": "plan",
+  "era": "Rightmove sale archive, photograph date unknown. Environment Agency P_13093, 7 May 2024.",
+  "scope": "direct",
   "unit": "75",
-  "door": "left",
+  "door": "right",
   "type": "sash",
   "finish": [
+   "red",
    "white",
-   "pale",
    "white"
   ],
   "tiles": "grey",
-  "observed": "Street context only. The reference for no.81 shows the following. Cream painted two-storey cottage under a long hipped roof, vertically aligned sash groups, simple white entry and low walled garden.",
-  "change": "75 Glen Road. Rebuild the sash on the recorded 4.58 m span, 11.83 m deep with roof maximum 8.33 m above the site datum. Locate the left entrance and model relief at the window heads and sills.",
-  "unknown": "No independent finish match. The photographed precedent supplies colour and opening rhythm. Rear openings, surface ageing and entry details remain inferred.",
+  "observed": "Numbered red half beside rendered 73. Two tall multi-pane windows under pale splayed heads and a white right doorway at the head of dark steps. The tiled canopy slopes to a pale edge. The photograph shows an open deck behind.",
+  "change": "Rebuild the party hip to meet the white half, align sash grids and projecting brick heads and add a short tiled lean-to over the raised doorway. Lower the measured rear terrace to deck level.",
+  "unknown": "The photograph date and unshown rear openings are uncertain. Garden planting and site levels are approximate. Extent of deck and handrail details are not verified.",
   "eye": [
-   722.25,
-   -293.509,
-   10.176
+   721.345,
+   -296.958,
+   10.712
   ],
   "target": [
-   715.883,
-   -288.277,
-   11.179
+   716.088,
+   -288.511,
+   11.071
   ],
-  "fov": 76
+  "fov": 66,
+  "additional": [
+   {
+    "reference": "gh73_13",
+    "url": "https://www.rightmove.co.uk/house-prices/details/60f93c8e-e66f-423c-9dce-5f5a6c73325f",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/dfa6cee0c/47538750/dfa6cee0c55e8516ff70820207fc1a13_max_656x437.jpg",
+    "author": "Rightmove public archive, 73, Glen Road, Southampton SO19 9EJ",
+    "photo_sha256": "a03d42663eebaf0050d1c895736ad91e9b3f03557b7658f91a2e61315e970d3d"
+   },
+   {
+    "reference": "gx75_8",
+    "url": "https://www.rightmove.co.uk/house-prices/details/3b5f29d6-bded-438a-9372-1b7219ece8bf",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/92ef436ee/36792983/92ef436eea3a325694a0bdaccb6bac92_max_656x437.jpg",
+    "author": "Rightmove public archive, 75, Glen Road, Southampton SO19 9EJ",
+    "photo_sha256": "9c908742c5f690e4f35e1a84d32f549bbd31b410c13ada1cdd245e2fe4e6a049"
+   },
+   {
+    "reference": "gx75_0",
+    "url": "https://www.rightmove.co.uk/house-prices/details/3b5f29d6-bded-438a-9372-1b7219ece8bf",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/11880773b/36792983/11880773b77e0dd1c47921205cbb82ae_max_656x437.jpg",
+    "author": "Rightmove public archive, 75, Glen Road, Southampton SO19 9EJ",
+    "photo_sha256": "d476f727f1b7cb15224267dd145871b8137cc03e4d99b0d2738f865deddc1ac0"
+   }
+  ],
+  "revised": true,
+  "cloud": {
+   "survey": "Environment Agency P_13093 7 May 2024, last returns within the OSM outline inset by 315 mm.",
+   "source_file": [
+    "SU4210_P_13093_20240507_20240507.laz"
+   ],
+   "n": 305,
+   "classes": {
+    "1": 44,
+    "2": 12,
+    "3": 3,
+    "4": 23,
+    "5": 19,
+    "6": 204
+   },
+   "odn_q05_q50_q95_m": [
+    7.184,
+    14.46,
+    15.64
+   ]
+  }
  },
  "way/813436800": {
   "title": "70 Glen Road",
-  "url": "https://www.rightmove.co.uk/house-prices/details/5363f87b-9ee5-4d29-936a-ee40edc0a982",
+  "url": "https://www.rightmove.co.uk/house-prices/details/4a56aaae-7478-4b0b-98a9-c464d4b7583a",
   "secondary": "https://www.openstreetmap.org/way/813436800",
-  "anchor": "72",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/eff12f5d7/118525655/eff12f5d78aadf2791fe48e63aa989f3_max_296x197.jpg",
-  "photo_sha256": "a7b3d6f6c45aa0720b9e0ee5e590c0be66039bf1cdd88bacf216f032fbce1915",
-  "author": "Listing photographer via Rightmove. See original record.",
+  "anchor": "gh70_9",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/018e9836c/53412981/018e9836c295e1957c84d336557de83d_max_656x437.jpg",
+  "photo_sha256": "aee9a53eea8ce75da7dd08a2fa0bcf09f90d901345fb6a1f216adb65d79b1238",
+  "author": "Rightmove public archive, 70, Glen Road, Southampton SO19 9EH",
   "rights": "Photograph for reference only. No copy included.",
   "face": "Glen Road",
-  "era": "Sales listing, exposure date unknown",
-  "scope": "plan",
+  "era": "Rightmove sale archive, photograph date unknown. Environment Agency P_13093, 7 May 2024.",
+  "scope": "direct",
   "unit": "70",
   "door": "right",
   "type": "sash",
   "finish": [
-   "brown",
-   "pale",
+   "red",
+   "white",
    "white"
   ],
   "tiles": "grey",
-  "observed": "Street context only. The reference for no.72 shows the following. Cream upper wall, light frames, raised garden and dark door, stepped up above a massive white retaining wall beside the drive.",
-  "change": "70 Glen Road. Rebuild the sash on the recorded 5.60 m span, 14.86 m deep with roof maximum 7.27 m above the site datum. Locate the right entrance and model relief at the window heads and sills.",
-  "unknown": "No independent finish match. The photographed precedent supplies colour and opening rhythm. Rear openings, surface ageing and entry details remain inferred.",
+  "observed": "Plain red brick left half of the raised pair. Nearly flush white glazed door with transom at the shared centre. Single broad white casement at each floor. Main roof hips down at the flank.",
+  "change": "Use paired compact openings and matching half of the shared hip. Main flight from the highway is beyond the building footprint.",
+  "unknown": "The photograph date and unshown rear openings are uncertain. Garden planting and site levels are approximate.",
   "eye": [
-   743.119,
-   -270.594,
-   11.112
+   742.606,
+   -268.864,
+   12.928
   ],
   "target": [
-   750.876,
-   -277.235,
-   15.26
+   750.621,
+   -277.057,
+   14.404
   ],
-  "fov": 67
+  "fov": 64,
+  "additional": [
+   {
+    "reference": "gh68_0",
+    "url": "https://www.rightmove.co.uk/house-prices/details/d13d3390-ebec-42c3-9e86-9b7a2a12c69e",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/0d87e3bc0/67158392/0d87e3bc0b2c5cd5cbd7f65264fa7d49_max_656x437.jpg",
+    "author": "Rightmove public archive, 68, Glen Road, Southampton SO19 9EH",
+    "photo_sha256": "49970cc78507e8d6370fe7148fa57c4b63ce48279a47a5d50f9fe9d334934c08"
+   },
+   {
+    "reference": "gh68_1",
+    "url": "https://www.rightmove.co.uk/house-prices/details/d13d3390-ebec-42c3-9e86-9b7a2a12c69e",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/65fb354a7/67158392/65fb354a718839ef86e7cc19c2b98d1f_max_656x437.jpg",
+    "author": "Rightmove public archive, 68, Glen Road, Southampton SO19 9EH",
+    "photo_sha256": "8bbb35f7b615558232ab860adc9ffaaf7727ff150d18f29ea0145759f1fd5319"
+   }
+  ],
+  "revised": true,
+  "cloud": {
+   "survey": "Environment Agency P_13093 7 May 2024, last returns within the OSM outline inset by 315 mm.",
+   "source_file": [
+    "SU4210_P_13093_20240507_20240507.laz"
+   ],
+   "n": 416,
+   "classes": {
+    "1": 17,
+    "2": 44,
+    "3": 4,
+    "4": 20,
+    "6": 331
+   },
+   "odn_q05_q50_q95_m": [
+    11.828,
+    17.56,
+    19.1
+   ]
+  }
  },
  "way/813436786": {
   "title": "77 Glen Road",
@@ -2269,39 +3029,68 @@
  },
  "way/813436783": {
   "title": "83 Glen Road",
-  "url": "https://www.rightmove.co.uk/house-prices/details/4ae4ce0a-1e92-4544-8dd9-9673183ab8ca",
+  "url": "https://www.rightmove.co.uk/house-prices/details/004354fd-2290-4d50-9ab5-1e0051069227",
   "secondary": "https://www.openstreetmap.org/way/813436783",
-  "anchor": "81",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/c15f43b1d/151664303/c15f43b1db6fbef3c652e48d5156d413_max_296x197.jpeg",
-  "photo_sha256": "37a4cd1fa40e63e761df9aa63ff0cb3774a7ae46353a1c73767e9b19a67fb09f",
-  "author": "Listing photographer via Rightmove. See original record.",
+  "anchor": "gh83_16",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/9e3a65a3f/49661706/9e3a65a3fcb2bf0d676e9a1ff9fc8819_max_656x437.jpg",
+  "photo_sha256": "60c3f6abac8df75eda0354c5d8d09c59423bbd52aad35ec17471709298642058",
+  "author": "Rightmove public archive, 83, Glen Road, Southampton SO19 9EJ",
   "rights": "Photograph for reference only. No copy included.",
   "face": "Glen Road",
-  "era": "Sales listing, exposure date unknown",
+  "era": "Rightmove sale archive, photograph date unknown. Environment Agency P_13093, 7 May 2024.",
   "scope": "direct",
   "unit": "83",
   "door": "left",
   "type": "sash",
   "finish": [
    "white",
-   "pale",
+   "white",
    "white"
   ],
   "tiles": "red",
-  "observed": "Adjoining face in the sales photograph of no.81. Pale end cottage before the side drive, light sash groups, horizontal eaves and shared chimney against the roof.",
-  "change": "83 Glen Road. Rebuild the sash on the recorded 5.42 m span, 10.05 m deep with roof maximum 8.12 m above the site datum. Locate the left entrance and model relief at the window heads and sills.",
-  "unknown": "Rear openings, surface ageing and entry details remain inferred.",
+  "observed": "The dedicated end-house view confirms a narrow pale entry on the left, one upper and one lower sash at the right, a shallow hip, dark gutter and a small setback side return. The garage court edge and drive lie beyond.",
+  "change": "Remove the second upper light. Align the sash pair, correct the side return, shorten the ridge at the hip and leave the drive open.",
+  "unknown": "The photograph date and unshown rear openings are uncertain. Garden planting and site levels are approximate.",
   "eye": [
-   734.483,
-   -280.377,
-   11.082
+   739.851,
+   -274.486,
+   11.687
   ],
   "target": [
-   728.569,
-   -270.768,
-   11.211
+   728.566,
+   -271.427,
+   11.637
   ],
-  "fov": 67
+  "fov": 64,
+  "additional": [
+   {
+    "reference": "gh81_14",
+    "url": "https://www.rightmove.co.uk/house-prices/details/4ae4ce0a-1e92-4544-8dd9-9673183ab8ca",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/c15f43b1d/151664303/c15f43b1db6fbef3c652e48d5156d413_max_656x437.jpeg",
+    "author": "Rightmove public archive, 81, Glen Road, Southampton SO19 9EJ",
+    "photo_sha256": "1ccb0e1ee238a0a50ec4381c04c955f7c822ec5c326e45826583680d0ad092aa"
+   }
+  ],
+  "revised": true,
+  "cloud": {
+   "survey": "Environment Agency P_13093 7 May 2024, last returns within the OSM outline inset by 315 mm.",
+   "source_file": [
+    "SU4210_P_13093_20240507_20240507.laz"
+   ],
+   "n": 286,
+   "classes": {
+    "1": 29,
+    "2": 5,
+    "3": 1,
+    "4": 12,
+    "6": 239
+   },
+   "odn_q05_q50_q95_m": [
+    9.365,
+    14.525,
+    15.798
+   ]
+  }
  },
  "way/813436797": {
   "title": "74 Glen Road",

@@ -172,7 +172,143 @@ class Gardens(Terrace):
                 for i in range(5):
                     b(x, y, z + 0.143 + i * 0.205, 0.301, 0.324, 0.026, (213, 204, 172))
 
+    def garden_ends(self):
+        """Measured hips beside the lane and around the southern return."""
+        t, n, w, b = self.side, self.number, self.width, self.box
+        eave, crest, end, back = {
+            "E7": (19.506, 21.906, 8.257, 17.069),
+            "E14": (19.738, 22.747, 11.382, 16.911),
+            "E15": (19.738, 22.747, 11.382, 17.264),
+            "W63": (19.352, 22.448, 9.734, 17.019),
+        }[n]
+        self.eave = e = eave - self.z
+        self.high = h = crest - self.z
+        self.tile = (121, 76, 58) if n == "E7" else (94, 78, 66)
+        colour = (
+            (210, 198, 165) if n == "W63" else (221, 213, 193) if n == "E7" else WHITE
+        )
+        front = self.shape.intersection(sh.box(-5, -1, 5, end))
+        tail = self.shape.intersection(sh.box(-5, end, 5, 20))
+        prism(self, front, -1.514, e, colour, "paint", roof=self.tile)
+        prism(self, tail, -1.514, back - self.z, HEATH, "brick", roof=DARK)
+        # Sharing the high side with the opposite half only on the paired plots.
+        t = 1 if n == "W63" else t
+        outer = t * (w * 0.5 + 0.124)
+        inner = -t * (w * 0.5 + (0.132 if n == "E7" else 0.007))
+        a = (outer, -0.134, e)
+        c = (outer, end + 0.104, e)
+        d = (inner, end + 0.104, e)
+        f = (inner, -0.134, e)
+        if n == "E7":
+            p, q = (0.221, 2.758, h), (0.221, 5.176, h)
+        elif n == "W63":
+            p, q = (inner, 4.568, h), (inner, 5.376, h)
+        else:
+            p, q = (inner, 4.238, h), (inner, 7.426, h)
+        for face in ([a, c, q, p], [c, d, q], [f, a, p]):
+            self.poly(face if t > 0 else face[::-1], self.tile, "tile")
+        if n == "E7":
+            self.poly([f, p, q, d], self.tile, "tile")
+        else:
+            self.poly([d, f, p, q] if t < 0 else [f, p, q, d], colour, "paint")
+        b(0, -0.121, e - 0.112, w + 0.157, 0.147, 0.131, WHITE)
+        b(0, -0.207, e - 0.03, w + 0.157, 0.078, 0.075, DARK)
+        b(outer, end * 0.5, e - 0.128, 0.119, end + 0.238, 0.126, WHITE)
+        z = self.surface(0, -0.316) + 0.104
+        self.wall = colour
+        if n in ("E14", "E15"):
+            x = -t * 0.179
+            width = 3.054
+            depth = 0.401
+            b(0, -0.036, z - 0.602, w - 0.027, 0.124, 3.036, HEATH, "brick")
+            b(x, -0.182, z - 0.617, width, depth + 0.034, e - z + 0.5, HEATH, "brick")
+            b(x, -0.212, z + 2.306, width + 0.133, depth + 0.051, e - z - 2.369, WHITE)
+            for k in range(8):
+                b(x, -0.452, z + 2.2 + k * 0.162, width + 0.172, 0.105, 0.143, WHITE)
+            b(x, -0.514, z + 3.471, width + 0.22, 0.104, 0.081, DARK)
+            for level in (z + 0.787, z + 3.567):
+                opening(self, x, 0.541, level, width - 0.014, 1.331, 2, 1, WHITE)
+                b(x, -0.661, level + 1.041, width, 0.071, 0.065, WHITE)
+                b(x, -0.496, level - 0.075, width + 0.168, 0.231, 0.087, WHITE)
+            self.peak = 4.174
+            self.pitch = (h - e) / 4.174
+            Plot.gable(self, x, 3.677, e - 0.029, 1.342, 0.592, WHITE)
+            for j in range(8):
+                b(
+                    x,
+                    -0.603,
+                    e + 0.028 + 0.147 * j,
+                    3.199 - 0.383 * j,
+                    0.038,
+                    0.129,
+                    (214, 214, 207),
+                )
+            if n == "E15":
+                Plot.chimney(self, -w * 0.5 + 0.374)
+        else:
+            x = -0.547 if n == "E7" else -0.273
+            b(0, -0.049, z - 0.612, w, 0.154, 1.318, HEATH, "brick")
+            opening(self, x, 0.176, z + 0.754, 2.434, 1.517, 3, 1, WHITE)
+            b(x, -0.303, z + 1.959, 2.433, 0.074, 0.046, WHITE)
+            self.bow(x, e - 1.76)
+            b(x, -0.712, e - 0.498, 1.991, 0.057, 0.061, WHITE)
+            if n == "E7":
+                for row in range(14):
+                    span = 0.421 if row % 2 else 0.312
+                    b(
+                        -w * 0.5 + span * 0.5,
+                        -0.037,
+                        z + 0.683 + row * 0.329,
+                        span,
+                        0.156,
+                        0.325,
+                        HEATH,
+                        "brick",
+                    )
+                b(
+                    -w * 0.5 + 0.438,
+                    2.021,
+                    e - 0.139,
+                    0.584,
+                    0.649,
+                    1.43,
+                    HEATH,
+                    "brick",
+                )
+                b(
+                    -w * 0.5 + 0.438,
+                    2.021,
+                    e + 1.289,
+                    0.666,
+                    0.743,
+                    0.157,
+                    HEATH,
+                    "brick",
+                )
+        t = -1 if n == "E7" else t
+        b(t * (w * 0.5 - 0.108), -0.142, z - 0.472, 0.063, 0.082, e - z + 0.455, DARK)
+        self.angles.append((t * math.pi / 2, t * w / 2, 4.911))
+        self.entry(0, -0.084, 1.034, 0.1)
+        opening(self, 0, 0.124, e - 1.928, 0.743, 1.073, 1, 1, WHITE)
+        b(t * 1.461, -0.112, z - 0.261, 0.072, 0.121, e - z + 0.273, DARK)
+        self.angles.pop()
+        self.angles.append((math.pi, 0, self.shape.bounds[3]))
+        opening(
+            self,
+            0 if n == "E7" else (1.064 if n in ("E15", "W63") else -0.517),
+            0.083,
+            0.866,
+            1.232,
+            1.143,
+            2,
+            1,
+            WHITE,
+        )
+        self.angles.pop()
+
     def draw(self):
+        if self.number in ("E7", "W63", "E14", "E15"):
+            return self.garden_ends()
         t, n, w, b = self.side, self.number, self.width, self.box
         if n == "G":
             prism(self, self.shape, -1.14, 2.204, HEATH, "brick", roof=DARK)

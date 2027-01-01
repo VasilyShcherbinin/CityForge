@@ -315,29 +315,29 @@
   }
  },
  "way/810517464": {
-  "title": "Mirabella Close",
+  "title": "Mirabella Close, apartment entrance",
   "url": "https://www.rightmove.co.uk/house-prices/details/319282c6-47f4-4f21-80ce-25d914606ab0",
   "secondary": "https://media.rightmove.co.uk/dir/property-photo/877c4b121/148745330/877c4b121ba6a2b896d90f01001ff887_max_296x197.jpeg",
   "era": "Rightmove archive, photo date unavailable",
-  "credit": "Rightmove public archive, 12, Mirabella Close, Southampton SO19 9AZ",
-  "sha256": "7239350cb7450827bab35f627d02406ce0ae890870426978b10a2207abe04aea",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/7cb8707c3/168119417/7cb8707c372422ed7977f81f17414af9_max_296x197.jpeg",
+  "credit": "Rightmove sale archive for 9, 11, 12 and 13 Mirabella Close. Photographs are references only.",
+  "sha256": "008b74f77dcaad92f94c60684b864253722d23a63b7e0430da5be2b0dd88f624",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/7cb8707c3/168119417/7cb8707c372422ed7977f81f17414af9_max_656x437.jpeg",
   "scope": "direct",
   "face": "Southwest",
   "eye": [
    812.552,
    -65.022,
-   10.922
+   11.034
   ],
   "target": [
-   824.905,
-   -56.494,
-   14.498
+   824.915,
+   -55.112,
+   14.533
   ],
-  "fov": 86,
-  "observed": "Three storeys with white top band, stepped horizontal brick courses, blue-grey entry and dark Juliet guards at returns. White panels on central projection and trimmed hedge. EA survey spans 208 samples, median 19.50 m ODN.",
-  "change": "Build 27.81 m surveyed span with red walls and hipped three-storey slab with projecting hallway. Set roof peak at 20.56 m ODN.",
-  "unknown": "Openings, rear trim, paths and planting estimated where unseen.",
+  "fov": 88,
+  "observed": "No. 13 shows a shared grey door with glazed side panels under a shallow canopy, two short hipped stores with white doors, low clipped shrubs, cream bands and a near-blank red brick end with dishes. The side photograph for No. 11 and the right-hand corner in No. 9 show white multi-light frames and two levels of black rails.",
+  "change": "Separate the two tiled hipped stores from the main upper block, model the canopy and sidelight entrance, single narrow lights, clay and cream courses, corner rails, white upper render, dishes, pipes and clipped hedge. Preserve the original plan including the two storage doors.",
+  "unknown": "Rear windows and door hardware inferred. Right-hand entrance is obscured. The upper wall rebates and canopy pitch use photographic estimates.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
    "a": [
@@ -357,7 +357,24 @@
    "ground": 10.26,
    "sill": 10.377,
    "boundary": "wall"
-  }
+  },
+  "details": [
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/26f8ac5e-e54b-4a52-9b46-24e92c0456a6",
+    "image": "https://media.rightmove.co.uk/dir/property-photo/2d895cd0b/135613292/2d895cd0bb4249275d9498f5740beb2e_max_656x437.jpeg",
+    "sha256": "49b2bd4ed0c61af12e7fdb4c8e6ec9357fd988f374b4633a4e0240495b659486"
+   },
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/99fd5638-dab0-4d5c-8d23-778efe4cbd1f",
+    "image": "https://media.rightmove.co.uk/dir/property-photo/0652269e2/75352862/0652269e27bd844c8324271c81c32a12_max_656x437.jpg",
+    "sha256": "d73a166954dd2e58b7520108f03bb59e5daac50062ce217fe394118ba86c7e0b"
+   },
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/f7f88fc5-b841-43b3-a80c-0fe8fca0d90b",
+    "image": "https://media.rightmove.co.uk/dir/property-photo/877c4b121/148745330/877c4b121ba6a2b896d90f01001ff887_max_656x437.jpeg",
+    "sha256": "c62550571be211b0b5f68a5424282b2e21dd81bd3d5c89845650bd4dea671073"
+   }
+  ]
  },
  "way/810517465": {
   "title": "Mirabella Close",

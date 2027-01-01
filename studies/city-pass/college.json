@@ -434,14 +434,14 @@
   "way/808540813": {
     "title": "17 College Road",
     "url": "https://www.rightmove.co.uk/house-prices/details/30f3135a-6e19-48f4-8a6c-4394c96bf450",
-    "image_url": "https://media.rightmove.co.uk/dir/property-photo/2e77c8138/116896346/2e77c8138b0901e9ccbaa24af75c02ce_max_296x197.jpg",
-    "photo_sha256": "93ce54f654a5189c4510166f2bf0d67d8e1664bb1bcf229b42864332b463ffd5",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/2e77c8138/116896346/2e77c8138b0901e9ccbaa24af75c02ce_max_656x437.jpg",
+    "photo_sha256": "0736f4bf6c12649890899d58c01d510edd3a0dd386021769d1c389bb44d85a68",
     "secondary": "https://www.openstreetmap.org/way/808540813",
     "anchor": "17",
     "author": "Listing photographer via Rightmove. See original record.",
     "rights": "Reference only. No photo redistributed.",
     "face": "College Road",
-    "era": "Historical sale view, capture date unknown",
+    "era": "Rightmove archive, capture date unknown. Environment Agency 7 May 2024 last returns, SU4410 and SU4210.",
     "scope": "direct",
     "unit": "17",
     "door": "left",
@@ -452,20 +452,36 @@
       "white"
     ],
     "tiles": "red",
-    "observed": "Address photograph. Centre of a brick triple, narrow high light over a stone fanlight surround, canted ground bay and tall central chimney. Green bins by the path.",
-    "change": "17 College Road. Reconstruct the central fanlight entry and upper light on the mapped 5.28 m frontage. EA section depth 9.74 m, ridge 8.19 m above the source ground.",
-    "unknown": "Exact profiles of window frames and landscaping remain provisional. Confirm the rear elevation and material ageing.",
+    "observed": "The triple seen from all three listings has one stone entrance between the white bays, one slim upper light and a contrasting dark end bay. A dentil pattern trims the small porch roofs.",
+    "change": "Remove the repeated stone portal and upper light, fit a single white canted bay under a course of small blocks, move the chimney toward No 19. Keep the single fanlight already built on the No 15 mesh.",
+    "unknown": "The front entry appears across a mapped split. Exact internal boundary, bracket design and later yard changes uncertain.",
     "eye": [
-      1046.422,
-      -264.366,
-      21.353
+      1043.863,
+      -265.205,
+      21.691
     ],
     "target": [
-      1042.301,
-      -255.128,
-      23.04
+      1041.984,
+      -256.148,
+      22.723
     ],
-    "fov": 69
+    "fov": 63,
+    "additional": [
+      {
+        "reference": "cl15_0",
+        "url": "https://www.rightmove.co.uk/house-prices/details/c2f5ab54-336e-4325-9ba3-fb4dfc50152a",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/2628f7e6f/76854843/2628f7e6ff66844c3b90f6e7a16aac89_max_656x437.jpg",
+        "author": "Rightmove 15 College Road",
+        "photo_sha256": "df69811aa61c0f52b8d9e6c1d31177f5cec9bc92225f6e79e877e4736a31cff3"
+      },
+      {
+        "reference": "cl19_0",
+        "url": "https://www.rightmove.co.uk/house-prices/details/93662966-4d02-4407-885d-5bac93bbf70c",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/7dd43592d/77614491/7dd43592d98b6bf0130b533998ab4d8d_max_656x437.jpg",
+        "author": "Rightmove 19 College Road",
+        "photo_sha256": "a48e6efa8778479a5cb0b3b7eea8b3a1295cadd47adaae8e3f77da0816e59ce1"
+      }
+    ]
   },
   "way/808540814": {
     "title": "19 College Road",
@@ -578,14 +594,14 @@
   "way/808540808": {
     "title": "25 College Road",
     "url": "https://www.rightmove.co.uk/house-prices/details/a4288819-f5a0-40ef-b424-fada8ad06168",
-    "image_url": "https://media.rightmove.co.uk/dir/property-photo/046cc7552/173335880/046cc75521f951eeb5c9124be146c95c_max_296x197.jpeg",
-    "photo_sha256": "c454e3a5ea76951e7194ef2fccda62c052998a4f2990306d3f5c8c5b68dfdda6",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/465e9727e/173335880/465e9727e2103b0b114b4a0058928deb_max_656x437.jpeg",
+    "photo_sha256": "456ab2359be3ab56f1ce634f13aabd48c72f6997e74e2323d51417486ecd7599",
     "secondary": "https://www.openstreetmap.org/way/808540808",
     "anchor": "25",
     "author": "Listing photographer via Rightmove. See original record.",
     "rights": "Reference only. No photo redistributed.",
-    "face": "Rear garden",
-    "era": "Historical sale view, capture date unknown",
+    "face": "College Road",
+    "era": "Rightmove archive, capture date unknown. Environment Agency 7 May 2024 last returns, SU4410 and SU4210.",
     "scope": "direct",
     "unit": "25",
     "door": "right",
@@ -596,32 +612,48 @@
       "white"
     ],
     "tiles": "red",
-    "observed": "Address photograph. Rear garden view shows a long red brick return, low tiled rear addition with white openings and a mown lawn between fences. Street face inferred separately.",
-    "change": "25 College Road. Reconstruct the faceted ground bay and sill courses on the mapped 5.22 m frontage. EA section depth 11.30 m, ridge 8.01 m above the source ground. Step the annex at 14.14 m and use a shallow tiled lean-to over the final three metres. The rear sash sits above the roof junction.",
-    "unknown": "Exact profiles of window frames and landscaping remain provisional. Front elevation and door position inferred.",
+    "observed": "Frame 2 reveals the left front half. Two flat white three-light units on red brick, no front entrance, pale rough corner, central stack. Frame 14 sees white side passage door and return window behind projection.",
+    "change": "Turn to front camera. Remove invented front fanlight and bay, fit horizontal groups, move entry to side, model the exposed rear return and garden access.",
+    "unknown": "Garden wall, mature vegetation and paving perimeter omitted. Entry location on side inferred.",
     "eye": [
-      1066.274,
-      -221.355,
-      21.806
+      1067.689,
+      -256.393,
+      21.742
     ],
     "target": [
-      1064.129,
-      -232.728,
-      23.17
+      1067.913,
+      -247.222,
+      22.806
     ],
-    "fov": 71
+    "fov": 67,
+    "additional": [
+      {
+        "reference": "cl25_0",
+        "url": "https://www.rightmove.co.uk/house-prices/details/a4288819-f5a0-40ef-b424-fada8ad06168",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/046cc7552/173335880/046cc75521f951eeb5c9124be146c95c_max_656x437.jpeg",
+        "author": "Rightmove 25 College Road",
+        "photo_sha256": "5cb7c93bd338e65a0640a7945fd53fc3dc113bfe50c902c230f277d2f0d4ea2f"
+      },
+      {
+        "reference": "cl25_13",
+        "url": "https://www.rightmove.co.uk/house-prices/details/a4288819-f5a0-40ef-b424-fada8ad06168",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/af934bdef/173335880/af934bdef3cb2f7841927c690f8808f6_max_656x437.jpeg",
+        "author": "Rightmove 25 College Road",
+        "photo_sha256": "39a1725be1037d558c7f996f801b16e0ccf35a85de1844a98091b59146310326"
+      }
+    ]
   },
   "way/808540809": {
     "title": "27 College Road",
     "url": "https://www.rightmove.co.uk/house-prices/details/a4288819-f5a0-40ef-b424-fada8ad06168",
-    "image_url": "https://media.rightmove.co.uk/dir/property-photo/046cc7552/173335880/046cc75521f951eeb5c9124be146c95c_max_296x197.jpeg",
-    "photo_sha256": "c454e3a5ea76951e7194ef2fccda62c052998a4f2990306d3f5c8c5b68dfdda6",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/465e9727e/173335880/465e9727e2103b0b114b4a0058928deb_max_656x437.jpeg",
+    "photo_sha256": "456ab2359be3ab56f1ce634f13aabd48c72f6997e74e2323d51417486ecd7599",
     "secondary": "https://www.openstreetmap.org/way/808540809",
     "anchor": "25",
     "author": "Listing photographer via Rightmove. See original record.",
     "rights": "Reference only. No photo redistributed.",
     "face": "College Road",
-    "era": "Historical sale view, capture date unknown",
+    "era": "Rightmove archive, capture date unknown. Environment Agency 7 May 2024 last returns, SU4410 and SU4210.",
     "scope": "plan",
     "unit": "27",
     "door": "left",
@@ -632,20 +664,29 @@
       "white"
     ],
     "tiles": "red",
-    "observed": "Plan and EA profile. No frontage verification. Rear return beside the No.25 garden. The photo gives roof colour context but does not resolve this frontage.",
-    "change": "27 College Road. Reconstruct the faceted ground bay and sill courses on the mapped 5.27 m frontage. EA section depth 11.30 m, ridge 7.58 m above the source ground.",
-    "unknown": "Exact profiles of window frames and landscaping remain provisional. Door position, facade details and boundaries inferred from neighbouring examples.",
+    "observed": "Leafless tree partly masks the right half in No 25 image. Tall white upper light and white ground projection contrast with flat left half and the pair shares one central chimney.",
+    "change": "Differentiate the projected half from No 25 with a single lower bay, change upper shadow width and remove unsupported paired centre entrance.",
+    "unknown": "Keep provisional. Upper frame, entrance location and return profile uncertain.",
     "eye": [
-      1076.174,
-      -254.806,
-      21.695
+      1072.436,
+      -255.317,
+      21.75
     ],
     "target": [
-      1072.752,
-      -245.287,
-      23.065
+      1072.801,
+      -246.19,
+      22.861
     ],
-    "fov": 69
+    "fov": 67,
+    "additional": [
+      {
+        "reference": "cl25_0",
+        "url": "https://www.rightmove.co.uk/house-prices/details/a4288819-f5a0-40ef-b424-fada8ad06168",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/046cc7552/173335880/046cc75521f951eeb5c9124be146c95c_max_656x437.jpeg",
+        "author": "Rightmove 25 College Road",
+        "photo_sha256": "5cb7c93bd338e65a0640a7945fd53fc3dc113bfe50c902c230f277d2f0d4ea2f"
+      }
+    ]
   },
   "way/808540783": {
     "title": "37 College Road",
@@ -866,15 +907,15 @@
   "way/808540786": {
     "title": "49 College Road",
     "url": "https://www.rightmove.co.uk/house-prices/details/937b8ef2-d1d7-49af-817b-b35c66fabc96",
-    "image_url": "https://media.rightmove.co.uk/dir/property-photo/0a0c130b6/135871874/0a0c130b62ff39ca1d28839c4b30cbc1_max_296x197.jpeg",
-    "photo_sha256": "e3c906a9c357a41dac7e93392d4c4cb0b8c347e86a0c2cf702d1712db94a9b97",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/0a0c130b6/135871874/0a0c130b62ff39ca1d28839c4b30cbc1_max_656x437.jpeg",
+    "photo_sha256": "73e9524f846d0773abd8e0815655c29c140e7755277321810deabfcad85ece50",
     "secondary": "https://www.openstreetmap.org/way/808540786",
     "anchor": "47",
     "author": "Listing photographer via Rightmove. See original record.",
     "rights": "Reference only. No photo redistributed.",
     "face": "College Road",
-    "era": "Historical sale view, capture date unknown",
-    "scope": "direct",
+    "era": "Rightmove archive, capture date unknown. Environment Agency 7 May 2024 last returns, SU4410 and SU4210.",
+    "scope": "plan",
     "unit": "49",
     "door": "left",
     "type": "villa",
@@ -884,20 +925,21 @@
       "white"
     ],
     "tiles": "red",
-    "observed": "Adjacent view from 47. Adjacent pale side and front with blue-grey window surrounds, dish on the return and a low stone garden wall at right of the hedge.",
-    "change": "49 College Road. Reconstruct the paired sash axes and prominent forward gable on the mapped 4.68 m frontage. EA section depth 14.60 m, ridge 7.14 m above the source ground.",
-    "unknown": "Exact profiles of window frames and landscaping remain provisional. Confirm the rear elevation and material ageing.",
+    "observed": "Right edge of No 47. Pale flank with bracket dish and one face of the gable with blue-grey head bands and sills. Dark base turns around the passage.",
+    "change": "Add shallow blue grey lower and upper trim, sill courses, dish and its mounting. Camera on the observed passage side.",
+    "unknown": "Keep provisional. Cropped inner lights and fine divisions inferred.",
     "eye": [
-      1143.021,
-      -235.278,
-      22.177
+      1137.595,
+      -235.02,
+      22.421
     ],
     "target": [
-      1139.541,
-      -225.78,
-      23.51
+      1139.235,
+      -226.72,
+      23.566
     ],
-    "fov": 69
+    "fov": 67,
+    "additional": []
   },
   "way/808540785": {
     "title": "51 College Road",
@@ -1154,14 +1196,14 @@
   "way/808509727": {
     "title": "14 College Road",
     "url": "https://www.rightmove.co.uk/house-prices/details/2dbcab8a-9b9d-4e83-a6e7-5e491bbf5bfb",
-    "image_url": "https://media.rightmove.co.uk/dir/property-photo/0b1c494cf/141139955/0b1c494cf859a256f906eb689226ef72_max_296x197.jpg",
-    "photo_sha256": "e831704a48528b242bdae93ed8aea0f0e50be02e7202b3eeaaf0039a51256e8a",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/0b1c494cf/141139955/0b1c494cf859a256f906eb689226ef72_max_656x437.jpg",
+    "photo_sha256": "662a96901c37f0b06ffc6277c9a9d62bf7750aeb94a98cdfa3163b19929c6a84",
     "secondary": "https://www.openstreetmap.org/way/808509727",
     "anchor": "12",
     "author": "Listing photographer via Rightmove. See original record.",
     "rights": "Reference only. No photo redistributed.",
     "face": "College Road",
-    "era": "Historical sale view, capture date unknown",
+    "era": "Rightmove archive, capture date unknown. Environment Agency 7 May 2024 last returns, SU4410 and SU4210.",
     "scope": "direct",
     "unit": "14",
     "door": "left",
@@ -1172,20 +1214,29 @@
       "white"
     ],
     "tiles": "slate",
-    "observed": "Adjacent view from 12. Brick left half against the pale face at 12. The common gable climbs from the exposed outer corner with a white roof trim.",
-    "change": "14 College Road. Reconstruct the shared ridge at the party wall, panelled casements and inset side access on the mapped 4.72 m frontage. EA section depth 11.33 m, ridge 7.11 m above the source ground.",
-    "unknown": "Exact profiles of window frames and landscaping remain provisional. Confirm the rear elevation and material ageing.",
+    "observed": "No 12 sale photo crops the brick left half at its upper sash. No 16 looking back from the other direction shows its opposite edge and the stacked three-light groups at right beyond the gates. The white verge and drainpipe identify the shared gable.",
+    "change": "Use three unequal stacked lights, added upper ventilators, side entry and the low link with gates across the drive.",
+    "unknown": "Both pictures crop the building. Exact infill and garage doors unresolved.",
     "eye": [
-      1047.557,
-      -266.276,
-      21.41
+      1048.087,
+      -266.018,
+      21.492
     ],
     "target": [
-      1050.395,
-      -275.94,
-      22.694
+      1050.393,
+      -275.461,
+      22.571
     ],
-    "fov": 69
+    "fov": 67,
+    "additional": [
+      {
+        "reference": "cl16_0",
+        "url": "https://www.rightmove.co.uk/house-prices/details/be2cb36c-6c4c-40cd-9bd3-eb8184384d5e",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/0994892fa/147732959/0994892fa297d2bcf5e8a34e3a8c336f_max_656x437.jpeg",
+        "author": "Rightmove 16 College Road",
+        "photo_sha256": "fd41df26c1e88f40a6a664f62ea976186f481216e49b8d66ebcf3ab8c91d685a"
+      }
+    ]
   },
   "way/808509726": {
     "title": "16 College Road",
@@ -1622,15 +1673,15 @@
   "way/808430618": {
     "title": "40 College Road",
     "url": "https://www.rightmove.co.uk/house-prices/details/14233c7f-7d7a-4067-8899-f57233e92e56",
-    "image_url": "https://media.rightmove.co.uk/dir/property-photo/d90e09665/89046009/d90e09665472569b14f6e281c9c1e363_max_296x197.jpeg",
-    "photo_sha256": "d507bc94060b7515c99d11f023c369bb3a0a2ce993c843b67759021b89d445e4",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/15a460bf9/89046009/15a460bf983cd008fbbacadb1f0a0dd3_max_656x437.jpeg",
+    "photo_sha256": "9f3a183d4b9856059d1593aee9b85ded4064164665f969b637c3f2bc4feb1266",
     "secondary": "https://www.openstreetmap.org/way/808430618",
     "anchor": "42",
     "author": "Listing photographer via Rightmove. See original record.",
     "rights": "Reference only. No photo redistributed.",
     "face": "College Road",
-    "era": "Historical sale view, capture date unknown",
-    "scope": "plan",
+    "era": "Rightmove archive, capture date unknown. Environment Agency 7 May 2024 last returns, SU4410 and SU4210.",
+    "scope": "direct",
     "unit": "40",
     "door": "right",
     "type": "rough",
@@ -1640,32 +1691,48 @@
       "white"
     ],
     "tiles": "red",
-    "observed": "Plan and EA profile. No frontage verification. Garden view of the adjoining half shows the shared low roof and paired rear openings beyond the timber screens. Main elevation unverified.",
-    "change": "40 College Road. Reconstruct the two-storey projecting bay, plaster gable and separate entrance on the mapped 6.26 m frontage. EA section depth 9.04 m, ridge 7.68 m above the source ground.",
-    "unknown": "Exact profiles of window frames and landscaping remain provisional. Door position, facade details and boundaries inferred from neighbouring examples.",
+    "observed": "Directly to the right of No 42 in its last sale photograph. Matching red hanging tiles and canted white bay under a white gable. Right-side bright glazed porch, dark hood and small upper light.",
+    "change": "Joint hipped roof and paired front cross gables, canted windows, hung courses, brick base and white enclosed porch.",
+    "unknown": "Lower glazing partly hidden by the car. Stair light widths estimated.",
     "eye": [
-      1141.279,
-      -234.057,
-      22.155
+      1141.425,
+      -234.13,
+      22.153
     ],
     "target": [
-      1143.158,
-      -243.996,
-      23.508
+      1143.026,
+      -243.009,
+      23.243
     ],
-    "fov": 69
+    "fov": 67,
+    "additional": [
+      {
+        "reference": "cl42_0",
+        "url": "https://www.rightmove.co.uk/house-prices/details/14233c7f-7d7a-4067-8899-f57233e92e56",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/d90e09665/89046009/d90e09665472569b14f6e281c9c1e363_max_656x437.jpeg",
+        "author": "Rightmove 42 College Road",
+        "photo_sha256": "b14de3c82462a44ed0ed28240257e6ec984f62a63194916c4acf9c7e2055858d"
+      },
+      {
+        "reference": "cl44_0",
+        "url": "https://www.rightmove.co.uk/house-prices/details/7e2d9568-e6e0-4c6b-a433-f05974d06906",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/860fac840/71109225/860fac8400cc4285d4e009df599e82d1_max_656x437.jpg",
+        "author": "Rightmove 44 College Road",
+        "photo_sha256": "538b22299912ddb6622f7a67ea7e51ca96bae7ac03651fe4903e3ece28f67482"
+      }
+    ]
   },
   "way/808430617": {
     "title": "42 College Road",
     "url": "https://www.rightmove.co.uk/house-prices/details/14233c7f-7d7a-4067-8899-f57233e92e56",
-    "image_url": "https://media.rightmove.co.uk/dir/property-photo/d90e09665/89046009/d90e09665472569b14f6e281c9c1e363_max_296x197.jpeg",
-    "photo_sha256": "d507bc94060b7515c99d11f023c369bb3a0a2ce993c843b67759021b89d445e4",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/15a460bf9/89046009/15a460bf983cd008fbbacadb1f0a0dd3_max_656x437.jpeg",
+    "photo_sha256": "9f3a183d4b9856059d1593aee9b85ded4064164665f969b637c3f2bc4feb1266",
     "secondary": "https://www.openstreetmap.org/way/808430617",
     "anchor": "42",
     "author": "Listing photographer via Rightmove. See original record.",
     "rights": "Reference only. No photo redistributed.",
-    "face": "Rear garden",
-    "era": "Historical sale view, capture date unknown",
+    "face": "College Road",
+    "era": "Rightmove archive, capture date unknown. Environment Agency 7 May 2024 last returns, SU4410 and SU4210.",
     "scope": "direct",
     "unit": "42",
     "door": "left",
@@ -1676,20 +1743,36 @@
       "white"
     ],
     "tiles": "red",
-    "observed": "Address photograph. Rear view along fenced lawn to a shallow shared roof, light rear wall, upper window beside the central chimney and a ground canopy.",
-    "change": "42 College Road. Reconstruct the two-storey projecting bay, plaster gable and separate entrance on the mapped 6.40 m frontage. EA section depth 9.04 m, ridge 7.49 m above the source ground.",
-    "unknown": "Exact profiles of window frames and landscaping remain provisional. Front elevation and door position inferred.",
+    "observed": "Frame 23 directly shows the front missed in the garden photograph. Dark entrance and bright side pane on the left, small high light, pale roughcast over brick. Canted white lower light and bright upper light separated by red tile hanging, under a white boarded gable.",
+    "change": "Turn camera to the verified street side. Fit shared hip, stepped cross gable, dark enclosed entrance under a wide hood and glazed side panel, hung bay and rear canopy with two upper windows.",
+    "unknown": "No 42 rear garage is independent. Cars obscure the ground sill.",
     "eye": [
-      1153.778,
-      -258.276,
-      22.238
+      1145.812,
+      -232.602,
+      22.185
     ],
     "target": [
-      1150.921,
-      -248.191,
-      23.5
+      1148.855,
+      -241.399,
+      23.357
     ],
-    "fov": 69
+    "fov": 67,
+    "additional": [
+      {
+        "reference": "cl42_0",
+        "url": "https://www.rightmove.co.uk/house-prices/details/14233c7f-7d7a-4067-8899-f57233e92e56",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/d90e09665/89046009/d90e09665472569b14f6e281c9c1e363_max_656x437.jpeg",
+        "author": "Rightmove 42 College Road",
+        "photo_sha256": "b14de3c82462a44ed0ed28240257e6ec984f62a63194916c4acf9c7e2055858d"
+      },
+      {
+        "reference": "cl44_0",
+        "url": "https://www.rightmove.co.uk/house-prices/details/7e2d9568-e6e0-4c6b-a433-f05974d06906",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/860fac840/71109225/860fac8400cc4285d4e009df599e82d1_max_656x437.jpg",
+        "author": "Rightmove 44 College Road",
+        "photo_sha256": "538b22299912ddb6622f7a67ea7e51ca96bae7ac03651fe4903e3ece28f67482"
+      }
+    ]
   },
   "way/808430616": {
     "title": "44 College Road",

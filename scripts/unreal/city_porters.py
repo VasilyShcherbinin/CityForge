@@ -17,6 +17,93 @@ FLINT = (116, 110, 99)
 SILL = (169, 158, 134)
 
 
+class Flint(wg.Ruin):
+    """Break up a stone envelope without changing the wall or arch profiles."""
+
+    def __init__(self, *args):
+        super().__init__(*args)
+        # Leave wg.Ruin's stream alone. It sets both the broken skyline
+        # and every subsequent envelope bordering a real opening.
+        self.rock = np.random.default_rng(6200569)
+
+    def reveal(self, x, z, u, v, depth):
+        # The ragged top and broad exposed ends should show the same
+        # rubble as the faces. Keep small dressed window reveals intact.
+        super().reveal(x, z, u, v, depth)
+        length = math.hypot(u - x, v - z)
+        if length < 0.156 or max(v, z) < -0.12:
+            return
+        n = max(1, round(length / 0.223))
+        m = max(1, round(depth / 0.291))
+        along = np.array([(u - x) / length, 0, (v - z) / length])
+        normal = np.array([along[2], 0, -along[0]])
+        origin = np.array([x, 0, z])
+        rng = self.rock
+        for j in range(n):
+            for k in range(m):
+                centre = (
+                    origin
+                    + along * (j + rng.uniform(0.376, 0.63)) * length / n
+                    + np.array([0, (k + rng.uniform(0.36, 0.64)) * depth / m, 0])
+                )
+                tip = centre + normal * rng.uniform(0.041, 0.093)
+                ring = [
+                    centre
+                    + along * (a + rng.uniform(-0.068, 0.068)) * length / n
+                    + np.array([0, (b + rng.uniform(-0.08, 0.08)) * depth / m, 0])
+                    + normal * 0.002
+                    for a, b in (
+                        (-0.48, -0.31),
+                        (-0.39, 0.413),
+                        (0.282, 0.448),
+                        (0.483, -0.048),
+                        (0.226, -0.47),
+                    )
+                ]
+                shade = wg.SAND * rng.uniform(0.574, 0.972)
+                for p, q in pairwise(ring + [ring[0]]):
+                    self.poly([p, q, tip], shade)
+
+    def block(self, corners, front, side, base, shade):
+        (a, b), _, (c, d), _ = corners
+        rng = self.rock
+        n = max(1, round((c - a) / rng.uniform(0.219, 0.416)))
+        cuts = np.linspace(a, c, n + 1)
+        if n > 1:
+            cuts[1:-1] += rng.uniform(-0.045, 0.045, n - 1)
+        for l, r in pairwise(cuts):
+            w, h = r - l, d - b
+            colour = shade * rng.uniform(0.759, 1.117)
+            if rng.random() < 0.211:
+                colour *= np.array([0.768, 0.794, 0.817])
+            relief = rng.uniform(0.04, 0.087)
+            # A broken six-sided bed and a raised off-centre fracture.
+            # Follow the original offset convention on the reverse face.
+            uv = [
+                (0, 0.31),
+                (0.247, 0),
+                (0.879, 0.078),
+                (1, 0.713),
+                (0.691, 0.962),
+                (0.104, 0.901),
+            ]
+            outer = [
+                (
+                    l + w * (u + rng.uniform(-0.075, 0.063)),
+                    base + side * 0.002,
+                    b + h * (v + rng.uniform(-0.109, 0.143)),
+                )
+                for u, v in uv
+            ]
+            mid = (
+                l + w * rng.uniform(0.313, 0.719),
+                base + side * relief,
+                b + h * rng.uniform(0.276, 0.711),
+            )
+            for a1, b1 in pairwise(outer + [outer[0]]):
+                self.poly([a1, b1, mid][::-side], colour * rng.uniform(0.94, 1.064))
+
+
 def age(model):
     # Shared vertices receive identical offsets. Vary course height and
     # projection without moving the footprint or sealing openings.
@@ -24,25 +111,23 @@ def age(model):
     xyz = np.asarray([p for p, c in stones])
     colors = np.asarray([c for p, c in stones], dtype=float)
     x, y, z = xyz.transpose(2, 0, 1)
-    ox = 0.019 * np.sin(y * 12.35 + z * 5.147) * np.cos(x * 7.127)
-    oy = 0.021 * np.sin(x * 11.33 - z * 6.147) * np.cos(y * 7.327)
-    oz = 0.025 * np.sin(x * 7.77 - y * 4.432) * np.sin(z * 13.571 + y * 2.111)
+    ox = 0.009 * np.sin(y * 12.35 + z * 5.147) * np.cos(x * 7.127)
+    oy = 0.011 * np.sin(x * 11.33 - z * 6.147) * np.cos(y * 7.327)
+    oz = 0.012 * np.sin(x * 7.77 - y * 4.432) * np.sin(z * 13.571 + y * 2.111)
     xyz += np.stack([ox, oy, oz], 2)
     cx, cy, cz = xyz.mean(axis=1).T
     wet = np.exp(-(((cz - 3.533) / 1.443) ** 2))
     salt = 0.5 * np.cos(0.871 * cx + 1.566 * cy - 0.526 * cz) + 0.5 * np.sin(
         3.731 * cx - 1.371 * cy + 1.673 * cz
     )
-    colors *= (
-        np.array([0.827, 0.852, 0.896]) * (1 + 0.115 * salt - 0.063 * wet)[:, None]
-    )
+    colors *= np.array([0.899, 0.936, 0.98]) * (1 + 0.115 * salt - 0.063 * wet)[:, None]
     # Subdued staining of the lowest courses.
     colors[:, 0] -= wet * 2
     model.parts["stone"] = list(zip(xyz, np.clip(colors, 28, 232), strict=True))
 
 
 def palace():
-    m = wg.palace()
+    m = wg.palace(Flint)
     m.angles = m.angles[:2]
     # The thin, fractured masonry over the door seen from the open court.
     m.box(12.211, 0.709, 2.281, 1.816, 0.612, 0.154, FLINT)
@@ -72,7 +157,7 @@ def palace():
 
 
 def tower():
-    m = wg.Ruin(-995.134, 136.713, 3.31, 0.285)
+    m = Flint(-995.134, 136.713, 3.31, 0.285)
     # Four blind corbel heads on the seaward face. The slits belong
     # farther around the drum, not in the corbel arches.
     m.wall(

@@ -766,20 +766,32 @@
    25.68
   ],
   "fov": 62,
-  "observed": "Numbered listing. Tall gabled front and a smaller gabled porch to the right. Paired white lights above brick paving. Bin row and timber fence on right, brick wall and leafy tree on left.",
-  "change": "Rebuild the red brick gable, paired sash windows and a covered entry beside the bin row across a 6.53 m mapped span, 12.54 m deep. Model a 8.93 m main peak and 6.51 m street eave relative to the plot datum.",
-  "unknown": "Rear finishes, boundary treatments, vegetation, exact joinery and dates of alterations unresolved.",
+  "observed": "Flat 3 shows the paired windows, narrow outer light, right porch, four bins, boundary fence and tree. Flat 1 shows the pale door and braced canopy close up. Flat 2 shows the rear gable and second door. Its sale pin lands 3.15 m inside this outline. The red flank on the right also matches the 51 image.",
+  "change": "Fit the lower front pitch and level centre of the roof. Add gable bracing, pale entrance and covered rear door. Move the four bins inward from the generated driving lane.",
+  "unknown": "Window trim, brick tones and exact fence offset remain approximate. Boundary fence omitted where the driving grid reaches the edge of the approach. The rear photograph predates the current porch finish.",
   "rights": "Reference only. No photograph redistributed.",
   "anchor": "FLAT3",
-  "photo_sha256": "554b81bb6317787c9ea8eb2963e024851568d87fafe7914a89f073b611cc5023",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/b1f7eb0d1/166991552/b1f7eb0d14dd5d2979077096491d016e_max_296x197.jpeg",
+  "photo_sha256": "491ae4ac8a09474530786a39a69cc2e92fc9652feafb849d5bc1d06d60c293b9",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/b1f7eb0d1/166991552/b1f7eb0d14dd5d2979077096491d016e_max_656x437.jpeg",
   "finish": [
    "red",
    "white",
    "pale"
   ],
   "tiles": "slate",
-  "plot": "49"
+  "plot": "49",
+  "porch_source": "https://www.rightmove.co.uk/house-prices/details/f6803d5a-5583-41f8-92bd-514cf591c97e",
+  "rear_source": "https://www.rightmove.co.uk/house-prices/details/a9517763-40c0-4382-948e-827b7277d9b1",
+  "neighbour_source": "https://www.rightmove.co.uk/house-prices/details/1482321f-9f81-4554-8f5c-2507523fc0ce",
+  "pin_source": "https://www.rightmove.co.uk/house-prices/so19-9bz.html",
+  "pin_lat_lon": [
+   50.89683,
+   -1.37464
+  ],
+  "pin_enu": [
+   1115.35,
+   163.78
+  ]
  },
  "way/810270743": {
   "title": "34 Inkerman Road",

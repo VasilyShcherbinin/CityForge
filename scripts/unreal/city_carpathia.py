@@ -80,7 +80,44 @@ def garage(m, x, z, w):
     panel(m, x, 0.118, z + 0.945, 0.119, 0.082, IRON)
 
 
+def carpathia_end(m, w, z):
+    """No. 27. The return meets the public footway west of the survey edge."""
+    door_x, garage_x = -w * 0.271, w * 0.168
+    # Recess the white door and garage behind jambs. The opposite
+    # downpipe belongs to No. 28 and marks the shared centreline.
+    door(m, door_x, z, 0.801)
+    garage(m, garage_x, z, 1.706)
+    for a, b in (
+        (-w / 2, door_x - 0.476),
+        (door_x + 0.476, garage_x - 0.896),
+        (garage_x + 0.896, w / 2 - 0.01),
+    ):
+        trim(m, (a + b) / 2, 0.293, z - 0.509, b - a, 2.829, CLAY, 0.363, "brick")
+    trim(m, 0, 0.294, z + 2.304, w - 0.01, 0.386, CLAY, 0.378, "brick")
+    trim(m, 0, 0.295, z + 2.679, w - 0.01, 0.231, BAND, 0.371, "brick")
+    trim(m, 0, 0.289, z + 2.897, w - 0.003, 4.989, BUFF, 0.336, "brick")
+    trim(m, 0, 0.403, z + 7.793, w, 0.116, IRON, 0.429)
+    for x in (door_x, garage_x):
+        win(m, x, z + 6.342, 0.815, 1.076, 1, 1, IVORY, 0.448)
+        panel(m, x, 0.46, z + 7.211, 0.812, 0.048, IVORY)
+    win(m, door_x, z + 4.363, 0.558, 0.643, 1, 2, IVORY, 0.447)
+    win(m, garage_x, z + 3.034, 1.337, 1.944, 2, 1, IVORY, 0.456)
+    trim(m, door_x + 0.704, 0.503, z + 4.813, 0.187, 0.211, (72, 70, 92), 0.241)
+    for side in (-1, 1):
+        u = garage_x + 0.364 * side
+        trim(m, u, 0.583, z + 3.017, 0.644, 0.994, (95, 98, 93), 0.057, "glass")
+        for x in (u - 0.338, u + 0.338):
+            trim(m, x, 0.638, z + 2.992, 0.042, 1.053, IRON, 0.047)
+    for z1 in (3.003, 4.021):
+        trim(m, garage_x, 0.661, z + z1, 1.514, 0.049, IRON, 0.061)
+    trim(m, -w * 0.448, 0.317, z + 0.118, 0.288, 0.531, RIM, 0.109)
+    panel(m, -w * 0.448, 0.323, z + 0.151, 0.242, 0.474, IVORY)
+
+
 def dwelling(m, w, z, style, key):
+    if key == "way/241096361":
+        carpathia_end(m, w, z)
+        return
     side = (
         -1
         if key
@@ -158,7 +195,7 @@ def house(m, key, q, s):
     style = s["style"]
     # In both end sites LiDAR falls sharply to street level inside the
     # northern boundary. Include a paved strip, then clip the wall on that side.
-    cutoff = {"way/241096361": 0.023, "way/185278391": -0.034}.get(key)
+    cutoff = s.get("cutoff", -0.034 if key == "way/185278391" else None)
     delta = 0
     if cutoff is not None:
         zone(
@@ -195,6 +232,8 @@ def house(m, key, q, s):
         m.angles.pop()
         return
     eave = z + (8.766 if gable else 8.042)
+    if key == "way/241096361":
+        eave = 11.216
     if STUDY[key]["title"].endswith("Rudd Way"):
         # Both banks show a ridge about 2 m south of their OSM centres.
         # Split the slopes at the measured line while keeping both wall bases.

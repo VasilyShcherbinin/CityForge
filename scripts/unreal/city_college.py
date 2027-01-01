@@ -151,6 +151,8 @@ class College(Glen):
         if n == "73":
             ridge = self.x
         self.annex = self.shape.difference(self.main)
+        if n in ("17", "49"):
+            self.annex = self.shape.intersection(sh.box(-35, self.cut, 35, 30))
         primary = sh.contains_xy(self.main.buffer(0.01), xx, yy)
         self.back = np.clip(
             np.median(h[~primary]) if any(~primary) else 2.63, 1.96, 5.6
@@ -412,6 +414,197 @@ class College(Glen):
                 x + t * (outer - 0.095), -0.054, z - 0.084, 0.188, 0.159, 2.071, trim
             )
 
+    def forty(self):
+        # Match the paired gables in the final frontage view at No 42.
+        n = self.number
+        s = self.hand
+        wall = (166, 154, 134)
+        e, h = 25.81 - self.z, 28.242 - self.z
+        b = self.box
+        z = self.base
+        x = -s * 1.293
+        door = s * 1.776
+        prism(self, self.main, -1.125, e, wall, "paint", roof=SLATE)
+        if self.annex.area > 0.22:
+            prism(self, self.annex, -1.125, 2.73, HEATH, "brick", roof=SLATE)
+        a = s * (self.w * 0.5 + 0.153)
+        c = -s * (self.w * 0.5 + 0.007)
+        f, g, u, v = (a, -0.225, e), (a, 9.206, e), (c, 9.206, e), (c, -0.225, e)
+        p, q = (s * 0.163, 5.045, h), (c, 5.045, h)
+        for face in ([f, g, p], [g, u, q, p], [v, f, p, q]):
+            self.poly(face if s > 0 else face[::-1], (107, 79, 62), "tile")
+        b(0, -0.087, e - 0.136, self.w + 0.186, 0.272, 0.14, WHITE)
+        b(0, -0.224, e - 0.023, self.w + 0.204, 0.102, 0.084, DARK)
+        b(a, 4.488, e - 0.112, 0.118, 9.427, 0.144, WHITE)
+        b(0, -0.059, z - 0.531, self.w - 0.028, 0.156, 3.031, (163, 83, 54), "brick")
+        self.angles.append((s * math.pi / 2, s * self.w * 0.5, 4.528))
+        b(0, -0.042, z - 0.524, 9.083, 0.137, 3.02, (166, 83, 55), "brick")
+        self.light(-s * 1.111, 0.052, 3.541, 0.661, 1.218, 1)
+        b(-s * 3.41, -0.121, z - 0.627, 0.074, 0.117, e - z + 0.612, DARK)
+        self.angles.pop()
+        # Three canted faces, white casement heads and alternating hung courses.
+        for j, (a1, b1) in enumerate(
+            pairwise(
+                [(-1.562, -0.089), (-1.025, -0.734), (1.025, -0.734), (1.562, -0.089)]
+            )
+        ):
+            du, dv = np.subtract(b1, a1)
+            width = math.hypot(du, dv)
+            self.angles.append(
+                (math.atan2(dv, du), x + (a1[0] + b1[0]) * 0.5, (a1[1] + b1[1]) * 0.5)
+            )
+            b(
+                0,
+                0.071,
+                z - 0.641,
+                width + 0.046,
+                0.214,
+                e - z + 0.562,
+                (156, 73, 47),
+                "brick",
+            )
+            for y in (z + 0.723, e - 1.662):
+                self.light(0, 0.064, y, width - 0.153, 1.327, 2 if j == 1 else 1)
+                b(0, -0.103, y + 1.042, width, 0.078, 0.049, WHITE)
+                b(0, -0.094, y - 0.091, width + 0.061, 0.219, 0.087, WHITE)
+            for k in range(12):
+                base = z + 2.191
+                step = (e - 1.751 - base) / 12
+                b(
+                    0,
+                    -0.078,
+                    base + k * step,
+                    width + 0.014,
+                    0.099,
+                    step - 0.008,
+                    [(152, 64, 43), (121, 61, 51), (170, 74, 47)][(j + k) % 3],
+                    "tile",
+                )
+            self.angles.pop()
+        self.gable(x, 3.661, e - 0.114, e + 1.377, WHITE, WHITE, 0)
+        for k in range(9):
+            b(
+                x,
+                -0.925,
+                e + 0.062 + k * 0.126,
+                3.017 - 0.338 * k,
+                0.079,
+                0.109,
+                (222, 222, 212),
+            )
+        b(door, -0.379, z - 0.509, 2.275, 0.84, 2.902, HEATH, "brick")
+        b(door, -0.846, z - 0.087, 1.803, 0.113, 2.286, WHITE)
+        self.light(door - s * 0.562, 0.924, z + 0.262, 0.471, 1.769, 1)
+        dx = door + s * 0.243
+        b(
+            dx,
+            -0.931,
+            z,
+            0.96,
+            0.162,
+            2.131,
+            (47, 55, 60) if n == "42" else (208, 210, 202),
+        )
+        for j in (-1, 1):
+            b(
+                dx + j * 0.191,
+                -1.019,
+                z + 1.087,
+                0.146,
+                0.054,
+                0.871,
+                (106, 129, 131),
+                "glass",
+            )
+            b(door + j * 1.008, -0.902, z + 1.532, 0.116, 0.19, 0.287, DARK)
+        b(dx, -1.039, z + 0.963, 0.243, 0.062, 0.037, ASH)
+        b(door, -0.472, z + 2.222, 2.502, 1.188, 0.159, WHITE)
+        self.poly(
+            [
+                (door - 1.233, -1.065, z + 2.344),
+                (door + 1.233, -1.065, z + 2.344),
+                (door + 1.233, 0.013, z + 2.922),
+                (door - 1.233, 0.013, z + 2.922),
+            ],
+            (104, 77, 62),
+            "tile",
+        )
+        self.light(door, 0.067, e - 1.638, 0.871, 1.136, 1)
+        if n == "42":
+            self.flue(2.829)
+        self.angles.append((math.pi, 0, 9.077))
+        for ux in (-1.454, 1.298):
+            self.light(ux, 0.134, 3.567, 1.522, 1.214, 2)
+        if n == "42":
+            b(0, -1.181, 2.632, 5.041, 2.567, 0.166, SLATE)
+            for j in range(4):
+                self.light((j - 1.5) * 1.108, 0.152, 0.183, 1.039, 2.188, 1)
+            for j in (-1, 1):
+                b(j * 2.397, -2.337, -0.26, 0.118, 0.141, 2.912, (82, 80, 79))
+        self.angles.pop()
+        if n == "40":
+            self.angles.append((math.pi, 0, 11.334))
+            self.light(-0.354, 0.103, 0.822, 1.796, 1.188, 2)
+            self.angles.pop()
+
+    def adjoining(self):
+        n = self.number
+        b = self.box
+        if n == "14":
+            self.side(self.x - self.w * 0.5, 4.137)
+            for y in (0.754, 3.54):
+                self.light(0.645, 0.118, y, 2.823, 1.362, 3)
+                b(0.645, -0.164, y + 1.045, 2.841, 0.068, 0.062, WHITE)
+            b(-1.295, -0.114, -0.337, 0.087, 0.162, 5.159, DARK)
+            b(-2.345, 7.479, -0.299, 1.843, 0.249, 2.778, HEATH, "brick")
+            self.entry(-2.435, 7.273, 1.316, self.base)
+            b(-2.394, 7.382, 2.412, 1.966, 0.53, 0.178, WHITE)
+        elif n == "17":
+            # The shared stone entrance and narrow sash already belong to
+            # the adjoining model. Never stamp another on this frontage.
+            x = 0.209
+            self.single = True
+            self.bay(x, 2.544, 2.712)
+            self.trim(x, 3.523, 1.431, 1.581, 1)
+            b(x, -0.129, 3.398, 1.681, 0.231, 0.167, STONE, "ashlar")
+            b(x, -0.096, 5.123, 1.769, 0.164, 0.212, STONE, "ashlar")
+            for t in (-1, 1):
+                b(x + t * 0.832, -0.091, 3.492, 0.147, 0.137, 1.727, STONE, "ashlar")
+            for t in range(14):
+                b(x + (t - 6.5) * 0.165, -0.781, 2.467, 0.102, 0.087, 0.149, IVORY)
+            self.garden(x, 2.566, 2.418)
+            self.flue(1.715)
+        elif n == "25":
+            # Sale frame 2 shows the actual entrance on the side.
+            for y in (0.761, 3.605):
+                self.light(-0.426, 0.083, y, 2.714, 1.332, 3)
+                b(-0.426, -0.112, y - 0.088, 2.837, 0.183, 0.089, WHITE)
+            b(-2.431, -0.106, -0.241, 0.393, 0.184, 6.042, (132, 119, 99), "stone")
+            self.side(-2.612, 3.314)
+            self.flue(2.138)
+            self.angles.append((-math.pi / 2, -0.364, 13.974))
+            self.entry(-1.258, 0, 1.014, 0.098, False)
+            self.light(0.591, 0.11, 1.016, 1.649, 1.122, 3)
+            self.angles.pop()
+        elif n == "27":
+            self.single = True
+            self.bay(-0.161, 2.549, 2.675)
+            self.light(-0.138, 0.142, 3.598, 1.556, 1.42, 2)
+            self.side(2.61, 3.682)
+        else:
+            self.villa()
+            grey = (108, 140, 149)
+            for z in (0.63, 3.372):
+                b(0, -0.824, z, 3.463, 0.143, 0.12, grey)
+                for x in (-0.762, 0.762):
+                    b(x, -0.837, z + 1.516, 1.167, 0.16, 0.063, grey)
+            b(0, -0.835, 2.789, 3.463, 0.152, 0.132, grey)
+            b(0, -0.833, 5.669, 3.587, 0.169, 0.133, grey)
+            self.angles.append((-math.pi / 2, -2.338, 1.662))
+            b(0, -0.293, 2.33, 0.049, 0.552, 0.089, DARK)
+            b(0, -0.563, 2.297, 0.473, 0.131, 0.386, (111, 111, 105))
+            self.angles.pop()
+
     def roughcast(self):
         n = self.number
         s = self.hand
@@ -613,7 +806,10 @@ class College(Glen):
 
 def build(m, key):
     b = College(rows()[key], REGISTER[key])
-    b.shell()
+    if b.number in ("40", "42"):
+        b.forty()
+    else:
+        b.shell()
     actions = {
         "rough": b.roughcast,
         "spine": b.spine,
@@ -626,8 +822,11 @@ def build(m, key):
         "hall": b.large_site,
         "outbuilding": b.shutters,
     }
-    actions[b.kind]()
-    if b.number in ("25", "42"):
+    if b.number in ("14", "17", "25", "27", "49"):
+        b.adjoining()
+    elif b.number not in ("40", "42"):
+        actions[b.kind]()
+    if b.number == "25":
         b.rear()
     for role, parts in b.parts.items():
         m.parts[role].extend(parts)

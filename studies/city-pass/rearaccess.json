@@ -1,0 +1,80 @@
+{
+ "way/184266757": {
+  "title": "Service block between Powerhouse and Canal Walk",
+  "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175747/260102",
+  "secondary": "https://www.flickr.com/photos/johnoram/9576271249/",
+  "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175747/260102",
+  "photo_sha256": "033837a37353dda732e80e01fd37e1f00d09350f3a40587a49ed1c7cffadd3d4",
+  "credit": "Esri World Imagery, reference tile only. Reference only. No imagery redistributed.",
+  "era": "Esri World Imagery, archive street context and EA 1 m composite plus 7 May 2024 last returns.",
+  "scope": "plan",
+  "observed": "The overhead view distinguishes the darker rectangular roof between the narrow east lane and the service yard west of the Powerhouse frontage. The 2024 survey fixes the flat lid at 12.22 m ODN, with lower 8.6 m ridge on the adjacent plot towards Canal Walk. Photograph of East Street places the intervening shop but does not expose this rear range.",
+  "change": "Replace the independent five-sided service volume, set the splayed east lane clear and join to the existing shop. Model the dark roof, thin coping, roof drain, high strip lights, service door and downpipes on the west wall. No changes on the separate retail plots.",
+  "unknown": "No confirmed entry, use or public-facing windows. Roof covering inferred from overhead tone and west wall details provisional. Street context is insufficient to assign a trade name.",
+  "face": "west",
+  "eye": [
+   -795.018,
+   679.246,
+   10.417
+  ],
+  "target": [
+   -785.161,
+   677.502,
+   8.883
+  ],
+  "fov": 91,
+  "design": {
+   "number": "C2935",
+   "style": "east",
+   "a": [
+    -785.37,
+    682.29
+   ],
+   "b": [
+    -786.35,
+    671.18
+   ],
+   "ground": 5.23
+  },
+  "survey": "Original 52/52, 0.028 m median, 0 over 3 m. SU4210 May 2024 same inset, 219 returns (219 building class), 163/163 occupied half-metre cells, 0.027 m median, 0 over 3 m. No direct view of facade."
+ },
+ "way/185281241": {
+  "title": "Hipped outbuilding north of Hamwic Student Residence",
+  "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175745/260108",
+  "secondary": "https://cdn.sanity.io/images/z9dcjmtn/production/1144c2e2de4346645fc0352b7a0414d96ce306c5-1200x621.jpg",
+  "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175745/260108",
+  "photo_sha256": "beb2e421b156e941694e5312d7a14c81d861966cd0917101b3a6000b3d8b6e83",
+  "credit": "Esri World Imagery, reference tile only. Reference only. No imagery redistributed.",
+  "era": "Esri World Imagery, archive street context and EA 1 m composite plus 7 May 2024 last returns.",
+  "scope": "plan",
+  "observed": "The overhead view shows the roof just northeast of the Hamwic end, extending into the trees. EA last returns resolve two slopes from 6.8 m to 8.31 m ODN, short hipped ends and a ridge running east-northeast. Several much higher points occur among the east returns, consistent with the tree canopy. The neighbouring accommodation photo only supports the local palette.",
+  "change": "Fit the pitched, hipped roof to the May 2024 last returns inside the original surveyed outline. Keep a low profile below the canopy, with plain red brick, shallow gutter, service doors and louvres on the inward elevation. Keep the drive and narrow end gap clear.",
+  "unknown": "No unobstructed image of the walls or doors. Roof of the outbuilding only, with uncertain tile colour and access details. Legacy comparison affected by trees at the east end. Retain the original inset and both comparisons.",
+  "face": "south-east",
+  "eye": [
+   -496.843,
+   770.818,
+   5.396
+  ],
+  "target": [
+   -502.266,
+   778.873,
+   5.82
+  ],
+  "fov": 75,
+  "design": {
+   "number": "C3170",
+   "style": "shed",
+   "a": [
+    -506.21,
+    776.9
+   ],
+   "b": [
+    -498.15,
+    779.43
+   ],
+   "ground": 3.42
+  },
+  "survey": "Original 24/24, 1.361 m median, 8 over 3 m. Independent diagnostic only, SU4210 May 2024 in same inset and city_survey.compare: 147 returns (0 building-classified), 87/87 occupied half-metre cells, 0.1142 m median, 5 over 3 m. No alternate score or support for upgrade."
+ }
+}

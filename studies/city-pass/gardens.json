@@ -200,60 +200,82 @@
   "unknown": "Low wall lengths, flank details, rear roofs and current garden planting not established."
  },
  "way/809469120": {
-  "title": "Swift Gardens C0004",
+  "title": "7 Swift Gardens (inferred)",
   "number": "E7",
   "scope": "plan",
   "edge": 0,
   "hand": 1,
   "anchor": "6",
   "url": "https://www.rightmove.co.uk/house-prices/details/9c9d7160-dd04-404b-8810-b9df3799180a",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/bdf317483/83441005/bdf317483c2f8b4af81c18b393c9573d_max_296x197.jpg",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/bdf317483/83441005/bdf317483c2f8b4af81c18b393c9573d_max_656x437.jpg",
   "secondary": "https://www.openstreetmap.org/way/809469120",
   "credit": "Rightmove sale photograph of 6 Swift Gardens. External study only.",
-  "era": "Historic sales. Location pins tested against two runs of UPRNs and the return near 16 and 17.",
+  "era": "Rightmove archive, capture date unavailable. Environment Agency SU4210 P_13093, 7 May 2024.",
   "face": "west",
   "eye": [
-   970.436,
-   -457.943,
-   15.253
+   969.624,
+   -453.761,
+   15.811
   ],
   "target": [
-   979.36,
-   -454.715,
-   16.751
+   979.136,
+   -454.795,
+   17.01
   ],
-  "fov": 63,
-  "observed": "Single continuation around the bend, not identified independently.",
-  "change": "Restore 6.29 m span along the mapped outer edge with a separate projection and side access.",
-  "unknown": "Low wall lengths, flank details, rear roofs and current garden planting not established."
+  "fov": 65,
+  "observed": "Right edge of No 6 gallery exterior. Across the narrow passage are brick quoins on pale roughcast, white canted upper light, brick base, red tile roof and tall stack. Hedge clips lower frame.",
+  "change": "Fit short hipped house, low rear extension, brown-red quoin blocks, pale face and contrasting plinth.",
+  "unknown": "Only the near edge shown. Side entry and opposite end of the house are estimated.",
+  "sha256": "4eb5c4fcf2a741f21b38723c53c56adddcde21c7746070fedfbedbd4311445ce",
+  "uprn_evidence": {
+   "uprn": "100060735371",
+   "source": "https://www.doogal.co.uk/UPRN?postcode=SO19%209FQ",
+   "sha256": "5b44716002ede946cd6a9cbdc556bb044d327f2e2d92f0f4532adf037feedd9b",
+   "enu": [
+    984.964,
+    -453.036
+   ],
+   "method": "Infer address by plot order. Compare OS UPRN points ending 5365 through 5371 to Nos 1 to 7, 5372 through 5375 to Nos 14 to 17, 5420 through 5424 to Nos 63 to 67, and Rightmove archive locations at Nos 1, 2, 4, 6, 16, 17 and 65 to 67. Coordinates are independent of postal numbering."
+  }
  },
  "way/809551851": {
-  "title": "Swift Gardens C0009",
+  "title": "63 Swift Gardens (inferred)",
   "number": "W63",
   "scope": "plan",
   "edge": 0,
   "hand": -1,
   "anchor": "65",
   "url": "https://www.rightmove.co.uk/house-prices/details/2ba3f0f7-366f-4587-bc42-7c46c572ffbb",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/7219e2053/49545225/7219e2053acb7d1b48c9f7762f252e45_max_296x197.jpg",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/7219e2053/49545225/7219e2053acb7d1b48c9f7762f252e45_max_656x437.jpg",
   "secondary": "https://www.openstreetmap.org/way/809551851",
   "credit": "Rightmove sale photograph of 65 Swift Gardens. External study only.",
-  "era": "Historic sales. Location pins tested against two runs of UPRNs and the return near 16 and 17.",
+  "era": "Rightmove archive, capture date unavailable. Environment Agency SU4210 P_13093, 7 May 2024.",
   "face": "east",
   "eye": [
-   965.987,
-   -447.995,
-   15.633
+   962.374,
+   -443.768,
+   15.862
   ],
   "target": [
-   956.635,
-   -449.605,
-   16.936
+   956.86,
+   -449.527,
+   17.04
   ],
-  "fov": 63,
-  "observed": "Last house along western run. Recessed front not identified.",
-  "change": "Restore 4.74 m span along the mapped outer edge with a separate projection and side access.",
-  "unknown": "Low wall lengths, flank details, rear roofs and current garden planting not established."
+  "fov": 65,
+  "observed": "To left of No 64 in the No 65 exterior, a buff hip end and side light sit across a narrow gap. Frontage not visible.",
+  "change": "Fit hip, buff return, pipe and stair light to the identified end nearest the gap.",
+  "unknown": "Colour and hip from side only. Front lights and rear inferred.",
+  "sha256": "7a0321c67bed35c8311fa769bea703c3fb8b7aa0312b0c360791620e033af81a",
+  "uprn_evidence": {
+   "uprn": "100060735420",
+   "source": "https://www.doogal.co.uk/UPRN?postcode=SO19%209FQ",
+   "sha256": "5b44716002ede946cd6a9cbdc556bb044d327f2e2d92f0f4532adf037feedd9b",
+   "enu": [
+    948.028,
+    -452.013
+   ],
+   "method": "Infer address by plot order. Compare OS UPRN points ending 5365 through 5371 to Nos 1 to 7, 5372 through 5375 to Nos 14 to 17, 5420 through 5424 to Nos 63 to 67, and Rightmove archive locations at Nos 1, 2, 4, 6, 16, 17 and 65 to 67. Coordinates are independent of postal numbering."
+  }
  },
  "way/809551849": {
   "title": "64 Swift Gardens",
@@ -412,60 +434,82 @@
   "unknown": "Low wall lengths, flank details, rear roofs and current garden planting not established."
  },
  "way/809469134": {
-  "title": "Swift Gardens C0023",
+  "title": "14 Swift Gardens (inferred)",
   "number": "E14",
   "scope": "plan",
   "edge": 3,
   "hand": -1,
   "anchor": "16",
   "url": "https://www.rightmove.co.uk/house-prices/details/f1512a9e-e1b9-4bf0-a8da-403cde2f5c77",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/985206caf/120243212/985206caf2ed0d91d2938e8fa73af0e8_max_296x197.jpeg",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/985206caf/120243212/985206caf2ed0d91d2938e8fa73af0e8_max_656x437.jpeg",
   "secondary": "https://www.openstreetmap.org/way/809469134",
   "credit": "Rightmove sale photograph of 16 Swift Gardens. External study only.",
-  "era": "Historic sales. Location pins tested against two runs of UPRNs and the return near 16 and 17.",
+  "era": "Rightmove archive, capture date unavailable. Environment Agency SU4210 P_13093, 7 May 2024.",
   "face": "south",
   "eye": [
-   1006.3,
-   -460.801,
-   15.194
+   1007.241,
+   -459.927,
+   16.346
   ],
   "target": [
-   1006.745,
-   -454.49,
-   16.717
+   1006.777,
+   -454.726,
+   17.39
   ],
-  "fov": 82,
-  "observed": "More distant along southern edge. No secure image at this footprint.",
-  "change": "Restore 4.76 m span along the mapped outer edge with a separate projection and side access.",
-  "unknown": "Low wall lengths, flank details, rear roofs and current garden planting not established."
+  "fov": 89,
+  "observed": "The numbered gallery for No 16 shows the white gabled half of the next pair. The further half shares its surveyed ridge but lies outside the photo.",
+  "change": "Correct hip and lower return and join at the shared roof slope with the white gable.",
+  "unknown": "No direct photo. Front and side details inferred.",
+  "sha256": "0cb28b35a72ed9eb0fa3dc57f20120a42af6d1f02265eac7db2c3b5d42ae20bc",
+  "uprn_evidence": {
+   "uprn": "100060735372",
+   "source": "https://www.doogal.co.uk/UPRN?postcode=SO19%209FQ",
+   "sha256": "5b44716002ede946cd6a9cbdc556bb044d327f2e2d92f0f4532adf037feedd9b",
+   "enu": [
+    1007.0,
+    -446.956
+   ],
+   "method": "Infer address by plot order. Compare OS UPRN points ending 5365 through 5371 to Nos 1 to 7, 5372 through 5375 to Nos 14 to 17, 5420 through 5424 to Nos 63 to 67, and Rightmove archive locations at Nos 1, 2, 4, 6, 16, 17 and 65 to 67. Coordinates are independent of postal numbering."
+  }
  },
  "way/809469135": {
-  "title": "Swift Gardens C0022",
+  "title": "15 Swift Gardens (inferred)",
   "number": "E15",
-  "scope": "plan",
+  "scope": "direct",
   "edge": 0,
   "hand": 1,
   "anchor": "16",
   "url": "https://www.rightmove.co.uk/house-prices/details/f1512a9e-e1b9-4bf0-a8da-403cde2f5c77",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/985206caf/120243212/985206caf2ed0d91d2938e8fa73af0e8_max_296x197.jpeg",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/985206caf/120243212/985206caf2ed0d91d2938e8fa73af0e8_max_656x437.jpeg",
   "secondary": "https://www.openstreetmap.org/way/809469135",
   "credit": "Rightmove sale photograph of 16 Swift Gardens. External study only.",
-  "era": "Historic sales. Location pins tested against two runs of UPRNs and the return near 16 and 17.",
+  "era": "Rightmove archive, capture date unavailable. Environment Agency SU4210 P_13093, 7 May 2024.",
   "face": "south",
   "eye": [
-   1012.609,
-   -460.462,
-   15.126
+   1015.083,
+   -460.074,
+   16.339
   ],
   "target": [
-   1011.49,
-   -454.235,
-   16.705
+   1011.145,
+   -454.491,
+   17.39
   ],
-  "fov": 82,
-  "observed": "Edge at left in 16 with white gable and horizontal white boards over brick at ground. Address inferred.",
-  "change": "Restore 4.75 m span along the mapped outer edge with a separate projection and side access.",
-  "unknown": "Low wall lengths, flank details, rear roofs and current garden planting not established."
+  "fov": 89,
+  "observed": "Immediate neighbour left of the green half in the No 16 archive. Passage and brick apron on right, brick ground and white upper finish, two wide white glazing bands with small vents, dark lower trim below gable and pale horizontal boarding.",
+  "change": "Rebuild broad white projection with recessed boarded panel, header lights and dark drip over red brick skirt. Place entrance on the flank.",
+  "unknown": "Cropped left pier. The image confirms the building by adjacency. Postal number inferred.",
+  "sha256": "0cb28b35a72ed9eb0fa3dc57f20120a42af6d1f02265eac7db2c3b5d42ae20bc",
+  "uprn_evidence": {
+   "uprn": "100060735373",
+   "source": "https://www.doogal.co.uk/UPRN?postcode=SO19%209FQ",
+   "sha256": "5b44716002ede946cd6a9cbdc556bb044d327f2e2d92f0f4532adf037feedd9b",
+   "enu": [
+    1011.001,
+    -446.032
+   ],
+   "method": "Infer address by plot order. Compare OS UPRN points ending 5365 through 5371 to Nos 1 to 7, 5372 through 5375 to Nos 14 to 17, 5420 through 5424 to Nos 63 to 67, and Rightmove archive locations at Nos 1, 2, 4, 6, 16, 17 and 65 to 67. Coordinates are independent of postal numbering."
+  }
  },
  "way/809469139": {
   "title": "16 Swift Gardens",

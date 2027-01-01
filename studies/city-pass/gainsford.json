@@ -33,9 +33,9 @@
   "tiles": "grey"
  },
  "way/761808676": {
-  "title": "1 Gainsford Road",
+  "title": "1A Gainsford Road",
   "scope": "direct",
-  "url": "https://www.rightmove.co.uk/house-prices/details/199ff6f3-d3e1-4fa9-b6cb-16029cdc0800",
+  "url": "https://www.rightmove.co.uk/house-prices/details/4e7d9c3f-03fe-4051-8df8-b007c72fcd4d",
   "secondary": "https://www.openstreetmap.org/way/761808676",
   "author": "Sale photograph via Rightmove. See listing for agent attribution.",
   "era": "Archived property listing, exposure date not supplied.",
@@ -51,85 +51,118 @@
    23.507
   ],
   "fov": 64,
-  "observed": "Numbered sales image. Cream upper floor above a brick plinth and a tiled two-storey bay beside the arched right-hand entrance.",
-  "change": "1 Gainsford Road. Reconstruct the two-storey home with a left bay across a 6.50 m mapped span, 9.98 m deep. Model a 8.11 m peak above the local datum, a 5.25 m street eave and the sloping approach.",
-  "unknown": "Rear treatments, exact decoration date, boundary finishes and entrance fittings remain estimates.",
+  "observed": "Detached house with multi-pane white casements, red lower wall, broad brown bay panel and pale top floor. The paired steps and dark front drive descend to the street.",
+  "change": "Add the lower brick face and glazing bars, with a pale upper-light and arch to the right.",
+  "unknown": "The audit address was displaced by one plot. The sale coordinates fall 2.98 m inside this outline and agree with the neighbouring pair and measured roof. Rear openings, boundary treatments and exact paint dates remain approximate.",
   "rights": "Reference only. No photograph redistributed.",
-  "anchor": "1",
-  "photo_sha256": "356a1e42084505aa2410b163948f559e405ead34605be64e6bbbbce086e3d60a",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/60d58c7ff/102826913/60d58c7ff417bb6d22a1476d296b1946_max_296x197.jpg",
+  "anchor": "1A",
+  "photo_sha256": "c7b9fdbde9a079e11dd09b335c65053c67c7db10b2728ac2932e49514f01d924",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/8350c3b0c/30196721/8350c3b0c09cd83e6020a68a972e07b5_max_656x437.jpg",
   "finish": [
    "cream",
    "brown",
    "white"
   ],
-  "tiles": "grey"
+  "tiles": "grey",
+  "audit_address": "1 Gainsford Road",
+  "frontage_number": "1A",
+  "pin_source": "https://www.rightmove.co.uk/house-prices/so19-7as.html",
+  "pin_lat_lon": [
+   50.90622,
+   -1.37607
+  ],
+  "pin_enu": [
+   1006.19,
+   1207.14
+  ]
  },
  "way/761808678": {
-  "title": "3 Gainsford Road",
+  "title": "1 Gainsford Road",
   "scope": "direct",
-  "url": "https://www.rightmove.co.uk/house-prices/details/af420fd2-492c-428d-82a1-1e3cc3590433",
+  "url": "https://www.rightmove.co.uk/house-prices/details/199ff6f3-d3e1-4fa9-b6cb-16029cdc0800",
   "secondary": "https://www.openstreetmap.org/way/761808678",
   "author": "Sale photograph via Rightmove. See listing for agent attribution.",
   "era": "Archived property listing, exposure date not supplied.",
   "face": "Gainsford Road",
   "eye": [
-   998.321,
-   1221.178,
-   21.125
+   997.254,
+   1221.64,
+   21.484
   ],
   "target": [
-   1006.858,
-   1216.276,
-   24.217
+   1007.472,
+   1215.853,
+   24.157
   ],
-  "fov": 64,
-  "observed": "Numbered sales image. White upper walls, rich brown bay panels and a blue door inside the left brick arch.",
-  "change": "3 Gainsford Road. Reconstruct the two-storey home with a left bay across a 5.82 m mapped span, 8.32 m deep. Model a 8.03 m peak above the local datum, a 5.96 m street eave and the sloping approach.",
-  "unknown": "Rear treatments, exact decoration date, boundary finishes and entrance fittings remain estimates.",
+  "fov": 54,
+  "observed": "Right member of a pair with a white door on the right up several steps, brown tile hanging under the upper bay and a cream upper storey.",
+  "change": "Restore brickwork below the cream finish and individual courses of brown tile hanging.",
+  "unknown": "The audit address was displaced by one plot. The sale coordinates fall 2.37 m inside this outline and agree with the neighbouring pair and measured roof. Rear openings, boundary treatments and exact paint dates remain approximate.",
   "rights": "Reference only. No photograph redistributed.",
-  "anchor": "3",
-  "photo_sha256": "cbc4ebac2cede6be48bad96c2ff151a849f290c16d61d6a77286f4deffaa911a",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/c1fde996e/85854839/c1fde996e53d3654c052c5b9a2381d51_max_296x197.jpg",
+  "anchor": "1",
+  "photo_sha256": "c341f8bf1824f2c3c2a3f245f4ffd8d6242ec04c3531e6a2012bda1d3c960d3c",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/60d58c7ff/102826913/60d58c7ff417bb6d22a1476d296b1946_max_656x437.jpg",
   "finish": [
    "cream",
    "brown",
-   "blue"
+   "white"
   ],
-  "tiles": "grey"
+  "tiles": "grey",
+  "audit_address": "3 Gainsford Road",
+  "frontage_number": "1",
+  "pin_source": "https://www.rightmove.co.uk/house-prices/so19-7as.html",
+  "pin_lat_lon": [
+   50.90627,
+   -1.376
+  ],
+  "pin_enu": [
+   1011.07,
+   1212.74
+  ]
  },
  "way/761808677": {
-  "title": "5 Gainsford Road",
+  "title": "3 Gainsford Road",
   "scope": "direct",
-  "url": "https://www.rightmove.co.uk/house-prices/details/c0560c4a-ecd5-432e-85e0-44f358556be3",
+  "url": "https://www.rightmove.co.uk/house-prices/details/af420fd2-492c-428d-82a1-1e3cc3590433",
   "secondary": "https://www.openstreetmap.org/way/761808677",
   "author": "Sale photograph via Rightmove. See listing for agent attribution.",
   "era": "Archived property listing, exposure date not supplied.",
   "face": "Gainsford Road",
   "eye": [
-   1002.551,
-   1227.308,
-   21.629
+   1001.938,
+   1228.428,
+   22.009
   ],
   "target": [
-   1010.163,
-   1221.066,
-   24.827
+   1010.777,
+   1220.642,
+   24.767
   ],
-  "fov": 64,
-  "observed": "Numbered sales image. Red brick with white interstorey bay, first floor overhang and a pale canopy on the outer entrance.",
-  "change": "5 Gainsford Road. Reconstruct the two-storey home with a right bay across a 5.83 m mapped span, 11.66 m deep. Model a 7.93 m peak above the local datum, a 5.71 m street eave and the sloping approach.",
-  "unknown": "Rear treatments, exact decoration date, boundary finishes and entrance fittings remain estimates.",
+  "fov": 54,
+  "observed": "Left hand steps to a very dark arched doorway under one plain casement. Curved tile-hung bay at right, lower brick base, light upper storey.",
+  "change": "Reinstate dark door and left arch with single upper light, tile hanging and raised brick base.",
+  "unknown": "The audit address was displaced by one plot. The sale coordinates fall 1.77 m inside this outline and agree with the neighbouring pair and measured roof. Rear openings, boundary treatments and exact paint dates remain approximate.",
   "rights": "Reference only. No photograph redistributed.",
-  "anchor": "5",
-  "photo_sha256": "3423438056ede45518fbf87bbd718404dd3b8768eccf8ee7dcffa3c1f6d36e0e",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/f7fecd984/14618622/f7fecd9842bc2db276eff2ba61d9553c_max_296x197.jpg",
+  "anchor": "3",
+  "photo_sha256": "3c1ab50a234c71c6b4bd2d3a7eea6bf32a610020735b5a40883dd89a7d006559",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/c1fde996e/85854839/c1fde996e53d3654c052c5b9a2381d51_max_656x437.jpg",
   "finish": [
-   "red",
    "cream",
-   "white"
+   "brown",
+   "dark"
   ],
-  "tiles": "grey"
+  "tiles": "grey",
+  "audit_address": "5 Gainsford Road",
+  "frontage_number": "3",
+  "pin_source": "https://www.rightmove.co.uk/house-prices/so19-7as.html",
+  "pin_lat_lon": [
+   50.90633,
+   -1.37595
+  ],
+  "pin_enu": [
+   1014.53,
+   1219.44
+  ]
  },
  "way/761824968": {
   "title": "4 Gainsford Road",
@@ -198,7 +231,7 @@
   "tiles": "red"
  },
  "way/761808679": {
-  "title": "7 Gainsford Road",
+  "title": "5 Gainsford Road",
   "scope": "direct",
   "url": "https://www.rightmove.co.uk/house-prices/details/c0560c4a-ecd5-432e-85e0-44f358556be3",
   "secondary": "https://www.openstreetmap.org/way/761808679",
@@ -206,62 +239,85 @@
   "era": "Archived property listing, exposure date not supplied.",
   "face": "Gainsford Road",
   "eye": [
-   1006.793,
-   1233.081,
-   21.779
+   1005.943,
+   1233.857,
+   22.155
   ],
   "target": [
-   1015.316,
-   1228.156,
-   25.127
+   1015.929,
+   1227.731,
+   25.067
   ],
-  "fov": 64,
-  "observed": "Adjoining frontage in the sales view for 5. The left half of the mirrored pair has red brickwork and a white panel beneath the upper curved window.",
-  "change": "7 Gainsford Road. Reconstruct the two-storey home with a left bay across a 5.80 m mapped span, 9.70 m deep. Model a 8.16 m peak above the local datum, a 5.75 m street eave and the sloping approach.",
-  "unknown": "Rear treatments, exact decoration date, boundary finishes and entrance fittings remain estimates.",
+  "fov": 54,
+  "observed": "Right member of a brick pair in the joint view. Recessed pale door under a squared white lintel, white panel between the left bays. Centre stack and white casements.",
+  "change": "Model the right square-headed porch with a narrow sidelight, central stack and creamy bay panels on red brick.",
+  "unknown": "The audit address was displaced by one plot. The sale coordinates fall 1.91 m inside this outline and agree with the neighbouring pair and measured roof. Rear openings, boundary treatments and exact paint dates remain approximate.",
   "rights": "Reference only. No photograph redistributed.",
   "anchor": "5",
-  "photo_sha256": "3423438056ede45518fbf87bbd718404dd3b8768eccf8ee7dcffa3c1f6d36e0e",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/f7fecd984/14618622/f7fecd9842bc2db276eff2ba61d9553c_max_296x197.jpg",
+  "photo_sha256": "7f4e69f6737acf379598a677e812fe2cf30eb03e268aeeb1f94b4a2eb4980d2e",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/f7fecd984/14618622/f7fecd9842bc2db276eff2ba61d9553c_max_656x437.jpg",
   "finish": [
    "red",
    "cream",
-   "dark"
+   "white"
   ],
-  "tiles": "grey"
+  "tiles": "grey",
+  "audit_address": "7 Gainsford Road",
+  "frontage_number": "5",
+  "pin_source": "https://www.rightmove.co.uk/house-prices/so19-7as.html",
+  "pin_lat_lon": [
+   50.90638,
+   -1.37585
+  ],
+  "pin_enu": [
+   1021.51,
+   1225.06
+  ]
  },
  "way/761808680": {
-  "title": "9 Gainsford Road",
+  "title": "7 Gainsford Road",
   "scope": "direct",
-  "url": "https://www.rightmove.co.uk/house-prices/details/876d52a3-7dc3-4884-b0fb-a5ffb2514f0d",
+  "url": "https://www.rightmove.co.uk/house-prices/details/c0560c4a-ecd5-432e-85e0-44f358556be3",
   "secondary": "https://www.openstreetmap.org/way/761808680",
   "author": "Sale photograph via Rightmove. See listing for agent attribution.",
   "era": "Archived property listing, exposure date not supplied.",
   "face": "Gainsford Road",
   "eye": [
-   1012.02,
-   1240.615,
-   21.719
+   1010.227,
+   1240.032,
+   22.125
   ],
   "target": [
-   1019.4,
-   1234.042,
-   24.637
+   1019.284,
+   1232.566,
+   25.547
   ],
-  "fov": 61,
-  "observed": "Numbered sales image. White bungalow with high driveway edge and a right projecting bay above the white plinth.",
-  "change": "9 Gainsford Road. Reconstruct the single-storey home with a right projection across a 8.52 m mapped span, 16.28 m deep. Model a 8.02 m peak above the local datum, a 5.30 m street eave and the sloping approach. Raise the grouped lights over the drive. Retain the taller surveyed roof pending evidence of the alteration.",
-  "unknown": "Rear treatments, exact decoration date, boundary finishes and entrance fittings remain estimates. The numbered photograph and front roof returns disagree on the visible storey height.",
+  "fov": 54,
+  "observed": "Left member clearly present in the view with 5. White band between two tiers of windows, small light under a broad lintel at left, stairs and red brick. The flank in the 11 view is two floors high.",
+  "change": "Replace the bungalow treatment with the two-storey left member of the red pair. Retain survey heights and deep rear extension with a low separate roof.",
+  "unknown": "The audit address was displaced by one plot. The sale coordinates fall 2.59 m inside this outline and agree with the neighbouring pair and measured roof. Rear openings, boundary treatments and exact paint dates remain approximate.",
   "rights": "Reference only. No photograph redistributed.",
-  "anchor": "9",
-  "photo_sha256": "f5db12bbd5ff283f62dceac1b2e3efe4b1e0c44112c2bc6758e569c727a63b5d",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/ddf997e55/172708367/ddf997e5505b9f45f7b8abdbe6b93e59_max_296x197.jpeg",
+  "anchor": "5",
+  "photo_sha256": "7f4e69f6737acf379598a677e812fe2cf30eb03e268aeeb1f94b4a2eb4980d2e",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/f7fecd984/14618622/f7fecd9842bc2db276eff2ba61d9553c_max_656x437.jpg",
   "finish": [
-   "white",
-   "white",
-   "white"
+   "red",
+   "cream",
+   "dark"
   ],
-  "tiles": "grey"
+  "tiles": "grey",
+  "audit_address": "9 Gainsford Road",
+  "frontage_number": "7",
+  "pin_source": "https://www.rightmove.co.uk/house-prices/so19-7as.html",
+  "pin_lat_lon": [
+   50.90642,
+   -1.37581
+  ],
+  "pin_enu": [
+   1024.29,
+   1229.53
+  ],
+  "flank_source": "https://www.rightmove.co.uk/house-prices/details/30e94e12-9fca-4e34-8c00-5678753730fa"
  },
  "way/761824967": {
   "title": "8 Gainsford Road",
@@ -297,37 +353,48 @@
   "tiles": "grey"
  },
  "way/761824940": {
-  "title": "11 Gainsford Road",
+  "title": "9 Gainsford Road",
   "scope": "direct",
-  "url": "https://www.rightmove.co.uk/house-prices/details/30e94e12-9fca-4e34-8c00-5678753730fa",
+  "url": "https://www.rightmove.co.uk/house-prices/details/876d52a3-7dc3-4884-b0fb-a5ffb2514f0d",
   "secondary": "https://www.openstreetmap.org/way/761824940",
   "author": "Sale photograph via Rightmove. See listing for agent attribution.",
   "era": "Archived property listing, exposure date not supplied.",
   "face": "Gainsford Road",
   "eye": [
-   1018.721,
-   1247.82,
-   21.203
+   1016.522,
+   1246.683,
+   21.677
   ],
   "target": [
-   1026.248,
-   1241.471,
-   23.597
+   1026.857,
+   1241.041,
+   23.762
   ],
-  "fov": 61,
-  "observed": "Numbered sales image. Pale rendered bungalow with two square grouped front windows and a broad white dormer over the left part of the roof.",
-  "change": "11 Gainsford Road. Reconstruct the dormer bungalow with flat street wall across a 6.04 m mapped span, 11.12 m deep. Model a 6.36 m peak above the local datum, a 3.59 m street eave and the sloping approach. Move the narrower dormer to the left over the two raised windows.",
-  "unknown": "Rear treatments, exact decoration date, boundary finishes and entrance fittings remain estimates.",
+  "fov": 52,
+  "observed": "White bungalow to the right of 11. Two distinct raised casements, white sill bands, dark painted quoins and a steep driveway up the right edge.",
+  "change": "Remove the dormer that belongs next door, model a shared hip and group the wide and narrow lights above a pale plinth with dark corner blocks.",
+  "unknown": "The audit address was displaced by one plot. The sale coordinates fall 1.33 m inside this outline and agree with the neighbouring pair and measured roof. Rear openings, boundary treatments and exact paint dates remain approximate.",
   "rights": "Reference only. No photograph redistributed.",
-  "anchor": "11",
-  "photo_sha256": "00c6d806588b2f57655f5ab65ccfee779733e50dd9c160dfb2fc9ce0ed58594f",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/410d4aae7/76408235/410d4aae734f96f0a9040618e68e6811_max_296x197.jpg",
+  "anchor": "9",
+  "photo_sha256": "b62fd91bfd9c6c1f04ca2a13df78f41303513c26cacd1963fb524c6460fa27de",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/ddf997e55/172708367/ddf997e5505b9f45f7b8abdbe6b93e59_max_656x437.jpeg",
   "finish": [
-   "cream",
-   "cream",
+   "white",
+   "white",
    "white"
   ],
-  "tiles": "grey"
+  "tiles": "grey",
+  "audit_address": "11 Gainsford Road",
+  "frontage_number": "9",
+  "pin_source": "https://www.rightmove.co.uk/house-prices/so19-7as.html",
+  "pin_lat_lon": [
+   50.90649,
+   -1.37574
+  ],
+  "pin_enu": [
+   1029.15,
+   1237.36
+  ]
  },
  "way/761824966": {
   "title": "10 Gainsford Road",
@@ -363,37 +430,48 @@
   "tiles": "red"
  },
  "way/761824939": {
-  "title": "13 Gainsford Road",
+  "title": "11 Gainsford Road",
   "scope": "direct",
-  "url": "https://www.rightmove.co.uk/house-prices/details/9b24e07c-219e-41df-bf21-c152412cf6fb",
+  "url": "https://www.rightmove.co.uk/house-prices/details/30e94e12-9fca-4e34-8c00-5678753730fa",
   "secondary": "https://www.openstreetmap.org/way/761824939",
   "author": "Sale photograph via Rightmove. See listing for agent attribution.",
   "era": "Archived property listing, exposure date not supplied.",
   "face": "Gainsford Road",
   "eye": [
-   1021.454,
-   1251.666,
-   20.958
+   1021.7,
+   1253.972,
+   21.072
   ],
   "target": [
-   1029.997,
-   1246.748,
-   23.087
+   1030.162,
+   1245.696,
+   23.252
   ],
-  "fov": 61,
-  "observed": "Numbered sales image. Rendered low house with three grouped windows in the shallow projection and dark hipped roof.",
-  "change": "13 Gainsford Road. Reconstruct the single-storey home with a left projection across a 6.90 m mapped span, 12.67 m deep. Model a 5.74 m peak above the local datum, a 3.30 m street eave and the sloping approach. Use a shallow street bay, outer casement and exposed brick corners in place of the front entrance.",
-  "unknown": "Rear treatments, exact decoration date, boundary finishes and entrance fittings remain estimates.",
+  "fov": 52,
+  "observed": "Left of 9, a cream bungalow with a narrow outer window, broader inner light, high white sills and three dormer lights above. Front steps are to the left.",
+  "change": "Move the three-part dormer onto the surveyed left half of the roof. Use two high window groups and remove the brick plinth, street bay and red quoins.",
+  "unknown": "The audit address was displaced by one plot. The sale coordinates fall 0.50 m inside this outline and agree with the neighbouring pair and measured roof. Rear openings, boundary treatments and exact paint dates remain approximate.",
   "rights": "Reference only. No photograph redistributed.",
-  "anchor": "13",
-  "photo_sha256": "c5905c64db549d9024cdcf79e68df496f19a81964e89867b69a4a401ef4abf15",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/f446b5eec/70261170/f446b5eecb59c01bbbec17a159c39512_max_296x197.jpg",
+  "anchor": "11",
+  "photo_sha256": "fee7069ecacf8cf528ef07c3e0567ef7f8e011ecd76c2bcfd0d1cae08838a85a",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/410d4aae7/76408235/410d4aae734f96f0a9040618e68e6811_max_656x437.jpg",
   "finish": [
    "cream",
    "cream",
    "white"
   ],
-  "tiles": "grey"
+  "tiles": "grey",
+  "audit_address": "13 Gainsford Road",
+  "frontage_number": "11",
+  "pin_source": "https://www.rightmove.co.uk/house-prices/so19-7as.html",
+  "pin_lat_lon": [
+   50.90652,
+   -1.37568
+  ],
+  "pin_enu": [
+   1033.34,
+   1240.73
+  ]
  },
  "way/761824965": {
   "title": "12 Gainsford Road",
@@ -429,37 +507,48 @@
   "tiles": "red"
  },
  "way/761824938": {
-  "title": "15 Gainsford Road",
+  "title": "13 Gainsford Road",
   "scope": "direct",
-  "url": "https://www.rightmove.co.uk/house-prices/details/14232cf1-0b8d-4be9-b5c5-8cd88dd74faf",
+  "url": "https://www.rightmove.co.uk/house-prices/details/9b24e07c-219e-41df-bf21-c152412cf6fb",
   "secondary": "https://www.openstreetmap.org/way/761824938",
   "author": "Sale photograph via Rightmove. See listing for agent attribution.",
   "era": "Archived property listing, exposure date not supplied.",
   "face": "Gainsford Road",
   "eye": [
-   1026.892,
-   1259.163,
-   20.366
+   1025.555,
+   1259.247,
+   20.687
   ],
   "target": [
-   1035.347,
-   1254.13,
-   22.197
+   1035.957,
+   1253.699,
+   22.362
   ],
-  "fov": 61,
-  "observed": "Numbered sales image. White bungalow elevated over the paving with a raised central bay and outer side access.",
-  "change": "15 Gainsford Road. Reconstruct the single-storey home with a left projection across a 5.49 m mapped span, 12.02 m deep. Model a 6.50 m peak above the local datum, a 3.19 m street eave and the sloping approach. Replace the front door with a casement and raise the central bow while keeping the ridge level.",
-  "unknown": "Rear treatments, exact decoration date, boundary finishes and entrance fittings remain estimates.",
+  "fov": 52,
+  "observed": "Cream bungalow to right of 15 with short angled bay, small right window, red quoins and driveway at right.",
+  "change": "Use the measured shared hip, faceted bay, pale plinth and red right quoin instead of the left-hand design.",
+  "unknown": "The audit address was displaced by one plot. The sale coordinates fall 0.73 m inside this outline and agree with the neighbouring pair and measured roof. Rear openings, boundary treatments and exact paint dates remain approximate.",
   "rights": "Reference only. No photograph redistributed.",
-  "anchor": "15",
-  "photo_sha256": "4cd89ae960f09d86a90bff2c28629b070df17a8d2aefcd883659ce38a995edd9",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/f9cf0d1da/117396440/f9cf0d1da2312ab1e98ae96297e43aa1_max_296x197.jpeg",
+  "anchor": "13",
+  "photo_sha256": "dbc8dc400e372e1b921014189f7fe1a0804b76dbe7d40f9ab97f21f2c9dd5cfc",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/f446b5eec/70261170/f446b5eecb59c01bbbec17a159c39512_max_656x437.jpg",
   "finish": [
-   "white",
-   "white",
+   "cream",
+   "cream",
    "white"
   ],
-  "tiles": "grey"
+  "tiles": "grey",
+  "audit_address": "15 Gainsford Road",
+  "frontage_number": "13",
+  "pin_source": "https://www.rightmove.co.uk/house-prices/so19-7as.html",
+  "pin_lat_lon": [
+   50.9066,
+   -1.37561
+  ],
+  "pin_enu": [
+   1038.19,
+   1249.66
+  ]
  },
  "way/761824964": {
   "title": "14 Gainsford Road",
@@ -495,37 +584,48 @@
   "tiles": "red"
  },
  "way/761824937": {
-  "title": "17 Gainsford Road",
-  "scope": "plan",
+  "title": "15 Gainsford Road",
+  "scope": "direct",
   "url": "https://www.rightmove.co.uk/house-prices/details/14232cf1-0b8d-4be9-b5c5-8cd88dd74faf",
   "secondary": "https://www.openstreetmap.org/way/761824937",
   "author": "Sale photograph via Rightmove. See listing for agent attribution.",
   "era": "Archived property listing, exposure date not supplied.",
   "face": "Gainsford Road",
   "eye": [
-   1030.939,
-   1264.887,
-   19.837
+   1030.25,
+   1265.889,
+   20.2
   ],
   "target": [
-   1038.506,
-   1258.597,
-   21.967
+   1039.115,
+   1258.166,
+   22.132
   ],
-  "fov": 61,
-  "observed": "No photograph resolving this parcel. Colour family borrowed from the numbered reference. Shape, entry side and eaves are checked against the mapped footprint and survey.",
-  "change": "17 Gainsford Road. Reconstruct the single-storey home with a right projection across a 5.46 m mapped span, 14.05 m deep. Model a 6.26 m peak above the local datum, a 2.76 m street eave and the sloping approach.",
-  "unknown": "Rear treatments, exact decoration date, boundary finishes and entrance fittings remain estimates. The audit assigns 17 to two plots. This is the southern one.",
+  "fov": 52,
+  "observed": "Left bungalow with high white bay on the right, one smaller window at left above narrow dark trellis, low return and steps on the side.",
+  "change": "Build the raised bay, small outer light and narrow wall trellis beneath it. Move the door off the street elevation and remove the previous dormer.",
+  "unknown": "The audit address was displaced by one plot. The sale coordinates fall 1.65 m inside this outline and agree with the neighbouring pair and measured roof. Rear openings, boundary treatments and exact paint dates remain approximate.",
   "rights": "Reference only. No photograph redistributed.",
   "anchor": "15",
-  "photo_sha256": "4cd89ae960f09d86a90bff2c28629b070df17a8d2aefcd883659ce38a995edd9",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/f9cf0d1da/117396440/f9cf0d1da2312ab1e98ae96297e43aa1_max_296x197.jpeg",
+  "photo_sha256": "75dc6478c4cd2c405410dfc474ff35d294e149b1957b71f1f681324232389140",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/f9cf0d1da/117396440/f9cf0d1da2312ab1e98ae96297e43aa1_max_656x437.jpeg",
   "finish": [
    "white",
    "white",
    "white"
   ],
-  "tiles": "grey"
+  "tiles": "grey",
+  "audit_address": "17 Gainsford Road",
+  "frontage_number": "15",
+  "pin_source": "https://www.rightmove.co.uk/house-prices/so19-7as.html",
+  "pin_lat_lon": [
+   50.90663,
+   -1.37552
+  ],
+  "pin_enu": [
+   1044.49,
+   1253.05
+  ]
  },
  "way/761824963": {
   "title": "16 Gainsford Road",

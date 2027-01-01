@@ -930,20 +930,20 @@
   "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175735/260138",
   "aerial_sha256": "42bc4b177ba081043391e7477d6de99ed3e30493ece86cce61686d871dea3197",
   "observed": "A dark pair of framed leaves is reached by two wheel strips from beside the conservatory. The side elevation in the second view is painted white with a small dark high light.",
-  "change": "Place the double dark door in its pale surround. Run a high window on the garden return. Recess the apron wall by 0.42 m inside the original polygon to keep the fittings off the drive raster. The original collision mask remains unchanged. Extend the lower stiles below the grade at both sides of the sloping driveway. Keep the measured door head and inset unchanged.",
-  "unknown": "Check the sloping threshold and the extreme rear length. Adjacent paving remains generic.",
+  "change": "Place the double dark door in its pale surround. Run a high window on the garden return. Recess the apron wall by 0.42 m inside the original polygon to keep the fittings off the drive raster. The original collision mask remains unchanged. Extend the lower stiles below the grade at both sides of the sloping driveway. Keep the measured door head and inset unchanged. Retire only the superseded 12 foundation faces below this garage. The full perimeter is founded 1.827 m below the datum. Place both hinge straps above the sloping grade.",
+  "unknown": "Recheck threshold after old footing removal. Exact rear treatment, boundary fences and paving finish remain provisional.",
   "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
   "eye": [
-   935.557,
-   1246.337,
-   14.427
+   934.724,
+   1246.719,
+   13.942
   ],
   "target": [
-   938.491,
-   1250.207,
-   13.936
+   938.567,
+   1250.239,
+   13.889
   ],
-  "fov": 57,
+  "fov": 53,
   "style": "eastbays",
   "edge": 0,
   "finish": [

@@ -1,7 +1,7 @@
-"""Four local planting corrections from Buriton, Pear Tree and Richmond photos.
+"""Planting corrections at Buriton, Pear Tree, Richmond, Obelisk and Portsmouth Road.
 
 Keep both HISM halves and their original rotations and scales. The first
-three trunk radii come from drive_ground.add_props, the last from area_layout.
+three trunk radii come from drive_ground.add_props, the rest from area_layout.
 Positions in metres ENU, using the original ground offsets for the two sets.
 """
 
@@ -21,6 +21,10 @@ MOVES = (
         3,
         4,
     ),
+    # Clear the stepped left entrance at the east end of the Obelisk pair.
+    ("way/809291651", 3, (1084.493, -53.584), (1086.039, -54.21, 19.16072), 0.4, 2, 2),
+    # Keep the EFES stop and its shelter clear of the original trunk.
+    ("way/814926737", 3, (852.52245, 288.78683), (845.098, 289.317, 12.99619), 0.54, 4, 3),
 )
 
 

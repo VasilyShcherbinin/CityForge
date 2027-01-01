@@ -485,9 +485,9 @@
    13.655
   ],
   "fov": 65,
-  "observed": "Tall red gable immediately east of buff oriel. White bargeboards, attic window and white-framed arched light above broad pale sign.",
-  "change": "Rebuild shop, sign band and measured upper floors on a 5.06 m frontage. Set primary roof to 10.78 m relative to the original plot datum.",
-  "unknown": "Mixed dates. Historic signs represent photographed or mapped fits. Current tenant, side and rear treatment, exact paint and street furniture unresolved.",
+  "observed": "Two superimposed white arched heads on tall red brick beside a pale oriel, simple pale fascia and gable with white edge.",
+  "change": "Replace the box bay with twin arch heads, pale outer reveals and a taller gabled attic.",
+  "unknown": "Archive angle does not establish fascia lettering or detailed glazing. Ground arrangement provisional.",
   "rights": "Reference only. No photograph redistributed.",
   "anchor": "G2580176",
   "image_url": "https://t0.geograph.org.uk/stamped/2580176_2a4275fa.jpg",
@@ -508,7 +508,10 @@
   ],
   "lights": 2,
   "entry": "C",
-  "other_url": "https://www.geograph.org.uk/photo/6581710"
+  "other_url": "https://www.geograph.org.uk/photo/6581710",
+  "additional_images": [
+   "https://www.geograph.org.uk/photo/2580176"
+  ]
  },
  "way/815529587": {
   "title": "27 Portsmouth Road",
@@ -841,19 +844,19 @@
   "era": "2011-05-27",
   "face": "Portsmouth Road",
   "eye": [
-   787.201,
-   293.095,
-   12.87
+   795.48,
+   292.332,
+   13.985
   ],
   "target": [
-   786.28,
-   306.87,
-   16.254
+   787.541,
+   307.313,
+   16.559
   ],
-  "fov": 71,
-  "observed": "Brick upper over two shops beside monument plaza. Pale end gable and paired narrow white-framed upper windows at two levels in westward view.",
-  "change": "Rebuild shop, sign band and measured upper floors on a 10.36 m frontage. Set primary roof to 12.05 m relative to the original plot datum.",
-  "unknown": "Mixed dates. Historic signs represent photographed or mapped fits. Current tenant, side and rear treatment, exact paint and street furniture unresolved.",
+  "fov": 72,
+  "observed": "Red brick pair of shop units terminating the high parade beside the plaza. A broad pale rendered gable faces the memorial at the east end above the low corner shop.",
+  "change": "Return the light render across the exposed end of the measured upper mass and use the memorial-side camera.",
+  "unknown": "Individual shop identities from map labels. Current signage and lower door arrangements unresolved.",
   "rights": "Reference only. No photograph redistributed.",
   "anchor": "G2580143",
   "image_url": "https://t0.geograph.org.uk/stamped/2580143_5d5eb924.jpg",
@@ -877,6 +880,9 @@
   "shop_nodes": [
    "https://www.openstreetmap.org/node/643418354",
    "https://www.openstreetmap.org/node/11016562413"
+  ],
+  "additional_images": [
+   "https://www.geograph.org.uk/photo/2580143"
   ]
  },
  "way/815529581": {
@@ -975,10 +981,10 @@
   "title": "6 Portsmouth Road - Coffee Woolston",
   "plot": "82176",
   "scope": "direct",
-  "url": "https://www.geograph.org.uk/photo/6581713",
+  "url": "https://coffeewoolston.co.uk/",
   "secondary": "https://www.openstreetmap.org/way/814982176",
-  "author": "Mr Addlepated via Geograph, CC BY-SA 2.0.",
-  "era": "2018-07-22",
+  "author": "Coffee Woolston, website exterior photograph",
+  "era": "Cafe trading view undated, pink upper 22 July 2018.",
   "face": "Portsmouth Road",
   "eye": [
    736.406,
@@ -991,19 +997,19 @@
    12.426
   ],
   "fov": 65,
-  "observed": "Pink painted shop left of Food Plus, paired upstairs casements, pale sign and grey roller shutter. Later cafe name from OSM.",
-  "change": "Rebuild shop, sign band and measured upper floors on a 4.97 m frontage. Set primary roof to 7.84 m relative to the original plot datum.",
-  "unknown": "Mixed dates. Historic signs represent photographed or mapped fits. Current tenant, side and rear treatment, exact paint and street furniture unresolved.",
+  "observed": "Two rows of dark lettering on pale vertical and horizontal timber over a dark green awning. Entrance recess is on the left. The right pane carries four lines of white text facing two narrow tables. Pink paired upper from the wider July 2018 view.",
+  "change": "Replace the white one-line fascia, full glazed door and generic display with the cafe's plank sign, high transoms, planter, lettering and paired benches.",
+  "unknown": "Current upper finish, interior furnishings and exact logo typeface unresolved. Pavilion details taken from the business's undated online frontage.",
   "rights": "Reference only. No photograph redistributed.",
-  "anchor": "G6581713",
-  "image_url": "https://t0.geograph.org.uk/stamped/6581713_bdb1e7b5.jpg",
-  "photo_sha256": "ac13243382b6fdf2c8e383f5ecca9fd233a39858745e28112d0d0e516a5697a2",
+  "anchor": "Coffee Woolston own storefront",
+  "image_url": "https://cdn.sumup.store/shops/11794203/settings/4e3f9359-44db-4648-8ba5-6472961c6073.jpeg",
+  "photo_sha256": "2d49dfbb61253fb3aaabd0036bd09cbe4077bb074677e6cf3931c3f5d8758717",
   "finish": [
    "blush",
    "white"
   ],
   "style": "row",
-  "label": "COFFEE",
+  "label": "COFFEE WOOLSTON",
   "edge": 5,
   "roof": [
    7.84,
@@ -1014,7 +1020,16 @@
   ],
   "lights": 2,
   "entry": "L",
-  "other_url": "https://www.geograph.org.uk/photo/6581710"
+  "other_url": "https://www.geograph.org.uk/photo/6581710",
+  "archive": [
+   "https://www.geograph.org.uk/photo/6581713",
+   "https://t0.geograph.org.uk/stamped/6581713_bdb1e7b5.jpg"
+  ],
+  "additional_images": [
+   "https://coffeewoolston.co.uk/",
+   "https://ratings.food.gov.uk/business/1765092",
+   "https://www.geograph.org.uk/photo/6581713"
+  ]
  },
  "way/814982177": {
   "title": "8 Portsmouth Road - Olaf's Tun",
@@ -1061,7 +1076,7 @@
   "entry": "R"
  },
  "way/814982178": {
-  "title": "10 Portsmouth Road - CJ Stewart",
+  "title": "Stepwise, 10 Portsmouth Road",
   "plot": "82178",
   "scope": "direct",
   "url": "https://camra.org.uk/pubs/olafs-tun-southampton-189243",
@@ -1070,19 +1085,19 @@
   "era": "Archived view. Capture date unresolved.",
   "face": "Portsmouth Road",
   "eye": [
-   746.251,
-   301.718,
-   10.95
+   751.579,
+   300.953,
+   11.701
   ],
   "target": [
    747.195,
    291.85,
    13.17
   ],
-  "fov": 65,
-  "observed": "White band with blue lettering, pale blue window covering and right end of adjoining business visible next to pub. Upper partly cropped.",
-  "change": "Rebuild shop, sign band and measured upper floors on a 5.27 m frontage. Set primary roof to 8.59 m relative to the original plot datum.",
-  "unknown": "Mixed dates. Historic signs represent photographed or mapped fits. Current tenant, side and rear treatment, exact paint and street furniture unresolved.",
+  "fov": 63,
+  "observed": "At the left edge of the pub view, Stepwise carries a pale blue window covering and white fascia with turquoise lettering and a row of small yellow and grey dots. The covered pane abuts the pub side, so the narrow opening is on the other side.",
+  "change": "Reposition the entrance clear of the covered pane and fit a second blue wordmark on the glass with high rectangular lights.",
+  "unknown": "Left threshold and both upper casements are outside the crop. Current signage extent and exact access unverified.",
   "rights": "Reference only. No photograph redistributed.",
   "anchor": "cam17",
   "image_url": "https://d2s8km3brsjp0y.cloudfront.net/eyJidWNrZXQiOiJ3aGF0cHViIiwia2V5IjoiSEFTXC9IQVMrMDA4NDQtMzQ0Ni0xODAyLTEzNTEuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxODAyLCJoZWlnaHQiOjEzNTEsImZpdCI6ImNvdmVyIn0sInJvdGF0ZSI6bnVsbH19",
@@ -1102,7 +1117,11 @@
    5.874
   ],
   "lights": 2,
-  "entry": "R"
+  "entry": "L",
+  "additional_images": [
+   "https://www.stepwiseuk.com/",
+   "https://static.wixstatic.com/media/cbf7c8_b01c98a933ec4d0bbc6e31e809eca1b7%7Emv2.png"
+  ]
  },
  "way/814982179": {
   "title": "12 Portsmouth Road",
@@ -1344,9 +1363,9 @@
    15.334
   ],
   "fov": 65,
-  "observed": "Narrow unit adjoining Field Palmer. Pale rendered top with low square casement and narrow stair light, white fascia. Previous occupants displayed goods outside.",
-  "change": "Rebuild shop, sign band and measured upper floors on a 4.55 m frontage. Set primary roof to 5.79 m relative to the original plot datum.",
-  "unknown": "Mixed dates. Historic signs represent photographed or mapped fits. Current tenant, side and rear treatment, exact paint and street furniture unresolved.",
+  "observed": "The bay next to Field Palmer has a narrow left stair light, a wider three-section casement and a light fascia. Archive shopkeeper had a pavement display at this location.",
+  "change": "Replace the oversize single upper with the measured pair, reinstate the broad fascia and separate ground lights.",
+  "unknown": "Shop name based on contemporary listing. Historic ground view shows a different retailer. Current signage and entrance arrangement are provisional.",
   "rights": "Reference only. No photograph redistributed.",
   "anchor": "G2580123",
   "image_url": "https://t0.geograph.org.uk/stamped/2580123_5d637595.jpg",
@@ -1366,7 +1385,10 @@
    0.0
   ],
   "lights": 2,
-  "entry": "C"
+  "entry": "L",
+  "additional_images": [
+   "https://independentsonly.com/b/ralphs-barbershop-southampton"
+  ]
  },
  "way/814926736": {
   "title": "24 Portsmouth Road - Field Palmer",
@@ -1423,26 +1445,26 @@
   "era": "2011-05-27",
   "face": "Portsmouth Road",
   "eye": [
-   847.618,
-   294.692,
-   14.816
+   847.164,
+   294.534,
+   16.336
   ],
   "target": [
    851.375,
    282.855,
-   16.721
+   16.613
   ],
-  "fov": 76,
-  "observed": "Double pale shop with two broad paired openings, dark tile slope and green and white takeaway fascia. Historic signage reads Fastwok. Bus shelter on street.",
-  "change": "Rebuild shop, sign band and measured upper floors on a 10.84 m frontage. Set primary roof to 7.59 m relative to the original plot datum.",
-  "unknown": "Mixed dates. Historic signs represent photographed or mapped fits. Current tenant, side and rear treatment, exact paint and street furniture unresolved.",
+  "fov": 69,
+  "observed": "Two broad upper windows over a divided takeaway serving front. The EFES and Tasty Plaice galleries locate shutters, a separate light door at the right, black frames and two versions of the blue sign. A red-seat shelter is present in the 2011 image too.",
+  "change": "Make a pale grey double upper above split dark frames and a light blue fascia with red letters. Separate customer and end doors, leave the opposite glazing wide. Add the kerbside shelter at the measured roof returns, with a red bench, map panel and end display.",
+  "unknown": "Blue and cyan fascias occur at different unresolved dates. The trading name is independently confirmed by EFES. No food images reproduced.",
   "rights": "Reference only. No photograph redistributed.",
   "anchor": "G2580119",
   "image_url": "https://t0.geograph.org.uk/stamped/2580119_ef932e61.jpg",
   "photo_sha256": "1f89cf24974e2586facd8983e9640991862d27ca5a1fec61fcb43d1c4a813af2",
   "finish": [
-   "cream",
-   "green"
+   "white",
+   "blue"
   ],
   "style": "fast",
   "label": "EFES",
@@ -1455,7 +1477,42 @@
    5.609
   ],
   "lights": 4,
-  "entry": "R"
+  "entry": "L",
+  "supplement": {
+   "photo": "https://img02.restaurantguru.com/c510-Fast-food-Efes-Kebab-and-Pizza-Woolston-photo.jpg",
+   "photo_sha256": "b4914dc1944a4db7b731d448ea45a3b5733c035833d04860f9fd2a93288affdb",
+   "attribution": "Public restaurant gallery via Restaurant Guru. Collage, date unresolved. Local study only."
+  },
+  "additional_images": [
+   "https://restaurantguru.com/Efes-Kebab-and-Pizza-House-Southampton",
+   "https://restaurantguru.com/Tasty-Plaice-Southampton-2",
+   "https://www.efeskebabwoolston.co.uk/",
+   "https://ratings.food.gov.uk/business/538570"
+  ],
+  "additional_solid_rings": [
+   [
+    [
+     854.737,
+     285.11
+    ],
+    [
+     851.011,
+     285.375
+    ],
+    [
+     851.077,
+     286.294
+    ],
+    [
+     854.802,
+     286.03
+    ],
+    [
+     854.737,
+     285.11
+    ]
+   ]
+  ]
  },
  "way/814926738": {
   "title": "28 Portsmouth Road - Tasty Plaice",
@@ -1477,9 +1534,9 @@
    17.282
   ],
   "fov": 65,
-  "observed": "Narrower pale takeaway beside Fastwok. Horizontal casement over a wide shop window, dark corner downpipe and pale green fascia in the earlier photograph.",
-  "change": "Rebuild shop, sign band and measured upper floors on a 5.91 m frontage. Set primary roof to 8.22 m relative to the original plot datum.",
-  "unknown": "Mixed dates. Historic signs represent photographed or mapped fits. Current tenant, side and rear treatment, exact paint and street furniture unresolved.",
+  "observed": "The gallery shows the dark blue lettering band, two broad glass sections with high grey stallriser and the recessed right doorway beside EFES. Taller cream upper, projecting blade and right drainpipe are also visible.",
+  "change": "Fit the narrow blue fascia, two tall panes, right entrance and matching blade below a three-part casement.",
+  "unknown": "The historic pale green fascia predates the later blue sign. Gallery dates, exact window graphics and order of wall repairs not verified.",
   "rights": "Reference only. No photograph redistributed.",
   "anchor": "G2580119",
   "image_url": "https://t0.geograph.org.uk/stamped/2580119_ef932e61.jpg",
@@ -1499,7 +1556,17 @@
    5.563
   ],
   "lights": 2,
-  "entry": "C"
+  "entry": "R",
+  "supplement": {
+   "photo": "https://img02.restaurantguru.com/c1ff-Tasty-Plaice-Southampton-dishes.jpg",
+   "photo_sha256": "3db441e2e39f5513bffa14b8d7ed63a983ed64c2f5d43b156ff7af62a949f61e",
+   "attribution": "Public restaurant gallery via Restaurant Guru. Collage, date unresolved. Local study only."
+  },
+  "additional_images": [
+   "https://restaurantguru.com/Tasty-Plaice-Southampton-2",
+   "https://restaurantguru.com/Efes-Kebab-and-Pizza-House-Southampton",
+   "https://img02.restaurantguru.com/cbb0-Fast-food-Tasty-Plaice-exterior.jpg"
+  ]
  },
  "way/814926732": {
   "title": "32 Portsmouth Road - KT Nails",
@@ -1678,7 +1745,7 @@
   "entry": "R"
  },
  "way/814926729": {
-  "title": "38A Portsmouth Road - Spice Lounge",
+  "title": "38A Portsmouth Road, former Spice Lounge",
   "plot": "26729",
   "scope": "direct",
   "url": "https://www.geograph.org.uk/photo/4137974",
@@ -1697,9 +1764,9 @@
    19.739
   ],
   "fov": 65,
-  "observed": "Pale triangular gable with deep roof and projecting upper bay between the low shops. Yellow frontage at the former takeaway, entrance difficult to resolve.",
-  "change": "Rebuild shop, sign band and measured upper floors on a 5.79 m frontage. Set primary roof to 8.82 m relative to the original plot datum.",
-  "unknown": "Mixed dates. Historic signs represent photographed or mapped fits. Current tenant, side and rear treatment, exact paint and street furniture unresolved.",
+  "observed": "Short pale projecting upstairs bay with dark gable in the parade photograph, confirmed by the roof next to the Woolston Cafe sign. The EA ridge crests farther back. The city listed Spice Lounge as former use in 2024.",
+  "change": "Add a short projecting glazed bay, lower gable, wider return under the ridge and plain muted lower fascia. Remove unsupported name.",
+  "unknown": "Current occupier unclear. Original sign colour and lower entrance position depend on the oblique 2014 view. Window subdivisions estimated.",
   "rights": "Reference only. No photograph redistributed.",
   "anchor": "G4137974",
   "image_url": "https://t0.geograph.org.uk/stamped/4137974_9566d77e.jpg",
@@ -1709,7 +1776,7 @@
    "yellow"
   ],
   "style": "gable",
-  "label": "SPICE LOUNGE",
+  "label": "-",
   "edge": 5,
   "roof": [
    8.825,
@@ -1719,8 +1786,13 @@
    6.474
   ],
   "lights": 2,
-  "entry": "C",
-  "occupancy_url": "https://www.southampton.gov.uk/media/qsli5vvx/centres-report-2024-24112025.pdf#page=82"
+  "entry": "L",
+  "occupancy_url": "https://www.southampton.gov.uk/media/qsli5vvx/centres-report-2024-24112025.pdf#page=82",
+  "additional_images": [
+   "https://www.southampton.gov.uk/media/qsli5vvx/centres-report-2024-24112025.pdf#page=82",
+   "https://img02.restaurantguru.com/c7/Woolston-Cafe-Southampton-food.jpg",
+   "https://planindex.co.uk/planning-applications/southampton/23-00533-ful"
+  ]
  },
  "way/814926728": {
   "title": "40 Portsmouth Road - Woolston Cafe",
@@ -1742,9 +1814,9 @@
    19.062
   ],
   "fov": 65,
-  "observed": "Low white range between matching dark gables and single-storey green shop. Upper projected casement and dark sign above shutter in oblique view.",
-  "change": "Rebuild shop, sign band and measured upper floors on a 5.97 m frontage. Set primary roof to 6.78 m relative to the original plot datum.",
-  "unknown": "Mixed dates. Historic signs represent photographed or mapped fits. Current tenant, side and rear treatment, exact paint and street furniture unresolved.",
+  "observed": "Earlier parade view shows low white upper immediately adjoining a pair of small dark gables and a low shop. A gallery collage displays this distinctive gabled neighbour behind the burgundy slatted Woolston Cafe sign, projecting upper and red brick stallriser.",
+  "change": "Set back the glazed face behind a deeper boarded sign with white subpanels. Add the brick stallriser and project the smaller white upper window.",
+  "unknown": "The gallery is indexed today under No. 6, which is independently pictured as Coffee Woolston beside Food Plus. Association with 40 uses the former cafe name and paired gables, not the listing pin. Right threshold remains obscured.",
   "rights": "Reference only. No photograph redistributed.",
   "anchor": "G4137974",
   "image_url": "https://t0.geograph.org.uk/stamped/4137974_9566d77e.jpg",
@@ -1764,7 +1836,17 @@
    2.75
   ],
   "lights": 2,
-  "entry": "R"
+  "entry": "R",
+  "supplement": {
+   "photo": "https://img02.restaurantguru.com/c7/Woolston-Cafe-Southampton-food.jpg",
+   "photo_sha256": "aa17bf305d2c8f0a829ef5b8bf39c654446108e132dd10e1220fc87853992295",
+   "attribution": "Public restaurant gallery via Restaurant Guru. Collage, date unresolved. Local study only."
+  },
+  "additional_images": [
+   "https://independentsonly.com/b/woolston-cafe-southampton",
+   "https://restaurantguru.com/woolston-cafe-Southampton",
+   "https://coffeewoolston.co.uk/"
+  ]
  },
  "way/814926727": {
   "title": "40A Portsmouth Road - Dragon's Den",
@@ -1786,9 +1868,9 @@
    18.425
   ],
   "fov": 65,
-  "observed": "Low flat white panel above green letters, single-storey shop directly beside blue mobility store. Red street box at east pavement end.",
-  "change": "Rebuild shop, sign band and measured upper floors on a 5.60 m frontage. Set primary roof to 4.76 m relative to the original plot datum.",
-  "unknown": "Mixed dates. Historic signs represent photographed or mapped fits. Current tenant, side and rear treatment, exact paint and street furniture unresolved.",
+  "observed": "Plain high white parapet with a low green shopfront beside Mobility. The current takeaway website uses a purple wordmark over a light ground. The EA profile rises behind the parapet into a long narrow pitched roof.",
+  "change": "Replace the flat mass with a 5.47 m crest, low rear and short front screen, retain green surrounds to a lighter sign.",
+  "unknown": "The takeaway logo supports the name, not the installed fascia's lettering. Ground access, current sign size and parapet depth unresolved.",
   "rights": "Reference only. No photograph redistributed.",
   "anchor": "G4137974",
   "image_url": "https://t0.geograph.org.uk/stamped/4137974_9566d77e.jpg",
@@ -1801,14 +1883,19 @@
   "label": "DRAGONS DEN",
   "edge": 0,
   "roof": [
-   4.764,
-   0.0,
-   0.0,
-   16.61,
-   3.044
+   5.474,
+   0,
+   0,
+   16.47,
+   2.884
   ],
   "lights": 0,
-  "entry": "C"
+  "entry": "C",
+  "additional_images": [
+   "https://dragonsdenchinese.co.uk/about-us",
+   "https://dragonsdenchinese.co.uk/media//bannerimages/DRAGONSDEN-BANNER.png",
+   "https://ratings.food.gov.uk/business/728105"
+  ]
  },
  "way/810271765": {
   "title": "42-46 Portsmouth Road - Mobility Superstore",

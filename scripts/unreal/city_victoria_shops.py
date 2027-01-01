@@ -1237,7 +1237,154 @@ class Plot(Church):
             opening(self, x, 0.099, z + 3.867, 1.182, 1.712, 1, 2, IVORY)
         self.box(0, -0.038, self.eave - 0.074, self.width, 0.189, 0.131, IRON, "paint")
 
+    def corner_bank(self):
+        # The Lloyds photograph sees five windows on Victoria Road and
+        # four on the Portsmouth return. Both meet the canted entrance.
+        stone = (209, 184, 144)
+        cap = (226, 209, 175)
+        self.body(self.shape, self.high)
+        for edge, count in ((7, 5), (6, 1), (5, 4)):
+            a, b = self.q[edge : edge + 2]
+            span = np.linalg.norm(b - a)
+            self.angles.append((math.atan2(*(b - a)[::-1]), *(a + b) * 0.5))
+            # Continuous base, fascia, dentils, parapet and pierced rail.
+            for h, ht, d, col in (
+                (-0.74, 1.05, 0.183, stone),
+                (0.31, 0.118, 0.221, cap),
+                (3.59, 0.535, 0.178, stone),
+                (3.53, 0.10, 0.21, cap),
+                (4.06, 0.116, 0.208, cap),
+                (7.44, 0.186, 0.241, stone),
+                (7.615, 0.135, 0.353, cap),
+                (7.74, 0.112, 0.219, stone),
+                (8.29, 0.121, 0.207, cap),
+            ):
+                offset = 0.635 if edge == 5 and h < 0.5 else 0.0
+                self.box(
+                    offset,
+                    -d * 0.5,
+                    h,
+                    span + 0.044 - 2 * offset,
+                    d + 0.023,
+                    ht,
+                    col,
+                    "ashlar",
+                )
+            for x in np.linspace(
+                -span / 2 + 0.207, span / 2 - 0.207, round(span / 0.325)
+            ):
+                self.box(x, -0.119, 7.313, 0.128, 0.173, 0.148, cap, "ashlar")
+            for side in (-1, 1):
+                x = side * (span / 2 - 0.313)
+                self.box(x, -0.048, 7.776, 0.65, 0.257, 0.533, stone, "ashlar")
+                low = 2.469 if edge == 5 and side == -1 else 0.302
+                self.box(
+                    x, -0.036, low, 0.632, 0.221, 7.452 - low, (150, 131, 102), "ashlar"
+                )
+                for lo, hi, n in ((0.396, 3.53, 9), (4.146, 7.387, 9)):
+                    for z in np.linspace(lo, hi, n, endpoint=False):
+                        if z < low:
+                            continue
+                        self.box(
+                            x,
+                            -0.116,
+                            z,
+                            0.673,
+                            0.151,
+                            (hi - lo) / n - 0.019,
+                            stone,
+                            "ashlar",
+                        )
+            if edge == 5:
+                self.box(0, -0.133, 0.329, 0.705, 0.155, 7.112, stone, "ashlar")
+            if edge == 7:
+                self.box(0, -0.142, 0.278, 1.764, 0.106, 7.174, stone, "ashlar")
+                self.box(0, -0.088, 7.766, 1.819, 0.279, 0.54, stone, "ashlar")
+                self.box(0, -0.231, 7.864, 1.317, 0.052, 0.331, cap, "ashlar")
+            for x in np.linspace(
+                -span / 2 + 0.765,
+                span / 2 - 0.765,
+                max(5, round((span - 1.53) / 0.259)),
+            ):
+                if edge == 7 and abs(x) < 0.974:
+                    continue
+                self.box(x, -0.091, 7.826, 0.102, 0.119, 0.498, stone, "ashlar")
+                self.box(x, -0.091, 7.913, 0.142, 0.149, 0.137, cap, "ashlar")
+            for j in range(count):
+                x = ((j + 0.5) / count - 0.5) * (span - 1.372)
+                if edge == 5:
+                    x = (-3.139, -1.48, 1.085, 3.243)[j]
+                for upper in (True, False):
+                    if edge == 6 and not upper:
+                        continue
+                    # Former cash bays are only documented historically.
+                    low = 4.805 if upper else (2.047 if edge == 7 and j == 3 else 1.166)
+                    h = 1.86 if upper else 3.188 - low
+                    self.box(
+                        x, -0.145, low - 0.139, 1.427, 0.154, h + 0.274, stone, "ashlar"
+                    )
+                    opening(
+                        self, x, 0.239, low, 1.159, h, 3, 4 if h > 1.34 else 2, IVORY
+                    )
+                    self.box(
+                        x, -0.189, low + h + 0.089, 1.528, 0.333, 0.095, cap, "ashlar"
+                    )
+                    self.box(x, -0.192, low - 0.165, 1.497, 0.348, 0.101, cap, "ashlar")
+                    if upper or h < 1.34:
+                        continue
+                    for s in (-1, 1):
+                        self.box(
+                            x + s * 0.553,
+                            -0.196,
+                            low - 0.395,
+                            0.15,
+                            0.255,
+                            0.237,
+                            stone,
+                            "ashlar",
+                        )
+            if edge == 6:
+                # Portal with recessed timber leaf, fanlight and bowed hood.
+                self.box(0, -0.219, -0.208, 1.785, 0.139, 3.378, stone, "ashlar")
+                self.box(0, -0.302, 0.034, 1.325, 0.121, 2.324, (64, 48, 37), "paint")
+                opening(self, 0, 0.322, 2.475, 1.377, 0.505, 3, 1, (114, 86, 61))
+                for s in (-1, 1):
+                    self.box(
+                        s * 1.012, -0.294, -0.296, 0.334, 0.553, 3.612, stone, "ashlar"
+                    )
+                    self.box(
+                        s * 1.012, -0.326, 3.042, 0.456, 0.616, 0.259, cap, "ashlar"
+                    )
+                    self.box(
+                        s * 0.312,
+                        -0.385,
+                        0.302,
+                        0.46,
+                        0.056,
+                        1.805,
+                        (84, 60, 40),
+                        "paint",
+                    )
+                    self.box(
+                        s * 0.096, -0.427, 0.917, 0.043, 0.065, 0.341, GOLD, "paint"
+                    )
+                self.box(0, -0.491, -0.446, 1.857, 0.678, 0.466, ASH, "stone")
+                self.box(0, -0.856, -0.402, 2.044, 0.349, 0.311, ASH, "stone")
+                self.box(0, -0.403, 3.207, 2.506, 0.74, 0.161, cap, "ashlar")
+                for x in np.linspace(-1.2, 1.2, 17):
+                    z = 3.693 - 0.374 * (x / 1.2) ** 2
+                    self.box(x, -0.279, 3.31, 0.151, 0.493, z - 3.184, stone, "ashlar")
+                    self.box(x, -0.413, z, 0.153, 0.787, 0.119, cap, "ashlar")
+            self.angles.pop()
+        # Two raised plant enclosures in the May 2024 last returns.
+        for x, y, w, d in ((-10.49, 9.93, 1.85, 2.088), (3.041, 15.363, 0.871, 2.29)):
+            self.box(x, y, 7.711, w, d, 1.346, self.wall, "brick")
+            self.box(x, y, 9.043, w + 0.149, d + 0.127, 0.145, ASH, "stone")
+
     def generate(self):
+        if self.number == "926725":
+            self.corner_bank()
+            return
         if self.number == "692981":
             self.breacon()
             return

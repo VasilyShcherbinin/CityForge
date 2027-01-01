@@ -620,23 +620,23 @@
   "era": "Archive image, exposure date not supplied.",
   "face": "Lower Mortimer Road",
   "eye": [
-   1062.045,
-   623.036,
-   24.587
+   1059.688,
+   625.985,
+   24.78
   ],
   "target": [
-   1055.112,
-   616.299,
-   26.126
+   1054.971,
+   616.353,
+   25.786
   ],
-  "fov": 64,
-  "observed": "Numbered listing. Tan brick, dark horizontal tile hanging, white fascia over upper paired casements and entrance at left.",
-  "change": "Rebuild the dark tile-hung elevation with pale timber aprons over a measured 5.80 m span and 11.35 m depth. Fit the main roof at 6.46 m above plot datum.",
+  "fov": 54,
+  "observed": "Tan brick house with a low white board below the right window, two short upper lights in dark tile hanging, warmer patch under right upper sash and clipped planting either side of the left door.",
+  "change": "Remove the false upper and left ground aprons, shorten both upper lights and add the two shrubs to the entrance. The numbered sale location is 2.06 m inside the surveyed outline.",
   "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
   "rights": "Reference only. No photograph redistributed.",
   "anchor": "L36",
-  "photo_sha256": "a738206019286b3acebfe0aa59a19906a2ccc0cc021bf4285d02a3e0f203b060",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/0f2659ce0/124343912/0f2659ce00cbbea918e83d85daf5699c_max_296x197.jpg",
+  "photo_sha256": "b8224151ade46b44aae3499de6a53e4374c53b315381e5fb91db4f832a74485a",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/0f2659ce0/124343912/0f2659ce00cbbea918e83d85daf5699c_max_656x437.jpg",
   "finish": [
    "buffbrick",
    "cream",
@@ -645,7 +645,16 @@
   "tiles": "slate",
   "style": "darkpanel",
   "hand": "R",
-  "plot": "L36"
+  "plot": "L36",
+  "pin_source": "https://www.rightmove.co.uk/house-prices/so19-2hf.html",
+  "pin_lat_lon": [
+   50.90087,
+   -1.3755
+  ],
+  "pin_enu": [
+   1051.17,
+   612.54
+  ]
  },
  "way/758320347": {
   "title": "38 Lower Mortimer Road",
@@ -800,23 +809,23 @@
   "era": "Archive image, exposure date not supplied.",
   "face": "Lower Mortimer Road",
   "eye": [
-   1052.604,
-   639.076,
-   23.906
+   1050.164,
+   639.868,
+   24.195
   ],
   "target": [
-   1057.517,
-   647.403,
-   25.846
+   1057.365,
+   647.639,
+   25.436
   ],
-  "fov": 64,
-  "observed": "Numbered listing. End gable return, white boards, burgundy panels and dark brick below. Paved drive, tree to left.",
-  "change": "Rebuild the pale boarded upper level and left full height window bay over a measured 5.61 m span and 11.31 m depth. Fit the main roof at 6.46 m above plot datum.",
+  "fov": 54,
+  "observed": "Left end with white weatherboarding, a white apron under the left upper casement and a small right light. Two burgundy panels flank the recessed door beside a single low-level window.",
+  "change": "Build the two separate burgundy door panels, pale upper apron and short ground opening. Remove the wall projecting over the photographed approach. The numbered sale location is 1.79 m inside the surveyed outline.",
   "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
   "rights": "Reference only. No photograph redistributed.",
   "anchor": "L45",
-  "photo_sha256": "40ed45c2600e7078f662515478d5c46293280ad7e051cddc23cfed8c06969548",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/d8ebd92d1/32806445/d8ebd92d15013586c66b8c9a0c2e7f93_max_296x197.jpg",
+  "photo_sha256": "d693bd6c4819233b03063df6cef4b1acc67a75b892c59f257c13923b3cc11244",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/d8ebd92d1/32806445/d8ebd92d15013586c66b8c9a0c2e7f93_max_656x437.jpg",
   "finish": [
    "brown",
    "cream",
@@ -825,7 +834,16 @@
   "tiles": "slate",
   "style": "panel",
   "hand": "L",
-  "plot": "L45"
+  "plot": "L45",
+  "pin_source": "https://www.rightmove.co.uk/house-prices/so19-2hl.html",
+  "pin_lat_lon": [
+   50.90122,
+   -1.37534
+  ],
+  "pin_enu": [
+   1062.1,
+   651.55
+  ]
  },
  "way/758320351": {
   "title": "46 Lower Mortimer Road",
@@ -2422,23 +2440,23 @@
   "era": "Archive image, exposure date not supplied.",
   "face": "Mortimer Road",
   "eye": [
-   1173.186,
-   791.882,
-   25.109
+   1173.445,
+   791.873,
+   25.403
   ],
   "target": [
-   1179.156,
-   784.278,
-   26.866
+   1179.194,
+   784.171,
+   26.548
   ],
-  "fov": 64,
-  "observed": "Numbered listing. White upper render with brick corner blocks and paired window. Dark left entry and brick bay behind hedge.",
-  "change": "Rebuild the paired upper lights and right canted bay below the tiled canopy over a measured 4.83 m span and 13.00 m depth. Fit the main roof at 7.02 m above plot datum.",
+  "fov": 54,
+  "observed": "Red brick lower storey, raised alternating brick quoins on left, close-set pair of upper windows, narrow lower windows beneath the tiled eave, dark left door and clipped hedge.",
+  "change": "Retain the measured pitched body. Face the lower wall and projection in brick, add the quoin courses and plant the short hedge under the three low windows. The numbered sale location is 1.78 m inside the surveyed outline.",
   "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
   "rights": "Reference only. No photograph redistributed.",
   "anchor": "102",
-  "photo_sha256": "e706521cf8e20e5e4505be73f07b116797b3ba3e8e1d88928f42576bb53edf4c",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/dc8246554/24348405/dc82465547ac6c79f6668ea282250d6e_max_296x197.jpg",
+  "photo_sha256": "3acb061278ead8cadb817eb6ec79995fe69b99a948aa09a79c4dcd267fe91a6f",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/dc8246554/24348405/dc82465547ac6c79f6668ea282250d6e_max_656x437.jpg",
   "finish": [
    "white",
    "cream",
@@ -2447,7 +2465,16 @@
   "tiles": "slate",
   "style": "bay",
   "hand": "R",
-  "plot": "102"
+  "plot": "102",
+  "pin_source": "https://www.rightmove.co.uk/house-prices/so19-2hg.html",
+  "pin_lat_lon": [
+   50.90236,
+   -1.3736
+  ],
+  "pin_enu": [
+   1183.43,
+   779.33
+  ]
  },
  "way/759016405": {
   "title": "104 Mortimer Road",

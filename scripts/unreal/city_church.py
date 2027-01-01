@@ -800,8 +800,292 @@ class Plot(House):
                 self.tile,
             )
 
+    def canted_sashes(self, points, top, high=True, base=CLAY):
+        # A polygonal stack carried right up into a shallow tiled hip.
+        z = self.base
+        for a, b in pairwise(points):
+            span = np.linalg.norm(b - a)
+            self.angles.append((math.atan2(*(b - a)[::-1]), *(a + b) * 0.5))
+            # A road cell already clips the outer return on 134.
+            # Keep the lower sash inset in plan on this one facet.
+            tight = self.plot == "134" and a[0] < -2.8
+            if not tight:
+                self.box(
+                    0,
+                    -0.024,
+                    z - 1.028,
+                    span + 0.037,
+                    0.142,
+                    top - z + 1.032,
+                    base,
+                    "brick" if base == CLAY else "paint",
+                )
+            levels = [(z + 0.733, 1.697)]
+            if high:
+                levels.append((top - 2.199, 1.742))
+                self.box(
+                    0, -0.085, z + 2.486, span + 0.071, 0.183, 0.563, IVORY, "ashlar"
+                )
+                if self.plot != "132":
+                    self.box(
+                        0, -0.182, z + 2.632, span + 0.041, 0.057, 0.177, CLAY, "brick"
+                    )
+            for h, w in levels:
+                light = span * 0.631 if span > 1.35 else span - 0.314
+                if tight and h < 2:
+                    self.box(
+                        0,
+                        -0.023,
+                        h - 0.078,
+                        light + 0.11,
+                        0.065,
+                        w + 0.128,
+                        WHITE,
+                        "paint",
+                    )
+                    self.poly(
+                        [
+                            (-light * 0.5, -0.064, h),
+                            (light * 0.5, -0.064, h),
+                            (light * 0.5, -0.064, h + w),
+                            (-light * 0.5, -0.064, h + w),
+                        ],
+                        (82, 97, 103),
+                        "glass",
+                    )
+                    self.box(
+                        0, -0.076, h + w * 0.765, light, 0.034, 0.041, WHITE, "paint"
+                    )
+                    self.box(
+                        0,
+                        -0.051,
+                        h - 0.128,
+                        light + 0.186,
+                        0.132,
+                        0.106,
+                        IVORY,
+                        "ashlar",
+                    )
+                    self.box(
+                        0,
+                        -0.087,
+                        h + w + 0.112,
+                        span + 0.038,
+                        0.151,
+                        0.242,
+                        IVORY,
+                        "ashlar",
+                    )
+                    continue
+                self.light(0, 0.131, h, light, w, 1)
+                self.box(
+                    0,
+                    -0.109,
+                    h + w + 0.117,
+                    span + 0.021,
+                    0.196,
+                    0.245,
+                    IVORY,
+                    "ashlar",
+                )
+                self.box(
+                    0, -0.107, h - 0.159, span + 0.061, 0.237, 0.103, WHITE, "ashlar"
+                )
+            self.box(0, -0.116, top - 0.105, span + 0.109, 0.244, 0.125, IVORY, "paint")
+            self.angles.pop()
+        mid = (points[0, 0] + points[-1, 0]) * 0.5
+        crest = (mid, 1.22 if high else 0.227, top + (0.998 if high else 0.426))
+        cap_col = TILES if self.plot in ("132", "134") else SLATE
+        rim = points.copy()
+        rim[:, 1] -= 0.231
+        for a, b in pairwise(rim):
+            self.poly([(*a, top), (*b, top), crest], cap_col, "tile")
+
+    def southern_pair(self):
+        # The paired houses at 132 and 134 share one hip with short
+        # forward-facing bay roofs. The ridge turns over the rear wings.
+        from city_obelisk import hipped
+
+        is_left = self.plot == "134"
+        top = 24.583 - self.z
+        bounds = (
+            (-2.947, -0.061, 15.0, 9.349) if is_left else (-15.0, -0.061, 2.95, 9.349)
+        )
+        hipped(
+            self, self.shape, bounds, -1.558, top, 26.968 - self.z, self.wall, self.role
+        )
+        rear = self.shape.intersection(sh.box(-7, 9.349, 7, 18))
+        prism(
+            self,
+            rear,
+            -1.624,
+            25.869 - self.z,
+            self.wall,
+            self.role,
+            0,
+            2.736 if is_left else -2.752,
+            0.39,
+            self.tile,
+        )
+        faces = self.q[4:8] if is_left else self.q[2:6]
+        self.canted_sashes(faces, top)
+        x = 2.118 if is_left else -2.112
+        self.entry(x, 0.785, 1.113, self.base, False)
+        self.box(x, 0.584, self.base + 2.111, 1.496, 0.522, 0.266, IVORY, "ashlar")
+        self.box(x, 0.534, self.base + 2.342, 1.561, 0.692, 0.102, ASH, "stone")
+        if is_left:
+            self.boundary(-0.53, 3.121, WHITE)
+        else:
+            self.box(1.666, 4.172, 6.794, 0.459, 0.663, 1.779, CLAY, "brick")
+            self.box(1.666, 4.172, 8.522, 0.558, 0.746, 0.126, ASH, "stone")
+
+    def south_detached(self):
+        from city_obelisk import hipped
+        from shapely.affinity import rotate
+
+        main = self.shape.intersection(sh.box(-4.051, -1, 1.793, 15.099))
+        self.angles.append((math.pi * 0.5, 0, 0))
+        hipped(
+            self,
+            rotate(main, -90, origin=(0.0, 0.0)),
+            (-0.04, -1.826, 15.137, 3.974),
+            -1.641,
+            6.04,
+            7.938,
+            self.wall,
+            self.role,
+        )
+        self.angles.pop()
+        garage = self.shape.intersection(sh.box(1.793, -1, 4.12, 5.327))
+        prism(self, garage, -1.631, 2.174, WHITE, "paint", roof=SLATE)
+        self.box(2.854, -0.052, -0.361, 1.967, 0.156, 2.353, IVORY, "paint")
+        for j in range(10):
+            self.box(
+                2.854, -0.141, 0.043 + 0.188 * j, 1.942, 0.032, 0.024, ASH, "paint"
+            )
+        # Side return between the door and the garage and low rear addition.
+        tail = self.shape.difference(main).difference(garage)
+        prism(self, tail, -1.589, 2.568, self.wall, self.role, roof=SLATE)
+        self.canted_sashes(
+            np.array(
+                [[-2.154, 0.041], [-1.437, -0.694], [0.235, -0.694], [0.954, 0.041]]
+            ),
+            5.975,
+        )
+        self.entry(-2.992, 0.018, 1.113, self.base, False)
+        self.box(
+            -2.992, -0.263, self.base + 2.137, 1.366, 0.571, 0.327, WHITE, "ashlar"
+        )
+        self.box(-3.51, -0.318, self.base - 0.3, 0.258, 0.398, 2.464, CLAY, "brick")
+
+    def other_fronts(self):
+        n = self.plot
+        z = self.base
+        self.envelope()
+        if n == "48":
+            self.entry(1.361, -0.032, 1.158, z, False)
+            self.light(-0.651, 0.086, z + 0.672, 2.349, 1.696, 3)
+            self.light(-0.146, 0.068, z + 3.338, 1.129, 1.696, 2)
+            self.box(-0.146, -0.147, z + 4.986, 1.283, 0.145, 0.148, CLAY, "brick")
+            self.box(
+                0,
+                -0.232,
+                z + 2.505,
+                self.width - 0.059,
+                0.532,
+                0.362,
+                CHARCOAL,
+                "paint",
+            )
+        elif n == "33":
+            self.entry(-1.571, -0.349, 1.082, z, False)
+            self.gable(-1.571, 1.607, z + 2.204, 0.603, 0.686, WHITE, SLATE)
+            self.light(0.763, 0.109, z + 0.726, 2.875, 1.553, 4)
+            self.pent(0.801, 3.526, z + 2.434, 0.614)
+            self.box(0.801, -0.451, z + 2.336, 3.577, 0.28, 0.152, WHITE, "paint")
+            self.box(0.827, -0.033, z + 2.986, 2.866, 0.361, 2.024, IVORY, "paint")
+            for a, b in pairwise(
+                np.array(
+                    [
+                        [-0.604, -0.117],
+                        [-0.108, -0.451],
+                        [1.765, -0.451],
+                        [2.256, -0.117],
+                    ]
+                )
+            ):
+                self.angles.append((math.atan2(*(b - a)[::-1]), *(a + b) * 0.5))
+                width = np.linalg.norm(a - b)
+                self.box(
+                    0, -0.01, z + 3.042, width + 0.028, 0.128, 1.906, WHITE, "paint"
+                )
+                self.light(
+                    0, 0.118, z + 3.206, width - 0.151, 1.543, 2 if width > 1 else 1
+                )
+                self.angles.pop()
+        elif n in ("24", "40"):
+            dx = -1.317 if n == "24" else 1.581
+            x = 0.661 if n == "24" else -0.691
+            self.entry(dx, 0.013, 1.011, z, False)
+            if n == "24":
+                self.arch(dx, 0, IVORY)
+            self.box(
+                x,
+                -0.238,
+                z - 0.536,
+                2.398,
+                0.635,
+                2.876,
+                CLAY if n == "24" else IVORY,
+                "brick" if n == "24" else "paint",
+            )
+            self.light(x, 0.615, z + 0.685, 2.182, 1.486, 3)
+            self.box(x, -0.381, z + 2.3, 2.673, 0.984, 0.122, IVORY, "paint")
+            self.light(
+                x,
+                0.077,
+                z + 3.301,
+                1.142 if n == "24" else 1.617,
+                1.505,
+                1 if n == "24" else 2,
+            )
+        elif n == "55":
+            self.box(-0.534, -0.215, z - 0.619, 3.05, 0.612, 3.074, IVORY, "paint")
+            self.light(-0.534, 0.596, z + 0.596, 2.805, 1.589, 4)
+            self.pent(-0.534, 3.244, z + 2.489, 0.879)
+            self.light(-0.534, 0.087, z + 3.792, 2.297, 1.633, 3)
+            self.angles.append((math.pi * 0.5, 1.903, 2.516))
+            self.entry(0, 0, 1.116, z, False)
+            self.angles.pop()
+        else:
+            self.canted_sashes(
+                np.array(
+                    [[-1.926, 0.023], [-1.486, -0.535], [0.195, -0.53], [0.781, 0.019]]
+                ),
+                z + 2.636,
+                False,
+                IVORY,
+            )
+            self.light(-0.563, 0.107, z + 3.396, 1.346, 1.414, 1)
+            self.entry(1.431, 0, 1.014, z, False)
+            if n == "62":
+                self.frame = COLOURS["blue"]
+                self.box(
+                    1.431, -0.226, z + 0.071, 0.834, 0.111, 1.892, self.frame, "paint"
+                )
+                self.pent(1.435, 1.334, z + 2.148, 0.643)
+
     def generate(self):
         n = self.plot
+        if n in ("132", "134"):
+            self.southern_pair()
+            return
+        if n == "130":
+            self.south_detached()
+            return
+        if n in ("24", "33", "40", "48", "52", "55", "62"):
+            self.other_fronts()
+            return
         if n in ("130", "71B"):
             self.split_return()
         elif n not in ("69", "75", "77"):

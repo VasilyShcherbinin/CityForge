@@ -661,7 +661,347 @@ class Plot(Shop):
         )
         self.box(0, -0.311, z + 3.572, self.width - 0.003, 0.761, 0.08, IRON, "paint")
 
+    def board(self, x, w, z, h, colour, depth=0.16):
+        self.box(x, -depth + 0.05, z, w, 0.115, h, colour, "paint")
+
+    def casement(self, x, w, z, h, n=3, d=0.081):
+        opening(self, x, d, z, w, h, n, 1, WHITE)
+        self.box(x, -d - 0.127, z + h * 0.703, w, 0.05, 0.043, WHITE, "paint")
+
+    def fascia(self, text, c, bg, z, h=0.631):
+        logo(self, text, 0, 0.212, z, self.width - 0.065, h, c, bg)
+
+    def coffee_house(self):
+        self.mass()
+        z = self.base
+        timber = (204, 162, 110)
+        green = (45, 65, 63)
+        self.board(0, 4.934, z - 0.601, 3.517, timber, 0.111)
+        self.board(0.766, 2.927, z - 0.408, 0.894, CHARCOAL, 0.151)
+        opening(self, -1.391, 0.107, z + 0.017, 1.31, 2.162, 1, 1, green)
+        opening(self, 0.795, 0.134, z + 0.488, 2.642, 1.691, 1, 1, green)
+        for x, w in ((-1.391, 1.31), (0.795, 2.642)):
+            opening(self, x, 0.137, z + 2.343, w, 0.251, 2, 1, green, (83, 67, 64))
+        self.board(0, 4.898, z + 2.758, 1.018, timber, 0.182)
+        for i in range(4):
+            self.box(
+                0,
+                -0.207,
+                z + 2.934 + 0.201 * i,
+                4.83,
+                0.026,
+                0.011,
+                (155, 120, 82),
+                "paint",
+            )
+        for text, x, w, h in (
+            ("COFFEE", -1.183, 1.937, 3.493),
+            ("WOOLSTON", -0.809, 2.703, 3.117),
+        ):
+            logo(self, text, x, 0.221, z + h, w, 0.409, CHARCOAL, None)
+        self.box(0, -0.279, z + 2.656, 4.602, 0.431, 0.239, green, "paint")
+        self.box(1.876, -0.293, z + 2.885, 0.699, 0.268, 0.153, CHARCOAL, "paint")
+        for x in (1.641, 1.847, 2.049):
+            self.lathe(
+                x,
+                -0.293,
+                [(0.098, z + 3.002), (0.143, z + 3.112), (0.035, z + 3.203)],
+                (89, 109, 55),
+                9,
+            )
+        for i, text in enumerate(("SUPPORT", "YOUR LOCAL", "CAFFEINE", "DEALER")):
+            logo(
+                self,
+                text,
+                1.344,
+                0.264,
+                z + 1.916 - 0.34 * i,
+                1.575,
+                0.295,
+                IVORY,
+                None,
+            )
+        for x in (-1.129, 1.151):
+            self.casement(x, 1.514, z + 3.914, 1.249, 2)
+        self.box(0, -0.076, self.eave - 0.069, 4.959, 0.24, 0.149, CHARCOAL, "paint")
+        # Two narrow tables on the pavement next to the display, clear of entry.
+        for x in (-0.021, 1.622):
+            y = -1.026
+            h = self.surface(x, y)
+            for dx in (-0.553, 0, 0.553):
+                lift = 0.724 if dx == 0 else 0.436
+                self.box(
+                    x + dx,
+                    y,
+                    h + lift,
+                    0.584 if dx == 0 else 0.289,
+                    1.196,
+                    0.082,
+                    timber,
+                    "paint",
+                )
+                for dy in (-0.458, 0.458):
+                    self.box(
+                        x + dx,
+                        y + dy,
+                        h - 0.137,
+                        0.084,
+                        0.084,
+                        lift + 0.168,
+                        DARK,
+                        "paint",
+                    )
+
+    def clinic(self):
+        self.mass()
+        z = self.base
+        blue = (68, 142, 155)
+        grey = (71, 82, 89)
+        self.board(0, self.width - 0.082, z - 0.49, 3.29, grey)
+        opening(self, -1.733, 0.202, z + 0.024, 1.187, 2.279, 1, 1, grey)
+        self.board(0.721, 3.439, z + 0.197, 2.111, (192, 212, 218), 0.213)
+        for x, w in ((-1.733, 1.187), (0.721, 3.439)):
+            opening(self, x, 0.221, z + 2.441, w, 0.405, 1, 1, grey)
+        self.board(0, self.width - 0.05, z + 2.959, 0.848, WHITE, 0.21)
+        for x, h, d in ((-0.877, 3.345, 0.233), (0.657, 1.592, 0.242)):
+            logo(self, "STEPWISE", x, d, z + h, 2.317, 0.425, blue, None)
+            for i in range(4):
+                self.box(
+                    x - 0.91 + i * 0.199,
+                    -d - 0.013,
+                    z + h + 0.247,
+                    0.114,
+                    0.036,
+                    0.077,
+                    GOLD if i % 2 == 0 else blue,
+                    "paint",
+                )
+        for x in (-1.271, 1.273):
+            self.casement(x, 1.497, z + 4.087, 1.562, 2)
+        self.box(0, -0.077, self.eave - 0.094, self.width, 0.261, 0.156, IVORY, "paint")
+
+    def barbers(self):
+        self.mass()
+        z = self.base
+        self.board(0, self.width - 0.05, z - 0.464, 3.312, IVORY)
+        opening(self, -1.421, 0.187, z + 0.012, 1.123, 2.334, 1, 1, IRON)
+        opening(self, 0.693, 0.214, z + 0.349, 2.609, 2.019, 2, 1, IRON)
+        self.fascia("RALPHS", CHARCOAL, WHITE, z + 2.839)
+        self.casement(-1.678, 0.471, z + 3.727, 1.423, 1)
+        self.casement(0.482, 2.216, z + 3.718, 1.451, 3)
+        self.box(0, -0.062, 5.594, self.width, 0.307, 0.154, IVORY, "paint")
+
+    def efes(self):
+        self.mass()
+        z = self.base
+        self.board(0, self.width - 0.059, z - 0.499, 3.532, (228, 223, 212), 0.108)
+        self.board(-0.623, 9.237, z - 0.431, 2.959, CHARCOAL)
+        opening(self, -4.537, 0.215, z + 0.014, 1.122, 2.223, 1, 1, IRON)
+        opening(self, 4.702, 0.144, z + 0.042, 0.961, 2.148, 1, 2, IVORY)
+        for x, w in ((-1.624, 4.204), (2.151, 2.871)):
+            opening(self, x, 0.213, z + 0.446, w, 1.878, 2, 1, CHARCOAL)
+            self.board(x, w - 0.147, z + 0.656, 0.531, (105, 50, 32), 0.381)
+            self.board(x, w - 0.213, z + 1.174, 0.131, (63, 125, 148), 0.381)
+        self.board(-0.614, 9.253, z + 2.559, 0.649, (126, 174, 201), 0.227)
+        logo(self, "EFES", -1.167, 0.253, z + 2.903, 3.11, 0.619, RED, None)
+        logo(self, "KEBAB AND PIZZA", 1.837, 0.253, z + 2.842, 3.342, 0.288, RED, None)
+        for x in (-2.812, 2.517):
+            self.casement(x, 2.102, z + 3.633, 1.465, 3)
+        self.box(
+            0, -0.104, self.eave - 0.087, self.width, 0.29, 0.138, CHARCOAL, "paint"
+        )
+
+        self.bus_shelter()
+
+    def bus_shelter(self):
+        # May 2024 returns in the footprint of the photographed stop.
+        # The road side is open. A shallow, sloping canopy covers the bench.
+        lo, hi = -3.193, 0.542
+        y = -2.488
+        for x in (lo, -1.315, hi):
+            self.box(x, y, -0.648, 0.082, 0.106, 2.954, CHARCOAL, "paint")
+        self.box(hi, -3.409, -0.646, 0.121, 0.11, 3.031, CHARCOAL, "paint")
+        self.box(-1.327, y, 0.123, 3.812, 0.063, 2.131, (101, 125, 131), "glass")
+        self.box(-1.327, y - 0.03, 2.189, 3.817, 0.126, 0.128, CHARCOAL, "paint")
+        self.box(-1.327, y - 0.03, 0.121, 3.817, 0.124, 0.088, CHARCOAL, "paint")
+        self.box(hi, -2.951, 0.015, 0.121, 1.033, 2.341, CHARCOAL, "paint")
+        for x in (hi - 0.074, hi + 0.074):
+            self.box(x, -2.951, 0.16, 0.04, 0.876, 2.012, (139, 112, 100), "paint")
+            self.box(x, -2.951, 1.447, 0.052, 0.736, 0.401, (182, 146, 96), "paint")
+        for x in (-2.719, -1.614, -0.509):
+            self.box(x, -2.841, -0.516, 0.087, 0.121, 0.816, RED, "paint")
+        self.box(-1.614, -2.841, 0.312, 2.303, 0.247, 0.129, RED, "paint")
+        self.box(-0.224, -2.564, 1.007, 0.652, 0.086, 0.857, IVORY, "paint")
+        self.box(-0.224, -2.631, 1.606, 0.596, 0.058, 0.172, NAVY, "paint")
+        for side in (-1, 1):
+            self.box(
+                -1.299,
+                -2.918 + side * 0.691,
+                2.344 - side * 0.075,
+                4.042,
+                0.127,
+                0.114,
+                ASH,
+                "paint",
+            )
+        self.poly(
+            [
+                (-3.32, -3.667, 2.501),
+                (0.72, -3.667, 2.501),
+                (0.72, -2.159, 2.351),
+                (-3.32, -2.159, 2.351),
+            ],
+            ASH,
+            "paint",
+        )
+        for x in (lo, -1.315, hi):
+            self.box(x, -2.913, 2.221, 0.122, 1.484, 0.149, IRON, "paint")
+
+    def plaice(self):
+        self.mass()
+        z = self.base
+        self.board(0, self.width - 0.061, z - 0.476, 3.447, ASH, 0.137)
+        self.board(-0.212, 4.766, z - 0.318, 3.164, (208, 203, 186), 0.176)
+        opening(self, -0.793, 0.236, z + 0.489, 3.349, 1.854, 2, 1, CHARCOAL)
+        opening(self, 1.749, 0.241, z + 0.039, 1.132, 2.286, 1, 1, CHARCOAL)
+        logo(self, "TASTY PLAICE", -0.108, 0.282, z + 2.723, 5.12, 0.681, IVORY, NAVY)
+        self.casement(0.272, 2.411, z + 3.887, 1.704, 3)
+        self.box(0, -0.106, self.eave - 0.08, self.width, 0.302, 0.12, IVORY, "paint")
+        self.box(
+            2.751, -0.161, z - 0.392, 0.089, 0.111, self.eave + 0.351, CHARCOAL, "paint"
+        )
+        self.box(2.142, -0.58, z + 3.571, 0.109, 1.169, 0.087, CHARCOAL, "paint")
+        self.box(2.142, -0.835, z + 3.053, 0.123, 0.718, 0.543, NAVY, "paint")
+        for side in (-1, 1):
+            self.angles.append((side * pi / 2, 2.142, -0.835))
+            self.box(0, -0.071, z + 3.292, 0.449, 0.031, 0.076, GOLD, "paint")
+            self.angles.pop()
+
+    def woolston_cafe(self):
+        self.mass()
+        z = self.base
+        wine = (106, 49, 51)
+        self.box(0, -0.067, z - 0.561, self.width - 0.048, 0.226, 0.995, CLAY, "brick")
+        opening(self, -0.71, 0.183, z + 0.547, 3.918, 1.868, 4, 1, wine)
+        self.box(-0.71, -0.286, z + 2.024, 3.901, 0.058, 0.053, wine, "paint")
+        opening(self, 2.026, 0.184, z + 0.051, 1.215, 2.381, 1, 1, wine)
+        self.box(0, -0.25, z + 2.511, self.width - 0.043, 0.586, 0.924, wine, "paint")
+        for i in range(6):
+            self.box(
+                0,
+                -0.548,
+                z + 2.576 + 0.15 * i,
+                self.width - 0.074,
+                0.023,
+                0.016,
+                (80, 32, 32),
+                "paint",
+            )
+        logo(self, "WOOLSTON CAFE", 0, 0.568, z + 3.091, 5.313, 0.569, IVORY, None)
+        for x, text in ((-1.395, "RESTAURANT"), (0.945, "BREAKFAST")):
+            logo(self, text, x, 0.569, z + 2.657, 2.021, 0.225, wine, IVORY)
+        self.box(-0.209, -0.164, z + 3.48, 2.78, 0.463, 1.881, IVORY, "paint")
+        self.casement(-0.209, 2.387, z + 3.738, 1.329, 3, 0.477)
+        self.box(-0.209, -0.224, z + 5.219, 2.856, 0.603, 0.144, IRON, "paint")
+        self.box(0, -0.07, self.eave - 0.042, self.width, 0.249, 0.101, IVORY, "paint")
+
+    def dragons_den(self):
+        self.section(-12, 12, -1, self.cut, self.high, axis=0, r=0.174, s=0.584)
+        self.section(-12, 12, self.cut, 51, self.back)
+        z = self.base
+        self.board(0, self.width - 0.069, z - 0.414, 5.09, WHITE)
+        for x in (-1.611, 1.611):
+            opening(self, x, 0.201, z + 0.409, 1.819, 1.849, 1, 1, PALETTE["green"])
+        opening(self, 0, 0.19, z + 0.031, 0.974, 2.244, 1, 1, PALETTE["green"])
+        self.fascia("DRAGONS DEN", PALETTE["purple"], IVORY, z + 2.71)
+        self.box(
+            0, -0.074, z + 3.072, self.width, 0.289, 0.094, PALETTE["green"], "paint"
+        )
+        self.box(0, -0.074, z + 4.58, self.width, 0.266, 0.116, IVORY, "paint")
+
+    def gabled_shops(self):
+        self.mass()
+        z = self.base
+        w = self.width
+        if self.number == "29589":
+            self.frontage()
+            self.board(0, w - 0.114, z + 2.559, 0.709, IVORY, 0.31)
+            self.gable_face(0, w, self.eave, self.high - self.eave, 0.175, self.wall)
+            for h, sw, ht in ((3.778, 2.059, 1.646), (6.701, 1.694, 1.31)):
+                opening(self, 0, 0.107, h, sw, ht, 2, 2, WHITE)
+                # Segmental head and white return, kept proud of the brick.
+                for j in range(16):
+                    a, b = pi * j / 16, pi * (j + 1) / 16
+                    for dia, ink, dep, role in (
+                        (0, (77, 88, 90), 0.221, "glass"),
+                        (1, IVORY, 0.244, "paint"),
+                    ):
+
+                        def pt(t, f, sw=sw, dep=dep, z=h + ht):
+                            return (0.5 * sw * cos(t) * f, -dep, z + 0.335 * sin(t) * f)
+
+                        if dia:
+                            self.poly(
+                                [
+                                    pt(a, 1.244),
+                                    pt(b, 1.244),
+                                    pt(b, 0.927),
+                                    pt(a, 0.927),
+                                ],
+                                ink,
+                                role,
+                            )
+                        else:
+                            self.poly([pt(a, 1), pt(b, 1), pt(0, 0)], ink, role)
+                self.box(0, -0.244, h + ht - 0.014, 0.087, 0.064, 0.327, IVORY, "paint")
+            for side in (-1, 1):
+                self.box(
+                    side * 1.178, -0.139, 3.712, 0.128, 0.231, 1.883, IVORY, "paint"
+                )
+            return
+        # Shorter paired bay in front of a deeper ridge, beside the cafe.
+        self.board(0, w - 0.072, z - 0.472, 3.576, (213, 205, 181))
+        opening(self, -1.831, 0.183, z + 0.074, 1.105, 2.164, 1, 1, IRON)
+        opening(self, 0.687, 0.189, z + 0.419, 3.542, 1.848, 2, 1, IRON)
+        self.board(0, w - 0.148, z + 2.506, 0.657, (191, 149, 64), 0.22)
+        self.box(0, -0.199, 3.361, 4.162, 0.752, 2.429, IVORY, "paint")
+        self.casement(0, 2.688, 3.803, 1.712, 3, 0.609)
+        for s in (-1, 1):
+            opening(self, s * 1.759, 0.602, 3.812, 0.402, 1.704, 1, 2, WHITE)
+        self.gable_face(0, 4.345, 5.77, 1.518, 0.691, IVORY)
+        self.gable_face(0, 5.731, 6.091, 2.117, 0.187, (220, 214, 189))
+        self.box(0, -0.384, 5.679, 4.343, 0.714, 0.134, IVORY, "paint")
+
+    def rendered_end(self):
+        self.parade()
+        # A pale blank gable facing the memorial above the lower pizza shop.
+        self.angles.append((pi / 2, 5.207, 4.134))
+        self.box(0, -0.043, 3.715, 8.183, 0.09, 5.989, IVORY, "paint")
+        self.poly(
+            [(-4.101, -0.087, 9.662), (4.101, -0.087, 9.662), (0.053, -0.087, 12.029)],
+            IVORY,
+            "paint",
+        )
+        self.box(0.208, -0.099, 3.776, 0.077, 0.096, 7.946, (175, 164, 149), "paint")
+        self.angles.pop()
+
     def generate(self):
+        special = {
+            "82176": self.coffee_house,
+            "82178": self.clinic,
+            "26735": self.barbers,
+            "26737": self.efes,
+            "26738": self.plaice,
+            "26728": self.woolston_cafe,
+            "26727": self.dragons_den,
+            "29589": self.gabled_shops,
+            "29579": self.rendered_end,
+            "26729": self.gabled_shops,
+        }
+        if self.number in special:
+            special[self.number]()
+            return
+
         if self.style == "photographic":
             self.photographic()
         elif self.style == "cliff":

@@ -104,6 +104,28 @@ def retain(
             path = folder / item["file"]
             sources[path.stem] = path, item
     parts = {r["id"]: np.concatenate(list(original(scene, r))) * 100 for r in rows}
+    # Ocean Quay and the east garage in CityPass. Revised ranges leave
+    # four obsolete skirts. Their exposed vertical faces cut
+    # across the loading yard and a garage threshold. Match them with the same exact winding,
+    # coordinates and multiplicity as the walls above, only for this study.
+    if prefix == "SM_CP":
+        skirts = {
+            "way/761831769": (143184, 143196),
+            "way/289405988": (140430, 140458),
+            "way/289406006": (140558, 140610),
+            "way/289405951": (140102, 140122),
+        }
+        for r in rows:
+            key = r["id"]
+            if key not in skirts:
+                continue
+            i, j = skirts[key]
+            if tuple(r["faces"]["Foundations"]) != (i, j):
+                raise ValueError(("Unexpected foundation", key))
+            mesh = scene.geometry["Foundations"]
+            tri = mesh.vertices[mesh.faces[i:j]][:, :, [0, 2, 1]].astype("f")
+            tri[:, :, 1] *= -1
+            parts[key] = np.concatenate((parts[key], tri * 100))
     if remove_details:
         details=applied_details(scene,rows)
         (saved/"retired-details.json").write_text(json.dumps({k:len(v) for k,v in details.items()},indent=1))

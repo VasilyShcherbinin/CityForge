@@ -21,7 +21,7 @@ from city_swift import (
 )
 from old_high import arch
 from port_canal import trim
-from precinct_north import frame
+from precinct_north import frame, rod
 from west_bugle import zone
 from west_high import win
 
@@ -52,6 +52,8 @@ def plants(s):
         for j in range(4):
             yield x, 0.923 + j * 0.527, z - 0.252, 0.341, 0.484 + j * 0.053
     if n == "C1088":
+        for j in range(4):
+            yield 8.327 + j * 0.721, 2.625, z - 0.418, 0.497, 1.172
         for j in range(5):
             yield 18.774 + j * 0.688, 1.384, z - 0.411, 0.481, 0.967
 
@@ -164,6 +166,182 @@ def short(m, w, s):
         trim(m, x, 2.573, z - 0.374, 0.157, 0.395, HONEY, 2.621, "brick")
 
 
+def surround(m, x, z, w, d, large):
+    h = 2.036 if large else 1.065
+    c = (207, 172, 133)
+    win(m, x, z, w, h, 4 if large else 1 if w < 0.8 else 2, 1, WHITE, d)
+    trim(m, x, d + 0.002, z + h + 0.083, w + 0.215, 0.163, c, 0.133)
+    trim(m, x, d + 0.079, z + h + 0.039, 0.164, 0.268, CREAM, 0.111)
+    if large:
+        rail(m, x, z - 0.074, w, d)
+
+
+def rail(m, x, z, w, d):
+    for u in np.linspace(x - w * 0.529, x + w * 0.529, 17):
+        trim(m, u, d + 0.262, z, 0.027, 0.998, INK, 0.039)
+    for height in [0.016, 0.948]:
+        trim(m, x, d + 0.272, z + height, w * 1.086, 0.052, INK, 0.056)
+        for u in (-0.527, 0.527):
+            trim(m, x + u * w, d + 0.086, z + height, 0.047, 0.058, INK, 0.408)
+
+
+def dish(m, x, d, z, r):
+    rod(m, (x, -d + 0.18, z - 0.171), (x, -d - 0.317, z), 0.024, INK)
+    for a, b in pairwise(np.linspace(0, 2 * np.pi, 17)):
+        m.poly(
+            [
+                (x, -d - 0.317, z),
+                (x + r * np.cos(a), -d - 0.387, z + r * np.sin(a)),
+                (x + r * np.cos(b), -d - 0.387, z + r * np.sin(b)),
+            ],
+            GREY,
+            "paint",
+        )
+    rod(m, (x, -d - 0.307, z - 0.195), (x, -d - 0.665, z - 0.09), 0.017, INK)
+
+
+def bands(m, w, g, d=0.097):
+    trim(m, 0, d, g + 5.733, w, 2.015, (224, 218, 201), 0.162)
+    trim(m, 0, d + 0.083, g + 7.757, w + 0.147, 0.141, WHITE, 0.326)
+    for height in [0.643, 3.194, 5.671]:
+        trim(
+            m, 0, d + 0.037, g + height, w, 0.079 if height < 4 else 0.142, HONEY, 0.164
+        )
+
+
+def shared(m, s, p):
+    # The front projection contains two low store rooms.
+    x, _y, r, t = p.bounds
+    g = s["ground"]
+    foot = p.intersection(sh.box(x - 1, 0.016, r + 1, t + 1))
+    hipped(
+        m,
+        foot,
+        (x - 0.057, -0.013, r + 0.037, t + 0.053),
+        g - 1.128,
+        s["eave"],
+        20.872,
+        CLAY,
+        "brick",
+    )
+    for x0, x1 in [(5.12, 9.35), (9.35, 13.59)]:
+        area = p.intersection(sh.box(x0, -2.13, x1, 0.038))
+        hipped(
+            m,
+            area,
+            (x0 - 0.033, -2.053, x1 + 0.038, 0.06),
+            g - 0.85,
+            12.768,
+            13.653,
+            CLAY,
+            "brick",
+        )
+        trim(m, (x0 + x1) / 2, 2.079, 12.624, x1 - x0 + 0.093, 0.158, WHITE, 0.337)
+        trim(m, (x0 + x1) / 2, 2.026, g + 0.645, x1 - x0, 0.088, HONEY, 0.118)
+    for x0 in [6.146, 12.557]:
+        trim(m, x0, 2.152, g - 0.484, 1.366, 2.716, WHITE, 0.224)
+        for j in range(10):
+            trim(
+                m,
+                x0 + (j - 4.5) * 0.131,
+                2.271,
+                g - 0.11,
+                0.022,
+                2.31,
+                (194, 194, 190),
+                0.022,
+            )
+        trim(m, x0 + 0.015, 2.273, g + 0.878, 0.112, 0.154, INK, 0.089)
+        trim(m, x0 + 0.012, 2.269, g + 1.788, 0.167, 0.263, GREY, 0.051)
+    for left, right, z in [
+        (-5.122, -0.427, 0.329),
+        (-0.427, 17.333, 0.138),
+        (17.333, 22.641, 0.357),
+    ]:
+        if z > 0.2:
+            trim(
+                m,
+                (left + right) / 2,
+                z * 0.427,
+                g - 0.812,
+                right - left,
+                8.516,
+                CLAY,
+                z + 0.04,
+                "brick",
+            )
+        frame(m, (left, 0), (right, 0))
+        bands(m, right - left, g, z + 0.102)
+        m.angles.pop()
+    for x0 in [-0.037, 1.996, 3.397, 10.285, 13.919, 18.469, 20.924]:
+        east = x0 > 17.335
+        big = x0 > 20
+        d = 0.534 if east else 0.289
+        width = 2.104 if big else 1.09 if east or x0 < 0 else 0.557
+        for floor in range(3):
+            if floor == 0 and x0 > 1 and not east:
+                continue
+            z = g + floor * 2.522
+            if big and not floor:
+                win(m, x0, z + 0.453, width, 1.684, 4, 1, WHITE, d)
+                trim(m, x0, d, z + 2.208, width + 0.231, 0.152, HONEY, 0.121)
+            else:
+                surround(m, x0, z + (0.149 if big else 0.849), width, d, big)
+    for x0 in [-4.886, 1.064, 9.344, 17.175, 22.447]:
+        low = x0 == 9.344
+        d = 2.131 if low else 0.462 if x0 < 0 or x0 > 17 else 0.352
+        rod(
+            m, (x0, -d, g - 0.277), (x0, -d, 12.683 if low else 18.052), 0.059, WHITE, 8
+        )
+    for xx, dd, zz in [
+        (-3.826, 0.396, 13.981),
+        (-0.811, 0.414, 15.511),
+        (11.184, 0.26, 15.735),
+        (18.9, 0.476, 13.233),
+        (19.007, 0.461, 16.034),
+    ]:
+        dish(m, xx, dd, zz, 0.237)
+    # Shared sidelight entry and tiled shelter, tied into the first low hip.
+    trim(m, 3.104, 0.264, g - 0.317, 1.891, 2.633, WHITE, 0.197)
+    trim(m, 3.091, 0.371, g - 0.269, 0.866, 2.547, (68, 70, 78), 0.127)
+    for u in [2.424, 3.747]:
+        win(m, u, g + 0.588, 0.362, 1.542, 1, 1, WHITE, 0.424)
+    win(m, 3.098, g + 1.068, 0.522, 0.941, 1, 1, WHITE, 0.451)
+    trim(m, 3.029, 1.397, g + 2.322, 4.327, 0.152, WHITE, 0.241)
+    m.poly(
+        [
+            (0.908, -1.49, g + 2.459),
+            (5.205, -1.49, g + 2.459),
+            (5.205, -0.157, g + 2.979),
+            (0.908, -0.157, g + 2.979),
+        ],
+        (112, 107, 91),
+        "tile",
+    )
+    for u in [1.352, 4.931]:
+        rod(m, (u, -0.235, g + 1.738), (u, -1.154, g + 2.365), 0.058, WHITE)
+    # West return visible from no.11. Wrap the white top storey and paired rails.
+    q = np.array(p.exterior.coords)
+    for i in [0, 7, 8, 9]:
+        span = frame(m, q[i], q[i + 1])
+        bands(m, span, g)
+        for u in [1.566, -1.737] if i == 0 else [-span * 0.29, 0, span * 0.29]:
+            for floor in range(3):
+                big = (i == 0 and u > 0) or (i > 7 and u < 0)
+                if big and floor:
+                    surround(m, u, g + floor * 2.521 + 0.188, 2.134, 0.288, True)
+                else:
+                    surround(
+                        m,
+                        u,
+                        g + floor * 2.521 + 0.811,
+                        2.067 if big else 0.826,
+                        0.238,
+                        False,
+                    )
+        m.angles.pop()
+
+
 def apartment(m, s, p):
     x, y, r, t = p.bounds
     g = s["ground"]
@@ -171,16 +349,7 @@ def apartment(m, s, p):
     ridge = s["ridge"]
     n = s["number"]
     if n == "C1088":
-        hipped(
-            m,
-            p,
-            (x - 0.037, y - 0.032, r + 0.061, t + 0.074),
-            g - 1.254,
-            e,
-            ridge,
-            CLAY,
-            "brick",
-        )
+        return shared(m, s, p)
     elif n == "C1051":
         hipped(
             m,

@@ -489,18 +489,18 @@
   "credit": "Rightmove archived sale, 8 Mandela Way. Reference only.",
   "era": "Dates vary. EA survey and OSM. Address sequence inferred from UPRN and archived pins.",
   "eye": [
-   -1802.398,
-   1511.489,
-   16.678
+   -1803.872,
+   1515.978,
+   16.669
   ],
   "target": [
-   -1792.571,
-   1514.673,
-   17.79
+   -1793.045,
+   1514.775,
+   17.794
   ],
-  "fov": 65,
+  "fov": 55,
   "observed": "Right of post in 8, matching studs and white light under tiled hood.",
-  "change": "Fit 5.26 m principal edge and roof to parcel, banded front, recessed path and wall.",
+  "change": "Carry a tile course across the ground light, retaining the studded upper floor and grey belt. A green bin sits behind the low wall. The right end remains unverified.",
   "unknown": "Back gardens and hidden openings estimated. Some screens, porch and planting details unresolved."
  },
  "way/235886273": {
@@ -621,7 +621,7 @@
   "face": "south",
   "scope": "direct",
   "edge": 1,
-  "hand": -1,
+  "hand": 1,
   "anchor": "13",
   "url": "https://www.rightmove.co.uk/house-prices/details/07c56d3c-b8e7-4b9e-8773-411483e5a9ad",
   "image_url": "https://media.rightmove.co.uk/dir/property-photo/3330d4f2c/77839131/3330d4f2ccebbe5d5a4406faacc70574_max_656x437.jpg",
@@ -629,19 +629,22 @@
   "credit": "Rightmove archived sale, 13 Mandela Way. Reference only.",
   "era": "Dates vary. EA survey and OSM. Address sequence inferred from UPRN and archived pins.",
   "eye": [
-   -1758.882,
-   1499.554,
-   16.017
+   -1759.509,
+   1499.3700000000001,
+   15.956999999999999
   ],
   "target": [
    -1762.088,
    1509.374,
    17.09
   ],
-  "fov": 65,
-  "observed": "Right of grey porch in frame 9, continued horizontal bands and top double sash.",
-  "change": "Fit 5.12 m principal edge and roof to parcel, banded front, recessed path and wall.",
-  "unknown": "Back gardens and hidden openings estimated. Some screens, porch and planting details unresolved."
+  "fov": 57,
+  "observed": "Right of grey porch in frame 9, continued horizontal bands and top double sash. May 2024 last returns along the street edge put the projecting canopy around local x = 1 m, with roof near 2.6 m above datum. The measured row rises behind. The same two belts are visible at 13.",
+  "change": "Move entrance group to the right under the surveyed canopy, return the left ground window with segmental head. Carry both buff bands across the wall. Add service panels, short side wall and drain. Retain dates and scope of the original reference.",
+  "unknown": "Back gardens and hidden openings estimated. Some screens, porch and planting details unresolved.",
+  "row_comparison": "https://www.onthemarket.com/details/19560263/",
+  "row_photo": "https://media.onthemarket.com/properties/19560263/1662909520/image-0-1024x1024.jpg",
+  "row_uncertainty": "The listing shows a two-band middle unit with the entrance on the right, square cupboards, pink utility doors and an ivy-covered tree. Number unresolved. Use as a typology check only."
  },
  "way/235886214": {
   "title": "15 Mandela Way",
@@ -657,19 +660,22 @@
   "credit": "Rightmove archived sale, 13 Mandela Way. Reference only.",
   "era": "Dates vary. EA survey and OSM. Address sequence inferred from UPRN and archived pins.",
   "eye": [
-   -1754.03,
-   1501.133,
-   16.031
+   -1754.657,
+   1500.949,
+   15.970999999999998
   ],
   "target": [
    -1757.218,
    1510.959,
    17.07
   ],
-  "fov": 65,
-  "observed": "Only the building plan, roof cells and approach are specific. Reference for local construction only.",
-  "change": "Fit 5.12 m principal edge and roof to parcel, banded front, recessed path and wall.",
-  "unknown": "Back gardens and hidden openings estimated. No secure frontal identification."
+  "fov": 57,
+  "observed": "Only the building plan, roof cells and approach are specific. Reference for local construction only. May 2024 last returns along the street edge put the projecting canopy around local x = 1 m, with roof near 2.6 m above datum. The measured row rises behind. The same two belts are visible at 13.",
+  "change": "Move entrance group to the right under the surveyed canopy, return the left ground window with segmental head. Carry both buff bands across the wall. Add service panels, short side wall and drain. Retain dates and scope of the original reference.",
+  "unknown": "Back gardens and hidden openings estimated. No secure frontal identification.",
+  "row_comparison": "https://www.onthemarket.com/details/19560263/",
+  "row_photo": "https://media.onthemarket.com/properties/19560263/1662909520/image-0-1024x1024.jpg",
+  "row_uncertainty": "The listing shows a two-band middle unit with the entrance on the right, square cupboards, pink utility doors and an ivy-covered tree. Number unresolved. Use as a typology check only."
  },
  "way/235886218": {
   "title": "16 Mandela Way",
@@ -677,7 +683,7 @@
   "face": "south",
   "scope": "plan",
   "edge": 1,
-  "hand": -1,
+  "hand": 1,
   "anchor": "13",
   "url": "https://www.rightmove.co.uk/house-prices/details/07c56d3c-b8e7-4b9e-8773-411483e5a9ad",
   "image_url": "https://media.rightmove.co.uk/dir/property-photo/3330d4f2c/77839131/3330d4f2ccebbe5d5a4406faacc70574_max_656x437.jpg",
@@ -685,19 +691,22 @@
   "credit": "Rightmove archived sale, 13 Mandela Way. Reference only.",
   "era": "Dates vary. EA survey and OSM. Address sequence inferred from UPRN and archived pins.",
   "eye": [
-   -1749.143,
-   1502.722,
-   16.106
+   -1749.77,
+   1502.538,
+   16.046000000000003
   ],
   "target": [
    -1752.343,
    1512.544,
    17.11
   ],
-  "fov": 65,
-  "observed": "Only the building plan, roof cells and approach are specific. Reference for local construction only.",
-  "change": "Fit 5.13 m principal edge and roof to parcel, banded front, recessed path and wall.",
-  "unknown": "Back gardens and hidden openings estimated. No secure frontal identification."
+  "fov": 57,
+  "observed": "Only the building plan, roof cells and approach are specific. Reference for local construction only. May 2024 last returns along the street edge put the projecting canopy around local x = 1 m, with roof near 2.6 m above datum. The measured row rises behind. The same two belts are visible at 13.",
+  "change": "Move entrance group to the right under the surveyed canopy, return the left ground window with segmental head. Carry both buff bands across the wall. Add service panels, short side wall and drain. Retain dates and scope of the original reference.",
+  "unknown": "Back gardens and hidden openings estimated. No secure frontal identification.",
+  "row_comparison": "https://www.onthemarket.com/details/19560263/",
+  "row_photo": "https://media.onthemarket.com/properties/19560263/1662909520/image-0-1024x1024.jpg",
+  "row_uncertainty": "The listing shows a two-band middle unit with the entrance on the right, square cupboards, pink utility doors and an ivy-covered tree. Number unresolved. Use as a typology check only."
  },
  "way/235886264": {
   "title": "17 Mandela Way",
@@ -713,19 +722,22 @@
   "credit": "Rightmove archived sale, 13 Mandela Way. Reference only.",
   "era": "Dates vary. EA survey and OSM. Address sequence inferred from UPRN and archived pins.",
   "eye": [
-   -1748.654,
-   1502.883,
-   16.113
+   -1749.281,
+   1502.699,
+   16.053
   ],
   "target": [
    -1747.473,
    1514.129,
    17.18
   ],
-  "fov": 65,
-  "observed": "Only the building plan, roof cells and approach are specific. Reference for local construction only.",
-  "change": "Fit 5.11 m principal edge and roof to parcel, banded front, recessed path and wall.",
-  "unknown": "Back gardens and hidden openings estimated. No secure frontal identification."
+  "fov": 57,
+  "observed": "Only the building plan, roof cells and approach are specific. Reference for local construction only. May 2024 last returns along the street edge put the projecting canopy around local x = 1 m, with roof near 2.6 m above datum. The measured row rises behind. The same two belts are visible at 13.",
+  "change": "Move entrance group to the right under the surveyed canopy, return the left ground window with segmental head. Carry both buff bands across the wall. Add service panels, short side wall and drain. Retain dates and scope of the original reference.",
+  "unknown": "Back gardens and hidden openings estimated. No secure frontal identification.",
+  "row_comparison": "https://www.onthemarket.com/details/19560263/",
+  "row_photo": "https://media.onthemarket.com/properties/19560263/1662909520/image-0-1024x1024.jpg",
+  "row_uncertainty": "The listing shows a two-band middle unit with the entrance on the right, square cupboards, pink utility doors and an ivy-covered tree. Number unresolved. Use as a typology check only."
  },
  "way/235886282": {
   "title": "18 Mandela Way",
@@ -1301,18 +1313,18 @@
   "credit": "Rightmove archived sale, 38 Mandela Way. Reference only.",
   "era": "Dates vary. EA survey and OSM. Address sequence inferred from UPRN and archived pins.",
   "eye": [
-   -1873.762,
-   1532.831,
-   16.432
+   -1874.311,
+   1534.989,
+   16.524
   ],
   "target": [
-   -1861.272,
-   1536.544,
-   19.11
+   -1861.752,
+   1536.84,
+   19.155
   ],
-  "fov": 65,
-  "observed": "Road elevation facing the outer road. White doors, dark studs at left, pale diamond and narrow rooflights above clipped white projection.",
-  "change": "Fit 8.11 m principal edge and roof to parcel, loft and boxed windows.",
+  "fov": 62,
+  "observed": "Street-side photo. Pale arched entrance under dark framing, brick field with diamond, second door under a projecting full-height upper light, narrow timber panel at right, low fence and hoops in front. Large red-brown pitch around wide and square rooflights. The 2024 cloud peaks about 9 m above the datum, towards the parking side.",
+  "change": "Retain the street entrance on the parking side. Replace the default rear lights with paired arched doors, diamond brickwork, a projecting window over the recess, timber panels, deep tiled sweep and two inset rooflights on the photographed outer face. Add the low paling in front of the wall.",
   "unknown": "Back gardens and hidden openings estimated. Some screens, porch and planting details unresolved."
  },
  "way/235886222": {
@@ -1497,18 +1509,18 @@
   "credit": "Rightmove archived sale, 45 Mandela Way. Reference only.",
   "era": "Dates vary. EA survey and OSM. Address sequence inferred from UPRN and archived pins.",
   "eye": [
-   -1824.44,
-   1572.638,
-   17.026
+   -1826.601,
+   1573.045,
+   16.827
   ],
   "target": [
-   -1834.285,
-   1569.51,
-   18.18
+   -1834.159,
+   1569.565,
+   18.058
   ],
-  "fov": 65,
-  "observed": "White entrance beneath a deep sloping tile hood and rooflight with low wall to right.",
-  "change": "Fit 4.26 m principal edge and roof to parcel, tile hood with rooflight.",
+  "fov": 57,
+  "observed": "Listing front. Narrow white window to left of porch. One white leaf at the right with two upright lights, a projecting step, white cupboard and black letter box. Deep roof over entrance and chimney-free tiled slope with flush skylight. Short planted margin beside paving.",
+  "change": "Narrow the left light and retain the white entry beneath one deep tiled overhang. Add the dark downpipe, black letter box, white utility cupboard, round step and gravel margin. Recess the rooflight into the continuous slope.",
   "unknown": "Back gardens and hidden openings estimated. Some screens, porch and planting details unresolved."
  },
  "way/235886210": {

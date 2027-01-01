@@ -1195,8 +1195,676 @@ def revisited(m, s, w, h):
     raise ValueError(n)
 
 
+def hollow_arm(m, key, s):
+    """Low links cross plot lines. Clip each body in the shared No 2 frame."""
+    from west_gate import prism
+
+    datum = STUDY["way/809622048"]["design"]
+    _, mid, axes = locality(datum)
+    frame(m, datum["a"], datum["b"])
+    site = sh.Polygon(
+        (np.array(STUDY[key].get("solid_ring", outlines()[key])) - mid) @ axes
+    )
+    n = s["arm"]
+    z = s["ground"]
+    colour = (173, 82, 56)
+    tile = (124, 78, 61)
+    if n == 1:
+        tall = site.intersection(sh.box(-12, 1.422, -4.093, 12))
+        ridge, rise = 5.901, 0.588
+    elif n in (2, 3):
+        tall = site.intersection(sh.box(-1.44, 0.0, 6.656, 11))
+        ridge, rise = 4.391, 0.585
+    else:
+        tall = site.intersection(
+            sh.box(10.205, 1.07, 18, 11).union(sh.box(14.06, 0.1, 18, 2))
+        )
+        ridge, rise = 5.032, 0.589
+    tall = sh.set_precision(tall, 0.001)
+    low = sh.set_precision(site, 0.001).difference(tall)
+    prism(m, tall, z - 0.65, s["ridge"], colour, "brick", 1, ridge, rise, tile)
+    north = n <= 2
+    prism(
+        m,
+        low.intersection(sh.box(-12, -2, 19, 6.47)),
+        z - 0.65,
+        15.323 if north else 14.703,
+        RED,
+        "brick",
+        1,
+        2.94 if north else 3.035,
+        0.581 if north else 0.596,
+        tile,
+    )
+    prism(
+        m,
+        low.intersection(sh.box(-12, 6.47, 19, 12)),
+        z - 0.65,
+        13.2 if north else 12.61,
+        RED,
+        "brick",
+        roof=SLATE,
+    )
+
+    def light(x, h, w, d, p=2, height=1.033):
+        win(m, x, h, w, height, p, 1, WHITE, d)
+        panel(m, x, d + 0.005, h + height * 0.748, w, 0.043, WHITE)
+
+    def shutter(x, z, w, d, c):
+        trim(m, x, d, z - 0.204, w + 0.114, 2.317, DARK, 0.151)
+        panel(m, x, d + 0.011, z - 0.106, w, 2.134, c)
+        for a in range(1, 9):
+            panel(
+                m,
+                x,
+                d + 0.019,
+                z - 0.106 + a * 0.231,
+                w,
+                0.015,
+                tuple(max(1, q - 35) for q in c),
+            )
+        trim(m, x, d + 0.046, z + 1.009, 0.132, 0.037, INK, 0.044)
+
+    def doorway(x, d, h, c):
+        trim(m, x, d, h - 0.048, 0.972, 2.22, INK, 0.163)
+        trim(m, x, d + 0.025, h, 0.9, 2.122, c, 0.073)
+        panel(m, x, d + 0.045, h + 0.861, 0.653, 1.128, LIGHT, "glass")
+        for a in (-0.109, 0.109):
+            panel(m, x + a, d + 0.054, h + 0.861, 0.022, 1.128, c)
+        for a in range(1, 4):
+            panel(m, x, d + 0.056, h + 0.861 + 0.282 * a, 0.653, 0.021, c)
+        trim(m, x - 0.348, d + 0.09, h + 0.92, 0.057, 0.148, OAK, 0.069)
+        trim(m, x, d + 0.376, h - 0.291, 1.083, 0.292, GREY, 0.426)
+
+    if n == 1:
+        light(-8.624, 14.516, 1.218, -1.264)
+        light(-6.43, 14.516, 1.92, -1.271, 3)
+        light(-7.352, 12.184, 0.873, -1.28, 1)
+        doorway(-9.476, -1.283, 11.225, WHITE)
+        shutter(-5.312, 11.107, 2.212, 0.287, WHITE)
+        trim(m, -4.019, 0.451, 10.525, 0.286, 2.844, RED, 0.593, "brick")
+        trim(m, -7.46, -1.234, 16.128, 6.622, 0.141, WHITE, 0.275)
+        trim(m, -5.318, 0.366, 13.322, 2.482, 0.149, WHITE, 0.451)
+    elif n in (2, 3):
+        left = n == 2
+        if left:
+            shutter(-2.603, 10.629, 2.184, 0.401, (49, 71, 129))
+            trim(m, -2.699, 0.438, 13.264, 2.738, 0.128, WHITE, 0.545)
+            trim(m, 1.181, 0.129, 10.486, 0.061, 5.137, WHITE, 0.099)
+        for x in (-0.51, 1.69) if left else (3.312, 5.412):
+            light(x, 14.035, 1.046, 0.129 if left else 0.067)
+        trim(
+            m,
+            0.463 if left else 4.472,
+            0.173,
+            15.491,
+            3.811 if left else 4.297,
+            0.132,
+            WHITE,
+            0.226,
+        )
+        trim(
+            m,
+            0.463 if left else 4.472,
+            0.211,
+            15.591,
+            3.811 if left else 4.297,
+            0.065,
+            DARK,
+            0.124,
+        )
+        light(
+            1.778 if left else 3.179, 11.822 if left else 11.71, 0.845, 0.126, 1, 0.944
+        )
+        h = 10.791 if left else 10.695
+        doorway(-0.035 if left else 5.482, 0.118 if left else 0.058, h, WHITE)
+        rooflet(
+            m,
+            -0.359 if left else 5.513,
+            h + 2.269,
+            2.211 if left else 2.31,
+            0.827,
+            0.335,
+            tile,
+        )
+        trim(
+            m,
+            -1.054 if left else 6.194,
+            0.761,
+            z - 0.417,
+            0.741,
+            2.819,
+            RED,
+            0.881,
+            "brick",
+        )
+        if not left:
+            trim(m, 4.612, 0.607, h - 0.207, 0.073, 2.501, DARK, 0.074)
+            trim(m, 4.392, 0.129, 10.394, 0.064, 5.131, DARK, 0.174)
+            shutter(8.117, 10.379, 2.365, 0.471, WHITE)
+            trim(m, 8.037, 0.522, 12.595, 2.525, 0.128, WHITE, 0.742)
+    else:
+        light(11.832, 13.437, 1.794, -0.961, 3, 1.139)
+        light(15.412, 13.437, 1.284, -0.078, 2, 1.139)
+        trim(m, 12.115, -0.863, 15.261, 3.979, 0.145, DARK, 0.282)
+        trim(m, 15.437, -0.032, 14.821, 2.779, 0.138, DARK, 0.312)
+        trim(m, 10.11, 0.418, 10.116, 1.042, 2.403, RED, 0.726, "brick")
+        trim(m, 10.092, 0.454, 10.159, 0.871, 2.181, (155, 103, 80), 0.132)
+        for x in np.arange(9.735, 10.52, 0.106):
+            panel(m, x, 0.464, 10.192, 0.014, 2.101, (126, 83, 65))
+        trim(m, 10.417, 0.51, 11.145, 0.081, 0.076, INK, 0.072)
+        trim(m, 11.667, 0.513, 12.595, 4.847, 0.128, WHITE, 0.811)
+        light(11.919, 11.27, 1.777, 0.032, 3)
+        light(15.573, 11.385, 1.228, -0.068)
+        doorway(13.557, 0.073, 10.36, (159, 196, 184))
+        trim(m, 14.222, 0.037, 10.183, 0.064, 4.702, DARK, 0.329)
+        # Continue the shallow linked tiled plane across the boarded store.
+        m.poly(
+            [
+                (10.188, -0.468, 12.65),
+                (14.065, -0.468, 12.65),
+                (14.065, 0.278, 13.095),
+                (10.188, 0.278, 13.095),
+            ],
+            tile,
+            "tile",
+        )
+    m.angles.pop()
+    edge = np.argmin(np.diff((outlines()[key] - mid) @ axes, axis=0)[:, 0])
+    a, b = outlines()[key][edge : edge + 2]
+    width = frame(m, a, b)
+    for x in (-width * 0.214, width * 0.214):
+        light(x, z + 0.955, 1.212, 0.135)
+        light(x, z + 3.124, 1.164, 0.135)
+    m.angles.pop()
+
+
+def swift_bend(m, key, s):
+    """Nos 86-90, looking uphill from Swift Gardens."""
+    from west_gate import prism
+
+    n = s["number"]
+    z, e, ridge = s["ground"], s["eave"], s["ridge"]
+    w, mid, axes = locality(s)
+    frame(m, s["a"], s["b"])
+    site = sh.Polygon((outlines()[key] - mid) @ axes)
+    b = s["split"]
+    front = site.intersection(sh.box(-5, -1, 5, b))
+    back = site.intersection(sh.box(-5, b, 5, 17))
+    wall = WHITE if n == "86" else (211, 195, 158) if n == "88" else (168, 77, 49)
+    tile = (101, 74, 65) if n != "88" else (141, 85, 60)
+    zone(
+        m,
+        front,
+        (-5, -1, 5, b + 0.01),
+        z - 0.57,
+        e,
+        e,
+        wall,
+        "brick" if n == "90" else "paint",
+    )
+    # The rear ranges drop to a single storey, separately fitted to the cloud.
+    if n == "86":
+        prism(
+            m,
+            back,
+            z - 0.57,
+            s["rear"],
+            RED,
+            "brick",
+            axis=1,
+            ridge=b + 0.018,
+            rise=0.481,
+            roof=tile,
+        )
+    else:
+        prism(m, back, z - 0.57, s["rear"], RED, "brick", roof=SLATE)
+    end = -w * 0.5 - 0.17
+    party = w * 0.5 + (0.008 if n == "86" else 0.169)
+    a = (end, -0.168, e)
+    b1 = (party, -0.168, e)
+    c = (party, b + 0.148, e)
+    d = (end, b + 0.148, e)
+    peak, lo, hi = {
+        "86": (2.437, 4.925, 5.398),
+        "88": (0.247, 2.654, 7.263),
+        "90": (0.772, 3.551, 6.016),
+    }[n]
+    p = (peak, lo, ridge)
+    q = (peak, hi, ridge)
+    for tri in ([a, b1, p], [b1, c, q, p], [c, d, q], [d, a, p, q]):
+        m.poly(tri, tile, "tile")
+    m.box(
+        peak, (lo + hi) * 0.5, ridge - 0.041, 0.132, hi - lo + 0.09, 0.111, tile, "tile"
+    )
+    trim(m, 0, 0.192, e - 0.129, w + 0.25, 0.138, WHITE, 0.271)
+    trim(m, 0, 0.251, e + 0.007, w + 0.285, 0.062, DARK, 0.148)
+    for x in (end, party):
+        if n == "86" and x > 0:
+            continue
+        m.box(x, b * 0.5, e - 0.118, 0.098, b + 0.372, 0.136, WHITE, "paint")
+
+    def chimney(x, y, z):
+        m.box(x, y, z, 0.599, 0.748, 1.733, BRICK, "brick")
+        m.box(x, y, z + 1.724, 0.752, 0.816, 0.104, (161, 139, 115), "paint")
+        for t in (-0.164, 0.164):
+            m.box(x, y + t, z + 1.809, 0.201, 0.221, 0.261, (142, 74, 56), "brick")
+
+    if n == "86":
+        trim(m, 0, 0.039, z - 0.472, w, 3.114, RED, 0.084, "brick")
+        chimney(2.212, 3.927, 24.261)
+        trim(m, end + 0.274, 0.132, z - 0.307, 0.082, e - z + 0.301, WHITE, 0.149)
+        # Side entrance separated from the street-facing red hanging tiles.
+        frame(m, (-2.542, 9.243), (-2.542, 0.15))
+        entrance(m, 0.461, z + 0.078, 0.938, WHITE, False)
+        win(m, -1.638, z + 3.722, 0.642, 0.842, 2, 1, WHITE)
+        m.angles.pop()
+    if n == "88":
+        trim(m, 0, 0.043, z - 0.439, w, 1.047, BRICK, 0.106, "brick")
+        for sign in (-1, 1):
+            for row in range(16):
+                width = 0.342 if row % 2 else 0.503
+                trim(
+                    m,
+                    sign * (w * 0.5 - width * 0.5),
+                    0.049,
+                    z + 0.583 + row * 0.302,
+                    width,
+                    0.299,
+                    RED,
+                    0.198,
+                    "brick",
+                )
+        chimney(2.182, 2.967, 22.284)
+        frame(m, (2.613, 0.041), (2.613, 9.836))
+        entrance(m, -0.619, z + 0.023, 0.893, (100, 79, 57), False)
+        win(m, 0.536, z + 3.479, 0.657, 0.961, 1, 1, WHITE)
+        m.angles.pop()
+    if n == "90":
+        doorway = -1.891
+        trim(m, doorway, 0.076, z - 0.317, 1.097, 2.52, DARK, 0.092)
+        entrance(m, doorway, z - 0.122, 0.857, (59, 66, 64), False)
+        arch(m, doorway, z + 2.081, 1.08, 0.49, 0.186, (164, 82, 52), DARK, 0.159)
+        win(m, doorway, e - 1.617, 0.896, 1.25, 2, 1, WHITE, 0.154)
+    # Separate mid-floor treatments: tile hanging, roughcast and pale boards.
+    x = {"86": -0.128, "88": -0.063, "90": 1.089}[n]
+    span = {"86": 2.782, "88": 2.938, "90": 2.779}[n]
+    depth = 0.365 if n == "88" else 0.509
+    bl = x - span * 0.5
+    br = x + span * 0.5
+    outline = [(bl, 0), (bl + 0.494, -depth), (br - 0.494, -depth), (br, 0)]
+    finish = {"86": (145, 69, 53), "88": (217, 204, 167), "90": (163, 123, 83)}[n]
+    for idx, (a, b2) in enumerate(pairwise(outline)):
+        width = frame(m, a, b2)
+        trim(m, 0, 0.017, z - 0.403, width + 0.027, e - z + 0.403, finish, 0.062)
+        trim(m, 0, 0.049, z - 0.359, width + 0.047, 1.069, RED, 0.069, "brick")
+        if n != "88":
+            for j in range(11):
+                h = (e - z - 4.027) / 11
+                trim(
+                    m,
+                    0,
+                    0.068,
+                    z + 2.203 + h * j,
+                    width + 0.062,
+                    h - 0.008,
+                    finish,
+                    0.061,
+                    "tile",
+                )
+        for h in (z + 0.783, e - 1.691):
+            widthlight = width - 0.117
+            win(m, 0, h, widthlight, 1.31, 1, 1, WHITE, 0.121)
+            panel(m, 0, 0.132, h + 1.012, widthlight, 0.057, WHITE)
+            if idx == 1:
+                panel(m, 0, 0.134, h + 1.022, 0.053, 0.285, WHITE)
+        m.angles.pop()
+    m.poly([(*q0, e) for q0 in outline], SLATE, "tile")
+    if n != "90":
+        trim(m, x, depth + 0.081, e - 0.114, span - 0.787, 0.112, WHITE, 0.243)
+    if n == "90":
+        # Ridge above the projecting bay dies into the front pitch.
+        triangle(m, x, 0.623, e - 0.102, 3.641, 1.609, (223, 220, 211))
+        prism(
+            m,
+            sh.box(x - 1.743, -0.575, x + 1.743, 3.426),
+            e - 0.193,
+            e + 1.525,
+            WHITE,
+            "paint",
+            axis=0,
+            ridge=x,
+            rise=0.91,
+            roof=tile,
+        )
+    m.angles.pop()
+    ring = outlines()[key]
+    j = np.diff((ring - mid) @ axes, axis=0)[:, 0].argmin()
+    width = frame(m, *ring[j : j + 2])
+    win(m, 0, z + 0.943, min(1.561, width * 0.642), 1.161, 2, 1, WHITE)
+    m.angles.pop()
+    # The first floor returns to the main back wall.
+    frame(m, mid + axes @ [w * 0.5, s["split"]], mid + axes @ [-w * 0.5, s["split"]])
+    for off in (-1.102, 1.102):
+        win(m, off, e - 1.874, 1.251, 1.25, 2, 1, WHITE)
+    m.angles.pop()
+
+
+def terrace_insets(m, s):
+    """Details visible across both adjoining views in the sale galleries."""
+    z = s["ground"]
+    if s["number"] == "17":
+        blue = (37, 53, 101)
+        trim(m, -0.684, 0.089, z + 3.467, 1.347, 1.822, blue, 0.112)
+        win(m, -0.684, z + 3.633, 0.905, 1.311, 1, 1, WHITE, 0.213)
+        panel(m, -0.684, 0.224, z + 4.697, 0.918, 0.041, WHITE)
+        for x in (-1.273, -0.093):
+            trim(m, x, 0.176, z + 3.478, 0.097, 1.743, blue, 0.093)
+        trim(m, -0.682, 0.239, z + 3.443, 1.34, 0.106, blue, 0.189)
+        trim(m, -0.667, 0.65, z - 0.421, 2.493, 2.805, WHITE, 0.685)
+        win(m, -0.667, z + 0.794, 2.214, 1.412, 2, 1, WHITE, 0.746)
+        panel(m, -0.667, 0.755, z + 1.924, 2.212, 0.079, WHITE)
+        rooflet(m, -0.671, z + 2.369, 2.736, 0.854, 0.436, (94, 68, 55))
+        entrance(m, 1.438, z + 0.079, 0.895, WHITE, False)
+        arch(m, 1.438, z + 2.041, 0.984, 0.473, 0.185, WHITE, (83, 83, 82))
+        for sign in (-1, 1):
+            trim(m, 1.438 + sign * 0.533, 0.205, z - 0.137, 0.116, 2.202, blue, 0.212)
+        trim(m, 1.453, 0.209, z + 2.057, 1.15, 0.074, blue, 0.134)
+    else:
+        trim(m, -0.733, 0.553, z - 0.472, 2.556, 2.829, WHITE, 0.601)
+        win(m, -0.733, z + 0.698, 2.412, 1.525, 3, 1, WHITE, 0.672)
+        panel(m, -0.733, 0.681, z + 1.913, 2.399, 0.058, WHITE)
+        win(m, -0.743, z + 3.6, 1.336, 1.412, 1, 2, WHITE, 0.131)
+        rooflet(m, -0.046, z + 2.423, 4.222, 0.81, 0.324, (137, 84, 54))
+        entrance(m, 1.287, z + 0.166, 0.974, (60, 49, 44), False)
+        arch(m, 1.287, z + 2.151, 1.006, 0.193, 0.171, WHITE, DARK, 0.08)
+        for col in (-1, 0, 1):
+            for row in (0, 1):
+                panel(
+                    m,
+                    1.287 + col * 0.218,
+                    0.141,
+                    z + 1.27 + row * 0.277,
+                    0.178,
+                    0.223,
+                    (113, 123, 128),
+                    "glass",
+                )
+        trim(m, 0.545, 0.138, z + 1.519, 0.092, 0.45, DARK, 0.191)
+        trim(m, 0.535, 0.147, z + 1.014, 0.313, 0.152, (99, 70, 55), 0.15)
+        trim(m, 1.998, 0.744, z - 0.447, 0.082, 2.877, (81, 53, 44), 0.82)
+
+
+def seventy_end(m, key, s):
+    """Clip only the exposed flank. Preserve the shared wall with No 70E."""
+    from west_gate import prism
+
+    _, mid, axes = locality(s)
+    frame(m, s["a"], s["b"])
+    site = sh.Polygon((np.array(STUDY[key]["solid_ring"]) - mid) @ axes)
+    z = s["ground"]
+    e = s["eave"]
+    ridge = s["ridge"]
+    prism(m, site, z - 0.587, e, RED, "brick", roof=None)
+    # Match the existing roof profile along the party wall.
+    j = 2.712
+    a = (-1.412, -0.112, e)
+    b = (j, -0.112, e)
+    c = (j, 11.627, e)
+    d = (-1.412, 11.627, e)
+    p = (j, 5.775, ridge)
+    for face in ([a, b, p], [p, c, d], [d, a, p]):
+        m.poly(face, SLATE, "tile")
+    trim(m, 0.675, 0.198, e - 0.123, 4.101, 0.143, WHITE, 0.242)
+    trim(m, 0.674, 0.244, e - 0.017, 4.127, 0.067, DARK, 0.133)
+    x = -0.504
+    entrance(m, x, z + 0.071, 0.975, (62, 57, 54), False)
+    trim(m, x, 0.083, z - 0.079, 1.378, 2.244, (65, 52, 44), 0.111)
+    arch(m, x, z + 2.101, 1.375, 0.555, 0.191, (173, 88, 58), DARK, 0.141)
+    win(m, x, z + 3.583, 0.919, 1.288, 2, 1, WHITE, 0.128)
+    coated_bay(m, 1.494, z, 2.048, e - z, True)
+    for j in range(10):
+        trim(
+            m,
+            1.494,
+            0.671,
+            z + 2.211 + j * 0.15,
+            1.427,
+            0.143,
+            (114, 76, 65),
+            0.239,
+            "tile",
+        )
+    trim(m, 1.494, 0.685, e - 0.093, 2.337, 0.105, WHITE, 0.275)
+    for row in range(8):
+        trim(
+            m,
+            1.494,
+            0.691,
+            e + 0.014 + 0.107 * row,
+            2.022 - 0.238 * row,
+            0.103,
+            (127, 56, 42),
+            0.142,
+        )
+    m.angles.pop()
+
+
+def corner_houses(m, key, s):
+    """Two ends with independent roof axes and lower returns."""
+    from west_gate import prism
+
+    _, mid, axes = locality(s)
+    frame(m, s["a"], s["b"])
+    site = sh.Polygon((outlines()[key] - mid) @ axes)
+    z = s["ground"]
+    if s["number"] == "2":
+        # Short cross ridge, then return to the narrow party-side tail.
+        front = site.intersection(sh.box(-4, -1, 4, 7.741))
+        prism(m, front, z - 0.714, 16.712, BRICK, "brick", roof=SLATE)
+        l, r = -2.161, 2.379
+        p = (0.115, 3.676, 18.741)
+        a, b, c, d = (
+            (l, -0.199, 16.712),
+            (r, -0.199, 16.712),
+            (r, 7.873, 16.712),
+            (l, 7.873, 16.712),
+        )
+        e = (l, 3.676, 18.741)
+        for face in ([a, b, p, e], [p, b, c], [p, c, d, e], [a, e, d]):
+            m.poly(face, SLATE, "tile")
+        prism(
+            m,
+            site.intersection(sh.box(-4, 7.741, 4, 11.741)),
+            z - 0.684,
+            16.994,
+            BRICK,
+            "brick",
+            0,
+            -1.489,
+            0.542,
+            SLATE,
+        )
+        prism(
+            m,
+            site.intersection(sh.box(-4, 11.741, 4, 19)),
+            z - 0.684,
+            13.586,
+            BRICK,
+            "brick",
+            roof=SLATE,
+        )
+        trim(m, 0, 0.182, 16.558, 4.366, 0.221, WHITE, 0.234)
+        entrance(m, -1.589, z + 0.017, 0.883, WHITE)
+        # Thin dark leaves wind up the shared pier beside the rendered neighbour.
+        for i in range(11):
+            x = -2.021 + 0.094 * np.cos(i * 0.895)
+            trim(m, x, 0.26, z + 0.285 + i * 0.428, 0.083, 0.553, (70, 87, 43), 0.188)
+            for sign in (-1, 1):
+                trim(
+                    m,
+                    x + sign * 0.109,
+                    0.29,
+                    z + 0.505 + i * 0.429 + sign * 0.087,
+                    0.173,
+                    0.139,
+                    LEAF,
+                    0.123,
+                )
+        x = 0.577
+        for a, b in pairwise(
+            [
+                (x - 1.204, 0.01),
+                (x - 0.749, -0.526),
+                (x + 0.749, -0.526),
+                (x + 1.204, 0.01),
+            ]
+        ):
+            width = frame(m, a, b)
+            trim(m, 0, 0.034, z - 0.442, width + 0.021, 6.471, RED, 0.094, "brick")
+            for u in (z + 0.833, z + 3.923):
+                win(m, 0, u, width - 0.179, 1.463, 1, 1, WHITE, 0.122)
+                panel(m, 0, 0.133, u + 1.194, width - 0.137, 0.047, WHITE)
+                trim(m, 0, 0.112, u + 1.543, width, 0.188, WHITE, 0.153)
+            m.angles.pop()
+        triangle(m, x, 0.681, 16.512, 2.951, 1.175, (156, 71, 51))
+        prism(
+            m,
+            sh.box(x - 1.373, -0.562, x + 1.373, 2.839),
+            16.416,
+            17.628,
+            RED,
+            "brick",
+            0,
+            x,
+            0.781,
+            SLATE,
+        )
+        m.box(0.171, 3.667, 18.373, 0.526, 0.869, 1.436, BRICK, "brick")
+        m.box(0.171, 3.667, 19.785, 0.619, 0.968, 0.122, SILL, "paint")
+        for y in (3.43, 3.86):
+            m.box(0.171, y, 19.897, 0.206, 0.204, 0.268, (158, 109, 76), "brick")
+        frame(m, (2.151, 0.032), (2.151, 7.915))
+        win(m, 0.315, z + 3.841, 0.723, 1.118, 1, 2, WHITE)
+        m.angles.pop()
+        frame(m, (0.566, 14.57), (-2.17, 14.57))
+        win(m, 0, z + 0.742, 1.459, 1.314, 2, 1, WHITE)
+        m.angles.pop()
+    else:
+        # 101. The higher transverse wing sits behind a single-storey garage.
+        tan = (190, 163, 119)
+        tile = (143, 83, 58)
+        garage = site.intersection(sh.box(-6, -1, 5, 1.849))
+        prism(m, garage, z - 0.809, 20.172, tan, "paint", 1, 1.849, 0.511, tile)
+        right = site.intersection(sh.box(3.116, 1.849, 6, 11))
+        prism(m, right, z - 0.737, 19.106, tan, "paint", roof=SLATE)
+        # Front gable and transverse ridge meet at a pair of pitched valleys.
+        main = sh.set_precision(site.intersection(sh.box(-6, 1.849, 3.116, 11)), 0.001)
+        cross = main.intersection(
+            sh.set_precision(
+                sh.Polygon(
+                    [
+                        (-6, 2.788),
+                        (-2.601, 2.788),
+                        (0.398, 7.044),
+                        (-1.558, 10.491),
+                        (-6, 10.48),
+                    ]
+                ),
+                0.001,
+            )
+        )
+        prism(m, cross, z - 0.786, 24.051, tan, "paint", 1, 7.044, 0.76, tile)
+        prism(
+            m,
+            main.difference(cross),
+            z - 0.786,
+            24.473,
+            tan,
+            "paint",
+            0,
+            0.924,
+            0.972,
+            tile,
+        )
+        trim(m, 0, 0.036, z - 0.277, 2.826, 2.563, BRICK, 0.126, "brick")
+        trim(m, 0, 0.118, z - 0.133, 2.546, 2.304, WHITE, 0.154)
+        for j in range(12):
+            panel(m, 0, 0.127, z + 0.072 + j * 0.167, 2.469, 0.017, (161, 158, 149))
+        trim(m, 0, 0.11, z + 2.193, 2.926, 0.162, BRICK, 0.126, "brick")
+        trim(m, 0, 0.097, z + 2.632, 3.631, 0.102, WHITE, 0.157)
+        frame(m, (-1.764, 1.865), (3.112, 1.865))
+        x = 0.251
+        win(m, x, z + 4.315, 1.583, 1.167, 2, 1, WHITE, 0.138)
+        triangle(m, x, 0.205, z + 5.602, 2.078, 0.861, (166, 77, 49))
+        trim(m, x, 0.273, z + 4.111, 1.978, 0.164, BRICK, 0.337, "brick")
+        m.angles.pop()
+        frame(m, (-4.435, 3.318), (-1.784, 3.318))
+        entrance(m, -0.224, z + 0.167, 0.885, (74, 60, 47), False)
+        win(m, 0.256, z + 3.714, 1.121, 1.134, 2, 1, WHITE, 0.121)
+        m.angles.pop()
+        frame(m, (3.087, 9.737), (-4.422, 9.737))
+        for x in (-2.12, 0.098, 2.262):
+            for y in (z + 0.757, z + 3.866):
+                win(m, x, y, 1.223, 1.115, 2, 1, WHITE, 0.119)
+        m.angles.pop()
+    m.angles.pop()
+
+
+def eighty_two(m, s):
+    # No 86's forecourt view looks past the semi to the first detached
+    # house. Both floors of its splayed bay are in pale render, not tiles.
+    z, e = s["ground"], s["eave"]
+    bayline = [(-2.355, 0), (-1.922, -0.481), (-0.096, -0.481), (0.358, 0)]
+    for a, b in pairwise(bayline):
+        w = frame(m, a, b)
+        trim(m, 0, 0.021, z - 0.386, w + 0.028, e - z + 0.336, COLOURS["pale"], 0.067)
+        trim(m, 0, 0.064, e - 0.142, w + 0.038, 0.124, WHITE, 0.113)
+        for t in [z + 0.778, e - 1.689]:
+            win(m, 0, t, w - 0.083, 1.292, 1, 1, WHITE, 0.112)
+            panel(m, 0, 0.132, t + 0.991, w - 0.111, 0.053, WHITE)
+            trim(m, 0, 0.149, t - 0.056, w + 0.033, 0.078, WHITE, 0.169)
+        m.angles.pop()
+    m.poly([(*q, e - 0.008) for q in bayline], (126, 89, 66), "tile")
+    x = 1.573
+    win(m, x, e - 1.815, 0.923, 1.282, 1, 1, WHITE, 0.121)
+    panel(m, x, 0.144, e - 0.817, 0.904, 0.057, WHITE)
+    entrance(m, x, z + 0.034, 0.953, WHITE, False)
+    rooflet(m, x, z + 2.266, 1.724, 0.851, 0.423, (134, 78, 53))
+    for u in (x - 0.683, x + 0.683):
+        trim(m, u, 0.127, z + 1.646, 0.091, 0.631, WHITE, 0.151)
+        for dx in [u - 0.041, u + 0.041]:
+            m.poly(
+                [
+                    (dx, -0.146, z + 1.659),
+                    (dx, -0.146, z + 2.155),
+                    (dx, -0.695, z + 2.155),
+                ],
+                WHITE,
+                "paint",
+            )
+        trim(m, u, 0.457, z + 2.124, 0.103, 0.129, WHITE, 0.808)
+    # The main rear transom appears just above the shed roof. The
+    # return below the low tiled gable is obscured in the same shot.
+    frame(m, (3.01, 8.233), (-3.02, 8.233))
+    win(m, 1.167, z + 0.913, 1.621, 1.344, 2, 2, WHITE, 0.174)
+    m.angles.pop()
+    frame(m, (3.003, 10.061), (0.315, 10.061))
+    entrance(m, -0.496, z + 0.081, 0.861, WHITE, False)
+    win(m, 0.589, z + 1.017, 0.816, 1.034, 1, 2, WHITE, 0.117)
+    m.angles.pop()
+
+
 def build(m, key):
     s = survey_detail(STUDY[key]["design"])
+    if s.get("arm"):
+        return hollow_arm(m, key, s)
+    if s.get("bend"):
+        return swift_bend(m, key, s)
+    if s.get("flank"):
+        return seventy_end(m, key, s)
+    if s.get("corner_view"):
+        return corner_houses(m, key, s)
     w, mid, axes = locality(s)
     q = (outlines()[key] - mid) @ axes
     site = sh.Polygon(q)
@@ -1266,6 +1934,10 @@ def build(m, key):
         sloping_porch(m, s, w, h)
     elif n in ("23", "31A", "57", "74", "77", "79", "80", "91"):
         revisited(m, s, w, h)
+    elif n == "82":
+        eighty_two(m, s)
+    elif s.get("inset_view"):
+        terrace_insets(m, s)
     elif style == "hollow":
         hollow(m, s, w, h)
     elif style == "modern":

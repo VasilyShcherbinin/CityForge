@@ -273,8 +273,17 @@ class Northbrook(Glen):
         painted = n in ("19", "28", "69")
         colour = WHITE if painted else HEATH
         role = "paint" if painted else "brick"
+        if n == "73":
+            self.box(x, y, z - 0.231, w, 0.214, 0.869, HEATH, "brick")
+            self.box(x, y, z + 0.628, w + 0.029, 0.252, 0.09, (129, 78, 63), "brick")
+            for i, shade in enumerate((COLOURS["green"], (48, 81, 139))):
+                u = x - 1.146 + 0.706 * i
+                h = self.surface(u, -1.846)
+                self.box(u, -1.846, h - 0.053, 0.568, 0.566, 1.056, (54, 66, 59))
+                self.box(u, -1.846, h + 0.984, 0.626, 0.617, 0.097, shade)
+            return
         self.box(x, y, z - 0.242, w, 0.216, 0.685, colour, role)
-        if n in ("7", "8", "19", "28", "36", "40", "45", "47", "67", "71", "73"):
+        if n in ("7", "8", "19", "28", "36", "40", "45", "47", "67", "71"):
             for s in (-1, 1):
                 self.box(
                     x + s * w * 0.475, y, z - 0.291, 0.26, 0.327, 1.059, colour, role
@@ -291,8 +300,8 @@ class Northbrook(Glen):
                     role,
                 )
             self.box(x, y, z + 0.582, w, 0.249, 0.121, colour, role)
-        if n in ("7", "24", "71", "73"):
-            for i in range(2 if n in ("7", "71", "73") else 1):
+        if n in ("7", "24", "71"):
+            for i in range(2 if n in ("7", "71") else 1):
                 u = x - 0.499 + i * 0.667
                 h = self.surface(u, -1.793)
                 self.box(
@@ -359,6 +368,31 @@ class Northbrook(Glen):
                         STONE,
                         "brick",
                     )
+        if n == "73":
+            for offset in (-1.323, 1.191):
+                u = x + offset
+                self.box(u, -0.182, 3.149, 0.063, 0.448, 0.084, DARK)
+                for a, b in pairwise(np.linspace(0, math.tau, 17)):
+                    self.poly(
+                        [(u, -0.357, 3.334)]
+                        + [
+                            (
+                                u + 0.197 * math.cos(t),
+                                -0.424 + 0.098 * math.cos(t),
+                                3.334 + 0.239 * math.sin(t),
+                            )
+                            for t in (a, b)
+                        ],
+                        (77, 81, 85),
+                        "paint",
+                    )
+            for s in (-1, 1):
+                self.box(
+                    dx + s * 0.24, -0.182, self.base + 0.992, 0.407, 0.061, 0.907, IVORY
+                )
+                self.box(
+                    dx + s * 0.24, -0.218, self.base + 1.046, 0.349, 0.036, 0.777, WHITE
+                )
         if n in ("7", "21", "45", "47", "71"):
             self.box(x + 1.157, -0.179, 3.342, 0.054, 0.382, 0.072, DARK)
             for a, b in pairwise(np.linspace(0, math.tau, 14)):
