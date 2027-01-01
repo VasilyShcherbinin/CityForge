@@ -97,7 +97,12 @@ class Plot(Church):
 
     def body(self):
         front = self.shape.intersection(sh.box(-10, -1, 10, 7.798))
-        rear = self.shape.difference(front)
+        if self.n in (17, 25, 26, 28):
+            # Subtracting a coplanar edge generated a zero-area roof beyond
+            # the garden ridge at number 17. Split both clips directly.
+            rear = self.shape.intersection(sh.box(-10, 7.798, 10, 18))
+        else:
+            rear = self.shape.difference(front)
         prism(
             self,
             front,
@@ -502,9 +507,148 @@ class Plot(Church):
                     "stone",
                 )
 
+    def doorstep(self):
+        n = self.n
+        z = self.base
+        # Upper boarding is above the opening in each returned reference.
+        # On 9 the party-line downpipe belongs to 8, so avoid a second one.
+        if n in (7, 9, 17, 26):
+            door = {7: 0.859, 9: 1.119, 17: 1.617, 26: 1.542}[n]
+            self.door_leaf(door, 0.012, WHITE)
+            self.box(door, -0.157, z + 2.131, 1.01, 0.172, 0.138, IVORY, "paint")
+            if n == 7:
+                self.light(-0.002, 0.124, z + 1.107, 0.787, 0.893, 1)
+                opening(self, 1.972, 0.109, z + 1.193, 1.091, 0.875, 2, 1, FRAME)
+                self.box(1.972, -0.072, z + 0.076, 1.104, 0.134, 1.098, WHITE, "paint")
+            elif n == 9:
+                opening(self, 0.129, 0.103, z + 1.049, 0.817, 1.046, 1, 2, FRAME)
+                opening(self, 2.114, 0.106, z + 1.105, 0.879, 0.984, 1, 2, FRAME)
+                self.box(0.132, -0.056, z + 0.028, 0.827, 0.13, 0.979, WHITE, "paint")
+                self.box(2.112, -0.058, z + 0.029, 0.892, 0.127, 1.071, WHITE, "paint")
+            else:
+                # A high vent over exposed brick at 17. The same small
+                # window has horizontal dark boarding under it at 26.
+                opening(self, 0.373, 0.122, z + 1.236, 1.065, 0.861, 1, 2, FRAME)
+                if n == 26:
+                    self.box(
+                        0.374,
+                        -0.082,
+                        z + 0.016,
+                        1.066,
+                        0.218,
+                        1.216,
+                        (66, 59, 52),
+                        "paint",
+                    )
+                    for j in range(6):
+                        self.box(
+                            0.376,
+                            -0.196,
+                            z + 0.074 + j * 0.184,
+                            1.076,
+                            0.038,
+                            0.057,
+                            (96, 82, 71),
+                            "paint",
+                        )
+                opening(self, 2.432, 0.125, z + 0.146, 0.596, 1.944, 1, 2, FRAME)
+            return
+        if n == 15:
+            # The broad sloping hood terminates over 14. A smaller flat
+            # ledge is tucked behind the boundary hedge of 15.
+            self.door_leaf(2.058, 0.076, WHITE)
+            self.light(0.583, 0.097, z + 0.922, 1.419, 1.107, 2)
+            self.box(1.952, -0.367, z + 2.166, 1.681, 0.793, 0.118, IVORY, "paint")
+            return
+        if n not in (25, 28):
+            self.entrance()
+            return
+        # Distinct step-outs at opposite ends. The east porch has a deep
+        # pitched front and a shallow transom over the opening at left.
+        x = -1.287 if n == 25 else 1.346
+        w = 3.011 if n == 25 else 2.917
+        d = 2.032 if n == 25 else 2.726
+        e = 2.496 if n == 25 else 2.162
+        h = 2.538 if n == 25 else 2.711
+        self.box(x, -d * 0.49, -0.512, w, d * 1.02, e + 0.51, self.wall, "brick")
+        for side in (-1, 1):
+            self.angles.append((side * math.pi / 2, x + side * w * 0.5, -d * 0.5))
+            opening(self, 0, 0.086, 0.735, d - 0.215, e - 0.867, 2, 1, WHITE)
+            self.angles.pop()
+        self.door_leaf(x - 0.751, d, WHITE)
+        self.box(x - 0.741, -d - 0.243, 2.1, 1.03, 0.261, 0.179, WHITE, "paint")
+        opening(self, x + 0.668, d + 0.074, 0.756, 1.368, e - 0.87, 2, 1, WHITE)
+        self.box(x, -d - 0.078, e - 0.029, w + 0.194, 0.168, 0.112, WHITE, "paint")
+        self.poly(
+            [
+                (x - w / 2 - 0.119, -d - 0.178, e),
+                (x + w / 2 + 0.119, -d - 0.178, e),
+                (x + w / 2 + 0.119, 0.021, h),
+                (x - w / 2 - 0.119, 0.021, h),
+            ],
+            IVORY,
+            "tile",
+        )
+        for side in (-1, 1):
+            self.poly(
+                [
+                    (x + side * (w / 2 + 0.119), y, q)
+                    for y, q in ((-d - 0.178, e), (0.021, e), (0.021, h))
+                ][::side],
+                WHITE,
+                "paint",
+            )
+
+    def finish_court(self):
+        n = self.n
+        if n == 15:
+            # The hedge turns back along the property boundary. Do not
+            # obscure 16's footpath or alter the existing adjoining planting.
+            from city_manor import shrub
+
+            for j in range(6):
+                x = -2.603 + 0.719 * j
+                y = -3.498
+                z = self.surface(x, y)
+                shrub(self, x, -y, z - 0.116, 0.534, 1.163 + 0.075 * (j % 3))
+            self.box(-0.814, -3.506, -0.375, 4.19, 0.537, 1.159, (56, 83, 42), "plain")
+        if n == 12:
+            self.box(
+                2.618, -2.915, -0.489, 0.231, 5.764, 1.089, (156, 109, 89), "brick"
+            )
+            self.box(
+                2.618, -2.915, 0.583, 0.254, 5.784, 0.081, (169, 132, 103), "brick"
+            )
+        if n == 17:
+            self.bin(2.277, -0.655)
+        if n == 7:
+            self.bin(2.204, -0.849)
+        if n in (25, 15, 17):
+            self.approach()
+            return
+        if n == 28:
+            a, b = (-0.059, 2.858)
+        else:
+            a, b = (-2.85, 2.85)
+        c = (163, 117, 96) if n in (7, 9, 26) else (159, 149, 134)
+        for y in np.linspace(0, -5.414, 7):
+            for x0, x1 in ((a, 0), (0, b)) if a < -0.5 else ((a, b),):
+                self.poly(
+                    [
+                        (x, d, self.surface(x, d) + 0.045)
+                        for x, d in ((x0, y - 0.91), (x1, y - 0.91), (x1, y), (x0, y))
+                    ],
+                    c,
+                    "stone",
+                )
+
     def generate(self):
         self.body()
         self.panelled()
+        if self.n in (7, 9, 12, 15, 17, 25, 26, 28):
+            self.doorstep()
+            self.finish_court()
+            return
         self.entrance()
         self.approach()
         self.court_details()

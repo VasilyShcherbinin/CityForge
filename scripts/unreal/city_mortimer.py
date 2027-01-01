@@ -79,8 +79,559 @@ class Plot(Church):
         self.cut, self.peak, self.pitch, self.high, self.back = roof(
             r, "47" if self.single else "0", self.q, self.v, self.origin
         )
+        self.measured = s.get("measured")
+        self.site_fit = s.get("site_fit")
+        self.panel_survey = s.get("panel_survey")
+        if self.measured or self.panel_survey:
+            m = self.measured or self.panel_survey
+            self.high = m["ridge_odn"] - self.z
+            self.peak, self.pitch = m["peak_y"], m["pitch"]
+            self.cut = m.get("cut", 8.073 if n == "85" else self.shape.bounds[3])
+            if "flat_odn" in m:
+                self.back = m["flat_odn"] - self.z
         self.base = self.surface(0, -0.46) + 0.136
         self.eave = self.high - self.peak * self.pitch
+
+    def measured_shell(self):
+        """Intersect measured roofs on the retained parcel outline.
+
+        The first two planes describe opposite sides of the main pitch.
+        On the semi-detached pairs a third plane clips the outer end.
+        On the deeper terraces it rises across the garden wing instead.
+        """
+        from port_harbour import opening
+
+        v = self.measured
+        ridge = self.high
+        pitch = self.pitch
+        front = (0, pitch, ridge - pitch * self.peak)
+        rear = (0, -pitch, ridge + pitch * self.peak)
+        planes = [front, rear]
+        cuts = [(0, 1)]
+        semi = "pair" in v
+        if semi:
+            t = -pitch * v["side_sign"]
+            planes.append((t, 0, ridge - t * v["side_x"]))
+            cuts.extend([(0, 2), (1, 2)])
+        else:
+            planes.append((v["cross_pitch"], 0, v["cross_z"] - self.z))
+            cuts.append((1, 2))
+            if "hip_z" in v:
+                planes.append((-pitch, 0, v["hip_z"] - self.z))
+                cuts.extend([(0, 3), (1, 3), (2, 3)])
+
+        def height(q):
+            a = [l * q[0] + m * q[1] + h for l, m, h in planes]
+            if semi:
+                return min(a)
+            h = a[0] if q[1] < self.peak else max(a[1], a[2])
+            return min(h, a[3]) if len(a) == 4 else h
+
+        upper = self.shape.intersection(sh.box(-20, -3, 20, self.cut))
+        self.facet_shell(upper, planes, cuts, height)
+        if self.cut < self.shape.bounds[3] - 0.03:
+            low = self.shape.intersection(sh.box(-20, self.cut, 20, 20))
+            prism(self, low, -1.59, self.back, self.wall, self.role, roof=SLATE)
+        a, b = max(
+            ((a, b) for a, b in pairwise(self.q) if a[0] - b[0] > 0.6),
+            key=lambda p: p[0][0] - p[1][0],
+        )
+        self.angles.append((math.atan2(*(b - a)[::-1]), *(a + b) * 0.5))
+        span = np.linalg.norm(b - a)
+        opening(self, 0, 0.043, 0.788, min(span - 0.41, 2.493), 1.24, 3, 1, FRAME)
+        if max(a[1], b[1]) <= self.cut + 0.04:
+            opening(self, 0, 0.039, 3.344, min(span - 0.41, 1.913), 1.225, 2, 1, FRAME)
+        self.angles.pop()
+        self.box(0, -0.054, self.eave - 0.088, self.width, 0.194, 0.127, DARK, "paint")
+        self.box(0, -0.013, -0.731, self.width, 0.057, 1.049, HEATH, "brick")
+
+    def facet_shell(self, upper, planes, cuts, height):
+        faces = [upper]
+        for i, j in cuts:
+            # Clip the footprint at each valley and ridge. Draw perimeter
+            # walls only on the original exterior, avoiding internal faces.
+            dx, dy, constant = np.subtract(planes[i], planes[j])
+            normal = np.array([dx, dy])
+            origin = -normal * constant / np.dot(normal, normal)
+            normal *= 100 / np.linalg.norm(normal)
+            tangent = np.array([-normal[1], normal[0]])
+            half = sh.Polygon(
+                [
+                    origin - tangent,
+                    origin + tangent,
+                    origin + tangent + normal,
+                    origin - tangent + normal,
+                ]
+            )
+            faces = [
+                f
+                for poly in faces
+                for side in (poly.intersection(half), poly.difference(half))
+                for f in sh.get_parts(side)
+                if f.area > 0.00001
+            ]
+        for face in faces:
+            face = sh.orient_polygons(sh.remove_repeated_points(face, tolerance=0.0002))
+            for a, b in pairwise(face.exterior.coords):
+                if upper.boundary.distance(sh.Point((np.array(a) + b) * 0.5)) < 0.00001:
+                    self.poly(
+                        [(*a, -1.59), (*b, -1.59), (*b, height(b)), (*a, height(a))],
+                        self.wall,
+                        self.role,
+                    )
+            for triangle in sh.get_parts(sh.constrained_delaunay_triangles(face)):
+                pts = sh.orient_polygons(triangle).exterior.coords[:-1]
+                self.poly([(*p, height(p)) for p in pts], self.tile, "tile")
+
+    def register_light(self, x, d, z, width, h, frames, cols=1, rows=1, sill=IVORY):
+        from port_harbour import opening
+
+        opening(self, x, d, z, width, h, frames, 1, self.frame)
+        for i in range(1, rows):
+            self.box(
+                x,
+                -d - 0.121,
+                z + h * i / rows,
+                width,
+                0.037,
+                0.023,
+                self.frame,
+                "paint",
+            )
+        for i in range(1, cols):
+            self.box(
+                x + width * (i / cols - 0.5),
+                -d - 0.122,
+                z,
+                0.024,
+                0.032,
+                h,
+                self.frame,
+                "paint",
+            )
+        self.box(x, -d - 0.11, z - 0.109, width + 0.157, 0.236, 0.088, sill, "stone")
+
+    def crossed_bays(self):
+        from city_lakereturns import Plot as Garden
+
+        z = self.base
+        w = self.width
+        n = self.number
+        if n == "104":
+            # View across the access passage of 102. Keep this face
+            # brick below the pebble-dash with a plain pier on the right.
+            self.box(
+                -0.151,
+                -0.049,
+                z + 2.774,
+                w - 0.315,
+                0.142,
+                self.eave - z - 2.8,
+                (172, 148, 124),
+                "paint",
+            )
+            for i in range(10):
+                self.box(
+                    2.125,
+                    -0.067,
+                    z + 2.82 + i * 0.214,
+                    0.311 + (i % 2) * 0.26,
+                    0.151,
+                    0.204,
+                    CLAY,
+                    "brick",
+                )
+            for dx in (-1.295, -0.451):
+                self.register_light(dx, 0.131, z + 3.18, 0.612, 1.407, 1, 1, 2, CLAY)
+            self.angles.append((math.pi * 0.5, w / 2, 1.939))
+            self.entry(0, 0, 1.166, z)
+            self.angles.pop()
+            self.box(1.185, -0.072, z + 0.245, 0.391, 0.181, 0.541, IVORY, "paint")
+            self.box(
+                0.844,
+                -0.112,
+                z - 0.49,
+                0.073,
+                0.108,
+                self.eave - z + 0.446,
+                IVORY,
+                "paint",
+            )
+            points = np.array(
+                [(-2.372, 0.011), (-1.927, -0.602), (0.042, -0.602), (0.644, 0.011)]
+            )
+            for index, (a, b) in enumerate(pairwise(points)):
+                self.angles.append((math.atan2(*(b - a)[::-1]), *(a + b) / 2))
+                width = np.linalg.norm(b - a)
+                self.box(0, 0.126, z - 0.69, width + 0.055, 0.321, 3.234, CLAY, "brick")
+                for dx in [-0.454, 0.454] if index == 1 else [0]:
+                    self.register_light(
+                        dx,
+                        0.083,
+                        z + 0.731,
+                        0.684 if index == 1 else width - 0.16,
+                        1.636,
+                        1,
+                        1,
+                        2,
+                    )
+                    for j in range(18):
+                        self.box(
+                            dx,
+                            -0.207,
+                            z + 0.781 + j * 0.086,
+                            0.544 if index == 1 else width - 0.263,
+                            0.033,
+                            0.017,
+                            IVORY,
+                            "paint",
+                        )
+                self.box(
+                    0, -0.056, z + 2.395, width + 0.103, 0.216, 0.127, WHITE, "paint"
+                )
+                self.angles.pop()
+                self.poly(
+                    [(*a, z + 2.527), (*b, z + 2.527), (-0.979, 0.042, z + 2.963)],
+                    (91, 59, 47),
+                    "tile",
+                )
+            self.chimney(-w / 2 + 0.257)
+            base = self.surface(0, -2.809)
+            self.box(-0.411, -2.819, base - 0.8, 3.905, 0.225, 1.449, HEATH, "brick")
+            for j in range(11):
+                self.box(
+                    -2.238 + j * 0.365,
+                    -2.819,
+                    base + 0.624,
+                    0.183,
+                    0.226,
+                    0.163,
+                    HEATH,
+                    "brick",
+                )
+            for x, r, h in (
+                (-1.965, 0.669, 3.632),
+                (-0.405, 0.193, 0.893),
+                (0.514, 0.187, 0.896),
+            ):
+                Garden.bush(self, x, -1.921, r, h)
+            return
+
+        hand = self.hand
+        self.single = True
+        self.bay(self.hand * 0.787, min(w - 1.981, 2.836), z + 2.461)
+        self.single = False
+        self.pent(0, w, z + 2.418, 1.017)
+        self.entry(-hand * (w / 2 - 0.874), 0, 1.126, z, False)
+        x = hand * 0.878
+        self.register_light(
+            x,
+            0.073,
+            z + 3.206,
+            1.576,
+            1.407,
+            2,
+            5 if n == "100" else 1,
+            5 if n == "100" else 1,
+            CLAY if n != "106" else IVORY,
+        )
+        if n == "98":
+            self.box(x, -0.211, z + 4.268, 1.576, 0.044, 0.042, IVORY, "paint")
+            Garden.bush(self, 1.361, -1.834, 0.615, 1.213)
+        if n == "106":
+            self.box(x + 0.421, -0.211, z + 4.312, 0.734, 0.044, 0.042, IVORY, "paint")
+        if n == "100":
+            self.chimney(-w / 2 + 0.278)
+            self.boundary(x, 3.042, HEATH)
+
+    def indexed_pair(self):
+        from city_lakereturns import Plot as Garden
+
+        n = self.number
+        z = self.base
+        w = self.width
+        hand = self.hand
+        x = hand * 1.053
+        d = -hand * 1.724
+        trim = {
+            "75": DARK,
+            "85": (143, 73, 46),
+            "89": (129, 58, 43),
+            "91": (118, 110, 103),
+        }[n]
+        sill = {"75": WHITE, "85": (159, 101, 75), "89": DARK, "91": WHITE}[n]
+        for dx in np.arange(-w / 2 + 0.163, w / 2 - 0.086, 0.368):
+            self.box(dx, -0.103, z + 2.581, 0.092, 0.194, 0.143, trim, "paint")
+        self.box(0, -0.043, z + 2.701, w, 0.135, 0.109, trim, "paint")
+        self.entry(d, 0, 1.088, z, False)
+        self.register_light(d, 0.077, z + 3.302, 0.877, 1.136, 1, sill=sill)
+        gridded = n == "91"
+        for j, h in enumerate((0.817, 3.304)):
+            self.register_light(
+                x,
+                0.073,
+                z + h,
+                1.883 if j else 1.976,
+                1.129 if j else 1.296,
+                3 if n in ("89", "91") else 2,
+                6 if gridded else 1,
+                5 if gridded else 1,
+                sill,
+            )
+            if n == "89":
+                self.box(
+                    x,
+                    -0.218,
+                    z + h + (0.853 if j else 1.008),
+                    0.605,
+                    0.038,
+                    0.048,
+                    WHITE,
+                    "paint",
+                )
+        self.boundary(x, 3.293, (149, 139, 120) if n in ("85", "89") else HEATH)
+        if n in ("85", "89"):
+            self.shared_stack()
+            for i in range(6):
+                Garden.bush(
+                    self,
+                    -2.34 + i * 0.453,
+                    -1.752,
+                    0.584 if n == "85" else 0.343,
+                    (2.617 if n == "85" else 0.936) + 0.172 * math.sin(i),
+                )
+        if n == "91":
+            self.box(
+                w / 2 - 0.091, -1.452, z - 0.581, 0.147, 2.873, 1.199, HEATH, "brick"
+            )
+            self.box(
+                w / 2 - 0.094, -1.452, z + 0.582, 0.179, 2.885, 0.071, ASH, "stone"
+            )
+
+    def shared_stack(self):
+        # One stack per pair. Retain a single owner at the party line.
+        x = -self.width / 2
+        y = self.measured["stack_y"]
+        z = self.measured["cap_odn"] - self.z
+        self.box(
+            x, y, self.high - 1.18, 0.628, 1.325, z - self.high + 1.023, HEATH, "brick"
+        )
+        self.box(x, y, z - 0.168, 0.731, 1.411, 0.168, ASH, "stone")
+        for dy in (-0.323, 0.323):
+            self.pole(x, y + dy, 0.125, z - 0.021, z + 0.248, CLAY, 8)
+
+    def split_panel(self):
+        from city_lakereturns import Plot as Garden
+        from port_harbour import opening
+
+        n = self.plot
+        z = self.base
+        if n == "L47":
+            # Older marketing images show the adjacent owner repainting
+            # the leftmost board. Use the later view square onto the block.
+            opening(self, -1.58, 0.191, z + 4.06, 1.039, 0.419, 1, 1, FRAME)
+            opening(self, 1.196, 0.19, z + 3.61, 1.241, 1.041, 2, 1, FRAME)
+            self.box(1.196, -0.164, z + 2.431, 1.341, 0.102, 1.111, WHITE, "paint")
+            self.box(-1.317, -0.059, z - 0.111, 2.745, 0.148, 2.383, IVORY, "paint")
+            for j in range(2):
+                x = -1.981 + j * 1.332
+                self.box(x, -0.136, z, 1.281, 0.068, 2.149, FRAME, "paint")
+                self.box(
+                    x + (-1 if j else 1) * 0.542,
+                    -0.183,
+                    z + 0.976,
+                    0.053,
+                    0.062,
+                    0.124,
+                    DARK,
+                    "paint",
+                )
+            opening(self, 1.214, 0.067, z + 1.051, 1.621, 1.038, 2, 1, FRAME)
+            return
+        self.entry(-1.812 if n != "L61" else 1.792, 0, 1.131, z, False)
+        sign = -1 if n == "L61" else 1
+        x = sign * 1.183
+        trim = CHARCOAL if n == "L68" else WHITE
+        opening(self, -x, 0.193, z + 3.917, 1.277, 0.735, 2, 1, trim)
+        if n in ("L61", "L72"):
+            opening(self, x, 0.185, z + 3.591, 1.289, 1.117, 2, 1, WHITE)
+            self.box(x, -0.152, z + 2.396, 1.412, 0.127, 1.13, WHITE, "paint")
+        else:
+            opening(self, x, 0.181, z + 2.666, 1.312, 2.041, 1, 1, trim)
+            self.box(x, -0.301, z + 3.519, 1.306, 0.052, 0.058, trim, "paint")
+            self.box(x, -0.301, z + 3.526, 0.043, 0.046, 1.209, trim, "paint")
+        if n == "L68":
+            self.box(
+                -1.806, -0.157, z + 0.358, 0.811, 0.069, 1.575, (46, 50, 47), "paint"
+            )
+            for i in range(3):
+                px = 0.034 + i * 0.467
+                self.box(px, -0.617, z - 0.245, 0.338, 0.357, 0.513, CLAY, "brick")
+                Garden.bush(self, px, -0.613, 0.251, 0.673 + 0.11 * i)
+        if n == "L63":
+            opening(self, -0.735, 0.067, z + 1.017, 0.731, 0.974, 1, 1, WHITE)
+            self.box(
+                -0.739, -0.054, z + 0.031, 0.819, 0.128, 0.865, (151, 73, 62), "paint"
+            )
+        else:
+            opening(self, -0.721 * sign, 0.064, z + 1.024, 0.843, 0.947, 1, 1, WHITE)
+            self.box(
+                -0.721 * sign, -0.048, z + 0.026, 0.924, 0.124, 0.934, IVORY, "paint"
+            )
+        if n in ("L61", "L63", "L72"):
+            opening(self, x, 0.069, z + 0.872, 1.513, 1.144, 2, 1, WHITE)
+            self.box(x, -0.193, z + 1.656, 1.527, 0.039, 0.057, WHITE, "paint")
+            if n == "L72":
+                self.box(x, -0.055, z + 0.042, 1.649, 0.131, 0.734, WHITE, "paint")
+        else:
+            opening(self, x, 0.067, z + 0.141, 1.383, 1.898, 1, 1, trim)
+            self.box(x, -0.186, z + 0.902, 1.369, 0.059, 0.054, trim, "paint")
+            self.box(x, -0.186, z + 0.916, 0.044, 0.051, 1.145, trim, "paint")
+
+    def shops(self):
+        from itertools import combinations
+
+        from port_harbour import opening
+
+        v = self.site_fit
+        w = self.width
+        x0 = -2.179 if self.plot == "L4" else -20
+        upper = self.shape.intersection(
+            sh.box(x0, v["recess"], 20, 16.735 if self.plot == "L4" else 16.825)
+        )
+        if self.plot == "L4":
+            upper = upper.difference(sh.box(-20, 9.573, -0.714, 20))
+        lower = self.shape.intersection(sh.box(-20, -2, 20, v["recess"]))
+        prism(
+            self,
+            lower,
+            -1.59,
+            v["front_odn"] - self.z,
+            self.wall,
+            self.role,
+            roof=SLATE,
+        )
+        if self.plot == "L4":
+            wing = self.shape.intersection(sh.box(-20, v["recess"], 20, 22)).difference(
+                upper
+            )
+            prism(
+                self,
+                wing.simplify(0.00001),
+                -1.59,
+                v["back_odn"] - self.z,
+                self.wall,
+                self.role,
+                roof=SLATE,
+            )
+        hi, peak, slope = v["ridge_odn"] - self.z, v["peak_y"], v["pitch"]
+        planes = [
+            (0, slope, hi - slope * peak),
+            (0, -slope, hi + slope * peak),
+            (v["cross_pitch"], 0, v["cross_z"] - self.z),
+            (0, -v["tail_pitch"], v["tail_z"] - self.z + 14 * v["tail_pitch"]),
+        ]
+        if self.plot == "L4":
+            planes.append((slope, 0, v["end_z"] - self.z))
+
+        def height(q):
+            z = [l * q[0] + m * q[1] + h for l, m, h in planes]
+            main = z[0] if q[1] <= peak else max(z[1], min(z[2], z[3]))
+            return min(main, z[4]) if len(z) > 4 else main
+
+        self.facet_shell(
+            upper, planes, list(combinations(range(len(planes)), 2)), height
+        )
+        z = self.base
+        self.box(0, 0.063, z - 0.631, w - 0.209, 0.141, 3.669, self.wall, self.role)
+        self.light(-0.629, 0.066, z + 0.433, w - 1.861, 1.832, 3)
+        self.eave = v["front_odn"] - self.z
+        self.entry(w * 0.5 - 0.824, 0, 1.158, z, False)
+        self.box(0, -0.126, z + 2.294, w, 0.321, 0.497, COLOURS["blue"], "paint")
+        self.box(
+            0, -0.091, v["front_odn"] - self.z - 0.086, w, 0.238, 0.103, IVORY, "paint"
+        )
+        self.angles.append((0, 0.282 if self.plot == "L4" else 0, v["recess"]))
+        for x in (-1.179, 1.179):
+            opening(self, x, 0.053, 4.203, 1.169, 1.417, 2, 1, WHITE)
+        self.angles.pop()
+
+    def court(self):
+        from itertools import combinations
+
+        v = self.site_fit
+        p = v["pitch"]
+        z = v["ridge_odn"] - self.z
+        planes = [
+            (p, 0, z - v["axis_x"] * p),
+            (-p, 0, z + v["axis_x"] * p),
+            (0, p, z - v["crest_start"] * p),
+            (0, -p, z + v["crest_end"] * p),
+        ]
+
+        def height(q):
+            return min(l * q[0] + m * q[1] + h for l, m, h in planes)
+
+        self.facet_shell(self.shape, planes, list(combinations(range(4), 2)), height)
+        for x in (-3.416, -1.238, 1.374):
+            for h in (0.773, 3.211):
+                self.light(x, 0.063, h, 1.632, 1.249, 2)
+        # Inset door aligned to the return, with a short pipe below the hip.
+        self.angles.append((0, 4.251, 4.137))
+        self.eave = 4.683
+        self.entry(0, 0, 1.112, self.base, False)
+        self.angles.pop()
+        self.angles.append((math.pi / 2, 5.117, 9.368))
+        for dx in (-3.352, 0.031, 3.452):
+            for sill in (0.748, 3.125):
+                self.light(dx, 0.056, sill, 1.378, 1.259, 2)
+        self.angles.pop()
+        self.angles.append((math.pi, 0, 15.247))
+        for dx in (-3.052, 0.048, 2.942):
+            for sill in (0.788, 3.321):
+                self.light(dx, 0.056, sill, 1.491, 1.175, 2)
+        self.angles.pop()
+
+    def flats(self):
+        v = self.site_fit
+        self.peak, self.pitch = v["peak_y"], v["pitch"]
+        self.high = v["ridge_odn"] - self.z
+        self.eave = self.high - self.peak * self.pitch
+        prism(
+            self,
+            self.shape,
+            -1.59,
+            self.high,
+            self.wall,
+            self.role,
+            1,
+            self.peak,
+            self.pitch,
+            self.tile,
+        )
+        z = self.base
+        for dx in (-7.279, 0, 7.279):
+            self.entry(dx + 2.043, 0, 1.154, z, False)
+            self.light(dx + 2.031, 0.054, 3.346, 1.052, 1.266, 1)
+            for sx in (-2.286, -0.128):
+                for h in (0.736, 3.127):
+                    self.light(dx + sx, 0.067, h, 1.541, 1.311, 2)
+            top = v["front_odn"] - self.z
+            self.box(
+                dx + 2.03, -0.309, top - 0.121, 2.594, 0.729, 0.121, IVORY, "paint"
+            )
+            self.box(dx + 2.03, -0.667, top - 0.078, 2.636, 0.061, 0.085, DARK, "paint")
+        self.angles.append((math.pi, 0, 9.079))
+        top = v["back_odn"] - self.z
+        self.box(
+            0, -0.191, top - 0.157, self.width - 0.36, 0.513, 0.153, IVORY, "paint"
+        )
+        self.box(0, -0.457, top - 0.055, self.width - 0.32, 0.051, 0.059, DARK, "paint")
+        for dx in (-7.279, 0, 7.279):
+            for sx in (-2.274, 0.056, 2.266):
+                for h in (0.774, 3.208):
+                    self.light(dx + sx, 0.058, h, 1.611, 1.266, 2)
+        self.angles.pop()
 
     def terrace(self):
         n = self.plot
@@ -166,7 +717,7 @@ class Plot(Church):
             col = IVORY if n == "83" else ASH if n == "87" else HEATH
             self.boundary(x, 2.957, col)
         if n in ("77", "81", "85", "89", "93"):
-            self.chimney(-hand * (w / 2 - 0.462))
+            self.shared_stack()
 
     def panelled(self):
         n = self.plot
@@ -196,6 +747,8 @@ class Plot(Church):
             )
         x = hand * 1.166
         d = -hand * 1.807
+        if n in ("L44", "L47", "L55", "L61", "L63", "L68", "L72", "L76"):
+            return self.split_panel()
         narrow = n in (
             "L38",
             "L42",
@@ -215,7 +768,12 @@ class Plot(Church):
         else:
             self.light(x, 0.178, z + 3.497, 1.618, 1.156, 2)
             self.box(x, -0.166, z + 2.427, 1.631, 0.087, 1.019, WHITE, "paint")
-            self.light(-x, 0.174, z + 3.777, 1.911, 0.876, 2)
+            if n == "L51":
+                self.light(-x, 0.174, z + 4.146, 1.066, 0.481, 1)
+            elif n == "L64":
+                self.light(-x, 0.174, z + 3.91, 1.193, 0.727, 2)
+            else:
+                self.light(-x, 0.174, z + 3.777, 1.911, 0.876, 2)
         if self.style == "garage":
             self.box(-x, -0.036, z - 0.306, 2.729, 0.123, 2.61, CHARCOAL, "paint")
             for i in range(12):
@@ -267,24 +825,6 @@ class Plot(Church):
                     ASH,
                     "paint",
                 )
-        elif self.style == "shop":
-            self.light(-0.629, 0.066, z + 0.433, w - 1.861, 1.832, 3)
-            self.entry(w * 0.5 - 0.824, 0, 1.158, z, False)
-            self.box(0, -0.126, z + 2.254, w, 0.321, 0.454, COLOURS["blue"], "paint")
-            for x in (-1.247, 1.247):
-                self.light(x, 0.056, z + 3.429, 1.146, 1.291)
-        elif self.style == "court":
-            for x in [-3.416, -1.238, 1.374]:
-                for h in [0.773, 3.362]:
-                    self.light(x, 0.063, z + h, 1.632, 1.311, 2)
-            self.entry(4.221, 4.126, 1.13, z)
-        else:
-            for x in [-7.228, 0, 7.228]:
-                self.entry(x, 0, 1.194, z)
-                self.light(x, 0.054, z + 3.346, 1.052, 1.266, 1)
-                for side in (-1, 1):
-                    for h in [0.748, 3.257]:
-                        self.light(x + 2.144 * side, 0.074, z + h, 1.765, 1.334, 2)
 
     def exchange(self):
         # The EA cells resolve a roughly 9 m high T and adjoining low
@@ -506,7 +1046,31 @@ class Plot(Church):
         if self.style == "exchange":
             self.exchange()
             return
-        self.envelope()
+        if self.site_fit:
+            if self.style == "court":
+                return self.court()
+            if self.style == "flats":
+                return self.flats()
+            return self.shops()
+        if self.measured:
+            self.measured_shell()
+            if self.style == "bay":
+                return self.crossed_bays()
+            if self.plot in ("75", "85", "89", "91"):
+                return self.indexed_pair()
+        else:
+            self.envelope()
+        if self.panel_survey:
+            self.box(
+                0,
+                0.098,
+                -0.781,
+                self.width - 0.094,
+                0.207,
+                self.eave + 0.697,
+                self.wall,
+                self.role,
+            )
         if self.plot in ("L36", "L45"):
             return self.lower_end()
         if self.plot == "102":

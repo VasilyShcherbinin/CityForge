@@ -202,6 +202,23 @@ def validate_city(key, cam, decision, entry, fit, model, secondary=None, dated=N
     raise ValueError(("Unresolved identity or roof", key))
 
 
+def apply_address(row, entry, info):
+    """Only relabel the published copy when the original audit address agrees."""
+    fix = entry.get("address_correction")
+    if not fix:
+        return
+    if (
+        not row.get("address")
+        or row["address"] != entry.get("audit_address")
+        or not fix.get("address", "").strip()
+        or not fix.get("source", "").startswith("https://")
+    ):
+        raise ValueError(("Unverified address correction", row["id"]))
+    info["prior_address"] = row["address"]
+    info["address_correction"] = fix
+    row["address"] = fix["address"]
+
+
 def publish(level):
     _, root, study, base, label, prefix, expected, minimum = settings(level)
     field = root.name
@@ -326,6 +343,8 @@ def publish(level):
         }
         row["tags"] = sorted(set(row["tags"]) | {field, "reference", "comparison"})
         row["evidence"] = e["title"]
+        if field == "citypass":
+            apply_address(row, e, info)
         # OldPort removed a misidentified frontage. Later studies of this
         # same parcel have their own mesh and must pass the normal review.
         rollback = field == "oldport" and key == ROLLBACK

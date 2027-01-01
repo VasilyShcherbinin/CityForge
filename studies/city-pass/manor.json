@@ -585,26 +585,26 @@
   "title": "31 Manor Road South",
   "url": "https://www.rightmove.co.uk/house-prices/details/4e5442c6-a358-49f2-a16e-c5387ac6d240",
   "secondary": "https://www.rightmove.co.uk/house-prices/details/084f84fb-57bb-402d-bf29-a11d0780bca4",
-  "era": "Rightmove archive, photo date unavailable",
+  "era": "Archive before, during and after conversion. Dates of exposures unconfirmed.",
   "credit": "Rightmove public archive, eFlat2,31, Manor Road South, Southampton SO19 2DQ",
   "sha256": "29779335b8ce3709a464f7e07430f0b9b1efbcecd6b8912a9edb19220041dad5",
   "image_url": "https://media.rightmove.co.uk/dir/property-photo/117c55f28/51684255/117c55f28db31dba4d741667e4987a78_max_296x197.jpg",
   "scope": "direct",
   "face": "East",
   "eye": [
-   1118.22,
-   454.097,
-   25.742
+   1118.939,
+   446.454,
+   26.417
   ],
   "target": [
-   1107.535,
-   453.02,
-   26.774
+   1106.811,
+   452.481,
+   26.633
   ],
-  "fov": 70,
-  "observed": "Pale flat conversion with dark horizontal bay bands and tiled roof. Single storey wing at left, tall masonry piers. EA survey spans 49 samples, median 29.90 m ODN.",
-  "change": "Build 6.15 m surveyed span with white walls and splayed two-storey projection and narrow sash. Set roof peak at 30.79 m ODN.",
-  "unknown": "Left single-storey wing falls beyond the mapped footprint, withheld pending evidence of its extent. Rear openings, planting and small trim estimated.",
+  "fov": 63,
+  "observed": "Full street view of the red brick villa before repainting, Flat 2 frame 6. Single central door, black half-timbered gable on the left over three angled lights, small light each side above. Later frames 8 and 10 confirm dark bands on pale walls, gate piers, gravel, a lower return and a white entrance. Number 31 marketing covers both mapped halves.",
+  "change": "Reconstruct the left hip, bay and gable. A single arched street entrance replaces two mirrored doorways. Continue into a measured low side wing with white casements. Retain the service lane clear. Add gravel, masonry, timber divider and narrow approach.",
+  "unknown": "Wing extent uncertain under tree canopy. Infer how the photographed wing turns the corner, jambs, fence spacing, gravel and planting extent. The early street-name sign is absent in newer views. No claim about legal flat boundaries.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
    "a": [
@@ -620,42 +620,160 @@
    "colour": "white",
    "door": 1,
    "boundary": "wall",
-   "split": 8.42,
-   "eave": 29.61,
-   "ridge": 30.79,
-   "rear": 29.58,
+   "split": 8.417,
+   "eave": 29.218,
+   "ridge": 31.477,
+   "rear": 30.592,
    "ground": 23.63,
    "wall": [
     -1.137,
     3.048,
     3.216
    ]
-  }
+  },
+  "additional_photos": [
+   {
+    "reference": "mreFlat2,31_5",
+    "url": "https://www.rightmove.co.uk/house-prices/details/4e5442c6-a358-49f2-a16e-c5387ac6d240",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/88a161ac3/51684255/88a161ac308fe931239d9cc9ee973969_max_656x437.jpg",
+    "author": "eFlat2,31, Manor Road South, Southampton SO19 2DQ",
+    "photo_sha256": "a689a9d22e8873a8b528884f40d9d194cbb5edce18780b24e50eedd6ef22d566"
+   },
+   {
+    "reference": "mreFlat2,31_3",
+    "url": "https://www.rightmove.co.uk/house-prices/details/4e5442c6-a358-49f2-a16e-c5387ac6d240",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/4de147326/51684255/4de147326259703c17efc9b9038e7474_max_656x437.jpg",
+    "author": "eFlat2,31, Manor Road South, Southampton SO19 2DQ",
+    "photo_sha256": "09f79c28f112fd1fa775b8e260efb0658eb62fca2b8d237068175444f92479bd"
+   },
+   {
+    "reference": "mreFlat2,31_7",
+    "url": "https://www.rightmove.co.uk/house-prices/details/4e5442c6-a358-49f2-a16e-c5387ac6d240",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/8f022f342/51684255/8f022f34285eae45ef4ade2fe16da55c_max_656x437.jpg",
+    "author": "eFlat2,31, Manor Road South, Southampton SO19 2DQ",
+    "photo_sha256": "0a93a262fd66d19b1ba577f54371a6df765c043ba6008769630e916e6452c964"
+   },
+   {
+    "reference": "mreFlat2,31_9",
+    "url": "https://www.rightmove.co.uk/house-prices/details/4e5442c6-a358-49f2-a16e-c5387ac6d240",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/117c55f28/51684255/117c55f28db31dba4d741667e4987a78_max_656x437.jpg",
+    "author": "eFlat2,31, Manor Road South, Southampton SO19 2DQ",
+    "photo_sha256": "f324e5c2660d538e0bda5e3e601efd502fed2fca2e77714a2e065848cb54ff1f"
+   },
+   {
+    "reference": "mreFlat4,31_7",
+    "url": "https://www.rightmove.co.uk/house-prices/details/084f84fb-57bb-402d-bf29-a11d0780bca4",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/e84e478b3/91508156/e84e478b3b8154fd53d8e71400be5206_max_656x437.jpg",
+    "author": "eFlat4,31, Manor Road South, Southampton SO19 2DQ",
+    "photo_sha256": "9a9452ce46dd46fad10a0622192031b2990138ed7870d3c8b9bbf3601655d2a7"
+   }
+  ],
+  "measurement": "EA P_13093 SU4410 7 May 2024 last returns. Forty in the low strip at x -4.79 to -3.535 y .46 to 7.95 m from the centre of the mapped 31 front, 20 class 5, 19 class 1 and one class 6. Median 26.536 m ODN, P10?90 26.212?26.755, consistent with low roof at the edge of tree cover. Seven class 6 ridge returns at x 1.57 to 4.45 y 4.31 to 4.87 median 31.486 m ODN.",
+  "additional_solid_rings": [
+   [
+    [
+     1107.194382,
+     448.202612
+    ],
+    [
+     1107.20422,
+     450.209588
+    ],
+    [
+     1099.278315,
+     450.24844
+    ],
+    [
+     1099.284967,
+     451.605424
+    ],
+    [
+     1098.089981,
+     451.611282
+    ],
+    [
+     1098.078903,
+     449.351309
+    ],
+    [
+     1099.382475,
+     448.240905
+    ],
+    [
+     1107.194382,
+     448.202612
+    ]
+   ],
+   [
+    [
+     1107.457864,
+     451.156356
+    ],
+    [
+     1108.281418,
+     451.879327
+    ],
+    [
+     1108.288138,
+     453.250311
+    ],
+    [
+     1107.527216,
+     454.084051
+    ],
+    [
+     1107.457864,
+     451.156356
+    ]
+   ],
+   [
+    [
+     1109.877741,
+     456.021552
+    ],
+    [
+     1109.552745,
+     456.023145
+    ],
+    [
+     1109.539579,
+     453.337178
+    ],
+    [
+     1109.864575,
+     453.335584
+    ],
+    [
+     1109.877741,
+     456.021552
+    ]
+   ]
+  ]
  },
  "way/761569154": {
   "title": "33 Manor Road South",
   "url": "https://www.rightmove.co.uk/house-prices/details/084f84fb-57bb-402d-bf29-a11d0780bca4",
   "secondary": "https://www.rightmove.co.uk/house-prices/details/4e5442c6-a358-49f2-a16e-c5387ac6d240",
-  "era": "Rightmove archive, photo date unavailable",
+  "era": "Archive before, during and after conversion. Dates of exposures unconfirmed.",
   "credit": "Rightmove public archive, eFlat4,31, Manor Road South, Southampton SO19 2DQ",
   "sha256": "7cc6175ec0d0b6e7c19f5daf98e095c6540a7dd46a39c898d17ea10169c20312",
   "image_url": "https://media.rightmove.co.uk/dir/property-photo/e84e478b3/91508156/e84e478b3b8154fd53d8e71400be5206_max_296x197.jpg",
   "scope": "direct",
   "face": "East",
   "eye": [
-   1114.206,
-   455.284,
-   25.957
+   1115.894,
+   468.895,
+   26.278
   ],
   "target": [
-   1107.56,
-   459.035,
-   26.884
+   1106.902,
+   460.644,
+   26.594
   ],
-  "fov": 97,
-  "observed": "Right end of paired villa from drive at flats, capped angular stack, tiny gable, black ledges and side entry. Relation of flat numbers to mapped split uncertain. EA survey spans 14 samples, median 30.27 m ODN.",
-  "change": "Build 6.65 m surveyed span with white walls and splayed two-storey projection and narrow sash. Set roof peak at 30.77 m ODN.",
-  "unknown": "Oblique or partial view of adjacent property, unseen parts estimated. Rear openings, planting and small trim estimated.",
+  "fov": 61,
+  "observed": "Right tower identified across the brick and partially rendered views of the Flat 2 listing, frames 6 and 4. Side entrance, two black bands around pale angled projection, white trim breaking the dark roof, gravel and timber divider clear after conversion in Flat 4 frame 8. Separate brick dwelling beyond the drive.",
+  "change": "Replace the mirrored centre doorway and full gable with a return entrance, letterbox, right upper sash and angled stack with shallow tile cap. Distinguish darker entrance drive and light gravel. Step down the rear store.",
+  "unknown": "Cadastral half of a villa advertised as flats at number 31. Current naming, steps, fence depths and hidden rear join inferred. The former road restriction sign is not confirmed in newer views.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
    "a": [
@@ -671,12 +789,104 @@
    "colour": "white",
    "door": -1,
    "boundary": "plain",
-   "split": 8.42,
-   "eave": 29.71,
-   "ridge": 30.77,
-   "rear": 29.66,
+   "split": 8.417,
+   "eave": 29.218,
+   "ridge": 31.477,
+   "rear": 30.592,
    "ground": 23.74
-  }
+  },
+  "additional_photos": [
+   {
+    "reference": "mreFlat2,31_5",
+    "url": "https://www.rightmove.co.uk/house-prices/details/4e5442c6-a358-49f2-a16e-c5387ac6d240",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/88a161ac3/51684255/88a161ac308fe931239d9cc9ee973969_max_656x437.jpg",
+    "author": "eFlat2,31, Manor Road South, Southampton SO19 2DQ",
+    "photo_sha256": "a689a9d22e8873a8b528884f40d9d194cbb5edce18780b24e50eedd6ef22d566"
+   },
+   {
+    "reference": "mreFlat2,31_3",
+    "url": "https://www.rightmove.co.uk/house-prices/details/4e5442c6-a358-49f2-a16e-c5387ac6d240",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/4de147326/51684255/4de147326259703c17efc9b9038e7474_max_656x437.jpg",
+    "author": "eFlat2,31, Manor Road South, Southampton SO19 2DQ",
+    "photo_sha256": "09f79c28f112fd1fa775b8e260efb0658eb62fca2b8d237068175444f92479bd"
+   },
+   {
+    "reference": "mreFlat2,31_7",
+    "url": "https://www.rightmove.co.uk/house-prices/details/4e5442c6-a358-49f2-a16e-c5387ac6d240",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/8f022f342/51684255/8f022f34285eae45ef4ade2fe16da55c_max_656x437.jpg",
+    "author": "eFlat2,31, Manor Road South, Southampton SO19 2DQ",
+    "photo_sha256": "0a93a262fd66d19b1ba577f54371a6df765c043ba6008769630e916e6452c964"
+   },
+   {
+    "reference": "mreFlat2,31_9",
+    "url": "https://www.rightmove.co.uk/house-prices/details/4e5442c6-a358-49f2-a16e-c5387ac6d240",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/117c55f28/51684255/117c55f28db31dba4d741667e4987a78_max_656x437.jpg",
+    "author": "eFlat2,31, Manor Road South, Southampton SO19 2DQ",
+    "photo_sha256": "f324e5c2660d538e0bda5e3e601efd502fed2fca2e77714a2e065848cb54ff1f"
+   },
+   {
+    "reference": "mreFlat4,31_7",
+    "url": "https://www.rightmove.co.uk/house-prices/details/084f84fb-57bb-402d-bf29-a11d0780bca4",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/e84e478b3/91508156/e84e478b3b8154fd53d8e71400be5206_max_656x437.jpg",
+    "author": "eFlat4,31, Manor Road South, Southampton SO19 2DQ",
+    "photo_sha256": "9a9452ce46dd46fad10a0622192031b2990138ed7870d3c8b9bbf3601655d2a7"
+   }
+  ],
+  "measurement": "EA P_13093 SU4410 7 May 2024 last returns. 35 class 6 points at x 3.682 to 6.21 y 16.692 to 19.482 m from centre of mapped 31 front, P10?90 26.208?26.593 and median 26.395 m ODN. Seven class 6 on shared hip median 31.486 m ODN. Fit low store separately from tall roof.",
+  "additional_solid_rings": [
+   [
+    [
+     1107.513368,
+     458.603173
+    ],
+    [
+     1108.283182,
+     459.175406
+    ],
+    [
+     1108.289579,
+     460.480391
+    ],
+    [
+     1108.033332,
+     461.654661
+    ],
+    [
+     1107.145843,
+     462.169018
+    ],
+    [
+     1106.471915,
+     461.981319
+    ],
+    [
+     1107.513368,
+     458.603173
+    ]
+   ],
+   [
+    [
+     1109.891295,
+     458.786519
+    ],
+    [
+     1109.566299,
+     458.788112
+    ],
+    [
+     1109.552956,
+     456.066145
+    ],
+    [
+     1109.877952,
+     456.064552
+    ],
+    [
+     1109.891295,
+     458.786519
+    ]
+   ]
+  ]
  },
  "way/762337942": {
   "title": "2 Manor Road South",
@@ -924,19 +1134,19 @@
   "scope": "direct",
   "face": "Northwest",
   "eye": [
-   1045.9,
-   830.464,
-   26.207
+   1045.746,
+   833.148,
+   26.596
   ],
   "target": [
-   1049.535,
-   822.21,
-   27.284
+   1049.195,
+   821.976,
+   27.193
   ],
-  "fov": 81,
+  "fov": 58,
   "observed": "Red brick bay side and white trim visible across side passage at right of 5. Upper obscured. EA survey spans 15 samples, median 31.26 m ODN.",
-  "change": "Build 5.39 m surveyed span with white walls and canted lower bay with tall upper sash. Set roof peak at 32.05 m ODN.",
-  "unknown": "Oblique or partial view of adjacent property, unseen parts estimated. Rear openings, planting and small trim estimated.",
+  "change": "Build 5.39 m surveyed span with white walls and canted lower bay with tall upper sash. Set roof peak at 32.05 m ODN. The right edge of the camera on 5 identifies a red brick return by the bin, brick strip above the angled bay, brick pier with pierced white top and narrow railing. Replace the guessed pale finish on the return, seat the sill and entrance on the local grade and reinstate brick piers. Most of the upper facade remains provisional.",
+  "unknown": "Oblique or partial view of adjacent property, unseen parts estimated. Rear openings, planting and small trim estimated. Side wall height, buried footings, unseen door details and lengths of railings estimated.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
    "a": [
@@ -949,7 +1159,7 @@
    ],
    "number": "T4",
    "style": "bow",
-   "colour": "white",
+   "colour": "red",
    "door": 1,
    "boundary": "plain",
    "split": 8.3,
@@ -957,7 +1167,40 @@
    "ridge": 32.05,
    "rear": 30.25,
    "ground": 24.14
-  }
+  },
+  "additional_photos": [
+   {
+    "reference": "tr5_22",
+    "url": "https://www.rightmove.co.uk/house-prices/details/04604ead-ba10-4744-885f-c534bc8a82e8",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/5ad2a2b97/48488447/5ad2a2b97252421cbec284f3f83a598e_max_656x437.jpg",
+    "author": "5, Tranby Road, Southampton SO19 7GY",
+    "photo_sha256": "dc64b202dad7908c65eb2e5942d335998b6ae3093cf0844c2a716a1fbe859f92"
+   }
+  ],
+  "additional_solid_rings": [
+   [
+    [
+     1047.42666,
+     824.796623
+    ],
+    [
+     1047.643165,
+     824.481902
+    ],
+    [
+     1049.901413,
+     826.035412
+    ],
+    [
+     1049.684908,
+     826.350133
+    ],
+    [
+     1047.42666,
+     824.796623
+    ]
+   ]
+  ]
  },
  "way/759907264": {
   "title": "5 Tranby Road",
@@ -1159,19 +1402,19 @@
   "scope": "direct",
   "face": "Northwest",
   "eye": [
-   1073.795,
-   846.256,
-   26.492
+   1068.96,
+   843.03,
+   26.926
   ],
   "target": [
-   1077.51,
-   836.18,
-   27.554
+   1077.14,
+   835.997,
+   27.581
   ],
-  "fov": 70,
+  "fov": 58,
   "observed": "Part of right end bay visible left of 8, white gable detail at upper light beneath tiled roof, red brick and small shrub. EA survey spans 16 samples, median 31.76 m ODN.",
-  "change": "Build 5.35 m surveyed span with red walls and canted lower bay with tall upper sash. Set roof peak at 32.43 m ODN.",
-  "unknown": "Oblique or partial view of adjacent property, unseen parts estimated. Rear openings, planting and small trim estimated.",
+  "change": "Build 5.35 m surveyed span with red walls and canted lower bay with tall upper sash. Set roof peak at 32.43 m ODN. The rightmost edge of 9 next to 8 has a classic red frontage, single narrow sash with white reveal beneath the tiny gable and brick pier beside the canted window. Reduce centre glass width, reintroduce the masonry and turn the boundary wall back behind both piers.",
+  "unknown": "Oblique or partial view of adjacent property, unseen parts estimated. Rear openings, planting and small trim estimated. Side wall height, buried footings, unseen door details and lengths of railings estimated.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
    "a": [
@@ -1197,7 +1440,40 @@
     2.733,
     3.216
    ]
-  }
+  },
+  "additional_photos": [
+   {
+    "reference": "tr8_15",
+    "url": "https://www.rightmove.co.uk/house-prices/details/ec30a0a5-61ec-4ee3-9228-50a7ca08192a",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/e9ca994a7/87487425/e9ca994a74fa27b1bc6b8b24be9d1bed_max_656x437.jpeg",
+    "author": "8, Tranby Road, Southampton SO19 7GY",
+    "photo_sha256": "0df2d2be369a81da2990b4de7a4e47391ec7ec752706e4d98433f3edafd9adb6"
+   }
+  ],
+  "additional_solid_rings": [
+   [
+    [
+     1073.896107,
+     837.870945
+    ],
+    [
+     1075.036861,
+     835.560186
+    ],
+    [
+     1075.266413,
+     835.673509
+    ],
+    [
+     1074.125658,
+     837.984268
+    ],
+    [
+     1073.896107,
+     837.870945
+    ]
+   ]
+  ]
  },
  "way/759907259": {
   "title": "10 Tranby Road",
@@ -1445,19 +1721,19 @@
   "scope": "direct",
   "face": "Northwest",
   "eye": [
-   1129.05,
-   885.237,
-   27.152
+   1125.775,
+   881.998,
+   27.545
   ],
   "target": [
-   1136.93,
-   877.94,
-   27.264
+   1137.296,
+   878.26,
+   28.066
   ],
-  "fov": 70,
+  "fov": 58,
   "observed": "Left of pair. Tall white lintel, narrow inner light and ground canted bay with dark low hipped hood. Gates and bins screen door. EA survey spans 21 samples, median 32.18 m ODN.",
-  "change": "Build 5.75 m surveyed span with red walls and canted lower bay with tall upper sash. Set roof peak at 33.17 m ODN.",
-  "unknown": "Oblique or partial view of adjacent property, unseen parts estimated. Rear openings, planting and small trim estimated.",
+  "change": "Build 5.75 m surveyed span with red walls and canted lower bay with tall upper sash. Set roof peak at 33.17 m ODN. On the left of the sale photograph, compare the head of the tall door, stepped outer sash, isolated bay cap, bin, rail over short red masonry and timber return against the hall. Remove the unsupported continuous canopy and use a separate white lintel at the door.",
+  "unknown": "Oblique or partial view of adjacent property, unseen parts estimated. Rear openings, planting and small trim estimated. Side wall height, buried footings, unseen door details and lengths of railings estimated.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
    "a": [
@@ -1478,7 +1754,62 @@
    "ridge": 33.166,
    "rear": 30.91,
    "ground": 24.12
-  }
+  },
+  "additional_photos": [
+   {
+    "reference": "treFirstFloorFlat,15a_12",
+    "url": "https://www.rightmove.co.uk/house-prices/details/cf3e65bd-4ae4-4fd2-90c2-f070c3165d3d",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/ed07f9fa9/121285316/ed07f9fa91b11b085c096be86370ac3a_max_656x437.jpeg",
+    "author": "eFirstFloorFlat,15a, Tranby Road, Southampton SO19 7GY",
+    "photo_sha256": "19a8637bea90de88c5e242fefd95aa118ee1b7aa7682f0bc569b96de8ff705ad"
+   }
+  ],
+  "additional_solid_rings": [
+   [
+    [
+     1133.56231,
+     879.357647
+    ],
+    [
+     1133.81903,
+     879.064057
+    ],
+    [
+     1137.150894,
+     881.977501
+    ],
+    [
+     1136.894174,
+     882.271091
+    ],
+    [
+     1133.56231,
+     879.357647
+    ]
+   ],
+   [
+    [
+     1136.956432,
+     881.931
+    ],
+    [
+     1138.891706,
+     879.717787
+    ],
+    [
+     1139.048288,
+     879.854704
+    ],
+    [
+     1137.113013,
+     882.067917
+    ],
+    [
+     1136.956432,
+     881.931
+    ]
+   ]
+  ]
  },
  "way/392486985": {
   "title": "Peartree Church Hall",

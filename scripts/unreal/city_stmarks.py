@@ -121,9 +121,53 @@ class Plot(House):
             0.612,
             SLATE,
         )
-        self.display(0, self.width, PINE, "U SAVER", 1)
+        w = self.width
+        self.display(0, w, (212, 202, 172), "-", 1)
+        amber = (240, 153, 32)
+        red = (178, 43, 23)
+        b = self.base
+        self.box(0, -0.536, b + 2.448, w - 0.06, 0.137, 0.753, amber, "paint")
+        self.box(0, -0.615, b + 2.431, w - 0.06, 0.075, 0.186, red, "paint")
+        logo(self, "U SAVER", 0.127, 0.642, b + 2.867, w * 0.422, 0.376, red, None)
+        logo(
+            self,
+            "GENERAL STORE",
+            -w * 0.362,
+            0.642,
+            b + 2.846,
+            w * 0.226,
+            0.128,
+            INK,
+            None,
+        )
+        logo(
+            self,
+            "DISCOUNTED   BEER   WINES",
+            0,
+            0.673,
+            b + 2.512,
+            w * 0.864,
+            0.135,
+            IVORY,
+            None,
+        )
+        for j in range(3):
+            x = -0.578 + (j - 1) * (w - 1.685) / 3
+            self.box(
+                x,
+                -0.422,
+                b + 1.79,
+                (w - 1.758) / 3,
+                0.047,
+                0.288,
+                (38, 136, 182),
+                "paint",
+            )
+            for dx in (-0.316, 0.156):
+                self.box(x + dx, -0.456, b + 1.847, 0.299, 0.017, 0.085, WHITE, "paint")
         for x in (-1.17, 1.043):
-            self.sash_window(x, 4.269, 1.131, 1.532)
+            opening(self, x, 0.097, 4.272, 1.219, 1.418, 2, 1, WHITE)
+            self.box(x, -0.238, 5.264, 1.241, 0.043, 0.052, WHITE, "paint")
         self.box(0, -0.062, 6.964, self.width + 0.041, 0.151, 0.103, IVORY, "paint")
         self.pipe(-2.497, 6.958, colour=INK)
         self.run(1)

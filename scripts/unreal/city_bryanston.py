@@ -237,6 +237,12 @@ class House(Site):
             "80": (8.153, 4.99, 0.514, 0.625, 6.976),
             "83": (8.217, 4.97, 0.537, -0.592, 7.815),
         }[self.number]
+        if self.number == "80":
+            # The low eave along the recess must meet the hip at the
+            # outside corner. The unconstrained plane missed by 0.77 m.
+            edge = self.q[4]
+            corner = top - pitch * (peak - edge[1])
+            outer = (corner - datum) / edge[0]
         planes = np.array(
             [
                 (0, 0, top),
@@ -595,7 +601,20 @@ class House(Site):
                             "glass",
                         )
             self.bay(x, w, self.eave, finish)
-            self.entry(dx, dy, min(1.798, avail - 0.253), self.base, False)
+            self.entry(
+                dx, dy, min(1.798, avail - 0.253), self.base, False, drain=n != "80"
+            )
+            if n == "80":
+                # The outlet follows the return and terminates at the gutter.
+                pipe_x = dx - min(1.798, avail - 0.253) * 0.5 - 0.091
+                tube(
+                    self,
+                    pipe_x,
+                    dy - 0.089,
+                    [(-0.76, 0.049), (self.eave + dy * self.pitch - 0.071, 0.049)],
+                    CHARCOAL,
+                    8,
+                )
             self.light(
                 dx, 0.038 - dy, self.base + 3.281, min(1.373, avail - 0.516), 1.227
             )

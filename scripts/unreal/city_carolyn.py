@@ -125,13 +125,54 @@ class Plot(Church):
             width + 0.029,
             0.211,
             0.167,
-            IRON if self.n == "G1704" else ASH,
+            ASH,
             "stone",
         )
         self.box(x, y - 0.189, z + h * 0.394, 0.206, 0.058, 0.065, CHARCOAL, "paint")
         self.box(x, y - 0.25, z - 0.333, width - 0.066, 0.626, 0.343, ASH, "stone")
 
+    def bend_garage(self):
+        # No. 15 photograph. Recess the shutter behind masonry cheeks,
+        # retain the OSM angle and the lower independent shed at the left.
+        cover = self.width / 2
+        jamb = 1.164
+        prism(
+            self,
+            self.shape.difference(sh.box(-jamb, -1, jamb, 0.277)),
+            -0.882,
+            2.355,
+            self.wall,
+            "brick",
+            roof=SLATE,
+        )
+        sill = self.surface(0, -0.19) + 0.065
+        self.box(0, 0.142, sill - 0.267, jamb * 2, 0.498, 0.27, ASH, "stone")
+        self.box(0, 0.227, sill, 2 * jamb, 0.135, 2.125, CHARCOAL, "paint")
+        self.box(0, 0.029, 2.118, 2 * cover + 0.119, 0.283, 0.225, IRON, "stone")
+        self.box(0, 0.101, 2.337, 2 * cover + 0.163, 0.471, 0.048, ASH, "stone")
+        self.box(0, 0.019, 2.028, 2.466, 0.114, 0.088, FRAME, "paint")
+        for side in (-1, 1):
+            self.box(
+                side * 1.129, 0.067, sill, 0.078, 0.113, 2.037 - sill, FRAME, "paint"
+            )
+        for i in range(10):
+            height = (2.02 - sill) / 10
+            self.box(
+                0,
+                0.132,
+                sill + i * height,
+                2.167,
+                0.075,
+                height - 0.011,
+                (192, 143, 63),
+                "paint",
+            )
+        self.box(0, 0.077, sill + 0.818, 0.172, 0.059, 0.095, CHARCOAL, "paint")
+        self.box(0, 0.043, sill + 0.871, 0.213, 0.051, 0.038, DARK, "paint")
+
     def store(self):
+        if self.n == "G1704":
+            return self.bend_garage()
         prism(self, self.shape, -1.027, self.high, self.wall, "brick", roof=SLATE)
         if self.style == "double":
             for side in (-1, 1):

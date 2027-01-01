@@ -62,6 +62,10 @@ def plants(s):
     if n in ("D42", "D44", "W6", "W7"):
         return
     z = h[2][2] - 0.153
+    if n == "D50":
+        yield -1.041, 1.622, z, 0.596, 1.69
+        yield -1.426, 1.491, z, 0.376, 1.309
+        return
     if n == "D52":
         yield x + 0.989, 2.214, z, 0.548, 1.827
         return
@@ -125,15 +129,176 @@ def verge(m, s):
             )
 
 
+def pane(m, x, z, w, h, split, vent=None, depth=0.071):
+    win(m, x, z, w, h, 1, 1, WHITE, depth)
+    mid = x + (split - 0.5) * w
+    trim(m, mid, depth + 0.019, z, 0.052, h, WHITE, 0.042)
+    if vent is not None:
+        a, b = vent
+        span = w * (b - a)
+        trim(
+            m,
+            x + w * (0.5 * (a + b) - 0.5),
+            depth + 0.022,
+            z + h * 0.674,
+            span,
+            0.055,
+            WHITE,
+            0.042,
+        )
+
+
+def side_store(m):
+    # Separate from the unrelated shed recorded beyond the other gable.
+    x1, x2, y1, y2 = 4.019, 5.085, 2.168, 7.135
+    tan = (25.047 - 24.639) / (x2 - x1)
+
+    def top(x):
+        return 25.047 - (x - x1) * tan
+
+    ring = [(x1, y1), (x2, y1), (x2, y2), (x1, y2), (x1, y1)]
+    for a, b in pairwise(ring):
+        m.poly(
+            [(*a, 21.853), (*b, 21.853), (*b, top(b[0])), (*a, top(a[0]))],
+            SILL,
+            "paint",
+        )
+    m.poly([(*a, top(a[0])) for a in ring[:-1]], INK, "tile")
+    frame(m, (x1, y1), (x2, y1))
+    entrance(m, 0, 22.44, 0.805, WHITE, False)
+    trim(m, 0, 0.176, 23.524, 0.636, 0.745, WHITE, 0.057)
+    trim(m, 0, 0.207, 23.801, 0.182, 0.332, INK, 0.037)
+    m.angles.pop()
+    frame(m, (x2, y1), (x2, y2))
+    for j in range(11):
+        trim(m, 0, 0.015, 22.502 + j * 0.182, y2 - y1, 0.015, (149, 157, 161), 0.032)
+    trim(m, 0, 0.038, 24.574, y2 - y1 + 0.089, 0.083, INK, 0.095)
+    m.angles.pop()
+
+
+def central_pair(m, s, w):
+    west = s["number"] == "D42"
+    sign = 1 if west else -1
+    z = 22.625
+    door = -sign * (w / 2 - 1.328)
+    entrance(m, door, z, 0.902, WHITE if west else (23, 64, 126), False)
+    trim(m, 0, 0.048, z - 0.673, w, 0.729, DARK if west else SILL, 0.123)
+    trim(m, 0, 0.111, 27.609, w, 0.145, SILL, 0.318)
+    trim(m, 0, 0.219, 27.718, w + 0.013, 0.093, INK, 0.166)
+    trim(m, sign * (w / 2 - 0.132), 0.103, z - 0.398, 0.081, 5.481, INK, 0.124)
+    # The two portions of the porch meet over the party wall.
+    trim(m, door, 0.528, z + 2.207, 2.656, 0.091, (154, 149, 135), 1.134)
+    trim(m, door, 0.53, z - 0.251, 2.493, 0.246, DARK, 1.103)
+    if west:
+        trim(m, -w / 2 + 0.033, 0.526, z - 0.14, 0.097, 2.359, SILL, 1.13)
+        trim(m, door, 0.169, z + 1.035, 0.732, 0.846, WHITE, 0.057)
+        trim(m, door, 0.205, z + 1.166, 0.341, 0.512, INK, 0.037)
+        trim(m, door - 0.709, 0.176, z + 1.703, 0.164, 0.218, INK, 0.174)
+        trim(m, door - 0.709, 0.234, z + 1.728, 0.104, 0.169, SILL, 0.123)
+        trim(m, door, 0.181, z + 0.908, 0.293, 0.062, DARK, 0.056)
+        side_store(m)
+        frame(m, (4.053, 0), (4.043, 6.936))
+        win(m, -1.461, 26.38, 0.974, 1.086, 1, 2, WHITE, 0.082)
+        trim(m, -0.669, 0.079, 24.959, 0.074, 3.683, DARK, 0.104)
+        m.angles.pop()
+    else:
+        trim(m, door, 0.184, z + 0.826, 0.056, 0.248, (211, 181, 113), 0.111)
+    pane(
+        m,
+        sign * 2.162,
+        z + 1.198,
+        1.516,
+        0.942,
+        0.66 if west else 0.34,
+        (0, 0.66) if west else (0.34, 1),
+    )
+    pane(
+        m,
+        sign * 0.906,
+        z + 3.732,
+        1.619,
+        0.961,
+        0.68 if west else 0.64,
+        None if west else (0, 0.64),
+    )
+    pane(
+        m,
+        door,
+        z + 3.732,
+        1.596,
+        0.961,
+        0.348 if west else 0.633,
+        None if west else (0, 0.633),
+    )
+    trim(m, 0.061, 0.013, 24.817, 0.012, 2.871, (95, 102, 106), 0.03)
+    m.box(0.107, 3.828, 28.704, 0.586, 0.693, 1.964, (138, 134, 118), "paint")
+    m.box(0.107, 3.828, 30.631, 0.628, 0.762, 0.09, SILL, "paint")
+    verge(m, s)
+
+
+def end_detail(m, s, w):
+    z = s["ground"]
+    if s["number"] == "D14":
+        face14(m, s, w)
+        return
+    entrance(m, -1.981, z, 0.907, SILL, False)
+    trim(m, -1.981, 0.427, z + 2.221, 2.132, 0.111, (152, 139, 115), 0.967)
+    pane(m, -1.948, z + 3.596, 1.194, 1.257, 0.433, (0, 0.433))
+    pane(m, 1.146, z + 3.573, 1.593, 1.241, 0.367, (0.367, 1))
+    trim(m, 1.199, 0.211, z - 0.642, 2.311, 2.926, PAINT["pale"], 0.528)
+    trim(m, 1.199, 0.247, z + 2.251, 2.431, 0.122, WHITE, 0.629)
+    win(m, 1.199, z + 0.743, 2.041, 1.356, 3, 1, WHITE, 0.552)
+    trim(m, 0.531, 0.564, z + 1.127, 0.673, 0.052, WHITE, 0.042)
+    trim(m, 1.199, 0.566, z + 1.711, 0.675, 0.052, WHITE, 0.042)
+    for a, b in (((0.043, 0.017), (0.043, -0.482)), ((2.355, -0.482), (2.355, 0.017))):
+        frame(m, a, b)
+        win(m, 0, z + 0.782, 0.344, 1.271, 1, 1, WHITE, 0.064)
+        m.angles.pop()
+    trim(m, 0, 0.14, s["eave"] - 0.137, w + 0.031, 0.172, SLATE, 0.203)
+    trim(m, 0.11, 0.079, z - 0.313, 0.058, 5.633, SLATE, 0.094)
+    verge(m, s)
+
+
+def face14(m, s, w):
+    z = s["ground"]
+    entrance(m, 1.826, z, 0.93, (139, 70, 46), False)
+    trim(m, 1.826, 0.473, z + 2.214, 1.938, 0.139, SILL, 1.073)
+    trim(m, 0, 0.14, s["eave"] - 0.137, w + 0.031, 0.172, SLATE, 0.203)
+    for x, h, b in [(-1.078, 0.743, 2.373), (-1.15, 3.556, 1.924)]:
+        win(m, x, z + h, b, 1.368, 3, 1, WHITE, 0.084)
+        for side in (-1, 0, 1):
+            trim(
+                m,
+                x + side * b / 3,
+                0.119,
+                z + h + (0.409 if side == -1 else 1.009),
+                b / 3,
+                0.053,
+                WHITE,
+                0.043,
+            )
+    pane(m, 1.759, z + 3.562, 0.994, 1.326, 0.508, (0, 0.508))
+    frame(m, (w / 2, 0), (w / 2, 7.963))
+    trim(m, -0.319, 0.084, z - 0.546, 0.086, 5.924, (113, 72, 51), 0.139)
+    for x in (-1.347, 0.881):
+        pane(m, x, z + 3.435, 1.016, 1.312, 0.462, (0.462, 1))
+    win(m, 0.918, z + 0.882, 1.168, 1.198, 2, 1, WHITE, 0.074)
+    m.angles.pop()
+    verge(m, s)
+
+
 def face(m, s, w, h):
     n = s["number"]
     z = s["ground"]
     d = s["door"]
-    central = s["style"] == "central"
+    if s["style"] == "central":
+        return central_pair(m, s, w)
+    if n in ("D14", "D50"):
+        return end_detail(m, s, w)
     passage = s["style"] == "through"
-    u = d * (w * 0.5 - (1.089 if not central else 1.26))
+    u = d * (w * 0.5 - 1.089)
     x = -d * (w * 0.192 if not passage else w * 0.111)
-    col = {"D42": (28, 79, 147), "W8": OAK, "D52": INK, "D50": DARK}.get(n, WHITE)
+    col = {"W8": OAK, "D52": INK, "D50": DARK}.get(n, WHITE)
     entrance(m, u, z, 0.926, col, False)
     if n in ("D16", "D18", "D20", "W6"):
         win(m, u - d * 0.698, z + 0.327, 0.329, 1.675, 1, 1, WHITE, 0.142)
@@ -142,7 +307,7 @@ def face(m, s, w, h):
         u,
         0.512,
         z + 2.236,
-        2.129 if not central else 2.589,
+        2.129,
         0.163,
         (166, 156, 126),
         1.136,
@@ -163,10 +328,8 @@ def face(m, s, w, h):
         trim(m, 3.113, 0.501, z + 1.021, 0.601, 0.081, BLUE, 0.618)
         for dx in (-0.224, 0.224):
             trim(m, 3.113 + dx, 0.292, z + 0.077, 0.102, 0.199, INK, 0.196)
-    if n == "D42":
-        trim(m, u, 0.212, z + 0.406, 0.059, 0.236, (211, 181, 113), 0.16)
-    low = 1.746 if central else 2.346
-    hi = 1.964 if not central else 1.732
+    low = 2.346
+    hi = 1.964
     for a, v, b, j in [
         (x, 0.784, low, 3),
         (x, h - 1.872, hi, 2),
@@ -207,7 +370,7 @@ def build(m, key):
     eave = s["eave"]
     ridge = s["ridge"]
     h = eave - z
-    c = PAINT[s["colour"]]
+    c = (122, 144, 161) if n == "D42" else PAINT[s["colour"]]
     role = "brick" if s["colour"] in ("red", "orange", "buff") else "paint"
     frame(m, s["a"], s["b"])
     if split >= t - 0.02:
@@ -254,7 +417,7 @@ def build(m, key):
             1,
         )
     face(m, s, w, h)
-    if n in ("W5", "W7", "D16", "D20", "D42"):
+    if n in ("W5", "W7", "D16", "D20"):
         stack(m, 1.137, split * 0.499, ridge)
     if n == "W8":
         for a, b in pairwise(q):

@@ -181,8 +181,65 @@ class Derby(Northumberland):
         x = self.x - self.hand * self.w * 0.174
         dx = self.x + self.hand * (self.w / 2 - 0.824)
         z = self.base
-        self.portal(dx, k in ("bay", "square", "arch", "tall", "shelter"))
-        if k == "bay" or k == "shelter":
+        if n == "15":
+            self.angles.append((0, 0, -0.619))
+        self.portal(
+            dx, k in ("bay", "square", "arch", "tall") or k == "shelter" and n != "17"
+        )
+        if n == "15":
+            self.angles.pop()
+            self.box(
+                self.x,
+                -0.278,
+                z - 0.437,
+                self.w * 0.989,
+                0.617,
+                2.812,
+                self.wall,
+                "brick",
+            )
+            self.light(self.x + 0.53, 0.671, z + 0.57, 2.292, 1.641, 3)
+            self.leaded(self.x + 0.53, 0.796, z + 0.576, 2.277, 1.628)
+            self.light(self.x - 1.071, 0.678, z + 0.57, 0.616, 1.641, 1)
+            self.hood(self.x, self.w * 0.993, z + 2.471)
+        if n == "17":
+            self.box(dx - 0.818, -0.238, z + 1.067, 0.303, 0.127, 0.395, DARK, "paint")
+            self.box(dx - 0.818, -0.322, z + 1.354, 0.281, 0.078, 0.04, ASH)
+            self.poly(
+                [
+                    (dx + 0.427, -0.979, z + 2.72),
+                    (dx + 0.427, -0.09, z + 2.04),
+                    (dx + 0.427, -0.09, z + 2.168),
+                    (dx + 0.427, -0.899, z + 2.772),
+                ],
+                WHITE,
+                "paint",
+            )
+            for i in range(10):
+                self.box(
+                    dx + (i - 4.5) * 0.116,
+                    -2.412,
+                    self.surface(dx, -2.412) - 0.099,
+                    0.025,
+                    0.033,
+                    0.884,
+                    DARK,
+                    "paint",
+                )
+            for h in (0.107, 0.698):
+                self.box(
+                    dx,
+                    -2.412,
+                    self.surface(dx, -2.412) + h,
+                    1.161,
+                    0.055,
+                    0.031,
+                    DARK,
+                    "paint",
+                )
+        if n == "15":
+            self.dish(self.x + 1.858)
+        elif k == "bay" or k == "shelter":
             self.window_bay(x)
             if n == "30":
                 # Wrap the dark green band along the three faces of the cap.
@@ -222,9 +279,15 @@ class Derby(Northumberland):
             for h in (3.227, 5.719):
                 self.light(x, 0.053, z + h, 1.383, 1.306)
                 self.light(dx, 0.049, z + h, 0.806, 1.297, 1)
+        elif n == "15":
+            for a in (-0.986, 0.752):
+                self.light(self.x + a, 0.047, 3.577, 1.169, 1.313, 2)
+                self.leaded(self.x + a, 0.168, 3.586, 1.163, 1.305)
+        elif n == "17":
+            self.light(x, 0.055, 3.571, 2.063, 1.418, 3)
+            self.box(x, -0.192, 4.672, 0.713, 0.04, 0.056, WHITE, "paint")
         elif n in (
             "11",
-            "15",
             "29",
             "33",
             "34",
@@ -238,7 +301,7 @@ class Derby(Northumberland):
             "80",
         ):
             self.light(x, 0.042, 3.546, 1.893, 1.231, 3)
-            if n in ("15", "29", "38", "80"):
+            if n in ("29", "38", "80"):
                 self.leaded(x, 0.153, 3.548, 1.892, 1.223)
                 self.leaded(x, 0.164, z + 0.79, 2.319, 1.274)
         elif n == "62":
@@ -304,8 +367,8 @@ class Derby(Northumberland):
             )
         else:
             self.garden(x, self.w * 0.617, 2.377)
-        if n in ("13", "15", "28", "36", "38", "41", "45", "60", "74", "76"):
-            for j in range(2 if n in ("45", "60") else 1):
+        if n in ("13", "15", "17", "28", "36", "38", "41", "45", "60", "74", "76"):
+            for j in range(2 if n in ("17", "45", "60") else 1):
                 t = x + (j - 0.5) * 0.603
                 ground = self.surface(t, -1.683)
                 self.box(
@@ -321,12 +384,16 @@ class Derby(Northumberland):
                     COLOURS["green"] if not j else (53, 81, 122),
                 )
         if n in ("15", "45"):
+            if n == "15":
+                x = self.x - self.w * 0.514
             h = self.surface(x, -3.361)
             tube(
                 self,
                 x,
                 -3.361,
-                [(h - 0.196, 0.089), (h + 5.703, 0.073)],
+                [(h - 0.196, 0.041), (h + 2.812, 0.037)]
+                if n == "15"
+                else [(h - 0.196, 0.089), (h + 5.703, 0.073)],
                 HEATH,
                 10,
                 "paint",

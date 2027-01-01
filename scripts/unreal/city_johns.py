@@ -142,6 +142,10 @@ class Johns(Northbrook):
                         0.53,
                         SLATE,
                     )
+            if n == "12":
+                # Constrain the end slope to the bottom of the measured
+                # main pitch over the blue door, retaining the shared crest.
+                gradient = (self.eave + self.q[4, 1] * slope - datum) / self.q[4, 0]
             planes = np.array(
                 [
                     (0, slope, height - axis * slope),

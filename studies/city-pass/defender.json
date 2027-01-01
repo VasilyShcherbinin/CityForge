@@ -869,29 +869,29 @@
  },
  "way/760258643": {
   "title": "14 Defender Road",
-  "url": "https://www.rightmove.co.uk/house-prices/details/9a656d61-2a54-4632-9fbf-970e657b4995",
-  "secondary": "https://www.rightmove.co.uk/house-prices/details/aeae16b4-5630-4b6e-ab49-98dcd87ace57",
+  "url": "https://www.rightmove.co.uk/house-prices/details/aeae16b4-5630-4b6e-ab49-98dcd87ace57",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/9a656d61-2a54-4632-9fbf-970e657b4995",
   "era": "Rightmove archive, photo date unavailable",
-  "credit": "Rightmove public archive, 16, Defender Road, Southampton SO19 7GH",
-  "sha256": "2746629de55fc7d65f7b5175a08c259f281d3f3f10522b9ef83ba087af31cd02",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/17a3c5ce7/120345221/17a3c5ce73e79b668f9daece5d84464a_max_296x197.jpg",
+  "credit": "Rightmove public archive, adjoining sale images in Defender Road, Woolston",
+  "sha256": "cc6ad504d84112beb2489c0ffe670fa7824e9ff2570f2a462a579c6fd0550b57",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/0da779e0e/50443095/0da779e0ead1833731ee8d05f6f5177e_max_656x437.jpg",
   "scope": "direct",
   "face": "West",
   "eye": [
-   802.259,
-   517.599,
-   23.237
+   805.41,
+   512.54,
+   22.814
   ],
   "target": [
-   812.98,
-   519.47,
-   24.004
+   813.61,
+   518.73,
+   23.683
   ],
-  "fov": 74,
-  "observed": "Right cream end with broad tiled roof, three-part upper and lower frames and adjoining planting. Only partial view of end opening. EA survey spans 15 samples, median 28.06 m ODN.",
-  "change": "Build 5.74 m surveyed span with pale walls and shallow concrete porch with grouped lights. Set roof peak at 28.73 m ODN.",
-  "unknown": "Oblique or partial view of adjacent property, unseen parts estimated. Rear openings, planting and small trim estimated.",
-  "rights": "Reference only. Image rights remain with the original contributor.",
+  "fov": 64,
+  "observed": "At the right end of 18's row the cream wall beyond 16 has a white-framed ground opening with alternating panes. The nearest side in the garden view has a number 14 bin, two upper flank lights flanking a rust-coloured pipe and a pale side return. The narrow upper lights use opposed top and bottom vents.",
+  "change": "Set a three-part front light with opposed transoms, cream return and red-brown pipe on the right gable. Keep the entrance to the right.",
+  "unknown": "Outer doorway colour and glazing divisions behind the tree are uncertain. The bins help identify the flank but their locations can change.",
+  "rights": "Photographs for local comparison only. Contains Environment Agency copyright and/or database right under Open Government Licence v3.0.",
   "design": {
    "a": [
     812.86,
@@ -967,7 +967,17 @@
      ]
     ]
    ]
-  }
+  },
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/6ea61ca9e/120345221/6ea61ca9ed9eb8aaf4b1f700bd3c51a8_max_656x437.jpg",
+   "https://media.rightmove.co.uk/dir/property-photo/0043aecc2/120345221/0043aecc2099b948dceaf52c94e50774_max_656x437.jpg",
+   "https://media.rightmove.co.uk/dir/property-photo/17a3c5ce7/120345221/17a3c5ce73e79b668f9daece5d84464a_max_656x437.jpg"
+  ],
+  "additional_sources": [
+   "https://www.rightmove.co.uk/house-prices/details/9a656d61-2a54-4632-9fbf-970e657b4995",
+   "https://www.rightmove.co.uk/house-prices/details/9a656d61-2a54-4632-9fbf-970e657b4995",
+   "https://www.rightmove.co.uk/house-prices/details/9a656d61-2a54-4632-9fbf-970e657b4995"
+  ]
  },
  "way/760258644": {
   "title": "16 Defender Road",
@@ -1277,207 +1287,252 @@
  },
  "way/760026681": {
   "title": "42 Defender Road",
-  "url": "https://www.rightmove.co.uk/house-prices/details/aa7cbf54-121c-49cd-a46c-4c7820daec09",
-  "secondary": "https://www.rightmove.co.uk/house-prices/details/abe4d83a-4df7-4500-92d9-aa81abd62138",
+  "url": "https://fieldpalmer.com/properties/-/FPWCC_661653",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/aa7cbf54-121c-49cd-a46c-4c7820daec09",
   "era": "Rightmove archive, photo date unavailable",
-  "credit": "Rightmove public archive, 42, Defender Road, Southampton SO19 7GW",
-  "sha256": "b4e4a39140c3c8d6a731df4f4120412cc487eee8cbf92ad618d1692fbcb6f9a1",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/26e0602e9/136303565/26e0602e92e0c7f6ff17e11e1562158a_max_296x197.jpeg",
+  "credit": "Field Palmer FPWCC_661653, 42 Defender Road, and Rightmove archive for SO19 7GW",
+  "sha256": "555e16f21b49ffd4835f32fdd5f686caba5a95ad12ecdd3ee0f2a91926f77fea",
+  "image_url": "https://propertyconsolidation.s3.amazonaws.com/media/images/FPWCC/661653_1_015.jpg",
   "scope": "direct",
-  "face": "South",
+  "face": "North",
   "eye": [
-   834.705,
-   647.034,
-   24.287
+   829.672,
+   677.328,
+   24.08
   ],
   "target": [
-   832.86,
-   657.76,
-   25.694
+   832.565,
+   664.705,
+   25.06
   ],
-  "fov": 74,
-  "observed": "Left cream member with central blue entrance and pale hood. Grass approach. Attribution follows location of mapped annex at east end. EA survey spans 20 samples, median 29.27 m ODN.",
-  "change": "Build 8.13 m surveyed span with pale walls and centrally paired doors and painted render. Set roof peak at 29.74 m ODN.",
-  "unknown": "Rear openings, planting and small trim estimated.",
-  "rights": "Reference only. Image rights remain with the original contributor.",
+  "fov": 68,
+  "observed": "The full listing shows 42 on the white door in blue-grey render, right of the blue door. The second angle shows a complete two-house pair. The low side store falls west, with the Wharncliffe blocks beyond and the long southern rear garden looking toward the red Tankerville wing. These fix the front on the north side. Two unequal high windows, a smaller lower light set further right and a white lean-to door beyond the black downpipe.",
+  "change": "Keep the two parcel IDs. Turn the frontage north, match the continuous hood and stair partition, unequal pane widths, exposed stacks, black guttering, plinth and lawns. Close the west gable with the board-sided store and shallow falling roof.",
+  "unknown": "The precise window depths, door furniture and garden fence are inferred. Sheds at the far end of the rear garden are omitted.",
+  "rights": "Photographs for local comparison only. Contains Environment Agency copyright and/or database right under Open Government Licence v3.0.",
   "design": {
    "a": [
-    828.81,
-    657.6
+    836.62,
+    664.87
    ],
    "b": [
-    836.91,
-    657.92
+    828.51,
+    664.54
    ],
    "number": "D42",
-   "style": "central",
-   "colour": "pale",
-   "door": 1,
-   "boundary": "plain",
-   "split": 6.96,
-   "eave": 28.0,
-   "ridge": 29.74,
-   "rear": 25.23,
-   "ground": 22.55,
-   "bed": [
-    -1.662,
-    3.859,
-    0.35,
-    3.12,
-    [
-     [
-      22.556,
-      22.546,
-      22.546,
-      22.546,
-      22.546,
-      22.536
-     ],
-     [
-      22.606,
-      22.576,
-      22.576,
-      22.586,
-      22.586,
-      22.576
-     ],
-     [
-      22.606,
-      22.576,
-      22.576,
-      22.586,
-      22.586,
-      22.576
-     ],
-     [
-      22.646,
-      22.626,
-      22.626,
-      22.596,
-      22.596,
-      22.586
-     ],
-     [
-      22.666,
-      22.636,
-      22.636,
-      22.596,
-      22.596,
-      22.596
-     ],
-     [
-      22.656,
-      22.646,
-      22.646,
-      22.606,
-      22.606,
-      22.626
-     ]
-    ]
-   ]
-  }
- },
- "way/760026682": {
-  "title": "44 Defender Road",
-  "url": "https://www.rightmove.co.uk/house-prices/details/aa7cbf54-121c-49cd-a46c-4c7820daec09",
-  "secondary": "https://www.rightmove.co.uk/house-prices/details/abe4d83a-4df7-4500-92d9-aa81abd62138",
-  "era": "Rightmove archive, photo date unavailable",
-  "credit": "Rightmove public archive, 42, Defender Road, Southampton SO19 7GW",
-  "sha256": "b4e4a39140c3c8d6a731df4f4120412cc487eee8cbf92ad618d1692fbcb6f9a1",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/26e0602e9/136303565/26e0602e92e0c7f6ff17e11e1562158a_max_296x197.jpeg",
-  "scope": "direct",
-  "face": "South",
-  "eye": [
-   839.98,
-   647.25,
-   24.287
-  ],
-  "target": [
-   840.945,
-   658.09,
-   25.854
-  ],
-  "fov": 74,
-  "observed": "Right neighbour with white entrance, blue-grey walls and small right lower light beside return annex. Dry lawn. EA survey spans 19 samples, median 29.31 m ODN.",
-  "change": "Build 8.08 m surveyed span with slate walls and centrally paired doors and painted render. Set roof peak at 29.79 m ODN.",
-  "unknown": "Oblique or partial view of adjacent property, unseen parts estimated. Rear openings, planting and small trim estimated.",
-  "rights": "Reference only. Image rights remain with the original contributor.",
-  "design": {
-   "a": [
-    836.91,
-    657.92
-   ],
-   "b": [
-    844.98,
-    658.26
-   ],
-   "number": "D44",
    "style": "central",
    "colour": "slate",
    "door": -1,
    "boundary": "plain",
    "split": 6.96,
-   "eave": 28.12,
-   "ridge": 29.79,
-   "rear": 25.45,
-   "ground": 22.71,
+   "eave": 27.812,
+   "ridge": 29.747,
+   "rear": 25.23,
+   "ground": 22.55,
    "bed": [
-    1.656,
-    3.845,
-    0.35,
-    3.12,
+    1.601,
+    4.42,
+    0.31,
+    3.42,
     [
      [
-      22.786,
-      22.786,
-      22.736,
-      22.736,
-      22.776,
-      22.806
+      22.608,
+      22.606,
+      22.604,
+      22.602,
+      22.6,
+      22.598
      ],
      [
-      22.766,
-      22.766,
-      22.796,
-      22.796,
-      22.766,
-      22.756
+      22.592,
+      22.59,
+      22.588,
+      22.586,
+      22.584,
+      22.582
      ],
      [
-      22.816,
-      22.816,
-      22.806,
-      22.806,
-      22.786,
-      22.786
+      22.556,
+      22.553,
+      22.551,
+      22.548,
+      22.545,
+      22.542
      ],
      [
-      22.816,
-      22.806,
-      22.806,
-      22.806,
-      22.796,
-      22.796
+      22.521,
+      22.509,
+      22.507,
+      22.504,
+      22.501,
+      22.498
      ],
      [
-      22.806,
-      22.806,
-      22.806,
-      22.806,
-      22.796,
-      22.796
+      22.49,
+      22.479,
+      22.467,
+      22.46,
+      22.457,
+      22.454
      ],
      [
-      22.756,
-      22.756,
-      22.766,
-      22.766,
-      22.766,
-      22.766
+      22.46,
+      22.448,
+      22.436,
+      22.425,
+      22.413,
+      22.41
      ]
     ]
    ]
-  }
+  },
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/26e0602e9/136303565/26e0602e92e0c7f6ff17e11e1562158a_max_656x437.jpeg",
+   "https://propertyconsolidation.s3.amazonaws.com/media/images/FPWCC/661653_1_016.jpg",
+   "https://propertyconsolidation.s3.amazonaws.com/media/images/FPWCC/661653_1_014.jpg"
+  ],
+  "additional_sources": [
+   "https://www.rightmove.co.uk/house-prices/details/aa7cbf54-121c-49cd-a46c-4c7820daec09",
+   "https://fieldpalmer.com/properties/-/FPWCC_661653",
+   "https://fieldpalmer.com/properties/-/FPWCC_661653"
+  ],
+  "additional_solid_rings": [
+   [
+    [
+     828.6375,
+     662.3754
+    ],
+    [
+     827.5723,
+     662.3321
+    ],
+    [
+     827.7743,
+     657.3692
+    ],
+    [
+     828.8394,
+     657.4125
+    ],
+    [
+     828.6375,
+     662.3754
+    ]
+   ]
+  ],
+  "survey": "SU4210, 7 May 2024. 26 last returns in the side strip outside the original outline, 18 above 24.45 m ODN and overall median 24.78 m. Retain the full original fixed roof test."
+ },
+ "way/760026682": {
+  "title": "44 Defender Road",
+  "url": "https://fieldpalmer.com/properties/-/FPWCC_661653",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/aa7cbf54-121c-49cd-a46c-4c7820daec09",
+  "era": "Rightmove archive, photo date unavailable",
+  "credit": "Field Palmer FPWCC_661653, 42 Defender Road, and Rightmove archive for SO19 7GW",
+  "sha256": "ecabf53a78f7c71157cdb12d8f68c9ad965dcf65df10a5cbd76a064d182745ec",
+  "image_url": "https://propertyconsolidation.s3.amazonaws.com/media/images/FPWCC/661653_1_016.jpg",
+  "scope": "direct",
+  "face": "North",
+  "eye": [
+   840.311,
+   677.714,
+   24.392
+  ],
+  "target": [
+   840.655,
+   665.04,
+   25.06
+  ],
+  "fov": 68,
+  "observed": "The full listing shows 42 on the white door in blue-grey render, right of the blue door. The second angle shows a complete two-house pair. The low side store falls west, with the Wharncliffe blocks beyond and the long southern rear garden looking toward the red Tankerville wing. These fix the front on the north side. The left half has cream render, a blue fanlight door, a low left casement, small high lights and a shared flat hood.",
+  "change": "Keep the two parcel IDs. Turn the frontage north, match the continuous hood and stair partition, unequal pane widths, exposed stacks, black guttering, plinth and lawns. Fit the blue doorway and pale side panel at the inner end.",
+  "unknown": "The precise window depths, door furniture and garden fence are inferred. Sheds at the far end of the rear garden are omitted.",
+  "rights": "Photographs for local comparison only. Contains Environment Agency copyright and/or database right under Open Government Licence v3.0.",
+  "design": {
+   "a": [
+    844.69,
+    665.21
+   ],
+   "b": [
+    836.62,
+    664.87
+   ],
+   "number": "D44",
+   "style": "central",
+   "colour": "pale",
+   "door": 1,
+   "boundary": "plain",
+   "split": 6.96,
+   "eave": 27.812,
+   "ridge": 29.747,
+   "rear": 25.45,
+   "ground": 22.71,
+   "bed": [
+    -1.601,
+    4.42,
+    0.31,
+    3.42,
+    [
+     [
+      22.739,
+      22.739,
+      22.739,
+      22.739,
+      22.742,
+      22.746
+     ],
+     [
+      22.739,
+      22.739,
+      22.739,
+      22.739,
+      22.739,
+      22.739
+     ],
+     [
+      22.739,
+      22.739,
+      22.739,
+      22.739,
+      22.739,
+      22.739
+     ],
+     [
+      22.739,
+      22.739,
+      22.739,
+      22.739,
+      22.739,
+      22.739
+     ],
+     [
+      22.739,
+      22.739,
+      22.739,
+      22.739,
+      22.739,
+      22.739
+     ],
+     [
+      22.739,
+      22.739,
+      22.739,
+      22.738,
+      22.737,
+      22.737
+     ]
+    ]
+   ]
+  },
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/26e0602e9/136303565/26e0602e92e0c7f6ff17e11e1562158a_max_656x437.jpeg",
+   "https://propertyconsolidation.s3.amazonaws.com/media/images/FPWCC/661653_1_015.jpg",
+   "https://propertyconsolidation.s3.amazonaws.com/media/images/FPWCC/661653_1_014.jpg"
+  ],
+  "additional_sources": [
+   "https://www.rightmove.co.uk/house-prices/details/aa7cbf54-121c-49cd-a46c-4c7820daec09",
+   "https://fieldpalmer.com/properties/-/FPWCC_661653",
+   "https://fieldpalmer.com/properties/-/FPWCC_661653"
+  ]
  },
  "way/760026680": {
   "title": "46 Defender Road",
@@ -1574,11 +1629,11 @@
  "way/760026678": {
   "title": "50 Defender Road",
   "url": "https://www.rightmove.co.uk/house-prices/details/abe4d83a-4df7-4500-92d9-aa81abd62138",
-  "secondary": "https://www.rightmove.co.uk/house-prices/details/aa7cbf54-121c-49cd-a46c-4c7820daec09",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/abe4d83a-4df7-4500-92d9-aa81abd62138",
   "era": "Rightmove archive, photo date unavailable",
-  "credit": "Rightmove public archive, 52, Defender Road, Southampton SO19 7GW",
-  "sha256": "4f30f2645995999f0d7a83a027137c1d43fe31ebf69e7940bcb13b422fcc4035",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/cd99daf07/95320116/cd99daf070a7ca4b7d678f6a5a7a12fb_max_296x197.jpeg",
+  "credit": "Rightmove public archive, adjoining sale images in Defender Road, Woolston",
+  "sha256": "8dafd8fc0e4a611a1bfa71386c7de99599b66a50cb0a9c82859520ba0a9903ad",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/cd99daf07/95320116/cd99daf070a7ca4b7d678f6a5a7a12fb_max_656x437.jpeg",
   "scope": "direct",
   "face": "West",
   "eye": [
@@ -1592,10 +1647,10 @@
    25.994
   ],
   "fov": 74,
-  "observed": "Second unit from north. Pale surface, small upstairs sash and short projecting canopy over dark door. Timber boundary and shrub screening. EA survey spans 18 samples, median 29.57 m ODN.",
-  "change": "Build 6.47 m surveyed span with pale walls and shallow concrete porch with grouped lights. Set roof peak at 30.69 m ODN.",
-  "unknown": "Oblique or partial view of adjacent property, unseen parts estimated. Rear openings, planting and small trim estimated.",
-  "rights": "Reference only. Image rights remain with the original contributor.",
+  "observed": "To the right of the rooflight end at 52, the next plot has a small high left opening directly over the projecting entrance slab, a larger upper opening at right and a shallow square projecting white bay with a split return light. The three-rail fence reaches the large shrub at this entrance. A vented upper window is visible in the reverse garden view.",
+  "change": "Add the missing low projection with its pale head and window returns. Split the upper panes and shift the planting toward the left of the bay.",
+  "unknown": "The door and lower sill are hidden by the bush and bins. Exact projection and colour are approximate.",
+  "rights": "Photographs for local comparison only. Contains Environment Agency copyright and/or database right under Open Government Licence v3.0.",
   "design": {
    "a": [
     843.96,
@@ -1676,7 +1731,15 @@
      ]
     ]
    ]
-  }
+  },
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/cd99daf07/95320116/cd99daf070a7ca4b7d678f6a5a7a12fb_max_656x437.jpeg",
+   "https://media.rightmove.co.uk/dir/property-photo/7d9561243/95320116/7d9561243b92a509352279f001348e07_max_656x437.jpeg"
+  ],
+  "additional_sources": [
+   "https://www.rightmove.co.uk/house-prices/details/abe4d83a-4df7-4500-92d9-aa81abd62138",
+   "https://www.rightmove.co.uk/house-prices/details/abe4d83a-4df7-4500-92d9-aa81abd62138"
+  ]
  },
  "way/760026677": {
   "title": "52 Defender Road",

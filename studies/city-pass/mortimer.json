@@ -18,10 +18,10 @@
    20.366
   ],
   "fov": 64,
-  "observed": "Area comparison only. Surveyed parcel shape and roof, estimated openings and finishes.",
-  "change": "Rebuild the shop front, fascia and upper lights over a measured 5.53 m span and 16.79 m depth. Fit the main roof at 8.60 m above plot datum.",
-  "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
-  "rights": "Reference only. No photograph redistributed.",
+  "observed": "An almost flat projection at about 21 m ODN meets a recessed two-storey core. The tall rear slope falls toward the side of the footprint. The business address is independently confirmed by IAS. The nearby sale image does not show this entrance.",
+  "change": "Move the upper lights onto the recessed wall. Keep the shallow shop front, reposition its parapet and introduce the pitched wing.",
+  "unknown": "Keep plan only. The fascia, display treatment and exact tenant fit-out remain unconfirmed. No branding inferred.",
+  "rights": "Reference only. No photograph redistributed. Contains Environment Agency copyright and/or database right under Open Government Licence v3.0.",
   "anchor": "L8",
   "photo_sha256": "58a81d34ae567c3c3c14dc7ba8c96a5fd57689d0f7544c37b6133466799d21f1",
   "image_url": "https://media.rightmove.co.uk/dir/property-photo/eac388fd6/147963404/eac388fd64abb115d37463c29ed1c8bf_max_296x197.jpg",
@@ -33,7 +33,25 @@
   "tiles": "slate",
   "style": "shop",
   "hand": "R",
-  "plot": "L2"
+  "plot": "L2",
+  "site_fit": {
+   "returns": 279,
+   "median_m": 0.0495,
+   "ridge_odn": 26.06002,
+   "pitch": 0.59174,
+   "peak_y": 5.75266,
+   "cross_z": 23.63955,
+   "cross_pitch": -0.60877,
+   "tail_z": 24.57846,
+   "tail_pitch": 0.63131,
+   "recess": 1.45,
+   "front_odn": 20.96
+  },
+  "survey": "7 May 2024 SU4210, elevations from 22.77 to 26.6 m ODN and depth over 1.37 m in a 0.14 m inset. Fit main ridge, intersecting return and rear hip using soft L1 scale 0.043 m.",
+  "additional_sources": [
+   "https://ias-security.co.uk/contact/",
+   "https://ias-security.co.uk/about/"
+  ]
  },
  "way/760258618": {
   "title": "4 Lower Mortimer Road",
@@ -54,10 +72,10 @@
    20.596
   ],
   "fov": 64,
-  "observed": "Area comparison only. Surveyed parcel shape and roof, estimated openings and finishes.",
-  "change": "Rebuild the shop front, fascia and upper lights over a measured 5.93 m span and 19.07 m depth. Fit the main roof at 8.32 m above plot datum.",
-  "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
-  "rights": "Reference only. No photograph redistributed.",
+  "observed": "An almost flat projection at about 21 m ODN meets a recessed two-storey core. The tall rear slope falls toward the side of the footprint. A lower wing wraps the left and rear with 109 returns near the lower level on the back half.",
+  "change": "Move the upper lights onto the recessed wall. Keep the shallow shop front, reposition its parapet and introduce the pitched wing.",
+  "unknown": "Keep plan only. The fascia, display treatment and exact tenant fit-out remain unconfirmed. No branding inferred.",
+  "rights": "Reference only. No photograph redistributed. Contains Environment Agency copyright and/or database right under Open Government Licence v3.0.",
   "anchor": "L8",
   "photo_sha256": "58a81d34ae567c3c3c14dc7ba8c96a5fd57689d0f7544c37b6133466799d21f1",
   "image_url": "https://media.rightmove.co.uk/dir/property-photo/eac388fd6/147963404/eac388fd64abb115d37463c29ed1c8bf_max_296x197.jpg",
@@ -69,7 +87,23 @@
   "tiles": "slate",
   "style": "shop",
   "hand": "L",
-  "plot": "L4"
+  "plot": "L4",
+  "site_fit": {
+   "returns": 241,
+   "median_m": 0.0514,
+   "ridge_odn": 25.98144,
+   "pitch": 0.58127,
+   "peak_y": 5.83861,
+   "cross_z": 22.87475,
+   "cross_pitch": 0.61551,
+   "tail_z": 24.47851,
+   "tail_pitch": 0.55897,
+   "recess": 1.52,
+   "front_odn": 21.05,
+   "back_odn": 20.104,
+   "end_z": 25.1329
+  },
+  "survey": "7 May 2024 SU4210, elevations from 22.77 to 26.6 m ODN and depth over 1.37 m in a 0.14 m inset. Fit main ridge, intersecting return and rear hip using soft L1 scale 0.043 m."
  },
  "way/760258639": {
   "title": "6 Lower Mortimer Road",
@@ -450,10 +484,10 @@
    23.736
   ],
   "fov": 73,
-  "observed": "Area comparison only. Surveyed parcel shape and roof, estimated openings and finishes.",
-  "change": "Rebuild the low apartment range over a measured 21.94 m span and 9.09 m depth. Fit the main roof at 6.58 m above plot datum.",
-  "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
-  "rights": "Reference only. No photograph redistributed.",
+  "observed": "There is a long level strip at the far wall and separate shorter projections on the near side. The latter fall in three groups from x -6.49 to -3.41, +1.18 to +2.94 and +7.78 to +10.35 at about 23.3 m ODN.",
+  "change": "Fit the long ridge. Align the three provisional entries to short front canopies with a continuous band on the reverse, preserve two floors of casements.",
+  "unknown": "The photo is a street comparison. Neither the entrance locations nor the panel finish are confirmed by a direct image.",
+  "rights": "Reference only. No photograph redistributed. Contains Environment Agency copyright and/or database right under Open Government Licence v3.0.",
   "anchor": "L45",
   "photo_sha256": "40ed45c2600e7078f662515478d5c46293280ad7e051cddc23cfed8c06969548",
   "image_url": "https://media.rightmove.co.uk/dir/property-photo/d8ebd92d1/32806445/d8ebd92d15013586c66b8c9a0c2e7f93_max_296x197.jpg",
@@ -465,7 +499,17 @@
   "tiles": "slate",
   "style": "flats",
   "hand": "L",
-  "plot": "L21-31"
+  "plot": "L21-31",
+  "site_fit": {
+   "returns": 786,
+   "median_m": 0.0491,
+   "ridge_odn": 27.34988,
+   "pitch": 0.40281,
+   "peak_y": 3.95221,
+   "front_odn": 23.31,
+   "back_odn": 23.21
+  },
+  "survey": "7 May 2024 SU4210, 0.14 m inset last returns above 4.5 m relative, soft L1 scale 0.043 m."
  },
  "way/758320325": {
   "title": "33-43 Lower Mortimer Road",
@@ -486,10 +530,10 @@
    24.656
   ],
   "fov": 73,
-  "observed": "Area comparison only. Surveyed parcel shape and roof, estimated openings and finishes.",
-  "change": "Rebuild the low apartment range over a measured 21.96 m span and 9.08 m depth. Fit the main roof at 6.58 m above plot datum.",
-  "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
-  "rights": "Reference only. No photograph redistributed.",
+  "observed": "There is a long level strip at the far wall and separate shorter projections on the near side. The latter are less complete than the three groups at 21 to 31, with returns near -5, +2 and +9.55 at about 24.13 m ODN.",
+  "change": "Fit the long ridge. Align the three provisional entries to short front canopies with a continuous band on the reverse, preserve two floors of casements.",
+  "unknown": "The photo is a street comparison. Neither the entrance locations nor the panel finish are confirmed by a direct image.",
+  "rights": "Reference only. No photograph redistributed. Contains Environment Agency copyright and/or database right under Open Government Licence v3.0.",
   "anchor": "L45",
   "photo_sha256": "40ed45c2600e7078f662515478d5c46293280ad7e051cddc23cfed8c06969548",
   "image_url": "https://media.rightmove.co.uk/dir/property-photo/d8ebd92d1/32806445/d8ebd92d15013586c66b8c9a0c2e7f93_max_296x197.jpg",
@@ -501,7 +545,17 @@
   "tiles": "slate",
   "style": "flats",
   "hand": "R",
-  "plot": "L33-43"
+  "plot": "L33-43",
+  "site_fit": {
+   "returns": 477,
+   "median_m": 0.0151,
+   "ridge_odn": 28.29986,
+   "pitch": 0.41281,
+   "peak_y": 4.13966,
+   "front_odn": 24.13,
+   "back_odn": 24.12
+  },
+  "survey": "7 May 2024 SU4210 and SU4410, 0.14 m inset last returns above 4.5 m relative, soft L1 scale 0.043 m."
  },
  "way/758320344": {
   "title": "30 Lower Mortimer Road",
@@ -523,9 +577,9 @@
   ],
   "fov": 64,
   "observed": "Area comparison only. Surveyed parcel shape and roof, estimated openings and finishes.",
-  "change": "Rebuild the dark tile-hung elevation with pale timber aprons over a measured 5.81 m span and 11.67 m depth. Fit the main roof at 6.97 m above plot datum.",
+  "change": "Rebuild the dark tile-hung elevation with pale timber aprons over a measured 5.81 m span and 11.67 m depth. Fit the main roof at 6.97 m above plot datum. Reset the pitched roof and eaves to the surveyed section and close the shallow gap behind openings on the original outline.",
   "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
-  "rights": "Reference only. No photograph redistributed.",
+  "rights": "Reference only. No photograph redistributed. Contains Environment Agency copyright and/or database right under Open Government Licence v3.0.",
   "anchor": "L36",
   "photo_sha256": "a738206019286b3acebfe0aa59a19906a2ccc0cc021bf4285d02a3e0f203b060",
   "image_url": "https://media.rightmove.co.uk/dir/property-photo/0f2659ce0/124343912/0f2659ce00cbbea918e83d85daf5699c_max_296x197.jpg",
@@ -537,7 +591,18 @@
   "tiles": "slate",
   "style": "darkpanel",
   "hand": "L",
-  "plot": "L30"
+  "plot": "L30",
+  "panel_survey": {
+   "ridge_odn": 29.1913,
+   "peak_y": 4.419,
+   "pitch": 0.41345,
+   "returns": 179,
+   "median_m": 0.0112,
+   "cut": 8.281,
+   "flat_odn": 24.95,
+   "flat_returns": 19
+  },
+  "survey": "7 May 2024 SU4410 and SU4210 EA last returns. Street frame, side margins 0.10 m, 0.08 < y < 7.75 m, elevations within +4.18 to +8.15 m of datum. Fit absolute ridge, local ridge axis and pitch with 0.035 m soft L1 scale. 179 returns, median absolute residual 0.011 m. Rear strip above 8.56 m, 0.13 m inset, 19 returns between +1.66 and +3.22 m. Use median 24.950 m ODN."
  },
  "way/758320345": {
   "title": "32 Lower Mortimer Road",
@@ -548,20 +613,20 @@
   "era": "Archive image, exposure date not supplied.",
   "face": "Lower Mortimer Road",
   "eye": [
-   1055.102,
-   632.778,
-   24.112
+   1052.157,
+   634.396,
+   23.993
   ],
   "target": [
    1048.1,
    626.112,
-   25.666
+   25.19
   ],
-  "fov": 64,
+  "fov": 70,
   "observed": "Area comparison only. Surveyed parcel shape and roof, estimated openings and finishes.",
-  "change": "Rebuild the dark tile-hung elevation with pale timber aprons over a measured 5.80 m span and 11.68 m depth. Fit the main roof at 6.54 m above plot datum.",
+  "change": "Rebuild the dark tile-hung elevation with pale timber aprons over a measured 5.80 m span and 11.68 m depth. Fit the main roof at 6.54 m above plot datum. Reset the pitched roof and eaves to the surveyed section and close the shallow gap behind openings on the original outline.",
   "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
-  "rights": "Reference only. No photograph redistributed.",
+  "rights": "Reference only. No photograph redistributed. Contains Environment Agency copyright and/or database right under Open Government Licence v3.0.",
   "anchor": "L36",
   "photo_sha256": "a738206019286b3acebfe0aa59a19906a2ccc0cc021bf4285d02a3e0f203b060",
   "image_url": "https://media.rightmove.co.uk/dir/property-photo/0f2659ce0/124343912/0f2659ce00cbbea918e83d85daf5699c_max_296x197.jpg",
@@ -573,7 +638,18 @@
   "tiles": "slate",
   "style": "darkpanel",
   "hand": "R",
-  "plot": "L32"
+  "plot": "L32",
+  "panel_survey": {
+   "ridge_odn": 29.1928,
+   "peak_y": 4.564,
+   "pitch": 0.41429,
+   "returns": 207,
+   "median_m": 0.0104,
+   "cut": 8.038,
+   "flat_odn": 24.644,
+   "flat_returns": 13
+  },
+  "survey": "7 May 2024 SU4410 and SU4210 EA last returns. Street frame, side margins 0.10 m, 0.08 < y < 7.75 m, elevations within +4.18 to +8.15 m of datum. Fit absolute ridge, local ridge axis and pitch with 0.035 m soft L1 scale. 207 returns, median absolute residual 0.010 m. Rear strip above 8.56 m, 0.13 m inset, 13 returns between +1.66 and +3.22 m. Use median 24.644 m ODN."
  },
  "way/758320343": {
   "title": "34 Lower Mortimer Road",
@@ -594,13 +670,13 @@
    25.766
   ],
   "fov": 64,
-  "observed": "Area comparison only. Surveyed parcel shape and roof, estimated openings and finishes.",
-  "change": "Rebuild the dark tile-hung elevation with pale timber aprons over a measured 5.86 m span and 11.70 m depth. Fit the main roof at 7.04 m above plot datum.",
-  "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
-  "rights": "Reference only. No photograph redistributed.",
+  "observed": "The unit immediately right of the distinctive twin short windows and planter pair at 36 has a full white apron beneath the visible upper casement. A car hides the lower window.",
+  "change": "Keep a white apron and dark hanging and align the paired roof. The right-hand door is provisional. Reset the pitched roof and eaves to the surveyed section and close the shallow gap behind openings on the original outline.",
+  "unknown": "The cropped right side and vehicle leave very little detail. Rear details, exact finishes and later alterations are provisional.",
+  "rights": "Reference only. No photograph redistributed. Contains Environment Agency copyright and/or database right under Open Government Licence v3.0.",
   "anchor": "L36",
-  "photo_sha256": "a738206019286b3acebfe0aa59a19906a2ccc0cc021bf4285d02a3e0f203b060",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/0f2659ce0/124343912/0f2659ce00cbbea918e83d85daf5699c_max_296x197.jpg",
+  "photo_sha256": "b8224151ade46b44aae3499de6a53e4374c53b315381e5fb91db4f832a74485a",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/0f2659ce0/124343912/0f2659ce00cbbea918e83d85daf5699c_max_656x437.jpg",
   "finish": [
    "buffbrick",
    "cream",
@@ -609,7 +685,18 @@
   "tiles": "slate",
   "style": "darkpanel",
   "hand": "L",
-  "plot": "L34"
+  "plot": "L34",
+  "panel_survey": {
+   "ridge_odn": 29.6079,
+   "peak_y": 4.2321,
+   "pitch": 0.41221,
+   "returns": 184,
+   "median_m": 0.0121,
+   "cut": 8.339,
+   "flat_odn": 25.217,
+   "flat_returns": 13
+  },
+  "survey": "7 May 2024 SU4410 and SU4210 EA last returns. Street frame, side margins 0.10 m, 0.08 < y < 7.75 m, elevations within +4.18 to +8.15 m of datum. Fit absolute ridge, local ridge axis and pitch with 0.035 m soft L1 scale. 184 returns, median absolute residual 0.012 m. Rear strip above 8.56 m, 0.13 m inset, 13 returns between +1.66 and +3.22 m. Use median 25.217 m ODN."
  },
  "way/758320355": {
   "title": "36 Lower Mortimer Road",
@@ -631,9 +718,9 @@
   ],
   "fov": 54,
   "observed": "Tan brick house with a low white board below the right window, two short upper lights in dark tile hanging, warmer patch under right upper sash and clipped planting either side of the left door.",
-  "change": "Remove the false upper and left ground aprons, shorten both upper lights and add the two shrubs to the entrance. The numbered sale location is 2.06 m inside the surveyed outline.",
+  "change": "Remove the false upper and left ground aprons, shorten both upper lights and add the two shrubs to the entrance. The numbered sale location is 2.06 m inside the surveyed outline. Reset the pitched roof and eaves to the surveyed section and close the shallow gap behind openings on the original outline.",
   "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
-  "rights": "Reference only. No photograph redistributed.",
+  "rights": "Reference only. No photograph redistributed. Contains Environment Agency copyright and/or database right under Open Government Licence v3.0.",
   "anchor": "L36",
   "photo_sha256": "b8224151ade46b44aae3499de6a53e4374c53b315381e5fb91db4f832a74485a",
   "image_url": "https://media.rightmove.co.uk/dir/property-photo/0f2659ce0/124343912/0f2659ce00cbbea918e83d85daf5699c_max_656x437.jpg",
@@ -654,7 +741,18 @@
   "pin_enu": [
    1051.17,
    612.54
-  ]
+  ],
+  "panel_survey": {
+   "ridge_odn": 29.6312,
+   "peak_y": 4.3171,
+   "pitch": 0.41421,
+   "returns": 208,
+   "median_m": 0.0146,
+   "cut": 7.956,
+   "flat_odn": 25.272,
+   "flat_returns": 63
+  },
+  "survey": "7 May 2024 SU4410 and SU4210 EA last returns. Street frame, side margins 0.10 m, 0.08 < y < 7.75 m, elevations within +4.18 to +8.15 m of datum. Fit absolute ridge, local ridge axis and pitch with 0.035 m soft L1 scale. 208 returns, median absolute residual 0.015 m. Rear strip above 8.56 m, 0.13 m inset, 63 returns between +1.66 and +3.22 m. Use median 25.272 m ODN."
  },
  "way/758320347": {
   "title": "38 Lower Mortimer Road",
@@ -676,9 +774,9 @@
   ],
   "fov": 64,
   "observed": "Numbered listing. Tall left light above a full ground casement. Burgundy horizontal boards at the right entry and dark tiles.",
-  "change": "Rebuild the dark tile-hung elevation with pale timber aprons over a measured 5.88 m span and 11.65 m depth. Fit the main roof at 6.97 m above plot datum.",
+  "change": "Rebuild the dark tile-hung elevation with pale timber aprons over a measured 5.88 m span and 11.65 m depth. Fit the main roof at 6.97 m above plot datum. Reset the pitched roof and eaves to the surveyed section and close the shallow gap behind openings on the original outline.",
   "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
-  "rights": "Reference only. No photograph redistributed.",
+  "rights": "Reference only. No photograph redistributed. Contains Environment Agency copyright and/or database right under Open Government Licence v3.0.",
   "anchor": "L38",
   "photo_sha256": "cf014ca2cf4d04457e31e4e6064fd71e3bf65adecdd05138c8674b81c0f0ab43",
   "image_url": "https://media.rightmove.co.uk/dir/property-photo/f7ef43588/9570429/f7ef43588899b9e23e943047e7a0f810_max_296x197.jpg",
@@ -690,7 +788,18 @@
   "tiles": "slate",
   "style": "darkpanel",
   "hand": "L",
-  "plot": "L38"
+  "plot": "L38",
+  "panel_survey": {
+   "ridge_odn": 30.1093,
+   "peak_y": 4.2974,
+   "pitch": 0.41104,
+   "returns": 185,
+   "median_m": 0.0125,
+   "cut": 8.29,
+   "flat_odn": 25.616,
+   "flat_returns": 6
+  },
+  "survey": "7 May 2024 SU4410 and SU4210 EA last returns. Street frame, side margins 0.10 m, 0.08 < y < 7.75 m, elevations within +4.18 to +8.15 m of datum. Fit absolute ridge, local ridge axis and pitch with 0.035 m soft L1 scale. 185 returns, median absolute residual 0.013 m. Rear strip above 8.56 m, 0.13 m inset, 6 returns between +1.66 and +3.22 m. Use median 25.616 m ODN."
  },
  "way/758320348": {
   "title": "40 Lower Mortimer Road",
@@ -712,9 +821,9 @@
   ],
   "fov": 64,
   "observed": "Numbered listing. Left white entry with black boarding beside it. White upper apron on right behind a drive.",
-  "change": "Rebuild the dark tile-hung elevation with pale timber aprons over a measured 5.80 m span and 11.67 m depth. Fit the main roof at 6.54 m above plot datum.",
+  "change": "Rebuild the dark tile-hung elevation with pale timber aprons over a measured 5.80 m span and 11.67 m depth. Fit the main roof at 6.54 m above plot datum. Reset the pitched roof and eaves to the surveyed section and close the shallow gap behind openings on the original outline.",
   "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
-  "rights": "Reference only. No photograph redistributed.",
+  "rights": "Reference only. No photograph redistributed. Contains Environment Agency copyright and/or database right under Open Government Licence v3.0.",
   "anchor": "L40",
   "photo_sha256": "25e8447bf15cea6750bcf37d37dae6c2e5ff9faaf5fc242a6c96985b574eb369",
   "image_url": "https://media.rightmove.co.uk/dir/property-photo/3f9cc3aa6/24964251/3f9cc3aa62c63391fad5f923806db1fe_max_296x197.jpg",
@@ -726,7 +835,18 @@
   "tiles": "slate",
   "style": "darkpanel",
   "hand": "R",
-  "plot": "L40"
+  "plot": "L40",
+  "panel_survey": {
+   "ridge_odn": 30.1226,
+   "peak_y": 4.4104,
+   "pitch": 0.41251,
+   "returns": 206,
+   "median_m": 0.0117,
+   "cut": 8.028,
+   "flat_odn": 25.604,
+   "flat_returns": 19
+  },
+  "survey": "7 May 2024 SU4410 and SU4210 EA last returns. Street frame, side margins 0.10 m, 0.08 < y < 7.75 m, elevations within +4.18 to +8.15 m of datum. Fit absolute ridge, local ridge axis and pitch with 0.035 m soft L1 scale. 206 returns, median absolute residual 0.012 m. Rear strip above 8.56 m, 0.13 m inset, 19 returns between +1.66 and +3.22 m. Use median 25.604 m ODN."
  },
  "way/758320349": {
   "title": "42 Lower Mortimer Road",
@@ -748,9 +868,9 @@
   ],
   "fov": 64,
   "observed": "Numbered listing. Full-height left glazing under white frame in the charcoal siding. White door and narrow upper right light.",
-  "change": "Rebuild the dark tile-hung elevation with pale timber aprons over a measured 5.85 m span and 11.70 m depth. Fit the main roof at 6.97 m above plot datum.",
+  "change": "Rebuild the dark tile-hung elevation with pale timber aprons over a measured 5.85 m span and 11.70 m depth. Fit the main roof at 6.97 m above plot datum. Reset the pitched roof and eaves to the surveyed section and close the shallow gap behind openings on the original outline.",
   "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
-  "rights": "Reference only. No photograph redistributed.",
+  "rights": "Reference only. No photograph redistributed. Contains Environment Agency copyright and/or database right under Open Government Licence v3.0.",
   "anchor": "L42",
   "photo_sha256": "7b013ef53d4dc0ab39851c24c9df56d24f85310a425857d41d20cdca8a5d01ad",
   "image_url": "https://media.rightmove.co.uk/dir/property-photo/a001261ff/4919137/a001261fff68661436950610297c7812_max_296x197.jpg",
@@ -762,11 +882,20 @@
   "tiles": "slate",
   "style": "darkpanel",
   "hand": "L",
-  "plot": "L42"
+  "plot": "L42",
+  "panel_survey": {
+   "ridge_odn": 30.421,
+   "peak_y": 3.9844,
+   "pitch": 0.41162,
+   "returns": 181,
+   "median_m": 0.0114,
+   "cut": 8.249
+  },
+  "survey": "7 May 2024 SU4410 and SU4210 EA last returns. Street frame, side margins 0.10 m, 0.08 < y < 7.75 m, elevations within +4.18 to +8.15 m of datum. Fit absolute ridge, local ridge axis and pitch with 0.035 m soft L1 scale. 181 returns, median absolute residual 0.011 m."
  },
  "way/758320350": {
   "title": "44 Lower Mortimer Road",
-  "scope": "plan",
+  "scope": "direct",
   "url": "https://www.rightmove.co.uk/house-prices/details/baa236dd-1bac-4574-89e7-feb945351e66",
   "secondary": "https://www.openstreetmap.org/way/758320350",
   "author": "Sale photograph via Rightmove. See listing for agent attribution.",
@@ -783,13 +912,13 @@
    26.886
   ],
   "fov": 64,
-  "observed": "Area comparison only. Surveyed parcel shape and roof, estimated openings and finishes.",
-  "change": "Rebuild the dark tile-hung elevation with pale timber aprons over a measured 5.79 m span and 11.69 m depth. Fit the main roof at 6.52 m above plot datum.",
-  "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
-  "rights": "Reference only. No photograph redistributed.",
+  "observed": "Right of the boat at 46, the next stepped end wall meets a short upper left light and tall white-framed right window. The opposite slice in 42's image shows the same dark hanging and a tall ground light with blinds beneath the split upper pane.",
+  "change": "Restore full right glazing on both storeys and a white vertical mullion. Keep the dark brown boarding, pale fascia and entry at left. Reset the pitched roof and eaves to the surveyed section and close the shallow gap behind openings on the original outline.",
+  "unknown": "The trailer in the 46 view covers the left doorway. The door style and planting are not confirmed. Rear details, exact finishes and later alterations are provisional.",
+  "rights": "Reference only. No photograph redistributed. Contains Environment Agency copyright and/or database right under Open Government Licence v3.0.",
   "anchor": "L46",
-  "photo_sha256": "4c66c9946294c4ac7c64d51612dfe17b1771904c2deaef1213344e553759a202",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/11ae2d38f/43702948/11ae2d38f93d9f294cea30bc0686242e_max_296x197.jpg",
+  "photo_sha256": "add877b4ad39e3c058f4365b19a9c6601e9caa6b627e19b79ba9c64798c35202",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/11ae2d38f/43702948/11ae2d38f93d9f294cea30bc0686242e_max_656x437.jpg",
   "finish": [
    "buffbrick",
    "cream",
@@ -798,7 +927,24 @@
   "tiles": "slate",
   "style": "darkpanel",
   "hand": "R",
-  "plot": "L44"
+  "plot": "L44",
+  "panel_survey": {
+   "ridge_odn": 30.4356,
+   "peak_y": 4.1132,
+   "pitch": 0.41518,
+   "returns": 209,
+   "median_m": 0.0119,
+   "cut": 8.016,
+   "flat_odn": 25.941,
+   "flat_returns": 16
+  },
+  "survey": "7 May 2024 SU4410 and SU4210 EA last returns. Street frame, side margins 0.10 m, 0.08 < y < 7.75 m, elevations within +4.18 to +8.15 m of datum. Fit absolute ridge, local ridge axis and pitch with 0.035 m soft L1 scale. 209 returns, median absolute residual 0.012 m. Rear strip above 8.56 m, 0.13 m inset, 16 returns between +1.66 and +3.22 m. Use median 25.941 m ODN.",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/a001261ff/4919137/a001261fff68661436950610297c7812_max_656x437.jpg"
+  ],
+  "additional_sources": [
+   "https://www.rightmove.co.uk/house-prices/details/59f98e9b-16cb-42ae-b299-506ec544cfcc"
+  ]
  },
  "way/758320342": {
   "title": "45 Lower Mortimer Road",
@@ -820,9 +966,9 @@
   ],
   "fov": 54,
   "observed": "Left end with white weatherboarding, a white apron under the left upper casement and a small right light. Two burgundy panels flank the recessed door beside a single low-level window.",
-  "change": "Build the two separate burgundy door panels, pale upper apron and short ground opening. Remove the wall projecting over the photographed approach. The numbered sale location is 1.79 m inside the surveyed outline.",
+  "change": "Build the two separate burgundy door panels, pale upper apron and short ground opening. Remove the wall projecting over the photographed approach. The numbered sale location is 1.79 m inside the surveyed outline. Reset the pitched roof and eaves to the surveyed section and close the shallow gap behind openings on the original outline.",
   "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
-  "rights": "Reference only. No photograph redistributed.",
+  "rights": "Reference only. No photograph redistributed. Contains Environment Agency copyright and/or database right under Open Government Licence v3.0.",
   "anchor": "L45",
   "photo_sha256": "d693bd6c4819233b03063df6cef4b1acc67a75b892c59f257c13923b3cc11244",
   "image_url": "https://media.rightmove.co.uk/dir/property-photo/d8ebd92d1/32806445/d8ebd92d15013586c66b8c9a0c2e7f93_max_656x437.jpg",
@@ -843,7 +989,18 @@
   "pin_enu": [
    1062.1,
    651.55
-  ]
+  ],
+  "panel_survey": {
+   "ridge_odn": 29.4314,
+   "peak_y": 3.3243,
+   "pitch": 0.40589,
+   "returns": 103,
+   "median_m": 0.0119,
+   "cut": 8.185,
+   "flat_odn": 25.407,
+   "flat_returns": 29
+  },
+  "survey": "7 May 2024 SU4410 and SU4210 EA last returns. Street frame, side margins 0.10 m, 0.08 < y < 7.75 m, elevations within +4.18 to +8.15 m of datum. Fit absolute ridge, local ridge axis and pitch with 0.035 m soft L1 scale. 103 returns, median absolute residual 0.012 m. Rear strip above 8.56 m, 0.13 m inset, 29 returns between +1.66 and +3.22 m. Use median 25.407 m ODN."
  },
  "way/758320351": {
   "title": "46 Lower Mortimer Road",
@@ -865,9 +1022,9 @@
   ],
   "fov": 64,
   "observed": "Numbered listing. Grey upper apron between dark tile panels, red entrance panel and white door, concrete bay beside a boat.",
-  "change": "Rebuild the dark tile-hung elevation with pale timber aprons over a measured 5.82 m span and 11.66 m depth. Fit the main roof at 6.70 m above plot datum.",
+  "change": "Rebuild the dark tile-hung elevation with pale timber aprons over a measured 5.82 m span and 11.66 m depth. Fit the main roof at 6.70 m above plot datum. Reset the pitched roof and eaves to the surveyed section and close the shallow gap behind openings on the original outline.",
   "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
-  "rights": "Reference only. No photograph redistributed.",
+  "rights": "Reference only. No photograph redistributed. Contains Environment Agency copyright and/or database right under Open Government Licence v3.0.",
   "anchor": "L46",
   "photo_sha256": "4c66c9946294c4ac7c64d51612dfe17b1771904c2deaef1213344e553759a202",
   "image_url": "https://media.rightmove.co.uk/dir/property-photo/11ae2d38f/43702948/11ae2d38f93d9f294cea30bc0686242e_max_296x197.jpg",
@@ -879,11 +1036,22 @@
   "tiles": "slate",
   "style": "darkpanel",
   "hand": "L",
-  "plot": "L46"
+  "plot": "L46",
+  "panel_survey": {
+   "ridge_odn": 30.74,
+   "peak_y": 3.7932,
+   "pitch": 0.41119,
+   "returns": 206,
+   "median_m": 0.0132,
+   "cut": 8.327,
+   "flat_odn": 26.206,
+   "flat_returns": 17
+  },
+  "survey": "7 May 2024 SU4410 and SU4210 EA last returns. Street frame, side margins 0.10 m, 0.08 < y < 7.75 m, elevations within +4.18 to +8.15 m of datum. Fit absolute ridge, local ridge axis and pitch with 0.035 m soft L1 scale. 206 returns, median absolute residual 0.013 m. Rear strip above 8.56 m, 0.13 m inset, 17 returns between +1.66 and +3.22 m. Use median 26.206 m ODN."
  },
  "way/758320341": {
   "title": "47 Lower Mortimer Road",
-  "scope": "plan",
+  "scope": "direct",
   "url": "https://www.rightmove.co.uk/house-prices/details/b1ce7400-b791-414f-9195-7afe8c30a29e",
   "secondary": "https://www.openstreetmap.org/way/758320341",
   "author": "Sale photograph via Rightmove. See listing for agent attribution.",
@@ -900,13 +1068,13 @@
    25.936
   ],
   "fov": 64,
-  "observed": "Area comparison only. Surveyed parcel shape and roof, estimated openings and finishes.",
-  "change": "Rebuild the white integral garage and pale upper boards over a measured 6.01 m span and 11.36 m depth. Fit the main roof at 6.46 m above plot datum.",
-  "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
-  "rights": "Reference only. No photograph redistributed.",
+  "observed": "The middle unit of the straight three-house run has a pale mid-grey upper storey with a small high left vent and apron under the double right casement. Below it a pair of tall white doors meets a small square-paned window against brown brick. The side of 45's older view includes the same high vent and a green slat beside the left door.",
+  "change": "Replace the broad roller shutter with two narrow framed white doors. Fit the upper vent, white apron and lower two-light opening and align the adjoining 45 and 49 ridges. Reset the pitched roof and eaves to the surveyed section and close the shallow gap behind openings on the original outline.",
+  "unknown": "Exact use of the twin doors is unclear. Follow the later grey finish rather than the older green side panel. Rear details, exact finishes and later alterations are provisional.",
+  "rights": "Reference only. No photograph redistributed. Contains Environment Agency copyright and/or database right under Open Government Licence v3.0.",
   "anchor": "L49",
-  "photo_sha256": "5c09e87eec2f7a2bfe704c3a8603901e73efc3ee755da540a2af1d432d7a912a",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/22e2f132e/86292021/22e2f132e887369c96645dca6e5d6dd2_max_296x197.jpg",
+  "photo_sha256": "7cae0b5cf383c5c42cc254a55d11997e96b8013a001a7a1177b33855d068cf18",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/22e2f132e/86292021/22e2f132e887369c96645dca6e5d6dd2_max_656x437.jpg",
   "finish": [
    "buffbrick",
    "cream",
@@ -915,7 +1083,24 @@
   "tiles": "slate",
   "style": "garage",
   "hand": "R",
-  "plot": "L47"
+  "plot": "L47",
+  "panel_survey": {
+   "ridge_odn": 29.365,
+   "peak_y": 3.5695,
+   "pitch": 0.41183,
+   "returns": 114,
+   "median_m": 0.0076,
+   "cut": 7.928,
+   "flat_odn": 25.131,
+   "flat_returns": 11
+  },
+  "survey": "7 May 2024 SU4410 and SU4210 EA last returns. Street frame, side margins 0.10 m, 0.08 < y < 7.75 m, elevations within +4.18 to +8.15 m of datum. Fit absolute ridge, local ridge axis and pitch with 0.035 m soft L1 scale. 114 returns, median absolute residual 0.008 m. Rear strip above 8.56 m, 0.13 m inset, 11 returns between +1.66 and +3.22 m. Use median 25.131 m ODN.",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/d8ebd92d1/32806445/d8ebd92d15013586c66b8c9a0c2e7f93_max_656x437.jpg"
+  ],
+  "additional_sources": [
+   "https://www.rightmove.co.uk/house-prices/details/ef941ce9-5d0b-4770-a822-6909aca5b12b"
+  ]
  },
  "way/758320352": {
   "title": "48 Lower Mortimer Road",
@@ -937,9 +1122,9 @@
   ],
   "fov": 64,
   "observed": "Numbered listing. White apron on dark upper cladding above white entry. Block driveway and small shrubs by grass strip.",
-  "change": "Rebuild the dark tile-hung elevation with pale timber aprons over a measured 5.79 m span and 11.66 m depth. Fit the main roof at 6.58 m above plot datum.",
+  "change": "Rebuild the dark tile-hung elevation with pale timber aprons over a measured 5.79 m span and 11.66 m depth. Fit the main roof at 6.58 m above plot datum. Reset the pitched roof and eaves to the surveyed section and close the shallow gap behind openings on the original outline.",
   "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
-  "rights": "Reference only. No photograph redistributed.",
+  "rights": "Reference only. No photograph redistributed. Contains Environment Agency copyright and/or database right under Open Government Licence v3.0.",
   "anchor": "L48",
   "photo_sha256": "630ef512c7db47f291fb707f8d623d1f50d4af4b52f89d040e17bedf1b35b5a0",
   "image_url": "https://media.rightmove.co.uk/dir/property-photo/157991464/151680932/157991464af94ce40347f3810bc7fd3c_max_296x197.jpeg",
@@ -951,7 +1136,18 @@
   "tiles": "slate",
   "style": "darkpanel",
   "hand": "R",
-  "plot": "L48"
+  "plot": "L48",
+  "panel_survey": {
+   "ridge_odn": 30.7466,
+   "peak_y": 3.9169,
+   "pitch": 0.41352,
+   "returns": 188,
+   "median_m": 0.0107,
+   "cut": 7.997,
+   "flat_odn": 26.306,
+   "flat_returns": 13
+  },
+  "survey": "7 May 2024 SU4410 and SU4210 EA last returns. Street frame, side margins 0.10 m, 0.08 < y < 7.75 m, elevations within +4.18 to +8.15 m of datum. Fit absolute ridge, local ridge axis and pitch with 0.035 m soft L1 scale. 188 returns, median absolute residual 0.011 m. Rear strip above 8.56 m, 0.13 m inset, 13 returns between +1.66 and +3.22 m. Use median 26.306 m ODN."
  },
  "way/758320340": {
   "title": "49 Lower Mortimer Road",
@@ -973,9 +1169,9 @@
   ],
   "fov": 64,
   "observed": "Numbered listing. Grey siding and white integral garage to right of entry. White downpipe and narrow drive alongside lawn.",
-  "change": "Rebuild the white integral garage and pale upper boards over a measured 5.83 m span and 8.00 m depth. Fit the main roof at 6.34 m above plot datum.",
+  "change": "Rebuild the white integral garage and pale upper boards over a measured 5.83 m span and 8.00 m depth. Fit the main roof at 6.34 m above plot datum. Reset the pitched roof and eaves to the surveyed section and close the shallow gap behind openings on the original outline.",
   "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
-  "rights": "Reference only. No photograph redistributed.",
+  "rights": "Reference only. No photograph redistributed. Contains Environment Agency copyright and/or database right under Open Government Licence v3.0.",
   "anchor": "L49",
   "photo_sha256": "5c09e87eec2f7a2bfe704c3a8603901e73efc3ee755da540a2af1d432d7a912a",
   "image_url": "https://media.rightmove.co.uk/dir/property-photo/22e2f132e/86292021/22e2f132e887369c96645dca6e5d6dd2_max_296x197.jpg",
@@ -987,7 +1183,15 @@
   "tiles": "slate",
   "style": "garage",
   "hand": "L",
-  "plot": "L49"
+  "plot": "L49",
+  "panel_survey": {
+   "ridge_odn": 29.3628,
+   "peak_y": 3.6022,
+   "pitch": 0.4101,
+   "returns": 104,
+   "median_m": 0.0087
+  },
+  "survey": "7 May 2024 SU4410 and SU4210 EA last returns. Street frame, side margins 0.10 m, 0.08 < y < 7.75 m, elevations within +4.18 to +8.15 m of datum. Fit absolute ridge, local ridge axis and pitch with 0.035 m soft L1 scale. 104 returns, median absolute residual 0.009 m."
  },
  "way/758320353": {
   "title": "50 Lower Mortimer Road",
@@ -1009,9 +1213,9 @@
   ],
   "fov": 64,
   "observed": "Numbered listing. Dark tile hanging above a tall light at left, white entrance at right and narrow lawn beside parking strip.",
-  "change": "Rebuild the dark tile-hung elevation with pale timber aprons over a measured 5.82 m span and 11.67 m depth. Fit the main roof at 6.73 m above plot datum.",
+  "change": "Rebuild the dark tile-hung elevation with pale timber aprons over a measured 5.82 m span and 11.67 m depth. Fit the main roof at 6.73 m above plot datum. Reset the pitched roof and eaves to the surveyed section and close the shallow gap behind openings on the original outline.",
   "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
-  "rights": "Reference only. No photograph redistributed.",
+  "rights": "Reference only. No photograph redistributed. Contains Environment Agency copyright and/or database right under Open Government Licence v3.0.",
   "anchor": "L50",
   "photo_sha256": "ed6dbbf9ea4215787ab8d1130aa26237444eb6ba312fd50cae0661a3f82ccf39",
   "image_url": "https://media.rightmove.co.uk/dir/property-photo/8e046b042/73864739/8e046b0425fac0807cd77d808efb1861_max_296x197.jpg",
@@ -1023,7 +1227,18 @@
   "tiles": "slate",
   "style": "darkpanel",
   "hand": "L",
-  "plot": "L50"
+  "plot": "L50",
+  "panel_survey": {
+   "ridge_odn": 31.056,
+   "peak_y": 3.5909,
+   "pitch": 0.41283,
+   "returns": 176,
+   "median_m": 0.0115,
+   "cut": 8.316,
+   "flat_odn": 26.513,
+   "flat_returns": 5
+  },
+  "survey": "7 May 2024 SU4410 and SU4210 EA last returns. Street frame, side margins 0.10 m, 0.08 < y < 7.75 m, elevations within +4.18 to +8.15 m of datum. Fit absolute ridge, local ridge axis and pitch with 0.035 m soft L1 scale. 176 returns, median absolute residual 0.012 m. Rear strip above 8.56 m, 0.13 m inset, 5 returns between +1.66 and +3.22 m. Use median 26.513 m ODN."
  },
  "way/758320332": {
   "title": "51 Lower Mortimer Road",
@@ -1044,13 +1259,13 @@
    26.276
   ],
   "fov": 64,
-  "observed": "Area comparison only. Surveyed parcel shape and roof, estimated openings and finishes.",
-  "change": "Rebuild the white integral garage and pale upper boards over a measured 5.84 m span and 11.67 m depth. Fit the main roof at 6.58 m above plot datum.",
-  "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
-  "rights": "Reference only. No photograph redistributed.",
+  "observed": "The next raised rank right of 49 starts with a very small top-hung high window above white panels. The estate sign masks the remaining view.",
+  "change": "Shorten the upper vent and retain the pale boarding and side wall. Reset the pitched roof and eaves to the surveyed section and close the shallow gap behind openings on the original outline.",
+  "unknown": "Door configuration behind the sign is unresolved. Rear details, exact finishes and later alterations are provisional.",
+  "rights": "Reference only. No photograph redistributed. Contains Environment Agency copyright and/or database right under Open Government Licence v3.0.",
   "anchor": "L49",
-  "photo_sha256": "5c09e87eec2f7a2bfe704c3a8603901e73efc3ee755da540a2af1d432d7a912a",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/22e2f132e/86292021/22e2f132e887369c96645dca6e5d6dd2_max_296x197.jpg",
+  "photo_sha256": "7cae0b5cf383c5c42cc254a55d11997e96b8013a001a7a1177b33855d068cf18",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/22e2f132e/86292021/22e2f132e887369c96645dca6e5d6dd2_max_656x437.jpg",
   "finish": [
    "buffbrick",
    "cream",
@@ -1059,7 +1274,18 @@
   "tiles": "slate",
   "style": "garage",
   "hand": "R",
-  "plot": "L51"
+  "plot": "L51",
+  "panel_survey": {
+   "ridge_odn": 29.9879,
+   "peak_y": 3.4809,
+   "pitch": 0.41016,
+   "returns": 110,
+   "median_m": 0.0082,
+   "cut": 7.976,
+   "flat_odn": 25.707,
+   "flat_returns": 8
+  },
+  "survey": "7 May 2024 SU4410 and SU4210 EA last returns. Street frame, side margins 0.10 m, 0.08 < y < 7.75 m, elevations within +4.18 to +8.15 m of datum. Fit absolute ridge, local ridge axis and pitch with 0.035 m soft L1 scale. 110 returns, median absolute residual 0.008 m. Rear strip above 8.56 m, 0.13 m inset, 8 returns between +1.66 and +3.22 m. Use median 25.707 m ODN."
  },
  "way/758320354": {
   "title": "52 Lower Mortimer Road",
@@ -1081,9 +1307,9 @@
   ],
   "fov": 64,
   "observed": "Numbered listing. Upper white panel below right window and lower white boards below left light. Green bins and boundary hedge.",
-  "change": "Rebuild the dark tile-hung elevation with pale timber aprons over a measured 5.81 m span and 11.67 m depth. Fit the main roof at 6.97 m above plot datum.",
+  "change": "Rebuild the dark tile-hung elevation with pale timber aprons over a measured 5.81 m span and 11.67 m depth. Fit the main roof at 6.97 m above plot datum. Reset the pitched roof and eaves to the surveyed section and close the shallow gap behind openings on the original outline.",
   "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
-  "rights": "Reference only. No photograph redistributed.",
+  "rights": "Reference only. No photograph redistributed. Contains Environment Agency copyright and/or database right under Open Government Licence v3.0.",
   "anchor": "L52",
   "photo_sha256": "ea0999b5c4313b8d28c6205f2a00e8da0e26be227673e91be6563a3489e9cb87",
   "image_url": "https://media.rightmove.co.uk/dir/property-photo/5303ff23c/156400547/5303ff23ca1ec1fcb53e42a30fb2c46f_max_296x197.jpeg",
@@ -1095,7 +1321,18 @@
   "tiles": "slate",
   "style": "darkpanel",
   "hand": "R",
-  "plot": "L52"
+  "plot": "L52",
+  "panel_survey": {
+   "ridge_odn": 31.0641,
+   "peak_y": 3.7204,
+   "pitch": 0.4133,
+   "returns": 189,
+   "median_m": 0.0135,
+   "cut": 8.02,
+   "flat_odn": 26.537,
+   "flat_returns": 7
+  },
+  "survey": "7 May 2024 SU4410 and SU4210 EA last returns. Street frame, side margins 0.10 m, 0.08 < y < 7.75 m, elevations within +4.18 to +8.15 m of datum. Fit absolute ridge, local ridge axis and pitch with 0.035 m soft L1 scale. 189 returns, median absolute residual 0.014 m. Rear strip above 8.56 m, 0.13 m inset, 7 returns between +1.66 and +3.22 m. Use median 26.537 m ODN."
  },
  "way/758320333": {
   "title": "53 Lower Mortimer Road",
@@ -1117,9 +1354,9 @@
   ],
   "fov": 64,
   "observed": "Area comparison only. Surveyed parcel shape and roof, estimated openings and finishes.",
-  "change": "Rebuild the pale boarded upper level and left full height window bay over a measured 5.89 m span and 8.00 m depth. Fit the main roof at 6.36 m above plot datum.",
+  "change": "Rebuild the pale boarded upper level and left full height window bay over a measured 5.89 m span and 8.00 m depth. Fit the main roof at 6.36 m above plot datum. Reset the pitched roof and eaves to the surveyed section and close the shallow gap behind openings on the original outline.",
   "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
-  "rights": "Reference only. No photograph redistributed.",
+  "rights": "Reference only. No photograph redistributed. Contains Environment Agency copyright and/or database right under Open Government Licence v3.0.",
   "anchor": "L57",
   "photo_sha256": "16931300fe569dfd2d1c703fd9c9e5f3611e0d4a4efb280f511f9266113ee04c",
   "image_url": "https://media.rightmove.co.uk/dir/property-photo/8c87615a6/13940782/8c87615a6968fadd7f3a0836294481ea_max_296x197.jpg",
@@ -1131,7 +1368,15 @@
   "tiles": "slate",
   "style": "panel",
   "hand": "L",
-  "plot": "L53"
+  "plot": "L53",
+  "panel_survey": {
+   "ridge_odn": 29.9874,
+   "peak_y": 3.5313,
+   "pitch": 0.41188,
+   "returns": 102,
+   "median_m": 0.0098
+  },
+  "survey": "7 May 2024 SU4410 and SU4210 EA last returns. Street frame, side margins 0.10 m, 0.08 < y < 7.75 m, elevations within +4.18 to +8.15 m of datum. Fit absolute ridge, local ridge axis and pitch with 0.035 m soft L1 scale. 102 returns, median absolute residual 0.010 m."
  },
  "way/758320406": {
   "title": "54 Lower Mortimer Road",
@@ -1153,9 +1398,9 @@
   ],
   "fov": 64,
   "observed": "Numbered listing. Pale horizontal boarding with tall split left light and high small right window above white entrance. Front lawn.",
-  "change": "Rebuild the pale boarded upper level and left full height window bay over a measured 5.86 m span and 12.71 m depth. Fit the main roof at 6.58 m above plot datum.",
+  "change": "Rebuild the pale boarded upper level and left full height window bay over a measured 5.86 m span and 12.71 m depth. Fit the main roof at 6.58 m above plot datum. Reset the pitched roof and eaves to the surveyed section and close the shallow gap behind openings on the original outline.",
   "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
-  "rights": "Reference only. No photograph redistributed.",
+  "rights": "Reference only. No photograph redistributed. Contains Environment Agency copyright and/or database right under Open Government Licence v3.0.",
   "anchor": "L54",
   "photo_sha256": "7524146c9f10c5280b72863a5980cd2aec7937962b456810ae7c9eec379880cd",
   "image_url": "https://media.rightmove.co.uk/dir/property-photo/35453f555/21578171/35453f555a36f94a00c21d2729f81015_max_296x197.jpg",
@@ -1167,7 +1412,18 @@
   "tiles": "slate",
   "style": "panel",
   "hand": "L",
-  "plot": "L54"
+  "plot": "L54",
+  "panel_survey": {
+   "ridge_odn": 31.0459,
+   "peak_y": 4.0231,
+   "pitch": 0.39861,
+   "returns": 202,
+   "median_m": 0.0554,
+   "cut": 7.958,
+   "flat_odn": 26.604,
+   "flat_returns": 22
+  },
+  "survey": "7 May 2024 SU4410 and SU4210 EA last returns. Street frame, side margins 0.10 m, 0.08 < y < 7.75 m, elevations within +4.18 to +8.15 m of datum. Fit absolute ridge, local ridge axis and pitch with 0.035 m soft L1 scale. 202 returns, median absolute residual 0.055 m. Rear strip above 8.56 m, 0.13 m inset, 22 returns between +1.66 and +3.22 m. Use median 26.604 m ODN."
  },
  "way/758320335": {
   "title": "55 Lower Mortimer Road",
@@ -1188,13 +1444,13 @@
    26.706
   ],
   "fov": 64,
-  "observed": "Area comparison only. Surveyed parcel shape and roof, estimated openings and finishes.",
-  "change": "Rebuild the pale boarded upper level and right full height window bay over a measured 5.93 m span and 7.87 m depth. Fit the main roof at 6.89 m above plot datum.",
-  "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
-  "rights": "Reference only. No photograph redistributed.",
+  "observed": "The immediate left neighbour of 57 shows a tall white-framed upper pane with a split lower panel and a tall darker ground window on the opposite side of the downpipe. The long opening arrangement is visible only on that half.",
+  "change": "Replace short horizontal windows and opaque aprons at right with two vertically split lights. Reset the pitched roof and eaves to the surveyed section and close the shallow gap behind openings on the original outline.",
+  "unknown": "The left half is outside the frame. Door placement inferred. Rear details, exact finishes and later alterations are provisional.",
+  "rights": "Reference only. No photograph redistributed. Contains Environment Agency copyright and/or database right under Open Government Licence v3.0.",
   "anchor": "L57",
-  "photo_sha256": "16931300fe569dfd2d1c703fd9c9e5f3611e0d4a4efb280f511f9266113ee04c",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/8c87615a6/13940782/8c87615a6968fadd7f3a0836294481ea_max_296x197.jpg",
+  "photo_sha256": "672498f13400201f4d75fbc7397de6a93f1f9b05722ebfb1c1d911660cad2b47",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/8c87615a6/13940782/8c87615a6968fadd7f3a0836294481ea_max_656x437.jpg",
   "finish": [
    "buffbrick",
    "cream",
@@ -1203,7 +1459,15 @@
   "tiles": "slate",
   "style": "panel",
   "hand": "R",
-  "plot": "L55"
+  "plot": "L55",
+  "panel_survey": {
+   "ridge_odn": 30.4909,
+   "peak_y": 3.5315,
+   "pitch": 0.41159,
+   "returns": 113,
+   "median_m": 0.0107
+  },
+  "survey": "7 May 2024 SU4410 and SU4210 EA last returns. Street frame, side margins 0.10 m, 0.08 < y < 7.75 m, elevations within +4.18 to +8.15 m of datum. Fit absolute ridge, local ridge axis and pitch with 0.035 m soft L1 scale. 113 returns, median absolute residual 0.011 m."
  },
  "way/758320405": {
   "title": "56 Lower Mortimer Road",
@@ -1225,9 +1489,9 @@
   ],
   "fov": 64,
   "observed": "Numbered listing. Pale grey cladding and white window frames above tan brick with white door to left and a straight path.",
-  "change": "Rebuild the pale boarded upper level and right full height window bay over a measured 5.84 m span and 12.84 m depth. Fit the main roof at 6.54 m above plot datum.",
+  "change": "Rebuild the pale boarded upper level and right full height window bay over a measured 5.84 m span and 12.84 m depth. Fit the main roof at 6.54 m above plot datum. Reset the pitched roof and eaves to the surveyed section and close the shallow gap behind openings on the original outline.",
   "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
-  "rights": "Reference only. No photograph redistributed.",
+  "rights": "Reference only. No photograph redistributed. Contains Environment Agency copyright and/or database right under Open Government Licence v3.0.",
   "anchor": "L56",
   "photo_sha256": "950d4616a02bbeb848431934caa96c08aa12633173177ff0d57ef8a297ff9eb0",
   "image_url": "https://media.rightmove.co.uk/dir/property-photo/85b751b0d/89113402/85b751b0ddb6652da87fab9b3c4f87c9_max_296x197.jpg",
@@ -1239,7 +1503,18 @@
   "tiles": "slate",
   "style": "panel",
   "hand": "R",
-  "plot": "L56"
+  "plot": "L56",
+  "panel_survey": {
+   "ridge_odn": 31.0484,
+   "peak_y": 4.1709,
+   "pitch": 0.39573,
+   "returns": 198,
+   "median_m": 0.0553,
+   "cut": 8.059,
+   "flat_odn": 26.597,
+   "flat_returns": 20
+  },
+  "survey": "7 May 2024 SU4410 and SU4210 EA last returns. Street frame, side margins 0.10 m, 0.08 < y < 7.75 m, elevations within +4.18 to +8.15 m of datum. Fit absolute ridge, local ridge axis and pitch with 0.035 m soft L1 scale. 198 returns, median absolute residual 0.055 m. Rear strip above 8.56 m, 0.13 m inset, 20 returns between +1.66 and +3.22 m. Use median 26.597 m ODN."
  },
  "way/758320334": {
   "title": "57 Lower Mortimer Road",
@@ -1261,9 +1536,9 @@
   ],
   "fov": 64,
   "observed": "Numbered listing. Tall left pane in horizontal white boards. Small high light over right entry, narrow strips of paving.",
-  "change": "Rebuild the pale boarded upper level and left full height window bay over a measured 5.94 m span and 7.90 m depth. Fit the main roof at 6.77 m above plot datum.",
+  "change": "Rebuild the pale boarded upper level and left full height window bay over a measured 5.94 m span and 7.90 m depth. Fit the main roof at 6.77 m above plot datum. Reset the pitched roof and eaves to the surveyed section and close the shallow gap behind openings on the original outline.",
   "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
-  "rights": "Reference only. No photograph redistributed.",
+  "rights": "Reference only. No photograph redistributed. Contains Environment Agency copyright and/or database right under Open Government Licence v3.0.",
   "anchor": "L57",
   "photo_sha256": "16931300fe569dfd2d1c703fd9c9e5f3611e0d4a4efb280f511f9266113ee04c",
   "image_url": "https://media.rightmove.co.uk/dir/property-photo/8c87615a6/13940782/8c87615a6968fadd7f3a0836294481ea_max_296x197.jpg",
@@ -1275,7 +1550,15 @@
   "tiles": "slate",
   "style": "panel",
   "hand": "L",
-  "plot": "L57"
+  "plot": "L57",
+  "panel_survey": {
+   "ridge_odn": 30.4801,
+   "peak_y": 3.4293,
+   "pitch": 0.41307,
+   "returns": 110,
+   "median_m": 0.0132
+  },
+  "survey": "7 May 2024 SU4410 and SU4210 EA last returns. Street frame, side margins 0.10 m, 0.08 < y < 7.75 m, elevations within +4.18 to +8.15 m of datum. Fit absolute ridge, local ridge axis and pitch with 0.035 m soft L1 scale. 110 returns, median absolute residual 0.013 m."
  },
  "way/758320404": {
   "title": "58 Lower Mortimer Road",
@@ -1297,9 +1580,9 @@
   ],
   "fov": 64,
   "observed": "Adjacent to L56 in the listing photograph. Adjoining left unit with broad grass strip. White side entrance panels and tall split window just inside seam.",
-  "change": "Rebuild the pale boarded upper level and left full height window bay over a measured 6.05 m span and 12.75 m depth. Fit the main roof at 6.50 m above plot datum.",
+  "change": "Rebuild the pale boarded upper level and left full height window bay over a measured 6.05 m span and 12.75 m depth. Fit the main roof at 6.50 m above plot datum. Reset the pitched roof and eaves to the surveyed section and close the shallow gap behind openings on the original outline.",
   "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
-  "rights": "Reference only. No photograph redistributed.",
+  "rights": "Reference only. No photograph redistributed. Contains Environment Agency copyright and/or database right under Open Government Licence v3.0.",
   "anchor": "L56",
   "photo_sha256": "950d4616a02bbeb848431934caa96c08aa12633173177ff0d57ef8a297ff9eb0",
   "image_url": "https://media.rightmove.co.uk/dir/property-photo/85b751b0d/89113402/85b751b0ddb6652da87fab9b3c4f87c9_max_296x197.jpg",
@@ -1311,7 +1594,18 @@
   "tiles": "slate",
   "style": "panel",
   "hand": "L",
-  "plot": "L58"
+  "plot": "L58",
+  "panel_survey": {
+   "ridge_odn": 31.0909,
+   "peak_y": 4.2184,
+   "pitch": 0.41732,
+   "returns": 189,
+   "median_m": 0.051,
+   "cut": 8.185,
+   "flat_odn": 26.697,
+   "flat_returns": 39
+  },
+  "survey": "7 May 2024 SU4410 and SU4210 EA last returns. Street frame, side margins 0.10 m, 0.08 < y < 7.75 m, elevations within +4.18 to +8.15 m of datum. Fit absolute ridge, local ridge axis and pitch with 0.035 m soft L1 scale. 189 returns, median absolute residual 0.051 m. Rear strip above 8.56 m, 0.13 m inset, 39 returns between +1.66 and +3.22 m. Use median 26.697 m ODN."
  },
  "way/758320337": {
   "title": "59 Lower Mortimer Road",
@@ -1333,9 +1627,9 @@
   ],
   "fov": 64,
   "observed": "Area comparison only. Surveyed parcel shape and roof, estimated openings and finishes.",
-  "change": "Rebuild the pale boarded upper level and right full height window bay over a measured 5.93 m span and 7.92 m depth. Fit the main roof at 6.79 m above plot datum.",
+  "change": "Rebuild the pale boarded upper level and right full height window bay over a measured 5.93 m span and 7.92 m depth. Fit the main roof at 6.79 m above plot datum. Reset the pitched roof and eaves to the surveyed section and close the shallow gap behind openings on the original outline.",
   "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
-  "rights": "Reference only. No photograph redistributed.",
+  "rights": "Reference only. No photograph redistributed. Contains Environment Agency copyright and/or database right under Open Government Licence v3.0.",
   "anchor": "L57",
   "photo_sha256": "16931300fe569dfd2d1c703fd9c9e5f3611e0d4a4efb280f511f9266113ee04c",
   "image_url": "https://media.rightmove.co.uk/dir/property-photo/8c87615a6/13940782/8c87615a6968fadd7f3a0836294481ea_max_296x197.jpg",
@@ -1347,7 +1641,15 @@
   "tiles": "slate",
   "style": "panel",
   "hand": "R",
-  "plot": "L59"
+  "plot": "L59",
+  "panel_survey": {
+   "ridge_odn": 30.7849,
+   "peak_y": 3.691,
+   "pitch": 0.41165,
+   "returns": 122,
+   "median_m": 0.0098
+  },
+  "survey": "7 May 2024 SU4410 and SU4210 EA last returns. Street frame, side margins 0.10 m, 0.08 < y < 7.75 m, elevations within +4.18 to +8.15 m of datum. Fit absolute ridge, local ridge axis and pitch with 0.035 m soft L1 scale. 122 returns, median absolute residual 0.010 m."
  },
  "way/758320403": {
   "title": "60 Lower Mortimer Road",
@@ -1369,9 +1671,9 @@
   ],
   "fov": 64,
   "observed": "Area comparison only. Surveyed parcel shape and roof, estimated openings and finishes.",
-  "change": "Rebuild the pale boarded upper level and right full height window bay over a measured 5.76 m span and 12.81 m depth. Fit the main roof at 6.46 m above plot datum.",
+  "change": "Rebuild the pale boarded upper level and right full height window bay over a measured 5.76 m span and 12.81 m depth. Fit the main roof at 6.46 m above plot datum. Reset the pitched roof and eaves to the surveyed section and close the shallow gap behind openings on the original outline.",
   "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
-  "rights": "Reference only. No photograph redistributed.",
+  "rights": "Reference only. No photograph redistributed. Contains Environment Agency copyright and/or database right under Open Government Licence v3.0.",
   "anchor": "L56",
   "photo_sha256": "950d4616a02bbeb848431934caa96c08aa12633173177ff0d57ef8a297ff9eb0",
   "image_url": "https://media.rightmove.co.uk/dir/property-photo/85b751b0d/89113402/85b751b0ddb6652da87fab9b3c4f87c9_max_296x197.jpg",
@@ -1383,7 +1685,18 @@
   "tiles": "slate",
   "style": "panel",
   "hand": "R",
-  "plot": "L60"
+  "plot": "L60",
+  "panel_survey": {
+   "ridge_odn": 31.0982,
+   "peak_y": 4.2101,
+   "pitch": 0.41683,
+   "returns": 182,
+   "median_m": 0.0488,
+   "cut": 8.185,
+   "flat_odn": 26.966,
+   "flat_returns": 83
+  },
+  "survey": "7 May 2024 SU4410 and SU4210 EA last returns. Street frame, side margins 0.10 m, 0.08 < y < 7.75 m, elevations within +4.18 to +8.15 m of datum. Fit absolute ridge, local ridge axis and pitch with 0.035 m soft L1 scale. 182 returns, median absolute residual 0.049 m. Rear strip above 8.56 m, 0.13 m inset, 83 returns between +1.66 and +3.22 m. Use median 26.966 m ODN."
  },
  "way/758320336": {
   "title": "61 Lower Mortimer Road",
@@ -1404,13 +1717,13 @@
    27.336
   ],
   "fov": 64,
-  "observed": "Area comparison only. Surveyed parcel shape and roof, estimated openings and finishes.",
-  "change": "Rebuild the pale boarded upper level and left full height window bay over a measured 5.74 m span and 13.05 m depth. Fit the main roof at 6.46 m above plot datum.",
-  "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
-  "rights": "Reference only. No photograph redistributed.",
+  "observed": "Left of the projecting return of 63 the recessed end shows a white apron beneath the upper two-light opening, a lower casement and right-hand entry. A short high window lies next to the return.",
+  "change": "Restore pale apron, short top window and the white entrance over the narrow setback. Reset the pitched roof and eaves to the surveyed section and close the shallow gap behind openings on the original outline.",
+  "unknown": "Small-scale view with car and bins obscuring part of the entrance. Rear details, exact finishes and later alterations are provisional.",
+  "rights": "Reference only. No photograph redistributed. Contains Environment Agency copyright and/or database right under Open Government Licence v3.0.",
   "anchor": "L65",
-  "photo_sha256": "003e4a31d5290c9e429759dfa1ffb86177d56d04df29aebef123c47721aa4c85",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/c6d5dcb6d/59132634/c6d5dcb6defe6bc452eced4bbad06cce_max_296x197.jpg",
+  "photo_sha256": "ff7fa307afb193f290952bcef4742d98931521ae9f17deff4a63d607485fe1bb",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/c6d5dcb6d/59132634/c6d5dcb6defe6bc452eced4bbad06cce_max_656x437.jpg",
   "finish": [
    "buffbrick",
    "cream",
@@ -1419,7 +1732,18 @@
   "tiles": "slate",
   "style": "panel",
   "hand": "L",
-  "plot": "L61"
+  "plot": "L61",
+  "panel_survey": {
+   "ridge_odn": 30.7858,
+   "peak_y": 3.6044,
+   "pitch": 0.41139,
+   "returns": 115,
+   "median_m": 0.012,
+   "cut": 8.006,
+   "flat_odn": 26.293,
+   "flat_returns": 10
+  },
+  "survey": "7 May 2024 SU4410 and SU4210 EA last returns. Street frame, side margins 0.10 m, 0.08 < y < 7.75 m, elevations within +4.18 to +8.15 m of datum. Fit absolute ridge, local ridge axis and pitch with 0.035 m soft L1 scale. 115 returns, median absolute residual 0.012 m. Rear strip above 8.56 m, 0.13 m inset, 10 returns between +1.66 and +3.22 m. Use median 26.293 m ODN."
  },
  "way/758320402": {
   "title": "62 Lower Mortimer Road",
@@ -1441,9 +1765,9 @@
   ],
   "fov": 64,
   "observed": "Area comparison only. Surveyed parcel shape and roof, estimated openings and finishes.",
-  "change": "Rebuild the pale boarded upper level and left full height window bay over a measured 5.87 m span and 12.73 m depth. Fit the main roof at 6.61 m above plot datum.",
+  "change": "Rebuild the pale boarded upper level and left full height window bay over a measured 5.87 m span and 12.73 m depth. Fit the main roof at 6.61 m above plot datum. Reset the pitched roof and eaves to the surveyed section and close the shallow gap behind openings on the original outline.",
   "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
-  "rights": "Reference only. No photograph redistributed.",
+  "rights": "Reference only. No photograph redistributed. Contains Environment Agency copyright and/or database right under Open Government Licence v3.0.",
   "anchor": "L66",
   "photo_sha256": "9ab07177217ec94a85c12437e8cb53ad20166e7924e6ce6bf20b17bfe1ba1db0",
   "image_url": "https://media.rightmove.co.uk/dir/property-photo/35a131060/31013254/35a1310605361507f3d3369bb527e72a_max_296x197.jpg",
@@ -1455,11 +1779,22 @@
   "tiles": "slate",
   "style": "panel",
   "hand": "L",
-  "plot": "L62"
+  "plot": "L62",
+  "panel_survey": {
+   "ridge_odn": 31.3518,
+   "peak_y": 4.1072,
+   "pitch": 0.42985,
+   "returns": 180,
+   "median_m": 0.0581,
+   "cut": 8.025,
+   "flat_odn": 26.857,
+   "flat_returns": 12
+  },
+  "survey": "7 May 2024 SU4410 and SU4210 EA last returns. Street frame, side margins 0.10 m, 0.08 < y < 7.75 m, elevations within +4.18 to +8.15 m of datum. Fit absolute ridge, local ridge axis and pitch with 0.035 m soft L1 scale. 180 returns, median absolute residual 0.058 m. Rear strip above 8.56 m, 0.13 m inset, 12 returns between +1.66 and +3.22 m. Use median 26.857 m ODN."
  },
  "way/758320339": {
   "title": "63 Lower Mortimer Road",
-  "scope": "plan",
+  "scope": "direct",
   "url": "https://www.rightmove.co.uk/house-prices/details/b8aa20bf-0be5-45c1-991c-8db1390996a3",
   "secondary": "https://www.openstreetmap.org/way/758320339",
   "author": "Sale photograph via Rightmove. See listing for agent attribution.",
@@ -1476,13 +1811,13 @@
    27.426
   ],
   "fov": 64,
-  "observed": "Area comparison only. Surveyed parcel shape and roof, estimated openings and finishes.",
-  "change": "Rebuild the pale boarded upper level and left full height window bay over a measured 5.76 m span and 7.89 m depth. Fit the main roof at 6.77 m above plot datum.",
-  "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
-  "rights": "Reference only. No photograph redistributed.",
+  "observed": "The house directly left of the end at 65 shows a tall upper light to the right, a short window at upper left and a pale left door. A broad low ground casement has a crossbar above it. White rear siding and an unpainted roof edge meet 65 in the reverse garden view.",
+  "change": "Mirror the previous entrance. Place the letterbox light over a left door, tall upper right light over a much shorter ground window and restore the party pipe. Reset the pitched roof and eaves to the surveyed section and close the shallow gap behind openings on the original outline.",
+  "unknown": "Green bins obscure the lower left corner and door detail. The low wall belongs to the drive of 65. Rear details, exact finishes and later alterations are provisional.",
+  "rights": "Reference only. No photograph redistributed. Contains Environment Agency copyright and/or database right under Open Government Licence v3.0.",
   "anchor": "L65",
-  "photo_sha256": "003e4a31d5290c9e429759dfa1ffb86177d56d04df29aebef123c47721aa4c85",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/c6d5dcb6d/59132634/c6d5dcb6defe6bc452eced4bbad06cce_max_296x197.jpg",
+  "photo_sha256": "ff7fa307afb193f290952bcef4742d98931521ae9f17deff4a63d607485fe1bb",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/c6d5dcb6d/59132634/c6d5dcb6defe6bc452eced4bbad06cce_max_656x437.jpg",
   "finish": [
    "buffbrick",
    "cream",
@@ -1490,8 +1825,19 @@
   ],
   "tiles": "slate",
   "style": "panel",
-  "hand": "L",
-  "plot": "L63"
+  "hand": "R",
+  "plot": "L63",
+  "panel_survey": {
+   "ridge_odn": 31.081,
+   "peak_y": 3.5881,
+   "pitch": 0.41136,
+   "returns": 139,
+   "median_m": 0.0183
+  },
+  "survey": "7 May 2024 SU4410 and SU4210 EA last returns. Street frame, side margins 0.10 m, 0.08 < y < 7.75 m, elevations within +4.18 to +8.15 m of datum. Fit absolute ridge, local ridge axis and pitch with 0.035 m soft L1 scale. 139 returns, median absolute residual 0.018 m.",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/dec6c7037/59132634/dec6c7037fd7d2f4cdf3111345fb117b_max_656x437.jpg"
+  ]
  },
  "way/758320401": {
   "title": "64 Lower Mortimer Road",
@@ -1512,13 +1858,13 @@
    27.686
   ],
   "fov": 64,
-  "observed": "Area comparison only. Surveyed parcel shape and roof, estimated openings and finishes.",
-  "change": "Rebuild the pale boarded upper level and right full height window bay over a measured 5.90 m span and 12.68 m depth. Fit the main roof at 6.61 m above plot datum.",
-  "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
-  "rights": "Reference only. No photograph redistributed.",
+  "observed": "On the right of 66, across the stair in the roofline, the next unit begins with a pale entry, a small ground pane and a short white-framed upper window.",
+  "change": "Restore the white surround and contrasting lower panel and narrow the upper left light. Reset the pitched roof and eaves to the surveyed section and close the shallow gap behind openings on the original outline.",
+  "unknown": "The right side lies outside the frame. Provisional. Rear details, exact finishes and later alterations are provisional.",
+  "rights": "Reference only. No photograph redistributed. Contains Environment Agency copyright and/or database right under Open Government Licence v3.0.",
   "anchor": "L66",
-  "photo_sha256": "9ab07177217ec94a85c12437e8cb53ad20166e7924e6ce6bf20b17bfe1ba1db0",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/35a131060/31013254/35a1310605361507f3d3369bb527e72a_max_296x197.jpg",
+  "photo_sha256": "146dbe91ffaa75af8ab73f79e7753dff920ca196e94acd08ddc074687cbcf411",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/35a131060/31013254/35a1310605361507f3d3369bb527e72a_max_656x437.jpg",
   "finish": [
    "buffbrick",
    "cream",
@@ -1527,7 +1873,18 @@
   "tiles": "slate",
   "style": "panel",
   "hand": "R",
-  "plot": "L64"
+  "plot": "L64",
+  "panel_survey": {
+   "ridge_odn": 31.3576,
+   "peak_y": 4.0644,
+   "pitch": 0.43079,
+   "returns": 189,
+   "median_m": 0.0599,
+   "cut": 7.95,
+   "flat_odn": 26.823,
+   "flat_returns": 18
+  },
+  "survey": "7 May 2024 SU4410 and SU4210 EA last returns. Street frame, side margins 0.10 m, 0.08 < y < 7.75 m, elevations within +4.18 to +8.15 m of datum. Fit absolute ridge, local ridge axis and pitch with 0.035 m soft L1 scale. 189 returns, median absolute residual 0.060 m. Rear strip above 8.56 m, 0.13 m inset, 18 returns between +1.66 and +3.22 m. Use median 26.823 m ODN."
  },
  "way/758320338": {
   "title": "65 Lower Mortimer Road",
@@ -1549,9 +1906,9 @@
   ],
   "fov": 64,
   "observed": "Numbered listing. Pale horizontal siding, white door on right below small upper light. Brick wall to path at right end of block.",
-  "change": "Rebuild the pale boarded upper level and left full height window bay over a measured 5.73 m span and 12.65 m depth. Fit the main roof at 6.46 m above plot datum.",
+  "change": "Rebuild the pale boarded upper level and left full height window bay over a measured 5.73 m span and 12.65 m depth. Fit the main roof at 6.46 m above plot datum. Reset the pitched roof and eaves to the surveyed section and close the shallow gap behind openings on the original outline.",
   "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
-  "rights": "Reference only. No photograph redistributed.",
+  "rights": "Reference only. No photograph redistributed. Contains Environment Agency copyright and/or database right under Open Government Licence v3.0.",
   "anchor": "L65",
   "photo_sha256": "003e4a31d5290c9e429759dfa1ffb86177d56d04df29aebef123c47721aa4c85",
   "image_url": "https://media.rightmove.co.uk/dir/property-photo/c6d5dcb6d/59132634/c6d5dcb6defe6bc452eced4bbad06cce_max_296x197.jpg",
@@ -1563,7 +1920,18 @@
   "tiles": "slate",
   "style": "panel",
   "hand": "L",
-  "plot": "L65"
+  "plot": "L65",
+  "panel_survey": {
+   "ridge_odn": 31.0918,
+   "peak_y": 3.4145,
+   "pitch": 0.41337,
+   "returns": 122,
+   "median_m": 0.0138,
+   "cut": 7.97,
+   "flat_odn": 26.614,
+   "flat_returns": 11
+  },
+  "survey": "7 May 2024 SU4410 and SU4210 EA last returns. Street frame, side margins 0.10 m, 0.08 < y < 7.75 m, elevations within +4.18 to +8.15 m of datum. Fit absolute ridge, local ridge axis and pitch with 0.035 m soft L1 scale. 122 returns, median absolute residual 0.014 m. Rear strip above 8.56 m, 0.13 m inset, 11 returns between +1.66 and +3.22 m. Use median 26.614 m ODN."
  },
  "way/758320400": {
   "title": "66 Lower Mortimer Road",
@@ -1585,9 +1953,9 @@
   ],
   "fov": 64,
   "observed": "Numbered listing. Tall central split light with narrow high pane above white entrance. Shrubs and hardstanding at right.",
-  "change": "Rebuild the pale boarded upper level and left full height window bay over a measured 5.88 m span and 12.72 m depth. Fit the main roof at 6.61 m above plot datum.",
+  "change": "Rebuild the pale boarded upper level and left full height window bay over a measured 5.88 m span and 12.72 m depth. Fit the main roof at 6.61 m above plot datum. Reset the pitched roof and eaves to the surveyed section and close the shallow gap behind openings on the original outline.",
   "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
-  "rights": "Reference only. No photograph redistributed.",
+  "rights": "Reference only. No photograph redistributed. Contains Environment Agency copyright and/or database right under Open Government Licence v3.0.",
   "anchor": "L66",
   "photo_sha256": "9ab07177217ec94a85c12437e8cb53ad20166e7924e6ce6bf20b17bfe1ba1db0",
   "image_url": "https://media.rightmove.co.uk/dir/property-photo/35a131060/31013254/35a1310605361507f3d3369bb527e72a_max_296x197.jpg",
@@ -1599,11 +1967,22 @@
   "tiles": "slate",
   "style": "panel",
   "hand": "L",
-  "plot": "L66"
+  "plot": "L66",
+  "panel_survey": {
+   "ridge_odn": 31.3052,
+   "peak_y": 4.1087,
+   "pitch": 0.40562,
+   "returns": 188,
+   "median_m": 0.0573,
+   "cut": 7.968,
+   "flat_odn": 26.817,
+   "flat_returns": 9
+  },
+  "survey": "7 May 2024 SU4410 and SU4210 EA last returns. Street frame, side margins 0.10 m, 0.08 < y < 7.75 m, elevations within +4.18 to +8.15 m of datum. Fit absolute ridge, local ridge axis and pitch with 0.035 m soft L1 scale. 188 returns, median absolute residual 0.057 m. Rear strip above 8.56 m, 0.13 m inset, 9 returns between +1.66 and +3.22 m. Use median 26.817 m ODN."
  },
  "way/758320399": {
   "title": "68 Lower Mortimer Road",
-  "scope": "plan",
+  "scope": "direct",
   "url": "https://www.rightmove.co.uk/house-prices/details/34a521e9-d2dc-4975-b325-86441765ef30",
   "secondary": "https://www.openstreetmap.org/way/758320399",
   "author": "Sale photograph via Rightmove. See listing for agent attribution.",
@@ -1620,13 +1999,13 @@
    27.836
   ],
   "fov": 64,
-  "observed": "Area comparison only. Surveyed parcel shape and roof, estimated openings and finishes.",
-  "change": "Rebuild the pale boarded upper level and right full height window bay over a measured 5.87 m span and 12.75 m depth. Fit the main roof at 6.46 m above plot datum.",
-  "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
-  "rights": "Reference only. No photograph redistributed.",
+  "observed": "Left of 66 is a recessed dark doorway, tan brick and a tall ground pane with dark frame. The tall two-part upper pane has a dark outer trim and a smaller high opening to the left. The house closes the pair against a projecting blank wall.",
+  "change": "Replace white aprons with tall panes edged in dark metal. Recess the dark-looking entrance, add pots and retain the path to the left. Reset the pitched roof and eaves to the surveyed section and close the shallow gap behind openings on the original outline.",
+  "unknown": "A motorcycle cover partly obscures the doorway and the plant pots may move. Rear details, exact finishes and later alterations are provisional.",
+  "rights": "Reference only. No photograph redistributed. Contains Environment Agency copyright and/or database right under Open Government Licence v3.0.",
   "anchor": "L66",
-  "photo_sha256": "9ab07177217ec94a85c12437e8cb53ad20166e7924e6ce6bf20b17bfe1ba1db0",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/35a131060/31013254/35a1310605361507f3d3369bb527e72a_max_296x197.jpg",
+  "photo_sha256": "146dbe91ffaa75af8ab73f79e7753dff920ca196e94acd08ddc074687cbcf411",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/35a131060/31013254/35a1310605361507f3d3369bb527e72a_max_656x437.jpg",
   "finish": [
    "buffbrick",
    "cream",
@@ -1635,7 +2014,18 @@
   "tiles": "slate",
   "style": "panel",
   "hand": "R",
-  "plot": "L68"
+  "plot": "L68",
+  "panel_survey": {
+   "ridge_odn": 31.3163,
+   "peak_y": 4.1384,
+   "pitch": 0.40856,
+   "returns": 196,
+   "median_m": 0.0569,
+   "cut": 7.965,
+   "flat_odn": 26.833,
+   "flat_returns": 24
+  },
+  "survey": "7 May 2024 SU4410 and SU4210 EA last returns. Street frame, side margins 0.10 m, 0.08 < y < 7.75 m, elevations within +4.18 to +8.15 m of datum. Fit absolute ridge, local ridge axis and pitch with 0.035 m soft L1 scale. 196 returns, median absolute residual 0.057 m. Rear strip above 8.56 m, 0.13 m inset, 24 returns between +1.66 and +3.22 m. Use median 26.833 m ODN."
  },
  "way/758320398": {
   "title": "70 Lower Mortimer Road",
@@ -1657,9 +2047,9 @@
   ],
   "fov": 64,
   "observed": "Numbered listing. Broad upper white apron at left over matching pale ground panel, right white door with side glass.",
-  "change": "Rebuild the pale boarded upper level and left full height window bay over a measured 5.86 m span and 12.72 m depth. Fit the main roof at 6.97 m above plot datum.",
+  "change": "Rebuild the pale boarded upper level and left full height window bay over a measured 5.86 m span and 12.72 m depth. Fit the main roof at 6.97 m above plot datum. Reset the pitched roof and eaves to the surveyed section and close the shallow gap behind openings on the original outline.",
   "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
-  "rights": "Reference only. No photograph redistributed.",
+  "rights": "Reference only. No photograph redistributed. Contains Environment Agency copyright and/or database right under Open Government Licence v3.0.",
   "anchor": "L70",
   "photo_sha256": "96190bb3f49bbc6f45d19733f8dcc3191e6abe48fdacd576cc8797bde63a3b30",
   "image_url": "https://media.rightmove.co.uk/dir/property-photo/d920cc6dc/4607076/d920cc6dc104b42070cbbc70d74a3d7e_max_296x197.jpg",
@@ -1671,34 +2061,45 @@
   "tiles": "slate",
   "style": "panel",
   "hand": "L",
-  "plot": "L70"
+  "plot": "L70",
+  "panel_survey": {
+   "ridge_odn": 31.7322,
+   "peak_y": 3.852,
+   "pitch": 0.39449,
+   "returns": 184,
+   "median_m": 0.0531,
+   "cut": 7.99,
+   "flat_odn": 27.29,
+   "flat_returns": 8
+  },
+  "survey": "7 May 2024 SU4410 and SU4210 EA last returns. Street frame, side margins 0.10 m, 0.08 < y < 7.75 m, elevations within +4.18 to +8.15 m of datum. Fit absolute ridge, local ridge axis and pitch with 0.035 m soft L1 scale. 184 returns, median absolute residual 0.053 m. Rear strip above 8.56 m, 0.13 m inset, 8 returns between +1.66 and +3.22 m. Use median 27.290 m ODN."
  },
  "way/758320397": {
   "title": "72 Lower Mortimer Road",
-  "scope": "plan",
-  "url": "https://www.rightmove.co.uk/house-prices/details/63a103cf-fe82-428c-bc25-b5ce6cc4ea3f",
+  "scope": "direct",
+  "url": "https://www.rightmove.co.uk/house-prices/details/c1156dd9-8c67-44e2-8ffd-b33fac18218a",
   "secondary": "https://www.openstreetmap.org/way/758320397",
   "author": "Sale photograph via Rightmove. See listing for agent attribution.",
   "era": "Archive image, exposure date not supplied.",
   "face": "Lower Mortimer Road",
   "eye": [
-   1111.001,
-   595.926,
-   26.262
+   1111.756,
+   594.512,
+   26.276
   ],
   "target": [
    1119.445,
    591.217,
-   28.136
+   27.66
   ],
-  "fov": 64,
-  "observed": "Area comparison only. Surveyed parcel shape and roof, estimated openings and finishes.",
-  "change": "Rebuild the pale boarded upper level and left full height window bay over a measured 5.80 m span and 12.75 m depth. Fit the main roof at 6.60 m above plot datum.",
-  "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
-  "rights": "Reference only. No photograph redistributed.",
-  "anchor": "L74",
-  "photo_sha256": "52226a30e3d8199e7a01ee8474e2a6cb48d1589ebf807bdc6f4399a92758a77d",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/468deb64a/33196994/468deb64a2dae98b68973d2d3690d334_max_296x197.jpg",
+  "fov": 70,
+  "observed": "Left of the centre downpipe opposite 70 is another white apron under the inner upper light, a small outer twin window and a lower white apron. The adjoining view at 74 shows this recessed upper pair to the right of the brick return above a clipped hedge.",
+  "change": "Reverse the handedness to put the narrower window above the left entry. Restore the two tall opaque panels, white trim and central pipe. Reset the pitched roof and eaves to the surveyed section and close the shallow gap behind openings on the original outline.",
+  "unknown": "The car masks the base of the door and the hedge belongs to the adjoining forecourt. Rear details, exact finishes and later alterations are provisional.",
+  "rights": "Reference only. No photograph redistributed. Contains Environment Agency copyright and/or database right under Open Government Licence v3.0.",
+  "anchor": "L70",
+  "photo_sha256": "cbc95f23eaa2f4f75467aabdc7b1765c30bdb831b6906ce478ab6629feb765bf",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/d920cc6dc/4607076/d920cc6dc104b42070cbbc70d74a3d7e_max_656x437.jpg",
   "finish": [
    "buffbrick",
    "cream",
@@ -1706,8 +2107,25 @@
   ],
   "tiles": "slate",
   "style": "panel",
-  "hand": "L",
-  "plot": "L72"
+  "hand": "R",
+  "plot": "L72",
+  "panel_survey": {
+   "ridge_odn": 31.7708,
+   "peak_y": 3.7977,
+   "pitch": 0.41063,
+   "returns": 124,
+   "median_m": 0.0141,
+   "cut": 7.971,
+   "flat_odn": 27.268,
+   "flat_returns": 11
+  },
+  "survey": "7 May 2024 SU4410 and SU4210 EA last returns. Street frame, side margins 0.10 m, 0.08 < y < 7.75 m, elevations within +4.18 to +8.15 m of datum. Fit absolute ridge, local ridge axis and pitch with 0.035 m soft L1 scale. 124 returns, median absolute residual 0.014 m. Rear strip above 8.56 m, 0.13 m inset, 11 returns between +1.66 and +3.22 m. Use median 27.268 m ODN.",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/468deb64a/33196994/468deb64a2dae98b68973d2d3690d334_max_656x437.jpg"
+  ],
+  "additional_sources": [
+   "https://www.rightmove.co.uk/house-prices/details/63a103cf-fe82-428c-bc25-b5ce6cc4ea3f"
+  ]
  },
  "way/758320395": {
   "title": "74 Lower Mortimer Road",
@@ -1729,9 +2147,9 @@
   ],
   "fov": 64,
   "observed": "Numbered listing. Pale blue horizontal boards with white apron to left. Three lower white openings, paved drive and hedge alongside.",
-  "change": "Rebuild the pale boarded upper level and left full height window bay over a measured 5.89 m span and 12.72 m depth. Fit the main roof at 6.68 m above plot datum.",
+  "change": "Rebuild the pale boarded upper level and left full height window bay over a measured 5.89 m span and 12.72 m depth. Fit the main roof at 6.68 m above plot datum. Reset the pitched roof and eaves to the surveyed section and close the shallow gap behind openings on the original outline.",
   "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
-  "rights": "Reference only. No photograph redistributed.",
+  "rights": "Reference only. No photograph redistributed. Contains Environment Agency copyright and/or database right under Open Government Licence v3.0.",
   "anchor": "L74",
   "photo_sha256": "52226a30e3d8199e7a01ee8474e2a6cb48d1589ebf807bdc6f4399a92758a77d",
   "image_url": "https://media.rightmove.co.uk/dir/property-photo/468deb64a/33196994/468deb64a2dae98b68973d2d3690d334_max_296x197.jpg",
@@ -1743,7 +2161,18 @@
   "tiles": "slate",
   "style": "panel",
   "hand": "L",
-  "plot": "L74"
+  "plot": "L74",
+  "panel_survey": {
+   "ridge_odn": 31.7788,
+   "peak_y": 3.3582,
+   "pitch": 0.41531,
+   "returns": 97,
+   "median_m": 0.0139,
+   "cut": 8.018,
+   "flat_odn": 27.271,
+   "flat_returns": 5
+  },
+  "survey": "7 May 2024 SU4410 and SU4210 EA last returns. Street frame, side margins 0.10 m, 0.08 < y < 7.75 m, elevations within +4.18 to +8.15 m of datum. Fit absolute ridge, local ridge axis and pitch with 0.035 m soft L1 scale. 97 returns, median absolute residual 0.014 m. Rear strip above 8.56 m, 0.13 m inset, 5 returns between +1.66 and +3.22 m. Use median 27.271 m ODN."
  },
  "way/758320396": {
   "title": "76 Lower Mortimer Road",
@@ -1764,13 +2193,13 @@
    28.126
   ],
   "fov": 64,
-  "observed": "Area comparison only. Surveyed parcel shape and roof, estimated openings and finishes.",
-  "change": "Rebuild the pale boarded upper level and right full height window bay over a measured 5.81 m span and 12.75 m depth. Fit the main roof at 6.49 m above plot datum.",
-  "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
-  "rights": "Reference only. No photograph redistributed.",
+  "observed": "At the very left of the 74 view a tall upper opening with two upper panes and a lower inset meets a similarly proportioned ground casement across the party pipe. It is on the same roof plane as 74. The hedge at far right obscures 72, not 76.",
+  "change": "Remove the white aprons on the right and reinstate a pair of vertically proportioned lights and narrow brick pier beside 74. Reset the pitched roof and eaves to the surveyed section and close the shallow gap behind openings on the original outline.",
+  "unknown": "Most of this frontage is outside the image and the door remains conjectural. Rear details, exact finishes and later alterations are provisional.",
+  "rights": "Reference only. No photograph redistributed. Contains Environment Agency copyright and/or database right under Open Government Licence v3.0.",
   "anchor": "L74",
-  "photo_sha256": "52226a30e3d8199e7a01ee8474e2a6cb48d1589ebf807bdc6f4399a92758a77d",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/468deb64a/33196994/468deb64a2dae98b68973d2d3690d334_max_296x197.jpg",
+  "photo_sha256": "b68afd78d808f21f1c271f4788aeb7d0ed69b998fc9c81f5c5ba445adae21785",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/468deb64a/33196994/468deb64a2dae98b68973d2d3690d334_max_656x437.jpg",
   "finish": [
    "buffbrick",
    "cream",
@@ -1779,7 +2208,18 @@
   "tiles": "slate",
   "style": "panel",
   "hand": "R",
-  "plot": "L76"
+  "plot": "L76",
+  "panel_survey": {
+   "ridge_odn": 31.782,
+   "peak_y": 3.4059,
+   "pitch": 0.41686,
+   "returns": 101,
+   "median_m": 0.011,
+   "cut": 7.971,
+   "flat_odn": 27.284,
+   "flat_returns": 9
+  },
+  "survey": "7 May 2024 SU4410 and SU4210 EA last returns. Street frame, side margins 0.10 m, 0.08 < y < 7.75 m, elevations within +4.18 to +8.15 m of datum. Fit absolute ridge, local ridge axis and pitch with 0.035 m soft L1 scale. 101 returns, median absolute residual 0.011 m. Rear strip above 8.56 m, 0.13 m inset, 9 returns between +1.66 and +3.22 m. Use median 27.284 m ODN."
  },
  "way/758320346": {
   "title": "Lower Mortimer Road",
@@ -1946,10 +2386,10 @@
    25.736
   ],
   "fov": 73,
-  "observed": "Area comparison only. Surveyed parcel shape and roof, estimated openings and finishes.",
-  "change": "Rebuild the setback block over a measured 10.25 m span and 15.25 m depth. Fit the main roof at 7.79 m above plot datum.",
-  "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
-  "rights": "Reference only. No photograph redistributed.",
+  "observed": "A two-storey hip lies behind the 25 to 27 Radstock Road footprint, with a stepped right edge and tree cover behind. It is separate from the street frontage.",
+  "change": "Fit a short hip crest along the long axis. Align the entry at the step and continue the provisional window treatment around the side and back.",
+  "unknown": "The thumbnail of 54 Lower Mortimer Road is context only. No number, use or fenestration confirmed.",
+  "rights": "Reference only. No photograph redistributed. Contains Environment Agency copyright and/or database right under Open Government Licence v3.0.",
   "anchor": "L54",
   "photo_sha256": "7524146c9f10c5280b72863a5980cd2aec7937962b456810ae7c9eec379880cd",
   "image_url": "https://media.rightmove.co.uk/dir/property-photo/35453f555/21578171/35453f555a36f94a00c21d2729f81015_max_296x197.jpg",
@@ -1961,11 +2401,21 @@
   "tiles": "slate",
   "style": "court",
   "hand": "L",
-  "plot": "RAD"
+  "plot": "RAD",
+  "site_fit": {
+   "returns": 571,
+   "median_m": 0.0729,
+   "ridge_odn": 31.01819,
+   "pitch": 0.67288,
+   "axis_x": -0.38317,
+   "crest_start": 5.09248,
+   "crest_end": 10.43289
+  },
+  "survey": "7 May 2024 SU4410, 0.14 m inset last returns between 27.49 and 31.22 m ODN. Four slopes using soft L1 scale 0.043 m."
  },
  "way/759016386": {
   "title": "75 Mortimer Road",
-  "scope": "plan",
+  "scope": "direct",
   "url": "https://www.rightmove.co.uk/house-prices/details/788fe34d-556d-4192-986b-550af8744001",
   "secondary": "https://www.openstreetmap.org/way/759016386",
   "author": "Sale photograph via Rightmove. See listing for agent attribution.",
@@ -1982,13 +2432,13 @@
    25.546
   ],
   "fov": 64,
-  "observed": "Area comparison only. Surveyed parcel shape and roof, estimated openings and finishes. A photograph indexed as No. 75 bears a different street sign at a corner. Left side of the No. 77 listing used only as a comparison.",
-  "change": "Rebuild the rendered semi with string course and right grouped light over a measured 5.62 m span and 8.09 m depth. Fit the main roof at 7.68 m above plot datum.",
-  "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
-  "rights": "Reference only. No photograph redistributed.",
+  "observed": "The white half left of 77's brick porch has a paired white ground opening directly under two equal panes. The dark dentil band returns into the blue band of 77 below their shared stack. A low weathered red wall ends against 77's first capped pier.",
+  "change": "Restore equal window pairs and a contrasting dark fascia and align the red wall with the blue boards of 77. Fit paired hip planes instead of the full-width gable.",
+  "unknown": "The left entry is outside the crop. The apparent sale image for 75 showing Seaward Road belongs elsewhere. Use only the left half in 77's view. Rear details, exact finishes and later alterations are provisional.",
+  "rights": "Reference only. No photograph redistributed. Contains Environment Agency copyright and/or database right under Open Government Licence v3.0.",
   "anchor": "77",
-  "photo_sha256": "a8b66c532565e701be3659a301a7a39da0a85bfca6d95effb6da653b3ceca399",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/77dc3d756/96162011/77dc3d756aa1ec99ce145a797026de08_max_296x197.jpg",
+  "photo_sha256": "c48381de87bc3de58e697015b25d12e47df99afe8129b3bdf72ed9b38688b638",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/77dc3d756/96162011/77dc3d756aa1ec99ce145a797026de08_max_656x437.jpg",
   "finish": [
    "white",
    "cream",
@@ -1997,7 +2447,18 @@
   "tiles": "slate",
   "style": "semi",
   "hand": "R",
-  "plot": "75"
+  "plot": "75",
+  "measured": {
+   "pair": "75/77",
+   "ridge_odn": 30.3204,
+   "peak_y": 3.3262,
+   "pitch": 0.7156,
+   "side_x": 0.065,
+   "side_sign": -1,
+   "returns": 202,
+   "median_m": 0.0587
+  },
+  "survey": "7 May 2024 SU4410 EA last returns. Fit hipped planes together over 75 and 77, in the frame of 75, x from -2.80 to 8.35 and y 0.02 to 7.99 m, elevations 26.8 to 30.98 m ODN. Soft L1 at 0.045 m. 202 points, median absolute residual 0.059 m. Preserve each original outline. Coordinates transferred to each local street frame."
  },
  "way/759016385": {
   "title": "77 Mortimer Road",
@@ -2019,9 +2480,9 @@
   ],
   "fov": 64,
   "observed": "Numbered listing. Cream render with blue-grey trim, brick porch at right and pale piers between blue boarded wall panels.",
-  "change": "Rebuild the rendered semi with string course and left grouped light over a measured 5.61 m span and 8.06 m depth. Fit the main roof at 7.35 m above plot datum.",
+  "change": "Rebuild the rendered semi with string course and left grouped light over a measured 5.61 m span and 8.06 m depth. Fit the main roof at 7.35 m above plot datum. Fit paired hip planes instead of the full-width gable. Move the isolated outer chimney to the shared wall. 2 high returns by the shared wall centre it near y = 4.43 m and z = 31.52 m ODN.",
   "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
-  "rights": "Reference only. No photograph redistributed.",
+  "rights": "Reference only. No photograph redistributed. Contains Environment Agency copyright and/or database right under Open Government Licence v3.0.",
   "anchor": "77",
   "photo_sha256": "a8b66c532565e701be3659a301a7a39da0a85bfca6d95effb6da653b3ceca399",
   "image_url": "https://media.rightmove.co.uk/dir/property-photo/77dc3d756/96162011/77dc3d756aa1ec99ce145a797026de08_max_296x197.jpg",
@@ -2033,7 +2494,20 @@
   "tiles": "slate",
   "style": "semi",
   "hand": "L",
-  "plot": "77"
+  "plot": "77",
+  "measured": {
+   "pair": "75/77",
+   "ridge_odn": 30.3204,
+   "peak_y": 3.3319,
+   "pitch": 0.7156,
+   "side_x": -0.5452,
+   "side_sign": 1,
+   "returns": 202,
+   "median_m": 0.0587,
+   "stack_y": 4.426,
+   "cap_odn": 31.523
+  },
+  "survey": "7 May 2024 SU4410 EA last returns. Fit hipped planes together over 75 and 77, in the frame of 75, x from -2.80 to 8.35 and y 0.02 to 7.99 m, elevations 26.8 to 30.98 m ODN. Soft L1 at 0.045 m. 202 points, median absolute residual 0.059 m. Preserve each original outline. Coordinates transferred to each local street frame."
  },
  "way/759016387": {
   "title": "79 Mortimer Road",
@@ -2055,9 +2529,9 @@
   ],
   "fov": 64,
   "observed": "Numbered listing. Pale grey left half, white projecting string band and dark canopy over a white door. Low red wall and blue bench.",
-  "change": "Rebuild the rendered semi with string course and right grouped light over a measured 5.61 m span and 8.08 m depth. Fit the main roof at 7.68 m above plot datum.",
+  "change": "Rebuild the rendered semi with string course and right grouped light over a measured 5.61 m span and 8.08 m depth. Fit the main roof at 7.68 m above plot datum. Fit paired hip planes instead of the full-width gable.",
   "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
-  "rights": "Reference only. No photograph redistributed.",
+  "rights": "Reference only. No photograph redistributed. Contains Environment Agency copyright and/or database right under Open Government Licence v3.0.",
   "anchor": "79",
   "photo_sha256": "ddeba6cba893880383fbaca2d764b829b4d2e3e94838d5769c1450548d9eb0a2",
   "image_url": "https://media.rightmove.co.uk/dir/property-photo/fe9bc70cd/109954808/fe9bc70cd5b17ce550eaf5f3cc8cc3cb_max_296x197.jpeg",
@@ -2069,7 +2543,18 @@
   "tiles": "slate",
   "style": "semi",
   "hand": "R",
-  "plot": "79"
+  "plot": "79",
+  "measured": {
+   "pair": "79/81",
+   "ridge_odn": 30.3909,
+   "peak_y": 3.4173,
+   "pitch": 0.71307,
+   "side_x": 0.1571,
+   "side_sign": -1,
+   "returns": 202,
+   "median_m": 0.051
+  },
+  "survey": "7 May 2024 SU4410 EA last returns. Fit hipped planes together over 79 and 81, in the frame of 79, x from -2.80 to 8.35 and y 0.02 to 7.99 m, elevations 26.8 to 30.98 m ODN. Soft L1 at 0.045 m. 202 points, median absolute residual 0.051 m. Preserve each original outline. Coordinates transferred to each local street frame."
  },
  "way/759016388": {
   "title": "81 Mortimer Road",
@@ -2091,9 +2576,9 @@
   ],
   "fov": 64,
   "observed": "Numbered listing. Pebbledash, white string and dark wood door to right. Ivy around lower window and brick frontage.",
-  "change": "Rebuild the rendered semi with string course and left grouped light over a measured 5.59 m span and 8.07 m depth. Fit the main roof at 7.68 m above plot datum.",
+  "change": "Rebuild the rendered semi with string course and left grouped light over a measured 5.59 m span and 8.07 m depth. Fit the main roof at 7.68 m above plot datum. Fit paired hip planes instead of the full-width gable. Move the isolated outer chimney to the shared wall. 3 high returns by the shared wall centre it near y = 4.15 m and z = 31.60 m ODN.",
   "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
-  "rights": "Reference only. No photograph redistributed.",
+  "rights": "Reference only. No photograph redistributed. Contains Environment Agency copyright and/or database right under Open Government Licence v3.0.",
   "anchor": "81",
   "photo_sha256": "a4be5f86db96cff76512c103b67c581cb3cd3ea7cd16dad7e992fd84f21350ae",
   "image_url": "https://media.rightmove.co.uk/dir/property-photo/7e2bfb908/38068914/7e2bfb90896b2b661127be53f361e05d_max_296x197.jpg",
@@ -2105,7 +2590,20 @@
   "tiles": "slate",
   "style": "semi",
   "hand": "L",
-  "plot": "81"
+  "plot": "81",
+  "measured": {
+   "pair": "79/81",
+   "ridge_odn": 30.3909,
+   "peak_y": 3.439,
+   "pitch": 0.71307,
+   "side_x": -0.3835,
+   "side_sign": 1,
+   "returns": 202,
+   "median_m": 0.051,
+   "stack_y": 4.147,
+   "cap_odn": 31.603
+  },
+  "survey": "7 May 2024 SU4410 EA last returns. Fit hipped planes together over 79 and 81, in the frame of 79, x from -2.80 to 8.35 and y 0.02 to 7.99 m, elevations 26.8 to 30.98 m ODN. Soft L1 at 0.045 m. 202 points, median absolute residual 0.051 m. Preserve each original outline. Coordinates transferred to each local street frame."
  },
  "way/759016389": {
   "title": "83 Mortimer Road",
@@ -2127,9 +2625,9 @@
   ],
   "fov": 64,
   "observed": "Numbered listing. White semi with matching white boundary, upper gridded lights, small ground bow and left door under pale corbels.",
-  "change": "Rebuild the rendered semi with string course and right grouped light over a measured 5.60 m span and 8.09 m depth. Fit the main roof at 7.79 m above plot datum.",
+  "change": "Rebuild the rendered semi with string course and right grouped light over a measured 5.60 m span and 8.09 m depth. Fit the main roof at 7.79 m above plot datum. Fit paired hip planes instead of the full-width gable.",
   "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
-  "rights": "Reference only. No photograph redistributed.",
+  "rights": "Reference only. No photograph redistributed. Contains Environment Agency copyright and/or database right under Open Government Licence v3.0.",
   "anchor": "83",
   "photo_sha256": "1b4b5ecc065d0970b82ca2e53e96aa3165841b19fe45782eb44c3bce4c63f23c",
   "image_url": "https://media.rightmove.co.uk/dir/property-photo/3b9e58854/43589282/3b9e588540ce8e77dceed5ecc71398a2_max_296x197.jpg",
@@ -2141,11 +2639,22 @@
   "tiles": "slate",
   "style": "semi",
   "hand": "R",
-  "plot": "83"
+  "plot": "83",
+  "measured": {
+   "pair": "83/85",
+   "ridge_odn": 30.4359,
+   "peak_y": 3.5541,
+   "pitch": 0.70751,
+   "side_x": 0.1361,
+   "side_sign": -1,
+   "returns": 196,
+   "median_m": 0.0642
+  },
+  "survey": "7 May 2024 SU4410 EA last returns. Fit hipped planes together over 83 and 85, in the frame of 83, x from -2.80 to 8.35 and y 0.02 to 7.99 m, elevations 26.8 to 30.98 m ODN. Soft L1 at 0.045 m. 196 points, median absolute residual 0.064 m. Preserve each original outline. Coordinates transferred to each local street frame."
  },
  "way/759016390": {
   "title": "85 Mortimer Road",
-  "scope": "plan",
+  "scope": "direct",
   "url": "https://www.rightmove.co.uk/house-prices/details/ff9323d1-3f9a-48f6-90d3-4f3287a931e7",
   "secondary": "https://www.openstreetmap.org/way/759016390",
   "author": "Sale photograph via Rightmove. See listing for agent attribution.",
@@ -2162,13 +2671,13 @@
    25.396
   ],
   "fov": 64,
-  "observed": "Area comparison only. Surveyed parcel shape and roof, estimated openings and finishes.",
-  "change": "Rebuild the rendered semi with string course and left grouped light over a measured 5.62 m span and 10.70 m depth. Fit the main roof at 7.47 m above plot datum.",
-  "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
-  "rights": "Reference only. No photograph redistributed.",
+  "observed": "Right of 83's projecting gridded window the other half of this pair has warm cream render and rusty dentils above ivy behind a grey block wall. In 87's view its return and white half-glazed door are visible across the gap on the left.",
+  "change": "Match upper casements and red-brown band across the return, set a pale boundary with mixed foliage behind it and open the path to the right door. Fit paired hip planes instead of the full-width gable. Move the isolated outer chimney to the shared wall. 2 high returns by the shared wall centre it near y = 4.35 m and z = 31.54 m ODN.",
+  "unknown": "The lower window is hidden by foliage. Rear details, exact finishes and later alterations are provisional.",
+  "rights": "Reference only. No photograph redistributed. Contains Environment Agency copyright and/or database right under Open Government Licence v3.0.",
   "anchor": "83",
-  "photo_sha256": "1b4b5ecc065d0970b82ca2e53e96aa3165841b19fe45782eb44c3bce4c63f23c",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/3b9e58854/43589282/3b9e588540ce8e77dceed5ecc71398a2_max_296x197.jpg",
+  "photo_sha256": "f6cd8e11c35dbdea43bc514773fbed722c2d3250b97786bfbe51838d1fd55ac4",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/3b9e58854/43589282/3b9e588540ce8e77dceed5ecc71398a2_max_656x437.jpg",
   "finish": [
    "cream",
    "cream",
@@ -2177,7 +2686,26 @@
   "tiles": "slate",
   "style": "semi",
   "hand": "L",
-  "plot": "85"
+  "plot": "85",
+  "measured": {
+   "pair": "83/85",
+   "ridge_odn": 30.4359,
+   "peak_y": 3.5572,
+   "pitch": 0.70751,
+   "side_x": -0.3497,
+   "side_sign": 1,
+   "returns": 196,
+   "median_m": 0.0642,
+   "stack_y": 4.347,
+   "cap_odn": 31.538
+  },
+  "survey": "7 May 2024 SU4410 EA last returns. Fit hipped planes together over 83 and 85, in the frame of 83, x from -2.80 to 8.35 and y 0.02 to 7.99 m, elevations 26.8 to 30.98 m ODN. Soft L1 at 0.045 m. 196 points, median absolute residual 0.064 m. Preserve each original outline. Coordinates transferred to each local street frame.",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/548031ddb/137248151/548031ddbc4253a4c5cb45add15e9a58_max_656x437.jpg"
+  ],
+  "additional_sources": [
+   "https://www.rightmove.co.uk/house-prices/details/c5ab1799-f5f5-444e-aa6d-a096ed264500"
+  ]
  },
  "way/759016391": {
   "title": "87 Mortimer Road",
@@ -2199,9 +2727,9 @@
   ],
   "fov": 64,
   "observed": "Numbered listing. White left half with a dark door, dark horizontal window sills and low buff block frontage beside clipped shrub.",
-  "change": "Rebuild the rendered semi with string course and right grouped light over a measured 5.60 m span and 8.09 m depth. Fit the main roof at 7.99 m above plot datum.",
+  "change": "Rebuild the rendered semi with string course and right grouped light over a measured 5.60 m span and 8.09 m depth. Fit the main roof at 7.99 m above plot datum. Fit paired hip planes instead of the full-width gable.",
   "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
-  "rights": "Reference only. No photograph redistributed.",
+  "rights": "Reference only. No photograph redistributed. Contains Environment Agency copyright and/or database right under Open Government Licence v3.0.",
   "anchor": "87",
   "photo_sha256": "0129b2ccad86b4fd6b54b800854e2b19a6ddfe626ad139a0f6996aaee75745bd",
   "image_url": "https://media.rightmove.co.uk/dir/property-photo/548031ddb/137248151/548031ddbc4253a4c5cb45add15e9a58_max_296x197.jpg",
@@ -2213,11 +2741,22 @@
   "tiles": "slate",
   "style": "semi",
   "hand": "R",
-  "plot": "87"
+  "plot": "87",
+  "measured": {
+   "pair": "87/89",
+   "ridge_odn": 30.6433,
+   "peak_y": 3.5356,
+   "pitch": 0.72293,
+   "side_x": 0.0655,
+   "side_sign": -1,
+   "returns": 202,
+   "median_m": 0.0582
+  },
+  "survey": "7 May 2024 SU4410 EA last returns. Fit hipped planes together over 87 and 89, in the frame of 87, x from -2.80 to 8.35 and y 0.02 to 7.99 m, elevations 26.8 to 30.98 m ODN. Soft L1 at 0.045 m. 202 points, median absolute residual 0.058 m. Preserve each original outline. Coordinates transferred to each local street frame."
  },
  "way/759016392": {
   "title": "89 Mortimer Road",
-  "scope": "plan",
+  "scope": "direct",
   "url": "https://www.rightmove.co.uk/house-prices/details/c5ab1799-f5f5-444e-aa6d-a096ed264500",
   "secondary": "https://www.openstreetmap.org/way/759016392",
   "author": "Sale photograph via Rightmove. See listing for agent attribution.",
@@ -2234,13 +2773,13 @@
    25.736
   ],
   "fov": 64,
-  "observed": "Area comparison only. Surveyed parcel shape and roof, estimated openings and finishes.",
-  "change": "Rebuild the rendered semi with string course and left grouped light over a measured 5.60 m span and 8.07 m depth. Fit the main roof at 7.74 m above plot datum.",
-  "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
-  "rights": "Reference only. No photograph redistributed.",
+  "observed": "Right of 87's pale half is rough brown render, a strong red dentil band, dark sills and white tripartite windows with a short centre vent. The same return and band face 91 across the gap at left in the view of 93.",
+  "change": "Reduce the tone of the render, add the red band, rebalance both gridded lights, retain white entry and set in the low boundary. Fit paired hip planes instead of the full-width gable. Move the isolated outer chimney to the shared wall. 3 high returns by the shared wall centre it near y = 4.15 m and z = 31.31 m ODN.",
+  "unknown": "The bin and planting vary between exposures. Rear details, exact finishes and later alterations are provisional.",
+  "rights": "Reference only. No photograph redistributed. Contains Environment Agency copyright and/or database right under Open Government Licence v3.0.",
   "anchor": "87",
-  "photo_sha256": "0129b2ccad86b4fd6b54b800854e2b19a6ddfe626ad139a0f6996aaee75745bd",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/548031ddb/137248151/548031ddbc4253a4c5cb45add15e9a58_max_296x197.jpg",
+  "photo_sha256": "5b771d5ca169ccad4c95b3c20797ab1cbe3b8f1bc6bb07987b683c5edd9f71a1",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/548031ddb/137248151/548031ddbc4253a4c5cb45add15e9a58_max_656x437.jpg",
   "finish": [
    "pale",
    "cream",
@@ -2249,11 +2788,30 @@
   "tiles": "slate",
   "style": "semi",
   "hand": "L",
-  "plot": "89"
+  "plot": "89",
+  "measured": {
+   "pair": "87/89",
+   "ridge_odn": 30.6433,
+   "peak_y": 3.548,
+   "pitch": 0.72293,
+   "side_x": -0.5506,
+   "side_sign": 1,
+   "returns": 202,
+   "median_m": 0.0582,
+   "stack_y": 4.152,
+   "cap_odn": 31.305
+  },
+  "survey": "7 May 2024 SU4410 EA last returns. Fit hipped planes together over 87 and 89, in the frame of 87, x from -2.80 to 8.35 and y 0.02 to 7.99 m, elevations 26.8 to 30.98 m ODN. Soft L1 at 0.045 m. 202 points, median absolute residual 0.058 m. Preserve each original outline. Coordinates transferred to each local street frame.",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/8c9484b74/114556850/8c9484b74da3c0672f6656adf2cab86a_max_656x437.jpg"
+  ],
+  "additional_sources": [
+   "https://www.rightmove.co.uk/house-prices/details/21c031e3-0917-4274-904d-b3aa994b219c"
+  ]
  },
  "way/759016393": {
   "title": "91 Mortimer Road",
-  "scope": "plan",
+  "scope": "direct",
   "url": "https://www.rightmove.co.uk/house-prices/details/21c031e3-0917-4274-904d-b3aa994b219c",
   "secondary": "https://www.openstreetmap.org/way/759016393",
   "author": "Sale photograph via Rightmove. See listing for agent attribution.",
@@ -2270,22 +2828,33 @@
    25.836
   ],
   "fov": 64,
-  "observed": "Area comparison only. Surveyed parcel shape and roof, estimated openings and finishes.",
-  "change": "Rebuild the rendered semi with string course and right grouped light over a measured 5.60 m span and 8.09 m depth. Fit the main roof at 7.84 m above plot datum.",
-  "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
-  "rights": "Reference only. No photograph redistributed.",
+  "observed": "Immediately left of 93's dark casements is a pale frontage with white sill, right-of-centre gridded casements, a white left door and a mottled dark band. The street pole stands near the door line. A brick divider runs out from the downpipe.",
+  "change": "Break the lower and upper casement into white grids, articulate the dentils and show the narrow red garden division up to the boundary of 93. Fit paired hip planes instead of the full-width gable.",
+  "unknown": "The near pole hides a strip of render. Street equipment is not duplicated. Rear details, exact finishes and later alterations are provisional.",
+  "rights": "Reference only. No photograph redistributed. Contains Environment Agency copyright and/or database right under Open Government Licence v3.0.",
   "anchor": "93",
-  "photo_sha256": "11abafbc36240396a63fd94ebd9b8934f747bd2e5ee09d03d382dbae051cae67",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/8c9484b74/114556850/8c9484b74da3c0672f6656adf2cab86a_max_296x197.jpg",
+  "photo_sha256": "cbc339e29f4697fee974c4fed629b747c3ce801ea8104962a428f2e49b5e0583",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/8c9484b74/114556850/8c9484b74da3c0672f6656adf2cab86a_max_656x437.jpg",
   "finish": [
-   "pale",
+   "cream",
    "cream",
    "white"
   ],
   "tiles": "slate",
   "style": "semi",
   "hand": "R",
-  "plot": "91"
+  "plot": "91",
+  "measured": {
+   "pair": "91/93",
+   "ridge_odn": 30.7675,
+   "peak_y": 3.4045,
+   "pitch": 0.71851,
+   "side_x": 0.0357,
+   "side_sign": -1,
+   "returns": 197,
+   "median_m": 0.0753
+  },
+  "survey": "7 May 2024 SU4410 EA last returns. Fit hipped planes together over 91 and 93, in the frame of 91, x from -2.80 to 8.35 and y 0.02 to 7.99 m, elevations 26.8 to 30.98 m ODN. Soft L1 at 0.045 m. 197 points, median absolute residual 0.075 m. Preserve each original outline. Coordinates transferred to each local street frame."
  },
  "way/759016394": {
   "title": "93 Mortimer Road",
@@ -2307,9 +2876,9 @@
   ],
   "fov": 64,
   "observed": "Numbered listing. Pale render with dark dentil stripe, wide left lower window, right white door and a low brick wall.",
-  "change": "Rebuild the rendered semi with string course and left grouped light over a measured 5.61 m span and 8.05 m depth. Fit the main roof at 7.67 m above plot datum.",
+  "change": "Rebuild the rendered semi with string course and left grouped light over a measured 5.61 m span and 8.05 m depth. Fit the main roof at 7.67 m above plot datum. Fit paired hip planes instead of the full-width gable. Move the isolated outer chimney to the shared wall. 2 high returns by the shared wall centre it near y = 4.37 m and z = 31.87 m ODN.",
   "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
-  "rights": "Reference only. No photograph redistributed.",
+  "rights": "Reference only. No photograph redistributed. Contains Environment Agency copyright and/or database right under Open Government Licence v3.0.",
   "anchor": "93",
   "photo_sha256": "11abafbc36240396a63fd94ebd9b8934f747bd2e5ee09d03d382dbae051cae67",
   "image_url": "https://media.rightmove.co.uk/dir/property-photo/8c9484b74/114556850/8c9484b74da3c0672f6656adf2cab86a_max_296x197.jpg",
@@ -2321,7 +2890,20 @@
   "tiles": "slate",
   "style": "semi",
   "hand": "L",
-  "plot": "93"
+  "plot": "93",
+  "measured": {
+   "pair": "91/93",
+   "ridge_odn": 30.7675,
+   "peak_y": 3.4127,
+   "pitch": 0.71851,
+   "side_x": -0.4706,
+   "side_sign": 1,
+   "returns": 197,
+   "median_m": 0.0753,
+   "stack_y": 4.37,
+   "cap_odn": 31.866
+  },
+  "survey": "7 May 2024 SU4410 EA last returns. Fit hipped planes together over 91 and 93, in the frame of 91, x from -2.80 to 8.35 and y 0.02 to 7.99 m, elevations 26.8 to 30.98 m ODN. Soft L1 at 0.045 m. 197 points, median absolute residual 0.075 m. Preserve each original outline. Coordinates transferred to each local street frame."
  },
  "way/759016404": {
   "title": "96 Mortimer Road",
@@ -2378,22 +2960,32 @@
    26.826
   ],
   "fov": 64,
-  "observed": "Area comparison only. Surveyed parcel shape and roof, estimated openings and finishes.",
-  "change": "Rebuild the paired upper lights and right canted bay below the tiled canopy over a measured 4.84 m span and 13.00 m depth. Fit the main roof at 7.37 m above plot datum.",
-  "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
-  "rights": "Reference only. No photograph redistributed.",
+  "observed": "The adjoining bay and broad upper light at the left edge of 96 are framed by rough grey-brown render and a red sill. A spiky shrub obscures much of the ground opening.",
+  "change": "Remove the fictitious full red upper section and separate paired upper lights. Render the broad right opening, red sill and a low planted edge. Intersect the surveyed front pitch with its higher garden wing.",
+  "unknown": "The entrance and left third are outside the frame. Retain a provisional grade. Rear details, exact finishes and later alterations are provisional.",
+  "rights": "Reference only. No photograph redistributed. Contains Environment Agency copyright and/or database right under Open Government Licence v3.0.",
   "anchor": "96",
-  "photo_sha256": "e46ac1cac374432c92b12ee8cf2b67835ac1632ef106c15560e6910daa33f859",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/27d13fb69/49734286/27d13fb69377e087e8dcdd1b04904803_max_296x197.jpg",
+  "photo_sha256": "47c0071420887ee0903fecaf6fd2f8694711bf7d8fae93e61e3d75a3604ce73e",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/27d13fb69/49734286/27d13fb69377e087e8dcdd1b04904803_max_656x437.jpg",
   "finish": [
-   "brown",
+   "pale",
    "cream",
    "white"
   ],
   "tiles": "slate",
   "style": "bay",
   "hand": "R",
-  "plot": "98"
+  "plot": "98",
+  "measured": {
+   "ridge_odn": 31.3049,
+   "peak_y": 4.7096,
+   "pitch": 0.57055,
+   "cross_z": 29.7148,
+   "cross_pitch": -0.59022,
+   "returns": 121,
+   "median_m": 0.0135
+  },
+  "survey": "7 May 2024 SU4410 EA last returns, original footprint, 28.25 < z < 31.94 m ODN and 0.03 < y < 12.86 m. Intersect main and wing planes with soft L1 scale 0.035 m. 121 returns, median absolute residual 0.013 m."
  },
  "way/759016402": {
   "title": "100 Mortimer Road",
@@ -2414,13 +3006,13 @@
    26.846
   ],
   "fov": 64,
-  "observed": "Area comparison only. Surveyed parcel shape and roof, estimated openings and finishes.",
-  "change": "Rebuild the paired upper lights and left canted bay below the tiled canopy over a measured 4.82 m span and 13.00 m depth. Fit the main roof at 7.34 m above plot datum.",
-  "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
-  "rights": "Reference only. No photograph redistributed.",
+  "observed": "Right of the two narrow 102 lights the upper storey switches to one gridded opening in pale render, with a brown sill. The grid continues below the shared tiled pitch.",
+  "change": "Replace paired sashes with one gridded light. Continue the light finish above the stepped red strip and fit the high return wing. Intersect the surveyed front pitch with its higher garden wing.",
+  "unknown": "The hedge and edge obscure the lower return and door. Provisional. Rear details, exact finishes and later alterations are provisional.",
+  "rights": "Reference only. No photograph redistributed. Contains Environment Agency copyright and/or database right under Open Government Licence v3.0.",
   "anchor": "102",
-  "photo_sha256": "e706521cf8e20e5e4505be73f07b116797b3ba3e8e1d88928f42576bb53edf4c",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/dc8246554/24348405/dc82465547ac6c79f6668ea282250d6e_max_296x197.jpg",
+  "photo_sha256": "3acb061278ead8cadb817eb6ec79995fe69b99a948aa09a79c4dcd267fe91a6f",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/dc8246554/24348405/dc82465547ac6c79f6668ea282250d6e_max_656x437.jpg",
   "finish": [
    "pale",
    "cream",
@@ -2429,7 +3021,17 @@
   "tiles": "slate",
   "style": "bay",
   "hand": "L",
-  "plot": "100"
+  "plot": "100",
+  "measured": {
+   "ridge_odn": 31.3095,
+   "peak_y": 4.6836,
+   "pitch": 0.57476,
+   "cross_z": 29.4532,
+   "cross_pitch": 0.59015,
+   "returns": 112,
+   "median_m": 0.0095
+  },
+  "survey": "7 May 2024 SU4410 EA last returns, original footprint, 28.25 < z < 31.94 m ODN and 0.03 < y < 12.86 m. Intersect main and wing planes with soft L1 scale 0.035 m. 112 returns, median absolute residual 0.009 m."
  },
  "way/759016403": {
   "title": "102 Mortimer Road",
@@ -2478,7 +3080,7 @@
  },
  "way/759016405": {
   "title": "104 Mortimer Road",
-  "scope": "plan",
+  "scope": "direct",
   "url": "https://www.rightmove.co.uk/house-prices/details/33e6c925-c321-4615-aed7-78e0dd2bb86c",
   "secondary": "https://www.openstreetmap.org/way/759016405",
   "author": "Sale photograph via Rightmove. See listing for agent attribution.",
@@ -2495,13 +3097,13 @@
    26.946
   ],
   "fov": 64,
-  "observed": "Area comparison only. Surveyed parcel shape and roof, estimated openings and finishes. The photograph for flat 104A shows the immediate neighbour of 102. Subdivision unresolved.",
-  "change": "Rebuild the paired upper lights and left canted bay below the tiled canopy over a measured 4.81 m span and 12.99 m depth. Fit the main roof at 6.86 m above plot datum.",
-  "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
-  "rights": "Reference only. No photograph redistributed.",
+  "observed": "The 104a archive view shows the dark number 102 and its brick and white corner on the opposite side of the narrow gap. The red bay with three slim shuttered casements, twin upper windows in pebble render, brick quoins, plain right end and evergreen occupy the very next footprint. The reverse view from 102 shows the same corner and bare strip.",
+  "change": "Match the pebble upper face, unpainted red corner, narrow bay lights, low crenellated wall and clipped conifer. Keep side access and the single surveyed shell. Intersect the surveyed front pitch with its higher garden wing.",
+  "unknown": "The internal 104 and 104A split cannot be assigned from this photograph. Model only the exterior of the complete footprint. Rear details, exact finishes and later alterations are provisional.",
+  "rights": "Reference only. No photograph redistributed. Contains Environment Agency copyright and/or database right under Open Government Licence v3.0.",
   "anchor": "104A",
-  "photo_sha256": "ce79443c6283da1959556e065d8393c2fe3b0dc85bfaf6c4c74acc740ee32779",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/d2cd2c2cf/53187877/d2cd2c2cf763c930d01ec35071360abc_max_296x197.jpg",
+  "photo_sha256": "bd26f005cbbdbb581e6d35f790f81b5bacf044b87e784817e503f80c8331f0ff",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/d2cd2c2cf/53187877/d2cd2c2cf763c930d01ec35071360abc_max_656x437.jpg",
   "finish": [
    "red",
    "cream",
@@ -2510,12 +3112,29 @@
   "tiles": "slate",
   "style": "bay",
   "hand": "L",
-  "plot": "104"
+  "plot": "104",
+  "measured": {
+   "ridge_odn": 31.1902,
+   "peak_y": 4.6336,
+   "pitch": 0.53171,
+   "cross_z": 29.4466,
+   "cross_pitch": 0.53484,
+   "returns": 112,
+   "median_m": 0.0165,
+   "hip_z": 30.6611
+  },
+  "survey": "7 May 2024 SU4410 EA last returns, original footprint, 28.25 < z < 31.94 m ODN and 0.03 < y < 11.54 m. Intersect main and wing planes with soft L1 scale 0.035 m. 112 returns, median absolute residual 0.016 m.",
+  "additional_images": [
+   "https://media.rightmove.co.uk/dir/property-photo/dc8246554/24348405/dc82465547ac6c79f6668ea282250d6e_max_656x437.jpg"
+  ],
+  "additional_sources": [
+   "https://www.rightmove.co.uk/house-prices/details/520b09ce-d630-4984-8119-86e8e8f28d10"
+  ]
  },
  "way/759016406": {
   "title": "106 Mortimer Road",
   "scope": "plan",
-  "url": "https://www.rightmove.co.uk/house-prices/details/2d54e423-7bec-42b3-87a9-c6f79b8a35a5",
+  "url": "https://www.rightmove.co.uk/house-prices/details/33e6c925-c321-4615-aed7-78e0dd2bb86c",
   "secondary": "https://www.openstreetmap.org/way/759016406",
   "author": "Sale photograph via Rightmove. See listing for agent attribution.",
   "era": "Archive image, exposure date not supplied.",
@@ -2531,13 +3150,13 @@
    26.996
   ],
   "fov": 64,
-  "observed": "Area comparison only. Surveyed parcel shape and roof, estimated openings and finishes.",
-  "change": "Rebuild the paired upper lights and right canted bay below the tiled canopy over a measured 4.84 m span and 14.69 m depth. Fit the main roof at 7.08 m above plot datum.",
-  "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
-  "rights": "Reference only. No photograph redistributed.",
-  "anchor": "108",
-  "photo_sha256": "baccccf2fbc74a5f55ef86cbde55dd468f379c82de9dbcfbe82b7d92e0d7004b",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/01c2eb9fe/51855239/01c2eb9feaa01de72aef18665eebc317_max_296x197.jpg",
+  "observed": "Immediately left of 104 is white render with a broad top-vented window and dark downpipe. The white half of the pair continues past a conifer to a pale entry. Several narrower lights in the previous study are unsupported.",
+  "change": "Unify the upper light, give it a right-hand vent and rebuild the wing and flat garden projection. Intersect the surveyed front pitch with its higher garden wing.",
+  "unknown": "The conifer masks nearly all lower glazing. Confirm the door and ground front before grading. Rear details, exact finishes and later alterations are provisional.",
+  "rights": "Reference only. No photograph redistributed. Contains Environment Agency copyright and/or database right under Open Government Licence v3.0.",
+  "anchor": "104A",
+  "photo_sha256": "bd26f005cbbdbb581e6d35f790f81b5bacf044b87e784817e503f80c8331f0ff",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/d2cd2c2cf/53187877/d2cd2c2cf763c930d01ec35071360abc_max_656x437.jpg",
   "finish": [
    "white",
    "cream",
@@ -2546,6 +3165,18 @@
   "tiles": "slate",
   "style": "bay",
   "hand": "R",
-  "plot": "106"
+  "plot": "106",
+  "measured": {
+   "ridge_odn": 31.2508,
+   "peak_y": 4.5842,
+   "pitch": 0.54832,
+   "cross_z": 29.6965,
+   "cross_pitch": -0.45683,
+   "returns": 112,
+   "median_m": 0.0117,
+   "cut": 11.72,
+   "flat_odn": 26.774
+  },
+  "survey": "7 May 2024 SU4410 EA last returns, original footprint, 28.25 < z < 31.94 m ODN and 0.03 < y < 11.54 m. Intersect main and wing planes with soft L1 scale 0.035 m. 112 returns, median absolute residual 0.012 m."
  }
 }

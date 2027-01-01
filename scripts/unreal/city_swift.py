@@ -2056,6 +2056,8 @@ def crossed(m, key, s):
     if n != "68":
         for side in (-1, 1):
             u = bx + side * w * 0.526
+            if n in ("58", "60"):
+                u = np.clip(u, -w * 0.5 - 0.106, w * 0.5 + 0.107)
             points = [
                 (bx, -0.412, z + g + 0.079),
                 (u, -0.412, z + g + 0.079 - abs(u - bx) * slope),
@@ -2065,6 +2067,30 @@ def crossed(m, key, s):
                 cap,
                 "tile",
             )
+            if n in ("58", "60"):
+                # Close the underside and end of the overhang. Otherwise
+                # from the adjacent drive only a thin sloping line survives.
+                a0, a1 = points[0][2] - 0.18, points[1][2] - 0.18
+                m.poly(
+                    [
+                        (bx, -0.443, a0),
+                        (u, -0.443, a1),
+                        (u, 0.019, a1),
+                        (bx, 0.019, a0),
+                    ][::-side],
+                    WHITE,
+                    "paint",
+                )
+                m.poly(
+                    [
+                        (u, -0.443, a1),
+                        (u, 0.031, a1),
+                        (u, 0.031, a1 + 0.181),
+                        (u, -0.443, a1 + 0.181),
+                    ][::side],
+                    WHITE,
+                    "paint",
+                )
             for x, y, w0, c in [
                 (-0.441, 0.101, 0.168, WHITE),
                 (-0.463, 0.127, 0.046, cap),

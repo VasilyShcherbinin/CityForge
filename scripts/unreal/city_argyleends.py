@@ -112,6 +112,30 @@ class End(Northbrook):
         self.shell()
         if self.kind == "bay":
             self.front()
+            if self.number == "120":
+                g = self.surface(-0.983, -1.842)
+                self.box(-0.983, -1.842, g - 0.116, 0.514, 0.537, 1.056, (57, 88, 67))
+                self.box(-0.983, -1.842, g + 0.925, 0.537, 0.559, 0.079, DARK)
+                for x, z in ((-2.124, 3.615), (1.672, 3.183)):
+                    self.box(x, -0.169, z - 0.126, 0.081, 0.372, 0.068, DARK)
+                    for a, b in pairwise(np.linspace(0, math.tau, 17)):
+                        self.poly(
+                            [
+                                (x, -0.256, z),
+                                (
+                                    x + 0.219 * math.cos(a),
+                                    -0.371,
+                                    z + 0.214 * math.sin(a),
+                                ),
+                                (
+                                    x + 0.219 * math.cos(b),
+                                    -0.371,
+                                    z + 0.214 * math.sin(b),
+                                ),
+                            ],
+                            ASH,
+                            "paint",
+                        )
             if self.number == "70":
                 # Two circular dishes at eaves height near the end wall.
                 for x in (1.531, 2.088):
@@ -163,6 +187,43 @@ class End(Northbrook):
         if self.hand > 0:
             self.flue(-3.449)
 
+    def pharmacy(self):
+        # Looking down Brintons Road the low roof abuts the right-hand wall.
+        start = self.q[0]
+        edge = start - self.q[3]
+        u = edge / np.linalg.norm(edge)
+        frame = np.array([u, [-u[1], u[0]]])
+        key = "way/187160763"
+        ring = np.asarray(STUDY[key]["additional_solid_rings"][0])
+        local = (ring - self.origin) @ np.stack([self.u, self.v]).T
+        outline = sh.Polygon((local - start) @ frame.T)
+        self.angles.append((math.atan2(u[1], u[0]), *start))
+        prism(
+            self,
+            outline,
+            -1.022,
+            12.427 - self.z,
+            CLAY,
+            "brick",
+            1,
+            4.226,
+            0.278,
+            SLATE,
+        )
+        self.box(1.067, -0.346, -0.54, 2.139, 0.084, 1.739, (192, 165, 130), "paint")
+        self.light(1.034, 0.433, 1.069, 0.529, 1.104, 1)
+        self.box(1.033, -0.591, 1.957, 0.543, 0.053, 0.049, FRAME, "paint")
+        self.box(1.036, -0.39, 10.994 - self.z, 2.243, 0.177, 0.126, DARK)
+        self.angles.pop()
+        # Small high board with a green cross, no invented advertising copy.
+        a, b = self.q[0], self.q[1]
+        self.angles.append((math.atan2(*(b - a)[::-1]), *a))
+        self.box(0.914, -0.075, 4.265, 1.293, 0.167, 1.832, IVORY, "paint")
+        green = (48, 125, 63)
+        self.box(0.914, -0.177, 5.657, 0.544, 0.067, 0.164, green, "paint")
+        self.box(0.914, -0.186, 5.472, 0.165, 0.078, 0.532, green, "paint")
+        self.angles.pop()
+
     def corner(self):
         # EA last returns show a near triangular hipped peak at the western plot
         # and a short, flat-sided annex at the eastern end of the road.
@@ -181,6 +242,7 @@ class End(Northbrook):
             q = q.intersection(sh.box(-10, -2, 6.717, 9))
             rim, high, cx, cy = 10.81, 12.87, 0.1, 4.162
         else:
+            self.pharmacy()
             rim, high, cx, cy = 14.564, 16.985, -0.306, 3.603
         rim -= self.z
         high -= self.z

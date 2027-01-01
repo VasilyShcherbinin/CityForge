@@ -48,6 +48,8 @@ def outlines():
 # Thresholds follow the local EA terrain at each street door. The imported
 # site heights and roof planes stay fixed to the original survey datum.
 THRESHOLDS = {
+    "T4": 24.369,
+    "T9": 24.763,
     "T5": 24.49,
     "T6": 24.49,
     "T12A": 25.162,
@@ -410,6 +412,48 @@ def tranby(m, s, w, h):
     d = s["door"]
     x = -d * 1.027
     u = d * (w * 0.5 - 0.871)
+    if n == "T16":
+        # No shared canopy over this front. The paired sashes sit above two
+        # isolated low bay roofs at 15 and 16. Keep the bin clear of the entry.
+        trim(m, u, 0.174, z + 2.189, 1.084, 0.155, WHITE, 0.198)
+        trim(m, 0, 0.126, z + h - 0.118, w, 0.17, WHITE, 0.224)
+        trim(m, -0.621, 3.093, z - 0.457, 4.274, 1.115, BRICK, 0.24, "brick")
+        for level in (0.713, 1.164):
+            trim(m, -0.623, 3.093, z + level, 4.231, 0.049, INK, 0.075)
+        for j in range(24):
+            trim(m, -2.596 + 0.169 * j, 3.095, z + 0.657, 0.035, 0.587, INK, 0.044)
+        for x1 in (-2.623, 1.392):
+            trim(m, x1, 3.091, z - 0.413, 0.341, 1.743, BRICK, 0.362, "brick")
+            trim(m, x1, 3.096, z + 1.317, 0.368, 0.066, GREY, 0.377)
+        # The short outer fence separates the hall court from this plot.
+        for j in range(11):
+            trim(
+                m,
+                -2.762,
+                0.16 + j * 0.264,
+                z - 0.853,
+                0.104,
+                2.165,
+                (123, 76, 58),
+                0.259,
+                "plain",
+            )
+    elif n == "T9":
+        # Light gable cheek, white drip course and a short brick return.
+        trim(m, x, 0.188, z + h - 0.071, 2.288, 0.147, WHITE, 0.249)
+        trim(m, 2.354, 1.882, z - 0.446, 0.161, 1.169, BRICK, 2.735, "brick")
+        for x1 in (-0.276, 2.302):
+            trim(m, x1, 3.219, z - 0.487, 0.287, 1.391, BRICK, 0.297, "brick")
+            trim(m, x1, 3.22, z + 0.889, 0.311, 0.071, GREY, 0.321)
+    elif n == "T4":
+        trim(m, -2.288, 3.148, z - 0.428, 0.346, 1.285, BRICK, 0.344, "brick")
+        trim(m, -2.288, 3.148, z + 0.836, 0.392, 0.069, WHITE, 0.384)
+        trim(m, -1.038, 3.13, z - 0.383, 2.378, 0.816, BRICK, 0.208, "brick")
+        for j in range(12):
+            trim(m, -2.078 + j * 0.186, 3.141, z + 0.414, 0.027, 0.407, INK, 0.043)
+        trim(m, -1.037, 3.144, z + 0.769, 2.317, 0.051, INK, 0.069)
+        trim(m, -2.612, 0.061, z - 0.438, 0.073, h + 0.421, INK, 0.124)
+
     if s["style"] == "apron":
         trim(m, d * 0.911, 0.169, z + 3.326, 3.563, h - 3.674, WHITE, 0.192)
         win(m, x, z + h - 2.086, 2.298, 1.521, 3, 2, WHITE, 0.304)
@@ -434,7 +478,7 @@ def tranby(m, s, w, h):
     large = n in ("T12A", "T14", "T15", "T16")
     painted = n in ("T5", "T6", "T1", "T2", "T3", "T4")
     projection = 2.757 if large else 2.594
-    if large or n in ("T5", "T6"):
+    if large or n in ("T4", "T5", "T6", "T9"):
         masonry_bay(m, n, x, z, projection)
     else:
         projecting(
@@ -448,7 +492,15 @@ def tranby(m, s, w, h):
             apron=BRICK,
         )
     for v in (x, u):
-        sash(m, v, z + h - 2.153, 1.193 if v == x else 0.811, 0.174, 1.631, 1)
+        sash(
+            m,
+            v,
+            z + h - 2.153,
+            1.009 if n == "T9" and v == x else 1.193 if v == x else 0.811,
+            0.174,
+            1.631,
+            1,
+        )
     entrance(m, u, z, 0.889, INK if n in ("T6", "T14", "T12A") else WHITE, False)
     if n in ("T5", "T6"):
         trim(m, u, 0.374, z + 2.29, 1.79, 0.137, WHITE, 0.785)
@@ -458,6 +510,8 @@ def tranby(m, s, w, h):
     elif painted:
         arch(m, u, z + 2.336, 1.618, 0.34, 0.214, WHITE, INK, 0.183)
         trim(m, u, 0.358, z + 2.273, 1.81, 0.14, SILL, 0.611)
+    elif n == "T16":
+        return
     elif large:
         rooflet(m, d * 1.635, z + 2.402, 2.446, 0.731, 0.473, SLATE)
     else:
@@ -469,7 +523,208 @@ def tranby(m, s, w, h):
         gable(m, x, 0.213, z + h - 0.127, 2.177, 0.813, WHITE)
 
 
+# Both cadastral halves belong to one converted villa, with different bays.
+# Use a common local frame so both pieces meet on the original subdivision.
+def villa(m, key):
+    from city_marine import datum
+
+    a, b = (1107.52, 449.96), (1107.55, 456.08)
+    _, origin, axes = locality({"a": a, "b": b})
+    left = STUDY[key]["design"]["number"] == "M31"
+    p = sh.Polygon((outlines()[key] - origin) @ axes)
+    frame(m, a, b)
+    c = (229, 221, 201)
+    z = 23.937
+    hipped(m, p, (-3.119, -0.023, 9.745, 8.417), 22.663, 29.218, 31.477, c, "paint")
+    zone(m, p, (-1.584, 8.417, 7.221, 15.589), 22.639, 28.596, 30.592, c, "paint", 0)
+    if left:
+        zone(
+            m, p, (-1.597, 15.589, 3.233, 22.331), 22.439, 28.604, 29.601, c, "paint", 0
+        )
+    else:
+        # Classified last returns identify a low rear store, not a continuation
+        # of the two storeys on the southern half.
+        zone(
+            m, p, (2.968, 15.589, 6.978, 20.039), 22.439, 26.109, 26.683, c, "paint", 1
+        )
+    trim(
+        m,
+        0.006 if left else 6.014,
+        0.094,
+        29.126,
+        6.114 if left else 5.911,
+        0.172,
+        INK,
+        0.273,
+    )
+
+    def strip(x0, x1, y0, y1, colour):
+        for x in np.arange(x0, x1, 0.94):
+            for y in np.arange(y0, y1, 0.91):
+                u, v = min(x1, x + 0.94), min(y1, y + 0.91)
+                m.poly(
+                    [
+                        (i, j, datum(*(origin + axes @ [i, j])) + 0.074)
+                        for i, j in ((x, y), (u, y), (u, v), (x, v))
+                    ],
+                    colour,
+                    "plain",
+                )
+
+    def fence(x0, x1, y):
+        for x in np.linspace(x0, x1, 4):
+            m.box(x, y, 23.49, 0.141, 0.143, 1.926, (69, 58, 52), "plain")
+        for i in range(8):
+            m.box(
+                0.5 * (x0 + x1),
+                y,
+                23.718 + 0.201 * i,
+                x1 - x0,
+                0.082,
+                0.206,
+                (120 - 4 * (i % 3), 93, 69),
+                "plain",
+            )
+
+    if left:
+        # The measured low strip sits outside the building polygon, between
+        # the villa and the railway access path. Roof falls to its outside edge.
+        wing = sh.Polygon(
+            [
+                (-4.819, 0.317),
+                (-2.812, 0.317),
+                (-2.812, 8.243),
+                (-1.455, 8.243),
+                (-1.455, 9.438),
+                (-3.715, 9.438),
+                (-4.819, 8.129),
+            ]
+        )
+        zone(
+            m,
+            wing,
+            (-4.824, 0.306, -0.416, 9.45),
+            22.543,
+            26.059,
+            27.181,
+            c,
+            "paint",
+            0,
+        )
+        frame(m, (-4.819, 0.317), (-2.812, 0.317))
+        win(m, -0.141, z + 0.653, 1.462, 1.129, 3, 1, WHITE, 0.158)
+        trim(m, 0, 0.068, 26.032, 2.135, 0.139, INK, 0.268)
+        m.angles.pop()
+        frame(m, (-4.819, 8.148), (-4.819, 0.317))
+        entrance(m, 3.051, z, 0.885, WHITE, False)
+        for x in (-2.421, 1.274):
+            win(m, x, z + 0.622, 1.706, 1.085, 3, 1, WHITE, 0.158)
+        trim(m, 0, 0.107, 25.994, 7.932, 0.126, INK, 0.221)
+        m.angles.pop()
+        trim(m, -2.231, 0.126, 23.573, 0.082, 5.593, INK, 0.101)
+        sash(m, -2.511, 27.608, 0.671, 0.104, 1.013, 1)
+        # Single centre entrance immediately to the right of the first bay.
+        entrance(m, 2.347, z, 0.949, WHITE, True)
+        win(m, 2.349, 26.162, 0.907, 0.297, 1, 1, WHITE, 0.133)
+        sash(m, 2.347, 27.865, 0.718, 0.121, 1.014, 1)
+        path = [(-1.864, 0.068), (-1.137, -0.752), (0.234, -0.752), (1.064, 0.013)]
+        gable(m, -0.406, 1.159, 29.072, 3.785, 1.172, INK)
+        triangle(m, -0.406, 1.237, 29.121, 3.199, 0.964, c)
+        trim(m, -0.406, 1.289, 29.099, 3.648, 0.144, INK, 0.122)
+        trim(m, -0.406, 1.278, 29.212, 0.094, 0.924, INK, 0.089)
+        for hand in (-1, 1):
+            u = -0.406
+            v = u + hand * 0.845
+            panel = [
+                (u, -1.318, 29.221),
+                (v, -1.318, 29.712),
+                (v, -1.318, 29.827),
+                (u, -1.318, 29.334),
+            ]
+            m.poly(panel if hand > 0 else panel[::-1], INK, "paint")
+        strip(-5.424, -2.942, -4.096, 0.306, (86, 82, 78))
+        strip(-2.942, 3.036, -4.096, 0.016, (176, 155, 127))
+        # Existing barrier centres retained. Brick piers and timber gate in
+        # the conversion archive as well as the former brick frontage.
+        trim(m, -1.137, 3.216, 23.52, 3.048, 1.612, BRICK, 0.238, "brick")
+        for x in (-2.548, 0.211):
+            trim(m, x, 3.216, 23.519, 0.331, 1.774, BRICK, 0.353, "brick")
+            trim(m, x, 3.216, 25.265, 0.358, 0.062, GREY, 0.392)
+        fence(0.386, 2.976, -2.168)
+    else:
+        # The second projection has two forward sashes, angling away to a
+        # single side light. The door is down the north drive.
+        path = [
+            (5.583, 0.049),
+            (6.159, -0.718),
+            (7.464, -0.718),
+            (8.637, -0.456),
+            (9.147, 0.434),
+            (8.956, 1.107),
+        ]
+        trim(m, 8.982, -0.453, 23.698, 0.072, 5.547, INK, 0.113)
+        frame(m, (8.962, 0.079), (8.962, 3.721))
+        entrance(m, 0.978, z, 0.961, WHITE, False)
+        win(m, 0.979, 26.074, 0.967, 0.411, 1, 1, WHITE, 0.127)
+        sash(m, 0.144, 27.218, 0.919, 0.173, 1.582, 1)
+        trim(m, 0.144, 0.197, 27.131, 1.143, 0.136, INK, 0.221)
+        trim(m, 0.064, 0.192, 24.451, 0.418, 0.341, INK, 0.091)
+        m.angles.pop()
+        strip(3.036, 9.212, -4.096, 0.012, (182, 161, 136))
+        strip(9.212, 11.081, -4.096, 3.625, (87, 80, 73))
+        fence(3.143, 5.664, -2.168)
+        # Sloping tile cap, broken at the two short white-edged ridges.
+        for index, (u, v) in enumerate(pairwise(path)):
+            tip = (7.497, 1.204, 30.374)
+            m.poly([(*u, 29.193), (*v, 29.193), tip], SLATE, "tile")
+            if index in (1, 2):
+                peak = (*((np.array(u) + v) * 0.5 + [0.018, -0.014]), 29.883)
+                m.poly([(*u, 29.192), (*v, 29.192), peak], INK, "tile")
+
+                def edge(p, peak=peak):
+                    return tuple(
+                        np.array(p) * 0.781 + np.array(peak[:2]) * 0.219 + [0, -0.054]
+                    )
+
+                m.poly(
+                    [
+                        (*edge(u), 29.228),
+                        (*edge(v), 29.228),
+                        (peak[0], peak[1] - 0.069, 29.726),
+                    ],
+                    (141, 96, 79),
+                    "brick",
+                )
+                for P, Q in ((u, edge(u)), (v, edge(v))):
+                    m.poly(
+                        [
+                            (*P, 29.196),
+                            (*Q, 29.228),
+                            (peak[0], peak[1] - 0.071, 29.726),
+                            peak,
+                        ],
+                        WHITE,
+                        "paint",
+                    )
+                m.poly([(*u, 29.192), peak, tip], SLATE, "tile")
+                m.poly([peak, (*v, 29.192), tip], SLATE, "tile")
+    for j, (a1, b1) in enumerate(pairwise(path)):
+        span = frame(m, a1, b1)
+        trim(m, 0, 0.012, 23.339, span + 0.021, 5.883, c, 0.099)
+        for z0 in (24.319, 26.048, 27.118, 29.036):
+            trim(m, 0, 0.132, z0, span + 0.093, 0.141, INK, 0.177)
+        if left or j in (1, 2, 3):
+            for zz in (24.487, 27.286):
+                win(m, 0, zz, span * 0.744, 1.604, 1, 2, WHITE, 0.172)
+        m.angles.pop()
+    m.angles.pop()
+
+
 def build(m, key):
+    if STUDY[key]["design"]["number"] in ("M31", "M33"):
+        villa(m, key)
+        return
+
     s = STUDY[key]["design"]
     w, mid, ax = locality(s)
     q = (outlines()[key] - mid) @ ax

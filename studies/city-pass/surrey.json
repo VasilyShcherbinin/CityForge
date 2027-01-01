@@ -465,24 +465,24 @@
   "secondary": "https://www.rightmove.co.uk/house-prices/details/127b775b-d90f-4fdd-a9c9-608c606dd65c",
   "era": "Rightmove archive, photo date unavailable",
   "credit": "Rightmove public archive, 6, Surrey Road, Southampton SO19 9ED",
-  "sha256": "40d3a29bec11e57b4a20dd0e57460f97a9bb754dbb4e222f55e36cb3bd9781ad",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/1b18f3d31/12980202/1b18f3d31e446bf11f79f2fce079e642_max_296x197.jpg",
+  "sha256": "9ffb879f7e19ccc72078d78cfbf8ba1460a8e531f91d76e2a4a324e6ff2bf230",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/1b18f3d31/12980202/1b18f3d31e446bf11f79f2fce079e642.jpg",
   "scope": "direct",
   "face": "Southeast",
   "eye": [
-   841.856,
-   -160.042,
-   17.497
+   843.292,
+   -157.203,
+   17.504
   ],
   "target": [
-   834.64,
-   -155.135,
-   18.354
+   835.006,
+   -154.346,
+   18.443
   ],
-  "fov": 74,
-  "observed": "Muted green left half with large square projection and broad upper twin light. Brick wall and small plants. EA survey spans 34 samples, median 21.62 m ODN.",
-  "change": "Build 4.14 m surveyed span with grey walls and rectangular lower bay and wide upper lights. Set roof peak at 22.25 m ODN.",
-  "unknown": "Oblique or partial view of adjacent property, unseen parts estimated. Rear openings, planting and small trim estimated.",
+  "fov": 67,
+  "observed": "Left of 6 in the full-size archive. Green rendered surround, white divided windows with narrower right-hand panel above and three vertical uprights visible below a shallow flat grey strip. Red brick front wall, flowers, dish and downlead. EA P_13093 May 2024 right rear extension readings around 20.5?20.6 m ODN at 9.5?11.5 m behind frontage.",
+  "change": "Restore the sage render, flat-headed white bay, unequal upper lights and dish, flower bed behind the wall, and raise the rear wing to 20.56 m ODN.",
+  "unknown": "Archive crops the left return and outer panes. Left mullions, entrance, rear and planter details estimated. Roof support drops at last metre of mapped rear wing.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
    "a": [
@@ -495,20 +495,44 @@
    ],
    "number": "8",
    "style": "square",
-   "colour": "grey",
+   "colour": "sage8",
    "door": -1,
    "boundary": "wall",
-   "split": 10.13,
+   "split": 9.347,
    "eave": 21.13,
    "ridge": 22.25,
-   "rear": 18.69,
+   "rear": 20.56,
    "ground": 15.21,
    "wall": [
     0.732,
     2.091,
     1.858
    ]
-  }
+  },
+  "additional_solid_rings": [
+   [
+    [
+     835.594605,
+     -154.080571
+    ],
+    [
+     835.183562,
+     -153.890169
+    ],
+    [
+     834.041995,
+     -156.354612
+    ],
+    [
+     834.453038,
+     -156.545014
+    ],
+    [
+     835.594605,
+     -154.080571
+    ]
+   ]
+  ]
  },
  "way/810506903": {
   "title": "6 Surrey Road",
@@ -562,24 +586,24 @@
   "secondary": "https://www.rightmove.co.uk/house-prices/details/127b775b-d90f-4fdd-a9c9-608c606dd65c",
   "era": "Rightmove archive, photo date unavailable",
   "credit": "Rightmove public archive, 6, Surrey Road, Southampton SO19 9ED",
-  "sha256": "40d3a29bec11e57b4a20dd0e57460f97a9bb754dbb4e222f55e36cb3bd9781ad",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/1b18f3d31/12980202/1b18f3d31e446bf11f79f2fce079e642_max_296x197.jpg",
+  "sha256": "9ffb879f7e19ccc72078d78cfbf8ba1460a8e531f91d76e2a4a324e6ff2bf230",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/1b18f3d31/12980202/1b18f3d31e446bf11f79f2fce079e642.jpg",
   "scope": "direct",
   "face": "Southeast",
   "eye": [
-   845.997,
-   -150.494,
-   17.577
+   845.551,
+   -152.039,
+   17.513
   ],
   "target": [
-   838.765,
-   -145.61,
-   18.454
+   838.448,
+   -146.301,
+   18.46
   ],
-  "fov": 74,
-  "observed": "Left end of next pair, buff corner quoins and white trimmed projection under dark roof with small inset name plaque. Side timber gate. EA survey spans 34 samples, median 21.57 m ODN.",
-  "change": "Build 4.12 m surveyed span with red walls and canted lower sash, upper square head and deep side entry. Set roof peak at 22.37 m ODN.",
-  "unknown": "Oblique or partial view of adjacent property, unseen parts estimated. Rear openings, planting and small trim estimated.",
+  "fov": 67,
+  "observed": "Right edge of full-size view from No 6. Thin pale alternating brick teeth at left, red side wall, divided white upstairs light under a white head, white fascia above bay with a dark tiled cap and pale hip roll. Parking pole partly obscures its left side. EA P_13093 May 2024 rear extension readings around 20.2?20.3 m at 9.5?11.5 m behind frontage.",
+  "change": "Recess and narrow the buff quoins, widen and divide the upper window, model its white lintel, a broader lower opening under a hipped tiled cap and white fascia, and increase rear roof to 20.35 m ODN.",
+  "unknown": "Parking sign, back gate, access and outermost panes are partly or completely occluded. Lower projection angle and end of rear wing estimated. No sign or gate added without a precise kerb or passage anchor.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
    "a": [
@@ -595,12 +619,36 @@
    "colour": "red",
    "door": -1,
    "boundary": "plain",
-   "split": 10.03,
+   "split": 9.33,
    "eave": 21.14,
    "ridge": 22.37,
-   "rear": 19.18,
+   "rear": 20.35,
    "ground": 15.31
-  }
+  },
+  "additional_solid_rings": [
+   [
+    [
+     839.900271,
+     -144.673869
+    ],
+    [
+     839.290497,
+     -144.393837
+    ],
+    [
+     838.184977,
+     -146.801123
+    ],
+    [
+     838.794751,
+     -147.081155
+    ],
+    [
+     839.900271,
+     -144.673869
+    ]
+   ]
+  ]
  },
  "way/810506901": {
   "title": "2 Surrey Road",

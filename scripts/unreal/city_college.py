@@ -769,14 +769,14 @@ class College(Glen):
             # the adjoining model. Never stamp another on this frontage.
             x = 0.209
             self.single = True
-            self.bay(x, 2.544, 2.712)
+            self.capped_bay(x, 2.326, 2.712)
             self.trim(x, 3.523, 1.431, 1.581, 1)
             b(x, -0.129, 3.398, 1.681, 0.231, 0.167, STONE, "ashlar")
             b(x, -0.096, 5.123, 1.769, 0.164, 0.212, STONE, "ashlar")
             for t in (-1, 1):
                 b(x + t * 0.832, -0.091, 3.492, 0.147, 0.137, 1.727, STONE, "ashlar")
             for t in range(14):
-                b(x + (t - 6.5) * 0.165, -0.781, 2.467, 0.102, 0.087, 0.149, IVORY)
+                b(x + (t - 6.5) * 0.154, -0.824, 2.467, 0.102, 0.087, 0.149, IVORY)
             self.garden(x, 2.566, 2.418)
             self.flue(1.715)
         elif n == "25":
@@ -848,6 +848,44 @@ class College(Glen):
         if self.hand < 0:
             self.flue(self.x + self.w * 0.406)
 
+    def capped_bay(self, x, width, h):
+        # Three narrow raised bays below the dentil trim. All have pale
+        # masonry aprons. The dark joinery at 19 runs down to a grey foot.
+        dark = self.number == "19"
+        outside = width * 0.51
+        corner = width * 0.298
+        poly = np.array(
+            [(-outside, 0.045), (-corner, -0.583), (corner, -0.583), (outside, 0.045)]
+        )
+        for a, b in pairwise(poly):
+            length = np.linalg.norm(b - a)
+            self.angles.append(
+                (
+                    math.atan2(*(b - a)[::-1]),
+                    x + (a[0] + b[0]) * 0.5,
+                    (a[1] + b[1]) * 0.5,
+                )
+            )
+            self.box(
+                0, 0.083, -0.816, length + 0.061, 0.222, h + 0.714, IVORY, "ashlar"
+            )
+            self.box(
+                0, -0.04, -0.635, length + 0.077, 0.103, 0.836, DARK if dark else WHITE
+            )
+            self.light(0, 0.106, 0.677, length - 0.115, h - 1.122, 1)
+            self.box(0, -0.048, h - 0.207, length + 0.121, 0.395, 0.156, IVORY)
+            self.angles.pop()
+            self.poly(
+                [
+                    (x + a[0] * 1.079, a[1] - 0.207, h - 0.071),
+                    (x + b[0] * 1.079, b[1] - 0.207, h - 0.071),
+                    (x, 0.168, h + 0.473),
+                ],
+                self.tile,
+                "tile",
+            )
+        self.box(x, -0.241, h - 0.178, width + 0.073, 0.893, 0.117, DARK)
+
     def period(self):
         n = self.number
         s = self.hand
@@ -857,7 +895,10 @@ class College(Glen):
             dx = -2.36
             x = self.x
         self.single = True
-        self.bay(x, 2.631, 2.864)
+        if n in ("15", "19"):
+            self.capped_bay(x, 2.391, 2.864)
+        else:
+            self.bay(x, 2.631, 2.864)
         if n != "19":
             self.entry(
                 dx, 1.791 if n == "7" else 0, 1.146, self.base, False, drain=n != "15"
@@ -873,7 +914,7 @@ class College(Glen):
                 self, px, -0.094, [(-0.46, 0.044), (self.eave - 0.069, 0.044)], DARK, 8
             )
             for i in range(15):
-                b(x + (i - 7) * 0.163, -0.801, 2.604, 0.081, 0.103, 0.125, WHITE)
+                b(x + (i - 7) * 0.151, -0.831, 2.604, 0.081, 0.103, 0.125, WHITE)
             for side in [-1, 1]:
                 b(x + side * 0.776, -0.093, 3.529, 0.147, 0.226, 1.694, WHITE, "ashlar")
             b(x, -0.111, 5.184, 1.758, 0.206, 0.134, WHITE, "ashlar")

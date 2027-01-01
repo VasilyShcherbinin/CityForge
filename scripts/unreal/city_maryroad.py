@@ -31,6 +31,7 @@ from city_northam import Plot as Terrace
 from city_stmary import GREEN, IRON, WINE
 from city_stmary import Plot as Shops
 from port_harbour import opening
+from precinct_north import logo
 from west_gate import prism
 
 STUDY = Path("studies/city-pass/maryroad.json")
@@ -238,27 +239,219 @@ class Plot(Terrace):
             self.rail(3.364 * s, 8.227, g - 0.364, 3.327, 1.554)
 
     def hall(self):
-        self.box(0, -0.153, self.high - 0.53, self.width, 0.435, 0.525, ASH, "stone")
+        w = self.width
+        # The long hall has two different flat roofs behind the street range.
+        self.box(0, -0.082, self.high - 0.412, w, 0.238, 0.418, ASH, "stone")
+        self.box(0, -0.118, self.high - 0.054, w + 0.046, 0.35, 0.092, DARK, "paint")
+        for x in np.linspace(-6.426, 6.406, 10):
+            opening(self, x, 0.106, 4.122, 0.574, 1.181, 1, 1, FRAME)
+            self.box(x, -0.231, 4.744, 0.593, 0.078, 0.057, FRAME, "paint")
+        self.box(0, -0.071, 3.097, w, 0.177, 0.283, LIME, "stone")
+        self.box(
+            -w * 0.5 + 1.396, -0.037, -1, 2.792, 0.131, 4.097, (184, 171, 151), "stone"
+        )
+        for x in (-6.83, -5.312):
+            opening(self, x, 0.157, 1.795, 0.546, 0.779, 1, 1, FRAME)
+            self.box(x, -0.297, 2.379, 0.56, 0.059, 0.046, FRAME, "paint")
+        for x in (-3.51, -0.918, 1.72, 4.176, 6.372):
+            opening(
+                self, x, 0.153, 2.621, 1.987 if x < 5 else 1.489, 0.298, 3, 1, WHITE
+            )
+        # End of the range facing the church court in the institutional view.
+        self.run(1)
+        opening(self, -0.118, 0.119, 4.217, 0.928, 1.189, 1, 1, FRAME)
+        self.box(-0.118, -0.254, 4.859, 0.959, 0.055, 0.054, FRAME, "paint")
+        self.angles.pop()
+        # Projecting store with a metal shutter and recessed blue door, not a glazed arcade.
+        self.box(w / 2 - 1.977, -0.55, -0.683, 3.954, 1.15, 3.805, STONE, "stone")
+        self.box(w / 2 - 1.948, -0.537, 3.108, 4.136, 1.482, 0.329, ASH, "stone")
+        self.box(w / 2 - 1.949, -0.538, 3.409, 4.161, 1.505, 0.071, CHARCOAL, "tile")
+        self.box(w / 2 - 2.596, -1.166, 0.476, 2.364, 0.14, 2.605, CHARCOAL, "paint")
+        for z in np.arange(0.774, 3.063, 0.109):
+            self.box(w / 2 - 2.596, -1.24, z, 2.319, 0.047, 0.026, IRON, "paint")
+        opening(self, w / 2 - 0.764, 1.217, 0.771, 0.969, 2.173, 1, 1, (38, 59, 96))
+        self.box(
+            w / 2 - 0.764, -1.354, 1.735, 1.004, 0.06, 0.155, (48, 73, 109), "paint"
+        )
+
+    def raised_pair(self):
+        # Two houses of equal width, sharing a parapet but not a roof pitch.
+        old = self.style == "keystone"
+        w = self.width
+        x, entry = (-0.611, 1.764) if old else (-0.565, 1.727)
+        cap = 8.43 if old else 8.14
         self.box(
             0,
-            -0.311,
-            self.high - 0.044,
-            self.width + 0.052,
-            0.716,
-            0.097,
-            DARK,
-            "paint",
+            0.093,
+            self.eave - 0.17,
+            w,
+            0.215,
+            cap - self.eave + 0.17,
+            self.wall,
+            "brick",
         )
-        for x in (-5.217, -2.119, 1.044, 4.586):
-            opening(self, x, 0.107, 4.036, 1.156, 1.272, 1, 2, FRAME)
-            if x < 0:
-                opening(self, x, 0.118, 1.631, 2.077, 1.734, 2, 1, FRAME)
-        self.box(2.964, -0.614, 3.254, 7.864, 1.322, 0.241, ASH, "stone")
-        opening(self, 3.021, 0.118, 0.85, 2.464, 2.306, 2, 1, DARK)
-        self.run(1)
-        opening(self, -1.971, 0.119, 3.72, 1.026, 1.661, 1, 2, FRAME)
-        opening(self, 1.031, 0.119, 4.396, 1.691, 0.613, 2, 1, FRAME)
-        self.angles.pop()
+        self.box(0, 0.067, cap, w, 0.283, 0.074, CHARCOAL, "stone")
+        b = self.surface(entry, -1.59)
+        door = b + 1.466
+        # The same red brick extends down to the pavement only at No.143.
+        if old:
+            self.box(0, -0.025, b - 0.872, w, 0.09, 2.217, WHITE, "paint")
+            self.box(0, -0.093, b + 1.29, w, 0.115, 0.10, IVORY, "stone")
+            self.box(
+                w * 0.5 - 0.056,
+                -0.197,
+                b - 0.42,
+                0.085,
+                0.113,
+                cap - b + 0.243,
+                WHITE,
+                "paint",
+            )
+        opening(self, x, 0.116, b + 0.361, 1.07 if old else 1.694, 0.641, 1, 1, FRAME)
+        # Lower sash taller than upper. Both have splayed flat heads.
+        if old:
+            for z, h in ((door + 0.616, 1.774), (cap - 2.428, 1.526)):
+                opening(self, x, 0.081, z, 1.136, h, 1, 2, FRAME)
+                top = z + h + 0.073
+                self.poly(
+                    [
+                        (x + u, -0.174, top + v)
+                        for u, v in (
+                            (-0.672, 0),
+                            (0.672, 0),
+                            (0.792, 0.323),
+                            (-0.792, 0.323),
+                        )
+                    ],
+                    IVORY,
+                    "stone",
+                )
+            self.base = door
+            self.arch(entry, 0, HEATH)
+            # White voussoirs above a brick jamb.
+            for a, c in pairwise(np.linspace(0, pi, 17)):
+                self.poly(
+                    [
+                        (entry + r * cos(t), -0.24, door + 1.939 + r * sin(t))
+                        for t, r in ((a, 0.49), (a, 0.718), (c, 0.718), (c, 0.49))
+                    ],
+                    IVORY,
+                    "stone",
+                )
+            self.door_leaf(entry, door, (59, 41, 36))
+        else:
+            for z in (door + 1.135, cap - 2.21):
+                opening(self, x, 0.103, z, 1.664, 1.071, 3, 1, FRAME)
+                self.box(x, -0.236, z + 0.83, 0.569, 0.061, 0.066, FRAME, "paint")
+                self.box(x, -0.059, z + 1.291, 1.928, 0.145, 0.275, HEATH, "brick")
+            self.door_leaf(entry, door, WHITE)
+            opening(self, entry, 0.122, door + 2.014, 0.885, 0.34, 1, 1, WHITE)
+            for a, c in pairwise(np.linspace(0, pi, 5)):
+                self.poly(
+                    [
+                        (entry, -0.234, door + 1.421),
+                        (entry + 0.417 * cos(a), -0.234, door + 1.421 + 0.417 * sin(a)),
+                        (entry + 0.417 * cos(c), -0.234, door + 1.421 + 0.417 * sin(c)),
+                    ],
+                    SHADE,
+                    "glass",
+                )
+                self.poly(
+                    [
+                        (entry + 0.038 * cos(a), -0.249, door + 1.421 + 0.038 * sin(a)),
+                        (
+                            entry + 0.413 * cos(a - 0.055),
+                            -0.249,
+                            door + 1.421 + 0.413 * sin(a - 0.055),
+                        ),
+                        (
+                            entry + 0.413 * cos(a + 0.055),
+                            -0.249,
+                            door + 1.421 + 0.413 * sin(a + 0.055),
+                        ),
+                    ],
+                    WHITE,
+                    "paint",
+                )
+            for j, c in enumerate("143"):
+                logo(
+                    self,
+                    c,
+                    entry,
+                    0.262,
+                    door + 1.204 - 0.163 * j,
+                    0.103,
+                    0.128,
+                    BLACK,
+                    None,
+                )
+        riser = (door - b) / 7
+        for i in range(7):
+            d = 0.19 + 0.217 * i
+            foot = self.surface(entry, -d) - 0.353
+            top = door - i * riser
+            self.box(
+                entry,
+                -d,
+                foot,
+                1.329,
+                0.239,
+                top - foot,
+                ASH if old else (164, 75, 67),
+                "stone",
+            )
+            self.box(entry, -d - 0.09, top - 0.052, 1.355, 0.097, 0.059, LIME, "stone")
+            for u in (entry - 0.591, entry + 0.591):
+                self.box(u, -d, top - 0.091, 0.032, 0.046, 0.951, IRON, "paint")
+        for u in (entry - 0.591, entry + 0.591):
+            self.poly(
+                [
+                    (u, -0.19, door + 0.894),
+                    (u, -1.492, b + riser + 0.894),
+                    (u, -1.492, b + riser + 0.831),
+                    (u, -0.19, door + 0.831),
+                ],
+                IRON,
+                "paint",
+            )
+        # Low retaining curb, continuous round-top loop panels over the light well.
+        left, right = -w / 2 + 0.04, entry - 0.68
+        sill = b + 0.168
+        self.box(
+            (left + right) / 2,
+            -1.484,
+            sill - 0.634,
+            right - left,
+            0.194,
+            0.634,
+            ASH,
+            "stone",
+        )
+        for u in np.linspace(left + 0.081, right - 0.081, 13):
+            for dx in (-0.094, 0.094):
+                self.box(
+                    u + dx, -1.474, sill - 0.037, 0.023, 0.037, 1.179, BLACK, "paint"
+                )
+            for a, c in pairwise(np.linspace(0, pi, 7)):
+                self.poly(
+                    [
+                        (u + r * cos(t), -1.474, sill + 1.139 + r * sin(t))
+                        for t, r in ((a, 0.082), (a, 0.108), (c, 0.108), (c, 0.082))
+                    ],
+                    BLACK,
+                    "paint",
+                )
+        for z in (0.067, 1.089):
+            self.box(
+                (left + right) / 2,
+                -1.482,
+                sill + z,
+                right - left,
+                0.049,
+                0.033,
+                BLACK,
+                "paint",
+            )
 
     def home(self):
         b = self.base
@@ -433,6 +626,10 @@ class Plot(Terrace):
                 back = sh.box(-37, end, 37, 37)
                 self.body(tail.intersection(back), 3.054)
                 tail = tail.difference(back)
+            if self.style == "hall":
+                step = sh.box(-37, 23.646, 37, 39)
+                self.body(tail.intersection(step), 3.729)
+                tail = tail.difference(step)
             self.body(tail, self.back)
         prism(
             self,
@@ -448,6 +645,8 @@ class Plot(Terrace):
         )
         if self.style == "hall":
             self.hall()
+        elif self.style in ("keystone", "square"):
+            self.raised_pair()
         elif self.style == "shop":
             self.display(0, self.width, self.sign, self.label, self.hand)
             self.sash(0, self.base + 3.616, 1.435, 1.156)

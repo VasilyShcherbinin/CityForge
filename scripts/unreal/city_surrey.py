@@ -85,11 +85,67 @@ def palm(m, x, d, z):
             m.poly(face[::-1], c, "plain")
 
 
+def facing_eight(m, z, h, c):
+    from city_manor import shrub
+
+    trim(m, 0, 0.423, z - 0.413, 2.716, 3.117, c, 0.545)
+    win(m, 0, z + 0.802, 2.286, 1.564, 4, 1, WHITE, 0.501)
+    trim(m, 0, 0.629, z + 2.546, 2.942, 0.158, (111, 109, 104), 0.743)
+    trim(m, 0, 0.644, z + 2.704, 2.977, 0.052, GREY, 0.757)
+    win(m, 0, z + h - 1.83, 1.902, 1.231, 1, 1, WHITE, 0.152)
+    trim(m, 0.389, 0.168, z + h - 1.834, 0.073, 1.239, WHITE, 0.085)
+    trim(m, 1.682, 0.128, z + 0.14, 0.028, h - 1.15, INK, 0.043)
+    for j in range(12):
+        t = 2 * np.pi * j / 12
+        u = t + np.pi / 6
+        m.poly(
+            [
+                (1.643, -0.223, z + h - 1.32),
+                (1.643 + 0.219 * np.cos(t), -0.302, z + h - 1.32 + 0.175 * np.sin(t)),
+                (1.643 + 0.219 * np.cos(u), -0.302, z + h - 1.32 + 0.175 * np.sin(u)),
+            ],
+            (75, 76, 75),
+            "paint",
+        )
+    trim(m, 1.686, 0.37, z + h - 1.428, 0.059, 0.048, INK, 0.372)
+    for j in range(6):
+        shrub(m, 0.031 + 0.269 * j, 1.40, z + 0.491, 0.206, 0.41 + 0.127 * (j % 3))
+
+
+def facing_four(m, z, h, w):
+    win(m, 0, z + h - 1.858, 1.542, 1.336, 1, 1, WHITE, 0.137)
+    trim(m, 0.265, 0.167, z + h - 1.857, 0.074, 1.338, WHITE, 0.104)
+    trim(m, 0, 0.157, z + h - 0.479, 1.924, 0.157, WHITE, 0.224)
+    for j in range(42):
+        width = 0.23 if j % 2 else 0.115
+        trim(
+            m,
+            -w / 2 + width * 0.5,
+            0.038,
+            z + j * 0.14,
+            width,
+            0.134,
+            (175, 154, 117),
+            0.075,
+            "brick",
+        )
+    trim(m, 0, 0.641, z - 0.517, 2.649, 3.041, PAINT["red"], 0.734, "brick")
+    win(m, 0, z + 0.762, 2.185, 1.543, 3, 1, WHITE, 0.708)
+    trim(m, 0, 0.758, z + 2.395, 2.722, 0.188, WHITE, 0.817)
+    a, b, c0, d = [
+        (x, y, z + 2.58)
+        for x, y in [(-1.408, -0.817), (1.408, -0.817), (1.408, 0.035), (-1.408, 0.035)]
+    ]
+    e, f = (-0.583, 0.035, z + 3.037), (0.583, 0.035, z + 3.037)
+    for tri in [(a, b, f, e), (b, c0, f), (a, e, d)]:
+        m.poly(tri, (109, 70, 54), "tile")
+
+
 def front(m, s, w, h, q):
     z = s["ground"]
     n = s["number"]
     d = s["door"]
-    c = PAINT[s["colour"]]
+    c = (151, 158, 127) if n == "8" else PAINT[s["colour"]]
     square = s["style"] == "square"
     dark = INK if n in ("6", "3", "1") else SLATE
     trim(
@@ -103,7 +159,11 @@ def front(m, s, w, h, q):
         0.224,
     )
     trim(m, -d * w * 0.47, 0.154, z - 0.22, 0.079, h + 0.231, SLATE, 0.101)
-    if square:
+    if n == "8":
+        facing_eight(m, z, h, c)
+    elif n == "4":
+        facing_four(m, z, h, w)
+    elif square:
         trim(
             m,
             0,
@@ -113,7 +173,7 @@ def front(m, s, w, h, q):
             2.948,
             c,
             0.705,
-            "brick" if n != "8" else "paint",
+            "brick",
         )
         win(m, 0, z + 0.736, 2.542, 1.514, 3, 2, WHITE, 0.759)
         rooflet(m, 0, z + 2.426, 3.187, 0.792, 0.472, SLATE)
@@ -160,7 +220,7 @@ def front(m, s, w, h, q):
                 "tile",
             )
         sash(m, 0, z + h - 1.928, 1.136, 0.163, 1.486, 1)
-    if n in ("9", "11", "15", "4"):
+    if n in ("9", "11", "15"):
         quoins(m, d * w * 0.446, z, h)
     if n in ("1", "3"):
         trim(m, 0, 0.11, z - 0.411, w, 0.611, INK, 0.144)
@@ -179,7 +239,7 @@ def front(m, s, w, h, q):
         trim(m, -1.633, 0.884, z - 0.397, 0.076, 3.164, GREY, 0.078)
         trim(m, -1.633, 0.929, z + 2.261, 0.412, 0.484, (41, 74, 153), 0.073)
         sign(m, "P", -1.633, 0.973, z + 2.498, 0.249, 0.317)
-    garden(m, s)
+    garden(m, {**s, "ground": z + 0.314} if n == "8" else s)
 
 
 def build(m, key):
@@ -194,7 +254,7 @@ def build(m, key):
     eave = s["eave"]
     ridge = s["ridge"]
     h = eave - z
-    c = PAINT[s["colour"]]
+    c = (151, 158, 127) if n == "8" else PAINT[s["colour"]]
     role = "brick" if s["colour"] in ("red", "orange", "buff") else "paint"
     frame(m, s["a"], s["b"])
     if split >= t - 0.02:

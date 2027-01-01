@@ -70,8 +70,25 @@ PORTMERE = "way/690061550"
 # Counts pin the surveyed parent and selected cells, excluding all traffic.
 PARENT_OVERLAP = {"way/53541759": 31, "way/184117635": 1}
 YARD_CHANGES = {
-    "way/810251038": ("inkerman", 0, 37),
-    "way/761796783": ("gainsford", 0, 33),
+    "way/23230406": ("victoria_shops", 1234, 620),
+    "way/187160763": ("argyleends", 0, 70),
+    "way/758320417": ("norton", 0, 6),
+    "way/758320427": ("norton", 0, 8),
+    "way/758320428": ("norton", 0, 1),
+    "way/758320434": ("norton", 0, 1),
+    "way/758320441": ("norton", 0, 25),
+    "way/758320444": ("norton", 0, 36),
+    "way/759907243": ("manor", 0, 10),
+    "way/759907261": ("manor", 0, 2),
+    "way/759907267": ("manor", 0, 5),
+    "way/760026681": ("defender", 0, 22),
+    "way/761569153": ("manor", 0, 86),
+    "way/761569154": ("manor", 0, 15),
+    "way/809957131": ("oak", 0, 9),
+    "way/810506900": ("surrey", 0, 8),
+    "way/810506902": ("surrey", 0, 5),
+    "way/810251038": ("inkerman", 0, 55),
+    "way/761796783": ("gainsford", 0, 104),
     "way/692992425": ("saxon", 109, 0),
     "way/692992422": ("saxon", 0, 164),
     "way/692992460": ("saxon", 0, 105),
@@ -171,7 +188,7 @@ def horizon_lanes(ring):
     import horizon_frame as truss
 
     posts = [sh.Point(u, truss.DEPTH).buffer(0.46) for u in truss.COLUMNS]
-    posts.extend(sh.Point(u, truss.DEPTH).buffer(0.52) for _,u,_ in truss.BRACES)
+    posts.extend(sh.Point(u, truss.DEPTH).buffer(0.52) for _, u, _ in truss.BRACES)
     clear = sh.box(-1, 74.35, 115, 107).difference(sh.union_all(posts))
     angle = np.arctan2(-17.25, 33.51)
     u, v = np.cos(angle), np.sin(angle)
@@ -440,12 +457,84 @@ def footprint_changes(grid, geometry):
         retire(sh.union_all([rings[k] for k in city_polystar.KEYS]), 6538)
         grid[mask(city_polystar.footprint(), 11071)] = drive.SOLID
 
+    restore_holland_edges(grid, geometry)
+
+
+def restore_holland_edges(grid, geometry):
+    """Mark short front walls and the right porch at 6 Holland Road.
+
+    The generic road buffer covers each boundary. Check the original
+    grid counts and keep both 1.25 m lane axes clear. The other yard
+    cutouts retain their stricter no-road-contact rule.
+    """
+    import drive_ground as drive
+    import numpy as np
+    import shapely as sh
+    from shapely.affinity import translate
+
+    totals = {
+        "way/810496710": (2, 9),
+        "way/810506867": (27, 13),
+        "way/810506868": (2, 15),
+    }
+    if not geometry.keys() & totals.keys():
+        return
+    if not all(
+        geometry.get(key, {}).get("builder") == "city_holland"
+        and geometry[key].get("replaced")
+        for key in totals
+    ):
+        raise ValueError("Holland Road replacement missing")
+    register = json.loads(Path("studies/city-pass/holland.json").read_bytes())
+    axis_id = "way/23221764"
+    outlines = {
+        f["id"]: translate(sh.geometry.shape(f["geometry"]), -442960, -110840)
+        for f in json.loads(drive.MAP.read_bytes())["features"]
+        if f["id"] in totals or f["id"] == axis_id
+    }
+    for key, (land, road) in totals.items():
+        extra = sh.union_all(
+            [sh.Polygon(r) for r in register[key]["additional_solid_rings"]]
+        )
+        mask = np.zeros_like(grid, dtype=bool)
+        drive.stamp(mask, extra.difference(outlines[key]), True)
+        values = grid[mask]
+        if (
+            len(values) != land + road
+            or np.count_nonzero(values == 0) != land
+            or np.count_nonzero(values == drive.ROAD) != road
+        ):
+            raise ValueError(f"Holland Road threshold changed {key}")
+        grid[mask] = drive.SOLID
+
+    # Sweep both lanes using the same 3.90 x 1.74 m probe rectangle
+    # as CityDrivePawn::Blocked over the 65.7 m street at 5 cm intervals.
+    a, b = np.asarray(outlines[axis_id].coords)
+    span = np.linalg.norm(b - a)
+    travel = (b - a) / span
+    side = np.array([-travel[1], travel[0]])
+    line = a + np.arange(0, span, 0.05)[:, None] * travel
+    probes = np.array(
+        [
+            x * 0.39 * travel + y * 0.435 * side
+            for x in range(-5, 6)
+            for y in range(-2, 3)
+        ]
+    )
+    for offset in (-1.25, 1.25):
+        p = line[:, None, :] + offset * side + probes
+        x = (2 * (p[:, :, 0] - drive.WEST)).astype(int)
+        y = (2 * (drive.NORTH - p[:, :, 1])).astype(int)
+        if (grid[y, x] == drive.SOLID).any():
+            raise ValueError("Holland Road blocked")
+
 
 def city_ground(parent, geometry):
     """Apply only the footprint changes backed by replacement meshes."""
     yards = (
         MILLBANK in geometry
         or bool(geometry.keys() & SITES.keys())
+        or any(v.get("builder") == "city_holland" for v in geometry.values())
         or any(v.get("builder") == "city_polystar" for v in geometry.values())
     )
     if PAGET not in geometry and not yards:

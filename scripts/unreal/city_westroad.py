@@ -217,7 +217,20 @@ class Plot(Home):
             self, centre + self.hand * 1.891, 0.239, 0.112, 1.25, 1.943, 2, 1, WHITE
         )
         if not first:
-            self.boundary(centre + 1.649, 2.159, CLAY, "rail")
+            # Gate runs along the footpath at the edge of the garden,
+            # leaving the door on the right clear from the street.
+            x, y = -2.578, -2.174
+            self.angles.append((math.pi / 2, x, y))
+            for i in range(-5, 6):
+                self.box(i * 0.161, 0, -0.083, 0.026, 0.038, 0.951, IVORY)
+                self.ring(i * 0.161, 0, 0.864, 0.041, 0.066, IVORY, 12)
+            for z in (0.082, 0.763):
+                self.box(0, 0, z, 1.857, 0.047, 0.049, IVORY)
+            self.box(-1.063, 0, -0.428, 0.29, 0.227, 1.552, CLAY, "brick")
+            self.box(-1.063, 0, 1.118, 0.329, 0.321, 0.078, IVORY)
+            self.angles.pop()
+            for x in np.linspace(-2.05, 0.334, 4):
+                self.shrub(x, -1.524, 0.379, 0.587, 29 + int((x + 3) * 3))
 
     def basic(self):
         self.main(self.shape)
@@ -250,7 +263,37 @@ class Plot(Home):
         door = sg * (self.span * 0.5 - 0.944) if not self.mapped else sg * 2.392
         dep = 0.646 if self.mapped else 0
         h = z + 2.626 if self.single else self.eave - 0.133
-        self.bay(bay, 2.73 if self.mapped else 2.584 if self.span < 6 else 3.245, h)
+        if n in ("37", "39"):
+            self.box(door - 0.454, dep - 0.106, -0.572, 0.121, 0.147, 2.976, IVORY)
+            self.box(door + 0.455, dep - 0.103, -0.572, 0.117, 0.143, 2.973, IVORY)
+            if n == "37":
+                self.box(
+                    door - 0.898,
+                    0.46,
+                    -0.519,
+                    1.702,
+                    0.438,
+                    2.977,
+                    (182, 178, 164),
+                    "paint",
+                )
+                self.wall = (182, 178, 164)
+                self.role = "paint"
+            self.bay(0, 2.941, h)
+            self.wall = CLAY
+            self.role = "brick"
+            self.box(0, -0.676, h - 0.218, 2.112, 0.265, 0.124, HEATH)
+            self.box(
+                door - 0.822,
+                dep - 0.281,
+                -0.572,
+                0.065,
+                0.081,
+                self.eave + 0.474,
+                CHARCOAL,
+            )
+        else:
+            self.bay(bay, 2.73 if self.mapped else 2.584 if self.span < 6 else 3.245, h)
         self.entry(door, dep, 1.027, z, False)
         if arch:
             self.arch(door, dep, WHITE)
@@ -354,6 +397,20 @@ class Plot(Home):
             )
             if n in ("25", "27", "35", "41", "43"):
                 self.stack(bay - sg * 1.195)
+            if n in ("37", "39"):
+                # The 37 photo shows a short front wall and open side alley.
+                self.boundary(0, 3.153, HEATH)
+                if n == "37":
+                    for i in range(-7, 8):
+                        self.box(i * 0.214, -2.817, 0.444, 0.024, 0.036, 0.325, DARK)
+                        self.ring(i * 0.214, -2.814, 0.763, 0.065, 0.081, DARK, 12)
+                    self.box(0, -2.818, 0.642, 3.109, 0.038, 0.035, DARK)
+                    for i in range(5):
+                        self.shrub(-1.276 + 0.618 * i, -2.254, 0.352, 0.384, 81 + i)
+                    self.stack(-1.611)
+                else:
+                    self.shrub(0.885, -1.409, 0.436, 0.781, 51)
+                return
             if self.mapped:
                 self.boundary(bay, 3.553, HEATH)
                 self.shrub(
@@ -389,7 +446,210 @@ class Plot(Home):
                     self.span * 0.5, -2.094, -0.426, 0.194, 4.103, 0.867, HEATH, "brick"
                 )
 
+    def set_back_pair(self):
+        """Nos. 21 and 23 together turn the corner, 23 is set back 7.54 m."""
+        from city_gainsford import long_hip
+        from city_obelisk import hipped
+
+        pale = (213, 205, 188)
+        first = self.n == "21"
+        b = self.box
+        x = -0.897 if first else -0.182
+        if first:
+            # The narrow principal block has a hipped roof and a tall rendered
+            # return. Its last bay joins 23 at the base of the higher pitch.
+            long_hip(self, -1, 8.813, 3.106, 6.732, 9.061, pale, "brick", SLATE)
+            tail = self.shape.intersection(sh.box(-10, 8.813, 10, 18.33))
+            left = tail.intersection(sh.box(-8, 8.701, -0.589, 18.59))
+            prism(self, left, -1.227, 9.021, pale, "brick", 1, 15.085, 0.749, SLATE)
+            prism(
+                self,
+                tail.intersection(sh.box(-0.589, 8.8, 4, 18.44)),
+                -1.142,
+                9.462,
+                pale,
+                "brick",
+                0,
+                2.884,
+                0.693,
+                SLATE,
+            )
+            # Side lights in the second photograph, with the original band
+            # and a narrow exposed strip of old painted brick.
+            self.angles.append((-math.pi / 2, -2.869, 4.51))
+            for cx, cw in ((-2.75, 0.926), (1.526, 1.252)):
+                self.light(cx, 0.054, 0.824, cw, 1.182)
+            self.light(-0.386, 0.056, 4.746, 0.554, 0.895, 1)
+            b(0, -0.094, 3.141, 8.801, 0.121, 0.106, IVORY)
+            self.angles.pop()
+            for a in np.linspace(-2.458, 0.348, 11):
+                b(
+                    a,
+                    -1.828,
+                    -0.748,
+                    0.3,
+                    0.392,
+                    1.255 + 0.102 * math.sin(a * 5),
+                    (91, 106, 57),
+                    "paint",
+                )
+            for i in range(3):
+                b(
+                    1.714,
+                    -0.687 + 0.221 * i,
+                    -0.631,
+                    1.475,
+                    0.288,
+                    0.686 + 0.068 * i,
+                    (130, 125, 117),
+                    "stone",
+                )
+        else:
+            # The front roof ridge lies across the street elevation.
+            # A steep front pitch gives way to exposed brick on the flank.
+            front = self.shape.intersection(sh.box(-4, -1, 4, 4.63))
+            rear = self.shape.intersection(sh.box(-4, 4.63, 4, 17))
+            # Preserve the surveyed corners and roof. Inset the low fittings
+            # next to the generated drive whose cell edges overlap the wall.
+            recess = sh.box(3.105, 2.637, 5.112, 15.602)
+            prism(
+                self,
+                self.shape.difference(recess),
+                -1.103,
+                2.862,
+                CLAY,
+                "brick",
+                roof=None,
+            )
+            self.poly(
+                [
+                    (*a, 2.856)
+                    for a in list(
+                        sh.orient_polygons(
+                            self.shape.intersection(recess)
+                        ).exterior.coords
+                    )[-2::-1]
+                ],
+                IVORY,
+                "paint",
+            )
+            prism(self, front, 2.851, 11.081, CLAY, "brick", 1, 4.566, 0.985, SLATE)
+            prism(self, rear, 2.855, 11.196, CLAY, "brick", 0, 0.049, 0.471, SLATE)
+            b(0, 0.022, -0.969, self.width, 0.131, 7.484, pale, "paint")
+            for t in (1.104, 4.019):
+                self.light(-2.834, 0.087, t, 0.912, 1.626, 1)
+            for xx in (-2.133, -1.025):
+                self.poly(
+                    [
+                        (xx + dx, y, 6.691 + y * 0.985)
+                        for dx, y in (
+                            (-0.283, 1.821),
+                            (0.283, 1.821),
+                            (0.283, 2.666),
+                            (-0.283, 2.666),
+                        )
+                    ],
+                    (72, 78, 86),
+                    "glass",
+                )
+            self.angles.append((math.pi / 2, 3.788, 8.112))
+            for u in (3.218, 6.422):
+                b(0, -0.064, u, 16.203, 0.117, 0.112, (176, 143, 112), "brick")
+            b(4.096, -0.054, 6.478, 7.977, 0.141, 2.581, CHARCOAL, "paint")
+            for u in (-4.278, 6.162):
+                self.light(u, 0.087, 4.148, 1.197, 1.133)
+                self.light(u, -0.611, 1.013, 1.197, 1.133)
+            for u in (-6.168, -4.113, -1.697, 0.897, 5.813):
+                self.light(u, 0.161, 7.178, 0.796 if u < 0 else 0.943, 1.423, 1)
+            self.door = CHARCOAL
+            self.entry(1.215, 0.683, 1.04, 0.037, False)
+            self.angles.pop()
+            self.door = WHITE
+        width = 3.258 if first else 3.093
+        b(x, -0.281, -1.068, width, 0.614, 7.667, pale, "paint")
+        b(x, -0.328, 6.444, width + 0.216, 0.783, 0.161, WHITE)
+        hipped(
+            self,
+            sh.box(x - width / 2 - 0.108, -0.831, x + width / 2 + 0.108, 1.439),
+            (x - width / 2 - 0.118, -0.854, x + width / 2 + 0.131, 1.474),
+            6.59,
+            6.627,
+            7.721,
+            HEATH,
+            "brick",
+        )
+        for level in (1.019, 4.031):
+            for xx in (x - 0.721, x + 0.721):
+                self.light(xx, 0.614, level, 1.016, 1.889, 1)
+        door = 1.728 if first else 2.562
+        self.entry(door, 0, 1.265, 0.219 if first else 0.117, False)
+        self.light(door, 0.081, 4.103, 0.974, 1.661, 1)
+        if first:
+            b(door, -0.122, 2.306, 1.091, 0.128, 0.609, (61, 47, 46), "paint")
+            b(0.064, -0.029, 6.362, 5.896, 0.28, 0.194, WHITE)
+            b(-2.813, -0.139, -0.462, 0.089, 0.122, 6.843, WHITE)
+        else:
+            self.pent(door, 2.326, 2.739, 1.172)
+            b(-0.118, -0.048, 6.428, 7.381, 0.211, 0.174, CHARCOAL)
+            b(3.637, -0.127, -0.478, 0.093, 0.133, 6.924, WHITE)
+            self.light(door, 0.057, 2.27, 0.743, 0.308, 1)
+            self.door = WHITE
+
+    def broad_hip(self):
+        from city_obelisk import hipped
+
+        b = self.box
+        hipped(
+            self,
+            self.shape,
+            (-4.863, -0.174, 4.861, 6.962),
+            -1.226,
+            5.117,
+            6.909,
+            CLAY,
+            "brick",
+        )
+        prism(
+            self,
+            self.shape.intersection(sh.box(-6, 6.962, 6, 11)),
+            -1.252,
+            3.514,
+            CLAY,
+            "brick",
+            1,
+            6.951,
+            0.348,
+            SLATE,
+        )
+        self.entry(0, 0, 1.393, self.base, False)
+        self.light(0.095, 0.089, 3.441, 0.866, 1.331, 1)
+        self.pent(0, 7.963, 2.371, 0.844)
+        for sign in (-1, 1):
+            x = sign * 2.742
+            self.light(x, 0.113, 3.202, 2.156, 1.539, 3)
+            b(x, -0.248, -0.683, 2.409, 0.53, 2.998, CLAY, "brick")
+            self.light(x, 0.544, 0.742, 2.199, 1.481, 3)
+            b(x, -2.388, -0.608, 3.781, 0.316, 1.249, HEATH, "brick")
+            for i in range(-7, 8):
+                b(
+                    x + 0.228 * i,
+                    -2.194,
+                    0.579,
+                    0.235,
+                    0.658,
+                    0.622 + 0.127 * math.cos(i * 0.823),
+                    (92, 110, 61),
+                    "paint",
+                )
+            b(sign * 4.497, -0.096, -0.308, 0.098, 0.151, 5.471, WHITE)
+            b(sign * 1.043, -0.761, -0.321, 0.106, 0.104, 2.727, WHITE)
+        b(0, -0.086, 5.032, 9.578, 0.226, 0.164, WHITE)
+
     def generate(self):
+        if self.n == "15":
+            return self.broad_hip()
+        if self.n in ("21", "23"):
+            return self.set_back_pair()
         if self.style == "garage":
             self.shed()
         elif self.style == "green":

@@ -204,30 +204,30 @@
  },
  "way/23230406": {
   "title": "Victoria Road - Lidl",
-  "scope": "plan",
-  "url": "https://www.geograph.org.uk/photo/1983795",
+  "scope": "direct",
+  "url": "https://www.geograph.org.uk/photo/7305742",
   "secondary": "https://www.openstreetmap.org/way/23230406",
-  "author": "Rob Candlish via Geograph, CC BY-SA 2.0.",
-  "era": "2010-07-28",
-  "face": "Victoria Road",
+  "author": "JThomas via Geograph, CC BY-SA 2.0",
+  "era": "27 April 2022",
+  "face": "West and north-west return from the Victoria Road public car park",
   "eye": [
-   726.472,
-   19.016,
-   12.635
+   726.536,
+   58.384,
+   13.487
   ],
   "target": [
-   747.21,
-   14.89,
-   14.592
+   749.319,
+   14.215,
+   14.755
   ],
-  "fov": 84,
-  "observed": "Street context only. Measured outline and EA roof returns, shopfront and colours inferred. Site photographed before conversion from Co-op to Lidl. Current access and cladding unverified.",
-  "change": "Rebuild the long canopy, glazed frontage and panelled walls on a 37.57 m front edge at the surveyed tangent. Set the main roof at 6.93 m above plot datum.",
-  "unknown": "Exact rear openings, current tenant, sign lettering, paving and planting unresolved. Occupancy mixed across dates.",
+  "fov": 61,
+  "observed": "The long west-facing dark curtain wall carries one square blue board by the entrance. A second sign wraps onto the pale panelled side. The left corner is angled with a shadowed glass entrance below the transom. A strip light runs along the flank. The white capping slopes down to the right. OS OpenMap Local 2026-10 SU_Building record 724309 corroborates the revised footprint including the angled ground-floor entrance.",
+  "change": "Replace the former Co-op shape with a 37.64 m wide shell aligned to the May 2024 EA survey. Model the canted lobby, two yellow disc signs, full-height windows, narrow horizontal side lights and single-fall roof. Keep the former strip of paving and retire obsolete collision cells.",
+  "unknown": "Glazing divisions and sign artwork simplified. Service bay and plant layout inferred from the later survey. The car park, planting islands, lamp and parked cars are in separate layers.",
   "rights": "Reference only. No image redistributed.",
-  "anchor": "G1983795",
-  "photo_sha256": "2d732a98aad1cdabb310d392f42bd39f2aea160d86927320957429b79237066c",
-  "image_url": "https://t0.geograph.org.uk/stamped/1983795_d63f0b00.jpg",
+  "anchor": "G7305742",
+  "photo_sha256": "e7c29aa75f004b3cf7cd618880093a7d41c71b809383d4957419bd5101fae3d8",
+  "image_url": "https://s0.geograph.org.uk/geophotos/07/30/57/7305742_247b0a4a.jpg",
   "finish": [
    "pale",
    "blue"
@@ -237,14 +237,63 @@
   "label": "LIDL",
   "edge": 1,
   "roof": [
-   6.93,
-   0.0,
-   0.0,
-   0.0,
-   0.0
+   8.036,
+   -18.157,
+   0.0623,
+   0,
+   0
   ],
   "lights": 6,
-  "entry": "C"
+  "entry": "C",
+  "historical": {
+   "url": "https://www.geograph.org.uk/photo/1983795",
+   "era": "2010-07-28",
+   "image_url": "https://t0.geograph.org.uk/stamped/1983795_d63f0b00.jpg",
+   "photo_sha256": "2d732a98aad1cdabb310d392f42bd39f2aea160d86927320957429b79237066c",
+   "author": "Rob Candlish via Geograph, CC BY-SA 2.0."
+  },
+  "solid_rings": [
+   [
+    [
+     761.515,
+     27.408
+    ],
+    [
+     755.499,
+     25.974
+    ],
+    [
+     738.071,
+     -2.36
+    ],
+    [
+     791.916,
+     -35.48
+    ],
+    [
+     796.295,
+     -28.362
+    ],
+    [
+     802.685,
+     -32.293
+    ],
+    [
+     808.035,
+     -23.595
+    ],
+    [
+     803.048,
+     -20.528
+    ],
+    [
+     813.039,
+     -4.284
+    ]
+   ]
+  ],
+  "axis_rotation_rad": -0.0218,
+  "survey": "EA flight P_13093 on 7 May 2024. Single pitch, fitted centre 6.905 m over building datum and eastward fall 0.0623 m per metre along local x. Ground edge measured from EA with OS corner as cross-check."
  },
  "way/368692183": {
   "title": "1-51 Victoria Road - Breacon House",
@@ -292,30 +341,30 @@
  },
  "way/368691502": {
   "title": "Victoria Road - Woolston Library",
-  "scope": "plan",
-  "url": "https://www.geograph.org.uk/photo/5262995",
+  "scope": "direct",
+  "url": "https://www.geograph.org.uk/photo/7305745",
   "secondary": "https://www.openstreetmap.org/way/368691502",
-  "author": "N Chadwick via Geograph, CC BY-SA 2.0.",
-  "era": "2016-09-03",
-  "face": "Victoria Road",
+  "author": "JThomas via Geograph, CC BY-SA 2.0",
+  "era": "27 April 2022",
+  "face": "North entrance and eastern return",
   "eye": [
-   711.196,
-   41.299,
-   12.542
+   701.679,
+   68.811,
+   12.897
   ],
   "target": [
-   698.21,
-   34.27,
-   20.202
+   686.622,
+   37.471,
+   19.369
   ],
-  "fov": 84,
-  "observed": "Street context only. Measured outline and EA roof returns, shopfront and colours inferred.",
-  "change": "Rebuild the glazed recessed frontage at the base of the stepped Breacon corner on a 9.77 m front edge at the surveyed tangent. Set the main roof at 19.15 m above plot datum.",
-  "unknown": "Exact rear openings, current tenant, sign lettering, paving and planting unresolved. Occupancy mixed across dates.",
+  "fov": 62,
+  "observed": "Corner photograph from north-east shows the public glazing running along the north return. Two slender vertical panels flank the recessed double doors beneath a broad white beam. Five storeys over the library, red brick, pale central link, dark square windows and staggered metal balconies.",
+  "change": "Replace the short east-facing shop sign with the long north entrance, vertical lettering, upper openings and two balcony stacks. Turn the review onto the photographed elevation. Preserve the adjoining Breacon House parcel.",
+  "unknown": "Approximate balcony depths, lettering and colours. The adjacent Breacon House mass may need a separate roof adjustment near the joint. The crossing and lighting sit in separate layers.",
   "rights": "Reference only. No image redistributed.",
-  "anchor": "G5262995",
-  "photo_sha256": "80e1d7098525fdfc9c5088f39e983c6e99a04f505b3383bd1ea56742d6d78566",
-  "image_url": "https://t0.geograph.org.uk/stamped/5262995_294c7155.jpg",
+  "anchor": "G7305745",
+  "photo_sha256": "4c2236d220280c6d95dd0bebf802dac6a7bb2be365894fdd9e6b8d4653707768",
+  "image_url": "https://s0.geograph.org.uk/geophotos/07/30/57/7305745_bf2f2a72.jpg",
   "finish": [
    "cream",
    "blue"
@@ -323,43 +372,50 @@
   "style": "library",
   "plot": "691502",
   "label": "WOOLSTON LIBRARY",
-  "edge": 4,
+  "edge": 5,
   "roof": [
-   19.15,
-   0.0,
-   0.0,
-   0.0,
-   0.0
+   19.317,
+   0,
+   0,
+   0,
+   0
   ],
   "lights": 2,
-  "entry": "C"
+  "entry": "C",
+  "historical": {
+   "url": "https://www.geograph.org.uk/photo/5262995",
+   "era": "2016-09-03",
+   "image_url": "https://t0.geograph.org.uk/stamped/5262995_294c7155.jpg",
+   "photo_sha256": "80e1d7098525fdfc9c5088f39e983c6e99a04f505b3383bd1ea56742d6d78566",
+   "author": "N Chadwick via Geograph, CC BY-SA 2.0."
+  }
  },
  "way/815259859": {
   "title": "51 Victoria Road - Strands Hair Studio",
-  "scope": "plan",
-  "url": "https://www.geograph.org.uk/photo/2010648",
+  "scope": "direct",
+  "url": "https://ggfx-strettons.s3.eu-west-2.amazonaws.com/i.prod/STRETTONS_230523_lo_57be05bd76.pdf#page=58",
   "secondary": "https://www.openstreetmap.org/way/815259859",
-  "author": "Rob Candlish via Geograph, CC BY-SA 2.0.",
-  "era": "2010-07-28",
+  "author": "Strettons, 23 May auction catalogue, Lot 38, p.56",
+  "era": "May 2023",
   "face": "Victoria Road",
   "eye": [
-   715.393,
-   113.547,
-   13.172
+   709.402,
+   107.681,
+   12.928
   ],
   "target": [
-   723.56,
-   108.7,
-   14.447
+   723.812,
+   108.598,
+   15.164
   ],
-  "fov": 65,
-  "observed": "Street context only. Measured outline and EA roof returns, shopfront and colours inferred.",
-  "change": "Rebuild the shop display and gabled dormer on a 5.27 m front edge at the surveyed tangent. Set the main roof at 10.43 m above plot datum.",
-  "unknown": "Exact rear openings, current tenant, sign lettering, paving and planting unresolved. Occupancy mixed across dates.",
+  "fov": 67,
+  "observed": "At the gable end facing the fenced plot, Strands has a blue oval plaque above a broad subdivided white window, a right-hand glazed door and step, one small casement and a red-cheeked front dormer. A wider rear loft and red back wing are visible behind the unpierced gable.",
+  "change": "Rebuild the cream salon and the matching ridge over the adjoining fish bar. Include both dormers, the display grid, white pilasters and small oval sign.",
+  "unknown": "The photograph predates potential works in the adjoining yard. Temporary road barriers, loose advertising boards and fencing are omitted. Rear glazing, interior, precise lettering and current occupation uncertain. Roof heights use the May 2024 EA survey.",
   "rights": "Reference only. No image redistributed.",
-  "anchor": "G2010648",
-  "photo_sha256": "a58a057b7ab29838e1f2cd17f763bc6bdc95f54252051a385993a6f710d9e58d",
-  "image_url": "https://t0.geograph.org.uk/stamped/2010648_6fc45d44.jpg",
+  "anchor": "No. 51 Victoria Road gable and the adjoining No. 49",
+  "photo_sha256": "b218d8fcbfbe2d89622cdf8c00ff0b246780b98f756d19f5515d28c9824d3369",
+  "image_url": "https://ggfx-strettons.s3.eu-west-2.amazonaws.com/i.prod/STRETTONS_230523_lo_57be05bd76.pdf#page=58",
   "finish": [
    "cream",
    "green"
@@ -369,41 +425,48 @@
   "label": "STRANDS",
   "edge": 0,
   "roof": [
-   10.43,
-   5.0,
-   0.47,
-   9.6,
-   7.18
+   10.349,
+   3.812,
+   0.712,
+   8.041,
+   7.344
   ],
   "lights": 2,
-  "entry": "R"
+  "entry": "R",
+  "historical": {
+   "url": "https://www.geograph.org.uk/photo/2010648",
+   "era": "2010-07-28",
+   "image_url": "https://t0.geograph.org.uk/stamped/2010648_6fc45d44.jpg",
+   "photo_sha256": "a58a057b7ab29838e1f2cd17f763bc6bdc95f54252051a385993a6f710d9e58d",
+   "author": "Rob Candlish via Geograph, CC BY-SA 2.0."
+  }
  },
  "way/815259858": {
   "title": "49 Victoria Road - Golden Fish Bar",
-  "scope": "plan",
-  "url": "https://www.geograph.org.uk/photo/2010648",
+  "scope": "direct",
+  "url": "https://ggfx-strettons.s3.eu-west-2.amazonaws.com/i.prod/STRETTONS_230523_lo_57be05bd76.pdf#page=58",
   "secondary": "https://www.openstreetmap.org/way/815259858",
-  "author": "Rob Candlish via Geograph, CC BY-SA 2.0.",
-  "era": "2010-07-28",
+  "author": "Strettons, 23 May auction catalogue, Lot 38, p.56",
+  "era": "May 2023",
   "face": "Victoria Road",
   "eye": [
-   717.219,
-   118.107,
-   13.256
+   714.015,
+   111.065,
+   12.992
   ],
   "target": [
-   725.415,
-   113.31,
-   14.688
+   725.668,
+   113.209,
+   15.164
   ],
-  "fov": 65,
-  "observed": "Street context only. Measured outline and EA roof returns, shopfront and colours inferred.",
-  "change": "Rebuild the shop display and gabled dormer on a 4.67 m front edge at the surveyed tangent. Set the main roof at 10.33 m above plot datum.",
-  "unknown": "Exact rear openings, current tenant, sign lettering, paving and planting unresolved. Occupancy mixed across dates.",
+  "fov": 67,
+  "observed": "Immediately beside the salon, Golden Fish Bar has a dark fascia with pale lettering, a shut blue roller, a tall right-hand casement and a flush rooflight below the shared chimney.",
+  "change": "Remove the invented dormer and use the rooflight on the slate slope, the right-hand tall casement and the closed blue shutter.",
+  "unknown": "The photograph predates potential works in the adjoining yard. Temporary road barriers, loose advertising boards and fencing are omitted. Rear glazing, interior, precise lettering and current occupation uncertain. Roof heights use the May 2024 EA survey.",
   "rights": "Reference only. No image redistributed.",
-  "anchor": "G2010648",
-  "photo_sha256": "a58a057b7ab29838e1f2cd17f763bc6bdc95f54252051a385993a6f710d9e58d",
-  "image_url": "https://t0.geograph.org.uk/stamped/2010648_6fc45d44.jpg",
+  "anchor": "No. 51 Victoria Road gable and the adjoining No. 49",
+  "photo_sha256": "b218d8fcbfbe2d89622cdf8c00ff0b246780b98f756d19f5515d28c9824d3369",
+  "image_url": "https://ggfx-strettons.s3.eu-west-2.amazonaws.com/i.prod/STRETTONS_230523_lo_57be05bd76.pdf#page=58",
   "finish": [
    "white",
    "blue"
@@ -413,14 +476,21 @@
   "label": "GOLDEN FISH",
   "edge": 0,
   "roof": [
-   10.33,
-   5.0,
-   0.48,
-   10.2,
-   5.36
+   10.019,
+   3.812,
+   0.712,
+   8.64,
+   6.222
   ],
   "lights": 2,
-  "entry": "L"
+  "entry": "L",
+  "historical": {
+   "url": "https://www.geograph.org.uk/photo/2010648",
+   "era": "2010-07-28",
+   "image_url": "https://t0.geograph.org.uk/stamped/2010648_6fc45d44.jpg",
+   "photo_sha256": "a58a057b7ab29838e1f2cd17f763bc6bdc95f54252051a385993a6f710d9e58d",
+   "author": "Rob Candlish via Geograph, CC BY-SA 2.0."
+  }
  },
  "way/815259857": {
   "title": "47a Victoria Road - Nature Thai Massage",
@@ -955,30 +1025,30 @@
  },
  "way/815259845": {
   "title": "35 Victoria Road - Greggs Outlet",
-  "scope": "plan",
-  "url": "https://www.geograph.org.uk/photo/2010648",
+  "scope": "direct",
+  "url": "https://www.weekendnotes.co.uk/greggs-outlet-woolston/",
   "secondary": "https://www.openstreetmap.org/way/815259845",
-  "author": "Rob Candlish via Geograph, CC BY-SA 2.0.",
-  "era": "2010-07-28",
-  "face": "Victoria Road",
+  "author": "Gill Lockhart, WeekendNotes",
+  "era": "19 August 2022",
+  "face": "West elevation on Victoria Road",
   "eye": [
-   742.743,
-   174.982,
-   13.862
+   741.031,
+   177.837,
+   13.486
   ],
   "target": [
-   750.655,
-   169.73,
-   17.151
+   750.787,
+   169.668,
+   16.304
   ],
-  "fov": 65,
-  "observed": "Street context only. Measured outline and EA roof returns, shopfront and colours inferred.",
-  "change": "Rebuild the deep commercial block with two tiers of paired casements on a 6.75 m front edge at the surveyed tangent. Set the main roof at 11.17 m above plot datum.",
-  "unknown": "Exact rear openings, current tenant, sign lettering, paving and planting unresolved. Occupancy mixed across dates.",
+  "fov": 75,
+  "observed": "A red fascia and blue inset over dark sliding doors, tall right display, narrow dark end pier and a warm yellow alarm box. Greggs occupies the end by the adjoining two-storey pitched roof. Street view across the full parade shows seven pairs of first-floor windows between two blue beams and a white terrace divided by six blades.",
+  "change": "Rebuild the correct shopfront and the shared two-storey upper frontage across the four surveyed parcels. Align beams with neighbouring units, cut back the top floor 1.52 m and match the high roof and rear step to 2024 EA returns.",
+  "unknown": "Signs represent the 2022 street view. Current occupation, exact lettering, reverse elevation, internal layout and glazing depths remain uncertain. No source photographs or graphics embedded.",
   "rights": "Reference only. No image redistributed.",
-  "anchor": "G2010648",
-  "photo_sha256": "a58a057b7ab29838e1f2cd17f763bc6bdc95f54252051a385993a6f710d9e58d",
-  "image_url": "https://t0.geograph.org.uk/stamped/2010648_6fc45d44.jpg",
+  "anchor": "Unit 4 at 35 Victoria Road",
+  "photo_sha256": "98dd53c3bc51ca931b4cee9faab3ec944f5531e72cbeae488aa8dc68974c07a1",
+  "image_url": "https://images.toopa.com/59836_greggs-outlet-woolston-greggs-outlet-greggs-woolst.jpg",
   "finish": [
    "pale",
    "navy"
@@ -988,14 +1058,28 @@
   "label": "GREGGS",
   "edge": 4,
   "roof": [
-   11.17,
-   0.0,
-   0.0,
+   10.789,
+   0,
+   0,
    16.4,
-   4.8
+   4.514
   ],
   "lights": 2,
-  "entry": "C"
+  "entry": "C",
+  "historical": {
+   "url": "https://www.geograph.org.uk/photo/2010648",
+   "era": "2010-07-28",
+   "image_url": "https://t0.geograph.org.uk/stamped/2010648_6fc45d44.jpg",
+   "photo_sha256": "a58a057b7ab29838e1f2cd17f763bc6bdc95f54252051a385993a6f710d9e58d",
+   "author": "Rob Candlish via Geograph, CC BY-SA 2.0."
+  },
+  "detail": {
+   "url": "https://www.weekendnotes.co.uk/greggs-outlet-woolston/",
+   "era": "19 August 2022",
+   "author": "Gill Lockhart, WeekendNotes",
+   "image_url": "https://images.toopa.com/59837_greggs-outlet-woolston-greggs-outlet-greggs-woolst1.jpg",
+   "photo_sha256": "27924f7820be8483816d5c0cbbc4cc549a2fe3ad09caffad37a25ac6db0b2aa0"
+  }
  },
  "way/815454489": {
   "title": "40 Victoria Road - Sneaky Dog Escapes",
@@ -1043,30 +1127,30 @@
  },
  "way/815259846": {
   "title": "35 Victoria Road - Farplace Animal Rescue",
-  "scope": "plan",
-  "url": "https://www.geograph.org.uk/photo/2010648",
+  "scope": "direct",
+  "url": "https://www.farplace.org.uk/farplacestore/farplace-shop-southampton/",
   "secondary": "https://www.openstreetmap.org/way/815259846",
-  "author": "Rob Candlish via Geograph, CC BY-SA 2.0.",
-  "era": "2010-07-28",
-  "face": "Victoria Road",
+  "author": "Farplace Animal Rescue",
+  "era": "March 2020",
+  "face": "West elevation on Victoria Road",
   "eye": [
-   745.525,
-   180.984,
-   13.949
+   743.51,
+   181.832,
+   13.884
   ],
   "target": [
-   753.45,
-   175.75,
-   17.28
+   753.582,
+   175.689,
+   16.304
   ],
-  "fov": 65,
-  "observed": "Street context only. Measured outline and EA roof returns, shopfront and colours inferred.",
-  "change": "Rebuild the deep commercial block with two tiers of paired casements on a 6.52 m front edge at the surveyed tangent. Set the main roof at 11.14 m above plot datum.",
-  "unknown": "Exact rear openings, current tenant, sign lettering, paving and planting unresolved. Occupancy mixed across dates.",
+  "fov": 75,
+  "observed": "Between Greggs and Subway, a yellow sign over mauve joinery, double doors on the left and two display panes posted with yellow boards. The older letting view shows Room To Let beside this unit. Street view across the full parade shows seven pairs of first-floor windows between two blue beams and a white terrace divided by six blades.",
+  "change": "Rebuild the correct shopfront and the shared two-storey upper frontage across the four surveyed parcels. Align beams with neighbouring units, cut back the top floor 1.52 m and match the high roof and rear step to 2024 EA returns.",
+  "unknown": "Signs represent the 2022 street view. Current occupation, exact lettering, reverse elevation, internal layout and glazing depths remain uncertain. No source photographs or graphics embedded.",
   "rights": "Reference only. No image redistributed.",
-  "anchor": "G2010648",
-  "photo_sha256": "a58a057b7ab29838e1f2cd17f763bc6bdc95f54252051a385993a6f710d9e58d",
-  "image_url": "https://t0.geograph.org.uk/stamped/2010648_6fc45d44.jpg",
+  "anchor": "Unit 3 at 35 Victoria Road",
+  "photo_sha256": "80ff4a359fa46a9b89cfe6cc0b0cee58f7d6fd7467035bb26541a9e79660a052",
+  "image_url": "https://www.farplace.org.uk/wp-content/uploads/2020/04/20200313_142832-002-600x284.jpg",
   "finish": [
    "pale",
    "green"
@@ -1076,14 +1160,28 @@
   "label": "FARPLACE",
   "edge": 3,
   "roof": [
-   11.14,
-   0.0,
-   0.0,
+   10.629,
+   0,
+   0,
    16.33,
-   4.95
+   4.354
   ],
   "lights": 2,
-  "entry": "L"
+  "entry": "L",
+  "historical": {
+   "url": "https://www.geograph.org.uk/photo/2010648",
+   "era": "2010-07-28",
+   "image_url": "https://t0.geograph.org.uk/stamped/2010648_6fc45d44.jpg",
+   "photo_sha256": "a58a057b7ab29838e1f2cd17f763bc6bdc95f54252051a385993a6f710d9e58d",
+   "author": "Rob Candlish via Geograph, CC BY-SA 2.0."
+  },
+  "detail": {
+   "url": "https://www.weekendnotes.co.uk/greggs-outlet-woolston/",
+   "era": "19 August 2022",
+   "author": "Gill Lockhart, WeekendNotes",
+   "image_url": "https://images.toopa.com/59837_greggs-outlet-woolston-greggs-outlet-greggs-woolst1.jpg",
+   "photo_sha256": "27924f7820be8483816d5c0cbbc4cc549a2fe3ad09caffad37a25ac6db0b2aa0"
+  }
  },
  "way/815454488": {
   "title": "38 Victoria Road - RX Lounge",
@@ -1131,30 +1229,30 @@
  },
  "way/815259847": {
   "title": "Unit 2, 35 Victoria Road - Subway",
-  "scope": "plan",
-  "url": "https://www.geograph.org.uk/photo/2010648",
-  "secondary": "https://www.openstreetmap.org/way/815259847",
-  "author": "Rob Candlish via Geograph, CC BY-SA 2.0.",
-  "era": "2010-07-28",
-  "face": "Victoria Road",
+  "scope": "direct",
+  "url": "https://www.weekendnotes.co.uk/greggs-outlet-woolston/",
+  "secondary": "https://restaurants.subway.com/united-kingdom/en/southampton/35-victoria-road",
+  "author": "Gill Lockhart, WeekendNotes",
+  "era": "19 August 2022",
+  "face": "West elevation on Victoria Road",
   "eye": [
-   748.275,
-   186.936,
-   13.909
+   745.624,
+   188.475,
+   13.797
   ],
   "target": [
-   756.205,
-   181.71,
-   17.27
+   756.338,
+   181.649,
+   16.304
   ],
-  "fov": 65,
-  "observed": "Street context only. Measured outline and EA roof returns, shopfront and colours inferred.",
-  "change": "Rebuild the deep commercial block with two tiers of paired casements on a 6.61 m front edge at the surveyed tangent. Set the main roof at 11.26 m above plot datum.",
-  "unknown": "Exact rear openings, current tenant, sign lettering, paving and planting unresolved. Occupancy mixed across dates.",
+  "fov": 75,
+  "observed": "Second from the left in the WeekendNotes street view. Subway has a pale fascia with raised contrasting lettering and a projecting box by the Farplace entrance. Confirmed by the older Goadsby view. Street view across the full parade shows seven pairs of first-floor windows between two blue beams and a white terrace divided by six blades.",
+  "change": "Rebuild the correct shopfront and the shared two-storey upper frontage across the four surveyed parcels. Align beams with neighbouring units, cut back the top floor 1.52 m and match the high roof and rear step to 2024 EA returns.",
+  "unknown": "Signs represent the 2022 street view. Current occupation, exact lettering, reverse elevation, internal layout and glazing depths remain uncertain. No source photographs or graphics embedded.",
   "rights": "Reference only. No image redistributed.",
-  "anchor": "G2010648",
-  "photo_sha256": "a58a057b7ab29838e1f2cd17f763bc6bdc95f54252051a385993a6f710d9e58d",
-  "image_url": "https://t0.geograph.org.uk/stamped/2010648_6fc45d44.jpg",
+  "anchor": "Unit 2 at 35 Victoria Road",
+  "photo_sha256": "27924f7820be8483816d5c0cbbc4cc549a2fe3ad09caffad37a25ac6db0b2aa0",
+  "image_url": "https://images.toopa.com/59837_greggs-outlet-woolston-greggs-outlet-greggs-woolst1.jpg",
   "finish": [
    "pale",
    "green"
@@ -1164,41 +1262,55 @@
   "label": "SUBWAY",
   "edge": 3,
   "roof": [
-   11.26,
+   10.709,
+   0,
+   0,
    0.0,
-   0.0,
-   0.0,
-   0.0
+   0
   ],
   "lights": 2,
-  "entry": "R"
+  "entry": "R",
+  "historical": {
+   "url": "https://www.geograph.org.uk/photo/2010648",
+   "era": "2010-07-28",
+   "image_url": "https://t0.geograph.org.uk/stamped/2010648_6fc45d44.jpg",
+   "photo_sha256": "a58a057b7ab29838e1f2cd17f763bc6bdc95f54252051a385993a6f710d9e58d",
+   "author": "Rob Candlish via Geograph, CC BY-SA 2.0."
+  },
+  "detail": {
+   "url": "https://goadsby.com/news/goadsby-commercial-find-a-new-home-for-farplace-animal-rescue-in-woolston",
+   "era": "18 September 2019",
+   "author": "Goadsby Commercial",
+   "image_url": "https://ghprod.lon1.digitaloceanspaces.com/ghprod/media/CACHE/images/news_articles/1511/image_goadsby-commercial-find-a-new-home-for-farplace-animal-rescue-in-woolst/57931304d8599f8dac10fc0be7d5a9aa.webp",
+   "photo_sha256": "1dea10d0e6d8c7f4fadb48845f588f5208413d9acc34479fe4ddbc9c7b3171c2"
+  }
  },
  "way/815454487": {
   "title": "36 Victoria Road - Something Special",
-  "scope": "plan",
-  "url": "https://www.geograph.org.uk/photo/1988300",
-  "secondary": "https://www.openstreetmap.org/way/815454487",
-  "author": "Rob Candlish via Geograph, CC BY-SA 2.0.",
-  "era": "2010-07-31",
+  "scope": "direct",
+  "url": "https://www.bluealpine.com/wp-content/uploads/2026/01/Blue-Alpine_Southampton-30-Victoria-Road-Woolston-SO19-9DX.pdf#page=1",
+  "secondary": "https://www.southampton.gov.uk/media/qsli5vvx/centres-report-2024-24112025.pdf#page=82",
+  "author": "Blue Alpine, 30 Victoria Road, Woolston, aerial, page 1",
+  "era": "January 2026 brochure",
   "face": "Victoria Road",
   "eye": [
-   743.023,
-   170.274,
-   13.798
+   743.002,
+   167.836,
+   13.747
   ],
   "target": [
-   733.855,
-   172.82,
-   14.978
+   733.71,
+   172.887,
+   15.853
   ],
-  "fov": 65,
-  "observed": "Street context only. Measured outline and EA roof returns, shopfront and colours inferred.",
-  "change": "Rebuild the shopfront below square dormer on a 5.31 m front edge at the surveyed tangent. Set the main roof at 11.32 m above plot datum.",
-  "unknown": "Exact rear openings, current tenant, sign lettering, paving and planting unresolved. Occupancy mixed across dates.",
+  "fov": 68,
+  "observed": "Unit immediately left of the Kookies display. The aerial resolves black lettering board, pale rolled top, grey shutter and inset left entry. A wide upper casement below two dark dormers contrasts with the narrow lights next door. EA 2024 confirms paired front dormers on this parcel at local x -1.4 and +1.2.",
+  "change": "Replace the red strip and square dormer with the dark closed shop, curved pale edge, broad light and two gabled loft windows.",
+  "unknown": "The shutter hides the ground floor display. Trading status, small lettering and the full rear elevation require additional photographs.",
   "rights": "Reference only. No image redistributed.",
-  "anchor": "G1988300",
-  "photo_sha256": "9f0d0461bba0fa95396be69877e8d6532f3d0051d27092ede44bd5bce7dfb6bf",
-  "image_url": "https://t0.geograph.org.uk/stamped/1988300_e9cd4358.jpg",
+  "anchor": "Immediately south of the craft shop, beside the iron lamp",
+  "photo_sha256": "29b2c126c85fbe0fea9fc5f885529bb74ea2be3d6b5f0a244f758dc830e27e40",
+  "image_url": "https://www.bluealpine.com/wp-content/uploads/2026/01/Blue-Alpine_Southampton-30-Victoria-Road-Woolston-SO19-9DX.pdf#page=1",
   "finish": [
    "cream",
    "scarlet"
@@ -1208,43 +1320,50 @@
   "label": "SOMETHING SPECIAL",
   "edge": 4,
   "roof": [
-   11.32,
-   4.68,
-   0.56,
-   9.2,
+   11.483,
+   4.532,
+   0.792,
+   9.13,
    7.78
   ],
   "lights": 3,
   "entry": "R",
   "label_url": "https://www.southampton.gov.uk/media/qsli5vvx/centres-report-2024-24112025.pdf#page=82",
-  "label_basis": "Southampton City Council Centres Study 2024, Woolston, 36 Victoria Road, Something Special Florist. Sign design inferred."
+  "label_basis": "Southampton City Council Centres Study 2024, Woolston, 36 Victoria Road, Something Special Florist. Sign design inferred.",
+  "historical": {
+   "url": "https://www.geograph.org.uk/photo/1988300",
+   "era": "2010-07-31",
+   "image_url": "https://t0.geograph.org.uk/stamped/1988300_e9cd4358.jpg",
+   "photo_sha256": "9f0d0461bba0fa95396be69877e8d6532f3d0051d27092ede44bd5bce7dfb6bf",
+   "author": "Rob Candlish via Geograph, CC BY-SA 2.0."
+  }
  },
  "way/815259848": {
   "title": "35 Victoria Road - Beauty Enhanced",
-  "scope": "plan",
-  "url": "https://www.geograph.org.uk/photo/2010648",
-  "secondary": "https://www.openstreetmap.org/way/815259848",
-  "author": "Rob Candlish via Geograph, CC BY-SA 2.0.",
-  "era": "2010-07-28",
-  "face": "Victoria Road",
+  "scope": "direct",
+  "url": "https://www.weekendnotes.co.uk/greggs-outlet-woolston/",
+  "secondary": "https://www.beautyenhancedwoolston.co.uk/contact",
+  "author": "Gill Lockhart, WeekendNotes",
+  "era": "19 August 2022",
+  "face": "West elevation on Victoria Road",
   "eye": [
-   750.951,
-   192.804,
-   14.012
+   746.411,
+   189.311,
+   13.71
   ],
   "target": [
-   758.915,
-   187.63,
-   17.287
+   759.048,
+   187.57,
+   16.304
   ],
-  "fov": 65,
-  "observed": "Street context only. Measured outline and EA roof returns, shopfront and colours inferred.",
-  "change": "Rebuild the deep commercial block with two tiers of paired casements on a 6.41 m front edge at the surveyed tangent. Set the main roof at 11.27 m above plot datum.",
-  "unknown": "Exact rear openings, current tenant, sign lettering, paving and planting unresolved. Occupancy mixed across dates.",
+  "fov": 75,
+  "observed": "The leftmost unit has a short dark fascia with pale lettering, dark side pier, left glass door and broad window to the right. Beauty Enhanced sits beside Subway on the far side from Greggs. Street view across the full parade shows seven pairs of first-floor windows between two blue beams and a white terrace divided by six blades.",
+  "change": "Rebuild the correct shopfront and the shared two-storey upper frontage across the four surveyed parcels. Align beams with neighbouring units, cut back the top floor 1.52 m and match the high roof and rear step to 2024 EA returns.",
+  "unknown": "Signs represent the 2022 street view. Current occupation, exact lettering, reverse elevation, internal layout and glazing depths remain uncertain. No source photographs or graphics embedded.",
   "rights": "Reference only. No image redistributed.",
-  "anchor": "G2010648",
-  "photo_sha256": "a58a057b7ab29838e1f2cd17f763bc6bdc95f54252051a385993a6f710d9e58d",
-  "image_url": "https://t0.geograph.org.uk/stamped/2010648_6fc45d44.jpg",
+  "anchor": "Unit 1 at 35 Victoria Road",
+  "photo_sha256": "27924f7820be8483816d5c0cbbc4cc549a2fe3ad09caffad37a25ac6db0b2aa0",
+  "image_url": "https://images.toopa.com/59837_greggs-outlet-woolston-greggs-outlet-greggs-woolst1.jpg",
   "finish": [
    "pale",
    "plum"
@@ -1254,14 +1373,28 @@
   "label": "BEAUTY",
   "edge": 5,
   "roof": [
-   11.27,
+   10.909,
+   0,
+   0,
    0.0,
-   0.0,
-   0.0,
-   0.0
+   0
   ],
   "lights": 2,
-  "entry": "L"
+  "entry": "L",
+  "historical": {
+   "url": "https://www.geograph.org.uk/photo/2010648",
+   "era": "2010-07-28",
+   "image_url": "https://t0.geograph.org.uk/stamped/2010648_6fc45d44.jpg",
+   "photo_sha256": "a58a057b7ab29838e1f2cd17f763bc6bdc95f54252051a385993a6f710d9e58d",
+   "author": "Rob Candlish via Geograph, CC BY-SA 2.0."
+  },
+  "detail": {
+   "url": "https://goadsby.com/news/goadsby-commercial-find-a-new-home-for-farplace-animal-rescue-in-woolston",
+   "era": "18 September 2019",
+   "author": "Goadsby Commercial",
+   "image_url": "https://ghprod.lon1.digitaloceanspaces.com/ghprod/media/CACHE/images/news_articles/1511/image_goadsby-commercial-find-a-new-home-for-farplace-animal-rescue-in-woolst/57931304d8599f8dac10fc0be7d5a9aa.webp",
+   "photo_sha256": "1dea10d0e6d8c7f4fadb48845f588f5208413d9acc34479fe4ddbc9c7b3171c2"
+  }
  },
  "way/815454486": {
   "title": "34 Victoria Road - Kookies Crafts",
@@ -1272,19 +1405,19 @@
   "era": "2024 newsletter, 2026 sale material",
   "face": "Victoria Road",
   "eye": [
-   739.115,
-   168.453,
-   14.117
+   748.659,
+   178.33,
+   13.809
   ],
   "target": [
-   735.741,
-   176.806,
-   15.017
+   735.834,
+   177.548,
+   15.747
   ],
-  "fov": 72,
-  "observed": "West End Parish Council newsletter, p13, shows the white Kookies Crafts band, dark left entrance, four large display lights with upper transoms and a bright painted plinth. In the aerial the club spans both large hipped oriels at No 32. No 34 has a narrower dormer and a nearly flush upper wall.",
-  "change": "Place white-framed display, left transom, dark lettering and a turquoise base with simplified colourful motifs. Fit upper lights to the narrower shop next to the two club oriels.",
-  "unknown": "Upper distribution is less clear than the display. Decorative motifs are simplified. Check the party line between 34 and 36 Victoria Road.",
+  "fov": 64,
+  "observed": "West End Parish Council newsletter, p13, shows the white Kookies Crafts band, dark left entrance, four large display lights with upper transoms and a bright painted plinth. In the aerial the club spans both large hipped oriels at No 32. No 34 has two narrower dormers and a nearly flush upper wall. Aerial confirms a pair of white and grey gabled dormers above the craft shop immediately right of the shuttered florist. Two distinct bands of EA 2024 loft hits at local x -1.1 and +1.5.",
+  "change": "Place white-framed display, left transom, dark lettering and a turquoise base with simplified colourful motifs. Fit upper lights to the narrower shop next to the two club oriels. Keep the verified shopfront. Correct the front roof and the two contrasting gabled loft windows.",
+  "unknown": "Check the rear return and upper window bars. Sign ornaments and painted details simplified.",
   "rights": "Reference only. No image redistributed.",
   "anchor": "34",
   "photo_sha256": "60038e63d68b087cc540eb97a68ea3b6f9eb397c7aa604dcae6cf39a889d2d83",
@@ -1298,10 +1431,10 @@
   "label": "KOOKIES CRAFTS",
   "edge": 0,
   "roof": [
-   12.01,
-   4.8,
-   0.6,
-   10.2,
+   12.233,
+   4.532,
+   0.792,
+   9.13,
    7.8
   ],
   "lights": 1,
@@ -1310,7 +1443,14 @@
    "https://www.bluealpine.com/wp-content/uploads/2026/01/Blue-Alpine_Southampton-30-Victoria-Road-Woolston-SO19-9DX.pdf#page=1",
    "https://www.bluealpine.com/wp-content/uploads/2026/01/Blue-Alpine_Southampton-30-Victoria-Road-Woolston-SO19-9DX.pdf",
    "https://camra.org.uk/pubs/woolston-social-club-southampton-189104"
-  ]
+  ],
+  "roof_evidence": {
+   "url": "https://www.bluealpine.com/wp-content/uploads/2026/01/Blue-Alpine_Southampton-30-Victoria-Road-Woolston-SO19-9DX.pdf#page=1",
+   "image_url": "https://www.bluealpine.com/wp-content/uploads/2026/01/Blue-Alpine_Southampton-30-Victoria-Road-Woolston-SO19-9DX.pdf#page=1",
+   "author": "Blue Alpine, 30 Victoria Road, Woolston, aerial, page 1",
+   "era": "January 2026 brochure",
+   "photo_sha256": "29b2c126c85fbe0fea9fc5f885529bb74ea2be3d6b5f0a244f758dc830e27e40"
+  }
  },
  "way/815054460": {
   "title": "31 Victoria Road - Master Village Chef Peri Peri",

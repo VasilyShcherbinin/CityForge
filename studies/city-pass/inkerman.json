@@ -2,29 +2,29 @@
  "way/810251038": {
   "title": "74 Inkerman Road",
   "scope": "direct",
-  "url": "https://www.rightmove.co.uk/house-prices/details/c4bcab68-1539-421d-89d6-71da8f8ca4ab",
+  "url": "https://marcoharris.co.uk/property/inkerman-road-woolston-southampton-so19/",
   "secondary": "https://www.openstreetmap.org/way/810251038",
-  "author": "Rightmove public archive, 74, Inkerman Road, Southampton SO19 9DA",
-  "era": "Archived property listing, exposure date not supplied.",
+  "author": "Marco Harris, 74 Inkerman Road, Woolston",
+  "era": "Agency filenames for the refurbished property are dated 30 November 2026. Exact exposure date unknown.",
   "face": "West Road return near the Inkerman Road junction",
   "eye": [
-   1182.186,
-   100.212,
-   23.751
+   1184.501,
+   109.396,
+   24.903
   ],
   "target": [
-   1170.804,
-   109.292,
-   25.88
+   1170.407,
+   110.477,
+   25.159
   ],
-  "fov": 70,
-  "observed": "An oblique view from West Road shows a high brick wall bending toward a grey timber gate, a red brick two-storey return with a broad white panel beneath the upper light, brown tiled hips and chimney above. The main stack and change of width follow May 2024 elevation returns. Sale 74 at [50.89632, -1.37394] falls 2.36 m inside this survey outline.",
-  "change": "Turn the view to the West Road side, split the hips over the long rear and the wider main body, place the main stack at the observed high returns and pick out the pale first-floor panel. A stepped gate and wall follow the bend of the pavement.",
-  "unknown": "The lower doorway and the elevation on Inkerman Road are mostly hidden. The precise position of the side door and gate, timber finish and rear joinery remain estimates.",
+  "fov": 78,
+  "observed": "The sign reads Inkerman Road and the front door plaque reads 74. Two projecting rectangular bays have dark multi-pane joinery, pale spandrels and small hipped roofs. Dark grey fascias and pale pipes flank them. A lower wall with blue-black coping and tall brick piers has replaced the high boundary in the 2021 sale. A green cabinet and a raised street-name plate stand at the corner. The long wing has a horizontal ground light beside the new pale hardstanding.",
+  "change": "Rebuild the corner and long bay beneath the surveyed hips. Turn the entrance onto Inkerman Road. Lower and extend the perimeter along the exposed frontage with a break at the footpath and a wide opening toward the garage. Place the name plate and cabinet within the extended collision mask. Keep clear of C1302 at the former wing.",
+  "unknown": "The width of the opening, paving colour and exact alignment of each pier are estimated. The nearby generated tree constrains the corner position. No access rights assumed.",
   "rights": "Reference only. No photograph redistributed.",
   "anchor": "74",
-  "photo_sha256": "9dd7d08efe46f2ade54ce14d1174910de9d4daeb2237cfb698ce7cd4cb51f9b9",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/97c777411/139317308/97c777411bc54046860988598e65b233_max_656x437.jpg",
+  "photo_sha256": "d9d071e1e255d3b636e318922ef2f9b12b17a6d297dd77abbac7257e7bd2d022",
+  "image_url": "https://marcoharris.co.uk/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-30-at-16.45.43-_5__1796057238565.jpeg",
   "finish": [
    "red",
    "cream",
@@ -36,28 +36,142 @@
   "additional_solid_rings": [
    [
     [
-     1175.091,
-     101.936
+     1175.963,
+     114.161
     ],
     [
-     1174.813,
-     97.198
+     1175.992,
+     114.413
     ],
     [
-     1174.264,
-     97.23
+     1176.497,
+     114.355
     ],
     [
-     1174.543,
-     101.988
+     1175.069,
+     101.933
     ],
     [
-     1176.115,
-     114.094
+     1175.04,
+     101.681
     ],
     [
-     1176.66,
-     114.023
+     1174.535,
+     101.739
+    ]
+   ],
+   [
+    [
+     1176.32,
+     116.903
+    ],
+    [
+     1176.352,
+     117.155
+    ],
+    [
+     1176.856,
+     117.09
+    ],
+    [
+     1176.467,
+     114.099
+    ],
+    [
+     1176.435,
+     113.847
+    ],
+    [
+     1175.931,
+     113.912
+    ]
+   ],
+   [
+    [
+     1170.033,
+     119.363
+    ],
+    [
+     1169.799,
+     119.462
+    ],
+    [
+     1169.997,
+     119.93
+    ],
+    [
+     1176.67,
+     117.104
+    ],
+    [
+     1176.904,
+     117.005
+    ],
+    [
+     1176.706,
+     116.538
+    ]
+   ],
+   [
+    [
+     1167.702,
+     120.349
+    ],
+    [
+     1167.468,
+     120.448
+    ],
+    [
+     1167.666,
+     120.916
+    ],
+    [
+     1168.638,
+     120.505
+    ],
+    [
+     1168.871,
+     120.406
+    ],
+    [
+     1168.673,
+     119.938
+    ]
+   ],
+   [
+    [
+     1176.398,
+     117.775
+    ],
+    [
+     1176.079,
+     117.02
+    ],
+    [
+     1176.753,
+     116.735
+    ],
+    [
+     1177.072,
+     117.489
+    ]
+   ],
+   [
+    [
+     1173.894,
+     118.646
+    ],
+    [
+     1173.656,
+     118.084
+    ],
+    [
+     1176.095,
+     117.051
+    ],
+    [
+     1176.333,
+     117.613
     ]
    ]
   ],
@@ -74,7 +188,32 @@
    "inset": 2.36,
    "url": "https://www.rightmove.co.uk/house-prices/so19-9da.html"
   },
-  "audit_address": "Inkerman Road"
+  "audit_address": "Inkerman Road",
+  "prior_reference": {
+   "url": "https://www.rightmove.co.uk/house-prices/details/c4bcab68-1539-421d-89d6-71da8f8ca4ab",
+   "image_url": "https://media.rightmove.co.uk/dir/property-photo/97c777411/139317308/97c777411bc54046860988598e65b233_max_656x437.jpg",
+   "photo_sha256": "9dd7d08efe46f2ade54ce14d1174910de9d4daeb2237cfb698ce7cd4cb51f9b9",
+   "era": "Archived property listing, exposure date not supplied.",
+   "observed": "An oblique view from West Road shows a high brick wall bending toward a grey timber gate, a red brick two-storey return with a broad white panel beneath the upper light, brown tiled hips and chimney above. The main stack and change of width follow May 2024 elevation returns. Sale 74 at [50.89632, -1.37394] falls 2.36 m inside this survey outline."
+  },
+  "support": {
+   "image_url": "https://marcoharris.co.uk/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-30-at-16.45.43-_4__1796057238564.jpeg",
+   "author": "Marco Harris, 74 Inkerman Road, Woolston",
+   "url": "https://marcoharris.co.uk/property/inkerman-road-woolston-southampton-so19/",
+   "photo_sha256": "180b3a9d9edff0c12c5c5230ad681b14fa6f821e9bc1254ea2a273dfe94ca6db"
+  },
+  "floorplan": {
+   "image_url": "https://marcoharris.co.uk/wp-content/uploads/2026/12/74-Inkerman-Road-high_1796059763556.jpg",
+   "author": "Marco Harris, 74 Inkerman Road, Woolston",
+   "url": "https://marcoharris.co.uk/property/inkerman-road-woolston-southampton-so19/",
+   "photo_sha256": "f562b9e5a937ed1334bea6ac160569b8b619d302d3ed0fdc8f53d48c1ce16b06"
+  },
+  "rear_reference": {
+   "image_url": "https://marcoharris.co.uk/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-30-at-16.45.43-_7__1796057238566.jpeg",
+   "author": "Marco Harris, 74 Inkerman Road, Woolston",
+   "url": "https://marcoharris.co.uk/property/inkerman-road-woolston-southampton-so19/",
+   "photo_sha256": "9c43ebda092a2025d7eb6234c28310ae3f51245925ade3ce57df7d453b6b836f"
+  }
  },
  "way/810251051": {
   "title": "72 Inkerman Road",
@@ -217,41 +356,56 @@
   "scope": "direct",
   "url": "https://www.rightmove.co.uk/house-prices/details/113718cd-fe5c-4419-bc54-591fe5ca0be3",
   "secondary": "https://www.openstreetmap.org/way/810251054",
-  "author": "Sale photograph via Rightmove. See listing for agent attribution.",
-  "era": "Archived property listing, exposure date not supplied.",
-  "face": "Inkerman Road",
+  "author": "Rightmove public archive, 64, Inkerman Road, Southampton SO19 9DA",
+  "era": "Both dated 9 July 2014. Current paint and garden details not verified.",
+  "face": "Rear of 64 Inkerman Road",
   "eye": [
-   1143.385,
-   138.716,
-   24.009
+   1130.811,
+   106.033,
+   24.072
   ],
   "target": [
-   1141.165,
-   129.24,
-   25.383
+   1134.571,
+   117.187,
+   25.393
   ],
-  "fov": 62,
-  "observed": "Numbered listing. Two tiers of canted glazing toward the left, light sill strips and a low timber fence behind foliage. Door largely screened.",
-  "change": "Rebuild the left stacked cant bay across a 5.50 m mapped span, 15.68 m deep. Model a 7.63 m main peak and 5.86 m street eave relative to the plot datum.",
-  "unknown": "Rear finishes, boundary treatments, vegetation, exact joinery and dates of alterations unresolved.",
+  "fov": 65,
+  "observed": "Garden view and kitchen reverse confirm the white door on the right as seen from outside, paired casements at left, shallow single-pitch roof and one tall sash in the upper return. Red exposed brick surrounds the windows. Its flanking gap lies right of the kitchen when facing the rear. No. 62 to the left has a longer return and a low hipped roof. The 2024 EA profile corroborates the unequal plan.",
+  "change": "Replace the flat kitchen roof and centred panes with the short pitch, white door and casement pair. Continue red brick across the two tiers of the canted bay and restore the main hip and rear pitch with the adjacent half. Frame this audit on the garden side of the photographed house.",
+  "unknown": "Only the upper bay geometry and canted windows can be corroborated from interior photographs. Front entrance colour, trim and precise boundary orientation remain provisional.",
   "rights": "Reference only. No photograph redistributed.",
-  "anchor": "64",
-  "photo_sha256": "cabc3ce905207dd58e80daa2687a5d8b1a45660f14767e8a46d60bdeddc344fd",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/11e985e91/72366577/11e985e913fb5beb62786dbbc4ef1f6a_max_296x197.jpg",
+  "anchor": "64_25",
+  "photo_sha256": "6e79a8d99f2b78a11d113080f541ee11dad895106e747a1212691da07055e84f",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/95a1e74cd/72366577/95a1e74cd5fb523d4195f89ad7f90560_max_656x437.jpg",
   "finish": [
    "brown",
    "cream",
    "dark"
   ],
   "tiles": "slate",
-  "plot": "64"
+  "plot": "64",
+  "reference": "64_25",
+  "support": {
+   "reference": "64_11",
+   "url": "https://www.rightmove.co.uk/house-prices/details/113718cd-fe5c-4419-bc54-591fe5ca0be3",
+   "image_url": "https://media.rightmove.co.uk/dir/property-photo/403cce13f/72366577/403cce13f787ce3000bb987567043ced_max_656x437.jpg",
+   "photo_sha256": "ea56c611493df6a59a6791983c7cb221632c12ef49d1888b02fd7bcbe8565c45",
+   "author": "Rightmove public archive, 64, Inkerman Road, Southampton SO19 9DA"
+  },
+  "interior": {
+   "reference": "64_21",
+   "url": "https://www.rightmove.co.uk/house-prices/details/113718cd-fe5c-4419-bc54-591fe5ca0be3",
+   "image_url": "https://media.rightmove.co.uk/dir/property-photo/c9e0df047/72366577/c9e0df047c3381157549d7ff9e201905_max_656x437.jpg",
+   "photo_sha256": "e804515f613ee57c818a8f2c168d1b01f60a3d9580970e58b7f27b36e172ec06",
+   "author": "Rightmove public archive, 64, Inkerman Road, Southampton SO19 9DA"
+  }
  },
  "way/810251055": {
   "title": "62 Inkerman Road",
   "scope": "plan",
-  "url": "https://www.rightmove.co.uk/house-prices/details/113718cd-fe5c-4419-bc54-591fe5ca0be3",
+  "url": "https://www.rightmove.co.uk/house-prices/details/35ac1146-6c2d-4948-b5a5-0814fa88af46",
   "secondary": "https://www.openstreetmap.org/way/810251055",
-  "author": "Sale photograph via Rightmove. See listing for agent attribution.",
+  "author": "Rightmove public archive, 58, Inkerman Road, Southampton SO19 9DA",
   "era": "Archived property listing, exposure date not supplied.",
   "face": "Inkerman Road",
   "eye": [
@@ -265,20 +419,28 @@
    25.363
   ],
   "fov": 62,
-  "observed": "Area reference only. No resolved view of the numbered elevation. Heights and footprint from survey. Finish, entrance and fenestration are inferred.",
-  "change": "Rebuild the right stacked cant bay across a 5.44 m mapped span, 17.63 m deep. Model a 7.57 m main peak and 5.80 m street eave relative to the plot datum.",
-  "unknown": "Rear finishes, boundary treatments, vegetation, exact joinery and dates of alterations unresolved.",
+  "observed": "The extreme left of the adjacent house photo at 58 shows the return of a red bay with sage horizontal bands. The garden photograph at 64 shows the longer hipped extension and upper brick wing to its left. The EA roof repeats the extension centred on this plot.",
+  "change": "Fit the shared hip and longer rear kitchen, retain the white door as an estimate, repaint the pale central panel in brick with muted green lintels.",
+  "unknown": "Porch and most of the door are outside the photographs and remain provisional. Details in the rear garden are obscured by a tree.",
   "rights": "Reference only. No photograph redistributed.",
-  "anchor": "64",
-  "photo_sha256": "cabc3ce905207dd58e80daa2687a5d8b1a45660f14767e8a46d60bdeddc344fd",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/11e985e91/72366577/11e985e913fb5beb62786dbbc4ef1f6a_max_296x197.jpg",
+  "anchor": "58_10",
+  "photo_sha256": "fa0075c97389c958c89a6c51e5d8870d30eb21c5114c6fd163c6a38839da77bf",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/e5d4e135e/108497669/e5d4e135e22131a4bcb39d8dd94429d7_max_656x437.jpg",
   "finish": [
    "red",
    "cream",
    "white"
   ],
   "tiles": "slate",
-  "plot": "62"
+  "plot": "62",
+  "reference": "58_10",
+  "support": {
+   "reference": "64_25",
+   "url": "https://www.rightmove.co.uk/house-prices/details/113718cd-fe5c-4419-bc54-591fe5ca0be3",
+   "image_url": "https://media.rightmove.co.uk/dir/property-photo/95a1e74cd/72366577/95a1e74cd5fb523d4195f89ad7f90560_max_656x437.jpg",
+   "photo_sha256": "6e79a8d99f2b78a11d113080f541ee11dad895106e747a1212691da07055e84f",
+   "author": "Rightmove public archive, 64, Inkerman Road, Southampton SO19 9DA"
+  }
  },
  "way/810251056": {
   "title": "60 Inkerman Road",
@@ -834,7 +996,13 @@
   "pin_enu": [
    1115.35,
    163.78
-  ]
+  ],
+  "older_front": {
+   "url": "https://marcoharris.co.uk/property/inkerman-road-southampton/",
+   "image_url": "https://marcoharris.co.uk/wp-content/uploads/2024/02/Inkerman-19.jpg",
+   "photo_sha256": "d5a46a77221f317d54c003b6442543d8b8163879ea7ccaf0d3f631cc8e57aeda",
+   "observed": "The published image in the February 2024 media directory shows a dark glazed triangular apex with white framing. The Flat 3 listing linked to a February 2026 sale shows a pale front inset. Dates of exposure and cause of difference unknown. Keep the light finish provisional."
+  }
  },
  "way/810270743": {
   "title": "34 Inkerman Road",

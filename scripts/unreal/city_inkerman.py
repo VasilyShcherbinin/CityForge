@@ -60,6 +60,14 @@ def frame(r, n):
     return (p - o) @ mat, u, v, o
 
 
+END_WALL = [
+    ((-9.792, 11.932), (-6.336, 0.18), 3),
+    ((-6.336, 0.18), (-5.596, -2.481), 1),
+    ((-5.596, -2.481), (1.397, -2.481), 2),
+    ((3.127, -2.481), (3.928, -2.481), 1),
+]
+
+
 class Plot(House):
     def __init__(self, r, s):
         self.plot = n = s["plot"]
@@ -708,83 +716,242 @@ class Plot(House):
         b(-0.621, 4.782, 8.264, 1.059, 0.989, 0.128, HEATH, "brick")
         b(0.997, 13.091, 6.474, 0.549, 0.465, 0.931, self.wall, "brick")
         b(0.997, 13.091, 7.371, 0.678, 0.571, 0.118, IVORY)
-        # Broad bedroom opening over a white panel and concealed doorway.
-        self.angles.append((-math.pi * 0.5, -3.705, 5.741))
-        b(0, -0.179, -0.191, 3.731, 0.455, 5.385, self.wall, "brick")
-        b(0, -0.469, 2.291, 3.246, 0.263, 1.122, IVORY, "paint")
-        self.light(0, 0.511, 3.453, 3.124, 1.507, 5)
-        b(0, -0.378, 5.089, 3.852, 0.893, 0.178, IVORY)
-        b(0, -0.796, 5.221, 4.028, 0.162, 0.106, CHARCOAL)
-        for a in (-1, 1):
+
+        # November 2026 renovation from West Road and from the junction.
+        # Grey-framed windows wrap both white bay panels.
+        from port_harbour import opening
+        from precinct_gallery import sign
+
+        trim = (50, 53, 54)
+        pale = (213, 201, 182)
+
+        def light(x, d, z, w, h, parts=2):
+            opening(self, x, d, z, w, h, parts, 1, trim, (101, 116, 124))
+
+        def projection(x, width):
+            b(x, -0.254, -0.652, width, 0.566, 5.768, self.wall, "brick")
+            b(x, -0.526, 2.096, width + 0.031, 0.172, 1.329, pale, "paint")
+            b(x, -0.304, 4.982, width + 0.199, 0.829, 0.186, trim, "paint")
+            for level in (0.685, 3.451):
+                light(x, 0.566, level, width - 0.133, 1.41, 5)
+                for side in (-1, 1):
+                    self.angles.append(
+                        (side * math.pi / 2, x + side * width * 0.5, -0.272)
+                    )
+                    light(0, 0.056, level, 0.423, 1.41, 1)
+                    self.angles.pop()
+            for side in (-1, 1):
+                self.poly(
+                    [
+                        (x + side * a, y, h)
+                        for a, y, h in (
+                            (width / 2 + 0.138, -0.805, 5.137),
+                            (width / 2 + 0.138, 0.552, 5.137),
+                            (0, 0.541, 6.025),
+                        )
+                    ][::side],
+                    tile,
+                    "tile",
+                )
             self.poly(
                 [
-                    (a * 2.051, -0.823, 5.293),
-                    (a * 2.051, 0.551, 5.293),
-                    (0, 0.547, 6.064),
-                ][::a],
+                    (x - width / 2 - 0.138, -0.805, 5.137),
+                    (x + width / 2 + 0.138, -0.805, 5.137),
+                    (x, 0.541, 6.025),
+                ],
                 tile,
                 "tile",
             )
-        self.poly(
-            [(-2.051, -0.823, 5.293), (2.051, -0.823, 5.293), (0, 0.547, 6.064)],
-            tile,
-            "tile",
-        )
-        b(0.724, -0.467, 0.032, 1.116, 0.193, 2.184, WHITE)
-        b(0.724, -0.572, 0.083, 0.968, 0.082, 2.051, CHARCOAL)
-        b(0.724, -0.633, 1.32, 0.719, 0.041, 0.694, (72, 88, 90), "glass")
-        self.light(-0.861, 0.415, 0.882, 1.416, 1.189)
-        for i in (-2.489, 3.638):
-            for z in (0.852, 3.452):
-                self.light(i, 0.081, z, 1.02, 1.237)
+
+        self.angles.append((-math.pi * 0.5, -3.705, 5.741))
+        projection(0.0, 3.188)
+        for level in (0.841, 3.5):
+            light(3.354, 0.057, level, 1.604, 1.269, 3)
+        for x in (-1.961, 1.883, 3.991):
+            b(x, -0.054, -0.209, 0.072, 0.109, 5.386, IVORY, "paint")
+        b(0.997, -0.078, 5.081, 9.497, 0.148, 0.143, trim, "paint")
         self.angles.pop()
-        self.angles.append((-math.pi * 0.5, -1.616, 10.613))
-        self.light(0.018, 0.084, 3.569, 1.392, 1.041)
-        self.light(0.021, 0.082, 0.923, 1.357, 1.173)
+        self.angles.append((-math.pi * 0.5, -1.616, 13.191))
+        light(-1.011, 0.052, 1.004, 1.641, 0.889, 1)
+        b(-1.011, -0.188, 1.452, 1.674, 0.037, 0.049, trim)
+        light(1.294, 0.067, 0.787, 1.002, 1.289, 1)
+        light(-0.141, 0.058, 3.939, 1.584, 0.989)
+        for t in (0.357, 2.072):
+            b(t, -0.097, -0.356, 0.113, 0.126, 5.594, trim if t < 1 else IVORY, "paint")
+        b(-0.012, -0.065, 5.107, 7.363, 0.163, 0.134, trim, "paint")
         self.angles.pop()
-        for z in (0.847, 3.416):
-            self.light(-0.178, 0.088, z, 2.377, 1.399, 3)
         self.angles.append((math.pi, 0.98, 16.853))
         self.light(0, 0.084, 1.123, 1.551, 0.926)
         self.angles.pop()
-        # Two wall runs follow the surveyed bend. The gate is on the longer
-        # garden return, with a small timber cap below the brick piers.
-        for i, (p, q) in enumerate(
-            pairwise([(-6.523, 0.18), (-9.792, 11.932), (-11.387, 16.413)])
-        ):
-            length = math.dist(p, q)
-            self.angles.append((math.atan2(q[1] - p[1], q[0] - p[0]), *p))
-            z = self.surface(*p) - 0.368
-            if not i:
-                b(length * 0.5, 0, z, length, 0.337, 1.621 - z, (126, 75, 56), "brick")
-                b(length * 0.5, 0, 1.571, length, 0.385, 0.091, (103, 80, 70), "brick")
-            else:
-                for j in range(26):
-                    b(
-                        (j + 0.5) * length / 26,
-                        0,
-                        z,
-                        length / 26 - 0.011,
-                        0.172,
-                        1.437 - z,
-                        (143 + 3 * (j % 3), 135, 122),
-                        "paint",
-                    )
-                for j in (1, 12, 24):
-                    b(
-                        (j + 0.5) * length / 26,
-                        -0.097,
-                        z,
-                        0.082,
-                        0.119,
-                        1.467 - z,
-                        HEATH,
-                    )
-                b(length - 0.141, 0, z, 0.281, 0.446, 1.774 - z, self.wall, "brick")
-            b(0.155, 0, z, 0.351, 0.456, 1.773 - z, self.wall, "brick")
+        projection(-0.933, 3.393)
+        light(2.214, 0.059, 3.374, 0.917, 1.475)
+        b(2.231, -0.081, 0.083, 1.138, 0.179, 2.214, trim, "paint")
+        b(2.215, -0.199, 0.202, 0.896, 0.073, 2.037, (58, 47, 37), "paint")
+        b(2.535, -0.272, 0.949, 0.063, 0.069, 0.306, (177, 167, 152), "paint")
+        b(1.389, -0.104, 1.651, 0.356, 0.193, 0.294, trim)
+        sign(self, "74", 1.389, 0.213, 1.793, 0.273, 0.171, WHITE)
+        b(1.707, -0.353, 2.379, 3.331, 0.831, 0.149, (142, 100, 76), "brick")
+        b(0.013, -0.061, 5.079, 7.637, 0.159, 0.144, trim, "paint")
+
+        # The high wall and boarded vehicle gate of the earlier sale have
+        # gone. Retain access at the rear and stop at the front door path.
+        wall = (176, 102, 75)
+        for i, (start, end, count) in enumerate(END_WALL):
+            length = math.dist(start, end)
+            self.angles.append(
+                (math.atan2(end[1] - start[1], end[0] - start[0]), *start)
+            )
+            ground = self.surface(*start)
+            step = (self.surface(*end) - ground) / count
+            for j in range(count):
+                x = (j + 0.5) * length / count
+                z = ground + j * step
+                b(x, 0, z - 0.634, length / count + 0.002, 0.242, 0.943, wall, "brick")
+                b(x, 0, z + 0.308, length / count, 0.287, 0.084, trim, "brick")
+                # Each shared corner belongs to the next run.
+                b(j * length / count, 0, z - 0.468, 0.358, 0.357, 1.764, wall, "brick")
+                b(j * length / count, 0, z + 1.289, 0.397, 0.391, 0.066, trim, "brick")
+            if i >= 2:
+                z = ground + step * count
+                b(length, 0, z - 0.471, 0.356, 0.351, 1.753, wall, "brick")
+                b(length, 0, z + 1.273, 0.39, 0.392, 0.076, trim, "brick")
             self.angles.pop()
+        # Freestanding street name and service box on the returned wall.
+        b(-5.455, -2.932, -0.364, 0.582, 0.461, 1.304, (55, 92, 78), "paint")
+        b(-5.456, -2.929, 0.924, 0.619, 0.497, 0.056, (38, 80, 68), "paint")
+        for xx in (-4.813, -2.743):
+            b(xx, -2.831, -0.536, 0.082, 0.078, 1.574, trim, "paint")
+        b(-3.778, -2.831, 0.672, 2.121, 0.095, 0.316, trim, "paint")
+        b(-3.776, -2.883, 0.698, 2.004, 0.038, 0.261, IVORY, "paint")
+        sign(self, "INKERMAN ROAD", -3.777, 2.922, 0.829, 1.938, 0.175, CHARCOAL)
+        # Prior area of the demolished wing is already paved by eastlawns.
+        # Cut its projected boundary out of this hardstanding exactly.
+        pad = sh.Polygon(
+            [
+                (-5.59, -2.408),
+                (4.07, -2.398),
+                (4.07, -0.033),
+                (-3.739, -0.035),
+                (-3.739, 9.527),
+                (-1.641, 9.535),
+                (-1.653, 19.151),
+                (-9.742, 19.172),
+                (-9.743, 11.921),
+                (-6.233, 0.241),
+            ]
+        )
+        from city_eastlawns import surveyed as lawns
+
+        former = (
+            np.asarray(lawns()["way/810251059"]["outline"][0]) - self.origin
+        ) @ np.stack([self.u, self.v], axis=1)
+        pad = pad.difference(sh.Polygon(former))
+        for face in sh.get_parts(sh.constrained_delaunay_triangles(pad)):
+            a, b, c = np.asarray(sh.orient_polygons(face).exterior.coords)[:3]
+            count = max(
+                1,
+                int(
+                    np.linalg.norm(
+                        np.roll([a, b, c], 1, axis=0) - [a, b, c], axis=1
+                    ).max()
+                    / 1.918
+                ),
+            )
+
+            def v(i, j, a=a, b=b, c=c, count=count):
+                x, y = a + (b - a) * i / count + (c - a) * j / count
+                return x, y, self.surface(x, y) + 0.069
+
+            for i in range(count):
+                for j in range(count - i):
+                    self.poly(
+                        [v(i, j), v(i + 1, j), v(i, j + 1)], (172, 159, 137), "stone"
+                    )
+                    if i + j < count - 1:
+                        self.poly(
+                            [v(i + 1, j), v(i + 1, j + 1), v(i, j + 1)],
+                            (172, 159, 137),
+                            "stone",
+                        )
+
+    def red_pair(self):
+        """Nos. 62 and 64 have a T-shaped shared hip with two unequal kitchens."""
+        from city_obelisk import hipped
+        from port_harbour import opening
+
+        left = self.plot == "64"
+        c = CLAY
+        b = self.box
+        outer = 2.861
+        # Keep each half clipped to the mapped wall corners.
+        full = (
+            (-outer, -0.136, 8.336, 9.062) if left else (-8.363, -0.126, outer, 9.062)
+        )
+        hipped(self, self.shape, full, -1.371, 5.704, 8.132, c, "brick")
+        wing = self.shape.intersection(sh.box(-4, 9.062, 4, 13.284))
+        hipped(
+            self,
+            wing,
+            (-0.837, 5.311, 6.251, 13.367) if left else (-6.269, 5.311, 0.835, 13.367),
+            -1.368,
+            5.632,
+            7.739,
+            c,
+            "brick",
+        )
+        kitchen = self.shape.intersection(sh.box(-4, 13.284, 4, 19))
+        if left:
+            prism(self, kitchen, -1.338, 3.571, c, "brick", 1, 13.251, 0.432, SLATE)
+        else:
+            hipped(
+                self,
+                kitchen,
+                (-2.982, 11.869, 0.768, 17.829),
+                -1.268,
+                2.873,
+                3.859,
+                c,
+                "brick",
+            )
+        d = 1 if left else -1
+        self.angles.append((math.pi, 1.001 * d, 13.284))
+        self.light(-0.072, 0.073, 3.74, 1.018, 1.562, 1)
+        self.angles.pop()
+        self.angles.append((math.pi, -1.711 * d, 9.012))
+        self.light(0, 0.086, 3.714, 0.938, 1.327, 1)
+        self.light(0.012, 0.076, 0.976, 1.039, 1.256, 1)
+        self.angles.pop()
+        self.angles.append((math.pi, 1.006 * d, 15.697 if left else 17.627))
+        if left:
+            b(0.872, -0.081, -0.034, 0.926, 0.181, 2.216, WHITE)
+            opening(self, 0.872, 0.209, 1.024, 0.653, 1.003, 1, 1, WHITE)
+            self.light(-0.535, 0.076, 0.963, 1.624, 1.121)
+            b(0.051, -0.117, 2.488, 3.499, 0.298, 0.128, IVORY)
+        else:
+            self.light(0, 0.079, 0.921, 2.108, 1.074)
+        self.angles.pop()
+        self.eave = 5.718
+        self.wall = self.panel = c
+        self.bay(-d, 2.811, self.eave, plinth=c)
+        # White sills and horizontal lintels at 64, muted green at its
+        # neighbour. Keep the red brickwork visible between the two tiers.
+        tint = IVORY if left else (126, 134, 101)
+        for z0 in (self.base + 2.081, self.base + 4.666):
+            b(-d, -0.71, z0, 2.002, 0.17, 0.166, tint)
+        for z0 in (self.base + 0.604, self.base + 3.167):
+            b(-d, -0.716, z0, 2.033, 0.166, 0.063, tint)
+        b(0, -0.059, 5.697, 5.51, 0.238, 0.148, CHARCOAL)
+        b(-2.556 * d, -0.113, -0.41, 0.098, 0.117, 6.123, CHARCOAL)
+        self.entry(1.781 * d, 0.023, 1.168, self.base, False)
+        self.light(1.787 * d, 0.092, self.base + 3.247, 0.781, 1.573, 1)
+        b(1.787 * d, -0.134, self.base + 4.933, 1.113, 0.177, 0.188, tint)
+        if left:
+            self.chimney(-2.162)
+            self.approach(-0.998, 3.184, "picket")
 
     def generate(self):
+        if self.plot in ("62", "64"):
+            return self.red_pair()
         if self.plot == "END":
             return self.west_road()
         if self.plot in ("2", "56"):

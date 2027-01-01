@@ -155,6 +155,36 @@ class Plot(Base):
         self.angles.pop()
 
     def generate(self, spec):
+        if spec["plot"] == "1298":
+            prism(
+                self,
+                self.shape,
+                -1.071,
+                self.high,
+                RED,
+                "brick",
+                0,
+                self.peak,
+                self.pitch,
+                (90, 86, 73),
+            )
+            self.strip(0, -0.739, 2.371, 2.858, IRON)
+            for i in range(17):
+                self.strip(0, 0.046 + 0.118 * i, 2.359, 0.019, (64, 64, 61), 0.025)
+            self.strip(0, 2.104, 2.482, 0.109, DARK, 0.046)
+            for x in (-self.width * 0.5 - 0.068, self.width * 0.5 + 0.068):
+                high = self.high - abs(x - self.peak) * self.pitch
+                self.poly(
+                    [
+                        (x, -0.084, high - 0.078),
+                        (self.peak, -0.084, self.high - 0.078),
+                        (self.peak, -0.084, self.high + 0.049),
+                        (x, -0.084, high + 0.049),
+                    ][:: 1 if x < 0 else -1],
+                    DARK,
+                    "paint",
+                )
+            return
         typ = spec["unit"]
         axis = spec["axis"]
         finish = spec["cover"]

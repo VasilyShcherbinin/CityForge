@@ -133,19 +133,6 @@ class Plot(Church):
 
     def mass(self):
         shape = self.shape
-        if self.style == "library":
-            # The mapped library includes the apron outside Breacon House.
-            # Recess the front glazing behind this strip. Its signage remains
-            # at ground level and the upper levels return into the corner.
-            self.paving(shape.intersection(sh.box(-50, -10, 50, 2.82)))
-            self.body(shape.intersection(sh.box(-50, 2.82, 50, 3.82)), 4.11)
-            # Sloping end of the terrace with three setbacks towards the quay.
-            self.body(shape.intersection(sh.box(-50, 3.82, 50, 4.73)), 10.072)
-            self.body(shape.intersection(sh.box(-50, 4.73, 50, 8.62)), 15.21)
-            self.body(shape.intersection(sh.box(-50, 8.62, 4.189, 14.54)), 19.15)
-            self.body(shape.intersection(sh.box(4.189, 8.62, 50, 14.54)), 10.177)
-            self.body(shape.intersection(sh.box(-50, 14.54, 50, 40)), 19.15)
-            return
         if self.style == "nursery":
             low = shape.intersection(sh.box(-50, -7, -1.55, 40))
             self.body(low, 5.41)
@@ -163,7 +150,15 @@ class Plot(Church):
             rear = (
                 shape.intersection(sh.box(-90, self.cut, 90, 90))
                 if self.number
-                in ("054459", "054453", "054452", "454486", "018164", "018163")
+                in (
+                    "054459",
+                    "054453",
+                    "054452",
+                    "454486",
+                    "454487",
+                    "018164",
+                    "018163",
+                )
                 else shape.difference(shop)
             )
             if self.number == "018159":
@@ -706,60 +701,6 @@ class Plot(Church):
                 for h in (6.08, 8.79):
                     self.light(x, 0.083, h, 1.39, 1.423, 1)
             return
-        if s == "supermarket":
-            self.box(0, -0.139, z + 0.444, w, 0.42, 5.3, IVORY, "paint")
-            for x in np.linspace(-w * 0.5 + 0.911, w * 0.5 - 0.91, 9):
-                self.box(x, -0.321, z - 0.54, 0.207, 0.268, 6.611, IRON, "paint")
-            for j in range(4):
-                opening(
-                    self,
-                    -w / 2 + 2.977 + 4.362 * j,
-                    0.457,
-                    z + 0.162,
-                    4.115,
-                    3.112,
-                    3,
-                    1,
-                    IRON,
-                )
-            self.box(0, -0.792, z + 3.609, w, 1.99, 0.344, IRON, "paint")
-            logo(
-                self,
-                "LIDL",
-                -8.841,
-                0.657,
-                z + 4.719,
-                3.862,
-                1.475,
-                GOLD,
-                PALETTE["navy"],
-            )
-            return
-        if s == "library":
-            self.angles.append((0, 0, 2.741))
-            self.box(0, -0.073, z - 0.588, w, 0.208, 4.588, IVORY, "paint")
-            opening(self, 0, 0.157, z + 0.196, w - 0.678, 2.856, 7, 1, IRON)
-            logo(
-                self,
-                "WOOLSTON LIBRARY",
-                0,
-                0.367,
-                z + 3.496,
-                w - 0.16,
-                0.653,
-                WHITE,
-                PALETTE["navy"],
-            )
-            for j in range(5):
-                self.light(
-                    2.518,
-                    0.089 - (1.079 if j < 2 else 1.989 if j < 4 else 5.879),
-                    4.306 + j * 2.805,
-                    1.35,
-                    1.677,
-                )
-            self.angles.pop()
-            return
         if s == "apartments":
             for edge, (a, b) in enumerate(pairwise(self.q)):
                 if edge == 2:
@@ -1041,7 +982,7 @@ class Plot(Church):
                 )
         for x in (-1.028, 0.951):
             opening(self, x, 0.083, z + 4.024, 1.037, 1.642, 2, 1, IVORY)
-        self.dormer(0.107, 1.543, 1.826, 0.526)
+        self.craft_roof()
 
     def electronics(self):
         z = self.base
@@ -1381,7 +1322,590 @@ class Plot(Church):
             self.box(x, y, 7.711, w, d, 1.346, self.wall, "brick")
             self.box(x, y, 9.043, w + 0.149, d + 0.127, 0.145, ASH, "stone")
 
+    def lidl(self):
+        """Surveyed 2024 mono-pitch. The entrance is cut back on a diagonal."""
+        from precinct_gallery import sign
+
+        spec = REGISTER["way/23230406"]
+        yaw = spec["axis_rotation_rad"]
+        cs, sn = math.cos(yaw), math.sin(yaw)
+        axes = np.array([[cs, -sn], [sn, cs]])
+        p = np.asarray(spec["solid_rings"][0])
+        q = (p - self.origin) @ np.stack([self.u, self.v], axis=1)
+        # The original outline includes a strip now paved beside the store.
+        self.paving(
+            self.shape.buffer(-0.459, join_style="mitre").difference(sh.Polygon(q))
+        )
+        self.angles.append((yaw, 0, 0))
+        outline = sh.Polygon(q @ axes)
+        shade = (199, 198, 186)
+        metal = (63, 69, 73)
+        dark = (34, 42, 48)
+        b = self.box
+
+        def top(x):
+            return 6.905 - 0.0623 * x
+
+        prism(
+            self,
+            outline,
+            -1.411,
+            top(-18.343),
+            shade,
+            "paint",
+            0,
+            -18.343,
+            0.0623,
+            (134, 139, 140),
+        )
+
+        # Flush tinted glazing with a continuous dark transom. The fall
+        # in the head follows the same 1:16 roof as the point cloud.
+        def screen(left, right, y):
+            self.poly(
+                [
+                    (left, y, 0.491),
+                    (right, y, 0.491),
+                    (right, y, top(right) - 0.174),
+                    (left, y, top(left) - 0.174),
+                ],
+                (87, 103, 119),
+                "glass",
+            )
+            self.poly(
+                [
+                    (left, y - 0.063, top(left) - 0.546),
+                    (right, y - 0.063, top(right) - 0.546),
+                    (right, y - 0.063, top(right) + 0.079),
+                    (left, y - 0.063, top(left) + 0.079),
+                ],
+                (193, 194, 194),
+                "paint",
+            )
+            for x in np.linspace(left, right, 23):
+                b(x, y - 0.077, -0.306, 0.103, 0.174, top(x) - 0.202, dark, "paint")
+            b(
+                (left + right) / 2,
+                y - 0.094,
+                3.571,
+                right - left,
+                0.217,
+                0.193,
+                dark,
+                "paint",
+            )
+            b(
+                (left + right) / 2,
+                y - 0.036,
+                -0.984,
+                right - left,
+                0.107,
+                1.539,
+                metal,
+                "paint",
+            )
+
+        screen(-13.785, 19.462, 1.194)
+        # Short return, white paneled side and thin strip of clerestory.
+        self.angles.append((-math.pi / 2, -18.156, 6.593))
+        for i in range(8):
+            b(-28.821, -0.038, 0.672 + i * 0.911, 58.422, 0.121, 0.872, shade)
+            b(-28.824, -0.074, 0.654 + i * 0.911, 58.425, 0.063, 0.017, (136, 139, 138))
+        for i in range(15):
+            b(-1.585 - i * 3.866, -0.063, 0.439, 0.034, 0.019, 7.201, (129, 132, 128))
+        b(-22.452, -0.114, 4.625, 26.971, 0.077, 1.126, metal)
+        for x in np.arange(-35.394, -9.111, 1.691):
+            b(x, -0.143, 4.731, 1.602, 0.074, 0.919, (81, 90, 94), "glass")
+        b(-0.158, -0.173, 0.119, 2.271, 0.243, 7.387, dark, "paint")
+        self.angles.pop()
+        # Recessed entrance across the clipped corner, with a glazed
+        # return and a pair of free-standing guards at the door.
+        self.angles.append((-math.pi / 4, -15.97, 3.439))
+        b(0, -0.046, 0.189, 6.191, 0.137, 7.571, dark, "paint")
+        opening(self, 0, 0.146, 0.505, 5.961, 6.913, 5, 2, metal)
+        b(0, -0.194, 3.538, 6.316, 0.373, 0.208, dark)
+        opening(self, 0.503, 0.246, 0.462, 3.08, 2.719, 2, 1, dark)
+        for xx in (-2.113, 2.447):
+            b(xx, -0.375, -0.087, 0.121, 0.122, 1.424, metal)
+        self.angles.pop()
+
+        def board(x, y, z, w):
+            b(x, y, z - w * 0.5, w, 0.233, w, (28, 64, 123), "paint")
+            pts = np.arange(36) * math.tau / 36
+            self.poly(
+                [
+                    (
+                        x + 0.436 * w * math.cos(t),
+                        y - 0.131,
+                        z + 0.436 * w * math.sin(t),
+                    )
+                    for t in pts
+                ],
+                GOLD,
+                "paint",
+            )
+            sign(self, "LIDL", x, -y + 0.147, z, w * 0.738, w * 0.183, (27, 47, 87))
+
+        board(-10.776, 1.046, 5.654, 3.049)
+        self.angles.append((-math.pi / 2, -18.154, 7.388))
+        board(0.212, -0.235, 5.619, 2.728)
+        self.angles.pop()
+        b(19.417, 32.919, 5.609, 0.22, 63.041, 0.217, metal)
+        self.angles.pop()
+
+    def north_deck(self, x, z):
+        b = self.box
+        width = 4.108 if x < 0 else 5.844
+        if x > 0:
+            x += 0.797
+            # The four outer decks project beyond the end wall.
+            b(8.844, 1.201, z - 0.151, 1.731, 2.402, 0.179, IRON)
+            for t in (0, 0.614, 1.215, 1.811, 2.39):
+                b(9.677, t, z, 0.047, 0.047, 1.097, CHARCOAL)
+            b(9.678, 1.194, z + 1.072, 0.062, 2.453, 0.057, CHARCOAL)
+        b(x, -0.778, z - 0.151, width, 1.739, 0.179, IRON)
+        b(x, -1.573, z + 0.026, width, 0.072, 1.044, (77, 96, 107), "glass")
+        for t in np.linspace(x - width * 0.5, x + width * 0.5, 7):
+            b(t, -1.627, z, 0.041, 0.082, 1.11, CHARCOAL)
+        for h in (0.146, 1.08):
+            b(x, -1.63, z + h, width, 0.073, 0.064, CHARCOAL)
+            for side in (-1, 1):
+                b(x + side * width * 0.5, -0.846, z + h, 0.051, 1.649, 0.058, CHARCOAL)
+
+    def library_corner(self):
+        """The north face is the main entrance, below five upper floors."""
+        from precinct_gallery import sign
+
+        b = self.box
+        brick = (158, 82, 53)
+        pale = (170, 164, 134)
+        trim = (62, 68, 74)
+        # The apron between existing road and library widens to the east.
+        # Keep the adjacent Breacon polygon and shared party edge.
+        angle = -0.071
+        self.angles.append((angle, 0, 2.484))
+        cs, sn = math.cos(angle), math.sin(angle)
+        a = (self.q - [0, 2.484]) @ np.array([[cs, -sn], [sn, cs]])
+        p = sh.Polygon(a)
+        body = p.intersection(sh.box(-8.285, 0, 8.098, 13))
+        prism(self, body, -1.076, 19.317, brick, "brick", roof=SLATE)
+        # Full-height render link and the library's deep white horizontal band.
+        b(2.197, -0.033, 4.233, 3.841, 0.143, 14.967, pale, "paint")
+        b(0.002, -0.769, 3.19, 16.702, 1.708, 1.227, IVORY, "paint")
+        opening(self, -0.747, 0.151, 0.161, 12.198, 2.949, 12, 1, trim, (77, 99, 105))
+        opening(self, 1.034, 0.228, 0.155, 2.981, 2.583, 2, 1, trim)
+        for dx in (0.848, 1.22):
+            b(dx, -0.453, 0.904, 0.036, 0.046, 0.692, IVORY)
+        for dx, word in ((-0.713, "WOOLSTON"), (2.842, "LIBRARY")):
+            b(dx, -0.307, 0.13, 0.347, 0.135, 2.899, trim)
+            for j, c in enumerate(word):
+                sign(self, c, dx, 0.397, 2.615 - j * 0.31, 0.223, 0.219, WHITE)
+        # Small contrasting cabinet and plaques on the brick pier.
+        b(-7.349, -0.107, 1.16, 0.481, 0.219, 0.511, (171, 167, 51), "paint")
+        b(-7.349, -0.228, 1.233, 0.329, 0.066, 0.322, (72, 109, 68), "paint")
+        b(-7.351, -0.093, 1.952, 0.342, 0.196, 0.257, WHITE)
+        b(-7.891, -0.087, 1.575, 0.229, 0.189, 0.342, WHITE)
+        for i in range(5):
+            z = 4.331 + i * 2.934
+            for x in (-4.791, 5.928):
+                opening(self, x, 0.132, z + 0.163, 2.279, 2.283, 2, 1, IRON)
+                if i >= 1:
+                    self.north_deck(x, z)
+            for x, d in ((-1.728, 0.131), (1.911, 0.174)):
+                opening(self, x, d, z + 0.913, 1.013, 0.879, 1, 1, IRON)
+        self.angles.append((-math.pi / 2, -8.277, 1.755))
+        opening(self, 0, 0.059, 0.282, 3.007, 2.715, 3, 1, trim)
+        b(0.056, -0.286, 3.176, 3.513, 0.719, 1.249, IVORY)
+        for i in range(5):
+            for x in (-0.876, 0.758):
+                opening(self, x, 0.065, 4.962 + i * 2.934, 0.756, 1.384, 1, 1, trim)
+        self.angles.pop()
+        self.angles.pop()
+        self.paving(
+            self.shape.difference(
+                sh.Polygon(
+                    np.asarray(body.exterior.coords) @ np.array([[cs, sn], [-sn, cs]])
+                    + [0, 2.484]
+                )
+            )
+        )
+
+    def victoria35(self):
+        """Four shops, one continuous residential facade and seven upper decks."""
+        from precinct_gallery import sign
+
+        i = 259848 - int(self.number)
+        b = self.box
+        width = self.width
+        x0 = (3.207, 9.718, 16.283, 22.921)[i]
+        low = 12.296 - self.z
+        floor = 18.721 - self.z
+        high = 22.109 - self.z
+        brick = (78, 57, 49)
+        white = (209, 202, 183)
+        blue = (26, 80, 128)
+        barrier = (66, 62, 54)
+        gun = (52, 49, 49)
+        cut = self.cut if i >= 2 else 32.826
+        self.body(self.shape.intersection(sh.box(-12, 0, 12, cut)), floor)
+        if i >= 2:
+            self.body(
+                self.shape.intersection(sh.box(-12, cut, 12, 40)), 15.834 - self.z
+            )
+        body = self.shape.intersection(sh.box(-12, 1.521, 12, cut))
+        prism(self, body, floor - 0.138, high, white, "paint", roof=SLATE)
+        b(0, -0.024, low + 3.394, width, 0.135, 3.777, white)
+        b(0, 1.493, high - 0.393, width - 0.132, 0.167, 0.342, white)
+        b(0, 1.493, high - 0.072, width - 0.111, 0.174, 0.078, gun)
+        left = 0.753 if i == 0 else 0
+        right = 0.793 if i == 3 else 0
+        mid = (left - right) * 0.5
+        span = width - left - right
+        for h in (3.11, 5.969):
+            b(mid, -0.191, low + h, span, 0.406, 0.351, blue)
+        # Upper windows cross the retail division above Unit 3.
+        for h in (4.058, 4.696, 5.334):
+            b(mid, -0.097, low + h, span, 0.032, 0.032, (154, 148, 139))
+        for x in (2.156, 5.174, 9.084, 12.986, 16.905, 20.806, 23.643):
+            if abs(x - x0) < width * 0.5:
+                x -= x0
+                opening(self, x, 0.162, low + 3.594, 1.282, 2.262, 2, 1, IVORY)
+                b(x, -0.292, low + 4.078, 1.322, 0.053, 0.072, IVORY)
+        b(0, 0.061, floor + 0.725, width, 0.345, 0.056, barrier)
+        for h in (0.852, 1.03, 1.212):
+            b(0, 0.057, floor + h, width, 0.042, 0.031, barrier)
+        for x in np.arange(7) * 3.69 + 2.086:
+            if abs(x - x0) < width * 0.5:
+                x -= x0
+                opening(self, x, -1.45, floor + 0.194, 3.188, 2.537, 4, 1, IVORY)
+                b(x, 1.327, floor + 2.192, 3.241, 0.076, 0.068, IVORY)
+                b(x, 0.052, floor + 0.725, 0.043, 0.048, 0.541, barrier)
+        for x in np.arange(6) * 3.69 + 3.916:
+            if abs(x - x0) < width * 0.5:
+                b(x - x0, 0.859, floor - 0.045, 0.172, 1.446, 3.061, white)
+                b(x - x0, 0.841, floor + 3.006, 0.222, 1.502, 0.078, barrier)
+        if left or right:
+            x = -(width - left) * 0.5 if left else (width - right) * 0.5
+            b(x, -0.142, -0.609, left + right, 0.324, low + 3.942, brick, "brick")
+        pink = (156, 91, 135)
+        black = (51, 43, 46)
+        trim = (gun, gun, pink, gun)[i]
+        yellow = (240, 185, 52)
+        fascia = (black, white, (235, 190, 58), (172, 39, 29))[i]
+        b(mid, -0.146, low + 2.341, span, 0.304, 0.784, fascia)
+        b(mid, -0.154, low + 2.215, span, 0.327, 0.119, trim)
+        # Left entrance and display remain separate lights.
+        l = mid - span * 0.5
+        door = l + 1.119
+        bottom = self.surface(door, -0.3) + 0.133
+        b(l + 0.063, -0.101, -0.271, 0.127, 0.261, low + 3.391, ASH)
+        opening(self, door, 0.119, bottom, 1.639, low + 2.169 - bottom, 2, 1, trim)
+        opening(
+            self,
+            l + span * 0.5 + 1.004,
+            0.116,
+            bottom + 0.111,
+            span - 2.343,
+            low + 2.053 - bottom,
+            2,
+            1,
+            trim,
+        )
+        for x in (door - 0.084, door + 0.084):
+            b(x, -0.293, bottom + 0.82, 0.035, 0.043, 0.398, IVORY)
+        z = low + 2.726
+        if i == 0:
+            sign(self, "BEAUTY ENHANCED", mid, 0.312, z, 4.135, 0.246, IVORY)
+        elif i == 1:
+            b(mid, -0.335, z - 0.259, 3.159, 0.134, 0.509, (45, 72, 52))
+            sign(self, "SUB", mid - 0.752, 0.412, z, 1.361, 0.34, WHITE)
+            sign(self, "WAY", mid + 0.715, 0.412, z, 1.413, 0.34, yellow)
+            b(mid + 2.156, -0.588, z - 0.236, 0.178, 1.038, 0.456, IVORY)
+            for s in (-1, 1):
+                b(
+                    mid + 2.156 + s * 0.093,
+                    -0.594,
+                    z - 0.123,
+                    0.015,
+                    0.496,
+                    0.192,
+                    yellow,
+                )
+        elif i == 2:
+            sign(
+                self,
+                "FARPLACE ANIMAL RESCUE",
+                mid - 0.29,
+                0.316,
+                z,
+                4.584,
+                0.293,
+                black,
+            )
+            sign(self, "CHARITY SHOP", mid + 2.542, 0.316, z, 0.953, 0.124, black)
+            for j in range(4):
+                b(
+                    l + 2.728 + j * 0.938,
+                    -0.271,
+                    low + 1.667,
+                    0.812,
+                    0.034,
+                    0.413,
+                    yellow,
+                )
+            for x in (door - 0.422, door + 0.422):
+                b(x, -0.226, bottom, 0.755, 0.052, 0.496, pink)
+            b(l + 0.27, -0.237, low + 1.857, 0.199, 0.138, 0.151, IVORY)
+        else:
+            b(mid - 1.24, -0.319, z - 0.224, 2.334, 0.065, 0.437, (35, 76, 110))
+            sign(self, "GREGGS", mid - 0.989, 0.36, z, 1.602, 0.293, WHITE)
+            for x in (-2.241, -2.071):
+                for h in (-0.153, 0.022):
+                    b(mid + x, -0.363, z + h, 0.139, 0.028, 0.135, yellow)
+            sign(self, "OUTLET", mid + 1.114, 0.313, z, 2.035, 0.33, WHITE)
+            b(door, -0.261, low + 1.911, 1.953, 0.064, 0.218, gun)
+
+    def strands_pair(self):
+        """The salon and fish bar share one ridge, with different roof additions."""
+        from precinct_gallery import sign
+
+        b = self.box
+        salon = self.number == "259859"
+        width = self.width
+        wall = (208, 197, 171) if salon else (219, 217, 212)
+        slate = (69, 68, 68)
+        lip = (47, 44, 43)
+        tile = (112, 62, 47)
+        top = 20.369 - self.z
+        cut = 8.041 if salon else 8.64
+        ridge = 3.812
+        slope = 0.712
+        first = self.shape.intersection(sh.box(-9, 0, 9, cut))
+        rear = self.shape.intersection(sh.box(-9, cut, 9, 15.62 if not salon else 27))
+        prism(
+            self, first, -1.119, top, wall, axis=1, ridge=ridge, rise=slope, roof=slate
+        )
+        # Measured eave projects over the historic map line. Keep ground aligned.
+        for side in (-1, 1):
+            b(
+                side * (width * 0.5 - 0.033),
+                -0.147,
+                17.253 - self.z,
+                0.052,
+                0.293,
+                0.089,
+                IVORY,
+            )
+        self.poly(
+            [
+                (x, y, top - (ridge - y) * slope + 0.009)
+                for x, y in (
+                    (-width * 0.5, -0.741),
+                    (width * 0.5, -0.741),
+                    (width * 0.5, 0.017),
+                    (-width * 0.5, 0.017),
+                )
+            ],
+            slate,
+            "tile",
+        )
+        b(0, -0.723, 17.063 - self.z, width, 0.111, 0.114, lip)
+        b(0, -0.136, 17.188 - self.z, width, 0.293, 0.315, wall)
+        b(-width * 0.5 + 0.061, -0.084, -0.435, 0.084, 0.118, 17.88 - self.z, lip)
+        if salon:
+            prism(
+                self, rear, -1.119, 17.364 - self.z, (154, 85, 61), "brick", roof=slate
+            )
+            # Red cheeks to the smaller front dormer and a wide rear loft box.
+            b(0.358, 1.957, 18.209 - self.z, 1.529, 1.971, 1.391, tile)
+            b(0.359, 1.918, 19.571 - self.z, 1.702, 2.127, 0.103, IVORY)
+            b(0.359, 1.915, 19.659 - self.z, 1.731, 2.138, 0.048, lip)
+            opening(self, 0.357, -0.93, 18.491 - self.z, 1.229, 0.925, 2, 1, IVORY)
+            b(0.312, 5.873, 17.874 - self.z, 4.216, 2.311, 1.887, tile)
+            b(0.309, 5.883, 19.749 - self.z, 4.318, 2.403, 0.103, IVORY)
+            opening(self, -0.316, 0.068, 15.091 - self.z, 1.173, 1.297, 2, 1, IVORY)
+            b(1.178, -0.09, 16.249 - self.z, 0.091, 0.149, 0.218, (167, 146, 107))
+            b(0, -0.083, -0.289, width, 0.164, 14.473 - self.z, IVORY)
+            b(0, -0.146, 13.982 - self.z, width, 0.31, 0.826, (185, 182, 182))
+            b(0, -0.178, 14.778 - self.z, width, 0.389, 0.093, IVORY)
+            for x in (-2.308, 2.294):
+                b(x, -0.117, -0.17, 0.266, 0.289, 14.927 - self.z, IVORY)
+                b(x, -0.199, 13.934 - self.z, 0.448, 0.328, 0.127, IVORY)
+            # The blue oval and white grid, right-hand single entrance and step.
+            navy = (27, 40, 94)
+            z = 14.377 - self.z
+            for j in range(24):
+                a, c = math.pi * j / 12, math.pi * (j + 1) / 12
+                self.poly(
+                    [
+                        (0, -0.319, z),
+                        (0.943 * math.cos(a), -0.319, z + 0.318 * math.sin(a)),
+                        (0.943 * math.cos(c), -0.319, z + 0.318 * math.sin(c)),
+                    ],
+                    navy,
+                    "paint",
+                )
+            sign(self, "STRANDS", 0, 0.333, z, 1.341, 0.173, WHITE)
+            opening(self, -0.842, 0.152, 11.655 - self.z, 2.298, 2.176, 5, 4, IVORY)
+            opening(self, 1.388, 0.165, 11.284 - self.z, 0.984, 2.539, 2, 4, IVORY)
+            for x in (0.587, 2.048):
+                opening(self, x, 0.143, 11.657 - self.z, 0.369, 2.174, 1, 4, IVORY)
+            b(1.384, -0.206, 11.258 - self.z, 1.028, 0.26, 0.352, IVORY)
+            b(
+                1.396,
+                -0.249,
+                self.surface(1.396, -0.39) - 0.13,
+                1.286,
+                0.487,
+                11.32 - self.z - self.surface(1.396, -0.39),
+                ASH,
+            )
+            b(0.982, -0.323, 12.123 - self.z, 0.041, 0.044, 0.447, lip)
+        else:
+            prism(
+                self, rear, -1.226, 16.572 - self.z, (146, 74, 56), "brick", roof=slate
+            )
+            prism(
+                self,
+                self.shape.intersection(sh.box(-9, 15.62, 9, 33)),
+                -1.191,
+                14.991 - self.z,
+                (153, 88, 73),
+                "brick",
+                roof=slate,
+            )
+            # The opposite roof has a flush rooflight and a chimney at the join.
+            for delta, size, c in ((0.06, 1, lip), (0.091, 0.813, (89, 105, 115))):
+                self.poly(
+                    [
+                        (
+                            0.425 + x * size,
+                            1.397 + y * size,
+                            top - (ridge - 1.397 - y * size) * slope + delta,
+                        )
+                        for x, y in (
+                            (-0.47, -0.462),
+                            (0.47, -0.462),
+                            (0.47, 0.462),
+                            (-0.47, 0.462),
+                        )
+                    ],
+                    c,
+                    "paint",
+                )
+            b(-2.079, 3.08, 18.763 - self.z, 0.527, 1.202, 2.353, wall)
+            b(-2.078, 3.08, 21.028 - self.z, 0.616, 1.367, 0.227, lip)
+            for y in (2.67, 3.084, 3.497):
+                b(
+                    -2.078,
+                    y,
+                    21.172 - self.z,
+                    0.216,
+                    0.225,
+                    0.438,
+                    (154, 101, 69),
+                    "brick",
+                )
+            opening(self, 0.694, 0.062, 14.817 - self.z, 1.064, 1.962, 1, 1, IVORY)
+            b(0.694, -0.179, 16.284 - self.z, 1.127, 0.055, 0.078, IVORY)
+            b(0, -0.098, -0.363, width - 0.132, 0.232, 14.317 - self.z, lip)
+            b(0, -0.169, 13.822 - self.z, width - 0.063, 0.381, 0.911, (34, 39, 42))
+            sign(
+                self,
+                "GOLDEN FISH BAR",
+                0,
+                0.379,
+                14.296 - self.z,
+                width - 0.422,
+                0.358,
+                (206, 229, 240),
+            )
+            high = 13.713 - self.z
+            bottom = self.surface(0, -0.27) + 0.028
+            b(0, -0.269, bottom, width - 0.683, 0.154, high - bottom, (56, 124, 173))
+            for t in np.arange(bottom + 0.064, high, 0.118):
+                b(0.001, -0.351, t, width - 0.707, 0.024, 0.027, (40, 97, 137))
+            for x in (-1.947, 1.947):
+                b(x, -0.259, -0.169, 0.124, 0.196, 14.086 - self.z, ASH)
+
+    def craft_roof(self, florist=False):
+        lip = (74, 71, 68)
+        for i, x in enumerate((-1.401, 1.179) if florist else (-1.104, 1.466)):
+            c = (123, 64, 49) if florist else (61, 71, 79)
+            front = 0.938 if florist else 0.76
+            width = (1.143 if i == 0 else 0.923) if not florist else 1.161
+            base = 18.238 - self.z
+            length = 3.647 - front
+            self.box(x, front + 0.5 * length, base, width, length, 1.998, c)
+            opening(
+                self,
+                x,
+                0.046 - front,
+                base + 0.493,
+                width - 0.25,
+                1.38,
+                2 if florist else 1,
+                1,
+                IVORY,
+            )
+            rim = sh.box(
+                x - width * 0.5 - 0.081, front - 0.131, x + width * 0.5 + 0.081, 3.796
+            )
+            prism(
+                self,
+                rim,
+                base + 1.937,
+                base + 2.674,
+                lip if florist else WHITE,
+                "paint",
+                axis=0,
+                ridge=x,
+                rise=0.823,
+                roof=lip,
+            )
+
+    def florist(self):
+        from precinct_gallery import sign
+
+        self.craft_roof(True)
+        b = self.box
+        cream = (222, 216, 198)
+        iron = (44, 43, 46)
+        opening(self, 0, 0.084, 15.771 - self.z, 3.027, 1.826, 4, 1, iron)
+        b(0, -0.198, 16.957 - self.z, 3.067, 0.053, 0.046, iron)
+        z = self.base
+        b(-2.057, -0.176, z - 0.602, 0.847, 0.146, 3.284, iron)
+        b(-2.057, -0.265, z + 1.104, 0.437, 0.035, 0.179, IVORY)
+        b(0.423, -0.083, z - 0.694, 4.116, 0.363, 3.488, (125, 125, 122))
+        for t in np.arange(z + 0.045, 14.477 - self.z, 0.106):
+            b(0.421, -0.273, t, 4.095, 0.026, 0.024, (105, 105, 105))
+        for x in (-1.633, 2.443):
+            b(x, -0.161, z - 0.596, 0.134, 0.328, 3.514, IVORY)
+        b(0, -0.135, 14.361 - self.z, self.width - 0.12, 0.356, 0.956, iron)
+        for t in (-1, 1):
+            for j, c in enumerate(((116, 57, 69), (180, 105, 95), (151, 80, 118))):
+                b(
+                    t * (2.114 + j * 0.08),
+                    -0.32,
+                    14.447 - self.z + j * 0.075,
+                    0.508 - j * 0.113,
+                    0.018 + j * 0.024,
+                    0.51 - j * 0.142,
+                    c,
+                )
+        sign(self, "SOMETHING SPECIAL", 0, 0.339, 14.894 - self.z, 3.567, 0.255, IVORY)
+        cap = sh.box(-2.03, -0.133, 2.024, 0.215).buffer(0.461, quad_segs=5)
+        prism(self, cap, 15.263 - self.z, 15.398 - self.z, cream, "paint", roof=cream)
+
     def generate(self):
+        if self.number in ("259859", "259858"):
+            return self.strands_pair()
+        if self.style == "deck":
+            return self.victoria35()
+        if self.style == "library":
+            return self.library_corner()
+        if self.style == "supermarket":
+            return self.lidl()
         if self.number == "926725":
             self.corner_bank()
             return
@@ -1398,6 +1922,7 @@ class Plot(Church):
         self.mass()
         special = {
             "454486": self.kookies,
+            "454487": self.florist,
             "054459": self.electronics,
             "054453": self.wearabouts,
             "054452": self.laundrette,
@@ -1417,7 +1942,7 @@ class Plot(Church):
             self.club()
         elif s == "inn":
             self.pub()
-        elif s in ("apartments", "housing", "nursery", "library", "supermarket"):
+        elif s in ("apartments", "housing", "nursery"):
             self.quay()
         else:
             self.frontage()

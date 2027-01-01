@@ -555,10 +555,10 @@ def test_horizon_crossing_clears_both_halves_of_the_frame(modules):
     assert len(frame.COLUMNS) == 12
     assert len(frame.BRACES) == 6
     assert sorted(x for a, _, b in frame.BRACES for x in (a, b)) == list(frame.COLUMNS)
-    assert all(min(a,b) < foot < max(a,b) for a,foot,b in frame.BRACES)
+    assert all(min(a, b) < foot < max(a, b) for a, foot, b in frame.BRACES)
     for u in (*frame.COLUMNS, *(foot for _, foot, _ in frame.BRACES)):
         assert not clear.covers(sh.Point(origin + u * axis))
-    crossing = sh.LineString([origin + (frame.CENTER + dx) * axis for dx in (-5,5)])
+    crossing = sh.LineString([origin + (frame.CENTER + dx) * axis for dx in (-5, 5)])
     assert clear.contains(crossing)
 
 
@@ -566,13 +566,13 @@ def test_obelisk_entrances_flank_the_shared_bows(modules):
     import numpy as np
 
     register = json.loads((STUDY / "obelisk.json").read_bytes())
-    east, west = [register["way/" + n]["design"] for n in ("809291651","809291652")]
+    east, west = [register["way/" + n]["design"] for n in ("809291651", "809291652")]
     assert east["b"] == west["a"]
     assert east["door"] == -1 and west["door"] == 1
-    for home in (east,west):
-        a,b = np.array([home["a"], home["b"]])
-        assert (b-a)[0] < 0
-        assert np.linalg.norm(b-a) > 6.0
+    for home in (east, west):
+        a, b = np.array([home["a"], home["b"]])
+        assert (b - a)[0] < 0
+        assert np.linalg.norm(b - a) > 6.0
 
 
 def test_poole_requires_both_floors_of_street_glass(modules):
@@ -587,7 +587,11 @@ def test_poole_requires_both_floors_of_street_glass(modules):
     def pane(depth, z):
         corners = np.array([[0, 0], [1, 0], [1, 1], [0, 1]])
         xyz = np.column_stack(
-            (np.full(4, origin[0] + depth), origin[1] - corners[:, 0], ground + z + corners[:, 1])
+            (
+                np.full(4, origin[0] + depth),
+                origin[1] - corners[:, 0],
+                ground + z + corners[:, 1],
+            )
         )
         return xyz[[[0, 1, 2], [0, 2, 3]]].tolist()
 
@@ -598,7 +602,13 @@ def test_poole_requires_both_floors_of_street_glass(modules):
     bay = pane(-0.4, 0.8) + pane(-0.77, 0.8) + pane(-0.4, 0.8)
     upper = pane(-0.12, 3.8)
     check(door_and_rear + bay + upper)
-    for missing in ([], door_and_rear, door_and_rear + bay, door_and_rear + upper, bay[2:] + upper):
+    for missing in (
+        [],
+        door_and_rear,
+        door_and_rear + bay,
+        door_and_rear + upper,
+        bay[2:] + upper,
+    ):
         with pytest.raises(ValueError, match="Missing bay or upper glazing"):
             check(missing)
 
@@ -625,3 +635,64 @@ def test_saxon_service_passage_and_shirley_annexe(modules):
     drive.stamp(mask, wing, True)
     assert YARD_CHANGES[office] == ("shirley", 0, 183)
     assert mask.sum() == 183
+
+
+def test_holland_thresholds_keep_car_lanes_open(modules):
+    import drive_ground as drive
+    import numpy as np
+    from oldport_ground import city_ground
+
+    p = Path("unreal/CityForge/Content/CityForge/SurveyOldMatch06/ground.bin")
+    if not p.is_file() or not drive.MAP.is_file():
+        pytest.skip("Requires v2 study and parent drive grid")
+    parent = p.read_bytes()
+    jobs = {
+        key: {"builder": "city_holland", "replaced": True}
+        for key in ("way/810496710", "way/810506867", "way/810506868")
+    }
+    result = city_ground(parent, jobs)
+    count = int(np.prod(drive.SHAPE))
+    before = np.frombuffer(parent, "u1", count=count)
+    after = np.frombuffer(result, "u1", count=count)
+    changed = before != after
+    assert (after[changed] == drive.SOLID).all()
+    assert (before[changed] == drive.ROAD).sum() == 37
+    assert (before[changed] == 0).sum() == 31
+    assert result[count:] == parent[count:]
+    del jobs["way/810506868"]
+    with pytest.raises(ValueError, match="Holland Road replacement missing"):
+        city_ground(parent, jobs)
+
+
+def test_city_address_correction_preserves_spatial_pin(modules, tmp_path):
+    import csv
+
+    cv, op = modules
+    pinrow = dict(
+        id="way/1",
+        street="Church Road",
+        address="16 Swift Road",
+        grade="C",
+        reason="Pending",
+        xy_m=[753, -399],
+    )
+    entry = {
+        "audit_address": pinrow["address"],
+        "address_correction": {
+            "address": "16 Church Road",
+            "source": "https://www.doogal.co.uk/UPRN?postcode=SO19%209FS",
+        },
+    }
+    row = dict(pinrow)
+    info = {}
+    op.apply_address(row, entry, info)
+    assert row["address"] == "16 Church Road" and row["grade"] == "C"
+    assert info["prior_address"] == pinrow["address"] == "16 Swift Road"
+    cv.ledger(
+        {"ids": ["way/1"], "buildings": [pinrow]}, {"way/1": row}, tmp_path / "list.csv"
+    )
+    with (tmp_path / "list.csv").open(encoding="utf-8-sig") as f:
+        (item,) = csv.DictReader(f)
+    assert item["Property"] == "16 Church Road" and item["Number"] == "C0001"
+    with pytest.raises(ValueError):
+        op.apply_address(row, entry, {})

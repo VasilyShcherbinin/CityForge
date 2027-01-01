@@ -1449,7 +1449,7 @@
   ],
   "fov": 60,
   "observed": "Pale green roughcast beneath white vertical gable battens. Four-light stacked frames, a recessed green door with exposed red semicircular arch and tall narrow upper left light. Low red plinth, dark left gate, gravel and planting.",
-  "change": "Cut the front gable into a hipped return, place the arch in the setback with two sidelights, add pale battens over two four-light frames, and drop the rear.",
+  "change": "Cut the front gable into a hipped return, place the arch in the setback with two sidelights, add pale battens over two four-light frames, and drop the rear. Return the gable overhang to the wall with white soffit and a closed end, sized at the outer jamb.",
   "unknown": "Rear openings, narrow returns, boundary details and driveway surfaces uncertain. Roof valleys fitted to measured slopes and mapped walls.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
@@ -1633,7 +1633,7 @@
   ],
   "fov": 60,
   "observed": "White boarded gable and paired rows of four lights over a dark base band. Black door under a pale round-headed recess to the left, small high light above. Paved strip and lawn, bin and dark side gate.",
-  "change": "Fit the short hipped main roof with a cross gable clad in white courses, white four-light window stacks above a charcoal base and a dark left door under a pale arch.",
+  "change": "Fit the short hipped main roof with a cross gable clad in white courses, white four-light window stacks above a charcoal base and a dark left door under a pale arch. Return the gable overhang to the wall with white soffit and a closed end, sized at the outer jamb.",
   "unknown": "Rear openings, narrow returns, boundary details and driveway surfaces uncertain. Roof valleys fitted to measured slopes and mapped walls.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
@@ -1755,14 +1755,7 @@
   }
  },
  "way/809711734": {
-  "title": "2 Swift Road",
-  "url": "https://www.rightmove.co.uk/house-prices/details/3c53a3fc-9550-4d9d-9b59-8d08745676fb",
-  "secondary": "https://www.openstreetmap.org/way/809711734",
-  "era": "Rightmove archive, capture date unknown. Environment Agency SU4210 P_13093, 7 May 2024.",
-  "credit": "Rightmove public archive, 6 Swift Road",
-  "sha256": "39614d288747b15107313af08aaea480f1a8265d70c879548934febe76a8ec56",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/fb635842a/165393260/fb635842a80fea785e48501fd186eef9_max_656x437.jpeg",
-  "scope": "plan",
+  "title": "2 Church Road",
   "face": "West",
   "eye": [
    727.285,
@@ -1775,9 +1768,6 @@
    13.603
   ],
   "fov": 67,
-  "observed": "End of the run to the right of the pale raised bow in No 6. A red gable with light verge, climbing green on the arch pier and red brick canted bay with white cills show above a parked vehicle. EA transects confirm a hip and a separate step down near 11.7 m depth.",
-  "change": "Replace square return with hip, recover narrow party-side ridge and lower back wall. Add red gabled projection, cap and ivy near paired entrance.",
-  "unknown": "Car and vine mask entrance and forecourt. End wall aperture and exact stack position inferred.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
    "a": [
@@ -1798,6 +1788,31 @@
    "ground": 10.66,
    "number": "2",
    "corner_view": true
+  },
+  "audit_address": "2 Swift Road",
+  "scope": "plan",
+  "url": "https://www.doogal.co.uk/UPRN?postcode=SO19%209FS",
+  "secondary": "https://www.openstreetmap.org/way/809711734",
+  "credit": "OS Open UPRN via Doogal, SO19 9FS. Address control only.",
+  "era": "UPRN and street checked against the Church Road sale sequence. Swift Road frontage explicitly withdrawn.",
+  "observed": "UPRN 100060689860 falls on this plot in the even row between 2a and 22 Church Road. The earlier 2 Swift Road attribution used the wrong street.",
+  "change": "Correct the address and withdraw the facade match. Keep the survey roof and provisional Swift Road geometry pending a separate rebuild.",
+  "unknown": "No Church Road elevation tested here yet. Do not use the retired photograph as evidence for the present grade.",
+  "withdrawn_swift_reference": {
+   "url": "https://www.rightmove.co.uk/house-prices/details/3c53a3fc-9550-4d9d-9b59-8d08745676fb",
+   "secondary": "https://www.openstreetmap.org/way/809711734",
+   "scope": "plan",
+   "observed": "End of the run to the right of the pale raised bow in No 6. A red gable with light verge, climbing green on the arch pier and red brick canted bay with white cills show above a parked vehicle. EA transects confirm a hip and a separate step down near 11.7 m depth.",
+   "credit": "Rightmove public archive, 6 Swift Road",
+   "image_url": "https://media.rightmove.co.uk/dir/property-photo/fb635842a/165393260/fb635842a80fea785e48501fd186eef9_max_656x437.jpeg",
+   "sha256": "39614d288747b15107313af08aaea480f1a8265d70c879548934febe76a8ec56",
+   "era": "Rightmove archive, capture date unknown. Environment Agency SU4210 P_13093, 7 May 2024.",
+   "change": "Replace square return with hip, recover narrow party-side ridge and lower back wall. Add red gabled projection, cap and ivy near paired entrance.",
+   "unknown": "Car and vine mask entrance and forecourt. End wall aperture and exact stack position inferred."
+  },
+  "address_correction": {
+   "address": "2 Church Road",
+   "source": "https://www.doogal.co.uk/UPRN?postcode=SO19%209FS"
   }
  },
  "way/809551860": {
@@ -1922,14 +1937,7 @@
   }
  },
  "way/809711735": {
-  "title": "4 Swift Road",
-  "url": "https://www.rightmove.co.uk/house-prices/details/3c53a3fc-9550-4d9d-9b59-8d08745676fb",
-  "secondary": "https://www.rightmove.co.uk/house-prices/details/3970d434-af50-400a-8352-039910366df7",
-  "era": "Rightmove exterior, capture date unavailable",
-  "credit": "Rightmove public archive, 6 Swift Road",
-  "sha256": "e784ed4044c3480d9d80f9fa9dd5d00f0e9b514ef10e16f7cd73cfb901005935",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/fb635842a/165393260/fb635842a80fea785e48501fd186eef9_max_296x197.jpeg",
-  "scope": "direct",
+  "title": "4 Church Road",
   "face": "West",
   "eye": [
    726.266,
@@ -1942,9 +1950,6 @@
    13.793
   ],
   "fov": 74,
-  "observed": "Red brick terrace, paired white arched entrances, projecting two-level bays with dark tiled gables and contrasting white bargeboards. Survey at 4 Swift Road spans 39 inset samples with median 17.32 m ODN.",
-  "change": "Build 4.16 m mapped frontage with jettied gable bay and contrasting trim and a fitted 18.69 m ODN ridge.",
-  "unknown": "Neighbour identified in oblique view. Partial exposure, boundary and handing uncertain. Rear elevations, tenant alterations and boundary planting inferred.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
    "a": [
@@ -1964,6 +1969,31 @@
    "rear": 15.98,
    "ground": 10.85,
    "number": "4"
+  },
+  "audit_address": "4 Swift Road",
+  "scope": "plan",
+  "url": "https://www.doogal.co.uk/UPRN?postcode=SO19%209FS",
+  "secondary": "https://www.openstreetmap.org/way/809711735",
+  "credit": "OS Open UPRN via Doogal, SO19 9FS. Address control only.",
+  "era": "UPRN and street checked against the Church Road sale sequence. Swift Road frontage explicitly withdrawn.",
+  "observed": "UPRN 100060689862 falls on this plot in the even row between 2a and 22 Church Road. The earlier 4 Swift Road attribution used the wrong street.",
+  "change": "Correct the address and withdraw the facade match. Keep the survey roof and provisional Swift Road geometry pending a separate rebuild.",
+  "unknown": "No Church Road elevation tested here yet. Do not use the retired photograph as evidence for the present grade.",
+  "withdrawn_swift_reference": {
+   "url": "https://www.rightmove.co.uk/house-prices/details/3c53a3fc-9550-4d9d-9b59-8d08745676fb",
+   "secondary": "https://www.rightmove.co.uk/house-prices/details/3970d434-af50-400a-8352-039910366df7",
+   "scope": "direct",
+   "observed": "Red brick terrace, paired white arched entrances, projecting two-level bays with dark tiled gables and contrasting white bargeboards. Survey at 4 Swift Road spans 39 inset samples with median 17.32 m ODN.",
+   "credit": "Rightmove public archive, 6 Swift Road",
+   "image_url": "https://media.rightmove.co.uk/dir/property-photo/fb635842a/165393260/fb635842a80fea785e48501fd186eef9_max_296x197.jpeg",
+   "sha256": "e784ed4044c3480d9d80f9fa9dd5d00f0e9b514ef10e16f7cd73cfb901005935",
+   "era": "Rightmove exterior, capture date unavailable",
+   "change": "Build 4.16 m mapped frontage with jettied gable bay and contrasting trim and a fitted 18.69 m ODN ridge.",
+   "unknown": "Neighbour identified in oblique view. Partial exposure, boundary and handing uncertain. Rear elevations, tenant alterations and boundary planting inferred."
+  },
+  "address_correction": {
+   "address": "4 Church Road",
+   "source": "https://www.doogal.co.uk/UPRN?postcode=SO19%209FS"
   }
  },
  "way/809551861": {
@@ -2102,14 +2132,7 @@
   }
  },
  "way/809711737": {
-  "title": "6 Swift Road",
-  "url": "https://www.rightmove.co.uk/house-prices/details/3c53a3fc-9550-4d9d-9b59-8d08745676fb",
-  "secondary": "https://www.rightmove.co.uk/house-prices/details/3970d434-af50-400a-8352-039910366df7",
-  "era": "Rightmove exterior, capture date unavailable",
-  "credit": "Rightmove public archive, 6 Swift Road",
-  "sha256": "e784ed4044c3480d9d80f9fa9dd5d00f0e9b514ef10e16f7cd73cfb901005935",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/fb635842a/165393260/fb635842a80fea785e48501fd186eef9_max_296x197.jpeg",
-  "scope": "direct",
+  "title": "6 Church Road",
   "face": "West",
   "eye": [
    729.022,
@@ -2122,9 +2145,6 @@
    14.033
   ],
   "fov": 74,
-  "observed": "Red brick terrace, paired white arched entrances, projecting two-level bays with dark tiled gables and contrasting white bargeboards. Survey at 6 Swift Road spans 40 inset samples with median 17.66 m ODN.",
-  "change": "Build 4.31 m mapped frontage with jettied gable bay and contrasting trim and a fitted 19.36 m ODN ridge.",
-  "unknown": "Rear elevations, tenant alterations and boundary planting inferred.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
    "a": [
@@ -2144,6 +2164,31 @@
    "rear": 16.38,
    "ground": 11.09,
    "number": "6"
+  },
+  "audit_address": "6 Swift Road",
+  "scope": "plan",
+  "url": "https://www.doogal.co.uk/UPRN?postcode=SO19%209FS",
+  "secondary": "https://www.openstreetmap.org/way/809711737",
+  "credit": "OS Open UPRN via Doogal, SO19 9FS. Address control only.",
+  "era": "UPRN and street checked against the Church Road sale sequence. Swift Road frontage explicitly withdrawn.",
+  "observed": "UPRN 100060689864 falls on this plot in the even row between 2a and 22 Church Road. The earlier 6 Swift Road attribution used the wrong street.",
+  "change": "Correct the address and withdraw the facade match. Keep the survey roof and provisional Swift Road geometry pending a separate rebuild.",
+  "unknown": "No Church Road elevation tested here yet. Do not use the retired photograph as evidence for the present grade.",
+  "withdrawn_swift_reference": {
+   "url": "https://www.rightmove.co.uk/house-prices/details/3c53a3fc-9550-4d9d-9b59-8d08745676fb",
+   "secondary": "https://www.rightmove.co.uk/house-prices/details/3970d434-af50-400a-8352-039910366df7",
+   "scope": "direct",
+   "observed": "Red brick terrace, paired white arched entrances, projecting two-level bays with dark tiled gables and contrasting white bargeboards. Survey at 6 Swift Road spans 40 inset samples with median 17.66 m ODN.",
+   "credit": "Rightmove public archive, 6 Swift Road",
+   "image_url": "https://media.rightmove.co.uk/dir/property-photo/fb635842a/165393260/fb635842a80fea785e48501fd186eef9_max_296x197.jpeg",
+   "sha256": "e784ed4044c3480d9d80f9fa9dd5d00f0e9b514ef10e16f7cd73cfb901005935",
+   "era": "Rightmove exterior, capture date unavailable",
+   "change": "Build 4.31 m mapped frontage with jettied gable bay and contrasting trim and a fitted 19.36 m ODN ridge.",
+   "unknown": "Rear elevations, tenant alterations and boundary planting inferred."
+  },
+  "address_correction": {
+   "address": "6 Church Road",
+   "source": "https://www.doogal.co.uk/UPRN?postcode=SO19%209FS"
   }
  },
  "way/809551864": {
@@ -2315,14 +2360,7 @@
   ]
  },
  "way/809711736": {
-  "title": "8 Swift Road",
-  "url": "https://www.rightmove.co.uk/house-prices/details/3970d434-af50-400a-8352-039910366df7",
-  "secondary": "https://www.rightmove.co.uk/house-prices/details/3c53a3fc-9550-4d9d-9b59-8d08745676fb",
-  "era": "Rightmove exterior, capture date unavailable",
-  "credit": "Rightmove public archive, 10 Swift Road",
-  "sha256": "03ca55fb7b5478f9ca0eee985360f2c8dcd2919273dad744366dc84a05bcba64",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/d42e5ef0c/88954667/d42e5ef0cf303f20928ce37a9aac6a87_max_296x197.jpg",
-  "scope": "direct",
+  "title": "8 Church Road",
   "face": "West",
   "eye": [
    730.011,
@@ -2335,9 +2373,6 @@
    14.193
   ],
   "fov": 74,
-  "observed": "Red brick terrace, paired white arched entrances, projecting two-level bays with dark tiled gables and contrasting white bargeboards. Survey at 8 Swift Road spans 41 inset samples with median 17.50 m ODN.",
-  "change": "Build 4.18 m mapped frontage with jettied gable bay and contrasting trim and a fitted 19.04 m ODN ridge.",
-  "unknown": "Neighbour identified in oblique view. Partial exposure, boundary and handing uncertain. Rear elevations, tenant alterations and boundary planting inferred.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
    "a": [
@@ -2357,6 +2392,31 @@
    "rear": 16.22,
    "ground": 11.25,
    "number": "8"
+  },
+  "audit_address": "8 Swift Road",
+  "scope": "plan",
+  "url": "https://www.doogal.co.uk/UPRN?postcode=SO19%209FS",
+  "secondary": "https://www.openstreetmap.org/way/809711736",
+  "credit": "OS Open UPRN via Doogal, SO19 9FS. Address control only.",
+  "era": "UPRN and street checked against the Church Road sale sequence. Swift Road frontage explicitly withdrawn.",
+  "observed": "UPRN 100060689866 falls on this plot in the even row between 2a and 22 Church Road. The earlier 8 Swift Road attribution used the wrong street.",
+  "change": "Correct the address and withdraw the facade match. Keep the survey roof and provisional Swift Road geometry pending a separate rebuild.",
+  "unknown": "No Church Road elevation tested here yet. Do not use the retired photograph as evidence for the present grade.",
+  "withdrawn_swift_reference": {
+   "url": "https://www.rightmove.co.uk/house-prices/details/3970d434-af50-400a-8352-039910366df7",
+   "secondary": "https://www.rightmove.co.uk/house-prices/details/3c53a3fc-9550-4d9d-9b59-8d08745676fb",
+   "scope": "direct",
+   "observed": "Red brick terrace, paired white arched entrances, projecting two-level bays with dark tiled gables and contrasting white bargeboards. Survey at 8 Swift Road spans 41 inset samples with median 17.50 m ODN.",
+   "credit": "Rightmove public archive, 10 Swift Road",
+   "image_url": "https://media.rightmove.co.uk/dir/property-photo/d42e5ef0c/88954667/d42e5ef0cf303f20928ce37a9aac6a87_max_296x197.jpg",
+   "sha256": "03ca55fb7b5478f9ca0eee985360f2c8dcd2919273dad744366dc84a05bcba64",
+   "era": "Rightmove exterior, capture date unavailable",
+   "change": "Build 4.18 m mapped frontage with jettied gable bay and contrasting trim and a fitted 19.04 m ODN ridge.",
+   "unknown": "Neighbour identified in oblique view. Partial exposure, boundary and handing uncertain. Rear elevations, tenant alterations and boundary planting inferred."
+  },
+  "address_correction": {
+   "address": "8 Church Road",
+   "source": "https://www.doogal.co.uk/UPRN?postcode=SO19%209FS"
   }
  },
  "way/809942665": {
@@ -2559,14 +2619,7 @@
   }
  },
  "way/809711739": {
-  "title": "10 Swift Road",
-  "url": "https://www.rightmove.co.uk/house-prices/details/3970d434-af50-400a-8352-039910366df7",
-  "secondary": "https://www.rightmove.co.uk/house-prices/details/3c53a3fc-9550-4d9d-9b59-8d08745676fb",
-  "era": "Rightmove exterior, capture date unavailable",
-  "credit": "Rightmove public archive, 10 Swift Road",
-  "sha256": "03ca55fb7b5478f9ca0eee985360f2c8dcd2919273dad744366dc84a05bcba64",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/d42e5ef0c/88954667/d42e5ef0cf303f20928ce37a9aac6a87_max_296x197.jpg",
-  "scope": "direct",
+  "title": "10 Church Road",
   "face": "West",
   "eye": [
    732.799,
@@ -2579,9 +2632,6 @@
    14.383
   ],
   "fov": 74,
-  "observed": "Red brick terrace, paired white arched entrances, projecting two-level bays with dark tiled gables and contrasting white bargeboards. Survey at 10 Swift Road spans 41 inset samples with median 17.72 m ODN.",
-  "change": "Build 4.31 m mapped frontage with jettied gable bay and contrasting trim and a fitted 19.42 m ODN ridge.",
-  "unknown": "Rear elevations, tenant alterations and boundary planting inferred.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
    "a": [
@@ -2601,6 +2651,31 @@
    "rear": 16.46,
    "ground": 11.44,
    "number": "10"
+  },
+  "audit_address": "10 Swift Road",
+  "scope": "plan",
+  "url": "https://www.doogal.co.uk/UPRN?postcode=SO19%209FS",
+  "secondary": "https://www.openstreetmap.org/way/809711739",
+  "credit": "OS Open UPRN via Doogal, SO19 9FS. Address control only.",
+  "era": "UPRN and street checked against the Church Road sale sequence. Swift Road frontage explicitly withdrawn.",
+  "observed": "UPRN 100060689868 falls on this plot in the even row between 2a and 22 Church Road. The earlier 10 Swift Road attribution used the wrong street.",
+  "change": "Correct the address and withdraw the facade match. Keep the survey roof and provisional Swift Road geometry pending a separate rebuild.",
+  "unknown": "No Church Road elevation tested here yet. Do not use the retired photograph as evidence for the present grade.",
+  "withdrawn_swift_reference": {
+   "url": "https://www.rightmove.co.uk/house-prices/details/3970d434-af50-400a-8352-039910366df7",
+   "secondary": "https://www.rightmove.co.uk/house-prices/details/3c53a3fc-9550-4d9d-9b59-8d08745676fb",
+   "scope": "direct",
+   "observed": "Red brick terrace, paired white arched entrances, projecting two-level bays with dark tiled gables and contrasting white bargeboards. Survey at 10 Swift Road spans 41 inset samples with median 17.72 m ODN.",
+   "credit": "Rightmove public archive, 10 Swift Road",
+   "image_url": "https://media.rightmove.co.uk/dir/property-photo/d42e5ef0c/88954667/d42e5ef0cf303f20928ce37a9aac6a87_max_296x197.jpg",
+   "sha256": "03ca55fb7b5478f9ca0eee985360f2c8dcd2919273dad744366dc84a05bcba64",
+   "era": "Rightmove exterior, capture date unavailable",
+   "change": "Build 4.31 m mapped frontage with jettied gable bay and contrasting trim and a fitted 19.42 m ODN ridge.",
+   "unknown": "Rear elevations, tenant alterations and boundary planting inferred."
+  },
+  "address_correction": {
+   "address": "10 Church Road",
+   "source": "https://www.doogal.co.uk/UPRN?postcode=SO19%209FS"
   }
  },
  "way/809551858": {
@@ -2774,14 +2849,7 @@
   }
  },
  "way/809711738": {
-  "title": "12 Swift Road",
-  "url": "https://www.rightmove.co.uk/house-prices/details/6557705f-bc3d-4f99-9691-6430865ba235",
-  "secondary": "https://www.rightmove.co.uk/house-prices/details/3c53a3fc-9550-4d9d-9b59-8d08745676fb",
-  "era": "Rightmove exterior, capture date unavailable",
-  "credit": "Rightmove public archive, 14 Swift Road",
-  "sha256": "4dfea7c62166dc1dca13d1d621078f001fa3accfb7c9cdca6bf73bd47967df77",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/75348dbb3/143513690/75348dbb36bbfe5103557e113336856b_max_296x197.jpg",
-  "scope": "direct",
+  "title": "12 Church Road",
   "face": "West",
   "eye": [
    733.808,
@@ -2794,9 +2862,6 @@
    14.473
   ],
   "fov": 74,
-  "observed": "Red brick terrace, paired white arched entrances, projecting two-level bays with dark tiled gables and contrasting white bargeboards. Survey at 12 Swift Road spans 41 inset samples with median 17.69 m ODN.",
-  "change": "Build 4.22 m mapped frontage with jettied gable bay and contrasting trim and a fitted 19.39 m ODN ridge.",
-  "unknown": "Neighbour identified in oblique view. Partial exposure, boundary and handing uncertain. Rear elevations, tenant alterations and boundary planting inferred.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
    "a": [
@@ -2816,6 +2881,31 @@
    "rear": 15.85,
    "ground": 11.53,
    "number": "12"
+  },
+  "audit_address": "12 Swift Road",
+  "scope": "plan",
+  "url": "https://www.doogal.co.uk/UPRN?postcode=SO19%209FS",
+  "secondary": "https://www.openstreetmap.org/way/809711738",
+  "credit": "OS Open UPRN via Doogal, SO19 9FS. Address control only.",
+  "era": "UPRN and street checked against the Church Road sale sequence. Swift Road frontage explicitly withdrawn.",
+  "observed": "UPRN 100060689870 falls on this plot in the even row between 2a and 22 Church Road. The earlier 12 Swift Road attribution used the wrong street.",
+  "change": "Correct the address and withdraw the facade match. Keep the survey roof and provisional Swift Road geometry pending a separate rebuild.",
+  "unknown": "No Church Road elevation tested here yet. Do not use the retired photograph as evidence for the present grade.",
+  "withdrawn_swift_reference": {
+   "url": "https://www.rightmove.co.uk/house-prices/details/6557705f-bc3d-4f99-9691-6430865ba235",
+   "secondary": "https://www.rightmove.co.uk/house-prices/details/3c53a3fc-9550-4d9d-9b59-8d08745676fb",
+   "scope": "direct",
+   "observed": "Red brick terrace, paired white arched entrances, projecting two-level bays with dark tiled gables and contrasting white bargeboards. Survey at 12 Swift Road spans 41 inset samples with median 17.69 m ODN.",
+   "credit": "Rightmove public archive, 14 Swift Road",
+   "image_url": "https://media.rightmove.co.uk/dir/property-photo/75348dbb3/143513690/75348dbb36bbfe5103557e113336856b_max_296x197.jpg",
+   "sha256": "4dfea7c62166dc1dca13d1d621078f001fa3accfb7c9cdca6bf73bd47967df77",
+   "era": "Rightmove exterior, capture date unavailable",
+   "change": "Build 4.22 m mapped frontage with jettied gable bay and contrasting trim and a fitted 19.39 m ODN ridge.",
+   "unknown": "Neighbour identified in oblique view. Partial exposure, boundary and handing uncertain. Rear elevations, tenant alterations and boundary planting inferred."
+  },
+  "address_correction": {
+   "address": "12 Church Road",
+   "source": "https://www.doogal.co.uk/UPRN?postcode=SO19%209FS"
   }
  },
  "way/809551857": {
@@ -3118,14 +3208,7 @@
   }
  },
  "way/809711741": {
-  "title": "14 Swift Road",
-  "url": "https://www.rightmove.co.uk/house-prices/details/6557705f-bc3d-4f99-9691-6430865ba235",
-  "secondary": "https://www.rightmove.co.uk/house-prices/details/3c53a3fc-9550-4d9d-9b59-8d08745676fb",
-  "era": "Rightmove exterior, capture date unavailable",
-  "credit": "Rightmove public archive, 14 Swift Road",
-  "sha256": "4dfea7c62166dc1dca13d1d621078f001fa3accfb7c9cdca6bf73bd47967df77",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/75348dbb3/143513690/75348dbb36bbfe5103557e113336856b_max_296x197.jpg",
-  "scope": "direct",
+  "title": "14 Church Road",
   "face": "West",
   "eye": [
    736.571,
@@ -3138,9 +3221,6 @@
    14.683
   ],
   "fov": 74,
-  "observed": "Red brick terrace, paired white arched entrances, projecting two-level bays with dark tiled gables and contrasting white bargeboards. Survey at 14 Swift Road spans 41 inset samples with median 18.07 m ODN.",
-  "change": "Build 4.29 m mapped frontage with jettied gable bay and contrasting trim and a fitted 19.62 m ODN ridge.",
-  "unknown": "Rear elevations, tenant alterations and boundary planting inferred.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
    "a": [
@@ -3160,6 +3240,31 @@
    "rear": 16.81,
    "ground": 11.74,
    "number": "14"
+  },
+  "audit_address": "14 Swift Road",
+  "scope": "plan",
+  "url": "https://www.doogal.co.uk/UPRN?postcode=SO19%209FS",
+  "secondary": "https://www.openstreetmap.org/way/809711741",
+  "credit": "OS Open UPRN via Doogal, SO19 9FS. Address control only.",
+  "era": "UPRN and street checked against the Church Road sale sequence. Swift Road frontage explicitly withdrawn.",
+  "observed": "UPRN 100060689872 falls on this plot in the even row between 2a and 22 Church Road. The earlier 14 Swift Road attribution used the wrong street.",
+  "change": "Correct the address and withdraw the facade match. Keep the survey roof and provisional Swift Road geometry pending a separate rebuild.",
+  "unknown": "No Church Road elevation tested here yet. Do not use the retired photograph as evidence for the present grade.",
+  "withdrawn_swift_reference": {
+   "url": "https://www.rightmove.co.uk/house-prices/details/6557705f-bc3d-4f99-9691-6430865ba235",
+   "secondary": "https://www.rightmove.co.uk/house-prices/details/3c53a3fc-9550-4d9d-9b59-8d08745676fb",
+   "scope": "direct",
+   "observed": "Red brick terrace, paired white arched entrances, projecting two-level bays with dark tiled gables and contrasting white bargeboards. Survey at 14 Swift Road spans 41 inset samples with median 18.07 m ODN.",
+   "credit": "Rightmove public archive, 14 Swift Road",
+   "image_url": "https://media.rightmove.co.uk/dir/property-photo/75348dbb3/143513690/75348dbb36bbfe5103557e113336856b_max_296x197.jpg",
+   "sha256": "4dfea7c62166dc1dca13d1d621078f001fa3accfb7c9cdca6bf73bd47967df77",
+   "era": "Rightmove exterior, capture date unavailable",
+   "change": "Build 4.29 m mapped frontage with jettied gable bay and contrasting trim and a fitted 19.62 m ODN ridge.",
+   "unknown": "Rear elevations, tenant alterations and boundary planting inferred."
+  },
+  "address_correction": {
+   "address": "14 Church Road",
+   "source": "https://www.doogal.co.uk/UPRN?postcode=SO19%209FS"
   }
  },
  "way/809942686": {
@@ -3298,14 +3403,7 @@
   }
  },
  "way/809711740": {
-  "title": "16 Swift Road",
-  "url": "https://www.rightmove.co.uk/house-prices/details/e3a810b3-f2ef-4c37-9ed5-1f5c1dc8bff4",
-  "secondary": "https://www.rightmove.co.uk/house-prices/details/3c53a3fc-9550-4d9d-9b59-8d08745676fb",
-  "era": "Rightmove exterior, capture date unavailable",
-  "credit": "Rightmove public archive, 16 Swift Road",
-  "sha256": "a2c1c9eef9e52e176965fb61a88f3a1098b074ad65ace5b206f387dcc8a70f75",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/954a0fa48/65899059/954a0fa48f3210c666f2479849b29d76_max_296x197.jpg",
-  "scope": "direct",
+  "title": "16 Church Road",
   "face": "West",
   "eye": [
    737.558,
@@ -3318,9 +3416,6 @@
    14.803
   ],
   "fov": 74,
-  "observed": "Red brick terrace, paired white arched entrances, projecting two-level bays with dark tiled gables and contrasting white bargeboards. Survey at 16 Swift Road spans 41 inset samples with median 18.05 m ODN.",
-  "change": "Build 4.22 m mapped frontage with jettied gable bay and contrasting trim and a fitted 19.73 m ODN ridge.",
-  "unknown": "Rear elevations, tenant alterations and boundary planting inferred.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
    "a": [
@@ -3340,6 +3435,31 @@
    "rear": 16.56,
    "ground": 11.86,
    "number": "16"
+  },
+  "audit_address": "16 Swift Road",
+  "scope": "plan",
+  "url": "https://www.doogal.co.uk/UPRN?postcode=SO19%209FS",
+  "secondary": "https://www.openstreetmap.org/way/809711740",
+  "credit": "OS Open UPRN via Doogal, SO19 9FS. Address control only.",
+  "era": "UPRN and street checked against the Church Road sale sequence. Swift Road frontage explicitly withdrawn.",
+  "observed": "UPRN 100060689874 falls on this plot in the even row between 2a and 22 Church Road. The earlier 16 Swift Road attribution used the wrong street.",
+  "change": "Correct the address and withdraw the facade match. Keep the survey roof and provisional Swift Road geometry pending a separate rebuild.",
+  "unknown": "No Church Road elevation tested here yet. Do not use the retired photograph as evidence for the present grade.",
+  "withdrawn_swift_reference": {
+   "url": "https://www.rightmove.co.uk/house-prices/details/e3a810b3-f2ef-4c37-9ed5-1f5c1dc8bff4",
+   "secondary": "https://www.rightmove.co.uk/house-prices/details/3c53a3fc-9550-4d9d-9b59-8d08745676fb",
+   "scope": "direct",
+   "observed": "Red brick terrace, paired white arched entrances, projecting two-level bays with dark tiled gables and contrasting white bargeboards. Survey at 16 Swift Road spans 41 inset samples with median 18.05 m ODN.",
+   "credit": "Rightmove public archive, 16 Swift Road",
+   "image_url": "https://media.rightmove.co.uk/dir/property-photo/954a0fa48/65899059/954a0fa48f3210c666f2479849b29d76_max_296x197.jpg",
+   "sha256": "a2c1c9eef9e52e176965fb61a88f3a1098b074ad65ace5b206f387dcc8a70f75",
+   "era": "Rightmove exterior, capture date unavailable",
+   "change": "Build 4.22 m mapped frontage with jettied gable bay and contrasting trim and a fitted 19.73 m ODN ridge.",
+   "unknown": "Rear elevations, tenant alterations and boundary planting inferred."
+  },
+  "address_correction": {
+   "address": "16 Church Road",
+   "source": "https://www.doogal.co.uk/UPRN?postcode=SO19%209FS"
   }
  },
  "way/809962367": {
@@ -3672,14 +3792,7 @@
   }
  },
  "way/809711743": {
-  "title": "18 Swift Road",
-  "url": "https://www.rightmove.co.uk/house-prices/details/e3a810b3-f2ef-4c37-9ed5-1f5c1dc8bff4",
-  "secondary": "https://www.rightmove.co.uk/house-prices/details/3c53a3fc-9550-4d9d-9b59-8d08745676fb",
-  "era": "Rightmove exterior, capture date unavailable",
-  "credit": "Rightmove public archive, 16 Swift Road",
-  "sha256": "a2c1c9eef9e52e176965fb61a88f3a1098b074ad65ace5b206f387dcc8a70f75",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/954a0fa48/65899059/954a0fa48f3210c666f2479849b29d76_max_296x197.jpg",
-  "scope": "plan",
+  "title": "18 Church Road",
   "face": "West",
   "eye": [
    740.331,
@@ -3692,9 +3805,6 @@
    15.123
   ],
   "fov": 74,
-  "observed": "Red brick terrace, paired white arched entrances, projecting two-level bays with dark tiled gables and contrasting white bargeboards. Survey at 18 Swift Road spans 41 inset samples with median 18.42 m ODN.",
-  "change": "Build 4.29 m mapped frontage with jettied gable bay and contrasting trim and a fitted 19.99 m ODN ridge.",
-  "unknown": "Plot-specific openings and colour inferred from the named street comparison. Rear elevations, tenant alterations and boundary planting inferred.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
    "a": [
@@ -3714,6 +3824,31 @@
    "rear": 17.6,
    "ground": 12.18,
    "number": "18"
+  },
+  "audit_address": "18 Swift Road",
+  "scope": "plan",
+  "url": "https://www.doogal.co.uk/UPRN?postcode=SO19%209FS",
+  "secondary": "https://www.openstreetmap.org/way/809711743",
+  "credit": "OS Open UPRN via Doogal, SO19 9FS. Address control only.",
+  "era": "UPRN and street checked against the Church Road sale sequence. Swift Road frontage explicitly withdrawn.",
+  "observed": "UPRN 100060689876 falls on this plot in the even row between 2a and 22 Church Road. The earlier 18 Swift Road attribution used the wrong street.",
+  "change": "Correct the address and withdraw the facade match. Keep the survey roof and provisional Swift Road geometry pending a separate rebuild.",
+  "unknown": "No Church Road elevation tested here yet. Do not use the retired photograph as evidence for the present grade.",
+  "withdrawn_swift_reference": {
+   "url": "https://www.rightmove.co.uk/house-prices/details/e3a810b3-f2ef-4c37-9ed5-1f5c1dc8bff4",
+   "secondary": "https://www.rightmove.co.uk/house-prices/details/3c53a3fc-9550-4d9d-9b59-8d08745676fb",
+   "scope": "plan",
+   "observed": "Red brick terrace, paired white arched entrances, projecting two-level bays with dark tiled gables and contrasting white bargeboards. Survey at 18 Swift Road spans 41 inset samples with median 18.42 m ODN.",
+   "credit": "Rightmove public archive, 16 Swift Road",
+   "image_url": "https://media.rightmove.co.uk/dir/property-photo/954a0fa48/65899059/954a0fa48f3210c666f2479849b29d76_max_296x197.jpg",
+   "sha256": "a2c1c9eef9e52e176965fb61a88f3a1098b074ad65ace5b206f387dcc8a70f75",
+   "era": "Rightmove exterior, capture date unavailable",
+   "change": "Build 4.29 m mapped frontage with jettied gable bay and contrasting trim and a fitted 19.99 m ODN ridge.",
+   "unknown": "Plot-specific openings and colour inferred from the named street comparison. Rear elevations, tenant alterations and boundary planting inferred."
+  },
+  "address_correction": {
+   "address": "18 Church Road",
+   "source": "https://www.doogal.co.uk/UPRN?postcode=SO19%209FS"
   }
  },
  "way/809469105": {
@@ -4030,14 +4165,7 @@
   }
  },
  "way/809711742": {
-  "title": "20 Swift Road",
-  "url": "https://www.rightmove.co.uk/house-prices/details/e3a810b3-f2ef-4c37-9ed5-1f5c1dc8bff4",
-  "secondary": "https://www.rightmove.co.uk/house-prices/details/3c53a3fc-9550-4d9d-9b59-8d08745676fb",
-  "era": "Rightmove exterior, capture date unavailable",
-  "credit": "Rightmove public archive, 16 Swift Road",
-  "sha256": "a2c1c9eef9e52e176965fb61a88f3a1098b074ad65ace5b206f387dcc8a70f75",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/954a0fa48/65899059/954a0fa48f3210c666f2479849b29d76_max_296x197.jpg",
-  "scope": "plan",
+  "title": "20 Church Road",
   "face": "West",
   "eye": [
    741.325,
@@ -4050,9 +4178,6 @@
    15.313
   ],
   "fov": 74,
-  "observed": "Red brick terrace, paired white arched entrances, projecting two-level bays with dark tiled gables and contrasting white bargeboards. Survey at 20 Swift Road spans 40 inset samples with median 18.38 m ODN.",
-  "change": "Build 4.17 m mapped frontage with jettied gable bay and contrasting trim and a fitted 19.70 m ODN ridge.",
-  "unknown": "Plot-specific openings and colour inferred from the named street comparison. Rear elevations, tenant alterations and boundary planting inferred.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
    "a": [
@@ -4072,6 +4197,31 @@
    "rear": 14.85,
    "ground": 12.37,
    "number": "20"
+  },
+  "audit_address": "20 Swift Road",
+  "scope": "plan",
+  "url": "https://www.doogal.co.uk/UPRN?postcode=SO19%209FS",
+  "secondary": "https://www.openstreetmap.org/way/809711742",
+  "credit": "OS Open UPRN via Doogal, SO19 9FS. Address control only.",
+  "era": "UPRN and street checked against the Church Road sale sequence. Swift Road frontage explicitly withdrawn.",
+  "observed": "UPRN 100060689878 falls on this plot in the even row between 2a and 22 Church Road. The earlier 20 Swift Road attribution used the wrong street.",
+  "change": "Correct the address and withdraw the facade match. Keep the survey roof and provisional Swift Road geometry pending a separate rebuild.",
+  "unknown": "No Church Road elevation tested here yet. Do not use the retired photograph as evidence for the present grade.",
+  "withdrawn_swift_reference": {
+   "url": "https://www.rightmove.co.uk/house-prices/details/e3a810b3-f2ef-4c37-9ed5-1f5c1dc8bff4",
+   "secondary": "https://www.rightmove.co.uk/house-prices/details/3c53a3fc-9550-4d9d-9b59-8d08745676fb",
+   "scope": "plan",
+   "observed": "Red brick terrace, paired white arched entrances, projecting two-level bays with dark tiled gables and contrasting white bargeboards. Survey at 20 Swift Road spans 40 inset samples with median 18.38 m ODN.",
+   "credit": "Rightmove public archive, 16 Swift Road",
+   "image_url": "https://media.rightmove.co.uk/dir/property-photo/954a0fa48/65899059/954a0fa48f3210c666f2479849b29d76_max_296x197.jpg",
+   "sha256": "a2c1c9eef9e52e176965fb61a88f3a1098b074ad65ace5b206f387dcc8a70f75",
+   "era": "Rightmove exterior, capture date unavailable",
+   "change": "Build 4.17 m mapped frontage with jettied gable bay and contrasting trim and a fitted 19.70 m ODN ridge.",
+   "unknown": "Plot-specific openings and colour inferred from the named street comparison. Rear elevations, tenant alterations and boundary planting inferred."
+  },
+  "address_correction": {
+   "address": "20 Church Road",
+   "source": "https://www.doogal.co.uk/UPRN?postcode=SO19%209FS"
   }
  },
  "way/809469104": {

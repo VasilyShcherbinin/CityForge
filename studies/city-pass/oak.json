@@ -468,28 +468,28 @@
  },
  "way/809957131": {
   "title": "12 Oak Road",
-  "url": "https://www.rightmove.co.uk/house-prices/details/f165363c-4206-4730-9f07-6103e9296ea1",
-  "secondary": "https://www.rightmove.co.uk/house-prices/details/a78189e4-f172-43e8-83d3-2d528bd065d9",
-  "era": "Rightmove archive, photo date unavailable",
-  "credit": "Rightmove public archive, 14 Lilacs, Oak Road, Southampton SO19 9BR",
-  "sha256": "086d8a01fc15468714e2505c5c600c8a2818d916a57e2f63a608c787e7c96cfd",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/44a63b179/88027415/44a63b1793f07c2f93132a1d4565e63e_max_656x437.jpg",
-  "scope": "plan",
+  "url": "https://www.onthemarket.com/details/20740311/",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/f165363c-4206-4730-9f07-6103e9296ea1",
+  "era": "Listing photographs, exposure dates unresolved.",
+  "credit": "Austin and Wyatt sale via OnTheMarket, Oak Road SO19 9BR",
+  "sha256": "e925522ce28e6e7e9869493e3f8684dd183e1b30be2457136b741f7e99ac4c3b",
+  "image_url": "https://media.onthemarket.com/properties/20740311/1657988331/image-0-1024x1024.jpg",
+  "scope": "direct",
   "face": "West",
   "eye": [
-   1038.002,
-   81.617,
-   23.867
+   1036.089,
+   79.747,
+   24.272
   ],
   "target": [
-   1048.717,
-   80.518,
-   25.342
+   1048.568,
+   80.456,
+   25.032
   ],
-  "fov": 63,
-  "observed": "The adjoining right half in the photograph at Lilacs shows pale stock, white central entrance head and a single outside upper window. A hedge obscures the ground opening.",
-  "change": "Extend the shared hip and complete the central entrance on the adjoining half. Model its outside upper opening as a single sash.",
-  "unknown": "Hedge hides most of the lower opening. The right doorway and lower surround remain uncertain.",
+  "fov": 53,
+  "observed": "The right half of the stock pair is independently identifiable. The sole semi-detached pair here on the even side has a triple group of upper lights, the two narrow left groups above Lilacs seen in the named 14 listing, and a single right sash with a white surround. Paired dark brackets, white arches, orange side wall, timber gate, curved footpath and hedge along the divide. The floor plan shows a side window and a narrowing rear with low extension.",
+  "change": "One right upper sash only. Bracketed ground hood, separate gate on the right, red return with two windows, dark drain by the return. Continue the shared doorway, model the hedge and curving path. Fit the low rear under the roof visible from the garden.",
+  "unknown": "The listing does not state the number. Identified by the numbered opposite half, measured plan and unique matching pair in postcode SO19 9BR. No conclusion on the present finish of the return or gate.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
    "a": [
@@ -510,7 +510,70 @@
    "ridge": 30.02,
    "rear": 27.74,
    "ground": 22.19
-  }
+  },
+  "additional_photos": [
+   {
+    "reference": "o20740311_20",
+    "url": "https://www.onthemarket.com/details/20740311/",
+    "image_url": "https://media.onthemarket.com/properties/20740311/1657988331/image-10-1024x1024.webp",
+    "author": "OTM Oak",
+    "photo_sha256": "451b845adb0e9c8e34598ab5b4d357cdaf2d4a114ea861c89154185cd6a49e2f"
+   },
+   {
+    "reference": "f20740311",
+    "url": "https://www.onthemarket.com/details/20740311/",
+    "image_url": "https://media.onthemarket.com/properties/20740311/1657988331/floor-plan-0-1024x1024.jpg",
+    "author": "OTM",
+    "photo_sha256": "8bf0d1ba18890de2481c9449945c6712a7fedaae5cefbe9b171dac8069527871"
+   }
+  ],
+  "measurement": "EA SU4410 P_13093 7 May 2024. Rear between 9 and 10.7 m deep, 14 class 6 returns, median 27.29 m ODN. At 11.98?13.5 m depth 17 class 6 returns median 24.789 m ODN. Lower the last section only.",
+  "additional_solid_rings": [
+   [
+    [
+     1047.359843,
+     75.53688
+    ],
+    [
+     1047.582803,
+     75.459518
+    ],
+    [
+     1048.153841,
+     77.105264
+    ],
+    [
+     1047.930881,
+     77.182626
+    ],
+    [
+     1047.359843,
+     75.53688
+    ]
+   ],
+   [
+    [
+     1045.47866,
+     83.180915
+    ],
+    [
+     1048.44327,
+     82.152259
+    ],
+    [
+     1048.623564,
+     82.671869
+    ],
+    [
+     1045.658954,
+     83.700525
+    ],
+    [
+     1045.47866,
+     83.180915
+    ]
+   ]
+  ]
  },
  "way/809957130": {
   "title": "14 Oak Road",
@@ -1816,9 +1879,9 @@
   }
  },
  "way/810251093": {
-  "title": "Southern half of pair north of 46 Oak Road",
+  "title": "Southern part of villa attributed to 48 Oak Road",
   "url": "https://www.rightmove.co.uk/house-prices/details/a78189e4-f172-43e8-83d3-2d528bd065d9",
-  "secondary": "https://www.rightmove.co.uk/house-prices/details/34cd349c-1d2c-4ba9-82c3-f0f99f91cbbc",
+  "secondary": "https://www.southampton.gov.uk/media/yyncgowi/woolston_conservation_area_appraisal_january_2010_tcm63-363376.pdf#page=32",
   "era": "Rightmove archive, photo date unavailable",
   "credit": "Rightmove public archive, 6, Oak Road, Southampton SO19 9BR",
   "sha256": "9ac9c6b69ccd9af71d7ebe3f784d260e62fa2d542792ed215b815a5c0fa3fc1d",
@@ -1836,9 +1899,9 @@
    24.204
   ],
   "fov": 74,
-  "observed": "Narrow right half of paired hipped mass. Pale stock brick and white upper sashes inferred. EA survey spans 27 samples, median 27.86 m ODN.",
-  "change": "Build 7.21 m surveyed span with buff walls and central portico and stepped sashes. Set roof peak at 28.69 m ODN.",
-  "unknown": "Plot-specific frontage inferred from street comparator. Rear openings, planting and small trim estimated.",
+  "observed": "Southampton City Council conservation appraisal, January 2010, page 32 identifies a single detached Victorian villa set back between 44/46 and the old library, retaining timber lights and stacks under replacement concrete interlocking tile. A side addition is recorded. The OSM division is preserved as two mesh owners only.",
+  "change": "Replace two detached entrance compositions with one shared hip and street entry. Separate the side extension and lower rear return. The mapped internal division remains unchanged.",
+  "unknown": "Number and identity inferred from position and the council appraisal. Comparator photo shows the street type at 6 only. The opening arrangement, colours, chimneys and position of historical side addition lack a verified view.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
    "a": [
@@ -1854,17 +1917,18 @@
    "colour": "buff",
    "door": 0,
    "boundary": "plain",
-   "split": 10.5,
-   "eave": 26.92,
-   "ridge": 28.69,
+   "split": 9.161,
+   "eave": 26.795,
+   "ridge": 28.568,
    "rear": 27.88,
    "ground": 21.06
-  }
+  },
+  "measurement": "EA P_13093 SU4410 7 May 2024. Shared central crest strip 18 last returns, 16 class 6, median 28.289 m ODN. Right flank 29 last returns including 18 class 6, median 26.368 m ODN. North edge mix of canopy and roof, 34 class 5 out of 47, median 26.463 m ODN. Keep provisional."
  },
  "way/810251094": {
-  "title": "Northern half of pair north of 46 Oak Road",
+  "title": "Northern part of villa attributed to 48 Oak Road",
   "url": "https://www.rightmove.co.uk/house-prices/details/a78189e4-f172-43e8-83d3-2d528bd065d9",
-  "secondary": "https://www.rightmove.co.uk/house-prices/details/34cd349c-1d2c-4ba9-82c3-f0f99f91cbbc",
+  "secondary": "https://www.southampton.gov.uk/media/yyncgowi/woolston_conservation_area_appraisal_january_2010_tcm63-363376.pdf#page=32",
   "era": "Rightmove archive, photo date unavailable",
   "credit": "Rightmove public archive, 6, Oak Road, Southampton SO19 9BR",
   "sha256": "9ac9c6b69ccd9af71d7ebe3f784d260e62fa2d542792ed215b815a5c0fa3fc1d",
@@ -1882,9 +1946,9 @@
    24.274
   ],
   "fov": 74,
-  "observed": "Left half below high outlying surface returns. Roof follows adjoining plane rather than isolated peaks. EA survey spans 25 samples, median 28.60 m ODN.",
-  "change": "Build 7.24 m surveyed span with buff walls and central portico and stepped sashes. Set roof peak at 28.92 m ODN.",
-  "unknown": "Plot-specific frontage inferred from street comparator. Rear openings, planting and small trim estimated.",
+  "observed": "Southampton City Council conservation appraisal, January 2010, page 32 identifies a single detached Victorian villa set back between 44/46 and the old library, retaining timber lights and stacks under replacement concrete interlocking tile. A side addition is recorded. The OSM division is preserved as two mesh owners only.",
+  "change": "Replace two detached entrance compositions with one shared hip and street entry. Separate the side extension and lower rear return. The mapped internal division remains unchanged.",
+  "unknown": "Number and identity inferred from position and the council appraisal. Comparator photo shows the street type at 6 only. The opening arrangement, colours, chimneys and position of historical side addition lack a verified view.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
    "a": [
@@ -1900,12 +1964,13 @@
    "colour": "buff",
    "door": 0,
    "boundary": "plain",
-   "split": 10.5,
-   "eave": 27.05,
-   "ridge": 28.92,
+   "split": 9.161,
+   "eave": 26.795,
+   "ridge": 28.568,
    "rear": 27.97,
    "ground": 21.13
-  }
+  },
+  "measurement": "EA P_13093 SU4410 7 May 2024. Shared central crest strip 18 last returns, 16 class 6, median 28.289 m ODN. Right flank 29 last returns including 18 class 6, median 26.368 m ODN. North edge mix of canopy and roof, 34 class 5 out of 47, median 26.463 m ODN. Keep provisional."
  },
  "way/810251096": {
   "title": "Old Library and Alston Villa, 50-52 Oak Road",

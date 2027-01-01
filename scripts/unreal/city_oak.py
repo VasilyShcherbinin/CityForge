@@ -790,7 +790,191 @@ def residence(m, s, w, h, q):
     win(m, u, z + h - 1.913, 1.227, 1.299)
 
 
+def stock_pair(m, s, w, h, p):
+    """Southern member. Keep the shared hip and the number 14 door jamb."""
+    from city_marine import datum
+
+    z = s["ground"]
+    x, y, r, _t = p.bounds
+    hipped(
+        m,
+        p,
+        (x - 5.419, y - 0.01, r + 0.02, s["split"]),
+        z - 0.917,
+        s["eave"],
+        s["ridge"],
+        PAINT["buff"],
+        "brick",
+    )
+    # A shallow rear lean-to in the garden view. Measured to 7 May 2024.
+    for y0, y1, h0, h1 in (
+        (8.66, 11.348, 27.912, 26.758),
+        (11.348, 13.818, 25.458, 24.364),
+    ):
+        for ring1 in sh.get_parts(p.intersection(sh.box(-4, y0, 4, y1))):
+            if ring1.area < 0.003:
+                continue
+
+            def height(d, y0=y0, y1=y1, h0=h0, h1=h1):
+                return h0 + (h1 - h0) * (d - y0) / (y1 - y0)
+
+            coords = sh.orient_polygons(ring1).exterior.coords
+            for a, b in pairwise(coords):
+                m.poly(
+                    [
+                        (*a, z - 0.916),
+                        (*b, z - 0.916),
+                        (*b, height(b[1])),
+                        (*a, height(a[1])),
+                    ],
+                    CREAM,
+                    "paint",
+                )
+            for tri in sh.get_parts(sh.constrained_delaunay_triangles(ring1)):
+                m.poly(
+                    [
+                        (*a, height(a[1]))
+                        for a in sh.orient_polygons(tri).exterior.coords[:-1]
+                    ],
+                    SLATE,
+                    "tile",
+                )
+    m.angles.append((math.pi, -1.031, 13.761))
+    win(m, 0.02, z + 0.864, 1.624, 0.994, 2, 1, WHITE, 0.116)
+    m.angles.pop()
+    # Three upper groups across the pair. One single upper sash here,
+    # no extra short window over either arch.
+    x = 0.704
+    for bz in (z + 0.752, z + 3.662):
+        sash(m, x, bz, 1.342, 0.217, 1.626, 1)
+        for side in (-1, 1):
+            trim(m, x + side * 0.757, 0.239, bz - 0.054, 0.146, 1.856, WHITE, 0.231)
+        trim(m, x, 0.278, bz - 0.081, 1.734, 0.128, WHITE, 0.285)
+    dx = -w / 2 + 0.778
+    entrance(m, dx, z, 0.944, WHITE, True)
+    trim(m, dx, 0.534, z + 2.594, 1.549, 0.204, SILL, 0.596)
+    for side in (-1, 1):
+        trim(m, dx + side * 0.641, 0.438, z - 0.163, 0.183, 2.812, WHITE, 0.404)
+        trim(m, x + side * 0.818, 0.451, z + 2.278, 0.113, 0.292, DARK, 0.289)
+    trim(m, x, 0.464, z + 2.568, 2.112, 0.162, WHITE, 0.495)
+    trim(m, -0.252, 0.49, z + 2.779, 3.689, 0.113, GREY, 0.441)
+    trim(m, 0.039, 0.121, z + 5.687, 5.448, 0.196, (125, 102, 77), 0.184)
+    trim(m, 0.018, 0.173, s["eave"] - 0.065, w, 0.113, INK, 0.27)
+    trim(m, 0.642, 0.051, z - 0.416, 3.765, 0.611, CREAM, 0.113)
+    frame(m, (2.721, 0.012), (2.705, 8.702))
+    trim(m, 0, 0.071, z - 0.721, 8.683, h + 0.713, BRICK, 0.151, "brick")
+    for floor in (0.884, h - 2.119):
+        sash(m, 1.578, z + floor, 1.015, 0.178, 1.408, 1)
+    trim(m, 0.443, 0.204, z - 0.432, 0.074, h + 0.451, INK, 0.123)
+    m.angles.pop()
+    # The red timber gate is outside the wall, behind the front hedge.
+    trim(m, 3.563, -0.591, z - 0.661, 1.705, 2.127, (106, 49, 37), 0.121, "plain")
+    for j in range(12):
+        trim(
+            m,
+            2.837 + 0.131 * j,
+            -0.517,
+            z - 0.612,
+            0.117,
+            2.086,
+            (127 + 6 * (j % 2), 65, 49),
+            0.053,
+            "plain",
+        )
+    _, mid, ax = locality(s)
+    for i in range(9):
+        y = -0.361 - 0.784 * i
+        x = dx + 0.018 + 0.169 * i + 0.044 * i * i
+        m.poly(
+            [
+                (a, b, datum(*(mid + ax @ [a, b])) + 0.064)
+                for a, b in (
+                    (x - 0.411, y - 0.784),
+                    (x + 0.438, y - 0.802),
+                    (
+                        dx + 0.438 + 0.169 * max(0, i - 1) + 0.044 * max(0, i - 1) ** 2,
+                        y,
+                    ),
+                    (
+                        dx - 0.411 + 0.169 * max(0, i - 1) + 0.044 * max(0, i - 1) ** 2,
+                        y,
+                    ),
+                )
+            ],
+            (104, 102, 98),
+            "plain",
+        )
+    for j in range(5):
+        planting(
+            m, -2.421, 0.989 + 0.636 * j, z - 0.184, 0.478, 1.319 + 0.105 * math.sin(j)
+        )
+
+
+def old_villa(m, key):
+    """One detached villa, split across two outlines. No second doorway."""
+    a, b = (1104.5, 214.95), (1103.15, 210)
+    _, mid, ax = locality({"a": a, "b": b})
+    p = sh.Polygon((outlines()[key] - mid) @ ax)
+    frame(m, a, b)
+    south = STUDY[key]["design"]["number"] == "C1598"
+    c = PAINT["buff"]
+    z = 21.221
+    lower = 20.032
+    centre = p.intersection(sh.box(-7.741, -1, 2.581, 10.591))
+    hipped(m, centre, (-7.753, -0.015, 2.608, 9.161), lower, 26.795, 28.568, c, "brick")
+    zone(
+        m,
+        centre,
+        (-7.754, 9.161, 2.631, 10.593),
+        lower,
+        25.177 if south else 26.518,
+        25.293 if south else 26.592,
+        c,
+        "brick",
+        1,
+    )
+    out = p.difference(centre)
+    if south:
+        zone(m, out, (2.581, 0.632, 4.707, 6.064), lower, 26.187, 26.541, c, "brick", 0)
+        zone(
+            m, out, (2.581, 6.064, 4.707, 10.491), lower, 24.901, 25.959, c, "brick", 1
+        )
+    else:
+        zone(
+            m,
+            out,
+            (-9.892, 0.632, -7.741, 10.491),
+            lower,
+            26.419,
+            26.562,
+            c,
+            "brick",
+            0,
+        )
+    x = -0.069 if south else -5.108
+    trim(m, x, 0.096, 26.704, 5.114, 0.139, INK, 0.271)
+    for k in (1.538, -1.538):
+        pos = x + k
+        for dz in (0.709, 3.397):
+            if dz < 2 and abs(pos + 2.565) < 1.1:
+                continue
+            sash(m, pos, z + dz, 0.912, 0.127, 1.483, 1)
+    side = 3.589 if south else -8.813
+    for dz in (0.745, 3.213):
+        sash(m, side, z + dz, 0.767, -0.653, 1.216, 1)
+    if south:
+        entrance(m, -2.561, z, 1.038, INK, True)
+        trim(m, -2.561, 0.383, z + 2.482, 1.783, 0.172, CREAM, 0.673)
+    else:
+        stack(m, -6.795, 7.193, 28.324)
+    m.angles.pop()
+
+
 def build(m, key):
+    if STUDY[key]["design"]["number"] in ("C1598", "C1612"):
+        old_villa(m, key)
+        return
+
     s = STUDY[key]["design"]
     w, mid, ax = locality(s)
     q = (outlines()[key] - mid) @ ax
@@ -809,6 +993,10 @@ def build(m, key):
     if split >= t - 0.02:
         split = t + 0.025
     bounds = (x - 0.027, y - 0.006, r + 0.017, split)
+    if n == "12":
+        stock_pair(m, s, w, h, p)
+        m.angles.pop()
+        return
     if "entry_setback" in s:
         garden_row(m, s, p, w, z, bounds, h, c)
         m.angles.pop()

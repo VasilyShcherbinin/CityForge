@@ -65,7 +65,7 @@ def ledger(pin, latest, filename):
                     r["id"],
                     area(*r["xy_m"]),
                     r["street"],
-                    r["address"] or r["name"] or r["use"],
+                    item.get("address") or r["address"] or r["name"] or r["use"],
                     r["grade"],
                     item["grade"],
                     int(item["grade"] in {"C", "D", "E"}),

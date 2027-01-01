@@ -363,27 +363,51 @@ class Longmore(House):
         z = self.eave
         h = 1.947
         Plot.gable(self, x, width, z, h, 0.867, IVORY, WHITE)
-        if n in (21, 29):
-            tint = (172, 165, 158) if n == 21 else CHARCOAL
+
+        if n == 21:
             for i in range(-2, 3):
                 dx = i * 0.608
                 a = 1 - abs(dx) / (width * 0.5)
-                self.box(x + dx, -0.918, z, 0.099, 0.063, h * a - 0.087, tint, "paint")
-            if n == 29:
-                for sign in (-1, 1):
-                    self.poly(
-                        [
-                            (x + sign * a, -0.971, z + b)
-                            for a, b in (
-                                (0.012, 0.431),
-                                (0.019, 0.592),
-                                (1.188, 1.01),
-                                (1.231, 0.924),
-                            )
-                        ][::-sign],
-                        tint,
-                        "paint",
+                self.box(
+                    x + dx,
+                    -0.918,
+                    z,
+                    0.099,
+                    0.063,
+                    h * a - 0.087,
+                    (172, 165, 158),
+                    "paint",
+                )
+        if n == 29:
+            # No.27 photo, right edge. A pair of crosspieces in the middle
+            # and diagonal braces terminating below the white verge.
+            self.box(x, -0.909, z - 0.019, width - 0.103, 0.117, 0.168, CHARCOAL)
+            for level in (0.562, 1.142):
+                self.box(x, -0.919, z + level, 0.536, 0.061, 0.101, CHARCOAL)
+            for side in (-1, 1):
+                for off in (0.274, 1.029):
+                    self.box(
+                        x + side * off,
+                        -0.92,
+                        z,
+                        0.112,
+                        0.069,
+                        h * (1 - (off + 0.066) / (width * 0.5)) - 0.052,
+                        CHARCOAL,
                     )
+                self.poly(
+                    [
+                        (x + side * a, -0.958, z + b)
+                        for a, b in (
+                            (0.245, 0.089),
+                            (0.241, 0.291),
+                            (0.882, 0.967),
+                            (0.938, 0.876),
+                        )
+                    ][::-side],
+                    CHARCOAL,
+                    "paint",
+                )
         if n in (21, 28):
             for j in (-1, 1):
                 self.box(x + j * 1.568, -0.358, z - 0.488, 0.082, 0.144, 0.492, WHITE)

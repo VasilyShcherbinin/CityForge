@@ -97,13 +97,13 @@
  },
  "way/187160774": {
   "title": "Likely 120 Brintons Road",
-  "scope": "plan",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/c77923475/74244850/c77923475e7b41a159118f1e4b60155b_max_656x437.jpg",
-  "photo_sha256": "209c4d90d7f928a68a6c6da611958cc063f3de835d835f7c31267e4401272d62",
-  "url": "https://www.rightmove.co.uk/house-prices/details/a1588cd8-9ace-4e04-9b76-2a7c050bad94",
+  "scope": "direct",
+  "image_url": "https://cdn.eigpropertyauctions.co.uk/ams/images/229/auction/0/2143641_web_medium?v=202506230812221830000",
+  "photo_sha256": "226daf1505e758e64e864c9bf5f191476d86bbcb7c6e648d6075403395392ddc",
+  "url": "https://swpropertyauctions.co.uk/lot/details/153725",
   "secondary": "https://www.openstreetmap.org/way/187160774",
-  "credit": "Rightmove sale gallery for 118 Brintons Road. Reference only. No photographs redistributed.",
-  "era": "Undated archive. Roof checked against 7 May 2024 Environment Agency returns.",
+  "credit": "SW Property Auctions and Rightmove sale gallery for 118 Brintons Road.",
+  "era": "2025 auction catalogue. Exact photograph date unknown.",
   "face": "Brintons Road",
   "eye": [
    -543.552,
@@ -116,16 +116,21 @@
    11.283
   ],
   "fov": 71,
-  "observed": "Immediately left of the glazed porch at 118 a white round arch and a sliver of splayed bay appear under bare red brick. Low wall and iron gate between square posts.",
-  "change": "Set the approach on Brintons Road, model the partial bay and fit the measured rear wing below the slate ridge.",
-  "unknown": "Only the right edge is in frame. The upper frame, doorway finish and exact number are tentative.",
+  "observed": "Left of the leaded porch at 118. Red brick with two grey dishes, shallow bay cap, two-pane sash in pale frame, white door under light stone arch and low wall, green bin.",
+  "change": "Add flanking dishes, garden bin, shallow white frame and header to the previously partial bay.",
+  "unknown": "Exact numbering and return uncertain. The annex at left belongs to a separate survey question.",
   "design": {
    "number": "C4838",
    "unit": "120",
    "style": "bay",
    "edge": 5,
    "sign": 1
-  }
+  },
+  "other_url": "https://www.rightmove.co.uk/house-prices/details/a1588cd8-9ace-4e04-9b76-2a7c050bad94",
+  "other_image": "https://media.rightmove.co.uk/dir/property-photo/c77923475/74244850/c77923475e7b41a159118f1e4b60155b_max_656x437.jpg",
+  "author": "SW Property Auctions, portfolio of 18 freeholds, lot 153725",
+  "anchor": "Portfolio image 12",
+  "rights": "Reference only. No photograph redistributed."
  },
  "way/187709474": {
   "title": "Argyle Road west pair",
@@ -192,36 +197,68 @@
   }
  },
  "way/187160763": {
-  "title": "Argyle Road and Brintons Road splayed corner",
-  "scope": "plan",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/c77923475/74244850/c77923475e7b41a159118f1e4b60155b_max_656x437.jpg",
-  "photo_sha256": "209c4d90d7f928a68a6c6da611958cc063f3de835d835f7c31267e4401272d62",
-  "url": "https://www.rightmove.co.uk/house-prices/details/a1588cd8-9ace-4e04-9b76-2a7c050bad94",
+  "title": "Spiralstone Pharmacy, 122 Brintons Road",
+  "scope": "direct",
+  "image_url": "https://cdn.eigpropertyauctions.co.uk/ams/images/229/auction/0/2143641_web_medium?v=202506230812221830000",
+  "photo_sha256": "226daf1505e758e64e864c9bf5f191476d86bbcb7c6e648d6075403395392ddc",
+  "url": "https://swpropertyauctions.co.uk/lot/details/153725",
   "secondary": "https://www.openstreetmap.org/way/187160763",
   "credit": "Rightmove sale gallery for 118 Brintons Road. Reference only. No photographs redistributed.",
-  "era": "Undated archive. Roof checked against 7 May 2024 Environment Agency returns.",
-  "face": "Argyle Road and Brintons Road",
+  "era": "2025 auction catalogue. Exact photograph date unknown.",
+  "face": "Brintons Road and side towards 120",
   "eye": [
-   -545.245,
-   1582.92,
-   10.315
+   -548.302,
+   1548.419,
+   10.199
   ],
   "target": [
-   -543.562,
-   1567.946,
-   11.393
+   -543.563,
+   1559.809,
+   11.325
   ],
-  "fov": 71,
-  "observed": "The angular corner rises to an inset ridge with falls to all three main walls. The nearest confirmed photo at 118 shows the local red stock and white joinery.",
-  "change": "Form a three-way hip on the triangular lot and wrap the upper lights along both street faces.",
-  "unknown": "No direct photograph. Use, wall colours, bays and signage unresolved.",
+  "fov": 77,
+  "observed": "Left edge beyond No.120. Corner property has a pale green cross sign on the high side wall. Light plinth to a low slate hipped outshot with a narrow window.",
+  "change": "Rebuild the narrow connecting roof at the side of the pharmacy. EA first returns rise from 11.0 to 12.4 m ODN and fall to 11.0 towards Argyle Road. Add the cream base, narrow side light, cross sign and facing brick. Close 70 previously empty cells.",
+  "unknown": "The main front on Argyle Road is outside the auction view. Its windows and doors, wording on the sign and use of the service wing are inferred. Parcel ownership unconfirmed.",
   "design": {
    "number": "C4851",
    "unit": "splayed corner",
    "style": "corner",
    "edge": 1,
    "sign": 1
-  }
+  },
+  "author": "SW Property Auctions, portfolio of 18 freeholds, lot 153725",
+  "anchor": "Portfolio image 12",
+  "rights": "Reference only. No photograph redistributed.",
+  "address_source": "https://www.nhs.uk/services/pharmacy/spiralstone-pharmacy/FA316",
+  "additional_solid_rings": [
+   [
+    [
+     -543.189,
+     1559.163
+    ],
+    [
+     -541.404,
+     1557.959
+    ],
+    [
+     -540.134,
+     1559.84
+    ],
+    [
+     -540.486,
+     1560.16
+    ],
+    [
+     -535.758,
+     1566.463
+    ],
+    [
+     -537.118,
+     1567.381
+    ]
+   ]
+  ]
  },
  "way/187714953": {
   "title": "Argyle Road and Derby Road stepped corner",

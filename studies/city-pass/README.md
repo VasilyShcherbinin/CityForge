@@ -1263,6 +1263,74 @@ closed during profiling and the benchmark editor was uncapped.
 | Aerial | 12.34 | 13.04 | 13.46 | 14.16 | 5004 |
 
 
+### SurveyCityPass27
+
+Revisited 159 records, including 147 changed meshes. C1302, C1465
+and ten Church Road houses have revised evidence only. Retook 54 parent
+views and used 105 unchanged camera poses across both checks.
+The complete reopened gallery contains 4,241 pairs including controls.
+The previous camera comparisons remain available in review26.html.
+
+| Group | Reviewed | C to B | B retained | B to C | C retained |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Holland, Norton, Manor and neighbouring streets | 30 | 16 | 5 | 0 | 9 |
+| Victoria, West and Inkerman roads and nearby streets | 24 | 18 | 3 | 0 | 3 |
+| Mortimer, Peartree and Defender roads | 68 | 17 | 27 | 0 | 24 |
+| Brintons, Derby and St Mary's roads | 27 | 24 | 1 | 0 | 2 |
+| Church Road address recheck | 10 | 0 | 0 | 7 | 3 |
+| Total | 159 | 75 | 36 | 7 | 41 |
+
+Of 4,978 buildings, 126 are Photographically Matched and 2,896
+Recognisable, giving 3,022 at B or better. None are Suspect.
+The 1,956 Approximate records include 1,784 with plan evidence,
+152 with direct evidence still insufficient to pass, 12 with group
+evidence and [eight unresolved plots](unresolved-plots.md).
+
+* **Address corrections.** Each of the ten [Church Road property points](https://www.doogal.co.uk/UPRN?postcode=SO19%209FS)
+  from 2 through 20 even falls in a separate footprint. The [No 16
+  Church Road listing](https://www.rightmove.co.uk/house-prices/details/2c1d3faf-5e29-4c11-9e28-66c57750ef1b)
+  agrees. The [No 16 Swift Road listing](https://www.rightmove.co.uk/house-prices/details/e3a810b3-f2ef-4c37-9ed5-1f5c1dc8bff4)
+  is south of the study boundary. Withdraw the seven B grades at C0091,
+  C0105, C0110, C0119, C0130, C0144 and C0153. C0083, C0166 and C0176
+  stay at C. Correct the published addresses while retaining original
+  names in audit_address and the former references in swift.json.
+  The meshes still need to be rebuilt against Church Road photographs.
+* [Brintons and Derby roads](https://swpropertyauctions.co.uk/lot/details/153725)
+  now distinguish the U Saver corner, coloured pairs, lozenge brickwork,
+  diamond glazing and shared canopies. The narrow crop of the porch at
+  C4458 and the pharmacy side wall at C4851 do not establish their
+  entire fronts. Keep both at C. The [view of 142 and 143](https://www.onthemarket.com/details/20979818/)
+  separates the two basement openings and stairs from the low church hall.
+* [Lidl on Victoria Road](https://www.geograph.org.uk/photo/7305742)
+  has a revised roof and service footprint. The glass is too dark in
+  C1169. Keep [Woolston Library](https://www.geograph.org.uk/photo/7305745)
+  at C because ten of 37 primary samples miss by more than three metres.
+  The [Inkerman Road plot](https://marcoharris.co.uk/property/inkerman-road-woolston-southampton-so19/)
+  beside 74 has hardstanding where C1302 used to stand. Keep that
+  original ID open. Do not rebuild a vanished wing to fill the audit.
+* The [Lower Mortimer court](https://www.rightmove.co.uk/house-prices/details/ef941ce9-5d0b-4770-a822-6909aca5b12b)
+  has revised bays and low roofs. C2902 still lacks a complete match.
+  Keep C0521 open for the real light well and C1612 for its obscured
+  north face and roof disagreement.
+
+Relative to Pass 26, 1,259 half-metre cells opened and 1,125 closed.
+Of those closed, 37 are former road cells at the surveyed edges of
+[Holland Road](https://www.rightmove.co.uk/house-prices/details/3740c4bb-ae0b-40d5-aa80-32542867f7c4).
+The two driving lines cleared all 2,630 probes. Terrain heights are
+unchanged. Scope, gallery, 171 automated tests and 16 driving checks
+on the installed level passed.
+
+Offscreen panning times in milliseconds and peak local memory in MB
+follow. The parent is SurveyOldMatch06. The interactive editor was
+closed during profiling and the benchmark editor was uncapped.
+
+| View | Parent GPU | New GPU | Median frame | 95th percentile | Peak local MB |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Hexham | 5.96 | 6.84 | 8.33 | 8.34 | 4946 |
+| HighStreet | 6.46 | 7.45 | 8.33 | 8.34 | 4978 |
+| Aerial | 12.36 | 13.09 | 13.52 | 14.39 | 5004 |
+
+
 ## Rebuild
 
 Run from the repository root with the parent study and earlier raw export
@@ -1278,12 +1346,12 @@ $py = '.venv/Scripts/python.exe'
 $scope = '.agents/skills/cityforge-improve-area/scripts/scope.py'
 & $py $scope --level SurveyOldMatch06 --list
 & $py $scope --level SurveyOldMatch06 --bounds -10000 -10000 10000 10000 --out runs/citypass/baseline.json
-$level = 'SurveyCityPass26'
+$level = 'SurveyCityPass27'
 & scripts/unreal/run_oldwest.ps1 -Level $level -Baseline
 & scripts/unreal/run_oldwest.ps1 -Level $level
 # Inspect paired PNGs, check roof exceptions and record per-ID decisions.
 & $py scripts/audit/oldport_review.py $level
-& $py scripts/audit/city_progress.py SurveyCityPass25 $level
+& $py scripts/audit/city_progress.py SurveyCityPass26 $level
 & $py $scope --level $level --verify runs/citypass/baseline.json
 & $py -m pytest tests/ocean -q
 & scripts/unreal/run_oldwest.ps1 -Level $level -Profile

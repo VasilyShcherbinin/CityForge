@@ -889,30 +889,54 @@ class Plot(House):
         self.angles.append((math.pi, 0.372, 18.247))
         self.light(0, 0.111, 0.851, 2.052, 1.327, 3)
         self.angles.pop()
-        # The white stepped retaining wall is clear of the side lane.
-        for a, yy in enumerate(np.linspace(-5.734, -0.262, 14)):
+
+        # The lower approach stays clear of the generated service drive.
+        # At the bay the walking line must turn right onto the raised apron.
+        stone = (126, 119, 105)
+        for a, yy in enumerate(np.linspace(-5.747, -2.166, 10)):
             z = self.surface(-0.312, yy)
-            top = -1.991 + 0.128 * a
+            top = -1.991 + 0.144 * a
+            b(-0.087, yy, z - 0.279, 0.986, 0.399, top - z + 0.279, stone, "stone")
+            b(-0.771, yy, z - 0.366, 0.252, 0.412, top - z + 1.005, WHITE)
+        # Broad turn under the bow. Earth retained at the front and side.
+        b(0.991, -1.004, -1.831, 3.81, 1.937, 1.244, WHITE)
+        b(0.996, -1.003, -0.593, 3.813, 1.929, 0.059, stone, "stone")
+        b(-0.77, -1.002, -0.748, 0.246, 1.939, 0.779, WHITE)
+        b(1.968, 1.287, -1.61, 1.853, 2.737, 1.024, WHITE)
+        b(1.97, 1.287, -0.596, 1.851, 2.739, 0.063, stone, "stone")
+        # Two short rises to a sheltered side door. Its position is inferred.
+        for j in range(2):
             b(
-                -0.092,
-                yy,
-                z - 0.289,
-                0.989,
-                0.413,
-                max(0.142, top - z + 0.289),
-                (127, 119, 105),
+                1.631 - 0.223 * j,
+                1.651,
+                -0.584,
+                0.232,
+                1.243,
+                0.229 + 0.19 * j,
+                ASH,
                 "stone",
             )
-            b(
-                -0.771,
-                yy,
-                z - 0.391,
-                0.252,
-                0.424,
-                max(0.681, top + 0.924 - z),
-                WHITE,
-                "paint",
-            )
+        b(1.205, 1.653, -0.54, 0.275, 1.201, 0.571, ASH, "stone")
+        b(1.072, 1.64, 0.017, 0.117, 0.988, 2.071, IVORY)
+        b(1.14, 1.64, 0.087, 0.063, 0.874, 1.941, (91, 83, 74))
+        b(1.179, 1.637, 1.317, 0.032, 0.721, 0.6, (69, 85, 95), "glass")
+        # Red retaining wall near the driveway, with low silvery shrubs.
+        b(1.693, -3.485, -2.486, 2.382, 2.976, 1.17, red, "brick")
+        b(1.695, -3.49, -1.34, 2.414, 2.982, 0.081, ASH, "stone")
+        b(1.692, -3.492, -1.267, 2.168, 2.746, 0.081, (76, 61, 44))
+        for j in range(3):
+            for i in range(4):
+                x = 0.985 + j * 0.684 + 0.075 * math.sin(j * 1.3 + i * 2.341)
+                y = -4.508 + i * 0.654 + 0.084 * math.cos(i + j * 2.43)
+                self.pole(
+                    x,
+                    y,
+                    0.397,
+                    -1.217,
+                    -0.603 + 0.199 * math.sin(2.091 * i + j),
+                    [(94, 104, 68), (88, 96, 61), (111, 114, 82)][(i + j) % 3],
+                    7,
+                )
 
     def generate(self):
         if self.n == 55:

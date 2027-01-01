@@ -581,28 +581,28 @@
  },
  "way/809469094": {
   "title": "Archery Road garage C0128",
-  "url": "https://www.rightmove.co.uk/house-prices/details/e24e300e-136b-4404-a884-6bca27bf9d5a",
-  "secondary": "https://media.rightmove.co.uk/dir/property-photo/4333da252/156250133/4333da2522709ef5efb8cf67e54ebf2b_max_296x197.jpeg",
+  "url": "https://www.rightmove.co.uk/house-prices/details/08f71209-ca60-4b40-b665-a14695c49697",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/e24e300e-136b-4404-a884-6bca27bf9d5a",
   "era": "Rightmove archive, photo date unavailable",
-  "credit": "Rightmove public archive, 5, Archery Road, Southampton SO19 9EQ",
-  "sha256": "7fb734c89e62c3c63a60ec7a5e178d89319801c222dcd01489ca52689429a170",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/c8478a3c4/5117955/c8478a3c4020a0b8afbd1bf622a485d7_max_476x317.jpg",
-  "scope": "direct",
+  "credit": "Rightmove public archive, 1 Archery Road, Southampton SO19 9EQ, rear garden.",
+  "sha256": "039741cf84b9b818240d5af4dd2acd47d7c3818c7c492945a1cefe4e577fb503",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/aeca89849/156250133/aeca898495961fcd5f70f101889f38ce.jpeg",
+  "scope": "plan",
   "face": "Northeast",
   "eye": [
-   1011.695,
-   -401.82,
-   18.332
+   1010.018,
+   -401.665,
+   18.395
   ],
   "target": [
-   1006.794,
-   -404.843,
-   17.821
+   1006.488,
+   -405.013,
+   18.215
   ],
-  "fov": 72,
-  "observed": "Single dark garage with hipped roof visible down the drive to left of No 5. Position aligns with diagonal garage footprint behind pair. EA survey spans 14 samples, median 19.65 m ODN.",
-  "change": "Build 3.16 m surveyed span with brown walls and vehicle opening in low return. Set roof peak at 19.95 m ODN.",
-  "unknown": "Oblique or partial view of adjacent property, unseen parts estimated. Openings, rear trim, paths and planting estimated where unseen.",
+  "fov": 69,
+  "observed": "In the rear garden view at No 1, the red brick wall and tiled roof appear at the extreme left across the fence. The full garage door previously cited to the left of No 5 is on the wrong side of the pair. EA P_13093 7 May 2024 last returns in the centre strip peak well behind the edge. The medians are 19.415 m front, 19.97 m centre and 19.35 m rear, consistent with a longitudinal hip. This surface is largely classified as vegetation (91 class 5 of 94 inset returns).",
+  "change": "Replace the steep front gable with a low front and rear hip. Fit a 1.57 m hip run, red flank and pale gutter, keep the camera between the two dwellings.",
+  "unknown": "Garage door, lights, access, extent behind the fence and ownership unconfirmed. The view at No 5 informs local garage style only. Keep approximate.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
    "a": [
@@ -615,10 +615,10 @@
    ],
    "number": "C0128",
    "style": "garage",
-   "colour": "brown",
+   "colour": "red",
    "door": 1,
-   "eave": 18.9,
-   "ridge": 19.95,
+   "eave": 18.923,
+   "ridge": 20.019,
    "ground": 16.38,
    "sill": 16.597,
    "boundary": "wall"

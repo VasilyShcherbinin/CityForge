@@ -33,6 +33,7 @@ ZINC = (92, 115, 138)
 
 OPEN_YARDS = {k: v["replacement_grid"]["retire"] for k, v in REGISTER.items()}
 TONES = {
+    "drive": (172, 159, 137),
     "gravel": (131, 126, 111),
     "green": (81, 99, 55),
     "stone": (139, 132, 119),

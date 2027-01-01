@@ -186,19 +186,19 @@
   "era": "Historic listing",
   "face": "Holland Road",
   "eye": [
-   912.344,
-   -142.34,
-   18.145
+   914.893,
+   -141.787,
+   19.052
   ],
   "target": [
    910.03,
    -128.89,
-   19.616
+   19.255
   ],
   "fov": 68,
   "observed": "Corner building seen from Holland Road in Church Road 71 sale. Cream walls with chamfered blank corner, dark hip. Three sashes above a narrow dark door with transom, white windows of different widths, low brick wall. Church Road side has two more lights. Boundary abuts the separate dormered block.",
-  "change": "Turn the two-storey hip at the exact chamfer and model individual frames and low wall. Retain existing adjacent dormer independently.",
-  "unknown": "Rear and flank openings, planting, trim, utility details and exact roof joins inferred.",
+  "change": "Turn the two-storey hip at the exact chamfer and model individual frames and low wall. Retain existing adjacent dormer independently. The sale view shows a cream corner with pale utility box on the right of a dark door, brick boundary gate, low dark skirting and a narrow stone-edged footway turning at the chamfer. Restore the hard corner and three-sided eaves.",
+  "unknown": "Rear and flank openings, planting, trim, utility details and exact roof joins inferred. Observe boundary layout, infer kerb width, wall depth and individual courses. The local pavement is compressed to 1.34 m where the road centre is just 3.7 m from the front door.",
   "rights": "Reference only. No photograph redistributed.",
   "anchor": "71 Church Road",
   "image_url": "https://media.rightmove.co.uk/dir/property-photo/3c02c56dd/140708546/3c02c56dd837f83bb1929f1a64d03bef_max_656x437.jpg",
@@ -221,7 +221,53 @@
   "lights": 2,
   "entry": "L",
   "address_note": "OSM identifies 71 Holland Road, while the marketing listing uses 71 Church Road. Original parcel and tags preserved.",
-  "additional_view": "https://www.rightmove.co.uk/house-prices/details/f4505e88-158f-403e-bc52-c5c3bea0a4b1"
+  "additional_view": "https://www.rightmove.co.uk/house-prices/details/f4505e88-158f-403e-bc52-c5c3bea0a4b1",
+  "additional_solid_rings": [
+   [
+    [
+     908.55971,
+     -129.292239
+    ],
+    [
+     908.824055,
+     -128.491758
+    ],
+    [
+     905.72848,
+     -127.469498
+    ],
+    [
+     905.464135,
+     -128.26998
+    ],
+    [
+     908.55971,
+     -129.292239
+    ]
+   ],
+   [
+    [
+     910.37307,
+     -129.895282
+    ],
+    [
+     910.476864,
+     -129.580977
+    ],
+    [
+     910.180601,
+     -129.483141
+    ],
+    [
+     910.076807,
+     -129.797446
+    ],
+    [
+     910.37307,
+     -129.895282
+    ]
+   ]
+  ]
  },
  "way/810506870": {
   "title": "way/810506870 Holland Road, Woolston",
@@ -408,19 +454,19 @@
   "era": "Historic listing",
   "face": "Holland Road",
   "eye": [
-   867.156,
-   -127.506,
-   16.655
+   868.184,
+   -125.145,
+   17.618
   ],
   "target": [
-   867.669,
-   -115.032,
-   18.126
+   867.527,
+   -114.983,
+   17.879
   ],
   "fov": 68,
   "observed": "6. Unpainted brick below pale upper render and white string course. Central shared drain. Vertical white sashes, flared lower lintel, brick wall, low porch return and side extension with white frames. Timber fence across end of drive.",
-  "change": "Preserve party wall, roof profile, plaster band, sash or projecting windows and side return.",
-  "unknown": "Rear and flank openings, planting, trim, utility details and exact roof joins inferred.",
+  "change": "Preserve party wall, roof profile, plaster band, sash or projecting windows and side return. The driveway is open in front of the lower glazed porch with a pale paving strip at the threshold and timber fence beside the wing. Drop the kerb only on the approach. Add the masonry caps and pale flared window head.",
+  "unknown": "Rear and flank openings, planting, trim, utility details and exact roof joins inferred. Observe boundary layout, infer kerb width, wall depth and individual courses. The local pavement is compressed to 1.34 m where the road centre is just 3.7 m from the front door.",
   "rights": "Reference only. No photograph redistributed.",
   "anchor": "6",
   "image_url": "https://media.rightmove.co.uk/dir/property-photo/9f9498220/165034367/9f94982203f8c7cf082037a1a17e98dd_max_656x437.jpeg",
@@ -441,7 +487,75 @@
    0
   ],
   "lights": 2,
-  "entry": "L"
+  "entry": "L",
+  "additional_solid_rings": [
+   [
+    [
+     867.790928,
+     -116.050077
+    ],
+    [
+     868.091232,
+     -115.176239
+    ],
+    [
+     864.518332,
+     -113.948369
+    ],
+    [
+     864.218027,
+     -114.822207
+    ],
+    [
+     867.790928,
+     -116.050077
+    ]
+   ],
+   [
+    [
+     869.889663,
+     -114.053804
+    ],
+    [
+     871.160758,
+     -110.355124
+    ],
+    [
+     869.844327,
+     -109.902716
+    ],
+    [
+     868.573231,
+     -113.601397
+    ],
+    [
+     869.889663,
+     -114.053804
+    ]
+   ],
+   [
+    [
+     872.270295,
+     -116.480249
+    ],
+    [
+     874.025648,
+     -111.372457
+    ],
+    [
+     873.843126,
+     -111.309731
+    ],
+    [
+     872.087772,
+     -116.417523
+    ],
+    [
+     872.270295,
+     -116.480249
+    ]
+   ]
+  ]
  },
  "way/810506868": {
   "title": "8 Holland Road, Woolston",
@@ -452,19 +566,19 @@
   "era": "Historic listing",
   "face": "Holland Road",
   "eye": [
-   857.06,
-   -123.49,
-   16.465
+   859.4,
+   -123.361,
+   17.657
   ],
   "target": [
    862.415,
    -113.23,
-   17.936
+   17.768
   ],
-  "fov": 68,
+  "fov": 61,
   "observed": "Immediately left of 6 in the sale view. Render extends down over lower front, crossing above shallow white ground projection. Upstairs a paired white opening beside shared stack. Satellite dishes and drains.",
-  "change": "Preserve party wall, roof profile, plaster band, sash or projecting windows and side return.",
-  "unknown": "Rear and flank openings, planting, trim, utility details and exact roof joins inferred.",
+  "change": "Preserve party wall, roof profile, plaster band, sash or projecting windows and side return. The neighbouring brick wall returns to a separate pale boundary beneath the shallow white bay, narrow dark head, and paired upper casement. Reinstate the stone pavement strip and low coping.",
+  "unknown": "Rear and flank openings, planting, trim, utility details and exact roof joins inferred. Observe boundary layout, infer kerb width, wall depth and individual courses. The local pavement is compressed to 1.34 m where the road centre is just 3.7 m from the front door.",
   "rights": "Reference only. No photograph redistributed.",
   "anchor": "6",
   "image_url": "https://media.rightmove.co.uk/dir/property-photo/9f9498220/165034367/9f94982203f8c7cf082037a1a17e98dd_max_656x437.jpeg",
@@ -485,7 +599,31 @@
    2.89
   ],
   "lights": 2,
-  "entry": "R"
+  "entry": "R",
+  "additional_solid_rings": [
+   [
+    [
+     864.154343,
+     -114.924084
+    ],
+    [
+     864.491247,
+     -113.939108
+    ],
+    [
+     860.906163,
+     -112.712856
+    ],
+    [
+     860.569259,
+     -113.697832
+    ],
+    [
+     864.154343,
+     -114.924084
+    ]
+   ]
+  ]
  },
  "way/810506869": {
   "title": "way/810506869 Holland Road, Woolston",

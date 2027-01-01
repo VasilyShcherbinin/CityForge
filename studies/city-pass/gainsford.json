@@ -1692,19 +1692,19 @@
   "era": "Archived property listing, exposure date not supplied.",
   "face": "Gainsford Road",
   "eye": [
-   1173.414,
-   1362.354,
-   24.446
+   1169.87,
+   1360.579,
+   25.256
   ],
   "target": [
-   1182.948,
-   1354.618,
-   26.539
+   1183.025,
+   1355.282,
+   26.117
   ],
-  "fov": 57,
+  "fov": 58,
   "observed": "Raised bungalow with a pale rendered half over a dark red base, broad white bow at the left, small light in the right recess and two unequal dark hips. White stepped retaining wall beside the steep approach, with a service drive at the flank. Sale 55 at [50.90747, -1.37346] falls 3.12 m inside this survey outline.",
-  "change": "Restore the lower bow hip over the projecting wing and the higher longitudinal hip to the rear. Wrap the red plinth around the white bow and pick out the entrance steps with a rising rendered cheek.",
-  "unknown": "The front door is out of sight in the sale view. The angle and width of the bow are adjusted to keep clear of the oversized side service drive, which still intersects the inherited wall. The outer side lane, garden retaining wall, garage and planting beyond the steps are not resolved. Step heights approximate the local slope.",
+  "change": "Restore the lower bow hip over the projecting wing and the higher longitudinal hip to the rear. Wrap the red plinth around the white bow and pick out the entrance steps with a rising rendered cheek. Provide a turning landing clear of the bay and a rising return to the sheltered flank. Bound the planted bed with the brick face below the right window.",
+  "unknown": "The front door is out of sight in the sale view. The angle and width of the bow are adjusted to keep clear of the oversized side service drive, which still intersects the inherited wall. The outer side lane, garden retaining wall, garage and planting beyond the steps are not resolved. Step heights approximate the local slope. The return paving, door on the sheltered face and planting are inferred from the measured level change. EA May 2024 places the front terrace around 0.6 m below datum, with higher returns at the right of the open approach.",
   "rights": "Reference only. No photograph redistributed.",
   "anchor": "55",
   "photo_sha256": "c4e0db7a63c6a6ab436b57e710bd67719470218ef9562bc557150e4c6c7a59af",
@@ -1719,20 +1719,36 @@
   "additional_solid_rings": [
    [
     [
+     1178.978,
+     1359.727
+    ],
+    [
      1177.962,
      1358.774
     ],
     [
-     1181.993,
-     1354.477
+     1178.61,
+     1358.084
+    ],
+    [
+     1176.835,
+     1356.419
+    ],
+    [
+     1182.065,
+     1350.841
+    ],
+    [
+     1183.421,
+     1352.113
+    ],
+    [
+     1181.573,
+     1354.083
     ],
     [
      1183.009,
      1355.429
-    ],
-    [
-     1178.978,
-     1359.727
     ]
    ]
   ],

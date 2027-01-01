@@ -48,6 +48,11 @@ def plants(s):
     n = s["number"]
     if n == "R17":
         yield 2.695, 0.997, z, 0.395, 0.964
+    if n == "R10":
+        yield -1.283, 1.271, z, 0.643, 2.384
+        yield -1.119, 1.136, z + 1.165, 0.462, 1.753
+    if n == "R13":
+        yield 0.631, 1.728, z, 0.603, 1.391
     if n == "R8":
         yield 1.254, 1.536, z, 1.019, 2.327
     if n == "R14":
@@ -203,6 +208,27 @@ def road(m, s, w, c):
             trim(m, x, 0.182, y, 1.462, 0.191, INK if n == "R9" else SILL, 0.207)
         for a in np.arange(-w * 0.5 + 0.118, w * 0.5, 0.333):
             trim(m, a, 0.189, e - 0.295, 0.112, 0.156, SILL, 0.214)
+        if n in ("R10", "R11", "R12", "R13"):
+            trim(m, 0, 0.047, z + 3.21, w, 0.155, (166, 142, 99), 0.079, "brick")
+            trim(m, x, 0.221, z + 2.721, 1.612, 0.085, WHITE, 0.237)
+            trim(m, x, 0.213, e - 0.342, 1.415, 0.089, SILL, 0.241)
+            if n in ("R11", "R13"):
+                trim(
+                    m, w * 0.5 - 0.058, 0.136, z - 0.32, 0.082, h + 0.229, SLATE, 0.148
+                )
+            if n == "R10":
+                for j in range(11):
+                    trim(
+                        m,
+                        -0.5 * w + 0.125,
+                        0.054,
+                        z + 0.087 + 0.531 * j,
+                        0.269 if j % 2 else 0.184,
+                        0.523,
+                        (173, 144, 107),
+                        0.098,
+                        "brick",
+                    )
         if n == "R9":
             trim(m, 0, 0.054, z + 3.174, w, 0.143, (122, 91, 73), 0.062)
 
@@ -250,7 +276,11 @@ def road(m, s, w, c):
             m,
             u,
             e - (1.988 if kind in ("bow", "arch") else 1.714),
-            0.694 if kind == "arch" else 1.113,
+            0.419
+            if n in ("R10", "R11", "R12", "R13")
+            else 0.694
+            if kind == "arch"
+            else 1.113,
             1.297,
             1 if kind == "arch" else 2,
             2,
@@ -301,9 +331,14 @@ def avenue(m, s, w, c):
                     (150, 152, 154),
                     0.091,
                 )
-        trim(m, x, 0.616, z - 0.648, width, h + 0.648, WHITE, 0.686)
+        trim(m, 0, 0.041, z - 0.537, w, 3.152, BRICK, 0.091, "brick")
+        trim(m, x, 0.86, z + 2.511, width + 0.521, h - 2.66, WHITE, 0.915)
+        trim(m, x, 0.616, z - 0.648, width, 3.211, BRICK, 0.686, "brick")
         for j in range(2):
-            win(m, x, z + 0.816 + j * (h - 2.916), 2.618, 1.623, 4, 2, WHITE, 0.76)
+            level = z + 0.805 + j * (h - 2.916)
+            dep = 0.753 + 0.22 * j
+            win(m, x, level, 2.618, 1.566, 4, 1, WHITE, dep)
+            trim(m, x, dep + 0.012, level + 1.162, 2.62, 0.054, WHITE, 0.099)
         trim(m, x, 0.68, z - 0.482, width, 0.995, BRICK, 0.141, "brick")
         gable(m, x, 0.874, e - 0.26, 3.769, 1.734, WHITE)
         for a in range(-2, 3):
@@ -317,14 +352,20 @@ def avenue(m, s, w, c):
                 INK,
                 0.121,
             )
-            trim(m, x + a * 0.686, 0.679, z + 2.469, 0.086, h - 4.716, INK, 0.124)
+            trim(m, x + a * 0.686, 0.924, z + 2.469, 0.086, h - 4.716, INK, 0.124)
         for a in (-1.47, 1.47):
-            trim(m, x + a, 0.746, z + 0.249, 0.129, h - 0.414, INK, 0.153)
+            trim(m, x + a, 0.93, z + 2.511, 0.129, h - 2.641, INK, 0.153)
+        trim(m, x, 0.923, z + 2.475, width + 0.538, 0.156, INK, 0.369)
+        trim(m, x, 0.973, e - 0.338, width + 0.58, 0.135, INK, 0.171)
+        for sign in (-1, 1):
+            a, b = (x, -0.972, e + 1.47), (x + sign * 1.919, -0.972, e - 0.258)
+            pts = [a, b, (b[0], b[1], b[2] - 0.164), (a[0], a[1], a[2] - 0.164)]
+            m.poly(pts if sign < 0 else pts[::-1], INK, "paint")
         trim(m, x, 0.911, e - 0.313, width + 0.224, 0.123, INK, 0.234)
     else:
         accent = WHITE if n not in ("A5", "A7", "A15", "A17") else BRICK
         bay(m, x, z, width, "double", h - 0.062, accent, d)
-        if kind in ("apex", "villa"):
+        if kind in ("apex", "villa") and n != "A13":
             gable(
                 m,
                 x,
@@ -462,11 +503,117 @@ def avenue(m, s, w, c):
             win(m, u + 0.726 * sign, z + 0.23, 0.251, 1.902, 1, 1)
     if kind == "apex" and n != "A15" or kind == "tudor":
         rooflet(m, u, z + 2.411, 2.03, 0.847, 0.495, BRICK)
+    if kind == "tudor":
+        win(m, u, e - 1.851, 1.076, 0.758, 2, 1)
+        return
     win(m, u, e - 2.063, 0.819 if n == "A19" else 1.276, 1.434, 2, 2)
     if n == "A11":
         trim(m, u, 0.174, e - 2.092, 1.432, 0.149, SILL, 0.246)
     if offset:
         m.angles.pop()
+
+
+def gardens(m, s):
+    """Backs visible across the fence from 2, 10 and 11 Peartree Avenue."""
+    n = s["number"]
+    z = s["ground"]
+    split = s["split"]
+    level = s["eave"] - 1.914
+    if n == "A13":
+        frame(m, (1, split), (-1, split))
+        win(m, 2.741, level, 1.291, 1.191)
+        # The white upper bay projects above the low flat extension.
+        for a, b in pairwise(
+            [(-1.627, 0.011), (-1.179, -0.527), (0.631, -0.527), (1.109, 0.011)]
+        ):
+            length = frame(m, a, b)
+            trim(m, 0, 0.058, level - 0.514, length + 0.016, 2.375, WHITE, 0.119)
+            win(m, 0, level - 0.133, length - 0.151, 1.448, 1 if length < 1 else 2, 2)
+            m.angles.pop()
+        m.poly(
+            [
+                (u, v, s["eave"] - 0.016)
+                for u, v in [
+                    (-1.685, 0.011),
+                    (-1.198, -0.579),
+                    (0.651, -0.579),
+                    (1.171, 0.011),
+                ]
+            ],
+            INK,
+            "tile",
+        )
+        trim(m, 1.506, 0.133, s["eave"] - 0.095, 7.574, 0.146, INK, 0.234)
+        m.angles.pop()
+        frame(m, (1, 13.399), (-1, 13.399))
+        trim(m, 1.524, 0.095, s["rear"] - 0.278, 7.58, 0.172, SILL, 0.196)
+        win(m, 0.125, z + 0.845, 1.967, 1.409, 3, 1)
+        m.angles.pop()
+        return
+    far = {"A2": 11.826, "A4": 10.825, "A6": 10.818, "A8": 10.816}[n]
+    frame(m, (1, split), (-1, split))
+    win(m, -1.644, level, 1.855, 1.368, 3, 1)
+    win(m, 1.543, level, 1.301, 1.267, 2, 1)
+    for x, b in [(-1.644, 1.855), (1.543, 1.301)]:
+        trim(m, x, 0.149, level + 0.942, b, 0.066, WHITE, 0.105)
+    trim(m, 0, 0.151, s["eave"] - 0.073, 6.673, 0.147, INK, 0.205)
+    if n != "A2":
+        win(m, 1.618, z + 0.229, 1.639, 1.913, 2, 2)
+    m.angles.pop()
+    frame(m, (1, far), (-1, far))
+    top = s["rear"] - 0.396
+    trim(m, -1.604, 0.037, z - 0.53, 3.315, top - z + 0.51, BRICK, 0.109, "brick")
+    trim(m, -1.604, 0.106, top - 0.046, 3.397, 0.147, SILL, 0.156)
+    win(
+        m, -1.609, z + 0.425, 2.562, 1.743, 5 if n == "A4" else 3, 5 if n == "A4" else 1
+    )
+    m.angles.pop()
+    if n == "A2":
+        frame(m, (1, 10.45), (-1, 10.45))
+        win(m, 1.675, z + 0.132, 1.655, 2.139, 2, 1)
+        m.angles.pop()
+    if n == "A8":
+        frame(m, (-3.351, 9.469), (-3.351, 6.086))
+        win(m, 0.451, level + 0.282, 0.486, 0.834, 1, 2)
+        m.angles.pop()
+
+
+def stepped_accents(m, s):
+    z = s["ground"]
+    e = s["eave"]
+    buff = (204, 162, 108)
+    for j in range(-6, 7):
+        trim(
+            m,
+            0.141 * j,
+            0.163,
+            e - 2.283,
+            0.125,
+            0.267,
+            buff if j % 2 else BRICK,
+            0.19,
+            "brick",
+        )
+        trim(
+            m,
+            0.145 * j,
+            0.177,
+            e - 0.533 - 0.089 * (j / 6) ** 2,
+            0.137,
+            0.232,
+            buff,
+            0.196,
+            "brick",
+        )
+    for end in (-1, 1):
+        a, b = (0, -0.247, e + 1.36), (end * 1.844, -0.247, e - 0.061)
+        pts = [a, b, (b[0], b[1], b[2] - 0.132), (a[0], a[1], a[2] - 0.132)]
+        m.poly(pts if end < 0 else pts[::-1], WHITE, "paint")
+    frame(m, (-2.251, 8.799), (-2.251, 0.002))
+    trim(m, 0, 0.061, z + 2.621, 8.784, 0.182, buff, 0.123, "brick")
+    trim(m, 0, 0.138, e - 0.115, 8.793, 0.094, WHITE, 0.213)
+    trim(m, 3.977, 0.132, z - 0.219, 0.079, e - z + 0.132, WHITE, 0.16)
+    m.angles.pop()
 
 
 def build(m, key):
@@ -495,7 +642,53 @@ def build(m, key):
     if split >= t - 0.17:
         split = t + 0.025
     bounds = (x - 0.027, y - 0.006, r + 0.017, split)
-    if kind == "hip":
+    if n in ("A2", "A4", "A6", "A8", "A13"):
+        # Isolate the low shoulder of No 2 and the stepped side wing at No 8.
+        main = x - 0.027
+        if n == "A2":
+            main = -3.202
+            zone(
+                m,
+                p,
+                (x - 0.027, y - 0.006, main, split),
+                z - 0.784,
+                z + 2.38,
+                z + 2.507,
+                WHITE,
+                "paint",
+                0,
+            )
+        if n == "A8":
+            main = -3.369
+            hipped(
+                m,
+                p,
+                (x - 0.027, y - 0.006, main, 6.08),
+                z - 0.784,
+                eave,
+                ridge - 0.635,
+                WHITE,
+                "paint",
+            )
+            zone(
+                m,
+                p,
+                (x - 0.027, 6.08, main, split),
+                z - 0.784,
+                z + 2.54,
+                z + 2.792,
+                WHITE,
+                "paint",
+                0,
+            )
+        first = len(m.parts.get("tile", []))
+        hipped(
+            m, p, (main, y - 0.006, r + 0.017, split), z - 0.784, eave, ridge, c, role
+        )
+        for i in range(first, len(m.parts["tile"])):
+            tri, _ = m.parts["tile"][i]
+            m.parts["tile"][i] = (tri, (130, 74, 49) if n != "A8" else (115, 78, 61))
+    elif kind == "hip":
         # Each pair shares one hip. Run the inner ridge to the parcel boundary.
         if n in ("A17", "A21"):
             bounds = (x - 0.027, y - 0.006, r + 6.93, split)
@@ -587,6 +780,8 @@ def build(m, key):
             ridge,
         )
     for a, b in pairwise(q):
+        if n in ("A2", "A4", "A6", "A8", "A13"):
+            break
         if b[0] - a[0] > -2.421 or min(a[1], b[1]) < t - 1.567:
             continue
         frame(m, a, b)
@@ -596,5 +791,9 @@ def build(m, key):
         if high - z > 4.576:
             win(m, 0, high - 1.871, 1.194, 1.249)
         m.angles.pop()
+    if n in ("A2", "A4", "A6", "A8", "A13"):
+        gardens(m, s)
+    if n == "R19,20":
+        stepped_accents(m, s)
     surrounds(m, s)
     m.angles.pop()

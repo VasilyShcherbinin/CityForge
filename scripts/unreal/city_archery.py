@@ -330,17 +330,35 @@ def build(m, key):
     role = "brick" if s["colour"] == "red" else "paint"
     frame(m, s["a"], s["b"])
     if style == "garage":
-        zone(
-            m,
-            p,
-            (x - 0.026, y - 0.037, r + 0.033, t + 0.024),
-            z - 0.586,
-            s["eave"],
-            s["ridge"],
-            c,
-            role,
-            0,
-        )
+        if n == "C0128":
+            # The hip ridge runs down the plot, not across the drive.
+            p1 = sh.Polygon([(b, -a) for a, b in q])
+            m.angles.append((np.pi / 2, 0, 0))
+            hipped(
+                m,
+                p1,
+                p1.bounds,
+                z - 0.586,
+                s["eave"],
+                s["ridge"],
+                c,
+                role,
+                hip_run=1.57,
+            )
+            m.angles.pop()
+            trim(m, 0, 0.101, s["eave"] - 0.108, w + 0.06, 0.097, WHITE, 0.138)
+        else:
+            zone(
+                m,
+                p,
+                (x - 0.026, y - 0.037, r + 0.033, t + 0.024),
+                z - 0.586,
+                s["eave"],
+                s["ridge"],
+                c,
+                role,
+                0,
+            )
         garage(
             m,
             (x + r) * 0.5,

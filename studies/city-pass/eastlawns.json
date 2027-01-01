@@ -1137,45 +1137,45 @@
   }
  },
  "way/810251059": {
-  "title": "Open ground near Inkerman Road (1302)",
-  "scope": "plan",
+  "title": "Former low wing beside 74 Inkerman Road",
+  "scope": "direct",
   "plot": "1302",
   "face": "Local edge 0",
-  "url": "https://www.openstreetmap.org/way/810251059",
-  "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175759/260143",
-  "photo_sha256": "b041776916d17481c07e8a5b0973e420bb273b2883321116af925dfa0b220e62",
+  "url": "https://marcoharris.co.uk/property/inkerman-road-woolston-southampton-so19/",
+  "image_url": "https://marcoharris.co.uk/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-30-at-16.45.43-_7__1796057238566.jpeg",
+  "photo_sha256": "9c43ebda092a2025d7eb6234c28310ae3f51245925ade3ce57df7d453b6b836f",
   "secondary": "https://www.openstreetmap.org/way/810251059",
   "anchor": "Plot near Inkerman Road",
-  "author": "Esri World Imagery aerial, OSM, OS OpenMap Local and Environment Agency",
-  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "author": "Marco Harris, 74 Inkerman Road, Woolston",
+  "era": "Agency filenames for the refurbished property are dated 30 November 2026. Exact exposure date unknown.",
   "additional_images": [
    "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175759/260142",
    "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175759/260143"
   ],
   "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175759/260143",
   "aerial_sha256": "b041776916d17481c07e8a5b0973e420bb273b2883321116af925dfa0b220e62",
-  "observed": "Pale triangular forecourt by parked vehicles. All 23 readings classified as ground. Slight overlap with the adjoining building footprint. EA May 2024 includes 23 inset returns, none building-classified and 23 ground. OS coverage 9.9 percent.",
-  "change": "Remove the unsupported solid walls. Model a terrain-following paved surface in the existing outline.",
-  "unknown": "Surface finish, exact ownership, date of alteration and perimeter treatment uncertain. This change establishes no vehicular or pedestrian right of access.",
+  "observed": "The refurbishment view shows the unobstructed paved drive between the kitchen and garage. The OSM outline was first mapped 31 May 2020, coincident with a low roof in the March and September EA flights. The signal disappears by March 2022. All 23 EA May 2024 hits are ground and the photograph corroborates the change.",
+  "change": "Keep the original removal of the obsolete wing, match the pale concrete to the new drive shown in the two photographs and retain the same 53 retired grid cells.",
+  "unknown": "Original use and removal date within September 2020 to March 2022 unknown. The drive is private. No through route implied.",
   "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
   "eye": [
-   1169.026,
-   94.541,
-   28.173
+   1175.596,
+   104.587,
+   25.891
   ],
   "target": [
-   1169.47,
-   101.853,
-   22.312
+   1169.674,
+   101.793,
+   22.361
   ],
-  "fov": 71,
+  "fov": 78,
   "style": "eastlawns",
   "edge": 0,
   "finish": [
    "red",
    "brown"
   ],
-  "label": "stone",
+  "label": "drive",
   "lights": 1,
   "entry": "C",
   "roof": [
@@ -1221,6 +1221,80 @@
    "retire": 53,
    "stamp": 0,
    "road": 0
+  },
+  "prior_reference": {
+   "url": "https://www.openstreetmap.org/way/810251059",
+   "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175759/260143",
+   "photo_sha256": "b041776916d17481c07e8a5b0973e420bb273b2883321116af925dfa0b220e62",
+   "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+   "observed": "Pale triangular forecourt by parked vehicles. All 23 readings classified as ground. Slight overlap with the adjoining building footprint. EA May 2024 includes 23 inset returns, none building-classified and 23 ground. OS coverage 9.9 percent."
+  },
+  "support": {
+   "image_url": "https://marcoharris.co.uk/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-30-at-16.45.43-_5__1796057238565.jpeg",
+   "author": "Marco Harris, 74 Inkerman Road, Woolston",
+   "url": "https://marcoharris.co.uk/property/inkerman-road-woolston-southampton-so19/",
+   "photo_sha256": "d9d071e1e255d3b636e318922ef2f9b12b17a6d297dd77abbac7257e7bd2d022"
+  },
+  "osm_history": "https://www.openstreetmap.org/way/810251059/history",
+  "dated_surfaces": {
+   "type": "Environment Agency 1 m DSM. Cell centres within mapped polygon inset 0.173 m. Medians in metres above each v2 ground. Control C1298 is the separate retained garage.",
+   "flights": [
+    {
+     "file": "DSM_D0206060_20180201_20180202.tif",
+     "C1302": [
+      10,
+      2.845
+     ],
+     "C1298": [
+      14,
+      2.715
+     ]
+    },
+    {
+     "file": "DSM_D0216196_20200312_20200313.tif",
+     "C1302": [
+      10,
+      2.877
+     ],
+     "C1298": [
+      14,
+      2.72
+     ]
+    },
+    {
+     "file": "DSM_D0218140_20200920_20200920.tif",
+     "C1302": [
+      10,
+      2.624
+     ],
+     "C1298": [
+      14,
+      2.835
+     ]
+    },
+    {
+     "file": "DSM_D0223965_20220304_20220304.tif",
+     "C1302": [
+      10,
+      -0.161
+     ],
+     "C1298": [
+      14,
+      2.729
+     ]
+    },
+    {
+     "file": "DSM_D0225174_20220319_20220319.tif",
+     "C1302": [
+      10,
+      -0.047
+     ],
+     "C1298": [
+      14,
+      2.771
+     ]
+    }
+   ]
   }
  },
  "way/810851793": {

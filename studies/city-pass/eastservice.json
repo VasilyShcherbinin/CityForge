@@ -4212,17 +4212,17 @@
   "cover": "grey"
  },
  "way/810251058": {
-  "title": "Service bay near 27 West Road (1298)",
-  "scope": "plan",
+  "title": "Garage beside 74 Inkerman Road",
+  "scope": "direct",
   "plot": "1298",
-  "face": "Local edge 3",
-  "url": "https://www.openstreetmap.org/way/810251058",
-  "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175759/260142",
-  "photo_sha256": "731a6fbfeb17e6465ed08164ed1e7ec6f804dc6a213a9f5417f58d49160eeae9",
+  "face": "East-facing shutter in the yard off West Road",
+  "url": "https://marcoharris.co.uk/property/inkerman-road-woolston-southampton-so19/",
+  "image_url": "https://marcoharris.co.uk/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-30-at-16.45.43-_7__1796057238566.jpeg",
+  "photo_sha256": "9c43ebda092a2025d7eb6234c28310ae3f51245925ade3ce57df7d453b6b836f",
   "secondary": "https://www.openstreetmap.org/way/810251058",
   "anchor": "Survey plot near 27 West Road",
-  "author": "Esri World Imagery, Environment Agency, OpenStreetMap and OS OpenMap Local",
-  "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+  "author": "Marco Harris, 74 Inkerman Road, Woolston",
+  "era": "Agency filenames for the refurbished property are dated 30 November 2026. Exact exposure date unknown.",
   "additional_images": [
    "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175759/260142",
    "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175759/260143",
@@ -4230,23 +4230,23 @@
   ],
   "aerial": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175759/260142",
   "aerial_sha256": "731a6fbfeb17e6465ed08164ed1e7ec6f804dc6a213a9f5417f58d49160eeae9",
-  "observed": "The footprint nearest 27 West Road has a 3.01 m edge with 5.54 m depth. May 2024 includes 38 building-classified and 0 ground out of 38 inset samples. October 2026 OS overlap 72.5 percent. The sale view at 72 Inkerman Road is neighbourhood evidence only.",
-  "change": "Retain the mapped polygon and fit a paired falls roof to the supported heights, peak 3.210 m relative to local v2 datum. Model a single panel door at the clear edge.",
-  "unknown": "Plan and roof support do not identify an elevation. Door placement, wall material and property allocation are inferred. No access assumed.",
+  "observed": "The refurbishment views of 74 include a low freestanding brick garage with an open driveway in front. Dark grey roller shutter and red brick gable face the road, opposite the previously inferred location. The shorter wall is toward the yard. Former C1302 is now paved in the foreground. EA roof height and orientation match the narrow detached survey ring.",
+  "change": "Rotate the door to the opposite 3 m edge. Retain the measured absolute ridge and brick reveals, add the dark horizontal shutter, narrow verge and grey pitched roof.",
+  "unknown": "Ownership not established. Roof tone and shutter slat count estimated. The rear wall is hidden.",
   "rights": "Photographs, plans and World Imagery for local study only. Contains OS data (c) Crown copyright and database right 2026. Contains Environment Agency copyright and/or database right. Open Government Licence v3.0.",
   "eye": [
-   1153.767,
-   99.873,
-   24.456
+   1172.809,
+   98.219,
+   23.942
   ],
   "target": [
-   1158.825,
-   99.222,
-   23.546
+   1163.938,
+   97.178,
+   23.671
   ],
-  "fov": 71,
+  "fov": 59,
   "style": "eastservice",
-  "edge": 3,
+  "edge": 1,
   "finish": [
    "red",
    "brown"
@@ -4256,7 +4256,7 @@
   "entry": "C",
   "roof": [
    3.21,
-   0.279,
+   -0.279,
    0.666,
    0,
    0
@@ -4305,7 +4305,20 @@
    "sha256": "b12eefab254a4169f0c50a0f8b4437378c2cfc26745222795cefd1e2fca120d8",
    "title": "72 Inkerman Road"
   },
-  "cover": "grey"
+  "cover": "red",
+  "prior_reference": {
+   "url": "https://www.openstreetmap.org/way/810251058",
+   "image_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/175759/260142",
+   "photo_sha256": "731a6fbfeb17e6465ed08164ed1e7ec6f804dc6a213a9f5417f58d49160eeae9",
+   "era": "Dated archive where available, Environment Agency May 2024 and OS OpenMap Local October 2026",
+   "observed": "The footprint nearest 27 West Road has a 3.01 m edge with 5.54 m depth. May 2024 includes 38 building-classified and 0 ground out of 38 inset samples. October 2026 OS overlap 72.5 percent. The sale view at 72 Inkerman Road is neighbourhood evidence only."
+  },
+  "support": {
+   "image_url": "https://marcoharris.co.uk/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-30-at-16.45.43-_5__1796057238565.jpeg",
+   "author": "Marco Harris, 74 Inkerman Road, Woolston",
+   "url": "https://marcoharris.co.uk/property/inkerman-road-woolston-southampton-so19/",
+   "photo_sha256": "d9d071e1e255d3b636e318922ef2f9b12b17a6d297dd77abbac7257e7bd2d022"
+  }
  },
  "way/809957108": {
   "title": "Garden cover near 41 Florence Road (1370)",
