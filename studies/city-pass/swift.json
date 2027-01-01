@@ -1806,17 +1806,17 @@
   "title": "2 Church Road",
   "face": "West",
   "eye": [
-   727.285,
-   -416.999,
-   12.693
+   724.94,
+   -416.086,
+   11.95
   ],
   "target": [
-   734.0,
-   -422.19,
-   13.603
+   733.976,
+   -422.334,
+   14.103
   ],
-  "fov": 67,
-  "rights": "Reference only. Image rights remain with the original contributor.",
+  "fov": 69,
+  "rights": "Reference only. Images remain with their contributors. Contains Environment Agency and OS data under Open Government Licence v3.0.",
   "design": {
    "a": [
     734.96,
@@ -1826,26 +1826,33 @@
     733.04,
     -424.12
    ],
-   "style": "gable",
-   "colour": "red",
+   "style": "church",
+   "colour": "pale",
    "door": -1,
-   "split": 7.84,
-   "eave": 16.515,
-   "ridge": 18.715,
-   "rear": 16.02,
+   "split": 7.887,
+   "eave": 16.641,
+   "ridge": 18.627,
+   "rear": 15.93,
    "ground": 10.66,
    "number": "2",
-   "corner_view": true
+   "peak": 3.865,
+   "tail": 13.347,
+   "step": 11.94,
+   "stack": [
+    0.41,
+    3.694,
+    19.344
+   ]
   },
   "audit_address": "2 Swift Road",
-  "scope": "plan",
-  "url": "https://www.doogal.co.uk/UPRN?postcode=SO19%209FS",
-  "secondary": "https://www.openstreetmap.org/way/809711734",
-  "credit": "OS Open UPRN via Doogal, SO19 9FS. Address control only.",
-  "era": "UPRN and street checked against the Church Road sale sequence. Swift Road frontage explicitly withdrawn.",
-  "observed": "UPRN 100060689860 falls on this plot in the even row between 2a and 22 Church Road. The earlier 2 Swift Road attribution used the wrong street.",
-  "change": "Correct the address and withdraw the facade match. Keep the survey roof and provisional Swift Road geometry pending a separate rebuild.",
-  "unknown": "No Church Road elevation tested here yet. Do not use the retired photograph as evidence for the present grade.",
+  "scope": "direct",
+  "url": "https://www.rightmove.co.uk/house-prices/details/183768a3-4d2c-449d-a373-4e2b661b8984",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/32dfcb12-85a7-404f-ac17-26d2230b5329",
+  "credit": "Rightmove sale archive, 2 and 4 Church Road, Southampton SO19 9FS",
+  "era": "Listing photographs, exposure dates unknown. May 2024 EA last returns.",
+  "observed": "Cream end with left timber door, clear leaded panes both faces of the right bay, dark hipped peak, flush broad sash above and capped red wall to the gravel forecourt.",
+  "change": "Replace the two-storey gable with a flush upper wall, low white canted bay and arched entrance. Follow EA ridge 18.63 m ODN at 3.87 m behind the front, two successive rear drops, and the photographed front details.",
+  "unknown": "Window subdivisions away from the photograph, exact threshold and depth, current paint and movable forecourt items remain approximate. The lower rear wing is inferred from the survey.",
   "withdrawn_swift_reference": {
    "url": "https://www.rightmove.co.uk/house-prices/details/3c53a3fc-9550-4d9d-9b59-8d08745676fb",
    "secondary": "https://www.openstreetmap.org/way/809711734",
@@ -1861,7 +1868,15 @@
   "address_correction": {
    "address": "2 Church Road",
    "source": "https://www.doogal.co.uk/UPRN?postcode=SO19%209FS"
-  }
+  },
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/75fdf0042/47571017/75fdf004243053f9ec9e0a644055309b_max_656x437.jpg",
+  "sha256": "6d8e2f6279003a8d0f63fa335c1b740ac6c02548561e369b8be7eeb0b90b217b",
+  "supporting_image": "https://media.rightmove.co.uk/dir/property-photo/adae2f2b8/138226268/adae2f2b8b29d0a991af9e928bbceeef_max_656x437.jpg",
+  "uprn_url": "https://www.doogal.co.uk/UPRN?postcode=SO19%209FS",
+  "evidence_uprns": [
+   "100060689860"
+  ],
+  "address_note": "Church Road UPRN 100060689860 at 50.891572, -1.380028 falls within the original mapped house. Nos 2, 4, 6, 8, 12, 14, 16 and 20 have separate sale pins. No 10 and No 18 are each visible between confirmed neighbours. The retired Swift Road sale pins are outside the reconstructed row."
  },
  "way/809551860": {
   "title": "70A Swift Road",
@@ -2012,17 +2027,17 @@
   "title": "4 Church Road",
   "face": "West",
   "eye": [
-   726.266,
-   -414.617,
-   12.639
+   726.691,
+   -412.582,
+   12.2
   ],
   "target": [
-   735.89,
-   -418.4,
-   13.793
+   735.991,
+   -418.294,
+   14.293
   ],
-  "fov": 74,
-  "rights": "Reference only. Image rights remain with the original contributor.",
+  "fov": 69,
+  "rights": "Reference only. Images remain with their contributors. Contains Environment Agency and OS data under Open Government Licence v3.0.",
   "design": {
    "a": [
     736.82,
@@ -2032,25 +2047,33 @@
     734.96,
     -420.26
    ],
-   "style": "gable",
-   "colour": "red",
+   "style": "church",
+   "colour": "white",
    "door": 1,
-   "split": 7.36,
-   "eave": 17.028,
-   "ridge": 18.688,
-   "rear": 15.98,
+   "split": 7.887,
+   "eave": 16.646,
+   "ridge": 18.841,
+   "rear": 15.97,
    "ground": 10.85,
-   "number": "4"
+   "number": "4",
+   "peak": 3.781,
+   "tail": 13.392,
+   "step": 11.94,
+   "stack": [
+    -1.569,
+    3.719,
+    19.41
+   ]
   },
   "audit_address": "4 Swift Road",
-  "scope": "plan",
-  "url": "https://www.doogal.co.uk/UPRN?postcode=SO19%209FS",
-  "secondary": "https://www.openstreetmap.org/way/809711735",
-  "credit": "OS Open UPRN via Doogal, SO19 9FS. Address control only.",
-  "era": "UPRN and street checked against the Church Road sale sequence. Swift Road frontage explicitly withdrawn.",
-  "observed": "UPRN 100060689862 falls on this plot in the even row between 2a and 22 Church Road. The earlier 4 Swift Road attribution used the wrong street.",
-  "change": "Correct the address and withdraw the facade match. Keep the survey roof and provisional Swift Road geometry pending a separate rebuild.",
-  "unknown": "No Church Road elevation tested here yet. Do not use the retired photograph as evidence for the present grade.",
+  "scope": "direct",
+  "url": "https://www.rightmove.co.uk/house-prices/details/32dfcb12-85a7-404f-ac17-26d2230b5329",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/183768a3-4d2c-449d-a373-4e2b661b8984",
+  "credit": "Rightmove sale archive, 4 and 2 Church Road, Southampton SO19 9FS",
+  "era": "Listing photographs, exposure dates unknown. May 2024 EA last returns.",
+  "observed": "White upper with a three-part casement over a single lean-to across door and lower five-light unit. Brick plinth, forecourt wall and white right entry.",
+  "change": "Replace the two-storey gable with a flush upper wall, brick-based full porch and broad top vents. Follow EA ridge 18.84 m ODN at 3.78 m behind the front, two successive rear drops, and the photographed front details.",
+  "unknown": "Window subdivisions away from the photograph, exact threshold and depth, current paint and movable forecourt items remain approximate. The lower rear wing is inferred from the survey.",
   "withdrawn_swift_reference": {
    "url": "https://www.rightmove.co.uk/house-prices/details/3c53a3fc-9550-4d9d-9b59-8d08745676fb",
    "secondary": "https://www.rightmove.co.uk/house-prices/details/3970d434-af50-400a-8352-039910366df7",
@@ -2066,7 +2089,15 @@
   "address_correction": {
    "address": "4 Church Road",
    "source": "https://www.doogal.co.uk/UPRN?postcode=SO19%209FS"
-  }
+  },
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/adae2f2b8/138226268/adae2f2b8b29d0a991af9e928bbceeef_max_656x437.jpg",
+  "sha256": "4eb20dbc0512d644196c8f62b1264b6b251378959d422c4d489fcfc54bcbd5c1",
+  "supporting_image": "https://media.rightmove.co.uk/dir/property-photo/75fdf0042/47571017/75fdf004243053f9ec9e0a644055309b_max_656x437.jpg",
+  "uprn_url": "https://www.doogal.co.uk/UPRN?postcode=SO19%209FS",
+  "evidence_uprns": [
+   "100060689862"
+  ],
+  "address_note": "Church Road UPRN 100060689862 at 50.891608, -1.380027 falls within the original mapped house. Nos 2, 4, 6, 8, 12, 14, 16 and 20 have separate sale pins. No 10 and No 18 are each visible between confirmed neighbours. The retired Swift Road sale pins are outside the reconstructed row."
  },
  "way/809551861": {
   "title": "70B Swift Road",
@@ -2279,17 +2310,17 @@
   "title": "6 Church Road",
   "face": "West",
   "eye": [
-   729.022,
-   -409.074,
-   12.879
+   726.968,
+   -412.032,
+   12.2
   ],
   "target": [
-   737.775,
-   -414.61,
-   14.033
+   737.751,
+   -414.755,
+   14.533
   ],
-  "fov": 74,
-  "rights": "Reference only. Image rights remain with the original contributor.",
+  "fov": 69,
+  "rights": "Reference only. Images remain with their contributors. Contains Environment Agency and OS data under Open Government Licence v3.0.",
   "design": {
    "a": [
     738.73,
@@ -2299,25 +2330,33 @@
     736.82,
     -416.54
    ],
-   "style": "gable",
+   "style": "church",
    "colour": "red",
    "door": -1,
-   "split": 7.36,
-   "eave": 17.156,
-   "ridge": 19.356,
-   "rear": 16.38,
+   "split": 7.887,
+   "eave": 17.096,
+   "ridge": 19.297,
+   "rear": 16.363,
    "ground": 11.09,
-   "number": "6"
+   "number": "6",
+   "peak": 3.647,
+   "tail": 13.928,
+   "step": 11.981,
+   "stack": [
+    0.453,
+    3.571,
+    20.07
+   ]
   },
   "audit_address": "6 Swift Road",
-  "scope": "plan",
-  "url": "https://www.doogal.co.uk/UPRN?postcode=SO19%209FS",
-  "secondary": "https://www.openstreetmap.org/way/809711737",
-  "credit": "OS Open UPRN via Doogal, SO19 9FS. Address control only.",
-  "era": "UPRN and street checked against the Church Road sale sequence. Swift Road frontage explicitly withdrawn.",
-  "observed": "UPRN 100060689864 falls on this plot in the even row between 2a and 22 Church Road. The earlier 6 Swift Road attribution used the wrong street.",
-  "change": "Correct the address and withdraw the facade match. Keep the survey roof and provisional Swift Road geometry pending a separate rebuild.",
-  "unknown": "No Church Road elevation tested here yet. Do not use the retired photograph as evidence for the present grade.",
+  "scope": "direct",
+  "url": "https://www.rightmove.co.uk/house-prices/details/b2dbde1c-c963-43b2-b715-601819fb179e",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/32dfcb12-85a7-404f-ac17-26d2230b5329",
+  "credit": "Rightmove sale archive, 6 and 4 Church Road, Southampton SO19 9FS",
+  "era": "Listing photographs, exposure dates unknown. May 2024 EA last returns.",
+  "observed": "Red brick, left of the white full porch. Pale narrow stepped quoins edge the upper sash above a white low bay with short dentils. Left entrance against a double white arch. Hedge across the forecourt.",
+  "change": "Replace the two-storey gable with a flush upper wall, low white canted bay and arched entrance. Follow EA ridge 19.30 m ODN at 3.65 m behind the front, two successive rear drops, and the photographed front details.",
+  "unknown": "Window subdivisions away from the photograph, exact threshold and depth, current paint and movable forecourt items remain approximate. The lower rear wing is inferred from the survey.",
   "withdrawn_swift_reference": {
    "url": "https://www.rightmove.co.uk/house-prices/details/3c53a3fc-9550-4d9d-9b59-8d08745676fb",
    "secondary": "https://www.rightmove.co.uk/house-prices/details/3970d434-af50-400a-8352-039910366df7",
@@ -2333,7 +2372,15 @@
   "address_correction": {
    "address": "6 Church Road",
    "source": "https://www.doogal.co.uk/UPRN?postcode=SO19%209FS"
-  }
+  },
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/618b60308/47232235/618b60308cde02ece39b4c8c1e7666ad_max_656x437.jpg",
+  "sha256": "d941aad0126d1cf2e8498fa1b125dffa122011fd11ec4a8c8f8add1a7294f6b0",
+  "supporting_image": "https://media.rightmove.co.uk/dir/property-photo/adae2f2b8/138226268/adae2f2b8b29d0a991af9e928bbceeef_max_656x437.jpg",
+  "uprn_url": "https://www.doogal.co.uk/UPRN?postcode=SO19%209FS",
+  "evidence_uprns": [
+   "100060689864"
+  ],
+  "address_note": "Church Road UPRN 100060689864 at 50.891644, -1.379998 falls within the original mapped house. Nos 2, 4, 6, 8, 12, 14, 16 and 20 have separate sale pins. No 10 and No 18 are each visible between confirmed neighbours. The retired Swift Road sale pins are outside the reconstructed row."
  },
  "way/809551864": {
   "title": "70E Swift Road",
@@ -2507,17 +2554,17 @@
   "title": "8 Church Road",
   "face": "West",
   "eye": [
-   730.011,
-   -407.073,
-   13.039
+   730.571,
+   -404.739,
+   12.54
   ],
   "target": [
-   739.655,
-   -410.805,
-   14.193
+   739.756,
+   -410.698,
+   14.693
   ],
-  "fov": 74,
-  "rights": "Reference only. Image rights remain with the original contributor.",
+  "fov": 69,
+  "rights": "Reference only. Images remain with their contributors. Contains Environment Agency and OS data under Open Government Licence v3.0.",
   "design": {
    "a": [
     740.58,
@@ -2527,25 +2574,33 @@
     738.73,
     -412.68
    ],
-   "style": "gable",
+   "style": "church",
    "colour": "red",
    "door": 1,
-   "split": 7.36,
-   "eave": 17.38,
-   "ridge": 19.04,
-   "rear": 16.22,
+   "split": 7.887,
+   "eave": 17.096,
+   "ridge": 19.297,
+   "rear": 16.372,
    "ground": 11.25,
-   "number": "8"
+   "number": "8",
+   "peak": 3.647,
+   "tail": 13.964,
+   "step": 11.981,
+   "stack": [
+    -0.546,
+    3.514,
+    20.115
+   ]
   },
   "audit_address": "8 Swift Road",
-  "scope": "plan",
-  "url": "https://www.doogal.co.uk/UPRN?postcode=SO19%209FS",
-  "secondary": "https://www.openstreetmap.org/way/809711736",
-  "credit": "OS Open UPRN via Doogal, SO19 9FS. Address control only.",
-  "era": "UPRN and street checked against the Church Road sale sequence. Swift Road frontage explicitly withdrawn.",
-  "observed": "UPRN 100060689866 falls on this plot in the even row between 2a and 22 Church Road. The earlier 8 Swift Road attribution used the wrong street.",
-  "change": "Correct the address and withdraw the facade match. Keep the survey roof and provisional Swift Road geometry pending a separate rebuild.",
-  "unknown": "No Church Road elevation tested here yet. Do not use the retired photograph as evidence for the present grade.",
+  "scope": "direct",
+  "url": "https://www.rightmove.co.uk/house-prices/details/63ed4e1d-2388-43d2-80f5-af043b0de14c",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/b2dbde1c-c963-43b2-b715-601819fb179e",
+  "credit": "Rightmove sale archive, 8 and 6 Church Road, Southampton SO19 9FS",
+  "era": "Listing photographs, exposure dates unknown. May 2024 EA last returns.",
+  "observed": "Broad plain red wall, little alarm, buff upper sash head and white square bressummer below the three-sided cap. Right arched entry. Open brown slats at the kerb.",
+  "change": "Replace the two-storey gable with a flush upper wall, low white canted bay and arched entrance. Follow EA ridge 19.30 m ODN at 3.65 m behind the front, two successive rear drops, and the photographed front details.",
+  "unknown": "Window subdivisions away from the photograph, exact threshold and depth, current paint and movable forecourt items remain approximate. The lower rear wing is inferred from the survey.",
   "withdrawn_swift_reference": {
    "url": "https://www.rightmove.co.uk/house-prices/details/3970d434-af50-400a-8352-039910366df7",
    "secondary": "https://www.rightmove.co.uk/house-prices/details/3c53a3fc-9550-4d9d-9b59-8d08745676fb",
@@ -2561,7 +2616,15 @@
   "address_correction": {
    "address": "8 Church Road",
    "source": "https://www.doogal.co.uk/UPRN?postcode=SO19%209FS"
-  }
+  },
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/ea584de9a/97506269/ea584de9aa406ba9b097e5ecb6ca5fee_max_656x437.jpeg",
+  "sha256": "7707e23bab166163286ccc9cfc26665734de14666c2344b83f6f2000b9f59032",
+  "supporting_image": "https://media.rightmove.co.uk/dir/property-photo/618b60308/47232235/618b60308cde02ece39b4c8c1e7666ad_max_656x437.jpg",
+  "uprn_url": "https://www.doogal.co.uk/UPRN?postcode=SO19%209FS",
+  "evidence_uprns": [
+   "100060689866"
+  ],
+  "address_note": "Church Road UPRN 100060689866 at 50.891671, -1.379984 falls within the original mapped house. Nos 2, 4, 6, 8, 12, 14, 16 and 20 have separate sale pins. No 10 and No 18 are each visible between confirmed neighbours. The retired Swift Road sale pins are outside the reconstructed row."
  },
  "way/809942665": {
   "title": "31B Swift Road",
@@ -2766,17 +2829,17 @@
   "title": "10 Church Road",
   "face": "West",
   "eye": [
-   732.799,
-   -401.446,
-   13.229
+   732.91,
+   -400.033,
+   12.76
   ],
   "target": [
-   741.54,
-   -407.0,
-   14.383
+   741.516,
+   -407.144,
+   14.883
   ],
-  "fov": 74,
-  "rights": "Reference only. Image rights remain with the original contributor.",
+  "fov": 69,
+  "rights": "Reference only. Images remain with their contributors. Contains Environment Agency and OS data under Open Government Licence v3.0.",
   "design": {
    "a": [
     742.5,
@@ -2786,25 +2849,33 @@
     740.58,
     -408.93
    ],
-   "style": "gable",
+   "style": "church",
    "colour": "red",
    "door": -1,
-   "split": 7.36,
-   "eave": 17.222,
-   "ridge": 19.422,
-   "rear": 16.46,
+   "split": 7.887,
+   "eave": 17.263,
+   "ridge": 19.497,
+   "rear": 16.424,
    "ground": 11.44,
-   "number": "10"
+   "number": "10",
+   "peak": 3.6,
+   "tail": 14.059,
+   "step": 11.527,
+   "stack": [
+    0.62,
+    3.605,
+    20.3
+   ]
   },
   "audit_address": "10 Swift Road",
-  "scope": "plan",
-  "url": "https://www.doogal.co.uk/UPRN?postcode=SO19%209FS",
-  "secondary": "https://www.openstreetmap.org/way/809711739",
-  "credit": "OS Open UPRN via Doogal, SO19 9FS. Address control only.",
-  "era": "UPRN and street checked against the Church Road sale sequence. Swift Road frontage explicitly withdrawn.",
-  "observed": "UPRN 100060689868 falls on this plot in the even row between 2a and 22 Church Road. The earlier 10 Swift Road attribution used the wrong street.",
-  "change": "Correct the address and withdraw the facade match. Keep the survey roof and provisional Swift Road geometry pending a separate rebuild.",
-  "unknown": "No Church Road elevation tested here yet. Do not use the retired photograph as evidence for the present grade.",
+  "scope": "direct",
+  "url": "https://www.rightmove.co.uk/house-prices/details/63ed4e1d-2388-43d2-80f5-af043b0de14c",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/38d53af7-aa24-486f-b402-5b12b044691a",
+  "credit": "Rightmove sale archive, 8 and 12 Church Road, Southampton SO19 9FS",
+  "era": "Listing photographs, exposure dates unknown. May 2024 EA last returns.",
+  "observed": "Between 8 and 12. The broad white bay with a worn dark cap, red surround to the left entrance, dark centre and spiky dark-leaved shrub on the grass are visible in both neighbours.",
+  "change": "Replace the two-storey gable with a flush upper wall, low white canted bay and arched entrance. Follow EA ridge 19.50 m ODN at 3.60 m behind the front, two successive rear drops, and the photographed front details.",
+  "unknown": "Window subdivisions away from the photograph, exact threshold and depth, current paint and movable forecourt items remain approximate. The lower rear wing is inferred from the survey.",
   "withdrawn_swift_reference": {
    "url": "https://www.rightmove.co.uk/house-prices/details/3970d434-af50-400a-8352-039910366df7",
    "secondary": "https://www.rightmove.co.uk/house-prices/details/3c53a3fc-9550-4d9d-9b59-8d08745676fb",
@@ -2820,7 +2891,15 @@
   "address_correction": {
    "address": "10 Church Road",
    "source": "https://www.doogal.co.uk/UPRN?postcode=SO19%209FS"
-  }
+  },
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/ea584de9a/97506269/ea584de9aa406ba9b097e5ecb6ca5fee_max_656x437.jpeg",
+  "sha256": "7707e23bab166163286ccc9cfc26665734de14666c2344b83f6f2000b9f59032",
+  "supporting_image": "https://media.rightmove.co.uk/dir/property-photo/2c8b9a80d/172247045/2c8b9a80d1f22a8fa08e62a416a450bc_max_656x437.jpeg",
+  "uprn_url": "https://www.doogal.co.uk/UPRN?postcode=SO19%209FS",
+  "evidence_uprns": [
+   "100060689868"
+  ],
+  "address_note": "Church Road UPRN 100060689868 at 50.891707, -1.379941 falls within the original mapped house. Nos 2, 4, 6, 8, 12, 14, 16 and 20 have separate sale pins. No 10 and No 18 are each visible between confirmed neighbours. The retired Swift Road sale pins are outside the reconstructed row."
  },
  "way/809551858": {
   "title": "74 Swift Road",
@@ -2996,17 +3075,17 @@
   "title": "12 Church Road",
   "face": "West",
   "eye": [
-   733.808,
-   -399.417,
-   13.319
+   731.834,
+   -402.197,
+   12.66
   ],
   "target": [
-   743.44,
-   -403.18,
-   14.473
+   743.541,
+   -403.074,
+   14.973
   ],
-  "fov": 74,
-  "rights": "Reference only. Image rights remain with the original contributor.",
+  "fov": 69,
+  "rights": "Reference only. Images remain with their contributors. Contains Environment Agency and OS data under Open Government Licence v3.0.",
   "design": {
    "a": [
     744.38,
@@ -3016,25 +3095,33 @@
     742.5,
     -405.07
    ],
-   "style": "gable",
+   "style": "church",
    "colour": "red",
    "door": 1,
-   "split": 7.36,
-   "eave": 17.19,
-   "ridge": 19.39,
-   "rear": 15.85,
+   "split": 7.887,
+   "eave": 17.263,
+   "ridge": 19.497,
+   "rear": 16.385,
    "ground": 11.53,
-   "number": "12"
+   "number": "12",
+   "peak": 3.6,
+   "tail": 14.021,
+   "step": 11.527,
+   "stack": [
+    -0.297,
+    3.596,
+    20.28
+   ]
   },
   "audit_address": "12 Swift Road",
-  "scope": "plan",
-  "url": "https://www.doogal.co.uk/UPRN?postcode=SO19%209FS",
-  "secondary": "https://www.openstreetmap.org/way/809711738",
-  "credit": "OS Open UPRN via Doogal, SO19 9FS. Address control only.",
-  "era": "UPRN and street checked against the Church Road sale sequence. Swift Road frontage explicitly withdrawn.",
-  "observed": "UPRN 100060689870 falls on this plot in the even row between 2a and 22 Church Road. The earlier 12 Swift Road attribution used the wrong street.",
-  "change": "Correct the address and withdraw the facade match. Keep the survey roof and provisional Swift Road geometry pending a separate rebuild.",
-  "unknown": "No Church Road elevation tested here yet. Do not use the retired photograph as evidence for the present grade.",
+  "scope": "direct",
+  "url": "https://www.rightmove.co.uk/house-prices/details/38d53af7-aa24-486f-b402-5b12b044691a",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/394e9fdd-7dc7-4b49-8824-44aa3e5b9d63",
+  "credit": "Rightmove sale archive, 12 and 14 Church Road, Southampton SO19 9FS",
+  "era": "Listing photographs, exposure dates unknown. May 2024 EA last returns.",
+  "observed": "12 plate beside the white right door with red door to its right. Paired white arches, narrow white bay with dark hipped cap and single light over, front planting much lower than the bay sill.",
+  "change": "Replace the two-storey gable with a flush upper wall, low white canted bay and arched entrance. Follow EA ridge 19.50 m ODN at 3.60 m behind the front, two successive rear drops, and the photographed front details.",
+  "unknown": "Window subdivisions away from the photograph, exact threshold and depth, current paint and movable forecourt items remain approximate. The lower rear wing is inferred from the survey.",
   "withdrawn_swift_reference": {
    "url": "https://www.rightmove.co.uk/house-prices/details/6557705f-bc3d-4f99-9691-6430865ba235",
    "secondary": "https://www.rightmove.co.uk/house-prices/details/3c53a3fc-9550-4d9d-9b59-8d08745676fb",
@@ -3050,7 +3137,15 @@
   "address_correction": {
    "address": "12 Church Road",
    "source": "https://www.doogal.co.uk/UPRN?postcode=SO19%209FS"
-  }
+  },
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/2c8b9a80d/172247045/2c8b9a80d1f22a8fa08e62a416a450bc_max_656x437.jpeg",
+  "sha256": "ad72fa3e3c51437f57d579eefc43a2d934e58b7abc86d1ea76695e31f1d5e552",
+  "supporting_image": "https://media.rightmove.co.uk/dir/property-photo/b0232316e/167346671/b0232316ea831dc32123f20f23e29fa5_max_656x437.jpeg",
+  "uprn_url": "https://www.doogal.co.uk/UPRN?postcode=SO19%209FS",
+  "evidence_uprns": [
+   "100060689870"
+  ],
+  "address_note": "Church Road UPRN 100060689870 at 50.891743, -1.379926 falls within the original mapped house. Nos 2, 4, 6, 8, 12, 14, 16 and 20 have separate sale pins. No 10 and No 18 are each visible between confirmed neighbours. The retired Swift Road sale pins are outside the reconstructed row."
  },
  "way/809551857": {
   "title": "76 Swift Road",
@@ -3355,17 +3450,17 @@
   "title": "14 Church Road",
   "face": "West",
   "eye": [
-   736.571,
-   -393.838,
-   13.529
+   736.367,
+   -393.054,
+   13.09
   ],
   "target": [
-   745.33,
-   -399.365,
-   14.683
+   745.307,
+   -399.51,
+   15.183
   ],
-  "fov": 74,
-  "rights": "Reference only. Image rights remain with the original contributor.",
+  "fov": 69,
+  "rights": "Reference only. Images remain with their contributors. Contains Environment Agency and OS data under Open Government Licence v3.0.",
   "design": {
    "a": [
     746.28,
@@ -3375,25 +3470,33 @@
     744.38,
     -401.29
    ],
-   "style": "gable",
+   "style": "church",
    "colour": "red",
    "door": -1,
-   "split": 6.88,
-   "eave": 17.957,
-   "ridge": 19.617,
-   "rear": 16.81,
+   "split": 7.887,
+   "eave": 17.731,
+   "ridge": 19.758,
+   "rear": 16.776,
    "ground": 11.74,
-   "number": "14"
+   "number": "14",
+   "peak": 3.393,
+   "tail": 14.288,
+   "step": 11.601,
+   "stack": [
+    0.712,
+    3.431,
+    20.42
+   ]
   },
   "audit_address": "14 Swift Road",
-  "scope": "plan",
-  "url": "https://www.doogal.co.uk/UPRN?postcode=SO19%209FS",
-  "secondary": "https://www.openstreetmap.org/way/809711741",
-  "credit": "OS Open UPRN via Doogal, SO19 9FS. Address control only.",
-  "era": "UPRN and street checked against the Church Road sale sequence. Swift Road frontage explicitly withdrawn.",
-  "observed": "UPRN 100060689872 falls on this plot in the even row between 2a and 22 Church Road. The earlier 14 Swift Road attribution used the wrong street.",
-  "change": "Correct the address and withdraw the facade match. Keep the survey roof and provisional Swift Road geometry pending a separate rebuild.",
-  "unknown": "No Church Road elevation tested here yet. Do not use the retired photograph as evidence for the present grade.",
+  "scope": "direct",
+  "url": "https://www.rightmove.co.uk/house-prices/details/394e9fdd-7dc7-4b49-8824-44aa3e5b9d63",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/2c1d3faf-5e29-4c11-9e28-66c57750ef1b",
+  "credit": "Rightmove sale archive, 14 and 16 Church Road, Southampton SO19 9FS",
+  "era": "Listing photographs, exposure dates unknown. May 2024 EA last returns.",
+  "observed": "Blue entry left under a paired arch, and white jagged edging at the high sash. Light three-part bay with dark cap and white plinth. Pair of green bins near the low divide.",
+  "change": "Replace the two-storey gable with a flush upper wall, low white canted bay and arched entrance. Follow EA ridge 19.76 m ODN at 3.39 m behind the front, two successive rear drops, and the photographed front details.",
+  "unknown": "Window subdivisions away from the photograph, exact threshold and depth, current paint and movable forecourt items remain approximate. The lower rear wing is inferred from the survey.",
   "withdrawn_swift_reference": {
    "url": "https://www.rightmove.co.uk/house-prices/details/6557705f-bc3d-4f99-9691-6430865ba235",
    "secondary": "https://www.rightmove.co.uk/house-prices/details/3c53a3fc-9550-4d9d-9b59-8d08745676fb",
@@ -3409,7 +3512,15 @@
   "address_correction": {
    "address": "14 Church Road",
    "source": "https://www.doogal.co.uk/UPRN?postcode=SO19%209FS"
-  }
+  },
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/b0232316e/167346671/b0232316ea831dc32123f20f23e29fa5_max_656x437.jpeg",
+  "sha256": "44ffa9ead0f2837fdc9c54c3ea445ca1e2e2867b5e5ff507a835cebf53b79342",
+  "supporting_image": "https://media.rightmove.co.uk/dir/property-photo/e6bf0516a/89096025/e6bf0516aa9515ce0273aeec1036ca1a_max_656x437.jpeg",
+  "uprn_url": "https://www.doogal.co.uk/UPRN?postcode=SO19%209FS",
+  "evidence_uprns": [
+   "100060689872"
+  ],
+  "address_note": "Church Road UPRN 100060689872 at 50.891788, -1.379897 falls within the original mapped house. Nos 2, 4, 6, 8, 12, 14, 16 and 20 have separate sale pins. No 10 and No 18 are each visible between confirmed neighbours. The retired Swift Road sale pins are outside the reconstructed row."
  },
  "way/809942686": {
   "title": "45 Swift Road",
@@ -3550,17 +3661,17 @@
   "title": "16 Church Road",
   "face": "West",
   "eye": [
-   737.558,
-   -391.833,
-   13.649
+   736.74,
+   -392.297,
+   13.1
   ],
   "target": [
-   747.21,
-   -395.545,
-   14.803
+   747.31,
+   -395.438,
+   15.303
   ],
-  "fov": 74,
-  "rights": "Reference only. Image rights remain with the original contributor.",
+  "fov": 69,
+  "rights": "Reference only. Images remain with their contributors. Contains Environment Agency and OS data under Open Government Licence v3.0.",
   "design": {
    "a": [
     748.14,
@@ -3570,25 +3681,28 @@
     746.28,
     -397.44
    ],
-   "style": "gable",
+   "style": "church",
    "colour": "red",
    "door": 1,
-   "split": 7.36,
-   "eave": 17.533,
-   "ridge": 19.732,
-   "rear": 16.56,
+   "split": 7.887,
+   "eave": 17.731,
+   "ridge": 19.758,
+   "rear": 16.693,
    "ground": 11.86,
-   "number": "16"
+   "number": "16",
+   "peak": 3.393,
+   "tail": 14.298,
+   "step": 11.601
   },
   "audit_address": "16 Swift Road",
-  "scope": "plan",
-  "url": "https://www.doogal.co.uk/UPRN?postcode=SO19%209FS",
-  "secondary": "https://www.openstreetmap.org/way/809711740",
-  "credit": "OS Open UPRN via Doogal, SO19 9FS. Address control only.",
-  "era": "UPRN and street checked against the Church Road sale sequence. Swift Road frontage explicitly withdrawn.",
-  "observed": "UPRN 100060689874 falls on this plot in the even row between 2a and 22 Church Road. The earlier 16 Swift Road attribution used the wrong street.",
-  "change": "Correct the address and withdraw the facade match. Keep the survey roof and provisional Swift Road geometry pending a separate rebuild.",
-  "unknown": "No Church Road elevation tested here yet. Do not use the retired photograph as evidence for the present grade.",
+  "scope": "direct",
+  "url": "https://www.rightmove.co.uk/house-prices/details/2c1d3faf-5e29-4c11-9e28-66c57750ef1b",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/394e9fdd-7dc7-4b49-8824-44aa3e5b9d63",
+  "credit": "Rightmove sale archive, 16 and 14 Church Road, Southampton SO19 9FS",
+  "era": "Listing photographs, exposure dates unknown. May 2024 EA last returns.",
+  "observed": "White picket rail around a pale low bay beside a white right entry, dark top vent in the high light and buff lintel. Red brick returns to the adjoining arch.",
+  "change": "Replace the two-storey gable with a flush upper wall, low white canted bay and arched entrance. Follow EA ridge 19.76 m ODN at 3.39 m behind the front, two successive rear drops, and the photographed front details.",
+  "unknown": "Window subdivisions away from the photograph, exact threshold and depth, current paint and movable forecourt items remain approximate. The lower rear wing is inferred from the survey.",
   "withdrawn_swift_reference": {
    "url": "https://www.rightmove.co.uk/house-prices/details/e3a810b3-f2ef-4c37-9ed5-1f5c1dc8bff4",
    "secondary": "https://www.rightmove.co.uk/house-prices/details/3c53a3fc-9550-4d9d-9b59-8d08745676fb",
@@ -3604,7 +3718,15 @@
   "address_correction": {
    "address": "16 Church Road",
    "source": "https://www.doogal.co.uk/UPRN?postcode=SO19%209FS"
-  }
+  },
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/e6bf0516a/89096025/e6bf0516aa9515ce0273aeec1036ca1a_max_656x437.jpeg",
+  "sha256": "911f80077e46886324705eabec8818b4500072bf9716b7cd5fa553895c6794a8",
+  "supporting_image": "https://media.rightmove.co.uk/dir/property-photo/b0232316e/167346671/b0232316ea831dc32123f20f23e29fa5_max_656x437.jpeg",
+  "uprn_url": "https://www.doogal.co.uk/UPRN?postcode=SO19%209FS",
+  "evidence_uprns": [
+   "100060689874"
+  ],
+  "address_note": "Church Road UPRN 100060689874 at 50.891823, -1.379868 falls within the original mapped house. Nos 2, 4, 6, 8, 12, 14, 16 and 20 have separate sale pins. No 10 and No 18 are each visible between confirmed neighbours. The retired Swift Road sale pins are outside the reconstructed row."
  },
  "way/809962367": {
   "title": "51 Swift Road",
@@ -3939,17 +4061,17 @@
   "title": "18 Church Road",
   "face": "West",
   "eye": [
-   740.331,
-   -386.198,
-   13.969
+   740.195,
+   -385.277,
+   13.42
   ],
   "target": [
-   749.09,
-   -391.725,
-   15.123
+   749.067,
+   -391.87,
+   15.623
   ],
-  "fov": 74,
-  "rights": "Reference only. Image rights remain with the original contributor.",
+  "fov": 69,
+  "rights": "Reference only. Images remain with their contributors. Contains Environment Agency and OS data under Open Government Licence v3.0.",
   "design": {
    "a": [
     750.04,
@@ -3959,25 +4081,33 @@
     748.14,
     -393.65
    ],
-   "style": "gable",
+   "style": "church",
    "colour": "red",
    "door": -1,
-   "split": 7.36,
-   "eave": 17.79,
-   "ridge": 19.99,
-   "rear": 17.6,
+   "split": 7.869,
+   "eave": 18.004,
+   "ridge": 20.076,
+   "rear": 17.496,
    "ground": 12.18,
-   "number": "18"
+   "number": "18",
+   "peak": 3.388,
+   "tail": 14.513,
+   "step": 11.22,
+   "stack": [
+    0.945,
+    3.43,
+    20.83
+   ]
   },
   "audit_address": "18 Swift Road",
-  "scope": "plan",
-  "url": "https://www.doogal.co.uk/UPRN?postcode=SO19%209FS",
-  "secondary": "https://www.openstreetmap.org/way/809711743",
-  "credit": "OS Open UPRN via Doogal, SO19 9FS. Address control only.",
-  "era": "UPRN and street checked against the Church Road sale sequence. Swift Road frontage explicitly withdrawn.",
-  "observed": "UPRN 100060689876 falls on this plot in the even row between 2a and 22 Church Road. The earlier 18 Swift Road attribution used the wrong street.",
-  "change": "Correct the address and withdraw the facade match. Keep the survey roof and provisional Swift Road geometry pending a separate rebuild.",
-  "unknown": "No Church Road elevation tested here yet. Do not use the retired photograph as evidence for the present grade.",
+  "scope": "direct",
+  "url": "https://www.rightmove.co.uk/house-prices/details/f6d73149-5b1d-4b72-aeec-8b94fe2d1f1e",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/2c1d3faf-5e29-4c11-9e28-66c57750ef1b",
+  "credit": "Rightmove sale archive, 20 and 16 Church Road, Southampton SO19 9FS",
+  "era": "Listing photographs, exposure dates unknown. May 2024 EA last returns.",
+  "observed": "The companion of 20. Left entrance in dark plum with blue and green bins. High light with small open vent over a single low painted bay, without an upper gable. Seen also to the left in the 16 view.",
+  "change": "Replace the two-storey gable with a flush upper wall, low white canted bay and arched entrance. Follow EA ridge 20.08 m ODN at 3.39 m behind the front, two successive rear drops, and the photographed front details.",
+  "unknown": "Window subdivisions away from the photograph, exact threshold and depth, current paint and movable forecourt items remain approximate. The lower rear wing is inferred from the survey.",
   "withdrawn_swift_reference": {
    "url": "https://www.rightmove.co.uk/house-prices/details/e3a810b3-f2ef-4c37-9ed5-1f5c1dc8bff4",
    "secondary": "https://www.rightmove.co.uk/house-prices/details/3c53a3fc-9550-4d9d-9b59-8d08745676fb",
@@ -3993,7 +4123,15 @@
   "address_correction": {
    "address": "18 Church Road",
    "source": "https://www.doogal.co.uk/UPRN?postcode=SO19%209FS"
-  }
+  },
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/cf25eeb05/72747877/cf25eeb0514c1cf895e2fc1df8bfa1e8_max_656x437.jpg",
+  "sha256": "fd711d2e7bf0911e6440242be1a76d247bdf1023ab1b5379634f179f4bac785d",
+  "supporting_image": "https://media.rightmove.co.uk/dir/property-photo/e6bf0516a/89096025/e6bf0516aa9515ce0273aeec1036ca1a_max_656x437.jpeg",
+  "uprn_url": "https://www.doogal.co.uk/UPRN?postcode=SO19%209FS",
+  "evidence_uprns": [
+   "100060689876"
+  ],
+  "address_note": "Church Road UPRN 100060689876 at 50.89185, -1.379839 falls within the original mapped house. Nos 2, 4, 6, 8, 12, 14, 16 and 20 have separate sale pins. No 10 and No 18 are each visible between confirmed neighbours. The retired Swift Road sale pins are outside the reconstructed row."
  },
  "way/809469105": {
   "title": "86 Swift Road",
@@ -4312,17 +4450,17 @@
   "title": "20 Church Road",
   "face": "West",
   "eye": [
-   741.325,
-   -384.188,
-   14.159
+   741.089,
+   -383.47,
+   13.5
   ],
   "target": [
-   750.965,
-   -387.93,
-   15.313
+   751.066,
+   -387.824,
+   15.813
   ],
-  "fov": 74,
-  "rights": "Reference only. Image rights remain with the original contributor.",
+  "fov": 69,
+  "rights": "Reference only. Images remain with their contributors. Contains Environment Agency and OS data under Open Government Licence v3.0.",
   "design": {
    "a": [
     751.89,
@@ -4332,25 +4470,33 @@
     750.04,
     -389.8
    ],
-   "style": "gable",
+   "style": "church",
    "colour": "red",
    "door": 1,
-   "split": 10.24,
-   "eave": 18.035,
-   "ridge": 19.695,
-   "rear": 14.85,
+   "split": 7.869,
+   "eave": 18.053,
+   "ridge": 19.892,
+   "rear": 17.502,
    "ground": 12.37,
-   "number": "20"
+   "number": "20",
+   "peak": 3.395,
+   "tail": 14.49,
+   "step": 11.22,
+   "stack": [
+    -0.6,
+    3.301,
+    21.061
+   ]
   },
   "audit_address": "20 Swift Road",
-  "scope": "plan",
-  "url": "https://www.doogal.co.uk/UPRN?postcode=SO19%209FS",
-  "secondary": "https://www.openstreetmap.org/way/809711742",
-  "credit": "OS Open UPRN via Doogal, SO19 9FS. Address control only.",
-  "era": "UPRN and street checked against the Church Road sale sequence. Swift Road frontage explicitly withdrawn.",
-  "observed": "UPRN 100060689878 falls on this plot in the even row between 2a and 22 Church Road. The earlier 20 Swift Road attribution used the wrong street.",
-  "change": "Correct the address and withdraw the facade match. Keep the survey roof and provisional Swift Road geometry pending a separate rebuild.",
-  "unknown": "No Church Road elevation tested here yet. Do not use the retired photograph as evidence for the present grade.",
+  "scope": "direct",
+  "url": "https://www.rightmove.co.uk/house-prices/details/f6d73149-5b1d-4b72-aeec-8b94fe2d1f1e",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/2c1d3faf-5e29-4c11-9e28-66c57750ef1b",
+  "credit": "Rightmove sale archive, 20 and 16 Church Road, Southampton SO19 9FS",
+  "era": "Listing photographs, exposure dates unknown. May 2024 EA last returns.",
+  "observed": "End beside the wide path on its left with white sash head over a bay with a shallow hip and a white right entrance in the twin arch. Low tiled back roof with a pale wall below the brick gable.",
+  "change": "Replace the two-storey gable with a flush upper wall, low white canted bay and arched entrance. Follow EA ridge 19.89 m ODN at 3.40 m behind the front, two successive rear drops, and the photographed front details.",
+  "unknown": "Window subdivisions away from the photograph, exact threshold and depth, current paint and movable forecourt items remain approximate. The lower rear wing is inferred from the survey.",
   "withdrawn_swift_reference": {
    "url": "https://www.rightmove.co.uk/house-prices/details/e3a810b3-f2ef-4c37-9ed5-1f5c1dc8bff4",
    "secondary": "https://www.rightmove.co.uk/house-prices/details/3c53a3fc-9550-4d9d-9b59-8d08745676fb",
@@ -4366,7 +4512,15 @@
   "address_correction": {
    "address": "20 Church Road",
    "source": "https://www.doogal.co.uk/UPRN?postcode=SO19%209FS"
-  }
+  },
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/cf25eeb05/72747877/cf25eeb0514c1cf895e2fc1df8bfa1e8_max_656x437.jpg",
+  "sha256": "fd711d2e7bf0911e6440242be1a76d247bdf1023ab1b5379634f179f4bac785d",
+  "supporting_image": "https://media.rightmove.co.uk/dir/property-photo/e6bf0516a/89096025/e6bf0516aa9515ce0273aeec1036ca1a_max_656x437.jpeg",
+  "uprn_url": "https://www.doogal.co.uk/UPRN?postcode=SO19%209FS",
+  "evidence_uprns": [
+   "100060689878"
+  ],
+  "address_note": "Church Road UPRN 100060689878 at 50.891868, -1.379811 falls within the original mapped house. Nos 2, 4, 6, 8, 12, 14, 16 and 20 have separate sale pins. No 10 and No 18 are each visible between confirmed neighbours. The retired Swift Road sale pins are outside the reconstructed row."
  },
  "way/809469104": {
   "title": "90 Swift Road",

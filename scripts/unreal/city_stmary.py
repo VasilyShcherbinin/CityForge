@@ -1728,8 +1728,8 @@ class Plot(Terrace):
             return
         if n == "93734":
             self.display(0, w, BLACK, "-", 0)
-            self.box(0, -0.549, b + 2.878, w - 0.059, 0.163, 0.797, WHITE, "paint")
-            logo(self, "B fluent", -0.971, 0.645, b + 2.923, 2.326, 0.467, NAVY, None)
+            self.box(0, -0.549, b + 2.519, w - 0.059, 0.163, 0.649, WHITE, "paint")
+            logo(self, "B fluent", -0.971, 0.645, b + 2.858, 2.326, 0.426, NAVY, None)
             logo(
                 self,
                 "School of English",

@@ -1,13 +1,13 @@
 {
  "way/761505728": {
   "title": "22 Vineyard Close",
-  "scope": "plan",
-  "url": "https://www.rightmove.co.uk/house-prices/details/920f7950-eeb5-49f6-b4d6-624e35201e77",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/9afaae0ff/141773921/9afaae0ff91f65003a2ac39028ad51a5_max_296x197.jpg",
-  "anchor": 19,
+  "scope": "direct",
+  "url": "https://www.rightmove.co.uk/house-prices/details/ad7898d6-4067-4445-8c26-c28e58931466",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/955ff2cef/171644279/955ff2cefd1830c58ecb1e8210d485e4_max_656x437.jpeg",
+  "anchor": 22,
   "secondary": "https://www.openstreetmap.org/way/761505728",
   "face": "East",
-  "credit": "Rightmove, numbered sale archive for 19 Vineyard Close. Reference only.",
+  "credit": "Rightmove public archive, 22, Vineyard Close, Southampton SO19 7DD. Reference only.",
   "era": "Public sale exterior, date unconfirmed. EA roof survey, archived map footprints.",
   "eye": [
    969.73,
@@ -20,29 +20,32 @@
    20.33
   ],
   "fov": 69,
-  "observed": "End of the eastern-facing row, no documentary view of the gable.",
-  "change": "Follow the 3.97 m east face of the mapped plot with cream walls, a right entrance and a roof fitted to the local survey. Shared porch landing at 17.413 m to span the terrain slope.",
-  "unknown": "Position on the run and frontage hand inferred. Obtain a separate exterior before promotion.",
+  "observed": "Light end beside timber gate, one large upper pane beside a small vented bedroom window. A circular light, pale bracket, dark lamp and double pantile hood distinguish this entrance.",
+  "change": "Restore cream render, unbroken large upper light, roundel and wall lamp beside the shared bracketed canopy.",
+  "unknown": "The conservatory visible in the rear gallery needs an independent check of the footprint and is not addressed in this frontage pass.",
   "number": 22,
   "hand": 1,
   "wall": "cream",
   "door": "white",
-  "landing": 17.413
+  "landing": 17.413,
+  "reference": "22_8",
+  "photo_sha256": "b81cb7f02c451d271d87e781e230ad64343b3c5f2f24f721b96807bc20798418",
+  "author": "Rightmove public archive, 22, Vineyard Close, Southampton SO19 7DD"
  },
  "way/761505720": {
   "title": "14 Vineyard Close",
-  "scope": "plan",
-  "url": "https://www.rightmove.co.uk/house-prices/details/383a01bc-26b0-48de-8864-a2ce1126c8cd",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/5e17ddb7d/118223045/5e17ddb7d1dccb49419b6cc240c5a040_max_296x197.jpg",
-  "anchor": 11,
+  "scope": "direct",
+  "url": "https://www.rightmove.co.uk/house-prices/details/9d639b47-5720-4a1f-9949-2e15f117af96",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/97bb300e6/156437864/97bb300e6842f83fc8a215fe23b7855f_max_656x437.jpeg",
+  "anchor": 13,
   "secondary": "https://www.openstreetmap.org/way/761505720",
   "face": "East",
-  "credit": "Rightmove, numbered sale archive for 11 Vineyard Close. Reference only.",
+  "credit": "Rightmove public archive, 13, Vineyard Close, Southampton SO19 7DD. Reference only.",
   "era": "Public sale exterior, date unconfirmed. EA roof survey, archived map footprints.",
   "eye": [
-   922.808,
-   416.709,
-   18.895
+   921.751,
+   419.54,
+   18.887
   ],
   "target": [
    913.705,
@@ -50,13 +53,17 @@
    19.94
   ],
   "fov": 69,
-  "observed": "Red run confirmed, outer end unresolved.",
-  "change": "Follow the 3.96 m east face of the mapped plot with brick walls, a right entrance and a roof fitted to the local survey.",
-  "unknown": "Position on the run and frontage hand inferred. Obtain a separate exterior before promotion.",
+  "observed": "The sole red-brick end immediately left of No.13 has a darker door with two black panels on the jamb. Two wide upper windows meet over the shared canopy.",
+  "change": "Model the left end of the photographed pair, darker entrance, returned brick support and paired porch slopes.",
+  "unknown": "The door is partly shadowed. The left gable is beyond the photographed edge.",
   "number": 14,
   "hand": 1,
   "wall": "brick",
-  "door": "white"
+  "door": "brown",
+  "landing": 17.093,
+  "reference": "13_8",
+  "photo_sha256": "d6e3108e6a42fb0f3afe68b2d3139465fb3d7495de579fff8319fd62b19ad9bf",
+  "author": "Rightmove public archive, 13, Vineyard Close, Southampton SO19 7DD"
  },
  "way/761505724": {
   "title": "18 Vineyard Close",
@@ -89,18 +96,18 @@
  },
  "way/761505727": {
   "title": "21 Vineyard Close",
-  "scope": "plan",
-  "url": "https://www.rightmove.co.uk/house-prices/details/920f7950-eeb5-49f6-b4d6-624e35201e77",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/9afaae0ff/141773921/9afaae0ff91f65003a2ac39028ad51a5_max_296x197.jpg",
-  "anchor": 19,
+  "scope": "direct",
+  "url": "https://www.rightmove.co.uk/house-prices/details/ad7898d6-4067-4445-8c26-c28e58931466",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/955ff2cef/171644279/955ff2cefd1830c58ecb1e8210d485e4_max_656x437.jpeg",
+  "anchor": 22,
   "secondary": "https://www.openstreetmap.org/way/761505727",
   "face": "East",
-  "credit": "Rightmove, numbered sale archive for 19 Vineyard Close. Reference only.",
+  "credit": "Rightmove public archive, 22, Vineyard Close, Southampton SO19 7DD. Reference only.",
   "era": "Public sale exterior, date unconfirmed. EA roof survey, archived map footprints.",
   "eye": [
-   970.109,
-   422.974,
-   18.784
+   968.753,
+   420.227,
+   18.81
   ],
   "target": [
    960.865,
@@ -108,24 +115,27 @@
    20.34
   ],
   "fov": 69,
-  "observed": "Matching measured bay in the pale row beyond the edge of the image.",
-  "change": "Follow the 3.91 m east face of the mapped plot with cream walls, a left entrance and a roof fitted to the local survey. Shared porch landing at 17.413 m to span the terrain slope.",
-  "unknown": "Position on the run and frontage hand inferred. Obtain a separate exterior before promotion.",
+  "observed": "Immediately right of 22 the render changes from buff to very pale green. The white door has a small curved light and a narrow sidelight under a dark bracket. Both upper panes are visible.",
+  "change": "Model the neighbouring half of the joint hood, lighter green return, curved door light and dark sidelight frame.",
+  "unknown": "The front lower window is outside the view. The side light and tile colours are interpreted from one edge.",
   "number": 21,
   "hand": -1,
   "wall": "cream",
   "door": "white",
-  "landing": 17.413
+  "landing": 17.413,
+  "reference": "22_8",
+  "photo_sha256": "b81cb7f02c451d271d87e781e230ad64343b3c5f2f24f721b96807bc20798418",
+  "author": "Rightmove public archive, 22, Vineyard Close, Southampton SO19 7DD"
  },
  "way/761505716": {
   "title": "13 Vineyard Close",
-  "scope": "plan",
-  "url": "https://www.rightmove.co.uk/house-prices/details/383a01bc-26b0-48de-8864-a2ce1126c8cd",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/5e17ddb7d/118223045/5e17ddb7d1dccb49419b6cc240c5a040_max_296x197.jpg",
-  "anchor": 11,
+  "scope": "direct",
+  "url": "https://www.rightmove.co.uk/house-prices/details/9d639b47-5720-4a1f-9949-2e15f117af96",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/97bb300e6/156437864/97bb300e6842f83fc8a215fe23b7855f_max_656x437.jpeg",
+  "anchor": 13,
   "secondary": "https://www.openstreetmap.org/way/761505716",
   "face": "East",
-  "credit": "Rightmove, numbered sale archive for 11 Vineyard Close. Reference only.",
+  "credit": "Rightmove public archive, 13, Vineyard Close, Southampton SO19 7DD. Reference only.",
   "era": "Public sale exterior, date unconfirmed. EA roof survey, archived map footprints.",
   "eye": [
    923.18,
@@ -138,13 +148,17 @@
    19.87
   ],
   "fov": 69,
-  "observed": "The image clips the left run. Cannot separate the join to 14.",
-  "change": "Follow the 3.96 m east face of the mapped plot with brick walls, a left entrance and a roof fitted to the local survey.",
-  "unknown": "Position on the run and frontage hand inferred. Obtain a separate exterior before promotion.",
+  "observed": "The numbered view shows a white door with twin narrow lights on the right half of the shared canopy. A round number plaque and two green bins stand beside the right window.",
+  "change": "Pair the tiled hood with 14 and add a white split-light door, dark bracket and small circular plaque.",
+  "unknown": "Bins are movable. Current roof staining and exact finish of the glazing remain uncertain.",
   "number": 13,
   "hand": -1,
   "wall": "brick",
-  "door": "white"
+  "door": "white",
+  "landing": 17.093,
+  "reference": "13_8",
+  "photo_sha256": "d6e3108e6a42fb0f3afe68b2d3139465fb3d7495de579fff8319fd62b19ad9bf",
+  "author": "Rightmove public archive, 13, Vineyard Close, Southampton SO19 7DD"
  },
  "way/761505730": {
   "title": "24 Vineyard Close",
@@ -294,13 +308,13 @@
  },
  "way/761505721": {
   "title": "16 Vineyard Close",
-  "scope": "plan",
-  "url": "https://www.rightmove.co.uk/house-prices/details/a4e14d7b-667e-49cd-bce0-105124b2d09f",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/ad572244b/138520364/ad572244ba9e8367286b376d0b5d5fb5_max_296x197.jpeg",
-  "anchor": 17,
+  "scope": "direct",
+  "url": "https://www.rightmove.co.uk/house-prices/details/246f1fa4-0a8d-4fff-b495-f8a3c4430862",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/b2bf1899e/157539977/b2bf1899ea8cc1bc03e5aa207ec8f703_max_656x437.jpeg",
+  "anchor": 16,
   "secondary": "https://www.openstreetmap.org/way/761505721",
   "face": "West",
-  "credit": "Rightmove, numbered sale archive for 17 Vineyard Close. Reference only.",
+  "credit": "Rightmove public archive, 16, Vineyard Close, Southampton SO19 7DD. Reference only.",
   "era": "Public sale exterior, date unconfirmed. EA roof survey, archived map footprints.",
   "eye": [
    916.56,
@@ -313,13 +327,17 @@
    20.14
   ],
   "fov": 69,
-  "observed": "Pale return by the upper change of roof. Door finish uncertain at this scale.",
-  "change": "Follow the 3.98 m west face of the mapped plot with cream walls, a left entrance and a roof fitted to the local survey.",
-  "unknown": "Position on the run and frontage hand inferred. Obtain a separate exterior before promotion.",
+  "observed": "The sale view looks along the two paved strips to a white entrance behind a single white cheek. The pale wall has a white split casement below a bright red brick lintel.",
+  "change": "Unify the landing and roof of the porch with 15. Separate the dark and white entrances under the dark brackets.",
+  "unknown": "An alternative exposure at No.15 shows a darker pair. The exact repaint date and bins are unverified.",
   "number": 16,
   "hand": -1,
   "wall": "cream",
-  "door": "white"
+  "door": "white",
+  "landing": 17.211,
+  "reference": "16_3",
+  "photo_sha256": "606d0f2e3b37be08b9ed96140c59ecf0d29fbbe51c9542021b8dfcb320211214",
+  "author": "Rightmove public archive, 16, Vineyard Close, Southampton SO19 7DD"
  },
  "way/761505745": {
   "title": "25 Vineyard Close",
@@ -412,13 +430,13 @@
  },
  "way/761505722": {
   "title": "15 Vineyard Close",
-  "scope": "plan",
-  "url": "https://www.rightmove.co.uk/house-prices/details/a4e14d7b-667e-49cd-bce0-105124b2d09f",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/ad572244b/138520364/ad572244ba9e8367286b376d0b5d5fb5_max_296x197.jpeg",
-  "anchor": 17,
+  "scope": "direct",
+  "url": "https://www.rightmove.co.uk/house-prices/details/246f1fa4-0a8d-4fff-b495-f8a3c4430862",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/b2bf1899e/157539977/b2bf1899ea8cc1bc03e5aa207ec8f703_max_656x437.jpeg",
+  "anchor": 16,
   "secondary": "https://www.openstreetmap.org/way/761505722",
   "face": "West",
-  "credit": "Rightmove, numbered sale archive for 17 Vineyard Close. Reference only.",
+  "credit": "Rightmove public archive, 16, Vineyard Close, Southampton SO19 7DD. Reference only.",
   "era": "Public sale exterior, date unconfirmed. EA roof survey, archived map footprints.",
   "eye": [
    916.631,
@@ -431,13 +449,19 @@
    20.02
   ],
   "fov": 69,
-  "observed": "End furthest from the visible gable of 18. Cream range continues in the background.",
-  "change": "Follow the 3.91 m west face of the mapped plot with cream walls, a right entrance and a roof fitted to the local survey.",
-  "unknown": "Position on the run and frontage hand inferred. Obtain a separate exterior before promotion.",
+  "observed": "The left end facing 14 is confirmed by the return at 18 and the views at 15 and 16. Two narrow paths meet a dark common hood, brown left leaf and white right leaf with white centre cheek.",
+  "change": "Set the landing and hood continuously across both addresses. Use the white casements in the wider lawn view, red soldier lintel and rainwater pipe at the left end.",
+  "unknown": "Dark upper frames in the alternative No.15 view differ. The ordering of the two exposures cannot be established.",
   "number": 15,
   "hand": 1,
   "wall": "cream",
-  "door": "white"
+  "door": "brown",
+  "landing": 17.211,
+  "reference": "16_3",
+  "photo_sha256": "606d0f2e3b37be08b9ed96140c59ecf0d29fbbe51c9542021b8dfcb320211214",
+  "author": "Rightmove public archive, 16, Vineyard Close, Southampton SO19 7DD",
+  "companion": "https://www.rightmove.co.uk/house-prices/details/d9ffce8c-9063-48ca-b832-546dc567dfac",
+  "companion_image": "https://media.rightmove.co.uk/dir/property-photo/bdf2dbb3c/17285083/bdf2dbb3c22c9e014b49e44e3e832547_max_296x197.jpg"
  },
  "way/761505742": {
   "title": "26 Vineyard Close",
@@ -506,7 +530,7 @@
   "anchor": 27,
   "secondary": "https://www.openstreetmap.org/way/761505743",
   "face": "West",
-  "credit": "Rightmove, numbered sale archive for 27 Vineyard Close. Reference only.",
+  "credit": "Rightmove public archive, 27, Vineyard Close, Southampton SO19 7DD. Reference only.",
   "era": "Public sale exterior, date unconfirmed. EA roof survey, archived map footprints.",
   "eye": [
    1033.948,
@@ -519,14 +543,19 @@
    20.7
   ],
   "fov": 69,
-  "observed": "Pale paint and dark brown diamond panes beside narrow upper light. Dark wood doorway next to the white one and brick lintel.",
-  "change": "Follow the 3.98 m west face of the mapped plot with cream walls, a left entrance and a roof fitted to the local survey. Shared porch landing at 18.125 m to span the terrain slope.",
-  "unknown": "Door colour, exact porch depth, garden planting and rear openings are estimates.",
+  "observed": "Both the numbered views of 27 and 28 show 27 on the right with a dark door, paired inset lights, diamond leads and brown casements. The changing leaf belongs to the neighbour at the left, beyond the pale partition.",
+  "change": "Restore the diamond pattern on the windows, twin door lights, contrasting bracket and half of the common entrance cheek. Keep the shared landing elevation.",
+  "unknown": "The door of 28 appears white when viewed from 27. Keep the green finish from its own record. The exact photo dates are unresolved.",
   "number": 27,
   "hand": -1,
   "wall": "cream",
   "door": "dark",
-  "landing": 18.125
+  "landing": 18.125,
+  "reference": "27",
+  "photo_sha256": "ecdb32872eaeaa60cdf89e9a684bd8fed7b08083ee35a8488122dd1fbdc0a849",
+  "author": "Rightmove public archive, 27, Vineyard Close, Southampton SO19 7DD",
+  "companion": "https://www.rightmove.co.uk/house-prices/details/d46aa0c3-5653-436d-8568-d3d17112831c",
+  "companion_image": "https://media.rightmove.co.uk/dir/property-photo/72e7f2c08/82655069/72e7f2c082e517626154e59e488be6d2_max_296x197.jpg"
  },
  "way/761505739": {
   "title": "31 Vineyard Close",
@@ -592,11 +621,11 @@
   "title": "28 Vineyard Close",
   "scope": "direct",
   "url": "https://www.rightmove.co.uk/house-prices/details/d46aa0c3-5653-436d-8568-d3d17112831c",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/72e7f2c08/82655069/72e7f2c082e517626154e59e488be6d2_max_296x197.jpg",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/72e7f2c08/82655069/72e7f2c082e517626154e59e488be6d2_max_656x437.jpg",
   "anchor": 28,
   "secondary": "https://www.openstreetmap.org/way/761505744",
   "face": "West",
-  "credit": "Rightmove, numbered sale archive for 28 Vineyard Close. Reference only.",
+  "credit": "Rightmove public archive, 28, Vineyard Close, Southampton SO19 7DD. Reference only.",
   "era": "Public sale exterior, date unconfirmed. EA roof survey, archived map footprints.",
   "eye": [
    1034.331,
@@ -609,14 +638,17 @@
    21.49
   ],
   "fov": 69,
-  "observed": "Green door beside dark glazed entrance, pale render, brick lintels, paired path and garden hedge.",
-  "change": "Follow the 3.97 m west face of the mapped plot with cream walls, a right entrance and a roof fitted to the local survey. Shared porch landing at 18.125 m to span the terrain slope.",
-  "unknown": "Door colour, exact porch depth, garden planting and rear openings are estimates.",
+  "observed": "The original green entrance on the left, pale casements, white bracket, brick lintel and division from the dark glazed door of 27 are retained.",
+  "change": "Finish the adjacent pale side of the central cheek and the white edge of the shared hood. Preserve the recorded green entrance and shared porch level.",
+  "unknown": "The neighbouring photograph shows a different pale finish on this door. The hedge extent and exact repaint year are not known.",
   "number": 28,
   "hand": 1,
   "wall": "cream",
   "door": "green",
-  "landing": 18.125
+  "landing": 18.125,
+  "reference": "28_9",
+  "photo_sha256": "6819eebd5557910513a18307908ae31b995231e22a40c5641eec67cc5f61f4d3",
+  "author": "Rightmove public archive, 28, Vineyard Close, Southampton SO19 7DD"
  },
  "way/761505740": {
   "title": "30 Vineyard Close",
@@ -679,18 +711,18 @@
  },
  "way/761505733": {
   "title": "33 Vineyard Close",
-  "scope": "plan",
-  "url": "https://www.rightmove.co.uk/house-prices/details/f09663cd-9e4a-4966-aba6-330e20044a64",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/f7106add2/154354040/f7106add2785801bfa7cd4c595f96e55_max_296x197.jpeg",
-  "anchor": 34,
+  "scope": "direct",
+  "url": "https://www.rightmove.co.uk/house-prices/details/f683b0fd-5c62-4933-8d10-6bffc3c6ad87",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/789143e53/108201470/789143e53a3c27763c6d45a4a745639b_max_656x437.jpg",
+  "anchor": 32,
   "secondary": "https://www.openstreetmap.org/way/761505733",
   "face": "West",
-  "credit": "Rightmove, numbered sale archive for 34 Vineyard Close. Reference only.",
+  "credit": "Rightmove public archive, 32, Vineyard Close, Southampton SO19 7DD. Reference only.",
   "era": "Public sale exterior, date unconfirmed. EA roof survey, archived map footprints.",
   "eye": [
-   978.135,
-   444.155,
-   19.172
+   979.35,
+   444.279,
+   19.227
   ],
   "target": [
    987.38,
@@ -698,14 +730,18 @@
    20.62
   ],
   "fov": 69,
-  "observed": "Pale row next to 34, only a partial view. Entry pairing unresolved.",
-  "change": "Follow the 3.98 m west face of the mapped plot with cream walls, a right entrance and a roof fitted to the local survey. Shared porch landing at 17.716 m to span the terrain slope.",
-  "unknown": "Position on the run and frontage hand inferred. Obtain a separate exterior before promotion.",
+  "observed": "The lower of the two cream pairs has red-brown framed upper windows and a left timber entrance with twin narrow panels. No. 32 on the road end has the broad glazed door instead.",
+  "change": "Model the timber left half of the paired entrance, brown joinery, cream post and red head above the partially screened ground-floor window.",
+  "unknown": "The hedge obscures the lower sill. Rear additions and exact timber stain remain uncertain.",
   "number": 33,
   "hand": 1,
   "wall": "cream",
-  "door": "white",
-  "landing": 17.716
+  "door": "brown",
+  "landing": 17.716,
+  "reference": "32_0",
+  "photo_sha256": "081517f2f607dea35b5da10e2bbc24b6e6097b427c0ee203db97fcc26b35e3d2",
+  "author": "Rightmove public archive, 32, Vineyard Close, Southampton SO19 7DD",
+  "companion": "https://www.rightmove.co.uk/house-prices/details/f09663cd-9e4a-4966-aba6-330e20044a64"
  },
  "way/761505741": {
   "title": "29 Vineyard Close",
@@ -744,12 +780,12 @@
   "anchor": 37,
   "secondary": "https://www.openstreetmap.org/way/761505737",
   "face": "East",
-  "credit": "Rightmove, numbered sale archive for 37 Vineyard Close. Reference only.",
+  "credit": "Rightmove public archive, 37, Vineyard Close, Southampton SO19 7DD. Reference only.",
   "era": "Public sale exterior, date unconfirmed. EA roof survey, archived map footprints.",
   "eye": [
-   985.456,
-   448.747,
-   19.569
+   984.123,
+   446.533,
+   19.421
   ],
   "target": [
    976.21,
@@ -757,13 +793,18 @@
    20.56
   ],
   "fov": 69,
-  "observed": "Low red brick block with pale tiled porch beside a rectangular white light. Fence panels near entry.",
-  "change": "Follow the 3.92 m east face of the mapped plot with brick walls, a left entrance and a roof fitted to the local survey.",
-  "unknown": "Door colour, exact porch depth, garden planting and rear openings are estimates.",
+  "observed": "The middle of the three red homes is confirmed by the exposed end wall at 38. At the right of the shared canopy the threshold has a white door and dark letter box, opposite a narrow path. A lattice sits below the low double window.",
+  "change": "Restore the white leaf to the middle home with a dark lower box, white bracket, shallow trellis and short fence. Keep the left door assigned to 38.",
+  "unknown": "The alternative image at 38 shows partial replacement glazing. The right fence height and position on the lawn remain estimates.",
   "number": 37,
   "hand": -1,
   "wall": "brick",
-  "door": "dark"
+  "door": "white",
+  "reference": "37",
+  "photo_sha256": "0fef04abfd4881f60c76702124d1ae088f59012e4b87a0b068e34392e759dce0",
+  "author": "Rightmove public archive, 37, Vineyard Close, Southampton SO19 7DD",
+  "companion": "https://www.rightmove.co.uk/house-prices/details/885bb3b6-8108-45a4-8e94-65cfe0b81ee8",
+  "companion_image": "https://media.rightmove.co.uk/dir/property-photo/a92d6635b/167464196/a92d6635b6a6aba5c6b668ae653c4397_max_296x197.jpeg"
  },
  "way/761505734": {
   "title": "34 Vineyard Close",
@@ -797,13 +838,13 @@
  },
  "way/761505749": {
   "title": "39 Vineyard Close",
-  "scope": "plan",
-  "url": "https://www.rightmove.co.uk/house-prices/details/885bb3b6-8108-45a4-8e94-65cfe0b81ee8",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/a92d6635b/167464196/a92d6635b6a6aba5c6b668ae653c4397_max_296x197.jpeg",
-  "anchor": 38,
+  "scope": "direct",
+  "url": "https://www.rightmove.co.uk/house-prices/details/aec24982-d0e3-4db5-9f6d-9a76a0a33635",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/ebdd56c65/9608307/ebdd56c6509fd5da446f566c7b0db9db_max_656x437.jpg",
+  "anchor": 39,
   "secondary": "https://www.openstreetmap.org/way/761505749",
   "face": "West",
-  "credit": "Rightmove, numbered sale archive for 38 Vineyard Close. Reference only.",
+  "credit": "Rightmove public archive, 39, Vineyard Close, Southampton SO19 7DD. Reference only.",
   "era": "Public sale exterior, date unconfirmed. EA roof survey, archived map footprints.",
   "eye": [
    933.913,
@@ -816,13 +857,36 @@
    20.17
   ],
   "fov": 69,
-  "observed": "Angled return with lower survey height. No separate image of this pair.",
-  "change": "Follow the 4.02 m west face of the mapped plot with brick walls, a right entrance and a roof fitted to the local survey.",
-  "unknown": "Position on the run and frontage hand inferred. Obtain a separate exterior before promotion.",
+  "observed": "The lower roof of the angled semi borders the dark side gate. A white enclosed porch with a small side pane occupies the LEFT end, below a paired upper window and red alarm. A short brick division meets the dark door on the left.",
+  "change": "Reverse the entrance hand and place the enclosed brick porch on the left with a glazed white door, side window, threshold step, white pipe and red alarm. Leave the side gate outside the circulation model.",
+  "unknown": "The gate position, wall length and status of the low rear return are uncertain. The EA returns support a lower front overhang here and the higher adjoining pitch.",
   "number": 39,
-  "hand": 1,
+  "hand": -1,
   "wall": "brick",
-  "door": "white"
+  "door": "white",
+  "additional_solid_rings": [
+   [
+    [
+     940.2914,
+     448.4082
+    ],
+    [
+     940.8403,
+     446.9651
+    ],
+    [
+     941.9348,
+     447.3814
+    ],
+    [
+     941.386,
+     448.8245
+    ]
+   ]
+  ],
+  "reference": "39_5",
+  "photo_sha256": "8dc4172f90094079048d0f0c6fbf12392fc9581ca7bef8ea97d7db6cf846a869",
+  "author": "Rightmove public archive, 39, Vineyard Close, Southampton SO19 7DD"
  },
  "way/761505738": {
   "title": "36 Vineyard Close",
@@ -832,7 +896,7 @@
   "anchor": 37,
   "secondary": "https://www.openstreetmap.org/way/761505738",
   "face": "East",
-  "credit": "Rightmove, numbered sale archive for 37 Vineyard Close. Reference only.",
+  "credit": "Rightmove public archive, 37, Vineyard Close, Southampton SO19 7DD. Reference only.",
   "era": "Public sale exterior, date unconfirmed. EA roof survey, archived map footprints.",
   "eye": [
    985.532,
@@ -845,13 +909,16 @@
    21.25
   ],
   "fov": 69,
-  "observed": "Last house beyond the red front of 37. Most of the entry is screened by planting.",
-  "change": "Follow the 4.04 m east face of the mapped plot with brick walls, a left entrance and a roof fitted to the local survey.",
-  "unknown": "Position on the run and frontage hand inferred. Obtain a separate exterior before promotion.",
+  "observed": "The right end of the short red run steps uphill beyond 37. A separate pale bracketed canopy sits to the right of the low dividing fence. The building has broad white casements.",
+  "change": "Keep the surveyed uphill eaves and restore the isolated bracket and separate entrance under a light fascia.",
+  "unknown": "The outermost doorway is screened by foliage. No independently numbered view confirms the exact leaf or entrance position.",
   "number": 36,
   "hand": -1,
   "wall": "brick",
-  "door": "white"
+  "door": "dark",
+  "reference": "37",
+  "photo_sha256": "0fef04abfd4881f60c76702124d1ae088f59012e4b87a0b068e34392e759dce0",
+  "author": "Rightmove public archive, 37, Vineyard Close, Southampton SO19 7DD"
  },
  "way/761505735": {
   "title": "35 Vineyard Close",
@@ -886,17 +953,17 @@
  "way/761505748": {
   "title": "40 Vineyard Close",
   "scope": "plan",
-  "url": "https://www.rightmove.co.uk/house-prices/details/885bb3b6-8108-45a4-8e94-65cfe0b81ee8",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/a92d6635b/167464196/a92d6635b6a6aba5c6b668ae653c4397_max_296x197.jpeg",
-  "anchor": 38,
+  "url": "https://www.rightmove.co.uk/house-prices/details/aec24982-d0e3-4db5-9f6d-9a76a0a33635",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/ebdd56c65/9608307/ebdd56c6509fd5da446f566c7b0db9db_max_656x437.jpg",
+  "anchor": 39,
   "secondary": "https://www.openstreetmap.org/way/761505748",
   "face": "West",
-  "credit": "Rightmove, numbered sale archive for 38 Vineyard Close. Reference only.",
+  "credit": "Rightmove public archive, 39, Vineyard Close, Southampton SO19 7DD. Reference only.",
   "era": "Public sale exterior, date unconfirmed. EA roof survey, archived map footprints.",
   "eye": [
-   931.004,
-   450.258,
-   18.221
+   932.467,
+   448.516,
+   18.305
   ],
   "target": [
    940.015,
@@ -904,13 +971,16 @@
    20.18
   ],
   "fov": 69,
-  "observed": "Wider angle plot against the garage group. Photographic evidence for 38 cannot verify the extra width or door treatment.",
-  "change": "Follow the 7.06 m west face of the mapped plot with brick walls, a left entrance and a roof fitted to the local survey.",
-  "unknown": "Position on the run and frontage hand inferred. Obtain a separate exterior before promotion.",
+  "observed": "The taller half on the left of 39 has a dark recessed entrance immediately against the party boundary. The measured plan widens at the front and narrows behind the left wing.",
+  "change": "Move the entrance from the outer left to the party end, beneath the short bracket. Retain the footprint of the wider wing and space the lights across it.",
+  "unknown": "Only the party end is shown in the neighbouring photograph. The other openings and the rear wing are provisional.",
   "number": 40,
-  "hand": -1,
+  "hand": 1,
   "wall": "brick",
-  "door": "white"
+  "door": "dark",
+  "reference": "39_5",
+  "photo_sha256": "8dc4172f90094079048d0f0c6fbf12392fc9581ca7bef8ea97d7db6cf846a869",
+  "author": "Rightmove public archive, 39, Vineyard Close, Southampton SO19 7DD"
  },
  "way/761306126": {
   "title": "9 Vineyard Close",
@@ -1146,13 +1216,13 @@
  },
  "way/761306119": {
   "title": "1 Vineyard Close",
-  "scope": "plan",
-  "url": "https://www.rightmove.co.uk/house-prices/details/14fc48c8-3ef1-47bd-9b7b-2b7875ba4c75",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/a7dff579c/23080965/a7dff579c48e69560a53598a9c5aaace_max_296x197.jpg",
-  "anchor": 4,
+  "scope": "direct",
+  "url": "https://www.rightmove.co.uk/house-prices/details/20a696d8-1f34-4ace-b513-e8e15b67a7bc",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/d097cbb20/37120549/d097cbb204e0cb56763f80a6b82cd1aa_max_656x437.jpg",
+  "anchor": 1,
   "secondary": "https://www.openstreetmap.org/way/761306119",
   "face": "West",
-  "credit": "Rightmove, numbered sale archive for 4 Vineyard Close. Reference only.",
+  "credit": "Rightmove public archive, 1, Vineyard Close, Southampton SO19 7DD. Reference only.",
   "era": "Public sale exterior, date unconfirmed. EA roof survey, archived map footprints.",
   "eye": [
    902.718,
@@ -1165,12 +1235,15 @@
    17.73
   ],
   "fov": 69,
-  "observed": "End of staggered red row facing the main road. No independent view of the first entrance.",
-  "change": "Follow the 4.06 m west face of the mapped plot with brick walls, a right entrance and a roof fitted to the local survey.",
-  "unknown": "Position on the run and frontage hand inferred. Obtain a separate exterior before promotion.",
+  "observed": "The end of the row has an exposed drain and one narrow upper light above the two-pane lower casement. The right opening sits in the return of the next plot beneath a separate dark tiled canopy.",
+  "change": "Keep the red recess beside No. 2 and add the short bracketed shelter, offset lights and drain.",
+  "unknown": "The door is in deep shade. The exact paint, shrub cover and path beyond the garden are uncertain.",
   "number": 1,
   "hand": 1,
   "wall": "brick",
-  "door": "white"
+  "door": "brown",
+  "reference": "1_0",
+  "photo_sha256": "c4e3b6fa37ad653a6433a2a46623256878c6e52d66add145fc29397b1cd6ba38",
+  "author": "Rightmove public archive, 1, Vineyard Close, Southampton SO19 7DD"
  }
 }

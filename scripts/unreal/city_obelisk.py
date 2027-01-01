@@ -33,7 +33,7 @@ from west_high import win
 
 STUDY = json.loads(Path("studies/city-pass/obelisk.json").read_bytes())
 REPLACE = KEYS = set(STUDY)
-PAINT = {**COLOURS, "pink": (208, 104, 91)}
+PAINT = {**COLOURS, "ochre": (217, 182, 85), "pink": (208, 104, 91)}
 OAK = (94, 65, 46)
 BLUE = (33, 68, 109)
 
@@ -50,6 +50,8 @@ def outlines():
 
 def boundary(s, w):
     n = s["number"]
+    if n == "6":
+        return [(sign * 3.072, 3.731, 1.949) for sign in (-1, 1)]
     if n in ("33", "35", "59", "72", "74", "39"):
         return []
     if n in ("15", "23", "69", "88", "94"):
@@ -73,6 +75,21 @@ def blockers():
     for item in STUDY.values():
         s = item["design"]
         w, c, axes = locality(s)
+        if s["number"] == "4":
+            # Sign wall, folded gate leaves, hedge and return along Mirabella.
+            for left, right, low, high in [
+                [-5.17, -2.39, -3.46, -2.976],
+                [2.184, 9.61, -3.47, -3.01],
+                [9.21, 9.61, -3.46, 1.48],
+                [-2.79, -2.39, -3.36, -1.27],
+                [2.184, 2.584, -3.36, -1.27],
+            ]:
+                points = np.linspace(
+                    [left + 0.2, low + 0.2],
+                    [right - 0.2, high - 0.2],
+                    int(max(right - left, high - low) / 0.32) + 2,
+                )
+                result.extend([[*(c + axes @ p), 0.238] for p in points])
         for x, b, d in boundary(s, w):
             for u in np.linspace(x - b / 2, x + b / 2, int(b / 0.32) + 2):
                 result.append([*(c + axes @ np.array([u, -d])), 0.216])
@@ -215,17 +232,6 @@ def blocks(m, s, w, h, q):
         trim(m, -2.791, 0.479, z + 2.46, 3.49, 0.274, WHITE, 0.521)
         for x, b in ((-6.023, 2.686), (3.416, 8.61)):
             rooflet(m, x, z + 2.516, b, 0.755, 0.318, OAK)
-    elif n == "4":
-        for sign in (-1, 1):
-            x = sign * w * 0.255
-            entrance(m, x - sign * 1.143, z, 0.911, WHITE, False)
-            rooflet(m, x - sign * 1.143, z + 2.306, 2.204, 0.979, 0.396, DARK)
-            win(m, x + sign * 1.039, z + 0.853, 1.545, 1.243)
-            for u in (-1.157, 1.157):
-                win(m, x + u, z + h - 1.843, 1.372, 1.283)
-            trim(m, x, -0.531, z + h - 0.095, 2.127, 1.456, WHITE, 2.493)
-            win(m, x, z + h + 0.164, 1.64, 1.043, 2, 2, WHITE, -0.448)
-            gable(m, x, -0.447, z + h + 1.322, 2.419, 0.774, WHITE)
     else:
         assert n == "79,81"
         taylor(m, z, h)
@@ -1122,6 +1128,187 @@ def garden_gable(m, s, w, p, q):
     m.angles.pop()
 
 
+def mirabella_corner(m, s, p):
+    """The existing yellow house on SCC 14/01354/FUL p14, not the new houses."""
+    from city_swift import crossing
+    from precinct_north import logo, rod
+    from west_gate import prism
+
+    z = s["ground"]
+    wall = (217, 182, 85)
+    window = (57, 49, 38)
+    brick = (128, 59, 38)
+    e = 20.189
+    rise = 0.631
+    # Keep the two slanted edges of the actual footprint through all returns.
+    a, b, c, d, f, g, h, i = np.array(p.exterior.coords)[:-1]
+    j = b + [0, 1.303]
+    k = np.array([g[0], j[1]])
+    l = c + (d - c) * (g[1] - c[1]) / (d[1] - c[1])
+    foot = sh.Polygon([a, b, j, k, g, h, i])
+    # The street ridge turns south at the narrower rear hip.
+    spine = np.array(
+        [
+            (0, 0, 22.001 - z),
+            (0.641, 0, e - z + 0.641 * 4.784),
+            (-0.641, 0, e - z + 0.641 * 4.799),
+            (0, rise, e - z),
+            (0, -rise, e - z + rise * 5.681),
+        ]
+    )
+    hip = np.array(
+        [
+            (0, 0, 21.934 - z),
+            (0.641, 0, e - z + 0.641 * 4.784),
+            (-0.641, 0, e - z + 0.641 * 0.641),
+            (0, rise, e - z),
+            (0, -rise, e - z + rise * 8.245),
+        ]
+    )
+    crossing(m, foot, z, e, spine, hip, wall, (96, 89, 85), "paint")
+    prism(
+        m, sh.Polygon([b, c, l, g, k, j]), z - 0.836, 19.871, wall, "paint", roof=SLATE
+    )
+    prism(m, sh.Polygon([g, l, d, f]), z - 0.823, 17.302, wall, "paint", roof=SLATE)
+    trim(m, 0, 0.072, e - 0.162, 9.7, 0.184, WHITE, 0.216)
+    for x in (-4.651, 4.648):
+        trim(m, x, 0.123, z - 0.255, 0.092, e - z + 0.182, WHITE, 0.108)
+    for x in (-2.951, 0.053, 2.911):
+        width = 2.087 if abs(x) > 1 else 1.093
+        for h in [15.551, 18.291] if abs(x) > 1 else [18.291]:
+            win(m, x, h, width, 1.363, 3 if width > 2 else 2, 1, window)
+            trim(m, x, 0.146, h + 1.071, width, 0.054, window, 0.051)
+    trim(m, 0.053, 0.069, 14.62, 1.108, 2.054, window, 0.129)
+    arch(m, 0.053, 16.663, 1.103, 0.499, 0.186, WHITE, window, 0.168)
+    for sign in (-1, 1):
+        trim(m, 0.053 + 0.633 * sign, 0.141, 14.51, 0.169, 2.156, WHITE, 0.159)
+        trim(
+            m,
+            0.053 + 0.215 * sign,
+            0.141,
+            15.577,
+            0.344,
+            0.812,
+            (55, 69, 79),
+            0.092,
+            "glass",
+        )
+    m.box(0.056, -0.251, 14.107, 1.657, 0.578, 0.571, SILL, "stone")
+    # The upper side opening is on the flat shoulder. The nearer return is blank.
+    frame(m, (5.685, 3.963), (5.688, 8.247))
+    win(m, 0.583, 18.016, 1.325, 1.218, 2, 1, window)
+    trim(m, 0.582, 0.087, 14.24, 1.077, 2.062, window, 0.173)
+    trim(m, 0, 0.069, 19.762, 4.32, 0.154, SLATE, 0.161)
+    m.angles.pop()
+    frame(m, (4.801, 0.013), (4.803, 3.953))
+    trim(m, 0, 0.036, 16.248, 3.93, 0.072, wall, 0.123, "paint")
+    trim(m, 0, 0.049, e - 0.143, 4.114, 0.152, WHITE, 0.179)
+    m.angles.pop()
+    frame(m, (0.64, 8.237), (-4.798, 8.235))
+    for x in (-1.252, 1.512):
+        win(m, x, 15.232, 1.324, 1.257, 2, 2, window)
+        win(m, x, 18.216, 1.307, 1.247, 2, 2, window)
+    m.angles.pop()
+    # Front wall returns towards Mirabella Close. The gate leaves fold clear of access.
+    m.box(5.921, -3.242, 14.016, 7.211, 0.228, 1.761, brick, "brick")
+    m.box(5.921, -3.242, 15.772, 7.266, 0.274, 0.063, SILL, "stone")
+    m.box(9.394, -0.889, 13.91, 0.241, 4.633, 1.889, brick, "brick")
+    for x in (2.377, 5.661, 9.388, -2.574):
+        m.box(x, -3.231, 14.077, 0.354, 0.368, 1.836, brick, "brick")
+        m.box(x, -3.231, 15.891, 0.378, 0.394, 0.083, SILL, "stone")
+    m.box(-3.866, -3.218, 14.097, 2.521, 0.258, 1.612, brick, "brick")
+    m.box(-3.824, -3.214, 15.605, 2.484, 0.437, 0.837, (74, 88, 41), "plain")
+    for x in (-2.567, 2.373):
+        for h in (14.957, 15.319, 15.684):
+            m.box(x, -2.132, h, 0.113, 1.758, 0.084, WHITE, "paint")
+        for y in (-2.965, -1.346):
+            m.box(x, y, 14.715, 0.106, 0.099, 1.045, WHITE, "paint")
+        for a, b in ((14.943, 15.741), (15.741, 14.943)):
+            rod(m, (x, -2.954, a), (x, -1.351, b), 0.047, WHITE, 6)
+    trim(m, 7.499, 3.395, 15.086, 1.584, 0.424, WHITE, 0.062)
+    logo(m, "MIRABELLA", 7.499, 3.442, 15.389, 1.335, 0.145, INK, None)
+    logo(m, "CLOSE", 7.499, 3.442, 15.204, 0.75, 0.111, INK, None)
+
+
+def obelisk_villa(m, s, p):
+    """Detached historic house one door east of the yellow corner."""
+    from west_gate import prism
+
+    z = s["ground"]
+    e = 21.057
+    brick = (123, 68, 46)
+    hipped(
+        m,
+        p,
+        (-5.609, -0.028, 5.614, 6.635),
+        z - 0.993,
+        e,
+        22.728,
+        brick,
+        "brick",
+        hip_run=3.529,
+    )
+    # SCC 17/00798/FUL, P101 and A101. The existing centre step and
+    # lateral kitchen plan are part of one polygon following the EA returns.
+    p = p.union(
+        sh.Polygon(
+            [
+                [-5.44, 9.728],
+                [2.06, 9.728],
+                [2.06, 5.922],
+                [5.437, 5.922],
+                [5.437, 2.53],
+                [7.61, 2.53],
+                [7.61, 12.506],
+                [5.389, 12.506],
+                [5.389, 12.971],
+                [-5.44, 12.971],
+            ]
+        )
+    )
+    shoulder = p.intersection(sh.box(-6, 6.635, 5.437, 10.025))
+    prism(m, shoulder, z - 0.976, 21.036, brick, "brick", 1, 6.635, 0.387, SLATE)
+    below = p.difference(shoulder).difference(sh.box(-6, -1, 5.595, 6.635))
+    prism(m, below, z - 1.205, 17.863, brick, "brick", roof=SLATE)
+    trim(m, 0, 0.025, 14.642, 11.153, 6.283, (131, 106, 68), 0.081, "brick")
+    trim(m, 0, 0.103, e - 0.153, 11.254, 0.118, SILL, 0.259)
+    for x in (-3.179, 3.179):
+        for h in (16.147, 18.991):
+            sash(m, x, h, 1.178, 0.173, 1.647, 2)
+    sash(m, 0, 18.991, 1.164, 0.173, 1.647, 2)
+    # Offset stacks against the original hip return, not a mirrored pair.
+    for x, y, w, top in ((-5.117, 3.376, 0.538, 23.112), (3.216, 5.993, 0.916, 23.472)):
+        m.box(x, y, 20.827, w, 0.753, top - 20.827, brick, "brick")
+        m.box(x, y, top - 0.162, w + 0.146, 0.865, 0.164, SILL, "stone")
+        m.box(x, y, top - 0.018, 0.219, 0.219, 0.343, (164, 94, 71), "brick")
+    arch(m, 0, 17.533, 1.238, 0.609, 0.157, SILL, DARK)
+    trim(m, 0, 0.082, 15.124, 1.253, 2.424, (58, 54, 48), 0.119, "paint")
+    for x in (-0.676, 0.676):
+        trim(m, x, 0.093, 15.067, 0.137, 2.517, SILL, 0.157)
+        trim(m, x * 0.347, 0.171, 16.287, 0.331, 0.898, (63, 79, 85), 0.052, "glass")
+    m.box(0, -0.317, 14.452, 1.712, 0.719, 1.016, SILL, "stone")
+    frame(m, (5.591, 2.53), (7.608, 2.53))
+    win(m, 0, 16.15, 1.559, 0.792, 2, 1, INK)
+    trim(m, 0, 0.067, 17.762, 2.073, 0.132, SILL, 0.219)
+    m.angles.pop()
+    frame(m, (5.389, 12.971), (-5.44, 12.971))
+    win(m, 1.471, 15.229, 3.814, 2.114, 5, 1)
+    entrance(m, -3.657, 15.269, 0.926, WHITE, False)
+    trim(m, 0, 0.058, 17.767, 10.839, 0.141, SILL, 0.132)
+    m.angles.pop()
+    frame(m, (5.433, 10.025), (-5.555, 10.025))
+    for x in (-4.094, -0.982, 3.184):
+        win(m, x, 18.359, 0.924, 1.048, 2)
+    m.angles.pop()
+    frame(m, (7.61, 12.506), (5.389, 12.506))
+    entrance(m, 0, 15.046, 0.851, WHITE, False)
+    m.angles.pop()
+    for x in (-3.623, -1.201, 1.221, 3.624):
+        m.box(x, 11.54, 17.832, 0.966, 1.383, 0.164, SLATE, "tile")
+        m.box(x, 11.54, 17.981, 0.779, 1.133, 0.064, (75, 95, 103), "glass")
+    garden(m, s, 11.16)
+
+
 def build(m, key):
     s = STUDY[key]["design"]
     w, mid, ax = locality(s)
@@ -1138,6 +1325,13 @@ def build(m, key):
     c = PAINT[s["colour"]]
     role = "brick" if s["colour"] in ("red", "orange", "buff") else "paint"
     frame(m, s["a"], s["b"])
+    if n in ("4", "6"):
+        if n == "4":
+            mirabella_corner(m, s, p)
+        else:
+            obelisk_villa(m, s, p)
+        m.angles.pop()
+        return
     if n in ("16", "16A", "20B", "39", "51", "53", "20C"):
         if n in ("16", "16A"):
             obelisk_corner(m, s, p, q)

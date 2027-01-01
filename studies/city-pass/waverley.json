@@ -122,7 +122,7 @@
  "way/1195895680": {
   "title": "8 Waverley Road",
   "number": "8",
-  "scope": "plan",
+  "scope": "direct",
   "edge": 0,
   "hand": -1,
   "wall": "brick",
@@ -130,29 +130,73 @@
   "face": "north",
   "anchor": "4",
   "url": "https://www.rightmove.co.uk/house-prices/details/9e19347a-e048-4318-bf25-840cc6f55c61",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/76aedbc06/154696256/76aedbc06c02c4943a2dad57c45f3dc8_max_296x197.jpeg",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/76aedbc06/154696256/76aedbc06c02c4943a2dad57c45f3dc8.jpeg",
   "secondary": "https://www.openstreetmap.org/way/1195895680",
-  "credit": "Rightmove archived photograph for 4 Waverley Road. Study only.",
+  "credit": "Rightmove sale galleries, reference only.",
   "era": "Sale dates vary. EA survey and recorded footprint.",
   "eye": [
-   -2178.022,
-   1430.517,
-   12.011
+   -2176.29602,
+   1429.84873,
+   12.512
   ],
   "target": [
-   -2178.6,
-   1419.55,
-   13.456
+   -2178.63504,
+   1419.47454,
+   13.507
   ],
-  "fov": 65,
-  "observed": "Only the red left entrance is distinguishable on the far right of the No.4 gallery frame. Remaining lights inferred.",
-  "change": "Pair a red left entry with white door at 6.",
-  "unknown": "Unconfirmed individual facade. Do not infer identity from the neighbouring view."
+  "fov": 59,
+  "observed": "Red door beyond No.6 in No.4 view has a dark fanlight and white horizontal head. White picket fence gives way to a low white block boundary. Opposite adjoining view at 10 confirms the broad heads on the two white lights and the red brick.",
+  "change": "Reinstate the left red door, transom and lintels. Distinguish panes of the sashes, red finish, shared ridge and side stack.",
+  "unknown": "The door and openings are in separate frames and veil glare affects the lower sash.",
+  "photo_sha256": "ecdf667d755d6be8268f87eb2fd90976ff0be5b8503ce62267f09fcdaf84834c",
+  "survey": "EA SU4012 P_13093 last returns.",
+  "sources": [
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/9e19347a-e048-4318-bf25-840cc6f55c61",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/76aedbc06/154696256/76aedbc06c02c4943a2dad57c45f3dc8.jpeg",
+    "author": "4, Waverley Road, Southampton SO15 1JG",
+    "photo_sha256": "ecdf667d755d6be8268f87eb2fd90976ff0be5b8503ce62267f09fcdaf84834c"
+   },
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/afc1b4e2-b589-402d-b364-b7d90cf2e17b",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/cbcc3199f/4661101/cbcc3199ff02b1b7c4910d8509289340.jpg",
+    "author": "10, Waverley Road, Southampton SO15 1JG",
+    "photo_sha256": "f888bc2cea10d182ed3a80674a3d8a77525e1659a94a2a5e6ed55c18eeabfbb0"
+   }
+  ],
+  "uprn_in_plot": [
+   "100060741619"
+  ],
+  "uprn_register": "https://www.doogal.co.uk/UPRN?postcode=SO15%201JG",
+  "additional_solid_rings": [
+   [
+    [
+     -2179.53567,
+     1424.36815
+    ],
+    [
+     -2179.62151,
+     1423.95395
+    ],
+    [
+     -2177.78945,
+     1423.57425
+    ],
+    [
+     -2177.7036,
+     1423.98844
+    ],
+    [
+     -2179.53567,
+     1424.36815
+    ]
+   ]
+  ]
  },
  "way/1195895679": {
   "title": "12 Waverley Road",
   "number": "12",
-  "scope": "plan",
+  "scope": "direct",
   "edge": 0,
   "hand": 1,
   "wall": "brick",
@@ -160,24 +204,62 @@
   "face": "north",
   "anchor": "10",
   "url": "https://www.rightmove.co.uk/house-prices/details/afc1b4e2-b589-402d-b364-b7d90cf2e17b",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/cbcc3199f/4661101/cbcc3199ff02b1b7c4910d8509289340_max_296x197.jpg",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/cbcc3199f/4661101/cbcc3199ff02b1b7c4910d8509289340.jpg",
   "secondary": "https://www.openstreetmap.org/way/1195895679",
-  "credit": "Rightmove archived photograph for 10 Waverley Road. Study only.",
+  "credit": "Rightmove sale galleries, reference only.",
   "era": "Sale dates vary. EA survey and recorded footprint.",
   "eye": [
-   -2183.691,
-   1431.659,
-   11.877
+   -2184.99171,
+   1431.75646,
+   12.302
   ],
   "target": [
-   -2187.025,
-   1421.26,
-   13.286
+   -2187.05985,
+   1421.18445,
+   13.337
   ],
-  "fov": 65,
-  "observed": "No independent exterior found at 12. Openings are inferred from adjacent measured terraces.",
-  "change": "Follow the 3.99 m north entrance edge, with brick finish, right door and measured roof profile.",
-  "unknown": "Unconfirmed individual facade. Do not infer identity from the neighbouring view."
+  "fov": 59,
+  "observed": "Immediately right of the wide pebble grey centre house at No.10. Brick under a tiled roof and white eaves. Single white upper sash and low tiled projection to right of the hedge with white posts and light door.",
+  "change": "Displace upper sash to left, model white-framed enclosed entry under a shallow tile canopy and retain measured ridge.",
+  "unknown": "Glare and the hedge hide lower divisions, the return of the porch is outside the image.",
+  "photo_sha256": "f888bc2cea10d182ed3a80674a3d8a77525e1659a94a2a5e6ed55c18eeabfbb0",
+  "survey": "EA SU4012 P_13093 last returns.",
+  "sources": [
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/afc1b4e2-b589-402d-b364-b7d90cf2e17b",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/cbcc3199f/4661101/cbcc3199ff02b1b7c4910d8509289340.jpg",
+    "author": "10, Waverley Road, Southampton SO15 1JG",
+    "photo_sha256": "f888bc2cea10d182ed3a80674a3d8a77525e1659a94a2a5e6ed55c18eeabfbb0"
+   }
+  ],
+  "uprn_in_plot": [
+   "100060741624"
+  ],
+  "uprn_register": "https://www.doogal.co.uk/UPRN?postcode=SO15%201JG",
+  "additional_solid_rings": [
+   [
+    [
+     -2188.48597,
+     1422.26117
+    ],
+    [
+     -2188.61466,
+     1421.6322
+    ],
+    [
+     -2187.22348,
+     1421.34756
+    ],
+    [
+     -2187.09479,
+     1421.97653
+    ],
+    [
+     -2188.48597,
+     1422.26117
+    ]
+   ]
+  ]
  },
  "way/692992412": {
   "title": "Waverley Lodge, 22 Waverley Road",
@@ -422,97 +504,67 @@
  "way/1195558510": {
   "title": "32 Waverley Road",
   "number": "32",
-  "scope": "plan",
+  "scope": "direct",
   "edge": 3,
   "hand": 1,
   "wall": "brown",
   "door": "white",
   "face": "north",
-  "anchor": "34",
-  "url": "https://www.rightmove.co.uk/house-prices/details/c81874b4-a744-4269-af2b-9c5732fd0788",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/677f83062/31894305/677f83062f23a4e786915c095b580c6c_max_296x197.jpg",
+  "anchor": "30",
+  "url": "https://www.rightmove.co.uk/house-prices/details/3a7a00fc-a42c-4600-9566-15129c963f40",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/9a32ab4ac/129991862/9a32ab4ac178600df2118bd9498c8ff7.jpg",
   "secondary": "https://www.openstreetmap.org/way/1195558510",
-  "credit": "Rightmove archived photograph for 34 Waverley Road. Study only.",
+  "credit": "Rightmove sale galleries, reference only.",
   "era": "Sale dates vary. EA survey and recorded footprint.",
   "eye": [
-   -2228.596,
-   1439.761,
-   10.396
+   -2229.60587,
+   1439.66915,
+   10.831
   ],
   "target": [
-   -2232.0,
-   1429.385,
-   11.116
+   -2232.03536,
+   1429.30969,
+   11.167
   ],
-  "fov": 65,
-  "observed": "Left portion of a brown brick structure by the end gap, paired high casement, white lower frame. Appears to share the gable with 34.",
-  "change": "Follow the 4.40 m north entrance edge, with brown finish, right door and measured roof profile.",
-  "unknown": "Unconfirmed individual facade. Do not infer identity from the neighbouring view."
+  "fov": 59,
+  "observed": "32 on the reveal left of the downstairs window in the No.30 photograph. Left half of brown gable shared with 34, three-part high light and low framed opening, centred door pair, flush brown brick and white verge. Number 34 listing shows both paired doors and the rear cross-bar.",
+  "change": "Correct the ridge to run normal to the street, rising to the party wall. Separate the two white transoms, left house door and recessed threshold. Recover back glazing and low projection.",
+  "unknown": "34 does not have a site inside this reconstruction. The cut at the west boundary therefore stops at the party wall. Lower entrance differs between sale dates.",
+  "photo_sha256": "a3cdacae34f56a1ed302e450b3e0d82b0e2aa64b5400d2467d8cfef997867d89",
+  "survey": "EA SU4012 P_13093 last returns.",
+  "sources": [
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/3a7a00fc-a42c-4600-9566-15129c963f40",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/9a32ab4ac/129991862/9a32ab4ac178600df2118bd9498c8ff7.jpg",
+    "author": "30, Waverley Road, Southampton SO15 1JG",
+    "photo_sha256": "a3cdacae34f56a1ed302e450b3e0d82b0e2aa64b5400d2467d8cfef997867d89"
+   },
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/c81874b4-a744-4269-af2b-9c5732fd0788",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/677f83062/31894305/677f83062f23a4e786915c095b580c6c.jpg",
+    "author": "34, Waverley Road, Southampton SO15 1JG",
+    "photo_sha256": "b47d03bf93e3168075809837619f9072c905c5d43f3178715101e33c6f6c20e4"
+   },
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/c81874b4-a744-4269-af2b-9c5732fd0788",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/02d1030cb/31894305/02d1030cb8a1ace125b7523f23270561.jpg",
+    "author": "34, Waverley Road, Southampton SO15 1JG",
+    "photo_sha256": "b6d8d94780bc49439d420d1aaf242ea93084648cd1d4b04b5ae554a1cc0b8821"
+   },
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/c81874b4-a744-4269-af2b-9c5732fd0788",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/598e2b703/31894305/598e2b70379c1b777ff4933195ceb5e0.jpg",
+    "author": "34, Waverley Road, Southampton SO15 1JG",
+    "photo_sha256": "56eb35177a41926c9218fa0f57f69c3fe978b905a34372b82c98f562862d2e6e"
+   }
+  ],
+  "uprn_in_plot": [],
+  "uprn_register": "https://www.doogal.co.uk/UPRN?postcode=SO15%201JG"
  },
  "way/1195888723": {
   "title": "1 Waverley Road",
   "number": "1",
-  "scope": "plan",
-  "edge": 0,
-  "hand": -1,
-  "wall": "cream",
-  "door": "white",
-  "face": "south",
-  "anchor": "9",
-  "url": "https://www.rightmove.co.uk/house-prices/details/d56aa4cd-743d-411e-9db9-e40f337078ea",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/54a5a51a8/127225016/54a5a51a8940cd1eec754c522da45302_max_296x197.jpeg",
-  "secondary": "https://www.openstreetmap.org/way/1195888723",
-  "credit": "Rightmove archived photograph for 9 Waverley Road. Study only.",
-  "era": "Sale dates vary. EA survey and recorded footprint.",
-  "eye": [
-   -2167.871,
-   1423.424,
-   12.202
-  ],
-  "target": [
-   -2167.28,
-   1434.39,
-   13.606
-  ],
-  "fov": 65,
-  "observed": "No independent exterior found at 1. Openings are inferred from adjacent measured terraces.",
-  "change": "Follow the 4.31 m south entrance edge, with cream finish, left door and measured roof profile.",
-  "unknown": "Unconfirmed individual facade. Do not infer identity from the neighbouring view."
- },
- "way/1195888721": {
-  "title": "3 Waverley Road",
-  "number": "3",
-  "scope": "plan",
-  "edge": 0,
-  "hand": 1,
-  "wall": "cream",
-  "door": "white",
-  "face": "south",
-  "anchor": "3",
-  "url": "https://www.rightmove.co.uk/house-prices/details/62442c85-ae62-4609-80a6-81fe2757214f",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/74b7c724c/169345970/74b7c724c99f5db7e3e70004ed6f08ef_max_296x197.jpeg",
-  "secondary": "https://www.openstreetmap.org/way/1195888721",
-  "credit": "Rightmove archived photograph for 3 Waverley Road. Study only.",
-  "era": "Sale dates vary. EA survey and recorded footprint.",
-  "eye": [
-   -2177.429,
-   1425.441,
-   11.994
-  ],
-  "target": [
-   -2176.71,
-   1436.4,
-   13.426
-  ],
-  "fov": 65,
-  "observed": "Left unit in the cream pair with wide upstairs casement, white hood extending right and broad paved approach. Address and footprint extent disputed.",
-  "change": "Follow the 4.55 m south entrance edge, with cream finish, right door and measured roof profile.",
-  "unknown": "Unconfirmed individual facade. Do not infer identity from the neighbouring view."
- },
- "way/1195888722": {
-  "title": "1A Waverley Road",
-  "number": "1A",
-  "scope": "plan",
+  "scope": "direct",
   "edge": 0,
   "hand": -1,
   "wall": "cream",
@@ -520,24 +572,162 @@
   "face": "south",
   "anchor": "1",
   "url": "https://www.rightmove.co.uk/house-prices/details/240e8bbe-fafb-4b2f-9f6f-7ebb047e45fe",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/74b7c724c/172902020/74b7c724c99f5db7e3e70004ed6f08ef_max_296x197.jpeg",
-  "secondary": "https://www.openstreetmap.org/way/1195888722",
-  "credit": "Rightmove archived photograph for 1 Waverley Road. Study only.",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/74b7c724c/172902020/74b7c724c99f5db7e3e70004ed6f08ef.jpeg",
+  "secondary": "https://www.openstreetmap.org/way/1195888723",
+  "credit": "Rightmove sale galleries, reference only.",
   "era": "Sale dates vary. EA survey and recorded footprint.",
   "eye": [
-   -2172.565,
-   1424.406,
-   12.097
+   -2169.32626,
+   1423.671,
+   12.631
   ],
   "target": [
-   -2171.94,
-   1435.37,
-   13.536
+   -2167.24486,
+   1434.46542,
+   13.657
   ],
-  "fov": 65,
-  "observed": "Paired cream front under long white hood. Approximate pin falls near the boundary with No 1.",
-  "change": "Follow the 5.21 m south entrance edge, with cream finish, left door and measured roof profile.",
-  "unknown": "Unconfirmed individual facade. Do not infer identity from the neighbouring view."
+  "fov": 59,
+  "observed": "Right part and terminal return in the cream house photograph. Right-side full-height door and narrow adjacent light under shared white canopy. Black drain, satellite dish and individual white sashes continue to the corner. The chimney rises close to the junction.",
+  "change": "Continue white canopy east, return upper casement on end portion and add shaded tall sidelight, satellite dish and black rain pipe.",
+  "unknown": "No separate UPRN at this end of the parcel. Numbering and ownership of the two halves remain unclear.",
+  "photo_sha256": "14d57c101727ece881be546ef698e7ca33c03687ac592f13b4bbb402bdc201d1",
+  "survey": "EA SU4012 P_13093 last returns.",
+  "sources": [
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/240e8bbe-fafb-4b2f-9f6f-7ebb047e45fe",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/74b7c724c/172902020/74b7c724c99f5db7e3e70004ed6f08ef.jpeg",
+    "author": "1, Waverley Road, Southampton SO15 1JF",
+    "photo_sha256": "14d57c101727ece881be546ef698e7ca33c03687ac592f13b4bbb402bdc201d1"
+   }
+  ],
+  "uprn_in_plot": [],
+  "uprn_register": "https://www.doogal.co.uk/UPRN?postcode=SO15%201JF"
+ },
+ "way/1195888721": {
+  "title": "3 Waverley Road",
+  "number": "3",
+  "scope": "direct",
+  "edge": 0,
+  "hand": 1,
+  "wall": "cream",
+  "door": "white",
+  "face": "south",
+  "anchor": "5",
+  "url": "https://www.rightmove.co.uk/house-prices/details/8f8a065f-073b-4cdf-85ef-b5b57571f1db",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/37e33cc6d/146719391/37e33cc6d38844b23d59d948caff01e8.jpeg",
+  "secondary": "https://www.openstreetmap.org/way/1195888721",
+  "credit": "Rightmove sale galleries, reference only.",
+  "era": "Sale dates vary. EA survey and recorded footprint.",
+  "eye": [
+   -2180.93484,
+   1425.41542,
+   12.404
+  ],
+  "target": [
+   -2176.67399,
+   1436.475,
+   13.477
+  ],
+  "fov": 59,
+  "observed": "3 visible in the white projecting gabled porch to the right of 5, with tan blocks of two shades and a chimney rising behind the join. The cream frontage photograph also shows the stone-effect edge at extreme left. The No.3 and No.1 sales shared the same cream-house photograph, so the numbered porch takes precedence.",
+  "change": "Remove the cream awning and rebuild the masonry slip pattern, white wood-framed projection on a matching dwarf wall, and front door to left. Retain roof break across party wall.",
+  "unknown": "Hedge and photograph edge hide the windows opposite the porch. The window count is estimated.",
+  "photo_sha256": "96198acf41f0cdadb6d178c9785b395f09249f5d1cb1e033baebea2fc420ce18",
+  "survey": "EA SU4012 P_13093 last returns.",
+  "sources": [
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/8f8a065f-073b-4cdf-85ef-b5b57571f1db",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/37e33cc6d/146719391/37e33cc6d38844b23d59d948caff01e8.jpeg",
+    "author": "5, Waverley Road, Southampton SO15 1JF",
+    "photo_sha256": "96198acf41f0cdadb6d178c9785b395f09249f5d1cb1e033baebea2fc420ce18"
+   },
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/240e8bbe-fafb-4b2f-9f6f-7ebb047e45fe",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/74b7c724c/172902020/74b7c724c99f5db7e3e70004ed6f08ef.jpeg",
+    "author": "1, Waverley Road, Southampton SO15 1JF",
+    "photo_sha256": "14d57c101727ece881be546ef698e7ca33c03687ac592f13b4bbb402bdc201d1"
+   }
+  ],
+  "uprn_in_plot": [
+   "100060741614"
+  ],
+  "uprn_register": "https://www.doogal.co.uk/UPRN?postcode=SO15%201JF",
+  "additional_solid_rings": [
+   [
+    [
+     -2177.03151,
+     1434.89697
+    ],
+    [
+     -2176.70605,
+     1436.37148
+    ],
+    [
+     -2178.58776,
+     1436.78681
+    ],
+    [
+     -2178.91322,
+     1435.3123
+    ],
+    [
+     -2177.03151,
+     1434.89697
+    ]
+   ]
+  ]
+ },
+ "way/1195888722": {
+  "title": "1A Waverley Road",
+  "number": "1A",
+  "scope": "direct",
+  "edge": 0,
+  "hand": -1,
+  "wall": "cream",
+  "door": "white",
+  "face": "south",
+  "anchor": "1",
+  "url": "https://www.rightmove.co.uk/house-prices/details/240e8bbe-fafb-4b2f-9f6f-7ebb047e45fe",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/74b7c724c/172902020/74b7c724c99f5db7e3e70004ed6f08ef.jpeg",
+  "secondary": "https://www.openstreetmap.org/way/1195888722",
+  "credit": "Rightmove sale galleries, reference only.",
+  "era": "Sale dates vary. EA survey and recorded footprint.",
+  "eye": [
+   -2175.05879,
+   1425.38244,
+   12.512
+  ],
+  "target": [
+   -2171.90463,
+   1435.44531,
+   13.587
+  ],
+  "fov": 59,
+  "observed": "Visible between the stone finish of No.3 and the dark downpipe and shoulder by the end flank of the row. Broad cream wall, two dishes, broad white upper light, smaller bathroom light over door and white shallow hood with a brace over a paved drive.",
+  "change": "Join the long white overhang at the party wall. Restore divided windows, white door with dark insert and the two dish brackets.",
+  "unknown": "UPRNs coincide on this portion of the building. Treat the 1A address as a study label. The subdivision and exact door number are not legible.",
+  "photo_sha256": "14d57c101727ece881be546ef698e7ca33c03687ac592f13b4bbb402bdc201d1",
+  "survey": "EA SU4012 P_13093 last returns.",
+  "sources": [
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/240e8bbe-fafb-4b2f-9f6f-7ebb047e45fe",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/74b7c724c/172902020/74b7c724c99f5db7e3e70004ed6f08ef.jpeg",
+    "author": "1, Waverley Road, Southampton SO15 1JF",
+    "photo_sha256": "14d57c101727ece881be546ef698e7ca33c03687ac592f13b4bbb402bdc201d1"
+   },
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/8f8a065f-073b-4cdf-85ef-b5b57571f1db",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/37e33cc6d/146719391/37e33cc6d38844b23d59d948caff01e8.jpeg",
+    "author": "5, Waverley Road, Southampton SO15 1JF",
+    "photo_sha256": "96198acf41f0cdadb6d178c9785b395f09249f5d1cb1e033baebea2fc420ce18"
+   }
+  ],
+  "uprn_in_plot": [
+   "100062039133",
+   "100062039134",
+   "100062503456"
+  ],
+  "uprn_register": "https://www.doogal.co.uk/UPRN?postcode=SO15%201JF"
  },
  "way/1195888718": {
   "title": "9 Waverley Road",
@@ -602,7 +792,7 @@
  "way/1195888717": {
   "title": "9A Waverley Road",
   "number": "9A",
-  "scope": "plan",
+  "scope": "direct",
   "edge": 0,
   "hand": 1,
   "wall": "brick",
@@ -610,24 +800,44 @@
   "face": "south",
   "anchor": "9",
   "url": "https://www.rightmove.co.uk/house-prices/details/d56aa4cd-743d-411e-9db9-e40f337078ea",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/54a5a51a8/127225016/54a5a51a8940cd1eec754c522da45302_max_296x197.jpeg",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/3cb760fc0/127225016/3cb760fc006339ff687f84af8a34e18d.jpeg",
   "secondary": "https://www.openstreetmap.org/way/1195888717",
-  "credit": "Rightmove archived photograph for 9 Waverley Road. Study only.",
+  "credit": "Rightmove sale galleries, reference only.",
   "era": "Sale dates vary. EA survey and recorded footprint.",
   "eye": [
-   -2197.625,
-   1429.783,
-   11.474
+   -2189.61595,
+   1459.24568,
+   12.454
   ],
   "target": [
-   -2194.24,
-   1440.165,
-   12.886
+   -2192.28346,
+   1449.40363,
+   12.937
   ],
-  "fov": 65,
-  "observed": "No independent exterior found at 9A. Openings are inferred from adjacent measured terraces.",
-  "change": "Follow the 4.43 m south entrance edge, with brick finish, right door and measured roof profile.",
-  "unknown": "Unconfirmed individual facade. Do not infer identity from the neighbouring view."
+  "fov": 59,
+  "observed": "Middle of the three modern homes, between the broad white divided rear of 9 and brown window on 11. White two-light upper above a wide lower opening, a red timber screen to the 9 boundary. Roof crest and front handedness shared with 9.",
+  "change": "Fit the rear roof between the two outer units. Set two broad white rear lights at centre of the house and retain the screen on the existing garden boundary. Look back from the garden.",
+  "unknown": "Fencing cuts off the lower opening and the hedge conceals the outer door at front.",
+  "photo_sha256": "f41a82cb5a0f58c76c9bc405442cb1354c999d56503cb4e60b0a4551e09cda2f",
+  "survey": "EA SU4012 P_13093 last returns.",
+  "sources": [
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/d56aa4cd-743d-411e-9db9-e40f337078ea",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/3cb760fc0/127225016/3cb760fc006339ff687f84af8a34e18d.jpeg",
+    "author": "9, Waverley Road, Southampton SO15 1JF",
+    "photo_sha256": "f41a82cb5a0f58c76c9bc405442cb1354c999d56503cb4e60b0a4551e09cda2f"
+   },
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/d56aa4cd-743d-411e-9db9-e40f337078ea",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/6ebb9d135/127225016/6ebb9d1359dc3376ea73c6323ec8d351.jpeg",
+    "author": "9, Waverley Road, Southampton SO15 1JF",
+    "photo_sha256": "a26682ff9941d3a017ff922205fe34f5bcb1e483c77af7c46f367dc7862d0766"
+   }
+  ],
+  "uprn_in_plot": [
+   "100060741620"
+  ],
+  "uprn_register": "https://www.doogal.co.uk/UPRN?postcode=SO15%201JF"
  },
  "way/1195888719": {
   "title": "7 Waverley Road",
@@ -662,7 +872,7 @@
  "way/1195888716": {
   "title": "11 Waverley Road",
   "number": "11",
-  "scope": "plan",
+  "scope": "direct",
   "edge": 0,
   "hand": -1,
   "wall": "brick",
@@ -670,24 +880,62 @@
   "face": "south",
   "anchor": "9",
   "url": "https://www.rightmove.co.uk/house-prices/details/d56aa4cd-743d-411e-9db9-e40f337078ea",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/54a5a51a8/127225016/54a5a51a8940cd1eec754c522da45302_max_296x197.jpeg",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/3cb760fc0/127225016/3cb760fc006339ff687f84af8a34e18d.jpeg",
   "secondary": "https://www.openstreetmap.org/way/1195888716",
-  "credit": "Rightmove archived photograph for 9 Waverley Road. Study only.",
+  "credit": "Rightmove sale galleries, reference only.",
   "era": "Sale dates vary. EA survey and recorded footprint.",
   "eye": [
-   -2199.159,
-   1430.104,
-   11.442
+   -2194.70985,
+   1460.17277,
+   12.375
   ],
   "target": [
-   -2198.565,
-   1441.07,
-   12.806
+   -2196.61649,
+   1450.30822,
+   12.857
   ],
-  "fov": 65,
-  "observed": "No independent exterior found at 11. Openings are inferred from adjacent measured terraces.",
-  "change": "Follow the 4.40 m south entrance edge, with brick finish, left door and measured roof profile.",
-  "unknown": "Unconfirmed individual facade. Do not infer identity from the neighbouring view."
+  "fov": 59,
+  "observed": "Right end of the three in the rear garden view out of 9. Narrow dark red framed double window, black eaves pipe and climb of foliage. Eaves finish against the older row across a short passage at right.",
+  "change": "Fit the western roof and dark rear opening, downpipe, soffit and hedge. Look back from the garden.",
+  "unknown": "Most of the lower rear window and road entrance cannot be resolved through the screening.",
+  "photo_sha256": "f41a82cb5a0f58c76c9bc405442cb1354c999d56503cb4e60b0a4551e09cda2f",
+  "survey": "EA SU4012 P_13093 last returns.",
+  "sources": [
+   {
+    "url": "https://www.rightmove.co.uk/house-prices/details/d56aa4cd-743d-411e-9db9-e40f337078ea",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/3cb760fc0/127225016/3cb760fc006339ff687f84af8a34e18d.jpeg",
+    "author": "9, Waverley Road, Southampton SO15 1JF",
+    "photo_sha256": "f41a82cb5a0f58c76c9bc405442cb1354c999d56503cb4e60b0a4551e09cda2f"
+   }
+  ],
+  "uprn_in_plot": [
+   "100060741623"
+  ],
+  "uprn_register": "https://www.doogal.co.uk/UPRN?postcode=SO15%201JF",
+  "additional_solid_rings": [
+   [
+    [
+     -2196.88834,
+     1450.29301
+    ],
+    [
+     -2196.74689,
+     1450.9704
+    ],
+    [
+     -2198.15845,
+     1451.26516
+    ],
+    [
+     -2198.2999,
+     1450.58777
+    ],
+    [
+     -2196.88834,
+     1450.29301
+    ]
+   ]
+  ]
  },
  "way/1195865021": {
   "title": "13 Waverley Road",

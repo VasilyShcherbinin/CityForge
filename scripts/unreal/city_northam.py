@@ -353,6 +353,7 @@ class Plot(Shop):
             )
             if s == "cobwebs":
                 self.rail(entry, 0.487, b, 1.016, 2.393)
+                logo(self, "78", entry, 0.539, b + 1.419, 0.449, 0.183, IVORY, BLACK)
             if s == "hidden":
                 self.box(0, -0.692, b - 0.162, 1.408, 1.444, 0.184, CLAY, "tile")
             windows = (
@@ -436,7 +437,7 @@ class Plot(Shop):
                                 "paint",
                             )
                         self.box(x, -0.802, sill, span, 0.137, 0.186, IVORY, "paint")
-                    if n in ("17870", "17872", "17873", "18688"):
+                    if n in ("17870", "17872", "17873", "18673"):
                         for u in np.linspace(x - span * 0.5, x + span * 0.5, 10):
                             self.box(
                                 u,
@@ -544,60 +545,106 @@ class Plot(Shop):
         for x in (2.05, 3.474):
             self.box(x, -1.52, g - 0.214, 0.119, 0.526, 0.674, IRON, "paint")
 
-    def grouped(self):
+    def waypoint(self):
+        # Measured shop group, side doors and centre steps. SCC 25/00754/FUL.
         b = self.base
-        for i in (-1, 0, 1):
-            x = i * self.width / 3
+        w = self.width
+        c = (30, 80, 66)
+        z = b + 0.278
+        h = self.eave
+        for side in (-1, 1):
+            x = side * w / 3
+            self.box(x, -0.048, b - 0.527, w / 3, 0.136, h - b + 0.516, IVORY, "paint")
+            self.door_leaf(x + side * 1.473, z, c)
             self.box(
-                x,
-                -0.044,
-                b - 0.64,
-                self.width / 3,
-                0.136,
-                self.eave - b + 0.592,
-                CLAY if not i else FRAME,
-                "brick" if not i else "paint",
+                x + side * 1.473, -0.183, z + 1.465, 0.591, 0.026, 0.057, FRAME, "paint"
             )
-            if not i:
-                self.poly(
-                    [
-                        (-2.28, -0.117, self.eave),
-                        (2.28, -0.117, self.eave),
-                        (0, -0.117, self.eave + 1.286),
-                    ],
-                    CLAY,
-                    "brick",
+            for d in (-1.458, 0, 1.458):
+                self.sash(x + d, b + 3.556, 0.968, 1.509, FRAME)
+                if d * side < 1:
+                    self.sash(x + d, z + 0.441, 0.952, 1.507, FRAME)
+            for j in range(2):
+                self.box(
+                    x + side * 1.473,
+                    -0.453 + 0.146 * j,
+                    b - 0.281,
+                    1.234,
+                    0.888 - 0.292 * j,
+                    0.379 + 0.173 * j,
+                    ASH,
+                    "stone",
                 )
-                for a in (-1, 1):
-                    self.poly(
-                        [
-                            (0, -0.121, self.eave + 1.291),
-                            (a * 2.29, -0.121, self.eave),
-                            (a * 2.29, -0.121, self.eave - 0.143),
-                            (0, -0.121, self.eave + 1.148),
-                        ],
-                        IVORY,
-                        "paint",
-                    )
+            self.rail(x - side * 0.614, 1.195, b - 0.12, 3.043, 1.032)
             self.box(
-                x,
-                -0.252,
-                b + 2.78,
-                4.511,
-                0.525,
-                0.54,
-                self.sign if i != 1 else IVORY,
-                "paint",
+                side * 1.869, -0.995, b - 0.462, 0.827, 1.964, 1.497, HEATH, "brick"
             )
-            opening(self, x + 0.58, 0.295, b + 0.665, 2.695, 1.949, 3, 1, DARK)
-            self.door_leaf(x - 1.528, b - 0.025, BLACK, True)
-            for delta in (-0.897, 0.897) if i else (-1.288, 0, 1.288):
-                self.sash(
-                    x + delta, b + 4.115, 1.118 if i else 0.852, 1.667, FRAME, 2, 2
-                )
-        for x in (-1.433, -0.586):
-            self.box(x, -0.789, b - 0.288, 0.668, 0.632, 1.261, self.sign, "paint")
-            self.box(x, -0.768, b + 0.941, 0.725, 0.689, 0.112, DARK)
+            self.box(side * 1.869, -0.995, b + 1.025, 0.903, 2.029, 0.116, ASH, "stone")
+            self.box(
+                side * 2.048,
+                -0.304,
+                z + 0.115,
+                0.393,
+                0.651,
+                h - z + 0.121,
+                HEATH,
+                "brick",
+            )
+        self.box(0, -0.097, b - 0.723, 4.628, 0.203, h - b + 0.793, HEATH, "brick")
+        for d in (-1, 1):
+            self.door_leaf(d * 0.554, z, c, True)
+            self.paneled_sidelight(d * 1.361, z)
+            self.sash(d * 1.305, b + 3.617, 0.568, 1.638, FRAME)
+        self.sash(0, b + 3.628, 1.021, 1.634, FRAME)
+        for i in range(15):
+            a = i * pi / 15
+            self.poly(
+                [
+                    (r * cos(t), -0.336, b + 5.234 + r * sin(t))
+                    for t, r in [
+                        (a, 0.59),
+                        (a, 0.756),
+                        (a + pi / 15, 0.756),
+                        (a + pi / 15, 0.59),
+                    ]
+                ],
+                BUFF,
+                "brick",
+            )
+        for a in (-1, 1):
+            self.poly(
+                [(0, -0.205, h + 1.247), (a * 2.291, -0.205, h), (0, -0.205, h - 0.41)],
+                HEATH,
+                "brick",
+            )
+            self.poly(
+                [
+                    (0, -0.251, h + 1.27),
+                    (a * 2.388, -0.251, h + 0.015),
+                    (a * 2.388, -0.251, h - 0.094),
+                    (0, -0.251, h + 1.16),
+                ],
+                ASH,
+                "stone",
+            )
+        for j in range(3):
+            self.box(
+                0,
+                -0.854 + j * 0.136,
+                b - 0.378,
+                2.894,
+                1.713 - j * 0.272,
+                0.373 + j * 0.143,
+                ASH,
+                "stone",
+            )
+        self.box(-2.077, -0.367, b + 2.667, 8.903, 0.756, 0.656, c, "paint")
+        logo(self, "THE WAYPOINT", -4.837, 0.776, b + 2.969, 2.867, 0.274, IVORY, None)
+        for x in (-0.828, 2.737):
+            self.box(x, -2.195, b - 0.291, 0.585, 0.632, 1.114, c, "paint")
+            self.box(x, -2.195, b + 0.812, 0.653, 0.709, 0.087, BLACK, "paint")
+
+    def paneled_sidelight(self, x, z):
+        opening(self, x, 0.211, z + 0.111, 0.414, 2.096, 1, 1, (30, 80, 66))
 
     def corner(self):
         a, b = self.q[5:7]
@@ -942,6 +989,465 @@ class Plot(Shop):
                 "paint",
             )
 
+    def salon_row(self):
+        # 34, 36, 38 and 40, looking south from the cobbled street.
+        w, h, z = self.width, self.eave, self.base
+        n = self.number
+        c = BLACK
+        pale = (151, 202, 168)
+        x = w * 0.5
+        if n == "18676":
+            self.sash(0.04, h - 2.223, 1.41, 1.846, WHITE)
+            for side in (-1, 1):
+                self.box(
+                    side * 0.76 + 0.04,
+                    -0.051,
+                    h - 2.223,
+                    0.131,
+                    0.136,
+                    1.849,
+                    BUFF,
+                    "brick",
+                )
+            # Uninterrupted three-pane light, exposed brick stall and high right door.
+            opening(self, -0.41, 0.097, z + 0.758, w - 1.976, 2.163, 3, 1, BLACK)
+            self.door_leaf(x - 0.79, z + 0.317, BLACK)
+            for a in (-0.187, 0.187):
+                opening(self, x - 0.79 + a, 0.228, z + 1.287, 0.331, 0.91, 1, 1, BLACK)
+            self.box(x - 0.79, -0.273, z + 1.222, 0.273, 0.064, 0.054, ASH, "paint")
+            logo(self, "34A", x - 1.088, 0.259, z + 1.222, 0.218, 0.088, IVORY, None)
+            self.box(x - 0.79, -0.155, z + 2.27, 1.119, 0.31, 0.661, c, "paint")
+            for j in range(3):
+                self.box(
+                    x - 0.79,
+                    -0.535 + j * 0.138,
+                    z - 0.338,
+                    1.135,
+                    1.065 - j * 0.276,
+                    0.692 + 0.135 * (j - 2),
+                    ASH,
+                    "stone",
+                )
+            self.rail(-0.411, 1.065, z - 0.07, w - 1.605, 0.914)
+            for off in (x - 1.31, -x + 0.484):
+                for d in np.linspace(0.185, 1.064, 7):
+                    self.box(off, -d, z - 0.181, 0.036, 0.034, 1.09, c, "paint")
+                self.box(off, -0.621, z + 0.853, 0.045, 1.015, 0.047, c, "paint")
+            self.box(-x + 0.291, -0.173, z + 2.554, 0.251, 0.125, 0.242, GOLD, "paint")
+            for j in np.arange(-x + 0.235, x - 0.154, 0.103):
+                self.box(j, -0.519, z + 3.321, 0.088, 0.066, 0.084, c, "paint")
+        elif n == "18694":
+            self.sash(-0.138, h - 2.241, 1.479, 1.84, WHITE, 2, 2)
+            opening(self, -0.94, 0.112, z + 0.614, w - 2.744, 2.308, 1, 1, WHITE)
+            self.rail(-0.981, 1.011, z - 0.082, w - 2.588, 0.941)
+            for j in (-1, 1):
+                a = x - 1.193 + j * 0.525
+                self.door_leaf(a, z + 0.077, WHITE, True)
+                opening(self, a, 0.132, z + 2.06, 0.983, 0.85, 1, 1, WHITE)
+                logo(
+                    self,
+                    "36" if j < 0 else "36A",
+                    a,
+                    0.224,
+                    z + 2.509,
+                    0.444,
+                    0.221,
+                    RED,
+                    None,
+                )
+                self.box(a, -0.357, z - 0.271, 1.044, 0.689, 0.364, ASH, "stone")
+            self.box(
+                x - 1.19,
+                -0.27,
+                z - 0.208,
+                0.085,
+                0.094,
+                h - z + 0.157,
+                CHARCOAL,
+                "paint",
+            )
+        else:
+            # Opposite aerial and oblique views into the pair past the salon.
+            if n == "18679":
+                c = pale
+                self.sash(-0.83, h - 2.218, 1.205, 1.824, WHITE)
+            else:
+                self.sash(0.092, h - 2.218, 1.244, 1.824, WHITE)
+            self.box(0, -0.123, z - 0.4, w - 0.144, 0.27, 3.416, BLACK, "paint")
+            self.door_leaf(-x + 0.72, z + 0.085, BLACK, True)
+            opening(
+                self,
+                0.508,
+                0.31,
+                z + 0.666,
+                w - 1.727,
+                2.235,
+                3 if c == pale else 2,
+                2,
+                c,
+            )
+            self.rail(0.504, 0.943, z - 0.117, w - 1.872, 0.896)
+        self.box(0, -0.213, z + 2.904, w - 0.043, 0.449, 0.521, BLACK, "paint")
+        self.box(0, -0.278, z + 3.432, w - 0.023, 0.529, 0.115, c, "paint")
+        for a in (-x + 0.13, x - 0.13):
+            self.box(a, -0.225, z + 2.821, 0.207, 0.594, 0.671, c, "paint")
+        if self.label != "-":
+            logo(self, self.label, 0, 0.454, z + 3.155, w * 0.678, 0.245, WHITE, None)
+
+    def white_row(self):
+        # East of the single black bay. The flights go up on the right,
+        # including the three previously modelled as a mirror pair.
+        w, z, h = self.width, self.base, self.eave
+        n = self.number
+        centre = -0.644
+        door = w * 0.5 - 0.878
+        step = 0.984 if n in ("18695", "18698") else 0.868
+        ground_width, panes, rows, top_panes, top_rows = {
+            "18695": (1.428, 3, 3, 3, 4),
+            "18698": (1.604, 4, 4, 4, 4),
+            "18699": (1.143, 2, 2, 2, 3),
+            "18700": (1.446, 3, 4, 3, 4),
+            "18697": (1.626, 2, 1, 2, 2),
+        }[n]
+        self.box(
+            0,
+            -0.038,
+            z - 0.491,
+            w - 0.025,
+            0.104,
+            0.828,
+            HEATH if n == "18697" else IVORY,
+            self.role,
+        )
+        self.sash(centre, z + step + 0.445, ground_width, 1.531, FRAME, panes, rows)
+        self.sash(
+            centre, h - 2.269, ground_width - 0.107, 1.689, FRAME, top_panes, top_rows
+        )
+        opening(
+            self,
+            centre,
+            0.151,
+            z - 0.016,
+            1.271,
+            0.719,
+            2 if n == "18697" else 3,
+            2,
+            WHITE,
+        )
+        self.box(centre, -0.139, z - 0.302, 1.455, 0.311, 0.295, ASH, "stone")
+        if n == "18700":
+            self.base = z + step
+            self.arch(door, 0, IVORY)
+            self.base = z
+        else:
+            self.box(
+                door, -0.066, z + step + 1.889, 1.056, 0.158, 0.557, CHARCOAL, "paint"
+            )
+        self.door_leaf(door, z + step, BLACK)
+        for j in range(5):
+            y = -0.195 - j * 0.224
+            foot = self.surface(door, y) - 0.164
+            self.box(
+                door,
+                y,
+                foot,
+                1.238,
+                0.238,
+                z + step * (5 - j) / 5 - foot,
+                HEATH if n == "18697" else CHARCOAL,
+                "stone",
+            )
+        for side in (-1, 1):
+            dx = door + side * 0.582
+            for j in range(5):
+                rise = z + step * (5 - j) / 5
+                self.box(
+                    dx,
+                    -0.216 - 0.224 * j,
+                    rise - 0.041,
+                    0.031,
+                    0.038,
+                    0.872,
+                    BLACK,
+                    "paint",
+                )
+            self.poly(
+                [
+                    (dx, -0.211 - 0.895 * j, z + step * (5 - j * 4) / 5 + dz)
+                    for j, dz in ((0, 0.842), (1, 0.842), (1, 0.79), (0, 0.79))
+                ],
+                BLACK,
+                "paint",
+            )
+
+    def boarded(self):
+        # South face of the boarded house beside The Waypoint, October 2025.
+        b, h, w = self.base, self.eave, self.width
+        pale = (176, 168, 147)
+        grey = (125, 122, 112)
+        patch = (143, 138, 128)
+        self.box(0, -0.055, b - 0.524, w - 0.061, 0.119, h - b + 0.36, pale, "paint")
+        # Broken edge of the removed render, keeping the right pier pale.
+        self.poly(
+            [
+                (0.016, -0.129, b + 2.936),
+                (w * 0.41, -0.129, b + 2.977),
+                (w * 0.41, -0.129, h - 0.445),
+                (0.016, -0.129, h - 0.317),
+            ],
+            grey,
+            "paint",
+        )
+        for x, height in [
+            (-1.749, 4.451),
+            (-1.572, 4.084),
+            (-0.317, 3.972),
+            (-0.112, 5.005),
+        ]:
+            self.box(x, -0.121, b + 0.135, 0.218, 0.044, height, patch, "paint")
+        for j in range(12):
+            x = j * 0.153
+            self.poly(
+                [
+                    (x, -0.145, h - 0.729),
+                    (x + 0.073, -0.145, h - 0.126 - 0.051 * (j % 4)),
+                    (x + 0.151, -0.145, h - 0.672),
+                ],
+                grey,
+                "paint",
+            )
+        opening(self, -0.815, 0.185, h - 1.967, 1.074, 1.657, 1, 1, pale)
+        self.box(-0.815, -0.278, h - 0.806, 1.077, 0.067, 0.069, ASH, "paint")
+        self.box(-0.815, -0.201, h - 2.034, 1.199, 0.283, 0.091, grey, "stone")
+        for x, width, sill, height in [
+            (-0.767, 1.141, 1.056, 1.635),
+            (1.397, 1.171, -0.051, 2.935),
+        ]:
+            self.box(
+                x,
+                -0.132,
+                b + sill - 0.076,
+                width + 0.125,
+                0.202,
+                height + 0.131,
+                CHARCOAL,
+                "paint",
+            )
+            self.box(
+                x, -0.234, b + sill, width, 0.042, height, (146, 123, 105), "paint"
+            )
+            for s in (-1, 1):
+                for j in (0.143, height - 0.135):
+                    self.box(
+                        x + width * 0.4 * s,
+                        -0.263,
+                        b + sill + j,
+                        0.039,
+                        0.022,
+                        0.04,
+                        IRON,
+                        "paint",
+                    )
+        self.box(-0.767, -0.179, b + 0.906, 1.428, 0.346, 0.127, grey, "stone")
+        self.box(0.423, -0.126, b - 0.114, 0.799, 0.138, 2.833, grey, "paint")
+        self.box(1.424, -0.246, b + 2.849, 1.029, 0.111, 0.557, IVORY, "paint")
+        self.box(1.397, -0.291, b + 3.064, 0.639, 0.079, 0.431, WHITE, "paint")
+        self.box(0, -0.482, b - 0.416, w - 0.078, 0.898, 0.388, grey, "stone")
+        self.box(1.039, -0.654, b - 0.15, 0.659, 0.658, 1.061, (41, 76, 55), "paint")
+        self.box(1.039, -0.652, b + 0.896, 0.701, 0.729, 0.091, (60, 91, 66), "paint")
+        self.box(
+            -0.568, self.peak, self.high - 0.306, 0.752, 1.196, 1.594, HEATH, "brick"
+        )
+        for d in (-0.376, 0, 0.376):
+            tube(
+                self,
+                -0.568,
+                self.peak + d,
+                [(self.high + 1.27, 0.143), (self.high + 1.769, 0.104)],
+                BUFF,
+                10,
+            )
+
+    def spaghetti(self):
+        # 2014 existing elevation. Two lights, one door, three lights.
+        w, b = self.width, self.base
+        c = (40, 71, 53)
+        pale = (195, 158, 85)
+        width = (w - 1.773) / 5
+        left = -w / 2 + 0.37
+        self.box(0, -0.115, b - 0.491, w - 0.089, 0.244, 3.354, c, "paint")
+        for i in range(5):
+            x = left + (i + 0.5) * width + (1.033 if i >= 2 else 0)
+            opening(self, x, 0.256, b + 0.664, width, 1.562, 1, 1, c)
+            opening(self, x, 0.256, b + 2.214, width, 0.533, 1, 1, c)
+            for j in range(4):
+                x0 = x + (j - 1.5) * width / 4
+                for offset, paint in ((0.113, pale), (0.068, HEATH)):
+                    self.poly(
+                        [
+                            (x0 + dx, -0.366 + offset * 0.245, b + 2.471 + dz)
+                            for dx, dz in [
+                                (offset, 0),
+                                (0, -1.63 * offset),
+                                (-offset, 0),
+                                (0, 1.63 * offset),
+                            ]
+                        ],
+                        paint,
+                        "paint",
+                    )
+        door = left + width * 2 + 0.516
+        self.door_leaf(door, b, c)
+        for x in (door - 0.196, door + 0.196):
+            opening(self, x, 0.265, b + 0.876, 0.293, 1.172, 1, 1, c)
+        logo(self, "4", door, 0.269, b + 2.465, 0.886, 0.405, BLACK, ASH)
+        for x in (-w / 2 + 0.16, w / 2 - 0.16):
+            self.box(x, -0.221, b - 0.38, 0.282, 0.51, 3.92, c, "paint")
+            self.box(x, -0.378, b + 2.576, 0.328, 0.639, 0.971, c, "paint")
+        logo(
+            self,
+            "T Bone and Spaghetti House",
+            0,
+            0.496,
+            b + 3.037,
+            w - 0.523,
+            0.589,
+            pale,
+            c,
+        )
+        for x in (-1.727, 1.557):
+            self.sash(x, self.eave - 1.704, 1.314, 1.58, c, 2, 2)
+        for x in (-1.476, -0.51, 0.51, 1.476):
+            self.box(x, -0.356, b + 3.539, 0.048, 0.772, 0.054, IRON, "paint")
+            tube(
+                self,
+                x,
+                -0.71,
+                [(b + 3.326, 0.163), (b + 3.474, 0.087), (b + 3.59, 0.044)],
+                c,
+                10,
+            )
+        self.box(w / 2 - 0.78, -0.69, b + 3.676, 0.078, 1.33, 0.685, c, "paint")
+        for x in (-1.295, 0.159):
+            tube(self, x, -0.886, [(b - 0.16, 0.247), (b + 0.237, 0.323)], CLAY, 12)
+            tube(
+                self,
+                x,
+                -0.886,
+                [(b + 0.222, 0.253), (b + 0.577, 0.291), (b + 0.794, 0.092)],
+                (47, 83, 38),
+                9,
+            )
+
+    def alfred_arms(self):
+        b, w = self.base, self.width
+        green = (26, 72, 60)
+        cream = (221, 213, 187)
+        for x in (-1.244, 1.021):
+            self.sash(x, b + 4.126, 1.227, 1.801, FRAME, 3, 2)
+        for x in (-w / 2 + 0.204, w / 2 - 0.204):
+            self.box(x, -0.228, b - 0.347, 0.347, 0.531, 4.225, cream, "paint")
+            for j in range(4):
+                self.box(
+                    x,
+                    -0.279 - j * 0.047,
+                    b + 2.931 + j * 0.211,
+                    0.399,
+                    0.691 + j * 0.106,
+                    0.222,
+                    cream,
+                    "paint",
+                )
+            for dx in (-0.121, 0, 0.121):
+                self.box(x + dx, -1.001, b + 3.502, 0.056, 0.076, 0.319, IVORY, "paint")
+        self.box(0, -0.278, b + 2.947, w - 0.548, 0.61, 0.561, green, "paint")
+        self.box(0, -0.371, b + 3.501, w - 0.475, 0.782, 0.226, CHARCOAL, "paint")
+        logo(
+            self,
+            self.label,
+            0.142,
+            0.609,
+            b + 3.221,
+            3.224,
+            0.322,
+            (217, 201, 141),
+            None,
+        )
+        self.box(-0.638, -0.107, b - 0.49, w - 2.003, 0.279, 0.773, CHARCOAL, "paint")
+        self.door_leaf(w / 2 - 0.981, b + 0.05, green, True)
+        opening(self, w / 2 - 0.981, 0.139, b + 2.045, 1.049, 0.872, 1, 1, green)
+        for side in (-1, 1):
+            p = 0.024 + side * 0.498
+            opening(self, p, 0.136, b + 1.045, 0.991, 1.845, 1, 1, green)
+            for i in range(9):
+                a = i * pi / 9
+                self.poly(
+                    [
+                        (p + r * cos(t), -0.275, b + 2.392 + r * sin(t))
+                        for r, t in (
+                            (0.463, a),
+                            (0.463, a + pi / 9),
+                            (0.519, a + pi / 9),
+                            (0.519, a),
+                        )
+                    ],
+                    green,
+                    "paint",
+                )
+        self.box(0.024, -0.296, b + 0.914, 2.291, 0.537, 0.121, IVORY, "paint")
+        self.box(-1.889, -0.093, b + 2.427, 0.417, 0.19, 0.434, ASH, "paint")
+        self.box(-0.887, 3.469, self.high - 0.456, 0.729, 0.924, 1.149, cream, "paint")
+        for d in (-0.306, 0, 0.306):
+            tube(
+                self,
+                -0.887,
+                3.469 + d,
+                [(self.high + 0.688, 0.102), (self.high + 1.124, 0.125)],
+                CLAY,
+                8,
+            )
+
+    def desk_front(self):
+        # At 74 and 76 the letters span both plots. The name continues over
+        # the separate shop at 80, on the far side of the blue entrance.
+        n, b, w = self.number, self.base, self.width
+        c = (81, 87, 59)
+        self.sign = c
+        self.mall()
+        if n in ("18688", "18675", "18681"):
+            for x in (-w * 0.5 + 0.133, w * 0.5 - 0.133):
+                for dx in (-0.092, 0.0, 0.092):
+                    self.box(
+                        x + dx, -0.684, b + 3.682, 0.036, 0.074, 0.408, BUFF, "paint"
+                    )
+            centre = -self.hand * 0.646
+            span = w - 2.048
+            self.box(
+                centre,
+                -0.43,
+                b - 0.197,
+                span,
+                0.227,
+                0.879,
+                BLACK if n != "18681" else CLAY,
+                "paint" if n != "18681" else "brick",
+            )
+            for u in np.arange(-span * 0.5 + 0.08, span * 0.5 - 0.06, 0.126):
+                self.box(
+                    centre + u, -0.536, b + 3.192, 0.015, 0.038, 0.398, ASH, "paint"
+                )
+            logo(
+                self,
+                "A E WORLEY AND SON",
+                0,
+                0.543,
+                b + 3.794,
+                2.327,
+                0.109,
+                BUFF,
+                None,
+            )
+
     def generate(self):
         self.mass()
         s = self.style
@@ -950,7 +1456,19 @@ class Plot(Shop):
             return
         if s != "endpair":
             self.trim()
-        if self.number == "18689":
+        if self.number in ("18676", "18694", "18670", "18679"):
+            self.salon_row()
+        elif self.number == "18687":
+            self.boarded()
+        elif self.number in ("18695", "18698", "18699", "18700", "18697"):
+            self.white_row()
+        elif self.number == "18686":
+            self.alfred_arms()
+        elif self.number in ("18675", "18688", "18681"):
+            self.desk_front()
+        elif self.number == "18669":
+            self.spaghetti()
+        elif self.number == "18689":
             for x in (-2.023, 1.823):
                 self.sash(x, self.eave - 2.281, 1.379, 1.664, WHITE, 2, 2)
             self.door_leaf(-2.936, self.base, BLACK, True)
@@ -1001,7 +1519,7 @@ class Plot(Shop):
         elif s in ("house", "bayhouse", "bow", "end"):
             self.victorian()
         elif s == "triplet":
-            self.grouped()
+            self.waypoint()
         elif s == "endpair":
             for z in (self.base + 1.22, self.eave - 2.323):
                 self.sash(1.598, z, 1.316, 1.596, DARK, 3, 3)

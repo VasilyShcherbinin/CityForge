@@ -174,11 +174,11 @@
   "hand": -1,
   "edge": 3,
   "scope": "plan",
-  "url": "https://www.rightmove.co.uk/house-prices/details/eb93bf78-0389-4ee4-a384-128267c2961d",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/09c2e72a4/57689139/09c2e72a4772dccce73fd2c3911a796f_max_296x197.jpg",
-  "anchor": "8",
+  "url": "https://www.rightmove.co.uk/house-prices/details/f08fe900-becf-43d9-b33d-418ea5182f59",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/1bac9f79f/78214446/1bac9f79f5dffac6325829eb154acb63_max_656x437.jpg",
+  "anchor": 6,
   "secondary": "https://www.openstreetmap.org/way/176231390",
-  "credit": "Rightmove sale archive for 8 Laurel Close, reference only.",
+  "credit": "Rightmove public archive, 6, Laurel Close, Southampton SO19 7DE. Reference only.",
   "era": "Sale exterior of uncertain date and EA surface samples.",
   "eye": [
    677.783,
@@ -191,9 +191,14 @@
    12.754
   ],
   "fov": 71,
-  "observed": "Plot 7 has an individually measured footprint but the nearest sale view does not verify the facade.",
-  "change": "Rebuild the 6.23 m east frontage with a low eave and canopy and an offset dormer.",
-  "unknown": "Unverified entrance hand and garage conversion history."
+  "observed": "The shared canopy ends over a lamp and No. 7 plaque at the right of the blue door of 6. The March 2020 council photos locate the timber fence and rear deck at 7 but leave the outer end of the front unresolved.",
+  "change": "Add the dark lamp and number, white canopy ribs and the measured return. Keep this as plan evidence only.",
+  "unknown": "Entrance finish, dormer and front setback remain inferred. No new boundary inferred from a fence proposal.",
+  "application": "https://planningpublicaccess.southampton.gov.uk/online-applications/applicationDetails.do?activeTab=documents&keyVal=Q6RJN0OZHF000",
+  "document": "20/00333/FUL PHOTOS March 2020.",
+  "reference": "6_10",
+  "photo_sha256": "b6fe010304667c897fb9efc0eaf9fda1787fc395f0f9411bb3e48212f714775f",
+  "author": "Rightmove public archive, 6, Laurel Close, Southampton SO19 7DE"
  },
  "way/176231402": {
   "title": "8 Laurel Close",
@@ -203,25 +208,68 @@
   "edge": 0,
   "scope": "direct",
   "url": "https://www.rightmove.co.uk/house-prices/details/eb93bf78-0389-4ee4-a384-128267c2961d",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/09c2e72a4/57689139/09c2e72a4772dccce73fd2c3911a796f_max_296x197.jpg",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/09c2e72a4/57689139/09c2e72a4772dccce73fd2c3911a796f_max_656x437.jpg",
   "anchor": 8,
   "secondary": "https://www.openstreetmap.org/way/176231402",
-  "credit": "Rightmove sale archive for 8 Laurel Close, reference only.",
+  "credit": "Rightmove public archive, 8, Laurel Close, Southampton SO19 7DE. Reference only.",
   "era": "Sale exterior of uncertain date and EA surface samples.",
   "eye": [
-   659.378,
-   465.805,
-   11.39
+   658.773,
+   464.823,
+   11.389
   ],
   "target": [
-   656.57,
-   477.72,
-   13.694
+   656.198,
+   476.657,
+   13.941
   ],
-  "fov": 71,
-  "observed": "End unit on left with wide converted double entry and an extra window. Brown frame on projecting square bay, circular light and dormer. Timber board fence.",
-  "change": "Rebuild the 5.03 m south frontage with a round light and upper window and an offset dormer.",
-  "unknown": "Check rear access, roof slope, conversion sequence and present garage finishes."
+  "fov": 68,
+  "observed": "The left unit has an extra band of cream brick and a narrow low window to the left of the black pipe. The frontage and May 2024 cloud locate the two-storey side addition in the approved 08/00576/FUL plans. The upper half of the flank has a short privacy light in the elevation. The roof reaches 17.73 m ODN here, then falls to lower returns by the rear store.",
+  "change": "Retain the brown entrance, brown square projection and white round light. Fit the second ridge over the missing left wing, narrow light and pipe, and extend the pair forward 0.88 m beneath the measured eave line. Align the shared ridge at 19.77 m ODN and tint the paved forecourt.",
+  "unknown": "The rear lean-to and conservatory have mixed returns and are not restored. The short side light follows the drawing, with its shutter and actual glass treatment unverified.",
+  "application": "https://planningpublicaccess.southampton.gov.uk/online-applications/applicationDetails.do?activeTab=documents&keyVal=JZO0XMOZ43000",
+  "document": "08/00576/FUL Existing Floor Plans upload, proposed front and side elevations sheets 3 and 5 of PDF.",
+  "reference": "8_20",
+  "photo_sha256": "db755ca46d8184c822800ec5d2a45117651a1594ff31f75e25ba378deb5364e6",
+  "author": "Rightmove public archive, 8, Laurel Close, Southampton SO19 7DE",
+  "additional_solid_rings": [
+   [
+    [
+     659.2291,
+     477.7054
+    ],
+    [
+     658.9392,
+     478.5468
+    ],
+    [
+     654.1943,
+     476.9121
+    ],
+    [
+     654.4842,
+     476.0706
+    ]
+   ],
+   [
+    [
+     654.5295,
+     476.0957
+    ],
+    [
+     653.1148,
+     480.2018
+    ],
+    [
+     651.6061,
+     479.6821
+    ],
+    [
+     653.0208,
+     475.5759
+    ]
+   ]
+  ]
  },
  "way/176231405": {
   "title": "9 Laurel Close",
@@ -231,25 +279,66 @@
   "edge": 4,
   "scope": "direct",
   "url": "https://www.rightmove.co.uk/house-prices/details/eb93bf78-0389-4ee4-a384-128267c2961d",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/09c2e72a4/57689139/09c2e72a4772dccce73fd2c3911a796f_max_296x197.jpg",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/09c2e72a4/57689139/09c2e72a4772dccce73fd2c3911a796f_max_656x437.jpg",
   "anchor": 8,
   "secondary": "https://www.openstreetmap.org/way/176231405",
-  "credit": "Rightmove sale archive for 8 Laurel Close, reference only.",
+  "credit": "Rightmove public archive, 8, Laurel Close, Southampton SO19 7DE. Reference only.",
   "era": "Sale exterior of uncertain date and EA surface samples.",
   "eye": [
-   666.021,
-   468.056,
-   11.496
+   667.265,
+   468.43,
+   11.576
   ],
   "target": [
-   661.19,
-   479.285,
-   13.814
+   661.47,
+   478.446,
+   13.941
   ],
-  "fov": 71,
-  "observed": "Adjoining left-facing brown bay beneath dormer with circular white light at right. Lower entry behind garden fence.",
-  "change": "Rebuild the 4.72 m south frontage with a round light and upper window and an offset dormer.",
-  "unknown": "Check rear access, roof slope, conversion sequence and present garage finishes."
+  "fov": 65,
+  "observed": "The other half to the right of No.8 has the matching brown projecting bay and round light. The larger image resolves turquoise horizontal garage slats above the timber partition, a matching door and two hanging pots.",
+  "change": "Keep the right-hand recessed entrance, colour the shutter turquoise, fit divided door glazing and add the stepped timber garden screen with a pair of small planters. Align the shared roof and forward wall with 8.",
+  "unknown": "The fence hides part of the shutter. The state of the opening behind it and current paint date are uncertain.",
+  "reference": "8_20",
+  "photo_sha256": "db755ca46d8184c822800ec5d2a45117651a1594ff31f75e25ba378deb5364e6",
+  "author": "Rightmove public archive, 8, Laurel Close, Southampton SO19 7DE",
+  "additional_solid_rings": [
+   [
+    [
+     663.7001,
+     479.1924
+    ],
+    [
+     663.4193,
+     480.037
+    ],
+    [
+     658.9544,
+     478.552
+    ],
+    [
+     659.2353,
+     477.7075
+    ]
+   ],
+   [
+    [
+     660.2495,
+     475.3806
+    ],
+    [
+     659.4286,
+     477.8487
+    ],
+    [
+     659.2322,
+     477.7834
+    ],
+    [
+     660.0531,
+     475.3153
+    ]
+   ]
+  ]
  },
  "way/176231399": {
   "title": "10 Laurel Close",
@@ -283,29 +372,52 @@
   "title": "11 Laurel Close",
   "face": "south",
   "number": 11,
-  "hand": -1,
+  "hand": 1,
   "edge": 3,
-  "scope": "plan",
+  "scope": "direct",
   "url": "https://www.rightmove.co.uk/house-prices/details/7f79e700-4727-433b-bbae-bf396dbcfe8b",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/033dfe391/166314668/033dfe391dee50db43ae6042650430d3_max_296x197.jpeg",
-  "anchor": "12",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/033dfe391/166314668/033dfe391dee50db43ae6042650430d3_max_656x437.jpeg",
+  "anchor": 12,
   "secondary": "https://www.openstreetmap.org/way/176231391",
-  "credit": "Rightmove sale archive for 12 Laurel Close, reference only.",
+  "credit": "Rightmove public archive, 12, Laurel Close, Southampton SO19 7DE. Reference only.",
   "era": "Sale exterior of uncertain date and EA surface samples.",
   "eye": [
-   673.253,
-   475.774,
-   11.674
+   673.205,
+   477.831,
+   11.744
   ],
   "target": [
    668.345,
    486.97,
    14.014
   ],
-  "fov": 71,
-  "observed": "Plot 11 has an individually measured footprint but the nearest sale view does not verify the facade.",
-  "change": "Rebuild the 4.59 m south frontage with a round light and upper window and an offset dormer.",
-  "unknown": "Unverified entrance hand and garage conversion history."
+  "fov": 65,
+  "observed": "The first bay to the left of the pink door and white garage at 12 has a dark green leaf RIGHT of the white sidelight, directly below the white-rimmed roundel. A projecting white bay and a sliver of the white garage are visible beside the car and low wall.",
+  "change": "Reverse the pair of openings. Place a white side panel and green door beneath the circular light at right, white garage to the left and capped cream boundary along the adjoining drive.",
+  "unknown": "The dormer is outside the crop. A car hides the bottom of the garage. Retain a conservative treatment until a fuller picture is available.",
+  "reference": "12_15",
+  "photo_sha256": "13638231f97b8cd818dbcf3779f382045505a28eee243ed09d7c7c1a71a2e6c2",
+  "author": "Rightmove public archive, 12, Laurel Close, Southampton SO19 7DE",
+  "additional_solid_rings": [
+   [
+    [
+     671.6659,
+     484.2518
+    ],
+    [
+     670.4871,
+     487.7168
+    ],
+    [
+     670.2911,
+     487.6501
+    ],
+    [
+     671.47,
+     484.1851
+    ]
+   ]
+  ]
  },
  "way/176231421": {
   "title": "12 Laurel Close",
@@ -567,25 +679,31 @@
   "edge": 2,
   "scope": "direct",
   "url": "https://www.rightmove.co.uk/house-prices/details/93e7e57f-e511-493b-9e30-64be9501bf44",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/a05e78094/13572421/a05e78094e946dc39888bd7fe042bbf3_max_296x197.jpg",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/a05e78094/13572421/a05e78094e946dc39888bd7fe042bbf3_max_656x437.jpg",
   "anchor": 20,
   "secondary": "https://www.openstreetmap.org/way/176231414",
-  "credit": "Rightmove sale archive for 20 Laurel Close, reference only.",
+  "credit": "Rightmove public archive, 20, Laurel Close, Southampton SO19 7DE. Reference only.",
   "era": "Sale exterior of uncertain date and EA surface samples.",
   "eye": [
-   693.794,
-   445.838,
-   11.43
+   695.581,
+   446.264,
+   11.507
   ],
   "target": [
    704.97,
    450.79,
    14.234
   ],
-  "fov": 71,
-  "observed": "Facing red garage and dark brown window box at right beyond step at party wall.",
-  "change": "Rebuild the 4.97 m west frontage with a round light and upper window and an offset dormer.",
-  "unknown": "Check rear access, roof slope, conversion sequence and present garage finishes."
+  "fov": 65,
+  "observed": "Immediately beyond the black shutter at 20 the next bay is recessed. A red garage and red door with a dark vertical panel are visible, with a brown oriel and dark dormer. The alternate oblique view from 19 shows pale paint on the projection and round light.",
+  "change": "Restore the red shutter, matching glazed entrance and brick surround to the round light. Use the pale framed oriel from the higher resolution view from 19.",
+  "unknown": "The sale views differ over time. Garage colour is based on the view from 20. The downpipe, bins and later entry appearance are not confirmed.",
+  "reference": "20_5",
+  "photo_sha256": "8dea9ddbfde906258cf7f28e4507fdada375b080676e3a3dd76ae68fe6423779",
+  "author": "Rightmove public archive, 20, Laurel Close, Southampton SO19 7DE",
+  "companion": "https://www.onthemarket.com/details/12471184/",
+  "companion_image": "https://media.onthemarket.com/properties/12471184/1421343335/image-0-1024x1024.jpg",
+  "companion_sha256": "9f35c5ca0cc137c8043200c4b43fd166803db14b474d32b4899456d48f3c1701"
  },
  "way/176231393": {
   "title": "22 Laurel Close",
@@ -594,26 +712,32 @@
   "hand": -1,
   "edge": 2,
   "scope": "plan",
-  "url": "https://www.rightmove.co.uk/house-prices/details/b58eca98-6096-4d31-b548-19a31f65c6aa",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/53d05c4f9/165909119/53d05c4f9ea4dff0cdb88ffaba852a11_max_296x197.jpeg",
-  "anchor": "24",
+  "url": "https://www.onthemarket.com/details/12471184/",
+  "image_url": "https://media.onthemarket.com/properties/12471184/1421343335/image-0-1024x1024.jpg",
+  "anchor": 19,
   "secondary": "https://www.openstreetmap.org/way/176231393",
-  "credit": "Rightmove sale archive for 24 Laurel Close, reference only.",
+  "credit": "OnTheMarket property 12471184, oblique street view from No. 19. Reference only.",
   "era": "Sale exterior of uncertain date and EA surface samples.",
   "eye": [
-   694.527,
-   443.658,
-   11.344
+   696.288,
+   444.949,
+   11.47
   ],
   "target": [
    706.49,
    446.255,
    14.114
   ],
-  "fov": 71,
-  "observed": "Plot 22 has an individually measured footprint but the nearest sale view does not verify the facade.",
-  "change": "Rebuild the 4.59 m west frontage with a round light and upper window and an offset dormer.",
-  "unknown": "Unverified entrance hand and garage conversion history."
+  "fov": 65,
+  "observed": "Beyond the step at 20 a second round light and brown oriel stand beside the paler unit of 21. The right edge of the view from 19 includes a dark rim and part of a garage below.",
+  "change": "Distinguish the outer brown frame at 22, its return of pale brick around the roundel and the dark door finish.",
+  "unknown": "Oblique corner only. Keep as plan as the full ground floor and numbering cannot be verified separately.",
+  "reference": "lrc20",
+  "photo_sha256": "9f35c5ca0cc137c8043200c4b43fd166803db14b474d32b4899456d48f3c1701",
+  "author": "OnTheMarket, property 12471184",
+  "companion": "https://www.onthemarket.com/details/12471184/",
+  "companion_image": "https://media.onthemarket.com/properties/12471184/1421343335/image-0-1024x1024.jpg",
+  "companion_sha256": "9f35c5ca0cc137c8043200c4b43fd166803db14b474d32b4899456d48f3c1701"
  },
  "way/176231423": {
   "title": "23 Laurel Close",

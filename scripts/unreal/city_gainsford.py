@@ -938,7 +938,602 @@ class Plot(House):
                     7,
                 )
 
+    def street_hip(self, end, plate, ridge, depth, back, span, cover, low=None):
+        """Half-hip against the measured party line, with any lower rear separately."""
+        w = self.width * 0.5
+        self.eave = plate
+        self.high = ridge
+        self.peak = depth
+        self.tile = cover
+        main = self.shape.intersection(sh.box(-6, -1, 6, back))
+        if self.n == 68:
+            # Keep the lower landing inside the footprint beside the inherited drive.
+            main = main.difference(sh.box(0.909, 0, 2.777, 1.841))
+            self.box(
+                1.843, 1.218, 3.215, 1.888, 1.276, plate - 3.215, self.wall, self.role
+            )
+        prism(self, main, -1.826, plate, self.wall, self.role, roof=None)
+        if low:
+            prism(
+                self,
+                self.shape.intersection(sh.box(-6, back, 6, 19)),
+                -1.782,
+                low,
+                self.wall,
+                self.role,
+                roof=SLATE,
+            )
+        inner = -end * w
+        outer = end * (w + 0.135)
+        r = inner + end * span
+        a, b, c, d = (
+            (inner, -0.153, plate),
+            (outer, -0.153, plate),
+            (outer, back + 0.155, plate),
+            (inner, back + 0.155, plate),
+        )
+        p = (inner, depth, ridge)
+        q = (r, depth, ridge)
+        for face in ([a, b, q, p], [b, c, q], [c, d, p, q]):
+            self.poly(face[::end], cover, "tile")
+        self.poly([d, a, p][::end], self.wall, self.role)
+        self.box(
+            0, 0.497, plate - 0.184, self.width + 0.146, 1.342, 0.183, IVORY, "paint"
+        )
+        self.box(
+            outer - end * 0.085,
+            back * 0.5,
+            plate - 0.149,
+            0.168,
+            back + 0.299,
+            0.144,
+            WHITE,
+            "paint",
+        )
+        self.box(
+            0,
+            back + 0.031,
+            plate - 0.127,
+            self.width + 0.217,
+            0.247,
+            0.128,
+            IVORY,
+            "paint",
+        )
+
+    def round_bow(self, cx, width, z, soffit, cover):
+        """Glaze both levels of a curved bay in five separate vertical sections."""
+        from port_harbour import opening
+
+        count = 5
+        points = [
+            (cx + width * 0.5 * t, 0.109 - 0.618 * (1 - t * t))
+            for t in np.linspace(-1, 1, count + 1)
+        ]
+        tip = (cx, 1.314, soffit + 0.973)
+        for a, b in pairwise(points):
+            length = math.dist(a, b)
+            self.angles.append(
+                (
+                    math.atan2(b[1] - a[1], b[0] - a[0]),
+                    (a[0] + b[0]) * 0.5,
+                    (a[1] + b[1]) * 0.5,
+                )
+            )
+            self.box(
+                0,
+                0.057,
+                -0.882,
+                length + 0.046,
+                0.153,
+                soffit + 0.873,
+                self.wall,
+                self.role,
+            )
+            self.box(
+                0, -0.041, z + 2.217, length + 0.024, 0.095, 1.072, self.panel, "paint"
+            )
+            for i in range(2):
+                h = z + 0.756 + i * 2.583
+                opening(self, 0, 0.058, h, length - 0.055, 1.366, 1, 1, WHITE)
+                self.box(0, -0.15, h + 1.032, length, 0.038, 0.048, WHITE)
+                self.box(0, -0.107, h - 0.071, length + 0.064, 0.196, 0.081, IVORY)
+            if self.n in (2, 68):
+                for j in range(7):
+                    self.box(
+                        0,
+                        -0.094,
+                        z + 2.279 + j * 0.154,
+                        length + 0.012,
+                        0.038,
+                        0.017,
+                        CHARCOAL,
+                    )
+            self.box(0, -0.033, soffit - 0.164, length + 0.087, 0.238, 0.168, IVORY)
+            self.angles.pop()
+            self.poly(
+                [(a[0], a[1] - 0.187, soffit), (b[0], b[1] - 0.187, soffit), tip],
+                cover,
+                "tile",
+            )
+
+    def bryanston_bend(self):
+        n = self.n
+        end = 1 if n in (2, 6, 68) else -1
+        tile = (116, 86, 66)
+        no2 = n == 2
+        if no2:
+            plate, ridge, depth, cut, span, low = (
+                5.719,
+                8.499,
+                5.617,
+                9.803,
+                1.231,
+                3.312,
+            )
+        elif n == 68:
+            plate, ridge, depth, cut, span, low = (
+                5.852,
+                8.469,
+                5.185,
+                9.173,
+                1.137,
+                2.719,
+            )
+        else:
+            plate, ridge, depth, cut, span, low = (
+                22.398 - self.z,
+                25.242 - self.z,
+                5.517,
+                9.58,
+                1.229,
+                3.169 if n == 4 else 2.247,
+            )
+            self.base = 17.402 - self.z
+        self.street_hip(end, plate, ridge, depth, cut, span, tile, low)
+        if n == 68:
+            self.box(0, -0.027, -1.374, 1.692, 0.119, 4.267, CLAY, "brick")
+        cx = self.centre
+        z = self.base
+        self.round_bow(cx, min(self.span - 0.154, 3.18), z, plate, tile)
+        y, dx, avail = self.edges[1]
+        w = min(avail - 0.187, 2.041)
+        self.light(dx, 0.071 - y, z + 3.272, 1.498, 1.308, 2)
+        if n == 68:
+            self.box(dx, 1.771, z, 1.219, 0.206, 2.214, WHITE, "paint")
+            self.box(dx, 1.647, z + 0.049, 0.833, 0.049, 2.099, IVORY, "paint")
+            self.box(dx, 1.614, z + 0.958, 0.507, 0.031, 0.921, DARK, "glass")
+            self.box(dx, 1.606, z + 0.623, 0.321, 0.069, 0.063, CHARCOAL)
+            for i in range(3):
+                self.box(
+                    dx,
+                    1.565 - i * 0.213,
+                    -0.743,
+                    1.263,
+                    0.223,
+                    0.743 + z - i * 0.159,
+                    ASH,
+                    "stone",
+                )
+        else:
+            self.entry(dx, y, min(w, 1.51), z, False, drain=False, label=False)
+        c = self.wall if n != 68 else CLAY
+        b = self.box
+        if no2:
+            b(dx, y - 0.202, z + 2.218, avail + 0.078, 0.424, 0.196, IVORY)
+            b(dx, y - 0.224, z + 2.416, avail + 0.103, 0.458, 0.074, ASH)
+            self.angles.append((math.pi / 2, 2.968, 5.954))
+            self.light(0.04, 0.068, z + 3.376, 0.864, 0.912, 1)
+            self.light(1.936, 0.078, z + 3.322, 0.774, 1.001, 1)
+            self.light(0.125, 0.087, z + 0.619, 1.287, 1.132, 2)
+            self.angles.pop()
+        else:
+            rad = 0.813
+            for side in (-1, 1):
+                b(
+                    dx + side * (rad + 0.097),
+                    y + (0.736 if n == 68 else -0.179),
+                    z - 0.45,
+                    0.209,
+                    0.513 if n != 68 else 0.661,
+                    2.076,
+                    c,
+                    "brick" if n != 6 else "paint",
+                )
+            for t, t1 in pairwise(np.linspace(0, math.pi, 19)):
+                self.poly(
+                    [
+                        (
+                            dx + s * math.cos(t0),
+                            y - (0.067 if n == 68 else 0.438),
+                            z + 1.592 + s * math.sin(t0),
+                        )
+                        for s, t0 in (
+                            (rad, t),
+                            (rad + 0.203, t),
+                            (rad + 0.203, t1),
+                            (rad, t1),
+                        )
+                    ],
+                    c,
+                    "brick" if n != 6 else "paint",
+                )
+                if n == 68:
+                    self.poly(
+                        [
+                            (dx + rad * math.cos(a), yy, z + 1.592 + rad * math.sin(a))
+                            for a, yy in (
+                                (t, y - 0.052),
+                                (t1, y - 0.052),
+                                (t1, y + 0.562),
+                                (t, y + 0.562),
+                            )
+                        ],
+                        c,
+                        "paint",
+                    )
+        b(
+            (self.width / 2 - 0.092) * end,
+            y + (0.386 if n == 68 else -0.077),
+            -0.583,
+            0.083,
+            0.142,
+            plate + 0.436,
+            CHARCOAL,
+        )
+        if n == 68:
+            for j in range(12):
+                b(
+                    2.791,
+                    y + 0.049,
+                    z + 2.416 + j * 0.209,
+                    0.261 + 0.096 * (j % 2),
+                    0.179,
+                    0.204,
+                    CLAY,
+                    "brick",
+                )
+            self.angles.append((math.pi, 0, 9.136))
+            self.light(-1.871, 0.047, z + 3.307, 1.034, 1.256, 2)
+            self.light(0.674, 0.072, z + 3.282, 1.735, 1.267, 3)
+            self.light(-1.439, 0.041, z + 0.572, 1.081, 1.5, 2)
+            self.angles.pop()
+        if n == 4:
+            self.chimney(self.width * 0.5 - 0.533)
+
+    def pale_flats(self):
+        """Pebbledash and white casements, with independent end access to upper flats."""
+        s = self.side
+        high = self.n in (42, 44)
+        self.wall = (212, 208, 188)
+        self.panel = (184, 172, 157)
+        plate = (21.152 if high else 23.238) - self.z
+        ridge = (23.459 if high else 25.763) - self.z
+        self.street_hip(s, plate, ridge, 4.136, 8.294, 2.697, (102, 85, 73))
+        z = (15.628 if high else 17.658) - self.z
+        self.base = z
+        if self.n == 42:
+            self.side_stair()
+        else:
+            self.paired_flats()
+        self.box(
+            3.184 * s,
+            -0.059,
+            z - 0.581,
+            0.085,
+            0.143,
+            plate - z + 0.511,
+            CHARCOAL if high else IVORY,
+        )
+        for i in range(2):
+            self.box(
+                1.647 * s, -0.12, z + 0.652 + 2.731 * i, 1.745, 0.166, 0.099, IVORY
+            )
+        if not high:
+            self.box(
+                -s * 1.762,
+                -0.274,
+                z + 2.221,
+                2.893,
+                0.069,
+                1.091,
+                (179, 173, 162),
+                "paint",
+            )
+
+    def side_stair(self):
+        """The upper entrance to 42A is on the drive facing 40."""
+        b = self.box
+        z = self.base
+        for i in range(2):
+            h = z + 0.776 + 2.722 * i
+            self.light(-1.662, 0.071, h, 1.391 if i == 0 else 1.833, 1.325, 2)
+            self.light(1.731, 0.315, h, 2.633, 1.332, 3)
+        b(1.731, -0.092, -0.929, 2.84, 0.411, 5.911, self.panel, "paint")
+        self.angles.append((-math.pi * 0.5, -3.422, 4.621))
+        self.entry(0, 0, 1.072, z, False, drain=False, label=False)
+        from port_harbour import opening
+
+        opening(self, 0, 0.089, z + 2.764, 1.001, 2.008, 1, 1, IVORY)
+        self.light(2.924, 0.078, z + 0.82, 0.982, 1.279, 2)
+        self.light(2.924, 0.083, z + 3.549, 0.971, 1.111, 2)
+        self.angles.pop()
+        top = z + 2.721
+        land = self.surface(-3.933, 7.993)
+        b(-3.915, 4.578, top - 0.177, 1.046, 1.418, 0.188, IVORY, "paint")
+        # Painted rail along the exposed face of the lower approach.
+        from old_holyrood import beam
+
+        for t in (5.232, 6.421, 7.562):
+            b(-4.449, t, land - 0.279, 0.049, 0.053, 1.203, ASH, "paint")
+        beam(
+            self,
+            (-4.449, 5.232, land + 0.913),
+            (-4.449, 7.711, land + 0.913),
+            0.025,
+            ASH,
+        )
+        for j in range(16):
+            u = j / 15
+            t = 5.33 + u * 2.592
+            h = top - u * (top - land - 0.171)
+            b(-3.906, t, land - 0.633, 1.036, 0.177, h - land + 0.633, ASH, "stone")
+            b(-4.365, t, land - 0.592, 0.139, 0.177, h - land + 1.502, IVORY, "brick")
+        for j in range(3):
+            b(-4.371, 4.112 + j * 0.458, top, 0.151, 0.468, 0.326, IVORY, "brick")
+            for i in range(3):
+                b(
+                    -4.371,
+                    4.112 + j * 0.458,
+                    top + 0.348 + i * 0.171,
+                    0.149,
+                    0.113,
+                    0.176,
+                    IVORY,
+                    "brick",
+                )
+        b(-4.371, 4.578, top + 0.863, 0.168, 1.423, 0.109, IVORY)
+        b(-4.368, 3.927, land - 0.721, 0.176, 0.167, top - land + 1.672, IVORY, "brick")
+
+    def banded_end(self):
+        """The two stepped units below the path, then detached No.47 across it."""
+        from old_holyrood import beam
+        from port_harbour import opening
+
+        detached = self.n == 47
+        flank = self.number == "45A"
+        wall = CLAY if detached else self.wall
+        red = (151, 77, 56)
+        buff = (192, 154, 99)
+        dress = red if flank else buff
+        tile = (101, 91, 81)
+        w = self.width
+        b = self.box
+        self.base = z = self.surface(0, -0.271) + 0.104
+        self.door = mint = (169, 190, 169)
+        if detached:
+            crown, pitch, mid, front, rake = 8.658, 0.672, 1.759, 8.164, 0.958
+            span = 2.447
+        else:
+            crown, pitch, mid, front, rake = (
+                (11.164 if flank else 11.394),
+                0.567,
+                (-0.03 if flank else -0.361),
+                10.257,
+                0.937,
+            )
+            span = min(w / 2, 2.383)
+        prism(self, self.shape, -2.219, crown, wall, "brick", 1, 5.761, pitch, tile)
+        self.eave = crown - 5.761 * pitch
+        prism(
+            self,
+            sh.box(mid - span, -0.031, mid + span, 4.263),
+            self.eave - 0.083,
+            front,
+            wall,
+            "brick",
+            0,
+            mid,
+            rake,
+            tile,
+        )
+        if detached:
+            prism(
+                self,
+                sh.box(-4.203, 6.23, 1.314, 11.193),
+                4.472,
+                8.534,
+                wall,
+                "brick",
+                0,
+                -1.186,
+                0.878,
+                tile,
+            )
+        else:
+            prism(
+                self,
+                sh.box(-span, 7.284, span, 11.531),
+                self.eave - 0.219,
+                front - 0.037,
+                wall,
+                "brick",
+                0,
+                0,
+                0.888,
+                tile,
+            )
+        if flank:
+            # A red flank below the blank verge is distinct from the buff gable.
+            b(
+                -w / 2 - 0.03,
+                5.691,
+                -2.052,
+                0.128,
+                11.352,
+                self.eave + 2.076,
+                red,
+                "brick",
+            )
+            x0 = -w / 2 - 0.096
+            self.poly(
+                [
+                    (x0, 0.025, self.eave - 0.023),
+                    (x0, 5.761, crown),
+                    (x0, 11.359, self.eave + 0.091),
+                ],
+                red,
+                "brick",
+            )
+            for y0, y1, h0, h1 in (
+                (-0.196, 5.761, self.eave, crown),
+                (5.761, 11.488, crown, self.eave + 0.128),
+            ):
+                self.poly(
+                    [
+                        (x0 - 0.039, y0, h0 - 0.193),
+                        (x0 - 0.039, y1, h1 - 0.193),
+                        (x0 - 0.039, y1, h1 + 0.087),
+                        (x0 - 0.039, y0, h0 + 0.087),
+                    ][::-1],
+                    IVORY,
+                    "paint",
+                )
+            b(
+                -w / 2 - 0.138,
+                0.267,
+                z - 0.633,
+                0.117,
+                0.126,
+                self.eave - z + 0.554,
+                IVORY,
+            )
+            self.flight(beam)
+
+        gx = 1.72 if detached else (-1.03 if flank else 0.956)
+        dx = -0.454 if detached else (1.594 if flank else -1.492)
+        self.entry(dx, 0, 1.118, z, False, drain=False, label=detached)
+        b(gx, -0.098, z - 0.242, 2.583, 0.287, 2.664, CHARCOAL)
+        door = (62, 77, 82) if flank else mint
+        b(gx, -0.254, z - 0.011, 2.411, 0.063, 2.283, door)
+        for j in range(4):
+            for i in range(4):
+                b(
+                    gx + (i - 1.5) * 0.586,
+                    -0.296,
+                    z + 0.037 + j * 0.554,
+                    0.519,
+                    0.031,
+                    0.493,
+                    tuple(v + 14 for v in door),
+                )
+        b(gx, -0.327, z + 1.087, 0.187, 0.069, 0.078, CHARCOAL)
+        b(0, -0.103, z + 2.471, w - 0.072, 0.246, 0.164, dress, "brick")
+        b(dx + 0.594, -0.162, z + 1.984, 0.158, 0.208, 0.307, IVORY)
+        for s in (-1, 1):
+            x = mid + s * span
+            x0 = mid
+            h = front - span * rake
+            self.poly(
+                [
+                    (x0, -0.19, front + 0.118),
+                    (x, -0.19, h + 0.118),
+                    (x, -0.19, h - 0.108),
+                    (x0, -0.19, front - 0.108),
+                ][::-s],
+                WHITE,
+                "paint",
+            )
+            for j in range(int((h - z - 2.658) / 0.23)):
+                length = 0.291 + 0.137 * (j % 2)
+                b(
+                    x - s * length / 2,
+                    -0.079,
+                    z + 2.656 + j * 0.23,
+                    length,
+                    0.204,
+                    0.224,
+                    dress,
+                    "brick",
+                )
+        lightx = 1.589 if detached else (1.202 if flank else -1.122)
+        upper = z + 2.868
+        windoww = 2.236 if detached else 1.448
+        opening(
+            self, lightx, 0.104, upper, windoww, 2.105, 4 if detached else 2, 1, WHITE
+        )
+        b(lightx, -0.208, upper + 2.119, windoww + 0.163, 0.159, 0.187, dress, "brick")
+        for x in np.linspace(lightx - 0.829, lightx + 0.829, 12):
+            b(x, -0.269, upper - 0.045, 0.035, 0.04, 1.098, CHARCOAL)
+        b(lightx, -0.268, upper + 1.011, 1.768, 0.088, 0.053, CHARCOAL)
+        b(lightx, -0.268, upper - 0.051, 1.768, 0.091, 0.056, CHARCOAL)
+        for xx, zz, ww, hh in (
+            [
+                (-2.319, z + 0.799, 1.284, 1.397),
+                (-2.319, z + 3.326, 1.299, 1.446),
+                (mid, z + 5.832, 1.673, 1.468),
+            ]
+            if detached
+            else [
+                (-lightx, z + 3.432, 1.142, 1.327),
+                (-1.109, z + 5.867, 1.304, 1.433),
+                (1.109, z + 5.867, 1.302, 1.436),
+                (mid, z + 8.526, 1.106, 1.294),
+            ]
+        ):
+            self.light(xx, 0.099, zz, ww, hh, 3 if ww > 1.5 else 2)
+            b(xx, -0.136, zz + hh + 0.062, ww + 0.151, 0.169, 0.173, dress, "brick")
+        for s in (-1, 1):
+            b(
+                (w * 0.5 - 0.102) * s,
+                -0.111,
+                z - 0.652,
+                0.092,
+                0.091,
+                self.eave - z + 0.628,
+                IVORY,
+            )
+        self.angles.append((math.pi, 0, 11.187 if detached else 11.494))
+        for i in range(2):
+            self.light(1.088, 0.075, z + 0.844 + 2.693 * i, 1.371, 1.313, 2)
+        self.angles.pop()
+        if detached:
+            self.angles.append((math.pi, -1.198, 11.124))
+            self.light(0, 0.068, z + 5.968, 1.391, 1.448, 2)
+            self.angles.pop()
+
+    def flight(self, beam):
+        """Eight shallow treads. Keep a clear line between the low cheek and rail."""
+        b = self.box
+        start = -3.278
+        left = -5.849
+        right = -3.83
+        concrete = (162, 155, 138)
+        bright = (183, 186, 178)
+        for i in range(8):
+            y = start + 0.395 * (i + 0.5)
+            h = self.surface(-4.852, y + 0.172) + 0.119
+            b(-4.849, y, h - 0.516, 2.092, 0.399, 0.513, concrete, "stone")
+            b(left, y, h - 0.613, 0.216, 0.397, 1.364, CLAY, "brick")
+            b(left, y, h + 0.751, 0.239, 0.39, 0.075, HEATH, "brick")
+        pts = []
+        for y in (-3.226, -1.565, -0.064):
+            h = self.surface(right, y)
+            self.pole(right, y, 0.032, h - 0.241, h + 1.117, bright, 8)
+            pts.append((right, y, h + 1.115))
+        for a, b1 in pairwise(pts):
+            beam(self, a, b1, 0.037, bright)
+        h = self.surface(-5.435, -3.757)
+        self.pole(-5.435, -3.757, 0.091, h - 0.238, h + 0.894, CHARCOAL)
+        self.pole(-5.435, -3.757, 0.095, h + 0.85, h + 0.895, IVORY)
+
     def generate(self):
+        if self.n in (45, 47):
+            return self.banded_end()
+        if self.n in (2, 4, 6, 68):
+            return self.bryanston_bend()
+        if self.n in (29, 31, 42, 44):
+            return self.pale_flats()
         if self.n == 55:
             return self.hillside_fifty_five()
         if self.frontage_no in ("1A", "1", "3", "5", "7"):

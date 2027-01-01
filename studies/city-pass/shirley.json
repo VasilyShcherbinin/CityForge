@@ -228,32 +228,32 @@
  "way/284137312": {
   "title": "14-20 Shirley Road",
   "plot": "37312",
-  "scope": "plan",
-  "url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/pdf/b8974e4666007fee152a94c0d5a6f831.pdf#page=1",
-  "author": "Vail Williams property brochure, cover photograph",
+  "scope": "direct",
+  "url": "https://www.rightmove.co.uk/house-prices/details/28566faf-41cd-46ee-b1c4-c7a1f7d8cef5",
+  "author": "Rightmove rental photograph in sales archive filed against 10 Shirley Road",
   "era": "Historic listing",
   "face": "Shirley Road",
   "eye": [
-   -1837.656,
-   1494.758,
-   15.584
+   -1840.7104,
+   1498.5825,
+   16.973
   ],
   "target": [
-   -1860.605,
-   1486.305,
-   17.56
+   -1861.2723,
+   1486.3547,
+   17.735
   ],
-  "fov": 66,
-  "observed": "Higher block at end of shops. Orange brick, inset dark window groups behind projecting brick ends. Pale metal roof parapet. Front only partly visible at extreme angle.",
-  "change": "Long brick wing with groups of casements, Juliet rails and split rear roofline.",
-  "unknown": "Rear openings, exact finish, current signage, landscaping and trim inferred. No plot-level front identification. Colours and door order provisional.",
+  "fov": 65,
+  "observed": "The rental frontage has two balcony stacks and three distinct roofs. Its high sloping timber-faced left corner follows the short red shed immediately after the shop parade. The angled Anglo City House view confirms that sequence. May 2024 last returns show the narrow low shed, high left rake dropping to a flat roof and transverse pitched right wing. That profile does not fit the low shop numbered 10.",
+  "change": "Rebuild each roof separately and preserve the shed. Cut open two balcony stacks with rails and white double leaves, the glazed stair, triple entrance, pale zinc canopy, iron boundary, downpipes and shrubs.",
+  "unknown": "The listing associates the wider view with No.10. The larger site is uniquely identified by its position and EA section. Apartment numbering, tenancy, temporary letting boards and rear details are unverified. Temporary boards omitted.",
   "rights": "Reference only. No photograph redistributed.",
-  "anchor": "Anglo City House",
-  "image_url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/pdf/b8974e4666007fee152a94c0d5a6f831.pdf#page=1",
-  "photo_sha256": "a8378f597ced4c805056e7f63c902c478af6bb99cc8f6918c893c4e1e120ce90",
+  "anchor": "Apartments beside No.12",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/502f11ba6/25131455/502f11ba6d5030b8097ba890ddd585eb.jpg",
+  "photo_sha256": "0b8a3a98fad931c0e86459420e464a5f93a8364f876090508cf2c545a9c7618c",
   "secondary": "https://www.openstreetmap.org/way/284137312",
   "finish": [
-   "buffbrick",
+   "red",
    "black"
   ],
   "style": "apartments",
@@ -268,7 +268,14 @@
   ],
   "lights": 2,
   "entry": "L",
-  "image_method": "The photo hash identifies embedded JPEG stream zero of the linked PDF. Save the first JPEG without recompression."
+  "image_method": "Original full JPEG of gallery frame 6. Verify the roof sections and abutments, not the listing's address field.",
+  "secondary_evidence": {
+   "url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/pdf/b8974e4666007fee152a94c0d5a6f831.pdf#page=1",
+   "author": "Vail Williams property brochure, cover photograph",
+   "photo_sha256": "a8378f597ced4c805056e7f63c902c478af6bb99cc8f6918c893c4e1e120ce90",
+   "image_method": "The photo hash identifies embedded JPEG stream zero of the linked PDF. Save the first JPEG without recompression."
+  },
+  "survey": "Environment Agency P_13093 SU4012 last returns, 7 May 2024."
  },
  "way/284137305": {
   "title": "Terrace way/284137305 Shirley Road",
@@ -667,31 +674,31 @@
   "entry": "R"
  },
  "way/284526644": {
-  "title": "Motor premises Shirley Road",
+  "title": "48-52 Shirley Road, vehicle showroom",
   "plot": "26644",
-  "scope": "plan",
-  "url": "https://www.geograph.org.uk/photo/3750030",
-  "author": "Jaggery via Geograph, CC BY-SA 2.0",
-  "era": "2013",
+  "scope": "direct",
+  "url": "https://planningpublicaccess.southampton.gov.uk/online-applications/files/0ECDE66545E11E1AB05ED753A8642080/pdf/16_01709_FUL--424031.pdf#page=3",
+  "author": "ACA Architectural Design in Southampton planning application 16/01709/FUL",
+  "era": "October 2016 existing site, verified against the May 2024 EA profile",
   "face": "Shirley Road",
   "eye": [
-   -1950.916,
-   1578.954,
-   16.754
+   -1947.4029,
+   1573.2631,
+   16.262
   ],
   "target": [
-   -1958.895,
-   1562.625,
-   16.667
+   -1958.3665,
+   1562.2989,
+   16.734
   ],
   "fov": 66,
-  "observed": "Local business addresses include West Park Motors at 48-52. EA shows a low forecourt building before the deeper two-level return. The office photo is district context only.",
-  "change": "Low vehicle showroom with display lights and unlettered sign.",
-  "unknown": "Rear openings, exact finish, current signage, landscaping and trim inferred. No plot-level front identification. Colours and door order provisional.",
+  "observed": "Existing front in two photographs, four semicircular dark window heads flanking central divided glazing, red brick piers, blue fascia, dark shallow gable and low pale service wing. Existing elevations confirm four central leaves and side shutter. The 7 May 2024 point profiles retain the long ridge and flanking and rear flat roofs, unlike the proposed flats.",
+  "change": "Shape the low left shutter wing and rear roof separately. Pair arched lights either side of the centre display and continue the gutters across the roof edge. Retain the unlettered blue board but leave the neighbouring two-storey office unchanged.",
+  "unknown": "The tenant name is omitted. Signs, parked vehicles and ongoing sales use can change. Glass, sill colour and interior are inferred. A neighbouring house depicted to the left is outside this polygon.",
   "rights": "Reference only. No photograph redistributed.",
-  "anchor": "Anglo City House",
-  "image_url": "https://s0.geograph.org.uk/geophotos/03/75/00/3750030_4ec3e420.jpg",
-  "photo_sha256": "417972a2c4fa66158f6a10d3cd4c937d86c67862a046f5879f5a9a4ff9263324",
+  "anchor": "Showroom between Bourne Road office and adjoining pair",
+  "image_url": "https://planningpublicaccess.southampton.gov.uk/online-applications/files/0ECDE66545E11E1AB05ED753A8642080/pdf/16_01709_FUL--424031.pdf",
+  "photo_sha256": "519b27ea4b0de1fbfdb7259c92cb2c71580164b64c39cc9e3a8ef8a49c916cfb",
   "secondary": "https://www.openstreetmap.org/way/284526644",
   "finish": [
    "red",
@@ -701,15 +708,18 @@
   "label": "-",
   "edge": 4,
   "roof": [
-   4.806,
-   3.518,
-   0.433,
-   7.21,
-   3.088
+   4.794,
+   3.693,
+   0.373,
+   6.784,
+   2.962
   ],
-  "lights": 2,
+  "lights": 4,
   "entry": "L",
-  "address_record": "https://www.ukpostcodecheck.com/postcode/so15-3eu"
+  "address_record": "https://www.ukpostcodecheck.com/postcode/so15-3eu",
+  "image_method": "SHA256 over whole PDF. Design and Access Statement pp.3-4, oblique photographs looking in both directions.",
+  "existing_plan": "https://planningpublicaccess.southampton.gov.uk/online-applications/files/CB0F86D145A683C76FAE4A511E9414FC/pdf/16_01709_FUL-Existing_and_Proposed_Plans___Elevations-649212.pdf#page=1",
+  "survey": "Environment Agency P_13093 SU4012, 7 May 2024, ridge 19.41 m ODN, low return 17.58 m ODN."
  },
  "way/284526643": {
   "title": "Shirley Road sales office and adjoining 52B",

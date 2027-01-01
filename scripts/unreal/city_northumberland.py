@@ -65,6 +65,289 @@ class Northumberland(Brintons):
             ]
         self.eave = self.high - self.pitch * self.peak
 
+        if n in ("20", "22", "24", "25", "33", "49", "51"):
+            # EA SU4212 last returns measured on each lot. Rear wings
+            # retain their own levels and do not extend across back yards.
+            high, peak, slope, cut, rear, last = {
+                "20": (7.672, 4.323, 0.496, 13.137, 5.091, 2.715),
+                "22": (7.755, 4.346, 0.486, 13.341, 5.624, 2.995),
+                "24": (7.524, 5.119, 0.218, 17.543, 5.847, 3.027),
+                "25": (7.696, 4.211, 0.519, 12.906, 4.876, 2.661),
+                "33": (7.452, 4.112, 0.527, 13.115, 4.919, 4.919),
+                "49": (7.488, 4.459, 0.508, 13.143, 4.732, 2.901),
+                "51": (7.484, 4.332, 0.513, 13.824, 5.029, 2.981),
+            }[n]
+            self.high, self.peak, self.pitch = high, peak, slope
+            self.tail = [(self.cut, min(cut, self.depth), rear)]
+            if cut < self.depth - 0.039:
+                self.tail.append((cut, self.depth, last))
+            self.eave = high - peak * slope
+            self.frame = WHITE
+
+    def reception(self, x, z, w, h, hopper=False):
+        from port_harbour import opening
+
+        opening(self, x, 0.061, z, w, h, 3, 1, WHITE)
+        self.box(x, -0.18, z + h - 0.296, w / 3, 0.066, 0.059, WHITE)
+        if hopper:
+            # The centre fanlight is tilted out at the foot.
+            a = w / 6
+            for u in (-a, a):
+                self.poly(
+                    [
+                        (x + u - 0.029, -0.16, z + h),
+                        (x + u + 0.029, -0.16, z + h),
+                        (x + u + 0.029, -0.327, z + h - 0.247),
+                        (x + u - 0.029, -0.327, z + h - 0.247),
+                    ][::-1],
+                    WHITE,
+                    "paint",
+                )
+            self.poly(
+                [
+                    (x - a, -0.323, z + h - 0.234),
+                    (x + a, -0.323, z + h - 0.234),
+                    (x + a, -0.166, z + h),
+                    (x - a, -0.166, z + h),
+                ],
+                (89, 132, 145),
+                "glass",
+            )
+            self.box(x, -0.339, z + h - 0.276, w / 3 + 0.07, 0.062, 0.055, WHITE)
+
+    def dish_at(self, x, z):
+        self.box(x, -0.157, z - 0.104, 0.047, 0.318, 0.069, DARK)
+        for a, b in pairwise(np.linspace(0, math.tau, 17)):
+            self.poly(
+                [
+                    (x, -0.246, z),
+                    (x + 0.289 * math.cos(a), -0.394, z + 0.226 * math.sin(a)),
+                    (x + 0.289 * math.cos(b), -0.394, z + 0.226 * math.sin(b)),
+                ],
+                (81, 85, 89),
+                "paint",
+            )
+        self.box(x + 0.09, -0.416, z - 0.136, 0.047, 0.291, 0.047, ASH)
+
+    def gate(self, x, y, z, w, c, solid=False):
+        if solid:
+            for i in range(7):
+                px = x + (i - 3) * w / 7
+                self.box(px, y, z + 0.064, w / 7 - 0.024, 0.068, 0.857, c)
+        else:
+            for i in range(9):
+                px = x + (i - 4) * w / 8
+                self.box(px, y, z + 0.04, 0.027, 0.04, 0.787, c)
+        for h in (0.136, 0.731):
+            self.box(x, y - 0.034, z + h, w, 0.053, 0.045, c)
+
+    def half_glazed(self, x, z):
+        tone = (230, 225, 205)
+        self.box(x, -0.059, z - 0.311, 1.012, 0.114, 2.723, DARK)
+        self.box(x, -0.116, z, 0.926, 0.083, 2.077, tone)
+        self.box(x, -0.174, z + 0.917, 0.312, 0.052, 0.059, (188, 148, 67))
+        self.box(x + 0.379, -0.177, z + 0.966, 0.047, 0.071, 0.195, (168, 141, 85))
+        for j in range(10):
+            a, b = math.pi * j / 10, math.pi * (j + 1) / 10
+            self.poly(
+                [
+                    (x, -0.167, z + 1.493),
+                    (x + 0.241 * math.cos(a), -0.167, z + 1.493 + 0.164 * math.sin(a)),
+                    (x + 0.241 * math.cos(b), -0.167, z + 1.493 + 0.164 * math.sin(b)),
+                ],
+                (75, 78, 84),
+                "glass",
+            )
+        for q in (-1, 1):
+            self.box(x + q * 0.218, -0.167, z + 0.183, 0.301, 0.032, 0.497, IVORY)
+
+    def end_pair(self):
+        # No 22 has a white half-moon light, a green bin with a readable
+        # number and a shared pitched hood. No 24 starts beyond its bracket.
+        from port_harbour import opening
+
+        n = self.number
+        z = self.base
+        b = self.box
+        self.frame = WHITE
+        if n == "24":
+            b(0, -0.078, 2.946, self.w - 0.069, 0.101, 0.337, WHITE)
+            for h in (2.939, 3.301):
+                b(0, -0.166, h, self.w, 0.177, 0.044, IVORY)
+            b(-self.w * 0.456, -0.116, z - 0.184, 0.088, 0.111, 6.009, WHITE)
+            opening(self, -0.127, 0.068, z + 0.751, 2.296, 1.361, 4, 1, WHITE)
+            b(-0.127, -0.138, z + 2.219, 2.593, 0.221, 0.09, IVORY)
+            b(-0.112, -0.244, 3.71, 1.887, 0.477, 1.573, WHITE)
+            # Upper glazing on the projecting face, not inside its backing.
+            opening(self, -0.112, 0.462, 3.825, 1.729, 1.303, 3, 1, WHITE)
+            b(-0.112, -0.568, 4.918, 0.557, 0.052, 0.047, WHITE)
+            for h in (-1, 1):
+                b(
+                    -0.112 + h * 0.937,
+                    -0.234,
+                    3.82,
+                    0.032,
+                    0.345,
+                    1.329,
+                    (94, 118, 124),
+                    "glass",
+                )
+            b(-2.927, -0.154, z + 0.359, 0.486, 0.185, 0.572, (106, 84, 71))
+            self.angles.pop()
+            a0, b0 = self.q[6:8]
+            self.angles.append((math.atan2(*(b0 - a0)[::-1]), *(a0 + b0) / 2))
+            self.portal(-5.946, False)
+            self.angles.pop()
+            return
+        pos = 1 if n == "22" else -1
+        x = pos * 0.617
+        dx = -pos * (self.w / 2 - 0.84)
+        self.hood(0, self.w - 0.009, 2.521)
+        b(0, -1.012, 2.389, self.w, 0.131, 0.139, (72, 56, 48))
+        self.reception(x, 3.677, 1.665, 1.104)
+        opening(self, x, 0.084, z + 0.789, 1.985, 1.302, 1, 1, WHITE)
+        b(x, -0.201, z + 1.491, 1.967, 0.059, 0.052, WHITE)
+        b(x - 0.302, -0.199, z + 0.808, 0.054, 0.058, 1.292, WHITE)
+        if n == "22":
+            self.half_glazed(dx, z)
+            for q in (-1, 1):
+                b(dx + q * 0.548, -0.163, z - 0.147, 0.081, 0.159, 2.469, IVORY)
+            b(dx, -0.143, z + 2.276, 1.183, 0.184, 0.092, IVORY)
+            self.dish_at(1.928, 5.016)
+            b(1.914, -0.142, z - 0.364, 0.067, 0.121, 5.969, WHITE)
+            b(-0.617, -0.102, z + 0.365, 0.279, 0.132, 0.339, WHITE)
+        else:
+            # The adjoining door was boarded at the time of the later sale.
+            for i in range(3):
+                b(
+                    dx,
+                    -0.114,
+                    z - 0.114 + i * 0.812,
+                    1.13,
+                    0.148,
+                    0.809,
+                    (161 + i * 5, 123, 77),
+                    "paint",
+                )
+            self.dish_at(-2.034, 3.347)
+            b(-self.w * 0.44, -0.081, z - 0.311, 0.09, 0.174, 5.718, DARK)
+            b(dx - 0.989, -0.142, z + 0.128, 0.478, 0.286, 0.382, ASH)
+        self.yard(x)
+        if n == "22":
+            land = self.surface(dx, -2.451)
+            for u in (dx - 0.582, dx + 0.59):
+                b(u, -2.452, land - 0.339, 0.236, 0.248, 1.163, HEATH, "brick")
+            self.gate(dx, -2.445, land, 0.916, WHITE)
+            for j, off in enumerate((0.89, 1.532)):
+                z0 = self.surface(off, -1.669)
+                b(off, -1.663, z0 - 0.103, 0.516, 0.553, 1.016, COLOURS["green"])
+                b(
+                    off,
+                    -1.668,
+                    z0 + 0.899,
+                    0.546,
+                    0.585,
+                    0.088,
+                    (53, 89, 127) if j == 0 else COLOURS["green"],
+                )
+                if j == 1:
+                    logo(self, "22", off, 1.967, z0 + 0.783, 0.306, 0.145, WHITE, None)
+
+    def numbered(self):
+        from port_harbour import opening
+
+        n = self.number
+        z = self.base
+        b = self.box
+        self.frame = WHITE
+        if n in ("20", "22", "24"):
+            return self.end_pair()
+        if n == "25":
+            dx = -self.w / 2 + 0.781
+            self.half_glazed(dx, z)
+            b(dx, -0.142, z + 2.226, 1.169, 0.189, 0.104, IVORY)
+            self.hood(0, self.w - 0.148, z + 2.479)
+            opening(self, 0.755, 0.061, z + 0.784, 1.932, 1.321, 2, 1, WHITE)
+            self.trim(0.755, 3.476, 1.191, 1.492, 1)
+            self.yard(0.755)
+        elif n == "33":
+            dx = -self.w / 2 + 0.783
+            self.portal(dx, True)
+            opening(self, dx, 0.231, z + 0.984, 0.811, 0.882, 3, 3, self.door)
+            b(dx, -0.354, z + 0.909, 0.292, 0.067, 0.062, (178, 146, 74))
+            b(dx + 0.674, -0.315, z + 1.552, 0.343, 0.299, 0.215, (142, 95, 48))
+            for t in (-0.121, 0, 0.121):
+                b(
+                    dx + 0.671 + t,
+                    -0.314,
+                    z + 1.752,
+                    0.124,
+                    0.226,
+                    0.141,
+                    (68, 82, 42),
+                    "plain",
+                )
+            self.window_bay(0.799)
+            self.trim(0.799, 3.519, 1.123, 1.396, 1)
+            self.yard(0.799)
+            self.gate(dx, -2.454, self.surface(dx, -2.454), 1.173, (88, 58, 47), True)
+            b(
+                -2.165,
+                -2.455,
+                self.surface(dx, -2.454) - 0.271,
+                0.262,
+                0.276,
+                1.478,
+                WHITE,
+            )
+        elif n == "49":
+            dx = -self.w / 2 + 0.788
+            self.portal(dx, True)
+            self.reception(0.715, z + 0.714, 1.771, 1.527, True)
+            self.reception(0.715, z + 3.343, 1.737, 1.474)
+            b(
+                self.w / 2 - 0.089,
+                -0.109,
+                z - 0.349,
+                0.079,
+                0.104,
+                5.809,
+                (134, 135, 133),
+            )
+            self.yard(0.715)
+        else:
+            dx = self.w / 2 - 0.787
+            self.portal(dx, True)
+            x = -0.689
+            b(x, -0.257, z - 0.393, 2.187, 0.536, 2.854, (98, 58, 45), "brick")
+            self.light(x, 0.577, z + 0.617, 1.945, 1.506, 3)
+            self.leaded(x, 0.696, z + 0.639, 1.886, 1.453)
+            b(x, -0.317, z + 2.212, 2.459, 0.673, 0.089, WHITE)
+            a = (x - 1.269, -0.677, z + 2.293)
+            c = (x + 1.269, -0.677, z + 2.293)
+            d = (x + 0.412, 0.018, z + 2.819)
+            e = (x - 0.412, 0.018, z + 2.819)
+            for tri in (
+                (a, c, d, e),
+                (c, (x + 1.269, 0.018, z + 2.293), d),
+                ((x - 1.269, 0.018, z + 2.293), a, e),
+            ):
+                self.poly(tri, SLATE, "tile")
+            opening(self, x, 0.029, z + 3.177, 1.047, 1.694, 1, 2, WHITE)
+            b(-1.964, 4.709, 6.504, 0.643, 2.723, 2.116, HEATH, "brick")
+            b(-1.964, 4.709, 8.527, 0.696, 2.836, 0.192, HEATH, "brick")
+            for shift in (-1.139, -0.763, -0.387, 0.387, 0.763, 1.139):
+                tube(
+                    self,
+                    -1.964,
+                    4.709 + shift,
+                    [(8.679, 0.129), (9.093, 0.118)],
+                    (187, 148, 87),
+                    8,
+                    "brick",
+                )
+            self.yard(x)
+
     def hood(self, x, w, z):
         self.box(x, -0.491, z - 0.119, w, 0.988, 0.134, IVORY)
         self.poly(
@@ -105,6 +388,8 @@ class Northumberland(Brintons):
         self.box(x, -depth * 0.52, z + 2.438, w + 0.348, depth + 0.286, 0.09, SLATE)
 
     def front(self):
+        if self.number in ("20", "22", "24", "25", "33", "49", "51"):
+            return self.numbered()
         n = self.number
         k = self.kind
         z = self.base
@@ -182,7 +467,7 @@ class Northumberland(Brintons):
         w = self.w * 0.614
         y = -2.452
         z = self.surface(x, y)
-        c = IVORY if n in ("44", "46", "48") else ASH if n == "18" else HEATH
+        c = IVORY if n in ("33", "44", "46", "48") else ASH if n == "18" else HEATH
         role = "brick" if c == HEATH else "stone"
         self.box(x, y, z - 0.367, w, 0.223, 0.932, c, role)
         self.box(x, y, z + 0.528, w, 0.266, 0.106, c, role)

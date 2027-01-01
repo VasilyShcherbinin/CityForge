@@ -1218,7 +1218,12 @@ class Plot(House):
         self.light(side * 1.867, 0.052, 3.423, 0.724, 1.019, 1)
         self.angles.pop()
         self.angles.append((math.pi, 0, self.shape.bounds[3] - 0.012))
-        self.light(-0.671, 0.058, 0.827, 1.947, 1.171, 3)
+        if n == "80":
+            self.light(0.913, 0.057, 1.087, 1.219, 1.078, 2)
+            self.entry(-1.417, 0, 1.109, 0.152, False, drain=False, label=False)
+            self.box(0, -0.095, low - 0.145, self.width, 0.208, 0.138, WHITE)
+        else:
+            self.light(-0.671, 0.058, 0.827, 1.947, 1.171, 3)
         if n == "74":
             self.light(0.063, 0.049, 3.548, 1.714, 1.069, 2)
             self.entry(1.325, 0, 1.106, 0.088, False, drain=False, label=False)
@@ -1518,8 +1523,525 @@ class Plot(House):
         self.entry(-side * 0.297, 0, 1.113, self.base, False, drain=False, label=False)
         self.angles.pop()
 
+    def longmore_pair(self):
+        """The paired hip across from the mouth of Longmore Avenue."""
+        from city_swift import crossing
+
+        north = self.plot == "67"
+        edge = 4.67 if north else 4.55
+        side = -1 if north else 1
+        e = 22.324 - self.z
+        high = 24.516 - self.z
+        xlimit = 0.064 if north else 0.231
+        core = (
+            sh.box(-edge - 0.04, -1, xlimit, 8.983)
+            if north
+            else sh.box(xlimit, -1, edge + 0.04, 8.983)
+        )
+        footprint = self.shape.intersection(core)
+        pitch = (high - e) / 4.291
+        planes = np.array(
+            [
+                (0, 0, high),
+                (0, pitch, e),
+                (0, -pitch, e + 8.983 * pitch),
+                (side * pitch, 0, e - side * pitch * xlimit),
+            ]
+        )
+        crossing(
+            self,
+            footprint,
+            0,
+            e,
+            planes,
+            np.array([(0, 0, 2.7)]),
+            self.wall,
+            (92, 76, 66),
+            self.role,
+        )
+        back = self.shape.intersection(sh.box(-9, 8.983, 9, 12.057))
+        if north:
+            lean = back.intersection(sh.box(-0.842, 8.98, 9, 12.1))
+            prism(self, lean, -1.366, 19.624 - self.z, self.wall, self.role, roof=SLATE)
+            back = back.intersection(sh.box(-9, 8.98, -0.842, 12.1))
+        prism(self, back, -1.387, 22.276 - self.z, self.wall, self.role, roof=SLATE)
+        end = self.shape.intersection(sh.box(-9, 12.057, 9, 16))
+        prism(self, end, -1.419, 19.613 - self.z, self.wall, self.role, roof=SLATE)
+        sidewing = self.shape.intersection(
+            sh.box(xlimit, -1, 8, 8.983) if north else sh.box(-8, -1, xlimit, 8.983)
+        )
+        upper = sidewing.intersection(
+            sh.box(0.05 if north else -1.902, 2.286, 1.998 if north else 0.266, 6.014)
+        )
+        prism(self, upper, -1.416, 22.414 - self.z, self.wall, self.role, roof=SLATE)
+        prism(
+            self,
+            sidewing.difference(upper),
+            -1.318,
+            19.931 - self.z if north else 19.629 - self.z,
+            self.wall,
+            self.role,
+            roof=SLATE,
+        )
+        if north:
+            self.box(-4.191, 4.569, high - 0.811, 0.733, 0.699, 1.604, CLAY, "brick")
+            self.box(-4.191, 4.569, high + 0.777, 0.786, 0.75, 0.077, ASH)
+            self.pole(-4.191, 4.569, 0.121, high + 0.788, high + 1.032, CLAY, 8)
+        self.eave = e
+        self.frame = WHITE if north else (128, 123, 104)
+        z = self.base
+        x = side * 2.473
+        self.box(x, -0.082, e - 0.123, 4.357, 0.215, 0.131, IVORY)
+        self.box(
+            side * (edge - 0.058),
+            -0.073,
+            z - 0.338,
+            0.118,
+            0.15,
+            e - z + 0.185,
+            (164, 150, 108),
+            "ashlar",
+        )
+        self.light(x, 0.079, e - 1.841, 2.398, 1.348, 3)
+        self.box(x, -0.362, z - 0.862, 3.184, 0.797, 3.146, CLAY, "brick")
+        self.box(x, -0.381, z + 2.196, 3.501, 0.961, 0.246, IVORY)
+        self.light(x, 0.783, z + 0.662, 2.821, 1.462, 3)
+        self.box(x, -0.844, z + 0.661, 0.114, 0.153, 1.461, self.frame)
+        self.box(-side * 0.887, 2.224, e - 0.146, 1.664, 0.129, 0.178, FRAME)
+        self.light(-side * 0.899, -2.207, e - 1.789, 1.221, 1.206, 2)
+        if north:
+            # The white canopy and the separate garage both face the road.
+            self.box(2.286, 0.941, z + 2.143, 4.47, 0.218, 0.174, WHITE)
+            self.entry(0.962, 0.979, 1.166, z, False, drain=False)
+            self.box(3.096, 0.941, z - 0.17, 2.391, 0.151, 2.316, IVORY)
+            for j in range(10):
+                self.box(3.096, 0.847, z + 0.113 + j * 0.197, 2.32, 0.064, 0.021, ASH)
+        else:
+            self.entry(-1.174, 1.877, 1.042, z, False)
+            self.box(-2.461, 1.785, z + 2.166, 4.234, 0.195, 0.156, WHITE)
+            self.box(-3.006, 1.772, z - 0.098, 2.449, 0.186, 2.222, DARK)
+        self.angles.append((math.pi, 0, 13.479))
+        self.light(-side * 2.447, 0.062, 0.776, 1.751, 1.143, 2)
+        self.angles.pop()
+
+    def longmore_end(self):
+        """110/110A. The sold image faces the exposed south end."""
+        from city_swift import crossing
+
+        z = self.base
+        e = 23.946 - self.z
+        high = 25.376 - self.z
+        self.eave = e
+        body = self.shape.intersection(
+            sh.union_all([sh.box(-6, -1, 6, 5.019), sh.box(-6, 5.019, 0.082, 9.091)])
+        )
+        street = np.array(
+            [
+                (0, 0, high),
+                (0, 0.579, e),
+                (0, -0.579, e + 0.579 * 5.019),
+                (0.552, 0, e + 0.552 * 4.927),
+                (-0.552, 0, e + 0.552 * 4.927),
+            ]
+        )
+        flank = np.array(
+            [
+                (0, 0, high),
+                (0.57, 0, e + 0.57 * 4.927),
+                (-0.57, 0, e + 0.57 * 0.082),
+                (0, 0.573, e),
+                (0, -0.573, e + 0.573 * 9.091),
+            ]
+        )
+        crossing(self, body, 0, e, street, flank, self.wall, (84, 76, 68), "paint")
+        prism(
+            self,
+            self.shape.difference(body),
+            -1.327,
+            21.103 - self.z,
+            self.wall,
+            "paint",
+            roof=SLATE,
+        )
+        self.box(0, -0.071, e - 0.094, 9.886, 0.228, 0.117, DARK)
+        for x in (-3.201, -0.433, 2.452):
+            self.light(x, 0.059, e - 1.978, 1.069, 1.486, 1)
+        self.box(2.036, -0.41, z - 0.629, 1.921, 0.888, 2.781, self.wall, "paint")
+        self.entry(2.036, -0.858, 1.169, z, False, drain=False, label=False)
+        self.box(2.036, -0.459, z + 2.129, 2.137, 1.061, 0.161, IVORY)
+        self.light(-2.544, 0.065, z + 0.832, 1.722, 1.206, 2)
+        self.angles.append((math.pi / 2, 4.93, 2.511))
+        self.light(-0.316, 0.061, e - 1.881, 1.121, 1.439, 1)
+        self.box(0, -0.096, e - 0.102, 5.057, 0.192, 0.109, CHARCOAL)
+        self.box(-2.349, -0.094, z - 0.472, 0.107, 0.141, e - z + 0.389, FRAME)
+        self.box(-1.929, -0.175, e - 1.492, 0.172, 0.363, 0.217, CHARCOAL)
+        self.angles.pop()
+        self.angles.append((math.pi, 0, 12.945))
+        self.light(2.419, 0.046, z + 0.781, 1.5, 1.204, 2)
+        self.angles.pop()
+        # Inside the plot, a clipped hedge above a brick wall follows
+        # Longmore. The sign sits clear of the carriageway.
+        self.box(5.686, 2.335, z - 0.531, 0.215, 4.65, 1.257, CLAY, "brick")
+        self.box(5.307, 2.335, z + 0.504, 0.633, 4.654, 1.174, (53, 77, 39), "plain")
+        self.box(5.813, 1.391, z + 0.289, 0.106, 1.583, 0.325, WHITE)
+        self.angles.append((math.pi / 2, 5.865, 1.391))
+        from precinct_north import logo
+
+        logo(self, "LONGMORE", -0.003, 0.013, z + 0.447, 1.298, 0.151, DARK, None)
+        logo(self, "AVENUE", -0.003, 0.013, z + 0.32, 0.947, 0.099, DARK, None)
+        self.angles.pop()
+
+    def church_ends(self):
+        n = self.plot
+        z = self.base
+        if n == "2A":
+            self.high = 17.791 - self.z
+            self.peak = 3.436
+            self.pitch = 0.527
+            self.eave = self.high - self.peak * self.pitch
+            self.cut = 7.442
+            self.envelope()
+            self.light(-2.737, 0.067, z + 0.467, 1.016, 1.569, 1)
+            self.light(-2.737, 0.067, self.eave - 1.941, 0.543, 1.431, 1)
+            self.light(-0.477, 0.061, self.eave - 1.965, 1.386, 1.411, 2)
+            self.entry(-0.516, 0, 1.08, z, False, label=False)
+            self.entry(2.138, 0.839, 1.073, z, False, label=False)
+            self.light(2.269, -0.776, self.eave - 1.97, 1.193, 1.412, 2)
+            for x in (-2.349, -1.691):
+                self.box(x, -0.135, z + 0.368, 0.494, 0.21, 0.683, FRAME)
+            self.box(
+                -3.389, -0.084, z - 0.273, 0.077, 0.173, self.eave - z + 0.188, WHITE
+            )
+            return
+        if n == "51N":
+            from city_swift import crossing
+
+            self.eave = 24.195 - self.z
+            high = 26.935 - self.z
+            h = self.eave
+            body = self.shape.intersection(sh.box(-5, -1, 5, 10.71))
+            planes = np.array(
+                [
+                    (0, 0, high),
+                    (0.762, 0, h + 2.791),
+                    (-0.762, 0, h + 2.791),
+                    (0, 0.674, h),
+                    (0, -0.789, h + 8.451),
+                ]
+            )
+            rooflet = np.array(
+                [(0.801, 0, h + 0.611), (-0.801, 0, h + 2.934), (0, -0.723, h + 4.186)]
+            )
+            crossing(self, body, 0, h, planes, rooflet, self.wall, SLATE, "brick")
+            prism(
+                self,
+                self.shape.intersection(sh.box(-5, 10.71, 5, 16)),
+                -1.192,
+                21.993 - self.z,
+                self.wall,
+                self.role,
+                roof=SLATE,
+            )
+            self.box(1.469, -0.057, h - 0.106, 4.427, 0.148, 0.131, FRAME)
+            self.light(1.468, 0.083, h - 1.954, 2.219, 1.361, 3)
+            self.light(1.467, 0.081, z + 0.766, 2.448, 1.434, 3)
+            self.entry(-1.994, 0.918, 1.18, z)
+            self.light(-1.853, -0.863, h - 1.883, 1.273, 1.259, 2)
+            return
+        if n == "100":
+            self.high = 25.695 - self.z
+            self.peak = 4.933
+            self.pitch = 0.527
+            self.cut = 9.641
+            self.eave = self.high - self.peak * self.pitch
+            self.envelope()
+            self.light(-1.09, 0.041, self.eave - 1.801, 1.433, 1.224, 2)
+            self.light(-1.13, 0.053, z + 0.754, 1.795, 1.211, 2)
+            self.light(2.656, -1.081, self.eave - 1.892, 1.111, 1.187, 2)
+            self.entry(2.699, 1.158, 1.123, z, False, label=False)
+            self.box(-1.051, -0.066, z - 0.443, 5.372, 0.127, 2.984, IVORY, "paint")
+            self.box(-1.015, -0.133, z + 2.518, 5.414, 0.198, 0.134, WHITE)
+            return
+        if n == "112":
+            self.cut = 9.921
+            self.peak = 4.946
+            self.high = 26.183 - self.z
+            self.pitch = 0.457
+            self.back = 20.851 - self.z
+            self.eave = self.high - self.peak * self.pitch
+            self.envelope()
+            self.box(
+                -1.144,
+                -0.095,
+                self.eave - 3.242,
+                4.221,
+                0.226,
+                3.149,
+                (142, 64, 46),
+                "tile",
+            )
+            self.light(-1.134, 0.22, self.eave - 2.23, 2.637, 1.639, 4)
+            self.light(-1.134, 0.094, z + 0.787, 2.776, 1.471, 4)
+            self.gable(-1.121, 4.328, self.eave - 0.166, 1.749, 0.259, IVORY, CHARCOAL)
+            for j in range(-2, 3):
+                self.box(
+                    -1.121 + j * 0.651,
+                    -0.271,
+                    self.eave - 0.147,
+                    0.112,
+                    0.068,
+                    1.653 - 0.54 * abs(j),
+                    CHARCOAL,
+                )
+            self.entry(2.165, 1.168, 1.082, z)
+            self.light(2.164, -1.086, self.eave - 1.981, 1.121, 1.433, 2)
+            return
+
+    def address_group(self):
+        n = self.plot
+        z = self.base
+        if n == "126":
+            from city_swift import crossing
+
+            # SCC 06/00324/FUL, existing 2005.11.01/01. Both ridges seen in EA.
+            e = 22.217 - self.z
+            high = 23.351 - self.z
+            body = self.shape.intersection(sh.box(-6, -1, 6, 7.59))
+            hip = np.array(
+                [
+                    (0, 0, high),
+                    (0.489, 0, e + 0.489 * 5.14),
+                    (-0.489, 0, e + 0.489 * 5.14),
+                ]
+            )
+            front = np.vstack([hip, [(0, 0.487, e), (0, -0.487, e + 0.487 * 4.428)]])
+            rear = np.vstack(
+                [hip, [(0, 0.539, e - 0.539 * 3.701), (0, -0.539, e + 0.539 * 7.59)]]
+            )
+            crossing(self, body, 0, e, front, rear, self.wall, self.tile, self.role)
+            tail = self.shape.intersection(sh.box(-6, 7.59, 6, 12))
+            prism(
+                self,
+                tail,
+                -1.138,
+                20.301 - self.z,
+                self.wall,
+                self.role,
+                1,
+                7.59,
+                0.197,
+                SLATE,
+            )
+            self.frame = WHITE
+            self.box(0, -0.061, e - 0.112, 10.427, 0.223, 0.168, IVORY)
+            for x in (-2.846, -0.329, 2.516):
+                self.light(x, 0.084, z + 3.12, 1.124, 1.347, 2)
+                if abs(x) > 1:
+                    self.light(x, 0.083, z + 0.712, 1.169, 1.313, 2)
+                self.box(x, -0.1, z + 4.511, 1.335, 0.193, 0.094, IVORY, "ashlar")
+            self.entry(-0.329, 0, 1.196, z, False, drain=False)
+            self.arch(-0.329, 0, IVORY)
+            self.angles.append((math.pi, -0.664, 11.302))
+            self.light(0.014, 0.058, z + 0.331, 4.817, 1.624, 7)
+            self.angles.pop()
+            self.angles.append((math.pi, 0, 7.591))
+            for x in (-2.061, 0.567, 3.109):
+                self.light(x, 0.061, z + 3.232, 1.116, 1.182, 2)
+            self.angles.pop()
+            return
+        if n == "44":
+            self.cut = 8.416
+            self.peak = 4.174
+            self.high = 21.965 - self.z
+            self.pitch = 0.543
+            self.eave = self.high - self.peak * self.pitch
+            self.back = 19.362 - self.z
+            front = self.shape.intersection(sh.box(-9, -2, 9, self.cut))
+            link = self.shape.intersection(sh.box(-9, self.cut, 9, 10.961))
+            tail = self.shape.intersection(sh.box(-9, 10.961, 9, 16))
+            prism(
+                self,
+                front,
+                -1.526,
+                self.high,
+                self.wall,
+                self.role,
+                1,
+                self.peak,
+                self.pitch,
+                self.tile,
+            )
+            prism(self, link, -1.422, self.back, self.wall, self.role, roof=SLATE)
+            prism(self, tail, -1.412, 17.305 - self.z, self.wall, self.role, roof=SLATE)
+            self.angles.append((math.pi, -0.702, 13.08))
+            self.light(0, 0.066, z + 0.881, 1.542, 1.163, 2)
+            self.angles.pop()
+            self.box(0, -0.087, self.eave - 0.112, self.width, 0.182, 0.139, DARK)
+            self.box(
+                2.18,
+                4.214,
+                z - 0.636,
+                0.086,
+                8.388,
+                self.eave - z + 0.576,
+                (198, 187, 167),
+                "paint",
+            )
+            self.single = True
+            self.bay(-0.716, 2.421, z + 2.505, IVORY)
+            self.light(-0.716, 0.064, z + 3.284, 1.247, 1.445, 1)
+            self.box(-0.72, -0.148, z + 4.869, 1.345, 0.202, 0.123, IVORY, "ashlar")
+            self.entry(1.402, 0, 1.048, z, False, drain=False)
+            self.arch(1.402, 0, self.wall)
+            self.box(
+                1.904, 4.254, self.high - 0.724, 0.489, 0.811, 1.703, CLAY, "brick"
+            )
+            self.box(1.903, 4.254, self.high + 0.937, 0.541, 0.869, 0.133, ASH)
+            return
+        if n == "23":
+            self.cut = 7.929
+            self.peak = 4.12
+            self.high = 18.928 - self.z
+            self.pitch = 0.381
+            self.back = 17.77 - self.z
+            self.eave = self.high - self.peak * self.pitch
+            self.envelope()
+            self.box(0, -0.336, z - 0.966, 4.793, 0.685, 3.297, CLAY, "brick")
+            self.light(-0.786, 0.71, z + 0.719, 2.642, 1.263, 3)
+            self.entry(1.639, -0.67, 1.073, z, False, drain=False)
+            self.box(0, -0.373, z + 2.278, 4.853, 0.906, 0.114, FRAME)
+            self.pent(0, 4.827, z + 2.347, 0.883)
+            self.light(-0.766, 0.051, z + 3.221, 1.861, 1.355, 2)
+            return
+        if n in ("49", "51"):
+            side = 1 if n == "49" else -1
+            self.cut = 7.906
+            self.peak = 3.719
+            self.pitch = 0.564
+            self.high = (22.78 if n == "49" else 22.485) - self.z
+            self.back = (20.87 if n == "49" else 20.298) - self.z
+            self.eave = self.high - self.peak * self.pitch
+            self.envelope()
+            self.frontage()
+            for y in (z + 2.238, z + 4.709):
+                self.box(-side * 0.735, -0.129, y, 1.441, 0.184, 0.148, IVORY, "ashlar")
+            self.box(-side * 0.735, -0.164, z + 0.791, 0.061, 0.042, 1.369, WHITE)
+            self.box(-side * 0.735, -0.164, z + 3.326, 0.061, 0.042, 1.301, WHITE)
+            return
+        if n == "13":
+            self.cut = 8.067
+            self.peak = 4.193
+            self.high = 18.623 - self.z
+            self.pitch = 0.537
+            # SCC 24/00489/FUL as existing, no assumptions about completion.
+            from city_swift import crossing
+
+            self.eave = self.high - self.peak * self.pitch
+            body = self.shape.intersection(sh.box(-4, -1, 4, self.cut))
+            hip = np.array(
+                [
+                    (0, 0, self.high),
+                    (0, 0.492, 16.618 - self.z),
+                    (0, -0.492, 16.618 - self.z + 8.067 * 0.492),
+                    (-0.461, 0, 16.618 - self.z + 2.698 * 0.461),
+                ]
+            )
+            crossing(
+                self,
+                body,
+                0,
+                self.eave,
+                hip,
+                np.array([(0, 0, 2.711)]),
+                self.wall,
+                self.tile,
+                self.role,
+            )
+            tail = self.shape.intersection(sh.box(-4, self.cut, 4, 16))
+            prism(
+                self,
+                tail,
+                -1.476,
+                16.891 - self.z,
+                self.wall,
+                self.role,
+                1,
+                self.cut,
+                0.609,
+                SLATE,
+            )
+            self.frame = WHITE
+            self.single = True
+            self.bay(0.706, 2.531, z + 2.478, CLAY)
+            self.entry(-1.746, 0, 1.123, z, False)
+            self.light(0.653, 0.072, z + 3.114, 1.918, 1.296, 3)
+            self.box(0, -0.061, self.eave - 0.083, self.width, 0.206, 0.142, DARK)
+            self.angles.append((math.pi / 2, 0.39, 8.068))
+            self.entry(0.551, 0, 0.933, z, False, drain=False, label=False)
+            for x in (1.882, 3.349):
+                self.light(x, 0.047, z + 1.116, 0.793, 0.767, 1)
+            self.angles.pop()
+            self.angles.append((math.pi, 0, 8.068))
+            self.light(-1.718, 0.045, z + 0.774, 1.086, 1.223, 1)
+            self.light(-1.718, 0.045, z + 3.152, 1.086, 1.223, 1)
+            self.angles.pop()
+            return
+        if n == "15":
+            self.cut = 7.923
+            self.peak = 4.114
+            self.high = 18.214 - self.z
+            self.pitch = 0.389
+            self.back = 17.491 - self.z
+            self.eave = self.high - self.peak * self.pitch
+            self.envelope()
+            self.box(0, -0.338, z - 0.941, 5.111, 0.763, 3.264, IVORY, "paint")
+            self.light(-0.842, 0.781, z + 0.66, 2.454, 1.466, 3)
+            self.entry(1.598, -0.715, 1.117, z, False)
+            self.light(-0.617, 0.078, z + 3.322, 1.815, 1.298, 2)
+            self.pent(0, 5.113, z + 2.328, 0.874)
+            self.box(2.333, -0.778, z + 1.644, 0.171, 0.133, 0.231, DARK)
+            return
+        if n == "22":
+            self.cut = 7.811
+            self.peak = 3.717
+            self.high = 20.231 - self.z
+            self.pitch = 0.521
+            self.eave = self.high - self.peak * self.pitch
+            self.back = 18.192 - self.z
+            self.envelope()
+            self.wall = WHITE
+            self.role = "paint"
+            self.single = True
+            self.bay(0.629, 2.367, z + 2.584, IVORY)
+            self.light(0.629, 0.077, z + 3.582, 1.519, 1.377, 2)
+            self.entry(-1.412, 0, 1.058, z, False)
+            self.box(
+                2.364, 3.91, z - 0.741, 0.098, 7.773, 3.257, (184, 123, 95), "brick"
+            )
+            return
+        # The rear exposure beyond 5 identifies only the left flank of 7.
+        self.cut = 8.118
+        self.high = 18.131 - self.z
+        self.peak = 4.053
+        self.pitch = 0.526
+        self.eave = self.high - self.peak * self.pitch
+        self.back = 16.598 - self.z
+        self.envelope()
+        self.frontage()
+        self.angles.append((-math.pi / 2, -2.68, 9.917))
+        self.light(-0.193, 0.083, 3.377, 1.212, 1.044, 2)
+        self.angles.pop()
+
     def generate(self):
         n = self.plot
+        if n in ("65", "67"):
+            return self.longmore_pair()
+        if n == "110":
+            return self.longmore_end()
+        if n in ("51N", "2A", "100", "112"):
+            return self.church_ends()
+        if n in ("126", "7", "13", "15", "22", "23", "44", "49", "51"):
+            return self.address_group()
         if n in ("74", "76", "78", "80"):
             self.paired_hip()
             return
@@ -1561,6 +2083,18 @@ class Plot(House):
             self.end_pair()
         else:
             self.frontage()
+
+
+def blockers():
+    key = next(key for key, s in REGISTER.items() if s["plot"] == "110")
+    _, u, v, mid = frame(surveyed()[key], "110")
+    return [
+        [*(mid + 5.474 * u + y * v), 0.443] for y in np.arange(0.263, 4.6, 0.37)
+    ] + [
+        [*(mid + x * u - y * v), 0.248]
+        for x in np.arange(1.246, 2.796, 0.282)
+        for y in (0.219, 0.649)
+    ]
 
 
 def build(m, key):

@@ -682,44 +682,56 @@
  },
  "way/810251076": {
   "title": "57 Inkerman Road",
-  "scope": "plan",
+  "scope": "direct",
   "url": "https://www.rightmove.co.uk/house-prices/details/d923bf4f-3005-464d-ada3-084eb659e12d",
   "secondary": "https://www.openstreetmap.org/way/810251076",
-  "author": "Sale photograph via Rightmove. See listing for agent attribution.",
+  "author": "Rightmove public archive, 59, Inkerman Road, Southampton SO19 9BZ",
   "era": "Archived property listing, exposure date not supplied.",
   "face": "Inkerman Road",
   "eye": [
-   1136.707,
-   136.86,
-   23.904
+   1142.03,
+   136.978,
+   24.168
   ],
   "target": [
-   1139.423,
-   146.115,
-   25.513
+   1139.997,
+   146.984,
+   25.374
   ],
-  "fov": 62,
-  "observed": "Area reference only. No resolved view of the numbered elevation. Heights and footprint from survey. Finish, entrance and fenestration are inferred.",
-  "change": "Rebuild the right cant bay under a cross-gable across a 5.46 m mapped span, 15.67 m deep. Model a 7.70 m main peak and 5.92 m street eave relative to the plot datum.",
-  "unknown": "Rear finishes, boundary treatments, vegetation, exact joinery and dates of alterations unresolved.",
+  "fov": 61,
+  "observed": "At the left of 59 is the blank red end wall of 57 facing the narrow gated drive. From the back garden the side of its recessed rear range has two large pale kitchen windows and a high narrow light. The 2021 existing elevation shows the right bay, left entrance, small gable and east flank of 57. EA 2024 confirms the shared hip, the ridge running back along the boundary and the drop to a single storey at the kitchen end.",
+  "change": "Rebuild the paired hips, rear pitch, low return, upper chimney and side glazing. Realign the gabled bay beneath the lower eave. Give the door a transom. Narrow the cant and recess its right cheek to keep clear of the side drive.",
+  "unknown": "The side and rear are visible in the two photographs. The front openings rely on the measured elevation, whose north label conflicts with the site orientation. Colour of the front door and extent of the rear alteration unresolved.",
   "rights": "Reference only. No photograph redistributed.",
-  "anchor": "59",
-  "photo_sha256": "a225668f3c3855ef322a6df3de437a27ead5aa6c2c1437d617e3e6f395631289",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/0c4c56992/56525049/0c4c5699285128f09aedde7db718593d_max_296x197.jpg",
+  "anchor": "59_15",
+  "photo_sha256": "ed487a730769c141e5c33430b6de10aef74f1457b765a788d548e8536b89fbaf",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/0c4c56992/56525049/0c4c5699285128f09aedde7db718593d_max_656x437.jpg",
   "finish": [
    "red",
    "cream",
    "white"
   ],
   "tiles": "slate",
-  "plot": "57"
+  "plot": "57",
+  "reference": "59_15",
+  "support": {
+   "reference": "59_10",
+   "url": "https://www.rightmove.co.uk/house-prices/details/d923bf4f-3005-464d-ada3-084eb659e12d",
+   "image_url": "https://media.rightmove.co.uk/dir/property-photo/a6200fee1/56525049/a6200fee14cced151945bbecaf442469_max_656x437.jpg",
+   "photo_sha256": "14409c3328affb154d0d9d9b1678c625c34c7b07fcdd3e186b81e115bc58fde0",
+   "author": "Rightmove public archive, 59, Inkerman Road, Southampton SO19 9BZ"
+  },
+  "plan_document": "SCC 21/00723/FUL, 57 Inkerman Road, PM Design May 2021 existing elevations and floor plans",
+  "plan_url": "https://planningpublicaccess.southampton.gov.uk/online-applications/applicationDetails.do?activeTab=documents&keyVal=QSVUBUOZMF400",
+  "plan_pdf": "https://planningpublicaccess.southampton.gov.uk/online-applications/files/2F2C6107EEBAAB2A57632BFDAAF19587/pdf/21_00723_FUL-EXISTING-1520725.pdf",
+  "plan_sha256": "ca1dda3575fc50206137412d6111d6d9c2d2d2a1141eadd565bf58185b59331b"
  },
  "way/810251075": {
   "title": "55 Inkerman Road",
   "scope": "plan",
   "url": "https://www.rightmove.co.uk/house-prices/details/d923bf4f-3005-464d-ada3-084eb659e12d",
   "secondary": "https://www.openstreetmap.org/way/810251075",
-  "author": "Sale photograph via Rightmove. See listing for agent attribution.",
+  "author": "Rightmove public archive, 59, Inkerman Road, Southampton SO19 9BZ",
   "era": "Archived property listing, exposure date not supplied.",
   "face": "Inkerman Road",
   "eye": [
@@ -733,54 +745,64 @@
    25.403
   ],
   "fov": 62,
-  "observed": "Area reference only. No resolved view of the numbered elevation. Heights and footprint from survey. Finish, entrance and fenestration are inferred.",
-  "change": "Rebuild the left cant bay under a cross-gable across a 5.46 m mapped span, 15.67 m deep. Model a 7.83 m main peak and 6.11 m street eave relative to the plot datum.",
-  "unknown": "Rear finishes, boundary treatments, vegetation, exact joinery and dates of alterations unresolved.",
+  "observed": "EA May 2024 confirms the other side of the shared hip, an almost central stack and a second ridge over the rear wing. The party edge lines up with the elevation of 57. The photograph looks beyond that property and does not resolve this front.",
+  "change": "Set the hip and secondary pitch to the site heights and keep the paired gable provisionally. Preserve end returns on the original measured footprint.",
+  "unknown": "The plan at 57 and the paired roof do not establish the window arrangement or wall colours of 55.",
   "rights": "Reference only. No photograph redistributed.",
-  "anchor": "59",
-  "photo_sha256": "a225668f3c3855ef322a6df3de437a27ead5aa6c2c1437d617e3e6f395631289",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/0c4c56992/56525049/0c4c5699285128f09aedde7db718593d_max_296x197.jpg",
+  "anchor": "59_10",
+  "photo_sha256": "14409c3328affb154d0d9d9b1678c625c34c7b07fcdd3e186b81e115bc58fde0",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/a6200fee1/56525049/a6200fee14cced151945bbecaf442469_max_656x437.jpg",
   "finish": [
    "red",
    "cream",
    "white"
   ],
   "tiles": "slate",
-  "plot": "55"
+  "plot": "55",
+  "reference": "59_10",
+  "plan_document": "SCC 21/00723/FUL, adjoining house at 57 Inkerman Road, May 2021",
+  "plan_url": "https://planningpublicaccess.southampton.gov.uk/online-applications/applicationDetails.do?activeTab=documents&keyVal=QSVUBUOZMF400",
+  "plan_pdf": "https://planningpublicaccess.southampton.gov.uk/online-applications/files/2F2C6107EEBAAB2A57632BFDAAF19587/pdf/21_00723_FUL-EXISTING-1520725.pdf",
+  "plan_sha256": "ca1dda3575fc50206137412d6111d6d9c2d2d2a1141eadd565bf58185b59331b"
  },
  "way/810270744": {
   "title": "38 Inkerman Road",
   "scope": "plan",
   "url": "https://www.rightmove.co.uk/house-prices/details/938f5684-c395-42a8-8887-97999d7a6ef3",
   "secondary": "https://www.openstreetmap.org/way/810270744",
-  "author": "Sale photograph via Rightmove. See listing for agent attribution.",
+  "author": "Rightmove public archive, 45, Inkerman Road, Southampton SO19 9BZ",
   "era": "Archived property listing, exposure date not supplied.",
   "face": "Inkerman Road",
   "eye": [
-   962.705,
-   154.677,
-   18.028
+   961.404,
+   155.13,
+   18.189
   ],
   "target": [
-   953.083,
-   155.329,
-   18.983
+   952.819,
+   155.43,
+   18.844
   ],
-  "fov": 62,
-  "observed": "Area reference only. No resolved view of the numbered elevation. Heights and footprint from survey. Finish, entrance and fenestration are inferred.",
-  "change": "Rebuild the two-storey frontage of the court across a 5.02 m mapped span, 9.67 m deep. Model a 6.77 m main peak and 5.25 m street eave relative to the plot datum.",
-  "unknown": "Rear finishes, boundary treatments, vegetation, exact joinery and dates of alterations unresolved.",
+  "fov": 61,
+  "observed": "The numbered location plan places 38 at the southern tip of the west row. The February 2024 existing drawing shows a hipped end with three lights left, two upper casements, a right-hand porch with store and a small side light. EA May 2024 resolves the falling end and small low canopy.",
+  "change": "Switch the doorway to the right and fit the side light, two different upper openings and store beneath a shared cap.",
+  "unknown": "Photograph is area context only. No direct view of 38 or of later works. The new rear scheme is excluded. Material colour is provisional.",
   "rights": "Reference only. No photograph redistributed.",
-  "anchor": "45",
-  "photo_sha256": "52e28b1abc4eae39bf772e37bd8582ad1114c22bd017d91668b79f38de7ea546",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/a9beacc36/70736967/a9beacc3636158f122da74cd76671de9_max_296x197.jpg",
+  "anchor": "45_12",
+  "photo_sha256": "f76311f48ba456e6cff691607f611e46f38117a4821f26a2d3d79002774bdc64",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/a9beacc36/70736967/a9beacc3636158f122da74cd76671de9_max_656x437.jpg",
   "finish": [
    "red",
    "cream",
    "white"
   ],
   "tiles": "slate",
-  "plot": "38"
+  "plot": "38",
+  "reference": "45_12",
+  "plan_document": "SCC 24/00154/FUL, GHD Partnership 2023-612 S01, February 2024, existing survey",
+  "plan_url": "https://planningpublicaccess.southampton.gov.uk/online-applications/applicationDetails.do?activeTab=documents&keyVal=S8QIA6OZI9F00",
+  "plan_pdf": "https://planningpublicaccess.southampton.gov.uk/online-applications/files/E053FC141B081540A0212E84499D2B66/pdf/24_00154_FUL-COMBINED_PLANS-1924860.pdf",
+  "plan_sha256": "9d1d89de82cfd35e7f45f17723742aa63360d3c37e12940fbb182025ac157458"
  },
  "way/810251078": {
   "title": "53 Inkerman Road",
@@ -1924,44 +1946,45 @@
  },
  "way/810270786": {
   "title": "43 Inkerman Road",
-  "scope": "plan",
+  "scope": "direct",
   "url": "https://www.rightmove.co.uk/house-prices/details/938f5684-c395-42a8-8887-97999d7a6ef3",
   "secondary": "https://www.openstreetmap.org/way/810270786",
-  "author": "Sale photograph via Rightmove. See listing for agent attribution.",
+  "author": "Rightmove public archive, 45, Inkerman Road, Southampton SO19 9BZ",
   "era": "Archived property listing, exposure date not supplied.",
   "face": "Inkerman Road",
   "eye": [
-   996.069,
-   185.376,
-   19.015
+   1001.681,
+   185.586,
+   19.468
   ],
   "target": [
-   996.787,
-   194.994,
-   20.893
+   997.427,
+   195.312,
+   20.754
   ],
-  "fov": 62,
-  "observed": "Area reference only. No resolved view of the numbered elevation. Heights and footprint from survey. Finish, entrance and fenestration are inferred.",
-  "change": "Rebuild the two-storey frontage along the main road across a 6.22 m mapped span, 10.32 m deep. Model a 6.87 m main peak and 5.25 m street eave relative to the plot datum.",
-  "unknown": "Rear finishes, boundary treatments, vegetation, exact joinery and dates of alterations unresolved.",
+  "fov": 61,
+  "observed": "The end beside the blue gate on the left of 45 has warm red brick between the linked white casements. Three vertical lights and a horizontal vent are visible upstairs. A low box sits under the lower light. A single service light is set back along the right wall, with a dark outlet pipe near the front. EA May 2024 resolves the hipped roof and canopy beside 41.",
+  "change": "Drop the solid infill beneath the upper casement. Fit the right hip, three-part lights, small projecting box and downpipe facing the parking strip.",
+  "unknown": "The left entrance is beyond the edge of the photograph. Exact joinery, the height of the switch box and the side light remain estimated. The parked car and blue gate are contextual features of the neighbouring drive.",
   "rights": "Reference only. No photograph redistributed.",
-  "anchor": "45",
-  "photo_sha256": "52e28b1abc4eae39bf772e37bd8582ad1114c22bd017d91668b79f38de7ea546",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/a9beacc36/70736967/a9beacc3636158f122da74cd76671de9_max_296x197.jpg",
+  "anchor": "45_12",
+  "photo_sha256": "f76311f48ba456e6cff691607f611e46f38117a4821f26a2d3d79002774bdc64",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/a9beacc36/70736967/a9beacc3636158f122da74cd76671de9_max_656x437.jpg",
   "finish": [
    "red",
    "cream",
    "white"
   ],
   "tiles": "slate",
-  "plot": "43"
+  "plot": "43",
+  "reference": "45_12"
  },
  "way/810270787": {
   "title": "41 Inkerman Road",
   "scope": "plan",
   "url": "https://www.rightmove.co.uk/house-prices/details/938f5684-c395-42a8-8887-97999d7a6ef3",
   "secondary": "https://www.openstreetmap.org/way/810270787",
-  "author": "Sale photograph via Rightmove. See listing for agent attribution.",
+  "author": "Rightmove public archive, 45, Inkerman Road, Southampton SO19 9BZ",
   "era": "Archived property listing, exposure date not supplied.",
   "face": "Inkerman Road",
   "eye": [
@@ -1975,20 +1998,21 @@
    20.773
   ],
   "fov": 62,
-  "observed": "Area reference only. No resolved view of the numbered elevation. Heights and footprint from survey. Finish, entrance and fenestration are inferred.",
-  "change": "Rebuild the two-storey frontage along the main road across a 6.12 m mapped span, 10.31 m deep. Model a 7.42 m main peak and 5.43 m street eave relative to the plot datum.",
-  "unknown": "Rear finishes, boundary treatments, vegetation, exact joinery and dates of alterations unresolved.",
+  "observed": "The western hip completes the pair with 43. Both the main incline and a low return at the adjoining entrances appear in the 2024 elevation returns. The photograph stops at the other half.",
+  "change": "Correct the shared hip, sill and approach canopy while leaving the door to the right. Partially recess the cant beside the side drive.",
+  "unknown": "The finish and front casements follow 43 and are provisional.",
   "rights": "Reference only. No photograph redistributed.",
-  "anchor": "45",
-  "photo_sha256": "52e28b1abc4eae39bf772e37bd8582ad1114c22bd017d91668b79f38de7ea546",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/a9beacc36/70736967/a9beacc3636158f122da74cd76671de9_max_296x197.jpg",
+  "anchor": "45_12",
+  "photo_sha256": "f76311f48ba456e6cff691607f611e46f38117a4821f26a2d3d79002774bdc64",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/a9beacc36/70736967/a9beacc3636158f122da74cd76671de9_max_656x437.jpg",
   "finish": [
    "red",
    "cream",
    "white"
   ],
   "tiles": "slate",
-  "plot": "41"
+  "plot": "41",
+  "reference": "45_12"
  },
  "way/810270788": {
   "title": "37 Inkerman Road",

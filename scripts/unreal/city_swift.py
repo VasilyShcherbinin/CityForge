@@ -1,4 +1,4 @@
-"""Swift Road and Swift Hollow. Each design entry fixes a street orientation,
+"""Swift Road, Swift Hollow and the reassigned Church Road east terrace. Each design entry fixes a street orientation,
 survey roof break, ridge, eave, rear return and observed or inferred detailing.
 """
 
@@ -114,6 +114,25 @@ def blockers():
     obstacles = []
     for item in STUDY.values():
         s = survey_detail(item["design"])
+        if s["style"] == "church":
+            w, mid, axes = locality(s)
+            # Include the porch or canted plinth without blocking a door.
+            centre = -s["door"] * 0.711
+            left, right = (
+                (-1.846, 1.846)
+                if s["number"] == "4"
+                else (centre - 0.528, centre + 0.528)
+            )
+            for xf in np.linspace(left, right, int((right - left) / 0.31) + 2):
+                for yf in (-0.21, -0.652):
+                    obstacles.append([*(mid + axes @ [xf, yf]), 0.238])
+            for kind, x, b, d in church_road_yard(s):
+                if kind in ("wall", "picket"):
+                    for u in np.linspace(x - b / 2, x + b / 2, int(b / 0.28) + 1):
+                        obstacles.append([*(mid + axes @ [u, -d]), 0.2])
+                else:
+                    obstacles.append([*(mid + axes @ [x, -d]), b])
+            continue
         if s["number"] not in FENCES:
             continue
         w, mid, axes = locality(s)
@@ -2466,8 +2485,379 @@ def sunroom(m, s):
     m.angles.pop()
 
 
+def church_road_yard(s):
+    """Paired positions in the street photograph. Distances run towards the pavement."""
+    n = int(s["number"])
+    sign = -s["door"]
+    if n in (2, 4, 8, 16):
+        yield "wall" if n < 6 else "picket", sign * 0.728, 2.493, 2.872
+    if n == 6:
+        for x in (-0.118, 0.711, 1.52):
+            yield "plant", x, 0.54, 2.564
+    if n in (8, 10, 14, 18):
+        yield "bin", sign * 1.551, 0.354, 2.122
+    if n == 10:
+        yield "palm", 0.663, 0.374, 1.739
+    if n == 14:
+        yield "bin", 1.005, 0.348, 2.141
+
+
+def church_road_lot(m, s):
+    from city_bryanston import survey
+    from city_manor import shrub
+
+    # Drape gravel and grass to the same triangulated surface as the car.
+    heights = survey()[1]
+    w, mid, axes = locality(s)
+
+    def point(x, d):
+        east, north = mid + axes @ [x, -d]
+        u, v = (east + 2240) / 8, (1600 - north) / 8
+        i, j = int(u), int(v)
+        u -= i
+        v -= j
+        h = (
+            heights[j, i] * (1 - max(u, v))
+            + heights[j + 1, i + 1] * min(u, v)
+            + heights[j, i + 1] * max(0, u - v)
+            + heights[j + 1, i] * max(0, v - u)
+        )
+        return (x, -d, h + 0.072)
+
+    def surface(a, b, col):
+        for x0, x1 in pairwise(np.linspace(a, b, 5)):
+            for d0, d1 in pairwise(np.linspace(0.041, 2.888, 6)):
+                p = point(x0, d1)
+                q = point(x1, d1)
+                r = point(x1, d0)
+                t = point(x0, d0)
+                m.poly([p, q, r], col, "plain")
+                m.poly([p, r, t], col, "plain")
+
+    side = s["door"]
+    edge = w / 2 - 0.041
+    aggregate = (173, 156, 123)
+    turf = (93, 104, 58)
+    colour = aggregate if s["number"] in ("2", "4", "16", "20") else turf
+    if side < 0:
+        surface(-edge, -0.699, (131, 123, 110))
+        surface(-0.699, edge, colour)
+    else:
+        surface(-edge, 0.699, colour)
+        surface(0.699, edge, (131, 123, 110))
+    base = point(side * (w / 2 - 0.65), 1.262)[2]
+    h = s["ground"] - base
+    offset = 0.816 if s["number"] == "4" else 0
+    if h > 0.149:
+        trim(
+            m,
+            side * (w / 2 - 0.65),
+            0.573 + offset,
+            base - 0.218,
+            1.162,
+            h + 0.09,
+            GREY,
+            0.346,
+        )
+        trim(
+            m,
+            side * (w / 2 - 0.65),
+            0.311 + offset,
+            base - 0.219,
+            1.144,
+            h + 0.223,
+            GREY,
+            0.346,
+        )
+    n = int(s["number"])
+    z = s["ground"]
+    q = WHITE if n == 16 else (101, 72, 49)
+    for kind, x, b, d in church_road_yard(s):
+        if kind == "picket":
+            for y in (0.074, 0.583):
+                trim(m, x, d, z + y, b, 0.074, q, 0.078)
+            for u in np.linspace(x - b * 0.5, x + b * 0.5, 16):
+                trim(m, u, d + 0.044, z - 0.444, 0.082, 1.196, q, 0.068)
+                m.poly(
+                    [
+                        (u - 0.041, -d - 0.044, z + 0.752),
+                        (u + 0.041, -d - 0.044, z + 0.752),
+                        (u, -d - 0.044, z + 0.811),
+                    ],
+                    q,
+                    "paint",
+                )
+        elif kind == "wall":
+            trim(
+                m, x, d, z - 1.029, b, 0.897 if n == 4 else 1.192, BRICK, 0.201, "brick"
+            )
+            trim(
+                m,
+                x,
+                d + 0.029,
+                z + (-0.141 if n == 4 else 0.145),
+                b + 0.022,
+                0.082,
+                SILL,
+                0.25,
+            )
+            for t in (-1, 1):
+                u = x + t * (b * 0.5 - 0.129)
+                trim(m, u, d + 0.05, z - 0.996, 0.266, 1.294, BRICK, 0.284, "brick")
+                trim(m, u, d + 0.072, z + 0.294, 0.308, 0.07, SILL, 0.331)
+        elif kind == "bin":
+            trim(m, x, d + 0.27, z - 0.383, 0.493, 1.232, (42, 78, 57), 0.54)
+            trim(
+                m,
+                x,
+                d + 0.301,
+                z + 0.838,
+                0.526,
+                0.068,
+                (54, 135, 153) if n == 14 and x > 1.2 else (42, 83, 51),
+                0.601,
+            )
+        elif kind == "plant":
+            shrub(m, x, d, z - 0.452, b, 0.994 + 0.164 * math.sin(x * 5))
+        elif kind == "palm":
+            trim(m, x, d, z - 0.419, 0.096, 1.166, OAK, 0.105)
+            for j in range(17):
+                a = j * math.pi * 2 / 17
+                c = math.cos(a)
+                v = math.sin(a)
+                m.poly(
+                    [
+                        (x - 0.044 * v, -d + 0.044 * c, z + 0.55),
+                        (
+                            x + 0.389 * c,
+                            -d + 0.389 * v,
+                            z + 1.127 + 0.226 * math.sin(a * 5),
+                        ),
+                        (x + 0.044 * v, -d - 0.044 * c, z + 0.55),
+                    ],
+                    (94, 68, 42),
+                    "plain",
+                )
+
+
+def church_road_bay(m, n, x, z):
+    # Roof skirts and three sashes share the same turn points. The
+    # upper floor stays flush with its neighbours throughout this row.
+    points = np.array(
+        [(-1.138, 0.056), (-0.646, -0.852), (0.646, -0.852), (1.138, 0.056)]
+    ) + [x, 0]
+    for j, (a, b) in enumerate(pairwise(points)):
+        span = frame(m, a, b)
+        trim(m, 0, 0.026, z - 0.555, span + 0.043, 3.122, WHITE, 0.226)
+        w = span - 0.131
+        win(m, 0, z + 0.793, w, 1.571, 1, 1, WHITE, 0.108)
+        trim(
+            m,
+            0,
+            0.127,
+            z + (0.793 + (1.158 if n in (2, 6) else 0.768)),
+            w,
+            0.054,
+            WHITE,
+            0.043,
+        )
+        if n == 2:
+            for u in (-1, 0, 1):
+                panel(m, u * w * 0.25, 0.104, z + 0.793, 0.018, 1.571, WHITE)
+            for v in (0.206, 0.43, 0.654, 0.878, 1.393):
+                panel(m, 0, 0.105, z + 0.793 + v, w, 0.021, WHITE)
+        trim(m, 0, 0.128, z + 2.487, span + 0.077, 0.099, WHITE, 0.185)
+        m.angles.pop()
+    low = (points - [x, 0]) * 1.117 + [x, 0]
+    high = (points - [x, 0]) * [0.7, 0.064] + [x, 0.139]
+    tile = (72, 65, 55) if n in (2, 10, 12, 16) else (90, 62, 48)
+    for j in range(3):
+        a, b = low[j : j + 2]
+        d, c = high[j : j + 2]
+        m.poly(
+            [(*a, z + 2.582), (*b, z + 2.582), (*c, z + 3.451), (*d, z + 3.451)],
+            tile,
+            "tile",
+        )
+        m.poly(
+            [(*a, z + 2.508), (*b, z + 2.508), (*b, z + 2.582), (*a, z + 2.582)],
+            DARK,
+            "paint",
+        )
+        if j == 1 and n in (6, 14, 20):
+            for x0 in np.arange(a[0] + 0.025, b[0], 0.13):
+                trim(m, x0, 0.967, z + 2.468, 0.056, 0.105, SILL, 0.157)
+    m.poly([(*p, z + 2.57) for p in low[::-1]], DARK, "paint")
+
+
+def church_road(m, key, s):
+    """The ten 2?20 Church Road plots were catalogued under Swift Road."""
+    from west_gate import prism
+
+    n = int(s["number"])
+    z = s["ground"]
+    w, mid, ax = locality(s)
+    q = (outlines()[key] - mid) @ ax
+    site = sh.Polygon(q)
+    frame(m, s["a"], s["b"])
+    wall = COLOURS[s["colour"]]
+    role = "paint" if n in (2, 4) else "brick"
+    peak = s["peak"]
+    ridge = s["ridge"]
+    e = s["eave"]
+    split = s["split"]
+    prism(
+        m,
+        site.intersection(sh.box(-4, -1, 4, split)),
+        z - 0.924,
+        ridge,
+        wall,
+        role,
+        1,
+        peak,
+        (ridge - e) / peak,
+        SLATE,
+    )
+    wing = site.intersection(sh.box(-4, split, 4, s["step"]))
+    prism(m, wing, z - 0.927, s["rear"], wall, role, roof=SLATE)
+    tail = site.intersection(sh.box(-4, s["step"], 4, 17))
+    prism(m, tail, z - 0.933, s["tail"], wall, role, roof=GREY)
+    side = s["door"]
+    x = -side * 0.711
+    door = side * (w / 2 - 0.657)
+    trim(m, 0, 0.197, e - 0.111, w, 0.144, WHITE if n < 6 else DARK, 0.236)
+    if n in (2, 6, 10, 14, 18):
+        trim(
+            m,
+            w * 0.5 - 0.082,
+            0.118,
+            z - 0.389,
+            0.076,
+            e - z + 0.31,
+            WHITE if n == 2 else DARK,
+            0.143,
+        )
+    if n == 4:
+        # No 4 alone has a full-width enclosed porch and brick plinth.
+        trim(m, 0, 0.766, z - 0.792, w - 0.048, 3.22, RED, 0.809, "brick")
+        trim(m, 0, 0.812, z + 0.681, w - 0.046, 1.699, WHITE, 0.083)
+        win(m, -0.578, z + 0.81, 2.656, 1.396, 5, 1, WHITE, 0.873)
+        trim(m, -0.578, 0.893, z + 1.831, 2.662, 0.057, WHITE, 0.069)
+        frame(m, (-2, -0.799), (2, -0.799))
+        entrance(m, 1.363, z, 0.924, WHITE, False)
+        win(m, 1.363, z + 2.091, 0.926, 0.274, 1, 1, WHITE, 0.091)
+        m.angles.pop()
+        m.poly(
+            [
+                (a, b, z + c)
+                for a, b, c in [
+                    (-2.047, -0.957, 2.528),
+                    (2.047, -0.957, 2.528),
+                    (2.047, 0.089, 3.384),
+                    (-2.047, 0.089, 3.384),
+                ]
+            ],
+            (84, 77, 62),
+            "tile",
+        )
+        trim(m, 0, 0.965, z + 2.405, 4.119, 0.143, SILL, 0.942)
+        for t in (-1, 1):
+            m.poly(
+                [
+                    (t * 2.042, -0.959, z + 2.516),
+                    (t * 2.042, 0.013, z + 3.333),
+                    (t * 2.042, 0.013, z + 2.517),
+                ][::t],
+                WHITE,
+                "paint",
+            )
+        win(m, -0.68, e - 2.074, 1.874, 1.294, 3, 1, WHITE, 0.089)
+        trim(m, -0.68, 0.107, e - 1.137, 1.874, 0.054, WHITE, 0.045)
+    else:
+        church_road_bay(m, n, x, z)
+        door_c = {
+            2: (78, 53, 44),
+            8: (171, 144, 107),
+            10: (144, 43, 36),
+            14: (49, 61, 82),
+            18: (59, 53, 66),
+        }.get(n, WHITE)
+        entrance(m, door, z + 0.046, 0.881, door_c, False)
+        arch(
+            m,
+            door,
+            z + 2.094,
+            1.018,
+            0.481,
+            0.139,
+            wall if n == 2 else WHITE,
+            DARK,
+            0.143,
+        )
+        if n == 10:
+            trim(m, door, 0.172, z + 0.323, 0.691, 1.588, DARK, 0.075)
+        if n == 12:
+            trim(m, door - 0.741, 0.123, z + 1.384, 0.232, 0.162, INK, 0.169)
+            trim(m, door - 0.741, 0.125, z + 1.078, 0.149, 0.232, GREY, 0.175)
+        win(m, x, e - 2.085, 1.207, 1.49, 1, 1, WHITE, 0.092)
+        trim(
+            m,
+            x,
+            0.113,
+            e - (0.979 if n in (6, 14, 16, 18) else 1.352),
+            1.209,
+            0.049,
+            WHITE,
+            0.044,
+        )
+        head = WHITE if n in (6, 14, 20) else (158, 133, 93) if n != 2 else wall
+        for i in range(9):
+            t = (i - 4) * 0.155
+            trim(
+                m,
+                x + t,
+                0.089,
+                e - 0.539 - 0.044 * (t / 0.625) ** 2,
+                0.15,
+                0.155,
+                head,
+                0.114,
+                "paint" if head == WHITE else role,
+            )
+        if n in (6, 14):
+            for i in range(9):
+                for sign in (-1, 1):
+                    trim(
+                        m,
+                        x + sign * 0.751,
+                        0.084,
+                        e - 2.06 + i * 0.174,
+                        0.197 if i % 2 else 0.096,
+                        0.163,
+                        WHITE,
+                        0.119,
+                    )
+    # Chimney centres resolved from May 2024 last returns.
+    if "stack" in s:
+        a, b, top = s["stack"]
+        m.box(a, b, ridge - 0.806, 0.611, 0.806, top - ridge + 0.756, BRICK, "brick")
+        m.box(a, b, top - 0.155, 0.684, 0.855, 0.154, SILL, "paint")
+        for u in (-0.175, 0.175):
+            m.box(a, b + u, top - 0.011, 0.205, 0.186, 0.273, RED, "brick")
+    # Use the surveyed far wall, never the continuation of the party line.
+    a, b = min(pairwise(q), key=lambda p: p[1][0] - p[0][0] if p[0][1] > 13 else 0)
+    span = frame(m, a, b)
+    if span > 1.201:
+        win(m, 0, z + 0.955, min(span - 0.362, 1.159), 0.748, 2, 1, WHITE, 0.097)
+    m.angles.pop()
+    church_road_lot(m, s)
+    m.angles.pop()
+
+
 def build(m, key):
     s = survey_detail(STUDY[key]["design"])
+    if s["style"] == "church":
+        return church_road(m, key, s)
     if s.get("crossed"):
         return crossed(m, key, s)
     if s.get("arm"):

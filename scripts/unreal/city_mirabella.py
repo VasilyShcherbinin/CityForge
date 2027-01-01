@@ -450,8 +450,137 @@ def apartment(m, s, p):
         m.angles.pop()
 
 
+def garden_pair(m, key, s):
+    """1A and 1B. Common coordinates from ends of the original party line."""
+    from city_bryanston import survey
+    from city_swift import crossing
+    from west_gate import prism
+
+    origin = np.array([839.18, 5.2])
+    axis = np.array([10.6, -3.84])
+    axis = axis / np.linalg.norm(axis)
+    axes = np.column_stack([[axis[1], -axis[0]], axis])
+    previous = sh.Polygon((outlines()[key] - origin) @ axes)
+    solid = sh.Polygon(
+        ((np.asarray(STUDY[key]["solid_ring"]) - origin) @ axes).round(6)
+    )
+    frame(m, origin - 0.5 * axes[:, 0], origin + 0.5 * axes[:, 0])
+    ground = s["ground"]
+    g = survey()[1]
+
+    def level(x, y):
+        east, north = origin + axes @ [x, y]
+        u, v = (east + 2240) / 8, (1600 - north) / 8
+        i, j = int(u), int(v)
+        u, v = u - i, v - j
+        return (
+            g[j, i] * (1 - max(u, v))
+            + g[j + 1, i + 1] * min(u, v)
+            + g[j, i + 1] * max(0, u - v)
+            + g[j + 1, i] * max(0, v - u)
+            + 0.049
+        )
+
+    # These are open side paths and paved front approaches. They are kept
+    # distinct from roof sites when reporting the unchanged audit inset.
+    for shape in sh.get_parts(previous.difference(solid)):
+        if shape.area < 0.001:
+            continue
+        for face in sh.get_parts(
+            sh.constrained_delaunay_triangles(sh.segmentize(shape, 0.84))
+        ):
+            if face.area > 0.0001:
+                m.poly(
+                    [
+                        (x, y, level(x, y))
+                        for x, y in sh.orient_polygons(face).exterior.coords[:-1]
+                    ],
+                    (143, 138, 127),
+                    "stone",
+                )
+    core = solid.intersection(sh.box(-6, 1.104, 6, 12))
+    planes = np.array(
+        [
+            (0.7053, 0, 22.18 - ground),
+            (-0.6908, 0, 22.43 - ground),
+            (0, 0.6978, 18.104 - ground),
+            (0, -0.6858, 26.483 - ground),
+        ]
+    )
+    crossing(
+        m,
+        core,
+        ground,
+        18.698,
+        planes,
+        np.array([(0, 0, 3.192)]),
+        CLAY,
+        (86, 82, 72),
+        "brick",
+    )
+    d = 1 if s["number"] == "1b" else -1
+    width = 5.218 if d == 1 else 4.961
+    mid = d * width * 0.5
+    z = s["sill"]
+    # Shallow angled dining bay, with a pent over the adjacent door.
+    bay = solid.intersection(sh.box(-5, 0, 5, 1.104))
+    prism(m, bay, ground - 0.424, 15.891, CLAY, "brick", roof=None)
+    ext = 2.97 * d
+    pts = [
+        (ext - 1.127, 1.104),
+        (ext - 0.616, 0.427),
+        (ext + 0.616, 0.427),
+        (ext + 1.127, 1.104),
+    ]
+    for j, (a, b) in enumerate(pairwise(pts)):
+        span = frame(m, a, b)
+        win(m, 0, z + 0.667, span - 0.149, 1.311, 2 if j == 1 else 1, 1, WHITE, 0.061)
+        m.angles.pop()
+    frame(m, (mid - width * 0.5, 1.104), (mid + width * 0.5, 1.104))
+    entrance(m, d * 0.783 - mid, z, 0.956, WHITE, False)
+    m.box(0, 0.02, 16.11, width - 0.031, 0.091, 2.782, CREAM, "paint")
+    m.box(0, -0.039, 17.143, width - 0.036, 0.086, 0.129, HONEY, "paint")
+    m.box(0, -0.081, 18.746, width + 0.011, 0.198, 0.108, WHITE, "paint")
+    win(m, ext - mid, 17.146, 1.813, 1.126, 3, 1, WHITE, 0.181)
+    win(m, d * 0.797 - mid, 17.197, 0.607, 1.064, 1, 1, WHITE, 0.181)
+    left, right = sorted((d * 0.084, d * (width - 0.266)))
+    x = (left + right) * 0.5 - mid
+    w = right - left
+    m.poly(
+        [
+            (left - mid, -0.894, 15.889),
+            (right - mid, -0.894, 15.889),
+            (right - mid, 0.019, 16.668),
+            (left - mid, 0.019, 16.668),
+        ],
+        SLATE,
+        "tile",
+    )
+    m.box(x, -0.887, 15.798, w, 0.117, 0.119, WHITE, "paint")
+    for u in (left - mid, right - mid):
+        m.poly(
+            [(u, -0.885, 15.874), (u, 0.013, 16.678), (u, 0.013, 15.823)],
+            WHITE,
+            "paint",
+        )
+    m.angles.pop()
+    frame(m, (mid + width * 0.5, 11.106), (mid - width * 0.5, 11.106))
+    win(m, -d * 0.042, z + 0.071, 2.631, 1.978, 3, 1)
+    for u in (-1.254, 1.247):
+        win(m, u, 17.062, 1.132, 1.214, 2, 1)
+    m.angles.pop()
+    frame(m, (width * d, 6.105 - d * 5.001), (width * d, 6.105 + d * 5.001))
+    for u in (-1.024, 1.028):
+        win(m, u, 14.539, 0.652, 1.096, 1, 1)
+    win(m, 0, 17.243, 0.678, 0.988, 1, 1)
+    m.angles.pop()
+    m.angles.pop()
+
+
 def build(m, key):
     s = STUDY[key]["design"]
+    if s["number"] in ("1a", "1b"):
+        return garden_pair(m, key, s)
     w, cen, ax = locality(s)
     p = sh.Polygon((outlines()[key] - cen) @ ax)
     x, y, r, t = p.bounds

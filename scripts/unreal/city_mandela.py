@@ -840,7 +840,256 @@ class Court(Terrace):
                 )
         b(-w / 2 + 0.075, -0.158, z - 0.432, 0.085, 0.11, self.eave - z + 0.349, wood)
 
+    def east_row(self, n):
+        """Nos 1-4 across No 7's rear path, read left to right."""
+        from port_harbour import opening
+
+        b = self.box
+        z, w = self.base, self.width
+        self.high = (22.34 if n != 2 else 22.31) - self.z
+        self.peak = 4.56
+        self.eave = 19.81 - self.z
+        self.pitch = (self.high - self.eave) / self.peak
+        self.tile = (119, 92, 75)
+        self.envelope()
+        # The narrow upstairs windows and hoods are all to the right.
+        big = -1.175
+        small = 1.019
+        for x, ww in ((big, 1.326), (small, 0.66)):
+            opening(self, x, 0.064, z + 3.286, ww, 1.129, 2 if x < 0 else 1, 1, WHITE)
+            b(x, -0.135, z + 3.121, ww + 0.153, 0.219, 0.129, (103, 74, 68), "brick")
+        b(big + 0.334, -0.189, z + 4.061, 0.659, 0.061, 0.063, WHITE)
+        if n == 1:
+            b(big + 0.981, -0.13, z + 4.002, 0.218, 0.231, 0.274, IVORY)
+            b(big + 0.981, -0.253, z + 4.062, 0.198, 0.031, 0.043, (196, 142, 49))
+        if n == 3:
+            b(big + 0.31, -0.187, z + 3.682, 0.611, 0.066, 0.671, (42, 50, 61), "glass")
+        for dz in (2.098, 2.927):
+            b(0, -0.025, z + dz, w, 0.097, 0.211, (143, 132, 130), "brick")
+        opening(self, big, 0.089, z + 0.776, 1.302, 1.291, 2, 1, WHITE)
+        for j in range(13):
+            x = (j - 6) * 0.113
+            b(
+                big + x,
+                -0.102,
+                z + 2.169 - x * x * 0.195,
+                0.109,
+                0.191,
+                0.075,
+                BELT,
+                "brick",
+            )
+        b(big + 0.326, -0.228, z + 1.781, 0.647, 0.074, 0.067, WHITE)
+        b(big, -0.151, z + 0.612, 1.476, 0.233, 0.138, (111, 77, 64), "brick")
+        door = 1.173
+        self.shed(door, 2.51, z + 2.244)
+        b(door, -0.046, z + 2.621, 2.545, 0.145, 0.053, (173, 174, 178))
+        self.entry(door, 0, 1.056, z, False, drain=False)
+        if n == 2:
+            # Only this opening shows a full-width white porch frame.
+            for side in (-1, 1):
+                b(door + side * 1.044, -0.523, z - 0.16, 0.109, 1.128, 2.328, WHITE)
+            opening(self, door, 1.021, z + 0.135, 1.904, 1.895, 3, 1, WHITE)
+            b(door, -1.174, z + 0.037, 1.053, 0.072, 0.871, WHITE)
+        else:
+            b(door - 1.146, -0.984, z - 0.133, 0.083, 0.096, 2.358, (77, 52, 43))
+        for t in (0.914, -0.914):
+            if t < 0 and n not in (2, 4):
+                continue
+            if t > 0 and n != 4:
+                continue
+            b(
+                t * w * 0.535,
+                -0.104,
+                z - 0.33,
+                0.095,
+                0.107,
+                self.eave - z + 0.271,
+                DARK,
+            )
+        b(0, -0.057, self.eave - 0.077, w, 0.155, 0.103, DARK)
+        b(-0.364, 3.923, self.high - 0.416, 0.126, 0.139, 0.746, DARK)
+        b(-0.364, 3.923, self.high + 0.267, 0.179, 0.181, 0.087, DARK)
+        b(-0.364, 3.923, self.high - 0.265, 0.286, 0.196, 0.076, BELT)
+        self.paved(door, 1.364, 3.311)
+        # Low screen, height and extent estimated below the sightline from 7.
+        b(-w / 2 + 0.115, -1.517, z - 0.478, 0.159, 3.026, 1.271, BRICK, "brick")
+        b(-1.154, -2.969, z - 0.492, 2.84, 0.165, 1.286, BRICK, "brick")
+        b(-1.154, -2.969, z + 0.791, 2.88, 0.191, 0.083, (112, 69, 52), "brick")
+
+    def southern_pair(self, n):
+        """Left two low homes beside 44, looking from the parking court."""
+        from port_harbour import opening
+
+        b = self.box
+        z, w = self.base, self.width
+        self.single = True
+        self.high = 22.33 - self.z
+        self.peak = 3.973
+        self.eave = 18.794 - self.z
+        self.pitch = (self.high - self.eave) / self.peak
+        self.tile = (105, 81, 74)
+        self.envelope()
+        x = 1.001
+        b(0, -0.054, z + 2.238, w, 0.157, 0.158, BELT, "brick")
+        self.entry(0.581, 0, 1.031, z, False, drain=False)
+        b(1.614, -0.133, z + 0.399, 0.512, 0.156, 0.548, (108, 97, 90))
+        b(1.615, -0.222, z + 0.632, 0.037, 0.061, 0.161, DARK)
+        opening(self, -1.023, 0.082, z + 0.643, 1.231, 1.412, 2, 1, WHITE)
+        b(-1.023, -0.112, z + 0.515, 1.379, 0.218, 0.093, (94, 65, 58), "brick")
+        for sx in (-1, 1):
+            t = x + sx * 1.009
+            b(t, -0.117, z + 1.72, 0.097, 0.134, 1.394, (78, 50, 38))
+            for i in range(7):
+                b(
+                    t,
+                    -0.116 - i * 0.178,
+                    z + 1.863 + i * 0.076,
+                    0.083,
+                    0.197,
+                    0.083,
+                    (79, 55, 40),
+                )
+            self.poly(
+                [(t, 0, z + 2.205), (t, -1.532, z + 2.205), (t, 0, self.eave)],
+                (92, 69, 59),
+                "paint",
+            )
+        for i in range(10):
+            b(
+                x,
+                -1.61 + i * 0.174,
+                z + 2.181 + i * 0.112,
+                2.198,
+                0.192,
+                0.12,
+                self.tile,
+                "tile",
+            )
+        b(x, -1.693, z + 2.076, 2.264, 0.084, 0.132, DARK)
+        b(-0.217, -0.114, z - 0.256, 0.083, 0.112, self.eave - z + 0.233, DARK)
+
+        # A single broad rooflight rather than a stepped set of white bars.
+        def pane(rise, delta, colour, role):
+            a, b1 = 1.357 - delta, 2.147 + delta
+            wi = 0.436 + delta
+            self.poly(
+                [
+                    (x + u, y, self.eave + y * self.pitch + rise)
+                    for u, y in [(-wi, a), (wi, a), (wi, b1), (-wi, b1)]
+                ],
+                colour,
+                role,
+            )
+
+        pane(0.048, 0.091, DARK, "paint")
+        pane(0.066, 0.038, WHITE, "paint")
+        pane(0.093, 0, (105, 137, 161) if n == 42 else (54, 66, 77), "glass")
+        if n == 43:
+            for j in range(2):
+                a = 1.528 + 0.352 * j
+                b(x, a, self.eave + a * self.pitch + 0.077, 0.881, 0.061, 0.052, DARK)
+        self.paved(0.485, 1.717, 4.197)
+        self.paved(-1.103, 1.245, 4.158)
+        if n == 43:
+            c = (42, 79, 79)
+            b(w / 2 - 0.102, -2.156, z - 0.38, 0.102, 4.308, 1.185, c)
+            for off in (0, 0.692):
+                b(w / 2 - 0.102, -2.151, z + off, 0.149, 4.296, 0.071, (62, 99, 91))
+            for off in (-4.161, -2.11, -0.093):
+                b(w / 2 - 0.102, off, z - 0.217, 0.171, 0.183, 1.125, BELT, "stone")
+        else:
+            b(w / 2 - 0.109, -2.065, z - 0.332, 0.164, 4.036, 1.093, BRICK, "brick")
+            b(w / 2 - 0.109, -2.065, z + 0.732, 0.205, 4.043, 0.092, BELT, "brick")
+
+    def carriage(self, n):
+        from port_harbour import opening
+
+        b = self.box
+        w, z = self.width, self.base
+        ridge, peak, pitch = (
+            (4.239, 3.145, 0.528) if n == 4487 else (4.011, 2.905, 0.547)
+        )
+        prism(self, self.shape, -1.207, ridge, BRICK, "brick", 1, peak, pitch, TILES)
+        dz = ridge - peak * pitch
+        b(0, -0.096, dz - 0.114, w, 0.17, 0.135, DARK)
+        b(0, -0.067, z + 2.195, w, 0.141, 0.165, BELT, "brick")
+        for j in range(9):
+            at = peak * j / 9
+            b(0, at, dz + pitch * at, w, 0.107, 0.069, (126, 89, 69), "tile")
+        if n == 4732:
+            self.garage(0, 0, w - 0.192, z, DARK)
+            for sg in (-1, 1):
+                b(sg * (w / 2 - 0.077), -0.154, z - 0.111, 0.114, 0.146, 2.307, WHITE)
+            b(0, -0.126, z + 2.094, w, 0.148, 0.112, WHITE)
+            b(w / 2 - 0.025, -0.217, z - 0.216, 0.069, 0.116, 2.638, DARK)
+            self.paved(0, w - 0.03, 3.53)
+            return
+        if n == 4716:
+            # This is the converted bay beside the dark door of 4732.
+            opening(self, -0.045, 0.051, z + 0.793, 1.646, 1.156, 2, 1, WHITE)
+            # Diagonal lead cames stay within each opening and below the transom.
+            for left, right, head in [
+                (-0.82, -0.085, 1.872),
+                (-0.004, 0.732, 1.527),
+                (-0.004, 0.732, 1.855),
+            ]:
+                foot = 1.634 if left > -0.04 and head > 1.8 else 0.858
+                for slope in (-1.16, 1.16):
+                    for j in range(-8, 13):
+                        off = 0.214 * j + 0.836
+                        a, c = sorted(((foot - off) / slope, (head - off) / slope))
+                        a, c = max(left, a), min(right, c)
+                        if c - a < 0.057:
+                            continue
+                        self.poly(
+                            [
+                                (x, -0.162, z + slope * x + off + delta)
+                                for x, delta in (
+                                    (a, -0.009),
+                                    (c, -0.009),
+                                    (c, 0.009),
+                                    (a, 0.009),
+                                )
+                            ],
+                            (161, 157, 146),
+                            "paint",
+                        )
+            b(0.372, -0.178, z + 1.551, 0.837, 0.057, 0.061, WHITE)
+            b(-0.045, -0.116, z + 0.623, 1.816, 0.217, 0.123, (98, 65, 56), "brick")
+            self.paved(0, w - 0.011, 3.594)
+            return
+        c = (130, 55, 64)
+        colors = [c, WHITE, c, (115, 48, 53), (55, 53, 73)] if n == 4487 else [WHITE]
+        for ix, col in enumerate(colors):
+            step = w / len(colors)
+            x = (ix + 0.5 - len(colors) / 2) * step
+            self.garage(x, 0, 2.196, z, col)
+            for t in (-1, 1):
+                b(x + t * 1.144, -0.171, z - 0.079, 0.082, 0.14, 2.265, WHITE)
+            b(x, -0.143, z + 2.042, 2.355, 0.147, 0.133, WHITE)
+            self.paved(x, step - 0.021, 3.461)
+        if n == 4552:
+            # White garden door and separate light behind, personal door abuts No.10.
+            self.angles.append((np.pi, 0, 5.273))
+            b(-0.765, -0.111, z, 0.937, 0.185, 2.172, WHITE)
+            b(-0.386, -0.21, z + 0.937, 0.112, 0.067, 0.047, DARK)
+            opening(self, 0.121, 0.119, z + 1.001, 0.701, 1.09, 1, 1, WHITE)
+            self.angles.pop()
+            for j in range(2):
+                x = 0.236 + j * 0.711
+                b(x, -0.651, z - 0.213, 0.562, 0.556, 1.062, (64, 91, 72))
+                b(x, -0.651, z + 0.829, 0.607, 0.601, 0.081, (74, 106, 78))
+                for t in (-1, 1):
+                    b(x + 0.265 * t, -0.477, z - 0.151, 0.081, 0.177, 0.174, DARK)
+
     def draw(self, n):
+        if n in (1, 2, 3, 4):
+            return self.east_row(n)
+        if n in (42, 43):
+            return self.southern_pair(n)
+        if n in (4716, 4552, 4565, 4487, 4732):
+            return self.carriage(n)
         b = self.box
         w, z = self.width, self.base
         if 15 <= n <= 17:
@@ -867,33 +1116,8 @@ class Court(Terrace):
                         0,
                         min(w / count - 0.201, 2.28),
                         z,
-                        DARK if n == 4732 else WHITE,
+                        WHITE,
                     )
-                if n == 4732:
-                    for sg in (-1, 1):
-                        b(
-                            x + sg * (w / 2 - 0.077),
-                            -0.154,
-                            z - 0.111,
-                            0.114,
-                            0.146,
-                            2.307,
-                            WHITE,
-                        )
-                    b(x, -0.126, z + 2.094, w, 0.148, 0.112, WHITE)
-                    b(x, -0.086, z + 2.21, w, 0.165, 0.163, BELT, "brick")
-                    b(x + w / 2 - 0.025, -0.217, z - 0.216, 0.069, 0.116, 2.638, DARK)
-                    for j in range(8):
-                        b(
-                            x,
-                            0.312 * j,
-                            z + 2.402 + 0.128 * j,
-                            w,
-                            0.136,
-                            0.084,
-                            TILES,
-                            "tile",
-                        )
                 self.paved(x, w / count - 0.03, 3.53)
         elif 42 <= n <= 46:
             self.single = True

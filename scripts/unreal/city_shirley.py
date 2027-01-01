@@ -375,7 +375,251 @@ class Plot(Terrace):
                         "stone",
                     )
 
+    def brick_court(self):
+        """No.14?20. Separate left rake, flat stair and transverse pitched block."""
+        b = self.box
+        z = self.base
+        brick = (157, 76, 53)
+        veneer = (175, 131, 91)
+        dark = (48, 43, 39)
+        metal = (91, 94, 99)
+
+        def section(x1, y1, x2, y2, h, axis=0, p=None, t=0):
+            a = self.shape.intersection(sh.box(x1, y1, x2, y2))
+            prism(self, a, -1.48, h, brick, "brick", axis, p, t, SLATE)
+
+        # Single-storey shed visible beside the takeaway. Do not extend
+        # the apartment volume over this part of the common OSM site.
+        section(-20, -1, -9.413, 7.065, 3.326, 0, -9.393, 0.276)
+        b(-10.943, -0.031, z - 0.074, 1.663, 0.177, 2.328, (94, 57, 36))
+        for j in range(13):
+            b(
+                -10.943 + (j - 6) * 0.119,
+                -0.152,
+                z,
+                0.112,
+                0.112,
+                2.126,
+                (130 - j % 2 * 11, 70, 40),
+            )
+        b(-10.943, -0.206, z + 0.992, 0.164, 0.063, 0.052, DARK)
+        # Rear pitched bar, central flat return and low north end.
+        section(-22, 7.065, -3.246, 18, 7.342, 1, 9.469, 0.506)
+        section(-3.246, 6.188, 9.684, 14.484, 9.031)
+        section(-3.246, 14.484, 9.684, 18, 5.473)
+        section(9.684, 6.188, 20, 18, 5.581)
+        # The slab edges carry the fascia across the two recessed balconies.
+        section(-9.413, 0.328, -8.775, 7.065, 10.731, 0, -9.436, 0.402)
+        section(-8.775, 1.998, -6.074, 7.065, 10.731, 0, -9.436, 0.402)
+        section(-6.074, 0.328, -5.118, 7.065, 10.731, 0, -9.436, 0.402)
+        section(-5.118, 0.312, -3.246, 7.065, 9.047)
+        section(-3.246, 0.312, -0.433, 6.188, 9.047)
+        section(-0.433, 0.919, 3.778, 6.188, 9.935, 1, 4.208, 0.529)
+        section(3.778, 0.424, 8.921, 6.188, 9.935, 1, 4.208, 0.529)
+        section(8.921, 2.012, 11.774, 6.188, 9.935, 1, 4.208, 0.529)
+        section(11.774, 0.424, 20, 6.188, 9.935, 1, 4.208, 0.529)
+        # Narrow rainwater return between the two roofs fits inside
+        # the roof. Project the pale rake over the western opening only.
+        for j in range(31):
+            x = -9.37 + j * 0.137
+            h = 10.731 - (x + 9.436) * 0.402
+            b(
+                x,
+                0.296,
+                8.164,
+                0.136,
+                0.223,
+                h - 8.164,
+                veneer if j % 2 else (162, 119, 82),
+            )
+            b(x, 0.195, h - 0.114, 0.153, 0.271, 0.135, WHITE)
+            b(x, 0.304, h + 0.015, 0.163, 0.429, 0.079, metal)
+        self.poly(
+            [
+                (x, y, 10.743 - (x + 9.436) * 0.402)
+                for x, y in [
+                    (-8.802, 0.297),
+                    (-6.046, 0.297),
+                    (-6.046, 2.026),
+                    (-8.802, 2.026),
+                ]
+            ],
+            SLATE,
+            "tile",
+        )
+        b(-7.422, 1.193, 8.106, 2.746, 1.674, 0.099, dark)
+        b(-2.775, 0.238, 8.36, 4.702, 0.208, 0.61, veneer)
+        b(-2.775, 0.24, 8.93, 4.796, 0.326, 0.119, IVORY)
+        b(-2.775, 0.206, 9.05, 4.862, 0.498, 0.081, DARK)
+        # Pitch over the right balcony, eaves and joint drain.
+        self.poly(
+            [
+                (x, y, 9.944 - (4.208 - y) * 0.529)
+                for x, y in [
+                    (8.906, 0.376),
+                    (11.787, 0.376),
+                    (11.787, 2.076),
+                    (8.906, 2.076),
+                ]
+            ],
+            SLATE,
+            "tile",
+        )
+        b(10.341, 1.141, 7.882, 2.873, 1.713, 0.135, dark)
+        for a, c, d in ((-0.425, 3.778, 0.814), (3.778, 12.485, 0.31)):
+            b((a + c) / 2, d, 7.864 + 0.221 * (a < 0), c - a, 0.19, 0.129, DARK)
+        b(3.641, 0.307, z - 0.407, 0.098, 0.15, 8.065, DARK)
+        # Each opening is recessed, with concrete fronts on the two high balconies.
+        for a, c, d in [(-8.775, -6.074, 1.998), (8.921, 11.774, 2.012)]:
+            x = (a + c) / 2
+            w = c - a
+            for j in range(3):
+                floor = z + 2.59 * j
+                b(
+                    x,
+                    1.146,
+                    floor - (0.316 if j else 0.761),
+                    w,
+                    1.763,
+                    0.304 if j else 0.779,
+                    ASH,
+                    "stone",
+                )
+                opening(self, x, 0.079 - d, floor + 0.118, 1.892, 1.937, 2, 1, WHITE)
+                if j:
+                    self.rail(x, -0.365, floor, w - 0.073, 0.954)
+        for xx in (-4.872, -3.034, 4.891, 6.903):
+            y = 0.312 if xx < 0 else 0.424
+            for j in (0, 1, 2):
+                if j == 0 and xx in (-4.872, 6.903):
+                    continue
+                h = z + 0.837 + j * 2.576
+                width = 1.183 if j == 0 else 0.955
+                opening(self, xx, 0.071 - y, h, width, 1.337, 2, 1, WHITE)
+                b(xx, y - 0.189, h + 0.951, width, 0.048, 0.052, WHITE)
+                b(xx, y - 0.112, h - 0.123, width + 0.139, 0.251, 0.083, IVORY, "stone")
+        opening(self, 1.558, -0.864, z + 2.816, 1.047, 4.475, 2, 4, WHITE)
+        b(1.562, 0.745, z + 4.881, 1.139, 0.111, 0.302, IVORY)
+        # Short entrance with a lower canopy, clear centre gate and frontage railings.
+        b(1.19, 0.452, z - 0.318, 2.585, 1.034, 0.339, (167, 157, 137), "stone")
+        b(1.19, 0.417, z + 2.31, 2.812, 1.211, 0.139, metal)
+        opening(self, 1.176, -0.804, z + 0.084, 2.441, 2.124, 3, 2, WHITE)
+        for xx in (0.023, 2.385):
+            b(xx, 0.059, z - 0.052, 0.089, 0.11, 2.397, metal)
+        b(-0.783, 0.189, z + 1.412, 0.502, 0.082, 0.327, (99, 113, 109))
+        for x in (-5.188, 6.981):
+            b(x, 0.18, z + 1.665, 0.187, 0.137, 0.169, IVORY)
+        for lo, hi in ((-9.341, -0.077), (2.525, 12.413)):
+            level = self.surface(lo, -0.004) - 0.086
+            self.rail((lo + hi) / 2, -0.042, level, hi - lo, 1.257)
+            b((lo + hi) / 2, 0.122, level - 0.437, hi - lo, 0.268, 0.503, ASH, "stone")
+        for x in (-8.354, -7.743, -4.147, -3.623, 4.814, 5.573, 6.462, 7.138, 8.017):
+            shrub(
+                self,
+                x,
+                -0.137,
+                self.surface(x, 0.137) - 0.073,
+                0.284,
+                0.716 if x < 6 else 1.046,
+            )
+        # Simple rear fenestration on the long level return, outside the sightline.
+        self.angles.append((np.pi - 0.104, 6.927, 13.352))
+        for x in (-1.113, 1.181):
+            for j in (0, 1):
+                opening(
+                    self, x, 0.076, z + 0.843 + 2.532 * j, 1.187, 1.223, 2, 1, WHITE
+                )
+        self.angles.pop()
+
+    def showroom(self):
+        # P_13093 retains the broad pitched workshop and low angular returns.
+        # 2016/01, existing elevations only. The 2017 design would remove it.
+        mask = sh.box(-6.905, -1, 9, 6.784)
+        high = self.shape.intersection(mask)
+        low = self.shape.difference(mask)
+        prism(self, low, -1.62, 2.962, IVORY, "paint", roof=GREY)
+        prism(self, high, -1.558, 4.794, EARTH, "brick", 1, 3.693, 0.373, (88, 77, 68))
+
+        # Four round heads, alternating brick voussoirs and a four-leaf display
+        # between the pairs. Use the muted board without the former tenant.
+        self.box(0, -0.074, 2.879, 13.804, 0.182, 0.513, (31, 45, 88), "paint")
+        self.box(0, -0.104, 3.389, 13.933, 0.244, 0.081, DARK, "paint")
+        self.box(0, -0.201, 3.473, 13.936, 0.155, 0.114, BLACK, "paint")
+        b = self.base + 0.179
+        for sgn in (-1, 1):
+            self.box(6.691 * sgn, -0.072, -0.166, 0.097, 0.183, 3.621, DARK, "paint")
+            for x0 in (2.832, 5.061):
+                x = sgn * x0
+                radius = 0.912
+                spring = 1.699
+                glass = (47, 63, 77)
+                self.box(x, -0.054, b, 1.824, 0.114, spring - b, glass, "glass")
+                self.box(
+                    x, -0.132, b - 0.123, 2.042, 0.309, 0.131, (141, 75, 53), "brick"
+                )
+                for side in (-1, 1):
+                    self.box(
+                        x + side * 0.889,
+                        -0.117,
+                        b,
+                        0.065,
+                        0.087,
+                        spring - b,
+                        BLACK,
+                        "paint",
+                    )
+                for j in range(16):
+                    a = np.pi * j / 16
+                    c = a + np.pi / 16
+
+                    def edge(angle, r, y, x=x, spring=spring):
+                        return (x + r * np.cos(angle), y, spring + r * np.sin(angle))
+
+                    self.poly(
+                        [
+                            (x, -0.111, spring),
+                            edge(a, radius, -0.111),
+                            edge(c, radius, -0.111),
+                        ],
+                        glass,
+                        "glass",
+                    )
+                    for ra, rb, y, col in (
+                        (0.854, 0.912, -0.154, BLACK),
+                        (
+                            0.912,
+                            1.046,
+                            -0.073,
+                            (132 + 9 * (j % 3), 67 + 4 * (j % 2), 46),
+                        ),
+                    ):
+                        self.poly(
+                            [
+                                edge(a, ra, y),
+                                edge(a, rb, y),
+                                edge(c, rb, y),
+                                edge(c, ra, y),
+                            ],
+                            col,
+                            "paint" if ra < 0.9 else "brick",
+                        )
+        opening(self, 0, 0.108, b - 0.166, 3.382, 2.515, 4, 1, BLACK)
+        self.box(0, -0.177, 2.241, 3.389, 0.071, 0.051, DARK, "paint")
+        for x in (-0.085, 0.085):
+            self.box(x, -0.224, 1.078, 0.035, 0.048, 0.371, FRAME, "paint")
+        # Roller door to the lower wing in the splayed left wall.
+        self.run(3)
+        self.box(-0.557, -0.034, -0.195, 2.806, 0.097, 2.742, BLACK, "paint")
+        self.box(-0.557, -0.085, -0.191, 2.645, 0.044, 2.612, GREY, "paint")
+        for z in np.arange(0.152, 2.361, 0.127):
+            self.box(-0.557, -0.111, z, 2.637, 0.021, 0.018, DARK, "paint")
+        self.angles.pop()
+
     def generate(self):
+        if self.number == "37312":
+            return self.brick_court()
+        if self.number == "26644":
+            return self.showroom()
         if self.style == "sales":
             self.sales_office()
             return

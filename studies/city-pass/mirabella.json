@@ -235,19 +235,19 @@
   "scope": "plan",
   "face": "West",
   "eye": [
-   830.101,
-   12.144,
-   15.622
+   830.657,
+   13.382,
+   15.573
   ],
   "target": [
-   840.455,
-   8.679,
-   16.809
+   841.012,
+   7.015,
+   16.818
   ],
-  "fov": 67,
-  "observed": "Broad added pair behind the end house. Lower front roof samples imply dent in cover. Surface estimated from older end-gabled neighbour. EA survey spans 36 samples, median 19.47 m ODN.",
-  "change": "Build 7.44 m surveyed span with red walls and measured rectangular return and pitched roof. Set roof peak at 20.83 m ODN.",
-  "unknown": "Plot-specific frontage inferred from street comparator. Openings, rear trim, paths and planting estimated where unseen.",
+  "fov": 69,
+  "observed": "On the north half of the pair, the shared hip descends to an open passage beside the blank corners and bathroom lights. Existing survey plan of 1B confirms a canted dining bay, narrow entrance and deep front canopy. The sales view at 5 is an area comparator only.",
+  "change": "Replace the guessed transverse ridge with the shared pyramidal hip using all four measured slopes. Open the 2.42 m outer strip and the front approach around the shallow cant. Set paired upper lights above the pale belt and three-part garden glazing at the rear.",
+  "unknown": "Colours and planting rely on neighbouring homes. No direct photograph of either half confirmed. Treat the paving as open ground only and keep both at plan scope.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
    "a": [
@@ -259,15 +259,68 @@
     5.2
    ],
    "number": "1a",
-   "style": "side",
+   "style": "garden-pair",
    "colour": "red",
-   "door": -1,
-   "eave": 18.774,
-   "ridge": 20.828,
+   "door": 1,
+   "eave": 18.698,
+   "ridge": 22.275,
    "ground": 13.49,
-   "sill": 13.787,
-   "boundary": "wall"
-  }
+   "sill": 13.694,
+   "boundary": "none"
+  },
+  "solid_ring": [
+   [
+    840.21798863,
+    4.82397393
+   ],
+   [
+    849.62193996,
+    1.41725949
+   ],
+   [
+    851.31167305,
+    6.08162687
+   ],
+   [
+    841.90772172,
+    9.48834131
+   ],
+   [
+    841.61344045,
+    8.67600239
+   ],
+   [
+    840.80287195,
+    8.42614501
+   ],
+   [
+    840.38324865,
+    7.26780988
+   ],
+   [
+    840.84572056,
+    6.5567756
+   ],
+   [
+    840.21798863,
+    4.82397393
+   ]
+  ],
+  "prior_evidence": {
+   "url": "https://www.rightmove.co.uk/house-prices/details/95affd7a-ae92-485e-b129-dbce27ee41d7",
+   "secondary": "https://media.rightmove.co.uk/dir/property-photo/d2fd341fa/43587885/d2fd341fa8e50bc4d599aa08936d0104_max_476x317.jpg",
+   "credit": "Rightmove public archive, 5, Mirabella Close, Southampton SO19 9AZ",
+   "sha256": "1c6072baf47d670d1f7d8ea88ac1c4e115f0ef2c4e1052b657acdce647a5ee8b",
+   "image_url": "https://media.rightmove.co.uk/dir/property-photo/25ddb8961/43587885/25ddb8961388f793e701d47125c55cdb_max_476x317.jpg",
+   "scope": "plan",
+   "observed": "Broad added pair behind the end house. Lower front roof samples imply dent in cover. Surface estimated from older end-gabled neighbour. EA survey spans 36 samples, median 19.47 m ODN.",
+   "change": "Build 7.44 m surveyed span with red walls and measured rectangular return and pitched roof. Set roof peak at 20.83 m ODN."
+  },
+  "plan_source": "https://planningpublicaccess.southampton.gov.uk/online-applications/applicationDetails.do?activeTab=documents&keyVal=NA4SW4OZGBJ00",
+  "plan_ref": "SCC 14/01354/FUL. VIVID Design Studio Ltd, drawings 140019 02-04 August 2014, two paired homes behind No 4 Obelisk Road. Site layout, canted dining projection, central doors and hipped roof.",
+  "existing_plan_source": "https://planningpublicaccess.southampton.gov.uk/online-applications/applicationDetails.do?activeTab=documents&keyVal=SR7BO8OZHAG00",
+  "existing_plan_ref": "SCC 25/00142/FUL. MDT Services plan 3257/01 drawing 01, 1B Mirabella Close. Existing elevations and plans January 2025. The proposed gable and dormers were refused and are excluded.",
+  "survey": "EA SU4210 last returns 7 May 2024. Origin at the street end of the shared property line, ENU (839.18, 5.20). Rear axis (10.60,-3.84) normalised. The hip planes are fit independently on each face, z = 18.104 + .6978y, 26.483 - .6858y, 22.18 + .7053x, 22.43 - .6908x m ODN. The collision ring follows the wall within the eaves and includes the angled ground floor bay. Retain all original inset samples. Open 129 original solid cell centres. 102 of 139 returns in released area below 14.1 m ODN, 98 class 2. 88 of 100 low after 0.15 m edge exclusion. Of 36 fixed sites, 28 true roof (median absolute error 0.057 m, none over 3 m), seven paving and one projecting sill over the paving. Overall 36/36 median 0.074 m, none over 3 m, down from 9 over 3 m."
  },
  "way/1146025880": {
   "title": "1b Mirabella Close",
@@ -280,19 +333,19 @@
   "scope": "plan",
   "face": "West",
   "eye": [
-   827.812,
-   5.884,
-   15.142
+   827.394,
+   4.375,
+   15.113
   ],
   "target": [
-   838.172,
-   2.435,
-   16.749
+   839.424,
+   2.633,
+   16.818
   ],
-  "fov": 67,
-  "observed": "Rectangular southern half above ridge aligned to No 1a. Front openings based on adjoining terrace. EA survey spans 25 samples, median 20.03 m ODN.",
-  "change": "Build 5.92 m surveyed span with red walls and measured rectangular return and pitched roof. Set roof peak at 20.91 m ODN.",
-  "unknown": "Plot-specific frontage inferred from street comparator. Openings, rear trim, paths and planting estimated where unseen.",
+  "fov": 69,
+  "observed": "On the south half of the pair, the shared hip descends to an open passage beside the blank corners and bathroom lights. Existing survey plan of 1B confirms a canted dining bay, narrow entrance and deep front canopy. The sales view at 5 is an area comparator only.",
+  "change": "Replace the guessed transverse ridge with the shared pyramidal hip using all four measured slopes. Open the .68 m outer strip and the front approach around the shallow cant. Set paired upper lights above the pale belt and three-part garden glazing at the rear.",
+  "unknown": "Colours and planting rely on neighbouring homes. No direct photograph of either half confirmed. Treat the paving as open ground only and keep both at plan scope.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
    "a": [
@@ -304,15 +357,68 @@
     -0.34
    ],
    "number": "1b",
-   "style": "side",
+   "style": "garden-pair",
    "colour": "red",
-   "door": 1,
-   "eave": 18.796,
-   "ridge": 20.909,
+   "door": -1,
+   "eave": 18.698,
+   "ridge": 22.275,
    "ground": 13.43,
-   "sill": 13.547,
-   "boundary": "wall"
-  }
+   "sill": 13.613,
+   "boundary": "none"
+  },
+  "solid_ring": [
+   [
+    840.21798863,
+    4.82397393
+   ],
+   [
+    839.5902567,
+    3.09117226
+   ],
+   [
+    838.7796882,
+    2.84131489
+   ],
+   [
+    838.36006491,
+    1.68297975
+   ],
+   [
+    838.82253681,
+    0.97194547
+   ],
+   [
+    838.44072049,
+    -0.08202668
+   ],
+   [
+    847.84467182,
+    -3.48874112
+   ],
+   [
+    849.62193996,
+    1.41725949
+   ],
+   [
+    840.21798863,
+    4.82397393
+   ]
+  ],
+  "prior_evidence": {
+   "url": "https://www.rightmove.co.uk/house-prices/details/95affd7a-ae92-485e-b129-dbce27ee41d7",
+   "secondary": "https://media.rightmove.co.uk/dir/property-photo/d2fd341fa/43587885/d2fd341fa8e50bc4d599aa08936d0104_max_476x317.jpg",
+   "credit": "Rightmove public archive, 5, Mirabella Close, Southampton SO19 9AZ",
+   "sha256": "1c6072baf47d670d1f7d8ea88ac1c4e115f0ef2c4e1052b657acdce647a5ee8b",
+   "image_url": "https://media.rightmove.co.uk/dir/property-photo/25ddb8961/43587885/25ddb8961388f793e701d47125c55cdb_max_476x317.jpg",
+   "scope": "plan",
+   "observed": "Rectangular southern half above ridge aligned to No 1a. Front openings based on adjoining terrace. EA survey spans 25 samples, median 20.03 m ODN.",
+   "change": "Build 5.92 m surveyed span with red walls and measured rectangular return and pitched roof. Set roof peak at 20.91 m ODN."
+  },
+  "plan_source": "https://planningpublicaccess.southampton.gov.uk/online-applications/applicationDetails.do?activeTab=documents&keyVal=NA4SW4OZGBJ00",
+  "plan_ref": "SCC 14/01354/FUL. VIVID Design Studio Ltd, drawings 140019 02-04 August 2014, two paired homes behind No 4 Obelisk Road. Site layout, canted dining projection, central doors and hipped roof.",
+  "existing_plan_source": "https://planningpublicaccess.southampton.gov.uk/online-applications/applicationDetails.do?activeTab=documents&keyVal=SR7BO8OZHAG00",
+  "existing_plan_ref": "SCC 25/00142/FUL. MDT Services plan 3257/01 drawing 01, 1B Mirabella Close. Existing elevations and plans January 2025. The proposed gable and dormers were refused and are excluded.",
+  "survey": "EA SU4210 last returns 7 May 2024. Origin at the street end of the shared property line, ENU (839.18, 5.20). Rear axis (10.60,-3.84) normalised. The hip planes are fit independently on each face, z = 18.104 + .6978y, 26.483 - .6858y, 22.18 + .7053x, 22.43 - .6908x m ODN. The collision ring follows the wall within the eaves and includes the angled ground floor bay. Retain all original inset samples. Open 51 original solid cell centres on the front and sides. The canopy at 16 m and upper eaves at 18.7 m overhang the open ground, giving mixed returns. Of 53 inside the released area, 22 below 14.1 m ODN and 21 class 2. Interior 210 points (0.18 m edge exclusion) median error 0.031 m, none over 3 m. All 25 original inset sites on the roof, median 0.041 m, none over 3 m."
  },
  "way/810517464": {
   "title": "Mirabella Close, apartment entrance",

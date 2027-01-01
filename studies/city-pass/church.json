@@ -73,39 +73,57 @@
  },
  "way/809711744": {
   "title": "2a Church Road",
-  "scope": "plan",
+  "scope": "direct",
   "url": "https://www.rightmove.co.uk/house-prices/details/183768a3-4d2c-449d-a373-4e2b661b8984",
-  "secondary": "https://www.openstreetmap.org/way/809711744",
-  "author": "Sale photograph via Rightmove. See listing for agent attribution.",
-  "era": "Archived property listing, exposure date not supplied.",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/183768a3-4d2c-449d-a373-4e2b661b8984",
+  "author": "Rightmove sale archive, 2, Church Road, Southampton SO19 9FS",
+  "era": "Archived sale view, image date not supplied",
   "face": "Church Road",
   "eye": [
-   721.355,
-   -423.928,
-   11.609
+   722.367,
+   -419.321,
+   11.9
   ],
   "target": [
    731.447,
    -427.272,
-   13.406
+   13.561
   ],
   "fov": 64,
-  "observed": "Area comparison only. Surveyed parcel shape and roof, estimated openings and finishes.",
-  "change": "Rebuild the stepped frontage on the 7.17 m mapped span, 6.93 m deep. Fit a 7.32 m main ridge relative to plot datum and a terrain-adjusted entrance level.",
-  "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
-  "rights": "Reference only. No photograph redistributed.",
+  "observed": "The recessed pale end adjoins the leaded bay at 2. Slim upper light at the wall junction, wider pair beyond the lamp, glazed white door and two service panels. The return seen over the garden has a similar finish.",
+  "change": "Reorient the clipped upper course and shorter return about the mapped break, place the double service panels and set the stepped entries against the pale walls.",
+  "unknown": "The far entrance and right edge are cropped. Two UPRNs in the single polygon, precise subdivision unclear.",
+  "rights": "Reference only. No photographs included. Contains OS and Environment Agency data under Open Government Licence v3.0.",
   "anchor": "2",
-  "photo_sha256": "f57b8ec1ab63810e62ba1e1604cc667880541dbd881e1d113f60fd2d433da62c",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/75fdf0042/47571017/75fdf004243053f9ec9e0a644055309b_max_296x197.jpg",
+  "photo_sha256": "6d8e2f6279003a8d0f63fa335c1b740ac6c02548561e369b8be7eeb0b90b217b",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/75fdf0042/47571017/75fdf004243053f9ec9e0a644055309b_max_656x437.jpg",
   "finish": [
-   "brown",
+   "cream",
    "cream",
    "white"
   ],
   "tiles": "slate",
-  "style": "stepped",
+  "style": "pair",
   "hand": "L",
-  "plot": "2A"
+  "plot": "2A",
+  "prior_evidence": {
+   "url": "https://www.rightmove.co.uk/house-prices/details/183768a3-4d2c-449d-a373-4e2b661b8984",
+   "secondary": "https://www.openstreetmap.org/way/809711744",
+   "author": "Sale photograph via Rightmove. See listing for agent attribution.",
+   "observed": "Area comparison only. Surveyed parcel shape and roof, estimated openings and finishes.",
+   "change": "Rebuild the stepped frontage on the 7.17 m mapped span, 6.93 m deep. Fit a 7.32 m main ridge relative to plot datum and a terrain-adjusted entrance level.",
+   "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
+   "image_url": "https://media.rightmove.co.uk/dir/property-photo/75fdf0042/47571017/75fdf004243053f9ec9e0a644055309b_max_296x197.jpg",
+   "photo_sha256": "f57b8ec1ab63810e62ba1e1604cc667880541dbd881e1d113f60fd2d433da62c",
+   "scope": "plan",
+   "anchor": "2"
+  },
+  "uprn_url": "https://www.doogal.co.uk/UPRN?postcode=SO19%209FS",
+  "evidence_uprns": [
+   "10034867592",
+   "10034867593"
+  ],
+  "supporting_image": "https://media.rightmove.co.uk/dir/property-photo/a2cdf2bed/47571017/a2cdf2bed3addd23048cbe3689b00d98_max_656x437.jpg"
  },
  "way/809699450": {
   "title": "3 Church Road",
@@ -183,37 +201,54 @@
   "title": "7 Church Road",
   "scope": "plan",
   "url": "https://www.rightmove.co.uk/house-prices/details/0a81497d-d33c-44f3-81d8-977ac25cdcf7",
-  "secondary": "https://www.openstreetmap.org/way/809699453",
-  "author": "Sale photograph via Rightmove. See listing for agent attribution.",
-  "era": "Archived property listing, exposure date not supplied.",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/0a81497d-d33c-44f3-81d8-977ac25cdcf7",
+  "author": "Rightmove sale archive, 5, Church Road, Southampton SO19 9FR",
+  "era": "Archived sale view, image date not supplied",
   "face": "Church Road",
   "eye": [
-   730.3,
-   -411.646,
-   12.391
+   732.159,
+   -410.692,
+   12.51
   ],
   "target": [
    720.977,
    -409.095,
-   13.646
+   13.916
   ],
-  "fov": 64,
-  "observed": "Area comparison only. Surveyed parcel shape and roof, estimated openings and finishes.",
-  "change": "Rebuild the left cant bay on the 5.37 m mapped span, 15.98 m deep. Fit a 7.32 m main ridge relative to plot datum and a terrain-adjusted entrance level.",
-  "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
-  "rights": "Reference only. No photograph redistributed.",
+  "fov": 63,
+  "observed": "Across the side path at 5 is an exposed red wall, pale narrow high window and stepped secondary wing. Street photograph records a satellite dish and pale quoins on the far neighbour.",
+  "change": "Carry the red return around the rear wall and use EA ridge 18.13 m with a lower return at 16.60.",
+  "unknown": "Flank only. The visible gable may belong to the deeper rear half, street lights inferred.",
+  "rights": "Reference only. No photographs included. Contains OS and Environment Agency data under Open Government Licence v3.0.",
   "anchor": "5",
-  "photo_sha256": "51145b819c18ea91d4d276fc0e97c5ccf52e7f62b5c89c6269885b9573362e7b",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/1ef8bee90/55118507/1ef8bee90ad24473900301effc1870bd_max_296x197.jpg",
+  "photo_sha256": "aaebfeb8ca77ccd878e0a97f04047343b95e47c6f998d7c765be6c3416c704d1",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/8e31fbe7a/55118507/8e31fbe7a40ed6c8b6fa4375012f47ea_max_656x437.jpg",
   "finish": [
-   "brown",
+   "red",
    "cream",
    "white"
   ],
   "tiles": "slate",
   "style": "bay",
   "hand": "L",
-  "plot": "7"
+  "plot": "7",
+  "prior_evidence": {
+   "url": "https://www.rightmove.co.uk/house-prices/details/0a81497d-d33c-44f3-81d8-977ac25cdcf7",
+   "secondary": "https://www.openstreetmap.org/way/809699453",
+   "author": "Sale photograph via Rightmove. See listing for agent attribution.",
+   "observed": "Area comparison only. Surveyed parcel shape and roof, estimated openings and finishes.",
+   "change": "Rebuild the left cant bay on the 5.37 m mapped span, 15.98 m deep. Fit a 7.32 m main ridge relative to plot datum and a terrain-adjusted entrance level.",
+   "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
+   "image_url": "https://media.rightmove.co.uk/dir/property-photo/1ef8bee90/55118507/1ef8bee90ad24473900301effc1870bd_max_296x197.jpg",
+   "photo_sha256": "51145b819c18ea91d4d276fc0e97c5ccf52e7f62b5c89c6269885b9573362e7b",
+   "scope": "plan",
+   "anchor": "5"
+  },
+  "uprn_url": "https://www.doogal.co.uk/UPRN?postcode=SO19%209FR",
+  "evidence_uprns": [
+   "100060689865"
+  ],
+  "supporting_image": "https://media.rightmove.co.uk/dir/property-photo/1ef8bee90/55118507/1ef8bee90ad24473900301effc1870bd_max_656x437.jpg"
  },
  "way/809699452": {
   "title": "9 Church Road",
@@ -292,63 +327,81 @@
   "scope": "plan",
   "url": "https://www.rightmove.co.uk/house-prices/details/0e576b7a-6673-4c8e-8293-382a6c54d1aa",
   "secondary": "https://www.openstreetmap.org/way/809699458",
-  "author": "Sale photograph via Rightmove. See listing for agent attribution.",
-  "era": "Archived property listing, exposure date not supplied.",
+  "author": "Rightmove sale archive, 11, Church Road, Southampton SO19 9FR",
+  "era": "Archived sale view, image date not supplied",
   "face": "Church Road",
   "eye": [
-   737.344,
-   -398.436,
-   13.002
+   740.48,
+   -395.563,
+   13.14
   ],
   "target": [
    729.427,
    -392.89,
-   14.256
+   14.271
   ],
-  "fov": 64,
-  "observed": "Area comparison only. Surveyed parcel shape and roof, estimated openings and finishes.",
-  "change": "Rebuild the right square projection on the 5.41 m mapped span, 15.09 m deep. Fit a 7.17 m main ridge relative to plot datum and a terrain-adjusted entrance level.",
-  "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
-  "rights": "Reference only. No photograph redistributed.",
+  "fov": 63,
+  "observed": "At the extreme right of 11 a white projecting lower light and low wall carry on beneath the tree, with a tall hedge just inside the pier. Existing plan confirms an entrance against the party wall, splayed lower bay and long descending single rear pitch with two side lights and a secondary door.",
+  "change": "Set the right-hand hip and splayed lower bay from the existing plan and EA return. Lower the rear range from 16.89 m ODN down to the garden end at 12.62 m.",
+  "unknown": "The tree masks most of the frontage and the roof break cannot be read directly. Extension status unresolved. Retain recorded 2024 form.",
+  "rights": "Reference only. No photographs included. Contains OS and Environment Agency data under Open Government Licence v3.0.",
   "anchor": "11",
-  "photo_sha256": "3a7c149bf8f75ad580cdf0fffad6671674b79c15339b0006d02704e45344a605",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/cbdcac961/12581660/cbdcac9612e69ee581a1987d21505ad8_max_296x197.jpg",
+  "photo_sha256": "6a6eac51e1cd7f560be3b6633e6921d6cf01904a2574c5cd6ba4eac2dc08e79d",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/cbdcac961/12581660/cbdcac9612e69ee581a1987d21505ad8_max_656x437.jpg",
   "finish": [
    "brown",
    "cream",
    "brown"
   ],
   "tiles": "slate",
-  "style": "square",
+  "style": "bay",
   "hand": "R",
-  "plot": "13"
+  "plot": "13",
+  "prior_evidence": {
+   "url": "https://www.rightmove.co.uk/house-prices/details/0e576b7a-6673-4c8e-8293-382a6c54d1aa",
+   "secondary": "https://www.openstreetmap.org/way/809699458",
+   "author": "Sale photograph via Rightmove. See listing for agent attribution.",
+   "observed": "Area comparison only. Surveyed parcel shape and roof, estimated openings and finishes.",
+   "change": "Rebuild the right square projection on the 5.41 m mapped span, 15.09 m deep. Fit a 7.17 m main ridge relative to plot datum and a terrain-adjusted entrance level.",
+   "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
+   "image_url": "https://media.rightmove.co.uk/dir/property-photo/cbdcac961/12581660/cbdcac9612e69ee581a1987d21505ad8_max_296x197.jpg",
+   "photo_sha256": "3a7c149bf8f75ad580cdf0fffad6671674b79c15339b0006d02704e45344a605",
+   "scope": "plan",
+   "anchor": "11"
+  },
+  "uprn_url": "https://www.doogal.co.uk/UPRN?postcode=SO19%209FR",
+  "evidence_uprns": [
+   "100060689871"
+  ],
+  "plan_source": "https://planningpublicaccess.southampton.gov.uk/online-applications/applicationDetails.do?activeTab=documents&keyVal=SCR9HNOZK5R00",
+  "plan_ref": "Southampton City Council 24/00489/FUL. 13 Church Road. W23-035 001, existing ground floor and elevations, April 2024."
  },
  "way/809699460": {
   "title": "15 Church Road",
   "scope": "plan",
   "url": "https://www.rightmove.co.uk/house-prices/details/df21fc55-752d-41df-b098-50d4cb1719b1",
   "secondary": "https://www.openstreetmap.org/way/809699460",
-  "author": "Sale photograph via Rightmove. See listing for agent attribution.",
-  "era": "Archived property listing, exposure date not supplied.",
+  "author": "Rightmove sale archive, 17, Church Road, Southampton SO19 9FR",
+  "era": "Archived sale view, image date not supplied",
   "face": "Church Road",
   "eye": [
-   742.228,
-   -388.76,
-   13.45
+   743.334,
+   -389.239,
+   13.39
   ],
   "target": [
    733.023,
    -385.809,
-   14.366
+   14.666
   ],
   "fov": 64,
-  "observed": "Area comparison only. Surveyed parcel shape and roof, estimated openings and finishes.",
-  "change": "Rebuild the left square projection on the 5.21 m mapped span, 16.51 m deep. Fit a 7.13 m main ridge relative to plot datum and a terrain-adjusted entrance level.",
-  "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
-  "rights": "Reference only. No photograph redistributed.",
+  "observed": "Left of the unpainted arch of 17 a pale extension with a red tiled pent, wall light and narrow right door panel projects from the red terrace.",
+  "change": "Carry the pent across the lower storey and set the wall lamp to the right under the eave.",
+  "unknown": "Left edge of extension cropped, upper seen only as a narrow strip.",
+  "rights": "Reference only. No photographs included. Contains OS and Environment Agency data under Open Government Licence v3.0.",
   "anchor": "17",
-  "photo_sha256": "127da75e39ed8f34e0a2d4f6463dbf21ecb36db6d4202897339708a11f18f7f7",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/e1fb4cfc4/58381447/e1fb4cfc415fe88fea38b816b258e1e5_max_296x197.jpg",
+  "photo_sha256": "ab50dfbd4dde027c64d3688dcc553b4106f2b657067da9561978c9246a9567bf",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/e1fb4cfc4/58381447/e1fb4cfc415fe88fea38b816b258e1e5_max_656x437.jpg",
   "finish": [
    "red",
    "cream",
@@ -357,7 +410,23 @@
   "tiles": "slate",
   "style": "square",
   "hand": "L",
-  "plot": "15"
+  "plot": "15",
+  "prior_evidence": {
+   "url": "https://www.rightmove.co.uk/house-prices/details/df21fc55-752d-41df-b098-50d4cb1719b1",
+   "secondary": "https://www.openstreetmap.org/way/809699460",
+   "author": "Sale photograph via Rightmove. See listing for agent attribution.",
+   "observed": "Area comparison only. Surveyed parcel shape and roof, estimated openings and finishes.",
+   "change": "Rebuild the left square projection on the 5.21 m mapped span, 16.51 m deep. Fit a 7.13 m main ridge relative to plot datum and a terrain-adjusted entrance level.",
+   "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
+   "image_url": "https://media.rightmove.co.uk/dir/property-photo/e1fb4cfc4/58381447/e1fb4cfc415fe88fea38b816b258e1e5_max_296x197.jpg",
+   "photo_sha256": "127da75e39ed8f34e0a2d4f6463dbf21ecb36db6d4202897339708a11f18f7f7",
+   "scope": "plan",
+   "anchor": "17"
+  },
+  "uprn_url": "https://www.doogal.co.uk/UPRN?postcode=SO19%209FR",
+  "evidence_uprns": [
+   "100060689873"
+  ]
  },
  "way/809699461": {
   "title": "17 Church Road",
@@ -470,65 +539,82 @@
  "way/809932183": {
   "title": "22 Church Road",
   "scope": "plan",
-  "url": "https://www.rightmove.co.uk/house-prices/details/d356d1ca-7ced-4d5c-aa83-f3004a73f65a",
-  "secondary": "https://www.openstreetmap.org/way/809932183",
-  "author": "Sale photograph via Rightmove. See listing for agent attribution.",
-  "era": "Archived property listing, exposure date not supplied.",
+  "url": "https://www.rightmove.co.uk/house-prices/details/f6d73149-5b1d-4b72-aeec-8b94fe2d1f1e",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/f6d73149-5b1d-4b72-aeec-8b94fe2d1f1e",
+  "author": "Rightmove sale archive, 20, Church Road, Southampton SO19 9FS",
+  "era": "Archived sale view, image date not supplied",
   "face": "Church Road",
   "eye": [
-   745.788,
-   -377.639,
-   13.847
+   742.273,
+   -379.785,
+   13.66
   ],
   "target": [
-   754.527,
-   -381.768,
-   15.806
+   754.382,
+   -382.401,
+   15.809
   ],
-  "fov": 64,
-  "observed": "Area comparison only. Surveyed parcel shape and roof, estimated openings and finishes.",
-  "change": "Rebuild the left square projection on the 4.67 m mapped span, 15.28 m deep. Fit a 7.31 m main ridge relative to plot datum and a terrain-adjusted entrance level.",
-  "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
-  "rights": "Reference only. No photograph redistributed.",
-  "anchor": "26",
-  "photo_sha256": "a02e2407d63e6cf36e715f313dcea585ab81268b53982b3ba359ed9857ff1e76",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/602fe5271/39638123/602fe5271b28f255bda97a7abc720150_max_296x197.jpg",
+  "fov": 68,
+  "observed": "Across the side track from the gable at 20 is a pale upper side wall above exposed brick, outer sash and the edge of a painted projecting bay.",
+  "change": "Move the projection towards the path, expose the brick at low level and split off the return below the 20.23 m ridge.",
+  "unknown": "Side fragment only. Entry, arch and lower finish remain estimated.",
+  "rights": "Reference only. No photographs included. Contains OS and Environment Agency data under Open Government Licence v3.0.",
+  "anchor": "20",
+  "photo_sha256": "fd711d2e7bf0911e6440242be1a76d247bdf1023ab1b5379634f179f4bac785d",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/cf25eeb05/72747877/cf25eeb0514c1cf895e2fc1df8bfa1e8_max_656x437.jpg",
   "finish": [
-   "red",
+   "white",
    "cream",
    "white"
   ],
   "tiles": "slate",
-  "style": "square",
-  "hand": "L",
-  "plot": "22"
+  "style": "bay",
+  "hand": "R",
+  "plot": "22",
+  "prior_evidence": {
+   "url": "https://www.rightmove.co.uk/house-prices/details/d356d1ca-7ced-4d5c-aa83-f3004a73f65a",
+   "secondary": "https://www.openstreetmap.org/way/809932183",
+   "author": "Sale photograph via Rightmove. See listing for agent attribution.",
+   "observed": "Area comparison only. Surveyed parcel shape and roof, estimated openings and finishes.",
+   "change": "Rebuild the left square projection on the 4.67 m mapped span, 15.28 m deep. Fit a 7.31 m main ridge relative to plot datum and a terrain-adjusted entrance level.",
+   "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
+   "image_url": "https://media.rightmove.co.uk/dir/property-photo/602fe5271/39638123/602fe5271b28f255bda97a7abc720150_max_296x197.jpg",
+   "photo_sha256": "a02e2407d63e6cf36e715f313dcea585ab81268b53982b3ba359ed9857ff1e76",
+   "scope": "plan",
+   "anchor": "26"
+  },
+  "uprn_url": "https://www.doogal.co.uk/UPRN?postcode=SO19%209FS",
+  "evidence_uprns": [
+   "100060689879"
+  ],
+  "supporting_image": "https://media.rightmove.co.uk/dir/property-photo/9cc007d96/72747877/9cc007d9652ba4c31f43164ea451c9cc_max_656x437.jpg"
  },
  "way/809699465": {
   "title": "23 Church Road",
-  "scope": "plan",
+  "scope": "direct",
   "url": "https://www.rightmove.co.uk/house-prices/details/3c071850-f22f-42d0-acf1-abb6e78611b5",
   "secondary": "https://www.openstreetmap.org/way/809699465",
-  "author": "Sale photograph via Rightmove. See listing for agent attribution.",
-  "era": "Archived property listing, exposure date not supplied.",
+  "author": "Rightmove sale archive, 25, Church Road, Southampton SO19 9FR",
+  "era": "Archived sale view, image date not supplied",
   "face": "Church Road",
   "eye": [
-   751.042,
-   -371.716,
-   14.21
+   752.899,
+   -371.492,
+   14.3
   ],
   "target": [
    741.847,
    -368.736,
-   15.066
+   15.358
   ],
-  "fov": 64,
-  "observed": "Area comparison only. Surveyed parcel shape and roof, estimated openings and finishes.",
-  "change": "Rebuild the left square projection on the 4.87 m mapped span, 14.54 m deep. Fit a 6.96 m main ridge relative to plot datum and a terrain-adjusted entrance level.",
-  "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
-  "rights": "Reference only. No photograph redistributed.",
+  "fov": 63,
+  "observed": "The left half beside the arched entrance at 25 has an enclosed brick porch with a white door on the right below a continuous low grey-tiled canopy. A broad light and a white high opening are cropped on the left.",
+  "change": "Enclose the right entry and adjoining broad light under the shared pent. Place the high opening over the porch and lower the rear range from 18.93 m ODN.",
+  "unknown": "The left window division, exact canopy return and the passage beyond the drive remain estimated.",
+  "rights": "Reference only. No photographs included. Contains OS and Environment Agency data under Open Government Licence v3.0.",
   "anchor": "25",
-  "photo_sha256": "618e37136b49fd3329dcbdf9a438a02c2adfeb90083143b0ff10b441ac671880",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/7525a4e5c/14520220/7525a4e5c900ab69dd765a7ad8526ec6_max_296x197.jpg",
+  "photo_sha256": "75ba049d047a5bb2007595d0c10c126514816f6df8ba913522bee722b6079412",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/7525a4e5c/14520220/7525a4e5c900ab69dd765a7ad8526ec6_max_656x437.jpg",
   "finish": [
    "red",
    "cream",
@@ -537,7 +623,23 @@
   "tiles": "slate",
   "style": "square",
   "hand": "L",
-  "plot": "23"
+  "plot": "23",
+  "prior_evidence": {
+   "url": "https://www.rightmove.co.uk/house-prices/details/3c071850-f22f-42d0-acf1-abb6e78611b5",
+   "secondary": "https://www.openstreetmap.org/way/809699465",
+   "author": "Sale photograph via Rightmove. See listing for agent attribution.",
+   "observed": "Area comparison only. Surveyed parcel shape and roof, estimated openings and finishes.",
+   "change": "Rebuild the left square projection on the 4.87 m mapped span, 14.54 m deep. Fit a 6.96 m main ridge relative to plot datum and a terrain-adjusted entrance level.",
+   "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
+   "image_url": "https://media.rightmove.co.uk/dir/property-photo/7525a4e5c/14520220/7525a4e5c900ab69dd765a7ad8526ec6_max_296x197.jpg",
+   "photo_sha256": "618e37136b49fd3329dcbdf9a438a02c2adfeb90083143b0ff10b441ac671880",
+   "scope": "plan",
+   "anchor": "25"
+  },
+  "uprn_url": "https://www.doogal.co.uk/UPRN?postcode=SO19%209FR",
+  "evidence_uprns": [
+   "100060689880"
+  ]
  },
  "way/809932182": {
   "title": "24 Church Road",
@@ -1312,39 +1414,56 @@
  },
  "way/809942693": {
   "title": "44 Church Road",
-  "scope": "plan",
+  "scope": "direct",
   "url": "https://www.rightmove.co.uk/house-prices/details/48f676a4-3784-4462-8a98-8511a9f5dc5a",
-  "secondary": "https://www.openstreetmap.org/way/809942693",
-  "author": "Sale photograph via Rightmove. See listing for agent attribution.",
-  "era": "Archived property listing, exposure date not supplied.",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/1c90bd36-53fe-4609-a894-7a48485e46a5",
+  "author": "Rightmove sale archive, 46, Church Road, Southampton SO19 9FS",
+  "era": "Archived sale view, image date not supplied",
   "face": "Church Road",
   "eye": [
-   790.517,
-   -337.167,
-   16.028
+   793.55,
+   -333.805,
+   16.06
   ],
   "target": [
-   796.801,
-   -344.513,
-   17.476
+   796.879,
+   -344.643,
+   17.768
   ],
-  "fov": 64,
-  "observed": "Area comparison only. Surveyed parcel shape and roof, estimated openings and finishes.",
-  "change": "Rebuild the left square projection on the 4.35 m mapped span, 13.10 m deep. Fit a 7.29 m main ridge relative to plot datum and a terrain-adjusted entrance level.",
-  "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
-  "rights": "Reference only. No photograph redistributed.",
+  "fov": 65,
+  "observed": "Immediately right of the grey house at 46, the end has a pale three-sided lower bay with an opening light beneath a short dark cap, a narrow upper sash and a pale lintel. The for-sale board partly masks its entrance. Opposite view from 42 confirms the pale rendered side wall, narrow front sash and chimney.",
+  "change": "Replace the broad upstairs pair with one tall opening. Form the pale canted bay below it, cap the lintel and set a stack just inside the party return. Use two stepped returns at 19.36 and 17.31 m ODN.",
+  "unknown": "Sales board hides most of entry. Tail may include canopy returns. Exact side finish, shrubs, and the low separated wall remain uncertain.",
+  "rights": "Reference only. No photographs included. Contains OS and Environment Agency data under Open Government Licence v3.0.",
   "anchor": "46",
-  "photo_sha256": "c7520ef7b6b00d506cb8112f0a32661c39da93ef0b9a7534f1e423dbc9f17982",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/7e2e8f0ba/119405357/7e2e8f0ba89cde772778bb22cf29c2c6_max_296x197.jpg",
+  "photo_sha256": "0078f378ee2262953d068234f3eaa5616ed0d733f71dbcdc5a429b2c095a694d",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/7e2e8f0ba/119405357/7e2e8f0ba89cde772778bb22cf29c2c6_max_656x437.jpg",
   "finish": [
    "red",
    "cream",
    "white"
   ],
   "tiles": "slate",
-  "style": "square",
+  "style": "bay",
   "hand": "L",
-  "plot": "44"
+  "plot": "44",
+  "prior_evidence": {
+   "url": "https://www.rightmove.co.uk/house-prices/details/48f676a4-3784-4462-8a98-8511a9f5dc5a",
+   "secondary": "https://www.openstreetmap.org/way/809942693",
+   "author": "Sale photograph via Rightmove. See listing for agent attribution.",
+   "observed": "Area comparison only. Surveyed parcel shape and roof, estimated openings and finishes.",
+   "change": "Rebuild the left square projection on the 4.35 m mapped span, 13.10 m deep. Fit a 7.29 m main ridge relative to plot datum and a terrain-adjusted entrance level.",
+   "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
+   "image_url": "https://media.rightmove.co.uk/dir/property-photo/7e2e8f0ba/119405357/7e2e8f0ba89cde772778bb22cf29c2c6_max_296x197.jpg",
+   "photo_sha256": "c7520ef7b6b00d506cb8112f0a32661c39da93ef0b9a7534f1e423dbc9f17982",
+   "scope": "plan",
+   "anchor": "46"
+  },
+  "uprn_url": "https://www.doogal.co.uk/UPRN?postcode=SO19%209FS",
+  "evidence_uprns": [
+   "100060689901"
+  ],
+  "supporting_image": "https://media.rightmove.co.uk/dir/property-photo/45b6a0c17/119995532/45b6a0c1766622001d18fc8efc3f78fe_max_656x437.jpg"
  },
  "way/809699493": {
   "title": "45 Church Road",
@@ -1492,30 +1611,30 @@
  },
  "way/809699491": {
   "title": "49 Church Road",
-  "scope": "plan",
+  "scope": "direct",
   "url": "https://www.rightmove.co.uk/house-prices/details/f0209012-23d8-4165-b143-46ddd090b474",
   "secondary": "https://www.openstreetmap.org/way/809699491",
-  "author": "Sale photograph via Rightmove. See listing for agent attribution.",
-  "era": "Archived property listing, exposure date not supplied.",
+  "author": "Rightmove sale archive, 47, Church Road, Southampton SO19 9FR",
+  "era": "Archived sale view, image date not supplied",
   "face": "Church Road",
   "eye": [
-   796.764,
-   -333.993,
-   16.161
+   800.546,
+   -333.421,
+   16.21
   ],
   "target": [
-   790.711,
-   -326.457,
-   17.976
+   790.566,
+   -326.539,
+   18.17
   ],
-  "fov": 64,
-  "observed": "Area comparison only. Surveyed parcel shape and roof, estimated openings and finishes.",
-  "change": "Rebuild the chequered brick course and arched doorway on the 4.75 m mapped span, 14.49 m deep. Fit a 7.65 m main ridge relative to plot datum and a terrain-adjusted entrance level.",
-  "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
-  "rights": "Reference only. No photograph redistributed.",
+  "fov": 65,
+  "observed": "Next to 47 on the right. A tall divided upper in a buff frame, matching lower narrow panes, shallow pale architrave, double chequer band and right half of an arched entry behind the sale board.",
+  "change": "Deepen the buff relief over both lights and split the glazing vertically. Follow the stepped rear range and 22.78 m ODN ridge.",
+  "unknown": "Board hides part of the right-hand entry and the junction with 51.",
+  "rights": "Reference only. No photographs included. Contains OS and Environment Agency data under Open Government Licence v3.0.",
   "anchor": "47",
-  "photo_sha256": "2a80713c562031bf0348d266fa651d834c56c6554faa9e9cb3444179c22f8344",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/9c0fc3db9/171211226/9c0fc3db9cf13e1ec048c2c136551761_max_296x197.png",
+  "photo_sha256": "f37292fd4ac9c5ddd28cab7c5b63c4846d8d99e01c2d5f39233892c234d6f2a3",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/9c0fc3db9/171211226/9c0fc3db9cf13e1ec048c2c136551761_max_656x437.png",
   "finish": [
    "red",
    "cream",
@@ -1524,7 +1643,23 @@
   "tiles": "slate",
   "style": "band",
   "hand": "L",
-  "plot": "49"
+  "plot": "49",
+  "prior_evidence": {
+   "url": "https://www.rightmove.co.uk/house-prices/details/f0209012-23d8-4165-b143-46ddd090b474",
+   "secondary": "https://www.openstreetmap.org/way/809699491",
+   "author": "Sale photograph via Rightmove. See listing for agent attribution.",
+   "observed": "Area comparison only. Surveyed parcel shape and roof, estimated openings and finishes.",
+   "change": "Rebuild the chequered brick course and arched doorway on the 4.75 m mapped span, 14.49 m deep. Fit a 7.65 m main ridge relative to plot datum and a terrain-adjusted entrance level.",
+   "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
+   "image_url": "https://media.rightmove.co.uk/dir/property-photo/9c0fc3db9/171211226/9c0fc3db9cf13e1ec048c2c136551761_max_296x197.png",
+   "photo_sha256": "2a80713c562031bf0348d266fa651d834c56c6554faa9e9cb3444179c22f8344",
+   "scope": "plan",
+   "anchor": "47"
+  },
+  "uprn_url": "https://www.doogal.co.uk/UPRN?postcode=SO19%209FR",
+  "evidence_uprns": [
+   "100060689906"
+  ]
  },
  "way/809942687": {
   "title": "50 Church Road",
@@ -1567,27 +1702,27 @@
   "scope": "plan",
   "url": "https://www.rightmove.co.uk/house-prices/details/f0209012-23d8-4165-b143-46ddd090b474",
   "secondary": "https://www.openstreetmap.org/way/809699492",
-  "author": "Sale photograph via Rightmove. See listing for agent attribution.",
-  "era": "Archived property listing, exposure date not supplied.",
+  "author": "Rightmove sale archive, 47, Church Road, Southampton SO19 9FR",
+  "era": "Archived sale view, image date not supplied",
   "face": "Church Road",
   "eye": [
-   798.151,
-   -333.234,
-   16.172
+   798.742,
+   -334.579,
+   16.18
   ],
   "target": [
    794.829,
    -324.156,
-   17.976
+   18.261
   ],
-  "fov": 64,
-  "observed": "Area comparison only. Surveyed parcel shape and roof, estimated openings and finishes.",
-  "change": "Rebuild the chequered brick course and arched doorway on the 4.68 m mapped span, 17.25 m deep. Fit a 7.08 m main ridge relative to plot datum and a terrain-adjusted entrance level.",
-  "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
-  "rights": "Reference only. No photograph redistributed.",
+  "fov": 63,
+  "observed": "Only the left arch at the next entrance and the pale chequer courses at the edge of the frame are clear.",
+  "change": "Return entrance at the paired arch and fit 22.49 m ODN roof below its neighbour.",
+  "unknown": "Elevation mostly outside the view. Window divisions inferred from No 49.",
+  "rights": "Reference only. No photographs included. Contains OS and Environment Agency data under Open Government Licence v3.0.",
   "anchor": "47",
-  "photo_sha256": "2a80713c562031bf0348d266fa651d834c56c6554faa9e9cb3444179c22f8344",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/9c0fc3db9/171211226/9c0fc3db9cf13e1ec048c2c136551761_max_296x197.png",
+  "photo_sha256": "f37292fd4ac9c5ddd28cab7c5b63c4846d8d99e01c2d5f39233892c234d6f2a3",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/9c0fc3db9/171211226/9c0fc3db9cf13e1ec048c2c136551761_max_656x437.png",
   "finish": [
    "red",
    "cream",
@@ -1596,34 +1731,50 @@
   "tiles": "slate",
   "style": "band",
   "hand": "R",
-  "plot": "51"
+  "plot": "51",
+  "prior_evidence": {
+   "url": "https://www.rightmove.co.uk/house-prices/details/f0209012-23d8-4165-b143-46ddd090b474",
+   "secondary": "https://www.openstreetmap.org/way/809699492",
+   "author": "Sale photograph via Rightmove. See listing for agent attribution.",
+   "observed": "Area comparison only. Surveyed parcel shape and roof, estimated openings and finishes.",
+   "change": "Rebuild the chequered brick course and arched doorway on the 4.68 m mapped span, 17.25 m deep. Fit a 7.08 m main ridge relative to plot datum and a terrain-adjusted entrance level.",
+   "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
+   "image_url": "https://media.rightmove.co.uk/dir/property-photo/9c0fc3db9/171211226/9c0fc3db9cf13e1ec048c2c136551761_max_296x197.png",
+   "photo_sha256": "2a80713c562031bf0348d266fa651d834c56c6554faa9e9cb3444179c22f8344",
+   "scope": "plan",
+   "anchor": "47"
+  },
+  "uprn_url": "https://www.doogal.co.uk/UPRN?postcode=SO19%209FR",
+  "evidence_uprns": [
+   "100060689908"
+  ]
  },
  "way/809288624": {
-  "title": "51 Church Road",
+  "title": "51 Longmore Avenue",
   "scope": "plan",
-  "url": "https://www.rightmove.co.uk/house-prices/details/643ada27-4d52-4968-888e-af017ddddc33",
+  "url": "https://www.geograph.org.uk/photo/2469704",
   "secondary": "https://www.openstreetmap.org/way/809288624",
-  "author": "Sale photograph via Rightmove. See listing for agent attribution.",
-  "era": "Archived property listing, exposure date not supplied.",
-  "face": "Church Road",
+  "author": "Basher Eyre, Geograph 2469704, CC BY-SA 2.0. View towards Church Road from Longmore Avenue.",
+  "era": "27 May 2011",
+  "face": "Longmore Avenue corner",
   "eye": [
-   920.44,
-   -168.118,
-   19.407
+   921.783,
+   -166.119,
+   19.29
   ],
   "target": [
-   926.688,
-   -176.719,
-   21.886
+   926.615,
+   -176.791,
+   22.37
   ],
-  "fov": 64,
-  "observed": "Area comparison only. Surveyed parcel shape and roof, estimated openings and finishes. Duplicate number north of the similarly numbered southern record. No attribution to the other sale.",
-  "change": "Rebuild the stepped frontage on the 7.37 m mapped span, 12.61 m deep. Fit a 7.45 m main ridge relative to plot datum and a terrain-adjusted entrance level.",
-  "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
-  "rights": "Reference only. No photograph redistributed.",
+  "fov": 68,
+  "observed": "At the extreme left of the geograph only the near red wall and overhanging dark eaves are visible through the tree. UPRN 100060711542 sits 1.4 m from this centre after 49 Longmore Avenue.",
+  "change": "Correct the street assignment. Fit a hipped ridge at 26.94 m ODN running back from the front, and a short cross ridge over the projecting half. Retain the original stepped ring.",
+  "unknown": "Only a corner is visible. Exact gable, front windows, entrance furniture and side boundary are provisional.",
+  "rights": "Reference only. No photographs included. Contains OS and Environment Agency data under Open Government Licence v3.0.",
   "anchor": "104",
-  "photo_sha256": "1fbc946bfad08cf688a0c694099a027062fbba048a374910db1f8a647fd9aafa",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/70c476f0f/99721457/70c476f0f7c6824b8d1490cd4579b70b_max_296x197.jpg",
+  "photo_sha256": "ab96a2fef8480c2a755b76541df39d7fbe472f2b4c266b34477a6e87bb6f0cb2",
+  "image_url": "https://t0.geograph.org.uk/stamped/2469704_65d4d3f0.jpg",
   "finish": [
    "red",
    "cream",
@@ -1632,7 +1783,28 @@
   "tiles": "slate",
   "style": "stepped",
   "hand": "R",
-  "plot": "51N"
+  "plot": "51N",
+  "prior_evidence": {
+   "url": "https://www.rightmove.co.uk/house-prices/details/643ada27-4d52-4968-888e-af017ddddc33",
+   "secondary": "https://www.openstreetmap.org/way/809288624",
+   "author": "Sale photograph via Rightmove. See listing for agent attribution.",
+   "observed": "Area comparison only. Surveyed parcel shape and roof, estimated openings and finishes. Duplicate number north of the similarly numbered southern record. No attribution to the other sale.",
+   "change": "Rebuild the stepped frontage on the 7.37 m mapped span, 12.61 m deep. Fit a 7.45 m main ridge relative to plot datum and a terrain-adjusted entrance level.",
+   "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
+   "image_url": "https://media.rightmove.co.uk/dir/property-photo/70c476f0f/99721457/70c476f0f7c6824b8d1490cd4579b70b_max_296x197.jpg",
+   "photo_sha256": "1fbc946bfad08cf688a0c694099a027062fbba048a374910db1f8a647fd9aafa",
+   "scope": "plan",
+   "anchor": "104"
+  },
+  "uprn_url": "https://www.doogal.co.uk/UPRN?postcode=SO19%209GA",
+  "evidence_uprns": [
+   "100060711542"
+  ],
+  "audit_address": "51 Church Road",
+  "address_correction": {
+   "address": "51 Longmore Avenue",
+   "source": "https://www.doogal.co.uk/UPRN?postcode=SO19%209GA"
+  }
  },
  "way/809942688": {
   "title": "52 Church Road",
@@ -2112,39 +2284,55 @@
  },
  "way/810506885": {
   "title": "65 Church Road",
-  "scope": "plan",
-  "url": "https://www.rightmove.co.uk/house-prices/details/b4a856dd-dc63-4d86-bb43-3252da36bd36",
+  "scope": "direct",
+  "url": "https://www.geograph.org.uk/photo/2469704",
   "secondary": "https://www.openstreetmap.org/way/810506885",
-  "author": "Sale photograph via Rightmove. See listing for agent attribution.",
-  "era": "Archived property listing, exposure date not supplied.",
+  "author": "Basher Eyre, Geograph 2469704, CC BY-SA 2.0. View towards Church Road from Longmore Avenue.",
+  "era": "27 May 2011",
   "face": "Church Road",
   "eye": [
-   912.438,
-   -172.863,
-   19.053
+   920.556,
+   -168.943,
+   19.45
   ],
   "target": [
-   902.794,
-   -168.389,
-   20.116
+   903.267,
+   -166.782,
+   20.241
   ],
-  "fov": 64,
-  "observed": "Area comparison only. Surveyed parcel shape and roof, estimated openings and finishes.",
-  "change": "Rebuild the stepped frontage on the 9.11 m mapped span, 13.53 m deep. Fit a 6.82 m main ridge relative to plot datum and a terrain-adjusted entrance level.",
-  "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
-  "rights": "Reference only. No photograph redistributed.",
+  "fov": 60,
+  "observed": "Left of the central chimney in the paired group seen directly from Longmore. Buff-edged upper window in a red wall and a shallow square lower projection. Darker frames and left return under a white cap.",
+  "change": "Follow the public view down Longmore. Fit the common hipped crown at 24.52 m ODN across the original joint and split the projecting front, inner shoulder and separate wing to the measured height steps.",
+  "unknown": "Parked cars interrupt the plinth and the paired drive. Rear windows and side openings estimated. The lower wing may have changed since 2011.",
+  "rights": "Reference only. No photographs included. Contains OS and Environment Agency data under Open Government Licence v3.0.",
   "anchor": "69",
-  "photo_sha256": "ab5c25f655d7b088393e19bd78d8cdca72e665176652b9dd4b888cbd01142b4d",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/cd21684ab/91775765/cd21684abd8b28fb1303f950a3a6b3e0_max_296x197.jpg",
+  "photo_sha256": "ab96a2fef8480c2a755b76541df39d7fbe472f2b4c266b34477a6e87bb6f0cb2",
+  "image_url": "https://t0.geograph.org.uk/stamped/2469704_65d4d3f0.jpg",
   "finish": [
    "red",
    "cream",
    "white"
   ],
   "tiles": "slate",
-  "style": "stepped",
+  "style": "junction",
   "hand": "R",
-  "plot": "65"
+  "plot": "65",
+  "prior_evidence": {
+   "url": "https://www.rightmove.co.uk/house-prices/details/b4a856dd-dc63-4d86-bb43-3252da36bd36",
+   "secondary": "https://www.openstreetmap.org/way/810506885",
+   "author": "Sale photograph via Rightmove. See listing for agent attribution.",
+   "observed": "Area comparison only. Surveyed parcel shape and roof, estimated openings and finishes.",
+   "change": "Rebuild the stepped frontage on the 9.11 m mapped span, 13.53 m deep. Fit a 6.82 m main ridge relative to plot datum and a terrain-adjusted entrance level.",
+   "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
+   "image_url": "https://media.rightmove.co.uk/dir/property-photo/cd21684ab/91775765/cd21684abd8b28fb1303f950a3a6b3e0_max_296x197.jpg",
+   "photo_sha256": "ab5c25f655d7b088393e19bd78d8cdca72e665176652b9dd4b888cbd01142b4d",
+   "scope": "plan",
+   "anchor": "69"
+  },
+  "uprn_url": "https://www.doogal.co.uk/UPRN?postcode=SO19%209FU",
+  "evidence_uprns": [
+   "100060689922"
+  ]
  },
  "way/809962347": {
   "title": "66 Church Road",
@@ -2184,39 +2372,55 @@
  },
  "way/810506884": {
   "title": "67 Church Road",
-  "scope": "plan",
-  "url": "https://www.rightmove.co.uk/house-prices/details/b4a856dd-dc63-4d86-bb43-3252da36bd36",
+  "scope": "direct",
+  "url": "https://www.geograph.org.uk/photo/2469704",
   "secondary": "https://www.openstreetmap.org/way/810506884",
-  "author": "Sale photograph via Rightmove. See listing for agent attribution.",
-  "era": "Archived property listing, exposure date not supplied.",
+  "author": "Basher Eyre, Geograph 2469704, CC BY-SA 2.0. View towards Church Road from Longmore Avenue.",
+  "era": "27 May 2011",
   "face": "Church Road",
   "eye": [
-   915.932,
-   -161.005,
-   19.035
+   920.19,
+   -168.491,
+   19.45
   ],
   "target": [
-   905.402,
-   -159.539,
-   20.066
+   904.953,
+   -161.068,
+   20.124
   ],
-  "fov": 73,
-  "observed": "Area comparison only. Surveyed parcel shape and roof, estimated openings and finishes.",
-  "change": "Rebuild the stepped frontage on the 9.34 m mapped span, 13.49 m deep. Fit a 6.46 m main ridge relative to plot datum and a terrain-adjusted entrance level.",
-  "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
-  "rights": "Reference only. No photograph redistributed.",
+  "fov": 60,
+  "observed": "Right half below a shared hip. A three-light white casement and broad lower window face the junction. The shallow right wing has a horizontal window over a white door and a separate garage door beneath a continuous white canopy.",
+  "change": "Follow the public view down Longmore. Fit the common hipped crown at 24.52 m ODN across the original joint and split the projecting front, inner shoulder and separate wing to the measured height steps.",
+  "unknown": "Parked cars interrupt the plinth and the paired drive. Rear windows and side openings estimated. The lower wing may have changed since 2011.",
+  "rights": "Reference only. No photographs included. Contains OS and Environment Agency data under Open Government Licence v3.0.",
   "anchor": "69",
-  "photo_sha256": "ab5c25f655d7b088393e19bd78d8cdca72e665176652b9dd4b888cbd01142b4d",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/cd21684ab/91775765/cd21684abd8b28fb1303f950a3a6b3e0_max_296x197.jpg",
+  "photo_sha256": "ab96a2fef8480c2a755b76541df39d7fbe472f2b4c266b34477a6e87bb6f0cb2",
+  "image_url": "https://t0.geograph.org.uk/stamped/2469704_65d4d3f0.jpg",
   "finish": [
    "red",
    "cream",
    "white"
   ],
   "tiles": "slate",
-  "style": "stepped",
+  "style": "junction",
   "hand": "L",
-  "plot": "67"
+  "plot": "67",
+  "prior_evidence": {
+   "url": "https://www.rightmove.co.uk/house-prices/details/b4a856dd-dc63-4d86-bb43-3252da36bd36",
+   "secondary": "https://www.openstreetmap.org/way/810506884",
+   "author": "Sale photograph via Rightmove. See listing for agent attribution.",
+   "observed": "Area comparison only. Surveyed parcel shape and roof, estimated openings and finishes.",
+   "change": "Rebuild the stepped frontage on the 9.34 m mapped span, 13.49 m deep. Fit a 6.46 m main ridge relative to plot datum and a terrain-adjusted entrance level.",
+   "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
+   "image_url": "https://media.rightmove.co.uk/dir/property-photo/cd21684ab/91775765/cd21684abd8b28fb1303f950a3a6b3e0_max_296x197.jpg",
+   "photo_sha256": "ab5c25f655d7b088393e19bd78d8cdca72e665176652b9dd4b888cbd01142b4d",
+   "scope": "plan",
+   "anchor": "69"
+  },
+  "uprn_url": "https://www.doogal.co.uk/UPRN?postcode=SO19%209FU",
+  "evidence_uprns": [
+   "100060689924"
+  ]
  },
  "way/809962348": {
   "title": "68 Church Road",
@@ -2873,19 +3077,19 @@
   "era": "Archived property listing, exposure date not supplied.",
   "face": "Church Road",
   "eye": [
-   867.903,
-   -288.332,
-   16.94
+   890.639,
+   -311.988,
+   17.24
   ],
   "target": [
-   873.276,
-   -296.367,
-   18.466
+   880.981,
+   -304.597,
+   18.36
   ],
-  "fov": 64,
+  "fov": 62,
   "observed": "Only part of the next pair is visible beyond the hedge at the left of 74. Tiled hip with white trim. No firm details of the front windows.",
-  "change": "Join the party hip at 23.528 m ODN with ridge near 4.6 m back and separate the low tail. Infer horizontal panelled lights from the pair at 74 and 76.",
-  "unknown": "This elevation is inferred. The number, panel pattern, entrance and garden remain unverified.",
+  "change": "Join the party hip at 23.528 m ODN with ridge near 4.6 m back and separate the low tail. Infer horizontal panelled lights from the pair at 74 and 76. Separate the white bathroom light and utility door beneath a pale fascia on the surveyed low rear step.",
+  "unknown": "This elevation is inferred. The number, panel pattern, entrance and garden remain unverified. The 1981 drawing is a proposed arrangement and does not establish current construction or frontage.",
   "rights": "Reference only. No photograph redistributed.",
   "anchor": "74",
   "photo_sha256": "06b1b3139a55b4994a92a422380d5208c85d287310ebcff13722bd0dc60e0d0a",
@@ -2898,7 +3102,9 @@
   "tiles": "slate",
   "style": "panel",
   "hand": "R",
-  "plot": "80"
+  "plot": "80",
+  "plan_source": "https://planningpublicaccess.southampton.gov.uk/online-applications/applicationDetails.do?activeTab=documents&keyVal=8101578FUL",
+  "plan_ref": "Southampton City Council 1583/E42, proposed extension at 80 Church Road, approved 24 March 1981. Plan JW-1, 3055 mm by 3025 mm utility and bathroom, shallow flat roof."
  },
  "way/808901159": {
   "title": "82 Church Road",
@@ -2941,27 +3147,27 @@
   "scope": "plan",
   "url": "https://www.rightmove.co.uk/house-prices/details/643ada27-4d52-4968-888e-af017ddddc33",
   "secondary": "https://www.openstreetmap.org/way/809288621",
-  "author": "Sale photograph via Rightmove. See listing for agent attribution.",
-  "era": "Archived property listing, exposure date not supplied.",
+  "author": "Rightmove sale archive, 104, Church Road, Southampton SO19 9FT",
+  "era": "Archived sale view, image date not supplied",
   "face": "Church Road",
   "eye": [
-   903.952,
-   -199.404,
-   18.514
+   907.921,
+   -193.279,
+   18.77
   ],
   "target": [
-   912.837,
-   -205.242,
-   20.546
+   913.204,
+   -204.832,
+   20.761
   ],
-  "fov": 64,
-  "observed": "Area comparison only. Surveyed parcel shape and roof, estimated openings and finishes.",
-  "change": "Rebuild the stepped frontage on the 7.53 m mapped span, 9.49 m deep. Fit a 7.73 m main ridge relative to plot datum and a terrain-adjusted entrance level.",
-  "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
-  "rights": "Reference only. No photograph redistributed.",
+  "fov": 68,
+  "observed": "Above and across the bins to the right of 104, exposed red upper brick and a white-painted lower wall terminate at a short return. A small light shows in the recess.",
+  "change": "Step down to a pale plinth wrapping the projecting block and set the outer door back at the original wall. Surveyed high point near 25.70 m ODN.",
+  "unknown": "Street elevation partly obscured, three UPRNs share the single envelope. Numbering inside unresolved.",
+  "rights": "Reference only. No photographs included. Contains OS and Environment Agency data under Open Government Licence v3.0.",
   "anchor": "104",
-  "photo_sha256": "1fbc946bfad08cf688a0c694099a027062fbba048a374910db1f8a647fd9aafa",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/70c476f0f/99721457/70c476f0f7c6824b8d1490cd4579b70b_max_296x197.jpg",
+  "photo_sha256": "73a77fffd3157cb530f66a72072ffe582731aaccb6a3c18a44fc8ebf3aad82b1",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/70c476f0f/99721457/70c476f0f7c6824b8d1490cd4579b70b_max_656x437.jpg",
   "finish": [
    "red",
    "cream",
@@ -2970,7 +3176,25 @@
   "tiles": "slate",
   "style": "stepped",
   "hand": "L",
-  "plot": "100"
+  "plot": "100",
+  "prior_evidence": {
+   "url": "https://www.rightmove.co.uk/house-prices/details/643ada27-4d52-4968-888e-af017ddddc33",
+   "secondary": "https://www.openstreetmap.org/way/809288621",
+   "author": "Sale photograph via Rightmove. See listing for agent attribution.",
+   "observed": "Area comparison only. Surveyed parcel shape and roof, estimated openings and finishes.",
+   "change": "Rebuild the stepped frontage on the 7.53 m mapped span, 9.49 m deep. Fit a 7.73 m main ridge relative to plot datum and a terrain-adjusted entrance level.",
+   "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
+   "image_url": "https://media.rightmove.co.uk/dir/property-photo/70c476f0f/99721457/70c476f0f7c6824b8d1490cd4579b70b_max_296x197.jpg",
+   "photo_sha256": "1fbc946bfad08cf688a0c694099a027062fbba048a374910db1f8a647fd9aafa",
+   "scope": "plan",
+   "anchor": "104"
+  },
+  "uprn_url": "https://www.doogal.co.uk/UPRN?postcode=SO19%209FT",
+  "evidence_uprns": [
+   "10001314024",
+   "100060689943",
+   "100062517850"
+  ]
  },
  "way/809288620": {
   "title": "104 Church Road",
@@ -3081,67 +3305,87 @@
   "plot": "108"
  },
  "way/810306383": {
-  "title": "110 Church Road",
-  "scope": "plan",
+  "title": "110 Church Road, including 110A",
+  "scope": "direct",
   "url": "https://www.rightmove.co.uk/house-prices/details/710644f9-5e82-4b15-a97d-16be584706ab",
-  "secondary": "https://www.openstreetmap.org/way/810306383",
-  "author": "Sale photograph via Rightmove. See listing for agent attribution.",
-  "era": "Archived property listing, exposure date not supplied.",
+  "secondary": "https://www.geograph.org.uk/photo/2469704",
+  "author": "Rightmove sale archive, 110a, Church Road, Southampton SO19 9FX",
+  "era": "Archived sale view, image date not supplied",
   "face": "Church Road",
   "eye": [
-   915.967,
-   -144.858,
-   18.675
+   916.296,
+   -161.969,
+   19.09
   ],
   "target": [
-   926.81,
-   -149.349,
-   21.486
+   927.812,
+   -152.059,
+   21.68
   ],
-  "fov": 73,
-  "observed": "Area comparison only. Surveyed parcel shape and roof, estimated openings and finishes.",
-  "change": "Rebuild the detached return on the 9.85 m mapped span, 12.95 m deep. Fit a 6.81 m main ridge relative to plot datum and a terrain-adjusted entrance level.",
-  "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
-  "rights": "Reference only. No photograph redistributed.",
+  "fov": 62,
+  "observed": "Sale pin for 110A at the corner. Light render, three upper frontage sashes and one high side sash, a small square entrance under a shallow slab. Dish and white pipe at right. Clipped hedge rises above the red brick Longmore Avenue sign wall. The opposite view down Longmore confirms the window, hedge and colour.",
+  "change": "Fit the two perpendicular hips over the L-shaped range. Keep the 21.10 m ODN low envelope below them. Add door, sash openings, return, clipped hedge, boundary and street sign.",
+  "unknown": "Hedge masks lower windows. Four UPRNs in the parcel, including the 110A view, no interior divisions asserted.",
+  "rights": "Reference only. No photographs included. Contains OS and Environment Agency data under Open Government Licence v3.0.",
   "anchor": "110A",
-  "photo_sha256": "b1652eb44f2395a9aa3f41f739fe6ff163b88d839cdaee8140e49abab3b01087",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/49d20c49f/26100836/49d20c49f144a389c9a98b6a716ec790_max_296x197.jpg",
+  "photo_sha256": "bf019db39e334f5a6a1e363858b199f0872946260a0320088479af02db0a984e",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/49d20c49f/26100836/49d20c49f144a389c9a98b6a716ec790_max_656x437.jpg",
   "finish": [
    "cream",
    "cream",
    "brown"
   ],
   "tiles": "slate",
-  "style": "detached",
+  "style": "corner",
   "hand": "R",
-  "plot": "110"
+  "plot": "110",
+  "prior_evidence": {
+   "url": "https://www.rightmove.co.uk/house-prices/details/710644f9-5e82-4b15-a97d-16be584706ab",
+   "secondary": "https://www.openstreetmap.org/way/810306383",
+   "author": "Sale photograph via Rightmove. See listing for agent attribution.",
+   "observed": "Area comparison only. Surveyed parcel shape and roof, estimated openings and finishes.",
+   "change": "Rebuild the detached return on the 9.85 m mapped span, 12.95 m deep. Fit a 6.81 m main ridge relative to plot datum and a terrain-adjusted entrance level.",
+   "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
+   "image_url": "https://media.rightmove.co.uk/dir/property-photo/49d20c49f/26100836/49d20c49f144a389c9a98b6a716ec790_max_296x197.jpg",
+   "photo_sha256": "b1652eb44f2395a9aa3f41f739fe6ff163b88d839cdaee8140e49abab3b01087",
+   "scope": "plan",
+   "anchor": "110A"
+  },
+  "uprn_url": "https://www.doogal.co.uk/UPRN?postcode=SO19%209FX",
+  "evidence_uprns": [
+   "100060689947",
+   "100060689948",
+   "100060689949",
+   "100062517835"
+  ],
+  "supporting_image": "https://t0.geograph.org.uk/stamped/2469704_65d4d3f0.jpg"
  },
  "way/810306424": {
   "title": "112 Church Road",
   "scope": "plan",
   "url": "https://www.rightmove.co.uk/house-prices/details/15011d93-2c52-4fcf-bc25-024cb56aa4c7",
   "secondary": "https://www.openstreetmap.org/way/810306424",
-  "author": "Sale photograph via Rightmove. See listing for agent attribution.",
-  "era": "Archived property listing, exposure date not supplied.",
+  "author": "Rightmove sale archive, 114, Church Road, Southampton SO19 9FX",
+  "era": "Archived sale view, image date not supplied",
   "face": "Church Road",
   "eye": [
-   919.936,
-   -138.543,
-   18.441
+   920.971,
+   -134.09,
+   18.26
   ],
   "target": [
-   930.49,
-   -139.819,
-   21.226
+   930.755,
+   -138.854,
+   21.716
   ],
-  "fov": 64,
-  "observed": "Area comparison only. Surveyed parcel shape and roof, estimated openings and finishes.",
-  "change": "Rebuild the stepped frontage on the 6.60 m mapped span, 11.85 m deep. Fit a 7.85 m main ridge relative to plot datum and a terrain-adjusted entrance level.",
-  "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
-  "rights": "Reference only. No photograph redistributed.",
+  "fov": 67,
+  "observed": "At right of the paired hip, the adjoining red plot has a taller gable with dark vertical timbers and a deep tile panel below a wide upper opening.",
+  "change": "Restore the timbered gable, tile panel and deep right entrance behind the first line.",
+  "unknown": "Only the projecting head and left bay are certain. Entry position follows surveyed return.",
+  "rights": "Reference only. No photographs included. Contains OS and Environment Agency data under Open Government Licence v3.0.",
   "anchor": "114",
-  "photo_sha256": "4a214f680f2ba6e295c2675b134ab6ba30a7d35a2521b0bee447c88db4a2cd10",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/d8fe867f8/44746770/d8fe867f8274037abcf931b5d3241c76_max_296x197.jpg",
+  "photo_sha256": "2a75fb66045cc1ca0be925badbe751edc52acc42ddf00c0d691cc5d801a57fb2",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/d8fe867f8/44746770/d8fe867f8274037abcf931b5d3241c76_max_656x437.jpg",
   "finish": [
    "red",
    "cream",
@@ -3150,7 +3394,23 @@
   "tiles": "slate",
   "style": "stepped",
   "hand": "L",
-  "plot": "112"
+  "plot": "112",
+  "prior_evidence": {
+   "url": "https://www.rightmove.co.uk/house-prices/details/15011d93-2c52-4fcf-bc25-024cb56aa4c7",
+   "secondary": "https://www.openstreetmap.org/way/810306424",
+   "author": "Sale photograph via Rightmove. See listing for agent attribution.",
+   "observed": "Area comparison only. Surveyed parcel shape and roof, estimated openings and finishes.",
+   "change": "Rebuild the stepped frontage on the 6.60 m mapped span, 11.85 m deep. Fit a 7.85 m main ridge relative to plot datum and a terrain-adjusted entrance level.",
+   "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
+   "image_url": "https://media.rightmove.co.uk/dir/property-photo/d8fe867f8/44746770/d8fe867f8274037abcf931b5d3241c76_max_296x197.jpg",
+   "photo_sha256": "4a214f680f2ba6e295c2675b134ab6ba30a7d35a2521b0bee447c88db4a2cd10",
+   "scope": "plan",
+   "anchor": "114"
+  },
+  "uprn_url": "https://www.doogal.co.uk/UPRN?postcode=SO19%209FX",
+  "evidence_uprns": [
+   "100060689950"
+  ]
  },
  "way/810306425": {
   "title": "114 Church Road",
@@ -3339,28 +3599,28 @@
   "title": "126 Church Road",
   "scope": "plan",
   "url": "https://www.rightmove.co.uk/house-prices/details/233669ce-32b7-4b80-a348-b83ddcd13896",
-  "secondary": "https://www.openstreetmap.org/way/810306432",
-  "author": "Sale photograph via Rightmove. See listing for agent attribution.",
-  "era": "Archived property listing, exposure date not supplied.",
+  "secondary": "https://www.rightmove.co.uk/house-prices/details/233669ce-32b7-4b80-a348-b83ddcd13896",
+  "author": "Rightmove sale archive, 124, Church Road, Southampton SO19 9FX",
+  "era": "Archived sale view, image date not supplied",
   "face": "Church Road",
   "eye": [
-   936.131,
-   -67.623,
-   18.2
+   935.095,
+   -68.281,
+   18.13
   ],
   "target": [
    946.713,
    -68.644,
-   20.166
+   20.146
   ],
   "fov": 73,
-  "observed": "Area comparison only. Surveyed parcel shape and roof, estimated openings and finishes.",
-  "change": "Rebuild the detached return on the 10.36 m mapped span, 11.31 m deep. Fit a 6.46 m main ridge relative to plot datum and a terrain-adjusted entrance level.",
-  "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
-  "rights": "Reference only. No photograph redistributed.",
+  "observed": "The detached property uphill of 124 has a separate dark garage and red flank visible past the garden. SCC existing elevations record a detached three-bay cottage with three upper sashes and a central entry. The twin ridges and garden room are distinct in the May 2024 scan.",
+  "change": "Rebuild the double hip over the mapped detached shell. Use EA eaves 22.22 m and upper ridge 23.35 m ODN. Set the three first-floor sashes, panelled door and two lower lights to the measured drawing. Drop the canted rear room to a separate descending roof.",
+  "unknown": "Garage and surrounding planting unassigned. The colour, sash survival, front wall and any alterations since the site drawing remain uncertain.",
+  "rights": "Reference only. No photographs included. Contains OS and Environment Agency data under Open Government Licence v3.0.",
   "anchor": "124",
-  "photo_sha256": "a0ffc838f9fdda392e4bf10536fa4560993725036e2662d6ac9aa4c82d1995df",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/ec0492554/53654453/ec04925542efe5cfb394c92ef7f4b8a6_max_296x197.jpg",
+  "photo_sha256": "523182e7a32ea9ff920c847fcda1dd1ced5c6ab70395daa1c974d2d601092f09",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/23c655cc2/53654453/23c655cc298c629f37744f6827d34181_max_656x437.jpg",
   "finish": [
    "brown",
    "cream",
@@ -3369,7 +3629,26 @@
   "tiles": "slate",
   "style": "detached",
   "hand": "L",
-  "plot": "126"
+  "plot": "126",
+  "prior_evidence": {
+   "url": "https://www.rightmove.co.uk/house-prices/details/233669ce-32b7-4b80-a348-b83ddcd13896",
+   "secondary": "https://www.openstreetmap.org/way/810306432",
+   "author": "Sale photograph via Rightmove. See listing for agent attribution.",
+   "observed": "Area comparison only. Surveyed parcel shape and roof, estimated openings and finishes.",
+   "change": "Rebuild the detached return on the 10.36 m mapped span, 11.31 m deep. Fit a 6.46 m main ridge relative to plot datum and a terrain-adjusted entrance level.",
+   "unknown": "Rear appearance, boundary details, planting and exact dates of changes unresolved.",
+   "image_url": "https://media.rightmove.co.uk/dir/property-photo/ec0492554/53654453/ec04925542efe5cfb394c92ef7f4b8a6_max_296x197.jpg",
+   "photo_sha256": "a0ffc838f9fdda392e4bf10536fa4560993725036e2662d6ac9aa4c82d1995df",
+   "scope": "plan",
+   "anchor": "124"
+  },
+  "uprn_url": "https://www.doogal.co.uk/UPRN?postcode=SO19%209FX",
+  "evidence_uprns": [
+   "100060689955"
+  ],
+  "supporting_image": "https://media.rightmove.co.uk/dir/property-photo/ec0492554/53654453/ec04925542efe5cfb394c92ef7f4b8a6_max_656x437.jpg",
+  "plan_source": "https://planningpublicaccess.southampton.gov.uk/online-applications/applicationDetails.do?activeTab=documents&keyVal=IVUWG1OZAG000",
+  "plan_ref": "Southampton City Council 06/00324/FUL. 126 Church Road. N&J Architectural Design Studio, existing plans and elevations 2005.11.01/01 dated 28 November 2005."
  },
  "way/810306437": {
   "title": "130 Church Road",

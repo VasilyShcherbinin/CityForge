@@ -49,27 +49,27 @@
   "title": "4 Obelisk Road",
   "url": "https://www.geograph.org.uk/photo/1740606",
   "secondary": "https://planningpublicaccess.southampton.gov.uk/online-applications/applicationDetails.do?activeTab=documents&keyVal=NA4SW4OZGBJ00",
-  "era": "March 2010 and August 2014",
-  "credit": "Peter Trimming, Geograph. See also SCC 14/01354/FUL Design and Access Statement p. 14.",
+  "era": "2 March 2010 and 27 August 2014. Roof corroborated with EA SU4210 on 7 May 2024.",
+  "credit": "Peter Trimming, Geograph 1740606, CC BY-SA 2.0. VIVID Design Studio Ltd, SCC 14/01354/FUL, Design and Access Statement p14, existing No.4, and p15, rear wall and neighbouring roof.",
   "sha256": "8a3ce41f315f27c74b2c0258a0115c03798c81576763153028f6900ed1ad2552",
   "image_url": "https://s0.geograph.org.uk/geophotos/01/74/06/1740606_0b38235e.jpg",
   "scope": "direct",
   "face": "North",
   "eye": [
-   864.037,
-   39.132,
-   16.853
+   855.706,
+   40.53,
+   16.533
   ],
   "target": [
-   860.536,
-   25.408,
-   17.299
+   860.11,
+   24.919,
+   17.473
   ],
-  "fov": 74,
-  "observed": "Yellow detached house with hipped roof, dark framed windows, arched central door and a lower side wing behind the wall at Mirabella Close. The former sale photograph of a brick dormer row cannot describe this corner.",
-  "change": "Withdraw previous grade after checking the junction in two independent images. The current dormers and paired doors must be replaced.",
-  "unknown": "Exact extent of later work and rear treatment unknown.",
-  "rights": "Reference only. Image rights remain with the original contributor.",
+  "fov": 68,
+  "observed": "At Mirabella Close a yellow detached house has a hipped roof with pale gutters, three dark upper frames, a white arched surround and blank flank before a lower side wing with one upper opening. Red wall, white gate and Mirabella Close nameplate. Identified as No.4 on the SCC photograph. EA confirms the intersecting hips, lower side and stepped rear.",
+  "change": "Replace the unrelated dormered development with intersecting tiled hips, ochre render, dark casements and a single arched entry. Drop the short side wing and rear office. Connect the front wall to the nameplate and return it towards Mirabella. Leave the gate open.",
+  "unknown": "The lower openings are partly hidden. The boat and planting are transient. The end of the wall beyond the first return, front door detail and current paint are not confirmed.",
+  "rights": "Reference only. No photographs redistributed. Contains Environment Agency data under Open Government Licence v3.0.",
   "design": {
    "a": [
     865.68,
@@ -80,14 +80,14 @@
     26.77
    ],
    "number": "4",
-   "style": "dormer",
-   "colour": "red",
-   "door": 1,
+   "style": "corner",
+   "colour": "ochre",
+   "door": 0,
    "boundary": "none",
-   "split": 8.12,
-   "eave": 19.265,
-   "ridge": 22.205,
-   "rear": 18.38,
+   "split": 8.245,
+   "eave": 20.189,
+   "ridge": 22.001,
+   "rear": 17.302,
    "ground": 14.22
   },
   "withdrawn_reference": {
@@ -97,36 +97,38 @@
    "credit": "Rightmove public archive, 4, Obelisk Road, Southampton SO19 9BN",
    "sha256": "feba29d7a0e230f703b287478b4a330a7c7e1cad441ec0b6d6554396c0b4aed8",
    "image_url": "https://media.rightmove.co.uk/dir/property-photo/631d05cce/26244665/631d05ccec783f4c43ffa0b07f223b3c_max_296x197.jpg",
+   "scope": "direct",
    "observed": "Paired dormers with white triangular faces, dark eaves and low porch roofs over alternating brick bays. Plot subdivision uncertain. EA survey has 42 inset samples, median 21.22 m ODN.",
    "change": "Build 9.59 m principal face with projecting white roof dormers over two sheltered doors. Set ridge at 22.20 m ODN and model measured rear footprint.",
-   "unknown": "Rear openings, planting and roof detailing are estimated."
+   "unknown": "Rear openings, planting and roof detailing are estimated.",
+   "note": "The former image attached to the 4 Obelisk Road sale pin shows multiple adjoining units with dormers. This is incompatible with the identified house at the junction and the 2024 survey. No geometry or credit inferred from this photograph."
   }
  },
  "way/772537082": {
   "title": "6 Obelisk Road",
-  "url": "https://www.rightmove.co.uk/house-prices/details/fe7882d4-3d08-4683-a891-dc058b9bfd2e",
-  "secondary": "https://www.southampton.gov.uk/media/yyncgowi/woolston_conservation_area_appraisal_january_2010_af.pdf#page=18",
-  "era": "Rightmove archive, photo date unavailable",
-  "credit": "Rightmove public archive, 51, Obelisk Road, Southampton SO19 9BL",
-  "sha256": "83a981812cdba841c1fba4f1cab15630c5ec8565174c6fd75949dd858a3dd04e",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/a3d8f3f22/133806992/a3d8f3f22eca71dfca34488327618612_max_296x197.jpeg",
-  "scope": "plan",
+  "url": "https://www.geograph.org.uk/photo/1740606",
+  "secondary": "https://planningpublicaccess.southampton.gov.uk/online-applications/applicationDetails.do?activeTab=documents&keyVal=NA4SW4OZGBJ00",
+  "era": "2 March 2010 and 27 August 2014. Roof corroborated with EA SU4210 on 7 May 2024.",
+  "credit": "Peter Trimming, Geograph 1740606, CC BY-SA 2.0. VIVID Design Studio Ltd, SCC 14/01354/FUL, Design and Access Statement p14, existing No.4, and p15, rear wall and neighbouring roof.",
+  "sha256": "8a3ce41f315f27c74b2c0258a0115c03798c81576763153028f6900ed1ad2552",
+  "image_url": "https://s0.geograph.org.uk/geophotos/01/74/06/1740606_0b38235e.jpg",
+  "scope": "direct",
   "face": "North",
   "eye": [
-   880.899,
-   34.635,
-   17.363
+   870.186,
+   35.523,
+   16.863
   ],
   "target": [
-   874.31,
-   20.435,
-   18.179
+   874.292,
+   20.387,
+   18.557
   ],
-  "fov": 83,
-  "observed": "Council identifies a detached late Victorian house with retained stacks, windows and low modern brick wall. The window layout is inferred. EA survey has 48 inset samples, median 21.90 m ODN.",
-  "change": "Build 11.17 m principal face with tall sash openings and projecting lintels. Set ridge at 22.85 m ODN and model measured rear footprint.",
-  "unknown": "Plot-specific frontage inferred from a street comparison. Rear openings, planting and roof detailing are estimated. Council appraisal refers to the historic fabric as of 2010.",
-  "rights": "Reference only. Image rights remain with the original contributor.",
+  "fov": 67,
+  "observed": "The next house east of the yellow corner shows a red flank and a darker buff front with three tall sashes under pale flat heads, projecting white cills, brown tiled hip and a stack set back on the visible slope. The rear shot of No.4 shows the second stack. Earlier council record identifies a detached Victorian villa.",
+  "change": "Set a 22.73 m ridge and broad 6.64 m deep hip. Carry the rear roof down to the service block. Replace the estimated upper openings with narrow white sash windows and pale lintels. Add the buff skin, separate stacks and a gap in the low brick wall. Align the existing openings to A103, move the unequal stacks, lower the side and garden ranges to 17.86 m ODN and add the four flat rooflights and rear folding doors from A101.",
+  "unknown": "Shrubs conceal the door finish and lower joinery. Window proportions come from the drawings, the existing upper windows and roof profile from the street photographs. The extension volume is supported by point returns, the current rear glazing and internal layout are not confirmed.",
+  "rights": "Reference only. No photographs redistributed. Contains Environment Agency data under Open Government Licence v3.0.",
   "design": {
    "a": [
     879.54,
@@ -140,13 +142,76 @@
    "style": "villa",
    "colour": "buff",
    "door": 0,
-   "boundary": "wall",
-   "split": 8.54,
-   "eave": 20.258,
-   "ridge": 22.851,
-   "rear": 19.06,
+   "boundary": "hedge",
+   "split": 6.635,
+   "eave": 21.057,
+   "ridge": 22.728,
+   "rear": 17.998,
    "ground": 15.1
-  }
+  },
+  "prior_evidence": {
+   "url": "https://www.rightmove.co.uk/house-prices/details/fe7882d4-3d08-4683-a891-dc058b9bfd2e",
+   "secondary": "https://www.southampton.gov.uk/media/yyncgowi/woolston_conservation_area_appraisal_january_2010_af.pdf#page=18",
+   "era": "Rightmove archive, photo date unavailable",
+   "credit": "Rightmove public archive, 51, Obelisk Road, Southampton SO19 9BL",
+   "sha256": "83a981812cdba841c1fba4f1cab15630c5ec8565174c6fd75949dd858a3dd04e",
+   "image_url": "https://media.rightmove.co.uk/dir/property-photo/a3d8f3f22/133806992/a3d8f3f22eca71dfca34488327618612_max_296x197.jpeg",
+   "scope": "plan",
+   "observed": "Council identifies a detached late Victorian house with retained stacks, windows and low modern brick wall. The window layout is inferred. EA survey has 48 inset samples, median 21.90 m ODN.",
+   "change": "Build 11.17 m principal face with tall sash openings and projecting lintels. Set ridge at 22.85 m ODN and model measured rear footprint.",
+   "unknown": "Plot-specific frontage inferred from a street comparison. Rear openings, planting and roof detailing are estimated. Council appraisal refers to the historic fabric as of 2010."
+  },
+  "plan_source": "https://planningpublicaccess.southampton.gov.uk/online-applications/applicationDetails.do?activeTab=documents&keyVal=OPZP67OZ08G00",
+  "plan_ref": "SCC 17/00798/FUL. FP-0110 drawings A103 (existing), A101 and P101 (approved) 2 March 2018. Three upper sashes and two lower, arched centre door, asymmetrical stacks. Side playroom, full-depth rear, stepped utility return, four rooflights, side opening and rear folding doors.",
+  "survey": "EA SU4210, 7 May 2024. Of 233 last returns beyond the original outline within the side and rear extension, 230 are above 17 m ODN, 198 are class 6, none are class 2, median 17.86 m. Original 48 fixed inset locations retained. The side wall remains over one metre off No 4.",
+  "additional_solid_rings": [
+   [
+    [
+     875.99944977,
+     9.41804291
+    ],
+    [
+     868.97422468,
+     12.04410697
+    ],
+    [
+     870.30686466,
+     15.60917453
+    ],
+    [
+     867.14363998,
+     16.79160364
+    ],
+    [
+     868.33132122,
+     19.96887878
+    ],
+    [
+     866.29587933,
+     20.72973707
+    ],
+    [
+     862.80286399,
+     11.38525101
+    ],
+    [
+     864.88326731,
+     10.6075859
+    ],
+    [
+     864.72045134,
+     10.17202195
+    ],
+    [
+     874.86393967,
+     6.38033558
+    ],
+    [
+     875.99944977,
+     9.41804291
+    ]
+   ]
+  ]
  },
  "way/772537083": {
   "title": "8 Obelisk Road",

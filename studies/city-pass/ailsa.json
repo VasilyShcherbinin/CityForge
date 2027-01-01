@@ -5,8 +5,8 @@
   "secondary": "https://media.rightmove.co.uk/dir/property-photo/d806fa0bc/152395601/d806fa0bca90d8bd59f26034472edb0c_max_476x317.jpeg",
   "era": "Rightmove archive, photo date unavailable",
   "credit": "Rightmove public archive, 1, Ailsa Lane, Southampton SO19 7GT",
-  "sha256": "3e9a88e025d9cabda5040479e7d1e1fbb9f8dd4080afd6e0fc624a6c10c81934",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/70920175e/152395601/70920175ec8d08b2313e770a972a7b4a_max_476x317.jpeg",
+  "sha256": "0831e5e4c4de9e73da810b42244a41eafcbb15d5444f88bae9a8d611d469fbdc",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/70920175e/152395601/70920175ec8d08b2313e770a972a7b4a_max_656x437.jpeg",
   "scope": "direct",
   "face": "East",
   "eye": [
@@ -21,8 +21,8 @@
   ],
   "fov": 75,
   "observed": "Right half of east-facing pair. Blue-grey pebbledash, two white upstairs casements, slender flat hood shared with No 2, glazed white door, red brick chimney. Shrubs above path and grass strips alongside parking. Vehicle hides lower right window. Garden canopy and rear patio doors in second view. EA survey spans 20 samples, median 29.86 m ODN.",
-  "change": "Build 8.06 m frontage in slate finish with projected door canopy, split opening lights and garden edge. Set roof peak at 30.45 m ODN.",
-  "unknown": "Opening positions, trim and colours estimated where unseen.",
+  "change": "Build 8.06 m frontage in slate finish with projected door canopy, split opening lights and garden edge. Set roof peak at 30.45 m ODN. Maintain the blue-grey entrance side and the previous upper pair. Shorten the garden pergola at the exposed end clear of the adjacent C2984 wing, move its post onto the deck and fit timber boards. Preserve circulation past each post.",
+  "unknown": "Opening positions, trim and colours estimated where unseen. The pergola roof is represented by the timber rafters. Transparent sheet, chairs and temporary exercise gear are omitted.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
    "a": [
@@ -96,7 +96,28 @@
      ]
     ]
    ]
-  }
+  },
+  "reference": "1_0",
+  "photo_sha256": "0831e5e4c4de9e73da810b42244a41eafcbb15d5444f88bae9a8d611d469fbdc",
+  "author": "Rightmove public archive, 1, Ailsa Lane, Southampton SO19 7GT",
+  "companion": "https://media.rightmove.co.uk/dir/property-photo/70af41264/152395601/70af41264fc84876d3874d36a424b491_max_656x437.jpeg",
+  "post_xy_radius_m": [
+   [
+    874.9472,
+    691.2617,
+    0.224
+   ],
+   [
+    875.0568,
+    689.2076,
+    0.224
+   ],
+   [
+    875.2196,
+    686.1549,
+    0.224
+   ]
+  ]
  },
  "way/760026661": {
   "title": "2 Ailsa Lane",
@@ -590,24 +611,24 @@
   "secondary": "https://media.rightmove.co.uk/dir/property-photo/d806fa0bc/152395601/d806fa0bca90d8bd59f26034472edb0c_max_476x317.jpeg",
   "era": "Rightmove archive, photo date unavailable",
   "credit": "Rightmove public archive, 1, Ailsa Lane, Southampton SO19 7GT",
-  "sha256": "a43abccd91377c9bd75e011fe54f43ae6299797825ab0a424673e921086e0cc5",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/70af41264/152395601/70af41264fc84876d3874d36a424b491_max_476x317.jpeg",
+  "sha256": "d2cbeb165f574fbf1d31f29e88d8052e7a211e0321752ea3462896aad740a83e",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/70af41264/152395601/70af41264fc84876d3874d36a424b491_max_656x437.jpeg",
   "scope": "direct",
   "face": "South",
   "eye": [
-   874.578,
-   685.771,
-   24.99
+   872.397,
+   685.26,
+   24.874
   ],
   "target": [
    873.525,
    691.595,
    24.751
   ],
-  "fov": 70,
-  "observed": "Low wing perpendicular to rear of No 1. Dark blue-grey walls with white fascia, broad dark glazed strip beside tall light opening. Open timber canopy visible to right in photograph. EA survey spans 6 samples, median 25.41 m ODN.",
-  "change": "Build 5.07 m frontage in slate finish with dark bands of glazing and pale fascia. Set roof peak at 25.68 m ODN.",
-  "unknown": "Oblique or partial view of adjacent property, unseen parts estimated. Opening positions, trim and colours estimated where unseen.",
+  "fov": 64,
+  "observed": "The archive looking along the deck at No.1 shows the low slate wing with dark grouped panes beneath a corrugated roof edge and a white door at the right next to the main house. The older model had the white entrance to the left.",
+  "change": "Put the white framed door at the house end. Recut the dark window group beside it under the pale gutter and add a shallow timber sill. The adjacent house carries the rear deck and shortened pergola.",
+  "unknown": "The far western end is hidden by foliage. Only six primary roof samples. May 2024 points are not classified as building. Hold as provisional.",
   "rights": "Reference only. Image rights remain with the original contributor.",
   "design": {
    "a": [
@@ -625,7 +646,10 @@
    "eave": 25.32,
    "ridge": 25.68,
    "ground": 23.21
-  }
+  },
+  "reference": "1_8",
+  "photo_sha256": "d2cbeb165f574fbf1d31f29e88d8052e7a211e0321752ea3462896aad740a83e",
+  "author": "Rightmove public archive, 1, Ailsa Lane, Southampton SO19 7GT"
  },
  "way/760026659": {
   "title": "Ailsa Lane C2991 garage",

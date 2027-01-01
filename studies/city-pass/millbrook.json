@@ -923,8 +923,8 @@
   "way/693100224": {
     "title": "58 Millbrook Road East",
     "url": "https://www.rightmove.co.uk/house-prices/details/17602fa8-6d9e-4b73-9afa-40fc8f173ff2",
-    "image_url": "https://media.rightmove.co.uk/dir/property-photo/2910d42f3/72989916/2910d42f3203b3071e26a12e5c738a7a_max_296x197.jpg",
-    "photo_sha256": "1357b32cc5071131d42d3418bad8df6955adb360012766f521977c2f846a5d42",
+    "image_url": "https://media.rightmove.co.uk/dir/property-photo/1600cc1ea/72989916/1600cc1ea35c8a8c19f9a5a7374b606e.jpg",
+    "photo_sha256": "0c77808913f38b938309da0ca2040ad129faee252a5d992c9bf384dc9af9e4d6",
     "secondary": "https://www.openstreetmap.org/way/693100224",
     "anchor": "60",
     "author": "Listing photographer via Rightmove",
@@ -941,20 +941,141 @@
       "white"
     ],
     "tiles": "slate",
-    "observed": "Neighbour visible in 60 view. Immediately left of the arched light at 60. Brick divider and the second door leaf under the tiled hood, shrubs obscure the ground casement.",
-    "change": "58 Millbrook Road East. Reconstruct the twin casements, tiled entry canopy and garden path. Plan depth 9.13 m, main roof maximum 7.57 m relative to original ground.",
-    "unknown": "Rear elevations, exact finishes, garden extents and current use inferred.",
+    "observed": "The shared hood at 60 joins the entrance on its left. Side view at 60 shows a low spreading plant and a green bin, right edge of 54 and 56 shows the narrow inner light, broad upper and lower casement behind taller growth. Looking back from the garden of 56, this unit is immediately to the left, with a dark three-part upper light and four casements below. Identified independently by the front step between pairs, opposite order in the rear view and consecutive UPRNs.",
+    "change": "Restore two unequal high casements, two-part lower with small inset transom, pale drain, brick pier shared with 60, dark hood and pale trim, layered shrubs and a green bin. Model the rear opening sizes separately from the road face.",
+    "unknown": "The entrance leaf itself is partly obscured from both neighbours. The head of the bin and lower glass are inferred behind the hedge. The window divisions may have changed since marketing.",
     "eye": [
-      -2181.5,
-      1514.885,
-      12.836
+      -2178.92966,
+      1516.12792,
+      12.566
     ],
     "target": [
-      -2182.526,
-      1506.16,
-      13.882
+      -2182.39362,
+      1506.49045,
+      13.595
     ],
-    "fov": 65
+    "fov": 57,
+    "sources": [
+      {
+        "url": "https://www.rightmove.co.uk/house-prices/details/17602fa8-6d9e-4b73-9afa-40fc8f173ff2",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/1600cc1ea/72989916/1600cc1ea35c8a8c19f9a5a7374b606e.jpg",
+        "author": "60, Millbrook Road East, Southampton SO15 1JB",
+        "photo_sha256": "0c77808913f38b938309da0ca2040ad129faee252a5d992c9bf384dc9af9e4d6"
+      },
+      {
+        "url": "https://www.rightmove.co.uk/house-prices/details/17602fa8-6d9e-4b73-9afa-40fc8f173ff2",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/2910d42f3/72989916/2910d42f3203b3071e26a12e5c738a7a.jpg",
+        "author": "60, Millbrook Road East, Southampton SO15 1JB",
+        "photo_sha256": "069920ff1c7bb3a5a7b63626fb2c3fafc1f7a5a3643adedf2bee0a00628153ed"
+      },
+      {
+        "url": "https://www.rightmove.co.uk/house-prices/details/d34589f8-92c7-41c6-ac6c-b555213bb063",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/fc324754e/100860386/fc324754e500bc09104b334dea069e18.jpg",
+        "author": "54, Millbrook Road East, Southampton SO15 1JB",
+        "photo_sha256": "da0bfca1c8b553a23f4323d05feb908fa2a2264c6abf09fd6cfec37413ab0fd0"
+      },
+      {
+        "url": "https://www.rightmove.co.uk/house-prices/details/cb0649fc-fb01-4b50-aaf9-0407c34a1795",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/2368c2276/61302590/2368c22762227d8d0bef7f02d00c9305.jpg",
+        "author": "56, Millbrook Road East, Southampton SO15 1JB",
+        "photo_sha256": "b9aaf4591b63b2bebd456c1ff495ab38d23f2e84c3fd1c907ceb2e2ed51b598e"
+      },
+      {
+        "url": "https://www.rightmove.co.uk/house-prices/details/cb0649fc-fb01-4b50-aaf9-0407c34a1795",
+        "image_url": "https://media.rightmove.co.uk/dir/property-photo/4c91b9397/61302590/4c91b93972b6794409cf848f75472c2f.jpg",
+        "author": "56, Millbrook Road East, Southampton SO15 1JB",
+        "photo_sha256": "bed34591dc3a9911a4958c4266c41d0c34646da823b58fc6e5c1dfe7e2407cff"
+      }
+    ],
+    "survey": "EA last returns, 7 May 2024 SU4012, principal crest 18.37 m ODN.",
+    "uprn": "100060716792",
+    "uprn_link": "https://www.doogal.co.uk/UPRN?postcode=SO15%201JB",
+    "address_evidence": [
+      {
+        "url": "https://www.onthemarket.com/uk-house-prices/details/84380faf1a9db32438c140129f5b638e/",
+        "address": "56 Millbrook Road East, Southampton, SO15 1JB",
+        "location": {
+          "lon": -1.4213469,
+          "lat": 50.9090865
+        }
+      },
+      {
+        "url": "https://www.onthemarket.com/uk-house-prices/details/9a393d4cd7ce4da8c87ab1562fb9333b/",
+        "address": "60 Millbrook Road East, Southampton, SO15 1JB",
+        "location": {
+          "lon": -1.4214605,
+          "lat": 50.9090961
+        }
+      }
+    ],
+    "additional_solid_rings": [
+      [
+        [
+          -2181.52372,
+          1509.38825
+        ],
+        [
+          -2181.96403,
+          1507.18175
+        ],
+        [
+          -2180.39006,
+          1506.86766
+        ],
+        [
+          -2179.94975,
+          1509.07416
+        ],
+        [
+          -2181.52372,
+          1509.38825
+        ]
+      ],
+      [
+        [
+          -2182.30875,
+          1507.98372
+        ],
+        [
+          -2182.43498,
+          1507.35119
+        ],
+        [
+          -2181.86423,
+          1507.23729
+        ],
+        [
+          -2181.73801,
+          1507.86982
+        ],
+        [
+          -2182.30875,
+          1507.98372
+        ]
+      ],
+      [
+        [
+          -2184.21204,
+          1507.93014
+        ],
+        [
+          -2184.41458,
+          1506.91515
+        ],
+        [
+          -2184.14098,
+          1506.86055
+        ],
+        [
+          -2183.93843,
+          1507.87554
+        ],
+        [
+          -2184.21204,
+          1507.93014
+        ]
+      ]
+    ]
   },
   "way/693100223": {
     "title": "60 Millbrook Road East",

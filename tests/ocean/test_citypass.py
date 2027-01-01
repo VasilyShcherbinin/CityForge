@@ -777,3 +777,70 @@ def test_mandela_turning_has_five_separate_garages(modules):
         (ring,) = data[key]["additional_solid_rings"]
         x, y = np.mean(ring[:-1], axis=0)
         assert diff[int(2 * (drive.NORTH - y)), int(2 * (x - drive.WEST))]
+
+
+def test_corner_builders_supply_box_materials():
+    # union_castle.Geometry.box defaults to a legacy Castle material
+    # absent from the city templates. Test before importing Blender.
+    import ast
+
+    for s in ("obelisk", "mirabella"):
+        file = Path("scripts/unreal") / ("city_" + s + ".py")
+        calls = [
+            call
+            for call in ast.walk(ast.parse(file.read_bytes()))
+            if isinstance(call, ast.Call) and ast.unparse(call.func) == "m.box"
+        ]
+        assert calls
+        for call in calls:
+            assert len(call.args) >= 8 or any(k.arg == "role" for k in call.keywords), (
+                file,
+                call.lineno,
+            )
+
+
+def test_northam_shops_count_west_from_arcade():
+    import numpy as np
+
+    by_plot = {
+        r["plot"]: r for r in json.loads((STUDY / "northam.json").read_bytes()).values()
+    }
+    order = ["18675", "18688", "18673", "18681", "18686", "18692"]
+    assert np.all(np.diff([by_plot[n]["target"][0] for n in order]) > 0)
+    assert [by_plot[n]["label"] for n in reversed(order)] == [
+        "THE ALFRED ARCADE",
+        "THE ALFRED ARMS",
+        "THE DESK CENTRE",
+        "COBWEBS",
+        "THE DESK",
+        "CENTRE",
+    ]
+    assert by_plot["18673"]["style"] == "cobwebs"
+    assert by_plot["18673"]["entry"] == "L"
+    assert by_plot["18686"]["entry"] == "R"
+
+
+def test_northam_entrances_only_block_clear_ground(modules):
+    import drive_ground as drive
+    import numpy as np
+    from oldport_ground import city_ground
+
+    parent = Path("unreal/CityForge/Content/CityForge/SurveyOldMatch06/ground.bin")
+    if not parent.is_file() or not drive.MAP.is_file():
+        pytest.skip("Requires v2 map and parent grid")
+    study = json.loads((STUDY / "northam.json").read_bytes())
+    models = {
+        k: {"builder": "city_northam", "replaced": True}
+        for k, s in study.items()
+        if "additional_solid_rings" in s
+    }
+    source = parent.read_bytes()
+    target = city_ground(source, models)
+    n = int(np.prod(drive.SHAPE))
+    a, b = [np.frombuffer(data, "u1", count=n) for data in (source, target)]
+    delta = a != b
+    assert len(models) == 12
+    assert delta.sum() == 178
+    assert not a[delta].any()
+    assert (b[delta] == drive.SOLID).all()
+    assert source[n:] == target[n:]

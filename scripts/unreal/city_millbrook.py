@@ -167,7 +167,7 @@ class Millbrook(Northumberland):
                     sh.Polygon([origin + v, origin - v, origin - v - u, origin + v - u])
                 )
 
-            def top(x, y):
+            def top(x, y, a=a, b=b, c=c):
                 return a * x + b * y + c
 
             for face in sh.get_parts(sh.constrained_delaunay_triangles(poly)):
@@ -190,7 +190,7 @@ class Millbrook(Northumberland):
                     if 0.001 < u < 0.999:
                         zs.append(u)
 
-            def point(tau):
+            def point(tau, x=x, y=y, t=t, r=r):
                 l = x + tau * (r - x)
                 p = y + tau * (t - y)
                 return l, p, min(a * l + b * p + c for a, b, c in planes)
@@ -710,7 +710,109 @@ class Millbrook(Northumberland):
             self.hood(0, 2.197, self.base + 2.42)
             self.angles.pop()
 
+    def paired_58(self):
+        """In the gap between the No.56 and No.60 photo sequences."""
+        from city_manor import shrub
+
+        b, z = self.box, self.base
+        self.wall = (161, 79, 46)
+        prism(
+            self,
+            self.shape,
+            -1.24,
+            7.617,
+            self.wall,
+            "brick",
+            1,
+            4.647,
+            0.571,
+            self.tile,
+        )
+        # Larger outer and smaller inner casements, pale gutter and brick pier.
+        for x, width, height, sill, count in (
+            (-0.941, 1.356, 1.067, 3.492, 2),
+            (0.731, 0.637, 0.859, 3.723, 1),
+            (-0.961, 1.202, 0.997, 0.874, 2),
+        ):
+            opening(self, x, 0.076, z + sill, width, height, count, 1, WHITE)
+        b(-1.268, -0.194, z + 1.615, 0.595, 0.053, 0.059, WHITE)
+        b(0.016, -0.056, 4.862, self.w, 0.223, 0.148, IVORY)
+        b(0.016, -0.139, 4.957, self.w, 0.161, 0.081, WHITE)
+        b(-self.w / 2 + 0.092, -0.137, z - 0.256, 0.078, 0.142, 5.082, WHITE)
+        self.portal(0.951, False)
+        self.hood(1.026, 1.981, z + 2.343)
+        b(1.854, -0.435, z - 0.415, 0.287, 1.044, 2.745, self.wall, "brick")
+        b(1.886, -1.073, z - 0.233, 0.084, 0.099, 2.56, IVORY)
+        b(0.98, -1.064, z + 2.251, 2.042, 0.128, 0.113, IVORY)
+        for j in range(6):
+            b(
+                0.966,
+                -0.931 + 0.163 * j,
+                z + 2.414 + 0.087 * j,
+                2.031,
+                0.19,
+                0.078,
+                (101, 78, 70),
+                "tile",
+            )
+        # The side photo at 60 identifies both the obscuring shrub and green bin.
+        g = self.surface(-0.151, -1.237)
+        b(-0.154, -1.148, g - 0.046, 0.588, 0.618, 0.913, (45, 85, 66))
+        b(-0.154, -1.148, g + 0.859, 0.641, 0.681, 0.104, (73, 113, 84))
+        b(-0.154, -1.471, g + 0.673, 0.202, 0.017, 0.077, IVORY)
+        for x, d, r, h in [
+            (-1.378, 1.042, 0.529, 1.736),
+            (-0.846, 1.486, 0.441, 1.626),
+            (-1.219, 2.253, 0.674, 1.55),
+            (-0.649, 2.71, 0.527, 1.091),
+            (-1.683, 2.857, 0.447, 0.889),
+        ]:
+            shrub(self, x, d, self.surface(x, -d) - 0.156, r, h)
+        for j in range(12):
+            x, y = 0.973, -0.231 - j * 0.466
+            b(
+                x,
+                y,
+                self.surface(x, y) - 0.243,
+                1.149,
+                0.46,
+                0.294,
+                (154, 149, 136),
+                "stone",
+            )
+        # On the left in the garden photograph of No.56: an unextended
+        # dark three-pane upper and lower four-light unit behind the fence.
+        self.angles.append((np.pi, 0, 9.124))
+        opening(
+            self,
+            0.371,
+            0.081,
+            z + 3.501,
+            1.736,
+            0.961,
+            3,
+            1,
+            (146, 138, 119),
+            (124, 121, 115),
+        )
+        opening(
+            self,
+            0.197,
+            0.091,
+            z + 0.779,
+            2.607,
+            1.339,
+            4,
+            1,
+            (142, 134, 119),
+            (121, 116, 107),
+        )
+        b(0, -0.103, 4.885, self.w, 0.184, 0.085, (169, 164, 151))
+        self.angles.pop()
+
     def domestic(self):
+        if self.number == "58":
+            return self.paired_58()
         Northbrook.shell(self)
         n = self.number
         k = self.kind

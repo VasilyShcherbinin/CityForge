@@ -949,7 +949,250 @@ class Plot(House):
             self.chimney(-2.162)
             self.approach(-0.998, 3.184, "picket")
 
+    def end_plates(
+        self, side, outer, inner, offset, back, peak, top, ridge, wall, tile
+    ):
+        """Hip of one half of a measured pair, with one end against the party wall."""
+        a, b, c, d = (
+            (inner, offset, peak),
+            (outer, offset, peak),
+            (outer, back, peak),
+            (inner, back, peak),
+        )
+        x = outer - side * (back - offset) * 0.411
+        l = (x, ridge, top)
+        h = (inner, ridge, top)
+        for face in ([a, b, l, h], [b, c, l], [c, d, h, l]):
+            self.poly(face[::side], tile, "tile")
+        self.poly(
+            [(inner, back, peak), (inner, offset, peak), h][::side], wall, "brick"
+        )
+        self.box(
+            (outer + inner) * 0.5,
+            offset + 0.087,
+            peak - 0.151,
+            abs(outer - inner),
+            0.214,
+            0.153,
+            IVORY,
+            "paint",
+        )
+        self.box(
+            outer - 0.056 * side,
+            (offset + back) * 0.5,
+            peak - 0.149,
+            0.152,
+            back - offset,
+            0.154,
+            IVORY,
+            "paint",
+        )
+
+    def inkerman_terrace(self):
+        """No.38 from GHD S01 and the visible end beside 45. No.41 mirrors 43 provisionally."""
+        end = self.plot == "38"
+        side = -1 if end or self.plot == "41" else 1
+        wall = (162, 90, 62) if not end else self.wall
+        tile = (112, 98, 79)
+        b = self.box
+        half = 2.516 if end else 3.092
+        eave = 5.062 if end else 22.946 - self.z
+        top = 7.628 if end else 25.381 - self.z
+        self.eave = eave
+        self.wall = wall
+        self.tile = tile
+        prism(self, self.shape, -1.152, eave, wall, "brick", roof=None)
+        self.end_plates(
+            side,
+            (half + 0.091) * side,
+            -half * side,
+            -0.112,
+            9.719 if end else 10.456,
+            eave,
+            top,
+            4.865 if end else 5.188,
+            wall,
+            tile,
+        )
+        z = self.base
+        x = side * (1.094 if end else 1.174)
+        a = -side * (0.837 if end else 1.578)
+        self.light(x, 0.059, z + 0.71, 1.591 if end else 1.957, 1.319, 3)
+        self.light(x, 0.061, z + 3.143, 1.27 if end else 1.907, 1.125, 2 if end else 3)
+        self.light(
+            a - 0.332 * side, 0.061, z + 3.214, 0.793 if end else 1.004, 1.068, 1
+        )
+        self.entry(a, 0, 1.022, z, False, drain=False)
+        cap = -side * (1.476 if end else 1.983)
+        b(cap, -0.38, z + 2.153, 2.103 if end else 2.218, 0.857, 0.132, IVORY, "paint")
+        b(cap, -0.394, z + 2.28, 2.135 if end else 2.241, 0.878, 0.089, DARK, "paint")
+        b(
+            (half - 0.133) * side,
+            -0.075,
+            z - 0.83,
+            0.076,
+            0.122,
+            eave - z + 0.688,
+            CHARCOAL,
+            "paint",
+        )
+        if end:
+            self.angles.append((-math.pi * 0.5, -2.513, 7.008))
+            self.light(0, 0.051, z + 1.061, 1.031, 1.022, 1)
+            self.angles.pop()
+            b(1.94, -0.314, z - 0.712, 1.054, 0.793, 2.858, wall, "brick")
+            b(1.94, -0.731, z + 0.059, 0.829, 0.085, 1.961, (104, 94, 72), "paint")
+            for j in range(10):
+                b(
+                    1.94,
+                    -0.779,
+                    z + 0.138 + j * 0.185,
+                    0.827,
+                    0.032,
+                    0.022,
+                    DARK,
+                    "paint",
+                )
+        else:
+            b(2.994 * side, 5.196, 4.942, 0.256, 10.251, 0.09, IVORY, "paint")
+            b(1.033 * side, -0.124, z + 0.204, 0.387, 0.167, 0.359, HEATH, "paint")
+            self.angles.append((math.pi * 0.5 * side, 3.104 * side, 7.394))
+            self.light(0, 0.127, z + 0.891, 0.949, 1.241, 1)
+            self.angles.pop()
+
+    def hip_pair(self):
+        """No.57 existing east elevation, measured shared hips at Nos.55 and 57."""
+        right = self.plot == "57"
+        side = 1 if right else -1
+        wall = (151, 76, 55)
+        self.wall = wall
+        self.tile = tile = (106, 81, 70)
+        b = self.box
+        plate = 28.142 - self.z
+        self.high = 30.733 - self.z
+        self.pitch = 0.591
+        self.peak = 4.122
+        self.eave = plate
+        stop = 14.371 if right else 14.904
+        body = self.shape.intersection(sh.box(-4, -1, 4, stop))
+        prism(self, body, -1.291, plate, wall, "brick", roof=None)
+        self.end_plates(
+            side,
+            2.782 * side,
+            -2.711 * side,
+            -0.119,
+            8.967,
+            plate,
+            self.high,
+            4.122,
+            wall,
+            tile,
+        )
+        p = self.shape.intersection(sh.box(-3, 5.439, 3, stop))
+        prism(
+            self,
+            p,
+            plate - 0.091,
+            29.875 - self.z,
+            wall,
+            "brick",
+            0,
+            -2.417 * side,
+            0.579,
+            tile,
+        )
+        prism(
+            self,
+            self.shape.intersection(sh.box(-4, stop, 4, 17)),
+            -1.192,
+            3.062,
+            wall,
+            "brick",
+            1,
+            stop + 0.567,
+            0.387,
+            tile,
+        )
+        if not right:
+            prism(
+                self,
+                self.shape.intersection(sh.box(-3, 8.922, -0.621, 12)),
+                plate - 0.228,
+                plate + 0.058,
+                wall,
+                "brick",
+                roof=SLATE,
+            )
+        # Keep grounded glazing clear of the rasterised edge of the side drives.
+        x = 0.557 if right else -0.661
+        z = self.base
+        self.single = True
+        if right:
+            from port_harbour import opening
+
+            # The east drive runs close to this front. The outer cheek recesses into the wall.
+            points = [
+                (-0.674, 0.035),
+                (-0.288, -0.498),
+                (0.921, -0.498),
+                (1.069, 0.067),
+            ]
+            for i, (p, q) in enumerate(pairwise(points)):
+                w = math.dist(p, q)
+                self.angles.append(
+                    (
+                        math.atan2(q[1] - p[1], q[0] - p[0]),
+                        (p[0] + q[0]) / 2,
+                        (p[1] + q[1]) / 2,
+                    )
+                )
+                b(0, 0.062, -0.902, w + 0.067, 0.147, z + 3.56, wall, "brick")
+                opening(self, 0, 0.011, z + 0.591, w - 0.105, 1.726, 1, 2, self.frame)
+                b(0, -0.024, z + 2.418, w + 0.034, 0.114, 0.167, IVORY, "paint")
+                self.angles.pop()
+                self.poly(
+                    [(*p, z + 2.629), (*q, z + 2.629), (0.451, 0.057, z + 3.538)],
+                    tile,
+                    "tile",
+                )
+        else:
+            self.angles.append((0, 0, 0.25))
+            self.bay(x, 2.36, z + 2.691)
+            self.angles.pop()
+        self.single = False
+        b(x, -0.127, z + 2.681, 2.465, 0.291, plate - z - 2.668, wall, "brick")
+        self.gable(x, 2.701, plate, 1.011, 0.354, wall)
+        self.light(x, 0.298, z + 3.748, 1.624, 1.605, 2)
+        self.light(-1.938 * side, 0.079, z + 3.718, 0.594, 1.571, 1)
+        self.entry(-1.942 * side, 0, 0.939, z, False, drain=False)
+        b(-1.942 * side, -0.098, z + 2.12, 1.014, 0.146, 0.319, IVORY, "paint")
+        b(-1.942 * side, -0.189, z + 2.148, 0.918, 0.062, 0.223, (87, 89, 86), "glass")
+        b(
+            2.376 * side,
+            -0.032,
+            z - 0.642,
+            0.103,
+            0.127,
+            plate - z + 0.602,
+            CHARCOAL,
+            "paint",
+        )
+        if right:
+            self.angles.append((math.pi * 0.5, 0.736, 10.351))
+            self.light(-0.335, 0.042, 3.957, 0.721, 1.074, 1)
+            self.light(0.184, 0.052, 0.968, 1.836, 1.585, 2)
+            self.light(2.476, 0.064, 1.279, 1.351, 1.214, 2)
+            self.light(3.541, 0.072, 1.939, 0.531, 0.561, 1)
+            self.angles.pop()
+            b(-2.533, 11.417, 7.093, 0.339, 0.685, 1.42, wall, "brick")
+            b(-2.525, 11.417, 8.45, 0.384, 0.739, 0.153, ASH)
+            self.pole(-2.408, 11.417, 0.111, 8.55, 8.967, CLAY, 8)
+
     def generate(self):
+        if self.plot in ("41", "43", "38"):
+            return self.inkerman_terrace()
+        if self.plot in ("55", "57"):
+            return self.hip_pair()
         if self.plot in ("62", "64"):
             return self.red_pair()
         if self.plot == "END":

@@ -1,36 +1,44 @@
 {
  "way/761831753": {
   "title": "2 Gainsford Road",
-  "scope": "plan",
-  "url": "https://www.rightmove.co.uk/house-prices/details/f68f4a2c-b5b7-43b3-bcd6-4a0d11bc655d",
+  "scope": "direct",
+  "url": "https://www.rightmove.co.uk/house-prices/details/7e4823f2-62cd-4941-84cd-ae3673e9b7b5",
   "secondary": "https://www.openstreetmap.org/way/761831753",
-  "author": "Sale photograph via Rightmove. See listing for agent attribution.",
+  "author": "Rightmove public archive, 53 Bryanston Road",
   "era": "Archived property listing, exposure date not supplied.",
-  "face": "Gainsford Road",
+  "face": "Bryanston Road return of 2 Gainsford Road",
   "eye": [
-   967.068,
-   1192.343,
-   16.703
+   967.839,
+   1190.879,
+   17.092
   ],
   "target": [
-   965.011,
-   1199.816,
-   18.107
+   965.002,
+   1200.086,
+   17.79
   ],
-  "fov": 64,
-  "observed": "No photograph resolving this parcel. Colour family borrowed from the numbered reference. Shape, entry side and eaves are checked against the mapped footprint and survey.",
-  "change": "2 Gainsford Road. Reconstruct the two-storey home with a left bay across a 5.91 m mapped span, 12.42 m deep. Model a 8.13 m peak above the local datum, a 5.41 m street eave and the sloping approach.",
-  "unknown": "Rear treatments, exact decoration date, boundary finishes and entrance fittings remain estimates.",
+  "fov": 61,
+  "observed": "The address is Gainsford but the frontage faces Bryanston beside No.53. The right half of that pair has a clay strip across a bowed window, recessed square porch and single upper sash. The oblique view from 1A shows the brick return behind the low skew shed. EA confirms a low lean-to beyond the hip.",
+  "change": "Expose the red flank, fit the upper and lower curved glazing, segmented brown tile band, smaller hip over the bow and straight porch lintel.",
+  "unknown": "The shrub hides the lower right opening. Keep its colour provisional. Exact rear openings and the brick finish by the gate are unresolved.",
   "rights": "Reference only. No photograph redistributed.",
-  "anchor": "8",
-  "photo_sha256": "51b73648727d4e553209363724445eff22782c96baa4d0351976f97f4b9f1ff7",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/c37e21f17/134915429/c37e21f174d627f2b59dfb4fd374ff7e_max_296x197.jpeg",
+  "anchor": "53",
+  "photo_sha256": "f542100f3dc3acd85c1772a24dbf9c4f17fda929bd1559790f3ac6cd0423a0da",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/206f241d6/61932226/206f241d69d0bfa76caf12fff881c1a2_max_656x437.jpg",
   "finish": [
-   "white",
+   "red",
    "brown",
    "white"
   ],
-  "tiles": "grey"
+  "tiles": "red",
+  "reference": "53",
+  "support": {
+   "reference": "1a_10",
+   "url": "https://www.rightmove.co.uk/house-prices/details/4e7d9c3f-03fe-4051-8df8-b007c72fcd4d",
+   "image_url": "https://media.rightmove.co.uk/dir/property-photo/9c4b06bb8/30196721/9c4b06bb88de8da53f25e7f3c2ff9a35_max_656x437.jpg",
+   "photo_sha256": "9015278ee99a3c183bb6c228fb75f8cb2218b343cb0c014ed18fe9f760b1a0ed",
+   "author": "Rightmove public archive, 1a, Gainsford Road, Southampton SO19 7AS"
+  }
  },
  "way/761808676": {
   "title": "1A Gainsford Road",
@@ -166,69 +174,85 @@
  },
  "way/761824968": {
   "title": "4 Gainsford Road",
-  "scope": "plan",
-  "url": "https://www.rightmove.co.uk/house-prices/details/f68f4a2c-b5b7-43b3-bcd6-4a0d11bc655d",
+  "scope": "direct",
+  "url": "https://www.rightmove.co.uk/house-prices/details/af420fd2-492c-428d-82a1-1e3cc3590433",
   "secondary": "https://www.openstreetmap.org/way/761824968",
-  "author": "Sale photograph via Rightmove. See listing for agent attribution.",
+  "author": "Rightmove public archive, 3 Gainsford Road",
   "era": "Archived property listing, exposure date not supplied.",
   "face": "Gainsford Road",
   "eye": [
-   986.216,
-   1209.187,
-   19.607
+   985.21,
+   1208.619,
+   19.914
   ],
   "target": [
-   978.707,
-   1215.574,
-   19.787
+   978.541,
+   1215.709,
+   20.13
   ],
-  "fov": 64,
-  "observed": "No photograph resolving this parcel. Colour family borrowed from the numbered reference. Shape, entry side and eaves are checked against the mapped footprint and survey.",
-  "change": "4 Gainsford Road. Reconstruct the two-storey home with a right bay across a 6.93 m mapped span, 11.70 m deep. Model a 8.46 m peak above the local datum, a 5.75 m street eave and the sloping approach.",
-  "unknown": "Rear treatments, exact decoration date, boundary finishes and entrance fittings remain estimates.",
+  "fov": 61,
+  "observed": "Directly right of the single garage and opposite Nos.1A and 3. Both views show a red end wall, deep arched porch on the left and bowed window to the right. A white rendered interstorey band crosses the bow under a separate hipped cap.",
+  "change": "Align both halves of the hipped roof. Form the curved panes and spandrel, recede the doorway under a brick arch and restore the pale eaves.",
+  "unknown": "The parked cars, lamp and garage change between photographs. The 2024 returns along the west edge fall to pavement over roughly one metre. The wall retains its mapped position until that lateral offset is verified. The gate and shrub line obscure the threshold and rear openings remain unconfirmed.",
   "rights": "Reference only. No photograph redistributed.",
-  "anchor": "8",
-  "photo_sha256": "51b73648727d4e553209363724445eff22782c96baa4d0351976f97f4b9f1ff7",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/c37e21f17/134915429/c37e21f174d627f2b59dfb4fd374ff7e_max_296x197.jpeg",
+  "anchor": "3",
+  "photo_sha256": "0ce297773b85ccbb3844c3f758b11fe63ab337b42eaf23d2185f4f84a790d6b9",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/3d786a0ee/85854839/3d786a0ee32b01064972dc004e4f3d4d_max_656x437.jpg",
   "finish": [
-   "white",
-   "brown",
-   "white"
+   "red",
+   "cream",
+   "brown"
   ],
-  "tiles": "grey"
+  "tiles": "red",
+  "reference": "3",
+  "support": {
+   "reference": "1a_10",
+   "url": "https://www.rightmove.co.uk/house-prices/details/4e7d9c3f-03fe-4051-8df8-b007c72fcd4d",
+   "image_url": "https://media.rightmove.co.uk/dir/property-photo/9c4b06bb8/30196721/9c4b06bb88de8da53f25e7f3c2ff9a35_max_656x437.jpg",
+   "photo_sha256": "9015278ee99a3c183bb6c228fb75f8cb2218b343cb0c014ed18fe9f760b1a0ed",
+   "author": "Rightmove public archive, 1a, Gainsford Road, Southampton SO19 7AS"
+  }
  },
  "way/761824969": {
   "title": "6 Gainsford Road",
-  "scope": "plan",
-  "url": "https://www.rightmove.co.uk/house-prices/details/fedac77b-3853-497a-bdc1-812bc0b01e0b",
+  "scope": "direct",
+  "url": "https://www.rightmove.co.uk/house-prices/details/af420fd2-492c-428d-82a1-1e3cc3590433",
   "secondary": "https://www.openstreetmap.org/way/761824969",
-  "author": "Sale photograph via Rightmove. See listing for agent attribution.",
+  "author": "Rightmove public archive, 3 Gainsford Road",
   "era": "Archived property listing, exposure date not supplied.",
   "face": "Gainsford Road",
   "eye": [
-   991.249,
-   1216.432,
-   20.327
+   991.448,
+   1217.539,
+   20.811
   ],
   "target": [
-   982.64,
-   1221.233,
-   20.457
+   982.528,
+   1221.265,
+   20.706
   ],
-  "fov": 64,
-  "observed": "No photograph resolving this parcel. Colour family borrowed from the numbered reference. Shape, entry side and eaves are checked against the mapped footprint and survey.",
-  "change": "6 Gainsford Road. Reconstruct the two-storey home with a left bay across a 6.89 m mapped span, 12.45 m deep. Model a 8.37 m peak above the local datum, a 5.65 m street eave and the sloping approach.",
-  "unknown": "Rear treatments, exact decoration date, boundary finishes and entrance fittings remain estimates.",
+  "fov": 61,
+  "observed": "Opposite No.3, the rendered half shares the hip with the red house by the garage. The front has a left white bow under a small tiled cap and a right entrance with an arch. The clear line between No.6 and the white and red house with a tiled band to the right identifies the plot.",
+  "change": "Share the ridge level with 4, replace the brown spandrel with pale render, round the glazing, and open the front arch in front of a white door.",
+  "unknown": "The shrubs interrupt both photographs. The rear covering is uncertain at the low survey returns, so keep the rear provisional on its old plot.",
   "rights": "Reference only. No photograph redistributed.",
-  "anchor": "10",
-  "photo_sha256": "2728aed70a33b70b852216bfeaecaa8bcdd912f79c5450ceb58dc9268d73db8f",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/174784aa5/25874662/174784aa54bf92546252e3355bd00714_max_296x197.jpg",
+  "anchor": "3",
+  "photo_sha256": "0ce297773b85ccbb3844c3f758b11fe63ab337b42eaf23d2185f4f84a790d6b9",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/3d786a0ee/85854839/3d786a0ee32b01064972dc004e4f3d4d_max_656x437.jpg",
   "finish": [
    "cream",
-   "brown",
-   "dark"
+   "cream",
+   "white"
   ],
-  "tiles": "red"
+  "tiles": "red",
+  "reference": "3",
+  "support": {
+   "reference": "1a_10",
+   "url": "https://www.rightmove.co.uk/house-prices/details/4e7d9c3f-03fe-4051-8df8-b007c72fcd4d",
+   "image_url": "https://media.rightmove.co.uk/dir/property-photo/9c4b06bb8/30196721/9c4b06bb88de8da53f25e7f3c2ff9a35_max_656x437.jpg",
+   "photo_sha256": "9015278ee99a3c183bb6c228fb75f8cb2218b343cb0c014ed18fe9f760b1a0ed",
+   "author": "Rightmove public archive, 1a, Gainsford Road, Southampton SO19 7AS"
+  }
  },
  "way/761808679": {
   "title": "5 Gainsford Road",
@@ -992,10 +1016,10 @@
  },
  "way/761744080": {
   "title": "29,29A Gainsford Road",
-  "scope": "plan",
+  "scope": "direct",
   "url": "https://www.rightmove.co.uk/house-prices/details/7ae1dd3a-788f-4716-a92c-537d61f0bf6f",
   "secondary": "https://www.openstreetmap.org/way/761744080",
-  "author": "Sale photograph via Rightmove. See listing for agent attribution.",
+  "author": "Rightmove public archive, 35, Gainsford Road, Southampton SO19 7AS",
   "era": "Archived property listing, exposure date not supplied.",
   "face": "Gainsford Road",
   "eye": [
@@ -1009,52 +1033,68 @@
    20.737
   ],
   "fov": 64,
-  "observed": "No photograph resolving this parcel. Colour family borrowed from the numbered reference. Shape, entry side and eaves are checked against the mapped footprint and survey.",
-  "change": "29,29A Gainsford Road. Reconstruct the twin dwelling with a left panelled bay and side access across a 6.83 m mapped span, 8.29 m deep. Model a 8.40 m peak above the local datum, a 5.91 m street eave and the sloping approach.",
-  "unknown": "Rear treatments, exact decoration date, boundary finishes and entrance fittings remain estimates.",
+  "observed": "Second pale unit beyond 33 in the view looking downhill. Both casements at the outer edge, the inner light in a tan bay strip and the chimney over the short central ridge are visible. The frontage is below a single hipped roof shared with 31.",
+  "change": "Model the second half of that hip with the chimney, grouped lights and pale render, stepping the base to the survey.",
+  "unknown": "The low front wall and side door are hard to resolve. The paint boundary and relative window sizes are clear but the colour temperature remains estimated.",
   "rights": "Reference only. No photograph redistributed.",
-  "anchor": "35",
-  "photo_sha256": "2f7b6c5da2c09443f3d19d37c69f71f1c6dd21f91c612e577544cfce2439eae1",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/3f7e51871/86429040/3f7e5187110880460211597ad102ac78_max_296x197.jpg",
+  "anchor": "35_0",
+  "photo_sha256": "f696efb4dfd4f22459b2b6b6d7d1fab3296ebb9f2b2291485675d14292e2f5b6",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/b36e71203/86429040/b36e71203400a28d625acfbcf20de047_max_656x437.jpg",
   "finish": [
-   "brown",
+   "pale",
    "buff",
    "white"
   ],
-  "tiles": "grey"
+  "tiles": "grey",
+  "reference": "35_0",
+  "support": {
+   "reference": "35_12",
+   "url": "https://www.rightmove.co.uk/house-prices/details/7ae1dd3a-788f-4716-a92c-537d61f0bf6f",
+   "image_url": "https://media.rightmove.co.uk/dir/property-photo/3f7e51871/86429040/3f7e5187110880460211597ad102ac78_max_656x437.jpg",
+   "photo_sha256": "1a9e8d7afa1803ead68d5e72fd135eb3fed322eae7d231fb583c174635003868",
+   "author": "Rightmove public archive, 35, Gainsford Road, Southampton SO19 7AS"
+  }
  },
  "way/761744079": {
   "title": "31,31A Gainsford Road",
-  "scope": "plan",
-  "url": "https://www.rightmove.co.uk/house-prices/details/cd566734-65f0-4b27-acfe-ca20a17da603",
+  "scope": "direct",
+  "url": "https://www.rightmove.co.uk/house-prices/details/7ae1dd3a-788f-4716-a92c-537d61f0bf6f",
   "secondary": "https://www.openstreetmap.org/way/761744079",
-  "author": "Sale photograph via Rightmove. See listing for agent attribution.",
+  "author": "Rightmove public archive, 35, Gainsford Road, Southampton SO19 7AS",
   "era": "Archived property listing, exposure date not supplied.",
   "face": "Gainsford Road",
   "eye": [
-   1075.252,
-   1326.536,
-   17.975
+   1078.07,
+   1327.542,
+   18.357
   ],
   "target": [
-   1083.286,
-   1319.329,
-   20.537
+   1083.665,
+   1319.487,
+   19.76
   ],
-  "fov": 64,
-  "observed": "No photograph resolving this parcel. Colour family borrowed from the numbered reference. Shape, entry side and eaves are checked against the mapped footprint and survey.",
-  "change": "31,31A Gainsford Road. Reconstruct the twin dwelling with a right panelled bay and side access across a 6.82 m mapped span, 8.29 m deep. Model a 8.23 m peak above the local datum, a 6.17 m street eave and the sloping approach.",
-  "unknown": "Rear treatments, exact decoration date, boundary finishes and entrance fittings remain estimates.",
+  "fov": 61,
+  "observed": "Immediately beyond the 33 and 35 brick pair, the next end has a broad blank white flank and pale front with a narrow lower light, wide upper light and warm vertical strip between the paired bays. EA resolves two further hips behind.",
+  "change": "Restore pale render on the return, two levels of grouped windows, the tan spandrel and the falling end of the hipped roof beside 33.",
+  "unknown": "The image is oblique. Side access, central glazing and surface texture are uncertain.",
   "rights": "Reference only. No photograph redistributed.",
-  "anchor": "33",
-  "photo_sha256": "a995ff96d946ca58e192f6dae5954367e21213cdec8974038957a869562f390d",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/bb181f254/93131682/bb181f254eefaecc60f4603f467a5ba6_max_296x197.jpeg",
+  "anchor": "35_0",
+  "photo_sha256": "f696efb4dfd4f22459b2b6b6d7d1fab3296ebb9f2b2291485675d14292e2f5b6",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/b36e71203/86429040/b36e71203400a28d625acfbcf20de047_max_656x437.jpg",
   "finish": [
-   "brown",
+   "pale",
    "buff",
    "white"
   ],
-  "tiles": "grey"
+  "tiles": "grey",
+  "reference": "35_0",
+  "support": {
+   "reference": "35_12",
+   "url": "https://www.rightmove.co.uk/house-prices/details/7ae1dd3a-788f-4716-a92c-537d61f0bf6f",
+   "image_url": "https://media.rightmove.co.uk/dir/property-photo/3f7e51871/86429040/3f7e5187110880460211597ad102ac78_max_656x437.jpg",
+   "photo_sha256": "1a9e8d7afa1803ead68d5e72fd135eb3fed322eae7d231fb583c174635003868",
+   "author": "Rightmove public archive, 35, Gainsford Road, Southampton SO19 7AS"
+  }
  },
  "way/761808650": {
   "title": "30,30A Gainsford Road",
@@ -1223,36 +1263,100 @@
  },
  "way/761744067": {
   "title": "45A Gainsford Road",
-  "scope": "plan",
-  "url": "https://www.rightmove.co.uk/house-prices/details/5a77bd77-cc28-47b4-b2dc-7c22070fae2f",
+  "scope": "direct",
+  "url": "https://www.rightmove.co.uk/house-prices/details/edc600da-a234-4b97-9ea3-d423e33e20d6",
   "secondary": "https://www.openstreetmap.org/way/761744067",
-  "author": "Sale photograph via Rightmove. See listing for agent attribution.",
+  "author": "Rightmove public archive, 47, Gainsford Road, Southampton SO19 7AS",
   "era": "Archived property listing, exposure date not supplied.",
   "face": "Gainsford Road",
   "eye": [
-   1150.7,
-   1351.431,
-   23.196
+   1159.253,
+   1354.217,
+   24.31
   ],
   "target": [
-   1155.697,
-   1341.208,
-   28.51
+   1157.567,
+   1340.786,
+   26.6
   ],
-  "fov": 70,
-  "observed": "No photograph resolving this parcel. Colour family borrowed from the numbered reference. Shape, entry side and eaves are checked against the mapped footprint and survey.",
-  "change": "45A Gainsford Road. Reconstruct the cross-gabled townhouse with a guarded upper light, side entrance and garage across a 5.80 m mapped span, 11.50 m deep. Model a 10.92 m peak above the local datum, a 8.25 m street eave and the sloping approach.",
-  "unknown": "Rear treatments, exact decoration date, boundary finishes and entrance fittings remain estimates.",
+  "fov": 61,
+  "observed": "End house beside the stepped path to 47. Red blank flank below white barges, white corner rainwater pipe, alternating red quoins wrapping onto the buff gable and a very dark green garage door. The path rises behind a short run of steps with brick cheek, simple rail and bollard. A lateral ridge meets the smaller front gable in the 2024 point cloud.",
+  "change": "Replace the through gable with a cross roof. Model the exposed red flank, buff elevation with red keys, dark garage panels, rainwater goods and the lower flight. Keep a clear walk between the rail and cheek.",
+  "unknown": "The photograph resolves the path and end wall rather than a full frontal elevation. The attic, entrance position and upper windows follow the terrace. Tread heights follow game terrain. The second flight is beyond the checked segment and is omitted.",
   "rights": "Reference only. No photograph redistributed.",
-  "anchor": "41A",
-  "photo_sha256": "4f7c42def41b78a0b1473332ab5deef90ad3daf926de0d52b601106f41bb92a6",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/eed889ad2/27720168/eed889ad25e71caa161a5fe86693ab72_max_296x197.jpg",
+  "anchor": "47_11",
+  "photo_sha256": "95124ad2507c1fe6efed199edf24c44cb6662d5de4a9788203549e87909f4bb0",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/578a59071/55321137/578a59071ec5b0deeeb9d354cb7c9eea_max_656x437.jpg",
   "finish": [
    "buffbrick",
    "cream",
    "green"
   ],
-  "tiles": "grey"
+  "tiles": "grey",
+  "reference": "47_11",
+  "additional_solid_rings": [
+   [
+    [
+     1160.263,
+     1346.433
+    ],
+    [
+     1159.815,
+     1346.268
+    ],
+    [
+     1161.017,
+     1343.001
+    ],
+    [
+     1161.465,
+     1343.166
+    ]
+   ],
+   [
+    [
+     1158.318,
+     1345.875
+    ],
+    [
+     1157.87,
+     1345.71
+    ],
+    [
+     1159.103,
+     1342.357
+    ],
+    [
+     1159.552,
+     1342.522
+    ]
+   ],
+   [
+    [
+     1159.616,
+     1346.911
+    ],
+    [
+     1159.22,
+     1346.766
+    ],
+    [
+     1159.381,
+     1346.329
+    ],
+    [
+     1159.777,
+     1346.475
+    ]
+   ]
+  ],
+  "support": {
+   "reference": "47_5",
+   "url": "https://www.rightmove.co.uk/house-prices/details/edc600da-a234-4b97-9ea3-d423e33e20d6",
+   "image_url": "https://media.rightmove.co.uk/dir/property-photo/363de845a/55321137/363de845ab58262224e690e42f4c7f9d_max_656x437.jpg",
+   "photo_sha256": "20c8dad56a441d567cf4340a575fb99dcbb6fa2cee36ec36ab4a8f028876915a",
+   "author": "Rightmove public archive, 47, Gainsford Road, Southampton SO19 7AS"
+  }
  },
  "way/761744065": {
   "title": "43A Gainsford Road",
@@ -1355,36 +1459,37 @@
  },
  "way/761744066": {
   "title": "45 Gainsford Road",
-  "scope": "plan",
+  "scope": "direct",
   "url": "https://www.rightmove.co.uk/house-prices/details/5a77bd77-cc28-47b4-b2dc-7c22070fae2f",
   "secondary": "https://www.openstreetmap.org/way/761744066",
-  "author": "Sale photograph via Rightmove. See listing for agent attribution.",
+  "author": "Rightmove public archive, 41a, Gainsford Road, Southampton SO19 7AS",
   "era": "Archived property listing, exposure date not supplied.",
   "face": "Gainsford Road",
   "eye": [
-   1144.573,
-   1352.535,
-   22.521
+   1148.214,
+   1355.383,
+   23.279
   ],
   "target": [
-   1149.634,
-   1342.343,
-   27.83
+   1149.833,
+   1342.178,
+   25.92
   ],
-  "fov": 70,
-  "observed": "No photograph resolving this parcel. Colour family borrowed from the numbered reference. Shape, entry side and eaves are checked against the mapped footprint and survey.",
-  "change": "45 Gainsford Road. Reconstruct the cross-gabled townhouse with a guarded upper light, side entrance and garage across a 4.86 m mapped span, 11.52 m deep. Model a 10.94 m peak above the local datum, a 8.69 m street eave and the sloping approach.",
-  "unknown": "Rear treatments, exact decoration date, boundary finishes and entrance fittings remain estimates.",
+  "fov": 61,
+  "observed": "The far end in the gallery image for 41A shows the red gable beyond the next buff unit. A double attic light sits above two white lights, with a dark metal guard over the entrance side and pale green garage at the right. The front ridge dies into the higher transverse ridge behind.",
+  "change": "Fit the front and rear pitches to the existing footprint. Replace the shutter effect with individual panels, buff lintels, alternate keys and the guard on the left.",
+  "unknown": "Placement relies on the 41A address and alternating sequence of attached plots, not a legible number. Lower entrance and window subdivisions are uncertain.",
   "rights": "Reference only. No photograph redistributed.",
-  "anchor": "41A",
-  "photo_sha256": "4f7c42def41b78a0b1473332ab5deef90ad3daf926de0d52b601106f41bb92a6",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/eed889ad2/27720168/eed889ad25e71caa161a5fe86693ab72_max_296x197.jpg",
+  "anchor": "41a_13",
+  "photo_sha256": "faff934689c2705a34c8b68cfd1f7d2cb86def82013ad306e0a61f1f376240d9",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/eed889ad2/27720168/eed889ad25e71caa161a5fe86693ab72_max_656x437.jpg",
   "finish": [
    "red",
    "cream",
    "green"
   ],
-  "tiles": "grey"
+  "tiles": "grey",
+  "reference": "41a_13"
  },
  "way/761744064": {
   "title": "43 Gainsford Road",
@@ -1523,33 +1628,41 @@
   "scope": "direct",
   "url": "https://www.rightmove.co.uk/house-prices/details/edc600da-a234-4b97-9ea3-d423e33e20d6",
   "secondary": "https://www.openstreetmap.org/way/145230723",
-  "author": "Sale photograph via Rightmove. See listing for agent attribution.",
+  "author": "Rightmove public archive, 47, Gainsford Road, Southampton SO19 7AS",
   "era": "Archived property listing, exposure date not supplied.",
   "face": "Gainsford Road",
   "eye": [
-   1161.249,
-   1354.718,
-   24.046
+   1163.723,
+   1355.704,
+   24.634
   ],
   "target": [
-   1166.128,
-   1343.18,
-   28.92
+   1166.157,
+   1343.024,
+   27.01
   ],
-  "fov": 70,
-  "observed": "Numbered sales image. Stepped detached gable, broad garage on right, flat front door, white quoins and tall upper glazing with a guard.",
-  "change": "47 Gainsford Road. Reconstruct the detached high gable with a narrow garage across a 8.44 m mapped span, 11.15 m deep. Model a 8.61 m peak above the local datum, a 5.42 m street eave and the sloping approach.",
-  "unknown": "Rear treatments, exact decoration date, boundary finishes and entrance fittings remain estimates.",
+  "fov": 61,
+  "observed": "The house has a high right gable clear of the adjoining terrace and a lower left eave. Contrasting brick bands, stepped quoins, a green panelled garage under a tall four-light opening with a shallow dark guard and a white-trimmed attic window face the road. The rear view shows a gable offset to the other side. The path and bollard are registered with 45A.",
+  "change": "Keep the measured outline. Fit opposing gables and the higher ridge behind, add contrasting keys and brick lintels, light beside the door and green garage panels.",
+  "unknown": "Sky light in the rear image, shrubs, side gate and upper flight beyond the passage are omitted. Ground-level openings approximate the oblique street slope.",
   "rights": "Reference only. No photograph redistributed.",
-  "anchor": "47",
-  "photo_sha256": "a593067d8cb65003f8d1c688be2fc20a98fe40463de694af1fa6c094917334ec",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/578a59071/55321137/578a59071ec5b0deeeb9d354cb7c9eea_max_296x197.jpg",
+  "anchor": "47_11",
+  "photo_sha256": "95124ad2507c1fe6efed199edf24c44cb6662d5de4a9788203549e87909f4bb0",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/578a59071/55321137/578a59071ec5b0deeeb9d354cb7c9eea_max_656x437.jpg",
   "finish": [
    "red",
    "cream",
-   "white"
+   "green"
   ],
-  "tiles": "red"
+  "tiles": "red",
+  "reference": "47_11",
+  "support": {
+   "reference": "47_5",
+   "url": "https://www.rightmove.co.uk/house-prices/details/edc600da-a234-4b97-9ea3-d423e33e20d6",
+   "image_url": "https://media.rightmove.co.uk/dir/property-photo/363de845a/55321137/363de845ab58262224e690e42f4c7f9d_max_656x437.jpg",
+   "photo_sha256": "20c8dad56a441d567cf4340a575fb99dcbb6fa2cee36ec36ab4a8f028876915a",
+   "author": "Rightmove public archive, 47, Gainsford Road, Southampton SO19 7AS"
+  }
  },
  "way/761744060": {
   "title": "39 Gainsford Road",
@@ -1801,43 +1914,64 @@
  },
  "way/761808648": {
   "title": "42,42A Gainsford Road",
-  "scope": "plan",
-  "url": "https://www.rightmove.co.uk/house-prices/details/c4382f55-5abb-4d16-a9ae-6d4ee2d79c00",
+  "scope": "direct",
+  "url": "https://www.rightmove.co.uk/house-prices/details/683f9251-81a3-4aa9-9b80-e076a774b0be",
   "secondary": "https://www.openstreetmap.org/way/761808648",
-  "author": "Sale photograph via Rightmove. See listing for agent attribution.",
+  "author": "Rightmove public archive, 40a, Gainsford Road, Southampton SO19 7AU",
   "era": "Archived property listing, exposure date not supplied.",
-  "face": "Gainsford Road",
+  "face": "Western service return of 42,42A facing the adjoining drive",
   "eye": [
-   1087.844,
-   1348.536,
-   18.3
+   1079.573,
+   1350.18,
+   18.001
   ],
   "target": [
-   1082.636,
-   1357.989,
-   18.387
+   1079.688,
+   1358.405,
+   18.508
   ],
-  "fov": 64,
-  "observed": "No photograph resolving this parcel. Colour family borrowed from the numbered reference. Shape, entry side and eaves are checked against the mapped footprint and survey.",
-  "change": "42,42A Gainsford Road. Reconstruct the twin dwelling with a right panelled bay and side access across a 6.84 m mapped span, 8.26 m deep. Model a 8.33 m peak above the local datum, a 5.84 m street eave and the sloping approach.",
-  "unknown": "Rear treatments, exact decoration date, boundary finishes and entrance fittings remain estimates.",
+  "fov": 61,
+  "observed": "The photo at 40A looks along the gap to 42. A cream stair rakes down to the garden behind an upper entry landing with a pierced parapet. At drive level a doorway sits below the landing and a simple metal rail follows the outer wall. The May 2024 returns fall toward the garden along the outside of the upper entry.",
+  "change": "Restore the pale flank and individual stepped access. Register the stair and landing as a single solid, retaining the gap to 40A and its driveway.",
+  "unknown": "A narrow part of the front is visible at the edge of the photograph. Access is the primary comparison. The front glazing, precise stair count and soft landscape are inferred.",
   "rights": "Reference only. No photograph redistributed.",
-  "anchor": "36",
-  "photo_sha256": "4f18cf16cae917366d416c31665b1dcf14ecff8a824f70eab50216c302122102",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/3006eccf4/96189294/3006eccf4782dc63aed7a7f29575642c_max_296x197.png",
+  "anchor": "40a_2",
+  "photo_sha256": "3f32024e6843873a9c60d7c677a7a223f63d94bd819b17efb6dcf7472c0458e7",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/264b142df/168541901/264b142df87c159ab90d5996d3f1da72_max_656x437.jpeg",
   "finish": [
-   "brown",
+   "pale",
    "buff",
    "white"
   ],
-  "tiles": "grey"
+  "tiles": "grey",
+  "reference": "40a_2",
+  "additional_solid_rings": [
+   [
+    [
+     1076.789,
+     1358.656
+    ],
+    [
+     1077.722,
+     1359.283
+    ],
+    [
+     1075.356,
+     1362.799
+    ],
+    [
+     1074.424,
+     1362.171
+    ]
+   ]
+  ]
  },
  "way/761808649": {
   "title": "44,44A Gainsford Road",
   "scope": "plan",
   "url": "https://www.rightmove.co.uk/house-prices/details/683f9251-81a3-4aa9-9b80-e076a774b0be",
   "secondary": "https://www.openstreetmap.org/way/761808649",
-  "author": "Sale photograph via Rightmove. See listing for agent attribution.",
+  "author": "Rightmove public archive, 40a, Gainsford Road, Southampton SO19 7AU",
   "era": "Archived property listing, exposure date not supplied.",
   "face": "Gainsford Road",
   "eye": [
@@ -1851,19 +1985,20 @@
    18.627
   ],
   "fov": 64,
-  "observed": "No photograph resolving this parcel. Colour family borrowed from the numbered reference. Shape, entry side and eaves are checked against the mapped footprint and survey.",
-  "change": "44,44A Gainsford Road. Reconstruct the twin dwelling with a left panelled bay and side access across a 6.84 m mapped span, 8.28 m deep. Model a 7.84 m peak above the local datum, a 5.78 m street eave and the sloping approach.",
-  "unknown": "Rear treatments, exact decoration date, boundary finishes and entrance fittings remain estimates.",
+  "observed": "The visible blank stair wall is at adjoining 42. The 2024 profile confirms the other half of the same ridge falling into the hip at 44, but does not resolve the end face.",
+  "change": "Fit a single shared roof at consistent absolute level. Extend the pale finish and paired upper lights across the right half provisionally.",
+  "unknown": "The front, side and access of 44 require their own photograph. The stair at 42 is not repeated here.",
   "rights": "Reference only. No photograph redistributed.",
-  "anchor": "40A",
-  "photo_sha256": "b1f698975afd0bd4f55090a2f9069a32e3b624f37ade61aedc88b02112608a5a",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/882ce0072/168541901/882ce007241f3af3d435b8ca19abf767_max_296x197.jpeg",
+  "anchor": "40a_2",
+  "photo_sha256": "3f32024e6843873a9c60d7c677a7a223f63d94bd819b17efb6dcf7472c0458e7",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/264b142df/168541901/264b142df87c159ab90d5996d3f1da72_max_656x437.jpeg",
   "finish": [
-   "brown",
-   "cream",
+   "pale",
+   "buff",
    "white"
   ],
-  "tiles": "grey"
+  "tiles": "grey",
+  "reference": "40a_2"
  },
  "way/761808652": {
   "title": "46 Gainsford Road",
@@ -2230,36 +2365,44 @@
  },
  "way/761796750": {
   "title": "68 Gainsford Road",
-  "scope": "plan",
+  "scope": "direct",
   "url": "https://www.rightmove.co.uk/house-prices/details/a31a900f-f421-41d8-a19b-cdcff33eed56",
   "secondary": "https://www.openstreetmap.org/way/761796750",
-  "author": "Sale photograph via Rightmove. See listing for agent attribution.",
+  "author": "Rightmove public archive, 66, Gainsford Road, Southampton SO19 7AU",
   "era": "Archived property listing, exposure date not supplied.",
   "face": "Gainsford Road",
   "eye": [
-   1190.056,
-   1378.017,
-   24.653
+   1191.365,
+   1381.052,
+   25.143
   ],
   "target": [
-   1182.929,
-   1384.809,
-   25.147
+   1182.846,
+   1384.815,
+   25.409
   ],
-  "fov": 64,
-  "observed": "No photograph resolving this parcel. Colour family borrowed from the numbered reference. Shape, entry side and eaves are checked against the mapped footprint and survey.",
-  "change": "68 Gainsford Road. Reconstruct the two-storey home with a left bay across a 5.91 m mapped span, 11.55 m deep. Model a 8.38 m peak above the local datum, a 5.67 m street eave and the sloping approach.",
-  "unknown": "Rear treatments, exact decoration date, boundary finishes and entrance fittings remain estimates.",
+  "fov": 61,
+  "observed": "The view from the garden of 66 identifies the outer half at the left with a tall flue and a bright upper return below the shared hip. From the street, the bay right of 66 has the same pale frames, grey tile band, red ground level and shallow cap behind the glossy hedge. A low rear wing is registered in the survey.",
+  "change": "Carry the grey shingles around the bow, join the external hip to a shorter tiled cap, dress the end with brick quoins and retain the measured low garden extension.",
+  "unknown": "Recess the lower landing within the original walls clear of the drive. The hedge screens the doorway and most of the side wall. Their treatment follows the pair provisionally. Garden landscaping is omitted.",
   "rights": "Reference only. No photograph redistributed.",
-  "anchor": "66",
-  "photo_sha256": "799d3500509e98d93fcec67a3d1fb1ddfaef54950fbc82f40b5f62608da9404f",
-  "image_url": "https://media.rightmove.co.uk/dir/property-photo/d1b84c072/122294495/d1b84c0720c17c1965df92b3b8a329da_max_296x197.jpg",
+  "anchor": "66_1",
+  "photo_sha256": "f5a16108736325209f6bbb065fc281182bfb7c2a23c3534b40cc0bee5748ba2e",
+  "image_url": "https://media.rightmove.co.uk/dir/property-photo/d5cdf1295/122294495/d5cdf1295f43a0624c67bc1b0a251d1a_max_656x437.jpg",
   "finish": [
    "cream",
    "grey",
    "white"
   ],
-  "tiles": "grey"
+  "tiles": "grey",
+  "reference": "66_1",
+  "support": {
+   "reference": "66_17",
+   "url": "https://www.rightmove.co.uk/house-prices/details/a31a900f-f421-41d8-a19b-cdcff33eed56",
+   "image_url": "https://media.rightmove.co.uk/dir/property-photo/d1b84c072/122294495/d1b84c0720c17c1965df92b3b8a329da_max_656x437.jpg",
+   "photo_sha256": "316bd2a8edd4a210c4cdd80cf83bef31326a028bbd69d8b5d9a6198da5f99be4",
+   "author": "Rightmove public archive, 66, Gainsford Road, Southampton SO19 7AU"
+  }
  },
  "way/761796745": {
   "title": "70 Gainsford Road",

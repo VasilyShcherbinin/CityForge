@@ -105,8 +105,23 @@ def utility(m, s, w):
     style = s["style"]
     if style == "garden":
         trim(m, 0, 0.271, s["eave"] - 0.096, w + 0.02, 0.119, SILL, 0.291)
-        trim(m, -1.79, 0.081, z - 0.136, 0.857, 2.012, (195, 203, 193), 0.091)
-        win(m, 0.423, z + 0.842, 2.639, 0.961, 3, 1, INK, 0.12)
+        # Facing the garden, the access is on the house side of the wing.
+        trim(m, 1.908, 0.097, z - 0.209, 0.857, 2.206, SILL, 0.112)
+        trim(m, 1.908, 0.12, z + 0.062, 0.748, 1.873, (207, 213, 203), 0.058)
+        trim(m, 2.209, 0.172, z + 0.949, 0.093, 0.044, INK, 0.072)
+        win(m, -0.282, z + 0.758, 2.657, 1.023, 3, 1, INK, 0.119)
+        trim(m, -0.282, 0.209, z + 0.612, 2.801, 0.077, OAK, 0.231)
+        for j in range(32):
+            trim(
+                m,
+                -2.471 + j * 0.159,
+                0.299,
+                s["eave"] - 0.012,
+                0.043,
+                0.052,
+                SLATE,
+                0.102,
+            )
     elif style in ("double", "single", "store"):
         count = 1 if style == "single" else 2
         for i in range(count):
@@ -285,20 +300,32 @@ def build(m, key):
                 if n != "9" or j == 0:
                     casement(m, u, eave - 1.546, 1.487, 1.113)
             if n == "1":
-                # Stop inside the adjacent garden wing. Open pergola has a clear roof in the listing.
+                # Garden deck from No.1's own rear view. Preserve the
+                # clear strip to the white door on the return at C2984.
+                for j in range(15):
+                    trim(
+                        m,
+                        -0.008,
+                        (j + 1) * 0.151,
+                        z - 0.308,
+                        5.566,
+                        0.421,
+                        (137 + j % 3 * 6, 78 + j % 4 * 5, 49),
+                        0.147,
+                    )
                 for j in range(10):
                     trim(
                         m,
-                        -3.461 + 0.696 * j,
-                        2.107,
+                        -2.506 + 0.589 * j,
+                        2.172,
                         z + 2.445,
                         0.076,
                         0.131,
                         OAK,
-                        2.148,
+                        2.189,
                     )
-                trim(m, -0.347, 2.105, z + 2.322, 6.386, 0.154, OAK, 0.143)
-                for a0 in (-3.415, -0.379, 2.678):
-                    trim(m, a0, 2.106, z - 0.277, 0.137, 2.604, OAK, 0.142)
+                trim(m, 0.141, 2.153, z + 2.322, 5.394, 0.154, OAK, 0.144)
+                for a0 in (-2.436, -0.379, 2.678):
+                    trim(m, a0, 2.152, z - 0.277, 0.137, 2.604, OAK, 0.142)
             m.angles.pop()
     m.angles.pop()
